@@ -1375,7 +1375,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Contemporary%20seated%20portrait%20of%20Akbar%2C%201605.jpg",
     "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor expand and consolidate Mughal domains in the Indian subcontinent. He is generally considered one of the greatest Mughal emperors.",
     "slug": "akbar",
-    "row": 5
+    "row": 5,
+    "hasProfile": true
   },
   {
     "id": "8169",
@@ -1400,7 +1401,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Portrait%20de%20Dante.jpg",
     "description": "Dante Alighieri, widely known mononymously as Dante, was an Italian poet, writer, and philosopher. His Divine Comedy, originally called Comedìa and later christened Divina by Giovanni Boccaccio, is widely considered one of the most important poems of the Middle Ages and the greatest literary work in the Italian language.",
     "slug": "dante-alighieri",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "25525",
@@ -1426,7 +1428,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Frans%20Hals%20-%20Portret%20van%20Ren%C3%A9%20Descartes.jpg",
     "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously separate fields of geometry and algebra into analytic geometry; science, including physics, optics, mechanics, cosmology, and meteorology; physiology; and medicine. He has been credited as the father of modern philosophy, particularly due to his transformation of methodology by introducing a systematic, method-based approach to pursuing knowledge.",
     "slug": "rene-descartes",
-    "row": 3
+    "row": 3,
+    "hasProfile": true
   },
   {
     "id": "1130",

@@ -1,0 +1,71 @@
+{
+  "overview": "Dante Alighieri was a Florentine poet and public official who spent the last two decades of his life in exile. In the Divine Comedy, he casts himself as a lost traveler who passes through Hell, climbs the mountain of Purgatory, and ascends into Paradise, meeting figures from history and his own time along the way. He wrote the poem in a language rooted in Tuscan speech, and its influence helped make Tuscan the basis of literary Italian. His landscapes of the afterlife have inspired writers and artists for centuries.",
+  "keyMoments": [
+    {
+      "date": "1290s",
+      "title": "A book for Beatrice",
+      "text": "After **Beatrice Portinari** died in 1290, Dante gathered earlier love poems into **The New Life**, a book that mixes verse with the story of how he came to write it. In prose, he recalls the power that a simple greeting from Beatrice once held for him. Over the course of the book, the poet who longs for a greeting becomes a poet who finds his purpose in praising her.",
+      "sourceUrl": "https://plato.stanford.edu/archives/sum2024/entries/dante/"
+    },
+    {
+      "date": "1302",
+      "title": "Banished from Florence",
+      "text": "Dante had served as one of Florence’s priors, the officials who governed the city, and belonged to the White Guelph faction. After the rival **Black Guelphs** took power, the new authorities fined and banished him on charges of corruption. A further sentence threatened him with **death by burning** if he fell into Florentine custody. He spent the rest of his life moving among Italian cities and never saw Florence again.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dante_Alighieri"
+    },
+    {
+      "date": "1317",
+      "title": "The Inferno finds readers",
+      "text": "Dante was still alive when verses from the Inferno found their way into the hands of a notary in **Bologna**. He copied three lines in which Virgil warns Charon, the ferryman of the dead, against questioning Dante’s passage. The date comes from the unusual place the notary chose to write them: the **cover of a court register** from 1317.",
+      "sourceUrl": "https://archiviodistatobologna.it/attivita/la-fortuna-di-dante-e-i-suoi-primi-cultori-nei-documenti-dellarchivio-di-stato-di-bologna/4-curia-del-podesta-giudici-ad-maleficia-accusationes-reg-39a-1317-i-sem/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "At the bottom of Dante’s Hell lies **a frozen lake**, where traitors are trapped in the ice. Lucifer rises partway out of it, beating six enormous wings that look like a bat’s. The wind from those wings keeps the lake frozen, so the apparent ruler of Hell helps maintain the prison that holds him.",
+      "isLegend": false,
+      "sourceUrl": "https://ahc.leeds.ac.uk/discover-dante/doc/inferno/page/6"
+    },
+    {
+      "text": "Dante used **Latin to make a case for writing in everyday speech**. In his unfinished On Eloquence in the Vernacular, he surveyed the speech of different parts of Italy and praised Bologna’s dialect for blending sounds from its neighbors. The literary language he had in mind could draw on many places and belong to all of them.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/archives/sum2024/entries/dante/"
+    },
+    {
+      "text": "When Florence sought to reclaim Dante’s remains, Franciscan friars in Ravenna hid his bones. They turned up by chance in **a wooden box** during renovations in 1865, as the city prepared to mark six centuries since his birth. A student read the inscription and recognized what the box held. For generations, visitors had paid their respects at **an empty tomb**.",
+      "isLegend": false,
+      "sourceUrl": "https://cultura.gov.it/evento/dantedi-allarchivio-di-stato-di-roma-ossa-dantis-il-mistero-della-sepoltura-del-divin-poeta"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1398",
+      "reason": "Dante drew on Virgil’s Aeneid and made the Roman poet his guide through Hell and most of Purgatory."
+    },
+    {
+      "qid": "Q134646",
+      "reason": "Pope Boniface VIII backed the Florentine faction that drove Dante into exile."
+    },
+    {
+      "qid": "Q152717",
+      "reason": "Dante wrote to Henry VII during his Italian campaign, hoping imperial intervention would break the grip of the Black Guelphs on Florence."
+    },
+    {
+      "qid": "Q1402",
+      "reason": "Giovanni Boccaccio wrote an early biography of Dante and helped popularize the description of his Comedy as divine."
+    }
+  ],
+  "meta": {
+    "qid": "Q1067",
+    "locale": "en",
+    "subjectDates": "1265–1321",
+    "approvedAt": "2026-12-04T15:29:07.202Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

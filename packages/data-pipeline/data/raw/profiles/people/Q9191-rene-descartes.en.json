@@ -1,0 +1,76 @@
+{
+  "overview": "René Descartes was a seventeenth-century French philosopher and mathematician who wrote much of his major work in the Dutch Republic. In Discourse on the Method and Meditations on First Philosophy, he used doubt to ask what a person could know for certain, finding a starting point in the act of thinking itself. He argued that mind and body are distinct, setting up a debate about how thought and physical action are connected. In La Géométrie, he showed how equations could describe curves, helping lay the foundations of analytic geometry.",
+  "keyMoments": [
+    {
+      "date": "1633",
+      "title": "The book he held back",
+      "text": "When Descartes learned that the Roman Inquisition had condemned **Galileo**, he abandoned plans to publish **The World**. He had spent four years working on the manuscript, a sweeping account of the physical world. When he went into print four years later, readers saw a more limited sample of his ideas in three essays on optics, weather and geometry, introduced by Discourse on the Method.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes"
+    },
+    {
+      "date": "1637",
+      "title": "Equations for curves",
+      "text": "Among the essays published with Discourse on the Method was **La Géométrie**, a short work that brought algebra to bear on problems inherited from ancient Greek mathematics. For a problem described by Pappus of Alexandria, Descartes showed how **two unknown lengths** could be related in an equation. By choosing values for one length and solving for the other, he could find points on the same curve one by one.",
+      "sourceUrl": "https://plato.stanford.edu/entries/descartes-mathematics/"
+    },
+    {
+      "date": "1641",
+      "title": "What doubt cannot undo",
+      "text": "In **Meditations on First Philosophy**, Descartes puts readers in the position of someone who can no longer trust what they see or hear. A dream might feel exactly like waking life, and a powerful deceiver might fool them even as they reason. He finds a limit to the exercise in the **act of doubting** itself: even if he is being deceived, he must exist to be deceived.",
+      "sourceUrl": "https://plato.stanford.edu/entries/descartes/"
+    },
+    {
+      "date": "1643–1649",
+      "title": "A princess presses him on the mind",
+      "text": "In her first surviving letter to Descartes, **Elisabeth of Bohemia** asked how the mind could set any part of the body in motion if it had no physical dimensions. Her question pressed him to explain how things he considered fundamentally different could still act on each other. Their letters eventually turned to emotion, and her request to define the passions prompted the work published as **The Passions of the Soul**.",
+      "sourceUrl": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To see what sunlight does inside a raindrop, Descartes filled a **round glass flask** with water and treated it as an oversized drop. A brilliant patch of red appeared at one viewing angle and a fainter red at another. The flask let him study how light bends and reflects inside a drop, helping explain why a double rainbow shows two arcs at different angles.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/descartes-method/index.html"
+    },
+    {
+      "text": "According to his early biographer Adrien Baillet, Descartes had **three dreams in one night** in 1619. In the first, a whirlwind spun him around as he tried to reach a college chapel, and he imagined that someone had a melon for him. By the third dream, he was looking at a dictionary that had turned up on his table. Descartes took this strange night as a sign that he should set out to reform human knowledge.",
+      "isLegend": true,
+      "sourceUrl": "https://www.cambridge.org/core/books/abs/cambridge-descartes-lexicon/dreams-descartes-three/E7B0BEBB89D0EEF1F51CDDE3C3C1A2E4"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q188663",
+      "reason": "Marin Mersenne helped Descartes gather objections from other thinkers for publication alongside Meditations on First Philosophy."
+    },
+    {
+      "qid": "Q2517983",
+      "reason": "News of the Inquisition’s condemnation of Galileo prompted Descartes to shelve his own treatise, The World."
+    },
+    {
+      "qid": "Q75655",
+      "reason": "Pierre de Fermat independently developed ways to use algebra to study curves, helping establish analytic geometry alongside Descartes."
+    },
+    {
+      "qid": "Q52937",
+      "reason": "Queen Christina invited Descartes to Stockholm in 1649, where he drafted statutes for a royal academy at her request."
+    },
+    {
+      "qid": "Q37621",
+      "reason": "Thomas Hobbes wrote one of the sets of objections that Descartes published with his replies alongside the Meditations."
+    }
+  ],
+  "meta": {
+    "qid": "Q9191",
+    "locale": "en",
+    "subjectDates": "1596–1650",
+    "approvedAt": "2026-12-04T15:30:18.595Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "overview": "Akbar became the third Mughal emperor in 1556, inheriting a precarious foothold in northern India as a teenager. Over nearly half a century, he extended Mughal rule from Gujarat to Bengal through conquest and alliances with Hindu Rajput rulers. He reorganized the land tax and the ranks of imperial officers, abolished the jizya tax on non-Muslims, and convened debates among scholars of different faiths at Fatehpur Sikri. The institutions he built helped his successors govern the empire, while his court workshops brought Persian and Indian traditions together in a distinctive style of Mughal painting.",
+  "keyMoments": [
+    {
+      "date": "1556",
+      "title": "The throne survives Panipat",
+      "text": "Just months after Akbar succeeded his father Humayun, the general Hemu seized Delhi and proclaimed himself ruler. The young emperor's regent, **Bairam Khan**, rallied the Mughal army and met Hemu north of the city at the **Second Battle of Panipat**. The Mughal victory reversed the loss of Delhi and Agra, giving Akbar a base in northern India from which to expand.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akbar"
+    },
+    {
+      "date": "1562",
+      "title": "A marriage brings Amer into the empire",
+      "text": "Akbar married **Mariam-uz-Zamani**, the daughter of Raja Bharmal of Amer, forging an alliance with her Hindu Rajput family. Bharmal gained high rank at court, and his grandson **Man Singh** rose to command Mughal armies. Other Rajput houses also allied with Akbar, though some resisted. The bride herself became the mother of Prince Salim, who succeeded Akbar as Emperor Jahangir.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akbar"
+    },
+    {
+      "date": "1572–1573",
+      "title": "Gujarat gives the empire a coast",
+      "text": "Akbar sent his forces into the independent **Sultanate of Gujarat**, a center of textile production and overseas trade. The campaign brought **Surat** under Mughal rule, connecting the empire's inland territories with a major port on the Arabian Sea. Surat also opened onto a religious route, as pilgrims from across the subcontinent embarked there for the Hajj.",
+      "sourceUrl": "https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire"
+    },
+    {
+      "date": "1575",
+      "title": "A hall for religious debate",
+      "text": "At his capital, **Fatehpur Sikri**, Akbar built a meeting hall called the **Ibadat Khana**, or House of Worship. He initially invited Muslim scholars and mystics to discuss questions of faith in his presence. Over time, the emperor widened the invitation across religious lines, bringing Hindu and Jain thinkers and even Jesuit missionaries into court debates.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akbar"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Tales of the hero Hamza had long been performed aloud when Akbar ordered his workshop to turn them into an illustrated **Hamzanama**. It took roughly fifteen years to produce the volumes, whose large illustrations were painted on cotton. Centuries after the books came apart, some of the paintings turned up in a shop in Srinagar, where they had been used to **keep the winter cold out**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire"
+    },
+    {
+      "text": "Akbar asked his aunt **Gulbadan Begum** to write down what she remembered about his grandfather Babur and his father Humayun. She chronicled Humayun's victories and defeats, but she also recorded the customs of the royal household and drew on the memories of its senior women. The commission preserved a view of the early Mughal court from people who had lived through its upheavals alongside the emperors.",
+      "isLegend": false,
+      "sourceUrl": "https://en.banglapedia.org/index.php/Humayun_Namah"
+    },
+    {
+      "text": "According to his court historian Abu'l-Fazl, Akbar called Ganges water the **“water of immortality”** and drank it even when traveling. Attendants stationed by the river sent it to him in sealed jars, changing the source upstream when the court moved to Punjab. On journeys and hunts, he appointed experienced **water tasters**, giving a personal preference a place in the imperial household.",
+      "isLegend": false,
+      "sourceUrl": "https://franpritchett.com/00litlinks/abulfazl/ain_1_1_22.html"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "babur",
+      "reason": "Akbar's grandfather founded the Mughal dynasty, and his memoirs were translated from Turki into Persian under Akbar.",
+      "name": "Babur",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "tahmasp-i",
+      "reason": "The Safavid shah helped Akbar's father recover his throne, but took the frontier city of Kandahar from the Mughals early in Akbar's reign.",
+      "name": "Tahmasp I",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "shah-jahan",
+      "reason": "The future emperor Shah Jahan grew up in his grandfather Akbar's household under the care of Akbar's wife Ruqaiya Sultan Begum.",
+      "name": "Shah Jahan",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}
