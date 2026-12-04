@@ -1,0 +1,89 @@
+{
+  "overview": "Jimmy Carter went from the U.S. Navy's submarine service to his family's peanut business in Georgia, then became governor and served as U.S. president from 1977 to 1981. He brokered the Camp David Accords, which paved the way for peace between Egypt and Israel, and established formal diplomatic relations with the People's Republic of China. Inflation and the Iran hostage crisis weighed on his presidency, and he lost his bid for a second term to Ronald Reagan. After leaving office, he and Rosalynn Carter founded the Carter Center, which monitors elections and fights neglected diseases, and he received the Nobel Peace Prize in 2002.",
+  "keyMoments": [
+    {
+      "date": "1976",
+      "title": "An outsider wins the White House",
+      "text": "Few voters outside Georgia knew its former governor when he began campaigning for president. With **Watergate** still fresh in voters' minds, he made his distance from Washington part of his appeal and won the Democratic nomination. In November he narrowly defeated the sitting president, **Gerald Ford**, with just over half the popular vote.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Carter"
+    },
+    {
+      "date": "September 1978",
+      "title": "The Camp David breakthrough",
+      "text": "Carter invited Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin to the presidential retreat in Maryland to break a deadlock in peace talks. When the joint talks stalled, Carter and Secretary of State Cyrus Vance met separately with each delegation. Thirteen days of negotiations yielded the **Camp David Accords**, the framework for the **Egypt–Israel peace treaty** signed the following March.",
+      "sourceUrl": "https://history.state.gov/milestones/1977-1980/camp-david"
+    },
+    {
+      "date": "1980",
+      "title": "Voters deny Carter a second term",
+      "text": "Carter entered the general election with the economy struggling and Americans still held captive in Iran after the seizure of the U.S. Embassy in Tehran. He had secured his party's nomination against Senator Ted Kennedy, but **Ronald Reagan** defeated him in November with 489 electoral votes to Carter's 49. The **52 hostages** remained captive until January 20, 1981, the day Reagan took office.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Carter"
+    },
+    {
+      "date": "1982",
+      "title": "A new home for diplomacy",
+      "text": "A year after leaving the White House, Jimmy and Rosalynn founded the **Carter Center** in Atlanta. They initially imagined a smaller Camp David where people could resolve conflicts, then expanded its work to include public health and **election observation**. Both stayed involved in the work for decades, even helping monitor the closing of polls in Monrovia, Liberia, in 2005.",
+      "sourceUrl": "https://www.cartercenter.org/jimmy-and-rosalynn-carter-legacy/"
+    }
+  ],
+  "deepFacts": [
+    {
+      "text": "When Carter visited **Three Mile Island** in 1979, it was his second close look at the aftermath of a nuclear accident. As a young naval officer, he had been part of a team that helped dismantle a damaged reactor at **Chalk River** in Ontario. Now he was going into a nuclear plant as president to inspect the site and reassure the people living around it.",
+      "isLegend": false,
+      "sourceUrl": "https://www.pbs.org/wgbh/americanexperience/features/three-president-carter/"
+    },
+    {
+      "text": "Carter wrote a greeting for anyone who might encounter NASA's two Voyager probes, launched in 1977. The **Voyager Golden Record** carries his written message as an image. An audience that could decode it would find the U.S. president's words alongside an eclectic sample of life on Earth, from Beethoven to the sound of a kiss.",
+      "isLegend": false,
+      "sourceUrl": "https://science.nasa.gov/missions/voyager-program/howdy-strangers/"
+    },
+    {
+      "text": "In 1995, Carter brokered a pause in Sudan's civil war so health workers could reach communities affected by a parasite. The **Guinea Worm Cease-Fire** lasted nearly six months and gave the program access to more than 2,000 villages. Among the supplies carried in were **cloth water filters** that helped prevent people from swallowing the tiny organisms that carry the worm's larvae.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cartercenter.org/news/guinea-worm-032118/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q42013",
+      "reason": "Egypt's president accepted Carter's invitation to Camp David and signed the peace treaty with Israel the following year."
+    },
+    {
+      "qid": "Q130873",
+      "reason": "Israel's prime minister negotiated with Carter at Camp David and signed the 1979 peace treaty with Egypt."
+    },
+    {
+      "qid": "Q126065",
+      "reason": "After the revolution toppled Iran's shah, supporters of the revolution seized the U.S. Embassy in Tehran, creating a crisis that lasted through the end of Carter's presidency."
+    },
+    {
+      "qid": "Q9582",
+      "reason": "Carter defeated Ford, the incumbent Republican president, in the close 1976 election."
+    },
+    {
+      "qid": "Q9960",
+      "reason": "Reagan defeated Carter in 1980 and took office the day the American hostages in Iran were released."
+    },
+    {
+      "qid": "Q16977",
+      "reason": "Deng visited Carter in Washington in 1979 after their governments established formal diplomatic relations."
+    },
+    {
+      "qid": "Q48469",
+      "reason": "The space probe carries Carter's written greeting on a record intended for anyone who might find it."
+    }
+  ],
+  "meta": {
+    "qid": "Q23685",
+    "locale": "en",
+    "subjectDates": "1924–2024",
+    "approvedAt": "2026-12-04T10:09:32.591Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "gemini-4-neon",
+    "harness": "agy",
+    "promptVersion": 3,
+    "promptHash": "7f016c0cfe73a044",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "overview": "After World War II, Western European governments sought a lasting U.S. and Canadian commitment to their security as tensions with the Soviet Union grew. Twelve countries founded the North Atlantic Treaty Organization in 1949 on a promise of collective defense: an armed attack covered by the treaty would count as an attack on them all, and each ally would help in the way it judged necessary. NATO became the Western military alliance of the Cold War, facing the Soviet-led Warsaw Pact across a divided Europe. After the Soviet Union broke up, NATO kept that defense pledge, admitted countries that had once belonged to the rival bloc, and took on missions abroad, from Bosnia to Afghanistan.",
+  "keyMoments": [
+    {
+      "date": "4 April 1949",
+      "title": "A pact across the Atlantic",
+      "text": "France, Britain, Belgium, the Netherlands and Luxembourg had already made a regional defense pact. Negotiations in Washington brought the United States and Canada into a wider agreement, and **twelve countries** signed the North Atlantic Treaty in the U.S. capital. Its **Article 5** treated an armed attack covered by the treaty as an attack on all of them, making defense across the Atlantic a shared responsibility.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/NATO"
+    },
+    {
+      "date": "2 April 1951",
+      "title": "A military command takes shape",
+      "text": "As the allies began planning Europe’s defense together, they established **Supreme Headquarters Allied Powers Europe** under **Dwight D. Eisenhower**, who had led the Allied invasion of Normandy seven years earlier. When Eisenhower activated the new command on 2 April 1951, its permanent complex west of Paris was not yet ready. Until that site opened later that year, staff worked out of makeshift rooms at the Hotel Astoria in central Paris, balancing typewriters on washbasins.",
+      "sourceUrl": "https://www.nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/france-and-nato"
+    },
+    {
+      "date": "12 March 1999",
+      "title": "Three former rivals join",
+      "text": "**Poland, Hungary and the Czech Republic** formally joined at a ceremony in Independence, Missouri, led by U.S. Secretary of State Madeleine Albright. The defense pledge now covered territory once held by members of the rival **Warsaw Pact**. For Albright the change was personal: she was born in Czechoslovakia, and her family settled in the United States after the communist takeover in 1948.",
+      "sourceUrl": "https://www.nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/czechia-and-nato"
+    },
+    {
+      "date": "September–October 2001",
+      "title": "The defense pledge is put to use",
+      "text": "After the September 11 attacks, NATO invoked **Article 5 for the first time**, initially on the condition that investigators confirm that the attacks had been directed from abroad. The allies confirmed their decision in October after reviewing the evidence. Within days, at the United States’ request, **Operation Eagle Assist** sent NATO radar planes to help patrol American skies.",
+      "sourceUrl": "https://www.nato.int/en/what-we-do/introduction-to-nato/collective-defence-and-article-5"
+    }
+  ],
+  "deepFacts": [
+    {
+      "text": "The band at the treaty signing in Washington played songs from George Gershwin’s **Porgy and Bess**. Among the selections were **“I’ve Got Plenty of Nothing”** and “It Ain’t Necessarily So,” titles that sounded like sly commentary on a ceremony meant to assure Europeans that their new allies would come to their aid.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nato.int/en/news-and-events/articles/news/2009/03/05/1949-natos-anxious-birth"
+    },
+    {
+      "text": "Iceland joined as a founding member **without armed forces of its own**. The island’s position between Greenland and Britain made it valuable to allies watching the sea routes that linked the North Atlantic to the Arctic. During the Cold War, Iceland’s contribution to the alliance included the use of **Keflavík air base**, which hosted forces from the United States and other allies.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/iceland-and-nato"
+    },
+    {
+      "text": "France stayed in the alliance when it withdrew from NATO’s integrated military command in 1966, but the alliance’s headquarters moved to Belgium. That relocation inspired the French heist comedy **Le Cerveau**. In the film, rival thieves plot to rob a train carrying the alliance’s supposed secret funds from Paris to Brussels.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/france-and-nato"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8683",
+      "reason": "Deterring an attack by the Soviet Union and its allies was NATO’s central military purpose during the Cold War."
+    },
+    {
+      "qid": "Q41644",
+      "reason": "The Soviet Union and its Eastern European allies established the Warsaw Pact shortly after West Germany joined NATO in 1955."
+    },
+    {
+      "qid": "Q362",
+      "reason": "The devastation of World War II helped drive Western European governments to seek a permanent defense pact with North America."
+    },
+    {
+      "qid": "Q10806",
+      "reason": "The September 11 attacks led the allies to invoke the treaty’s collective defense clause for the first time."
+    },
+    {
+      "qid": "Q8663",
+      "reason": "The outbreak of the Korean War prompted the allies to set up a shared military command in Europe."
+    },
+    {
+      "qid": "Q181533",
+      "reason": "NATO first engaged in combat in 1994 while enforcing a United Nations no-fly zone over Bosnia and Herzegovina."
+    },
+    {
+      "qid": "Q182865",
+      "reason": "In 2003, NATO took command of the international security force in Afghanistan, its first mission outside the North Atlantic area."
+    }
+  ],
+  "meta": {
+    "qid": "Q7184",
+    "locale": "en",
+    "subjectDates": "1949",
+    "approvedAt": "2026-12-04T10:15:24.541Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "gemini-4-neon",
+    "harness": "agy",
+    "promptVersion": 3,
+    "promptHash": "7f016c0cfe73a044",
+    "approval": "checker",
+    "revised": true
+  }
+}

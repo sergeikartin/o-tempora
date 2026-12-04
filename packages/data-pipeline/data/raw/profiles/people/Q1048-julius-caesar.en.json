@@ -1,0 +1,97 @@
+{
+  "overview": "Julius Caesar was a Roman general and politician in the last decades of the Roman Republic. He led Rome’s conquest of Gaul, wrote an account of his campaigns, and defeated his former ally Pompey in a civil war after crossing the Rubicon. As ruler of Rome he introduced the Julian calendar and took the title of dictator for life. Senators assassinated him in hopes of restoring the Republic, but more civil wars followed, and his adopted heir Octavian eventually became Rome’s first emperor, Augustus.",
+  "keyMoments": [
+    {
+      "date": "59 BC",
+      "title": "A pact at the top",
+      "text": "When Caesar took office as consul, one of Rome’s two chief elected officials, he had the backing of Pompey and Crassus. Their informal alliance, known as the **First Triumvirate**, helped him pass a law granting land to Pompey’s veterans and secure a **military command in Gaul**. Caesar’s fellow consul Bibulus resisted, then withdrew to his house and kept issuing decrees from there.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julius_Caesar"
+    },
+    {
+      "date": "52 BC",
+      "title": "Victory at Alesia",
+      "text": "The Gallic leader **Vercingetorix** withdrew with his army to a hilltop stronghold in what is now eastern France. The Romans built **two rings of fortifications**, one facing the hill and the other facing outward toward an expected relief army. When the Roman army held against attacks from both directions, Vercingetorix surrendered, breaking the coalition that had challenged Caesar’s conquest.",
+      "sourceUrl": "https://musee-archeologienationale.fr/en/node/1592"
+    },
+    {
+      "date": "January 49 BC",
+      "title": "A river becomes a dividing line",
+      "text": "The Senate had told Caesar to give up his command, and attempts at a compromise had failed. He brought a single legion across the **Rubicon**, the river marking the boundary between his province and Italy. The crossing opened a **Roman civil war**, and Pompey and many senators withdrew south as Caesar advanced.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julius_Caesar"
+    },
+    {
+      "date": "15 March 44 BC",
+      "title": "The Ides of March",
+      "text": "Caesar had recently become **dictator for life**, deepening fears among some senators that he would rule as a king. A group of conspirators led in part by **Brutus and Cassius** killed him at a Senate meeting, hoping to restore republican government. Ancient accounts place his death at the foot of a statue of Pompey, the rival he had defeated in the civil war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julius_Caesar"
+    }
+  ],
+  "deepFacts": [
+    {
+      "text": "According to Plutarch, pirates captured Caesar as a young man and demanded twenty talents for his release. He laughed at their price and **offered them fifty**. While his companions went to raise the ransom, the prisoner passed the time reading his poetry and speeches aloud to his captors and insulting them when they failed to appreciate his work.",
+      "isLegend": true,
+      "sourceUrl": "https://penelope.uchicago.edu/Thayer/e/roman/texts/plutarch/lives/caesar%2A.html"
+    },
+    {
+      "text": "The Roman calendar had slipped out of step with the seasons by the time Caesar set out to replace it. He lengthened 46 BC to **445 days**, inserting two extra months between November and December in addition to the extra month that had already been inserted earlier in the year. That one unusually long year let the new calendar start in step with the seasons in 45 BC.",
+      "isLegend": false,
+      "sourceUrl": "https://robinfo.oma.be/en/astro-info/calendar/the-roman-and-julian-calendars/"
+    },
+    {
+      "text": "A comet appeared in 44 BC during games held in Caesar’s honor a few months after his death. Some Romans took it as a sign that Caesar had joined the gods. An Augustan silver coin pairs the portrait of Caesar’s heir with **a comet labeled ‘Divine Julius’**, putting the family’s claim to divine kinship on money.",
+      "isLegend": false,
+      "sourceUrl": "https://artsandculture.google.com/asset/silver-denarius-caesar-s-comet/LwEoQqFeC66VwQ?hl=en"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q125414",
+      "reason": "Pompey helped Caesar secure his first consulship and later faced him as the opposing commander at Pharsalus."
+    },
+    {
+      "qid": "Q1405",
+      "reason": "Caesar named his great-nephew Octavian as his principal heir and adopted him in his will."
+    },
+    {
+      "qid": "Q202161",
+      "reason": "The Gallic War expanded Roman control across Gaul and gave Caesar the veteran army he later led into Italy."
+    },
+    {
+      "qid": "Q172248",
+      "reason": "Brutus fought for Pompey, received Caesar’s pardon and became a leader of the plot to kill him."
+    },
+    {
+      "qid": "Q635",
+      "reason": "Caesar backed Cleopatra in her struggle for the Egyptian throne against her brother Ptolemy XIII."
+    },
+    {
+      "qid": "Q178953",
+      "reason": "Vercingetorix rallied several Gallic peoples against Caesar before surrendering at Alesia."
+    },
+    {
+      "qid": "Q11184",
+      "reason": "Caesar introduced the Julian calendar in 45 BC with a regular leap year to keep dates aligned with the seasons."
+    },
+    {
+      "qid": "Q51673",
+      "reason": "Mark Antony served under Caesar and used his funeral speech to turn public anger against the assassins."
+    },
+    {
+      "qid": "Q175121",
+      "reason": "Crassus backed Caesar’s bid for the consulship and joined him and Pompey in the First Triumvirate."
+    }
+  ],
+  "meta": {
+    "qid": "Q1048",
+    "locale": "en",
+    "subjectDates": "100–44 BC",
+    "approvedAt": "2026-12-04T10:11:59.896Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "gemini-4-neon",
+    "harness": "agy",
+    "promptVersion": 3,
+    "promptHash": "7f016c0cfe73a044",
+    "approval": "checker",
+    "revised": false
+  }
+}

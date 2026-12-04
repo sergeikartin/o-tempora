@@ -1,0 +1,58 @@
+{
+  "overview": "The University of Pennsylvania unveiled ENIAC, a room-sized electronic computer, in 1946. Physicist John Mauchly and engineer J. Presper Eckert led its design for the U.S. Army, which needed a faster way to produce artillery firing tables. ENIAC was the first programmable, general-purpose electronic digital computer, though preparing a new job originally meant rearranging cables and setting switches by hand. It showed that one electronic machine could take on a wide range of scientific problems, including early experiments in forecasting the weather by calculation.",
+  "keyMoments": [
+    {
+      "date": "1943",
+      "title": "A wartime contract",
+      "text": "The U.S. Army needed tables that told artillery crews how to aim under different conditions, and calculating them with mechanical equipment took time. **John Mauchly and J. Presper Eckert** proposed speeding up the arithmetic with electronic circuits. The Army put up **$61,700 for six months of research**, and work started in secret at the University of Pennsylvania under the name Project PX.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/ENIAC"
+    },
+    {
+      "date": "February 1946",
+      "title": "5,000 numbers in one second",
+      "text": "At the University of Pennsylvania, engineer Arthur Burks showed reporters how quickly the machine could add a long list of numbers. A second demonstration worked out the path of a shell **in less time than the shell would take to fly it**. Getting the machine ready for a demonstration took more than pressing a button: **six women programmers** did the largely uncredited work of turning mathematical problems into settings the machine could run.",
+      "sourceUrl": "https://spectrum.ieee.org/untold-history-of-ai-invisible-woman-programmed-americas-first-electronic-computer"
+    },
+    {
+      "date": "April 1948",
+      "title": "Instructions move into switches",
+      "text": "Originally, a cable could tell the machine to multiply after it had finished adding, so changing the order meant moving the cable. After a redesign, the operators set **coded instructions** in banks of switches that had previously held numerical constants. The computer could read those instructions in sequence or jump to a different step when a calculation called for it. In April it ran a program **840 instructions long** in this new mode.",
+      "sourceUrl": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/"
+    }
+  ],
+  "deepFacts": [
+    {
+      "text": "The thousands of vacuum tubes inside the machine were **ordinary parts ordered in lots of 1,000**. Eckert recalled that supply constraints forced his team to use more types than the design really needed. The engineers found a way to make the parts they could get last longer: they ran the tube filaments **below their rated voltage**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.computerworld.com/article/1697959/the-eckert-tapes-computer-pioneer-says-eniac-team-couldn-t-afford-to-fail-and.html"
+    },
+    {
+      "text": "For the **50th anniversary**, the University of Pennsylvania recreated ENIAC using integrated circuits. The original machine filled a room with racks of vacuum tubes, and people had to walk between its panels to set up a calculation. The anniversary version put the logic of the machine on **a chip small enough to hold in one hand**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78/327?position=0"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q362",
+      "reason": "The U.S. Army commissioned ENIAC during World War II to speed up the calculation of artillery firing tables."
+    },
+    {
+      "qid": "Q17455",
+      "reason": "John von Neumann advised the team that converted ENIAC to run instructions stored in its switches."
+    }
+  ],
+  "meta": {
+    "qid": "Q169399",
+    "locale": "en",
+    "subjectDates": "1946",
+    "approvedAt": "2026-12-04T10:06:54.340Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "gemini-4-neon",
+    "harness": "agy",
+    "promptVersion": 3,
+    "promptHash": "7f016c0cfe73a044",
+    "approval": "checker",
+    "revised": false
+  }
+}

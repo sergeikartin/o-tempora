@@ -1,0 +1,85 @@
+{
+  "overview": "Henry VIII ruled England from 1509 to 1547 and married six times as he sought to secure the Tudor succession. When Pope Clement VII refused to annul his marriage to Catherine of Aragon, Henry married Anne Boleyn and had Parliament recognize him as head of the Church of England. The break with Rome set the English Reformation in motion, and the closure of the monasteries transferred vast estates to the Crown and, in time, to new landowners. Henry had two of his wives executed, including Anne, but all three of his surviving children went on to rule England.",
+  "keyMoments": [
+    {
+      "date": "1509",
+      "title": "The second son takes the throne",
+      "text": "Henry was seventeen when his father, **Henry VII**, died. He had grown up behind his elder brother Arthur in the line of succession, becoming heir only when Arthur died in 1502. Within weeks of taking the throne he married Arthur’s widow, **Catherine of Aragon**, renewing England’s ties to Spain. They were crowned together at Westminster Abbey, after a procession along streets hung with tapestries.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VIII_of_England"
+    },
+    {
+      "date": "1534",
+      "title": "Parliament breaks with Rome",
+      "text": "By the time the **Act of Supremacy** passed in 1534, earlier laws had already barred appeals to the pope and Archbishop **Thomas Cranmer** had declared Henry’s first marriage invalid. With that statute, Parliament recognized Henry as the supreme head of the Church of England, giving full legal force to the shift in authority away from Rome. The change reached into individual consciences. Henry’s former chancellor Thomas More was executed the following year after refusing to accept the royal supremacy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VIII_of_England"
+    },
+    {
+      "date": "1536–1540",
+      "title": "The monasteries are dissolved",
+      "text": "Henry’s chief minister **Thomas Cromwell** had England’s religious houses surveyed to find out what they owned. Parliament authorized the suppression of smaller houses in 1536, and the seizures spread to larger monasteries. The closures helped provoke the **Pilgrimage of Grace**, a major uprising in northern England. The Crown took over monastic estates, and much of that land eventually passed into private hands.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VIII_of_England"
+    },
+    {
+      "date": "1547",
+      "title": "A nine-year-old inherits the crown",
+      "text": "When Henry died at Whitehall, **Edward VI**, his son by Jane Seymour, became king at nine. Henry’s will named sixteen executors to govern during Edward’s minority, and they chose the boy’s uncle Edward Seymour as Lord Protector. The will also put **Mary and Elizabeth** in line after their brother and any children he might have. Both daughters eventually wore the crown after Edward died childless.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VIII_of_England"
+    }
+  ],
+  "deepFacts": [
+    {
+      "text": "For the 1520 tournament known as the Field of Cloth of Gold, Henry commissioned a suit of armor that could bend at the knees and elbows without opening gaps in the steel. It weighed **42.6 kilograms**. The design was nearly finished when Francis I changed the rules for the foot contest, forcing the English king’s armorers to put together a second suit from existing pieces.",
+      "isLegend": false,
+      "sourceUrl": "https://royalarmouries.org/objects-and-stories/stories/henry-viiis-foot-combat-armour"
+    },
+    {
+      "text": "In Henry’s personal copy of the Psalms, the artist gave the biblical **King David** a familiar face. One miniature shows Henry as David reading in his bedchamber, and another shows him kneeling in prayer among ruins. The king also **wrote notes in the margins**, so the book preserves both the image made for him and traces of his own reading.",
+      "isLegend": false,
+      "sourceUrl": "https://searcharchives.bl.uk/catalog/040-002105805"
+    },
+    {
+      "text": "Henry had **Southsea Castle** built to guard the entrance to Portsmouth Harbour. A French invasion fleet arrived in 1545, only a year after construction began, but the castle never joined the fighting. It instead gave the king a clear view as one of his own warships, the **Mary Rose**, went down in the Solent.",
+      "isLegend": false,
+      "sourceUrl": "https://maryrose.org/discover/history/southsea-castle/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1645505",
+      "reason": "Henry’s assertion of royal authority over the Church of England and his closure of the monasteries set the English Reformation in motion."
+    },
+    {
+      "qid": "Q162819",
+      "reason": "Catherine was Henry’s first wife and Mary’s mother, and his attempt to annul their marriage brought him into conflict with the pope."
+    },
+    {
+      "qid": "Q80823",
+      "reason": "Anne became Henry’s second queen and the mother of Elizabeth before she was executed on charges of treason in 1536."
+    },
+    {
+      "qid": "Q83229",
+      "reason": "Edward was Henry’s only surviving son and succeeded him at the age of nine."
+    },
+    {
+      "qid": "Q7207",
+      "reason": "Henry’s daughter by Anne Boleyn took the crown after Mary and established a Protestant church settlement of her own."
+    },
+    {
+      "qid": "Q82674",
+      "reason": "Henry’s daughter by Catherine of Aragon became queen in 1553 and restored communion with Rome during her reign."
+    }
+  ],
+  "meta": {
+    "qid": "Q38370",
+    "locale": "en",
+    "subjectDates": "1491–1547",
+    "approvedAt": "2026-12-04T10:09:12.858Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "gemini-4-neon",
+    "harness": "agy",
+    "promptVersion": 3,
+    "promptHash": "7f016c0cfe73a044",
+    "approval": "checker",
+    "revised": true
+  }
+}
