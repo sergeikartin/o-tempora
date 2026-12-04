@@ -1,0 +1,90 @@
+{
+  "overview": "Mother Teresa was a Catholic nun from an Albanian family in Skopje who became an Indian citizen and founded the Missionaries of Charity in Calcutta, now Kolkata. Her congregation grew from a small group of sisters into an international network of homes for people who were dying, children without families, and others living in poverty. She won the 1979 Nobel Peace Prize and was canonized as Saint Teresa of Calcutta in 2016. Critics of her homes for the dying questioned whether they provided adequate medical care and pain relief.",
+  "keyMoments": [
+    {
+      "date": "1946",
+      "title": "A calling on the train",
+      "text": "On the way to her annual retreat in **Darjeeling**, the headmistress of a Catholic girls’ school had an experience she understood as a summons from Jesus. She believed she should leave her teaching post to **live and work among Calcutta’s poorest residents**. Nearly two years passed before she received permission to act on it and walked out of the convent in a white sari edged in blue.",
+      "sourceUrl": "https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_20031019_madre-teresa_en.html"
+    },
+    {
+      "date": "1950",
+      "title": "The congregation takes shape",
+      "text": "Several of her former students had already joined her in serving people in Calcutta when the **Missionaries of Charity** became an official Catholic congregation. The sisters devoted themselves to people without food or shelter and those shunned because of illness. They added a **fourth vow** to the usual vows of poverty, chastity, and obedience, promising to serve the poorest people freely and wholeheartedly.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mother_Teresa"
+    },
+    {
+      "date": "1965",
+      "title": "A first house abroad",
+      "text": "The sisters had already spread to other parts of India when **Pope Paul VI** formally recognized their congregation in February. Mother Teresa went on to open a house in **Venezuela** that year, with just five sisters. Further foundations followed in Rome and Tanzania, and the congregation that began in one Calcutta neighborhood eventually reached every continent with a permanent population.",
+      "sourceUrl": "https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_20031019_madre-teresa_en.html"
+    },
+    {
+      "date": "1979",
+      "title": "A peace prize for fighting poverty",
+      "text": "The **Norwegian Nobel Committee** honored her work because it saw poverty and distress as threats to peace. In Oslo, she used her Nobel lecture to describe the loneliness of people who feel unwanted, a form of poverty she found especially hard to relieve. She asked the organizers to **cancel the banquet** and put the money toward helping poor people in India.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mother_Teresa"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "She was born Anjezë Gonxhe Bojaxhiu and chose a new name when she joined the **Sisters of Loreto**. She took it from **Thérèse of Lisieux**, a French nun who had been named a patron saint of missionaries. A sister in the convent had already chosen Thérèse, so Anjezë used the Spanish spelling Teresa, the name by which the world would know her.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mother_Teresa"
+    },
+    {
+      "text": "During the **1982 siege of Beirut**, she helped evacuate 37 children with disabilities from a hospital damaged by bombing. A **Missionaries of Charity school** took them in. An image from the evacuation shows her with one of the children, far from the Calcutta homes where she first became known for her work.",
+      "isLegend": false,
+      "sourceUrl": "https://www.life.com/history/mother-teresa-the-portrait-of-christian-charity/"
+    },
+    {
+      "text": "Mother Teresa asked for her **private letters to be destroyed**. Many survived and were published in 2007 by the priest who had gathered material for her sainthood case. In letters to her spiritual advisers, a woman who spoke confidently about God in public described going **years without feeling his presence**, even as she kept praying and running her congregation.",
+      "isLegend": false,
+      "sourceUrl": "https://time.com/4126238/mother-teresas-crisis-of-faith/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "paul-vi",
+      "reason": "Paul VI granted the Missionaries of Charity a decree of recognition in 1965, the year it opened its first house outside India.",
+      "name": "Paul VI",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "nobel-prize",
+      "reason": "The Norwegian Nobel Committee recognized her work with the 1979 Peace Prize, citing the threat that poverty and distress pose to peace.",
+      "name": "Nobel Prize",
+      "lane": "milestones",
+      "detailLevel": 1
+    },
+    {
+      "slug": "john-paul-ii",
+      "reason": "John Paul II allowed her sainthood process to begin less than two years after her death and beatified her in 2003.",
+      "name": "John Paul II",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "pope-francis",
+      "reason": "Pope Francis declared her a saint at a ceremony in St. Peter’s Square in 2016.",
+      "name": "Pope Francis",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "therese-of-lisieux",
+      "reason": "Thérèse of Lisieux inspired the religious name she took when she joined the Sisters of Loreto.",
+      "name": "Thérèse of Lisieux",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "lebanese-civil-war",
+      "reason": "During the Lebanese Civil War, she worked with the Red Cross to bring children out of a bomb-damaged hospital in besieged West Beirut.",
+      "name": "Lebanese Civil War",
+      "lane": "conflicts",
+      "detailLevel": 4
+    }
+  ]
+}

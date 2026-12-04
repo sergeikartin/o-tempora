@@ -1,0 +1,97 @@
+{
+  "overview": "Joseph Ratzinger was a Bavarian priest and theology professor who became Pope Benedict XVI in 2005 after more than two decades overseeing Catholic doctrine at the Vatican. The author of **Introduction to Christianity** and **Jesus of Nazareth** defended traditional teaching and made it easier to celebrate Mass in its older Latin form. He brought clergy sexual abuse cases under Vatican oversight and later denied wrongdoing after a report faulted his handling of four cases as archbishop of Munich and Freising. In 2013 he became the first pope in nearly six centuries to resign and lived in the Vatican as pope emeritus during Francis’s pontificate.",
+  "keyMoments": [
+    {
+      "date": "1962–1965",
+      "title": "A professor at Vatican II",
+      "text": "When Catholic bishops assembled in Rome to consider the Church’s place in the modern world, Ratzinger served as a **theological adviser** to Cardinal Josef Frings of Cologne. At Frings’s request, he helped draft an alternative text on **Scripture and tradition** with Karl Rahner, and copies circulated privately among bishops and their advisers. The draft was set aside, and both theologians went on to help revise the text that became the council’s constitution on divine revelation.",
+      "sourceUrl": "https://www.catholicculture.org/culture/library/view.cfm?id=8053"
+    },
+    {
+      "date": "2001",
+      "title": "Rome takes charge of abuse cases",
+      "text": "Local bishops had largely been left to handle allegations of **sexual abuse by priests**. In some cases, bishops simply moved abusers to another parish, where they could harm more children. With John Paul II’s approval, Ratzinger brought the Church’s processing of these cases under the **Congregation for the Doctrine of the Faith**, the Vatican office he led.",
+      "sourceUrl": "https://www.pbs.org/newshour/world/pope-benedict-xvi-implicated-in-report-on-sexual-abuse-in-german-diocese"
+    },
+    {
+      "date": "19 April 2005",
+      "title": "Election in the Sistine Chapel",
+      "text": "After John Paul II died, the cardinals gathered beneath Michelangelo’s Last Judgment to choose his successor. They elected Ratzinger on the **fourth ballot**, on the second day of voting, and he took the name Benedict XVI. The next day, Germany’s Bild newspaper claimed the Bavarian’s election for the whole country with the headline **Wir sind Papst!** (‘We are pope!’).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI"
+    },
+    {
+      "date": "February 2013",
+      "title": "A pope steps down",
+      "text": "Addressing the assembled cardinals **in Latin**, Benedict said his strength had ebbed and gave them the date he would leave. On 28 February he became the **first pope to resign since Gregory XII** in 1415. He continued to wear a white cassock in retirement and gave up the Fisherman’s Ring, the insignia of his office. Two cuts across its face made it unusable.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A **bear carrying a pack** appears on Benedict’s papal coat of arms. According to Bavarian tradition, a bear killed the horse of Corbinian, the first bishop of Freising, on the way to Rome, so the bishop made it carry his baggage. Ratzinger had used the bear as archbishop of Munich and Freising and brought this emblem of the **burden of office** with him to Rome.",
+      "isLegend": true,
+      "sourceUrl": "https://www.vatican.va/content/benedict-xvi/en/elezione/documents/stemma-benedict-xvi.html"
+    },
+    {
+      "text": "Geffen Records, the label that put out Nirvana’s music, released a Christmas album in 2009 featuring Benedict’s voice. On **Alma Mater**, composers set recordings of his prayers in several languages alongside a choir and orchestra. On the track **Regina Coeli**, the pope himself can be heard leading the choir in the chant.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/world/2009/nov/12/the-pope-album"
+    },
+    {
+      "text": "The first encyclical Pope Francis signed began at his predecessor’s desk. Benedict had nearly finished drafting a formal teaching letter on faith to follow his letters on charity and hope. Francis took up the draft, added material of his own and issued it in 2013 as **Lumen fidei**, giving Benedict credit in the letter itself.",
+      "isLegend": false,
+      "sourceUrl": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "john-paul-ii",
+      "reason": "John Paul II appointed Ratzinger to lead the Congregation for the Doctrine of the Faith in 1981 and relied on him throughout most of his papacy.",
+      "name": "John Paul II",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "pope-francis",
+      "reason": "Elected after Benedict’s resignation in 2013, Francis led the Church while his predecessor lived in a monastery in the Vatican Gardens.",
+      "name": "Pope Francis",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "paul-vi",
+      "reason": "Paul VI appointed Ratzinger archbishop of Munich and Freising and made him a cardinal in 1977.",
+      "name": "Paul VI",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "john-xxiii",
+      "reason": "John XXIII convened the Second Vatican Council, where the young Ratzinger helped revise a document on divine revelation.",
+      "name": "John XXIII",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "augustine-of-hippo",
+      "reason": "Ratzinger wrote his doctoral thesis on Augustine’s understanding of the Church.",
+      "name": "Augustine of Hippo",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "benedict-xv",
+      "reason": "Ratzinger chose his papal name in part to honor Benedict XV’s work for peace during World War I.",
+      "name": "Benedict XV",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "benedict-of-nursia",
+      "reason": "The founder of Benedictine monasticism was the other namesake Ratzinger cited when explaining his choice of papal name.",
+      "name": "Benedict of Nursia",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

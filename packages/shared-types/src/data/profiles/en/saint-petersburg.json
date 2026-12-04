@@ -1,0 +1,104 @@
+{
+  "overview": "Before Saint Petersburg, Sweden held the lower Neva River, the waterway that opens onto the Gulf of Finland. Peter the Great captured a Swedish fort there during the Great Northern War and founded a new city in 1703, giving Russia a Baltic port for trade with Europe. He moved his capital from Moscow to Saint Petersburg, which remained the seat of the Russian Empire for most of the next two centuries. The city later became the stage for the October Revolution and endured a devastating siege in World War II, when it was called Leningrad.",
+  "keyMoments": [
+    {
+      "date": "27 May 1703",
+      "title": "A fort on Hare Island",
+      "text": "Russian forces had just captured the Swedish stronghold of Nyenskans when Peter the Great picked a different site farther down the Neva. During the **Great Northern War**, he began the **Peter and Paul Fortress** on an island a few kilometres from the Gulf of Finland. The city dates its founding from the day work began on that island outpost.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+    },
+    {
+      "date": "1712",
+      "title": "The court moves to the Baltic",
+      "text": "Less than a decade after founding the city, Peter transferred the **seat of government** from Moscow to the banks of the Neva. The court took up residence in a port still taking shape, where architects were drawing up plans for whole districts. The move came nine years before the **Treaty of Nystad** ended the war with Sweden.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+    },
+    {
+      "date": "7 November 1917",
+      "title": "The Winter Palace falls",
+      "text": "The building that had housed Russia's emperors was now the seat of the **Provisional Government**, which had taken office after the monarchy fell. Bolshevik forces took the palace and overthrew that government. The uprising became known as the **October Revolution** because it took place on 25 October under the calendar Russia still used at the time.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+    },
+    {
+      "date": "1941–1944",
+      "title": "A city under siege",
+      "text": "German forces besieged **Leningrad** in September 1941, cutting the city off from its normal food supplies. Civilians died in vast numbers during the 872-day blockade, most of them from starvation. The city looked to nearby Lake Ladoga for supplies, and in winter the **Road of Life** ran across its frozen surface.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Peter's first home in the new city was a cabin of hand-hewn pine logs, less than six metres wide. Records from his own time nevertheless called it the **First Palace**, and its roof signaled the rank under which the tsar was listed in the army registers, captain of a bombardier company. The decorations were a wooden mortar and painted cannonballs made to look as if they were flaming.",
+      "isLegend": false,
+      "sourceUrl": "https://en.rusmuseum.ru/museums/cabin-of-peter-1/"
+    },
+    {
+      "text": "For the pedestal of Peter's statue, a sculptor planned to work an enormous piece of granite where it lay near Lakhta. Catherine II ordered the **Thunder Stone** brought into the city whole. Its journey to Senate Square required a vessel built for the job, and Catherine had a medal struck to mark the stone's arrival, years before the monument itself was unveiled.",
+      "isLegend": false,
+      "sourceUrl": "https://encspb.ru/object/2804005242?dv=2856785120&lc=en"
+    },
+    {
+      "text": "The city shed its Germanic-sounding name during World War I and became **Petrograd**, then took the name **Leningrad** after Lenin's death. In 1991, voters chose to restore Saint Petersburg. The surrounding region kept the Soviet-era name, so a map of northwest Russia still preserves both outcomes of the city's naming history side by side.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "peter-the-great",
+      "reason": "Peter the Great founded Saint Petersburg and moved his government there from Moscow.",
+      "name": "Peter the Great",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "great-northern-war",
+      "reason": "Russia seized the lower Neva from Sweden during the Great Northern War, making the new Baltic port possible.",
+      "name": "Great Northern War",
+      "lane": "conflicts",
+      "detailLevel": 4
+    },
+    {
+      "slug": "october-revolution",
+      "reason": "Bolshevik forces ousted the Provisional Government at the city's Winter Palace during the October Revolution.",
+      "name": "October Revolution",
+      "lane": "conflicts",
+      "detailLevel": 2
+    },
+    {
+      "slug": "siege-of-leningrad",
+      "reason": "The blockade of the city, then called Leningrad, caused mass civilian starvation during World War II.",
+      "name": "Siege of Leningrad",
+      "lane": "conflicts",
+      "detailLevel": 4
+    },
+    {
+      "slug": "catherine-ii-of-russia",
+      "reason": "Catherine II commissioned the equestrian monument to Peter the Great that stands on Senate Square.",
+      "name": "Catherine II of Russia",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "vladimir-lenin",
+      "reason": "Lenin moved the Soviet government to Moscow in 1918, and Petrograd took his name after his death.",
+      "name": "Vladimir Lenin",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "hermitage-museum",
+      "reason": "The Hermitage displays its art collection in a complex that includes the former imperial Winter Palace.",
+      "name": "Hermitage Museum",
+      "lane": "milestones",
+      "detailLevel": 3
+    },
+    {
+      "slug": "alexander-pushkin",
+      "reason": "Alexander Pushkin's poem The Bronze Horseman gave the city's equestrian statue of Peter the Great its popular name.",
+      "name": "Alexander Pushkin",
+      "lane": "people",
+      "detailLevel": 3
+    }
+  ]
+}

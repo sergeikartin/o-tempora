@@ -1,0 +1,69 @@
+{
+  "overview": "Pythagoras was a Greek philosopher from the island of Samos who founded a community in Croton, in what is now southern Italy. He taught that the soul survived death and could be reborn in another body, and his followers became known for their disciplined way of life. The theorem that bears his name describes how the sides of a right triangle are related, though there is no reliable evidence that he proved it. Later Pythagoreans explored how numbers could explain musical harmony and the structure of the heavens, ideas that helped shape Plato’s philosophy.",
+  "keyMoments": [
+    {
+      "date": "c. 530 BC",
+      "title": "A community takes shape in Croton",
+      "text": "At about forty, Pythagoras left the Aegean island of Samos and settled in a Greek city on the coast of southern Italy. He attracted followers who adopted a **disciplined way of life** that governed food, worship and conduct. Some teachings took the form of **rules passed down by word of mouth**, including an instruction to put on the right shoe first.",
+      "sourceUrl": "https://plato.stanford.edu/entries/pythagoras/"
+    },
+    {
+      "date": "c. 510 BC",
+      "title": "Opposition turns violent",
+      "text": "The Pythagoreans had become influential in Croton, and their close-knit group drew hostility. Ancient accounts disagree on the details, but some of the earliest suggest that **attacks on the Pythagoreans** drove their founder to another Greek city in southern Italy. He appears to have spent his final years in **Metapontum**, away from the city where he had built his following.",
+      "sourceUrl": "https://plato.stanford.edu/entries/pythagoras/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In a satirical verse by his contemporary Xenophanes, Pythagoras hears a puppy yelp as it is being beaten and asks that it be spared. He claims to recognize **the soul of a friend** in the animal’s cries. The joke is one of the earliest pieces of evidence for what Pythagoras was known for in his own era: a teaching about where souls go after death.",
+      "isLegend": true,
+      "sourceUrl": "https://plato.stanford.edu/entries/pythagoras/"
+    },
+    {
+      "text": "Centuries after Pythagoras died, three books on education, government and nature circulated under his name. A **forged letter attributed to Plato** helped give them a backstory: it had Plato ask a friend to purchase the books from the Pythagorean philosopher Philolaus. Both the books and their supposed paper trail traded on the authority of a thinker whose authentic writings have never been found.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/pythagoras/"
+    },
+    {
+      "text": "Literally meaning “the four,” the **tetractys** referred to the first four numbers—1, 2, 3 and 4—whose sum is ten, regarded in fifth-century Pythagoreanism as the perfect number. Those four numbers also yield the whole-number ratios of the basic musical concords: the octave (2:1), fifth (3:2) and fourth (4:3). In the later tradition, Pythagoreans treated the tetractys as the **summary of all wisdom**, swearing oaths by Pythagoras as “the one who handed down the tetractys to our generation.”",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/pythagoras/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q859",
+      "reason": "Plato names Pythagoras in the Republic as the founder of a way of life that his followers continued to practice."
+    },
+    {
+      "qid": "Q212338",
+      "reason": "Philolaus developed a later Pythagorean model in which Earth and the other heavenly bodies circle a central fire."
+    },
+    {
+      "qid": "Q868",
+      "reason": "Fragments of Aristotle’s lost work on the Pythagoreans preserve some of the short rules attributed to the group."
+    },
+    {
+      "qid": "Q131671",
+      "reason": "Xenophanes satirized Pythagoras’s belief that a human soul could be reborn as an animal."
+    },
+    {
+      "qid": "Q172891",
+      "reason": "The first book of Euclid’s Elements contains a proof of the right triangle theorem named for Pythagoras."
+    }
+  ],
+  "meta": {
+    "qid": "Q10261",
+    "locale": "en",
+    "subjectDates": "570–495 BC",
+    "approvedAt": "2026-12-04T14:01:02.211Z",
+    "writerModel": "pro",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

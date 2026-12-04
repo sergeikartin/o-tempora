@@ -1,0 +1,83 @@
+{
+  "overview": "Jesus of Nazareth was a first-century Jewish preacher from Galilee who taught about the Kingdom of God and called on people to love their neighbors and even their enemies. The New Testament Gospels preserve his teachings in parables and sermons, including the Sermon on the Mount. Roman authorities crucified him in Jerusalem under Pontius Pilate. His followers’ belief that he rose from the dead became central to Christianity, which grew from a Jewish movement into a worldwide religion.",
+  "keyMoments": [
+    {
+      "date": "c. AD 28–29",
+      "title": "Baptism in the Jordan",
+      "text": "John the Baptist called on people to turn away from sin and baptized them in the **Jordan River**. Jesus came to John to be baptized, an episode most historians accept as having happened. The Gospel of Mark places the encounter before the start of his **public ministry** and describes the Holy Spirit descending like a dove as he comes up out of the water.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
+    },
+    {
+      "date": "From c. AD 28",
+      "title": "A circle of disciples",
+      "text": "In Galilee, Jesus preached about the **Kingdom of God**, often using short stories called parables. The Gospels describe him choosing **twelve apostles** from among his followers, some of whom helped lead the movement after his death. In Matthew and Mark, the first recruits are fishermen who leave their nets behind as soon as he calls.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
+    },
+    {
+      "date": "AD 30 or 33",
+      "title": "Crucifixion in Jerusalem",
+      "text": "Jesus went to Jerusalem with his followers to observe **Passover**, the Jewish festival. The Gospels describe a confrontation at the Second Temple and later recount his arrest. The Roman prefect **Pontius Pilate** ordered his execution by crucifixion. According to the Gospels, a sign on the cross identified him as **King of the Jews**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
+    },
+    {
+      "date": "AD 30 or 33",
+      "title": "Followers proclaim the resurrection",
+      "text": "After the execution, Jesus’s followers said they had seen him alive, and **belief in his resurrection** became the foundation of the early Christian movement. The Gospels give different accounts of who saw him and when. All four place **Mary Magdalene** at the tomb on Sunday morning, where she finds the stone already moved from the entrance.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Jesus of Nazareth and Joshua, the leader who succeeded Moses, have **the same name in the Greek Bible**. The Greek form Iēsous represents the Hebrew name behind both figures. In English Bibles one appears as Joshua and the other as Jesus, so a connection plainly visible in Greek disappears in translation.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
+    },
+    {
+      "text": "An early Roman reference to Jesus appears in an account of **the fire that ravaged Rome**. Tacitus says Nero blamed Christians for the blaze, then pauses to explain where their name came from. His brief aside connects the name to Christus and records his execution under Pilate, preserving a reference to Jesus in a history written outside the Christian movement.",
+      "isLegend": false,
+      "sourceUrl": "https://dcc.dickinson.edu/tacitus-annals/15-44"
+    },
+    {
+      "text": "According to a later Christian legend, an ill **King Abgar of Edessa** wrote to Jesus asking him to come and heal him. Jesus is said to have replied that he would send a disciple in his place. In the Middle Ages, people inscribed the supposed reply on stone or metal and used it **as a protective charm**.",
+      "isLegend": true,
+      "sourceUrl": "https://www.newadvent.org/cathen/01042c.htm"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "john-the-baptist",
+      "reason": "John baptized Jesus in the Jordan River before Jesus began preaching publicly.",
+      "name": "John the Baptist",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "saint-peter",
+      "reason": "Peter was one of the twelve apostles and later helped lead the first Christian community in Jerusalem.",
+      "name": "Saint Peter",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "pontius-pilatus",
+      "reason": "As Roman prefect of Judaea, Pilate ordered Jesus’s crucifixion.",
+      "name": "Pontius Pilatus",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "mary-magdalene",
+      "reason": "All four New Testament Gospels place Mary Magdalene at Jesus’s tomb on the morning it was found empty.",
+      "name": "Mary Magdalene",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "paul-the-apostle",
+      "reason": "Paul carried the message about Jesus to non-Jewish communities across the eastern Mediterranean.",
+      "name": "Paul the Apostle",
+      "lane": "people",
+      "detailLevel": 1
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "overview": "Archimedes was a Greek mathematician and engineer who lived in third-century BC Syracuse, on the coast of Sicily. In Measurement of a Circle he found tight bounds for pi, and in On Floating Bodies and On the Equilibrium of Planes he worked out the principles of buoyancy and the lever. He died when Rome captured Syracuse during the Second Punic War. His methods for measuring curved areas and volumes anticipated techniques later used in integral calculus.",
+  "keyMoments": [
+    {
+      "date": "3rd century BC",
+      "title": "Closing in on pi",
+      "text": "In Measurement of a Circle, Archimedes started with two hexagons, one just inside a circle and one just outside it. Each time he doubled their sides, their perimeters closed in on the circle’s circumference from opposite directions. With **two 96-sided polygons**, he pinned the ratio of circumference to diameter **between 223/71 and 22/7**, two fractions less than three thousandths apart.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Archimedes"
+    },
+    {
+      "date": "3rd century BC",
+      "title": "The law of buoyancy",
+      "text": "In On Floating Bodies, Archimedes showed how to calculate the **upward force** a liquid exerts on an object. It equals the **weight of the liquid pushed aside** by the submerged portion. He used geometry to examine how different shapes would settle in water, including curved solids that could float with their flat base below the surface and their tip in the air.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Archimedes"
+    },
+    {
+      "date": "214–212 BC",
+      "title": "Rome besieges Syracuse",
+      "text": "During the **Second Punic War**, Syracuse shifted its allegiance from Rome to Carthage, and the Roman commander Marcus Claudius Marcellus moved to take the city. Ancient historians credit defenses devised by Archimedes with helping the city hold out. When **Syracuse fell in 212 BC**, a Roman soldier killed him, despite orders that he be spared according to ancient accounts.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Archimedes"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The Roman author Vitruvius tells a story in which King Hiero asks whether a goldsmith secretly mixed silver into his crown. Watching water spill over the rim of his bath, Archimedes sees how to compare the crown’s volume with that of an equal weight of pure gold. In the legend, the idea sends him running home naked, shouting **‘Eureka!’**, Greek for ‘I’ve found it!’",
+      "isLegend": true,
+      "sourceUrl": "https://math.nyu.edu/Archimedes/Crown/VitruviusOLD.html"
+    },
+    {
+      "text": "How many grains of sand would fit in the universe? In **The Sand Reckoner**, Archimedes took the question seriously enough to estimate the size of the cosmos as he understood it and devise a way to write numbers large enough for the job. His upper bound would look like **a 1 followed by 63 zeros** in modern notation.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Sand_Reckoner"
+    },
+    {
+      "text": "To make a prayer book in the 13th century, scribes scraped older writings off parchment, cut the sheets in half and turned them sideways. Traces of the **erased mathematics** still run at right angles to the prayers. They preserve the only surviving copy of **The Method of Mechanical Theorems**, in which Archimedes explained how he found results before proving them.",
+      "isLegend": false,
+      "sourceUrl": "https://archimedespalimpsest.org/about/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q43182",
+      "reason": "Archimedes addressed The Method of Mechanical Theorems to Eratosthenes in Alexandria."
+    },
+    {
+      "qid": "Q6271",
+      "reason": "The struggle between Rome and Carthage brought Roman troops to Syracuse, where Archimedes died when the city fell."
+    },
+    {
+      "qid": "Q140188",
+      "reason": "The Sand Reckoner preserves an account of Aristarchus’s proposal that Earth revolves around the Sun."
+    },
+    {
+      "qid": "Q307",
+      "reason": "Galileo drew on Archimedes’ work when devising a balance that compared an object’s weight in air and in water."
+    },
+    {
+      "qid": "Q1541",
+      "reason": "Cicero recounts finding what he identified as Archimedes’ overgrown tomb by its carving of a sphere and cylinder."
+    }
+  ],
+  "meta": {
+    "qid": "Q8739",
+    "locale": "en",
+    "subjectDates": "287–212 BC",
+    "approvedAt": "2026-12-04T14:25:10.123Z",
+    "writerModel": "pro",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

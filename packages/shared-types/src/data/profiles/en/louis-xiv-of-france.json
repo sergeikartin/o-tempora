@@ -1,0 +1,104 @@
+{
+  "overview": "Louis XIV became king of France at four and ruled for 72 years, first under his mother’s regency and later in his own right. Known as the Sun King, he made the Palace of Versailles the seat of government and supported artists such as Molière and Jean-Baptiste Lully, whose plays and music helped make the French court a model across Europe. He concentrated power in the crown and revoked legal protections for French Protestants, many of whom fled the country. By the time his great-grandson Louis XV succeeded him, decades of war had expanded France’s territory and left the crown heavily in debt.",
+  "keyMoments": [
+    {
+      "date": "1661",
+      "title": "The king takes charge",
+      "text": "When **Cardinal Mazarin** died in March, the 22-year-old monarch told his ministers he would appoint no successor. They would still advise him, but he would make the decisions himself and expected them to report to him directly. He made the point with an example from ordinary government business: even a **passport** was to require his authorization.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XIV_of_France"
+    },
+    {
+      "date": "1682",
+      "title": "Versailles becomes the seat of power",
+      "text": "On 6 May the French **court and government** took up residence west of Paris, on the site of a hunting lodge Louis had inherited from his father. The palace now housed the people who ran the kingdom as well as the royal household. You could see the change in the floor plan. Architect **Jules Hardouin-Mansart** had joined four pavilions used by the secretaries of state to create the Ministers’ Wings.",
+      "sourceUrl": "https://en.chateauversailles.fr/discover/history/key-dates/versailles-capital-kingdom-1682"
+    },
+    {
+      "date": "1685",
+      "title": "Protections for Protestants revoked",
+      "text": "The **Edict of Fontainebleau** overturned the settlement that Louis’s grandfather Henry IV had made with France’s Protestants almost a century earlier. It ordered Protestant churches demolished and gave pastors who refused to convert about two weeks to leave. Other **Huguenots**, as French Protestants were known, were forbidden to emigrate and had to have their children baptized as Catholics.",
+      "sourceUrl": "https://museeprotestant.org/en/notice/the-edict-of-fontainebleau-or-the-revocation-1685/"
+    },
+    {
+      "date": "1700",
+      "title": "A grandson inherits Spain",
+      "text": "Charles II of Spain died childless and left his empire to a French prince, provided it stayed intact. Louis accepted the will on behalf of his grandson, who became **Philip V of Spain**. Fears that the French and Spanish crowns might eventually unite helped bring on the **War of the Spanish Succession**. Philip kept Spain and its overseas empire in the peace settlement, but gave up his claim to the French throne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XIV_of_France"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1653 the teenage king danced before his court at the Petit-Bourbon Theatre in Paris. In the Ballet Royal de la Nuit he appeared as the **rising sun**, in a costume covered in gold ornaments. The image that would define his reign was one he had already played onstage himself.",
+      "isLegend": false,
+      "sourceUrl": "https://en.chateauversailles.fr/news/life-on-estate/dance-versailles"
+    },
+    {
+      "text": "A letter from King Narai of Siam arrived at Versailles in 1686 **engraved on a sheet of gold**. The envoy, Kosa Pan, brought it all the way from what is now Thailand as part of a mission to strengthen ties with France. The two courts had little time to build on the visit. Narai was overthrown in 1688, ending the rapprochement.",
+      "isLegend": false,
+      "sourceUrl": "https://en.chateauversailles.fr/long-read/exhibition-visitors-to-versailles/kosa-pan"
+    },
+    {
+      "text": "At Versailles, even the fireplace supports in the royal state bedroom were made of solid silver. The royal silversmiths had fashioned tables and chandeliers in the same metal and even made a railing to set off the bed. In 1689 Louis had the room’s **silver furnishings melted down** to help pay for the Nine Years’ War.",
+      "isLegend": false,
+      "sourceUrl": "https://en.chateauversailles.fr/discover/estate/palace/king-state-apartment"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "anne-of-austria",
+      "reason": "His mother governed as regent during his childhood and kept Cardinal Mazarin in power through the Fronde rebellions.",
+      "name": "Anne of Austria",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "jean-baptiste-colbert",
+      "reason": "As Louis’s controller-general of finances, Colbert reorganized tax collection and backed manufactures such as the Gobelins tapestry works.",
+      "name": "Jean-Baptiste Colbert",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "louis-xiii-of-france",
+      "reason": "His father left him the throne at four and the hunting lodge he later rebuilt as the Palace of Versailles.",
+      "name": "Louis XIII of France",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "henry-iv-of-france",
+      "reason": "Louis’s grandfather issued the Edict of Nantes, whose protections for French Protestants Louis revoked in 1685.",
+      "name": "Henry IV of France",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "philip-v-of-spain",
+      "reason": "Louis backed his grandson’s accession to the Spanish throne, where Philip founded Spain’s Bourbon dynasty.",
+      "name": "Philip V of Spain",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "war-of-the-spanish-succession",
+      "reason": "This war tested whether Louis could keep his grandson on the Spanish throne, and its settlement kept the French and Spanish crowns separate.",
+      "name": "War of the Spanish Succession",
+      "lane": "conflicts",
+      "detailLevel": 4
+    },
+    {
+      "slug": "moliere",
+      "reason": "Louis patronized the playwright and danced in several of his comedies that mixed spoken scenes with music and ballet.",
+      "name": "Molière",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "louis-xv-of-france",
+      "reason": "Louis’s five-year-old great-grandson inherited the French throne when he died in 1715.",
+      "name": "Louis XV of France",
+      "lane": "people",
+      "detailLevel": 3
+    }
+  ]
+}

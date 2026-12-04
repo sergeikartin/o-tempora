@@ -1,0 +1,90 @@
+{
+  "overview": "Nicolaus Copernicus was a Renaissance astronomer and a cathedral administrator in Warmia, then part of the Kingdom of Poland. In his 1543 book On the Revolutions of the Celestial Spheres, he argued that Earth spins daily and orbits the Sun once a year, while the Moon still orbits Earth. His model kept circular motions, but making Earth a moving planet changed how astronomers explained what they saw in the sky and gave Johannes Kepler a starting point for his work on planetary orbits.",
+  "keyMoments": [
+    {
+      "date": "1497",
+      "title": "A test in the night sky",
+      "text": "While studying church law in Bologna, Copernicus worked with the astronomer Domenico Maria Novara. On March 9 they watched the Moon pass in front of **Aldebaran**, the brightest star in Taurus. Copernicus later used this observation in his work on **the Moon’s motion**, a problem he had encountered while reading a critique of Ptolemy’s astronomy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+    },
+    {
+      "date": "By 1514",
+      "title": "A new model in manuscript",
+      "text": "Copernicus shared the **Commentariolus**, a short outline of his theory, in handwritten copies. It put Earth among the planets circling the Sun and explained the sky’s daily sweep by **Earth’s rotation**. It also offered a new way to understand why a planet can seem to reverse course against the stars: the observer is watching it from a planet that is itself in motion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+    },
+    {
+      "date": "1540",
+      "title": "A student takes the theory to press",
+      "text": "The young mathematician **Georg Joachim Rheticus** had come to Frombork to study with Copernicus, whose full account was still in manuscript. Rheticus put the theory into a letter to a fellow scholar, printed in Gdańsk as the **First Report**. The first printed explanation of the Copernican model thus reached readers three years before Copernicus’s own book.",
+      "sourceUrl": "https://plato.stanford.edu/entries/copernicus/"
+    },
+    {
+      "date": "1543",
+      "title": "The book goes public",
+      "text": "**On the Revolutions of the Celestial Spheres** appeared in Nuremberg with a dedication to Pope Paul III. It gave readers a full mathematical account of a system with Earth in motion. But the theologian Andreas Osiander inserted an **unsigned preface** that invited readers to treat the model as a tool for calculation without having to believe the world really worked that way.",
+      "sourceUrl": "https://plato.stanford.edu/entries/copernicus/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The astronomer also wrote about **why good coins disappear**. If authorities let two kinds of coin pass for the same amount, people have an incentive to spend the ones with less precious metal and hold on to the better ones. Copernicus described this dynamic while advising on Prussian coinage, decades before the English financier whose name later stuck to it in **Gresham’s law**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+    },
+    {
+      "text": "As a cathedral estate administrator, Copernicus helped **prepare Olsztyn for a siege** by the Teutonic Knights. He arranged for supplies and weapons and drafted a plea for military help to King Sigismund I. The letter was intercepted before it reached the king, but the knights’ attack on the town in January 1521 failed.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+    },
+    {
+      "text": "A book Copernicus owned held a clue to where he was buried. Researchers found **two hairs in the book** with the same mitochondrial DNA profile as remains excavated in Frombork Cathedral. The match lent support to the identification, alongside archaeological evidence, although it could also have occurred by chance.",
+      "isLegend": false,
+      "sourceUrl": "https://www.uu.se/en/news/2008/2008-11-23-dna-analysis-of-hair-in-project-aiming-at-identification-of-copernicus"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "ptolemy",
+      "reason": "Ptolemy’s Earth-centered astronomy was the standard Copernicus learned as a student and challenged in his own work.",
+      "name": "Ptolemy",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "johannes-kepler",
+      "reason": "Kepler developed the Sun-centered system further by showing that planets move in ellipses.",
+      "name": "Johannes Kepler",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "galileo-galilei",
+      "reason": "Galileo publicly defended the Copernican system in his Dialogue Concerning the Two Chief World Systems.",
+      "name": "Galileo Galilei",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "tycho-brahe",
+      "reason": "Brahe devised a rival system that kept Earth stationary while letting the other planets orbit the Sun.",
+      "name": "Tycho Brahe",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "paul-iii",
+      "reason": "Copernicus dedicated On the Revolutions of the Celestial Spheres to Pope Paul III.",
+      "name": "Paul III",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "sigismund-i-the-old",
+      "reason": "Copernicus addressed a request for military aid to Sigismund I while preparing Olsztyn’s defenses.",
+      "name": "Sigismund I the Old",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

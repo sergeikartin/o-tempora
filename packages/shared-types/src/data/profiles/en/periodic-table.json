@@ -1,0 +1,71 @@
+{
+  "overview": "Chemists had long recognized small families of elements that behaved alike when, in 1869, Russian chemist Dmitri Mendeleev published a table that brought those families into one system. He arranged the elements largely by atomic weight and used the recurring patterns to predict the properties of elements still to be discovered. The modern table orders elements by atomic number, the number of protons in each atom’s nucleus. Its columns let chemists see at a glance which elements tend to react in similar ways.",
+  "keyMoments": [
+    {
+      "date": "1869",
+      "title": "An order worth testing",
+      "text": "Dmitri Mendeleev circulated a printed chart that set the known elements in order largely by **atomic weight** and brought out similarities in their chemistry. Where the numbers and the chemistry clashed, he was willing to question the numbers. On his chart, the published weight of **beryllium** kept it from fitting where its behavior suggested it belonged, so he replaced that weight with a figure about a third lower.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_periodic_table"
+    },
+    {
+      "date": "1875",
+      "title": "A prediction pays off",
+      "text": "While studying a zinc ore called sphalerite, French chemist Paul-Émile Lecoq de Boisbaudran found a new metal and named it **gallium**. Mendeleev recognized it as **eka-aluminium**, the element he had described in advance based on the space below aluminium in his table. Lecoq de Boisbaudran had made the discovery without knowing of the prediction, giving chemists an independent test of what the table could tell them.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Periodic_table"
+    },
+    {
+      "date": "1900–1902",
+      "title": "A column for the noble gases",
+      "text": "Argon barely reacted with other elements, and discoveries such as neon and xenon showed that it had company. In 1900, William Ramsay and Mendeleev agreed that these gases belonged in **a group of their own** between the halogens, such as chlorine, and the alkali metals, such as sodium. In 1902, Mendeleev added them to his table under the label **group zero**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_periodic_table"
+    },
+    {
+      "date": "1913–1914",
+      "title": "Counting the elements",
+      "text": "English physicist Henry Moseley measured the characteristic **X-rays** given off by different elements and found a pattern tied to the charge of their nuclei. This gave chemists a way to order elements by **atomic number**, now understood as the number of protons. It explained why tellurium belongs before iodine despite having a higher atomic weight. Tellurium atoms have 52 protons and iodine atoms have 53.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Periodic_table"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1862, French geologist Alexandre-Émile Béguyer de Chancourtois wound a list of the elements around **a cylinder** in order of atomic weight. When the spiral came round again, elements that behaved alike tended to line up one above the other. The geometry was the point of his **telluric helix**, but the original publication appeared without the diagram.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_periodic_table"
+    },
+    {
+      "text": "A Berkeley student recalled hearing **sirens** outside his freshman chemistry lab in 1954. Chemist Glenn Seaborg later explained that his team needed to drive samples from an accelerator to a lab uphill for analysis as quickly as possible. They were working toward the discovery of **element 101**, which took its place in the periodic table as mendelevium, named for the chemist who devised the table.",
+      "isLegend": false,
+      "sourceUrl": "https://calbandalumni.berkeley.edu/history/interviews/seaborg/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "dmitri-mendeleev",
+      "reason": "Mendeleev published his table in 1869 and used its gaps to predict elements such as gallium and germanium.",
+      "name": "Dmitri Mendeleev",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "william-ramsay",
+      "reason": "Ramsay helped discover the noble gases and argued for giving them a column of their own.",
+      "name": "William Ramsay",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "ernest-rutherford",
+      "reason": "Rutherford’s model placed the atom’s positive charge in a tiny nucleus, whose charge became the basis for ordering the elements.",
+      "name": "Ernest Rutherford",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "antoine-lavoisier",
+      "reason": "Lavoisier’s 1789 list of simple substances, including oxygen and sulfur, helped lay the groundwork for identifying the elements that later tables organized.",
+      "name": "Antoine Lavoisier",
+      "lane": "people",
+      "detailLevel": 3
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "overview": "Adam Smith was a Scottish philosopher and a leading figure of the eighteenth-century Scottish Enlightenment. In The Theory of Moral Sentiments he explored how imagining what others feel helps people judge their own conduct. In The Wealth of Nations he explained why dividing work into specialised tasks raises output, argued for freer trade, and warned that merchants could use their influence to protect themselves from competition. His work helped establish economics as a field of study and still shapes debates about what markets and governments should do.",
+  "keyMoments": [
+    {
+      "date": "1759",
+      "title": "Learning to judge ourselves",
+      "text": "While teaching moral philosophy at Glasgow, Smith turned his lectures into **The Theory of Moral Sentiments**. He argued that people learn to assess their conduct by imagining how it looks to someone who has no stake in the matter. He called this figure the **impartial spectator**, a way of explaining how you can feel ashamed of something you did even when nobody saw you do it.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Smith"
+    },
+    {
+      "date": "1764–1766",
+      "title": "From lecture hall to Grand Tour",
+      "text": "Smith gave up his university chair to tutor Henry Scott, the young **Duke of Buccleuch**, on a tour of Europe. In Paris he met **François Quesnay** and other thinkers who challenged the trade restrictions common at the time. The job reshaped his life back in Scotland, too. The Duke's pension gave Smith the freedom to devote years to writing The Wealth of Nations.",
+      "sourceUrl": "https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/"
+    },
+    {
+      "date": "1776",
+      "title": "Rethinking national wealth",
+      "text": "In **The Wealth of Nations**, Smith measured a country's prosperity by what its labour supplied to its people. That approach challenged a system that treated the accumulation of gold and silver as an economic goal and shielded favoured merchants from foreign competition. He also warned readers to scrutinise **laws proposed by merchants**, whose profits could rise at the public's expense.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Smith"
+    },
+    {
+      "date": "1778",
+      "title": "Taking a job at customs",
+      "text": "Two years after publishing his case for freer trade, Smith became a **commissioner of customs** in Scotland, helping administer the duties already in force. The job brought him to **Panmure House** in Edinburgh, where he lived with his mother and cousin. There he hosted members of the city's intellectual circle and kept revising both of his major books alongside his government work.",
+      "sourceUrl": "https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Smith's account of **David Hume's last days** appeared alongside Hume's autobiography in 1777. He described his friend as cheerful and composed in the face of death, which angered religious readers who regarded Hume as impious. Smith later said the short tribute had earned him far more abuse than his attack on Britain's commercial system in The Wealth of Nations.",
+      "isLegend": false,
+      "sourceUrl": "https://www.maxwell.syr.edu/research/article/adam-smith-and-the-death-of-david-hume-the-letter-to-strahan-and-related-texts"
+    },
+    {
+      "text": "Near the end of his life, Smith told two friends who were to handle his literary estate to **destroy most of his unpublished papers**. Among the pieces he wanted spared was an essay on the history of astronomy, which the friends published in 1795. The essay gives one of his best-known expressions an unexpected owner. Its **invisible hand** belongs to Jupiter.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Smith"
+    },
+    {
+      "text": "In 2007 the Bank of England put Smith on a **£20 banknote**. Alongside his portrait was a scene of **workers in a pin factory** from The Wealth of Nations, illustrating how dividing up tasks raises combined output. An example about making one of the cheapest everyday goods wound up on a piece of money people used to buy them.",
+      "isLegend": false,
+      "sourceUrl": "https://www.gla.ac.uk/news/archiveofnews/2007/march/headline_28714_en.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q37160",
+      "reason": "Hume was Smith's closest philosophical friend, and they corresponded about his work while he was abroad."
+    },
+    {
+      "qid": "Q13575",
+      "reason": "Smith met Quesnay in Paris and took seriously his school’s critique of trade restrictions, while rejecting its view that only agriculture yielded a surplus."
+    },
+    {
+      "qid": "Q40949",
+      "reason": "With fighting already underway, The Wealth of Nations discussed colonial independence and representation in an imperial parliament as possible answers to the American crisis."
+    },
+    {
+      "qid": "Q9061",
+      "reason": "Marx drew in part on Smith’s account of labour and value when developing his own analysis of capitalism."
+    },
+    {
+      "qid": "Q9068",
+      "reason": "Smith met Voltaire in Geneva while travelling with the young Duke of Buccleuch."
+    }
+  ],
+  "meta": {
+    "qid": "Q9381",
+    "locale": "en",
+    "subjectDates": "1723–1790",
+    "approvedAt": "2026-12-04T14:12:00.950Z",
+    "writerModel": "pro",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

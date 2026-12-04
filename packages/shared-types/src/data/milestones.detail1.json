@@ -70,7 +70,8 @@
       "month": 3
     },
     "slug": "periodic-table",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q169399",
@@ -89,7 +90,8 @@
       "month": 2
     },
     "slug": "first-general-purpose-computer",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "Q7184",
@@ -108,7 +110,8 @@
       "month": 4
     },
     "slug": "nato",
-    "row": 3
+    "row": 3,
+    "hasProfile": true
   },
   {
     "id": "Q656",
@@ -128,7 +131,8 @@
       "month": 5
     },
     "slug": "saint-petersburg",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q81068910",

@@ -1,0 +1,85 @@
+{
+  "overview": "Thomas Jefferson was a Virginia lawyer and planter who became the principal author of the Declaration of Independence and the third president of the United States. He argued for individual liberty, wrote Virginia’s statute protecting religious freedom, and helped build the Democratic-Republican Party. As president he bought France’s claim to the Louisiana Territory and sent Lewis and Clark to explore routes to the Pacific. His declaration of human equality became a touchstone for later struggles for rights, even as Jefferson himself enslaved hundreds of people over his lifetime.",
+  "keyMoments": [
+    {
+      "date": "1776",
+      "title": "The case for independence",
+      "text": "The Continental Congress assigned a **committee of five** to explain why the colonies were breaking with Britain. Jefferson did most of the writing in rented rooms in Philadelphia, drawing in part on George Mason’s draft of the Virginia Declaration of Rights. The committee and Congress edited his draft before adopting it on **July 4**, keeping the argument that governments owe their authority to the people they govern.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson"
+    },
+    {
+      "date": "1800–1801",
+      "title": "A presidency decided in the House",
+      "text": "John Adams’s Federalists lost the election, but Jefferson and his own running mate, **Aaron Burr**, tied in the Electoral College. The House of Representatives took **36 ballots** to choose Jefferson, with the final vote coming in February 1801. After an acrimonious campaign and weeks of uncertainty, power passed peacefully between rival parties.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson"
+    },
+    {
+      "date": "1803",
+      "title": "Far more than New Orleans",
+      "text": "Jefferson sent negotiators to secure a port vital to American trade on the **Mississippi River**. Napoleon offered the whole Louisiana Territory instead, and the negotiators agreed to pay **$15 million**. Jefferson initially doubted whether the Constitution authorized the purchase, but he backed ratification, and the agreement roughly doubled the territory claimed by the United States.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson"
+    },
+    {
+      "date": "1819–1825",
+      "title": "A campus built around books",
+      "text": "In retirement Jefferson helped secure a charter for the **University of Virginia** and went on to design buildings and plan what students would study. He called the layout an **Academical Village**, with colonnades linking pavilions where professors taught and lived. At the head of the lawn stood a library modeled on Rome’s Pantheon, a visible sign that the new university would have no church at its center.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Jefferson received fossil bones from what is now West Virginia, an enormous claw led him to suspect a **prehistoric lion**. The physician Caspar Wistar noticed that the claw could not retract like a cat’s and identified the animal as a giant ground sloth. The sloth still bears Jefferson’s name, Megalonyx jeffersonii, even though he first mistook it for a predator.",
+      "isLegend": false,
+      "sourceUrl": "https://www.amphilsoc.org/blog/whose-bones-are-those"
+    },
+    {
+      "text": "After British troops burned the Capitol in 1814, Jefferson offered Congress his own library. Congress bought **6,487 volumes** the following year, among them a translation of the Quran and his annotated copy of The Federalist. The private collection he had built partly by combing Paris bookshops became the foundation of the modern **Library of Congress**.",
+      "isLegend": false,
+      "sourceUrl": "https://lcm.loc.gov/issue/march-april-2025/thomas-jeffersons-library/"
+    },
+    {
+      "text": "Jefferson took **a razor and glue** to printed editions of the Gospels, combining passages in Greek, Latin, French, and English into a book for his own reading. He kept teachings and parables while leaving out miracles. In his version, The Life and Morals of Jesus of Nazareth, the story ends with Jesus laid in the tomb.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jefferson_Bible"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q127912",
+      "reason": "Jefferson wrote the main draft of the document in which Congress publicly set out its reasons for breaking with Britain."
+    },
+    {
+      "qid": "Q11806",
+      "reason": "Adams backed Jefferson as the Declaration’s drafter, lost the presidency to him, and later renewed their friendship by letter."
+    },
+    {
+      "qid": "Q193155",
+      "reason": "The purchase began with Jefferson’s effort to secure American access to New Orleans and ended with France ceding its vast claim west of the Mississippi."
+    },
+    {
+      "qid": "Q11813",
+      "reason": "Madison helped Jefferson organize the Democratic-Republican Party and served as his secretary of state."
+    },
+    {
+      "qid": "Q23",
+      "reason": "Washington appointed Jefferson the first U.S. secretary of state, putting him in charge of diplomacy in the new federal government."
+    },
+    {
+      "qid": "Q505802",
+      "reason": "Jefferson commissioned Meriwether Lewis and William Clark to find a route to the Pacific and gather information about the land and its peoples."
+    }
+  ],
+  "meta": {
+    "qid": "Q11812",
+    "locale": "en",
+    "subjectDates": "1743–1826",
+    "approvedAt": "2026-12-04T13:54:29.937Z",
+    "writerModel": "pro",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

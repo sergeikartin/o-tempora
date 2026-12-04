@@ -614,7 +614,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hans%20Holbein%2C%20the%20Younger%2C%20Around%201497-1543%20-%20Portrait%20of%20Henry%20VIII%20of%20England%20-%20Google%20Art%20Project.jpg",
     "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
     "slug": "henry-viii-of-england",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "20408",
@@ -664,7 +665,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spas%20vsederzhitel%20sinay%20%28cropped1%29.jpg",
     "description": "Jesus, also known as Jesus Christ, Jesus of Nazareth, and by various other names and titles, was a 1st-century Jewish preacher and religious leader in the Roman province of Judaea. He is the central figure of Christianity, the world's largest religion. Most branches of Christianity consider Jesus the incarnation of God the Son and the awaited Messiah or Christ. Accounts of Jesus's life are contained in the Gospels, especially the four canonical Gospels of the New Testament. Since the Enlightenment, academic research has produced various views on the historical reliability of the Gospels and the extent to which they reflect the historical Jesus, but virtually all modern scholars of antiquity agree that Jesus existed historically.",
     "slug": "jesus-christ",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "15992",
@@ -689,7 +691,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/JimmyCarterPortrait2.jpg",
     "description": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981. A member of the Democratic Party, Carter served as the 76th governor of Georgia from 1971 to 1975 and in the Georgia State Senate from 1963 to 1967. He lived longer than any other president in U.S. history, reaching age 100.",
     "slug": "jimmy-carter",
-    "row": 4
+    "row": 4,
+    "hasProfile": true
   },
   {
     "id": "39660",
@@ -716,7 +719,8 @@
     "imageAttribution": "WDKrause, via Wikimedia Commons",
     "description": "Pope Benedict XVI was the head of the Catholic Church and sovereign of Vatican City from 2005 until his resignation in 2013. Following his resignation, he chose to be known as \"pope emeritus\", a title he held until his death on 31 December 2022. In addition to this, he was an important philosopher and theologian of the 20th and early 21st centuries.",
     "slug": "benedict-xvi",
-    "row": 5
+    "row": 5,
+    "hasProfile": true
   },
   {
     "id": "323592",
@@ -741,7 +745,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nikolaus%20Kopernikus%20MOT.jpg",
     "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center. The publication of Copernicus's model in his book De revolutionibus orbium coelestium, just before his death in 1543, was a major event in the history of science, triggering the Copernican Revolution and making a pioneering contribution to the Scientific Revolution. Though a similar heliocentric model had been developed eighteen centuries earlier by Aristarchus of Samos, an ancient Greek astronomer, Copernicus likely arrived at his model independently.",
     "slug": "nicolaus-copernicus",
-    "row": 3
+    "row": 3,
+    "hasProfile": true
   },
   {
     "id": "15924",
@@ -766,7 +771,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Retrato%20de%20Julio%20C%C3%A9sar%20%2826724093101%29%20%28cropped%29.jpg",
     "description": "Gaius Julius Caesar was a Roman general, statesman, and author who was the dictator of the Roman Republic almost continuously from 49 BC until his assassination in 44 BC. A member of the First Triumvirate, he led the Roman armies through the Gallic Wars and defeated his political rival Pompey in Caesar's civil war. He consolidated power and proclaimed himself dictator for life in 44 BC, helping create the political conditions that led to the collapse of the Roman Republic and the emergence of the Roman Empire. For his role in these events, he is regarded as one of history's most influential figures.",
     "slug": "julius-caesar",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "5823",
@@ -790,7 +796,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Confucius%2C%20fresco%20from%20a%20Western%20Han%20tomb%20of%20Dongping%20County%2C%20Shandong%20province%2C%20China.jpg",
     "description": "Confucius, born Kong Qiu, was a Chinese philosopher of the Spring and Autumn period who is traditionally considered the paragon of Chinese sages. Much of the shared cultural heritage of the Sinosphere originates in the philosophy and teachings of Confucius. His philosophical teachings, called Confucianism, emphasized personal and governmental morality, harmonious social relationships, righteousness, kindness, sincerity, and a ruler's responsibilities to lead by virtue.",
     "slug": "confucius",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "21019",
@@ -840,7 +847,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Retrato%20de%20un%20erudito%20%28%C2%BFArqu%C3%ADmedes%3F%29%2C%20por%20Domenico%20Fetti.jpg",
     "description": "Archimedes of Syracuse was an Ancient Greek mathematician, physicist, engineer, astronomer, and inventor from the city of Syracuse in Sicily. Although few details of his life are known, based on his surviving work, he is considered one of the leading scientists in classical antiquity, and one of the greatest mathematicians of all time. Archimedes anticipated modern calculus and analysis by applying the concept of the infinitesimals and the method of exhaustion to derive and rigorously prove many geometrical theorems, including the area of a circle, the surface area and volume of a sphere, the area of an ellipse, the area under a parabola, the volume of a segment of a paraboloid of revolution, the volume of a segment of a hyperboloid of revolution, and the area of a spiral.",
     "slug": "archimedes",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "23275",
@@ -864,7 +872,8 @@
     "imageAttribution": "The original uploader was Galilea at German Wikipedia., via Wikimedia Commons",
     "description": "Pythagoras of Samos was an ancient Ionian Greek philosopher, polymath, and the eponymous founder of Pythagoreanism. His political and religious teachings were well known in Magna Graecia and influenced the philosophies of Plato, Aristotle, and, through them, Western philosophy. Modern scholars disagree regarding Pythagoras's education and influences, but most agree that he travelled to Croton in southern Italy around 530 BC, where he founded a school in which initiates were allegedly sworn to secrecy and lived a communal, ascetic lifestyle.",
     "slug": "pythagoras",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "32603",
@@ -916,7 +925,8 @@
     "imageAttribution": "Wknight94, via Wikimedia Commons",
     "description": "In Abrahamic religions, Moses was the Hebrew prophet who led the Israelites out of slavery in the Exodus from Egypt. He is considered the most important prophet in Judaism and Samaritanism, and one of the most important prophets in Christianity, Islam, the Baháʼí Faith, and other Abrahamic religions. According to the Abrahamic scriptures, God dictated the Mosaic Law to Moses, which he wrote down and which formed part of the Torah.",
     "slug": "moses",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "11625",
@@ -941,7 +951,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vasily%20Perov%20-%20%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82%20%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20-%20Google%20Art%20Project.jpg",
     "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist. He is regarded as one of the greatest novelists in both Russian and world literature, and many of his works are considered highly influential masterpieces. Dostoevsky's literary works explore the human condition in the troubled political, social and spiritual atmospheres of 19th-century Russia, and engage with a variety of philosophical and religious themes. His most acclaimed novels include Crime and Punishment (1866), The Idiot (1869), Demons (1872), The Adolescent (1875) and The Brothers Karamazov (1880). His Notes from Underground, a novella published in 1864, is considered one of the first works of existentialist literature.",
     "slug": "fyodor-dostoyevsky",
-    "row": 4
+    "row": 4,
+    "hasProfile": true
   },
   {
     "id": "29922",
@@ -966,7 +977,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Official%20Presidential%20portrait%20of%20Thomas%20Jefferson%20%28by%20Rembrandt%20Peale%2C%201800%29%28cropped%29.jpg",
     "description": "Thomas Jefferson was a Founding Father and the third president of the United States from 1801 to 1809. He also served as the second vice president under John Adams from 1797 to 1801. Jefferson was the principal author of the Declaration of Independence in 1776.",
     "slug": "thomas-jefferson",
-    "row": 3
+    "row": 3,
+    "hasProfile": true
   },
   {
     "id": "13623554",
@@ -991,7 +1003,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Che%20Guevara%20-%20Guerrillero%20Heroico%20by%20Alberto%20Korda.jpg",
     "description": "Ernesto \"Che\" Guevara de la Serna was an Argentine Marxist revolutionary, author, guerrilla leader, diplomat, politician, and military theorist. A major figure of the Cuban Revolution, his stylized visage has become a countercultural symbol of rebellion and global insignia in popular culture.",
     "slug": "che-guevara",
-    "row": 8
+    "row": 8,
+    "hasProfile": true
   },
   {
     "id": "18553",
@@ -1016,7 +1029,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Louis%20XIV%20of%20France.jpg",
     "description": "Louis XIV was King of France from 14 May 1643 until his death in 1715. He is a symbol of the Age of Absolutism in Europe for styling himself as \"The Sun King\" and \"Louis the Great\", which portrayed him as supreme leader. He presided over a great expansion of the French colonial empire and a patronage of arts in his court at the Palace of Versailles that defined the Baroque style of French architecture. His reign of 72 years and 110 days remains the longest of any sovereign monarch in history.",
     "slug": "louis-xiv-of-france",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "1814",
@@ -1041,7 +1055,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/AdamSmith.jpg",
     "description": "Adam Smith was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment. Seen by many as the \"father of economics\", or the \"father of capitalism\", he is primarily known for two classic works: The Theory of Moral Sentiments (1759) and An Inquiry into the Nature and Causes of the Wealth of Nations (1776). The latter, often abbreviated as The Wealth of Nations, is regarded as his magnum opus, marking the inception of modern economic scholarship as a comprehensive system and an academic discipline. Smith refuses to explain the distribution of wealth and power in terms of divine will and instead appeals to natural, political, social, economic, legal, environmental and technological factors, as well as the interactions among them. The work is notable for its contribution to economic theory, particularly in its exposition of the concept of absolute advantage.",
     "slug": "adam-smith",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "347105",
@@ -1068,7 +1083,8 @@
     "imageAttribution": "Túrelio, via Wikimedia Commons",
     "description": "Anjezë Gonxhe Bojaxhiu, better known as Mother Teresa or Saint Mother Teresa of Calcutta, was an Albanian-Indian Catholic nun, founder of the Missionaries of Charity and a Catholic saint.",
     "slug": "mother-teresa",
-    "row": 6
+    "row": 6,
+    "hasProfile": true
   },
   {
     "id": "9906294",

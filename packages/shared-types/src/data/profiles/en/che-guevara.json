@@ -1,0 +1,97 @@
+{
+  "overview": "Ernesto ‘Che’ Guevara was an Argentine physician and Marxist revolutionary who helped Fidel Castro overthrow the Cuban dictator Fulgencio Batista. In the new government he oversaw revolutionary tribunals at La Cabaña, where prisoners were executed, and later ran Cuba’s National Bank and Ministry of Industries. He went on to support armed revolts in the Congo and Bolivia, where Bolivian forces captured and executed him in 1967. His image became a global symbol of rebellion even as his role in revolutionary violence continued to divide opinion.",
+  "keyMoments": [
+    {
+      "date": "1952",
+      "title": "Across South America",
+      "text": "Still a medical student, Guevara set out from Argentina with his friend Alberto Granado on a journey that took them from **Chile’s copper mines** to a community of people with leprosy on the **Peruvian Amazon**. The encounters gave him a close view of the poverty and illness he later cited in explaining his turn toward politics. The trip began on a motorcycle, but in Peru the two travelers took to the river on a wooden raft given to them by the patients.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Che_Guevara"
+    },
+    {
+      "date": "1954",
+      "title": "A coup in Guatemala",
+      "text": "Guevara was living in Guatemala when a **CIA-backed operation** forced President Jacobo Árbenz to resign. He had backed Árbenz’s effort to redistribute unused land to landless farmers, and the defeat hardened his belief that social reform had to be defended by force. After seeking refuge at the Argentine consulate, he left for **Mexico**, where he would meet the Cuban exiles who gave that conviction a new cause.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Che_Guevara"
+    },
+    {
+      "date": "December 1958",
+      "title": "Batista loses Santa Clara",
+      "text": "Guevara led rebel forces into the fight for **Santa Clara**, a provincial capital in central Cuba. Taking the city gave Fidel Castro’s movement a decisive victory, and Batista fled Cuba in the early hours of **New Year’s Day**. The rebels’ own station, Radio Rebelde, reported the city’s fall after government-controlled news outlets had reported that Guevara himself was dead.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Che_Guevara"
+    },
+    {
+      "date": "October 1967",
+      "title": "The last campaign",
+      "text": "Guevara had hoped an uprising in Bolivia would spread across Latin America, but his band struggled to recruit locally. On October 8, **U.S.-trained Bolivian soldiers** captured him and took him to the village of La Higuera, where he was **executed the next day** on Bolivian orders. Authorities publicly said he had died of battle wounds, an account contradicted by reports from CIA officers on the ground.",
+      "sourceUrl": "https://nsarchive.gwu.edu/briefing-book/cuba-intelligence/2020-10-09/che-guevara-cia-mountains-bolivia"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Alberto Korda photographed Guevara at a memorial in Havana in 1960, catching him in a **starred beret**. The picture went unused in the next morning’s Havana papers. Seven years later, after Guevara’s death in Bolivia, that overlooked frame drew international attention and went on to become one of the most widely reproduced photographs in the world.",
+      "isLegend": false,
+      "sourceUrl": "https://jsma.uoregon.edu/art/exhibition/korda-and-revolutionary-image"
+    },
+    {
+      "text": "On Cuba’s new banknotes in 1961, the bank president’s signature was three letters long: **Che**. The nickname Guevara used to sign the series went into wallets and cash drawers when Cuba called in its old notes. The swap put his signature on the country’s money and put tight limits on how much of their savings people could immediately get back in cash.",
+      "isLegend": false,
+      "sourceUrl": "https://familytreeofmoney.org/currency/FTM000100"
+    },
+    {
+      "text": "Guevara helped launch and fund Havana’s first **Capablanca Memorial** chess tournament in 1962, honoring Cuba’s former world champion José Raúl Capablanca. The tournament soon drew players from abroad even when they could not make it to the board. In 1965, Bobby Fischer competed from a chess club in New York, sending his moves to Havana **by telex**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.chess.com/news/view/2012-capablanca-memorial-3668"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "fidel-castro",
+      "reason": "Guevara joined Fidel Castro’s movement in Mexico and became one of his commanders in Cuba.",
+      "name": "Fidel Castro",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "cuban-revolution",
+      "reason": "Guevara joined the Cuban Revolution as a physician and went on to lead the rebel forces that took Santa Clara.",
+      "name": "Cuban Revolution",
+      "lane": "conflicts",
+      "detailLevel": 3
+    },
+    {
+      "slug": "fulgencio-batista",
+      "reason": "Guevara fought to overthrow Batista, who fled Cuba as the rebels gained control at the end of 1958.",
+      "name": "Fulgencio Batista",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "raul-castro",
+      "reason": "Raúl Castro introduced Guevara to his brother Fidel during their exile in Mexico.",
+      "name": "Raúl Castro",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "cuban-missile-crisis",
+      "reason": "Guevara traveled to Moscow in 1962 to discuss the deployment of Soviet missiles to Cuba that led to the crisis.",
+      "name": "Cuban Missile Crisis",
+      "lane": "milestones",
+      "detailLevel": 3
+    },
+    {
+      "slug": "karl-marx",
+      "reason": "Marx’s writings shaped Guevara’s understanding of capitalism and his approach to building a socialist economy in Cuba.",
+      "name": "Karl Marx",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "jose-raul-capablanca",
+      "reason": "Guevara helped establish a Havana chess tournament in memory of the Cuban world champion.",
+      "name": "José Raúl Capablanca",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

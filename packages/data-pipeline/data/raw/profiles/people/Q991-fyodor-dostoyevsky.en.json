@@ -1,0 +1,93 @@
+{
+  "overview": "Fyodor Dostoyevsky was a nineteenth-century Russian novelist who turned guilt, faith and doubt into the stuff of murder plots, family quarrels and arguments between characters. Trained as a military engineer, he became a writer and survived years of hard labor and exile in Siberia. Crime and Punishment follows a student whose theory of murder cannot protect him from guilt, while The Brothers Karamazov asks what faith can offer in a world where children suffer. His habit of giving opposing voices room to argue helped shape both the modern psychological novel and existentialist literature.",
+  "keyMoments": [
+    {
+      "date": "1846",
+      "title": "A debut in letters",
+      "text": "A fellow writer took the manuscript of Dostoyevsky’s first novel to the poet Nikolay Nekrasov, who passed it along to the influential critic **Vissarion Belinsky**. Belinsky championed it, and its publication brought the former military engineer into Saint Petersburg’s literary circles. In **Poor Folk**, the lives of two people scraping by in the capital unfold through the letters they write to each other.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
+    },
+    {
+      "date": "1849",
+      "title": "The last-minute reprieve",
+      "text": "Russian authorities arrested Dostoyevsky for his activities in the **Petrashevsky Circle**, whose members discussed censorship, serfdom and banned writing. Sentenced to death, he was taken to a square in Saint Petersburg and learned only there that his sentence had been commuted. Four years of **hard labor in Siberia** followed. In The Idiot, a character asks what it feels like to count down the minutes you believe you have left to live.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
+    },
+    {
+      "date": "1866",
+      "title": "Inside a murderer’s mind",
+      "text": "The Russian Messenger began running **Crime and Punishment** in installments, taking readers into the cramped world of a former student in Saint Petersburg. **Rodion Raskolnikov** persuades himself that a person capable of great deeds can break ordinary moral rules, then murders a pawnbroker. The killing comes early enough that readers spend much of the novel watching his argument crumble under the weight of his own guilt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
+    },
+    {
+      "date": "1879–1880",
+      "title": "A murder with no easy answers",
+      "text": "The installments of **The Brothers Karamazov**, Dostoyevsky’s final novel, followed three brothers whose father is murdered. The crime draws together questions that none of them can settle for the others, from who bears responsibility for a death to how anyone can believe in a just God. In **The Grand Inquisitor**, Ivan imagines Christ returning to earth and being thrown in prison by a church official.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "With less than a month left before the deadline on a publishing contract that put his future earnings at risk, Dostoyevsky began writing **The Gambler** by dictating to Anna Snitkina. The stenographer turned each day’s shorthand into pages for the next session. When the publisher was unavailable on the due date, Dostoyevsky deposited the manuscript at a police station and took a **dated receipt** as proof he had delivered it on time.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cambridge.org/core/journals/advances-in-psychiatric-treatment/article/from-the-gambler-within-dostoyevskys-the-gambler/D7ACB14B9EAD00EB8EF65512C28EADAA"
+    },
+    {
+      "text": "During a stop in Basel in 1867, Dostoyevsky was so taken by Hans Holbein’s **The Dead Christ in the Tomb** that, according to Anna’s diary, he climbed on a chair for a closer look. He put a copy of the painting in The Idiot, on the wall of one of his characters’ homes. Its unsettling realism makes Prince Myshkin wonder whether a picture could make someone lose their faith.",
+      "isLegend": false,
+      "sourceUrl": "https://kunstmuseumbasel.ch/en/exhibitions/2021/holbein-and-dostojewski/texts"
+    },
+    {
+      "text": "Readers who wanted the stand-alone edition of **Demons** in 1873 could buy it at the Dostoyevskys’ apartment. Anna, by then his wife, handled the finances of their new publishing venture and sold copies from home, taking payment in cash. The venture sold around **3,000 copies**, helping turn the family’s ability to publish his work into a business of its own.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q130734",
+      "reason": "Nicholas I commuted Dostoyevsky’s death sentence in 1849, sending the writer to hard labor in Siberia."
+    },
+    {
+      "qid": "Q656",
+      "reason": "Dostoyevsky launched his writing career in Saint Petersburg and made its streets and rented rooms the setting of Crime and Punishment."
+    },
+    {
+      "qid": "Q7200",
+      "reason": "Dostoyevsky spoke at the Moscow celebrations for Alexander Pushkin’s monument in 1880 and made the poet central to his argument about Russian literature."
+    },
+    {
+      "qid": "Q9711",
+      "reason": "Dostoyevsky translated Honoré de Balzac’s Eugénie Grandet into Russian before he published his first novel."
+    },
+    {
+      "qid": "Q43718",
+      "reason": "One charge against Dostoyevsky concerned his reading of a banned letter in which the critic Vissarion Belinsky attacked Nikolai Gogol’s views."
+    },
+    {
+      "qid": "Q48319",
+      "reason": "Hans Holbein the Younger’s portrait of the dead Christ gave Dostoyevsky a painting for his characters to argue over in The Idiot."
+    },
+    {
+      "qid": "Q42831",
+      "reason": "Dostoyevsky quarreled with Ivan Turgenev in Baden-Baden in 1867, but Turgenev embraced him after his 1880 speech on Pushkin."
+    },
+    {
+      "qid": "Q9215",
+      "reason": "Sigmund Freud took The Brothers Karamazov as the starting point for his essay Dostoevsky and Parricide."
+    }
+  ],
+  "meta": {
+    "qid": "Q991",
+    "locale": "en",
+    "subjectDates": "1821–1881",
+    "approvedAt": "2026-12-04T14:10:05.373Z",
+    "writerModel": "pro",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

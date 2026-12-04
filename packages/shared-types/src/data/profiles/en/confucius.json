@@ -1,0 +1,91 @@
+{
+  "overview": "Confucius, born Kong Qiu, was a teacher and official in the Chinese state of Lu during the Spring and Autumn period, when the Zhou kings’ authority was weakening. He taught that people could cultivate good judgment through study, ritual, and attention to their responsibilities to others, and that rulers should lead by personal example. The Analects, compiled after his death, preserves sayings and conversations attributed to him. His teachings became central to Confucianism and helped shape education, government, and family life across East Asia.",
+  "keyMoments": [
+    {
+      "date": "500 BC",
+      "title": "A test of diplomacy",
+      "text": "Duke Ding of Lu met the ruler of neighboring Qi at Jiagu to seal a **peace agreement**. The ancient Zuo Commentary puts Confucius in charge of the meeting’s ceremonial rules and credits him with getting Qi to withdraw its armed men. In the same account, Lu came away from the meeting with something more tangible than a signed oath: **land that Qi had taken**.",
+      "sourceUrl": "https://plato.stanford.edu/archives/spr2017/entries/confucius/"
+    },
+    {
+      "date": "c. 498 BC",
+      "title": "In search of a ruler",
+      "text": "After Duke Ding failed to bring a powerful family’s fortress under his control, Confucius **left Lu** with some of his students. Early accounts place them in states including Wei and Song, where he sought a ruler who would act on his ideas about government. The Analects remembers the trip from the roadside as well as the court: in **Chen**, their food ran out and his companions grew too weak to stand.",
+      "sourceUrl": "https://plato.stanford.edu/archives/spr2017/entries/confucius/"
+    },
+    {
+      "date": "484 BC",
+      "title": "Back to teaching in Lu",
+      "text": "Traditional accounts place his homecoming after years of travel, with the **Ji family** still the strongest in Lu. He spoke with officials and the new ruler, Duke Ai, but appears to have devoted most of his remaining years to **teaching**. Sima Qian’s later account also ties him to the Spring and Autumn Annals, the local court chronicle that later generations treated as a classic.",
+      "sourceUrl": "https://plato.stanford.edu/archives/spr2017/entries/confucius/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In the Analects, a local lord praises a man for testifying that his own father **stole a sheep**. Confucius gives him a different example of upright conduct: a father would cover for a son, and a son would do the same for his father. A small theft becomes a test of what people owe their families when that duty clashes with what the authorities expect.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/confucius/"
+    },
+    {
+      "text": "Archaeologists recovered a copy of the Analects on damaged **bamboo strips** from the tomb of Liu He, a deposed Han emperor. It contains a section called Knowing the Way, which is absent from the version handed down to readers today. Scholars initially took that title as a clue that they had found a lost edition, although some now think the strips may have been **Liu He’s own selection** of passages.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cambridge.org/core/journals/early-china/article/new-manuscript-evidence-on-the-formation-of-the-analects-the-warring-states-anhui-university-zhongni-said-and-the-wangjiazui-kongzi-said/08F1860CBCFD361F58B2034439A71526"
+    },
+    {
+      "text": "When German philosopher **Christian Wolff** praised Confucian moral philosophy in a 1721 address at the University of Halle, he argued that acquiring virtue did not require Christian revelation. That claim escalated a dispute with Pietist theologians that soon drew in Prussia’s king. In 1723, the king stripped Wolff of his professorship and ordered him out of Brandenburg-Prussia within **48 hours on pain of hanging**.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/wolff-christian/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "mencius",
+      "reason": "Mencius developed Confucius’s teachings by arguing that people are born with the beginnings of virtues such as compassion.",
+      "name": "Mencius",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "sima-qian",
+      "reason": "Sima Qian wrote an early biography of Confucius and devoted a separate chapter of his history to the philosopher’s disciples.",
+      "name": "Sima Qian",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "emperor-wu-of-han",
+      "reason": "Emperor Wu gave the Confucian classics official backing at the Han court.",
+      "name": "Emperor Wu of Han",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "zhu-xi",
+      "reason": "Zhu Xi’s commentary placed the Analects at the heart of the Four Books curriculum that spread across East Asia.",
+      "name": "Zhu Xi",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "xunzi",
+      "reason": "Xunzi developed Confucius’s emphasis on learning and ritual into an account of how people acquire virtue through training.",
+      "name": "Xunzi",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "matteo-ricci",
+      "reason": "The Jesuit missionary Matteo Ricci helped introduce Confucius’s ideas to European readers.",
+      "name": "Matteo Ricci",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "cultural-revolution",
+      "reason": "During the Cultural Revolution, the Criticize Lin, Criticize Confucius campaign portrayed the philosopher as a defender of an old social order.",
+      "name": "Cultural Revolution",
+      "lane": "conflicts",
+      "detailLevel": 2
+    }
+  ]
+}

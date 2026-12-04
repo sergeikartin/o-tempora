@@ -1,0 +1,90 @@
+{
+  "overview": "Moses is the prophet and lawgiver whom the Hebrew Bible places at the center of the Israelites’ escape from slavery in ancient Egypt. In the Torah he leads the Exodus and receives the Ten Commandments from God at Mount Sinai. Historians cannot establish whether a historical Moses lay behind these accounts. His story is central to Judaism, shapes Christian readings of scripture, and appears throughout the Quran, where he is known as Musa.",
+  "keyMoments": [
+    {
+      "date": "Before the Exodus",
+      "title": "Called back to Egypt",
+      "text": "In the Book of Exodus, Moses is tending sheep in Midian when he sees **a bush that burns without being consumed**. God speaks from the bush and tells him to return to Egypt and **lead the Israelites out of slavery**. Moses protests that he is a poor speaker, so his brother Aaron is to speak on his behalf.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moses"
+    },
+    {
+      "date": "During the Exodus",
+      "title": "The sea opens",
+      "text": "In Exodus, Pharaoh lets the Israelites go after the **Ten Plagues**, then changes his mind and sends his forces after them. Trapped at the water’s edge, the fugitives cross on **dry ground** after Moses stretches out his hand and God drives back the water. As the Egyptian forces follow, the water closes over them.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moses"
+    },
+    {
+      "date": "After the Exodus",
+      "title": "A covenant at Sinai",
+      "text": "In Exodus, the Israelites set up camp below the mountain, where Moses receives the **Ten Commandments** as part of a covenant binding the people to God. While he is away, the people make and worship a **golden calf**. When Moses comes down and sees it, he smashes the stone tablets on which the commandments were written.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moses"
+    },
+    {
+      "date": "End of the wilderness journey",
+      "title": "One last view of Canaan",
+      "text": "In Deuteronomy, Moses hands leadership to **Joshua**, who will take the Israelites across the Jordan River. Moses climbs **Mount Nebo**, sees the land across the river and dies before he can enter it. Deuteronomy gives his age as 120 and says that the location of his grave is unknown.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moses"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Look closely at Michelangelo’s marble Moses in Rome and you’ll see **two horns** above his forehead. The detail follows a tradition in Western art that drew on Jerome’s Latin translation of Exodus. Where many translations describe Moses’s face as shining after he comes down from Sinai, the Latin describes it as **horned**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.wga.hu/html/m/michelan/1sculptu/giulio_2/moses1.html"
+    },
+    {
+      "text": "In a legend recorded by the first-century historian Josephus, Pharaoh playfully sets his crown on the young Moses’s head. The child throws it down and **tramples the crown**. A court scribe takes the gesture as a sign that Moses will bring down Egyptian rule, and Pharaoh’s daughter has to snatch the boy out of reach.",
+      "isLegend": true,
+      "sourceUrl": "https://penelope.uchicago.edu/josephus/ant-2.html"
+    },
+    {
+      "text": "After escaping slavery in Maryland, **Harriet Tubman** repeatedly returned to help family members and others reach freedom through the Underground Railroad. The abolitionist William Lloyd Garrison called her **Moses** for leading people out of slavery. An ancient story of escape had supplied a name for a real person who kept going back for others.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nps.gov/people/harriet-tubman.htm"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "aaron",
+      "reason": "In Exodus, Moses’s brother Aaron speaks for him when they demand that Pharaoh release the Israelites.",
+      "name": "Aaron",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "joshua",
+      "reason": "In the biblical account, Joshua succeeds Moses and leads the Israelites across the Jordan into Canaan.",
+      "name": "Joshua",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "jesus-christ",
+      "reason": "In the Gospels of Matthew, Mark and Luke, Moses and Elijah appear beside Jesus at the Transfiguration.",
+      "name": "Jesus Christ",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "muhammad",
+      "reason": "According to Islamic tradition, Moses advises Muhammad to ask God to reduce the number of daily prayers.",
+      "name": "Muhammad",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "michelangelo",
+      "reason": "Michelangelo carved a seated Moses with the tablets of the law for the tomb of Pope Julius II.",
+      "name": "Michelangelo",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "martin-luther-king-jr",
+      "reason": "In his last speech, King used the image of Moses seeing the Promised Land from a mountaintop to express his faith in the civil rights movement.",
+      "name": "Martin Luther King Jr.",
+      "lane": "people",
+      "detailLevel": 1
+    }
+  ]
+}
