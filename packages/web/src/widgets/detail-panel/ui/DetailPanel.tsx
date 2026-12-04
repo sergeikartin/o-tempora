@@ -16,7 +16,7 @@ export interface DetailPanelMember {
   // Present when the entity has a Profile; once loaded it replaces the
   // Description, and the panel is wide while it loads or if that fails.
   profileView?: ProfileViewState;
-  // The Key Moment or Deep Fact a Landing Page link named; the Profile scrolls
+  // The Key Moment or Interesting Fact a Landing Page link named; the Profile scrolls
   // to it and accents it.
   anchor?: ProfileAnchor;
 }

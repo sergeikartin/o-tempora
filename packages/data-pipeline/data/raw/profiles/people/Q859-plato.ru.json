@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Plato"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "Платон поручает рассказ о событиях **«Пира»**, своего диалога о любви, человеку, которого на пиру не было. Аполлодор объясняет, что был ещё мальчиком, когда гости собрались в доме поэта Агафона. Речи он пересказывает со слов одного из гостей, а некоторые подробности сверил с самим **Сократом**.",
       "isLegend": false,
@@ -47,7 +47,7 @@
     "locale": "ru",
     "subjectDates": "427–347 BC",
     "approvedAt": "2026-11-27T06:09:53.111Z",
-    "sourceHash": "5e6d870b508771ad",
+    "sourceHash": "550af8b1a842c224",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

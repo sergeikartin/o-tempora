@@ -204,7 +204,7 @@ export interface ProfileKeyMoment {
   sourceUrl?: string;
 }
 
-export interface ProfileDeepFact {
+export interface ProfileInterestingFact {
   text: string;
   isLegend: boolean;
   sourceUrl?: string;
@@ -228,7 +228,7 @@ export interface ProfileConnection {
 export interface Profile {
   overview: string;
   keyMoments: readonly ProfileKeyMoment[];
-  deepFacts: readonly ProfileDeepFact[];
+  interestingFacts: readonly ProfileInterestingFact[];
   connections: readonly ProfileConnection[];
 }
 

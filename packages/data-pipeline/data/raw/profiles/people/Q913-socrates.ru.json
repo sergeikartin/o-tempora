@@ -26,7 +26,7 @@
       "sourceUrl": "https://classics.mit.edu/Plato/apology.html"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "В «Пире» Ксенофонта философ и юный красавец Критобул участвуют в **конкурсе красоты**. Сократ уверяет, что его собственные выпуклые глаза лучше, потому что видят ещё и по сторонам, а широкие ноздри улавливают запахи отовсюду. Судьи единогласно голосуют за Критобула.",
       "isLegend": false,
@@ -65,7 +65,7 @@
     "locale": "ru",
     "subjectDates": "470–399 BC",
     "approvedAt": "2026-11-28T13:20:31.535Z",
-    "sourceHash": "5e6564ab81657d73",
+    "sourceHash": "905ef79a9a8695e9",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

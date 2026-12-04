@@ -26,7 +26,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Alexander_the_Great"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "На некоторых монетах, отчеканенных после смерти Александра, у его уха виден изогнутый **бараний рог**. Эта деталь напоминает о посещении оракула в египетском оазисе Сива, где, по преданию, Александра приветствовали как сына Амона. Рог был атрибутом этого бога, которого греки отождествляли с Зевсом.",
       "isLegend": false,
@@ -61,7 +61,7 @@
     "locale": "ru",
     "subjectDates": "356–323 BC",
     "approvedAt": "2026-11-27T06:09:56.677Z",
-    "sourceHash": "e811a84c724c5ae4",
+    "sourceHash": "b5aa61625a1fb75c",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

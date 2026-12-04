@@ -26,7 +26,7 @@
       "sourceUrl": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "Во время Первой мировой войны Кюри привозила в больницы рентгеновское оборудование на переоборудованном автомобиле с открытым кузовом типа «туринг». С помощью аппарата врачи могли находить осколки в телах раненых солдат. Источник электричества возили с собой: рентгеновский аппарат питался от **динамо-машины, которую приводил в действие двигатель автомобиля**.",
       "isLegend": false,
@@ -74,7 +74,7 @@
     "locale": "ru",
     "subjectDates": "1867–1934",
     "approvedAt": "2026-11-23T13:58:11.385Z",
-    "sourceHash": "343837396d66dbab",
+    "sourceHash": "3c5128ea2b21fd9b",
     "writerModel": "agent (model unreported)",
     "checkerModel": "agent (model unreported)",
     "promptVersion": 1

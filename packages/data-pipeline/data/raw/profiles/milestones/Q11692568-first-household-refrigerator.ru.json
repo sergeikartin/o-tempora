@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/DOMELRE"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "В комплект DOMELRE входила **форма для кубиков льда**. Чтобы продукты не нагревались, в обычный ледник приходилось класть большую глыбу льда. С прибором Вольфа тот же шкаф мог и охлаждать продукты, и делать небольшие кубики льда для подачи к столу.",
       "isLegend": false,
@@ -47,7 +47,7 @@
     "locale": "ru",
     "subjectDates": "1913",
     "approvedAt": "2026-11-27T15:19:45.350Z",
-    "sourceHash": "3764eda86b0c79a8",
+    "sourceHash": "39c3b76abea98741",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

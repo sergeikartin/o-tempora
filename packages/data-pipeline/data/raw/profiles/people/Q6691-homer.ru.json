@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Homer"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "В «Илиаде» Одиссей получает кожаный шлем с нашитыми **кабаньими клыками**. Археологи находили шлемы именно такого типа в погребениях бронзового века. Они вышли из употребления за несколько столетий до того, как сложилась поэма, но в стихах сохранилось даже описание того, как крепились клыки.",
       "isLegend": false,
@@ -51,7 +51,7 @@
     "locale": "ru",
     "subjectDates": "800–750 BC",
     "approvedAt": "2026-11-28T12:42:25.085Z",
-    "sourceHash": "b3f553b1ea804264",
+    "sourceHash": "a3135f2e722e2d07",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

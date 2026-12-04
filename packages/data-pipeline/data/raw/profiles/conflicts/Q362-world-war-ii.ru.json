@@ -26,7 +26,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Surrender_of_Japan"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "Ещё до войны польские дешифровщики, в том числе **Мариан Реевский**, раскрыли немецкий шифр «Энигмы». В июле 1939 года польская группа поделилась результатами своей работы с британскими и французскими коллегами под Варшавой. Это дало британским дешифровщикам фору.",
       "isLegend": false,
@@ -110,7 +110,7 @@
     "locale": "ru",
     "subjectDates": "1939–1945",
     "approvedAt": "2026-11-19T08:33:36.864Z",
-    "sourceHash": "be027f87d4209796",
+    "sourceHash": "6ca8e6af3f4fabea",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "promptVersion": 1

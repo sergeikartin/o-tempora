@@ -26,7 +26,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Harun_al-Rashid"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "Харун послал Карлу Великому живого слона по имени **Абуль-Аббас**. Слона сопровождал Исаак, один из посланников франкского правителя. Прежде чем пересечь Альпы, слон перезимовал на севере Италии. В «Анналах королевства франков» записано, что Исаак наконец передал дары Харуна в **Ахене** 20 июля 802 года.",
       "isLegend": false,
@@ -57,7 +57,7 @@
     "locale": "ru",
     "subjectDates": "AD 766–809",
     "approvedAt": "2026-11-28T05:29:11.986Z",
-    "sourceHash": "cd35ef442443ce12",
+    "sourceHash": "d41cf9c0e3165263",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

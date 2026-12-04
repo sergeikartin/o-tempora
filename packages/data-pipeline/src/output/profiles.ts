@@ -86,8 +86,8 @@ function assertProfileMarkup(profile: StoredProfile, fileName: string): void {
     assertBoldOnlyMarkup(moment.title, `${fileName}: keyMoments[${i}].title`);
     assertBoldOnlyMarkup(moment.text, `${fileName}: keyMoments[${i}].text`);
   });
-  profile.deepFacts.forEach((fact, i) => {
-    assertBoldOnlyMarkup(fact.text, `${fileName}: deepFacts[${i}].text`);
+  profile.interestingFacts.forEach((fact, i) => {
+    assertBoldOnlyMarkup(fact.text, `${fileName}: interestingFacts[${i}].text`);
   });
   profile.connections.forEach((conn, i) => {
     assertBoldOnlyMarkup(conn.reason, `${fileName}: connections[${i}].reason`);
@@ -161,7 +161,8 @@ export function shipProfiles(
       }
       if (
         profile.keyMoments.length !== authoritativeEn.keyMoments.length ||
-        profile.deepFacts.length !== authoritativeEn.deepFacts.length ||
+        profile.interestingFacts.length !==
+          authoritativeEn.interestingFacts.length ||
         profile.connections.length !== authoritativeEn.connections.length
       ) {
         warn(
@@ -185,8 +186,8 @@ export function shipProfiles(
       };
     });
 
-    const deepFacts = profile.deepFacts.map((fact, i) => {
-      const enFact = authoritativeEn?.deepFacts[i];
+    const interestingFacts = profile.interestingFacts.map((fact, i) => {
+      const enFact = authoritativeEn?.interestingFacts[i];
       const sourceUrl = enFact ? enFact.sourceUrl : fact.sourceUrl;
       return {
         text: fact.text,
@@ -198,7 +199,7 @@ export function shipProfiles(
     shipped.set(subject.slug, {
       overview: profile.overview,
       keyMoments,
-      deepFacts,
+      interestingFacts,
       connections: resolveConnections(
         profile.meta.qid,
         profile.connections,

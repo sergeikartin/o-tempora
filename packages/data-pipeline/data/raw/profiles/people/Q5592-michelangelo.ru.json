@@ -26,7 +26,7 @@
       "sourceUrl": "https://www.getty.edu/art/exhibitions/michelangelo_drawings/explore.html"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "На листе, хранящемся в Каза Буонарроти во Флоренции, сохранился один из списков покупок Микеланджело. Он не просто перечислил продукты словами, но и нарисовал их. Среди пунктов на странице — хлеб, сельдь и вино.",
       "isLegend": false,
@@ -70,7 +70,7 @@
     "locale": "ru",
     "subjectDates": "1475–1564",
     "approvedAt": "2026-11-26T17:33:58.368Z",
-    "sourceHash": "4bc56f3cde604e72",
+    "sourceHash": "08cc683a3d3df26c",
     "writerModel": "gemini-4-hydrogen",
     "checkerModel": "gemini-4-hydrogen",
     "harness": "agy",

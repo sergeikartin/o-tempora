@@ -26,7 +26,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "По мере того как Бетховен терял слух, посетители могли общаться с ним, записывая свои реплики в тетрадях. Некоторые из этих разговорных тетрадей сохранились.",
       "isLegend": false,
@@ -65,7 +65,7 @@
     "locale": "ru",
     "subjectDates": "1770–1827",
     "approvedAt": "2026-11-23T09:27:23.900Z",
-    "sourceHash": "f2c93611eb5e3ab7",
+    "sourceHash": "cee73513f8d92591",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "promptVersion": 1

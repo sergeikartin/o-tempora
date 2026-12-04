@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Second_All-Russian_Congress_of_Soviets_of_Workers%27_and_Soldiers%27_Deputies#Chronicle_of_the_Congress"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "Восстание в Петрограде началось **25 октября 1917 года** по старому стилю, то есть по юлианскому календарю, который тогда ещё действовал в России. По новому стилю, то есть по григорианскому календарю, этот день пришёлся на **7 ноября 1917 года**. На следующий год большевистское правительство ввело новый календарь для гражданского обихода, и за 31 января сразу последовало 14 февраля. Революцию по-прежнему называли Октябрьской, а её годовщина пришлась на ноябрь.",
       "isLegend": false,
@@ -63,7 +63,7 @@
     "locale": "ru",
     "subjectDates": "1917",
     "approvedAt": "2026-11-28T03:23:26.223Z",
-    "sourceHash": "e9e5fbc57a991bbb",
+    "sourceHash": "e67a40c7888dff3f",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

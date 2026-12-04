@@ -96,7 +96,7 @@ function sampleEnDraft(overrides: Partial<ProfileDraft> = {}): ProfileDraft {
         sourceUrl: 'https://example.org/eclipse',
       },
     ],
-    deepFacts: [
+    interestingFacts: [
       {
         text: 'He co-patented a **1930** refrigerator with Leó Szilárd.',
         isLegend: false,
@@ -118,7 +118,7 @@ function sampleStoredEn(overrides: Partial<StoredProfile> = {}): StoredProfile {
   return {
     overview: draft.overview,
     keyMoments: draft.keyMoments,
-    deepFacts: draft.deepFacts,
+    interestingFacts: draft.interestingFacts,
     connections: draft.connections,
     meta: {
       qid: 'Q937',
@@ -446,11 +446,11 @@ test('validateDraft checks Russian alignment, bold, Cyrillic, and Roman numerals
           sourceUrl: en.keyMoments[1]?.sourceUrl,
         },
       ],
-      deepFacts: [
+      interestingFacts: [
         {
           text: 'В **1930** году он запатентовал холодильник с Лео Силардом.',
           isLegend: false,
-          sourceUrl: en.deepFacts[0]?.sourceUrl,
+          sourceUrl: en.interestingFacts[0]?.sourceUrl,
         },
       ],
       connections: [
@@ -473,7 +473,7 @@ test('validateDraft checks Russian alignment, bold, Cyrillic, and Roman numerals
       sourceHash: 'wrong-hash',
       overview: 'Still in English without bold.',
       keyMoments: [],
-      deepFacts: [],
+      interestingFacts: [],
       connections: [],
     },
     {
@@ -492,7 +492,7 @@ test('applyProfilePatch enforces blocker paths and preserves untouched passages 
     verdict: 'revise',
     blockers: [
       {
-        path: 'deepFacts.0.text',
+        path: 'interestingFacts.0.text',
         issue: 'Check refrigerator claim.',
         fix: 'Drop or clarify.',
       },
@@ -508,17 +508,17 @@ test('applyProfilePatch enforces blocker paths and preserves untouched passages 
   );
 
   const dropPatch = ProfilePatchSchema.parse({
-    deepFacts: { '0': null },
+    interestingFacts: { '0': null },
   });
   const { draft: merged, patchedPaths } = applyProfilePatch(
     draft,
     check,
     dropPatch,
   );
-  assert.deepEqual(patchedPaths, ['deepFacts.0']);
+  assert.deepEqual(patchedPaths, ['interestingFacts.0']);
   assert.equal(merged.overview, draft.overview);
   assert.deepEqual(merged.keyMoments, draft.keyMoments);
-  assert.deepEqual(merged.deepFacts, []);
+  assert.deepEqual(merged.interestingFacts, []);
 });
 
 test('prepare, promote, and status work end-to-end across EN and RU', async (t) => {
@@ -853,12 +853,14 @@ test('applyProfilePolishPatch applies Russian polish without check verdict and f
   assert.equal(merged.overview, 'Polished **overview**.');
   assert.equal(merged.connections[0]?.reason, 'Polished reason.');
   assert.deepEqual(merged.keyMoments, draft.keyMoments);
-  assert.deepEqual(merged.deepFacts, draft.deepFacts);
+  assert.deepEqual(merged.interestingFacts, draft.interestingFacts);
 
-  const dropPatch = ProfilePatchSchema.parse({ deepFacts: { '0': null } });
+  const dropPatch = ProfilePatchSchema.parse({
+    interestingFacts: { '0': null },
+  });
   assert.throws(
     () => applyProfilePolishPatch(draft, dropPatch),
-    /cannot drop array item: deepFacts\.0/,
+    /cannot drop array item: interestingFacts\.0/,
   );
 });
 
@@ -897,11 +899,11 @@ test('promoteProfile allows Russian direct polish pass without recheck while enf
         sourceUrl: en.keyMoments[1]?.sourceUrl,
       },
     ],
-    deepFacts: [
+    interestingFacts: [
       {
         text: 'В **1930** году он запатентовал холодильник с Лео Силардом.',
         isLegend: false,
-        sourceUrl: en.deepFacts[0]?.sourceUrl,
+        sourceUrl: en.interestingFacts[0]?.sourceUrl,
       },
     ],
     connections: [

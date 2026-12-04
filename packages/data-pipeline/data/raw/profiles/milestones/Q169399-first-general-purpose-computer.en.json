@@ -20,7 +20,7 @@
       "sourceUrl": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "The thousands of vacuum tubes inside the machine were **ordinary parts ordered in lots of 1,000**. Eckert recalled that supply constraints forced his team to use more types than the design really needed. The engineers found a way to make the parts they could get last longer: they ran the tube filaments **below their rated voltage**.",
       "isLegend": false,

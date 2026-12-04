@@ -284,10 +284,10 @@ export function resolveDraftSourcePaths(
 ): Record<string, string | null> {
   const result: Record<string, string | null> = {};
   if (!raw || typeof raw !== 'object') return result;
-  const obj = raw as { keyMoments?: unknown; deepFacts?: unknown };
+  const obj = raw as { keyMoments?: unknown; interestingFacts?: unknown };
   const items = [
     ...(Array.isArray(obj.keyMoments) ? obj.keyMoments : []),
-    ...(Array.isArray(obj.deepFacts) ? obj.deepFacts : []),
+    ...(Array.isArray(obj.interestingFacts) ? obj.interestingFacts : []),
   ];
   for (const item of items) {
     if (!item || typeof item !== 'object') continue;

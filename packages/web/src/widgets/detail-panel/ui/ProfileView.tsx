@@ -120,11 +120,13 @@ export function ProfileView({
         </section>
       )}
 
-      {profile.deepFacts.length > 0 && (
+      {profile.interestingFacts.length > 0 && (
         <section className={styles.section}>
-          <h3 className={styles.heading}>{m.profileDeepFactsHeading()}</h3>
+          <h3 className={styles.heading}>
+            {m.profileInterestingFactsHeading()}
+          </h3>
           <ul className={styles.facts}>
-            {profile.deepFacts.map((fact, index) => (
+            {profile.interestingFacts.map((fact, index) => (
               <li
                 key={fact.text}
                 ref={isAnchored('fact', index) ? anchoredRef : undefined}

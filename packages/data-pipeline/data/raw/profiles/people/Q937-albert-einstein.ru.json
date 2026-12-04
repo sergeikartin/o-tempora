@@ -26,7 +26,7 @@
       "sourceUrl": "https://docsteach.org/document/letter-from-albert-einstein-to-president-franklin-d-roosevelt/"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "Источником энергии для холодильника может служить тепло. Эйнштейн и **Лео Силард** разработали систему охлаждения, которая работала за счёт тепла, например от газового пламени. В американском патенте, выданном в 1930 году на одну из их разработок, они были указаны как изобретатели, однако их холодильники так и не попали к покупателям.",
       "isLegend": false,
@@ -74,7 +74,7 @@
     "locale": "ru",
     "subjectDates": "1879–1955",
     "approvedAt": "2026-11-24T12:35:46.003Z",
-    "sourceHash": "14c28f2fcc4ae90a",
+    "sourceHash": "88029119dc8d9a69",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "promptVersion": 1

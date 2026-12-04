@@ -10,7 +10,7 @@ afterEach(() => {
 const profile = {
   overview: 'o',
   keyMoments: [],
-  deepFacts: [],
+  interestingFacts: [],
   connections: [],
 };
 

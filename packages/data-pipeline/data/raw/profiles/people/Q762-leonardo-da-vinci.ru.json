@@ -26,7 +26,7 @@
       "sourceUrl": "https://www.vinci-closluce.com/en/leonardo-da-vinci/"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "В 1502 году, обследуя укрепления для Чезаре Борджиа, Леонардо начертил **карту Имолы**, на которой улицы города вписаны в круг. По краю круга он написал названия ветров в восьми точках, соответствующих направлениям компаса.",
       "isLegend": false,
@@ -70,7 +70,7 @@
     "locale": "ru",
     "subjectDates": "1452–1519",
     "approvedAt": "2026-11-23T11:07:32.575Z",
-    "sourceHash": "0a2fc9b8e2f1395b",
+    "sourceHash": "fc4676c39f8205c8",
     "writerModel": "agent (model unreported)",
     "checkerModel": "agent (model unreported)",
     "promptVersion": 1

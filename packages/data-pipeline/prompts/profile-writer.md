@@ -11,7 +11,7 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 ## Research & Sourcing Rules
 
 1. **Read cached sources with your native file reader** using the heading line numbers from `en.brief.json` or `fetch-source`.
-2. **Default to cached English Wikipedia when it clearly supports a passage:** Cached Wikipedia is the fast path for overview facts and standard **Key Moments** — don’t hunt separate external URLs for every card just to avoid citing Wikipedia. Fetch a focused non-Wikipedia source (museum, archive, university, Britannica, primary text) via `fetch-source` when it adds real value: especially for **Deep Facts**, exact quotes, contested claims, or gaps in Wikipedia.
+2. **Default to cached English Wikipedia when it clearly supports a passage:** Cached Wikipedia is the fast path for overview facts and standard **Key Moments** — don’t hunt separate external URLs for every card just to avoid citing Wikipedia. Fetch a focused non-Wikipedia source (museum, archive, university, Britannica, primary text) via `fetch-source` when it adds real value: especially for **Interesting Facts**, exact quotes, contested claims, or gaps in Wikipedia.
 3. **Cache every URL you cite** with:
    ```bash
    npm run profiles --workspace packages/data-pipeline -- fetch-source "<https-url>"
@@ -43,9 +43,9 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 - Bold **2 to 3** key events, outcomes, or crucial figures inline with `**...**` (plain text + paired `**...**` only — no italics, HTML, links, or backticks; don’t bold every proper noun, the subject’s own name, or repeat a bolded term in the same paragraph).
 - `sourceUrl`: cached public HTTPS URL supporting the passage’s central claim (include `#section` anchor only if confirmed).
 
-### Deep Facts (aim for 2 to 3; 0 to 3 allowed — never pad)
-- Little-known, documented, quiz-worthy details — sharp, verifiable trivia that makes a subject stick (unexpected links to another person, work, or field; eponyms and word origins; nicknames; paradoxical episodes; odd habits or fates; surprising records or cultural references). “Deep” means uncommon and memorable, not dull archival minutiae or unverified internet myths.
-- **Land the payoff:** Make clear *why* the detail is surprising, ironic, or revealing, with enough context for a newcomer to appreciate it — never stop at a bare date, name, or number, or drift onto a tangential artifact.
+### Interesting Facts (aim for 2 to 4; 0 to 4 allowed — never pad)
+- Fascinating, documented, memorable details that make a subject stick — whether well-known or little-known (unexpected links to another person, work, or field; eponyms and word origins; nicknames; paradoxical or human episodes; odd habits or fates; surprising records, iconic anecdotes, or cultural echoes). Prioritize what genuinely grabs a curious reader over forced obscurity, without dull archival minutiae or unverified internet myths.
+- **Land the payoff:** Make clear *why* the detail is fascinating, surprising, ironic, or revealing, with enough context for a newcomer to appreciate it — never stop at a bare date, name, or number, or drift onto a tangential artifact.
 - **One focused paragraph, 2 to 4 sentences (~45–80 words):** One central hook per fact. Vary how facts open and where the hook lands; cut anything (stacked sub-stories, unnecessary jargon) that doesn’t serve the hook.
 - Choose complementary facts with concrete images, objects, phrases, or scenes, and do not repeat the overview or Key Moments.
 - Bold 1 to 2 key phrases or hooks inline with `**...**` (plain text + paired `**...**` only — same markup rules as Key Moments).
@@ -80,7 +80,7 @@ Write `packages/data-pipeline/.work/<QID>/en.draft.json`:
   "keyMoments": [
     { "date": "1905", "title": "...", "text": "...", "sourceUrl": "https://..." }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     { "text": "...", "isLegend": false, "sourceUrl": "https://..." }
   ],
   "connections": [
@@ -95,12 +95,12 @@ npm run profiles --workspace packages/data-pipeline -- validate <QID> --locale=e
 Fix every reported issue until `validate` exits `0`.
 
 ### Mode: `revise` (1-round patch only)
-Read `en.draft.json` and `en.check.json`. Rewrite or drop **ONLY** the fields/indices listed in `en.check.json`’s `blockers[].path`. Prefer cutting or replacing a shaky optional detail or Deep Fact over piling on caveats. If you cite any new URL, cache it via `fetch-source` first.
+Read `en.draft.json` and `en.check.json`. Rewrite or drop **ONLY** the fields/indices listed in `en.check.json`’s `blockers[].path`. Prefer cutting or replacing a shaky optional detail or Interesting Fact over piling on caveats. If you cite any new URL, cache it via `fetch-source` first.
 
 Write `packages/data-pipeline/.work/<QID>/en.patch.json` containing **only** the flagged keys (`null` drops an array item):
 ```json
 {
-  "deepFacts": {
+  "interestingFacts": {
     "1": { "text": "...", "isLegend": false, "sourceUrl": "https://..." }
   }
 }

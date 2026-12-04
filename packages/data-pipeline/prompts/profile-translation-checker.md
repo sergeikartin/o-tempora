@@ -10,7 +10,7 @@ The Coordinator gives you a `QID` and mode (`check` or `recheck`), plus paths un
 
 ## Audit Rules
 
-Compare English and Russian passage by passage (`overview`, `keyMoments.0..N`, `deepFacts.0..N`, `connections.0..N`):
+Compare English and Russian passage by passage (`overview`, `keyMoments.0..N`, `interestingFacts.0..N`, `connections.0..N`):
 1. **Factual fidelity (`verdict: "revise"` on defects):**
    - Changed or omitted dates, numbers, names, places, or causal claims
    - Lost attribution, dropped caveats, or shifted certainty/neutrality (“according to X” / “may have” turned into flat fact, or neutral wording made partisan)
@@ -18,14 +18,14 @@ Compare English and Russian passage by passage (`overview`, `keyMoments.0..N`, `
    - Mismatched proper names vs. `nameRu`, `connectionNamesRu`, or standard Russian usage (check cached `russianWikipedia.path` when uncertain)
 2. **Pure language polish (fix directly in `check` mode — no extra agent round):**
    - If factual fidelity is sound and the **only** issues are Russian phrasing, awkward calques, grammatical agreement, or misleading bold placement, polish those passages directly instead of returning `verdict: "revise"`:
-     1. Write `packages/data-pipeline/.work/<QID>/ru.patch.json` containing **only** the polished fields (`overview`, `keyMoments.<i...>`, `deepFacts.<i...>`, `connections.<i...>`) using the exact same `sourceUrl`, `isLegend`, `connections[].qid`, and numeric values (never use `null` in Russian). Include only the sections/numeric indices being polished:
+     1. Write `packages/data-pipeline/.work/<QID>/ru.patch.json` containing **only** the polished fields (`overview`, `keyMoments.<i...>`, `interestingFacts.<i...>`, `connections.<i...>`) using the exact same `sourceUrl`, `isLegend`, `connections[].qid`, and numeric values (never use `null` in Russian). Include only the sections/numeric indices being polished:
         ```json
         {
           "overview": "Исправленный текст...",
           "keyMoments": {
             "1": { "date": "...", "title": "...", "text": "...", "sourceUrl": "..." }
           },
-          "deepFacts": {
+          "interestingFacts": {
             "0": { "text": "...", "isLegend": false, "sourceUrl": "..." }
           },
           "connections": {

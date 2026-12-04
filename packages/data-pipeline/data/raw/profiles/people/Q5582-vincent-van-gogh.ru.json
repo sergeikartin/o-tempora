@@ -26,7 +26,7 @@
       "sourceUrl": "https://www.musee-estrine.fr/en/vincent-van-gogh-en/"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "При свете дня на простом деревянном стуле лежат трубка и табак. Ночью на резном кресле видны свеча и романы. Ван Гог задумал эти картины как пару. Предметы и освещение превращают их в двойной портрет самого Ван Гога и Поля Гогена, хотя ни один из них на полотнах не изображён.",
       "isLegend": false,
@@ -74,7 +74,7 @@
     "locale": "ru",
     "subjectDates": "1853–1890",
     "approvedAt": "2026-11-24T04:05:58.181Z",
-    "sourceHash": "04e09c60f4417b65",
+    "sourceHash": "3ce7fbaca9e4c504",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "promptVersion": 1

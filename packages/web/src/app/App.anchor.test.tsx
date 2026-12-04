@@ -31,7 +31,7 @@ const profiles: Record<string, unknown> = {
       { date: '1801', title: 'first moment', text: 'a' },
       { date: '1802', title: 'second moment', text: 'b' },
     ],
-    deepFacts: [
+    interestingFacts: [
       { text: 'first fact', isLegend: false },
       { text: 'second fact', isLegend: false },
     ],
@@ -48,7 +48,7 @@ const profiles: Record<string, unknown> = {
   'slug-of-other': {
     overview: 'overview of other',
     keyMoments: [{ date: '1803', title: 'other moment', text: 'c' }],
-    deepFacts: [],
+    interestingFacts: [],
     connections: [],
   },
 };
@@ -121,7 +121,7 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-test('a Deep Fact fragment accents that fact and scrolls it into view', async () => {
+test('an Interesting Fact fragment accents that fact and scrolls it into view', async () => {
   const { container } = await openOrigin('#fact-2');
 
   expect(anchoredItems(container)).toEqual(['second fact']);

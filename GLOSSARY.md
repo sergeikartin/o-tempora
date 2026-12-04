@@ -113,7 +113,7 @@ A timeline URL that opens one entity as the **Selection** and fits the timeline 
 _Avoid_: deep link, permalink, share link, shareable state
 
 **Profile Anchor**:
-An optional passage reference on an **Entity Link** that takes the visitor to one **Key Moment** or **Deep Fact** in the selected entity’s **Profile**.
+An optional passage reference on an **Entity Link** that takes the visitor to one **Key Moment** or **Interesting Fact** in the selected entity’s **Profile**.
 _Avoid_: Entity Link (the whole URL), Curiosity hash (a different landing-page state)
 
 **Curiosity**:
@@ -121,16 +121,16 @@ A documented historical connection shown on the **Landing Page** as a sentence a
 _Avoid_: starting point, example, demo, tour (curated narrated tours are out of scope), fun fact
 
 **Profile**:
-A piece about one Person, Conflict, ConflictEvent or Milestone, with an overview, **Key Moments**, **Deep Facts** and **Connections**. It replaces the **Description** when available in the visitor’s **Locale**.
+A piece about one Person, Conflict, ConflictEvent or Milestone, with an overview, **Key Moments**, **Interesting Facts** and **Connections**. It replaces the **Description** when available in the visitor’s **Locale**.
 _Avoid_: Description (a different field — Wikipedia's lead paragraph), bio, extract, summary, page
 
 **Key Moment**:
 A dated episode in a **Profile**, presented with a short title and paragraph.
 _Avoid_: milestone (bare — a lane), highlight, chapter
 
-**Deep Fact**:
-A little-known, documented, memorable detail (including verifiable quiz-worthy trivia) in a **Profile** that helps visitors remember the subject. Legends carry a label.
-_Avoid_: fun fact, trivia (as a term for this section), Curiosity (a different thing — a Landing Page story)
+**Interesting Fact**:
+A documented, fascinating, memorable detail (well-known or little-known) in a **Profile** that helps visitors remember the subject. Legends carry a label.
+_Avoid_: Deep Fact (previous name), fun fact, trivia (as a term for this section), Curiosity (a different thing — a Landing Page story)
 
 **Connection**:
 A reference from a **Profile** to another entity, with a one-sentence reason it matters. Following it opens the target and lets the visitor retrace the path with Back.

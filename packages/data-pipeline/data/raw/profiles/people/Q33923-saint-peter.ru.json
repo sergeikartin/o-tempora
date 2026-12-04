@@ -26,7 +26,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Peter"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "В своих посланиях Павел называет Петра и другим именем — **Кифа**. Оба имени передают прозвище, данное Симону. Кифа происходит от арамейского слова со значением «скала» или «камень», а Пётр — от его греческого соответствия «Петрос». В Евангелии от Матфея Иисус обыгрывает это имя, когда говорит, что создаст свою церковь на **камне**.",
       "isLegend": false,
@@ -61,7 +61,7 @@
     "locale": "ru",
     "subjectDates": "1 BC–AD 67",
     "approvedAt": "2026-11-28T12:42:33.757Z",
-    "sourceHash": "80cdfda607be2e5b",
+    "sourceHash": "8e144c1a73ea457d",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

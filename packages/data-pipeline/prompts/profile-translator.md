@@ -14,9 +14,9 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 2. **Faithful to meaning, natural in Russian:** Preserve every fact, date, number, attribution, uncertainty, and causal boundary exactly — never strengthen a hedge (“may have”, “according to”) into flat certainty, and never add facts not in the English Profile. Write lively, idiomatic Russian, not word-for-word English calques.
    - **Watch recurring calque traps:** Recast English *whose* clauses instead of stacking genitive nouns before `которой`/`которого`; never coordinate a gerund (`деепричастие`) with a passive participle (`причастие`); check verb agreement with quantifiers (`больше половины студентов присоединились`); cut tautologies (`при рождении получивший имя …, родился`; `много лет спустя после смерти`) and literal English metaphors.
 3. **Preserve structure and metadata verbatim:**
-   - Exact same array lengths for `keyMoments`, `deepFacts`, and `connections`.
-   - Exact same `sourceUrl` values on every Key Moment and Deep Fact.
-   - Exact same `isLegend` booleans on every Deep Fact.
+   - Exact same array lengths for `keyMoments`, `interestingFacts`, and `connections`.
+   - Exact same `sourceUrl` values on every Key Moment and Interesting Fact.
+   - Exact same `isLegend` booleans on every Interesting Fact.
    - Exact same `connections[].qid` values in the exact same order.
    - Copy `qid`, `subjectDates` (from `dates`), and `sourceHash` verbatim from `ru.brief.json`.
 4. **Formatting & numbers:**
@@ -38,7 +38,7 @@ Write `packages/data-pipeline/.work/<QID>/ru.draft.json` using the unified `Prof
   "keyMoments": [
     { "date": "1905", "title": "...", "text": "...", "sourceUrl": "https://..." }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     { "text": "...", "isLegend": false, "sourceUrl": "https://..." }
   ],
   "connections": [

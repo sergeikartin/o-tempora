@@ -26,7 +26,7 @@
       "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "В 1925 году глава нацистской партии отказался от австрийского гражданства и почти семь лет оставался **лицом без гражданства**. В феврале 1932 года правительство земли Брауншвейг приняло его на государственную службу, и это назначение дало ему немецкое гражданство. Уже в следующем месяце он смог стать соперником действующего президента Пауля фон Гинденбурга на выборах.",
       "isLegend": false,
@@ -69,7 +69,7 @@
     "locale": "ru",
     "subjectDates": "1889–1945",
     "approvedAt": "2026-11-28T13:18:57.508Z",
-    "sourceHash": "5ba8dbce09b0f08a",
+    "sourceHash": "7d238a8ca47edc2c",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

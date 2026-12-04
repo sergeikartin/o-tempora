@@ -26,7 +26,7 @@
       "sourceUrl": "https://www.pewresearch.org/short-reads/2025/04/21/under-pope-francis-the-college-of-cardinals-became-less-european/"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "До поступления в семинарию юный Хорхе Бергольо работал вышибалой и уборщиком, затем получил диплом химика-технолога и проверял продукты в одной из лабораторий Буэнос-Айреса. В 21 год из-за опасной для жизни пневмонии и трёх кист хирургам пришлось удалить ему часть лёгкого — последствия той операции способствовали развитию хронического поражения лёгких, из-за которого в последние годы жизни он страдал от зимних респираторных инфекций.",
       "isLegend": false,
@@ -90,7 +90,7 @@
     "locale": "ru",
     "subjectDates": "1936–2025",
     "approvedAt": "2026-11-26T16:57:23.892Z",
-    "sourceHash": "d0912fa62421871a",
+    "sourceHash": "6970b2c90fb7be3a",
     "writerModel": "claude-opus-5.5",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

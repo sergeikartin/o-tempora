@@ -1,7 +1,7 @@
 import type { CheckVerdict, ProfileDraft, ProfilePatch } from './schemas.ts';
 
-// Normalizes a blocker path such as `keyMoments[0].text` or `deepFacts.1.sourceUrl`
-// to its patchable slot (`overview`, `keyMoments.0`, `deepFacts.1`, `connections.2`).
+// Normalizes a blocker path such as `keyMoments[0].text` or `interestingFacts.1.sourceUrl`
+// to its patchable slot (`overview`, `keyMoments.0`, `interestingFacts.1`, `connections.2`).
 export function normalizePatchTarget(rawPath: string): string | undefined {
   const cleaned = rawPath
     .trim()
@@ -10,16 +10,15 @@ export function normalizePatchTarget(rawPath: string): string | undefined {
   if (cleaned === 'overview' || cleaned.startsWith('overview.')) {
     return 'overview';
   }
-  const match = /^(keyMoments|deepFacts|connections)\.(\d+)(?:\.|$)/.exec(
-    cleaned,
-  );
+  const match =
+    /^(keyMoments|interestingFacts|connections)\.(\d+)(?:\.|$)/.exec(cleaned);
   if (match?.[1] && match[2]) {
     return `${match[1]}.${match[2]}`;
   }
   // Allow section-level blockers like "connections" to cover any index in that section.
   if (
     cleaned === 'keyMoments' ||
-    cleaned === 'deepFacts' ||
+    cleaned === 'interestingFacts' ||
     cleaned === 'connections'
   ) {
     return cleaned;
@@ -74,12 +73,12 @@ export function applyProfilePatch(
     ...draft,
     ...(patch.overview !== undefined ? { overview: patch.overview } : {}),
     keyMoments: [...draft.keyMoments],
-    deepFacts: [...draft.deepFacts],
+    interestingFacts: [...draft.interestingFacts],
     connections: [...draft.connections],
   };
 
   function applySection<T>(
-    section: 'keyMoments' | 'deepFacts' | 'connections',
+    section: 'keyMoments' | 'interestingFacts' | 'connections',
     entries: Record<string, T | null> | undefined,
     items: T[],
   ): T[] {
@@ -115,7 +114,11 @@ export function applyProfilePatch(
     patch.keyMoments,
     next.keyMoments,
   );
-  next.deepFacts = applySection('deepFacts', patch.deepFacts, next.deepFacts);
+  next.interestingFacts = applySection(
+    'interestingFacts',
+    patch.interestingFacts,
+    next.interestingFacts,
+  );
   next.connections = applySection(
     'connections',
     patch.connections,
@@ -148,12 +151,12 @@ export function applyProfilePolishPatch(
     ...draft,
     ...(patch.overview !== undefined ? { overview: patch.overview } : {}),
     keyMoments: [...draft.keyMoments],
-    deepFacts: [...draft.deepFacts],
+    interestingFacts: [...draft.interestingFacts],
     connections: [...draft.connections],
   };
 
   function applyPolishSection<T>(
-    section: 'keyMoments' | 'deepFacts' | 'connections',
+    section: 'keyMoments' | 'interestingFacts' | 'connections',
     entries: Record<string, T | null> | undefined,
     items: T[],
   ): T[] {
@@ -183,10 +186,10 @@ export function applyProfilePolishPatch(
     patch.keyMoments,
     next.keyMoments,
   );
-  next.deepFacts = applyPolishSection(
-    'deepFacts',
-    patch.deepFacts,
-    next.deepFacts,
+  next.interestingFacts = applyPolishSection(
+    'interestingFacts',
+    patch.interestingFacts,
+    next.interestingFacts,
   );
   next.connections = applyPolishSection(
     'connections',

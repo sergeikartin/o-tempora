@@ -76,7 +76,7 @@ function storedProfile(overrides: Partial<StoredProfile> = {}): StoredProfile {
         sourceUrl: 'https://en.wikipedia.org/wiki/Isaac_Newton#Principia',
       },
     ],
-    deepFacts: [{ text: 'No apple hit him.', isLegend: true }],
+    interestingFacts: [{ text: 'No apple hit him.', isLegend: true }],
     connections: [],
     meta: {
       qid: 'Q935',
@@ -113,7 +113,7 @@ test('committed English Profiles ship cleanly and drop meta fields', () => {
         sourceUrl: 'https://en.wikipedia.org/wiki/Isaac_Newton#Principia',
       },
     ],
-    deepFacts: [{ text: 'No apple hit him.', isLegend: true }],
+    interestingFacts: [{ text: 'No apple hit him.', isLegend: true }],
     connections: [],
   });
 });
@@ -154,7 +154,7 @@ test('Russian Profiles ship only when matching current English sourceHash and in
         sourceUrl: 'https://stale.example/ignored',
       },
     ],
-    deepFacts: [{ text: 'Яблоко на него не падало.', isLegend: false }],
+    interestingFacts: [{ text: 'Яблоко на него не падало.', isLegend: false }],
     connections: [{ qid: 'Q9047', reason: 'Соперник по исчислению.' }],
     meta: {
       qid: 'Q935',
@@ -190,7 +190,7 @@ test('Russian Profiles ship only when matching current English sourceHash and in
     profile.keyMoments[0]?.sourceUrl,
     'https://en.wikipedia.org/wiki/Isaac_Newton#Principia',
   );
-  assert.equal(profile.deepFacts[0]?.isLegend, true);
+  assert.equal(profile.interestingFacts[0]?.isLegend, true);
   assert.equal(profile.connections[0]?.name, 'Готфрид Вильгельм Лейбниц');
 
   // Stale Russian sourceHash warns and skips
@@ -329,7 +329,7 @@ test('writeProfiles clears old files and verifyBuiltProfiles enforces parity', a
   const profile = {
     overview: 'Overview',
     keyMoments: [],
-    deepFacts: [],
+    interestingFacts: [],
     connections: [
       {
         slug: 'target',

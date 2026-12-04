@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "Судебная запись из Делфта связывает мастера микроскопов с художником **Яном Вермеером**. 30 сентября 1676 года городские власти поручили Левенгуку управлять имуществом и средствами **Катарины Болнес**, вдовы Вермеера. Человеку, изучавшему жизнь в капле воды, среди прочего предстояло урегулировать долги её семьи.",
       "isLegend": false,
@@ -47,7 +47,7 @@
     "locale": "ru",
     "subjectDates": "1632–1723",
     "approvedAt": "2026-11-27T15:11:10.235Z",
-    "sourceHash": "0d9d771445b194de",
+    "sourceHash": "9da874197e82942e",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

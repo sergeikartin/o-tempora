@@ -306,7 +306,7 @@ test('a loaded Profile replaces the Description and renders **bold** as elements
         profile: {
           overview: 'Rose from **artillery officer** to emperor.',
           keyMoments: [],
-          deepFacts: [],
+          interestingFacts: [],
         },
         color: 'red',
         connections: [],
@@ -349,7 +349,7 @@ test('a Profile links each sourced passage and leaves unsourced facts readable',
               sourceUrl: momentSource,
             },
           ],
-          deepFacts: [
+          interestingFacts: [
             { text: 'Sourced fact.', isLegend: false, sourceUrl: factSource },
             { text: 'Unsourced fact.', isLegend: false },
           ],

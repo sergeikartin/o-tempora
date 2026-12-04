@@ -26,7 +26,7 @@
       "sourceUrl": "https://galileoandeinstein.phys.virginia.edu/tns_draft/tns_160to243.html"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "**Геометрический и военный циркуль** Галилея служил для вычислений. На обеих его ножках были нанесены шкалы. С помощью этого же инструмента можно было вычислить кубический корень или измерить угол наклона пушки. Галилей продавал такие циркули и учил ими пользоваться.",
       "isLegend": false,
@@ -61,7 +61,7 @@
     "locale": "ru",
     "subjectDates": "1564–1642",
     "approvedAt": "2026-11-24T05:07:41.446Z",
-    "sourceHash": "d79cec0eeac4370a",
+    "sourceHash": "a3b8cfa9394bc07e",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "promptVersion": 1

@@ -26,7 +26,7 @@
       "sourceUrl": "https://artsandculture.google.com/story/rediscovering-vermeer-mauritshuis/CwWBo-zBwKmiLw?hl=en"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "30 сентября 1676 года власти Делфта поручили одному из горожан вести дела **Катарины Болнес**, вдовы Вермеера. Выбор пал на **Антони ван Левенгука**. Ему предстояло управлять имуществом вдовы в интересах кредиторов. Через девять дней Левенгук, который разбирался с денежными делами художника, написал в Лондон о крошечных существах, которых увидел с помощью своих микроскопов.",
       "isLegend": false,
@@ -62,7 +62,7 @@
     "locale": "ru",
     "subjectDates": "1632–1675",
     "approvedAt": "2026-11-28T02:51:16.464Z",
-    "sourceHash": "ebdc48cadbfc6d22",
+    "sourceHash": "04072b7f6a08aec8",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

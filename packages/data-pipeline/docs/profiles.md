@@ -1,6 +1,6 @@
 # Profiles Pipeline & Coordinator Playbook
 
-A **Profile** replaces the Wikipedia **Description** in the detail panel with an overview, **Key Moments**, up to three **Deep Facts**, and **Connections**. English authoring and Russian translation are decoupled workflows sharing one lean CLI (`npm run profiles --workspace packages/data-pipeline -- <command>`), four Zod handoff schemas, and a gitignored workspace at `packages/data-pipeline/.work/`.
+A **Profile** replaces the Wikipedia **Description** in the detail panel with an overview, **Key Moments**, up to four **Interesting Facts**, and **Connections**. English authoring and Russian translation are decoupled workflows sharing one lean CLI (`npm run profiles --workspace packages/data-pipeline -- <command>`), four Zod handoff schemas, and a gitignored workspace at `packages/data-pipeline/.work/`.
 
 ## Roles & Coordination
 
@@ -20,7 +20,7 @@ For the Codex writer and checker, `gpt-6.2-astra` with `medium` reasoning is ano
 1. **Pick a batch:** Run `status --locale=en --stage=missing --limit=10` (or use QIDs chosen in chat).
 2. **Prepare sequentially:** Run `prepare --locale=en --qids=Q1,Q2,Q3` so English Wikipedia articles are fetched politely into `.work/sources/` and `.work/<QID>/en.brief.json` is written before parallel Writers launch.
 3. **Draft in parallel (up to 3 QIDs):** Launch one fresh `profile-writer` subagent per QID (`mode: draft`). Each Writer fetches/caches any extra cited pages via `fetch-source`, looks up Connections offline via `find-entity`, writes `.work/<QID>/en.draft.json`, and runs `validate <QID> --locale=en`.
-4. **Check in parallel:** For each validated draft, launch one fresh `profile-checker` subagent (`mode: check`). The Checker reads cached `sourceUrl` Markdown files directly, runs independent web searches on risky claims/Deep Facts/myths, writes `.work/<QID>/en.check.json`, and runs `validate <QID> --locale=en --kind=check`.
+4. **Check in parallel:** For each validated draft, launch one fresh `profile-checker` subagent (`mode: check`). The Checker reads cached `sourceUrl` Markdown files directly, runs independent web searches on risky claims/Interesting Facts/myths, writes `.work/<QID>/en.check.json`, and runs `validate <QID> --locale=en --kind=check`.
 5. **Handle verdicts (never interrupt mid-batch):**
    - `pass` → run `promote <QID> --locale=en --writer-model=<id> --checker-model=<id> --harness=<codex|claude|agy>` (writes clean `data/raw/profiles/<lane>/<QID>-<slug>.en.json`; passing the actual model IDs explicitly avoids vague or omitted subagent self-reports).
    - `revise` → dispatch **1 targeted revision** to `profile-writer` (`mode: revise`, writes `en.patch.json` and runs `apply-patch <QID> --locale=en`), then **1 scoped re-check** to a fresh `profile-checker` (`mode: recheck`, writes `en.recheck.json`). If `recheck` returns `pass`, run `promote` with the same provenance flags; otherwise leave it in `.work/<QID>/` (automatically reported as `needs-review` by `status`).

@@ -26,7 +26,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Year_Without_a_Summer#Europe"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "В 1816 году даже снег приобретал необычные цвета. Из Венгрии сообщали о **буром снеге**, а на севере Италии наблюдали красный снег. По сообщениям из Мэриленда, по другую сторону Атлантики за один сезон выпадал бурый, голубоватый и жёлтый снег.",
       "isLegend": false,
@@ -69,7 +69,7 @@
     "locale": "ru",
     "subjectDates": "1816",
     "approvedAt": "2026-11-27T14:22:18.522Z",
-    "sourceHash": "a8a445ade580c8fc",
+    "sourceHash": "33b4725102f8f21a",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",

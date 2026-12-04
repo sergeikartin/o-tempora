@@ -35,12 +35,12 @@ export const KeyMomentSchema = z.strictObject({
 });
 export type KeyMoment = z.infer<typeof KeyMomentSchema>;
 
-export const DeepFactSchema = z.strictObject({
+export const InterestingFactSchema = z.strictObject({
   text: z.string().trim().min(1),
   isLegend: z.boolean(),
   sourceUrl: PublicUrlSchema.optional(),
 });
-export type DeepFact = z.infer<typeof DeepFactSchema>;
+export type InterestingFact = z.infer<typeof InterestingFactSchema>;
 
 export const ConnectionSchema = z.strictObject({
   qid: QidSchema,
@@ -51,7 +51,7 @@ export type RawConnection = z.infer<typeof ConnectionSchema>;
 export const ProfileContentSchema = z.strictObject({
   overview: z.string().trim().min(1),
   keyMoments: z.array(KeyMomentSchema).min(1).max(4),
-  deepFacts: z.array(DeepFactSchema).max(3),
+  interestingFacts: z.array(InterestingFactSchema).max(4),
   connections: z.array(ConnectionSchema),
 });
 export type ProfileContent = z.infer<typeof ProfileContentSchema>;
@@ -76,7 +76,9 @@ export const ProfilePatchSchema = z
     keyMoments: z
       .record(NumericIndexKey, KeyMomentSchema.nullable())
       .optional(),
-    deepFacts: z.record(NumericIndexKey, DeepFactSchema.nullable()).optional(),
+    interestingFacts: z
+      .record(NumericIndexKey, InterestingFactSchema.nullable())
+      .optional(),
     connections: z
       .record(NumericIndexKey, ConnectionSchema.nullable())
       .optional(),
@@ -86,8 +88,8 @@ export const ProfilePatchSchema = z
       patch.overview !== undefined ||
       (patch.keyMoments !== undefined &&
         Object.keys(patch.keyMoments).length > 0) ||
-      (patch.deepFacts !== undefined &&
-        Object.keys(patch.deepFacts).length > 0) ||
+      (patch.interestingFacts !== undefined &&
+        Object.keys(patch.interestingFacts).length > 0) ||
       (patch.connections !== undefined &&
         Object.keys(patch.connections).length > 0),
     'Patch must modify or drop at least one field',
@@ -135,7 +137,7 @@ export const CheckVerdictSchema = z
   });
 export type CheckVerdict = z.infer<typeof CheckVerdictSchema>;
 
-export const CURRENT_PROMPT_VERSION = 3;
+export const CURRENT_PROMPT_VERSION = 4;
 
 export const ProfileHarnessSchema = z.enum(['codex', 'claude', 'agy']);
 export type ProfileHarness = z.infer<typeof ProfileHarnessSchema>;
@@ -183,7 +185,7 @@ export function computeEnglishSourceHash(content: ProfileContent): string {
       title,
       text,
     })),
-    deepFacts: content.deepFacts.map(({ text, isLegend }) => ({
+    interestingFacts: content.interestingFacts.map(({ text, isLegend }) => ({
       text,
       isLegend,
     })),

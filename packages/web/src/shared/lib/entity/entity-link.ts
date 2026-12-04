@@ -16,7 +16,7 @@ export function entityLinkSearch(slug: string | null, search = ''): string {
 }
 
 // A Profile Anchor: the URL fragment `#moment-<n>` or `#fact-<n>` that names
-// one Key Moment or Deep Fact of the opened Profile, counted from 1. Only the
+// one Key Moment or Interesting Fact of the opened Profile, counted from 1. Only the
 // Landing Page writes it; the Entity Link itself stays one slug.
 export type ProfileAnchorKind = 'moment' | 'fact';
 

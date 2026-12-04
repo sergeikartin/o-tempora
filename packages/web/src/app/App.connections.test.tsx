@@ -47,7 +47,7 @@ const profiles: Record<string, unknown> = {
   'slug-of-origin': {
     overview: 'overview of origin',
     keyMoments: [],
-    deepFacts: [],
+    interestingFacts: [],
     connections: [
       connection('shown', 2),
       connection('artist', 2),
@@ -57,13 +57,13 @@ const profiles: Record<string, unknown> = {
   'slug-of-shown': {
     overview: 'overview of shown',
     keyMoments: [],
-    deepFacts: [],
+    interestingFacts: [],
     connections: [connection('origin', 2)],
   },
   'slug-of-deeper': {
     overview: 'overview of deeper',
     keyMoments: [],
-    deepFacts: [],
+    interestingFacts: [],
     connections: [],
   },
 };

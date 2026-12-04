@@ -130,8 +130,8 @@ export function validateDraft(
     checkBoldMarkup(moment.text, `keyMoments.${i}.text`, issues);
     checkDateLabel(moment.date, `keyMoments.${i}.date`, issues);
   });
-  draft.deepFacts.forEach((fact, i) => {
-    checkBoldMarkup(fact.text, `deepFacts.${i}.text`, issues);
+  draft.interestingFacts.forEach((fact, i) => {
+    checkBoldMarkup(fact.text, `interestingFacts.${i}.text`, issues);
   });
 
   const seenConnections = new Set<string>();
@@ -168,8 +168,8 @@ export function validateDraft(
     draft.keyMoments.forEach((moment, i) => {
       checkCachedUrl(moment.sourceUrl, `keyMoments.${i}.sourceUrl`);
     });
-    draft.deepFacts.forEach((fact, i) => {
-      checkCachedUrl(fact.sourceUrl, `deepFacts.${i}.sourceUrl`);
+    draft.interestingFacts.forEach((fact, i) => {
+      checkCachedUrl(fact.sourceUrl, `interestingFacts.${i}.sourceUrl`);
     });
   } else {
     if (!englishProfile) {
@@ -188,9 +188,11 @@ export function validateDraft(
           `keyMoments: expected ${englishProfile.keyMoments.length} items to match English, got ${draft.keyMoments.length}`,
         );
       }
-      if (draft.deepFacts.length !== englishProfile.deepFacts.length) {
+      if (
+        draft.interestingFacts.length !== englishProfile.interestingFacts.length
+      ) {
         issues.push(
-          `deepFacts: expected ${englishProfile.deepFacts.length} items to match English, got ${draft.deepFacts.length}`,
+          `interestingFacts: expected ${englishProfile.interestingFacts.length} items to match English, got ${draft.interestingFacts.length}`,
         );
       }
       if (draft.connections.length !== englishProfile.connections.length) {
@@ -251,21 +253,27 @@ export function validateDraft(
       }
 
       const factCount = Math.min(
-        draft.deepFacts.length,
-        englishProfile.deepFacts.length,
+        draft.interestingFacts.length,
+        englishProfile.interestingFacts.length,
       );
       for (let i = 0; i < factCount; i += 1) {
-        const enFact = englishProfile.deepFacts[i];
-        const ruFact = draft.deepFacts[i];
+        const enFact = englishProfile.interestingFacts[i];
+        const ruFact = draft.interestingFacts[i];
         if (!enFact || !ruFact) continue;
-        checkRussianField(enFact.text, ruFact.text, `deepFacts.${i}.text`);
+        checkRussianField(
+          enFact.text,
+          ruFact.text,
+          `interestingFacts.${i}.text`,
+        );
         if (ruFact.isLegend !== enFact.isLegend) {
           issues.push(
-            `deepFacts.${i}.isLegend: must match English (${enFact.isLegend})`,
+            `interestingFacts.${i}.isLegend: must match English (${enFact.isLegend})`,
           );
         }
         if (ruFact.sourceUrl !== enFact.sourceUrl) {
-          issues.push(`deepFacts.${i}.sourceUrl: must match English sourceUrl`);
+          issues.push(
+            `interestingFacts.${i}.sourceUrl: must match English sourceUrl`,
+          );
         }
       }
 

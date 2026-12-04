@@ -373,7 +373,7 @@ export async function prepareProfiles({
         englishProfile: {
           overview: english.overview,
           keyMoments: english.keyMoments,
-          deepFacts: english.deepFacts,
+          interestingFacts: english.interestingFacts,
           connections: english.connections,
         },
         ...(russianWikipedia ? { russianWikipedia } : {}),
@@ -567,7 +567,7 @@ export async function promoteProfile({
   const stored: StoredProfile = {
     overview: draft.overview,
     keyMoments: draft.keyMoments,
-    deepFacts: draft.deepFacts,
+    interestingFacts: draft.interestingFacts,
     connections: draft.connections,
     meta: {
       qid: subject.qid,

@@ -32,7 +32,7 @@ const searchIndexes = import.meta.glob<SearchIndex>(
 interface ShippedProfile {
   keyMoments: { text: string }[];
   connections: { slug: string }[];
-  deepFacts: { text: string }[];
+  interestingFacts: { text: string }[];
 }
 
 const profiles = import.meta.glob<ShippedProfile>(
@@ -134,7 +134,7 @@ test.each(['en', 'ru'] as const)(
         if (mark.slug !== curiosity.lead || !load) continue;
         const profile = await load();
         const passages =
-          kind === 'moment' ? profile.keyMoments : profile.deepFacts;
+          kind === 'moment' ? profile.keyMoments : profile.interestingFacts;
         expect(passages[index - 1]?.text, curiosity.id).toContain(
           EXPECTED_ANCHOR_TARGETS[curiosity.id]?.[locale],
         );

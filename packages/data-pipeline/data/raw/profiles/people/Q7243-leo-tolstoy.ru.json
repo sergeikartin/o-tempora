@@ -26,7 +26,7 @@
       "sourceUrl": "https://opinionmagazine.co.uk/mahatma-gandhi-and-leo-tolstoy-correspondence/"
     }
   ],
-  "deepFacts": [
+  "interestingFacts": [
     {
       "text": "Толстой направил гонорары за **«Воскресение»** на помощь духоборам, гонимой христианской общине из Российской империи, чтобы они могли переселиться в Канаду. Его старший сын **Сергей** помогал им лично. В 1899 году он отправился вместе с почти 2 000 духоборов на пароходе, который доставил их от берегов Чёрного моря в Галифакс.",
       "isLegend": false,
@@ -61,7 +61,7 @@
     "locale": "ru",
     "subjectDates": "1828–1910",
     "approvedAt": "2026-11-28T03:25:50.585Z",
-    "sourceHash": "d24572eb42186527",
+    "sourceHash": "aa893c28921ac8a2",
     "writerModel": "gpt-6.2-sol",
     "checkerModel": "gpt-6.2-sol",
     "harness": "codex",
