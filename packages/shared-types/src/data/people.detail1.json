@@ -1109,7 +1109,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Johann%20Sebastian%20Bach.png",
     "description": "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St. Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St. Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music.",
     "slug": "johann-sebastian-bach",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "7567080",
@@ -1134,7 +1135,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lucas%20Cranach%20d.%C3%84.%20-%20Martin%20Luther%2C%201528%20%28Veste%20Coburg%29.jpg",
     "description": "Martin Luther was a German priest, theologian, author, hymnwriter, professor, and former Augustinian friar. Luther was the seminal figure of the Protestant Reformation, and his theological beliefs form the basis of Lutheranism. He is considered one of the most influential figures in Western and Christian history.",
     "slug": "martin-luther",
-    "row": 6
+    "row": 6,
+    "hasProfile": true
   },
   {
     "id": "19914843",
@@ -1160,7 +1162,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Retrato%20de%20Hernando%20de%20Magallanes.jpg",
     "description": "Ferdinand Magellan was a Portuguese explorer best known for planning and leading the 1519–1522 Spanish expedition to the East Indies. During this expedition, he became the first European to encounter the Strait of Magellan, performed the first European crossing of the Pacific Ocean, and made the first known European contact with the Philippines. Magellan was killed in battle in the Philippines in 1521, but his crew, commanded by Spanish navigator Juan Sebastián Elcano, completed the return trip to Spain in 1522, achieving the first circumnavigation of Earth in history.",
     "slug": "ferdinand-magellan",
-    "row": 5
+    "row": 5,
+    "hasProfile": true
   },
   {
     "id": "32897",
@@ -1185,7 +1188,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Shakespeare.jpg",
     "description": "William Shakespeare was an English playwright, poet and actor. He is widely regarded as the greatest writer in the English language and the world's pre-eminent dramatist. He is often called England's national poet and the \"Bard of Avon\" or simply \"the Bard\". His extant works, including collaborations, consist of some 39 plays, 154 sonnets, three long narrative poems and a few other verses, some of uncertain authorship. His plays have been translated into every major living language and are performed more often than those of any other playwright. Shakespeare remains arguably the most influential writer in the English language, and his works continue to be studied and reinterpreted.",
     "slug": "william-shakespeare",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "23805",
@@ -1212,7 +1216,8 @@
     "imageAttribution": "Unknown authorUnknown author, via Wikimedia Commons",
     "description": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005. He was the first non-Italian pope since Adrian VI in the 16th century, as well as the third-longest-serving pope in history, after St. Peter and Pius IX. In addition to this, he was an important philosopher and theologian of the 20th century.",
     "slug": "john-paul-ii",
-    "row": 7
+    "row": 7,
+    "hasProfile": true
   },
   {
     "id": "20076",
@@ -1237,7 +1242,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Martin%20Luther%20King%2C%20Jr.%20and%20Lyndon%20Johnson%20%28cropped%29.jpg",
     "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968. He advanced civil rights for people of color in the United States through the use of nonviolent resistance and civil disobedience against Jim Crow laws and other forms of legalized discrimination, which most commonly affected African Americans.",
     "slug": "martin-luther-king-jr",
-    "row": 13
+    "row": 13,
+    "hasProfile": true
   },
   {
     "id": "10823",
@@ -1263,7 +1269,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Frederic%20Chopin%20photo.jpeg",
     "description": "Frédéric François Chopin was a Polish composer and virtuoso pianist of the early Romantic period who wrote primarily for solo piano. He has maintained worldwide renown as a leading composer of his era whose \"poetic genius was based on a professional technique that was without equal in his generation\".",
     "slug": "frederic-chopin",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "14631",
@@ -1288,7 +1295,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Immanuel%20Kant%20-%20Gemaelde%202.jpg",
     "description": "Immanuel Kant was a German philosopher. Born in Königsberg in the Kingdom of Prussia, he is considered one of the central thinkers of the Enlightenment. His comprehensive and systematic works in epistemology, metaphysics, logic, ethics, aesthetics, political theory, and the philosophy of religion have made him one of the most influential and highly discussed figures in modern Western philosophy.",
     "slug": "immanuel-kant",
-    "row": 4
+    "row": 4,
+    "hasProfile": true
   },
   {
     "id": "16743",
@@ -1314,7 +1322,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Karl%20Marx%20001%20restored.jpg",
     "description": "Karl Marx was a German philosopher, social and political theorist, economist, and revolutionary socialist. He developed the theory of historical materialism, analyzing class struggle under capitalism and predicting the system's overthrow by the proletariat in favour of communism. Marx co-authored The Communist Manifesto (1848) with Friedrich Engels, and undertook a critique of classical political economy in his magnum opus, Das Kapital (1867–1894). Marx's ideas and their subsequent development, collectively known as Marxism, have had enormous influence and have influenced revolutions and uprisings in many countries.",
     "slug": "karl-marx",
-    "row": 6
+    "row": 6,
+    "hasProfile": true
   },
   {
     "id": "15641",
@@ -1340,7 +1349,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/StalinCropped1943.jpg",
     "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the Soviet Union from 1922 to 1952 and the nation's Premier from 1941 to 1953. Initially presiding over an oligarchic one-party system that governed by plurality, he became the de facto dictator of the Soviet Union by the 1930s. Ideologically committed to the Leninist interpretation of Marxism, Stalin helped to formalise these ideas as Marxism–Leninism, while his own policies became known as Stalinism.",
     "slug": "joseph-stalin",
-    "row": 11
+    "row": 11,
+    "hasProfile": true
   },
   {
     "id": "18945005",

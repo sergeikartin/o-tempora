@@ -1,0 +1,81 @@
+{
+  "overview": "Johann Sebastian Bach was a German Baroque composer and organist who worked for both Lutheran churches and princely courts. He wrote the Brandenburg Concertos for instrumental ensembles, The Well-Tempered Clavier for keyboard, and the St Matthew Passion for voices and instruments. He could make several melodies move independently and still fit together, a technique called counterpoint that became a model for later composers. Much of his music remained unpublished in his lifetime, and a nineteenth-century revival brought his large choral works to a wider public.",
+  "keyMoments": [
+    {
+      "date": "1717",
+      "title": "From Weimar to Köthen",
+      "text": "Prince Leopold offered Bach a post directing music at his court, but leaving his employers proved difficult. The **Weimar court detained him** for almost a month for pressing too hard to be released from his duties. Once dismissed, he took up his post at Köthen, where the prince’s Calvinist services had little use for elaborate church music. Bach’s new job gave him room to concentrate on **instrumental music**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+    },
+    {
+      "date": "1721",
+      "title": "Six concertos for a margrave",
+      "text": "While working at Köthen, Bach sent **Christian Ludwig of Brandenburg** a manuscript containing six concertos. The pieces placed different combinations of instruments in the foreground, giving the set a variety unusual even among the leading concerto composers of the day. The manuscript also held a discreet bid for future employment: in its French dedication to the margrave, the composer signed himself **Jean Sebastien Bach**.",
+      "sourceUrl": "https://blogs.loc.gov/music/2014/02/pondering-bachs-brandenburg-concertos/"
+    },
+    {
+      "date": "1723",
+      "title": "Leipzig’s new cantor",
+      "text": "After two other candidates turned down the post, Bach took charge of **church music in Leipzig**. He trained the boys at St. Thomas School and supplied music for four churches, chiefly St. Thomas and St. Nicholas. Sunday services and feast days called for cantatas, works for singers and instruments that often drew on the day’s readings. In his first year he supplied cantatas for nearly every service that called for one, forming his **first Leipzig cantata cycle**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+    },
+    {
+      "date": "1747",
+      "title": "The king’s tune",
+      "text": "At Potsdam, **Frederick II of Prussia** played Bach a melody and challenged him to turn it into a fugue on the spot. Bach improvised three interwoven parts on the king’s theme, but when Frederick asked for six, he used a theme of his own and promised to develop the royal one later. The printed **Musical Offering** he sent the king that year included a six-part fugue built on Frederick’s melody.",
+      "sourceUrl": "https://frederick.mml.ox.ac.uk/item11"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Bach wrote the **Coffee Cantata** around 1734 for concerts in a Leipzig coffeehouse. In the comic story, a father threatens to leave his daughter unmarried unless she gives up the drink. She pretends to agree, then secretly lets suitors know she expects a clause in the marriage contract allowing her to brew coffee whenever she pleases.",
+      "isLegend": false,
+      "sourceUrl": "https://www.bachvereniging.nl/en/bwv/bwv-211"
+    },
+    {
+      "text": "According to Bach’s first biographer, Johann Nikolaus Forkel, an **insomniac count** asked Bach for something to listen to on sleepless nights. The count’s young harpsichordist, Johann Gottlieb Goldberg, was supposedly to play the music for him. Goldberg’s role is doubtful, but the story gave the **Goldberg Variations** their familiar name. Bach’s own title called them an aria with variations and made no mention of Goldberg.",
+      "isLegend": true,
+      "sourceUrl": "https://www.bachvereniging.nl/en/bwv/bwv-988"
+    },
+    {
+      "text": "Three Bach recordings travel aboard each of the **Voyager spacecraft**. Their Golden Records carry an orchestral movement, a dance for solo violin, and a prelude and fugue played on piano by Glenn Gould. Listeners able to play the record would hear Bach’s music alongside Javanese court gamelan, a Japanese bamboo flute, and Chuck Berry’s recording of Johnny B. Goode.",
+      "isLegend": false,
+      "sourceUrl": "https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q76428",
+      "reason": "Bach’s son Carl Philipp Emanuel helped preserve his unpublished manuscripts and co-wrote his obituary."
+    },
+    {
+      "qid": "Q1340",
+      "reason": "Bach absorbed features of the Italian concerto by arranging Vivaldi’s works for organ and harpsichord."
+    },
+    {
+      "qid": "Q46096",
+      "reason": "Mendelssohn’s 1829 performance of the St Matthew Passion helped revive public interest in Bach’s choral music."
+    },
+    {
+      "qid": "Q33550",
+      "reason": "Frederick played Bach the theme that became the basis for the Musical Offering."
+    },
+    {
+      "qid": "Q153637",
+      "reason": "Bach traveled from Arnstadt to Lübeck to hear Buxtehude play and stayed away for about four months."
+    }
+  ],
+  "meta": {
+    "qid": "Q1339",
+    "locale": "en",
+    "subjectDates": "1685–1750",
+    "approvedAt": "2026-12-04T15:11:15.678Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

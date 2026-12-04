@@ -1,0 +1,97 @@
+{
+  "overview": "Karol Wojtyła was the archbishop of Kraków before becoming Pope John Paul II in 1978, the first non-Italian to lead the Catholic Church in more than four centuries. He made travel a hallmark of his papacy, drawing huge crowds and reaching out to other faiths, while upholding Church teaching against artificial contraception and the ordination of women. His public support for Poland’s Solidarity movement helped embolden opposition to communist rule. His record also drew criticism from survivors’ advocates who said he responded too slowly to sexual abuse by clergy.",
+  "keyMoments": [
+    {
+      "date": "1942",
+      "title": "A seminary in secret",
+      "text": "The German occupiers had closed Kraków’s Jagiellonian University, where Wojtyła had studied languages and literature. While working as a laborer, he asked Archbishop **Adam Stefan Sapieha** to let him train as a priest. Sapieha ran a **clandestine seminary** and later sheltered Wojtyła in his residence until the Germans left. The young man who had taken work in a limestone quarry to avoid deportation was ordained the year after the war ended.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_II"
+    },
+    {
+      "date": "16 October 1978",
+      "title": "A pope from Poland",
+      "text": "After **John Paul I** died just 33 days into his papacy, the cardinals assembled for the second time that year. They chose the archbishop of Kraków on the eighth ballot, ending **more than four centuries of Italian popes**. Wojtyła took his predecessor’s name and greeted the crowd in St. Peter’s Square in Italian, asking his new neighbors to correct him if he made a mistake.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_II"
+    },
+    {
+      "date": "2 June 1979",
+      "title": "A homecoming under communist rule",
+      "text": "On his first visit to Poland as pope, John Paul celebrated Mass before a vast crowd in Warsaw’s **Victory Square**. In his homily he put Christianity at the center of Poland’s history and ended with a prayer for the renewal of the land, explicitly invoking Poland itself. The gathering became a touchstone for the opposition that coalesced the following year around **Solidarity**, the independent trade union.",
+      "sourceUrl": "https://polishfreedom.pl/en/homily-of-john-paul-ii-delivered-during-holy-mass-at-victory-square-warsaw/index.htm"
+    },
+    {
+      "date": "13 April 1986",
+      "title": "Across the Tiber",
+      "text": "John Paul crossed the river to Rome’s **Great Synagogue**, where Chief Rabbi Elio Toaff greeted him with an embrace. In the first recorded papal visit to a synagogue, he condemned antisemitism and reaffirmed the Catholic Church’s rejection of **collective Jewish guilt for Jesus’s death**. The two men sat side by side and took turns reading from the Psalms, with John Paul reading one in Hebrew.",
+      "sourceUrl": "https://www.vaticannews.va/en/pope/news/2021-04/st-john-paul-ii-rome-synagogue-visit-jewish-catholic-anniversary.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The young Wojtyła acted with Kraków’s **Rhapsodic Theatre** and kept writing for the stage after leaving it. His 1960 play **The Jeweler’s Shop** uses a couple’s search for wedding rings to explore what married love demands of them. The play found an international audience after its author became pope, and Burt Lancaster played the jeweler in the 1988 film adaptation.",
+      "isLegend": false,
+      "sourceUrl": "https://www.critical-stages.org/4/the-pope-as-playwright-karol-wojtyla/"
+    },
+    {
+      "text": "John Paul survived a shooting in St. Peter’s Square in 1981. Two days after Christmas in 1983, he went to prison to see the man who had shot him, **Mehmet Ali Ağca**. The pope said afterward that he had **forgiven him**, and kept the rest of their conversation private.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_II"
+    },
+    {
+      "text": "More than three centuries after the Inquisition condemned Galileo, John Paul appointed a commission to reexamine **the Galileo affair**. When its work concluded in 1992, he said Galileo had understood a problem that eluded many of the theologians who opposed him. In matters of astronomy, the pope explained, **interpreters of Scripture** could mistake their own reading for what the text actually said.",
+      "isLegend": false,
+      "sourceUrl": "https://www.pas.va/en/magisterium/saint-john-paul-ii/1992-31-october.html"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "lech-wa-esa",
+      "reason": "The Solidarity leader credited John Paul’s 1979 visit with giving Poles the courage to demand political change.",
+      "name": "Lech Wałęsa",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "paul-vi",
+      "reason": "Paul VI appointed Wojtyła archbishop of Kraków in 1964 and made him a cardinal in 1967.",
+      "name": "Paul VI",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "john-paul-i",
+      "reason": "John Paul I’s death after 33 days as pope prompted the conclave that elected Wojtyła, who took his predecessor’s name.",
+      "name": "John Paul I",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "world-war-ii",
+      "reason": "The German occupation of Poland forced Wojtyła to interrupt his university studies and train for the priesthood in secret.",
+      "name": "World War II",
+      "lane": "conflicts",
+      "detailLevel": 1
+    },
+    {
+      "slug": "benedict-xvi",
+      "reason": "Benedict XVI succeeded John Paul in 2005 and beatified him six years later.",
+      "name": "Benedict XVI",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "mikhail-gorbachev",
+      "reason": "The Soviet leader met John Paul at the Vatican in December 1989 as communist rule was collapsing across Eastern Europe.",
+      "name": "Mikhail Gorbachev",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "galileo-galilei",
+      "reason": "John Paul commissioned a review of Galileo’s case and publicly discussed the errors of the astronomer’s opponents in 1992.",
+      "name": "Galileo Galilei",
+      "lane": "people",
+      "detailLevel": 1
+    }
+  ]
+}

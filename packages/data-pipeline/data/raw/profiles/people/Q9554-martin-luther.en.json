@@ -1,0 +1,88 @@
+{
+  "overview": "Martin Luther was a German friar and professor of theology in Wittenberg whose Ninety-five Theses challenged the sale of indulgences and helped spark the Protestant Reformation. He taught that God makes people right with him by grace through faith in Christ, and that Scripture has authority over the pope. His teachings became the basis of Lutheranism, and his German Bible helped bring Scripture to a wider public and shape written German. Late in life he also wrote bitter attacks on Jews and urged rulers to persecute them.",
+  "keyMoments": [
+    {
+      "date": "31 October 1517",
+      "title": "A dispute goes to press",
+      "text": "Luther wrote to **Archbishop Albert of Mainz** to protest a campaign that sold indulgences, church grants that reduced penalties for sins. He attached his **Ninety-five Theses**, challenging promises that buying an indulgence could assure salvation. Whether he also nailed the theses to a church door is disputed, but printers in several German towns were already circulating the Latin text by the end of the year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Luther"
+    },
+    {
+      "date": "1521",
+      "title": "Refusal at Worms",
+      "text": "Books lay on a table before Luther at the **Diet of Worms**, an assembly presided over by Emperor Charles V. Asked if he stood by what he had written, Luther took a day to think and then said he would retract his teachings only if Scripture or clear reasoning convinced him. The emperor's **Edict of Worms** declared him an outlaw, banned his writings and made it a crime to shelter him.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Luther"
+    },
+    {
+      "date": "1534",
+      "title": "The whole Bible in German",
+      "text": "Twelve years after Luther's German New Testament appeared, **Hans Lufft's Wittenberg press** issued the complete Bible. Scholars including **Philipp Melanchthon** helped translate it, although the title page credited Luther alone for the translation. The edition traveled through the German-speaking lands, spreading Protestant teachings and helping to shape a common written German across regions.",
+      "sourceUrl": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-luther-bible-1534"
+    },
+    {
+      "date": "1543",
+      "title": "A call for persecution",
+      "text": "Twenty years after urging Christians to treat Jews more kindly in the hope they would convert, Luther published **On the Jews and Their Lies**. He urged rulers to destroy Jewish homes and synagogues and impose **forced labor** on Jews. Jewish advocate Josel of Rosheim petitioned Strasbourg's council to ban sales of Luther's anti-Jewish writings. The council initially refused but banned local sales after a pastor in Hochfelden urged his congregation to kill Jews.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Luther"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The **Black Monastery** in Wittenberg was once Luther's home as an Augustinian friar. When he married Katharina von Bora, a former nun, they made the monastery their family home. Katharina ran the house and farm herself, complete with a **brewery cellar** in the building where Luther had once lived under vows of poverty and celibacy.",
+      "isLegend": false,
+      "sourceUrl": "https://www.luthermuseen.de/en/sonderausstellung/literally-luther-facets-reformer"
+    },
+    {
+      "text": "A swan stands beside Luther in an old print of his study. According to a **later legend**, the Czech reformer Jan Hus played on the resemblance of his name to the Czech word for goose as he faced execution. His judges might burn a goose, he said, but a swan would come a century later that they could not burn. The bird in the print casts Luther as **Hus's successor**.",
+      "isLegend": true,
+      "sourceUrl": "https://sammlung-online.lwl-museum-kunst-kultur.de/werke/103981"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q12562",
+      "reason": "Luther's challenge to papal authority helped set off the religious movement that produced new Protestant churches across Europe."
+    },
+    {
+      "qid": "Q157506",
+      "reason": "Luther sent these propositions to his archbishop to challenge how indulgences were being preached and sold."
+    },
+    {
+      "qid": "Q49237",
+      "reason": "Pope Leo X excommunicated Luther in 1521 after he refused to retract condemned statements from his writings."
+    },
+    {
+      "qid": "Q32500",
+      "reason": "Charles V presided over the assembly at Worms and outlawed Luther after he refused to recant."
+    },
+    {
+      "qid": "Q76325",
+      "reason": "Melanchthon helped translate Luther's German Bible and presented the Augsburg Confession while Luther stayed at Coburg for his safety."
+    },
+    {
+      "qid": "Q43499",
+      "reason": "Erasmus's defense of free will prompted Luther to write On the Bondage of the Will in response."
+    },
+    {
+      "qid": "Q154031",
+      "reason": "Luther acknowledged some of the peasants' grievances before urging rulers to put down the revolt by force."
+    },
+    {
+      "qid": "Q43977",
+      "reason": "At the Leipzig debate in 1519, Luther's opponent Johann Eck compared his challenge to church authority to that of the condemned Bohemian reformer."
+    }
+  ],
+  "meta": {
+    "qid": "Q9554",
+    "locale": "en",
+    "subjectDates": "1483–1546",
+    "approvedAt": "2026-12-04T15:11:16.705Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

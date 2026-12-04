@@ -1,0 +1,76 @@
+{
+  "overview": "Ferdinand Magellan was a Portuguese navigator who sailed for Spain in search of a western route to the Spice Islands, now part of Indonesia. His fleet crossed the Atlantic, found a passage through the strait now named for him, and made the first documented European crossing of the Pacific. Magellan was killed at Mactan in the Philippines in 1521 after intervening in a conflict between local rulers. Juan Sebastián Elcano brought one of the ships back to Spain in 1522, completing the first recorded circumnavigation of Earth and making the scale of the Pacific clear to European mapmakers.",
+  "keyMoments": [
+    {
+      "date": "1518–1519",
+      "title": "Spain backs the voyage",
+      "text": "After Manuel I of Portugal turned down his proposal, Magellan took it to **Charles I of Spain**, the future Holy Roman Emperor Charles V. He argued that the Spice Islands might lie within Spain’s share of the world under its treaty with Portugal and proposed reaching them by sailing west. Charles gave him command, and **five ships** sailed from Sanlúcar de Barrameda in September 1519.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+    },
+    {
+      "date": "October–November 1520",
+      "title": "A passage through Patagonia",
+      "text": "After wintering on the South American coast, the expedition entered a channel near the continent’s southern tip and found a **route from the Atlantic into the Pacific**. One ship, the **San Antonio**, turned back to Spain while the others were still exploring the strait. Only three of the original five ships reached the open ocean at the far end in late November.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+    },
+    {
+      "date": "6 March 1521",
+      "title": "The fleet reaches Guam",
+      "text": "More than three months after leaving the strait, the crews had run dangerously low on food and water, and some had died of **scurvy**. At **Guam**, Chamorro people boarded the ships and took several items, including a boat. The Chamorro may have understood this as an exchange, but Magellan’s crew treated it as theft and retaliated ashore, killing several islanders and burning houses.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+    },
+    {
+      "date": "27 April 1521",
+      "title": "Magellan dies at Mactan",
+      "text": "Magellan had made an alliance with **Rajah Humabon** of Cebu and intervened on his side against **Lapulapu**, a ruler on the neighboring island of Mactan. Lapulapu’s forces repelled the expedition’s men and killed Magellan. His companions had to continue the search for the Spice Islands without him, and they never recovered his body.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When the surviving ship stopped in Cape Verde in 1522, expedition chronicler Antonio Pigafetta counted it as Wednesday. **Ashore it was Thursday**, even though he had kept a daily record. Sailing west had made the crew’s solar days a little longer, and over the full circuit those extra hours added up to one fewer day on their calendar.",
+      "isLegend": false,
+      "sourceUrl": "https://webspace.science.uu.nl/~gent0113/idl/idl_discovery.htm"
+    },
+    {
+      "text": "In 1989 the space shuttle Atlantis carried another Magellan, a **NASA probe named for the navigator**. It went into orbit around Venus the following year and used radar to see through the planet’s clouds. The craft eventually imaged **98 percent of the surface**, revealing features such as lava channels and broad, rounded volcanic domes.",
+      "isLegend": false,
+      "sourceUrl": "https://science.nasa.gov/mission/magellan/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q201510",
+      "reason": "Elcano took the Victoria west from the Spice Islands and brought it back to Spain, finishing the expedition Magellan had begun."
+    },
+    {
+      "qid": "Q32500",
+      "reason": "As Charles I of Spain, he backed Magellan’s plan to reach the Spice Islands by sailing west."
+    },
+    {
+      "qid": "Q216275",
+      "reason": "Lapulapu led the forces that resisted the expedition at Mactan, where Magellan was killed."
+    },
+    {
+      "qid": "Q180897",
+      "reason": "Magellan argued that the Spice Islands fell on Spain’s side of the global division implied by this treaty."
+    },
+    {
+      "qid": "Q191231",
+      "reason": "Manuel refused to back Magellan’s proposed expedition, prompting the navigator to seek Spanish patronage."
+    }
+  ],
+  "meta": {
+    "qid": "Q1496",
+    "locale": "en",
+    "subjectDates": "1480–1521",
+    "approvedAt": "2026-12-04T15:01:01.585Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

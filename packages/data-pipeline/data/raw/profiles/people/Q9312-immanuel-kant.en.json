@@ -1,0 +1,85 @@
+{
+  "overview": "Immanuel Kant was a German Enlightenment philosopher who taught at the university in Königsberg, then a Prussian city and now Kaliningrad. In Critique of Pure Reason, he argued that the mind shapes the world as we experience it, setting limits on what we can know. In Groundwork of the Metaphysics of Morals, he asked what makes a principle binding on everyone and argued that people deserve respect as ends in themselves. His work reshaped debates about knowledge and moral duty and helped give rise to German idealism.",
+  "keyMoments": [
+    {
+      "date": "1770",
+      "title": "A chair in Königsberg",
+      "text": "After years of lecturing on subjects from physics to logic, Kant became **professor of logic and metaphysics** at the university where he had studied. In his inaugural dissertation he distinguished **what we receive through the senses** from what the intellect contributes. Two years later he wrote to his former student Markus Herz about a problem the dissertation had left open. How do our concepts relate to the things they are supposed to describe?",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Immanuel_Kant"
+    },
+    {
+      "date": "1781",
+      "title": "What the mind brings to experience",
+      "text": "In **Critique of Pure Reason**, Kant argued that we encounter things in space and time because those are the forms through which we experience them. He compared the shift in perspective to the **Copernican revolution**. The first readers struggled with a book that ran to more than 800 pages in German, and Kant followed it two years later with a shorter exposition, the Prolegomena.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Immanuel_Kant"
+    },
+    {
+      "date": "1785",
+      "title": "A rule for everyone",
+      "text": "In **Groundwork of the Metaphysics of Morals**, Kant held that moral duties bind us whatever we happen to want. One way to apply his **categorical imperative** is to ask whether you could will that the principle behind your action become a law for everyone. Consider a promise made with no intention of keeping it. If everyone made false promises whenever it suited them, promises would lose the trust that makes the trick work.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Immanuel_Kant"
+    },
+    {
+      "date": "1795",
+      "title": "Conditions for a lasting peace",
+      "text": "Writing about relations between states, Kant proposed a series of rules in **Toward Perpetual Peace**. He called for countries to phase out **standing armies** and to abandon treaties that quietly leave grounds for another war. He opened the essay by recalling a Dutch innkeeper's sign. Under the words of Kant's title was a picture of a graveyard.",
+      "sourceUrl": "https://en.wikisource.org/wiki/Perpetual_Peace/First_Section"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Long before he wrote his critiques, Kant proposed a **birth story for the solar system**. In 1755 he suggested that scattered matter could draw together under gravity, begin to spin, and flatten into a disk from which the Sun and planets formed. He extended the idea to the scale of whole galaxies, using the same interplay of forces to explain how a disk of stars might take shape.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/kant-development/"
+    },
+    {
+      "text": "In 1785 one of Kant's students noted that a **portrait of Jean-Jacques Rousseau** hung above the philosopher's writing desk, a rare decoration in his home. Kant's own notes hint at what the picture meant to him. He recalled taking such pride in learning that he looked down on people who lacked it, and credited Rousseau with teaching him to respect them.",
+      "isLegend": false,
+      "sourceUrl": "https://users.manchester.edu/facstaff/ssnaragon/kant/Helps/KantsLifeNotes.htm"
+    },
+    {
+      "text": "Prussia's king reprimanded Kant over his writings on Christianity in 1794 and threatened consequences if he continued. Kant defended his work and **promised to stop publishing and lecturing publicly on religion**, addressing that pledge to Frederick William II as his loyal subject. After the king died, Kant published his response in The Conflict of the Faculties in 1798.",
+      "isLegend": false,
+      "sourceUrl": "https://users.manchester.edu/facstaff/ssnaragon/kant/Helps/KantsLifeNotes.htm"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q37160",
+      "reason": "Hume's doubts about how we know that one event necessarily causes another helped prompt Kant to ask what the mind itself contributes to knowledge."
+    },
+    {
+      "qid": "Q6527",
+      "reason": "Kant credited Rousseau's writings with changing how he thought about the worth of people without scholarly learning."
+    },
+    {
+      "qid": "Q935",
+      "reason": "Newton's account of gravity gave Kant a starting point for his theory of how the solar system formed."
+    },
+    {
+      "qid": "Q102585",
+      "reason": "Fichte built a system from Kant's work that Kant publicly rejected in an open letter in 1799."
+    },
+    {
+      "qid": "Q152229",
+      "reason": "The Prussian king issued the 1794 order reprimanding Kant for his writings on religion."
+    },
+    {
+      "qid": "Q155547",
+      "reason": "Herder studied with Kant and later challenged the way his former teacher set out to examine reason apart from language."
+    }
+  ],
+  "meta": {
+    "qid": "Q9312",
+    "locale": "en",
+    "subjectDates": "1724–1804",
+    "approvedAt": "2026-12-04T15:01:06.791Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

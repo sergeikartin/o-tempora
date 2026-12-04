@@ -1,0 +1,88 @@
+{
+  "overview": "Joseph Stalin was a Georgian revolutionary who rose through Vladimir Lenin’s Bolshevik party and turned the Soviet Union into a personal dictatorship. His five-year plans built up heavy industry at breakneck speed, while forced collectivization helped bring on devastating famine and the Great Purge subjected the country to mass arrests and executions. After Nazi Germany broke its pact with the Soviet Union by invading in 1941, Stalin led the country into an alliance with Britain and the United States, and the Red Army helped defeat Germany. By the time he died in 1953, the Soviet Union was a superpower with a bloc of allied governments in Eastern Europe and a growing Cold War rivalry with the United States.",
+  "keyMoments": [
+    {
+      "date": "1922–1929",
+      "title": "The fight to succeed Lenin",
+      "text": "As **general secretary**, Stalin oversaw the workings of the Communist Party, a job that gave him a base of influence before Lenin died. He allied with Grigory Zinoviev and Lev Kamenev to isolate **Leon Trotsky**, then turned on his former allies when they challenged him. In 1929, Trotsky was forced out of the Soviet Union and Stalin had emerged as the dominant figure in the party.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+    },
+    {
+      "date": "1928–1933",
+      "title": "Factories rise as farms are seized",
+      "text": "The **first five-year plan** shifted the Soviet economy toward central planning and poured resources into heavy industry, raising a steel city at Magnitogorsk. In the countryside, **forced collectivization** put private farms under collective control, and many families labeled wealthy peasants lost their property and were deported. State grain seizures and disruption in agriculture helped turn poor harvests into a famine that killed millions, with Ukraine and Kazakhstan among the hardest hit.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+    },
+    {
+      "date": "1936–1938",
+      "title": "The Great Purge",
+      "text": "In Moscow, longtime Bolsheviks faced fabricated conspiracy charges in **public show trials** and were executed. Under Stalin, the **NKVD secret police** carried the terror far beyond the party leadership, arresting people from military commanders to village priests. Hundreds of thousands were executed, many condemned by three-person panels that could pass sentence without a regular trial.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+    },
+    {
+      "date": "February 1945",
+      "title": "The Allies bargain at Yalta",
+      "text": "With Germany nearing defeat, Stalin met **Franklin Roosevelt and Winston Churchill** at a resort in Crimea to decide how the Allies would govern postwar Germany. He agreed that the Soviet Union would enter the war against Japan in exchange for territorial and strategic concessions in Asia. The Allies also pledged **free elections** in liberated Europe, a promise soon at odds with Soviet efforts to secure control in the east.",
+      "sourceUrl": "https://history.state.gov/milestones/1937-1945/yalta-conf"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In a photograph from 1937, secret police chief **Nikolai Yezhov** stands beside Stalin at the Moscow–Volga Canal. After Yezhov fell from power and was executed, **retouchers replaced him with water**. Both versions survive, so viewers can see how a man who once stood at the center of Soviet power was made to disappear from its public record.",
+      "isLegend": false,
+      "sourceUrl": "https://newseumed.org/tools/artifact/photographic-lies-stalins-russia-online-exhibit"
+    },
+    {
+      "text": "Stalin’s daughter **Svetlana Alliluyeva** went to India with the ashes of her partner, Brajesh Singh, after Soviet authorities had refused them permission to marry. When officials insisted she return to Moscow in 1967, she took a taxi to the U.S. embassy in New Delhi with a single suitcase and **asked for asylum**. She told the diplomats that being Stalin’s daughter had meant living under restrictions even other Soviet citizens did not face.",
+      "isLegend": false,
+      "sourceUrl": "https://history.state.gov/historicaldocuments/frus1964-68v14/d208"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1394",
+      "reason": "Lenin backed Stalin’s appointment as general secretary and later called for his removal in a note to the party leadership."
+    },
+    {
+      "qid": "Q33391",
+      "reason": "Trotsky led the opposition to Stalin within the party and was deported from the Soviet Union in 1929."
+    },
+    {
+      "qid": "Q187650",
+      "reason": "Stalin directed the campaign of arrests and executions that destroyed much of the Bolshevik old guard and reached far beyond the party."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Germany’s 1941 invasion brought Stalin’s government into an alliance with Britain and the United States that lasted through the defeat of Nazi Germany."
+    },
+    {
+      "qid": "Q38789",
+      "reason": "Stalin ordered the Red Army to hold the city that bore his name, where the German surrender in 1943 marked a turning point on the Eastern Front."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "The consolidation of Soviet control across Eastern Europe under Stalin helped turn the wartime alliance with the United States into a lasting rivalry."
+    },
+    {
+      "qid": "Q35314",
+      "reason": "Khrushchev emerged as Soviet leader after Stalin’s death and denounced his personality cult and mass repression in a closed party speech in 1956."
+    },
+    {
+      "qid": "Q132899",
+      "reason": "As Stalin’s foreign minister, Molotov negotiated and signed the 1939 nonaggression pact with Nazi Germany."
+    }
+  ],
+  "meta": {
+    "qid": "Q855",
+    "locale": "en",
+    "subjectDates": "1879–1953",
+    "approvedAt": "2026-12-04T15:01:04.710Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

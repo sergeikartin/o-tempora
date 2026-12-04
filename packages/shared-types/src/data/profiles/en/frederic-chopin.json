@@ -1,0 +1,97 @@
+{
+  "overview": "Frédéric Chopin was a Polish composer and pianist of the Romantic era who grew up in Warsaw and spent most of his adult life in Paris. The piano is at the center of everything he wrote, from the nocturnes and the 24 Preludes to the Funeral March in his Second Piano Sonata. He took the rhythms of Polish dances into the recital room in his mazurkas and polonaises, and made études, pieces typically used for practice, into works audiences would come to hear. His music showed how much drama, color, and intimacy a solo piano could hold, and it remains central to what pianists learn and perform.",
+  "keyMoments": [
+    {
+      "date": "1830–1831",
+      "title": "Leaving Warsaw for good",
+      "text": "At twenty, Chopin set out with his friend Tytus Woyciechowski to build on his early successes as a pianist. They had barely left Poland when the **November Uprising** began, and Woyciechowski went home to enlist while Chopin stayed in Vienna. On his way to Paris the following year, Chopin learned that the rebellion had been crushed and poured his anguish into **a private journal**. He settled in Paris and never returned to Poland.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+    },
+    {
+      "date": "1832",
+      "title": "A foothold in Paris",
+      "text": "Chopin made his public debut in the French capital at **Pleyel’s salons**, where the critic François-Joseph Fétis praised the originality of his piano writing. Patrons soon introduced him to private gatherings where listeners could hear his playing at close range. By the end of the year he was making a living from **teaching and publishing**, giving him the freedom to turn down the sort of large public concerts that many virtuosos relied on.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+    },
+    {
+      "date": "1838–1839",
+      "title": "A winter of preludes",
+      "text": "Chopin traveled to Mallorca with the novelist George Sand and her children in the hope that the climate would ease his illness. They ended up in a **former monastery at Valldemossa** that offered little shelter from the cold. While waiting for his own instrument to arrive from Paris, he worked on a locally made piano. Once his Pleyel arrived, he finished the **24 Preludes**, a set of short pieces that moves through every major and minor key.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+    },
+    {
+      "date": "16 November 1848",
+      "title": "A final public performance",
+      "text": "After months of engagements in Britain arranged with the help of his Scottish pupil **Jane Stirling**, Chopin was seriously ill. He still took the stage at **London’s Guildhall** for a benefit concert. It was his last public appearance, and he spent it raising money for refugees from the country he had left eighteen years earlier.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1838 the painter Eugène Delacroix put Chopin at the piano with George Sand beside him, both on a single canvas. The **double portrait was later cut in two**, and the fragments ended up in different countries. Chopin’s likeness is in the Louvre in Paris and Sand’s is at Ordrupgaard in Denmark. Delacroix’s preparatory sketch still shows how the two figures fit together.",
+      "isLegend": false,
+      "sourceUrl": "https://collections.louvre.fr/en/ark%3A/53355/cl020122665"
+    },
+    {
+      "text": "Chopin’s grave is in Paris, but at his request his sister Ludwika brought **his heart back to Poland**. Preserved in spirits, it eventually came to rest inside a pillar at Warsaw’s Holy Cross Church. It was hidden outside the city in the final months of the Second World War and returned to the church in 1945, on the anniversary of his death.",
+      "isLegend": false,
+      "sourceUrl": "https://greatcomposers.nifc.pl/en/chopin/catalogs/places/157"
+    },
+    {
+      "text": "Many of Chopin’s pieces have **three different first editions**. Weak copyright protection across borders led him to use separate publishers in France, England, and the German states, and he kept revising the music as he prepared copies and corrected proofs. That leaves pianists and editors with an unusual problem. Even the earliest printed scores can disagree because they preserve different versions of the piece.",
+      "isLegend": false,
+      "sourceUrl": "https://chopinonline.ac.uk/ocve/contexts/historical-background/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "george-sand",
+      "reason": "The French novelist was Chopin’s partner for nearly a decade, and he composed many of his mature works during summers at her estate in Nohant.",
+      "name": "George Sand",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "november-uprising",
+      "reason": "The uprising broke out weeks after Chopin left Warsaw, and he wrote of his grief when he learned of its defeat on his way to Paris.",
+      "name": "November Uprising",
+      "lane": "conflicts",
+      "detailLevel": 4
+    },
+    {
+      "slug": "franz-liszt",
+      "reason": "Liszt and Chopin shared the stage in Paris, including in a concerto by Bach that they played with Ferdinand Hiller on three pianos.",
+      "name": "Franz Liszt",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "johann-sebastian-bach",
+      "reason": "Bach’s Well-Tempered Clavier gave Chopin a model for writing a prelude in every major and minor key.",
+      "name": "Johann Sebastian Bach",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "robert-schumann",
+      "reason": "Schumann championed Chopin early in his career with an enthusiastic review of his variations on a duet from Mozart’s Don Giovanni.",
+      "name": "Robert Schumann",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "eugene-delacroix",
+      "reason": "The painter was Chopin’s friend, painted him with George Sand, and served as a pallbearer at his funeral.",
+      "name": "Eugène Delacroix",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "adam-mickiewicz",
+      "reason": "Chopin knew the Polish poet in exile in Paris and set some of his verses to music.",
+      "name": "Adam Mickiewicz",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

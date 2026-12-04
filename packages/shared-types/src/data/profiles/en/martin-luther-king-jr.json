@@ -1,0 +1,97 @@
+{
+  "overview": "Martin Luther King Jr. was a Baptist minister from Atlanta who became a national civil rights leader during the Montgomery bus boycott. Drawing on his Christian faith and Mahatma Gandhi’s example, he helped turn boycotts, sit-ins, and marches into a sustained challenge to racial segregation and the exclusion of Black voters. His “I Have a Dream” speech made him the movement’s best-known voice, and campaigns he helped lead built support for the Civil Rights Act of 1964 and the Voting Rights Act of 1965. A recipient of the Nobel Peace Prize, King also spoke out against the Vietnam War and organized against poverty before he was assassinated in Memphis while supporting striking sanitation workers.",
+  "keyMoments": [
+    {
+      "date": "1955–1956",
+      "title": "A city stays off the buses",
+      "text": "When police arrested **Rosa Parks** for refusing to give up her seat to a white passenger, local organizers called for a one-day boycott. Black leaders chose King, a young pastor, to head the association that kept the protest going, and volunteers built a network of about 300 cars to give riders a way to get to work. After **federal courts struck down bus segregation**, King took one of the first integrated rides with fellow organizers.",
+      "sourceUrl": "https://kinginstitute.stanford.edu/montgomery-bus-boycott"
+    },
+    {
+      "date": "April 1963",
+      "title": "An answer from jail",
+      "text": "King and local organizers challenged segregation in Birmingham, Alabama, through sit-ins and marches. He was arrested on Good Friday for **defying a court order** against the protests, and eight local clergymen publicly criticized the demonstrations. King argued that Black Americans had already waited long enough for equal rights, beginning his **Letter from Birmingham Jail** in the margins of the very newspaper that had printed the clergymen’s statement.",
+      "sourceUrl": "https://kinginstitute.stanford.edu/birmingham-campaign"
+    },
+    {
+      "date": "August 28, 1963",
+      "title": "A dream takes the national stage",
+      "text": "Around a quarter of a million people gathered at the Lincoln Memorial for the **March on Washington for Jobs and Freedom**, which called for civil rights legislation and an end to discrimination in hiring. King began with prepared remarks about America’s unfulfilled promises. He then set the manuscript aside and spoke of a future in which his children would be judged by their character, giving **“I Have a Dream”** its defining passage.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr."
+    },
+    {
+      "date": "March 1965",
+      "title": "Selma reaches Montgomery",
+      "text": "Local activists in Selma, Alabama, had long worked to register Black voters, and national civil rights groups joined their campaign. State troopers attacked the first march on **Bloody Sunday**, and King turned a second march back after prayers at the bridge. With federal protection, thousands reached the state capitol on the third attempt, adding to the pressure for the **Voting Rights Act**, which President Lyndon B. Johnson signed that August.",
+      "sourceUrl": "https://kinginstitute.stanford.edu/selma-montgomery-march"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "King’s original birth certificate gave his name as **Michael King**. His father settled on the name Martin Luther King around the time of a 1934 trip to Berlin, a change that may have been inspired in part by the Protestant reformer. The younger King had long used his new name and was already a nationally known minister when his birth certificate was amended in 1957.",
+      "isLegend": false,
+      "sourceUrl": "https://kinginstitute.stanford.edu/introduction-volume-i-called-serve"
+    },
+    {
+      "text": "In 1959, King traveled to India to meet **Gandhi’s relatives and fellow activists** and learn about their experience with nonviolence. He found that Indian newspapers had followed the Montgomery boycott closely and that strangers sometimes recognized him on morning walks. King recalled that audiences were so keen to hear African American spirituals that **Coretta Scott King** ended up singing as often as he lectured.",
+      "isLegend": false,
+      "sourceUrl": "https://kinginstitute.stanford.edu/king-papers/documents/my-trip-land-gandhi"
+    },
+    {
+      "text": "Coretta Scott King woke her husband in an Atlanta hospital room to tell him he had won the **1964 Nobel Peace Prize**. In Oslo, he accepted it on behalf of the thousands of people working for civil rights. He shared the roughly $54,000 prize across the movement, with a larger share going to the Gandhi Society for Human Rights than to the Southern Christian Leadership Conference he led.",
+      "isLegend": false,
+      "sourceUrl": "https://kinginstitute.stanford.edu/nobel-peace-prize"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "rosa-parks",
+      "reason": "Parks’s arrest for refusing to give up her bus seat triggered the Montgomery boycott, which brought King to national attention.",
+      "name": "Rosa Parks",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "mahatma-gandhi",
+      "reason": "Gandhi’s use of nonviolent resistance in India helped shape King’s approach to fighting segregation in the United States.",
+      "name": "Mahatma Gandhi",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "i-have-a-dream",
+      "reason": "King delivered this speech from the steps of the Lincoln Memorial during the 1963 March on Washington for Jobs and Freedom.",
+      "name": "I Have a Dream",
+      "lane": "milestones",
+      "detailLevel": 3
+    },
+    {
+      "slug": "lyndon-b-johnson",
+      "reason": "Johnson signed the Voting Rights Act of 1965 with King and other civil rights leaders present after the campaign in Selma.",
+      "name": "Lyndon B. Johnson",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "vietnam-war",
+      "reason": "In his 1967 “Beyond Vietnam” speech, King argued that the war drained resources from efforts to fight poverty at home.",
+      "name": "Vietnam War",
+      "lane": "conflicts",
+      "detailLevel": 1
+    },
+    {
+      "slug": "thich-nhat-hanh",
+      "reason": "King nominated the Vietnamese Buddhist monk for the 1967 Nobel Peace Prize after meeting him through their opposition to the war.",
+      "name": "Thích Nhất Hạnh",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "martin-luther",
+      "reason": "The German Protestant reformer may have inspired King’s father to adopt the name Martin Luther, which he passed on to his son.",
+      "name": "Martin Luther",
+      "lane": "people",
+      "detailLevel": 1
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "overview": "Karl Marx was a German philosopher, journalist, and revolutionary socialist who spent his later life in London. In The Communist Manifesto, written with Friedrich Engels, he argued that conflict between social classes drives historical change and called on workers to organise across borders. In Capital, he examined how a system in which owners control factories and workers sell their labour generates profit and concentrates wealth. His ideas became a lasting influence on social science and socialist movements, and later, competing interpretations of Marxism guided revolutions that founded communist states.",
+  "keyMoments": [
+    {
+      "date": "August 1844",
+      "title": "A partnership takes shape",
+      "text": "On his way back from England, **Friedrich Engels** stopped in Paris and sought out Marx, whom he had met briefly in Cologne. Engels brought firsthand knowledge of the mill districts of Manchester and their workers, while Marx was deep in his own study of political economy. Before Engels left the city, they began what became **The Holy Family**, a critique of fellow German philosophers. The visit turned a cool acquaintance into a collaboration that lasted the rest of Marx’s life.",
+      "sourceUrl": "https://libcom.org/book/export/html/59749"
+    },
+    {
+      "date": "February 1848",
+      "title": "A programme for workers",
+      "text": "The **Communist League** asked Marx and Engels to set out what it stood for. The two answered with **The Communist Manifesto**, a pamphlet that traced historical change through struggles between classes and argued that wage workers in industrial societies could act together to take political power. Published in German in London, it ended by asking workers to see their cause as one that crossed national borders.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Marx"
+    },
+    {
+      "date": "1849",
+      "title": "Exile becomes permanent",
+      "text": "As the **European Revolutions of 1848** faltered, Prussian authorities shut down the radical Cologne daily that Marx edited and ordered him out of the country. Its last issue appeared in red ink. He went first to Paris, where he again faced expulsion, then found **refuge in London**. The city he reached after losing his newspaper became his base for the rest of his life.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Marx"
+    },
+    {
+      "date": "1867",
+      "title": "Where profit comes from",
+      "text": "Years of research, much of it in the British Museum’s reading room, went into the first volume of **Capital**. Marx argued that workers can create more value in a working day than they receive in wages, and that this **surplus value** is the source of capitalist profit. The volume was the only one he published himself. Engels assembled the next two from manuscripts Marx left behind.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Marx"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Marx’s daughter Eleanor remembered **Shakespeare** as a fixture of family life, with the plays constantly read or recited. Marx read widely to his children, from Homer to Don Quixote, and took the books his youngest daughter chose seriously enough to read and discuss them alongside her. By the age of six, she recalled, she already knew **whole scenes by heart**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.marxists.org/archive/marx/bio/marx/eleanor-literature.htm"
+    },
+    {
+      "text": "When **Abraham Lincoln won re-election** in 1864, Marx drafted a message of congratulations on behalf of the International Workingmen’s Association. He told Lincoln that workers across the Atlantic saw the struggle against slavery as bound up with their own prospects. In January 1865 the American minister in London, Charles Francis Adams, wrote back to say Lincoln had received the address and that European workers’ support encouraged the United States to persevere.",
+      "isLegend": false,
+      "sourceUrl": "https://www.marxists.org/archive/marx/iwma/documents/1864/lincoln-letter.htm"
+    },
+    {
+      "text": "The oversized **bronze bust** at Marx’s grave in London’s Highgate Cemetery was unveiled in 1956, on the seventy-third anniversary of his death. A call for workers of all nations to unite runs across its pedestal in gold lettering. Just below it sits the **original family grave tablet**, with Marx’s name among those of the people buried with him.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/books/2016/mar/15/karl-marx-monument-highgate-cemetery-archive-1956"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "friedrich-engels",
+      "reason": "Engels was Marx’s closest collaborator, helped support his family in London, and edited the second and third volumes of Capital after Marx’s death.",
+      "name": "Friedrich Engels",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "the-communist-manifesto",
+      "reason": "Marx and Engels wrote the pamphlet for the Communist League, giving their account of class struggle a short, public form.",
+      "name": "The Communist Manifesto",
+      "lane": "milestones",
+      "detailLevel": 2
+    },
+    {
+      "slug": "european-revolutions-of-1848",
+      "reason": "The upheavals brought Marx back to Cologne to edit a radical daily, and their defeat sent him into exile in London.",
+      "name": "European Revolutions of 1848",
+      "lane": "conflicts",
+      "detailLevel": 4
+    },
+    {
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "reason": "Marx drew on Hegel’s way of examining contradictions and adapted it to the study of material conditions and class conflict.",
+      "name": "Georg Wilhelm Friedrich Hegel",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "mikhail-bakunin",
+      "reason": "Bakunin led an anarchist current that clashed with Marx over political action and the authority of the First International’s General Council.",
+      "name": "Mikhail Bakunin",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "paris-commune",
+      "reason": "After government forces crushed the Commune, Marx defended the Paris experiment in his pamphlet The Civil War in France.",
+      "name": "Paris Commune",
+      "lane": "conflicts",
+      "detailLevel": 3
+    },
+    {
+      "slug": "pierre-joseph-proudhon",
+      "reason": "Marx answered Proudhon’s The Philosophy of Poverty with a critique of his economics under the reversed title The Poverty of Philosophy.",
+      "name": "Pierre-Joseph Proudhon",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "william-shakespeare",
+      "reason": "Shakespeare’s plays were family reading in the Marx household, where Marx’s daughter Eleanor learned whole scenes by heart.",
+      "name": "William Shakespeare",
+      "lane": "people",
+      "detailLevel": 1
+    }
+  ]
+}

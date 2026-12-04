@@ -1,0 +1,83 @@
+{
+  "overview": "William Shakespeare grew up in Stratford-upon-Avon and made his career in London as a playwright, actor, and part owner of a theatre company. Writing under Elizabeth I and James I, he moved between comedies such as A Midsummer Night’s Dream, histories such as Richard III, and tragedies such as Hamlet and Macbeth. His sonnets turn to love, desire, and the fear of growing old. His plays gave the stage characters whose private doubts could be as gripping as their public actions, and generations of writers and directors have found new ways to tell their stories.",
+  "keyMoments": [
+    {
+      "date": "1592",
+      "title": "A rival takes notice",
+      "text": "A pamphlet attributed to the playwright Robert Greene mocked a rival as an **‘upstart crow’**. It twisted a line from **Henry VI, Part 3**, turning a reference to a woman into a jab at a player. A pun on Shakespeare’s name helped make the target recognizable. The earliest surviving reference to his theatre work was an attempt to put him in his place.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_Shakespeare"
+    },
+    {
+      "date": "1599",
+      "title": "A stage across the Thames",
+      "text": "After a dispute with their landlord, members of the **Lord Chamberlain’s Men** helped build a new playhouse in Southwark. Shakespeare held a share in the venture, and Julius Caesar was among the first plays staged there. The builders made **the Globe** from timbers salvaged from the troupe’s old playhouse in Shoreditch.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_Shakespeare"
+    },
+    {
+      "date": "1603",
+      "title": "A royal patron",
+      "text": "When **James I** succeeded Elizabeth I, he took Shakespeare’s troupe under his patronage. As **the King’s Men**, they became regular performers at court as well as players for paying audiences. When James made his formal entry into London the following year, the playwright was allotted four and a half yards of red cloth to wear in the procession.",
+      "sourceUrl": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/early-modern/william-shakespeare-life/"
+    },
+    {
+      "date": "1623",
+      "title": "The plays survive in print",
+      "text": "Seven years after Shakespeare’s death, his fellow actors John Heminge and Henry Condell brought together 36 of his plays in a single large volume. The book, now known as the **First Folio**, arranged them as comedies, histories, and tragedies. **Eighteen had never appeared in print** and might otherwise have been lost, including Macbeth and The Tempest.",
+      "sourceUrl": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Shakespeare’s will left the bulk of his estate to his elder daughter, Susanna Hall, while the sole mention of his wife Anne Hathaway left her his **second-best bed**. Readers have long tried to hear a snub or a private gesture in those few words. The bequest tells us exactly which piece of furniture he singled out, but the will, drawn up to pass on property, gives no reason for the choice.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/early-modern/william-shakespeare-life/"
+    },
+    {
+      "text": "A scene in the manuscript of **The Booke of Sir Thomas Moore** has More pleading with a London crowd to imagine what it would be like to be driven from home. The handwriting is known to scholars as **Hand D** and is probably Shakespeare’s. If the attribution is right, these pages preserve revisions in the playwright’s own hand.",
+      "isLegend": false,
+      "sourceUrl": "https://www.bl.uk/stories/blogs/posts/shakespeares-only-surviving-playscript"
+    },
+    {
+      "text": "The 1609 edition of Shakespeare’s 154 sonnets opens with a dedication to **Mr. W.H.**, credited as the poems’ “only begetter.” No one knows for sure who those initials stand for, or even whether Shakespeare approved the publication. The dedication ends with the initials of the publisher, Thomas Thorpe, leaving readers with a second puzzle about who is addressing whom before the poems have even begun.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_Shakespeare"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "james-vi-and-i",
+      "reason": "James granted Shakespeare’s playing company royal patronage in 1603, making it the King’s Men.",
+      "name": "James VI and I",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "anne-hathaway",
+      "reason": "Shakespeare married Anne Hathaway at 18, and they had three children, Susanna and the twins Hamnet and Judith.",
+      "name": "Anne Hathaway",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "plutarch",
+      "reason": "Shakespeare drew on Thomas North’s English translation of Plutarch’s Parallel Lives for Julius Caesar and other Roman plays.",
+      "name": "Plutarch",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "richard-iii-of-england",
+      "reason": "Shakespeare made Richard III’s rise and fall the subject of one of his earliest history plays.",
+      "name": "Richard III of England",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "ovid",
+      "reason": "Ovid’s Metamorphoses helped shape Shakespeare’s narrative poems Venus and Adonis and The Rape of Lucrece.",
+      "name": "Ovid",
+      "lane": "people",
+      "detailLevel": 3
+    }
+  ]
+}
