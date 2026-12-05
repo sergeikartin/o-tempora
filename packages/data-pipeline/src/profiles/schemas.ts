@@ -62,6 +62,7 @@ export const ProfileDraftSchema = ProfileContentSchema.extend({
   subjectDates: z.string().trim().min(1),
   sourceHash: z.string().trim().min(1).optional(),
   writerModel: z.string().trim().min(1).optional(),
+  writerThinkingLevel: z.string().trim().min(1).optional(),
 });
 export type ProfileDraft = z.infer<typeof ProfileDraftSchema>;
 
@@ -115,6 +116,7 @@ export const CheckVerdictSchema = z
     locale: ProfileLocaleSchema,
     verdict: z.enum(['pass', 'revise', 'escalate']),
     checkerModel: z.string().trim().min(1).optional(),
+    checkerThinkingLevel: z.string().trim().min(1).optional(),
     checks: z.array(CheckItemSchema).min(1),
     blockers: z.array(CheckBlockerSchema),
     suggestions: z.array(z.string().trim().min(1)).default([]),
@@ -152,7 +154,9 @@ export const ProfileMetaSchema = z.strictObject({
   approvedAt: z.string().trim().min(1),
   sourceHash: z.string().trim().min(1).optional(),
   writerModel: z.string().trim().min(1).optional(),
+  writerThinkingLevel: z.string().trim().min(1).optional(),
   checkerModel: z.string().trim().min(1).optional(),
+  checkerThinkingLevel: z.string().trim().min(1).optional(),
   harness: ProfileHarnessSchema.optional(),
   promptVersion: z.number().int().positive().optional(),
   promptHash: z.string().trim().min(1).optional(),

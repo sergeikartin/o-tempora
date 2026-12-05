@@ -73,7 +73,10 @@ async function readCheckState(
   );
   if (recheckRaw !== undefined) {
     const parsed = validateCheck(recheckRaw, { qid, locale });
-    if (parsed.ok && parsed.data && parsed.data.verdict !== 'pass') {
+    if (parsed.ok && parsed.data) {
+      if (parsed.data.verdict === 'pass') {
+        return { hasDraft: draft !== undefined };
+      }
       const summary =
         parsed.data.blockers[0]?.issue ??
         `recheck verdict: ${parsed.data.verdict}`;
@@ -85,9 +88,10 @@ async function readCheckState(
   );
   if (checkRaw !== undefined) {
     const parsed = validateCheck(checkRaw, { qid, locale });
-    if (parsed.ok && parsed.data && parsed.data.verdict === 'escalate') {
+    if (parsed.ok && parsed.data && parsed.data.verdict !== 'pass') {
       const summary =
-        parsed.data.blockers[0]?.issue ?? 'checker requested human escalation';
+        parsed.data.blockers[0]?.issue ??
+        `check verdict: ${parsed.data.verdict}`;
       return { hasDraft: draft !== undefined, needsReviewReason: summary };
     }
   }
@@ -413,7 +417,9 @@ export interface PromoteOptions {
   force?: boolean;
   humanApproved?: boolean;
   writerModel?: string;
+  writerThinkingLevel?: string;
   checkerModel?: string;
+  checkerThinkingLevel?: string;
   harness?: ProfileHarness;
   rawProfilesDir?: string;
   workDir?: string;
@@ -428,7 +434,9 @@ export async function promoteProfile({
   force = false,
   humanApproved = false,
   writerModel,
+  writerThinkingLevel,
   checkerModel: checkerModelOverride,
+  checkerThinkingLevel: checkerThinkingLevelOverride,
   harness,
   rawProfilesDir = RAW_PROFILES_DIR,
   workDir = WORK_DIR,
@@ -489,6 +497,7 @@ export async function promoteProfile({
     undefined;
 
   let verdictCheckerModel: string | undefined;
+  let verdictCheckerThinkingLevel: string | undefined;
   let verdictFileName = `${locale}.check.json`;
   if (!humanApproved) {
     const recheckFileName = `${locale}.recheck.json`;
@@ -546,6 +555,7 @@ export async function promoteProfile({
       );
     }
     verdictCheckerModel = verdict.checkerModel;
+    verdictCheckerThinkingLevel = verdict.checkerThinkingLevel;
   }
 
   const draft = draftValidation.data;
@@ -555,11 +565,26 @@ export async function promoteProfile({
       `Missing writerModel for ${qid} (${locale}): pass --writer-model=<model> (or set writerModel in ${locale}.draft.json)`,
     );
   }
+  const resolvedWriterThinkingLevel =
+    writerThinkingLevel?.trim() || draft.writerThinkingLevel;
+  if (!resolvedWriterThinkingLevel) {
+    throw new Error(
+      `Missing writerThinkingLevel for ${qid} (${locale}): pass --writer-thinking-level=<level> (or set writerThinkingLevel in ${locale}.draft.json)`,
+    );
+  }
   const resolvedCheckerModel =
     checkerModelOverride?.trim() || verdictCheckerModel;
   if (!humanApproved && !resolvedCheckerModel) {
     throw new Error(
       `Missing checkerModel for ${qid} (${locale}): pass --checker-model=<model> (or set checkerModel in ${verdictFileName})`,
+    );
+  }
+  const resolvedCheckerThinkingLevel = humanApproved
+    ? undefined
+    : checkerThinkingLevelOverride?.trim() || verdictCheckerThinkingLevel;
+  if (!humanApproved && !resolvedCheckerThinkingLevel) {
+    throw new Error(
+      `Missing checkerThinkingLevel for ${qid} (${locale}): pass --checker-thinking-level=<level> (or set checkerThinkingLevel in ${verdictFileName})`,
     );
   }
 
@@ -578,7 +603,13 @@ export async function promoteProfile({
         ? { sourceHash: draft.sourceHash }
         : {}),
       writerModel: resolvedWriterModel,
+      ...(resolvedWriterThinkingLevel
+        ? { writerThinkingLevel: resolvedWriterThinkingLevel }
+        : {}),
       ...(resolvedCheckerModel ? { checkerModel: resolvedCheckerModel } : {}),
+      ...(resolvedCheckerThinkingLevel
+        ? { checkerThinkingLevel: resolvedCheckerThinkingLevel }
+        : {}),
       ...(harness ? { harness } : {}),
       promptVersion: CURRENT_PROMPT_VERSION,
       promptHash,

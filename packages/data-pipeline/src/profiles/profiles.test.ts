@@ -81,6 +81,7 @@ function sampleEnDraft(overrides: Partial<ProfileDraft> = {}): ProfileDraft {
     qid: 'Q937',
     subjectDates: '1879–1955',
     writerModel: 'test-writer',
+    writerThinkingLevel: 'high',
     overview: 'Albert Einstein reshaped **modern physics**.',
     keyMoments: [
       {
@@ -136,6 +137,7 @@ function sampleCheck(overrides: Partial<CheckVerdict> = {}): CheckVerdict {
     locale: 'en',
     verdict: 'pass',
     checkerModel: 'test-checker',
+    checkerThinkingLevel: 'high',
     checks: [{ path: 'overview', status: 'pass', note: 'Verified.' }],
     blockers: [],
     suggestions: [],
@@ -521,6 +523,41 @@ test('applyProfilePatch enforces blocker paths and preserves untouched passages 
   assert.deepEqual(merged.interestingFacts, []);
 });
 
+test('status tracks revision verdicts and gives rechecks precedence', async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), 'profiles-status-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const workDir = path.join(root, '.work');
+  const options = {
+    locale: 'en' as const,
+    qids: ['Q937'],
+    subjects: SUBJECTS,
+    rawProfilesDir: path.join(root, 'raw'),
+    workDir,
+  };
+  await writeJsonFile(
+    workFile('Q937', 'en.draft.json', workDir),
+    sampleEnDraft(),
+  );
+  await writeJsonFile(
+    workFile('Q937', 'en.check.json', workDir),
+    sampleCheck({
+      verdict: 'revise',
+      blockers: [
+        { path: 'overview', issue: 'Incorrect claim', fix: 'Correct it' },
+      ],
+    }),
+  );
+  assert.equal(
+    (await getProfileStatus(options)).items[0]?.stage,
+    'needs-review',
+  );
+  await writeJsonFile(
+    workFile('Q937', 'en.recheck.json', workDir),
+    sampleCheck(),
+  );
+  assert.equal((await getProfileStatus(options)).items[0]?.stage, 'missing');
+});
+
 test('prepare, promote, and status work end-to-end across EN and RU', async (t) => {
   const root = await mkdtemp(path.join(tmpdir(), 'profiles-flow-'));
   t.after(() => rm(root, { recursive: true, force: true }));
@@ -711,12 +748,14 @@ test('promoteProfile requires model provenance and records revised/human approva
 
   const draftWithoutModel = sampleEnDraft();
   delete draftWithoutModel.writerModel;
+  delete draftWithoutModel.writerThinkingLevel;
   await writeJsonFile(
     workFile('Q937', 'en.draft.json', workDir),
     draftWithoutModel,
   );
   const checkWithoutModel = sampleCheck();
   delete checkWithoutModel.checkerModel;
+  delete checkWithoutModel.checkerThinkingLevel;
   await writeJsonFile(
     workFile('Q937', 'en.check.json', workDir),
     checkWithoutModel,
@@ -744,7 +783,36 @@ test('promoteProfile requires model provenance and records revised/human approva
       workDir,
       sourcesDir,
     }),
+    /Missing writerThinkingLevel/,
+  );
+
+  await assert.rejects(
+    promoteProfile({
+      qid: 'Q937',
+      locale: 'en',
+      subjects: SUBJECTS,
+      writerModel: 'gpt-6.2-astra',
+      writerThinkingLevel: 'high',
+      rawProfilesDir,
+      workDir,
+      sourcesDir,
+    }),
     /Missing checkerModel/,
+  );
+
+  await assert.rejects(
+    promoteProfile({
+      qid: 'Q937',
+      locale: 'en',
+      subjects: SUBJECTS,
+      writerModel: 'gpt-6.2-astra',
+      writerThinkingLevel: 'high',
+      checkerModel: 'claude-opus-4-6',
+      rawProfilesDir,
+      workDir,
+      sourcesDir,
+    }),
+    /Missing checkerThinkingLevel/,
   );
 
   // Patch present + recheck pass records revised: true
@@ -753,7 +821,10 @@ test('promoteProfile requires model provenance and records revised/human approva
   });
   await writeJsonFile(
     workFile('Q937', 'en.recheck.json', workDir),
-    sampleCheck({ checkerModel: 'recheck-self-report' }),
+    sampleCheck({
+      checkerModel: 'recheck-self-report',
+      checkerThinkingLevel: 'low',
+    }),
   );
 
   const promotedRevised = await promoteProfile({
@@ -761,7 +832,9 @@ test('promoteProfile requires model provenance and records revised/human approva
     locale: 'en',
     subjects: SUBJECTS,
     writerModel: 'gpt-6.2-astra',
+    writerThinkingLevel: 'high',
     checkerModel: 'claude-opus-4-6',
+    checkerThinkingLevel: 'medium',
     harness: 'claude',
     rawProfilesDir,
     workDir,
@@ -771,10 +844,32 @@ test('promoteProfile requires model provenance and records revised/human approva
     JSON.parse(await readFile(promotedRevised.filePath, 'utf8')),
   );
   assert.equal(storedRevised.meta.writerModel, 'gpt-6.2-astra');
+  assert.equal(storedRevised.meta.writerThinkingLevel, 'high');
   assert.equal(storedRevised.meta.checkerModel, 'claude-opus-4-6');
+  assert.equal(storedRevised.meta.checkerThinkingLevel, 'medium');
   assert.equal(storedRevised.meta.harness, 'claude');
   assert.equal(storedRevised.meta.approval, 'checker');
   assert.equal(storedRevised.meta.revised, true);
+
+  // Draft/verdict thinking levels are preserved when CLI overrides are omitted
+  await writeJsonFile(
+    workFile('Q937', 'en.draft.json', workDir),
+    sampleEnDraft({ writerThinkingLevel: 'xhigh' }),
+  );
+  const promotedFromFiles = await promoteProfile({
+    qid: 'Q937',
+    locale: 'en',
+    subjects: SUBJECTS,
+    force: true,
+    rawProfilesDir,
+    workDir,
+    sourcesDir,
+  });
+  const storedFromFiles = StoredProfileSchema.parse(
+    JSON.parse(await readFile(promotedFromFiles.filePath, 'utf8')),
+  );
+  assert.equal(storedFromFiles.meta.writerThinkingLevel, 'xhigh');
+  assert.equal(storedFromFiles.meta.checkerThinkingLevel, 'low');
 
   // Human-approved promote allows omitting checkerModel and records approval: "human"
   const promotedHuman = await promoteProfile({
@@ -793,6 +888,7 @@ test('promoteProfile requires model provenance and records revised/human approva
   );
   assert.equal(storedHuman.meta.approval, 'human');
   assert.equal(storedHuman.meta.checkerModel, undefined);
+  assert.equal(storedHuman.meta.checkerThinkingLevel, undefined);
   assert.equal(storedHuman.meta.revised, true);
 });
 
@@ -884,6 +980,7 @@ test('promoteProfile allows Russian direct polish pass without recheck while enf
     subjectDates: '1879–1955',
     sourceHash,
     writerModel: 'test-translator',
+    writerThinkingLevel: 'medium',
     overview: 'Альберт Эйнштейн изменил **современную физику**.',
     keyMoments: [
       {

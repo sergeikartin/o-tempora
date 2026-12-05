@@ -100,7 +100,7 @@ Commands:
   find-entity <query...> [--limit=N]
   validate <qid> [--locale=en|ru] [--kind=draft|patch|check|recheck] [--file=<path>]
   apply-patch <qid> [--locale=en|ru] [--polish]
-  promote <qid> [--locale=en|ru] [--writer-model=<id>] [--checker-model=<id>] [--harness=codex|claude|agy] [--force] [--human-approved]`;
+  promote <qid> [--locale=en|ru] [--writer-model=<id>] [--writer-thinking-level=<level>] [--checker-model=<id>] [--checker-thinking-level=<level>] [--harness=codex|claude|agy] [--force] [--human-approved]`;
 
 async function main(argv: string[]): Promise<void> {
   const [command, ...rest] = argv;
@@ -419,7 +419,9 @@ async function main(argv: string[]): Promise<void> {
         force: flags.force === true,
         humanApproved: flags['human-approved'] === true,
         writerModel: flagString(flags, 'writer-model'),
+        writerThinkingLevel: flagString(flags, 'writer-thinking-level'),
         checkerModel: flagString(flags, 'checker-model'),
+        checkerThinkingLevel: flagString(flags, 'checker-thinking-level'),
         harness,
       });
       console.log(JSON.stringify(result, null, 2));
