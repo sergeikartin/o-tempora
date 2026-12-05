@@ -427,6 +427,30 @@ export interface PromoteOptions {
   promptsDir?: string;
 }
 
+const GENERIC_MODEL_ALIASES = new Set([
+  'inherit',
+  'flash_lite',
+  'flash',
+  'pro',
+  'opus',
+  'sonnet',
+  'haiku',
+  'gemini',
+  'claude',
+  'gpt',
+]);
+
+function assertExactModelId(
+  model: string,
+  field: 'writerModel' | 'checkerModel',
+): void {
+  if (GENERIC_MODEL_ALIASES.has(model.trim().toLowerCase())) {
+    throw new Error(
+      `Invalid ${field} "${model}": pass an exact model ID (not a tier alias like "pro" or "opus").`,
+    );
+  }
+}
+
 export async function promoteProfile({
   qid,
   locale,
@@ -565,6 +589,7 @@ export async function promoteProfile({
       `Missing writerModel for ${qid} (${locale}): pass --writer-model=<model> (or set writerModel in ${locale}.draft.json)`,
     );
   }
+  assertExactModelId(resolvedWriterModel, 'writerModel');
   const resolvedWriterThinkingLevel =
     writerThinkingLevel?.trim() || draft.writerThinkingLevel;
   if (!resolvedWriterThinkingLevel) {
@@ -578,6 +603,9 @@ export async function promoteProfile({
     throw new Error(
       `Missing checkerModel for ${qid} (${locale}): pass --checker-model=<model> (or set checkerModel in ${verdictFileName})`,
     );
+  }
+  if (resolvedCheckerModel) {
+    assertExactModelId(resolvedCheckerModel, 'checkerModel');
   }
   const resolvedCheckerThinkingLevel = humanApproved
     ? undefined

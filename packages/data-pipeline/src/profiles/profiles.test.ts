@@ -815,6 +815,22 @@ test('promoteProfile requires model provenance and records revised/human approva
     /Missing checkerThinkingLevel/,
   );
 
+  await assert.rejects(
+    promoteProfile({
+      qid: 'Q937',
+      locale: 'en',
+      subjects: SUBJECTS,
+      writerModel: 'gpt-6.2-astra',
+      writerThinkingLevel: 'high',
+      checkerModel: 'pro',
+      checkerThinkingLevel: 'medium',
+      rawProfilesDir,
+      workDir,
+      sourcesDir,
+    }),
+    /Invalid checkerModel "pro"/,
+  );
+
   // Patch present + recheck pass records revised: true
   await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
     overview: 'Updated **overview**.',
