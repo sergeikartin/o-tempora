@@ -1,0 +1,76 @@
+{
+  "overview": "Thomas Edison was an American inventor and businessman who went from working the telegraph to running research laboratories in New Jersey. He invented the phonograph, and he and his teams developed a practical incandescent light bulb along with a system to deliver electricity to customers. His laboratory also produced the Kinetograph camera and the Kinetoscope viewer, which helped turn moving pictures into a commercial attraction. By bringing researchers, machinists, and businesses together, Edison made organized invention an industry in its own right.",
+  "keyMoments": [
+    {
+      "date": "1876",
+      "title": "A workshop built for invention",
+      "text": "A telegraph that could carry **four messages on one wire** helped pay for a new laboratory in Menlo Park, New Jersey. Edison put experimenters and machinists to work there, so they could build and test designs in the same place. That arrangement made **industrial research** an ongoing business, with a workshop and a staff ready for the next idea.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Edison"
+    },
+    {
+      "date": "1877",
+      "title": "A machine gives sound back",
+      "text": "Edison's work on recording telegraph messages led to a device that could capture and replay the human voice. The first **phonograph** recorded on a thin sheet of **tinfoil wrapped around a cylinder**, and the recordings wore out quickly. Yet demonstrations of a voice coming back from the machine made him famous well before he had a version ready for everyday use.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Edison"
+    },
+    {
+      "date": "1882",
+      "title": "Electric light by subscription",
+      "text": "On September 4, Edison’s company began supplying customers in lower Manhattan with **direct current** from a steam-powered generating station on Pearl Street. The opening showed how lamps, generators, and wires could work together as **a commercial utility**. Even the meter took some ingenuity: it collected zinc on a plate that could be weighed to calculate the customer's bill.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Edison"
+    },
+    {
+      "date": "1894",
+      "title": "Moving pictures go on sale",
+      "text": "From his laboratory in West Orange, Edison brought a new kind of entertainment to market. William Kennedy Laurie Dickson and his colleagues used the **Kinetograph** camera to produce short films for the **Kinetoscope**, a cabinet that showed them through a peephole. At the Holland brothers’ New York parlor, a quarter bought a look at five films, each through a separate machine.",
+      "sourceUrl": "https://www.loc.gov/static/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/early-motion-picture-productions.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1890, children could get a doll that recited nursery rhymes from a **tiny phonograph** hidden inside its body. Making all those toys speak required people to perform the same rhymes over and over, recording separate cylinders. Some of those voices survive today, even though the doll itself was on the market only briefly.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nps.gov/edis/learn/photosmultimedia/a-cultural-history-of-the-edison-talking-doll-record.htm"
+    },
+    {
+      "text": "The last major research project of Edison's life began with a problem for the car industry: the United States depended on imported rubber for tires. At the request of Henry Ford and Harvey Firestone, Edison tested thousands of plants for a domestic supply. The best prospect he found was **goldenrod**, a familiar roadside weed.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nps.gov/edis/learn/historyculture/edison-biography.htm"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q116434",
+      "reason": "Edison's tinfoil recorder and player made it possible to hear recorded speech again and brought him international fame."
+    },
+    {
+      "qid": "Q47616",
+      "reason": "Edison's team tested carbon filaments and developed a lamp that could work in a commercial lighting system."
+    },
+    {
+      "qid": "Q9036",
+      "reason": "Tesla briefly worked for Edison’s Machine Works before developing alternating-current technology that competed with Edison's direct-current system."
+    },
+    {
+      "qid": "Q8768",
+      "reason": "Ford was Edison's friend and helped finance his search for a plant that could supply American tire makers with rubber."
+    },
+    {
+      "qid": "Q13443401",
+      "reason": "Edison improved early telephones with a carbon transmitter that made speech easier to hear."
+    }
+  ],
+  "meta": {
+    "qid": "Q8743",
+    "locale": "en",
+    "subjectDates": "1847–1931",
+    "approvedAt": "2026-12-05T16:46:21.941Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "overview": "After World War II, the United States and the Soviet Union went from wartime allies to rivals over Europe’s political future and influence around the world. Their competition took shape in military alliances such as NATO and the Warsaw Pact, in a nuclear arms race, and in a contest to reach space. The two superpowers avoided a full-scale war with each other, but their rivalry helped turn conflicts in Korea, Vietnam, and elsewhere into international wars. Communist governments fell across Eastern Europe in 1989, and the Soviet Union broke up in 1991, leaving the United States as the sole superpower.",
+  "keyMoments": [
+    {
+      "date": "1948–1949",
+      "title": "Supplies by air",
+      "text": "West Berlin lay deep inside Soviet-occupied Germany, and in June 1948 Soviet authorities cut its **road, rail, and canal links** after the Western Allies introduced a new currency. American and British crews used the remaining air corridors to fly in food and coal. The Soviet Union ended the **Berlin blockade** in May 1949, and the Western Allies kept their foothold in a city that would remain divided for decades.",
+      "sourceUrl": "https://history.state.gov/milestones/1945-1952/berlin-airlift"
+    },
+    {
+      "date": "1950–1953",
+      "title": "Korea becomes a battleground",
+      "text": "In June 1950, North Korean troops crossed the boundary at the 38th parallel and invaded the South. A **United Nations force led by the United States** intervened on South Korea’s side, while the Soviet Union aided the North and China sent troops after UN forces advanced into North Korea. The **1953 armistice** stopped the fighting close to the old dividing line after three years of war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cold_War"
+    },
+    {
+      "date": "October 1962",
+      "title": "Nuclear brinkmanship in Cuba",
+      "text": "American reconnaissance photographed **Soviet missile sites** under construction in Cuba, and President John F. Kennedy imposed a naval blockade to stop further deliveries of offensive weapons. For days, Kennedy and Soviet leader Nikita Khrushchev sought a way out of a confrontation that could escalate into nuclear war. Moscow agreed to remove its missiles in exchange for a public US pledge against invading Cuba and a **private US commitment to remove missiles from Turkey**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cold_War"
+    },
+    {
+      "date": "November 9, 1989",
+      "title": "The wall opens",
+      "text": "After weeks of public pressure for freer travel, East German official Günter Schabowski told reporters new rules for travel abroad would take effect **immediately**. As the news spread, East Berliners gathered at border crossings whose guards had received no instructions about what to do. At **Bornholmer Strasse**, the guards eventually lifted the barrier, and thousands walked across a border that had divided their city for 28 years.",
+      "sourceUrl": "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The famous Moscow–Washington hotline began as **a link between teleprinters**, even though popular depictions give the leaders red telephones. The United States and Soviet Union set it up in 1963 after the Cuban Missile Crisis exposed how slowly their messages could travel through ordinary diplomatic channels. When a misunderstanding could push both sides closer to nuclear war, getting a written message through quickly mattered more than hearing the other leader’s voice.",
+      "isLegend": false,
+      "sourceUrl": "https://www.army.mil/article-amp/226389/maintaining_the_hotline"
+    },
+    {
+      "text": "When an American Apollo spacecraft docked with a Soviet Soyuz capsule in 1975, the crews still had one obstacle to getting together. The cabins operated at different pressures, so the astronauts used a **connecting module as an airlock** to match the pressure inside Soyuz. Then Thomas Stafford and Aleksei Leonov opened the hatch and shook hands in orbit, six years after the rivalry had put Americans on the Moon.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "world-war-ii",
+      "reason": "The Allied victory left the United States and the Soviet Union occupying different parts of Germany and disputing how Europe should be rebuilt.",
+      "name": "World War II",
+      "lane": "conflicts",
+      "detailLevel": 1
+    },
+    {
+      "slug": "nato",
+      "reason": "The United States, Canada, and Western European countries formed this mutual defense alliance in 1949.",
+      "name": "NATO",
+      "lane": "milestones",
+      "detailLevel": 1
+    },
+    {
+      "slug": "warsaw-pact",
+      "reason": "The Soviet Union and its Eastern European allies formed their own military alliance in 1955 after West Germany joined NATO.",
+      "name": "Warsaw Pact",
+      "lane": "milestones",
+      "detailLevel": 2
+    },
+    {
+      "slug": "cuban-missile-crisis",
+      "reason": "The Soviet missile deployment in Cuba brought the superpowers close to nuclear war in 1962.",
+      "name": "Cuban Missile Crisis",
+      "lane": "milestones",
+      "detailLevel": 3
+    },
+    {
+      "slug": "korean-war",
+      "reason": "North Korea’s invasion brought a US-led coalition and China into combat on opposite sides of the Korean Peninsula.",
+      "name": "Korean War",
+      "lane": "conflicts",
+      "detailLevel": 1
+    },
+    {
+      "slug": "vietnam-war",
+      "reason": "The United States backed South Vietnam, while the Soviet Union and China provided aid to North Vietnam.",
+      "name": "Vietnam War",
+      "lane": "conflicts",
+      "detailLevel": 1
+    },
+    {
+      "slug": "mikhail-gorbachev",
+      "reason": "As Soviet leader, he negotiated arms reductions with Washington and declined to use Soviet troops to keep Eastern Europe’s communist governments in power in 1989.",
+      "name": "Mikhail Gorbachev",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "dissolution-of-the-soviet-union",
+      "reason": "The breakup of the USSR into 15 independent states in 1991 ended the rivalry between the two superpowers.",
+      "name": "dissolution of the Soviet Union",
+      "lane": "milestones",
+      "detailLevel": 3
+    }
+  ]
+}

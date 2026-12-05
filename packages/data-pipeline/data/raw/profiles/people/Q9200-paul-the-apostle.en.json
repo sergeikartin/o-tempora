@@ -1,0 +1,80 @@
+{
+  "overview": "Paul was a first-century Jewish missionary from Tarsus, in what is now southern Turkey, who went from persecuting followers of Jesus to spreading their message. He founded Christian communities in Asia Minor and Greece and argued that non-Jews could join them without becoming Jews. Seven New Testament letters, including Romans, Galatians, and 1 Corinthians, are broadly accepted as his work. Written to communities wrestling with questions of faith and daily life, the letters became foundational texts of Christian theology.",
+  "keyMoments": [
+    {
+      "date": "c. AD 31–36",
+      "title": "The road to Damascus",
+      "text": "Paul says in his letters that he had **persecuted the followers of Jesus** before an experience he understood as a revelation of Christ. Acts gives the episode a setting on the way to Damascus and says that the encounter temporarily blinded him. The man who had come to seize believers, in that telling, had to be **led into the city by the hand**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+    },
+    {
+      "date": "c. AD 49",
+      "title": "Who could join?",
+      "text": "Paul and Barnabas took a dispute about **circumcision for non-Jewish converts** to the leaders of the Jerusalem church. According to Acts, the gathering decided that circumcision would not be required. The decision gave Paul's mission room to grow beyond Jewish communities, though it did not settle every question about how **Jewish and non-Jewish believers** would live and worship together.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+    },
+    {
+      "date": "c. AD 50–52",
+      "title": "A congregation in Corinth",
+      "text": "Paul made the Greek city a base for about **eighteen months** and founded a Christian community there. He stayed in touch after leaving, and his surviving letters to the Corinthians address everything from rivalries in the congregation to what people did at their communal meals. According to Acts, his base in the city began with a shared trade. He worked at **making tents** with Priscilla and Aquila, who became fellow missionaries.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+    },
+    {
+      "date": "c. AD 60–62",
+      "title": "A prisoner in Rome",
+      "text": "In Acts, Paul reaches the imperial capital in custody after **appealing his case to Caesar**. He spends two years under guard, receiving visitors and teaching from a rented home. The book ends there, with an audience still coming **to his door**, and gives no verdict in the case that brought him to Rome.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Acts introduces **Paul as Saul's other name** years after the Damascus episode, during a mission to Cyprus. A Jewish name and a Greco-Roman one could belong to the same person, and Paul uses the latter in his letters. The shift in Acts marks a change in what the narrator calls him, with no scene in which he takes a new name.",
+      "isLegend": false,
+      "sourceUrl": "https://bible.usccb.org/bible/acts/13"
+    },
+    {
+      "text": "One of Paul's shortest letters concerns a man named Onesimus. Writing from prison, Paul asks Philemon to receive him as **a beloved brother** in place of treating him simply as a slave. Then he puts his own name to a practical offer. If Onesimus owes Philemon anything, **Paul will pay it himself**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikisource.org/wiki/Bible_(King_James)/Philemon"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q302",
+      "reason": "Paul's mission began with what he described as an encounter with the risen Jesus."
+    },
+    {
+      "qid": "Q33923",
+      "reason": "Paul stayed with Peter on an early visit to Jerusalem and later recalled challenging him for withdrawing from meals with non-Jewish believers in Antioch."
+    },
+    {
+      "qid": "Q185856",
+      "reason": "Barnabas helped bring Paul to Antioch and traveled with him on the mission to Cyprus and southern Asia Minor described in Acts."
+    },
+    {
+      "qid": "Q26925",
+      "reason": "Paul named James, the brother of Jesus, as one of the Jerusalem leaders who recognized his mission to non-Jews."
+    },
+    {
+      "qid": "Q212647",
+      "reason": "Timothy traveled with Paul and is named alongside him in the opening of the letter to Philemon."
+    },
+    {
+      "qid": "Q1413",
+      "reason": "Early Christian tradition places Paul's death under Emperor Nero, though its exact date and circumstances are uncertain."
+    }
+  ],
+  "meta": {
+    "qid": "Q9200",
+    "locale": "en",
+    "subjectDates": "AD 5–66",
+    "approvedAt": "2026-12-05T16:46:24.237Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

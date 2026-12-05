@@ -170,7 +170,8 @@
       "month": 12
     },
     "slug": "covid-19-pandemic",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q326248",

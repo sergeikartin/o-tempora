@@ -1,0 +1,80 @@
+{
+  "overview": "Carl Friedrich Gauss was a German mathematician, astronomer, and physicist who spent much of his career directing the Göttingen observatory. His Disquisitiones Arithmeticae organized the study of whole numbers, and his work on curved surfaces showed which properties could be measured without looking at them from outside. He put mathematics to work predicting the orbit of Ceres, surveying Hanover, and using measurements of Earth's magnetic field to show that most of it comes from inside the planet.",
+  "keyMoments": [
+    {
+      "date": "1796",
+      "title": "A 17-sided surprise",
+      "text": "As a student at Göttingen, Gauss proved that a regular polygon with seventeen sides could be drawn exactly using only a **straightedge and compass**. The breakthrough came from treating the construction as a problem in **algebra**, a way into a question that went back to ancient Greek geometry. It helped persuade him to pursue mathematics over the study of languages.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
+    },
+    {
+      "date": "1801",
+      "title": "A book that put remainders to work",
+      "text": "In **Disquisitiones Arithmeticae**, Gauss brought scattered results about whole numbers into a single system and added proofs of his own. He introduced the **triple-bar sign ≡** for numbers that leave the same remainder when divided by a chosen number. The idea is familiar from the calendar, where the 2nd, 9th, and 16th of a month all fall on the same weekday.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
+    },
+    {
+      "date": "December 1801",
+      "title": "Finding Ceres again",
+      "text": "The astronomer Giuseppe Piazzi had tracked **Ceres** for only a few weeks before it disappeared in the Sun's glare. Gauss worked out a way to turn that short series of observations into an **orbit prediction**, giving observers a patch of sky to search. When Franz Xaver von Zach recovered Ceres near the end of the year, it was within about half a degree of Gauss's prediction.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
+    },
+    {
+      "date": "1828",
+      "title": "Curvature from the inside",
+      "text": "Work on the Hanover survey led Gauss to ask how much you can learn about a surface while staying on it. In his **Theorema Egregium**, he showed that measurements made entirely along a surface are enough to determine its **Gaussian curvature**. That is why a mapmaker can cut a globe into pieces and still cannot press any patch flat without distorting distances.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In the familiar schoolroom legend, young Gauss hands in his slate almost at once when his teacher asks the class to add all the numbers from one to a hundred. Pair the first number with the last, then the second with the next to last, and the long sum becomes **50 pairs of 101**. The earliest account leaves out the shortcut, so how Gauss actually worked it out is unknown.",
+      "isLegend": true,
+      "sourceUrl": "https://engines.egr.uh.edu/episode/2087"
+    },
+    {
+      "text": "An **electromagnetic telegraph** linked Gauss's observatory to Wilhelm Weber's physics rooms across Göttingen in 1833. After sending words and short phrases, Gauss wrote that each operator could stay indoors with the shutters closed, regardless of the weather or time of day. The operators were sheltered, but the wires were exposed, and **a thunderstorm destroyed the line** in 1845.",
+      "isLegend": false,
+      "sourceUrl": "https://webdoc.sub.gwdg.de/ebook/e/2005/gausscd/html/kapitel_telegr.htm"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q76707",
+      "reason": "Wilhelm Weber worked with Gauss to measure Earth's magnetic field and build a telegraph line across Göttingen."
+    },
+    {
+      "qid": "Q75828",
+      "reason": "Heinrich Wilhelm Olbers independently recovered Ceres in Bremen near the position Gauss had predicted."
+    },
+    {
+      "qid": "Q6694",
+      "reason": "Alexander von Humboldt shared Gauss's interest in Earth's magnetic field and promoted a network of stations to measure it."
+    },
+    {
+      "qid": "Q42299",
+      "reason": "Bernhard Riemann studied under Gauss at Göttingen and extended the study of curved surfaces to spaces of more dimensions."
+    },
+    {
+      "qid": "Q7103",
+      "reason": "Gauss recommended Sophie Germain for an honorary doctorate at Göttingen shortly before her death."
+    },
+    {
+      "qid": "Q75845",
+      "reason": "Gauss helped his fellow astronomer Friedrich Bessel obtain an honorary doctorate when Bessel's lack of a degree caused trouble at Königsberg."
+    }
+  ],
+  "meta": {
+    "qid": "Q6722",
+    "locale": "en",
+    "subjectDates": "1777–1855",
+    "approvedAt": "2026-12-05T16:46:11.571Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

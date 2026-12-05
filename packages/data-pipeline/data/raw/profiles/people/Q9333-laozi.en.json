@@ -1,0 +1,72 @@
+{
+  "overview": "Chinese tradition remembers Laozi, the “Old Master,” as an ancient sage who kept the archives of the Zhou court and wrote the Tao Te Ching. Historians cannot establish who he was, and the surviving manuscripts suggest the book took shape over generations. In short, often paradoxical verses, it asks how people can live and govern in keeping with the Tao, or Way, without trying to force events. The work became a foundation of Taoist philosophy and religion, and Taoist believers came to honor Laozi himself as divine.",
+  "keyMoments": [
+    {
+      "date": "c. 300 BC",
+      "title": "Sayings on bamboo",
+      "text": "A tomb at **Guodian**, in the ancient state of Chu, held **bamboo slips** bearing passages now found in the Tao Te Ching. The surviving strips contain only part of the familiar text, and some passages appear in a different order. The slips show that sayings attributed to Laozi circulated in written collections long before the version most readers know took shape.",
+      "sourceUrl": "https://plato.stanford.edu/entries/laozi/#TexTra"
+    },
+    {
+      "date": "Early 1st century BC",
+      "title": "A sage enters the histories",
+      "text": "In his **Records of the Grand Historian**, Sima Qian described Laozi as a **keeper of the Zhou archives** and a contemporary of Confucius. He also preserved other possible identities for Laozi, including a court astrologer placed generations after Confucius. The historian who gave later readers their best-known account of the sage could only record the stories that had come down to him.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Laozi"
+    },
+    {
+      "date": "2nd century AD",
+      "title": "A god who reveals the Way",
+      "text": "In the later Han dynasty, an organized Taoist movement called the **Way of the Celestial Masters** traced its beginnings to a new revelation from Laozi. Its followers understood him as a **manifestation of the Tao** itself and saw the ancient teacher as one form he had taken. The book attributed to him had a place in this religious tradition as a scripture that promised believers immortality and salvation.",
+      "sourceUrl": "https://plato.stanford.edu/entries/laozi/#LaoSto"
+    },
+    {
+      "date": "AD 733",
+      "title": "The classic goes on the syllabus",
+      "text": "The Tang emperor **Xuanzong** ordered officials to keep a copy of the Tao Te Ching at home. He also added it to the texts covered in **civil service examinations**, giving would-be officials a reason to study a book that urged rulers to hold back from interfering. The order came from a dynasty whose ruling family claimed Laozi as an ancestor.",
+      "sourceUrl": "https://plato.stanford.edu/entries/laozi/#LaoSto"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In a story recorded by Sima Qian, Laozi saw the Zhou dynasty declining and set out for the frontier. There the pass keeper Yin Xi asked him to write down his teachings, and the departing sage left behind **a book of about five thousand characters**. He crossed the border and disappeared from the story, leaving readers with his famously brief book and no account of where he went.",
+      "isLegend": true,
+      "sourceUrl": "https://plato.stanford.edu/entries/laozi/#LaoSto"
+    },
+    {
+      "text": "The Tao Te Ching makes **water a model of strength**. In one passage it nourishes everything and settles in low places others avoid. In another, its softness lets it prevail over what is hard. The same familiar thing illustrates two sides of the book's idea of restraint: yielding can be both generous and surprisingly effective.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/laozi/#NatNon"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q4604",
+      "reason": "Traditional accounts say Confucius sought Laozi's advice on ritual at the Zhou court."
+    },
+    {
+      "qid": "Q9372",
+      "reason": "Sima Qian preserved several competing accounts of Laozi's identity in his Records of the Grand Historian."
+    },
+    {
+      "qid": "Q47739",
+      "reason": "The Zhuangzi, the philosophical work associated with Zhuang Zhou, depicts Laozi under the name Lao Dan."
+    },
+    {
+      "qid": "Q9683",
+      "reason": "The ruling Li family of the Tang dynasty claimed Laozi as an ancestor and gave his teachings imperial backing."
+    }
+  ],
+  "meta": {
+    "qid": "Q9333",
+    "locale": "en",
+    "subjectDates": "604–600 BC",
+    "approvedAt": "2026-12-05T16:46:26.359Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

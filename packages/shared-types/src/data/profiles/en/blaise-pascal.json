@@ -1,0 +1,85 @@
+{
+  "overview": "Blaise Pascal was a seventeenth-century French mathematician, inventor, and Catholic writer. He built an early mechanical calculator, tested how air pressure changes with altitude, and helped lay the foundations of probability theory with Pierre de Fermat. In the Provincial Letters, he used satire to bring a dispute within the Catholic Church before a wider public. His unfinished Pensées includes Pascal’s wager, which asks what a person stands to gain or lose by betting on God’s existence.",
+  "keyMoments": [
+    {
+      "date": "1642",
+      "title": "A calculator for the tax office",
+      "text": "In Rouen, Pascal set out to spare his father Étienne some of the arithmetic that came with collecting taxes. He began developing the **Pascaline**, a machine that added and subtracted with numbered wheels and **carried digits automatically**. Some models had wheels with different numbers of teeth to match the units used in French accounts, where twenty sols made a livre and twelve deniers made a sol.",
+      "sourceUrl": "https://www.arts-et-metiers.net/musee/machine-arithmetique-de-pascal-6-chiffres-sans-sous-ni-deniers"
+    },
+    {
+      "date": "1648",
+      "title": "A barometer goes up a mountain",
+      "text": "To test whether **air pressure falls with altitude**, Pascal asked his brother-in-law Florin Périer to take a mercury tube up the **Puy de Dôme**. The column of mercury dropped near the summit and rose as Périer came back down. A friar watched a matching instrument below, where the mercury stayed at the same height throughout the day.",
+      "sourceUrl": "https://plato.stanford.edu/entries/pascal/"
+    },
+    {
+      "date": "1654",
+      "title": "The odds of an unfinished game",
+      "text": "If two gamblers stop playing before either has won, how should they split the pot? In letters to **Pierre de Fermat**, Pascal worked out how each player’s share should reflect their chance of winning if play continued. The exchange helped lay the foundations of **mathematical probability** by showing how to put a value on outcomes that had yet to happen.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Blaise_Pascal"
+    },
+    {
+      "date": "1656–1657",
+      "title": "A church dispute goes public",
+      "text": "When the Sorbonne moved to censure the theologian Antoine Arnauld, Pascal published a defense under a pseudonym. The **Provincial Letters** appeared one at a time, as if a correspondent in Paris were explaining the affair to someone outside the capital. Arnauld still lost his place at the Sorbonne, but the series grew into a **satire of Jesuit moral reasoning** that readers could follow without a theology degree.",
+      "sourceUrl": "https://plato.stanford.edu/entries/pascal/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "After an intense religious experience one night in November 1654, Pascal wrote a brief account for himself that opened with the word **“Fire.”** He kept the note, now known as the Memorial, **sewn into his coat**. It came to light after his death, eight years after the night he had gone to such lengths to remember.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Blaise_Pascal"
+    },
+    {
+      "text": "In the last year of his life, Pascal and several partners launched a **shared coach service** in Paris. Passengers paid five sols for a seat, and the horse-drawn coaches followed fixed routes and timetables. A traveler going from the Luxembourg to the Palais-Royal even had to change coaches along the way. The coaches kept to their schedules **even when empty**.",
+      "isLegend": false,
+      "sourceUrl": "https://blaisepascal.bibliotheques-clermontmetropole.eu/son-oeuvre/pascal-entrepreneur/les-carrosses-a-5-sols"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "pierre-de-fermat",
+      "reason": "Their 1654 correspondence about dividing the stakes of an unfinished game helped lay the foundations of probability theory.",
+      "name": "Pierre de Fermat",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "evangelista-torricelli",
+      "reason": "Torricelli’s experiments with mercury tubes gave Pascal a way to test how air pressure varies with altitude.",
+      "name": "Evangelista Torricelli",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "first-calculator",
+      "reason": "Pascal began developing the calculator known as the Pascaline to ease his father’s tax calculations.",
+      "name": "First calculator",
+      "lane": "milestones",
+      "detailLevel": 2
+    },
+    {
+      "slug": "rene-descartes",
+      "reason": "Descartes discussed the proposed mountain barometer experiment with Pascal during a visit to Paris in 1647.",
+      "name": "René Descartes",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "michel-de-montaigne",
+      "reason": "Montaigne’s skepticism gave Pascal a starting point for examining what human reason can establish.",
+      "name": "Michel de Montaigne",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "christina-of-sweden",
+      "reason": "Pascal sent the Swedish queen one of his calculating machines in 1652.",
+      "name": "Christina of Sweden",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "overview": "Charles III became king of the United Kingdom and 14 other Commonwealth realms in 2022, succeeding his mother, Elizabeth II. As Prince of Wales, he founded the Prince’s Trust to help young people and used his public role to promote causes such as organic farming and traditional architecture. His marriage to Diana, Princess of Wales, ended in divorce in 1996. He married Camilla Parker Bowles in 2005, and they were crowned together at Westminster Abbey in 2023.",
+  "keyMoments": [
+    {
+      "date": "1969",
+      "title": "Investiture at Caernarfon",
+      "text": "Eleven years after giving Charles the title of **Prince of Wales**, Elizabeth II formally invested him at Caernarfon Castle. He had spent a term in Aberystwyth studying Welsh language and history in the months before the ceremony. Thousands of guests attended as television carried the pageantry to a wider audience, while the event drew opposition from **Welsh nationalists**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles,_Prince_of_Wales"
+    },
+    {
+      "date": "1976",
+      "title": "A charity for young people",
+      "text": "When Charles left active service in the **Royal Navy**, he put his severance pay into projects for young people facing high unemployment. The **Prince’s Trust**, now called the King’s Trust, grew from those programs and came to help young people develop skills and find work. One of its early projects turned an old cricket pavilion into a space for aspiring musicians.",
+      "sourceUrl": "https://www.royal.uk/news-and-activity/2026-05-18/50-years-of-the-kings-trust"
+    },
+    {
+      "date": "1996",
+      "title": "A royal divorce",
+      "text": "Charles and **Diana, Princess of Wales**, had been formally separated for nearly four years when their marriage ended in August. By then each had gone on television to discuss the breakdown, and Charles had publicly acknowledged his affair with **Camilla Parker Bowles**. After the divorce, Charles and Diana shared custody of their sons, William and Harry.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles,_Prince_of_Wales"
+    },
+    {
+      "date": "September 2022",
+      "title": "The crown passes to Charles",
+      "text": "When **Elizabeth II** died, Charles became king at 73, the oldest person to accede to the British throne. The following day he paid tribute to his mother in his first address as monarch and named his elder son, William, Prince of Wales. The **Accession Council** proclaimed him king the next morning, in a ceremony broadcast on television for the first time.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles,_Prince_of_Wales"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Charles tested his ideas about architecture on the scale of a whole neighbourhood. At **Poundbury**, an extension of Dorchester in Dorset, buildings draw on local styles, and homes share streets with shops and workplaces. The mix was part of his idea for a place where people could walk to work or run errands close to home.",
+      "isLegend": false,
+      "sourceUrl": "https://www.duchyofcornwall.org/estate/poundbury/"
+    },
+    {
+      "text": "In 1987, the Royal Academy’s summer exhibition displayed a watercolour by the Prince of Wales. Charles was a keen painter, and the work had been **submitted anonymously**. The royal name that usually preceded him in public was absent when the painting was put forward.",
+      "isLegend": false,
+      "sourceUrl": "https://www.royal.uk/100-coronation-facts"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9682",
+      "reason": "Charles became heir apparent when his mother took the throne in 1952 and succeeded her seventy years later."
+    },
+    {
+      "qid": "Q9685",
+      "reason": "Charles married Diana in 1981, and they had two sons, William and Harry, before divorcing in 1996."
+    },
+    {
+      "qid": "Q152239",
+      "reason": "Camilla married Charles in 2005 and was crowned alongside him as queen consort in 2023."
+    },
+    {
+      "qid": "Q80976",
+      "reason": "Charles followed his father to school at Gordonstoun and later served in the Royal Navy, as Philip had."
+    },
+    {
+      "qid": "Q280856",
+      "reason": "The death of Charles’s maternal grandfather in 1952 brought Elizabeth II to the throne and made Charles her heir."
+    }
+  ],
+  "meta": {
+    "qid": "Q43274",
+    "locale": "en",
+    "subjectDates": "1948–present",
+    "approvedAt": "2026-12-05T16:46:09.472Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

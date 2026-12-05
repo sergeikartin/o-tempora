@@ -1,0 +1,85 @@
+{
+  "overview": "Indira Gandhi, the daughter of Jawaharlal Nehru, became India's first woman prime minister in 1966 and made the Indian National Congress increasingly dependent on her leadership. Her government nationalized major banks, and India's intervention in the 1971 war with Pakistan helped Bangladesh win independence. From 1975 to 1977, she governed under a state of emergency that curtailed civil liberties, then lost the election she called and returned to office in 1980. In 1984, she ordered the army into the Golden Temple complex in Amritsar and was later assassinated by two of her bodyguards, after which mobs attacked Sikhs in Delhi and elsewhere.",
+  "keyMoments": [
+    {
+      "date": "1969",
+      "title": "Congress breaks in two",
+      "text": "Three years after becoming prime minister, Gandhi defied the senior party leaders who had helped bring her to office. She backed an independent candidate for India's presidency and moved to **nationalize fourteen major banks**. The leadership expelled her from Congress, but **most of its members of Parliament** sided with her. Her faction lost its majority and still managed to govern with support from other parties.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi"
+    },
+    {
+      "date": "December 1971",
+      "title": "Bangladesh wins independence",
+      "text": "As Pakistan's army cracked down on the independence movement in East Pakistan, Gandhi's government backed Bengali fighters. India **entered the war openly** in December, after Pakistan struck Indian air bases. Indian and Bengali forces advanced on Dhaka, where Pakistan's eastern command surrendered on 16 December. **Bangladesh emerged as an independent country**, ending Pakistan's rule over its eastern territory.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi"
+    },
+    {
+      "date": "1975–1977",
+      "title": "Rule under the Emergency",
+      "text": "The Allahabad High Court set aside Gandhi's 1971 election to Parliament after finding that she had misused government resources in her campaign. With protests mounting, the president declared a **state of emergency** at her government's urging. The authorities **censored the press** and detained political opponents as Gandhi governed by decree. When she called elections in 1977, voters threw out her government, and Raj Narain, the man who had challenged her in court, took her seat.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi"
+    },
+    {
+      "date": "June 1984",
+      "title": "Operation Blue Star",
+      "text": "Amid escalating violence in Punjab, Gandhi sent the Indian army into the **Golden Temple complex** in Amritsar, where the Sikh militant leader Jarnail Singh Bhindranwale and armed followers had taken up positions. Fighters and pilgrims were killed. The operation also badly damaged the **Akal Takht**, one of Sikhism's most important seats of religious authority. The assault provoked outrage among Sikhs in India and abroad.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When ten-year-old Indira spent the summer of 1928 in Mussoorie, her father sent her **thirty letters** from Allahabad about nature and the early history of human societies. Published the following year as Letters from a Father to His Daughter, they found readers far beyond the child they were written for. The novelist **Munshi Premchand** translated them into Hindi.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Letters_from_a_Father_to_His_Daughter"
+    },
+    {
+      "text": "For generations, hunting tigers had been a mark of royal prestige in India. By the early 1970s, hunting and poaching had taken a heavy toll on the animal's numbers. Gandhi's government launched **Project Tiger** in 1973, creating reserves across India where rangers patrolled to keep alive an animal once prized for its pelt.",
+      "isLegend": false,
+      "sourceUrl": "https://time.com/5345610/global-tiger-day-tigers-india-conservation/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "jawaharlal-nehru",
+      "reason": "Her father, India's first prime minister, brought her into the daily life of his government as his official hostess and a companion on diplomatic trips.",
+      "name": "Jawaharlal Nehru",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "bangladesh-liberation-war",
+      "reason": "Gandhi backed the Bengali independence movement and led India into the war that ended Pakistani rule in Bangladesh.",
+      "name": "Bangladesh Liberation War",
+      "lane": "conflicts",
+      "detailLevel": 4
+    },
+    {
+      "slug": "richard-nixon",
+      "reason": "Nixon's backing of Pakistan during the Bangladesh Liberation War strained Gandhi's relations with the United States.",
+      "name": "Richard Nixon",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "mahatma-gandhi",
+      "reason": "Mahatma Gandhi publicly defended her right to marry Feroze Gandhi, who was no relation to him.",
+      "name": "Mahatma Gandhi",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "rabindranath-tagore",
+      "reason": "Gandhi studied at Tagore's school in Santiniketan before going to Oxford.",
+      "name": "Rabindranath Tagore",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "fidel-castro",
+      "reason": "Gandhi succeeded Castro as chair of the Non-Aligned Movement at its 1983 summit in New Delhi.",
+      "name": "Fidel Castro",
+      "lane": "people",
+      "detailLevel": 3
+    }
+  ]
+}

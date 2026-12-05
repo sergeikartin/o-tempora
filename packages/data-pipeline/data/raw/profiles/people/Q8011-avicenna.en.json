@@ -1,0 +1,89 @@
+{
+  "overview": "Ibn Sina, known in Latin as Avicenna, was a Persian physician and philosopher who grew up near Bukhara and served rulers across Central Asia and Iran. His Canon of Medicine gathered medical knowledge into five books that physicians in the Islamic world and Europe consulted for centuries. In The Book of Healing, an encyclopedia of philosophy and science, he reworked ideas inherited from Aristotle and other Greek thinkers. His account of the soul and his distinction between what a thing is and whether it exists shaped later Islamic philosophy and medieval European thought.",
+  "keyMoments": [
+    {
+      "date": "Late 10th century",
+      "title": "The emir opens his library",
+      "text": "While still a teenager in Bukhara, Avicenna successfully treated the ailing **Samanid ruler Nuh II**. He gained access to the **palace library**, where he could study Greek science and philosophy in Arabic translation. In his autobiography he recalled finding books there that he had never seen before and would never see again.",
+      "sourceUrl": "https://plato.stanford.edu/entries/ibn-sina/"
+    },
+    {
+      "date": "c. AD 999",
+      "title": "Bukhara falls",
+      "text": "The **Qarakhanids** took Bukhara in 999, bringing down the Samanid court there. Avicenna had held a post in the **Samanid administration**, and he left for Gurganj in Khwarazm around this time. He would spend much of his working life seeking patronage from one ruler after another, though his autobiography says only that necessity drove him from Bukhara.",
+      "sourceUrl": "https://plato.stanford.edu/entries/ibn-sina/"
+    },
+    {
+      "date": "c. 1025",
+      "title": "A handbook for physicians",
+      "text": "Avicenna organized medical knowledge into the **five books of the Canon of Medicine**. Its subjects ranged from the general principles of medicine to diseases of particular organs and ways of preparing **compound remedies**. The structure gave readers a way to move from explanations of how the body works to the practical details of treatment within a single work.",
+      "sourceUrl": "https://www.uu.nl/en/special-collections/collections/manuscripts/medieval-medical/liber-canonis-medicinae-by-avicenna"
+    },
+    {
+      "date": "By 1037",
+      "title": "An encyclopedia of philosophy",
+      "text": "At **Ala al-Dawla’s court in Isfahan**, Avicenna completed a work he called **The Book of Healing**. He took the fields Aristotle and his successors had studied and made them parts of a single system, from formal reasoning to the study of nature. His idea of philosophy had room for the workings of the soul as well as geometry, music and the stars.",
+      "sourceUrl": "https://plato.stanford.edu/entries/ibn-sina/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Imagine coming into existence suspended in empty space with no sight, no feeling of the air and no way even to feel one limb touching another. In his **Flying Man** thought experiment, Avicenna argued that this person would still know they existed. He used that gap between knowing you exist and sensing a body to argue that the self is distinct from the body.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avicenna"
+    },
+    {
+      "text": "Avicenna also wrote medicine in verse. His **Poem on Medicine** usually runs to 1,326 lines and drew a prose commentary from the physician and philosopher Averroes. In manuscript copies of that commentary, Avicenna’s lines are often picked out in **red ink**, so readers can see at a glance where the poem ends and the explanation begins.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nlm.nih.gov/hmd/arabic/poetry_3.html"
+    },
+    {
+      "text": "An illuminated Latin copy of Avicenna’s Canon changed hands as **war booty** after the Battle of Montlhéry in 1465. The bishop of Utrecht gave it to his own doctor, and it passed through the hands of other physicians who served the bishops. The decorated pages are also a working doctor’s reference book, with **tiny pointing hands** in the margins marking details that readers wanted to find again.",
+      "isLegend": false,
+      "sourceUrl": "https://www.uu.nl/en/special-collections/collections/manuscripts/medieval-medical/liber-canonis-medicinae-by-avicenna"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q868",
+      "reason": "Aristotle’s works provided the outline for much of The Book of Healing, which revises and extends his treatment of such subjects as logic and the soul."
+    },
+    {
+      "qid": "Q8778",
+      "reason": "The physician Galen’s theories were a major source for The Canon of Medicine."
+    },
+    {
+      "qid": "Q160460",
+      "reason": "Farabi’s writings on Aristotle helped Avicenna understand the purpose of the Metaphysics."
+    },
+    {
+      "qid": "Q11826",
+      "reason": "Al-Biruni sent questions challenging Aristotle’s account of the heavens, starting a debate preserved in their correspondence."
+    },
+    {
+      "qid": "Q9546",
+      "reason": "Al-Ghazali challenged Avicenna’s metaphysical doctrines in his critique of the philosophers."
+    },
+    {
+      "qid": "Q9438",
+      "reason": "Thomas Aquinas drew on Avicenna’s distinction between what a thing is and the fact of its existence."
+    },
+    {
+      "qid": "Q39837",
+      "reason": "Averroes wrote a commentary on Avicenna’s Poem on Medicine, explaining the verses in prose."
+    }
+  ],
+  "meta": {
+    "qid": "Q8011",
+    "locale": "en",
+    "subjectDates": "AD 980–1037",
+    "approvedAt": "2026-12-05T16:46:15.964Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "overview": "In late 2019, a cluster of unexplained pneumonia in Wuhan, China, brought attention to a new disease, COVID-19, caused by the coronavirus SARS-CoV-2. The virus spread worldwide in early 2020, eventually killing millions, straining hospitals and prompting school closures, stay-at-home orders and travel restrictions. Vaccination campaigns started in late 2020, with doses reaching some countries much sooner than others. The pandemic made remote work more common and left many people with lasting symptoms known as long COVID.",
+  "keyMoments": [
+    {
+      "date": "31 December 2019",
+      "title": "An alert from Wuhan",
+      "text": "On the last day of the year, the World Health Organization's China office picked up a notice from the city's health commission about a **cluster of unexplained pneumonia**. Health authorities elsewhere began asking for details, and within days the WHO had shared an alert with its member countries. On 9 January, the WHO reported that **Chinese authorities had identified a new coronavirus** as the cause.",
+      "sourceUrl": "https://www.who.int/news/item/29-06-2020-covidtimeline"
+    },
+    {
+      "date": "11 March 2020",
+      "title": "The outbreak goes global",
+      "text": "The World Health Organization had already declared an **international health emergency** in January. With many countries now facing large clusters or sustained local transmission, it described COVID-19 as a **pandemic**. The WHO urged governments to test for infection, isolate patients and trace their contacts, warning that the outbreak demanded action across society as well as in hospitals.",
+      "sourceUrl": "https://www.who.int/news/item/29-06-2020-covidtimeline"
+    },
+    {
+      "date": "24 February 2021",
+      "title": "A vaccine shipment to Ghana",
+      "text": "A flight landed in Accra carrying **600,000 doses** of the Oxford–AstraZeneca vaccine made in India. It was the first international delivery by **COVAX**, an initiative to help countries obtain doses regardless of their ability to pay. The flight from Mumbai had stopped in Dubai to pick up another essential part of a mass vaccination campaign: a shipment of syringes.",
+      "sourceUrl": "https://www.who.int/news/item/24-02-2021-covid-19-vaccine-doses-shipped-by-the-covax-facility-head-to-ghana-marking-beginning-of-global-rollout"
+    },
+    {
+      "date": "5 May 2023",
+      "title": "The emergency designation ends",
+      "text": "After more than three years, the World Health Organization lifted its **international health emergency** designation for COVID-19. Its advisers cited falling deaths and hospital admissions alongside widespread immunity. They called for a shift to **long-term management**, including folding COVID-19 monitoring into routine health programs. The virus continued to circulate after the designation ended.",
+      "sourceUrl": "https://www.who.int/news/item/05-05-2023-statement-on-the-fifteenth-meeting-of-the-international-health-regulations-(2005)-emergency-committee-regarding-the-coronavirus-disease-(covid-19)-pandemic"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When road travel and industrial activity slowed in 2020, instruments that track movement in the ground picked up a drop in **vibrations caused by people**. The change showed up in major cities such as New York and Singapore and in quieter places such as Germany's Black Forest. With less background noise, some urban instruments recorded **earthquake signals that had been hard to see**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.imperial.ac.uk/news/200454/covid-19-lockdown-causes-50-global-reduction/amp/"
+    },
+    {
+      "text": "The opening ceremony in Tokyo took place in July 2021, yet the Olympic Games still carried the name **Tokyo 2020**. Japan and the International Olympic Committee had agreed in March 2020 to postpone the Games and keep the original branding. When competition finally began, most events took place without public spectators, an unusual sight for a sporting event designed to draw crowds from around the world.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/2020_Summer_Olympics"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "xi-jinping",
+      "reason": "China enforced lockdowns and mass testing under Xi Jinping's zero-COVID policy before his government eased the restrictions in December 2022.",
+      "name": "Xi Jinping",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "donald-trump",
+      "reason": "Donald Trump's administration launched Operation Warp Speed to accelerate the development and rollout of COVID-19 vaccines in the United States.",
+      "name": "Donald Trump",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "joe-biden",
+      "reason": "Joe Biden signed the American Rescue Plan in 2021, funding pandemic relief and expanding federal support for testing and vaccination.",
+      "name": "Joe Biden",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "shinzo-abe",
+      "reason": "As Japan's prime minister, Shinzō Abe agreed with Olympic organizers to postpone the 2020 Summer Games by a year.",
+      "name": "Shinzō Abe",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

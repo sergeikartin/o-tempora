@@ -1,0 +1,85 @@
+{
+  "overview": "Sigmund Freud was an Austrian neurologist who founded psychoanalysis in Vienna around the turn of the twentieth century. In his consulting room, he asked patients to say whatever came to mind and listened for feelings and conflicts that might be outside their awareness. In The Interpretation of Dreams he argued that dreams could reveal disguised wishes, and in The Ego and the Id he proposed a model of the mind divided among competing forces. Many of his explanations remain disputed, but his way of listening changed psychotherapy, and his ideas about the unconscious reached far beyond it into literature, art, and everyday language.",
+  "keyMoments": [
+    {
+      "date": "1895",
+      "title": "Listening to the patient",
+      "text": "In **Studies on Hysteria**, Freud and the Viennese physician Josef Breuer published case histories to argue that troubling physical symptoms could have psychological roots. Breuer’s patient Anna O. called her sessions a **talking cure** as she recounted experiences they connected to her symptoms. Freud later moved away from hypnosis and asked patients to say whatever came to mind, giving their own associations a central place in treatment.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+    },
+    {
+      "date": "1899",
+      "title": "Reading dreams for clues",
+      "text": "The first edition of **The Interpretation of Dreams** reached readers in 1899, though its title page gave the year 1900. Freud proposed that a dream could satisfy a wish in disguise, with the transformation itself offering clues to the **unconscious mind**. His starting point was a dream he had while staying at Bellevue outside Vienna, and he set his own dreams alongside his patients’ as material for interpretation.",
+      "sourceUrl": "https://artsandculture.google.com/story/getting-to-know-sigmund-freud-sigmund-freud-museum/QwWxLsu4_ebbJQ?hl=en"
+    },
+    {
+      "date": "1923",
+      "title": "A mind at odds with itself",
+      "text": "In **The Ego and the Id**, Freud redrew his map of the mind. In his model, impulses press for satisfaction and the conscience can impose its own demands, while the ego tries to manage both and deal with the outside world. He compared the ego’s relation to the id to that of a **rider on a stronger horse**, sometimes obliged to go where the horse wants.",
+      "sourceUrl": "https://www.gutenberg.org/files/79682/79682-h/79682-h.htm"
+    },
+    {
+      "date": "1938",
+      "title": "Exile in London",
+      "text": "After **Nazi Germany annexed Austria**, Freud initially hoped to remain in Vienna. The Gestapo’s interrogation of his daughter Anna helped convince him to leave, and his friend and fellow analyst **Marie Bonaparte** helped pay the charges the Nazi authorities demanded for his departure. Freud reached London in June and arranged his new study to resemble his Vienna consulting room, where he had worked for decades.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The couch that made Freud’s consulting room recognizable was **a gift from a patient**, Madame Benvenisti, around 1890. Under its embroidered cushions and the patterned Qashqa’i carpet Freud added was a plain wooden frame. That ordinary piece of furniture traveled with him to London and became so closely associated with psychoanalysis that a reclining patient can tell a film audience what kind of appointment is underway.",
+      "isLegend": false,
+      "sourceUrl": "https://www.freud.org.uk/about-us/the-house/sigmund-freuds-famous-psychoanalytic-couch/"
+    },
+    {
+      "text": "At the invitation of the League of Nations, **Albert Einstein wrote to Freud** in 1932 to ask whether war could be prevented. Freud doubted that aggression could be eliminated and argued that ties between people could help counter it. Their exchange, published as **Why War?** in 1933, took questions Freud usually asked about individual minds and applied them to relations between nations.",
+      "isLegend": false,
+      "sourceUrl": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/albert-einstein-and-sigmund-freud-why-war-1932"
+    },
+    {
+      "text": "In London in 1938, Salvador Dalí came to see Freud with **Metamorphosis of Narcissus**, a painting that repeats the shape of the mythic figure as a hand clutching a cracked egg. Dalí took Freud’s reaction as criticism. Yet the next day Freud wrote to their mutual friend Stefan Zweig that the painter’s skill had made him **reconsider his low opinion of the Surrealists**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.freud.org.uk/2019/02/04/when-dali-met-freud/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q41532",
+      "reason": "Freud backed Jung as the first president of the International Psychoanalytical Association in 1910 before Jung broke away to develop analytical psychology."
+    },
+    {
+      "qid": "Q78485",
+      "reason": "Freud’s daughter Anna went into exile with him and helped prepare the standard English edition of his psychological works."
+    },
+    {
+      "qid": "Q152393",
+      "reason": "Adler was one of the doctors who met at Freud’s apartment on Wednesdays before disagreements led him to found his own school of individual psychology."
+    },
+    {
+      "qid": "Q937",
+      "reason": "Einstein invited Freud to consider the psychology of warfare in a 1932 exchange of letters later published as Why War?"
+    },
+    {
+      "qid": "Q5577",
+      "reason": "Dalí read Freud as a student in Madrid and eventually showed him his Surrealist painting Metamorphosis of Narcissus in London."
+    },
+    {
+      "qid": "Q78491",
+      "reason": "Zweig arranged Freud’s meeting with Dalí in exile and spoke at Freud’s funeral in 1939."
+    }
+  ],
+  "meta": {
+    "qid": "Q9215",
+    "locale": "en",
+    "subjectDates": "1856–1939",
+    "approvedAt": "2026-12-05T16:46:25.303Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

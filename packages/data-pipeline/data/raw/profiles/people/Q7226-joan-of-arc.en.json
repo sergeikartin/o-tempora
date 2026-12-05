@@ -1,0 +1,84 @@
+{
+  "overview": "Joan of Arc grew up in the French village of Domrémy during the Hundred Years’ War and said that saints had called her to help Charles, the French claimant to the throne. Still a teenager, she rallied his troops at the siege of Orléans and pressed him to go to Reims, where he was crowned Charles VII. Burgundy’s forces captured her and handed her over to the English, and a church court convicted her of heresy before her execution at Rouen. The verdict was overturned in 1456, and the Catholic Church canonized her in 1920, by which time she had also become a national symbol of France.",
+  "keyMoments": [
+    {
+      "date": "April–May 1429",
+      "title": "The siege of Orléans breaks",
+      "text": "Joan reached the city with a relief expedition as English forces threatened one of Charles’s last major strongholds on the Loire. She had no formal command, but she **rallied French troops** with her banner and urged their commanders to press the attack. At the final stronghold she was wounded by an arrow and returned to encourage the assault. The English **withdrew on 8 May**, ending months of siege.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joan_of_Arc"
+    },
+    {
+      "date": "17 July 1429",
+      "title": "A crown for Charles",
+      "text": "After the French victories along the Loire, some commanders wanted to move against English-held Normandy. Joan pressed Charles to go to **Reims**, where French kings were traditionally crowned, and several towns along the route returned to his allegiance. The city opened its gates on 16 July, and Charles was **crowned the next morning**. The village teenager who had urged him to make the journey was given a place of honor at the ceremony.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joan_of_Arc"
+    },
+    {
+      "date": "23 May 1430",
+      "title": "A prisoner of Burgundy",
+      "text": "Joan joined the defense of **Compiègne**, a town that had refused to submit to the Duke of Burgundy. When a sortie from the town failed, she surrendered to a Burgundian partisan and was held in a series of castles. That November her captors agreed to hand her over to the English for **10,000 livres tournois**, and she was taken to Rouen, the English headquarters in France.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joan_of_Arc"
+    },
+    {
+      "date": "January–May 1431",
+      "title": "Condemned at Rouen",
+      "text": "A church court backed by the English put Joan on trial for **heresy**, questioning her about her visions, her refusal to submit to the court’s authority, and her wearing of men’s clothes. Under threat of execution she signed a renunciation, then reaffirmed her belief in the voices she said she heard. The court declared that she had **relapsed into heresy**, and she was burned in Rouen’s Old Marketplace on 30 May.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joan_of_Arc"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When news of the English retreat from Orléans reached Paris, court clerk Clément de Fauquembergue drew a little figure with long hair, a sword, and a banner **in the margin of his register**. He had never seen Joan, so the earliest surviving image of her shows how one Parisian imagined the young woman behind the reports.",
+      "isLegend": false,
+      "sourceUrl": "https://www.bmweb.fr/jeanne-d-arc/legende-et-heritage.php"
+    },
+    {
+      "text": "In November 1429, Joan had a scribe write to the town of Riom asking for supplies for the siege of La Charité-sur-Loire. Below the body of the letter is **Jehanne**, a signature attributed to her own hand. On a routine request to help keep an army supplied, the name at the bottom offers a rare glimpse of her handwriting.",
+      "isLegend": false,
+      "sourceUrl": "https://publications-prairial.fr/celec/index.php?id=488"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q133372",
+      "reason": "Joan rallied troops for Charles and urged him to go to Reims for his coronation."
+    },
+    {
+      "qid": "Q12551",
+      "reason": "Joan’s relief of Orléans was a turning point in the struggle over who would rule France."
+    },
+    {
+      "qid": "Q239337",
+      "reason": "The Duke of Burgundy’s forces captured Joan at Compiègne before she was transferred to his English allies."
+    },
+    {
+      "qid": "Q160337",
+      "reason": "The English claimed the French throne for the young Henry VI, whose supporters held a rival coronation after Joan helped bring Charles to Reims."
+    },
+    {
+      "qid": "Q160369",
+      "reason": "Callixtus III authorized the proceedings that overturned Joan’s conviction in 1456."
+    },
+    {
+      "qid": "Q4448",
+      "reason": "Benedict XV canonized Joan in 1920, nearly five centuries after her execution."
+    },
+    {
+      "qid": "Q234816",
+      "reason": "Christine celebrated Joan’s victories and support for Charles in a poem written shortly after the coronation."
+    }
+  ],
+  "meta": {
+    "qid": "Q7226",
+    "locale": "en",
+    "subjectDates": "1412–1431",
+    "approvedAt": "2026-12-05T16:46:12.601Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

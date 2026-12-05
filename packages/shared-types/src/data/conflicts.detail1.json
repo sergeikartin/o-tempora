@@ -72,7 +72,8 @@
       }
     },
     "slug": "cold-war",
-    "row": 5
+    "row": 5,
+    "hasProfile": true
   },
   {
     "id": "Q6534",

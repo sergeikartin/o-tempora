@@ -1,0 +1,85 @@
+{
+  "overview": "Saladin was a 12th-century Kurdish commander who rose to power in Egypt, ended the Fatimid caliphate, and united much of Syria with Egypt under his Ayyubid dynasty. In 1187 he defeated the army of the Crusader Kingdom of Jerusalem at Hattin and took Jerusalem itself. The city's fall brought the Third Crusade, but the truce he reached with Richard the Lionheart left Jerusalem under his rule while allowing Christian pilgrims to visit. His dynasty outlived him, and accounts of his rivalry with Richard made him a figure of chivalry in European literature.",
+  "keyMoments": [
+    {
+      "date": "1171",
+      "title": "The end of Fatimid rule",
+      "text": "The caliph al-Adid had appointed Saladin as his chief minister two years earlier. Around the time of al-Adid's death, Saladin ended the **Fatimid caliphate** and recognized the Sunni **Abbasid caliph** in Baghdad. Saladin himself wielded power in Egypt, but worshippers in Cairo heard the change in the Friday sermon, which now named the ruler in Baghdad.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saladin"
+    },
+    {
+      "date": "1174",
+      "title": "A foothold in Syria",
+      "text": "When Saladin's former patron **Nur al-Din** died, his eleven-year-old son inherited an uneasy alliance of Syrian cities. Facing pressure from rivals in Aleppo, the governor of Damascus appealed to Saladin, who entered the city and stayed in his father's old house. The **citadel of Damascus** held out for four more days before opening its gates, giving Egypt's ruler a base from which to extend his power in Syria.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saladin"
+    },
+    {
+      "date": "2 October 1187",
+      "title": "Jerusalem changes hands",
+      "text": "After Saladin defeated the kingdom's main army at Hattin, the nobleman **Balian of Ibelin** led the city's defense and negotiated its surrender. The agreement ended nearly ninety years of Crusader rule in Jerusalem. Residents could pay a **ransom** to leave, and some were freed without paying, but many of those who could not raise the money were enslaved.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saladin"
+    },
+    {
+      "date": "1192",
+      "title": "Terms with Richard",
+      "text": "The Third Crusade had reclaimed part of the coast without retaking Jerusalem. In the **Treaty of Jaffa**, Saladin recognized Crusader control of the coast from Tyre to Jaffa, while Richard agreed to dismantle the fortifications at Ascalon. Jerusalem stayed in Ayyubid hands, but for **unarmed Christian pilgrims** the truce opened a route to the city that Richard's army had never entered.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saladin"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1188, Henry II of England raised money for the Third Crusade through the **Saladin Tithe**. The levy took a tenth of rents and movable property, with exceptions for precious stones, knights' horses and arms, and books belonging to the clergy. A sultan who had never set foot in England had become the namesake of a tax collected parish by parish.",
+      "isLegend": false,
+      "sourceUrl": "https://sourcebooks.fordham.edu/source/1188saldtith.asp"
+    },
+    {
+      "text": "In Gotthold Ephraim Lessing's 1779 play **Nathan the Wise**, Saladin asks a Jewish merchant to choose the true faith among Judaism, Christianity, and Islam. Nathan answers with the story of a father who leaves his sons three rings they cannot tell apart. The fictional sultan takes the point of the parable to heart: the brothers can show the worth of their inheritance by how they treat others.",
+      "isLegend": false,
+      "sourceUrl": "https://sites.pitt.edu/~dash/type0920e.html"
+    },
+    {
+      "text": "In 1898 the German emperor Wilhelm II placed a **wreath at Saladin's tomb** during a visit to Damascus. Twenty years later, as the First World War drew to a close, the wreath was removed and passed to the Imperial War Museum through T. E. Lawrence, better known as Lawrence of Arabia. A tribute to a medieval sultan had become a souvenir of a modern war.",
+      "isLegend": false,
+      "sourceUrl": "https://zenodo.org/records/20238951"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q42305",
+      "reason": "Richard led the Third Crusade against Saladin and agreed to the 1192 truce that left Jerusalem in Ayyubid hands."
+    },
+    {
+      "qid": "Q312973",
+      "reason": "Nur al-Din sent Saladin and his uncle Shirkuh to Egypt, and his death opened the way for Saladin to take Damascus."
+    },
+    {
+      "qid": "Q233568",
+      "reason": "Saladin's victory at Hattin broke the Crusader field army and opened the way to Jerusalem."
+    },
+    {
+      "qid": "Q374385",
+      "reason": "Balian led the defense of Jerusalem and negotiated its surrender to Saladin in 1187."
+    },
+    {
+      "qid": "Q294192",
+      "reason": "Guy commanded the Crusader army defeated at Hattin, where Saladin took him prisoner."
+    },
+    {
+      "qid": "Q296850",
+      "reason": "Baldwin defeated Saladin at Montgisard in 1177, forcing him to retreat to Egypt."
+    }
+  ],
+  "meta": {
+    "qid": "Q8581",
+    "locale": "en",
+    "subjectDates": "1138–1193",
+    "approvedAt": "2026-12-05T16:46:19.613Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

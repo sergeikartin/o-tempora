@@ -1,0 +1,76 @@
+{
+  "overview": "Mustafa Kemal Atatürk was an Ottoman army officer who rose to prominence at Gallipoli in World War I and led the Turkish independence movement after the empire's defeat. He became the first president of the Republic of Turkey in 1923 and oversaw the abolition of the caliphate, the adoption of a Latin-based alphabet, and the extension of voting rights to women. His government also curtailed political opposition and pressed ethnic minorities to assimilate. His vision of a secular Turkish nation, known as Kemalism, went on to shape the country's institutions and political debates.",
+  "keyMoments": [
+    {
+      "date": "April 1915",
+      "title": "The first day at Gallipoli",
+      "text": "Australian and New Zealand troops came ashore on the Gallipoli peninsula on 25 April and moved up the slopes. Mustafa Kemal brought in soldiers from the Ottoman **19th Division**, which he commanded, and helped regain the high ground. The **Anzac landing force** secured a foothold but failed to advance as far as planned, and the defense brought the Ottoman officer to prominence.",
+      "sourceUrl": "https://www.awm.gov.au/visit/exhibitions/dawn/turkish/kemal"
+    },
+    {
+      "date": "April 1920",
+      "title": "A rival seat of power",
+      "text": "After Allied forces occupied Istanbul and the Ottoman parliament ceased to sit, Mustafa Kemal called for elections to a new assembly in Ankara. The **Grand National Assembly** opened on 23 April and chose him as its speaker. The independence movement now had a government of its own, while the sultan's government in Istanbul still claimed authority. Within weeks, an Ottoman **court-martial** sentenced Mustafa Kemal to death in his absence.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk"
+    },
+    {
+      "date": "October 1923",
+      "title": "Turkey becomes a republic",
+      "text": "The Ottoman sultanate had already been abolished by the time the **Treaty of Lausanne** recognized the new Turkish state in July. On 29 October, the assembly in Ankara formally proclaimed the **Republic of Turkey** and elected Mustafa Kemal its first president. The date became Republic Day, marking the decision to make the government that emerged from the independence struggle a republic.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk"
+    },
+    {
+      "date": "November 1928",
+      "title": "A new way to write Turkish",
+      "text": "The Ottoman form of written Turkish had used an adapted Arabic script. At Mustafa Kemal's urging, a language commission drew up a **Latin-based alphabet**, and the assembly adopted it on 1 November. The change reached far beyond government offices, as readers and writers had to learn a different set of letters. Mustafa Kemal helped publicize the switch by **teaching the letters himself** on trips around the country.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The man who put Atatürk's name forward for the **1934 Nobel Peace Prize** was Eleftherios Venizelos, the former Greek prime minister whose government had sent troops to Smyrna, now İzmir, in 1919. By 1930, Venizelos was back in office and had visited Ankara to sign agreements with Turkey. His nomination letter credited the Turkish president with helping two former enemies make peace.",
+      "isLegend": false,
+      "sourceUrl": "https://www.erdem.gov.tr/tam-metin/254/tur"
+    },
+    {
+      "text": "A clock in an Istanbul palace bedroom is set to **9:05 a.m.**, the time Atatürk died there on 10 November 1938. The bed bears a Turkish flag, and the room is preserved as a memorial. In Dolmabahçe Palace, once a residence of Ottoman sultans, that small clock commemorates the passing of the republic's first president.",
+      "isLegend": false,
+      "sourceUrl": "https://hum54-15.omeka.fas.harvard.edu/exhibits/show/dolmabahcepalce/1938"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q31187690",
+      "reason": "The assembly elected Mustafa Kemal first president on the day it proclaimed the republic."
+    },
+    {
+      "qid": "Q183297",
+      "reason": "İsmet İnönü led Ankara's delegation at Lausanne, served as Atatürk's prime minister, and succeeded him as president."
+    },
+    {
+      "qid": "Q164983",
+      "reason": "Mustafa Kemal commanded the Ottoman 19th Division when Australian and New Zealand troops landed at Gallipoli."
+    },
+    {
+      "qid": "Q87138",
+      "reason": "Mustafa Kemal led the Ankara government's forces in the war that ended with the Greek army's defeat in Anatolia."
+    },
+    {
+      "qid": "Q162543",
+      "reason": "Mehmed VI was the last Ottoman sultan and left Istanbul after the assembly in Ankara abolished the sultanate."
+    }
+  ],
+  "meta": {
+    "qid": "Q5152",
+    "locale": "en",
+    "subjectDates": "1881–1938",
+    "approvedAt": "2026-12-05T16:46:10.496Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

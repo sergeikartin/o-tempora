@@ -1,0 +1,77 @@
+{
+  "overview": "Gottfried Wilhelm Leibniz was a German mathematician and philosopher who spent much of his career as a librarian, historian, and adviser at the court in Hanover. He developed calculus independently of Isaac Newton and published his method first, introducing notation mathematicians still use to describe change. He also worked out how to do arithmetic using just 0 and 1, the two digits at the heart of modern computing. In the Monadology, he proposed that reality ultimately consists of simple entities that each perceive the same world from a different point of view.",
+  "keyMoments": [
+    {
+      "date": "1672",
+      "title": "A diplomat studies mathematics",
+      "text": "The Elector of Mainz sent Leibniz to Paris on a **diplomatic mission**, giving him access to scholars and manuscripts he could scarcely have found at home. The Dutch mathematician **Christiaan Huygens** tutored him in recent advances in mathematics and physics. Leibniz also studied unpublished papers by Blaise Pascal that, by his own account, helped set him on the path to calculus.",
+      "sourceUrl": "https://plato.stanford.edu/entries/leibniz/"
+    },
+    {
+      "date": "1684",
+      "title": "Calculus goes into print",
+      "text": "A short article in the journal Acta Eruditorum gave readers rules for finding **maxima and minima**, the high and low points of a changing quantity. The rules worked with **differentials**, tiny changes in quantities that Leibniz marked with the letter d. That letter survives in the notation students use today to calculate how fast one quantity changes as another varies.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz#Calculus"
+    },
+    {
+      "date": "1710",
+      "title": "A defense of divine goodness",
+      "text": "In his **Theodicy**, Leibniz asked how suffering could exist in a world created by a wise, good, and all-powerful God. He argued that God had chosen the **best of all possible worlds**, judged as a whole. A terrible event alone, in this view, could no more settle the question than an ugly piece of a mosaic could tell you what the whole picture looks like.",
+      "sourceUrl": "https://plato.stanford.edu/entries/leibniz/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "From Beijing, the Jesuit Joachim Bouvet sent Leibniz a diagram of **64 Chinese hexagrams** that he had recognized as a match for Leibniz’s binary arithmetic. Each figure had six lines, which could be broken or unbroken. In a draft reply, Leibniz set out how treating a broken line as 0 and an unbroken line as 1 let him read the figures as the numbers **0 through 63**.",
+      "isLegend": false,
+      "sourceUrl": "https://monadica.org/t/5947-leibniz-to-joachim-bouvet-berlin-17-april"
+    },
+    {
+      "text": "The **stepped drum** in Leibniz’s mechanical calculator let a single gear represent any digit from 0 to 9 in one turn. Centuries later, the Austrian inventor Curt Herzstark adapted the mechanism for the **Curta**, a small hand-cranked calculator. Sports car rally crews still used the device even after electronic calculators became available.",
+      "isLegend": false,
+      "sourceUrl": "https://www.computerhistory.org/revolution/story/49"
+    },
+    {
+      "text": "At the ducal library in Wolfenbüttel, Leibniz made an **index of names** a priority. He proposed adding a note about each book’s subject when a single author had written many works. Finding the author’s name was only the first step: the catalog should also help the reader pick the right book from the list.",
+      "isLegend": false,
+      "sourceUrl": "https://monadica.org/t/6542-bey-der-bibliothec-zu-wolfenbutel-a-iv"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "isaac-newton",
+      "reason": "Newton developed his own calculus earlier, and a dispute over who deserved credit occupied Leibniz in his final years.",
+      "name": "Isaac Newton",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "christiaan-huygens",
+      "reason": "Huygens tutored Leibniz in mathematics and physics during his years in Paris.",
+      "name": "Christiaan Huygens",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "blaise-pascal",
+      "reason": "Leibniz credited Pascal’s unpublished mathematical papers with helping him conceive his own methods.",
+      "name": "Blaise Pascal",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "george-i-of-great-britain",
+      "reason": "Leibniz served George in Hanover and was directed to stay there when George took the British throne in 1714.",
+      "name": "George I of Great Britain",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "benedictus-de-spinoza",
+      "reason": "Leibniz met Spinoza in 1676 and discussed the Ethics with him before it was published.",
+      "name": "Benedictus de Spinoza",
+      "lane": "people",
+      "detailLevel": 2
+    }
+  ]
+}

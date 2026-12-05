@@ -1,0 +1,92 @@
+{
+  "overview": "Kublai Khan was a grandson of Genghis Khan who fought his own brother for the title of Great Khan and founded the Yuan dynasty in thirteenth-century China. He established his capital at Dadu, now Beijing, and brought northern and southern China under one dynasty by defeating the Southern Song. His court drew on Chinese institutions and advisers to govern a realm rooted in Mongol conquest, while other Mongol khanates increasingly went their own way. The Yuan held China for almost a century, and Dadu laid the foundations for Beijing as a later imperial capital.",
+  "keyMoments": [
+    {
+      "date": "1260–1264",
+      "title": "Two brothers claim the throne",
+      "text": "When Möngke Khan died on campaign, rival assemblies proclaimed Kublai and his younger brother **Ariq Böke** Great Khan. Kublai drew support from northern China, while Ariq Böke was backed by many Mongol princes and officials around Karakorum, the old imperial capital. Ariq Böke surrendered at **Shangdu** in 1264, but the western khans stayed away when the victor called a new council.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kublai_Khan"
+    },
+    {
+      "date": "1271",
+      "title": "A dynasty takes shape",
+      "text": "Kublai proclaimed the **Great Yuan**, giving Mongol rule in China a dynastic name and claiming the mantle of earlier Chinese emperors. He drew on Chinese advisers and institutions to govern, with the central administration based at **Dadu**, the city he built at what is now Beijing. The new name asserted a right to rule all China even though the Southern Song still held much of the south.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kublai_Khan"
+    },
+    {
+      "date": "1279",
+      "title": "The Southern Song falls",
+      "text": "The surrender of the young **Emperor Gong** in 1276 left Song loyalists fighting on under two other boy emperors in succession. Three years later, Yuan forces defeated the last Song fleet at **Yamen**, off the southern coast. The defeat extinguished the last Southern Song court and brought northern and southern China under Kublai's dynasty.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kublai_Khan"
+    },
+    {
+      "date": "1281",
+      "title": "A second invasion fails",
+      "text": "Seven years after his first attempt to conquer Japan, Kublai sent fleets from **Korea and southern China** toward Kyushu. Japanese coastal defenses and attacks frustrated the forces that reached Hakata Bay, while a typhoon devastated the ships from southern China. Neither expedition put Japan under Yuan rule, and wrecks linked to the second invasion still lie off **Takashima Island**.",
+      "sourceUrl": "https://www.nippon.com/en/articles/-/13795/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "How could one court write orders in all the languages its subjects spoke? Kublai asked a Tibetan Buddhist lama to devise the **Phags-pa script**, which adapted Tibetan letterforms to the vertical columns used in Mongolian writing. It never displaced the older Mongolian script, but its letters survive on imperial passes, banknotes, and even **Christian gravestones**.",
+      "isLegend": false,
+      "sourceUrl": "https://unicode.org/versions/Unicode17.0.0/core-spec/chapter-14/"
+    },
+    {
+      "text": "In the Yuan court painting **Khubilai Khan Hunting**, the figure identified as the emperor wears a white fur coat and sits on a dark horse. Around him, an archer aims at a bird, a camel train passes behind a slope, and a **trained wildcat** rides behind one of the hunters. The painting gives the emperor a place in a vividly observed steppe hunt, down to the animals his party brought along.",
+      "isLegend": false,
+      "sourceUrl": "https://digitalarchive.npm.gov.tw/Collection/Detail/745?dep=P"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "mongke-khan",
+      "reason": "Kublai served his elder brother Möngke in China before Möngke's death left the title of Great Khan contested.",
+      "name": "Möngke Khan",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "battle-of-yamen",
+      "reason": "Kublai's forces ended Southern Song resistance at Yamen and completed the Yuan conquest of China.",
+      "name": "Battle of Yamen",
+      "lane": "conflicts",
+      "detailLevel": 4
+    },
+    {
+      "slug": "genghis-khan",
+      "reason": "Kublai's grandfather founded the Mongol Empire and established the ruling line from which Kublai claimed the title of Great Khan.",
+      "name": "Genghis Khan",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "mongol-invasions-of-japan",
+      "reason": "Kublai sent fleets against Japan in 1274 and 1281, but both invasions failed.",
+      "name": "Mongol invasions of Japan",
+      "lane": "conflicts",
+      "detailLevel": 4
+    },
+    {
+      "slug": "marco-polo",
+      "reason": "Marco Polo's travel account described Kublai's court and its customs to European readers.",
+      "name": "Marco Polo",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "grand-canal",
+      "reason": "Under Kublai, work on the Grand Canal improved the route for moving grain toward his northern capital.",
+      "name": "Grand Canal",
+      "lane": "milestones",
+      "detailLevel": 4
+    },
+    {
+      "slug": "temur-khan",
+      "reason": "Kublai's grandson Temür inherited the Yuan throne after his grandfather's death in 1294.",
+      "name": "Temür Khan",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

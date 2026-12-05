@@ -1,0 +1,84 @@
+{
+  "overview": "Vladimir Lenin was a Russian Marxist revolutionary who led the Bolsheviks and became the first head of government of the Soviet Union. In the October Revolution of 1917, the Bolsheviks overthrew Russia’s Provisional Government, which had taken power after the fall of the tsar. Lenin’s government withdrew Russia from the First World War, centralized power in the Communist Party, and used executions and imprisonment against perceived opponents during the Red Terror. His case for a tightly organized revolutionary party, set out in What Is to Be Done?, helped shape communist movements far beyond Russia.",
+  "keyMoments": [
+    {
+      "date": "1903",
+      "title": "The Bolsheviks get their name",
+      "text": "At a congress of Russian Marxists, Lenin and fellow newspaper editor **Julius Martov** clashed over who could join the party. Lenin wanted a tightly organized party, while Martov favored looser rules for membership and more independence for members. The dispute produced two factions, and a majority in later voting gave Lenin’s followers their lasting name, the **Bolsheviks**, from the Russian word for majority.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Lenin"
+    },
+    {
+      "date": "November 1917",
+      "title": "The Provisional Government falls",
+      "text": "Back in Petrograd after a spell in hiding, Lenin persuaded the **Bolshevik Central Committee** to back an uprising. Revolutionary forces arrested government ministers at the Winter Palace, and Lenin became chairman of the new **Council of People’s Commissars**. The takeover is known as the October Revolution because it fell in October on the calendar Russia still used, even though it was already November in much of the world.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Lenin"
+    },
+    {
+      "date": "March 1921",
+      "title": "A return to market trade",
+      "text": "Years of civil war had wrecked the economy, and peasants had risen against the state’s seizure of grain. Lenin persuaded his party to adopt the **New Economic Policy**, which allowed some private trade while keeping large industries and transport under state control. Farming households could now sell what was left of their harvest after paying a **tax in kind** to the state.",
+      "sourceUrl": "https://countrystudies.us/russia/9.htm"
+    },
+    {
+      "date": "December 1922",
+      "title": "Four republics form a union",
+      "text": "As the Bolsheviks debated how to govern territory held after the civil war, Lenin favored a **federation** over Stalin’s plan to fold other Soviet republics into Russia. Russia, Ukraine, Belorussia, and the Transcaucasian federation formed the **Union of Soviet Socialist Republics**, with Lenin as its first head of government. The republics retained some autonomy in language and culture, while the Communist Party leadership in Moscow held political power across the union.",
+      "sourceUrl": "https://countrystudies.us/russia/9.htm"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A London reading-room ticket issued in 1902 put Lenin down as **Jacob Richter**. He signed his application to the British Museum under that name during his years abroad. The surviving papers include a reader’s record for another visitor, Karl Marx, who had used the same reading room decades earlier under his own name.",
+      "isLegend": false,
+      "sourceUrl": "https://searcharchives.bl.uk/catalog/032-001960146"
+    },
+    {
+      "text": "The suit visitors saw Lenin wearing in his Red Square mausoleum concealed a **second suit made of rubber**. The scientists who maintain his body designed it to hold a thin layer of preserving fluid against the skin. Keeping the body on display after his death in 1924 turned an experimental embalming into a continuing job for a laboratory.",
+      "isLegend": false,
+      "sourceUrl": "https://www.scientificamerican.com/article/lenin-s-body-improves-with-age1/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q42976",
+      "reason": "Lenin pressed the Bolsheviks to overthrow the Provisional Government and headed the government formed after the uprising."
+    },
+    {
+      "qid": "Q79911",
+      "reason": "The civil war forced Lenin’s government to defend its hold on power and helped prompt the wartime turn to forced grain requisitioning."
+    },
+    {
+      "qid": "Q33391",
+      "reason": "Trotsky led the Petrograd Soviet during the Bolshevik takeover and organized the Red Army under Lenin’s government."
+    },
+    {
+      "qid": "Q855",
+      "reason": "Lenin called for Stalin’s removal as Communist Party general secretary in a late addition to his Testament."
+    },
+    {
+      "qid": "Q215637",
+      "reason": "Krupskaya married Lenin in Siberian exile and later worked as his secretary while he wrote for the underground newspaper Iskra."
+    },
+    {
+      "qid": "Q9061",
+      "reason": "Lenin took Marx’s critique of capitalism as the basis for his own theory of revolution in Russia."
+    },
+    {
+      "qid": "Q48211",
+      "reason": "Kerensky headed the Provisional Government that Lenin’s Bolsheviks overthrew in 1917."
+    }
+  ],
+  "meta": {
+    "qid": "Q1394",
+    "locale": "en",
+    "subjectDates": "1870–1924",
+    "approvedAt": "2026-12-05T16:46:08.416Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

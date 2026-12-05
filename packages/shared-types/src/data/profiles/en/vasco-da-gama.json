@@ -1,0 +1,85 @@
+{
+  "overview": "Vasco da Gama was the Portuguese commander who led the first recorded voyage from Europe to India by sea around Africa. A pilot hired at Malindi helped his fleet cross the Indian Ocean to Calicut, now Kozhikode, in 1498, where the Portuguese entered an established trading network. Da Gama failed to secure a treaty there and returned with warships in 1502, using violence to press Portugal’s demands. The route he opened became a regular passage for Portuguese spice fleets and helped lay the foundations of Portugal’s empire in the Indian Ocean.",
+  "keyMoments": [
+    {
+      "date": "May 1498",
+      "title": "Landfall on the Malabar Coast",
+      "text": "After rounding the Cape of Good Hope, the expedition hired a pilot at **Malindi** who knew the monsoon winds. He guided the fleet across the Indian Ocean to **Calicut**, where da Gama sought trading terms from the ruler, known as the Zamorin. The meeting yielded no agreement, and the ruler’s officials wondered why the gifts from Portugal’s king included barrels of oil and a cask of honey but no gold or silver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+    },
+    {
+      "date": "1498–1499",
+      "title": "A costly return",
+      "text": "The fleet had crossed from Malindi to India in 23 days, but the voyage back across the Indian Ocean took more than three months. **Scurvy** ravaged the crews, and by the time the ships reached Malindi again, too few sailors remained fit to man all three vessels. Da Gama ordered the **São Rafael** sunk and divided its crew between the two ships that would make it home.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+    },
+    {
+      "date": "1502",
+      "title": "Warships off Calicut",
+      "text": "Da Gama sailed back with an armed fleet after a riot destroyed the Portuguese trading post that Pedro Álvares Cabral had established in Calicut. He ordered the killing of **Muslim pilgrims** aboard a ship his fleet intercepted, then **bombarded Calicut** after talks failed. He did not force the Zamorin to submit and loaded spices at Cochin and Cannanore, where earlier expeditions had made alliances.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+    },
+    {
+      "date": "1524",
+      "title": "A brief term as viceroy",
+      "text": "After two decades away from India, da Gama returned with orders from **John III** to replace the governor, Duarte de Menezes, whose administration had drawn complaints. He took the title of **viceroy** and began replacing officials with his own appointees. The command lasted only about three months after his arrival: he fell ill and died in Cochin on Christmas Eve.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A metal disc recovered off Oman from the wreck site of a ship in da Gama’s second fleet bore the **Portuguese royal arms**, but its purpose was initially unclear. Laser scans revealed evenly spaced marks along the rim, about five degrees apart. The marks identified it as a **mariner’s astrolabe**, an instrument sailors used to find their latitude by measuring how high the sun or a star stood above the horizon.",
+      "isLegend": false,
+      "sourceUrl": "https://warwick.ac.uk/fac/sci/wmg/news-and-events/news/wmgnews/?newsItem=8a17841b697d2d08016990204a682f60"
+    },
+    {
+      "text": "The surviving journal of the first voyage has no securely identified author. Alongside the sailors’ account of reaching India, its pages record **the price of pepper in Alexandria** and list **Malayalam words** for everyday things such as rope and wind. The lists show some of the knowledge the Portuguese needed if they were going to keep making the trip.",
+      "isLegend": false,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/46440/pg46440-images.html"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "the-portuguese-discovery-of-the-sea-route-to-india",
+      "reason": "Da Gama’s fleet reached Calicut in 1498 by rounding southern Africa and crossing the Indian Ocean.",
+      "name": "The Portuguese discovery of the sea route to India",
+      "lane": "milestones",
+      "detailLevel": 4
+    },
+    {
+      "slug": "manuel-i-of-portugal",
+      "reason": "Manuel I sent da Gama on the first India expedition and later made him Count of Vidigueira.",
+      "name": "Manuel I of Portugal",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "bartolomeu-dias",
+      "reason": "Dias rounded the Cape of Good Hope in 1488, showing that ships could sail from the Atlantic into waters beyond Africa’s southern tip.",
+      "name": "Bartolomeu Dias",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "pedro-alvares-cabral",
+      "reason": "Cabral commanded the expedition that followed da Gama’s first voyage and fought the ruler of Calicut before da Gama returned.",
+      "name": "Pedro Álvares Cabral",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "portuguese-india-armadas",
+      "reason": "The Portuguese made the route a regular passage for their India fleets, the first and fourth of which da Gama commanded.",
+      "name": "Portuguese India Armadas",
+      "lane": "milestones",
+      "detailLevel": 4
+    },
+    {
+      "slug": "john-ii-of-portugal",
+      "reason": "John II sent da Gama to seize French ships in 1492 in retaliation for attacks on Portuguese shipping.",
+      "name": "John II of Portugal",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

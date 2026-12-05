@@ -1,0 +1,84 @@
+{
+  "overview": "Suleiman I took the Ottoman throne in Istanbul in 1520 and held it until 1566, longer than any other Ottoman sultan. His armies took Belgrade and Baghdad, defeated the Kingdom of Hungary at Mohács, and met a determined Habsburg defense at Vienna. Known as the Lawgiver, he worked with the jurist Ebussuud Efendi to bring imperial rules on land, taxation, and other matters into line with Islamic law. The mosques and public buildings he commissioned from his chief architect, Mimar Sinan, helped give Ottoman cities a distinctive skyline that survives today.",
+  "keyMoments": [
+    {
+      "date": "29 August 1526",
+      "title": "The Hungarian crown falls vacant",
+      "text": "Suleiman’s army defeated the forces of Louis II at the **Battle of Mohács**, and Louis died in the aftermath without an heir. Rival groups of Hungarian nobles backed different kings: the Habsburg Ferdinand of Austria and John Zápolya, who had Suleiman’s support. The contest over the **Hungarian succession** turned a single Ottoman victory into decades of rivalry with the Habsburgs.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+    },
+    {
+      "date": "c. 1534",
+      "title": "A break with palace custom",
+      "text": "Around the middle of the 1530s, Suleiman **married Hürrem Sultan**, a woman from Ruthenia who had been brought into the imperial household as a slave. An Ottoman sultan rarely married a concubine, and the mothers of princes customarily went with their sons when the young men took up posts in the provinces. Hürrem instead **stayed at court**, where she wielded influence of her own.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+    },
+    {
+      "date": "1555",
+      "title": "A settlement with Safavid Iran",
+      "text": "After years of campaigning, Suleiman and Shah Tahmasp I agreed to the **Peace of Amasya**. They divided disputed lands in the Caucasus, and the Ottomans kept much of Iraq, including **Baghdad**. Suleiman’s forces had occupied the Safavid capital of Tabriz during an earlier campaign, but the terms left it in Tahmasp’s hands.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+    },
+    {
+      "date": "September 1566",
+      "title": "The last campaign",
+      "text": "Suleiman died in his tent while his army was besieging **Szigetvár**, a fortress in Hungary. His chief minister, Sokollu Mehmed Pasha, withheld the news from the troops while the fortress fell and preparations were made for **Selim II** to succeed his father. A courier carried word to Selim while the army remained unaware that the man who had led it to Szigetvár was dead.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Suleiman signed many of his poems **Muhibbi**, meaning ‘the Lover’, working the name into the final couplet. One richly decorated manuscript completed in 1554 holds **657 of his poems**, and the scribe closed it with a prayer for lasting victories. The same book gives him two signatures of a kind: the poet’s name in the verses and the sultan’s titles in the opening inscription.",
+      "isLegend": false,
+      "sourceUrl": "https://oiist.org/en/sultan-suleyman-in-hamburg-speaking-power-in-the-poem-collection-1554-by-sultan-suleyman-author-christiane-czygan/"
+    },
+    {
+      "text": "Someone visiting Suleiman’s **Süleymaniye complex** in Istanbul might go there to learn medicine, get treatment, or have a meal. Sinan designed the hilltop site around the mosque with schools, a hospital, and a **public kitchen** among the surrounding buildings. The dome was the part you could see from across the city, but at street level the complex served many of the needs of a neighborhood.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q255809",
+      "reason": "Suleiman broke with court custom by marrying Hürrem, whose son Selim II succeeded him."
+    },
+    {
+      "qid": "Q178510",
+      "reason": "Suleiman’s victory at Mohács left the Hungarian throne contested and set him against the Habsburgs."
+    },
+    {
+      "qid": "Q5600",
+      "reason": "Sinan served as Suleiman’s chief architect and designed the Süleymaniye Mosque complex in Istanbul."
+    },
+    {
+      "qid": "Q298410",
+      "reason": "The Safavid shah resisted Suleiman’s eastern campaigns and came to terms with him in the Peace of Amasya."
+    },
+    {
+      "qid": "Q129857",
+      "reason": "Francis I allied with Suleiman against their common rival, the Habsburg emperor Charles V."
+    },
+    {
+      "qid": "Q200582",
+      "reason": "Suleiman appointed Barbarossa to command and rebuild the Ottoman fleet."
+    },
+    {
+      "qid": "Q207576",
+      "reason": "Suleiman brought his army to Vienna in 1529, but the Habsburg defenders held the city."
+    }
+  ],
+  "meta": {
+    "qid": "Q8474",
+    "locale": "en",
+    "subjectDates": "1494–1566",
+    "approvedAt": "2026-12-05T16:46:18.480Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}
