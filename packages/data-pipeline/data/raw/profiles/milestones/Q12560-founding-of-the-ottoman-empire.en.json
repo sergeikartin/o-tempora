@@ -1,0 +1,64 @@
+{
+  "overview": "As the Seljuk Sultanate of Rum weakened in the late thirteenth century, small Turkish principalities took shape across Anatolia. Around 1299, the frontier leader **Osman I** established the principality that would bear his name in northwestern Anatolia, on the border of the Byzantine Empire. Osman gained territory at Byzantine expense, and his son Orhan made Bursa the seat of the growing state. Later rulers carried Ottoman power into the Balkans and took Constantinople in 1453, turning a frontier principality into an empire that would span parts of Europe, Asia and Africa.",
+  "keyMoments": [
+    {
+      "date": "c. 1299",
+      "title": "A principality takes shape",
+      "text": "The retreat of **Seljuk authority** left much of Anatolia divided among local Turkish rulers. In Bithynia, on the edge of Byzantine territory, Osman I built up his own domain with followers who included **Turkish groups and defectors from Byzantine lands**. Historians conventionally date the foundation to 1299, but surviving evidence leaves the details of those first years hazy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+    },
+    {
+      "date": "1302",
+      "title": "Victory at Bapheus",
+      "text": "Osman had begun pressing **Nicaea**, a major Byzantine city in northwestern Anatolia. On 27 July a **Byzantine imperial force** met him at Bapheus and was defeated. The encounter made a mark on the written record as well as on the frontier: it features in the work of George Pachymeres, a Byzantine historian who lived at the time.",
+      "sourceUrl": "https://belleten.gov.tr/eng/abstarct/2716/eng"
+    },
+    {
+      "date": "1326",
+      "title": "Bursa becomes the capital",
+      "text": "**Orhan**, Osman's son, captured the northwestern Anatolian city of Bursa from Byzantine rule. He made it the **Ottoman capital**, giving the emerging state an urban center in the region where his father had expanded it. The new seat of power was itself one of the cities the young dynasty had taken from its old neighbor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In a legend told by later Ottoman chroniclers, Osman dreamed that **a tree sprang fully grown from his navel**. Its reach symbolized the lands his descendants would rule and its vigor the strength of the dynasty. A single image gave later readers a way to picture a future empire growing out of one frontier ruler.",
+      "isLegend": true,
+      "sourceUrl": "https://www.hachette.co.uk/titles/caroline-finkel/osmans-dream/9780719561122/"
+    },
+    {
+      "text": "One surviving **silver akçe** struck at Bursa weighs just 0.93 grams and measures less than 16 millimeters across. Its Arabic inscription still fits Orhan's name, his title and the name of the city where it was minted. A coin small enough to cover with a fingertip preserves both the ruler's claim to authority and the place from which he issued it.",
+      "isLegend": false,
+      "sourceUrl": "https://hcr.ashmus.ox.ac.uk/coin/hcr16744"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q83100",
+      "reason": "Osman founded the northwestern Anatolian principality and gave the ruling dynasty its name."
+    },
+    {
+      "qid": "Q133168",
+      "reason": "Orhan succeeded his father Osman and turned Byzantine Bursa into the dynasty's capital in 1326."
+    },
+    {
+      "qid": "Q160077",
+      "reason": "The capture of Constantinople by Osman's descendants ended the Byzantine Empire in 1453."
+    }
+  ],
+  "meta": {
+    "qid": "Q12560",
+    "locale": "en",
+    "subjectDates": "1299",
+    "approvedAt": "2026-12-05T17:23:29.885Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gpt-6.2-sol",
+    "checkerThinkingLevel": "high",
+    "harness": "codex",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

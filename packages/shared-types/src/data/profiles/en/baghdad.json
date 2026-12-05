@@ -1,0 +1,72 @@
+{
+  "overview": "After the Abbasids overthrew the Umayyad dynasty, they made Iraq the base of their new caliphate. In AD 762, Caliph al-Mansur founded Baghdad as his capital on the Tigris, beside an older settlement, and gave the new city the formal name Madinat al-Salam, the City of Peace. The Abbasid court occupied a walled circle, but markets and neighborhoods soon spread beyond it. Baghdad grew into a center of trade and learning where scholars translated major works into Arabic and wrote new ones of their own.",
+  "keyMoments": [
+    {
+      "date": "AD 762",
+      "title": "A capital on the Tigris",
+      "text": "The second Abbasid caliph, **al-Mansur**, chose a site along the Tigris for a seat of government his dynasty could build from scratch. His **Round City** put the palace and congregational mosque at its center. The four gates took their names from the destinations of the roads that led out of them: Kufa, Basra, Khurasan, and Syria.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Baghdad"
+    },
+    {
+      "date": "AD 773",
+      "title": "The markets move outside the walls",
+      "text": "Shops originally lined the covered roads inside the Round City. Al-Mansur ordered markets moved toward **Karkh**, outside the walls, for security. Merchants and craftspeople became a feature of that district, and the vacated shop arcades inside the circle became **quarters for the city guard**. The change put a little more distance between the daily business of a growing city and the caliph’s palace.",
+      "sourceUrl": "https://www.islam.museum/en/invention/karkh-market-relocation-zoning/"
+    },
+    {
+      "date": "9th century AD",
+      "title": "Greek books find new readers",
+      "text": "Under **al-Ma’mun** and his successors, translators with ties to the Abbasid court made more Greek philosophy and science available in Arabic. The philosopher **al-Kindi** worked with a circle of translators, and the Christian physician Hunayn ibn Ishaq led another group that translated Greek works into Syriac and Arabic. Hunayn and his associates made the writings of Galen, a physician from the Roman Empire, available to readers across languages.",
+      "sourceUrl": "https://plato.stanford.edu/entries/arabic-islamic-greek/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Baghdad had a **founding horoscope**. Al-Mansur’s court astrologers Nawbakht and Mashallah studied the positions of the heavens to choose a favorable moment for construction. Their task was to choose a time of day as well as a date, so the founding of an imperial capital came down to the hour its builders began.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Naubakht"
+    },
+    {
+      "text": "The Round City’s original buildings have vanished, but its plan keeps getting redrawn. Architects work from **medieval Arabic and Persian accounts**, and their reconstructions disagree on details such as the halls and entrances around the gates. The famous circle is easy to recognize on a map, while the experience of walking through one of its gates is considerably harder to recover.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cambridge.org/core/journals/iraq/article/abs/images-of-round-baghdad-an-analysis-of-reconstructions-by-architectural-historians/8BD21CCA3B37DB2906D47749F0C0A99F"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "al-ma-mun",
+      "reason": "Many Greek works were translated into Arabic under al-Ma’mun and his successors, helping make Abbasid Baghdad a center of scholarship.",
+      "name": "al-Maʾmun",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "house-of-wisdom",
+      "reason": "The House of Wisdom was a court library in Baghdad during the Abbasid era.",
+      "name": "House of Wisdom",
+      "lane": "milestones",
+      "detailLevel": 4
+    },
+    {
+      "slug": "al-kindi",
+      "reason": "Al-Kindi worked with translators who brought Greek philosophy into Arabic in ninth-century Baghdad.",
+      "name": "Al-Kindi",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "muhammad-ibn-musa-al-khwarizmi",
+      "reason": "Al-Khwarizmi worked in Abbasid Baghdad and wrote a treatise that gave algebra its name.",
+      "name": "Muḥammad ibn Musa al-Khwarizmi",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "siege-of-baghdad",
+      "reason": "The Mongol capture of Baghdad in 1258 ended Abbasid rule in the city.",
+      "name": "Siege of Baghdad",
+      "lane": "conflicts",
+      "detailLevel": 4
+    }
+  ]
+}

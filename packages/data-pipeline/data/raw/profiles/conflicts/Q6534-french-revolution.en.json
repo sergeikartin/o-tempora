@@ -1,0 +1,86 @@
+{
+  "overview": "With the French crown mired in debt and bread prices rising, Louis XVI summoned the Estates-General in 1789, opening a struggle over who could speak for France. Reformers dismantled feudal privileges and proclaimed equality before the law in the Declaration of the Rights of Man and of the Citizen. The monarchy fell in 1792, and the new republic faced war with European monarchies, rebellion at home, and the mass arrests and executions of the Terror. Napoleon Bonaparte and his allies seized power in 1799, but the idea that political authority came from the nation outlasted the Revolution.",
+  "keyMoments": [
+    {
+      "date": "14 July 1789",
+      "title": "The Bastille falls",
+      "text": "While deputies at Versailles challenged royal authority in the **National Assembly**, Parisians feared the king would use troops to break it up. A crowd and soldiers who joined them took the **Bastille**, a royal fortress and prison in Paris. Only seven prisoners were inside, but the fall of a building that embodied royal power showed how much control the king had already lost in his capital.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/French_Revolution"
+    },
+    {
+      "date": "September 1792",
+      "title": "France becomes a republic",
+      "text": "Louis XVI's powers had already been suspended after the August uprising in Paris. The newly elected **National Convention** abolished the monarchy a day after French forces stopped a Prussian advance at Valmy. The **First Republic** marked the break with royal rule by dating official acts from Year I, as though France itself had started over.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/French_Revolution"
+    },
+    {
+      "date": "September 1793–July 1794",
+      "title": "The Reign of Terror",
+      "text": "Facing war abroad and revolts at home, the Convention gave the **Committee of Public Safety** sweeping authority and put the new constitution on hold. The **Law of Suspects** opened the way for mass arrests, and thousands were executed across France. In July 1794, the Convention turned against Maximilien Robespierre, one of the committee’s leading figures, who was executed along with close allies.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/French_Revolution"
+    },
+    {
+      "date": "November 1799",
+      "title": "Bonaparte takes power",
+      "text": "Years of war and political deadlock had left the five directors who governed France increasingly dependent on the army. One of them, **Emmanuel-Joseph Sieyès**, enlisted the general Napoleon Bonaparte in a bid to replace the Directory. The coup installed a **Consulate** of three men, and the general whom Sieyès had brought in emerged as First Consul.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/French_Revolution"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "**La Marseillaise** began in Strasbourg, where army officer Claude Joseph Rouget de Lisle composed a song for the Army of the Rhine in April 1792. Volunteers from Marseille took it up and sang it in Paris, where their association with the song gave it its lasting name. By 1795, a song written for one army had become the anthem of the republic.",
+      "isLegend": false,
+      "sourceUrl": "https://www.elysee.fr/en/la-presidence/la-marseillaise-de-rouget-de-lisle"
+    },
+    {
+      "text": "The revolutionaries rewrote the calendar in 1793, replacing seven-day weeks with **ten-day cycles** and naming months for features of the seasons. The day of rest moved from Sunday to the tenth day of each cycle. Where the old calendar had listed saints, the new one gave days names drawn from everyday life, including tools such as the rake and the watering can.",
+      "isLegend": false,
+      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/convention-nationale-et-calendrier-republicain"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7732",
+      "reason": "Louis XVI summoned the Estates-General in 1789 and was executed in 1793 after the Convention put him on trial."
+    },
+    {
+      "qid": "Q169759",
+      "reason": "The National Assembly used this declaration to spell out rights such as equality before the law as it dismantled France's old system of privilege."
+    },
+    {
+      "qid": "Q6539",
+      "reason": "The capture of the Bastille in July 1789 showed how far royal authority in Paris had already weakened."
+    },
+    {
+      "qid": "Q44197",
+      "reason": "Robespierre helped direct the revolutionary government during the Terror, and his overthrow in July 1794 marked its end."
+    },
+    {
+      "qid": "Q517",
+      "reason": "Bonaparte took part in the coup that ended the Directory in 1799 and emerged as France's First Consul."
+    },
+    {
+      "qid": "Q207318",
+      "reason": "War with Austria and other European powers deepened the crisis that toppled the monarchy and put pressure on the new republic."
+    },
+    {
+      "qid": "Q689128",
+      "reason": "The revolt by enslaved people in Saint-Domingue helped push the French Convention to decree the abolition of slavery in the colonies in 1794."
+    }
+  ],
+  "meta": {
+    "qid": "Q6534",
+    "locale": "en",
+    "subjectDates": "1789–1799",
+    "approvedAt": "2026-12-05T17:29:15.965Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

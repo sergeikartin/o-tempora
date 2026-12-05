@@ -1,0 +1,87 @@
+{
+  "overview": "The Vietnam War grew out of a temporary division of the country after the end of French colonial rule. Communist North Vietnam, backed by China and the Soviet Union, fought alongside the Viet Cong insurgency against South Vietnam and its allies, chiefly the United States. Guerrilla warfare, major conventional battles, and heavy bombing devastated Vietnam and spilled into Laos and Cambodia. The United States withdrew its combat forces in 1973, but fighting continued until North Vietnam captured Saigon in 1975, paving the way for formal reunification the following year.",
+  "keyMoments": [
+    {
+      "date": "October 1955",
+      "title": "A rival republic",
+      "text": "The Geneva settlement that ended the war with France had drawn a **temporary dividing line** across Vietnam. In the south, Prime Minister Ngô Đình Diệm used a rigged referendum to oust former emperor Bảo Đại and proclaim the **Republic of Vietnam**, with himself as president. With Hồ Chí Minh's government already ruling from Hanoi, Vietnam now had rival republics on either side of a line that was meant to be provisional.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"
+    },
+    {
+      "date": "March 1965",
+      "title": "America enters the ground war",
+      "text": "The United States had been supplying South Vietnam with money, arms, and advisers when Lyndon B. Johnson sent **U.S. Marines** to Da Nang. They initially had a limited assignment, defending the air base. The deployment turned into a much larger **ground war** as U.S. forces took on offensive operations and their numbers in Vietnam approached 200,000 by the end of the year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"
+    },
+    {
+      "date": "January 1968",
+      "title": "A shock to U.S. confidence",
+      "text": "During the Vietnamese Lunar New Year, North Vietnamese troops and the Viet Cong launched the **Tet Offensive**, bringing fighting to cities across South Vietnam. U.S. and South Vietnamese forces regained lost ground, but the offensive exposed how far the war still was from the victory U.S. commanders had suggested was within reach. In March, **Lyndon B. Johnson** announced that he would seek peace talks and would forgo another run for president.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"
+    },
+    {
+      "date": "April 1975",
+      "title": "Saigon falls",
+      "text": "As North Vietnamese forces approached the South's capital, U.S. helicopters evacuated Americans and some South Vietnamese, while many others were left behind. On 30 April, North Vietnamese troops entered the city and reached the **Independence Palace**. South Vietnamese President Dương Văn Minh announced the **surrender over Radio Saigon**, bringing the war to an end.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The newspaper stories that made the **Pentagon Papers** famous in 1971 revealed only a fraction of a top-secret, roughly 7,000-page history of U.S. involvement in Vietnam. Later editions filled in parts of the record, but one section on peace initiatives was absent from the leak altogether. The complete official report became public in 2011, forty years to the day after the first stories appeared.",
+      "isLegend": false,
+      "sourceUrl": "https://www.archives.gov/press/press-releases/2011-225"
+    },
+    {
+      "text": "At the Paris peace talks, there were two delegations claiming to speak for South Vietnam. One came from the government in Saigon, while **Nguyễn Thị Bình** led the delegation of the revolutionary government aligned with Hanoi. After years of negotiations, she signed the 1973 agreement on its behalf and was the **only woman among the signatories**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.vietnamplus.vn/aspiration-for-peace-exhibition-paris-agreement-in-review-post255538.vnp"
+    },
+    {
+      "text": "Maya Lin was still a university student when she designed the **Vietnam Veterans Memorial** in Washington. The names of Americans who died or went missing appear in **order of loss**, so someone looking up a name can find it beside others lost around the same time. The polished black stone also lets visitors see their own reflections among the names.",
+      "isLegend": false,
+      "sourceUrl": "https://home.nps.gov/places/000/vietnam-veterans-memorial.htm"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q36014",
+      "reason": "Hồ Chí Minh led communist North Vietnam through the war's early years and the escalation of U.S. involvement."
+    },
+    {
+      "qid": "Q192502",
+      "reason": "Ngô Đình Diệm established the U.S.-backed Republic of Vietnam in 1955 and led it until a military coup in 1963."
+    },
+    {
+      "qid": "Q9640",
+      "reason": "Lyndon B. Johnson expanded U.S. involvement from military advice and aid to full-scale ground combat."
+    },
+    {
+      "qid": "Q604897",
+      "reason": "The French defeat at Điện Biên Phủ preceded the Geneva settlement that temporarily divided Vietnam."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "The Cold War brought Soviet and Chinese support to North Vietnam and drew the United States into defending the South."
+    },
+    {
+      "qid": "Q9588",
+      "reason": "Richard Nixon began withdrawing U.S. troops while shifting more of the fighting to South Vietnamese forces."
+    }
+  ],
+  "meta": {
+    "qid": "Q8740",
+    "locale": "en",
+    "subjectDates": "1955–1975",
+    "approvedAt": "2026-12-05T17:29:19.133Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

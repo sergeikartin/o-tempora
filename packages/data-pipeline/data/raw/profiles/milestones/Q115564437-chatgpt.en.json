@@ -1,0 +1,60 @@
+{
+  "overview": "OpenAI launched ChatGPT in November 2022 as a free research preview built on a language model from its GPT-3.5 series. In a browser, anyone trying the preview could ask for a poem, an explanation, or help with code, then steer the answer with a follow-up. The chatbot’s rapid adoption brought generative AI into everyday use and spurred competitors to release their own chatbots. It also exposed a difficult trade-off in relying on fluent machine-generated text: an answer could be helpful, convincing, and wrong.",
+  "keyMoments": [
+    {
+      "date": "30 November 2022",
+      "title": "A chatbot anyone could try",
+      "text": "OpenAI put a conversational version of **GPT-3.5** online as a **free research preview**. People could follow up on the same answer, asking for more detail or pressing the chatbot to reconsider an error. OpenAI also invited users to flag problematic replies from inside the chat, so the public rollout doubled as a way to discover weaknesses the developers had missed.",
+      "sourceUrl": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "date": "14 March 2023",
+      "title": "A more capable model arrives",
+      "text": "OpenAI gave **ChatGPT Plus** subscribers access to **GPT-4**, which did better than its predecessor on tests involving more complex instructions. At launch, subscribers could use it for text conversations. OpenAI also showed that the model could interpret pictures and diagrams, but ordinary ChatGPT users had to wait to try image inputs.",
+      "sourceUrl": "https://openai.com/index/gpt-4-research/"
+    },
+    {
+      "date": "31 October 2024",
+      "title": "Search moves into the conversation",
+      "text": "OpenAI introduced **ChatGPT Search** inside the chat, initially for paying subscribers and people on the SearchGPT waitlist. Instead of leaving for a separate search engine to look up news or a sports score, a user could ask in the same conversation and get an answer drawn from the web. A **Sources panel** let readers open the pages behind the answer.",
+      "sourceUrl": "https://openai.com/index/introducing-chatgpt-search/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To help teach **GPT-4 Icelandic**, the language technology company Miðeind recruited 40 volunteers to improve the model’s grammar and cultural knowledge. They ranked possible answers and edited the best one. One example showed why translation alone could fall short: when asked Donald Duck’s name in Icelandic, the earlier chatbot said it was the same in both languages, while GPT-4 answered **Andrés Önd**.",
+      "isLegend": false,
+      "sourceUrl": "https://openai.com/index/government-of-iceland/"
+    },
+    {
+      "text": "In 2023, **Nature’s 10** added an eleventh entry for the first time, and it was a chatbot. The annual list had highlighted people behind major developments in science for more than a decade. That year it profiled both ChatGPT and one of its creators, Ilya Sutskever, recognizing how the tool itself had changed conversations about the practice of science and the nature of human intelligence.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nature.com/articles/d41586-023-04146-4"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7251",
+      "reason": "Researchers used Turing’s imitation game to test whether people in text conversations could distinguish humans from GPT models used in ChatGPT."
+    },
+    {
+      "qid": "Q466",
+      "reason": "ChatGPT debuted on the web and later added a search feature that links readers directly to the pages behind its answers."
+    }
+  ],
+  "meta": {
+    "qid": "Q115564437",
+    "locale": "en",
+    "subjectDates": "2022",
+    "approvedAt": "2026-12-05T17:29:08.623Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

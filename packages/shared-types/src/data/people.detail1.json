@@ -1481,7 +1481,8 @@
     "imageAttribution": "Joel Bellviure, via Wikimedia Commons",
     "description": "Augustus, also known as Octavian, was the founder of the Roman Empire and the first Roman emperor from 27 BC until his death in AD 14. The reign of Augustus initiated an imperial cult and an era of imperial peace when the Roman world was largely free of armed conflict. The principate, a style of government in which the emperor showed nominal deference to the Senate, was established during his reign and lasted until the Crisis of the Third Century.",
     "slug": "augustus",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "12281",
@@ -1533,7 +1534,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tesla%20circa%201890.jpeg",
     "description": "Nikola Tesla was a Serbian-American engineer, futurist, and inventor. He is known for his contributions to the design of the modern alternating current (AC) electricity supply system.",
     "slug": "nikola-tesla",
-    "row": 10
+    "row": 10,
+    "hasProfile": true
   },
   {
     "id": "65119",
@@ -1787,7 +1789,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jean-Jacques%20Rousseau%20%28painted%20portrait%29.jpg",
     "description": "Jean-Jacques Rousseau was a Genevan philosopher, philosophe, writer, and composer. His political philosophy influenced the progress of the Age of Enlightenment throughout Europe, as well as aspects of the French Revolution and the development of modern political, economic, and educational thought.",
     "slug": "jean-jacques-rousseau",
-    "row": 5
+    "row": 5,
+    "hasProfile": true
   },
   {
     "id": "1329090",
@@ -1970,6 +1973,7 @@
     "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Onbekend%20-%20Antonio%20Vivaldi%20-%20Bologna%20Museo%20Internationale%20e%20biblioteca%20della%20musica%20di%20bologna%2028-04-2012%209-21-050.jpg",
     "description": "Antonio Lucio Vivaldi was an Italian composer, virtuoso violinist and impresario of Baroque music. Regarded as one of the greatest Baroque composers, Vivaldi's influence during his lifetime was widespread across Europe, giving origin to many imitators and admirers. He pioneered many developments in orchestration, violin technique and programmatic music. He consolidated the emerging concerto form, especially the solo concerto, into a widely accepted and followed idiom.",
     "slug": "antonio-vivaldi",
-    "row": 3
+    "row": 3,
+    "hasProfile": true
   }
 ]

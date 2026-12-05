@@ -1,0 +1,78 @@
+{
+  "overview": "Nikola Tesla was a Serbian-American electrical engineer and inventor who did much of his work in the United States. His alternating-current induction motor used a rotating magnetic field to turn a shaft, and the patents he licensed to George Westinghouse helped shape the systems that generate, transmit, and use alternating current today. Tesla also built the high-voltage Tesla coil and a boat steered by radio. He hoped to send both messages and electricity across oceans without wires, but his Wardenclyffe project ran out of funding.",
+  "keyMoments": [
+    {
+      "date": "1888",
+      "title": "A motor that starts itself",
+      "text": "Tesla patented an **alternating-current induction motor** he had developed in a Manhattan laboratory the previous year. A rotating magnetic field turned the motor, which could start on its own without the sparking contacts that made some earlier motors costly to maintain. After Tesla demonstrated the design to electrical engineers, **George Westinghouse licensed the motor and transformer patents** as a basis for developing motors for his company’s growing alternating-current business.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+    },
+    {
+      "date": "1893",
+      "title": "Choosing a system for Niagara",
+      "text": "Edward Dean Adams asked Tesla how best to send electricity from Niagara Falls to customers. The proposals included direct current and even compressed air, but Tesla advised Adams that **two-phase alternating current** would be the most reliable. After weighing competing systems, the Cataract Construction Company **contracted Westinghouse Electric to build the two-phase generators** and General Electric to build the distribution system.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+    },
+    {
+      "date": "1898",
+      "title": "Steering from shore",
+      "text": "Tesla secured a U.S. patent for a way to control a moving vessel from a distance. In his experimental boat, **wireless signals** carried instructions from the operator to machinery aboard. The operator could start or stop the motor and steer the boat from a distance, making **remote control** a working device at a time when wireless communication itself was still new.",
+      "sourceUrl": "https://patents.google.com/patent/US613809A/en"
+    },
+    {
+      "date": "1901–1905",
+      "title": "The tower on Long Island",
+      "text": "Banker **J. P. Morgan** backed a new laboratory at Shoreham, New York, in exchange for a share in Tesla’s wireless patents. Tesla expanded his plans, aiming to send signals and eventually electric power across great distances. As investors put money into Guglielmo Marconi’s system, Tesla struggled to raise more funds, and work stopped in 1905 with the **Wardenclyffe transmitter** unfinished.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A **copper egg** helped explain Tesla’s motor to fairgoers in Chicago in 1893. Westinghouse engineer Charles Scott built the exhibit to Tesla’s design, and the magnetic field set the egg spinning until it stood upright on its end. The trick gave visitors a way to watch a force they couldn’t see turn a piece of metal without any shaft attached.",
+      "isLegend": false,
+      "sourceUrl": "https://tesla-museum.org/en/qr-en/exhibit-006/"
+    },
+    {
+      "text": "A specification for an **MRI scanner** carries Tesla’s name in lowercase. The **tesla** measures magnetic flux density, which tells you how strong the magnetic field is around the patient. A typical scanner uses a field of 1.5 to 3 teslas, so a name associated with early electric motors now also appears on equipment that lets doctors see inside the body.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nist.gov/blogs/taking-measure/whats-name-tesla"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "thomas-edison",
+      "reason": "Tesla spent about six months troubleshooting electrical installations and improving generators for Edison Machine Works after arriving in New York in 1884.",
+      "name": "Thomas Edison",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "guglielmo-marconi",
+      "reason": "Marconi’s wireless telegraphy competed with Tesla’s Wardenclyffe project for investors.",
+      "name": "Guglielmo Marconi",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "heinrich-hertz",
+      "reason": "Tesla expanded on Hertz’s experiments with electromagnetic waves while developing the device later known as the Tesla coil.",
+      "name": "Heinrich Hertz",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "wilhelm-rontgen",
+      "reason": "After Röntgen announced the discovery of X-rays, Tesla explored ways to generate the rays and make images with them.",
+      "name": "Wilhelm Röntgen",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "mark-twain",
+      "reason": "Twain befriended Tesla and visited his New York laboratory, where he posed for a photograph in 1894.",
+      "name": "Mark Twain",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

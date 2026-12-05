@@ -1,0 +1,85 @@
+{
+  "overview": "Jean-Jacques Rousseau was a Genevan philosopher, writer, and composer who made a name for himself in the French Enlightenment by questioning the moral benefits of progress. In the Discourse on Inequality he asked how societies came to accept disparities in wealth and power, and in The Social Contract he argued that legitimate laws come from citizens acting together. Émile imagined an education built around a child’s discoveries, while the novel Julie told a love story through letters. His ideas about freedom and self-government gave French revolutionaries a language for thinking about citizenship and still shape debates about what makes political authority legitimate.",
+  "keyMoments": [
+    {
+      "date": "1750",
+      "title": "A prize for doubting progress",
+      "text": "On his way to visit his imprisoned friend Denis Diderot, Rousseau later recalled, he spotted a contest announcement in a newspaper. The **Academy of Dijon** had asked whether advances in the arts and sciences had improved morals. His **Discourse on the Arts and Sciences** argued that refinements in culture could hide vanity and corrode civic virtue. The academy gave first prize to an essay that challenged the moral value of the very pursuits it existed to encourage.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+    },
+    {
+      "date": "1755",
+      "title": "Where inequality comes from",
+      "text": "Dijon’s academy posed another question, this time about the origins of inequality. In the **Discourse on Inequality**, Rousseau answered with an imagined account of how people came to depend on one another and how laws came to protect the advantages of the wealthy. He summed up the shift toward **private property** in a scene anyone could picture: someone fenced off a piece of land, called it theirs, and found others willing to believe them.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+    },
+    {
+      "date": "April 1762",
+      "title": "Citizens as lawmakers",
+      "text": "In **The Social Contract**, Rousseau asked how people could obey laws and still be free. His answer was that citizens must make laws together for their shared interests, which he called the **general will**. Lawmaking belonged to the citizens as a body, while government officials carried out their decisions. Under such an arrangement, each person would obey laws they had a hand in making.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+    },
+    {
+      "date": "May 1762",
+      "title": "An education book brings exile",
+      "text": "In **Émile**, an invented pupil learns by exploring a world his tutor has carefully arranged. The book’s most immediate trouble came from its **Savoyard vicar**, whose account of faith challenged religious doctrines that Catholic and Protestant authorities held dear. Paris condemned the book, and Geneva condemned it alongside The Social Contract. Rousseau fled France to avoid arrest, in search of a refuge in Switzerland.",
+      "sourceUrl": "https://plato.stanford.edu/entries/rousseau/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Rousseau’s one-act opera **The Village Soothsayer** premiered before Louis XV at Fontainebleau in 1752. Two days later, the singer Pierre Jélyotte wrote to Rousseau that the king, who usually had little taste for music, had been singing its tunes all day. Jélyotte added that the royal voice was the most out of tune in the kingdom.",
+      "isLegend": false,
+      "sourceUrl": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/patrimoine/la-bibliotheque/le-fonds-ancien-de-la-bibliotheque/les-fonds-numerises-de-jean-jacques-rousseau/le-devin-du-village"
+    },
+    {
+      "text": "To help teach a girl named Madelon Delessert about plants, Rousseau made her a **collection of pressed specimens** to go with his lessons by letter. He fastened many with gilded paper strips inside double red borders and generally supplied both the Latin and everyday names. He also named each plant’s family, so Madelon and her mother could compare the specimens for themselves.",
+      "isLegend": false,
+      "sourceUrl": "https://lesherbiersderousseau.org/herbarium/108"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "denis-diderot",
+      "reason": "Rousseau contributed articles on music and political economy to Diderot’s Encyclopédie, and their early friendship later ended in a bitter quarrel.",
+      "name": "Denis Diderot",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "french-revolution",
+      "reason": "French revolutionaries drew on Rousseau’s political ideas and transferred his remains to the Panthéon in 1794.",
+      "name": "French Revolution",
+      "lane": "conflicts",
+      "detailLevel": 1
+    },
+    {
+      "slug": "voltaire",
+      "reason": "In an anonymous pamphlet in 1764, Voltaire revealed that Rousseau, the author of Émile, had sent his own children to a foundling hospital.",
+      "name": "Voltaire",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "david-hume",
+      "reason": "Hume helped Rousseau find refuge in England in 1766, but the two fell out after Rousseau came to suspect him of plotting against him.",
+      "name": "David Hume",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "jean-philippe-rameau",
+      "reason": "Rousseau defended the expressive power of melody in a debate over opera while Rameau stressed the role of harmony.",
+      "name": "Jean-Philippe Rameau",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "louis-xv-of-france",
+      "reason": "Louis XV attended the first performance of Rousseau’s opera The Village Soothsayer at Fontainebleau.",
+      "name": "Louis XV of France",
+      "lane": "people",
+      "detailLevel": 3
+    }
+  ]
+}

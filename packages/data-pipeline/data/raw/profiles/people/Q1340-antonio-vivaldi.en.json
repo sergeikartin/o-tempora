@@ -1,0 +1,72 @@
+{
+  "overview": "Antonio Vivaldi was a Venetian Baroque composer, violinist, and priest who wrote music for opera houses and for the celebrated girls’ and women’s ensemble of Venice’s Ospedale della Pietà. In The Four Seasons, his best-known work, the violin conjures birds, storms, and other sounds of the changing year. His hundreds of concertos helped establish a form that set a soloist against a larger ensemble and influenced composers such as Johann Sebastian Bach. Much of his music fell out of circulation after his death and returned to the concert hall in the twentieth century.",
+  "keyMoments": [
+    {
+      "date": "1703",
+      "title": "A post at the Pietà",
+      "text": "The year he was ordained, Vivaldi took a job **teaching violin** at the Ospedale della Pietà, a Venetian home for children whose families could not raise them. Girls there received a musical education, and the most accomplished joined an ensemble that earned a reputation beyond Venice. For Vivaldi, the post began a long association with an **orchestra and choir** drawn from the institution that had raised and trained its performers.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+    },
+    {
+      "date": "1711",
+      "title": "Concertos travel across Europe",
+      "text": "A publisher in Amsterdam issued **L’estro armonico**, a collection of twelve concertos that spread Vivaldi’s music across Europe. He varied the size of the solo group, giving some pieces one featured violin, others two or four. One of the **four-violin concertos** reached Johann Sebastian Bach, who recast the solo parts for four harpsichords in his own arrangement.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+    },
+    {
+      "date": "1725",
+      "title": "A year in four concertos",
+      "text": "The first four works in a new Amsterdam edition were **The Four Seasons**, each a violin concerto paired with a sonnet. Letters in the printed violin part showed where episodes from the poems belonged in the music. In the slow movement of Spring, the violin suggests a goatherd at rest while the viola plays his **barking dog**.",
+      "sourceUrl": "https://www.chambermusicsociety.org/about-the-music/compositions/vivaldi-four-seasons"
+    },
+    {
+      "date": "1926–1930",
+      "title": "The manuscripts resurface",
+      "text": "When a school in the Piedmont region of Italy needed money for repairs, it asked for a valuation of some old music books. The musicologist **Alberto Gentili** recognized a trove of Vivaldi’s scores and helped bring it to Turin. A second group of manuscripts had stayed with the family that once owned both halves, and by 1930 the **reunited collection** gave musicians access to hundreds of pieces, from bassoon concertos to entire operas.",
+      "sourceUrl": "https://ibmp.it/la-storia-dei-manoscritti/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A little angel in a priest’s hat plays the violin aboard a boat on the frontispiece of **Il teatro alla moda**, Benedetto Marcello’s satire of Venetian opera. The violinist caricatures Vivaldi, and the boat represents the **Teatro Sant’Angelo**, where he staged operas. The mock publisher’s name, Aldiviva, rearranges the letters of A. Vivaldi, giving Venetian readers another clue before they even opened the pamphlet.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+    },
+    {
+      "text": "When the violinist Fritz Kreisler played a concerto credited to Vivaldi, he appeared on the program as its arranger. In 1935 he admitted that he had **written the concerto himself** and had passed off other pieces as works by composers such as Couperin and Pugnani. He said he wanted more music to play without putting his name next to piece after piece on the program.",
+      "isLegend": false,
+      "sourceUrl": "https://content.time.com/time/subscriber/article/0%2C33009%2C748493%2C00.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1339",
+      "reason": "Bach arranged several of Vivaldi’s concertos for keyboard instruments, including one for four harpsichords and strings."
+    },
+    {
+      "qid": "Q164475",
+      "reason": "Corelli’s sonatas influenced Vivaldi’s first published collection, which ends with Vivaldi’s own variations on La Follia."
+    },
+    {
+      "qid": "Q150665",
+      "reason": "Vivaldi dedicated his concerto collection La cetra to the emperor, who later invited him to Vienna."
+    },
+    {
+      "qid": "Q165534",
+      "reason": "Goldoni adapted an older libretto for Vivaldi’s opera La Griselda."
+    }
+  ],
+  "meta": {
+    "qid": "Q1340",
+    "locale": "en",
+    "subjectDates": "1678–1741",
+    "approvedAt": "2026-12-05T16:58:34.720Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

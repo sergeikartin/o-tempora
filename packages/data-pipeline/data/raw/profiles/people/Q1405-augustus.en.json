@@ -1,0 +1,80 @@
+{
+  "overview": "Augustus rose to power as Julius Caesar’s heir and became the first Roman emperor. Known to historians as Octavian before he took the title Augustus, he defeated Mark Antony and Cleopatra in the civil wars that ended the Roman Republic. He kept the Senate and other republican institutions in place while holding command over most of Rome’s legions. His reign made Egypt a Roman province, reshaped Rome’s army and administration, and began a long period of relative stability within the empire known as the Pax Romana.",
+  "keyMoments": [
+    {
+      "date": "44 BC",
+      "title": "Caesar’s unexpected heir",
+      "text": "The young Octavian was across the Adriatic when his great-uncle **Julius Caesar was assassinated**. Back in Italy, he learned that Caesar’s will left him three-quarters of the estate on condition that he take Caesar’s name. He accepted against his stepfather’s advice. By early November, he had recruited a private army from among **Caesar’s veterans** and brought it to Rome to challenge Mark Antony.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Augustus"
+    },
+    {
+      "date": "31 BC",
+      "title": "Victory off the Greek coast",
+      "text": "Octavian’s commander **Marcus Agrippa** cut the supply routes of Mark Antony and Cleopatra before their fleets met off western Greece at **Actium**. Cleopatra withdrew during the battle and Antony followed her, but the forces they left on land surrendered to Octavian. He later founded a city near the battlefield and called it Nicopolis, or Victory City.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Augustus"
+    },
+    {
+      "date": "27 BC",
+      "title": "The Senate confers a new title",
+      "text": "With his rivals gone, Octavian publicly **returned his powers to the Senate**. Days later the senators entrusted him with **a ten-year command** over several provinces, leaving most Roman legions under his authority. They also gave him the title Augustus, meaning revered, which later emperors would inherit.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Augustus"
+    },
+    {
+      "date": "AD 4",
+      "title": "An heir and a successor",
+      "text": "After the deaths of the two grandsons he had designated as heirs, the emperor adopted his stepson **Tiberius**. He made the adoption conditional on Tiberius adopting his own nephew **Germanicus**, putting two generations of potential successors in place at once. Tiberius went on to share Augustus’s command authority and succeeded him in AD 14.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Augustus"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The Roman month after July was once called Sextilis. It became **August** in 8 BC, honoring the ruler who had first held the consulship in that month and counted several victories in it. The two months still set the names of Julius Caesar and his adoptive son side by side.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Augustus"
+    },
+    {
+      "text": "Augustus left instructions to put **his own account of his achievements** in bronze outside his tomb in Rome. The Roman bronze has disappeared, but a temple in **Ankara** preserves a near-complete copy in Latin alongside a Greek translation. The best-preserved version of his account of ruling Rome survives far from the city where he intended it to be read.",
+      "isLegend": false,
+      "sourceUrl": "https://www.spurlock.illinois.edu/collections/search-collection/details.php?a=1900.12.0094"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1048",
+      "reason": "Caesar named Octavian his principal heir, giving the young man a claim to lead Caesar’s supporters after the assassination."
+    },
+    {
+      "qid": "Q51673",
+      "reason": "Antony first shared power with Octavian in the Second Triumvirate and later fought him for control of Rome’s territories."
+    },
+    {
+      "qid": "Q635",
+      "reason": "Cleopatra backed Antony with Egypt’s resources, and Octavian annexed her kingdom after defeating them."
+    },
+    {
+      "qid": "Q48174",
+      "reason": "Agrippa commanded the fleet that won Octavian’s decisive victory at Actium."
+    },
+    {
+      "qid": "Q1407",
+      "reason": "Augustus adopted his stepson Tiberius, who became Rome’s second emperor."
+    },
+    {
+      "qid": "Q160387",
+      "reason": "Octavian’s victory at Actium cleared the way for his conquest of Egypt the following year."
+    }
+  ],
+  "meta": {
+    "qid": "Q1405",
+    "locale": "en",
+    "subjectDates": "63 BC–AD 14",
+    "approvedAt": "2026-12-05T16:58:35.901Z",
+    "writerModel": "gpt-6.2-sol",
+    "checkerModel": "pro",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

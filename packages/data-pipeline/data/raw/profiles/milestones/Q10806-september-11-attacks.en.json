@@ -1,0 +1,70 @@
+{
+  "overview": "On September 11, 2001, members of Osama bin Laden’s al-Qaeda network hijacked four passenger planes in the United States. Two struck the World Trade Center’s Twin Towers in New York City, one struck the Pentagon in Virginia, and one crashed in Pennsylvania after passengers and crew resisted. The attacks killed 2,977 victims, and exposure to debris and dust caused lasting illness among survivors, responders, and others nearby. The United States went to war in Afghanistan and changed how it policed air travel and investigated terrorism.",
+  "keyMoments": [
+    {
+      "date": "September 11, 2001",
+      "title": "Rescuers converge on the towers",
+      "text": "When the World Trade Center was struck, people trying to leave the buildings crossed paths with firefighters and police officers coming in to help. **New York City’s emergency services** were joined by volunteers and off-duty responders as the scale of the disaster became clear. More than **100 ambulances** were dispatched within the first hour alone.",
+      "sourceUrl": "https://www.911memorial.org/visit/museum/Exhibitions/historical-exhibition-september-11-2001"
+    },
+    {
+      "date": "October 7, 2001",
+      "title": "War begins in Afghanistan",
+      "text": "The United States and Britain launched a military campaign against **al-Qaeda and the Taliban**, which had given the network sanctuary in Afghanistan. The Taliban lost control of the government by December, but al-Qaeda’s leader escaped the initial campaign. **Osama bin Laden** remained at large for nearly a decade, and the war continued for another decade after his death.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/September_11_attacks"
+    },
+    {
+      "date": "November 19, 2001",
+      "title": "A new agency for air security",
+      "text": "On the day of the attacks, the **Federal Aviation Administration** halted departures nationwide, an unprecedented measure in U.S. aviation. In November, Congress and President George W. Bush established the **Transportation Security Administration** through a new aviation security law. The responsibility for aviation security passed from the FAA to the new agency the following February.",
+      "sourceUrl": "https://www.faa.gov/about/history/brief_history"
+    },
+    {
+      "date": "May 2002",
+      "title": "The last column comes out",
+      "text": "What began as a search for survivors became a months-long effort to recover victims and clear the World Trade Center site. Workers removed about **1.8 million tons of debris** over nine months. In late May, the ceremonial removal of a piece of the building’s steel known as the **Last Column** marked the end of the main cleanup and recovery effort at Ground Zero.",
+      "sourceUrl": "https://www.911memorial.org/visit/museum/Exhibitions/historical-exhibition-september-11-2001"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Welles Crowther worked as an equities trader high in the South Tower and had trained as a volunteer firefighter. During the evacuation he covered his mouth and nose with a **red bandana** against the smoke and helped guide survivors down the stairs. A bandana donated by his family now helps tell his story at the 9/11 Museum.",
+      "isLegend": false,
+      "sourceUrl": "https://www.911memorial.org/visit/museum/Exhibitions/historical-exhibition-september-11-2001"
+    },
+    {
+      "text": "In October 2001, workers found a badly damaged **Callery pear tree** in the ruins of the World Trade Center. New York City parks staff took it away to recover, and in 2010 it was replanted at the site. Among hundreds of oaks planted on the memorial plaza, the pear is a living piece of the place that stood there before the attacks.",
+      "isLegend": false,
+      "sourceUrl": "https://www.911memorial.org/visit/memorial/about-memorial"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1317",
+      "reason": "Bin Laden led the al-Qaeda network that carried out the attacks and later publicly accepted responsibility."
+    },
+    {
+      "qid": "Q207",
+      "reason": "Bush was president when the attacks took place and signed the law that created the Transportation Security Administration that November."
+    },
+    {
+      "qid": "Q182865",
+      "reason": "The attacks led to the U.S.-led military intervention in Afghanistan in October 2001 and the ensuing two-decade war."
+    }
+  ],
+  "meta": {
+    "qid": "Q10806",
+    "locale": "en",
+    "subjectDates": "2001",
+    "approvedAt": "2026-12-05T17:29:07.598Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

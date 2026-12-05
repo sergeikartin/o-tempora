@@ -98,7 +98,8 @@
       }
     },
     "slug": "french-revolution",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q8676",
@@ -123,7 +124,8 @@
       }
     },
     "slug": "american-civil-war",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "Q8740",
@@ -148,7 +150,8 @@
       }
     },
     "slug": "vietnam-war",
-    "row": 4
+    "row": 4,
+    "hasProfile": true
   },
   {
     "id": "Q110999040",

@@ -1,0 +1,76 @@
+{
+  "overview": "The Soviet Union had already put the first artificial satellite, Sputnik 1, into orbit when it set out to send a person there. On 12 April 1961, Soviet pilot Yuri Gagarin lifted off from Baikonur aboard Vostok 1 and became the first person in space. He circled Earth once and parachuted to safety in the Saratov region, ending a flight of about 108 minutes. His return showed that a human could survive a trip into orbit and gave the Soviet Union another lead in the Space Race.",
+  "keyMoments": [
+    {
+      "date": "March 1961",
+      "title": "The last rehearsals",
+      "text": "Soviet engineers needed to know whether the Vostok capsule could keep a passenger alive and bring it safely back. Two orbital test flights in March carried **dogs and instrumented mannequins** in place of cosmonauts. Both missions recovered their passengers safely, giving the team two successful tests of the **life support and recovery systems** before Gagarin’s launch.",
+      "sourceUrl": "https://www.nasa.gov/history/60-years-ago-soviets-select-their-first-cosmonauts/"
+    },
+    {
+      "date": "12 April 1961",
+      "title": "A human reaches orbit",
+      "text": "The Soviet rocket rose from **Baikonur** at 9:07 a.m. Moscow time with only Yuri Gagarin aboard. About ten minutes later, the final stage shut down and **Vostok 1 entered orbit**. As the capsule crossed the Pacific, Gagarin kept radioing for news about his trajectory. By the time Radio Moscow announced the flight, he was already passing the southern tip of South America.",
+      "sourceUrl": "https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1"
+    },
+    {
+      "date": "12 April 1961",
+      "title": "Two parachutes over Saratov",
+      "text": "As Vostok 1 began its return, a bundle of wires kept the equipment module attached to the capsule, and the two **tumbled together** until the wires broke. At about seven kilometres above the ground, Gagarin **ejected as planned** and the capsule later opened its own parachute. A farmer near the landing site saw a man in a bright orange suit descend from the sky.",
+      "sourceUrl": "https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Nobody knew how a pilot would react to weightlessness, so Vostok was set up to fly **under automatic control**. Gagarin could take over in an emergency, but first he would need a code kept in an envelope aboard the capsule. The precaution lost some of its force before launch when members of the team told him the code anyway.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vostok_1"
+    },
+    {
+      "text": "The federation that certified flight records initially expected spacecraft pilots to **land inside their craft**, a rule inherited from aviation. The Soviet paperwork omitted Gagarin’s ejection, and his flight was certified. When the separate landings became an issue after the next Vostok flight, the federation reconsidered its rules and upheld the record: what mattered was launching, orbiting and bringing the pilot home safely.",
+      "isLegend": false,
+      "sourceUrl": "https://airandspace.si.edu/stories/editorial/why-yuri-gagarin-remains-first-man-space-even-though-he-did-not-land-inside-his"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7327",
+      "reason": "Yuri Gagarin flew Vostok 1 alone and never went to space again."
+    },
+    {
+      "qid": "Q80811",
+      "reason": "The Soviet launch of Sputnik 1 in 1957 put the first artificial satellite into orbit, four years before Gagarin went there himself."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "During the Cold War, the Soviet Vostok programme and the American Project Mercury competed to send the first human into space."
+    },
+    {
+      "qid": "Q9696",
+      "reason": "Gagarin’s flight helped spur President John F. Kennedy’s decision to call for a crewed Moon landing before the decade was out."
+    },
+    {
+      "qid": "Q182642",
+      "reason": "John Glenn became the first American to orbit Earth in February 1962, ten months after Gagarin’s flight."
+    },
+    {
+      "qid": "Q44371",
+      "reason": "Valentina Tereshkova became the first woman in space in 1963 aboard Vostok 6, the last mission of the programme that sent up Gagarin."
+    }
+  ],
+  "meta": {
+    "qid": "Q182524",
+    "locale": "en",
+    "subjectDates": "1961",
+    "approvedAt": "2026-12-05T17:29:11.820Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

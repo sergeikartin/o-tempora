@@ -191,7 +191,8 @@
       "month": 1
     },
     "slug": "first-car",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "Q4916",
@@ -214,7 +215,8 @@
       "month": 1
     },
     "slug": "euro",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "Q1638417",
@@ -229,7 +231,8 @@
       "year": 1920
     },
     "slug": "first-television",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "Q2277",
@@ -265,7 +268,8 @@
       "year": 1299
     },
     "slug": "founding-of-the-ottoman-empire",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q2763",
@@ -288,7 +292,8 @@
       }
     },
     "slug": "the-holocaust",
-    "row": 4
+    "row": 4,
+    "hasProfile": true
   },
   {
     "id": "Q115564437",
@@ -305,7 +310,8 @@
       "month": 11
     },
     "slug": "chatgpt",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "Q43653",
@@ -324,7 +330,8 @@
       "month": 7
     },
     "slug": "first-humans-on-the-moon",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q10806",
@@ -344,7 +351,8 @@
       "month": 9
     },
     "slug": "september-11-attacks",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "Q1530",
@@ -361,7 +369,8 @@
       "year": 762
     },
     "slug": "baghdad",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q7191",
@@ -379,7 +388,8 @@
       "year": 1901
     },
     "slug": "nobel-prize",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "Q182524",
@@ -398,7 +408,8 @@
       "month": 4
     },
     "slug": "first-human-in-space",
-    "row": 7
+    "row": 7,
+    "hasProfile": true
   },
   {
     "id": "Q12138",

@@ -1,0 +1,86 @@
+{
+  "overview": "With the Soviet Union ahead in the early Space Race, U.S. president John F. Kennedy set NASA a goal in 1961: land people on the Moon and bring them home safely before the decade ended. On July 20, 1969, Apollo 11 astronauts Neil Armstrong and Buzz Aldrin landed in the Sea of Tranquility while Michael Collins waited in lunar orbit. Hundreds of millions watched the first moonwalk on television, and all three astronauts returned safely four days after the landing. The mission opened the way for five more Apollo landings and brought lunar rock and soil back to Earth for study.",
+  "keyMoments": [
+    {
+      "date": "July 16, 1969",
+      "title": "Leaving Earth",
+      "text": "A **Saturn V rocket** lifted Armstrong, Aldrin, and Collins from Florida into an orbit around Earth. About two and a half hours later, its upper stage fired again to send them **toward the Moon**. To bring the lunar lander along, Collins pulled the command module away from the rocket stage, turned it around, and docked nose to nose with Eagle, which was still tucked inside the stage.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11"
+    },
+    {
+      "date": "July 20, 1969",
+      "title": "Touchdown at Tranquility Base",
+      "text": "As **Eagle** approached the Moon, its guidance computer sounded repeated overload alarms, but Mission Control cleared the crew to continue. Armstrong took partial manual control to steer past a boulder field while Aldrin called out flight data. With the engine kicking up lunar dust, Armstrong used the rocks still visible through it to judge the lander’s motion before setting it down in the **Sea of Tranquility**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11"
+    },
+    {
+      "date": "July 21, 1969",
+      "title": "The first moonwalk",
+      "text": "Just before 3 a.m. UTC, still **July 20 in the United States**, Armstrong stepped from Eagle’s footpad onto the Moon as a camera on the lander sent back grainy black-and-white pictures. Aldrin followed about nineteen minutes later. Over roughly two and a half hours outside, the pair planted a flag and gathered rocks and soil. Armstrong tucked the **first soil sample** into a thigh pocket in case they had to hurry back inside.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11"
+    },
+    {
+      "date": "July 24, 1969",
+      "title": "Home in the Pacific",
+      "text": "Armstrong and Aldrin had lifted off from the Moon in Eagle’s upper section and rejoined Collins for the trip home. The three splashed down in **Columbia**, which tipped upside down until flotation bags rolled it upright. Navy crews brought the astronauts aboard the USS Hornet, where they entered a **quarantine trailer** as a precaution against any microorganisms they might have carried back.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Two pieces of the **1903 Wright Flyer** rode to the Moon inside Eagle: a sliver of wood from the left propeller and fabric from the upper left wing. The brothers’ first powered flights at Kitty Hawk and Apollo 11’s landing were only about 66 years apart. A fragment of the plane that began that span made it all the way to the Sea of Tranquility.",
+      "isLegend": false,
+      "sourceUrl": "https://airandspace.si.edu/stories/editorial/explore-wright-flyer"
+    },
+    {
+      "text": "A panel about 46 centimeters square that Armstrong and Aldrin left on the Moon can send light back toward the place it came from. Observatories aim **short laser pulses** at the panel and time how long the faint reflections take to return. Along with measurements from later reflectors, those echoes help scientists track how slowly the **Moon is moving away** from Earth.",
+      "isLegend": false,
+      "sourceUrl": "https://ilrs.cddis.eosdis.nasa.gov/missions/satellite_missions/current_missions/ap11_general.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1615",
+      "reason": "Armstrong commanded Apollo 11, piloted Eagle to its landing, and took the first step onto the lunar surface."
+    },
+    {
+      "qid": "Q2252",
+      "reason": "Aldrin called out flight data during Eagle’s descent and joined Armstrong on the surface."
+    },
+    {
+      "qid": "Q104859",
+      "reason": "Collins kept Columbia in lunar orbit and brought his crewmates aboard again after their ascent."
+    },
+    {
+      "qid": "Q9696",
+      "reason": "In 1961, Kennedy called for a Moon landing and safe return before the end of the decade."
+    },
+    {
+      "qid": "Q184201",
+      "reason": "Apollo 8 tested the crewed command module in lunar orbit seven months before Apollo 11 reached the surface."
+    },
+    {
+      "qid": "Q182524",
+      "reason": "Yuri Gagarin’s orbital flight put the Soviet Union ahead in human spaceflight weeks before Kennedy set the Moon landing goal."
+    },
+    {
+      "qid": "Q688605",
+      "reason": "Eagle carried fabric and wood from the Wright brothers’ 1903 airplane all the way to the lunar surface."
+    }
+  ],
+  "meta": {
+    "qid": "Q43653",
+    "locale": "en",
+    "subjectDates": "1969",
+    "approvedAt": "2026-12-05T17:29:13.879Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "overview": "Alfred Nobel, the Swedish inventor of dynamite, left most of his fortune to fund five international prizes. First awarded in 1901, they recognised achievement in physics, chemistry, physiology or medicine, literature, and peace. Nobel entrusted the Peace Prize to a committee in Norway and left the other awards to Swedish institutions. The awards became an annual occasion for bringing discoveries, writers, and peace efforts to worldwide attention, and an economics prize created in Nobel’s memory later joined the ceremonies.",
+  "keyMoments": [
+    {
+      "date": "1895–1900",
+      "title": "A fortune for five prizes",
+      "text": "In Paris in November 1895, Alfred Nobel signed a will directing that most of his estate be invested to pay for annual awards. After his death, his **executors** had to turn those instructions into a system for choosing winners and funding the prizes. The **Nobel Foundation** was established in 1900 to manage the money, while separate institutions would choose the recipients.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nobel_Prize"
+    },
+    {
+      "date": "10 December 1901",
+      "title": "The inaugural awards",
+      "text": "On the fifth anniversary of Nobel’s death, the new awards debuted in two capitals. In Stockholm, the physics prize honoured **Wilhelm Röntgen** for discovering X-rays, while the literature award went to the French poet Sully Prudhomme. The **Peace Prize** was announced in Christiania, now Oslo, and shared by Red Cross co-founder Henry Dunant and French peace advocate Frédéric Passy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nobel_Prize"
+    },
+    {
+      "date": "1968–1969",
+      "title": "An award for economics",
+      "text": "To mark its 300th anniversary, **Sweden’s central bank** gave the Nobel Foundation money to establish a prize in memory of Alfred Nobel. The Royal Swedish Academy of Sciences made the first award in 1969 to Ragnar Frisch and Jan Tinbergen for developing and applying **mathematical models of how economies change**. The new prize joined the Nobel ceremonies under its own name.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nobel_Prize"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When German forces entered Copenhagen in 1940, two Nobel medals belonging to the German physicists Max von Laue and James Franck were being kept at Niels Bohr’s institute. To keep them from being seized, chemist George de Hevesy **dissolved both medals** and left the liquid on a laboratory shelf. After the war, the gold was recovered and **cast back into medals**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2017/07/05/gold-slips-past-nazis.html"
+    },
+    {
+      "text": "Mahatma Gandhi had been nominated for the Peace Prize in five different years by the time he was assassinated in January 1948. The Norwegian Nobel Committee considered a **posthumous award**, even seeking legal advice on who could receive the prize money. In the end, the committee left the **1948 prize unawarded**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nobelprize.org/prizes/themes/mahatma-gandhi-the-missing-laureate/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "alfred-nobel",
+      "reason": "Alfred Nobel’s will directed that the income from his estate fund five annual prizes.",
+      "name": "Alfred Nobel",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "wilhelm-rontgen",
+      "reason": "Wilhelm Röntgen received the first Physics Prize for discovering X-rays.",
+      "name": "Wilhelm Röntgen",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "henry-dunant",
+      "reason": "Henry Dunant shared the first Peace Prize in recognition of his work founding the Red Cross movement.",
+      "name": "Henry Dunant",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "marie-curie",
+      "reason": "Marie Curie shared the 1903 Physics Prize and won the 1911 Chemistry Prize for her work on radium and polonium.",
+      "name": "Marie Curie",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "mahatma-gandhi",
+      "reason": "The Norwegian Nobel Committee considered a posthumous Peace Prize for Gandhi in 1948 and left the award vacant.",
+      "name": "Mahatma Gandhi",
+      "lane": "people",
+      "detailLevel": 1
+    }
+  ]
+}

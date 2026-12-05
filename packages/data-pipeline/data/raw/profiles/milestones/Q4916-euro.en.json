@@ -1,0 +1,60 @@
+{
+  "overview": "On 1 January 2002, twelve European Union countries brought the same banknotes and coins into circulation, replacing currencies such as the German mark, the French franc and the Italian lira. The change capped a move toward monetary union that the Maastricht Treaty had set out a decade earlier. The euro had already been used for banking and electronic payments since 1999, but the new cash made it part of everyday life. The European Central Bank sets monetary policy for the countries that share the currency, and people can spend the same cash across the euro area without exchanging it at every border.",
+  "keyMoments": [
+    {
+      "date": "1992",
+      "title": "A treaty sets the rules",
+      "text": "The countries of the European Community signed the **Maastricht Treaty**, setting out how they would move toward a shared currency. Joining meant meeting **economic conditions** on matters such as inflation, government debt and budget deficits. The United Kingdom and Denmark secured exemptions from the move to a single currency, so the treaty set up a monetary union that could go ahead without every member taking part.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Euro"
+    },
+    {
+      "date": "1 January 1999",
+      "title": "The euro goes on the books",
+      "text": "Eleven European Union countries began using a shared currency in **banking and electronic payments**. Conversion rates for their national currencies were **fixed permanently**, with one euro worth exactly 1.95583 German marks. A payment could now be recorded in euros, even though a shopper in Germany would still reach for marks and one in France would still pay in francs.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Euro"
+    },
+    {
+      "date": "January–February 2002",
+      "title": "New cash fills the tills",
+      "text": "Banks and retailers began receiving stocks of the new money months before **twelve countries** put it into circulation on New Year’s Day. By 3 January, 96 percent of cash machines in the euro area were issuing the new notes. In many of those countries, shoppers could still spend their old cash for a short time, but by March the euro was the **sole legal tender** across the area.",
+      "sourceUrl": "https://www.ecb.europa.eu/euro/changeover/2002/html/index.en.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The bridges on the original euro banknotes were drawn as **imagined crossings**, meant to suggest links across Europe. Dutch designer Robin Stam turned those drawings into bridges people could actually use in a residential neighborhood in **Spijkenisse**, near Rotterdam. A design that started as a symbol of connection now links real streets and paths.",
+      "isLegend": false,
+      "sourceUrl": "https://www.opvoorneputten.nl/locaties/512989172/eurobruggen"
+    },
+    {
+      "text": "Turn over a **one-euro coin** and its design can tell you where it was issued. Austria chose Mozart, while Greece borrowed an owl from an Athenian four-drachma coin of the fifth century BC. The modern owl can travel much farther than its design might suggest: it buys exactly what any other one-euro coin buys across the euro area.",
+      "isLegend": false,
+      "sourceUrl": "https://www.ecb.europa.eu/euro/coins/1euro/html/index.en.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q11146",
+      "reason": "The treaty laid the groundwork for the common currency and set the economic conditions for joining it."
+    },
+    {
+      "qid": "Q896666",
+      "reason": "The global crash was followed by a debt crisis in the euro area that hit Greece particularly hard."
+    }
+  ],
+  "meta": {
+    "qid": "Q4916",
+    "locale": "en",
+    "subjectDates": "2002",
+    "approvedAt": "2026-12-05T17:29:14.925Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

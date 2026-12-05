@@ -1,0 +1,85 @@
+{
+  "overview": "After taking power in Germany in 1933, Adolf Hitler’s Nazi regime stripped Jews of rights and subjected them to organized violence. During World War II, that persecution escalated into genocide: from 1941 to 1945, Nazi Germany, its allies, and collaborators systematically murdered about six million Jews across Europe, nearly two-thirds of the continent’s Jewish population. The perpetrators killed through mass shootings, deliberately inhumane conditions, and deportations to killing centers such as Auschwitz-Birkenau and Treblinka. After the Allied defeat of Nazi Germany, survivors worked to rebuild their lives, and the atrocities helped spur the adoption of the United Nations Genocide Convention in 1948.",
+  "keyMoments": [
+    {
+      "date": "29–30 September 1941",
+      "title": "The massacre at Babyn Yar",
+      "text": "After Germany invaded the Soviet Union, German forces and their auxiliaries carried out **mass shootings** of Jews across occupied territory. In Kyiv, the occupiers used explosions caused by retreating Soviet forces as a pretext to murder Jewish residents at **Babyn Yar**, a ravine outside the city. The perpetrators reported killing 33,771 Jews there in just two days.",
+      "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/kiev-and-babi-yar"
+    },
+    {
+      "date": "20 January 1942",
+      "title": "The Wannsee Conference",
+      "text": "SS official **Reinhard Heydrich** brought officials from across the Nazi government together at a villa near Berlin. With mass murder already underway, he sought the cooperation of government ministries in carrying out the **Final Solution**, the regime’s plan to murder Europe’s Jews. The scope was wider than the territory Germany controlled: the figures presented at the meeting counted about 11 million Jews, including those in Britain and neutral countries.",
+      "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution"
+    },
+    {
+      "date": "April–May 1943",
+      "title": "The Warsaw ghetto uprising",
+      "text": "On the eve of Passover, German SS and police units entered the **Warsaw ghetto** to remove its remaining inhabitants and found its streets deserted. Most residents had gone into hiding, while **Jewish resistance fighters** confronted the German forces. Despite being vastly outnumbered and outgunned, people held out in hiding or fought for almost a month.",
+      "sourceUrl": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/warsaw-ghetto-uprising"
+    },
+    {
+      "date": "27 January 1945",
+      "title": "Soviet troops reach Auschwitz",
+      "text": "As the Red Army approached, the SS forced most remaining prisoners at Auschwitz to leave the camp on **death marches**. When **Soviet troops liberated Auschwitz**, they found several thousand people still there. Liberation came at different times across Europe, as Soviet and Western Allied forces advanced and reached other camps in the final months of the war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Holocaust"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In the Warsaw ghetto, historian Emanuel Ringelblum and dozens of contributors built a secret record of life under German occupation. The **Oneg Shabbat archive** gathered everyday objects such as ration cards and postcards alongside photographs and other documents. The group buried the collection, and in 1950 one of the **milk cans** used to protect the papers was dug up in Warsaw.",
+      "isLegend": false,
+      "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/emanuel-ringelblum-and-the-creation-of-the-oneg-shabbat-archive"
+    },
+    {
+      "text": "While still in hiding in Amsterdam, **Anne Frank** began turning her diary into a book she hoped to publish after the war. She called it **The Annex** and reconsidered what a reader would see, leaving out an intimate conversation with Peter van Pels and revising some of her harsher remarks about her mother. The two versions preserve both her immediate reactions and her decisions about how to tell the story.",
+      "isLegend": false,
+      "sourceUrl": "https://www.annefrank.org/en/anne-frank/diary/two-versions-annes-diary/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "adolf-hitler",
+      "reason": "Adolf Hitler led the Nazi regime that turned antisemitic persecution into a program to murder Europe’s Jews.",
+      "name": "Adolf Hitler",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "world-war-ii",
+      "reason": "World War II brought much of Europe under German or Axis control and ended with Allied forces liberating the camps and defeating Nazi Germany.",
+      "name": "World War II",
+      "lane": "conflicts",
+      "detailLevel": 1
+    },
+    {
+      "slug": "operation-barbarossa",
+      "reason": "Germany’s 1941 invasion of the Soviet Union marked a sharp escalation as German forces and their auxiliaries began mass shootings of Jewish communities in occupied Soviet territories.",
+      "name": "Operation Barbarossa",
+      "lane": "conflicts",
+      "detailLevel": 3
+    },
+    {
+      "slug": "reinhard-heydrich",
+      "reason": "Reinhard Heydrich convened the Wannsee Conference to secure cooperation across German government agencies in carrying out the genocide.",
+      "name": "Reinhard Heydrich",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "anne-frank",
+      "reason": "Anne Frank’s diary records life in hiding in Nazi-occupied Amsterdam before she was arrested and deported.",
+      "name": "Anne Frank",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "united-nations",
+      "reason": "In 1948 the United Nations adopted the Genocide Convention in the aftermath of the Nazi atrocities.",
+      "name": "United Nations",
+      "lane": "milestones",
+      "detailLevel": 1
+    }
+  ]
+}

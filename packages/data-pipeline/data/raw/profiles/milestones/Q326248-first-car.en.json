@@ -1,0 +1,64 @@
+{
+  "overview": "Before Carl Benz built his Motorwagen in Mannheim, inventors had already sent steam-powered vehicles onto roads. Benz designed a light, three-wheeled vehicle around a petrol engine and filed his patent in 1886. The result is widely regarded as the first practical petrol-powered automobile. Bertha Benz took a later version on a long trip with two of their sons, giving the public a glimpse of what a car could do beyond the workshop.",
+  "keyMoments": [
+    {
+      "date": "29 January 1886",
+      "title": "Benz files his patent",
+      "text": "After getting his prototype to move under its own power in 1885, Carl Benz kept testing and rebuilding it in Mannheim. In January he submitted the **patent application** for a vehicle driven by a **single-cylinder engine**. The design put the engine behind the seat, where a belt helped carry its power to the wheels. By the time he filed the drawings, the machine itself had already changed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+    },
+    {
+      "date": "3 July 1886",
+      "title": "The Motorwagen in public",
+      "text": "Carl Benz took his motorized tricycle onto **Mannheim’s Ringstraße**, where the Neue Badische Landeszeitung reported that the morning’s test had gone well. A month earlier, the same paper had described the steering and brake levers in front of the seat. To set the car in motion or stop it, the driver moved a **separate lever** that shifted the drive belt between a loose pulley and a fixed one.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+    },
+    {
+      "date": "August 1888",
+      "title": "Bertha Benz takes the road",
+      "text": "Bertha Benz set out with her sons Eugen and Richard from **Mannheim to Pforzheim** without telling her husband beforehand. The three reached their destination after more than twelve hours on mostly unpaved roads, giving the **petrol car** a public test beyond its home town. With no filling stations along the way, they replenished their fuel at a chemist’s shop.",
+      "sourceUrl": "https://group.mercedes-benz.com/company/tradition/founders-pioneers/bertha-benz.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Carl Benz was a cyclist, and some parts for his three-wheeler came from the bicycle maker **Adler**. He drew on a trade that already knew how to make vehicles light enough for a person to power. The result put an engine on a machine that still owed something to the bicycle shop.",
+      "isLegend": false,
+      "sourceUrl": "https://www.deutsches-museum.de/en/verkehrszentrum/exhibitions/mobility-and-technology/highlights-mobility-and-technology"
+    },
+    {
+      "text": "The early Motorwagen displayed in Munich appears to have been **rebuilt around 1895**, when the company sought to recover parts of the original machine. The rebuild incorporated later technology and changed again over the years. In 1925, Carl Benz took it out for one more drive at the head of a parade of historic vehicles.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q40224",
+      "reason": "Carl Benz developed the three-wheeler in Mannheim and filed the patent for its design in 1886."
+    },
+    {
+      "qid": "Q75782",
+      "reason": "Nicolaus Otto pioneered the four-stroke engine cycle, which Benz used in his petrol-powered three-wheeler."
+    },
+    {
+      "qid": "Q182323",
+      "reason": "The Ford Model T marked the shift from early petrol cars built in small numbers to cars sold widely through assembly-line production."
+    }
+  ],
+  "meta": {
+    "qid": "Q326248",
+    "locale": "en",
+    "subjectDates": "1886",
+    "approvedAt": "2026-12-05T17:33:00.098Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

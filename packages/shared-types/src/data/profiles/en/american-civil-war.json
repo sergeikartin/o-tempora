@@ -1,0 +1,85 @@
+{
+  "overview": "After Abraham Lincoln won the 1860 presidential election on a platform opposing the expansion of slavery, Southern states seceded to protect the institution and formed the Confederacy. The United States fought to preserve the Union, and ending slavery became a Union war aim as the fighting spread across the South and into some Northern states. The Union used its larger armies and a naval blockade to wear down the Confederacy, which collapsed in 1865. The Thirteenth Amendment abolished slavery nationwide except as punishment for a crime, and during Reconstruction the country struggled over how to rebuild the South and secure the rights of formerly enslaved people.",
+  "keyMoments": [
+    {
+      "date": "April 1861",
+      "title": "The first shots",
+      "text": "South Carolina had seceded, but a federal garrison still held **Fort Sumter** in Charleston Harbor. When President Abraham Lincoln announced that he would send food to the garrison, Confederate forces opened fire and the fort surrendered the following day. Lincoln then called for **75,000 militiamen**, and four more slave states joined the Confederacy in the weeks that followed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Civil_War"
+    },
+    {
+      "date": "January 1863",
+      "title": "Freedom becomes a war aim",
+      "text": "Abraham Lincoln issued the **Emancipation Proclamation** on New Year’s Day, declaring enslaved people free in designated areas still in rebellion. It exempted the loyal slave states and certain areas already under Union control, and its enforcement depended on how far federal authority could reach. The proclamation also authorized **Black men to serve in the Union Army and Navy**, giving those who had gained freedom a way to fight for it directly.",
+      "sourceUrl": "https://www.archives.gov/milestone-documents/emancipation-proclamation"
+    },
+    {
+      "date": "July 1863",
+      "title": "The Confederacy is split",
+      "text": "High on a bluff above the Mississippi, **Vicksburg** had blocked the Union from controlling the whole river. The Confederate garrison surrendered on July 4 after a 47-day siege. When **Port Hudson** in Louisiana fell five days later, the Union controlled the Mississippi and cut the Confederacy’s lands west of the river off from the rest of the South.",
+      "sourceUrl": "https://www.nps.gov/vick/learn/historyculture/copy-of-troops-in-the-campaign-siege-and-defense-of-vicksburg.htm"
+    },
+    {
+      "date": "April 1865",
+      "title": "Lee surrenders at Appomattox",
+      "text": "Robert E. Lee met **Ulysses S. Grant** in a private home on April 9 and surrendered the Army of Northern Virginia. Other Confederate armies were still in the field, but the loss of Lee’s army hastened the Confederacy’s collapse. Grant let the surrendered soldiers return home and agreed they could **keep their own horses and mules** for farming.",
+      "sourceUrl": "https://home.nps.gov/articles/000/grant-at-appomattox-court-house.htm"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "New Yorkers could go to Mathew Brady’s gallery and see the dead at Antietam in photographs taken by **Alexander Gardner**. Many of his Antietam images were made as stereographs, pairs of pictures that appeared three-dimensional through a special viewer. Newspapers reproduced the scenes as woodcuts, while a **stereoscope** let a viewer see the battlefield in depth from a parlor at home.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nps.gov/anti/learn/historyculture/photography.htm?fullweb=1"
+    },
+    {
+      "text": "As a child enslaved in Georgia, **Susie King Taylor** learned to read and write at secret schools run by Black women. During the war she escaped slavery, served as a laundress and nurse with a Black Union regiment, and **taught soldiers to read** when they were off duty. She later wrote about her years with the regiment in a memoir published in 1902.",
+      "isLegend": false,
+      "sourceUrl": "https://home.nps.gov/articles/000/words-have-power.htm"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "abraham-lincoln",
+      "reason": "Lincoln led the United States through the war and made emancipation a Union war aim.",
+      "name": "Abraham Lincoln",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "ulysses-s-grant",
+      "reason": "Grant led the Union campaign that took Vicksburg and later accepted Lee’s surrender at Appomattox.",
+      "name": "Ulysses S. Grant",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "robert-e-lee",
+      "reason": "Lee commanded the Confederate Army of Northern Virginia from 1862 until he surrendered it to Grant.",
+      "name": "Robert E. Lee",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "emancipation-proclamation",
+      "reason": "Lincoln’s proclamation declared enslaved people free in designated areas in rebellion and authorized Black men to join the Union forces.",
+      "name": "Emancipation Proclamation",
+      "lane": "milestones",
+      "detailLevel": 4
+    },
+    {
+      "slug": "battle-of-gettysburg",
+      "reason": "The Union victory at Gettysburg in July 1863 ended Lee’s invasion of Pennsylvania.",
+      "name": "Battle of Gettysburg",
+      "lane": "conflicts",
+      "detailLevel": 4
+    },
+    {
+      "slug": "assassination-of-abraham-lincoln",
+      "reason": "Lincoln was assassinated days after Lee surrendered, leaving Andrew Johnson to preside over the first years of postwar Reconstruction.",
+      "name": "assassination of Abraham Lincoln",
+      "lane": "milestones",
+      "detailLevel": 4
+    }
+  ]
+}

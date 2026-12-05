@@ -1,0 +1,70 @@
+{
+  "overview": "Before television, inventors could send still images over wires, but sending a moving picture meant capturing and rebuilding it fast enough to follow the action. In the 1920s, the Scottish inventor John Logie Baird and other experimenters turned spinning discs into working television systems that scanned a scene one line at a time. Baird showed recognizable moving faces in London in 1926, and experimental stations soon put mechanical television on the air. Electronic systems displaced the spinning discs in the 1930s as broadcasters adopted sharper pictures.",
+  "keyMoments": [
+    {
+      "date": "1925",
+      "title": "Moving shadows at Selfridges",
+      "text": "Shoppers at a London department store watched John Logie Baird send **live images** from one part of his apparatus to another. His scanner used a rotating disc with two sets of eight holes, so the picture had little detail. The audience could see a shape move on the screen, but the **silhouette** gave them only its outline.",
+      "sourceUrl": "https://spectrum.ieee.org/first-tv"
+    },
+    {
+      "date": "26 January 1926",
+      "title": "A face comes into focus",
+      "text": "Members of the Royal Institution gathered at Baird’s Soho laboratory to see if he could send more than a shadow. A pair of **synchronized discs** scanned reflected light at one end and rebuilt the picture at the other. The resulting image had just **30 lines**, yet the visitors could see a person moving and speaking.",
+      "sourceUrl": "https://spectrum.ieee.org/first-tv"
+    },
+    {
+      "date": "September 1929",
+      "title": "Pictures go on the air",
+      "text": "Baird began a **regular experimental service** in Britain using a BBC radio transmitter and his 30-line system. The broadcasts took television out of the demonstration room and let people with receivers tune in. There was only one transmitter available, so **two minutes of picture alternated with two minutes of sound** until a new setup made it possible to transmit both together.",
+      "sourceUrl": "https://blog.scienceandmediamuseum.org.uk/history-of-british-television-timeline/"
+    },
+    {
+      "date": "1936–1937",
+      "title": "The BBC chooses electronic television",
+      "text": "The BBC opened its new television service at Alexandra Palace in London using **Baird’s 240-line system** one week and **Marconi-EMI’s 405-line system** the next. The two systems were incompatible, and the electronic one could show finer detail. The BBC dropped Baird’s system in February 1937, less than four months after the service opened.",
+      "sourceUrl": "https://blog.scienceandmediamuseum.org.uk/history-of-british-television-timeline/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "One of Baird’s early test subjects was **Stooky Bill, a ventriloquist’s dummy**. His painted features were easier for the apparatus to pick out than a human face. The dummy could appear to talk or move on the screen even when the equipment struggled to make a real person recognizable.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mechanical_television"
+    },
+    {
+      "text": "In 1927 Baird hooked his television apparatus up to a record cutter and stored a **picture signal in the grooves of a shellac disc**. He called the experiment Phonovision. Only six of the recordings survive, and it took nearly six decades for computer processing to recover their blurry images and show what early viewers had seen.",
+      "isLegend": false,
+      "sourceUrl": "https://blog.scienceandmediamuseum.org.uk/short-history-of-television-recording/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q133544",
+      "reason": "Baird built the mechanical apparatus that showed a recognizable moving face to an audience in his London laboratory in 1926."
+    },
+    {
+      "qid": "Q191472",
+      "reason": "The service that became BBC One used Baird’s mechanical system on alternate weeks when it began regular broadcasts in 1936."
+    },
+    {
+      "qid": "Q35236",
+      "reason": "As U.S. commerce secretary, Hoover appeared in a 1927 Bell Labs demonstration that transmitted his picture and voice from Washington to New York."
+    }
+  ],
+  "meta": {
+    "qid": "Q1638417",
+    "locale": "en",
+    "subjectDates": "1920",
+    "approvedAt": "2026-12-05T17:29:10.766Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}
