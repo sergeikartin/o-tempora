@@ -744,7 +744,8 @@
       "fameScore": 93.411157,
       "tagline": "древнегреческий математик, физик и инженер",
       "slug": "archimedes",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "23275",
@@ -764,7 +765,8 @@
       "fameScore": 93.359732,
       "tagline": "древнегреческий философ, математик и мистик, создатель школы пифагорейцев",
       "slug": "pythagoras",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "32603",
@@ -808,7 +810,8 @@
       "fameScore": 93.255134,
       "tagline": "ветхозаветный пророк и законодатель",
       "slug": "moses",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "11625",
@@ -830,7 +833,8 @@
       "fameScore": 93.202117,
       "tagline": "русский писатель и философ (1821–1881)",
       "slug": "fyodor-dostoyevsky",
-      "row": 4
+      "row": 4,
+      "hasProfile": true
     },
     {
       "id": "29922",
@@ -852,7 +856,8 @@
       "fameScore": 93.181084,
       "tagline": "третий президент США, 1-й Госсекретарь США",
       "slug": "thomas-jefferson",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "13623554",
@@ -874,7 +879,8 @@
       "fameScore": 93.089165,
       "tagline": "латиноамериканский революционер, команданте Кубинской революции 1959 года и кубинский государственный деятель",
       "slug": "che-guevara",
-      "row": 8
+      "row": 8,
+      "hasProfile": true
     },
     {
       "id": "18553",
@@ -896,7 +902,8 @@
       "fameScore": 93.008697,
       "tagline": "король Франции и Наварры",
       "slug": "louis-xiv-of-france",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "1814",
@@ -918,7 +925,8 @@
       "fameScore": 92.990597,
       "tagline": "шотландский экономист, философ-этик",
       "slug": "adam-smith",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "347105",
@@ -941,7 +949,8 @@
       "fameScore": 92.983731,
       "tagline": "католическая монахиня, организатор \"домов умирающих\", лауреат Нобелевской премии мира",
       "slug": "mother-teresa",
-      "row": 6
+      "row": 6,
+      "hasProfile": true
     },
     {
       "id": "9906294",
@@ -963,7 +972,8 @@
       "fameScore": 92.781625,
       "tagline": "немецкий композитор (1685—1750)",
       "slug": "johann-sebastian-bach",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "7567080",
@@ -985,7 +995,8 @@
       "fameScore": 92.768507,
       "tagline": "немецкий богослов, основоположник протестантизма",
       "slug": "martin-luther",
-      "row": 6
+      "row": 6,
+      "hasProfile": true
     },
     {
       "id": "19914843",
@@ -1008,7 +1019,8 @@
       "fameScore": 92.617648,
       "tagline": "португальский и испанский мореплаватель, исследователь Индии",
       "slug": "ferdinand-magellan",
-      "row": 5
+      "row": 5,
+      "hasProfile": true
     },
     {
       "id": "32897",
@@ -1030,7 +1042,8 @@
       "fameScore": 92.587866,
       "tagline": "английский драматург и поэт (1564—1616)",
       "slug": "william-shakespeare",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "23805",
@@ -1053,7 +1066,8 @@
       "fameScore": 92.563665,
       "tagline": "папа римский (1978—2005)",
       "slug": "john-paul-ii",
-      "row": 7
+      "row": 7,
+      "hasProfile": true
     },
     {
       "id": "20076",
@@ -1075,7 +1089,8 @@
       "fameScore": 92.494023,
       "tagline": "американский общественный деятель, борец за гражданские права",
       "slug": "martin-luther-king-jr",
-      "row": 13
+      "row": 13,
+      "hasProfile": true
     },
     {
       "id": "10823",
@@ -1098,7 +1113,8 @@
       "fameScore": 92.475538,
       "tagline": "польский композитор и пианист-виртуоз, педагог",
       "slug": "frederic-chopin",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "14631",
@@ -1120,7 +1136,8 @@
       "fameScore": 92.346663,
       "tagline": "немецкий философ (1724—1804)",
       "slug": "immanuel-kant",
-      "row": 4
+      "row": 4,
+      "hasProfile": true
     },
     {
       "id": "16743",
@@ -1143,7 +1160,8 @@
       "fameScore": 92.238114,
       "tagline": "немецкий философ, экономист и социолог, основоположник марксизма",
       "slug": "karl-marx",
-      "row": 6
+      "row": 6,
+      "hasProfile": true
     },
     {
       "id": "15641",
@@ -1166,7 +1184,8 @@
       "fameScore": 92.218344,
       "tagline": "российский революционер, советский государственный, военный и партийный деятель, диктатор",
       "slug": "joseph-stalin",
-      "row": 11
+      "row": 11,
+      "hasProfile": true
     },
     {
       "id": "18945005",
@@ -1188,7 +1207,8 @@
       "fameScore": 92.192552,
       "tagline": "третий падишах из династии Великих Моголов, тимурид, внук Бабура, прямой потомок Тамерлана",
       "slug": "akbar",
-      "row": 5
+      "row": 5,
+      "hasProfile": true
     },
     {
       "id": "8169",
@@ -1210,7 +1230,8 @@
       "fameScore": 92.127164,
       "tagline": "итальянский поэт, писатель и философ XIV века",
       "slug": "dante-alighieri",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "25525",
@@ -1233,7 +1254,8 @@
       "fameScore": 92.123398,
       "tagline": "французский философ, математик, механик, физик и физиолог",
       "slug": "rene-descartes",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "1130",
@@ -1256,7 +1278,8 @@
       "fameScore": 92.047737,
       "tagline": "средневековый персидский учёный, философ и врач",
       "slug": "avicenna",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "1273",
@@ -1277,7 +1300,8 @@
       "fameScore": 92.030619,
       "tagline": "римский политический деятель, основатель Римской империи",
       "slug": "augustus",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "12281",
@@ -1299,7 +1323,8 @@
       "fameScore": 91.998728,
       "tagline": "немецкий полимат (1646—1716)",
       "slug": "gottfried-wilhelm-leibniz",
-      "row": 4
+      "row": 4,
+      "hasProfile": true
     },
     {
       "id": "21473",
@@ -1322,7 +1347,8 @@
       "fameScore": 91.899779,
       "tagline": "сербский физик, инженер, изобретатель",
       "slug": "nikola-tesla",
-      "row": 10
+      "row": 10,
+      "hasProfile": true
     },
     {
       "id": "65119",
@@ -1344,7 +1370,8 @@
       "fameScore": 91.854157,
       "tagline": "древнекитайский философ",
       "slug": "laozi",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "125248",
@@ -1362,7 +1389,8 @@
       "fameScore": 91.702925,
       "tagline": "король Великобритании и Северной Ирландии и королевств Содружества",
       "slug": "charles-iii",
-      "row": 9
+      "row": 9,
+      "hasProfile": true
     },
     {
       "id": "29778",
@@ -1384,7 +1412,8 @@
       "fameScore": 91.648295,
       "tagline": "американский изобретатель и предприниматель",
       "slug": "thomas-edison",
-      "row": 9
+      "row": 9,
+      "hasProfile": true
     },
     {
       "id": "26992",
@@ -4801,7 +4830,8 @@
         "month": 5
       },
       "slug": "saint-petersburg",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q81068910",
