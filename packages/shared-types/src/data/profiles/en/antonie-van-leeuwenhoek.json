@@ -38,14 +38,79 @@
       "reason": "Delft magistrates appointed Leeuwenhoek to administer the Vermeer household’s insolvent estate after the painter died.",
       "name": "Johannes Vermeer",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "43311",
+        "fameScore": 87.283715,
+        "row": 11,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1632,
+            "month": 10
+          },
+          "end": {
+            "year": 1675,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "peter-the-great",
       "reason": "Leeuwenhoek gave the visiting tsar an instrument for viewing blood circulation in a living eel.",
       "name": "Peter the Great",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "44356",
+        "fameScore": 86.891101,
+        "row": 15,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1672,
+            "month": 6
+          },
+          "end": {
+            "year": 1725,
+            "month": 2
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "42001",
+      "name": "Antonie van Leeuwenhoek",
+      "lifespan": {
+        "start": {
+          "year": 1632,
+          "month": 10
+        },
+        "end": {
+          "year": 1723,
+          "month": 8
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 82.464735,
+      "tagline": "Dutch scientist known as \"the Father of Microbiology\", and one of the first microscopists (1632–1723)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Portret%20van%20Antonie%20van%20Leeuwenhoek%2C%20RP-P-1903-A-23563.jpg",
+      "description": "Antonie Philips van Leeuwenhoek was a Dutch microbiologist and microscopist in the Golden Age of Dutch art, science and technology. A largely self-taught man in science, he is commonly known as \"the Father of Microbiology\", and one of the first microscopists and microbiologists. Van Leeuwenhoek is best known for his pioneering work in microscopy and for his contributions toward the establishment of microbiology as a scientific discipline.",
+      "slug": "antonie-van-leeuwenhoek",
+      "row": 37,
+      "hasProfile": true
+    }
+  }
 }

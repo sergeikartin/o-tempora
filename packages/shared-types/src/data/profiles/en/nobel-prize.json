@@ -38,35 +38,149 @@
       "reason": "Alfred Nobel’s will directed that the income from his estate fund five annual prizes.",
       "name": "Alfred Nobel",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "851",
+        "fameScore": 88.857231,
+        "row": 27,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-europe",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1833,
+            "month": 10
+          },
+          "end": {
+            "year": 1896,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "wilhelm-rontgen",
       "reason": "Wilhelm Röntgen received the first Physics Prize for discovering X-rays.",
       "name": "Wilhelm Röntgen",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "61325",
+        "fameScore": 87.145968,
+        "row": 43,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1845,
+            "month": 3
+          },
+          "end": {
+            "year": 1923,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "henry-dunant",
       "reason": "Henry Dunant shared the first Peace Prize in recognition of his work founding the Red Cross movement.",
       "name": "Henry Dunant",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "36845",
+        "fameScore": 83.321658,
+        "row": 122,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1828,
+            "month": 5
+          },
+          "end": {
+            "year": 1910,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "marie-curie",
       "reason": "Marie Curie shared the 1903 Physics Prize and won the 1911 Chemistry Prize for her work on radium and polonium.",
       "name": "Marie Curie",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "20408",
+        "fameScore": 94.302002,
+        "row": 2,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "eastern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1867,
+            "month": 11
+          },
+          "end": {
+            "year": 1934,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "mahatma-gandhi",
       "reason": "The Norwegian Nobel Committee considered a posthumous Peace Prize for Gandhi in 1948 and left the award vacant.",
       "name": "Mahatma Gandhi",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "19379",
+        "fameScore": 97.707933,
+        "row": 1,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1869,
+            "month": 10
+          },
+          "end": {
+            "year": 1948,
+            "month": 1
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q7191",
+      "name": "Nobel Prize",
+      "category": "philosophy-education",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90,
+      "tagline": "set of annual international awards, primarily 5 established in 1895 by Alfred Nobel",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nobel_Prize",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Marie%20Sk%C5%82odowska-Curie%27s%20Nobel%20Prize%20in%20Chemistry%201911.jpg",
+      "description": "The Nobel Prizes are awards administered by the Nobel Foundation and granted in accordance with the principle of \"for the greatest benefit to humankind\". The prizes were first awarded in 1901, marking the fifth anniversary of Alfred Nobel's death. The original Nobel Prizes covered five fields: physics, chemistry, physiology or medicine, literature, and peace, specified in Nobel's will. A sixth prize, the Prize in Economic Sciences, was established in 1968 by Sveriges Riksbank in memory of Alfred Nobel. The Nobel Prizes are widely regarded as the most prestigious awards available in their respective fields.",
+      "at": {
+        "year": 1901
+      },
+      "slug": "nobel-prize",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

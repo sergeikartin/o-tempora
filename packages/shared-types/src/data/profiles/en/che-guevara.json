@@ -49,49 +49,197 @@
       "reason": "Guevara joined Fidel Castro’s movement in Mexico and became one of his commanders in Cuba.",
       "name": "Fidel Castro",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "38301",
+        "fameScore": 85.85837,
+        "row": 63,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "caribbean"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1926,
+            "month": 8
+          },
+          "end": {
+            "year": 2016,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "cuban-revolution",
       "reason": "Guevara joined the Cuban Revolution as a physician and went on to lead the rebel forces that took Santa Clara.",
       "name": "Cuban Revolution",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q11264",
+        "fameScore": 79,
+        "row": 21,
+        "category": "revolution",
+        "regionTags": [
+          "caribbean"
+        ],
+        "at": {
+          "year": 1953,
+          "month": 7
+        }
+      }
     },
     {
       "slug": "fulgencio-batista",
       "reason": "Guevara fought to overthrow Batista, who fled Cuba as the rebels gained control at the end of 1958.",
       "name": "Fulgencio Batista",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "50206",
+        "fameScore": 77.683573,
+        "row": 554,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "caribbean",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1901,
+            "month": 1
+          },
+          "end": {
+            "year": 1973,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "raul-castro",
       "reason": "Raúl Castro introduced Guevara to his brother Fidel during their exile in Mexico.",
       "name": "Raúl Castro",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "221749",
+        "fameScore": 80.27245,
+        "row": 388,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "caribbean"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1931,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "cuban-missile-crisis",
       "reason": "Guevara traveled to Moscow in 1962 to discuss the deployment of Soviet missiles to Cuba that led to the crisis.",
       "name": "Cuban Missile Crisis",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q128160",
+        "fameScore": 81,
+        "row": 10,
+        "category": "society-administration",
+        "regionTags": [
+          "caribbean"
+        ],
+        "period": {
+          "start": {
+            "year": 1962,
+            "month": 10
+          },
+          "end": {
+            "year": 1962,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "karl-marx",
       "reason": "Marx’s writings shaped Guevara’s understanding of capitalism and his approach to building a socialist economy in Cuba.",
       "name": "Karl Marx",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "16743",
+        "fameScore": 92.238114,
+        "row": 6,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe",
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1818,
+            "month": 5
+          },
+          "end": {
+            "year": 1883,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "jose-raul-capablanca",
       "reason": "Guevara helped establish a Havana chess tournament in memory of the Cuban world champion.",
       "name": "José Raúl Capablanca",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "170402",
+        "fameScore": 76.244827,
+        "row": 633,
+        "occupationDomain": "sports",
+        "regionTags": [
+          "caribbean",
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1888,
+            "month": 11
+          },
+          "end": {
+            "year": 1942,
+            "month": 3
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "13623554",
+      "name": "Che Guevara",
+      "lifespan": {
+        "start": {
+          "year": 1928,
+          "month": 6
+        },
+        "end": {
+          "year": 1967,
+          "month": 10
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "south-america"
+      ],
+      "fameScore": 93.089165,
+      "tagline": "Argentine Marxist revolutionary (1928–1967)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Che_Guevara",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Che%20Guevara%20-%20Guerrillero%20Heroico%20by%20Alberto%20Korda.jpg",
+      "description": "Ernesto \"Che\" Guevara de la Serna was an Argentine Marxist revolutionary, author, guerrilla leader, diplomat, politician, and military theorist. A major figure of the Cuban Revolution, his stylized visage has become a countercultural symbol of rebellion and global insignia in popular culture.",
+      "slug": "che-guevara",
+      "row": 8,
+      "hasProfile": true
+    }
+  }
 }

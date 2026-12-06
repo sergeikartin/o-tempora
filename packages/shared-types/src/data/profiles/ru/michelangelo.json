@@ -49,35 +49,153 @@
       "reason": "Юлий заказал Микеланджело собственную гробницу — в ходе работы над ней была создана статуя Моисея.",
       "name": "Юлий II",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "24755",
+        "fameScore": 84.495573,
+        "row": 25,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1443,
+            "month": 12
+          },
+          "end": {
+            "year": 1513,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "lorenzo-de-medici",
       "reason": "Лоренцо принял юного скульптора в свой дом во Флоренции.",
       "name": "Лоренцо Великолепный",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "18633",
+        "fameScore": 84.143389,
+        "row": 18,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1449,
+            "month": 1
+          },
+          "end": {
+            "year": 1492,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "sistine-chapel-ceiling",
       "reason": "Спустя годы после росписи потолка Микеланджело вернулся в капеллу, чтобы написать «Страшный суд» над алтарём.",
       "name": "Потолок Сикстинской капеллы",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q844675",
+        "fameScore": 68,
+        "row": 7,
+        "category": "culture-arts",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1508
+          },
+          "end": {
+            "year": 1512
+          }
+        }
+      }
     },
     {
       "slug": "leonardo-da-vinci",
       "reason": "Флоренция поручила Леонардо и Микеланджело написать батальные сцены в одном зале городского совета.",
       "name": "Леонардо да Винчи",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "18079",
+        "fameScore": 96.801826,
+        "row": 0,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1452,
+            "month": 4
+          },
+          "end": {
+            "year": 1519,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "domenico-ghirlandaio",
       "reason": "Микеланджело учился во Флоренции у живописца Доменико Гирландайо.",
       "name": "Доменико Гирландайо",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "199689",
+        "fameScore": 79.344395,
+        "row": 53,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1448,
+            "month": 2
+          },
+          "end": {
+            "year": 1494,
+            "month": 1
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "21019",
+      "name": "Микеланджело",
+      "lifespan": {
+        "start": {
+          "year": 1475,
+          "month": 3
+        },
+        "end": {
+          "year": 1564,
+          "month": 2
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.544328,
+      "tagline": "итальянский художник, скульптор, поэт, инженер и архитектор эпохи Возрождения",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michelangelo",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Michelangelo%20Daniele%20da%20Volterra%20%28dettaglio%29.jpg",
+      "description": "Микела́нджело Буонарро́ти, также Микельаньоло, Микельанджело; полное имя Микела́нджело ди Лодови́ко ди Леона́рдо ди Буонарро́ти Симо́ни — итальянский скульптор, живописец, архитектор, поэт и мыслитель. Один из крупнейших мастеров эпохи Высокого Возрождения и раннего барокко — именно его считают подлинным «отцом архитектуры римского барокко».",
+      "slug": "michelangelo",
+      "row": 4,
+      "hasProfile": true
+    }
+  }
 }

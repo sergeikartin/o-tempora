@@ -44,28 +44,122 @@
       "reason": "Вильгельм Рентген открыл эти лучи в Вюрцбурге и получил за это открытие первую Нобелевскую премию по физике.",
       "name": "Вильгельм Рентген",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "61325",
+        "fameScore": 87.145968,
+        "row": 43,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1845,
+            "month": 3
+          },
+          "end": {
+            "year": 1923,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "antoine-henri-becquerel",
       "reason": "Открытие побудило Антуана Анри Беккереля проверить, испускают ли светящиеся вещества похожие лучи. Так он обнаружил, что соли урана испускают излучение даже без воздействия света.",
       "name": "Антуан Анри Беккерель",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "53711",
+        "fameScore": 84.072515,
+        "row": 99,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1852,
+            "month": 12
+          },
+          "end": {
+            "year": 1908,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "max-von-laue",
       "reason": "Макс фон Лауэ предложил опыт, который показал, что рентгеновские лучи испытывают дифракцию в кристаллах. Это открытие проложило путь к изучению расположения атомов с помощью рентгеновских лучей.",
       "name": "Макс фон Лауэ",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "396454",
+        "fameScore": 77.543656,
+        "row": 522,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1879,
+            "month": 10
+          },
+          "end": {
+            "year": 1960,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "marie-curie",
       "reason": "Во время Первой мировой войны Мария Склодовская-Кюри организовала работу передвижных рентгеновских установок, чтобы врачи могли находить пули и переломы у раненых солдат.",
       "name": "Мария Склодовская-Кюри",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "20408",
+        "fameScore": 94.302002,
+        "row": 2,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "eastern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1867,
+            "month": 11
+          },
+          "end": {
+            "year": 1934,
+            "month": 7
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q34777",
+      "name": "Открытие рентгеновских лучей",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "вид электромагнитных волн",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/X-ray",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/X-ray%20by%20Wilhelm%20R%C3%B6ntgen%20of%20Albert%20von%20K%C3%B6lliker%27s%20hand%20-%2018960123-02.jpg",
+      "description": "Рентге́новское излуче́ние — электромагнитные волны, энергия фотонов которых лежит на шкале электромагнитных волн между ультрафиолетовым излучением и гамма-излучением (от ~10 эВ до нескольких МэВ), что соответствует длинам волн от ~103 до ~10−2 Å (от ~102 до ~10−3 нм).",
+      "at": {
+        "year": 1895,
+        "month": 11
+      },
+      "slug": "discovery-of-x-rays",
+      "row": 6,
+      "hasProfile": true
+    }
+  }
 }

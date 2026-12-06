@@ -44,35 +44,148 @@
       "reason": "Charles became heir apparent when his mother took the throne in 1952 and succeeded her seventy years later.",
       "name": "Elizabeth II",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "12153654",
+        "fameScore": 89.722891,
+        "row": 21,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1926,
+            "month": 4
+          },
+          "end": {
+            "year": 2022,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "diana-princess-of-wales",
       "reason": "Charles married Diana in 1981, and they had two sons, William and Harry, before divorcing in 1996.",
       "name": "Diana, Princess of Wales",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "24095",
+        "fameScore": 79.549136,
+        "row": 110,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1961,
+            "month": 7
+          },
+          "end": {
+            "year": 1997,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "queen-camilla",
       "reason": "Camilla married Charles in 2005 and was crowned alongside him as queen consort in 2023.",
       "name": "Queen Camilla",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "160811",
+        "fameScore": 84.733544,
+        "row": 92,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1947,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "prince-philip-duke-of-edinburgh",
       "reason": "Charles followed his father to school at Gordonstoun and later served in the Royal Navy, as Philip had.",
       "name": "Prince Philip, Duke of Edinburgh",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "62093",
+        "fameScore": 82.768024,
+        "row": 134,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe",
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1921,
+            "month": 6
+          },
+          "end": {
+            "year": 2021,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "george-vi",
       "reason": "The death of Charles’s maternal grandfather in 1952 brought Elizabeth II to the throne and made Charles her heir.",
       "name": "George VI",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "46755",
+        "fameScore": 90.708824,
+        "row": 17,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1895,
+            "month": 12
+          },
+          "end": {
+            "year": 1952,
+            "month": 2
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "125248",
+      "name": "Charles III",
+      "lifespan": {
+        "start": {
+          "year": 1948,
+          "month": 11
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 91.702925,
+      "tagline": "King of the United Kingdom since 2022 (born 1948)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles,_Prince_of_Wales",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/King%20Charles%20III%20%28July%202023%29.jpg",
+      "description": "Charles III is King of the United Kingdom and 14 other Commonwealth realms.",
+      "slug": "charles-iii",
+      "row": 9,
+      "hasProfile": true
+    }
+  }
 }

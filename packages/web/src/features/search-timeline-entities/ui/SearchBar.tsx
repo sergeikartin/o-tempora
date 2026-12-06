@@ -1,5 +1,4 @@
 import { useId, useState } from 'react';
-import { DETAIL_LEVELS, type DetailLevelId } from '../../../shared/config';
 import type { EntityType } from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
 import { splitOnMatch } from '../lib/highlight-match';
@@ -10,7 +9,6 @@ interface SearchBarProps {
   query: string;
   onQueryChange: (query: string) => void;
   results: SearchResult[];
-  selectedLevelId: DetailLevelId;
   status?: 'loading' | 'ready' | 'unavailable' | 'opening' | 'open-failed';
   onSelectResult: (result: SearchResult) => void;
 }
@@ -32,16 +30,12 @@ export function SearchBar({
   query,
   onQueryChange,
   results,
-  selectedLevelId,
   status = 'ready',
   onSelectResult,
 }: SearchBarProps) {
   const [activeIndex, setActiveIndex] = useState(-1);
   const listId = useId();
   const isOpen = query.trim().length > 0;
-  const selectedLevelIndex = DETAIL_LEVELS.findIndex(
-    ({ id }) => id === selectedLevelId,
-  );
   const statusMessage =
     status === 'ready'
       ? isOpen && results.length === 0
@@ -119,13 +113,6 @@ export function SearchBar({
               {results.map((result, index) => {
                 const nameSplit = splitOnMatch(result.name, query);
                 const isActive = index === activeIndex;
-                const levelIndex = DETAIL_LEVELS.findIndex(
-                  ({ id }) => id === result.detailLevel,
-                );
-                const deeper =
-                  levelIndex > selectedLevelIndex
-                    ? DETAIL_LEVELS[levelIndex]
-                    : undefined;
                 return (
                   <div
                     key={`${result.entityType}-${result.id}`}
@@ -162,11 +149,6 @@ export function SearchBar({
                             result.name
                           )}
                         </span>
-                        {deeper && (
-                          <span className={styles.level}>
-                            {m.entityAppearsAtLevel({ level: deeper.label })}
-                          </span>
-                        )}
                       </span>
                     </button>
                   </div>

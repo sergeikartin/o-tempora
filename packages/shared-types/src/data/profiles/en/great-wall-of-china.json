@@ -44,21 +44,81 @@
       "reason": "After unifying China, the first Qin emperor ordered northern walls joined and extended to defend his new empire.",
       "name": "Qin Shi Huang",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "99598",
+        "fameScore": 90.986823,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -257,
+            "month": 1
+          },
+          "end": {
+            "year": -209,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "founding-of-the-ming-dynasty",
       "reason": "The dynasty established in 1368 built the best-known stretches of wall, including the fortified approaches to Beijing.",
       "name": "Founding of the Ming dynasty",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q9903",
+        "fameScore": 84,
+        "row": 0,
+        "category": "society-administration",
+        "regionTags": [],
+        "at": {
+          "year": 1368
+        }
+      }
     },
     {
       "slug": "silk-road",
       "reason": "Frontier controls along the wall let officials collect duties on goods traveling the overland trade routes.",
       "name": "Silk Road",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q36288",
+        "fameScore": 84,
+        "row": 1,
+        "category": "commerce-finance",
+        "regionTags": [],
+        "at": {
+          "year": -137,
+          "approximate": true
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q12501",
+      "name": "Great Wall of China",
+      "category": "landmarks",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 89,
+      "tagline": "series of fortifications built along the historical border of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20Great%20Wall%20of%20China%20at%20Jinshanling-edit.jpg",
+      "imageAttribution": "Severin.stalder, via Wikimedia Commons",
+      "description": "The Great Wall of China is a series of fortifications in China. They were built across the historical northern borders of ancient Chinese states and Imperial China as protection against various nomadic groups from the Eurasian Steppe. The first walls date to the 7th century BC; these were joined together in the Qin dynasty. Successive dynasties expanded the wall system; the best-known sections were built by the Ming dynasty (1368–1644).",
+      "at": {
+        "year": -700
+      },
+      "slug": "great-wall-of-china",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

@@ -44,35 +44,154 @@
       "reason": "Ганди назвал Неру своим политическим преемником в 1942 году, за пять лет до того, как Неру стал первым премьер-министром независимой Индии.",
       "name": "Джавахарлал Неру",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "16243",
+        "fameScore": 78.986427,
+        "row": 417,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1889,
+            "month": 11
+          },
+          "end": {
+            "year": 1964,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "mohammad-ali-jinnah",
       "reason": "В 1944 году Ганди и глава Мусульманской лиги несколько раз встречались, но так и не договорились о том, следует ли разделить Британскую Индию.",
       "name": "Мухаммад Али Джинна",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "37486661",
+        "fameScore": 86.882721,
+        "row": 50,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1876,
+            "month": 12
+          },
+          "end": {
+            "year": 1948,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "b-r-ambedkar",
       "reason": "Ганди возражал против отдельных выборов для далитов. Это привело к переговорам с Амбедкаром и к Пунскому пакту, по которому за далитами закрепили места при общем голосовании.",
       "name": "Бхимрао Рамджи Амбедкар",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "197522",
+        "fameScore": 80.466257,
+        "row": 345,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1891,
+            "month": 4
+          },
+          "end": {
+            "year": 1956,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "leo-tolstoy",
       "reason": "Ганди переписывался с Толстым о ненасильственном сопротивлении и помог основать близ Йоханнесбурга общину, названную в честь писателя.",
       "name": "Лев Николаевич Толстой",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "18622119",
+        "fameScore": 89.816152,
+        "row": 13,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1828,
+            "month": 9
+          },
+          "end": {
+            "year": 1910,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "martin-luther-king-jr",
       "reason": "Во время бойкота автобусов в Монтгомери Кинг опирался на опыт ненасильственного сопротивления Ганди, а в 1959 году поехал в Индию, чтобы больше узнать о его деятельности.",
       "name": "Мартин Лютер Кинг",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "20076",
+        "fameScore": 92.494023,
+        "row": 13,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1929,
+            "month": 1
+          },
+          "end": {
+            "year": 1968,
+            "month": 4
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "19379",
+      "name": "Махатма Ганди",
+      "lifespan": {
+        "start": {
+          "year": 1869,
+          "month": 10
+        },
+        "end": {
+          "year": 1948,
+          "month": 1
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 97.707933,
+      "tagline": "индийский политик и философ, один из руководителей и идеологов движения за независимость Индии от Великобритании",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mahatma-Gandhi%2C%20studio%2C%201931.jpg",
+      "description": "Маха́тма Моханда́с Карамча́нд Га́нди — индийский политический, государственный и общественный деятель, один из руководителей и идеологов движения за независимость Индии от Великобритании. Его философия ненасилия (сатьяграха) оказала влияние на движения сторонников мирных перемен.",
+      "slug": "mahatma-gandhi",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

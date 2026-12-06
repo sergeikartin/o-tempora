@@ -44,28 +44,114 @@
       "reason": "Egypt’s nationalization of the canal company in 1956 set off the crisis in which Israel, Britain, and France invaded Egypt.",
       "name": "Suez Crisis",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q49101",
+        "fameScore": 79,
+        "row": 0,
+        "category": "war",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 1956,
+            "month": 10
+          },
+          "end": {
+            "year": 1956,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "gamal-abdel-nasser",
       "reason": "Nasser transferred the operation of the canal to an Egyptian state authority and intended to use its tolls to fund the Aswan High Dam.",
       "name": "Gamal Abdel Nasser",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "51879",
+        "fameScore": 82.325912,
+        "row": 227,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1918,
+            "month": 1
+          },
+          "end": {
+            "year": 1970,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "six-day-war",
       "reason": "Egypt closed the canal as the war began in 1967, and ships could not use the passage again until 1975.",
       "name": "Six-Day War",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q49077",
+        "fameScore": 83,
+        "row": 6,
+        "category": "war",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 1967,
+            "month": 6
+          },
+          "end": {
+            "year": 1967,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "panama-canal",
       "reason": "Ferdinand de Lesseps, who led the company that built the Suez Canal, also directed the first French effort to build a canal across Panama.",
       "name": "Panama Canal",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q7350",
+        "fameScore": 86,
+        "row": 4,
+        "category": "landmarks",
+        "regionTags": [
+          "central-america"
+        ],
+        "at": {
+          "year": 1914,
+          "month": 8
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q899",
+      "name": "Suez Canal",
+      "category": "landmarks",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 87,
+      "tagline": "artificial sea-level waterway in Egypt",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suez_Canal",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Suez%20Canal%2C%20Egypt%20%2831596166706%29.jpg",
+      "imageAttribution": "Pierre Markuse from Hamm, Germany, via Wikimedia Commons",
+      "description": "The Suez Canal is an artificial sea-level waterway in Egypt, connecting the Mediterranean Sea to the Red Sea through the Isthmus of Suez and dividing Africa and Asia. The 193.3-kilometre-long (120.1-mile) canal is a key trade route between Europe and Asia.",
+      "at": {
+        "year": 1869,
+        "month": 11
+      },
+      "slug": "suez-canal",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

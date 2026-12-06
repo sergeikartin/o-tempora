@@ -14,9 +14,6 @@ export interface ResolvedConnection {
   name: string;
   color: string;
   reason: string;
-  // Index into DETAIL_LEVELS of the lowest level that shows the target.
-  levelIndex: number;
-  isShown: boolean;
 }
 
 export type BoldRun = { text: string; isBold: boolean };

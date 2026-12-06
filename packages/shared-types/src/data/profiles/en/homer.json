@@ -38,21 +38,100 @@
       "reason": "The legendary siege of Troy is still under way when the Iliad ends, and the Odyssey follows one of the Greeks trying to get home after the city falls.",
       "name": "Trojan War",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q42937",
+        "fameScore": 82,
+        "row": 2,
+        "category": "military-operation",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": -1257
+          },
+          "end": {
+            "year": -1179
+          }
+        }
+      }
     },
     {
       "slug": "virgil",
       "reason": "Virgil drew on both Homeric poems in the Aeneid, sending the Trojan survivor Aeneas across the sea and then into a war in Italy.",
       "name": "Virgil",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "32359",
+        "fameScore": 88.04934,
+        "row": 5,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -69,
+            "month": 10
+          },
+          "end": {
+            "year": -18,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "james-joyce",
       "reason": "In his novel Ulysses, Joyce recast episodes from the Odyssey in a single day in Dublin.",
       "name": "James Joyce",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "15600",
+        "fameScore": 89.382366,
+        "row": 31,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "northern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1882,
+            "month": 2
+          },
+          "end": {
+            "year": 1941,
+            "month": 1
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "13633",
+      "name": "Homer",
+      "lifespan": {
+        "start": {
+          "year": -799
+        },
+        "end": {
+          "year": -749
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.41286,
+      "tagline": "reputed author of the Iliad and the Odyssey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Homer",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Homer%20bust%2C%20Farnese%20collection%20%28Naples%29.jpg",
+      "imageAttribution": "NikonZ7II, via Wikimedia Commons",
+      "description": "Homer was an ancient Greek poet who is traditionally credited as the author of the Iliad and the Odyssey, two epic poems that are foundational works of ancient Greek literature. Homer was highly revered in ancient Greek society and is considered one of the most influential authors in history. Today, the question of Homer's identity and existence—dubbed the \"Homeric Question\"—continues to be debated, and scholars generally regard the two poems as the works of separate authors.",
+      "slug": "homer",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

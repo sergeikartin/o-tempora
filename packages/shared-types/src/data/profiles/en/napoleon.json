@@ -44,49 +44,180 @@
       "reason": "Napoleon rose to prominence as a general during the Revolution and helped bring the Directory down in the coup of 1799.",
       "name": "French Revolution",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q6534",
+        "fameScore": 90,
+        "row": 0,
+        "category": "revolution",
+        "regionTags": [
+          "western-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1789,
+            "month": 7
+          },
+          "end": {
+            "year": 1799,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "napoleonic-wars",
       "reason": "The wars France fought against successive European coalitions shaped the rise and fall of his empire.",
       "name": "Napoleonic Wars",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q78994",
+        "fameScore": 81,
+        "row": 3,
+        "category": "war",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 1803
+          },
+          "end": {
+            "year": 1815
+          }
+        }
+      }
     },
     {
       "slug": "civil-code-of-the-french",
       "reason": "Napoleon took part in deliberations on the code that gave France a common set of civil laws.",
       "name": "Civil Code of the French",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q151060",
+        "fameScore": 72,
+        "row": 17,
+        "category": "law-jurisprudence",
+        "regionTags": [],
+        "at": {
+          "year": 1804,
+          "month": 3
+        }
+      }
     },
     {
       "slug": "battle-of-waterloo",
       "reason": "Defeat at Waterloo brought Napoleon’s final abdication just four days after the battle.",
       "name": "Battle of Waterloo",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q48314",
+        "fameScore": 81,
+        "row": 2,
+        "category": "military-operation",
+        "regionTags": [
+          "western-europe"
+        ],
+        "at": {
+          "year": 1815,
+          "month": 6
+        }
+      }
     },
     {
       "slug": "alexander-i-of-russia",
       "reason": "The Russian emperor refused to make peace after Napoleon occupied Moscow in 1812.",
       "name": "Alexander I of Russia",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "27126603",
+        "fameScore": 80.619594,
+        "row": 94,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1777,
+            "month": 12
+          },
+          "end": {
+            "year": 1825,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "haitian-revolution",
       "reason": "Napoleon sent an expedition to reassert French control of Saint-Domingue, but the colony won its independence as Haiti.",
       "name": "Haitian Revolution",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q689128",
+        "fameScore": 74,
+        "row": 9,
+        "category": "revolution",
+        "regionTags": [
+          "caribbean"
+        ],
+        "period": {
+          "start": {
+            "year": 1791,
+            "month": 8
+          },
+          "end": {
+            "year": 1804,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "louisiana-purchase",
       "reason": "Napoleon’s government sold France’s claim to Louisiana to the United States in 1803.",
       "name": "Louisiana Purchase",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q193155",
+        "fameScore": 74,
+        "row": 15,
+        "category": "society-administration",
+        "regionTags": [
+          "northern-america"
+        ],
+        "at": {
+          "year": 1803,
+          "month": 4
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "69880",
+      "name": "Napoleon",
+      "lifespan": {
+        "start": {
+          "year": 1769,
+          "month": 8
+        },
+        "end": {
+          "year": 1821,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 95.287743,
+      "tagline": "French military leader, French Emperor 1804–1814 and again in 1815 (1769–1821)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Napoleon",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jacques-Louis%20David%20-%20The%20Emperor%20Napoleon%20in%20His%20Study%20at%20the%20Tuileries%20-%20Google%20Art%20Project.jpg",
+      "description": "Napoleon Bonaparte, later known by his regnal name Napoleon I, was Emperor of the French from 18 May 1804 until his first abdication in 1814, with a brief restoration during the Hundred Days in 1815. He rose to prominence as a general during the French Revolution and led a series of military campaigns across Europe and the Middle East during the French Revolutionary and Napoleonic Wars. As a statesman, he implemented numerous legal and administrative reforms in France and Europe.",
+      "slug": "napoleon",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

@@ -38,14 +38,54 @@
       "reason": "The Global System for Mobile Communications standardized a later generation of digital networks that followed the DynaTAC's original analog service.",
       "name": "Global System for Mobile Communications",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q46904",
+        "fameScore": 77,
+        "row": 20,
+        "category": "communication",
+        "regionTags": [],
+        "at": {
+          "year": 1990
+        }
+      }
     },
     {
       "slug": "iphone",
       "reason": "The first iPhone built on handheld cellular calling by putting a web browser and other computing functions on the same pocket device.",
       "name": "iPhone",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q621427",
+        "fameScore": 85,
+        "row": 3,
+        "category": "everyday-technology",
+        "regionTags": [],
+        "at": {
+          "year": 2007,
+          "month": 6
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q1264871",
+      "name": "First mobile phone",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "first certificated mobile phone model",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/DynaTAC",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/DynaTAC8000X.jpg",
+      "imageAttribution": "Redrum0486, via Wikimedia Commons",
+      "description": "The DynaTAC is a series of cellular telephones manufactured by Motorola from 1983 to 1994. Unveiled on March 6, 1983, the DynaTAC was the first commercially available handheld cellular phone. A full charge took roughly 10 hours, and it offered 30 minutes of talk time. It also offered an LED display for dialing or recall of one of 30 phone numbers. It was priced at US$3,995 in 1984, its commercial release year, equivalent to $12,804.76 in 2025.",
+      "at": {
+        "year": 1973
+      },
+      "slug": "first-mobile-phone",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

@@ -38,21 +38,93 @@
       "reason": "Her X-ray studies with Raymond Gosling gave the researchers crucial clues to the shape and dimensions of DNA.",
       "name": "Rosalind Franklin",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "90472",
+        "fameScore": 79.241513,
+        "row": 458,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1920,
+            "month": 7
+          },
+          "end": {
+            "year": 1958,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "james-watson",
       "reason": "He and Francis Crick built and published the model showing how two DNA strands fit together.",
       "name": "James Watson",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "16289",
+        "fameScore": 83.140201,
+        "row": 170,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1928,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "linus-pauling",
       "reason": "He and Robert Corey put forward a competing three-strand model shortly before the double helix appeared in print.",
       "name": "Linus Pauling",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "37342",
+        "fameScore": 77.18708,
+        "row": 676,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1901,
+            "month": 2
+          },
+          "end": {
+            "year": 1994,
+            "month": 8
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q60535862",
+      "name": "Structure of DNA",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 88,
+      "tagline": "the structure formed by double-stranded molecules of nucleic acids such as DNA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/DNA%20stub.svg",
+      "imageAttribution": "DNA_stub.png: The original uploader was Alai at English Wikipedia.\nderivative work: The Wednesday Island (talk), via Wikimedia Commons",
+      "description": "In molecular biology, the double helix is the structure formed by double-stranded molecules of nucleic acids such as DNA. The double-helical structure of a nucleic acid complex arises as a consequence of its secondary structure, and is a fundamental component in determining its tertiary structure.",
+      "at": {
+        "year": 1953,
+        "month": 4
+      },
+      "slug": "structure-of-dna",
+      "row": 8,
+      "hasProfile": true
+    }
+  }
 }

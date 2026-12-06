@@ -49,56 +49,219 @@
       "reason": "Поддержал Клеопатру в борьбе с Птолемеем XIII и помог ей вернуть власть в Египте.",
       "name": "Гай Юлий Цезарь",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "15924",
+        "fameScore": 93.777536,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -99,
+            "month": 7
+          },
+          "end": {
+            "year": -43,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "mark-antony",
       "reason": "Стал политическим союзником и спутником Клеопатры и разделил с ней поражение при Акции в 31 году до н. э.",
       "name": "Марк Антоний",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "19960",
+        "fameScore": 83.97165,
+        "row": 9,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe",
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -82
+          },
+          "end": {
+            "year": -29,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "augustus",
       "reason": "Ещё под именем Октавиана победил Клеопатру и Антония и присоединил Египет в 30 году до н. э.",
       "name": "Октавиан Август",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "1273",
+        "fameScore": 92.030619,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -62
+          },
+          "end": {
+            "year": 14,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "caesarion",
       "reason": "Сын Клеопатры стал её соправителем под именем Птолемея XV и был убит после завоевания Египта Октавианом.",
       "name": "Птолемей XV Цезарион",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "75097",
+        "fameScore": 79.176918,
+        "row": 13,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -46,
+            "month": 6
+          },
+          "end": {
+            "year": -29
+          }
+        }
+      }
     },
     {
       "slug": "ptolemy-xiii-theos-philopator",
       "reason": "Брат и соправитель Клеопатры боролся с ней за власть над Египтом до своего поражения в 47 году до н. э.",
       "name": "Птолемей XIII Теос Филопатор",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "83949",
+        "fameScore": 77.298762,
+        "row": 24,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -61,
+            "month": 1
+          },
+          "end": {
+            "year": -46,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "battle-of-actium",
       "reason": "Поражение Клеопатры и Антония в морской битве в 31 году до н. э. открыло Октавиану путь к завоеванию Египта.",
       "name": "Сражение при Акциуме",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q160387",
+        "fameScore": 73,
+        "row": 1,
+        "category": "military-operation",
+        "regionTags": [],
+        "at": {
+          "year": -30,
+          "month": 8
+        }
+      }
     },
     {
       "slug": "ptolemy-xii-auletes",
       "reason": "Отец Клеопатры завещал престол ей и Птолемею XIII в 51 году до н. э.",
       "name": "Птолемей XII Неос Дионис",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "206001",
+        "fameScore": 76.019368,
+        "row": 26,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia",
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -116,
+            "month": 1
+          },
+          "end": {
+            "year": -50,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "cleopatra-selene-ii",
       "reason": "Дочь Клеопатры и Антония пережила завоевание Египта, а позднее правила Мавретанией вместе с Юбой II.",
       "name": "Клеопатра Селена II",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "2015577",
+        "fameScore": 75.734278,
+        "row": 6,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -39,
+            "month": 12
+          },
+          "end": {
+            "year": 5
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "60827",
+      "name": "Клеопатра",
+      "lifespan": {
+        "start": {
+          "year": -68,
+          "month": 1
+        },
+        "end": {
+          "year": -29,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 98.337383,
+      "tagline": "царица эллинистического Египта из македонской династии Птолемеев",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cleopatra",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+      "description": "Клеопа́тра VII Филопа́тор — последняя царица эллинистического Египта из македонской династии Птолемеев (Лагидов).",
+      "slug": "cleopatra",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

@@ -44,21 +44,89 @@
       "reason": "Greek tradition credits Homer with the Iliad and its companion epic, the Odyssey.",
       "name": "Homer",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "13633",
+        "fameScore": 95.41286,
+        "row": 0,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -799
+          },
+          "end": {
+            "year": -749
+          }
+        }
+      }
     },
     {
       "slug": "trojan-war",
       "reason": "The legendary siege of Troy supplies the setting for Achilles’ quarrel with Agamemnon and his return to battle.",
       "name": "Trojan War",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q42937",
+        "fameScore": 82,
+        "row": 2,
+        "category": "military-operation",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": -1257
+          },
+          "end": {
+            "year": -1179
+          }
+        }
+      }
     },
     {
       "slug": "virgil",
       "reason": "Virgil drew on the Iliad for the battles in the Aeneid, which follows the Trojan survivor Aeneas to Italy.",
       "name": "Virgil",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "32359",
+        "fameScore": 88.04934,
+        "row": 5,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -69,
+            "month": 10
+          },
+          "end": {
+            "year": -18,
+            "month": 9
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q8275",
+      "name": "Iliad",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "epic poem attributed to Homer",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iliad",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/P.%20Oxy.%20221.jpg",
+      "description": "The Iliad is one of two major surviving ancient Greek epic poems attributed to Homer. It is one of the oldest extant works of literature still widely read by modern readers. Like the Odyssey, the poem is divided into 24 books and was written in dactylic hexameter. It contains 15,693 lines in its standard edition. The Iliad is often regarded as the first substantial piece of European literature and is central to the study of classical philology.",
+      "at": {
+        "year": -800
+      },
+      "slug": "iliad",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

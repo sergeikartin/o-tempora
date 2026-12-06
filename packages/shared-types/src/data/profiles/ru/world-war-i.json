@@ -44,49 +44,193 @@
       "reason": "Убийство наследника австро-венгерского престола и его жены в Сараеве положило начало Июльскому кризису, который привёл к войне.",
       "name": "Сараевское убийство",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q192050",
+        "fameScore": 76,
+        "row": 24,
+        "category": "society-administration",
+        "regionTags": [
+          "western-europe"
+        ],
+        "at": {
+          "year": 1914,
+          "month": 6
+        }
+      }
     },
     {
       "slug": "treaty-of-versailles",
       "reason": "По условиям мирного договора Германия должна была уступить часть территории, ограничить свои вооружённые силы и выплатить репарации.",
       "name": "Версальский договор",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q8736",
+        "fameScore": 84,
+        "row": 8,
+        "category": "society-administration",
+        "regionTags": [
+          "western-europe"
+        ],
+        "at": {
+          "year": 1920,
+          "month": 1
+        }
+      }
     },
     {
       "slug": "october-revolution",
       "reason": "Придя к власти в России, большевики заключили сепаратный мир с Центральными державами.",
       "name": "Октябрьская революция",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q42976",
+        "fameScore": 82,
+        "row": 12,
+        "category": "revolution",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1917,
+            "month": 11
+          },
+          "end": {
+            "year": 1917,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "battle-of-verdun",
       "reason": "В 1916 году германское наступление на французский город-крепость переросло в битву, которая длилась почти десять месяцев.",
       "name": "Битва при Вердене",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q130847",
+        "fameScore": 77,
+        "row": 23,
+        "category": "military-operation",
+        "regionTags": [
+          "western-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1916,
+            "month": 2
+          },
+          "end": {
+            "year": 1916,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "gallipoli-campaign",
       "reason": "Союзникам не удалось овладеть Дарданеллами, которые контролировала Османская империя, и они эвакуировали свои войска.",
       "name": "Дарданелльская операция",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q164983",
+        "fameScore": 77,
+        "row": 22,
+        "category": "military-operation",
+        "regionTags": [
+          "western-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1915,
+            "month": 4
+          },
+          "end": {
+            "year": 1916,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "woodrow-wilson",
       "reason": "На посту президента США Вильсон попросил Конгресс объявить войну Германии, а позднее предложил создать Лигу Наций.",
       "name": "Вудро Вильсон",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "33523",
+        "fameScore": 79.927034,
+        "row": 235,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1856,
+            "month": 12
+          },
+          "end": {
+            "year": 1924,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "marie-curie",
       "reason": "Она организовала передвижные рентгеновские пункты, чтобы помочь врачам находить осколки в телах раненых солдат.",
       "name": "Мария Склодовская-Кюри",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "20408",
+        "fameScore": 94.302002,
+        "row": 2,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "eastern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1867,
+            "month": 11
+          },
+          "end": {
+            "year": 1934,
+            "month": 7
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "conflicts",
+    "entry": {
+      "id": "Q361",
+      "name": "Первая мировая война",
+      "category": "war",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 95,
+      "tagline": "мировой вооружённый конфликт 1914—1918 годов между Антантой и Тройственным союзом",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_I",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/WWImontage.jpg",
+      "description": "Пе́рвая мирова́я война́ — глобальный военный конфликт между Антантой и Центральными державами, боевые действия в рамках которого распространились кроме Европы на Африку и некоторые районы Азии. Всего к концу войны в ней в той или иной степени участвовали 38 стран.",
+      "period": {
+        "start": {
+          "year": 1914,
+          "month": 7
+        },
+        "end": {
+          "year": 1918,
+          "month": 11
+        }
+      },
+      "slug": "world-war-i",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

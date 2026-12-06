@@ -49,35 +49,146 @@
       "reason": "John baptized Jesus in the Jordan River before Jesus began preaching publicly.",
       "name": "John the Baptist",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "16125",
+        "fameScore": 89.066705,
+        "row": 4,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -19
+          },
+          "end": {
+            "year": 31
+          }
+        }
+      }
     },
     {
       "slug": "saint-peter",
       "reason": "Peter was one of the twelve apostles and later helped lead the first Christian community in Jerusalem.",
       "name": "Saint Peter",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "31665644",
+        "fameScore": 95.455494,
+        "row": 0,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 0,
+            "month": 1
+          },
+          "end": {
+            "year": 67
+          }
+        }
+      }
     },
     {
       "slug": "pontius-pilatus",
       "reason": "As Roman prefect of Judaea, Pilate ordered Jesus’s crucifixion.",
       "name": "Pontius Pilatus",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "113070",
+        "fameScore": 84.558597,
+        "row": 12,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -11,
+            "month": 12
+          },
+          "end": {
+            "year": 38
+          }
+        }
+      }
     },
     {
       "slug": "mary-magdalene",
       "reason": "All four New Testament Gospels place Mary Magdalene at Jesus’s tomb on the morning it was found empty.",
       "name": "Mary Magdalene",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "20787",
+        "fameScore": 83.66567,
+        "row": 17,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -9
+          },
+          "end": {
+            "year": 100
+          }
+        }
+      }
     },
     {
       "slug": "paul-the-apostle",
       "reason": "Paul carried the message about Jesus to non-Jewish communities across the eastern Mediterranean.",
       "name": "Paul the Apostle",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "24140",
+        "fameScore": 91.310156,
+        "row": 3,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 5
+          },
+          "end": {
+            "year": 66
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "1095706",
+      "name": "Jesus Christ",
+      "lifespan": {
+        "start": {
+          "year": -3
+        },
+        "end": {
+          "year": 33
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 94.236051,
+      "tagline": "central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jesus",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spas%20vsederzhitel%20sinay%20%28cropped1%29.jpg",
+      "description": "Jesus, also known as Jesus Christ, Jesus of Nazareth, and by various other names and titles, was a 1st-century Jewish preacher and religious leader in the Roman province of Judaea. He is the central figure of Christianity, the world's largest religion. Most branches of Christianity consider Jesus the incarnation of God the Son and the awaited Messiah or Christ. Accounts of Jesus's life are contained in the Gospels, especially the four canonical Gospels of the New Testament. Since the Enlightenment, academic research has produced various views on the historical reliability of the Gospels and the extent to which they reflect the historical Jesus, but virtually all modern scholars of antiquity agree that Jesus existed historically.",
+      "slug": "jesus-christ",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

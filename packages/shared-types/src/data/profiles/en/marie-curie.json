@@ -49,42 +49,173 @@
       "reason": "Her husband and research partner shared the Nobel physics award with her for their work on radiation.",
       "name": "Pierre Curie",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "24509",
+        "fameScore": 84.354033,
+        "row": 104,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1859,
+            "month": 5
+          },
+          "end": {
+            "year": 1906,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "antoine-henri-becquerel",
       "reason": "His discovery of radiation from uranium inspired the Curies to investigate radioactive substances.",
       "name": "Antoine Henri Becquerel",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "53711",
+        "fameScore": 84.072515,
+        "row": 99,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1852,
+            "month": 12
+          },
+          "end": {
+            "year": 1908,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "world-war-i",
       "reason": "She equipped cars with X-ray machines to help doctors examine the wounded.",
       "name": "World War I",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q361",
+        "fameScore": 95,
+        "row": 0,
+        "category": "war",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1914,
+            "month": 7
+          },
+          "end": {
+            "year": 1918,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "nobel-prize",
       "reason": "She shared the physics prize in 1903 and received the chemistry prize alone in 1911.",
       "name": "Nobel Prize",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q7191",
+        "fameScore": 90,
+        "row": 2,
+        "category": "philosophy-education",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "at": {
+          "year": 1901
+        }
+      }
     },
     {
       "slug": "irene-joliot-curie",
       "reason": "Her daughter assisted her with X-ray work during World War I.",
       "name": "Irène Joliot-Curie",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "62070",
+        "fameScore": 82.181624,
+        "row": 206,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1897,
+            "month": 9
+          },
+          "end": {
+            "year": 1956,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "warren-g-harding",
       "reason": "As U.S. president, he ceremonially presented the 1921 gift of a gram of radium for her research.",
       "name": "Warren G. Harding",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "33060",
+        "fameScore": 75.034947,
+        "row": 596,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1865,
+            "month": 11
+          },
+          "end": {
+            "year": 1923,
+            "month": 8
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "20408",
+      "name": "Marie Curie",
+      "lifespan": {
+        "start": {
+          "year": 1867,
+          "month": 11
+        },
+        "end": {
+          "year": 1934,
+          "month": 7
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "eastern-europe",
+        "western-europe"
+      ],
+      "fameScore": 94.302002,
+      "tagline": "Polish-born French physicist and chemist (1867–1934)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marie_Curie",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Marie%20Curie%20%281900%29%20%28cropped%29.jpg",
+      "description": "Maria Salomea Skłodowska Curie, better known as Marie Curie was a Polish and naturalised-French physicist and chemist. She shared the 1903 Nobel Prize in Physics with her husband, Pierre Curie, \"for their joint researches on the radioactivity phenomena discovered by Professor Henri Becquerel\". She won the 1911 Nobel Prize in Chemistry \"[for] the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\".",
+      "slug": "marie-curie",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

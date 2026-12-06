@@ -38,42 +38,171 @@
       "reason": "Убедил руководство большевиков поддержать восстание и возглавил правительство, пришедшее к власти в результате восстания.",
       "name": "Владимир Ильич Ленин",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "11015252",
+        "fameScore": 91.505855,
+        "row": 8,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1870,
+            "month": 4
+          },
+          "end": {
+            "year": 1924,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "february-revolution",
       "reason": "Вынудила Николая II отречься от престола и привела к власти Временное правительство, которое свергли большевики.",
       "name": "Февральская революция",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q101534",
+        "fameScore": 78,
+        "row": 19,
+        "category": "revolution",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1917,
+            "month": 3
+          },
+          "end": {
+            "year": 1917,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "leon-trotsky",
       "reason": "Возглавлял Петроградский совет и через его Военно-революционный комитет участвовал в организации восстания.",
       "name": "Лев Давидович Троцкий",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "17888",
+        "fameScore": 86.248639,
+        "row": 68,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe",
+          "central-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1879,
+            "month": 11
+          },
+          "end": {
+            "year": 1940,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "russian-civil-war",
       "reason": "После захвата власти большевиками вооружённое сопротивление их правлению ширилось, и борьба за власть в России переросла в гражданскую войну.",
       "name": "Гражданская война в России",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q79911",
+        "fameScore": 81,
+        "row": 14,
+        "category": "war",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1917,
+            "month": 11
+          },
+          "end": {
+            "year": 1922,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "world-war-i",
       "reason": "Решение Временного правительства продолжать войну помогло большевикам заручиться поддержкой солдат, которые хотели мира.",
       "name": "Первая мировая война",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q361",
+        "fameScore": 95,
+        "row": 0,
+        "category": "war",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1914,
+            "month": 7
+          },
+          "end": {
+            "year": 1918,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "gregorian-calendar",
       "reason": "Большевистское правительство ввело григорианский календарь в 1918 году, и годовщина Октябрьской революции стала приходиться на 7 ноября.",
       "name": "григорианский календарь",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q12138",
+        "fameScore": 89,
+        "row": 0,
+        "category": "society-administration",
+        "regionTags": [],
+        "at": {
+          "year": 1582
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "conflicts",
+    "entry": {
+      "id": "Q42976",
+      "name": "Октябрьская революция",
+      "category": "revolution",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 82,
+      "tagline": "социалистическая революция, произошедшая в Российской республике 25-26 октября (по новому стилю 7-8 ноября) 1917 года",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/October_Revolution",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/After%20the%20capture%20of%20the%20Winter%20Palace%2026%20October%201917.jpg",
+      "description": "Октя́брьская револю́ция — вооружённое восстание в Петрограде в октябре 1917 года, итогом которой стало свержение Временного правительства и установление советской власти. В историографии рассматривается либо как самостоятельное историческое событие, либо как продолжение Февральской революции.",
+      "period": {
+        "start": {
+          "year": 1917,
+          "month": 11
+        },
+        "end": {
+          "year": 1917,
+          "month": 11
+        }
+      },
+      "slug": "october-revolution",
+      "row": 12,
+      "hasProfile": true
+    }
+  }
 }

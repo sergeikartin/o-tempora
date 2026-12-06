@@ -44,56 +44,206 @@
       "reason": "The Allied victory left the United States and the Soviet Union occupying different parts of Germany and disputing how Europe should be rebuilt.",
       "name": "World War II",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q362",
+        "fameScore": 97,
+        "row": 0,
+        "category": "war",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1939,
+            "month": 9
+          },
+          "end": {
+            "year": 1945,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "nato",
       "reason": "The United States, Canada, and Western European countries formed this mutual defense alliance in 1949.",
       "name": "NATO",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q7184",
+        "fameScore": 94,
+        "row": 3,
+        "category": "society-administration",
+        "regionTags": [
+          "western-europe"
+        ],
+        "at": {
+          "year": 1949,
+          "month": 4
+        }
+      }
     },
     {
       "slug": "warsaw-pact",
       "reason": "The Soviet Union and its Eastern European allies formed their own military alliance in 1955 after West Germany joined NATO.",
       "name": "Warsaw Pact",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q41644",
+        "fameScore": 82,
+        "row": 16,
+        "category": "society-administration",
+        "regionTags": [],
+        "at": {
+          "year": 1955,
+          "month": 5
+        }
+      }
     },
     {
       "slug": "cuban-missile-crisis",
       "reason": "The Soviet missile deployment in Cuba brought the superpowers close to nuclear war in 1962.",
       "name": "Cuban Missile Crisis",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q128160",
+        "fameScore": 81,
+        "row": 10,
+        "category": "society-administration",
+        "regionTags": [
+          "caribbean"
+        ],
+        "period": {
+          "start": {
+            "year": 1962,
+            "month": 10
+          },
+          "end": {
+            "year": 1962,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "korean-war",
       "reason": "North Korea’s invasion brought a US-led coalition and China into combat on opposite sides of the Korean Peninsula.",
       "name": "Korean War",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q8663",
+        "fameScore": 87,
+        "row": 10,
+        "category": "war",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1950,
+            "month": 6
+          },
+          "end": {
+            "year": 1953,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "vietnam-war",
       "reason": "The United States backed South Vietnam, while the Soviet Union and China provided aid to North Vietnam.",
       "name": "Vietnam War",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q8740",
+        "fameScore": 89,
+        "row": 4,
+        "category": "war",
+        "regionTags": [
+          "south-eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1955,
+            "month": 11
+          },
+          "end": {
+            "year": 1975,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "mikhail-gorbachev",
       "reason": "As Soviet leader, he negotiated arms reductions with Washington and declined to use Soviet troops to keep Eastern Europe’s communist governments in power in 1989.",
       "name": "Mikhail Gorbachev",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "20979",
+        "fameScore": 87.633594,
+        "row": 35,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1931,
+            "month": 3
+          },
+          "end": {
+            "year": 2022,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "dissolution-of-the-soviet-union",
       "reason": "The breakup of the USSR into 15 independent states in 1991 ended the rivalry between the two superpowers.",
       "name": "dissolution of the Soviet Union",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q5167679",
+        "fameScore": 81,
+        "row": 17,
+        "category": "society-administration",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "at": {
+          "year": 1991,
+          "month": 12
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "conflicts",
+    "entry": {
+      "id": "Q8683",
+      "name": "Cold War",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 91,
+      "tagline": "1947–1991 tension between the Soviet Union and the United States and their respective allies",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cold_War",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/US%20Army%20tanks%20face%20off%20against%20Soviet%20tanks%2C%20Berlin%201961.jpg",
+      "description": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes, and sports diplomacy.",
+      "period": {
+        "start": {
+          "year": 1945
+        },
+        "end": {
+          "year": 1991,
+          "month": 12
+        }
+      },
+      "slug": "cold-war",
+      "row": 5,
+      "hasProfile": true
+    }
+  }
 }

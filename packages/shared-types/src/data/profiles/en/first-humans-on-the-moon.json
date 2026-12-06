@@ -44,49 +44,177 @@
       "reason": "Armstrong commanded Apollo 11, piloted Eagle to its landing, and took the first step onto the lunar surface.",
       "name": "Neil Armstrong",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "21247",
+        "fameScore": 85.963136,
+        "row": 78,
+        "occupationDomain": "exploration",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1930,
+            "month": 8
+          },
+          "end": {
+            "year": 2012,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "buzz-aldrin",
       "reason": "Aldrin called out flight data during Eagle’s descent and joined Armstrong on the surface.",
       "name": "Buzz Aldrin",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "65777",
+        "fameScore": 75.426783,
+        "row": 1065,
+        "occupationDomain": "exploration",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1930,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "michael-collins",
       "reason": "Collins kept Columbia in lunar orbit and brought his crewmates aboard again after their ascent.",
       "name": "Michael Collins",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "97666",
+        "fameScore": 81.193812,
+        "row": 302,
+        "occupationDomain": "exploration",
+        "regionTags": [
+          "southern-europe",
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1930,
+            "month": 10
+          },
+          "end": {
+            "year": 2021,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "john-f-kennedy",
       "reason": "In 1961, Kennedy called for a Moon landing and safe return before the end of the decade.",
       "name": "John F. Kennedy",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "5119376",
+        "fameScore": 86.011477,
+        "row": 77,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1917,
+            "month": 5
+          },
+          "end": {
+            "year": 1963,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "apollo-8",
       "reason": "Apollo 8 tested the crewed command module in lunar orbit seven months before Apollo 11 reached the surface.",
       "name": "Apollo 8",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q184201",
+        "fameScore": 73,
+        "row": 25,
+        "category": "expedition",
+        "regionTags": [
+          "northern-america"
+        ],
+        "at": {
+          "year": 1968,
+          "month": 12
+        }
+      }
     },
     {
       "slug": "first-human-in-space",
       "reason": "Yuri Gagarin’s orbital flight put the Soviet Union ahead in human spaceflight weeks before Kennedy set the Moon landing goal.",
       "name": "First human in space",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q182524",
+        "fameScore": 89,
+        "row": 7,
+        "category": "expedition",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "at": {
+          "year": 1961,
+          "month": 4
+        }
+      }
     },
     {
       "slug": "flyer-i",
       "reason": "Eagle carried fabric and wood from the Wright brothers’ 1903 airplane all the way to the lunar surface.",
       "name": "Flyer I",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q688605",
+        "fameScore": 69,
+        "row": 5,
+        "category": "transportation",
+        "regionTags": [
+          "northern-america"
+        ],
+        "at": {
+          "year": 1903,
+          "month": 12
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q43653",
+      "name": "First humans on the Moon",
+      "category": "expedition",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90,
+      "tagline": "first Moon landing and fifth crewed flight of the United States Apollo program",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apollo_11",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Apollo%2011%20Crew.jpg",
+      "description": "Apollo 11 was the American spaceflight that first landed humans on the Moon, and the fifth crewed mission of NASA's Apollo program. The mission was crewed by Commander Neil Armstrong, Command Module Pilot Michael Collins, and Lunar Module Pilot Edwin \"Buzz\" Aldrin, all of whom were on their second and final spaceflight.",
+      "at": {
+        "year": 1969,
+        "month": 7
+      },
+      "slug": "first-humans-on-the-moon",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

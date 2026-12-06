@@ -44,35 +44,154 @@
       "reason": "Taught Beethoven composition after Beethoven moved to Vienna in 1792.",
       "name": "Joseph Haydn",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "16094",
+        "fameScore": 88.300946,
+        "row": 14,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1732,
+            "month": 3
+          },
+          "end": {
+            "year": 1809,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "friedrich-schiller",
       "reason": "Wrote Ode to Joy, whose words Beethoven used in the finale of his Ninth Symphony.",
       "name": "Friedrich Schiller",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "63742",
+        "fameScore": 84.574908,
+        "row": 26,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1759,
+            "month": 11
+          },
+          "end": {
+            "year": 1805,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "napoleon",
       "reason": "Beethoven originally associated the Eroica symphony with Napoleon Bonaparte.",
       "name": "Napoleon",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "69880",
+        "fameScore": 95.287743,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1769,
+            "month": 8
+          },
+          "end": {
+            "year": 1821,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "johann-wolfgang-von-goethe",
       "reason": "Wrote Egmont, for which Beethoven composed incidental music.",
       "name": "Johann Wolfgang von Goethe",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "19242322",
+        "fameScore": 90.964463,
+        "row": 7,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1749,
+            "month": 8
+          },
+          "end": {
+            "year": 1832,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "congress-of-vienna",
       "reason": "Beethoven's cantata Der glorreiche Augenblick was performed during the congress.",
       "name": "Congress of Vienna",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q46362",
+        "fameScore": 79,
+        "row": 5,
+        "category": "society-administration",
+        "regionTags": [
+          "western-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1814,
+            "month": 9
+          },
+          "end": {
+            "year": 1815,
+            "month": 6
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "17914",
+      "name": "Ludwig van Beethoven",
+      "lifespan": {
+        "start": {
+          "year": 1770,
+          "month": 12
+        },
+        "end": {
+          "year": 1827,
+          "month": 3
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 96.8901,
+      "tagline": "German composer (1770-1827)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Beethoven.jpg",
+      "description": "Ludwig van Beethoven was a German composer, conductor, and pianist. Regarded as one of the greatest composers in the history of Western music, he was mentored during the Classical period, and his musical style was a key driver of the transition to Romantic music, and the expansion of instrumental forms such as the symphony, the piano sonata and the string quartet. His compositions have attracted extraordinary casual and scholarly interest, and remain among the most performed in the world.",
+      "slug": "ludwig-van-beethoven",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

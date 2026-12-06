@@ -49,21 +49,104 @@
       "reason": "В 1676 году власти Делфта поручили микроскописту Антони ван Левенгуку управлять имуществом вдовы Вермеера, которая не могла расплатиться с кредиторами.",
       "name": "Антони ван Левенгук",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "42001",
+        "fameScore": 82.464735,
+        "row": 37,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1632,
+            "month": 10
+          },
+          "end": {
+            "year": 1723,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "louis-xiv-of-france",
       "reason": "Вторжение Людовика XIV в Республику Соединённых провинций в 1672 году стало одной из причин экономического кризиса, от которого Вермеер пострадал как торговец картинами.",
       "name": "Людовик XIV",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "18553",
+        "fameScore": 93.008697,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1638,
+            "month": 9
+          },
+          "end": {
+            "year": 1715,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "marcel-proust",
       "reason": "В цикле Марселя Пруста «В поисках утраченного времени» писатель Бергот умирает, разглядывая «Вид Делфта» Вермеера.",
       "name": "Марсель Пруст",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "21018",
+        "fameScore": 84.392872,
+        "row": 107,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1871,
+            "month": 7
+          },
+          "end": {
+            "year": 1922,
+            "month": 11
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "43311",
+      "name": "Ян Вермеер",
+      "lifespan": {
+        "start": {
+          "year": 1632,
+          "month": 10
+        },
+        "end": {
+          "year": 1675,
+          "month": 12
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 87.283715,
+      "tagline": "голландский художник",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Johannes_Vermeer",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cropped%20version%20of%20Jan%20Vermeer%20van%20Delft%20002.jpg",
+      "description": "Ян (Йоханнис) Верме́ер, Верме́р, в историографии также Верме́ер Де́лфтский — нидерландский живописец, мастер бытового и портретного жанров, один из самых выдающихся художников «Золотого века голландской живописи» наряду с Питером де Хохом, Герардом Терборхом, Рембрандтом и Франсом Халсом.",
+      "slug": "johannes-vermeer",
+      "row": 11,
+      "hasProfile": true
+    }
+  }
 }

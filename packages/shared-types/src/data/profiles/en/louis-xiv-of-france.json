@@ -49,56 +49,231 @@
       "reason": "His mother governed as regent during his childhood and kept Cardinal Mazarin in power through the Fronde rebellions.",
       "name": "Anne of Austria",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "80395",
+        "fameScore": 79.140537,
+        "row": 64,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1601,
+            "month": 9
+          },
+          "end": {
+            "year": 1666,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "jean-baptiste-colbert",
       "reason": "As Louis’s controller-general of finances, Colbert reorganized tax collection and backed manufactures such as the Gobelins tapestry works.",
       "name": "Jean-Baptiste Colbert",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "146811",
+        "fameScore": 77.242969,
+        "row": 90,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1619,
+            "month": 8
+          },
+          "end": {
+            "year": 1683,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "louis-xiii-of-france",
       "reason": "His father left him the throne at four and the hunting lodge he later rebuilt as the Palace of Versailles.",
       "name": "Louis XIII of France",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "77062",
+        "fameScore": 85.194563,
+        "row": 17,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1601,
+            "month": 9
+          },
+          "end": {
+            "year": 1643,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "henry-iv-of-france",
       "reason": "Louis’s grandfather issued the Edict of Nantes, whose protections for French Protestants Louis revoked in 1685.",
       "name": "Henry IV of France",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "57876",
+        "fameScore": 84.359136,
+        "row": 22,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1553,
+            "month": 12
+          },
+          "end": {
+            "year": 1610,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "philip-v-of-spain",
       "reason": "Louis backed his grandson’s accession to the Spanish throne, where Philip founded Spain’s Bourbon dynasty.",
       "name": "Philip V of Spain",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "63857",
+        "fameScore": 79.264363,
+        "row": 62,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1683,
+            "month": 12
+          },
+          "end": {
+            "year": 1746,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "war-of-the-spanish-succession",
       "reason": "This war tested whether Louis could keep his grandson on the Spanish throne, and its settlement kept the French and Spanish crowns separate.",
       "name": "War of the Spanish Succession",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q150701",
+        "fameScore": 77,
+        "row": 2,
+        "category": "war",
+        "regionTags": [
+          "northern-america"
+        ],
+        "period": {
+          "start": {
+            "year": 1701,
+            "month": 3
+          },
+          "end": {
+            "year": 1714,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "moliere",
       "reason": "Louis patronized the playwright and danced in several of his comedies that mixed spoken scenes with music and ballet.",
       "name": "Molière",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "51465",
+        "fameScore": 87.832436,
+        "row": 10,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1622,
+            "month": 1
+          },
+          "end": {
+            "year": 1673,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "louis-xv-of-france",
       "reason": "Louis’s five-year-old great-grandson inherited the French throne when he died in 1715.",
       "name": "Louis XV of France",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "54247",
+        "fameScore": 86.92629,
+        "row": 8,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1710,
+            "month": 2
+          },
+          "end": {
+            "year": 1774,
+            "month": 5
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "18553",
+      "name": "Louis XIV of France",
+      "lifespan": {
+        "start": {
+          "year": 1638,
+          "month": 9
+        },
+        "end": {
+          "year": 1715,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 93.008697,
+      "tagline": "King of France and Navarre from 1643 to 1715 (1638-1715)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Louis_XIV_of_France",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Louis%20XIV%20of%20France.jpg",
+      "description": "Louis XIV was King of France from 14 May 1643 until his death in 1715. He is a symbol of the Age of Absolutism in Europe for styling himself as \"The Sun King\" and \"Louis the Great\", which portrayed him as supreme leader. He presided over a great expansion of the French colonial empire and a patronage of arts in his court at the Palace of Versailles that defined the Baroque style of French architecture. His reign of 72 years and 110 days remains the longest of any sovereign monarch in history.",
+      "slug": "louis-xiv-of-france",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

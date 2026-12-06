@@ -41,7 +41,7 @@ One entity’s visual representation on the timeline. A rounded line represents 
 _Avoid_: Lifespan (that is `Person.lifespan`'s field name, not the rendered shape), marker, item (too generic)
 
 **Selection**:
-The single entity whose detail panel is open. It identifies the entity in an **Entity Link** and supplies the years for the **Focus Range**.
+The single entity whose detail panel is open. It identifies the entity in an **Entity Link**, supplies the years for the **Focus Range**, and temporarily surfaces its own **Mark** and its **Profile** **Connections**' **Marks** on the timeline regardless of **Detail Level**.
 _Avoid_: comparison, multi-select, pinned entities, set of entities
 
 **Fame Score**:
@@ -93,11 +93,11 @@ The rule that fills a missing Russian name, **Tagline** or **Description** with 
 _Avoid_: translation fallback, default language, English fallback (as the primary term — the mechanism is per-field and general)
 
 **Detail Level**:
-The preset that controls how much the timeline shows by applying a minimum **Fame Score** per **Lane**. The four levels are Legendary, Mainstream, Specialized and Deep Cut.
+The preset that controls baseline timeline density by applying a minimum **Fame Score** per **Lane**. The four levels are Legendary, Mainstream, Specialized and Deep Cut; the active **Selection** and its **Profile** **Connections** still appear regardless of **Detail Level**.
 _Avoid_: Data Depth, Payload Tier, Fame Tier, Fame Level
 
 **Search**:
-A case-insensitive substring search of entity names and **Tagline**s across the three **Lane**s and all **Detail Level**s, within the active **Locale** and filters. Picking a result opens it as the **Selection** and raises the **Detail Level** when needed.
+A case-insensitive substring search of entity names and **Tagline**s across the three **Lane**s and all **Detail Level**s, within the active **Locale** and filters. Picking a result opens it as the **Selection** without changing **Detail Level**.
 _Avoid_: filter (bare — Search narrows within the filters, it isn't one), lookup, autocomplete
 
 **Landing Page**:
@@ -133,7 +133,7 @@ A documented, fascinating, memorable detail (well-known or little-known) in a **
 _Avoid_: Deep Fact (previous name), fun fact, trivia (as a term for this section), Curiosity (a different thing — a Landing Page story)
 
 **Connection**:
-A reference from a **Profile** to another entity, with a one-sentence reason it matters. Following it opens the target and lets the visitor retrace the path with Back.
+A reference from a **Profile** to another entity, with a one-sentence reason it matters. A **Selection**’s **Connections** surface on the timeline while its **Profile** is open, and following one opens the target without changing **Detail Level** and lets the visitor retrace the path with Back.
 _Avoid_: link (bare — ambiguous with **Entity Link**), relation, related, reference
 
 **Help**:

@@ -49,42 +49,176 @@
       "reason": "Hồ Chí Minh led communist North Vietnam through the war's early years and the escalation of U.S. involvement.",
       "name": "Ho Chi Minh",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "67377",
+        "fameScore": 86.644228,
+        "row": 54,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "south-eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1890,
+            "month": 5
+          },
+          "end": {
+            "year": 1969,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "ngo-inh-diem",
       "reason": "Ngô Đình Diệm established the U.S.-backed Republic of Vietnam in 1955 and led it until a military coup in 1963.",
       "name": "Ngô Đình Diệm",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "54017",
+        "fameScore": 76.398362,
+        "row": 805,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "south-eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1901,
+            "month": 1
+          },
+          "end": {
+            "year": 1963,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "lyndon-b-johnson",
       "reason": "Lyndon B. Johnson expanded U.S. involvement from military advice and aid to full-scale ground combat.",
       "name": "Lyndon B. Johnson",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "54533",
+        "fameScore": 79.757304,
+        "row": 363,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1908,
+            "month": 8
+          },
+          "end": {
+            "year": 1973,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "battle-of-dien-bien-phu",
       "reason": "The French defeat at Điện Biên Phủ preceded the Geneva settlement that temporarily divided Vietnam.",
       "name": "Battle of Dien Bien Phu",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q604897",
+        "fameScore": 73,
+        "row": 36,
+        "category": "military-operation",
+        "regionTags": [
+          "south-eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1954,
+            "month": 3
+          },
+          "end": {
+            "year": 1954,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "cold-war",
       "reason": "The Cold War brought Soviet and Chinese support to North Vietnam and drew the United States into defending the South.",
       "name": "Cold War",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q8683",
+        "fameScore": 91,
+        "row": 5,
+        "category": "war",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 1945
+          },
+          "end": {
+            "year": 1991,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "richard-nixon",
       "reason": "Richard Nixon began withdrawing U.S. troops while shifting more of the fighting to South Vietnamese forces.",
       "name": "Richard Nixon",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "25473",
+        "fameScore": 82.643846,
+        "row": 165,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1913,
+            "month": 1
+          },
+          "end": {
+            "year": 1994,
+            "month": 4
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "conflicts",
+    "entry": {
+      "id": "Q8740",
+      "name": "Vietnam War",
+      "category": "war",
+      "regionTags": [
+        "south-eastern-asia"
+      ],
+      "fameScore": 89,
+      "tagline": "armed conflict in Vietnam, Laos, and Cambodia between North Vietnam and South Vietnam, from 1955 to 1975",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vietnam_War",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/VietnamMural.jpg",
+      "description": "The Vietnam War was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam and South Vietnam and their allies. North Vietnam was supported by the Soviet Union and China, while South Vietnam was supported by the United States and other anti-communist nations. The conflict was the second of the Indochina wars and a proxy war of the Cold War. The Vietnam War was one of the postcolonial wars of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965 until US forces were withdrawn in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975.",
+      "period": {
+        "start": {
+          "year": 1955,
+          "month": 11
+        },
+        "end": {
+          "year": 1975,
+          "month": 4
+        }
+      },
+      "slug": "vietnam-war",
+      "row": 4,
+      "hasProfile": true
+    }
+  }
 }

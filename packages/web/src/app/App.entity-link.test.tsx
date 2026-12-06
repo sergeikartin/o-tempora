@@ -53,6 +53,39 @@ const level3: LocaleDatasets = { people: [person('level3', 86)], ...empty };
 const maryShelley = {
   ...person('shelley', 79.460514, 'Mary Shelley'),
   slug: 'mary-shelley',
+  hasProfile: true as const,
+};
+const yearWithoutASummer = {
+  id: 'ywas',
+  slug: 'year-without-a-summer',
+  name: 'Year Without a Summer',
+  at: { year: 1816 },
+  category: 'environment-geology' as const,
+  regionTags: [],
+  fameScore: 72,
+  tagline: '1816 volcanic winter',
+  wikipediaUrl: 'https://en.wikipedia.org/wiki/Year_Without_a_Summer',
+};
+const shelleyProfile = {
+  overview: 'Mary Shelley overview',
+  keyMoments: [],
+  interestingFacts: [],
+  subject: { lane: 'people' as const, entry: maryShelley },
+  connections: [
+    {
+      slug: 'year-without-a-summer',
+      name: 'Year Without a Summer',
+      reason: '1816 volcanic winter',
+      lane: 'milestones' as const,
+      mark: {
+        id: yearWithoutASummer.id,
+        fameScore: yearWithoutASummer.fameScore,
+        category: yearWithoutASummer.category,
+        regionTags: yearWithoutASummer.regionTags,
+        at: yearWithoutASummer.at,
+      },
+    },
+  ],
 };
 const level4: LocaleDatasets = {
   people: [person('level4', 81), maryShelley],
@@ -150,7 +183,7 @@ test('a search finds an unloaded result and waits for its full Detail Level befo
     target: { value: 'level4' },
   });
   const option = await view.findByRole('option', { name: /level4/i });
-  expect(option.textContent).toContain('Appears at Deep Cut');
+  expect(option.textContent).not.toContain('Appears at');
   expect(fetchIndex).toHaveBeenCalledTimes(1);
   expect(requestLevel3Load).not.toHaveBeenCalled();
   expect(requestLevel4Load).not.toHaveBeenCalled();
@@ -165,14 +198,13 @@ test('a search finds an unloaded result and waits for its full Detail Level befo
   );
 
   await act(async () => resolveLevel4());
-  expect(window.location.search).toBe('');
-  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-
-  await act(async () => resolveLevel3());
   expect(panelText(container)).toContain('tagline of level4');
-  expect(isLevelSelected(container, 'Deep Cut')).toBe(true);
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
   expect(window.location.search).toBe('?e=slug-of-level4');
   expect(markOf(container, 'level4')).toBeTruthy();
+
+  await act(async () => resolveLevel3());
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
 });
 
 test('opens an entity already loaded at Mainstream without loading deeper levels', async () => {
@@ -186,18 +218,19 @@ test('opens an entity already loaded at Mainstream without loading deeper levels
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
 });
 
-test('loads level 3 for a slug only found there, raising the level to Specialized but no further', async () => {
+test('loads level 3 for a non-Profile slug only found there without raising Detail Level', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-level3');
   const { container, requestLevel4Load } = await renderApp();
 
   await waitFor(() =>
     expect(panelText(container)).toContain('tagline of level3'),
   );
-  expect(isLevelSelected(container, 'Specialized')).toBe(true);
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
+  expect(markOf(container, 'level3')).toBeTruthy();
   expect(requestLevel4Load).not.toHaveBeenCalled();
 });
 
-test('loads level 4 after level 3 for a slug only found there, raising the level to Deep Cut', async () => {
+test('loads level 4 after level 3 for a non-Profile slug only found there without raising Detail Level', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-level4');
   const { container, requestLevel3Load, requestLevel4Load } = await renderApp();
 
@@ -209,39 +242,79 @@ test('loads level 4 after level 3 for a slug only found there, raising the level
   expect(
     requestLevel3Load.mock.invocationCallOrder[0] ?? Infinity,
   ).toBeLessThan(requestLevel4Load.mock.invocationCallOrder[0] ?? -Infinity);
-  expect(isLevelSelected(container, 'Deep Cut')).toBe(true);
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
+  expect(markOf(container, 'level4')).toBeTruthy();
 });
 
-test('the landing link raises Detail Level and shows Mary Shelley’s mark', async () => {
+test('the landing link loads Mary Shelley from her Profile without fetching level 3/4 or raising Detail Level, and surfaces her Connection', async () => {
+  vi.stubGlobal(
+    'fetch',
+    vi.fn((url: string) =>
+      Promise.resolve({
+        ok: url.endsWith('profiles/en/mary-shelley.json'),
+        json: async () => shelleyProfile,
+      }),
+    ),
+  );
   window.history.replaceState(null, '', '/timeline/?e=mary-shelley#moment-2');
-  const { container } = await renderApp();
+  const { container, rtl, requestLevel3Load, requestLevel4Load } =
+    await renderApp();
 
   await waitFor(() => expect(panelText(container)).toContain('Mary Shelley'));
 
-  expect(isLevelSelected(container, 'Deep Cut')).toBe(true);
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
+  expect(requestLevel3Load).not.toHaveBeenCalled();
+  expect(requestLevel4Load).not.toHaveBeenCalled();
   expect(panelText(container)).not.toContain('Hidden by filters');
   expect(markOf(container, maryShelley.id)).toBeTruthy();
+  expect(markOf(container, yearWithoutASummer.id)).toBeTruthy();
+
+  await act(async () => {
+    rtl.fireEvent.click(
+      container.querySelector('button[aria-label="Close"]') as Element,
+    );
+  });
+  await waitFor(() => {
+    expect(
+      container.querySelector(`[data-entity-id="${maryShelley.id}"]`),
+    ).toBeNull();
+    expect(
+      container.querySelector(`[data-entity-id="${yearWithoutASummer.id}"]`),
+    ).toBeNull();
+  });
 });
 
-test('Search finds Mary Shelley and opens her at Deep Cut', async () => {
+test('Search finds Mary Shelley without a level badge and opens her from her Profile without raising Detail Level', async () => {
   vi.stubGlobal(
     'fetch',
-    vi.fn().mockResolvedValue({ ok: true, json: async () => level4 }),
+    vi.fn((url: string) =>
+      Promise.resolve({
+        ok: true,
+        json: async () =>
+          url.endsWith('profiles/en/mary-shelley.json')
+            ? shelleyProfile
+            : level4,
+      }),
+    ),
   );
-  const { container, rtl } = await renderApp();
+  const { container, rtl, requestLevel3Load, requestLevel4Load } =
+    await renderApp();
   const view = rtl.within(container);
   const search = view.getByRole('combobox');
   rtl.fireEvent.change(search, { target: { value: 'Mary Shelley' } });
   const option = await view.findByRole('option', { name: /Mary Shelley/i });
-  expect(option.textContent).toContain('Appears at Deep Cut');
+  expect(option.textContent).not.toContain('Appears at');
 
   rtl.fireEvent.keyDown(search, { key: 'ArrowDown' });
   rtl.fireEvent.keyDown(search, { key: 'Enter' });
 
   await waitFor(() => expect(panelText(container)).toContain('Mary Shelley'));
-  expect(isLevelSelected(container, 'Deep Cut')).toBe(true);
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
+  expect(requestLevel3Load).not.toHaveBeenCalled();
+  expect(requestLevel4Load).not.toHaveBeenCalled();
   expect(panelText(container)).not.toContain('Hidden by filters');
   expect(markOf(container, maryShelley.id)).toBeTruthy();
+  expect(markOf(container, yearWithoutASummer.id)).toBeTruthy();
 });
 
 test('an unknown slug opens the timeline with no panel and drops the slug from the URL', async () => {
@@ -381,7 +454,7 @@ test.each([[{}], [{ shiftKey: true }]])(
   },
 );
 
-test('an entity the Detail Level hides stays selected and is noted as hidden', async () => {
+test('lowering Detail Level keeps the active Selection surfaced until closed', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-modest');
   const { container, rtl } = await renderApp();
   await waitFor(() =>
@@ -403,7 +476,14 @@ test('an entity the Detail Level hides stays selected and is noted as hidden', a
   });
 
   expect(panelText(container)).toContain('tagline of modest');
-  expect(panelText(container)).toContain('Hidden by filters');
+  expect(panelText(container)).not.toContain('Hidden by filters');
+  expect(markOf(container, 'modest')).toBeTruthy();
+
+  await act(async () => {
+    rtl.fireEvent.click(
+      container.querySelector('button[aria-label="Close"]') as Element,
+    );
+  });
   await waitFor(() =>
     expect(container.querySelector('[data-entity-id="modest"]')).toBeNull(),
   );

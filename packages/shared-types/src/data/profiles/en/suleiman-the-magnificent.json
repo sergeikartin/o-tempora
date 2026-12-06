@@ -44,49 +44,197 @@
       "reason": "Suleiman broke with court custom by marrying Hürrem, whose son Selim II succeeded him.",
       "name": "Hürrem Sultan",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "350641",
+        "fameScore": 84.72704,
+        "row": 24,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe",
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1502
+          },
+          "end": {
+            "year": 1558,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "battle-of-mohacs",
       "reason": "Suleiman’s victory at Mohács left the Hungarian throne contested and set him against the Habsburgs.",
       "name": "Battle of Mohács",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q178510",
+        "fameScore": 73,
+        "row": 3,
+        "category": "military-operation",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "at": {
+          "year": 1526,
+          "month": 8
+        }
+      }
     },
     {
       "slug": "mimar-sinan",
       "reason": "Sinan served as Suleiman’s chief architect and designed the Süleymaniye Mosque complex in Istanbul.",
       "name": "Mimar Sinan",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "561874",
+        "fameScore": 81.670847,
+        "row": 49,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1490
+          },
+          "end": {
+            "year": 1588,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "tahmasp-i",
       "reason": "The Safavid shah resisted Suleiman’s eastern campaigns and came to terms with him in the Peace of Amasya.",
       "name": "Tahmasp I",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "535230",
+        "fameScore": 77.271619,
+        "row": 103,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1514,
+            "month": 2
+          },
+          "end": {
+            "year": 1576,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "francis-i-of-france",
       "reason": "Francis I allied with Suleiman against their common rival, the Habsburg emperor Charles V.",
       "name": "Francis I of France",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "50012",
+        "fameScore": 82.837286,
+        "row": 37,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1494,
+            "month": 9
+          },
+          "end": {
+            "year": 1547,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "hayreddin-barbarossa",
       "reason": "Suleiman appointed Barbarossa to command and rebuild the Ottoman fleet.",
       "name": "Hayreddin Barbarossa",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "5412763",
+        "fameScore": 81.62128,
+        "row": 44,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "southern-europe",
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1478
+          },
+          "end": {
+            "year": 1546
+          }
+        }
+      }
     },
     {
       "slug": "first-turkish-siege-of-vienna",
       "reason": "Suleiman brought his army to Vienna in 1529, but the Habsburg defenders held the city.",
       "name": "First Turkish Siege of Vienna",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q207576",
+        "fameScore": 69,
+        "row": 9,
+        "category": "military-operation",
+        "regionTags": [
+          "western-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1529,
+            "month": 10
+          },
+          "end": {
+            "year": 1529,
+            "month": 10
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "26992",
+      "name": "Suleiman the Magnificent",
+      "lifespan": {
+        "start": {
+          "year": 1494,
+          "month": 11
+        },
+        "end": {
+          "year": 1566,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia",
+        "eastern-europe"
+      ],
+      "fameScore": 91.578159,
+      "tagline": "the tenth and greatest Sultan of Ottoman Empire (1520–1566)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Suleyman%20%28enthroned%2C%20receiving%20Barbarossa%20in%201533%29.%20S%C3%BCleymanname%20%281558%29.jpg",
+      "description": "Suleiman I, commonly known as Suleiman the Magnificent, was the Ottoman sultan from 1520 to 1566. The longest reign among the Ottoman sultans, his rule brought about a notable peak in the Ottoman Empire's economic, military and political power, and raised the number of the empire's subjects to at least 25 million people.",
+      "slug": "suleiman-the-magnificent",
+      "row": 7,
+      "hasProfile": true
+    }
+  }
 }

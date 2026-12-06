@@ -44,28 +44,123 @@
       "reason": "Leonardo da Vinci used gradual transitions between light and shadow to give the sitter her elusive expression.",
       "name": "Leonardo da Vinci",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "18079",
+        "fameScore": 96.801826,
+        "row": 0,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1452,
+            "month": 4
+          },
+          "end": {
+            "year": 1519,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "francis-i-of-france",
       "reason": "Francis I invited Leonardo to France in 1516 and acquired the portrait for his royal collection.",
       "name": "Francis I of France",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "50012",
+        "fameScore": 82.837286,
+        "row": 37,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1494,
+            "month": 9
+          },
+          "end": {
+            "year": 1547,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "raphael",
       "reason": "Raphael sketched a version of the composition around 1505 and borrowed elements of the pose for his own portraits.",
       "name": "Raphael",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "44525",
+        "fameScore": 90.992706,
+        "row": 9,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1483,
+            "month": 4
+          },
+          "end": {
+            "year": 1520,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "marcel-duchamp",
       "reason": "Marcel Duchamp turned a reproduction into a Dada parody in 1919 by drawing on a moustache and goatee.",
       "name": "Marcel Duchamp",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "42650",
+        "fameScore": 79.876794,
+        "row": 338,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1887,
+            "month": 7
+          },
+          "end": {
+            "year": 1968,
+            "month": 10
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q12418",
+      "name": "Mona Lisa",
+      "category": "culture-arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 87,
+      "tagline": "oil painting by Leonardo da Vinci in the Louvre, Paris",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mona_Lisa",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg",
+      "description": "The Mona Lisa is a half-length portrait painting by the Italian artist Leonardo da Vinci. Considered an archetypal masterpiece of the Italian Renaissance, it has been described as \"the best known, the most visited, the most written about, the most sung about, [and] the most parodied work of art in the world\". The painting's novel qualities include the subject's enigmatic expression, the monumentality of the composition, the subtle modelling of forms, and the atmospheric illusionism.",
+      "at": {
+        "year": 1503
+      },
+      "slug": "mona-lisa",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

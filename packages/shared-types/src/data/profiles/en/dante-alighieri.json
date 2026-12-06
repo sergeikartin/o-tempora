@@ -43,28 +43,129 @@
       "reason": "Dante drew on Virgil’s Aeneid and made the Roman poet his guide through Hell and most of Purgatory.",
       "name": "Virgil",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "32359",
+        "fameScore": 88.04934,
+        "row": 5,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -69,
+            "month": 10
+          },
+          "end": {
+            "year": -18,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "boniface-viii",
       "reason": "Pope Boniface VIII backed the Florentine faction that drove Dante into exile.",
       "name": "Boniface VIII",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "24060",
+        "fameScore": 81.373099,
+        "row": 5,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1235
+          },
+          "end": {
+            "year": 1303,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "henry-vii-holy-roman-emperor",
       "reason": "Dante wrote to Henry VII during his Italian campaign, hoping imperial intervention would break the grip of the Black Guelphs on Florence.",
       "name": "Henry VII, Holy Roman Emperor",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "27485249",
+        "fameScore": 75.640276,
+        "row": 43,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1275,
+            "month": 7
+          },
+          "end": {
+            "year": 1313,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "giovanni-boccaccio",
       "reason": "Giovanni Boccaccio wrote an early biography of Dante and helped popularize the description of his Comedy as divine.",
       "name": "Giovanni Boccaccio",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "12957",
+        "fameScore": 85.97841,
+        "row": 5,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1313,
+            "month": 7
+          },
+          "end": {
+            "year": 1375,
+            "month": 12
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "8169",
+      "name": "Dante Alighieri",
+      "lifespan": {
+        "start": {
+          "year": 1265,
+          "month": 5
+        },
+        "end": {
+          "year": 1321,
+          "month": 9
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 92.127164,
+      "tagline": "Florentine poet, writer, and philosopher (c. 1265–1321)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Portrait%20de%20Dante.jpg",
+      "description": "Dante Alighieri, widely known mononymously as Dante, was an Italian poet, writer, and philosopher. His Divine Comedy, originally called Comedìa and later christened Divina by Giovanni Boccaccio, is widely considered one of the most important poems of the Middle Ages and the greatest literary work in the Italian language.",
+      "slug": "dante-alighieri",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

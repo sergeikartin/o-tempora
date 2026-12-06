@@ -43,49 +43,201 @@
       "reason": "Mencius developed Confucius’s teachings by arguing that people are born with the beginnings of virtues such as compassion.",
       "name": "Mencius",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "197033",
+        "fameScore": 79.370387,
+        "row": 14,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -371
+          },
+          "end": {
+            "year": -288
+          }
+        }
+      }
     },
     {
       "slug": "sima-qian",
       "reason": "Sima Qian wrote an early biography of Confucius and devoted a separate chapter of his history to the philosopher’s disciples.",
       "name": "Sima Qian",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "27636",
+        "fameScore": 83.524018,
+        "row": 2,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -144,
+            "month": 1
+          },
+          "end": {
+            "year": -85,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "emperor-wu-of-han",
       "reason": "Emperor Wu gave the Confucian classics official backing at the Han court.",
       "name": "Emperor Wu of Han",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "339091",
+        "fameScore": 77.802701,
+        "row": 9,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -155,
+            "month": 6
+          },
+          "end": {
+            "year": -86
+          }
+        }
+      }
     },
     {
       "slug": "zhu-xi",
       "reason": "Zhu Xi’s commentary placed the Analects at the heart of the Four Books curriculum that spread across East Asia.",
       "name": "Zhu Xi",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "244468",
+        "fameScore": 81.271315,
+        "row": 11,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1130,
+            "month": 10
+          },
+          "end": {
+            "year": 1200,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "xunzi",
       "reason": "Xunzi developed Confucius’s emphasis on learning and ritual into an account of how people acquire virtue through training.",
       "name": "Xunzi",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "608209",
+        "fameScore": 75.28159,
+        "row": 22,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -312,
+            "month": 1
+          },
+          "end": {
+            "year": -237,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "matteo-ricci",
       "reason": "The Jesuit missionary Matteo Ricci helped introduce Confucius’s ideas to European readers.",
       "name": "Matteo Ricci",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "7575977",
+        "fameScore": 76.861213,
+        "row": 104,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe",
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1552,
+            "month": 10
+          },
+          "end": {
+            "year": 1610,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "cultural-revolution",
       "reason": "During the Cultural Revolution, the Criticize Lin, Criticize Confucius campaign portrayed the philosopher as a defender of an old social order.",
       "name": "Cultural Revolution",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q8690",
+        "fameScore": 83,
+        "row": 9,
+        "category": "revolution",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1966,
+            "month": 5
+          },
+          "end": {
+            "year": 1976,
+            "month": 10
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "5823",
+      "name": "Confucius",
+      "lifespan": {
+        "start": {
+          "year": -550
+        },
+        "end": {
+          "year": -478,
+          "month": 3
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 93.574957,
+      "tagline": "5th-century BCE Chinese philosopher and politician",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Confucius",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Confucius%2C%20fresco%20from%20a%20Western%20Han%20tomb%20of%20Dongping%20County%2C%20Shandong%20province%2C%20China.jpg",
+      "description": "Confucius, born Kong Qiu, was a Chinese philosopher of the Spring and Autumn period who is traditionally considered the paragon of Chinese sages. Much of the shared cultural heritage of the Sinosphere originates in the philosophy and teachings of Confucius. His philosophical teachings, called Confucianism, emphasized personal and governmental morality, harmonious social relationships, righteousness, kindness, sincerity, and a ruler's responsibilities to lead by virtue.",
+      "slug": "confucius",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

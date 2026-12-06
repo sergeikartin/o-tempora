@@ -44,56 +44,228 @@
       "reason": "Lenin backed Stalin’s appointment as general secretary and later called for his removal in a note to the party leadership.",
       "name": "Vladimir Lenin",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "11015252",
+        "fameScore": 91.505855,
+        "row": 8,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1870,
+            "month": 4
+          },
+          "end": {
+            "year": 1924,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "leon-trotsky",
       "reason": "Trotsky led the opposition to Stalin within the party and was deported from the Soviet Union in 1929.",
       "name": "Leon Trotsky",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "17888",
+        "fameScore": 86.248639,
+        "row": 68,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe",
+          "central-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1879,
+            "month": 11
+          },
+          "end": {
+            "year": 1940,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "great-purge",
       "reason": "Stalin directed the campaign of arrests and executions that destroyed much of the Bolshevik old guard and reached far beyond the party.",
       "name": "Great Purge",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q187650",
+        "fameScore": 77,
+        "row": 10,
+        "category": "society-administration",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1936,
+            "month": 8
+          },
+          "end": {
+            "year": 1938,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "world-war-ii",
       "reason": "Germany’s 1941 invasion brought Stalin’s government into an alliance with Britain and the United States that lasted through the defeat of Nazi Germany.",
       "name": "World War II",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q362",
+        "fameScore": 97,
+        "row": 0,
+        "category": "war",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1939,
+            "month": 9
+          },
+          "end": {
+            "year": 1945,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "battle-of-stalingrad",
       "reason": "Stalin ordered the Red Army to hold the city that bore his name, where the German surrender in 1943 marked a turning point on the Eastern Front.",
       "name": "Battle of Stalingrad",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q38789",
+        "fameScore": 83,
+        "row": 15,
+        "category": "military-operation",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1942,
+            "month": 8
+          },
+          "end": {
+            "year": 1943,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "cold-war",
       "reason": "The consolidation of Soviet control across Eastern Europe under Stalin helped turn the wartime alliance with the United States into a lasting rivalry.",
       "name": "Cold War",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q8683",
+        "fameScore": 91,
+        "row": 5,
+        "category": "war",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 1945
+          },
+          "end": {
+            "year": 1991,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "nikita-khrushchev",
       "reason": "Khrushchev emerged as Soviet leader after Stalin’s death and denounced his personality cult and mass repression in a closed party speech in 1956.",
       "name": "Nikita Khrushchev",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "42558",
+        "fameScore": 85.593561,
+        "row": 75,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1894,
+            "month": 4
+          },
+          "end": {
+            "year": 1971,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "vyacheslav-molotov",
       "reason": "As Stalin’s foreign minister, Molotov negotiated and signed the 1939 nonaggression pact with Nazi Germany.",
       "name": "Vyacheslav Molotov",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "71490",
+        "fameScore": 80.250081,
+        "row": 343,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1890,
+            "month": 3
+          },
+          "end": {
+            "year": 1986,
+            "month": 11
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "15641",
+      "name": "Joseph Stalin",
+      "lifespan": {
+        "start": {
+          "year": 1879,
+          "month": 12
+        },
+        "end": {
+          "year": 1953,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia",
+        "eastern-europe"
+      ],
+      "fameScore": 92.218344,
+      "tagline": "leader of the Soviet Union from 1924 to 1953",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/StalinCropped1943.jpg",
+      "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the Soviet Union from 1922 to 1952 and the nation's Premier from 1941 to 1953. Initially presiding over an oligarchic one-party system that governed by plurality, he became the de facto dictator of the Soviet Union by the 1930s. Ideologically committed to the Leninist interpretation of Marxism, Stalin helped to formalise these ideas as Marxism–Leninism, while his own policies became known as Stalinism.",
+      "slug": "joseph-stalin",
+      "row": 11,
+      "hasProfile": true
+    }
+  }
 }

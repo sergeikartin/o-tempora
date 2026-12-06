@@ -44,21 +44,105 @@
       "reason": "Харун отвёл своему сыну Аль-Мамуну второе место в порядке престолонаследия, и тот стал халифом, победив своего брата по отцу Аль-Амина в гражданской войне.",
       "name": "Аль-Мамун",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "341374",
+        "fameScore": 77.317069,
+        "row": 22,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 786,
+            "month": 9
+          },
+          "end": {
+            "year": 833,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "nikephoros-i",
       "reason": "Византийский император Никифор I воевал с Харуном и после вторжения войск Аббасидов в 806 году согласился платить дань.",
       "name": "Никифор I",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "73985",
+        "fameScore": 75.328494,
+        "row": 26,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia",
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 760,
+            "month": 1
+          },
+          "end": {
+            "year": 811,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "charlemagne",
       "reason": "Карл Великий обменивался посольствами с Харуном и в 802 году получил от него в Ахене слона Абуль-Аббаса.",
       "name": "Карл Великий",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "5314",
+        "fameScore": 89.850895,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 748,
+            "month": 4
+          },
+          "end": {
+            "year": 814,
+            "month": 1
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "78388",
+      "name": "Харун ар-Рашид",
+      "lifespan": {
+        "start": {
+          "year": 766,
+          "month": 3
+        },
+        "end": {
+          "year": 809,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 82.196384,
+      "tagline": "пятый халиф из династии Аббасидов",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harun_al-Rashid",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Harun%20Al-Rashid%20and%20the%20World%20of%20the%20Thousand%20and%20One%20Nights.jpg",
+      "description": "Абу́ Джафа́р Хару́н ибн Муха́ммад, более известный как Хару́н ар-Раши́д — арабский халиф из династии Аббасидов с 17 сентября 786 по 24 марта 809 года. Прозвище ар-Рашид («Праведный») получил не от потомков, а от своего отца, халифа аль-Махди.",
+      "slug": "harun-al-rashid",
+      "row": 7,
+      "hasProfile": true
+    }
+  }
 }

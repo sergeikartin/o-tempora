@@ -44,28 +44,118 @@
       "reason": "Началом империи, которой Чингисхан правил до своей смерти, принято считать курултай 1206 года, на котором Тэмуджина признали Чингисханом.",
       "name": "Основание Монгольской империи",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q12557",
+        "fameScore": 85,
+        "row": 1,
+        "category": "society-administration",
+        "regionTags": [],
+        "at": {
+          "year": 1206
+        }
+      }
     },
     {
       "slug": "ogedei-khan",
       "reason": "Чингисхан выбрал своим наследником сына Угэдэя, и в 1229 году монгольский курултай утвердил Угэдэя в качестве хана.",
       "name": "Угэдэй",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "739857",
+        "fameScore": 86.618977,
+        "row": 6,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1185,
+            "month": 11
+          },
+          "end": {
+            "year": 1241,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "subutai",
       "reason": "Полководцы Субэдэй и Джэбэ преследовали бежавшего правителя Хорезма, а затем продолжили поход в Прикаспии.",
       "name": "Субэдэй",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "1130618",
+        "fameScore": 75.698738,
+        "row": 50,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1175
+          },
+          "end": {
+            "year": 1248
+          }
+        }
+      }
     },
     {
       "slug": "kublai-khan",
       "reason": "Внук Чингисхана Хубилай основал династию Юань и воздал деду почести как императору и предку правящего дома.",
       "name": "Хубилай",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "20754760",
+        "fameScore": 91.150456,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1215,
+            "month": 9
+          },
+          "end": {
+            "year": 1294,
+            "month": 2
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "17414699",
+      "name": "Чингисхан",
+      "lifespan": {
+        "start": {
+          "year": 1162,
+          "month": 5
+        },
+        "end": {
+          "year": 1227,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 98.434181,
+      "tagline": "монгольский полководец, основатель и первый великий хан Монгольской империи",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Genghis_Khan",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/YuanEmperorAlbumGenghisPortrait.jpg",
+      "description": "Чингисха́н, собственное имя — Тэмуджи́н, Темучи́н, Темучжи́н — основатель и первый великий хан Монгольской империи, объединивший разрозненные монгольские и тюркские племена; полководец, организовавший завоевательные походы монголов в Китай, Среднюю Азию, Ближний Восток, на Кавказ и в Восточную Европу. Основатель самой крупной в истории человечества континентальной империи.",
+      "slug": "genghis-khan",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

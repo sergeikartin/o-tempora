@@ -44,42 +44,179 @@
       "reason": "Гитлер санкционировал систематическое уничтожение евреев Европы, которое нацистская Германия и её пособники осуществляли во время войны.",
       "name": "Холокост",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q2763",
+        "fameScore": 91,
+        "row": 4,
+        "category": "society-administration",
+        "regionTags": [
+          "western-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1941
+          },
+          "end": {
+            "year": 1945
+          }
+        }
+      }
     },
     {
       "slug": "world-war-ii",
       "reason": "Вторжение Гитлера в Польшу в сентябре 1939 года привело к вступлению Великобритании и Франции в войну против Германии.",
       "name": "Вторая мировая война",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q362",
+        "fameScore": 97,
+        "row": 0,
+        "category": "war",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1939,
+            "month": 9
+          },
+          "end": {
+            "year": 1945,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "paul-von-hindenburg",
       "reason": "В январе 1933 года президент Германии Пауль фон Гинденбург назначил Гитлера рейхсканцлером.",
       "name": "Пауль фон Гинденбург",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "40548",
+        "fameScore": 81.905195,
+        "row": 181,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1847,
+            "month": 10
+          },
+          "end": {
+            "year": 1934,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "joseph-stalin",
       "reason": "Иосиф Виссарионович Сталин договорился с гитлеровской Германией о тайном плане раздела Польши, а после нападения Гитлера на СССР в 1941 году возглавил борьбу Советского Союза против Германии.",
       "name": "Иосиф Виссарионович Сталин",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "15641",
+        "fameScore": 92.218344,
+        "row": 11,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia",
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1879,
+            "month": 12
+          },
+          "end": {
+            "year": 1953,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "heinrich-himmler",
       "reason": "Генрих Гиммлер возглавлял СС, на счету которых была значительная часть массовых убийств, совершённых нацистским режимом.",
       "name": "Генрих Гиммлер",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "13436",
+        "fameScore": 84.857107,
+        "row": 92,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1900,
+            "month": 10
+          },
+          "end": {
+            "year": 1945,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "benito-mussolini",
       "reason": "Поход Бенито Муссолини на Рим вдохновил Гитлера на попытку переворота в Мюнхене, а позднее оба диктатора стали союзниками в войне.",
       "name": "Бенито Муссолини",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "19283178",
+        "fameScore": 88.359481,
+        "row": 40,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1883,
+            "month": 7
+          },
+          "end": {
+            "year": 1945,
+            "month": 4
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "2731583",
+      "name": "Адольф Гитлер",
+      "lifespan": {
+        "start": {
+          "year": 1889,
+          "month": 4
+        },
+        "end": {
+          "year": 1945,
+          "month": 4
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 94.988012,
+      "tagline": "немецкий политик, диктатор, основоположник и центральная фигура национал-социализма, фюрер и рейхсканцлер Германии (1933—1945)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Adolf%20Hitler%20cropped%20restored%203x4.jpg",
+      "imageAttribution": "Unknown authorUnknown author, via Wikimedia Commons",
+      "description": "Адо́льф Ги́тлер — немецкий политик австрийского происхождения, с 1933 года до своей смерти диктатор Германского рейха. С 1921 года был председателем Национал-социалистической немецкой рабочей партии (НСДАП), в 1933—1945 годах — рейхсканцлером Германии, с 1934 года также главой государства, а с 1938 года — верховным главнокомандующим Вермахта. Развязал Вторую мировую войну, в ходе которой погибли более 70 млн человек, и сыграл центральную роль в Холокосте, жертвами которого стали около 6 млн европейских евреев.",
+      "slug": "adolf-hitler",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

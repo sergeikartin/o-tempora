@@ -44,35 +44,147 @@
       "reason": "The assembly elected Mustafa Kemal first president on the day it proclaimed the republic.",
       "name": "proclamation of the Republic of Turkey",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q31187690",
+        "fameScore": 46,
+        "row": 26,
+        "category": "society-administration",
+        "regionTags": [
+          "western-asia"
+        ],
+        "at": {
+          "year": 1923,
+          "month": 10
+        }
+      }
     },
     {
       "slug": "ismet-inonu",
       "reason": "İsmet İnönü led Ankara's delegation at Lausanne, served as Atatürk's prime minister, and succeeded him as president.",
       "name": "İsmet İnönü",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "14618",
+        "fameScore": 76.201705,
+        "row": 788,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1884,
+            "month": 9
+          },
+          "end": {
+            "year": 1973,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "gallipoli-campaign",
       "reason": "Mustafa Kemal commanded the Ottoman 19th Division when Australian and New Zealand troops landed at Gallipoli.",
       "name": "Gallipoli Campaign",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q164983",
+        "fameScore": 77,
+        "row": 22,
+        "category": "military-operation",
+        "regionTags": [
+          "western-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1915,
+            "month": 4
+          },
+          "end": {
+            "year": 1916,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "greco-turkish-war",
       "reason": "Mustafa Kemal led the Ankara government's forces in the war that ended with the Greek army's defeat in Anatolia.",
       "name": "Greco-Turkish War",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q87138",
+        "fameScore": 72,
+        "row": 41,
+        "category": "war",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 1919,
+            "month": 5
+          },
+          "end": {
+            "year": 1922,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "mehmed-vi",
       "reason": "Mehmed VI was the last Ottoman sultan and left Istanbul after the assembly in Ankara abolished the sultanate.",
       "name": "Mehmed VI",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "50217",
+        "fameScore": 80.896239,
+        "row": 238,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1861,
+            "month": 1
+          },
+          "end": {
+            "year": 1926,
+            "month": 5
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "1329090",
+      "name": "Mustafa Kemal Atatürk",
+      "lifespan": {
+        "start": {
+          "year": 1881
+        },
+        "end": {
+          "year": 1938,
+          "month": 11
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe",
+        "western-asia"
+      ],
+      "fameScore": 91.263332,
+      "tagline": "founding father of the Republic of Turkey (c. 1881–1938)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Atat%C3%BCrk%20Kemal.jpg",
+      "description": "Mustafa Kemal Atatürk was a Turkish field marshal and statesperson who was the founder of the Republic of Turkey and served as its first president from 1923 until his death in 1938. He led sweeping reforms, turning Turkey into a secular, industrialising nation. Ideologically a secularist, republican and nationalist, his policies and socio-political theories became known as Kemalism. Atatürk's personality cult and the Kemalist historiography developed around it have had significant and ongoing influences on Turkey's political culture and historical narrative.",
+      "slug": "mustafa-kemal-ataturk",
+      "row": 15,
+      "hasProfile": true
+    }
+  }
 }

@@ -49,56 +49,226 @@
       "reason": "Nicholas I commuted Dostoyevsky’s death sentence in 1849, sending the writer to hard labor in Siberia.",
       "name": "Nicholas I of Russia",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "46641",
+        "fameScore": 80.724562,
+        "row": 103,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1796,
+            "month": 7
+          },
+          "end": {
+            "year": 1855,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "saint-petersburg",
       "reason": "Dostoyevsky launched his writing career in Saint Petersburg and made its streets and rented rooms the setting of Crime and Punishment.",
       "name": "Saint Petersburg",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q656",
+        "fameScore": 93,
+        "row": 0,
+        "category": "society-administration",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "at": {
+          "year": 1703,
+          "month": 5
+        }
+      }
     },
     {
       "slug": "alexander-pushkin",
       "reason": "Dostoyevsky spoke at the Moscow celebrations for Alexander Pushkin’s monument in 1880 and made the poet central to his argument about Russian literature.",
       "name": "Alexander Pushkin",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "52790",
+        "fameScore": 84.635843,
+        "row": 18,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1799,
+            "month": 5
+          },
+          "end": {
+            "year": 1837,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "honore-de-balzac",
       "reason": "Dostoyevsky translated Honoré de Balzac’s Eugénie Grandet into Russian before he published his first novel.",
       "name": "Honoré de Balzac",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "42368",
+        "fameScore": 86.379534,
+        "row": 36,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1799,
+            "month": 5
+          },
+          "end": {
+            "year": 1850,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "nikolai-gogol",
       "reason": "One charge against Dostoyevsky concerned his reading of a banned letter in which the critic Vissarion Belinsky attacked Nikolai Gogol’s views.",
       "name": "Nikolai Gogol",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "139177",
+        "fameScore": 82.822569,
+        "row": 79,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1809,
+            "month": 3
+          },
+          "end": {
+            "year": 1852,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "hans-holbein-the-younger",
       "reason": "Hans Holbein the Younger’s portrait of the dead Christ gave Dostoyevsky a painting for his characters to argue over in The Idiot.",
       "name": "Hans Holbein the Younger",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "48321",
+        "fameScore": 75.7508,
+        "row": 112,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "western-europe",
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1497,
+            "month": 1
+          },
+          "end": {
+            "year": 1545,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "ivan-turgenev",
       "reason": "Dostoyevsky quarreled with Ivan Turgenev in Baden-Baden in 1867, but Turgenev embraced him after his 1880 speech on Pushkin.",
       "name": "Ivan Turgenev",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "180913",
+        "fameScore": 79.429681,
+        "row": 196,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1818,
+            "month": 11
+          },
+          "end": {
+            "year": 1883,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "sigmund-freud",
       "reason": "Sigmund Freud took The Brothers Karamazov as the starting point for his essay Dostoevsky and Parricide.",
       "name": "Sigmund Freud",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "26743",
+        "fameScore": 91.086093,
+        "row": 14,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "eastern-europe",
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1856,
+            "month": 5
+          },
+          "end": {
+            "year": 1939,
+            "month": 9
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "11625",
+      "name": "Fyodor Dostoyevsky",
+      "lifespan": {
+        "start": {
+          "year": 1821,
+          "month": 11
+        },
+        "end": {
+          "year": 1881,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 93.202117,
+      "tagline": "Russian novelist (1821–1881)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vasily%20Perov%20-%20%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82%20%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20-%20Google%20Art%20Project.jpg",
+      "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist. He is regarded as one of the greatest novelists in both Russian and world literature, and many of his works are considered highly influential masterpieces. Dostoevsky's literary works explore the human condition in the troubled political, social and spiritual atmospheres of 19th-century Russia, and engage with a variety of philosophical and religious themes. His most acclaimed novels include Crime and Punishment (1866), The Idiot (1869), Demons (1872), The Adolescent (1875) and The Brothers Karamazov (1880). His Notes from Underground, a novella published in 1864, is considered one of the first works of existentialist literature.",
+      "slug": "fyodor-dostoyevsky",
+      "row": 4,
+      "hasProfile": true
+    }
+  }
 }

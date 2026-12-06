@@ -49,56 +49,222 @@
       "reason": "Engels was Marx’s closest collaborator, helped support his family in London, and edited the second and third volumes of Capital after Marx’s death.",
       "name": "Friedrich Engels",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "47096",
+        "fameScore": 85.720597,
+        "row": 41,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe",
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1820,
+            "month": 11
+          },
+          "end": {
+            "year": 1895,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "the-communist-manifesto",
       "reason": "Marx and Engels wrote the pamphlet for the Communist League, giving their account of class struggle a short, public form.",
       "name": "The Communist Manifesto",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q40591",
+        "fameScore": 83,
+        "row": 0,
+        "category": "philosophy-education",
+        "regionTags": [],
+        "at": {
+          "year": 1848,
+          "month": 2
+        }
+      }
     },
     {
       "slug": "european-revolutions-of-1848",
       "reason": "The upheavals brought Marx back to Cologne to edit a radical daily, and their defeat sent him into exile in London.",
       "name": "European Revolutions of 1848",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q3588",
+        "fameScore": 76,
+        "row": 11,
+        "category": "revolution",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 1848,
+            "month": 1
+          },
+          "end": {
+            "year": 1849,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "georg-wilhelm-friedrich-hegel",
       "reason": "Marx drew on Hegel’s way of examining contradictions and adapted it to the study of material conditions and class conflict.",
       "name": "Georg Wilhelm Friedrich Hegel",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "12598",
+        "fameScore": 88.268419,
+        "row": 17,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1770,
+            "month": 8
+          },
+          "end": {
+            "year": 1831,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "mikhail-bakunin",
       "reason": "Bakunin led an anarchist current that clashed with Marx over political action and the authority of the First International’s General Council.",
       "name": "Mikhail Bakunin",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "58198",
+        "fameScore": 82.223463,
+        "row": 93,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1814,
+            "month": 5
+          },
+          "end": {
+            "year": 1876,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "paris-commune",
       "reason": "After government forces crushed the Commune, Marx defended the Paris experiment in his pamphlet The Civil War in France.",
       "name": "Paris Commune",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q133132",
+        "fameScore": 78,
+        "row": 12,
+        "category": "revolution",
+        "regionTags": [
+          "western-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1871,
+            "month": 3
+          },
+          "end": {
+            "year": 1871,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "pierre-joseph-proudhon",
       "reason": "Marx answered Proudhon’s The Philosophy of Poverty with a critique of his economics under the reversed title The Poverty of Philosophy.",
       "name": "Pierre-Joseph Proudhon",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "40949287",
+        "fameScore": 79.115998,
+        "row": 171,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1809,
+            "month": 1
+          },
+          "end": {
+            "year": 1865,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "william-shakespeare",
       "reason": "Shakespeare’s plays were family reading in the Marx household, where Marx’s daughter Eleanor learned whole scenes by heart.",
       "name": "William Shakespeare",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "32897",
+        "fameScore": 92.587866,
+        "row": 2,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1564,
+            "month": 4
+          },
+          "end": {
+            "year": 1616,
+            "month": 4
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "16743",
+      "name": "Karl Marx",
+      "lifespan": {
+        "start": {
+          "year": 1818,
+          "month": 5
+        },
+        "end": {
+          "year": 1883,
+          "month": 3
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe",
+        "northern-europe"
+      ],
+      "fameScore": 92.238114,
+      "tagline": "German-born philosopher (1818–1883)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karl_Marx",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Karl%20Marx%20001%20restored.jpg",
+      "description": "Karl Marx was a German philosopher, social and political theorist, economist, and revolutionary socialist. He developed the theory of historical materialism, analyzing class struggle under capitalism and predicting the system's overthrow by the proletariat in favour of communism. Marx co-authored The Communist Manifesto (1848) with Friedrich Engels, and undertook a critique of classical political economy in his magnum opus, Das Kapital (1867–1894). Marx's ideas and their subsequent development, collectively known as Marxism, have had enormous influence and have influenced revolutions and uprisings in many countries.",
+      "slug": "karl-marx",
+      "row": 6,
+      "hasProfile": true
+    }
+  }
 }

@@ -38,21 +38,103 @@
       "reason": "Shah Jahan commissioned the mausoleum for his wife and was later buried beside her.",
       "name": "Shah Jahan",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "28752",
+        "fameScore": 75.278962,
+        "row": 122,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1592,
+            "month": 1
+          },
+          "end": {
+            "year": 1666,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "mumtaz-mahal",
       "reason": "Mumtaz Mahal's death in childbirth prompted the commission, and her memorial marks the center of the tomb chamber.",
       "name": "Mumtaz Mahal",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "368552",
+        "fameScore": 85.838143,
+        "row": 13,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1593,
+            "month": 4
+          },
+          "end": {
+            "year": 1631,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "akbar",
       "reason": "The slender minarets at the gateway of Akbar's tomb anticipated those that flank the Taj Mahal.",
       "name": "Akbar",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "18945005",
+        "fameScore": 92.192552,
+        "row": 5,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1542,
+            "month": 10
+          },
+          "end": {
+            "year": 1605,
+            "month": 10
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q9141",
+      "name": "Taj Mahal",
+      "category": "landmarks",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 89,
+      "tagline": "marble mausoleum in Agra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taj_Mahal",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Taj%20Mahal%2C%20Agra%2C%20India%20edit3.jpg",
+      "imageAttribution": "Taj_Mahal,_Agra,_India_edit2.jpg: Yann; edited by King of Hearts\nderivative work: Jbarta (talk), via Wikimedia Commons",
+      "description": "The Taj Mahal is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra, Uttar Pradesh, India. It was commissioned in 1631 by the fifth Mughal emperor, Shah Jahan, to house the tomb of his late wife, Mumtaz Mahal; it also houses the tomb of Shah Jahan himself. The tomb is the centrepiece of a 17-hectare (42-acre) complex, which includes a mosque and a guest house, and is set in formal gardens bounded on three sides by a crenellated wall.",
+      "period": {
+        "start": {
+          "year": 1632
+        },
+        "end": {
+          "year": 1653
+        }
+      },
+      "slug": "taj-mahal",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

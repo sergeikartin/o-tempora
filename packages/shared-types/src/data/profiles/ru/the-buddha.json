@@ -44,21 +44,104 @@
       "reason": "В раннем рассказе о последнем пути Будды в Кушинагар его сопровождает Ананда, его ученик и помощник.",
       "name": "Ананда",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "1735",
+        "fameScore": 78.774012,
+        "row": 17,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -599,
+            "month": 1
+          },
+          "end": {
+            "year": -499,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "bimbisara",
       "reason": "По ранним буддийским текстам, царь Магадхи Бимбисара подарил монашеской общине Будды бамбуковую рощу.",
       "name": "Бимбисара",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "812677",
+        "fameScore": 75.928315,
+        "row": 29,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -557,
+            "month": 1
+          },
+          "end": {
+            "year": -490,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "ashoka",
       "reason": "Император из династии Маурьев Ашока посетил Лумбини через много лет после смерти Гаутамы и оставил на колонне надпись о том, что здесь родился Будда.",
       "name": "Ашока",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "1239",
+        "fameScore": 85.085104,
+        "row": 6,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -303,
+            "month": 1
+          },
+          "end": {
+            "year": -231,
+            "month": 1
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "3395",
+      "name": "Будда Шакьямуни",
+      "lifespan": {
+        "start": {
+          "year": -565,
+          "month": 4
+        },
+        "end": {
+          "year": -451
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 99.481783,
+      "tagline": "духовный учитель, легендарный основатель буддизма",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Buddha%20in%20Sarnath%20Museum%20%28Dhammajak%20Mutra%29.jpg",
+      "imageAttribution": "พระมหาเทวประภาส วชิรญาณเมธี (ผู้ถ่าย-ปล่อยสัญญาอนุญาตภาพให้นำไปใช้ได้เพื่อการศึกษาโดยอยู่ภา่ยใต้ cc-by-sa-3.0)  ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย, via Wikimedia Commons",
+      "description": "Сиддха́ртха Гаута́ма, позже стал известен как Бу́дда Ша́кьямуни или просто Бу́дда — духовный учитель, который жил в Южной Азии в VI или V веке до н. э., основатель и центральная фигура буддизма.",
+      "slug": "the-buddha",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

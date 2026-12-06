@@ -75,7 +75,6 @@ export function TopBar({
           query={searchQuery}
           onQueryChange={onSearchQueryChange}
           results={searchResults}
-          selectedLevelId={selectedLevelId}
           status={searchQuery.trim() ? searchStatus : searchOpenStatus}
           onSelectResult={onSelectSearchResult}
         />

@@ -16,6 +16,7 @@ import {
   type StoredProfile,
 } from '../profiles/schemas.ts';
 import {
+  enrichProfilesWithEntries,
   type ProfileTarget,
   parseRawProfile,
   type RawProfileRecord,
@@ -247,7 +248,7 @@ test('withProfileFlags sets hasProfile only on entities that have a Profile', ()
   ]);
 });
 
-test('Connections resolve to slug, name, lane, Detail Level and skip unknown/self/dupes', () => {
+test('Connections resolve to slug, name, lane and skip unknown/self/dupes', () => {
   const profiles = shipProfiles(
     [
       rawRecord({
@@ -270,23 +271,72 @@ test('Connections resolve to slug, name, lane, Detail Level and skip unknown/sel
       reason: 'Signed it.',
       name: 'Obscure Treaty',
       lane: 'conflicts',
-      detailLevel: 4,
     },
     {
       slug: 'gottfried-wilhelm-leibniz',
       reason: 'Rival over calculus.',
       name: 'Gottfried Wilhelm Leibniz',
       lane: 'people',
-      detailLevel: 3,
     },
     {
       slug: 'world-war-ii',
       reason: 'Far later.',
       name: 'World War II',
       lane: 'conflicts',
-      detailLevel: 1,
     },
   ]);
+});
+
+test('enrichProfilesWithEntries embeds subject and Connection timeline records', () => {
+  const profiles = shipProfiles(
+    [
+      rawRecord({
+        connections: [{ qid: 'Q9047', reason: 'Rival over calculus.' }],
+      }),
+    ],
+    TARGETS,
+  );
+  const newton = {
+    id: '1',
+    slug: 'isaac-newton',
+    name: 'Isaac Newton',
+    fameScore: 95,
+    tagline: 'Physicist',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Isaac_Newton',
+    occupationDomain: 'science-technology' as const,
+    regionTags: ['northern-europe' as const],
+    lifespan: { start: { year: 1643 }, end: { year: 1727 } },
+    row: 0,
+    hasProfile: true as const,
+  };
+  const leibniz = {
+    id: '2',
+    slug: 'gottfried-wilhelm-leibniz',
+    name: 'Gottfried Wilhelm Leibniz',
+    fameScore: 86,
+    tagline: 'Mathematician',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz',
+    occupationDomain: 'science-technology' as const,
+    regionTags: ['western-europe' as const],
+    lifespan: { start: { year: 1646 }, end: { year: 1716 } },
+    row: 4,
+  };
+
+  const enriched = enrichProfilesWithEntries(profiles, {
+    people: [newton, leibniz],
+    conflicts: [],
+    milestones: [],
+  });
+  const shipped = enriched.get('isaac-newton');
+  assert.deepEqual(shipped?.subject, { lane: 'people', entry: newton });
+  assert.deepEqual(shipped?.connections[0]?.mark, {
+    id: '2',
+    fameScore: 86,
+    row: 4,
+    occupationDomain: 'science-technology',
+    regionTags: ['western-europe'],
+    lifespan: { start: { year: 1646 }, end: { year: 1716 } },
+  });
 });
 
 test('bad markup in any reader-facing text field throws', () => {
@@ -334,7 +384,6 @@ test('writeProfiles clears old files and verifyBuiltProfiles enforces parity', a
       {
         slug: 'target',
         lane: 'milestones' as const,
-        detailLevel: 2 as const,
         name: 'Target',
         reason: 'Connected',
       },

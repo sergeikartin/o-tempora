@@ -38,14 +38,71 @@
       "reason": "Эйнштейн вместе с Силардом работал над бытовым холодильником, конструкция которого должна была снизить риск утечки хладагента.",
       "name": "Альберт Эйнштейн",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "736",
+        "fameScore": 94.826997,
+        "row": 3,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe",
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1879,
+            "month": 3
+          },
+          "end": {
+            "year": 1955,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "leo-szilard",
       "reason": "В 1930 году Силард и Эйнштейн запатентовали холодильник, который работал за счёт тепла и обходился без механического компрессора.",
       "name": "Лео Силард",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "56359",
+        "fameScore": 78.219161,
+        "row": 546,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "eastern-europe",
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1898,
+            "month": 2
+          },
+          "end": {
+            "year": 1964,
+            "month": 5
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q11692568",
+      "name": "Первый бытовой холодильник",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "First domestic electrical refrigerator",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/DOMELRE",
+      "description": "DOMELRE was one of the first domestic electrical refrigerators, invented by Frederick William Wolf Jr. (1879–1954) in 1913 and produced starting in 1914 by Wolf's Mechanical Refrigerator Company in Chicago. Several hundred units were sold, which made it the most commercially successful product out of several competing designs of its time. The unit replaced the block of ice in the icebox with an electrical-powered cooling device, and was completely automatic.",
+      "at": {
+        "year": 1913
+      },
+      "slug": "first-household-refrigerator",
+      "row": 9,
+      "hasProfile": true
+    }
+  }
 }

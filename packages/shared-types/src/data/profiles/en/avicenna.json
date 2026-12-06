@@ -49,49 +49,204 @@
       "reason": "Aristotle’s works provided the outline for much of The Book of Healing, which revises and extends his treatment of such subjects as logic and the soul.",
       "name": "Aristotle",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "308",
+        "fameScore": 96.252463,
+        "row": 1,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -383
+          },
+          "end": {
+            "year": -320
+          }
+        }
+      }
     },
     {
       "slug": "galen",
       "reason": "The physician Galen’s theories were a major source for The Canon of Medicine.",
       "name": "Galen",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "12326",
+        "fameScore": 85.734937,
+        "row": 3,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-asia",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 129
+          },
+          "end": {
+            "year": 215
+          }
+        }
+      }
     },
     {
       "slug": "farabi",
       "reason": "Farabi’s writings on Aristotle helped Avicenna understand the purpose of the Metaphysics.",
       "name": "Farabi",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "175040",
+        "fameScore": 84.227305,
+        "row": 2,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-asia",
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 872,
+            "month": 1
+          },
+          "end": {
+            "year": 951,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "al-biruni",
       "reason": "Al-Biruni sent questions challenging Aristotle’s account of the heavens, starting a debate preserved in their correspondence.",
       "name": "Al-Biruni",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "271975",
+        "fameScore": 83.726365,
+        "row": 5,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "central-asia",
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 973,
+            "month": 9
+          },
+          "end": {
+            "year": 1048,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "al-ghazali",
       "reason": "Al-Ghazali challenged Avicenna’s metaphysical doctrines in his critique of the philosophers.",
       "name": "Al-Ghazali",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "146607",
+        "fameScore": 85.994524,
+        "row": 1,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1058,
+            "month": 1
+          },
+          "end": {
+            "year": 1111,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "thomas-aquinas",
       "reason": "Thomas Aquinas drew on Avicenna’s distinction between what a thing is and the fact of its existence.",
       "name": "Thomas Aquinas",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "21490957",
+        "fameScore": 88.704528,
+        "row": 4,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1225,
+            "month": 1
+          },
+          "end": {
+            "year": 1274
+          }
+        }
+      }
     },
     {
       "slug": "averroes",
       "reason": "Averroes wrote a commentary on Avicenna’s Poem on Medicine, explaining the verses in prose.",
       "name": "Averroes",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "47836",
+        "fameScore": 86.054286,
+        "row": 8,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe",
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1126,
+            "month": 4
+          },
+          "end": {
+            "year": 1198,
+            "month": 12
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "1130",
+      "name": "Avicenna",
+      "lifespan": {
+        "start": {
+          "year": 980,
+          "month": 8
+        },
+        "end": {
+          "year": 1037,
+          "month": 6
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "central-asia",
+        "southern-asia"
+      ],
+      "fameScore": 92.047737,
+      "tagline": "Persian polymath, physician and philosopher (c. 980–1037)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avicenna",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pursina.jpg",
+      "description": "Ibn Sina, commonly known in the West as Avicenna, was a preeminent philosopher and physician of the Muslim world. He was a seminal figure of the Islamic Golden Age, serving in the courts of various Iranian rulers, and was influential to medieval European medical and Scholastic thought. Avicenna is considered one of the greatest thinkers and medical scholars in history.",
+      "slug": "avicenna",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

@@ -44,21 +44,98 @@
       "reason": "Einstein collaborated with Szilárd on refrigeration and signed the 1939 letter Szilárd drafted for Roosevelt.",
       "name": "Albert Einstein",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "736",
+        "fameScore": 94.826997,
+        "row": 3,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe",
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1879,
+            "month": 3
+          },
+          "end": {
+            "year": 1955,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "enrico-fermi",
       "reason": "Fermi and Szilárd worked together on the nuclear chain reaction demonstrated in Chicago in 1942.",
       "name": "Enrico Fermi",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "10264",
+        "fameScore": 83.222105,
+        "row": 156,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe",
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1901,
+            "month": 9
+          },
+          "end": {
+            "year": 1954,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "first-household-refrigerator",
       "reason": "After electric refrigerators entered the home, Szilárd and Einstein patented a design that cooled without a mechanical compressor.",
       "name": "First household refrigerator",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q11692568",
+        "fameScore": 83,
+        "row": 9,
+        "category": "energy-industry",
+        "regionTags": [],
+        "at": {
+          "year": 1913
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "56359",
+      "name": "Leó Szilárd",
+      "lifespan": {
+        "start": {
+          "year": 1898,
+          "month": 2
+        },
+        "end": {
+          "year": 1964,
+          "month": 5
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "eastern-europe",
+        "northern-america"
+      ],
+      "fameScore": 78.219161,
+      "tagline": "Hungarian-American Jewish physicist and inventor (1898–1964)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leo_Szilard",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Leo%20Szilard.jpg",
+      "description": "Leo Szilard was a Hungarian-born American physicist, biologist and inventor who made numerous important discoveries in nuclear physics and the biological sciences. He conceived the nuclear chain reaction in 1933, and patented the idea in 1936. In late 1939 he wrote the Einstein–Szilard letter for Albert Einstein's signature that resulted in the Manhattan Project that built the atomic bomb, and then in 1945 wrote the Szilard petition asking president Harry S. Truman to demonstrate the bomb without dropping it on civilians. According to György Marx, he was one of the Hungarian scientists known as The Martians.",
+      "slug": "leo-szilard",
+      "row": 546,
+      "hasProfile": true
+    }
+  }
 }

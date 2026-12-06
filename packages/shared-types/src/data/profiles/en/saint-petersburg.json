@@ -49,56 +49,214 @@
       "reason": "Peter the Great founded Saint Petersburg and moved his government there from Moscow.",
       "name": "Peter the Great",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "44356",
+        "fameScore": 86.891101,
+        "row": 15,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1672,
+            "month": 6
+          },
+          "end": {
+            "year": 1725,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "great-northern-war",
       "reason": "Russia seized the lower Neva from Sweden during the Great Northern War, making the new Baltic port possible.",
       "name": "Great Northern War",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q151616",
+        "fameScore": 77,
+        "row": 1,
+        "category": "war",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 1700,
+            "month": 2
+          },
+          "end": {
+            "year": 1721,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "october-revolution",
       "reason": "Bolshevik forces ousted the Provisional Government at the city's Winter Palace during the October Revolution.",
       "name": "October Revolution",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q42976",
+        "fameScore": 82,
+        "row": 12,
+        "category": "revolution",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1917,
+            "month": 11
+          },
+          "end": {
+            "year": 1917,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "siege-of-leningrad",
       "reason": "The blockade of the city, then called Leningrad, caused mass civilian starvation during World War II.",
       "name": "Siege of Leningrad",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q151860",
+        "fameScore": 77,
+        "row": 28,
+        "category": "military-operation",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1941,
+            "month": 9
+          },
+          "end": {
+            "year": 1944,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "catherine-ii-of-russia",
       "reason": "Catherine II commissioned the equestrian monument to Peter the Great that stands on Senate Square.",
       "name": "Catherine II of Russia",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "44240",
+        "fameScore": 86.599319,
+        "row": 19,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1729,
+            "month": 4
+          },
+          "end": {
+            "year": 1796
+          }
+        }
+      }
     },
     {
       "slug": "vladimir-lenin",
       "reason": "Lenin moved the Soviet government to Moscow in 1918, and Petrograd took his name after his death.",
       "name": "Vladimir Lenin",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "11015252",
+        "fameScore": 91.505855,
+        "row": 8,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1870,
+            "month": 4
+          },
+          "end": {
+            "year": 1924,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "hermitage-museum",
       "reason": "The Hermitage displays its art collection in a complex that includes the former imperial Winter Palace.",
       "name": "Hermitage Museum",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q132783",
+        "fameScore": 77,
+        "row": 6,
+        "category": "landmarks",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "at": {
+          "year": 1764
+        }
+      }
     },
     {
       "slug": "alexander-pushkin",
       "reason": "Alexander Pushkin's poem The Bronze Horseman gave the city's equestrian statue of Peter the Great its popular name.",
       "name": "Alexander Pushkin",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "52790",
+        "fameScore": 84.635843,
+        "row": 18,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1799,
+            "month": 5
+          },
+          "end": {
+            "year": 1837,
+            "month": 1
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q656",
+      "name": "Saint Petersburg",
+      "category": "society-administration",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 93,
+      "tagline": "federal city and former capital of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Peter%20%26%20Paul%20fortress%20in%20SPB%2003.jpg",
+      "imageAttribution": "Florstein (Telegram:WikiPhoto.Space), via Wikimedia Commons",
+      "description": "Saint Petersburg, formerly known as Petrograd (Петроград), and later Leningrad (Ленинград), is the second-largest city in Russia, after Moscow, the nation's capital. Situated on the Neva River at the head of the Gulf of Finland on the Baltic Sea, its area of 1,439 square kilometers (556 sq mi) makes it the smallest administrative division of Russia by area. The city had a population of 5,601,911 residents as of 2021, with more than 6.4 million people living in the metropolitan area. Saint Petersburg is the fourth-most populous city in Europe, the most populous city on the Baltic Sea, and the world's northernmost city of more than 1 million residents. As the former capital of the Russian Empire, and a historically strategic Baltic port, it is governed as a federal city.",
+      "at": {
+        "year": 1703,
+        "month": 5
+      },
+      "slug": "saint-petersburg",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

@@ -70,6 +70,9 @@ export interface ActiveFilters {
   selectedDomains: OccupationDomain[];
   selectedRegions: Region[];
   selectedConflictsMilestonesValues: ConflictsMilestonesFilterValue[];
+  // Active Selection and its Profile Connections; bypasses the Detail Level
+  // Fame Score floor while still obeying explicit filters.
+  surfacedSlugs?: ReadonlySet<string>;
 }
 
 export function visiblePeople<
@@ -82,8 +85,10 @@ export function visiblePeople<
 >(people: T[], filters: ActiveFilters): T[] {
   return filterByRegion(
     filterByOccupationDomain(
-      people.filter((person) =>
-        meetsFameScoreFloor(person, 'people', filters.fameScoreValues.people),
+      people.filter(
+        (person) =>
+          filters.surfacedSlugs?.has(person.slug) ||
+          meetsFameScoreFloor(person, 'people', filters.fameScoreValues.people),
       ),
       filters.selectedDomains,
     ),
@@ -93,11 +98,15 @@ export function visiblePeople<
 }
 
 export function visibleConflicts<
-  T extends { fameScore: number; regionTags: Region[] },
+  T extends { fameScore: number; slug: string; regionTags: Region[] },
 >(conflicts: T[], filters: ActiveFilters): T[] {
   return filterConflictsByFilterValues(
     filterByRegion(
-      filterByFameScore(conflicts, filters.fameScoreValues.conflicts),
+      conflicts.filter(
+        (entry) =>
+          filters.surfacedSlugs?.has(entry.slug) ||
+          entry.fameScore >= filters.fameScoreValues.conflicts,
+      ),
       filters.selectedRegions,
       (entry) => entry.regionTags,
     ),
@@ -108,13 +117,18 @@ export function visibleConflicts<
 export function visibleMilestones<
   T extends {
     fameScore: number;
+    slug: string;
     regionTags: Region[];
     category: MilestoneCategory;
   },
 >(milestones: T[], filters: ActiveFilters): T[] {
   return filterByMilestoneCategoryGroup(
     filterByRegion(
-      filterByFameScore(milestones, filters.fameScoreValues.milestones),
+      milestones.filter(
+        (milestone) =>
+          filters.surfacedSlugs?.has(milestone.slug) ||
+          milestone.fameScore >= filters.fameScoreValues.milestones,
+      ),
       filters.selectedRegions,
       (milestone) => milestone.regionTags,
     ),

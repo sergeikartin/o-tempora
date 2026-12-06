@@ -38,21 +38,96 @@
       "reason": "Osman founded the northwestern Anatolian principality and gave the ruling dynasty its name.",
       "name": "Osman I",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "22492",
+        "fameScore": 87.413342,
+        "row": 3,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1254
+          },
+          "end": {
+            "year": 1327,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "orhan",
       "reason": "Orhan succeeded his father Osman and turned Byzantine Bursa into the dynasty's capital in 1326.",
       "name": "Orhan",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "22493",
+        "fameScore": 83.264234,
+        "row": 9,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1288,
+            "month": 2
+          },
+          "end": {
+            "year": 1362
+          }
+        }
+      }
     },
     {
       "slug": "fall-of-constantinople",
       "reason": "The capture of Constantinople by Osman's descendants ended the Byzantine Empire in 1453.",
       "name": "Fall of Constantinople",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q160077",
+        "fameScore": 79,
+        "row": 3,
+        "category": "military-operation",
+        "regionTags": [
+          "southern-europe",
+          "western-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1453,
+            "month": 4
+          },
+          "end": {
+            "year": 1453,
+            "month": 5
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q12560",
+      "name": "Founding of the Ottoman Empire",
+      "category": "society-administration",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 91,
+      "tagline": "empire with the monarchs from the Ottoman dynasty (1299–1922)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rise%20of%20Ottoman%20empire.png",
+      "description": "The Ottoman Empire, also known historically as Turkey or the Turkish Empire, was a state that spanned much of Southeastern Europe, West Asia, and North Africa from the 14th century to the early 20th century, centred in modern-day Turkey. It also controlled parts of southeastern Central Europe between the early 16th and early 18th centuries.",
+      "at": {
+        "year": 1299
+      },
+      "slug": "founding-of-the-ottoman-empire",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

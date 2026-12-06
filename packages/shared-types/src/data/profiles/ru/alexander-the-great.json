@@ -44,28 +44,128 @@
       "reason": "Филипп II Македонский, отец Александра, создал войско, с которым его сын отправился в поход в Азию.",
       "name": "Филипп II Македонский",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "54204",
+        "fameScore": 83.146196,
+        "row": 6,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -381,
+            "month": 1
+          },
+          "end": {
+            "year": -335,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "darius-iii",
       "reason": "Персидский царь Дарий III сражался с Александром при Иссе и при Гавгамелах.",
       "name": "Дарий III",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "47122",
+        "fameScore": 81.713592,
+        "row": 8,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -379
+          },
+          "end": {
+            "year": -329,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "ptolemy-i-soter",
       "reason": "Птолемей I Сотер участвовал в походах Александра и после его смерти основал династию в Египте.",
       "name": "Птолемей I Сотер",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "84096",
+        "fameScore": 80.860991,
+        "row": 11,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe",
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -366,
+            "month": 1
+          },
+          "end": {
+            "year": -282,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "aristotle",
       "reason": "Аристотель обучал юного Александра в Миезе до его восшествия на престол.",
       "name": "Аристотель",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "308",
+        "fameScore": 96.252463,
+        "row": 1,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -383
+          },
+          "end": {
+            "year": -320
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "783",
+      "name": "Александр Македонский",
+      "lifespan": {
+        "start": {
+          "year": -355,
+          "month": 7
+        },
+        "end": {
+          "year": -322,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe",
+        "western-asia"
+      ],
+      "fameScore": 95.634894,
+      "tagline": "македонский царь, полководец и создатель мировой державы",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Alexander%20the%20Great%20mosaic%20%28cropped%29.jpg",
+      "description": "Алекса́ндр Македо́нский — царь Македонии из династии Аргеадов, выдающийся полководец, создатель мировой державы, распавшейся после его смерти.",
+      "slug": "alexander-the-great",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

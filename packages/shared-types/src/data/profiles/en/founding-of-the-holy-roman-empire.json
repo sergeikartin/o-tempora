@@ -44,28 +44,114 @@
       "reason": "Otto linked his kingdom north of the Alps to Italy through his marriage to Adelaide and his imperial coronation in Rome.",
       "name": "Otto I the Great",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "25605367",
+        "fameScore": 84.968747,
+        "row": 0,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 912,
+            "month": 11
+          },
+          "end": {
+            "year": 973,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "john-xii",
       "reason": "John XII sought Otto's help against Berengar II and crowned him emperor before the two fell out.",
       "name": "John XII",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "363851",
+        "fameScore": 79.923229,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 937
+          },
+          "end": {
+            "year": 964,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "charlemagne",
       "reason": "Charlemagne's coronation in 800 set the precedent for Otto's claim to the Roman imperial title in the West.",
       "name": "Charlemagne",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "5314",
+        "fameScore": 89.850895,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 748,
+            "month": 4
+          },
+          "end": {
+            "year": 814,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "battle-of-lechfeld",
       "reason": "Otto's victory over the Magyars near Augsburg strengthened his rule north of the Alps before his return to Italy.",
       "name": "Battle of Lechfeld",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q273069",
+        "fameScore": 66,
+        "row": 4,
+        "category": "military-operation",
+        "regionTags": [
+          "western-europe"
+        ],
+        "at": {
+          "year": 955,
+          "month": 8
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q12548",
+      "name": "Founding of the Holy Roman Empire",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89,
+      "tagline": "multi-ethnic complex of territories in Western and Central Europe (800/962–1806)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+      "description": "The Holy Roman Empire, also known as the Holy Roman Empire of the German Nation after 1512, was a polity comprising and controlling much of Central Europe and Western Europe, headed by the Holy Roman Emperor and characterized by a decentralized political structure. It developed in the Early Middle Ages, and lasted for a millennium until its dissolution in 1806 during the Napoleonic Wars. Initially, it consisted of three constituent kingdoms—Germany, Italy, and Burgundy—held together by the emperor's overlordship. By the 15th century, imperial governance had become concentrated in and upon the Kingdom of Germany, as the empire's effective control over Italy and Burgundy had largely disappeared.",
+      "at": {
+        "year": 962
+      },
+      "slug": "founding-of-the-holy-roman-empire",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

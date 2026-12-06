@@ -43,49 +43,201 @@
       "reason": "Мэн-цзы развил учение Конфуция, утверждая, что люди рождаются с зачатками таких добродетелей, как сострадание.",
       "name": "Мэн-цзы",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "197033",
+        "fameScore": 79.370387,
+        "row": 14,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -371
+          },
+          "end": {
+            "year": -288
+          }
+        }
+      }
     },
     {
       "slug": "sima-qian",
       "reason": "Сыма Цянь написал раннее жизнеописание Конфуция, а ученикам философа посвятил отдельную главу своего исторического труда.",
       "name": "Сыма Цянь",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "27636",
+        "fameScore": 83.524018,
+        "row": 2,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -144,
+            "month": 1
+          },
+          "end": {
+            "year": -85,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "emperor-wu-of-han",
       "reason": "Император У-ди обеспечил конфуцианским классическим текстам официальную поддержку при дворе династии Хань.",
       "name": "У-ди",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "339091",
+        "fameScore": 77.802701,
+        "row": 9,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -155,
+            "month": 6
+          },
+          "end": {
+            "year": -86
+          }
+        }
+      }
     },
     {
       "slug": "zhu-xi",
       "reason": "Благодаря комментарию Чжу Си «Лунь юй» занял центральное место в программе обучения по Четверокнижию, распространившейся по Восточной Азии.",
       "name": "Чжу Си",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "244468",
+        "fameScore": 81.271315,
+        "row": 11,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1130,
+            "month": 10
+          },
+          "end": {
+            "year": 1200,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "xunzi",
       "reason": "Опираясь на то, какое значение Конфуций придавал учёбе и ритуалу, Сюнь-цзы объяснил, как люди обретают добродетель через воспитание.",
       "name": "Сюнь-цзы",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "608209",
+        "fameScore": 75.28159,
+        "row": 22,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -312,
+            "month": 1
+          },
+          "end": {
+            "year": -237,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "matteo-ricci",
       "reason": "Миссионер-иезуит Маттео Риччи помог познакомить европейских читателей с идеями Конфуция.",
       "name": "Маттео Риччи",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "7575977",
+        "fameScore": 76.861213,
+        "row": 104,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe",
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1552,
+            "month": 10
+          },
+          "end": {
+            "year": 1610,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "cultural-revolution",
       "reason": "Во время культурной революции в Китае кампания «Критика Линь Бяо и Конфуция» изображала философа защитником старого общественного порядка.",
       "name": "культурная революция в Китае",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q8690",
+        "fameScore": 83,
+        "row": 9,
+        "category": "revolution",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1966,
+            "month": 5
+          },
+          "end": {
+            "year": 1976,
+            "month": 10
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "5823",
+      "name": "Конфуций",
+      "lifespan": {
+        "start": {
+          "year": -550
+        },
+        "end": {
+          "year": -478,
+          "month": 3
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 93.574957,
+      "tagline": "древний мыслитель и философ Китая",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Confucius",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Confucius%2C%20fresco%20from%20a%20Western%20Han%20tomb%20of%20Dongping%20County%2C%20Shandong%20province%2C%20China.jpg",
+      "description": "Конфу́ций — древний мыслитель и философ Китая. Его учение оказало глубокое влияние на жизнь Китая и Восточной Азии, став основой философской системы, известной как конфуцианство.",
+      "slug": "confucius",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

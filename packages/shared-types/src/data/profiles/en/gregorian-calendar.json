@@ -49,42 +49,158 @@
       "reason": "Promulgated the reform in the bull Inter gravissimas in February 1582, and the calendar bears his name.",
       "name": "Gregory XIII",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "24244",
+        "fameScore": 84.420282,
+        "row": 31,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1502,
+            "month": 1
+          },
+          "end": {
+            "year": 1585,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "julian-calendar",
       "reason": "The calendar it replaced, whose year ran about 11 minutes too long and caused the drift the reform corrected.",
       "name": "Julian calendar",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q11184",
+        "fameScore": 83,
+        "row": 0,
+        "category": "science-theory",
+        "regionTags": [],
+        "at": {
+          "year": -44
+        }
+      }
     },
     {
       "slug": "julius-caesar",
       "reason": "Caesar’s Julian calendar, which took effect in 45 BC, was the system the Gregorian reform corrected.",
       "name": "Julius Caesar",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "15924",
+        "fameScore": 93.777536,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -99,
+            "month": 7
+          },
+          "end": {
+            "year": -43,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "first-council-of-nicaea",
       "reason": "The reformers aimed to restore the equinox date they associated with Nicaea for calculating Easter.",
       "name": "First Council of Nicaea",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q133331",
+        "fameScore": 78,
+        "row": 1,
+        "category": "religion-mythology",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 325,
+            "month": 5
+          },
+          "end": {
+            "year": 325,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "council-of-trent",
       "reason": "Left calendar and liturgical reform to the pope, opening the way for Gregory XIII's commission.",
       "name": "Council of Trent",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q172991",
+        "fameScore": 76,
+        "row": 3,
+        "category": "religion-mythology",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 1545
+          },
+          "end": {
+            "year": 1563
+          }
+        }
+      }
     },
     {
       "slug": "october-revolution",
       "reason": "Took place on 7 November by the Gregorian calendar, which the Bolshevik government then adopted in 1918.",
       "name": "October Revolution",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q42976",
+        "fameScore": 82,
+        "row": 12,
+        "category": "revolution",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1917,
+            "month": 11
+          },
+          "end": {
+            "year": 1917,
+            "month": 11
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q12138",
+      "name": "Gregorian calendar",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 89,
+      "tagline": "internationally accepted civil calendar, first used in 1582",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gregorian_calendar",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ewiger%20Kalender%20gregorianisch.png",
+      "imageAttribution": "Karl Nimtsch, via Wikimedia Commons",
+      "description": "The Gregorian calendar is the calendar currently used in most parts of the world. It went into effect in October 1582 following the papal bull Inter gravissimas issued by Pope Gregory XIII, which introduced it as a modification of, and replacement for, the Julian calendar. The principal change was to space leap years slightly differently to make the average calendar year 365+97⁄400, or 365.2425, days long rather than the Julian calendar's 365+1⁄4 days, thus more closely approximating the 365.2422-day tropical, or solar, year that is determined by the Earth's revolution around the Sun.",
+      "at": {
+        "year": 1582
+      },
+      "slug": "gregorian-calendar",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

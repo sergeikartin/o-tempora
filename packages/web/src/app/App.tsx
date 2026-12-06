@@ -3,7 +3,7 @@ import { useOccupationDomainFilter } from '../features/filter-by-occupation-doma
 import { useRegionFilter } from '../features/filter-by-region';
 import { useConflictsMilestonesFilter } from '../features/filter-conflicts-milestones';
 import { useTimelineSearch } from '../features/search-timeline-entities';
-import { DETAIL_LEVELS, type FameScoreLane } from '../shared/config';
+import type { FameScoreLane } from '../shared/config';
 import {
   type ActiveFilters,
   entitySpan,
@@ -28,7 +28,10 @@ import { TopBar } from '../widgets/top-bar';
 import styles from './App.module.css';
 import { type LocaleDatasets, localeDatasetsPromise } from './locale-datasets';
 import { useSearchIndex } from './use-search-index';
-import { useSelectionNavigation } from './use-selection-navigation';
+import {
+  connectionMarksToDatasets,
+  useSelectionNavigation,
+} from './use-selection-navigation';
 
 // Both paint nothing until opened; lazy-loading keeps their code out of the
 // bundle that must parse and execute before the initial timeline paint.
@@ -91,11 +94,6 @@ function AppContent({ initialDatasets }: AppProps) {
   const level1And2 = initialDatasets ?? use(localeDatasetsPromise);
   const navigation = useSelectionNavigation(level1And2);
   const { datasets, detailLevel, fameScoreValues, selectedEntity } = navigation;
-  const {
-    people: peopleData,
-    conflicts: conflictsData,
-    milestones: milestonesData,
-  } = datasets;
   const { selectedDomains, toggleDomain } = useOccupationDomainFilter();
   const { selectedRegions, toggleRegion } = useRegionFilter();
   const {
@@ -134,25 +132,70 @@ function AppContent({ initialDatasets }: AppProps) {
     return () => document.removeEventListener('keydown', handleKeyDown);
   }, []);
 
+  const profileState = useProfile(
+    selectedEntity?.entity.hasProfile ? selectedEntity.entity.slug : null,
+  );
+  const { anchor, findBySlug, registerProfile } = navigation;
+
+  useEffect(() => {
+    if (profileState?.status === 'ready') {
+      registerProfile(profileState.profile);
+    }
+  }, [profileState, registerProfile]);
+
+  const connectionMarks = useMemo(
+    () =>
+      profileState?.status === 'ready'
+        ? connectionMarksToDatasets(profileState.profile.connections)
+        : undefined,
+    [profileState],
+  );
+
+  const canvasDatasets = useMemo<LocaleDatasets>(() => {
+    if (!connectionMarks) return datasets;
+    const appendUnique = <T extends { slug: string }>(
+      base: T[],
+      extra: T[],
+    ) => {
+      if (extra.length === 0) return base;
+      const seen = new Set(base.map((item) => item.slug));
+      const additions = extra.filter((item) => !seen.has(item.slug));
+      return additions.length === 0 ? base : base.concat(additions);
+    };
+    return {
+      people: appendUnique(datasets.people, connectionMarks.people),
+      conflicts: appendUnique(datasets.conflicts, connectionMarks.conflicts),
+      milestones: appendUnique(datasets.milestones, connectionMarks.milestones),
+    };
+  }, [datasets, connectionMarks]);
+
+  const surfacedSlugs = useMemo(() => {
+    if (!selectedEntity) return undefined;
+    const slugs = new Set<string>([selectedEntity.entity.slug]);
+    if (profileState?.status === 'ready') {
+      for (const connection of profileState.profile.connections) {
+        slugs.add(connection.slug);
+      }
+    }
+    return slugs;
+  }, [selectedEntity, profileState]);
+
   const filters = useMemo<ActiveFilters>(
     () => ({
       fameScoreValues,
       selectedDomains,
       selectedRegions,
       selectedConflictsMilestonesValues,
+      surfacedSlugs,
     }),
     [
       fameScoreValues,
       selectedDomains,
       selectedRegions,
       selectedConflictsMilestonesValues,
+      surfacedSlugs,
     ],
   );
-
-  const profileState = useProfile(
-    selectedEntity?.entity.hasProfile ? selectedEntity.entity.slug : null,
-  );
-  const { anchor, findBySlug } = navigation;
 
   const panelMember = useMemo<DetailPanelMember | null>(() => {
     if (!selectedEntity) return null;
@@ -160,8 +203,31 @@ function AppContent({ initialDatasets }: AppProps) {
     if (profileState?.status === 'ready') {
       const { connections: shipped, ...profile } = profileState.profile;
       const connections: ResolvedConnection[] = shipped.map((connection) => {
-        const target = findBySlug(connection.slug);
-        const levelIndex = connection.detailLevel - 1;
+        const target =
+          findBySlug(connection.slug) ??
+          (connectionMarks
+            ? (() => {
+                const person = connectionMarks.people.find(
+                  (entry) => entry.slug === connection.slug,
+                );
+                if (person)
+                  return { entityType: 'person' as const, entity: person };
+                const conflict = connectionMarks.conflicts.find(
+                  (entry) => entry.slug === connection.slug,
+                );
+                if (conflict)
+                  return { entityType: 'conflict' as const, entity: conflict };
+                const milestone = connectionMarks.milestones.find(
+                  (entry) => entry.slug === connection.slug,
+                );
+                if (milestone)
+                  return {
+                    entityType: 'milestone' as const,
+                    entity: milestone,
+                  };
+                return null;
+              })()
+            : null);
         return {
           slug: connection.slug,
           name: connection.name,
@@ -169,8 +235,6 @@ function AppContent({ initialDatasets }: AppProps) {
           color: target
             ? laneColor(target)
             : LANE_FALLBACK_COLOR[connection.lane],
-          levelIndex,
-          isShown: levelIndex <= DETAIL_LEVELS.indexOf(detailLevel),
         };
       });
       profileView = {
@@ -188,7 +252,14 @@ function AppContent({ initialDatasets }: AppProps) {
       profileView,
       anchor: anchor ?? undefined,
     };
-  }, [selectedEntity, profileState, findBySlug, detailLevel, anchor, filters]);
+  }, [
+    selectedEntity,
+    profileState,
+    findBySlug,
+    connectionMarks,
+    anchor,
+    filters,
+  ]);
 
   const selectedSpan = useMemo(
     () =>
@@ -238,16 +309,17 @@ function AppContent({ initialDatasets }: AppProps) {
           }
         >
           <TimelineCanvas
-            people={peopleData}
-            conflicts={conflictsData}
-            milestones={milestonesData}
+            people={canvasDatasets.people}
+            conflicts={canvasDatasets.conflicts}
+            milestones={canvasDatasets.milestones}
             fameScoreValues={fameScoreValues}
             selectedDomains={selectedDomains}
             selectedRegions={selectedRegions}
             selectedConflictsMilestonesValues={
               selectedConflictsMilestonesValues
             }
-            onEntityClick={navigation.openMark}
+            surfacedSlugs={surfacedSlugs}
+            onEntityClick={(ref) => navigation.openMark(ref, connectionMarks)}
             selectedEntity={navigation.selectedRef}
             selectedSpan={selectedSpan}
             searchJumpTarget={navigation.panTarget}

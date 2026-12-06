@@ -29,7 +29,6 @@ const results: SearchResult[] = [
 test('renders no dropdown when the query is empty', () => {
   const { queryByRole } = render(
     <SearchBar
-      selectedLevelId="mainstream"
       query=""
       onQueryChange={vi.fn()}
       results={[]}
@@ -42,7 +41,6 @@ test('renders no dropdown when the query is empty', () => {
 test('shows a "no matches" row when the query has no results', () => {
   const { getByText } = render(
     <SearchBar
-      selectedLevelId="mainstream"
       query="zzz"
       onQueryChange={vi.fn()}
       results={[]}
@@ -52,17 +50,21 @@ test('shows a "no matches" row when the query has no results', () => {
   expect(getByText('No matches')).toBeTruthy();
 });
 
-test('renders one option per result, labeled with its Lane', () => {
+test('renders one option per result, labeled with its Lane and no Detail Level badge', () => {
   const { getAllByRole } = render(
     <SearchBar
-      selectedLevelId="mainstream"
       query="ar"
       onQueryChange={vi.fn()}
-      results={results}
+      results={[
+        results[0] as SearchResult,
+        { ...(results[1] as SearchResult), detailLevel: 'deep-cut' },
+      ]}
       onSelectResult={vi.fn()}
     />,
   );
-  expect(getAllByRole('option')).toHaveLength(2);
+  const options = getAllByRole('option');
+  expect(options).toHaveLength(2);
+  expect(options[1]?.textContent).not.toContain('Appears at');
 });
 
 test('clicking a result calls onSelectResult and clears the query', () => {
@@ -70,7 +72,6 @@ test('clicking a result calls onSelectResult and clears the query', () => {
   const onQueryChange = vi.fn();
   const { getAllByRole } = render(
     <SearchBar
-      selectedLevelId="mainstream"
       query="ar"
       onQueryChange={onQueryChange}
       results={results}
@@ -90,7 +91,6 @@ test('ArrowDown then Enter selects the first result', () => {
   const onSelectResult = vi.fn();
   const { getByRole } = render(
     <SearchBar
-      selectedLevelId="mainstream"
       query="ar"
       onQueryChange={vi.fn()}
       results={results}
@@ -110,7 +110,6 @@ test('Escape clears the query without selecting anything', () => {
   const onSelectResult = vi.fn();
   const { getByRole } = render(
     <SearchBar
-      selectedLevelId="mainstream"
       query="ar"
       onQueryChange={onQueryChange}
       results={results}
@@ -127,7 +126,6 @@ test('Escape clears the query without selecting anything', () => {
 test('bolds the matched substring within a result name', () => {
   const { getByText } = render(
     <SearchBar
-      selectedLevelId="mainstream"
       query="ar"
       onQueryChange={vi.fn()}
       results={results}

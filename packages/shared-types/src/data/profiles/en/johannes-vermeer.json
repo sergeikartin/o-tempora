@@ -49,21 +49,104 @@
       "reason": "Delft magistrates appointed the microscopist to administer the insolvent estate of Vermeer’s widow in 1676.",
       "name": "Antonie van Leeuwenhoek",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "42001",
+        "fameScore": 82.464735,
+        "row": 37,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1632,
+            "month": 10
+          },
+          "end": {
+            "year": 1723,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "louis-xiv-of-france",
       "reason": "His invasion of the Dutch Republic in 1672 helped bring on the economic crisis that damaged Vermeer’s art business.",
       "name": "Louis XIV of France",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "18553",
+        "fameScore": 93.008697,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1638,
+            "month": 9
+          },
+          "end": {
+            "year": 1715,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "marcel-proust",
       "reason": "In In Search of Lost Time, he has the novelist Bergotte die while looking at Vermeer’s View of Delft.",
       "name": "Marcel Proust",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "21018",
+        "fameScore": 84.392872,
+        "row": 107,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1871,
+            "month": 7
+          },
+          "end": {
+            "year": 1922,
+            "month": 11
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "43311",
+      "name": "Johannes Vermeer",
+      "lifespan": {
+        "start": {
+          "year": 1632,
+          "month": 10
+        },
+        "end": {
+          "year": 1675,
+          "month": 12
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 87.283715,
+      "tagline": "Dutch painter (1632–1675)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Johannes_Vermeer",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cropped%20version%20of%20Jan%20Vermeer%20van%20Delft%20002.jpg",
+      "description": "Johannes Vermeer was a Dutch painter who specialized in domestic interior scenes of middle-class life. He is considered one of the greatest painters of the Dutch Golden Age. During his lifetime, he was a moderately successful provincial genre painter, recognized in Delft and The Hague. He produced relatively few paintings, primarily earning his living as an art dealer. He was not wealthy; at his death, his wife was left in debt.",
+      "slug": "johannes-vermeer",
+      "row": 11,
+      "hasProfile": true
+    }
+  }
 }

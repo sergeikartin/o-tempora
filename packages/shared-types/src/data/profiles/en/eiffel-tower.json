@@ -49,28 +49,123 @@
       "reason": "Eiffel backed his engineers' design and took on the contract to build and operate the tower.",
       "name": "Gustave Eiffel",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "12232",
+        "fameScore": 83.252115,
+        "row": 123,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1832,
+            "month": 12
+          },
+          "end": {
+            "year": 1923,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "french-revolution",
       "reason": "The Paris fair that commissioned the tower marked the centenary of the French Revolution.",
       "name": "French Revolution",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q6534",
+        "fameScore": 90,
+        "row": 0,
+        "category": "revolution",
+        "regionTags": [
+          "western-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1789,
+            "month": 7
+          },
+          "end": {
+            "year": 1799,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "guy-de-maupassant",
       "reason": "Maupassant signed the artists' public protest against the tower as construction got underway.",
       "name": "Guy de Maupassant",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "12274",
+        "fameScore": 81.808534,
+        "row": 117,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1850,
+            "month": 8
+          },
+          "end": {
+            "year": 1893,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "thomas-edison",
       "reason": "Edison brought Eiffel a phonograph when he visited the engineer's rooms at the top during the 1889 fair.",
       "name": "Thomas Edison",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "29778",
+        "fameScore": 91.648295,
+        "row": 9,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1847,
+            "month": 2
+          },
+          "end": {
+            "year": 1931,
+            "month": 10
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q243",
+      "name": "Eiffel Tower",
+      "category": "landmarks",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89,
+      "tagline": "tower located on the Champ de Mars in Paris, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tour%20Eiffel%20Wikimedia%20Commons.jpg",
+      "description": "The Eiffel Tower is a lattice tower on the Champ de Mars in Paris, France. It is named after the engineer Gustave Eiffel, whose company designed and built the tower from 1887 to 1889.",
+      "at": {
+        "year": 1887,
+        "month": 1
+      },
+      "slug": "eiffel-tower",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

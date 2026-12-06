@@ -214,22 +214,60 @@ export const PROFILE_LANES = ['people', 'conflicts', 'milestones'] as const;
 
 export type ProfileLane = (typeof PROFILE_LANES)[number];
 
-// Output resolves Connection targets against the dataset. detailLevel is the
-// first Detail Level that shows the target (1 = Legendary, 4 = Deep Cut).
+export type ProfileEntityRecord =
+  | { lane: 'people'; entry: Person }
+  | { lane: 'conflicts'; entry: ConflictEntry }
+  | { lane: 'milestones'; entry: Milestone };
+
+export type ConnectionPersonMark = Pick<
+  Person,
+  'id' | 'fameScore' | 'row' | 'occupationDomain' | 'regionTags' | 'lifespan'
+>;
+
+export type ConnectionConflictMark =
+  | Pick<
+      Conflict,
+      'id' | 'fameScore' | 'row' | 'category' | 'regionTags' | 'period'
+    >
+  | Pick<
+      ConflictEvent,
+      'id' | 'fameScore' | 'row' | 'category' | 'regionTags' | 'at'
+    >;
+
+export type ConnectionMilestoneMark =
+  | Pick<
+      MilestonePeriod,
+      'id' | 'fameScore' | 'row' | 'category' | 'regionTags' | 'period'
+    >
+  | Pick<
+      MilestonePoint,
+      'id' | 'fameScore' | 'row' | 'category' | 'regionTags' | 'at'
+    >;
+
+export type ProfileConnectionMark =
+  | ConnectionPersonMark
+  | ConnectionConflictMark
+  | ConnectionMilestoneMark;
+
+// Output resolves Connection targets against the dataset and embeds only the
+// mark/filter fields needed to draw the Connection on the timeline without
+// fetching deeper Detail Level chunks.
 export interface ProfileConnection {
   slug: string;
   reason: string;
   name: string;
   lane: ProfileLane;
-  detailLevel: 1 | 2 | 3 | 4;
+  mark?: ProfileConnectionMark;
 }
 
-// Connections are ordered by importance.
+// Connections are ordered by importance. `subject` embeds the Profile’s own
+// timeline record so cold Entity Links and Search picks skip deeper chunks.
 export interface Profile {
   overview: string;
   keyMoments: readonly ProfileKeyMoment[];
   interestingFacts: readonly ProfileInterestingFact[];
   connections: readonly ProfileConnection[];
+  subject?: ProfileEntityRecord;
 }
 
 // People use Pantheon HPI as their Fame Score.

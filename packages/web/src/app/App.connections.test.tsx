@@ -35,12 +35,11 @@ const base: LocaleDatasets = {
 const level3: LocaleDatasets = { people: [person('deeper', 86)], ...empty };
 const level4: LocaleDatasets = { people: [], ...empty };
 
-const connection = (id: string, detailLevel: 1 | 2 | 3 | 4) => ({
+const connection = (id: string) => ({
   slug: `slug-of-${id}`,
   name: id,
   reason: `why ${id}`,
   lane: 'people',
-  detailLevel,
 });
 
 const profiles: Record<string, unknown> = {
@@ -49,16 +48,16 @@ const profiles: Record<string, unknown> = {
     keyMoments: [],
     interestingFacts: [],
     connections: [
-      connection('shown', 2),
-      connection('artist', 2),
-      connection('deeper', 3),
+      connection('shown'),
+      connection('artist'),
+      connection('deeper'),
     ],
   },
   'slug-of-shown': {
     overview: 'overview of shown',
     keyMoments: [],
     interestingFacts: [],
-    connections: [connection('origin', 2)],
+    connections: [connection('origin')],
   },
   'slug-of-deeper': {
     overview: 'overview of deeper',
@@ -181,7 +180,7 @@ test('a Connection clicked before its dataset arrives opens when the target load
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of deeper'),
   );
-  expect(isLevelSelected(container, 'Specialized')).toBe(true);
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
   expect(window.location.search).toBe('?e=slug-of-deeper');
 
   window.history.back();
@@ -214,17 +213,21 @@ test('a newer Connection supersedes one waiting on its dataset', async () => {
   expect(window.location.search).toBe('?e=slug-of-shown');
 });
 
-test('a Connection below the current Detail Level is marked, and opening it raises the level', async () => {
+test('a Connection below the current Detail Level shows no level badge, surfaces on the timeline, and opens without raising Detail Level', async () => {
   const { container, rtl } = await renderApp();
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of origin'),
   );
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-  expect(connectionButton(container, 'deeper').textContent).toContain(
-    'Appears at Specialized',
+  expect(connectionButton(container, 'deeper').textContent).not.toContain(
+    'Appears at',
   );
   expect(connectionButton(container, 'shown').textContent).not.toContain(
     'Appears at',
+  );
+  // Surfaced because it is a Connection of the active Selection.
+  await waitFor(() =>
+    expect(container.querySelector('[data-entity-id="deeper"]')).toBeTruthy(),
   );
 
   await act(async () => {
@@ -233,8 +236,18 @@ test('a Connection below the current Detail Level is marked, and opening it rais
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of deeper'),
   );
-  expect(isLevelSelected(container, 'Specialized')).toBe(true);
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
   expect(window.location.search).toBe('?e=slug-of-deeper');
+  expect(container.querySelector('[data-entity-id="deeper"]')).toBeTruthy();
+
+  await act(async () => {
+    rtl.fireEvent.click(
+      container.querySelector('button[aria-label="Close"]') as Element,
+    );
+  });
+  await waitFor(() =>
+    expect(container.querySelector('[data-entity-id="deeper"]')).toBeNull(),
+  );
 });
 
 test('a Filter that hides a Connection target does not remove it from the list', async () => {

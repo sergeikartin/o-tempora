@@ -44,28 +44,118 @@
       "reason": "Edward Smith commanded the ship on its maiden voyage and died in the sinking.",
       "name": "Edward Smith",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "615283",
+        "fameScore": 75.52967,
+        "row": 447,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-europe",
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1850,
+            "month": 1
+          },
+          "end": {
+            "year": 1912,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "thomas-andrews",
       "reason": "Thomas Andrews helped oversee the liner's design and sailed aboard to observe how the new ship performed.",
       "name": "Thomas Andrews",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "703040",
+        "fameScore": 78.976132,
+        "row": 288,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1873,
+            "month": 2
+          },
+          "end": {
+            "year": 1912,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "guglielmo-marconi",
       "reason": "Guglielmo Marconi's company supplied the wireless equipment and the two operators who sent the ship's distress calls.",
       "name": "Guglielmo Marconi",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "12104",
+        "fameScore": 83.409382,
+        "row": 141,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1874,
+            "month": 4
+          },
+          "end": {
+            "year": 1937,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "james-cameron",
       "reason": "James Cameron dived to the wreck and used footage from his expedition in his 1997 film Titanic.",
       "name": "James Cameron",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "15622",
+        "fameScore": 75.328719,
+        "row": 1112,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1954,
+            "month": 8
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q25173",
+      "name": "Titanic",
+      "category": "transportation",
+      "regionTags": [],
+      "fameScore": 89,
+      "tagline": "British transatlantic passenger liner, launched and foundered in 1912",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Titanic",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RMS%20Titanic%203.jpg",
+      "description": "RMS Titanic was a British ocean liner that sank in the early hours of 15 April 1912 after striking an iceberg on her maiden voyage from Southampton, England, to New York City. Of the 2,208 passengers and crew aboard, approximately 1,500 died, making the incident one of the deadliest peacetime sinkings of a single ship.",
+      "at": {
+        "year": 1912,
+        "month": 4
+      },
+      "slug": "titanic",
+      "row": 3,
+      "hasProfile": true
+    }
+  }
 }

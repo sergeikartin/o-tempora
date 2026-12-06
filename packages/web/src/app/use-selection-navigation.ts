@@ -1,32 +1,77 @@
-import { meetsFameScoreFloor } from '@o-tempora/shared-types';
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import type {
+  ConflictEntry,
+  Milestone,
+  Person,
+  Profile,
+  ProfileConnection,
+} from '@o-tempora/shared-types';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useFameScoreFilters } from '../features/filter-by-fame-score';
 import type { SearchResult } from '../features/search-timeline-entities';
 import { useSelection } from '../features/select-timeline-entity';
 import {
   DETAIL_LEVELS,
   type DetailLevel,
-  type FameScoreLane,
   switchLanguageHref,
 } from '../shared/config';
 import {
-  type EntityType,
   entitySpan,
   type SelectedEntityRef,
   type SelectionMember,
   spanYears,
 } from '../shared/lib/entity';
 import { trackEvent } from '../shared/lib/track-event';
-import type { DetailPanelEntity } from '../widgets/detail-panel';
+import { type DetailPanelEntity, loadProfile } from '../widgets/detail-panel';
 import type { ArrivalFit } from '../widgets/timeline-canvas';
 import type { LocaleDatasets } from './locale-datasets';
+import { hasShippedProfile } from './profile-slugs';
 import { useDetailLevelDatasets } from './use-detail-level-datasets';
 
-const LANE_BY_ENTITY_TYPE: Record<EntityType, FameScoreLane> = {
-  person: 'people',
-  conflict: 'conflicts',
-  milestone: 'milestones',
+const EMPTY_DATASETS: LocaleDatasets = {
+  people: [],
+  conflicts: [],
+  milestones: [],
 };
+
+function appendUnique<T extends { slug: string }>(
+  existing: T[],
+  incoming: T[],
+): T[] {
+  if (incoming.length === 0) return existing;
+  const seen = new Set(existing.map((item) => item.slug));
+  const additions = incoming.filter((item) => {
+    if (seen.has(item.slug)) return false;
+    seen.add(item.slug);
+    return true;
+  });
+  return additions.length === 0 ? existing : existing.concat(additions);
+}
+
+function extractSubjectEntry(profile: Profile): LocaleDatasets {
+  if (!profile.subject) return EMPTY_DATASETS;
+  const { lane, entry } = profile.subject;
+  if (lane === 'people') return { ...EMPTY_DATASETS, people: [entry] };
+  if (lane === 'conflicts') return { ...EMPTY_DATASETS, conflicts: [entry] };
+  return { ...EMPTY_DATASETS, milestones: [entry] };
+}
+
+// Hydrates mark-only Connection records strictly for timeline rendering/filtering.
+// These stubs never enter `datasets` (the full detail-panel store).
+export function connectionMarksToDatasets(
+  connections: readonly ProfileConnection[],
+): LocaleDatasets {
+  const people: Person[] = [];
+  const conflicts: ConflictEntry[] = [];
+  const milestones: Milestone[] = [];
+  for (const { slug, name, lane, mark } of connections) {
+    if (!mark) continue;
+    const base = { ...mark, slug, name, tagline: '', wikipediaUrl: '' };
+    if (lane === 'people') people.push(base as Person);
+    else if (lane === 'conflicts') conflicts.push(base as ConflictEntry);
+    else milestones.push(base as Milestone);
+  }
+  return { people, conflicts, milestones };
+}
 
 function findEntity(
   datasets: LocaleDatasets,
@@ -55,8 +100,19 @@ type ViewportMove =
   | { kind: 'fit'; target: ArrivalFit };
 
 export function useSelectionNavigation(base: LocaleDatasets) {
-  const { datasets, loadingLevelIds, failedLevelIds, requestLevel } =
-    useDetailLevelDatasets(base);
+  const {
+    datasets: chunkDatasets,
+    loadingLevelIds,
+    failedLevelIds,
+    requestLevel,
+  } = useDetailLevelDatasets(base);
+  const [profileDatasets, setProfileDatasets] =
+    useState<LocaleDatasets>(EMPTY_DATASETS);
+  const [failedProfileSlugs, setFailedProfileSlugs] = useState<
+    ReadonlySet<string>
+  >(() => new Set());
+  const inflightProfileSlugs = useRef<Set<string>>(new Set());
+
   const { values: fameScoreValues, level, setLevel } = useFameScoreFilters();
   const {
     member,
@@ -72,6 +128,45 @@ export function useSelectionNavigation(base: LocaleDatasets) {
   } = useSelection();
   const [move, setMove] = useState<ViewportMove | null>(null);
   const [searchOpenFailed, setSearchOpenFailed] = useState(false);
+
+  const registerProfile = useCallback((profile: Profile) => {
+    const extracted = extractSubjectEntry(profile);
+    if (
+      extracted.people.length === 0 &&
+      extracted.conflicts.length === 0 &&
+      extracted.milestones.length === 0
+    ) {
+      return;
+    }
+    setProfileDatasets((current) => {
+      const people = appendUnique(current.people, extracted.people);
+      const conflicts = appendUnique(current.conflicts, extracted.conflicts);
+      const milestones = appendUnique(current.milestones, extracted.milestones);
+      if (
+        people === current.people &&
+        conflicts === current.conflicts &&
+        milestones === current.milestones
+      ) {
+        return current;
+      }
+      return { people, conflicts, milestones };
+    });
+  }, []);
+
+  const datasets = useMemo<LocaleDatasets>(
+    () => ({
+      people: appendUnique(chunkDatasets.people, profileDatasets.people),
+      conflicts: appendUnique(
+        chunkDatasets.conflicts,
+        profileDatasets.conflicts,
+      ),
+      milestones: appendUnique(
+        chunkDatasets.milestones,
+        profileDatasets.milestones,
+      ),
+    }),
+    [chunkDatasets, profileDatasets],
+  );
 
   const selectDetailLevel = useCallback(
     (nextLevel: DetailLevel) => {
@@ -91,27 +186,49 @@ export function useSelectionNavigation(base: LocaleDatasets) {
 
   useEffect(() => {
     if (!pending) return;
-    if (pending.via === 'search') {
-      const requiredIndex = DETAIL_LEVELS.findIndex(
-        ({ id }) => id === pending.detailLevel,
-      );
-      const stillUnloaded = (ids: typeof loadingLevelIds) =>
-        DETAIL_LEVELS.slice(0, requiredIndex + 1).some(({ id }) =>
-          ids.includes(id),
-        );
-      if (stillUnloaded(failedLevelIds)) {
-        cancelPending();
-        setSearchOpenFailed(true);
-        return;
-      }
-      if (stillUnloaded(loadingLevelIds)) {
-        requestLevel(pending.detailLevel);
-        return;
-      }
-    }
     const target = findBySlug(pending.slug);
     if (!target) {
+      if (
+        hasShippedProfile(pending.slug) &&
+        !failedProfileSlugs.has(pending.slug)
+      ) {
+        if (!inflightProfileSlugs.current.has(pending.slug)) {
+          const slug = pending.slug;
+          inflightProfileSlugs.current.add(slug);
+          loadProfile(slug).then(
+            (profile) => {
+              inflightProfileSlugs.current.delete(slug);
+              if (profile.subject) {
+                registerProfile(profile);
+              } else {
+                setFailedProfileSlugs((prev) => new Set(prev).add(slug));
+              }
+            },
+            () => {
+              inflightProfileSlugs.current.delete(slug);
+              setFailedProfileSlugs((prev) => new Set(prev).add(slug));
+            },
+          );
+        }
+        return;
+      }
       if (pending.via === 'search') {
+        const requiredIndex = DETAIL_LEVELS.findIndex(
+          ({ id }) => id === pending.detailLevel,
+        );
+        const stillUnloaded = (ids: typeof loadingLevelIds) =>
+          DETAIL_LEVELS.slice(0, requiredIndex + 1).some(({ id }) =>
+            ids.includes(id),
+          );
+        if (stillUnloaded(failedLevelIds)) {
+          cancelPending();
+          setSearchOpenFailed(true);
+          return;
+        }
+        if (stillUnloaded(loadingLevelIds)) {
+          requestLevel(pending.detailLevel);
+          return;
+        }
         cancelPending();
         setSearchOpenFailed(true);
         return;
@@ -122,12 +239,6 @@ export function useSelectionNavigation(base: LocaleDatasets) {
       else cancelPending();
       return;
     }
-    const lane = LANE_BY_ENTITY_TYPE[target.entityType];
-    const needed = DETAIL_LEVELS.slice(DETAIL_LEVELS.indexOf(level)).find(
-      (candidate) =>
-        meetsFameScoreFloor(target.entity, lane, candidate.values[lane]),
-    );
-    if (needed && needed !== level) selectDetailLevel(needed);
 
     const selection: SelectionMember = {
       ref: { id: target.entity.id, entityType: target.entityType },
@@ -156,9 +267,9 @@ export function useSelectionNavigation(base: LocaleDatasets) {
     findBySlug,
     loadingLevelIds,
     failedLevelIds,
+    failedProfileSlugs,
     requestLevel,
-    level,
-    selectDetailLevel,
+    registerProfile,
     openLink,
     follow,
     replace,
@@ -166,21 +277,17 @@ export function useSelectionNavigation(base: LocaleDatasets) {
     cancelPending,
   ]);
 
-  // Warm Connection targets for responsive hops and accurate Lane colors.
-  // Pending hops resolve independently if the data has yet to arrive.
-  const hasProfile = Boolean(selectedEntity?.entity.hasProfile);
-  useEffect(() => {
-    if (!hasProfile) return;
-    requestLevel('specialized');
-    requestLevel('deep-cut');
-  }, [hasProfile, requestLevel]);
-
   const openMark = useCallback(
-    (ref: SelectedEntityRef) => {
+    (ref: SelectedEntityRef, fallbackMarks?: LocaleDatasets) => {
       const target = findEntity(datasets, ref);
-      if (target) replace({ ref, slug: target.entity.slug });
+      if (target) {
+        replace({ ref, slug: target.entity.slug });
+        return;
+      }
+      const stub = fallbackMarks && findEntity(fallbackMarks, ref);
+      if (stub) requestConnection(stub.entity.slug);
     },
-    [datasets, replace],
+    [datasets, replace, requestConnection],
   );
 
   const openSearchResult = useCallback(
@@ -200,6 +307,7 @@ export function useSelectionNavigation(base: LocaleDatasets) {
       if (pending?.via === 'search') cancelPending();
       selectDetailLevel(nextLevel);
     },
+    registerProfile,
     selectedEntity,
     selectedRef: member?.ref ?? null,
     anchor,

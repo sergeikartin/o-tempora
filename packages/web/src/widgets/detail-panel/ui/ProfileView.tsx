@@ -1,5 +1,4 @@
 import { useEffect, useRef } from 'react';
-import { DETAIL_LEVELS } from '../../../shared/config';
 import type { ProfileAnchor } from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
 import {
@@ -44,21 +43,6 @@ function SourceLink({ url }: { url?: string }) {
     >
       {m.profileSourceLink()}
     </a>
-  );
-}
-
-// The four Detail Level pips of the Top Bar switch, filled up to the level the
-// target first appears at.
-function LevelPips({ levelIndex }: { levelIndex: number }) {
-  return (
-    <span className={styles.pips} aria-hidden="true">
-      {DETAIL_LEVELS.map((level, index) => (
-        <span
-          key={level.id}
-          className={index <= levelIndex ? styles.pipReached : styles.pip}
-        />
-      ))}
-    </span>
   );
 }
 
@@ -173,15 +157,6 @@ export function ProfileView({
                     <span className={styles.connectionReason}>
                       {connection.reason}
                     </span>
-                    {!connection.isShown && (
-                      <span className={styles.levelMarker}>
-                        <LevelPips levelIndex={connection.levelIndex} />
-                        {m.entityAppearsAtLevel({
-                          level:
-                            DETAIL_LEVELS[connection.levelIndex]?.label ?? '',
-                        })}
-                      </span>
-                    )}
                   </span>
                   <span className={styles.chevron} aria-hidden="true">
                     ›

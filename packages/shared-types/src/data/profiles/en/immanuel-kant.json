@@ -49,42 +49,180 @@
       "reason": "Hume's doubts about how we know that one event necessarily causes another helped prompt Kant to ask what the mind itself contributes to knowledge.",
       "name": "David Hume",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "7925",
+        "fameScore": 83.277366,
+        "row": 33,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1711,
+            "month": 5
+          },
+          "end": {
+            "year": 1776,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "jean-jacques-rousseau",
       "reason": "Kant credited Rousseau's writings with changing how he thought about the worth of people without scholarly learning.",
       "name": "Jean-Jacques Rousseau",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "15941",
+        "fameScore": 91.26782,
+        "row": 5,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1712,
+            "month": 6
+          },
+          "end": {
+            "year": 1778,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "isaac-newton",
       "reason": "Newton's account of gravity gave Kant a starting point for his theory of how the solar system formed.",
       "name": "Isaac Newton",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "14627",
+        "fameScore": 99.439201,
+        "row": 0,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1643,
+            "month": 1
+          },
+          "end": {
+            "year": 1727,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "johann-gottlieb-fichte",
       "reason": "Fichte built a system from Kant's work that Kant publicly rejected in an open letter in 1799.",
       "name": "Johann Gottlieb Fichte",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "12007",
+        "fameScore": 81.398527,
+        "row": 68,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1762,
+            "month": 5
+          },
+          "end": {
+            "year": 1814,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "friedrich-wilhelm-ii-of-prussia",
       "reason": "The Prussian king issued the 1794 order reprimanding Kant for his writings on religion.",
       "name": "Friedrich Wilhelm II of Prussia",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "213668",
+        "fameScore": 79.389482,
+        "row": 83,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1744,
+            "month": 9
+          },
+          "end": {
+            "year": 1797,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "johann-gottfried-herder",
       "reason": "Herder studied with Kant and later challenged the way his former teacher set out to examine reason apart from language.",
       "name": "Johann Gottfried Herder",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "294037",
+        "fameScore": 79.322333,
+        "row": 79,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "eastern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1744,
+            "month": 8
+          },
+          "end": {
+            "year": 1803,
+            "month": 12
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "14631",
+      "name": "Immanuel Kant",
+      "lifespan": {
+        "start": {
+          "year": 1724,
+          "month": 4
+        },
+        "end": {
+          "year": 1804,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 92.346663,
+      "tagline": "German philosopher (1724-1804)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Immanuel%20Kant%20-%20Gemaelde%202.jpg",
+      "description": "Immanuel Kant was a German philosopher. Born in Königsberg in the Kingdom of Prussia, he is considered one of the central thinkers of the Enlightenment. His comprehensive and systematic works in epistemology, metaphysics, logic, ethics, aesthetics, political theory, and the philosophy of religion have made him one of the most influential and highly discussed figures in modern Western philosophy.",
+      "slug": "immanuel-kant",
+      "row": 4,
+      "hasProfile": true
+    }
+  }
 }

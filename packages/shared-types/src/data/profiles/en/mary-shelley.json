@@ -49,28 +49,121 @@
       "reason": "Her mother, the pioneering feminist philosopher who died eleven days after Mary's birth and whose writings shaped Mary's lifelong reformist ideals.",
       "name": "Mary Wollstonecraft",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "19834",
+        "fameScore": 76.519739,
+        "row": 141,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1759,
+            "month": 4
+          },
+          "end": {
+            "year": 1797,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "lord-byron",
       "reason": "The Romantic poet who hosted Mary and Percy Shelley at Villa Diodati in 1816, proposing the ghost-story contest that sparked Frankenstein and later inspiring a central character in The Last Man.",
       "name": "Lord Byron",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "17566665",
+        "fameScore": 82.841733,
+        "row": 13,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "northern-europe",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1788,
+            "month": 1
+          },
+          "end": {
+            "year": 1824,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "year-without-a-summer",
       "reason": "The 1816 volcanic winter brought incessant cold rain to Switzerland, trapping Mary Shelley, Percy Shelley, Lord Byron, and John Polidori indoors at Villa Diodati where she conceived Frankenstein.",
       "name": "Year Without a Summer",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q209625",
+        "fameScore": 72,
+        "row": 19,
+        "category": "environment-geology",
+        "regionTags": [],
+        "at": {
+          "year": 1816
+        }
+      }
     },
     {
       "slug": "luigi-galvani",
       "reason": "His electrical research gave its name to galvanism, the scientific discussions of reanimating corpses at Villa Diodati that helped spark Mary Shelley's vision for Frankenstein.",
       "name": "Luigi Galvani",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "88344",
+        "fameScore": 80.29077,
+        "row": 53,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1737,
+            "month": 9
+          },
+          "end": {
+            "year": 1798,
+            "month": 12
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "27885687",
+      "name": "Mary Shelley",
+      "lifespan": {
+        "start": {
+          "year": 1797,
+          "month": 8
+        },
+        "end": {
+          "year": 1851,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 79.460514,
+      "tagline": "English writer (1797–1851)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mary_Shelley",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Richard%20Rothwell%20%281800-1868%29%20-%20Mary%20Wollstonecraft%20Shelley%20-%20NPG%201235%20-%20National%20Portrait%20Gallery.jpg",
+      "description": "Mary Wollstonecraft Shelley was an English novelist who wrote the Gothic novel Frankenstein; or, The Modern Prometheus (1818), which is considered an early example of science fiction. She also edited and promoted the works of her husband, the Romantic poet and philosopher Percy Bysshe Shelley. Her father was the political philosopher William Godwin and her mother was the philosopher and women's rights advocate Mary Wollstonecraft.",
+      "slug": "mary-shelley",
+      "row": 146,
+      "hasProfile": true
+    }
+  }
 }

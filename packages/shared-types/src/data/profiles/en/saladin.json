@@ -49,42 +49,176 @@
       "reason": "Richard led the Third Crusade against Saladin and agreed to the 1192 truce that left Jerusalem in Ayyubid hands.",
       "name": "Richard I of England",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "26368",
+        "fameScore": 86.550633,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1157,
+            "month": 9
+          },
+          "end": {
+            "year": 1199,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "nur-ad-din",
       "reason": "Nur al-Din sent Saladin and his uncle Shirkuh to Egypt, and his death opened the way for Saladin to take Damascus.",
       "name": "Nur ad-Din",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "254543",
+        "fameScore": 78.406512,
+        "row": 32,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1116,
+            "month": 2
+          },
+          "end": {
+            "year": 1174,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "battle-of-hattin",
       "reason": "Saladin's victory at Hattin broke the Crusader field army and opened the way to Jerusalem.",
       "name": "Battle of Hattin",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q233568",
+        "fameScore": 74,
+        "row": 1,
+        "category": "military-operation",
+        "regionTags": [
+          "western-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1187,
+            "month": 7
+          },
+          "end": {
+            "year": 1187,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "balian-of-ibelin",
       "reason": "Balian led the defense of Jerusalem and negotiated its surrender to Saladin in 1187.",
       "name": "Balian of Ibelin",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "1507905",
+        "fameScore": 81.464317,
+        "row": 13,
+        "occupationDomain": "institutions",
+        "regionTags": [],
+        "lifespan": {
+          "start": {
+            "year": 1143
+          },
+          "end": {
+            "year": 1193
+          }
+        }
+      }
     },
     {
       "slug": "guy-of-lusignan",
       "reason": "Guy commanded the Crusader army defeated at Hattin, where Saladin took him prisoner.",
       "name": "Guy of Lusignan",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "145432",
+        "fameScore": 79.217315,
+        "row": 28,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe",
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1150,
+            "month": 1
+          },
+          "end": {
+            "year": 1194,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "baldwin-iv-of-jerusalem",
       "reason": "Baldwin defeated Saladin at Montgisard in 1177, forcing him to retreat to Egypt.",
       "name": "Baldwin IV of Jerusalem",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "144682",
+        "fameScore": 83.709159,
+        "row": 9,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1161,
+            "month": 1
+          },
+          "end": {
+            "year": 1185,
+            "month": 3
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "26983",
+      "name": "Saladin",
+      "lifespan": {
+        "start": {
+          "year": 1138
+        },
+        "end": {
+          "year": 1193
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 91.362265,
+      "tagline": "Sultan of Egypt and founder of the Ayyubid dynasty (1137–1193)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saladin",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Al-Nasir%20I%20Salah%20al-Din%20Yusuf%20%28Saladin%29.%20AH%20564-589%20%281169-1193%20CE%29%20%C3%86%20Dirham%20%2830.1mm%2C%2013.28%20g%2C%206h%29.%20Without%20mint-name.%20Dated%20AH%20586%20%28AD%201190-91%29.%20Sultan%20sitting%20facing%2C%20cross-legged%2C%20on%20high-backed%20throne%20%28obverse%29.jpg",
+      "imageAttribution": "Classical Numismatic Group (CNG), via Wikimedia Commons",
+      "description": "Salah ad-Din Yusuf ibn Ayyub, commonly known as Saladin, was a Kurdish commander and political leader. He was the founder of the Ayyubid dynasty and the first sultan of both Egypt and Syria. An important figure of the Third Crusade, he spearheaded the Muslim military effort against the Crusader states in the Levant. At the height of his power, the Ayyubid realm spanned Egypt, Syria, Upper Mesopotamia, the Hejaz, Yemen, and Nubia.",
+      "slug": "saladin",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

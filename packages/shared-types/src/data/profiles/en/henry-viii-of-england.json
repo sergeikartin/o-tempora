@@ -49,42 +49,173 @@
       "reason": "Henry’s assertion of royal authority over the Church of England and his closure of the monasteries set the English Reformation in motion.",
       "name": "English Reformation",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q1645505",
+        "fameScore": 68,
+        "row": 10,
+        "category": "religion-mythology",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "at": {
+          "year": 1534,
+          "month": 11
+        }
+      }
     },
     {
       "slug": "catherine-of-aragon",
       "reason": "Catherine was Henry’s first wife and Mary’s mother, and his attempt to annul their marriage brought him into conflict with the pope.",
       "name": "Catherine of Aragon",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "6942",
+        "fameScore": 81.804332,
+        "row": 47,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe",
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1485,
+            "month": 12
+          },
+          "end": {
+            "year": 1536,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "ana-bolena",
       "reason": "Anne became Henry’s second queen and the mother of Elizabeth before she was executed on charges of treason in 1536.",
       "name": "Ana Bolena",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "39356",
+        "fameScore": 86.361587,
+        "row": 18,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1501
+          },
+          "end": {
+            "year": 1536,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "edward-vi-of-england",
       "reason": "Edward was Henry’s only surviving son and succeeded him at the age of nine.",
       "name": "Edward VI of England",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "10245",
+        "fameScore": 89.666344,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1537,
+            "month": 10
+          },
+          "end": {
+            "year": 1553,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "elizabeth-i-of-england",
       "reason": "Henry’s daughter by Anne Boleyn took the crown after Mary and established a Protestant church settlement of her own.",
       "name": "Elizabeth I of England",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "10128",
+        "fameScore": 96.042419,
+        "row": 0,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1533,
+            "month": 9
+          },
+          "end": {
+            "year": 1603,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "mary-i",
       "reason": "Henry’s daughter by Catherine of Aragon became queen in 1553 and restored communion with Rome during her reign.",
       "name": "Mary I",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "20713",
+        "fameScore": 85.224051,
+        "row": 14,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1516,
+            "month": 2
+          },
+          "end": {
+            "year": 1558,
+            "month": 11
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "14187",
+      "name": "Henry VIII of England",
+      "lifespan": {
+        "start": {
+          "year": 1491,
+          "month": 6
+        },
+        "end": {
+          "year": 1547,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 94.649076,
+      "tagline": "King of England from 1509 to 1547 (1491–1547)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Henry_VIII_of_England",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hans%20Holbein%2C%20the%20Younger%2C%20Around%201497-1543%20-%20Portrait%20of%20Henry%20VIII%20of%20England%20-%20Google%20Art%20Project.jpg",
+      "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+      "slug": "henry-viii-of-england",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

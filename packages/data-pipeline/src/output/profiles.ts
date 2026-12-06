@@ -1,10 +1,14 @@
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
-  DETAIL_LEVEL_FAME_SCORE_FLOORS,
+  type ConflictEntry,
+  type Milestone,
+  type Person,
   PROFILE_LANES,
   type Profile,
   type ProfileConnection,
+  type ProfileConnectionMark,
+  type ProfileEntityRecord,
   type ProfileLane,
 } from '@o-tempora/shared-types';
 import { assertBoldOnlyMarkup } from '../profiles/markup.ts';
@@ -18,7 +22,6 @@ import {
   type CommittedProfileRecord,
   readCommittedProfiles,
 } from '../profiles/store.ts';
-import { detailLevelOf } from './write-datasets.ts';
 
 export type RawProfileRecord = CommittedProfileRecord;
 
@@ -70,10 +73,6 @@ function resolveConnections(
       reason,
       name: locale === 'ru' ? (target.nameRu ?? target.name) : target.name,
       lane: target.lane,
-      detailLevel: detailLevelOf(
-        target.fameScore,
-        DETAIL_LEVEL_FAME_SCORE_FLOORS[target.lane],
-      ),
     });
   }
   return resolved;
@@ -221,6 +220,78 @@ export function withProfileFlags<T extends { slug: string }>(
   );
 }
 
+function toConnectionMark(record: ProfileEntityRecord): ProfileConnectionMark {
+  if (record.lane === 'people') {
+    const { id, fameScore, row, occupationDomain, regionTags, lifespan } =
+      record.entry;
+    return {
+      id,
+      fameScore,
+      ...(row !== undefined ? { row } : {}),
+      occupationDomain,
+      regionTags,
+      lifespan,
+    };
+  }
+  if (record.lane === 'conflicts') {
+    const { id, fameScore, row, category, regionTags } = record.entry;
+    const base = {
+      id,
+      fameScore,
+      ...(row !== undefined ? { row } : {}),
+      category,
+      regionTags,
+    };
+    return 'period' in record.entry
+      ? { ...base, period: record.entry.period }
+      : { ...base, at: record.entry.at };
+  }
+  const { id, fameScore, row, category, regionTags } = record.entry;
+  const base = {
+    id,
+    fameScore,
+    ...(row !== undefined ? { row } : {}),
+    category,
+    regionTags,
+  };
+  return 'period' in record.entry
+    ? { ...base, period: record.entry.period }
+    : { ...base, at: record.entry.at };
+}
+
+export function enrichProfilesWithEntries(
+  profiles: ReadonlyMap<string, Profile>,
+  datasets: {
+    people: readonly Person[];
+    conflicts: readonly ConflictEntry[];
+    milestones: readonly Milestone[];
+  },
+): Map<string, Profile> {
+  const bySlug = new Map<string, ProfileEntityRecord>();
+  for (const entry of datasets.people)
+    bySlug.set(entry.slug, { lane: 'people', entry });
+  for (const entry of datasets.conflicts)
+    bySlug.set(entry.slug, { lane: 'conflicts', entry });
+  for (const entry of datasets.milestones)
+    bySlug.set(entry.slug, { lane: 'milestones', entry });
+
+  const enriched = new Map<string, Profile>();
+  for (const [slug, profile] of profiles) {
+    const subject = bySlug.get(slug);
+    enriched.set(slug, {
+      ...profile,
+      ...(subject ? { subject } : {}),
+      connections: profile.connections.map((connection) => {
+        const target = bySlug.get(connection.slug);
+        return target
+          ? { ...connection, mark: toConnectionMark(target) }
+          : connection;
+      }),
+    });
+  }
+  return enriched;
+}
+
 const PROFILE_LOCALES = ['en', 'ru'] as const;
 
 // Writes `<outputDir>/profiles/<locale>/<slug>.json`, replacing the previous
@@ -246,7 +317,7 @@ export async function writeProfiles(
   }
 }
 
-type BuiltTarget = Pick<ProfileConnection, 'slug' | 'lane' | 'detailLevel'> & {
+type BuiltTarget = Pick<ProfileConnection, 'slug' | 'lane'> & {
   hasProfile?: boolean;
 };
 
@@ -282,7 +353,6 @@ async function readBuiltTargets(outputDir: string, locale: ProfileLocale) {
           slug: asString(entity.slug, `${file}: slug`),
           hasProfile: entity.hasProfile === true,
           lane,
-          detailLevel,
         });
       }
     }
@@ -341,12 +411,9 @@ export async function verifyBuiltProfiles(
         const target = targets.get(slug);
         if (!target)
           throw new Error(`${file}: unknown Connection slug ${slug}`);
-        if (
-          connection.lane !== target.lane ||
-          connection.detailLevel !== target.detailLevel
-        )
+        if (connection.lane !== target.lane)
           throw new Error(
-            `${file}: Connection ${slug} must match lane ${target.lane} and Detail Level ${target.detailLevel}`,
+            `${file}: Connection ${slug} must match lane ${target.lane}`,
           );
       }
     }

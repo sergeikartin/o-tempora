@@ -38,14 +38,52 @@
       "reason": "ARPANET carried Tomlinson’s first test message and gave researchers at separate institutions a network on which to use his mail program.",
       "name": "ARPANET",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q177524",
+        "fameScore": 74,
+        "row": 8,
+        "category": "communication",
+        "regionTags": [],
+        "at": {
+          "year": 1969
+        }
+      }
     },
     {
       "slug": "birth-of-the-internet",
       "reason": "ARPANET’s switch to TCP/IP in 1983 marked the emergence of the internet, which carried email beyond the original research network.",
       "name": "Birth of the Internet",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q193315",
+        "fameScore": 73,
+        "row": 28,
+        "category": "communication",
+        "regionTags": [],
+        "at": {
+          "year": 1983,
+          "month": 1
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q7391838",
+      "name": "First email",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 88,
+      "tagline": "first mail transfer agent",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/SNDMSG",
+      "description": "SNDMSG was an early electronic mail program, chiefly notable because it was used to send what is considered the first networked email.",
+      "at": {
+        "year": 1971
+      },
+      "slug": "first-email",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

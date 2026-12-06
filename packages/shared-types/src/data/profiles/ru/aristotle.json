@@ -49,49 +49,193 @@
       "reason": "Платон почти двадцать лет учил Аристотеля в Академии, и именно с его теорией отдельно существующих идей Аристотель полемизировал, развивая собственную философию, основанную на опыте.",
       "name": "Платон",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "22954",
+        "fameScore": 95.935845,
+        "row": 0,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -426,
+            "month": 5
+          },
+          "end": {
+            "year": -346
+          }
+        }
+      }
     },
     {
       "slug": "alexander-the-great",
       "reason": "Аристотель учил македонского царевича в первые годы его отрочества, а после смерти Александра в 323 году до н. э. всплеск антимакедонских настроений в Афинах вынудил философа отправиться в изгнание.",
       "name": "Александр Македонский",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "783",
+        "fameScore": 95.634894,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe",
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -355,
+            "month": 7
+          },
+          "end": {
+            "year": -322,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "philip-ii-of-macedon",
       "reason": "Около 343 года до н. э. македонский царь пригласил Аристотеля в Пеллу воспитывать своего сына Александра. Семьи были знакомы с тех пор, как отец Аристотеля служил придворным врачом у отца Филиппа.",
       "name": "Филипп II Македонский",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "54204",
+        "fameScore": 83.146196,
+        "row": 6,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -381,
+            "month": 1
+          },
+          "end": {
+            "year": -335,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "theophrastus",
       "reason": "Теофраст вместе с Аристотелем изучал природу на Лесбосе, а позднее сменил его во главе Ликея.",
       "name": "Теофраст",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "98409",
+        "fameScore": 80.187278,
+        "row": 13,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -370
+          },
+          "end": {
+            "year": -286
+          }
+        }
+      }
     },
     {
       "slug": "platonic-academy",
       "reason": "В этой афинской философской школе Аристотель учился и преподавал примерно с 367 по 347 год до н. э., а после смерти Платона уехал из Греции.",
       "name": "Платоновская Академия",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q193093",
+        "fameScore": 73,
+        "row": 0,
+        "category": "philosophy-education",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "at": {
+          "year": -386
+        }
+      }
     },
     {
       "slug": "thomas-aquinas",
       "reason": "Богослов XIII века включил учение Аристотеля в христианскую схоластику, опираясь на его трактаты в своей «Сумме теологии» и называя его просто Философом.",
       "name": "Фома Аквинский",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "21490957",
+        "fameScore": 88.704528,
+        "row": 4,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1225,
+            "month": 1
+          },
+          "end": {
+            "year": 1274
+          }
+        }
+      }
     },
     {
       "slug": "averroes",
       "reason": "Обширные арабоязычные комментарии этого андалусского учёного XII века к трудам Аристотеля помогли возродить интерес к его учению в средневековой Европе.",
       "name": "Ибн Рушд",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "47836",
+        "fameScore": 86.054286,
+        "row": 8,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe",
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1126,
+            "month": 4
+          },
+          "end": {
+            "year": 1198,
+            "month": 12
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "308",
+      "name": "Аристотель",
+      "lifespan": {
+        "start": {
+          "year": -383
+        },
+        "end": {
+          "year": -320
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 96.252463,
+      "tagline": "древнегреческий философ, ученик Платона",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aristotle",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Aristotle%20Altemps%20Inv8575.jpg",
+      "description": "Аристо́тель — греческий философ и эрудит классического периода в Древней Греции, яркий пример «универсального человека».",
+      "slug": "aristotle",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

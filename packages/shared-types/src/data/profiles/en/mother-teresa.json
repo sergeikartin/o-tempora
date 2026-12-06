@@ -49,42 +49,176 @@
       "reason": "Paul VI granted the Missionaries of Charity a decree of recognition in 1965, the year it opened its first house outside India.",
       "name": "Paul VI",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "24028",
+        "fameScore": 88.004539,
+        "row": 41,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1897,
+            "month": 9
+          },
+          "end": {
+            "year": 1978,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "nobel-prize",
       "reason": "The Norwegian Nobel Committee recognized her work with the 1979 Peace Prize, citing the threat that poverty and distress pose to peace.",
       "name": "Nobel Prize",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q7191",
+        "fameScore": 90,
+        "row": 2,
+        "category": "philosophy-education",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "at": {
+          "year": 1901
+        }
+      }
     },
     {
       "slug": "john-paul-ii",
       "reason": "John Paul II allowed her sainthood process to begin less than two years after her death and beatified her in 2003.",
       "name": "John Paul II",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "23805",
+        "fameScore": 92.563665,
+        "row": 7,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1920,
+            "month": 5
+          },
+          "end": {
+            "year": 2005,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "pope-francis",
       "reason": "Pope Francis declared her a saint at a ceremony in St. Peter’s Square in 2016.",
       "name": "Pope Francis",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "1687680",
+        "fameScore": 97.042983,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "south-america",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1936,
+            "month": 12
+          },
+          "end": {
+            "year": 2025,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "therese-of-lisieux",
       "reason": "Thérèse of Lisieux inspired the religious name she took when she joined the Sisters of Loreto.",
       "name": "Thérèse of Lisieux",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "338256",
+        "fameScore": 79.670969,
+        "row": 211,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1873,
+            "month": 1
+          },
+          "end": {
+            "year": 1897,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "lebanese-civil-war",
       "reason": "During the Lebanese Civil War, she worked with the Red Cross to bring children out of a bomb-damaged hospital in besieged West Beirut.",
       "name": "Lebanese Civil War",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q208484",
+        "fameScore": 75,
+        "row": 19,
+        "category": "war",
+        "regionTags": [
+          "western-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1975,
+            "month": 4
+          },
+          "end": {
+            "year": 1990,
+            "month": 10
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "347105",
+      "name": "Mother Teresa",
+      "lifespan": {
+        "start": {
+          "year": 1910,
+          "month": 8
+        },
+        "end": {
+          "year": 1997,
+          "month": 9
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "southern-europe",
+        "southern-asia"
+      ],
+      "fameScore": 92.983731,
+      "tagline": "Albanian-Indian Catholic nun and missionary (1910–1997)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mother_Teresa",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/MotherTeresa%20090.jpg",
+      "imageAttribution": "Túrelio, via Wikimedia Commons",
+      "description": "Anjezë Gonxhe Bojaxhiu, better known as Mother Teresa or Saint Mother Teresa of Calcutta, was an Albanian-Indian Catholic nun, founder of the Missionaries of Charity and a Catholic saint.",
+      "slug": "mother-teresa",
+      "row": 6,
+      "hasProfile": true
+    }
+  }
 }

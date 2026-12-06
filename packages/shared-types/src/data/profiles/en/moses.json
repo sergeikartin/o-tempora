@@ -49,42 +49,172 @@
       "reason": "In Exodus, Moses’s brother Aaron speaks for him when they demand that Pharaoh release the Israelites.",
       "name": "Aaron",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "1006",
+        "fameScore": 88.466263,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -1395
+          },
+          "end": {
+            "year": -1273
+          }
+        }
+      }
     },
     {
       "slug": "joshua",
       "reason": "In the biblical account, Joshua succeeds Moses and leads the Israelites across the Jordan into Canaan.",
       "name": "Joshua",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "16121",
+        "fameScore": 79.385885,
+        "row": 6,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -1354
+          },
+          "end": {
+            "year": -1244
+          }
+        }
+      }
     },
     {
       "slug": "jesus-christ",
       "reason": "In the Gospels of Matthew, Mark and Luke, Moses and Elijah appear beside Jesus at the Transfiguration.",
       "name": "Jesus Christ",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "1095706",
+        "fameScore": 94.236051,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -3
+          },
+          "end": {
+            "year": 33
+          }
+        }
+      }
     },
     {
       "slug": "muhammad",
       "reason": "According to Islamic tradition, Moses advises Muhammad to ask God to reduce the number of daily prayers.",
       "name": "Muhammad",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "18934",
+        "fameScore": 100,
+        "row": 0,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 570
+          },
+          "end": {
+            "year": 632,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "michelangelo",
       "reason": "Michelangelo carved a seated Moses with the tablets of the law for the tomb of Pope Julius II.",
       "name": "Michelangelo",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "21019",
+        "fameScore": 93.544328,
+        "row": 4,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1475,
+            "month": 3
+          },
+          "end": {
+            "year": 1564,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "martin-luther-king-jr",
       "reason": "In his last speech, King used the image of Moses seeing the Promised Land from a mountaintop to express his faith in the civil rights movement.",
       "name": "Martin Luther King Jr.",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "20076",
+        "fameScore": 92.494023,
+        "row": 13,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1929,
+            "month": 1
+          },
+          "end": {
+            "year": 1968,
+            "month": 4
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "19577",
+      "name": "Moses",
+      "lifespan": {
+        "start": {
+          "year": -1392
+        },
+        "end": {
+          "year": -1272
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-africa",
+        "western-asia"
+      ],
+      "fameScore": 93.255134,
+      "tagline": "Abrahamic prophet said to have led the Israelites out of Egypt",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moses",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Michelangelo%27s%20Moses%20in%20San%20Pietro%20in%20Vincoli.jpg",
+      "imageAttribution": "Wknight94, via Wikimedia Commons",
+      "description": "In Abrahamic religions, Moses was the Hebrew prophet who led the Israelites out of slavery in the Exodus from Egypt. He is considered the most important prophet in Judaism and Samaritanism, and one of the most important prophets in Christianity, Islam, the Baháʼí Faith, and other Abrahamic religions. According to the Abrahamic scriptures, God dictated the Mosaic Law to Moses, which he wrote down and which formed part of the Torah.",
+      "slug": "moses",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

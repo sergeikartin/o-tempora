@@ -49,35 +49,120 @@
       "reason": "Построенный поверх открытой всемирной паутины, Facebook перенаправил повседневную онлайн-жизнь в социальные ленты с привязкой к реальной личности и стал одним из самых посещаемых сайтов мира.",
       "name": "всемирная паутина",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q466",
+        "fameScore": 87,
+        "row": 3,
+        "category": "communication",
+        "regionTags": [],
+        "at": {
+          "year": 1989,
+          "month": 3
+        }
+      }
     },
     {
       "slug": "iphone",
       "reason": "Переход к смартфонам, запущенный выходом iPhone, поначалу омрачил IPO Facebook в 2012 году, но затем подтолкнул компанию к мобильному развороту и сделал Facebook самым скачиваемым мобильным приложением 2010-х годов.",
       "name": "iPhone",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q621427",
+        "fameScore": 85,
+        "row": 3,
+        "category": "everyday-technology",
+        "regionTags": [],
+        "at": {
+          "year": 2007,
+          "month": 6
+        }
+      }
     },
     {
       "slug": "arab-spring",
       "reason": "Организаторы протестов времён Арабской весны использовали страницы в Facebook — такие как «Мы все — Халед Саид» — для координации акций, что побудило власти Египта заблокировать сервис в 2011 году.",
       "name": "Арабская весна",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q33761",
+        "fameScore": 82,
+        "row": 1,
+        "category": "revolution",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 2010,
+            "month": 12
+          },
+          "end": {
+            "year": 2012,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "donald-trump",
       "reason": "Его президентская кампания 2016 года активно вкладывалась в таргетированную рекламу в Facebook и сотрудничала с политической консалтинговой фирмой Cambridge Analytica, которая собрала миллионы профилей Facebook и тем самым спровоцировала главный кризис приватности в истории платформы.",
       "name": "Дональд Трамп",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "4848272",
+        "fameScore": 99.267069,
+        "row": 0,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1946,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "barack-obama",
       "reason": "Его президентские кампании 2008 и 2012 годов стали первопроходцами масштабной политической мобилизации и приложений, использующих данные сетей друзей в Facebook, при участии сооснователя Криса Хьюза в 2008 году.",
       "name": "Барак Обама",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "534366",
+        "fameScore": 81.119823,
+        "row": 46,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1961,
+            "month": 8
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q355",
+      "name": "Facebook",
+      "category": "media-culture",
+      "regionTags": [],
+      "fameScore": 97,
+      "tagline": "американская социальная сеть",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Facebook",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Screen%20of%20Facebook%20%282%29.PNG",
+      "description": "Facebook — крупнейшая американская социальная сеть в мире, которой владеет компания Meta Platforms. Была основана 4 февраля 2004 года Марком Цукербергом и его соседями по комнате во время обучения в Гарвардском университете — Эдуардо Саверином, Дастином Московицем и Крисом Хьюзом.",
+      "at": {
+        "year": 2004,
+        "month": 2
+      },
+      "slug": "facebook",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

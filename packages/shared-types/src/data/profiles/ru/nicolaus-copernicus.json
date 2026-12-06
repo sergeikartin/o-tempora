@@ -49,42 +49,178 @@
       "reason": "Геоцентрическая астрономия Клавдия Птолемея была общепринятой системой, которую Коперник изучал в студенческие годы и поставил под сомнение в собственных работах.",
       "name": "Клавдий Птолемей",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "23979",
+        "fameScore": 87.069373,
+        "row": 1,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 100
+          },
+          "end": {
+            "year": 170
+          }
+        }
+      }
     },
     {
       "slug": "johannes-kepler",
       "reason": "Иоганн Кеплер развил гелиоцентрическую систему, показав, что планеты движутся по эллипсам.",
       "name": "Иоганн Кеплер",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "15736",
+        "fameScore": 89.23672,
+        "row": 7,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1571,
+            "month": 12
+          },
+          "end": {
+            "year": 1630,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "galileo-galilei",
       "reason": "Галилео Галилей открыто защищал систему Коперника в книге «Диалог о двух главнейших системах мира».",
       "name": "Галилео Галилей",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "29688374",
+        "fameScore": 95.07624,
+        "row": 1,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1564,
+            "month": 2
+          },
+          "end": {
+            "year": 1642,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "tycho-brahe",
       "reason": "Тихо Браге предложил конкурирующую модель, в которой Земля оставалась неподвижной, а остальные планеты обращались вокруг Солнца.",
       "name": "Тихо Браге",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "30027",
+        "fameScore": 83.462373,
+        "row": 32,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-europe",
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1546,
+            "month": 12
+          },
+          "end": {
+            "year": 1601,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "paul-iii",
       "reason": "Коперник посвятил книгу «О вращении небесных сфер» папе Павлу III.",
       "name": "Павел III",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "47437",
+        "fameScore": 83.035453,
+        "row": 35,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1468,
+            "month": 2
+          },
+          "end": {
+            "year": 1549,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "sigismund-i-the-old",
       "reason": "Готовя Ольштын к обороне, Коперник обратился к Сигизмунду I Старому за военной помощью.",
       "name": "Сигизмунд I Старый",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "42583",
+        "fameScore": 75.064758,
+        "row": 123,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1467,
+            "month": 1
+          },
+          "end": {
+            "year": 1548,
+            "month": 4
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "323592",
+      "name": "Николай Коперник",
+      "lifespan": {
+        "start": {
+          "year": 1473,
+          "month": 2
+        },
+        "end": {
+          "year": 1543,
+          "month": 5
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 93.78406,
+      "tagline": "польский астроном, математик, экономист, каноник эпохи Ренессанса",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nikolaus%20Kopernikus%20MOT.jpg",
+      "description": "Никола́й Копе́рник — польский и немецкий астроном, математик, механик, экономист, каноник эпохи Возрождения. Наиболее известен как автор гелиоцентрической системы мира, положившей начало первой научной революции.",
+      "slug": "nicolaus-copernicus",
+      "row": 3,
+      "hasProfile": true
+    }
+  }
 }

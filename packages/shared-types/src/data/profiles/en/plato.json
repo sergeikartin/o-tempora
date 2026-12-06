@@ -38,14 +38,76 @@
       "reason": "Plato studied with Socrates in Athens and made his teacher the central speaker in many of his dialogues.",
       "name": "Socrates",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "25664190",
+        "fameScore": 94.901124,
+        "row": 1,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -469
+          },
+          "end": {
+            "year": -398,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "aristotle",
       "reason": "Aristotle studied at Plato’s Academy and later challenged his teacher’s theory of Forms.",
       "name": "Aristotle",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "308",
+        "fameScore": 96.252463,
+        "row": 1,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -383
+          },
+          "end": {
+            "year": -320
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "22954",
+      "name": "Plato",
+      "lifespan": {
+        "start": {
+          "year": -426,
+          "month": 5
+        },
+        "end": {
+          "year": -346
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.935845,
+      "tagline": "4th-century BCE Greek philosopher",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plato",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Plato%20Silanion%20Musei%20Capitolini%20MC1377.jpg",
+      "imageAttribution": "Marie-Lan Nguyen, via Wikimedia Commons",
+      "description": "Plato was an ancient Greek philosopher of Classical Athens who is most commonly considered the foundational thinker of the Western philosophical tradition. An innovator of the literary dialogue and dialectic forms, Plato influenced all the major areas of theoretical philosophy and practical philosophy, and was the founder of the Academy, a philosophical school in Athens where Plato taught the collection of philosophical theories that would later become known as Platonism.",
+      "slug": "plato",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

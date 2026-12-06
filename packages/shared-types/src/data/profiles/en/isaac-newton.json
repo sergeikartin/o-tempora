@@ -49,63 +49,240 @@
       "reason": "Developed calculus independently, sparking a bitter priority dispute in which a Royal Society report of 1712 sided with Newton.",
       "name": "Gottfried Wilhelm Leibniz",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "12281",
+        "fameScore": 91.998728,
+        "row": 4,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1646,
+            "month": 7
+          },
+          "end": {
+            "year": 1716,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "edmond-halley",
       "reason": "Prompted Newton to write the Principia after a 1684 visit and paid for its printing.",
       "name": "Edmond Halley",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "36858805",
+        "fameScore": 85.550292,
+        "row": 17,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1656,
+            "month": 10
+          },
+          "end": {
+            "year": 1742
+          }
+        }
+      }
     },
     {
       "slug": "robert-hooke",
       "reason": "Rival who attacked Newton's 1672 theory of light and later claimed credit for the inverse-square law.",
       "name": "Robert Hooke",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "49720",
+        "fameScore": 82.932626,
+        "row": 20,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1635,
+            "month": 7
+          },
+          "end": {
+            "year": 1703,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "philosophi-naturalis-principia-mathematica",
       "reason": "Newton's 1687 book setting out the laws of motion and universal gravitation.",
       "name": "Philosophiæ Naturalis Principia Mathematica",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q205921",
+        "fameScore": 75,
+        "row": 0,
+        "category": "science-theory",
+        "regionTags": [],
+        "at": {
+          "year": 1680
+        }
+      }
     },
     {
       "slug": "scientific-revolution",
       "reason": "Newton’s mathematical account of motion and gravity became a foundation for later mechanics.",
       "name": "Scientific Revolution",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q214078",
+        "fameScore": 75,
+        "row": 8,
+        "category": "science-theory",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 1543
+          },
+          "end": {
+            "year": 1687
+          }
+        }
+      }
     },
     {
       "slug": "johannes-kepler",
       "reason": "Newton linked Kepler’s idealized planetary laws to inverse-square gravitation.",
       "name": "Johannes Kepler",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "15736",
+        "fameScore": 89.23672,
+        "row": 7,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1571,
+            "month": 12
+          },
+          "end": {
+            "year": 1630,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "anne-of-great-britain",
       "reason": "Knighted Newton at Trinity College, Cambridge, in 1705.",
       "name": "Anne of Great Britain",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "46684",
+        "fameScore": 88.36686,
+        "row": 12,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1665,
+            "month": 2
+          },
+          "end": {
+            "year": 1714,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "john-maynard-keynes",
       "reason": "Acquired many of Newton’s alchemical papers in and after the 1936 sale and called him the last of the magicians.",
       "name": "John Maynard Keynes",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "37973",
+        "fameScore": 82.766117,
+        "row": 147,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1883,
+            "month": 6
+          },
+          "end": {
+            "year": 1946,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "voltaire",
       "reason": "Printed an early version of the apple story in 1727.",
       "name": "Voltaire",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "32375",
+        "fameScore": 89.440108,
+        "row": 11,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1694,
+            "month": 11
+          },
+          "end": {
+            "year": 1778,
+            "month": 5
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "14627",
+      "name": "Isaac Newton",
+      "lifespan": {
+        "start": {
+          "year": 1643,
+          "month": 1
+        },
+        "end": {
+          "year": 1727,
+          "month": 3
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 99.439201,
+      "tagline": "English mathematician and physicist (1642–1727)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Isaac_Newton",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/GodfreyKneller-IsaacNewton-1689.jpg",
+      "description": "Sir Isaac Newton was an English polymath who was a mathematician, physicist, astronomer, alchemist, theologian, author and inventor. He was a key figure in the Scientific Revolution and the Enlightenment that followed. His book Philosophiæ Naturalis Principia Mathematica, first published in 1687, achieved the first great unification in physics and established classical mechanics. Newton also made seminal contributions to optics, and shares credit with the German mathematician Gottfried Wilhelm Leibniz for formulating infinitesimal calculus, although he developed calculus years before Leibniz. Newton contributed to and refined the scientific method, and his work is considered the most influential in bringing forth modern science.",
+      "slug": "isaac-newton",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

@@ -43,35 +43,150 @@
       "reason": "Archimedes addressed The Method of Mechanical Theorems to Eratosthenes in Alexandria.",
       "name": "Eratosthenes",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "46117",
+        "fameScore": 85.796902,
+        "row": 4,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -275
+          },
+          "end": {
+            "year": -193,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "second-punic-war",
       "reason": "The struggle between Rome and Carthage brought Roman troops to Syracuse, where Archimedes died when the city fell.",
       "name": "Second Punic War",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q6271",
+        "fameScore": 76,
+        "row": 3,
+        "category": "war",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": -217
+          },
+          "end": {
+            "year": -200
+          }
+        }
+      }
     },
     {
       "slug": "aristarchus-of-samos",
       "reason": "The Sand Reckoner preserves an account of Aristarchus’s proposal that Earth revolves around the Sun.",
       "name": "Aristarchus of Samos",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "74857",
+        "fameScore": 79.891057,
+        "row": 7,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe",
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -310
+          },
+          "end": {
+            "year": -229,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "galileo-galilei",
       "reason": "Galileo drew on Archimedes’ work when devising a balance that compared an object’s weight in air and in water.",
       "name": "Galileo Galilei",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "29688374",
+        "fameScore": 95.07624,
+        "row": 1,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1564,
+            "month": 2
+          },
+          "end": {
+            "year": 1642,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "cicero",
       "reason": "Cicero recounts finding what he identified as Archimedes’ overgrown tomb by its carving of a sphere and cylinder.",
       "name": "Cicero",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "6046",
+        "fameScore": 88.192811,
+        "row": 3,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -105,
+            "month": 1
+          },
+          "end": {
+            "year": -42,
+            "month": 12
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "1844",
+      "name": "Archimedes",
+      "lifespan": {
+        "start": {
+          "year": -286
+        },
+        "end": {
+          "year": -211,
+          "month": 1
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.411157,
+      "tagline": "Greek mathematician and physicist (c. 287 – c. 212 BC)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archimedes",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Retrato%20de%20un%20erudito%20%28%C2%BFArqu%C3%ADmedes%3F%29%2C%20por%20Domenico%20Fetti.jpg",
+      "description": "Archimedes of Syracuse was an Ancient Greek mathematician, physicist, engineer, astronomer, and inventor from the city of Syracuse in Sicily. Although few details of his life are known, based on his surviving work, he is considered one of the leading scientists in classical antiquity, and one of the greatest mathematicians of all time. Archimedes anticipated modern calculus and analysis by applying the concept of the infinitesimals and the method of exhaustion to derive and rigorously prove many geometrical theorems, including the area of a circle, the surface area and volume of a sphere, the area of an ellipse, the area under a parabola, the volume of a segment of a paraboloid of revolution, the volume of a segment of a hyperboloid of revolution, and the area of a spiral.",
+      "slug": "archimedes",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

@@ -38,42 +38,171 @@
       "reason": "Persuaded the Bolshevik leadership to back an uprising and headed the government it brought to power.",
       "name": "Vladimir Lenin",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "11015252",
+        "fameScore": 91.505855,
+        "row": 8,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1870,
+            "month": 4
+          },
+          "end": {
+            "year": 1924,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "february-revolution",
       "reason": "Forced Nicholas II to abdicate and brought to power the Provisional Government that the Bolsheviks overthrew.",
       "name": "February Revolution",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q101534",
+        "fameScore": 78,
+        "row": 19,
+        "category": "revolution",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1917,
+            "month": 3
+          },
+          "end": {
+            "year": 1917,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "leon-trotsky",
       "reason": "Chaired the Petrograd Soviet and helped organize the uprising through its Military Revolutionary Committee.",
       "name": "Leon Trotsky",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "17888",
+        "fameScore": 86.248639,
+        "row": 68,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe",
+          "central-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1879,
+            "month": 11
+          },
+          "end": {
+            "year": 1940,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "russian-civil-war",
       "reason": "Armed resistance to Bolshevik rule spread after the takeover, widening the fight for control of Russia into a civil war.",
       "name": "Russian Civil War",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q79911",
+        "fameScore": 81,
+        "row": 14,
+        "category": "war",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1917,
+            "month": 11
+          },
+          "end": {
+            "year": 1922,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "world-war-i",
       "reason": "The Provisional Government’s decision to continue fighting helped the Bolsheviks gain support among soldiers who wanted peace.",
       "name": "World War I",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q361",
+        "fameScore": 95,
+        "row": 0,
+        "category": "war",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1914,
+            "month": 7
+          },
+          "end": {
+            "year": 1918,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "gregorian-calendar",
       "reason": "The Bolshevik government adopted the Gregorian calendar in 1918, placing the October Revolution’s anniversary on 7 November.",
       "name": "Gregorian calendar",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q12138",
+        "fameScore": 89,
+        "row": 0,
+        "category": "society-administration",
+        "regionTags": [],
+        "at": {
+          "year": 1582
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "conflicts",
+    "entry": {
+      "id": "Q42976",
+      "name": "October Revolution",
+      "category": "revolution",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 82,
+      "tagline": "second of two 1917 revolutions in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/October_Revolution",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/After%20the%20capture%20of%20the%20Winter%20Palace%2026%20October%201917.jpg",
+      "description": "The October Revolution, also known as the Great October Socialist Revolution, October coup, Bolshevik coup, or Bolshevik Revolution, was the second of two revolutions in Russia in 1917. It was led by Vladimir Lenin's Bolsheviks as part of the broader Russian Revolution of 1917–1923. It began through an insurrection in Petrograd on 7 November 1917 [O.S. 25 October]. It was the precipitating event of the Russian Civil War. The initial stage of the October Revolution, which involved the assault on Petrograd, occurred largely without any casualties.",
+      "period": {
+        "start": {
+          "year": 1917,
+          "month": 11
+        },
+        "end": {
+          "year": 1917,
+          "month": 11
+        }
+      },
+      "slug": "october-revolution",
+      "row": 12,
+      "hasProfile": true
+    }
+  }
 }

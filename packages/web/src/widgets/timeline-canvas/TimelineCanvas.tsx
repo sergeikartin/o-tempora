@@ -131,6 +131,7 @@ interface TimelineCanvasProps {
   selectedDomains: OccupationDomain[];
   selectedRegions: Region[];
   selectedConflictsMilestonesValues: ConflictsMilestonesFilterValue[];
+  surfacedSlugs?: ReadonlySet<string>;
   onEntityClick: (ref: SelectedEntityRef) => void;
   // Reports post-filter entry counts per lane for the app shell; this widget
   // stays the single owner of the filtering pipeline (docs/code-conventions.md).
@@ -160,6 +161,7 @@ export function TimelineCanvas({
   selectedDomains,
   selectedRegions,
   selectedConflictsMilestonesValues,
+  surfacedSlugs,
   onEntityClick,
   onFilteredCountsChange,
   selectedEntity = null,
@@ -459,12 +461,14 @@ export function TimelineCanvas({
       selectedDomains,
       selectedRegions,
       selectedConflictsMilestonesValues,
+      surfacedSlugs,
     }),
     [
       fameScoreValues,
       selectedDomains,
       selectedRegions,
       selectedConflictsMilestonesValues,
+      surfacedSlugs,
     ],
   );
   const filteredPeople = useMemo(

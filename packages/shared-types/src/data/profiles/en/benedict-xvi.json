@@ -49,49 +49,207 @@
       "reason": "John Paul II appointed Ratzinger to lead the Congregation for the Doctrine of the Faith in 1981 and relied on him throughout most of his papacy.",
       "name": "John Paul II",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "23805",
+        "fameScore": 92.563665,
+        "row": 7,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1920,
+            "month": 5
+          },
+          "end": {
+            "year": 2005,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "pope-francis",
       "reason": "Elected after Benedict’s resignation in 2013, Francis led the Church while his predecessor lived in a monastery in the Vatican Gardens.",
       "name": "Pope Francis",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "1687680",
+        "fameScore": 97.042983,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "south-america",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1936,
+            "month": 12
+          },
+          "end": {
+            "year": 2025,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "paul-vi",
       "reason": "Paul VI appointed Ratzinger archbishop of Munich and Freising and made him a cardinal in 1977.",
       "name": "Paul VI",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "24028",
+        "fameScore": 88.004539,
+        "row": 41,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1897,
+            "month": 9
+          },
+          "end": {
+            "year": 1978,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "john-xxiii",
       "reason": "John XXIII convened the Second Vatican Council, where the young Ratzinger helped revise a document on divine revelation.",
       "name": "John XXIII",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "23807",
+        "fameScore": 87.979994,
+        "row": 39,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1881,
+            "month": 11
+          },
+          "end": {
+            "year": 1963,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "augustine-of-hippo",
       "reason": "Ratzinger wrote his doctoral thesis on Augustine’s understanding of the Church.",
       "name": "Augustine of Hippo",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "2030",
+        "fameScore": 90.392851,
+        "row": 0,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 354,
+            "month": 11
+          },
+          "end": {
+            "year": 430,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "benedict-xv",
       "reason": "Ratzinger chose his papal name in part to honor Benedict XV’s work for peace during World War I.",
       "name": "Benedict XV",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "147855",
+        "fameScore": 85.962264,
+        "row": 63,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1854,
+            "month": 11
+          },
+          "end": {
+            "year": 1922,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "benedict-of-nursia",
       "reason": "The founder of Benedictine monasticism was the other namesake Ratzinger cited when explaining his choice of papal name.",
       "name": "Benedict of Nursia",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "4001",
+        "fameScore": 82.787177,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 480,
+            "month": 3
+          },
+          "end": {
+            "year": 543
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "39660",
+      "name": "Benedict XVI",
+      "lifespan": {
+        "start": {
+          "year": 1927,
+          "month": 4
+        },
+        "end": {
+          "year": 2022,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe",
+        "southern-europe"
+      ],
+      "fameScore": 93.896537,
+      "tagline": "265 th pope of the Catholic Church (2005–2013)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Papst%20Benedikt%20XVI%20in%20Berlin%202011.jpg",
+      "imageAttribution": "WDKrause, via Wikimedia Commons",
+      "description": "Pope Benedict XVI was the head of the Catholic Church and sovereign of Vatican City from 2005 until his resignation in 2013. Following his resignation, he chose to be known as \"pope emeritus\", a title he held until his death on 31 December 2022. In addition to this, he was an important philosopher and theologian of the 20th and early 21st centuries.",
+      "slug": "benedict-xvi",
+      "row": 5,
+      "hasProfile": true
+    }
+  }
 }

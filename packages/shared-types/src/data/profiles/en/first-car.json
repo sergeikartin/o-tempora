@@ -38,21 +38,91 @@
       "reason": "Carl Benz developed the three-wheeler in Mannheim and filed the patent for its design in 1886.",
       "name": "Carl Benz",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "16912",
+        "fameScore": 88.122518,
+        "row": 35,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1844,
+            "month": 11
+          },
+          "end": {
+            "year": 1929,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "nicolaus-otto",
       "reason": "Nicolaus Otto pioneered the four-stroke engine cycle, which Benz used in his petrol-powered three-wheeler.",
       "name": "Nicolaus Otto",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "227131",
+        "fameScore": 79.934732,
+        "row": 202,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1832,
+            "month": 6
+          },
+          "end": {
+            "year": 1891,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "ford-model-t",
       "reason": "The Ford Model T marked the shift from early petrol cars built in small numbers to cars sold widely through assembly-line production.",
       "name": "Ford Model T",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q182323",
+        "fameScore": 75,
+        "row": 27,
+        "category": "transportation",
+        "regionTags": [],
+        "at": {
+          "year": 1908,
+          "month": 9
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q326248",
+      "name": "First car",
+      "category": "transportation",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91,
+      "tagline": "vehicle widely regarded as the first automobile",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Patent-Motorwagen%20Nr.1%20Benz%202.jpg",
+      "imageAttribution": "DaimlerChrysler AG, via Wikimedia Commons",
+      "description": "Benz Patent-Motorwagen is used today to refer to the first cars produced by Benz & Cie between 1885 and 1893; these had three wheels, a single-cylinder four-stroke engine and belt-drive. Benz & Cie used the designation \"Patent-Motorwagen\" for their four-wheel cars until c.1900, but these are known today by their other names, such as Viktoria and Velo. All these cars used the same layout and belt-drive technology for which Benz received patent number DRP37435 in 1886, hence the designation.",
+      "at": {
+        "year": 1886,
+        "month": 1
+      },
+      "slug": "first-car",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

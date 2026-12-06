@@ -23,6 +23,7 @@ import {
   transformPeople,
 } from '../transform/index.ts';
 import {
+  enrichProfilesWithEntries,
   type ProfileTarget,
   readRawProfiles,
   shipProfiles,
@@ -243,8 +244,6 @@ async function main(): Promise<void> {
   const rawProfiles = await readRawProfiles(RAW_PROFILES_DIR);
   const profiles = shipProfiles(rawProfiles, profileTargets);
   const profilesRu = shipProfiles(rawProfiles, profileTargets, 'ru');
-  await writeProfiles(DATA_DIR, profiles, profilesRu);
-  console.log(`profiles: shipped ${profiles.size} en, ${profilesRu.size} ru`);
 
   const personRowOf = assignPersonRows(people, peopleRu);
   const peopleWithRows = withProfileFlags(
@@ -289,6 +288,26 @@ async function main(): Promise<void> {
   const milestonesRuWithRows = withProfileFlags(
     withRows(milestonesRu, eventsRowOf),
     profilesRu,
+  );
+
+  const enrichedProfiles = enrichProfilesWithEntries(profiles, {
+    people: peopleWithRows,
+    conflicts: conflictsWithRows,
+    milestones: milestonesWithRows,
+  });
+  const enrichedProfilesRu = enrichProfilesWithEntries(profilesRu, {
+    people: peopleRuWithRows,
+    conflicts: conflictsRuWithRows,
+    milestones: milestonesRuWithRows,
+  });
+  await writeProfiles(DATA_DIR, enrichedProfiles, enrichedProfilesRu);
+  await writeDataset('profile-slugs.json', [...enrichedProfiles.keys()].sort());
+  await writeDataset(
+    'profile-slugs.ru.json',
+    [...enrichedProfilesRu.keys()].sort(),
+  );
+  console.log(
+    `profiles: shipped ${enrichedProfiles.size} en, ${enrichedProfilesRu.size} ru`,
   );
 
   await writeDetailLevelDataset(

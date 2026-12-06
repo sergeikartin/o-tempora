@@ -44,42 +44,157 @@
       "reason": "His preaching and leadership brought together the first Muslim community, and Muslims regard him as God's final prophet.",
       "name": "Muhammad",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "18934",
+        "fameScore": 100,
+        "row": 0,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 570
+          },
+          "end": {
+            "year": 632,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "conquest-of-mecca",
       "reason": "Muhammad's return to Mecca brought the Kaaba under Muslim control and the shrine was rededicated to the worship of one God.",
       "name": "Conquest of Mecca",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q2092033",
+        "fameScore": 68,
+        "row": 5,
+        "category": "military-operation",
+        "regionTags": [
+          "western-asia"
+        ],
+        "at": {
+          "year": 629
+        }
+      }
     },
     {
       "slug": "abu-bakr",
       "reason": "He became the first caliph after Muhammad's death and led the Muslim community through revolts in Arabia.",
       "name": "Abu Bakr",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "1715",
+        "fameScore": 89.080528,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 573,
+            "month": 1
+          },
+          "end": {
+            "year": 634,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "ali-ibn-abi-talib",
       "reason": "Muhammad's cousin and son-in-law became the fourth caliph and is recognized by Shia Muslims as the first imam.",
       "name": "Alī ibn Abī Ṭālib",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "405374",
+        "fameScore": 89.311042,
+        "row": 3,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 601,
+            "month": 9
+          },
+          "end": {
+            "year": 661,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "khadija-bint-khuwaylid",
       "reason": "Muhammad's first wife supported him at the start of his preaching and is traditionally regarded as his first follower.",
       "name": "Khadija bint Khuwaylid",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "23727564",
+        "fameScore": 86.559125,
+        "row": 5,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 556,
+            "month": 1
+          },
+          "end": {
+            "year": 619,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "battle-of-karbala",
       "reason": "The death of Muhammad's grandson Husayn at Karbala became a central event of remembrance for Shia Muslims.",
       "name": "Battle of Karbala",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q626058",
+        "fameScore": 74,
+        "row": 0,
+        "category": "military-operation",
+        "regionTags": [
+          "western-asia"
+        ],
+        "at": {
+          "year": 680,
+          "month": 10
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q432",
+      "name": "Islam",
+      "category": "religion-mythology",
+      "regionTags": [],
+      "fameScore": 95,
+      "tagline": "monotheistic Abrahamic religion founded by Muhammad",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Islam",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mosque.jpg",
+      "imageAttribution": "Antonio Melina/Agência Brasil, via Wikimedia Commons",
+      "description": "Islam is an Abrahamic religion based on the Quran and the teachings of Muhammad. The monotheistic religion has an estimated 2 billion worldwide adherents, called Muslims. Islam is the world's second-largest religious population after Christianity.",
+      "at": {
+        "year": 631
+      },
+      "slug": "islam",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

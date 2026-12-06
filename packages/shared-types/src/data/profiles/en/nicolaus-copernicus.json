@@ -49,42 +49,178 @@
       "reason": "Ptolemy’s Earth-centered astronomy was the standard Copernicus learned as a student and challenged in his own work.",
       "name": "Ptolemy",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "23979",
+        "fameScore": 87.069373,
+        "row": 1,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 100
+          },
+          "end": {
+            "year": 170
+          }
+        }
+      }
     },
     {
       "slug": "johannes-kepler",
       "reason": "Kepler developed the Sun-centered system further by showing that planets move in ellipses.",
       "name": "Johannes Kepler",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "15736",
+        "fameScore": 89.23672,
+        "row": 7,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1571,
+            "month": 12
+          },
+          "end": {
+            "year": 1630,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "galileo-galilei",
       "reason": "Galileo publicly defended the Copernican system in his Dialogue Concerning the Two Chief World Systems.",
       "name": "Galileo Galilei",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "29688374",
+        "fameScore": 95.07624,
+        "row": 1,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1564,
+            "month": 2
+          },
+          "end": {
+            "year": 1642,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "tycho-brahe",
       "reason": "Brahe devised a rival system that kept Earth stationary while letting the other planets orbit the Sun.",
       "name": "Tycho Brahe",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "30027",
+        "fameScore": 83.462373,
+        "row": 32,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-europe",
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1546,
+            "month": 12
+          },
+          "end": {
+            "year": 1601,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "paul-iii",
       "reason": "Copernicus dedicated On the Revolutions of the Celestial Spheres to Pope Paul III.",
       "name": "Paul III",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "47437",
+        "fameScore": 83.035453,
+        "row": 35,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1468,
+            "month": 2
+          },
+          "end": {
+            "year": 1549,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "sigismund-i-the-old",
       "reason": "Copernicus addressed a request for military aid to Sigismund I while preparing Olsztyn’s defenses.",
       "name": "Sigismund I the Old",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "42583",
+        "fameScore": 75.064758,
+        "row": 123,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1467,
+            "month": 1
+          },
+          "end": {
+            "year": 1548,
+            "month": 4
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "323592",
+      "name": "Nicolaus Copernicus",
+      "lifespan": {
+        "start": {
+          "year": 1473,
+          "month": 2
+        },
+        "end": {
+          "year": 1543,
+          "month": 5
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 93.78406,
+      "tagline": "Polish mathematician and astronomer (1473-1543)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nikolaus%20Kopernikus%20MOT.jpg",
+      "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center. The publication of Copernicus's model in his book De revolutionibus orbium coelestium, just before his death in 1543, was a major event in the history of science, triggering the Copernican Revolution and making a pioneering contribution to the Scientific Revolution. Though a similar heliocentric model had been developed eighteen centuries earlier by Aristarchus of Samos, an ancient Greek astronomer, Copernicus likely arrived at his model independently.",
+      "slug": "nicolaus-copernicus",
+      "row": 3,
+      "hasProfile": true
+    }
+  }
 }

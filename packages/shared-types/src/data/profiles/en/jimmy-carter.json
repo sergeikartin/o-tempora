@@ -49,49 +49,197 @@
       "reason": "Egypt's president accepted Carter's invitation to Camp David and signed the peace treaty with Israel the following year.",
       "name": "Anwar Sadat",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "49522",
+        "fameScore": 81.316078,
+        "row": 291,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-africa"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1918,
+            "month": 12
+          },
+          "end": {
+            "year": 1981,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "menachem-begin",
       "reason": "Israel's prime minister negotiated with Carter at Camp David and signed the 1979 peace treaty with Egypt.",
       "name": "Menachem Begin",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "20767",
+        "fameScore": 77.547221,
+        "row": 573,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe",
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1913,
+            "month": 8
+          },
+          "end": {
+            "year": 1992,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "iranian-revolution",
       "reason": "After the revolution toppled Iran's shah, supporters of the revolution seized the U.S. Embassy in Tehran, creating a crisis that lasted through the end of Carter's presidency.",
       "name": "Iranian Revolution",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q126065",
+        "fameScore": 81,
+        "row": 12,
+        "category": "revolution",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1978,
+            "month": 1
+          },
+          "end": {
+            "year": 1979,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "gerald-ford",
       "reason": "Carter defeated Ford, the incumbent Republican president, in the close 1976 election.",
       "name": "Gerald Ford",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "5030380",
+        "fameScore": 79.911437,
+        "row": 369,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1913,
+            "month": 7
+          },
+          "end": {
+            "year": 2006,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "ronald-reagan",
       "reason": "Reagan defeated Carter in 1980 and took office the day the American hostages in Iran were released.",
       "name": "Ronald Reagan",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "25433",
+        "fameScore": 86.358747,
+        "row": 62,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1911,
+            "month": 2
+          },
+          "end": {
+            "year": 2004,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "deng-xiaoping",
       "reason": "Deng visited Carter in Washington in 1979 after their governments established formal diplomatic relations.",
       "name": "Deng Xiaoping",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "8205",
+        "fameScore": 82.60928,
+        "row": 159,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1904,
+            "month": 8
+          },
+          "end": {
+            "year": 1997,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "voyager-1",
       "reason": "The space probe carries Carter's written greeting on a record intended for anyone who might find it.",
       "name": "Voyager 1",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q48469",
+        "fameScore": 80,
+        "row": 8,
+        "category": "expedition",
+        "regionTags": [],
+        "at": {
+          "year": 1977,
+          "month": 9
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "15992",
+      "name": "Jimmy Carter",
+      "lifespan": {
+        "start": {
+          "year": 1924,
+          "month": 10
+        },
+        "end": {
+          "year": 2024,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 93.903276,
+      "tagline": "president of the United States from 1977 to 1981 (1924–2024)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jimmy_Carter",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/JimmyCarterPortrait2.jpg",
+      "description": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981. A member of the Democratic Party, Carter served as the 76th governor of Georgia from 1971 to 1975 and in the Georgia State Senate from 1963 to 1967. He lived longer than any other president in U.S. history, reaching age 100.",
+      "slug": "jimmy-carter",
+      "row": 4,
+      "hasProfile": true
+    }
+  }
 }

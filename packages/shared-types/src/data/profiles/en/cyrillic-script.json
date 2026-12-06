@@ -38,21 +38,89 @@
       "reason": "Cyrillic is thought to have taken shape at Preslav during Simeon I’s reign in Bulgaria.",
       "name": "Simeon I of Bulgaria",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "339877",
+        "fameScore": 75.788082,
+        "row": 37,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 864,
+            "month": 1
+          },
+          "end": {
+            "year": 927,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "christianization-of-kievan-rus",
       "reason": "The conversion brought Bulgarian Christian books and Cyrillic writing to Kievan Rus’.",
       "name": "Christianization of Kievan Rus'",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q573211",
+        "fameScore": 68,
+        "row": 1,
+        "category": "religion-mythology",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "at": {
+          "year": 988
+        }
+      }
     },
     {
       "slug": "peter-the-great",
       "reason": "Peter introduced civil type for Russian secular printing, giving Cyrillic a new set of letterforms.",
       "name": "Peter the Great",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "44356",
+        "fameScore": 86.891101,
+        "row": 15,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1672,
+            "month": 6
+          },
+          "end": {
+            "year": 1725,
+            "month": 2
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q8209",
+      "name": "Cyrillic script",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "writing system developed in Bulgaria and used for various Eurasian languages",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cyrillic_script",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cyrillic%20alternates.svg",
+      "imageAttribution": "Crissov, via Wikimedia Commons",
+      "description": "The Cyrillic script is a writing system used for various languages across Eurasia. It is the designated national script in various Slavic, Turkic, Mongolic, Uralic, Caucasian and Iranic-speaking countries in Southeastern Europe, Eastern Europe, the Caucasus, Central Asia, North Asia, and East Asia, and used by many other minority languages.",
+      "at": {
+        "year": 870
+      },
+      "slug": "cyrillic-script",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

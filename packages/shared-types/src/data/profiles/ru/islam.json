@@ -44,42 +44,157 @@
       "reason": "Благодаря его проповедям и руководству сложилась первая мусульманская община, а сами мусульмане считают его последним пророком, посланным Богом.",
       "name": "Мухаммед",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "18934",
+        "fameScore": 100,
+        "row": 0,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 570
+          },
+          "end": {
+            "year": 632,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "conquest-of-mecca",
       "reason": "С возвращением Мухаммеда в Мекку Кааба перешла под контроль мусульман, и святилище заново посвятили поклонению единому Богу.",
       "name": "Завоевание Мекки",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q2092033",
+        "fameScore": 68,
+        "row": 5,
+        "category": "military-operation",
+        "regionTags": [
+          "western-asia"
+        ],
+        "at": {
+          "year": 629
+        }
+      }
     },
     {
       "slug": "abu-bakr",
       "reason": "После смерти Мухаммеда он стал первым халифом и возглавлял мусульманскую общину во время восстаний в Аравии.",
       "name": "Абу Бакр",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "1715",
+        "fameScore": 89.080528,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 573,
+            "month": 1
+          },
+          "end": {
+            "year": 634,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "ali-ibn-abi-talib",
       "reason": "Двоюродный брат и зять Мухаммеда стал четвёртым халифом, а шииты признают его первым имамом.",
       "name": "Али ибн Абу Талиб",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "405374",
+        "fameScore": 89.311042,
+        "row": 3,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 601,
+            "month": 9
+          },
+          "end": {
+            "year": 661,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "khadija-bint-khuwaylid",
       "reason": "Первая жена Мухаммеда поддержала его, когда он только начал проповедовать, и по преданию считается его первой последовательницей.",
       "name": "Хадиджа",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "23727564",
+        "fameScore": 86.559125,
+        "row": 5,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 556,
+            "month": 1
+          },
+          "end": {
+            "year": 619,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "battle-of-karbala",
       "reason": "Гибель Хусейна, внука Мухаммеда, при Кербеле стала одним из главных событий, память о которых чтят шииты.",
       "name": "Битва при Кербеле",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q626058",
+        "fameScore": 74,
+        "row": 0,
+        "category": "military-operation",
+        "regionTags": [
+          "western-asia"
+        ],
+        "at": {
+          "year": 680,
+          "month": 10
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q432",
+      "name": "ислам",
+      "category": "religion-mythology",
+      "regionTags": [],
+      "fameScore": 95,
+      "tagline": "монотеистическая авраамическая религия",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Islam",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mosque.jpg",
+      "imageAttribution": "Antonio Melina/Agência Brasil, via Wikimedia Commons",
+      "description": "Исла́м — монотеистическая авраамическая религия; самая молодая и вторая по численности приверженцев после христианства мировая религия. Число приверженцев — около 2 млрд человек (2022 год). Приверженцев ислама называют мусульманами.",
+      "at": {
+        "year": 631
+      },
+      "slug": "islam",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

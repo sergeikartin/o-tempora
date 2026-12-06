@@ -44,28 +44,120 @@
       "reason": "Галилей открыто поддержал эту модель в своих «Письмах о солнечных пятнах» 1613 года.",
       "name": "Copernican heliocentrism",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q3984081",
+        "fameScore": 59,
+        "row": 6,
+        "category": "science-theory",
+        "regionTags": [],
+        "at": {
+          "year": 1543
+        }
+      }
     },
     {
       "slug": "johannes-kepler",
       "reason": "В опубликованном отклике на «Звёздный вестник» он приветствовал открытия, сделанные Галилеем с помощью телескопа.",
       "name": "Иоганн Кеплер",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "15736",
+        "fameScore": 89.23672,
+        "row": 7,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1571,
+            "month": 12
+          },
+          "end": {
+            "year": 1630,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "urban-viii",
       "reason": "После встреч с Урбаном VIII Галилей пришёл к выводу, что может обсуждать теорию Коперника как гипотезу. Позже папа распорядился, чтобы Священная канцелярия допросила Галилея.",
       "name": "Урбан VIII",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "24308",
+        "fameScore": 83.693143,
+        "row": 24,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1568,
+            "month": 4
+          },
+          "end": {
+            "year": 1644,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "evangelista-torricelli",
       "reason": "Он развил исследования Галилея, посвящённые траекториям снарядов, а позднее стал его помощником в Арчетри.",
       "name": "Эванджелиста Торричелли",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "210413",
+        "fameScore": 84.266242,
+        "row": 21,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1608,
+            "month": 10
+          },
+          "end": {
+            "year": 1647,
+            "month": 10
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "29688374",
+      "name": "Галилео Галилей",
+      "lifespan": {
+        "start": {
+          "year": 1564,
+          "month": 2
+        },
+        "end": {
+          "year": 1642,
+          "month": 1
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.07624,
+      "tagline": "итальянский физик, механик, астроном, философ и математик XVII в.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galileo.arp.300pix.jpg",
+      "description": "Галиле́о Галиле́й — итальянский физик, механик, астроном, философ, математик, оказавший значительное влияние на науку своего времени.",
+      "slug": "galileo-galilei",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

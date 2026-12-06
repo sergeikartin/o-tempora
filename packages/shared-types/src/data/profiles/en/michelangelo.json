@@ -49,35 +49,153 @@
       "reason": "Julius commissioned his own tomb from Michelangelo, a project that produced the statue of Moses.",
       "name": "Julius II",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "24755",
+        "fameScore": 84.495573,
+        "row": 25,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1443,
+            "month": 12
+          },
+          "end": {
+            "year": 1513,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "lorenzo-de-medici",
       "reason": "Lorenzo took the young sculptor into his household in Florence.",
       "name": "Lorenzo de' Medici",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "18633",
+        "fameScore": 84.143389,
+        "row": 18,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1449,
+            "month": 1
+          },
+          "end": {
+            "year": 1492,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "sistine-chapel-ceiling",
       "reason": "Michelangelo returned to the chapel years after painting its ceiling to paint the Last Judgment above the altar.",
       "name": "Sistine Chapel ceiling",
       "lane": "milestones",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q844675",
+        "fameScore": 68,
+        "row": 7,
+        "category": "culture-arts",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 1508
+          },
+          "end": {
+            "year": 1512
+          }
+        }
+      }
     },
     {
       "slug": "leonardo-da-vinci",
       "reason": "Florence commissioned Leonardo and Michelangelo to paint battle scenes in the same council hall.",
       "name": "Leonardo da Vinci",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "18079",
+        "fameScore": 96.801826,
+        "row": 0,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "southern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1452,
+            "month": 4
+          },
+          "end": {
+            "year": 1519,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "domenico-ghirlandaio",
       "reason": "Michelangelo trained in Florence under the painter Domenico Ghirlandaio.",
       "name": "Domenico Ghirlandaio",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "199689",
+        "fameScore": 79.344395,
+        "row": 53,
+        "occupationDomain": "arts",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1448,
+            "month": 2
+          },
+          "end": {
+            "year": 1494,
+            "month": 1
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "21019",
+      "name": "Michelangelo",
+      "lifespan": {
+        "start": {
+          "year": 1475,
+          "month": 3
+        },
+        "end": {
+          "year": 1564,
+          "month": 2
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.544328,
+      "tagline": "Italian artist and architect (1475-1564)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michelangelo",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Michelangelo%20Daniele%20da%20Volterra%20%28dettaglio%29.jpg",
+      "description": "Michelangelo di Lodovico Buonarroti Simoni, known mononymously as Michelangelo, was an Italian sculptor, painter, architect, and poet of the High Renaissance. He was born in the Republic of Florence but was mostly active in Rome from his 30s onwards. His work was inspired by models from classical antiquity and had a lasting influence on Western art. Michelangelo's creative abilities and mastery in a range of artistic arenas define him as an archetypal Renaissance man, along with his rival and elder contemporary, Leonardo da Vinci. Given the sheer volume of surviving correspondence, sketches, and reminiscences, Michelangelo is one of the best-documented artists of the 16th century. He was lauded by contemporary biographers as the most accomplished artist of his era.",
+      "slug": "michelangelo",
+      "row": 4,
+      "hasProfile": true
+    }
+  }
 }

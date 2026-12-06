@@ -44,21 +44,96 @@
       "reason": "Bin Laden led the al-Qaeda network that carried out the attacks and later publicly accepted responsibility.",
       "name": "Osama bin Laden",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "22468",
+        "fameScore": 80.324092,
+        "row": 143,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "western-asia",
+          "southern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1957,
+            "month": 3
+          },
+          "end": {
+            "year": 2011,
+            "month": 5
+          }
+        }
+      }
     },
     {
       "slug": "george-w-bush",
       "reason": "Bush was president when the attacks took place and signed the law that created the Transportation Security Administration that November.",
       "name": "George W. Bush",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "3414021",
+        "fameScore": 84.805596,
+        "row": 76,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1946,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "war-in-afghanistan-2001-2021",
       "reason": "The attacks led to the U.S.-led military intervention in Afghanistan in October 2001 and the ensuing two-decade war.",
       "name": "War in Afghanistan (2001–2021)",
       "lane": "conflicts",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q182865",
+        "fameScore": 79,
+        "row": 14,
+        "category": "war",
+        "regionTags": [
+          "southern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 2001,
+            "month": 10
+          },
+          "end": {
+            "year": 2021,
+            "month": 8
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q10806",
+      "name": "September 11 attacks",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90,
+      "tagline": "2001 attacks in the United States",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/September_11_attacks",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/North%20face%20south%20tower%20after%20plane%20strike%209-11.jpg",
+      "imageAttribution": "Robert on Flickr, via Wikimedia Commons",
+      "description": "The September 11 attacks, colloquially known as 9/11, were a coordinated series of suicide attacks perpetrated by the Islamic terrorist organization al-Qaeda against the United States in 2001. A total of 19 hijackers commandeered four commercial passenger airliners. The first two planes were flown into each of the Twin Towers at the World Trade Center in New York City, while the third plane crashed into the Pentagon, the headquarters of the United States Department of Defense, in Arlington County, Virginia. The fourth plane crashed in a rural field in Pennsylvania during a passenger revolt.",
+      "at": {
+        "year": 2001,
+        "month": 9
+      },
+      "slug": "september-11-attacks",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

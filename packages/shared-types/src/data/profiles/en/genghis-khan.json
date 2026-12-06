@@ -44,28 +44,118 @@
       "reason": "The assembly that recognized Temüjin as Genghis Khan in 1206 marks the founding of the empire he ruled until his death.",
       "name": "Founding of the Mongol Empire",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q12557",
+        "fameScore": 85,
+        "row": 1,
+        "category": "society-administration",
+        "regionTags": [],
+        "at": {
+          "year": 1206
+        }
+      }
     },
     {
       "slug": "ogedei-khan",
       "reason": "Genghis chose his son Ögedei as his heir, and a Mongol assembly confirmed Ögedei as khan in 1229.",
       "name": "Ögedei Khan",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "739857",
+        "fameScore": 86.618977,
+        "row": 6,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1185,
+            "month": 11
+          },
+          "end": {
+            "year": 1241,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "subutai",
       "reason": "Subutai and fellow general Jebe pursued the fleeing ruler of Khwarazm and went on to campaign around the Caspian Sea.",
       "name": "Subutai",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "1130618",
+        "fameScore": 75.698738,
+        "row": 50,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1175
+          },
+          "end": {
+            "year": 1248
+          }
+        }
+      }
     },
     {
       "slug": "kublai-khan",
       "reason": "His grandson Kublai founded the Yuan dynasty and honored Genghis as its ancestral emperor.",
       "name": "Kublai Khan",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "20754760",
+        "fameScore": 91.150456,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1215,
+            "month": 9
+          },
+          "end": {
+            "year": 1294,
+            "month": 2
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "17414699",
+      "name": "Genghis Khan",
+      "lifespan": {
+        "start": {
+          "year": 1162,
+          "month": 5
+        },
+        "end": {
+          "year": 1227,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 98.434181,
+      "tagline": "founder and first khan of the Mongol Empire (1162–1227)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Genghis_Khan",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/YuanEmperorAlbumGenghisPortrait.jpg",
+      "description": "Genghis Khan, also known as Chinggis Khan, was the founder and first khan of the Mongol Empire. After spending most of his life uniting the Mongol tribes, he launched a series of military campaigns, conquering large parts of China and Central Asia.",
+      "slug": "genghis-khan",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

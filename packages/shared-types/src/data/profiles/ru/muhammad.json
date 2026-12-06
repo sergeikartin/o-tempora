@@ -49,84 +49,302 @@
       "reason": "Основал эту монотеистическую религию благодаря откровениям, собранным в Коране, и своим наставлениям, сохранённым в сунне.",
       "name": "ислам",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q432",
+        "fameScore": 95,
+        "row": 0,
+        "category": "religion-mythology",
+        "regionTags": [],
+        "at": {
+          "year": 631
+        }
+      }
     },
     {
       "slug": "hijra",
       "reason": "Возглавил в 622 году это переселение своих последователей из Мекки в Медину, положившее начало первой мусульманской политической общине и 1-му году исламского календаря.",
       "name": "хиджра",
       "lane": "milestones",
-      "detailLevel": 3
+      "mark": {
+        "id": "Q131482",
+        "fameScore": 77,
+        "row": 0,
+        "category": "religion-mythology",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 622,
+            "month": 9
+          },
+          "end": {
+            "year": 622,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "conquest-of-mecca",
       "reason": "Привёл 10 000 последователей к Мекке в конце 629 или начале 630 года, заняв город с минимальными боями и очистив Каабу от доисламских идолов.",
       "name": "Завоевание Мекки",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q2092033",
+        "fameScore": 68,
+        "row": 5,
+        "category": "military-operation",
+        "regionTags": [
+          "western-asia"
+        ],
+        "at": {
+          "year": 629
+        }
+      }
     },
     {
       "slug": "khadija-bint-khuwaylid",
       "reason": "Нанимала Мухаммеда в свои сирийские торговые караваны, а около 595 года вышла за него замуж, став первой уверовавшей в его миссию и его единственной женой до своей смерти в 619 году.",
       "name": "Хадиджа",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "23727564",
+        "fameScore": 86.559125,
+        "row": 5,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 556,
+            "month": 1
+          },
+          "end": {
+            "year": 619,
+            "month": 4
+          }
+        }
+      }
     },
     {
       "slug": "abu-bakr",
       "reason": "Сопровождал Мухаммеда в опасном переселении в Медину в 622 году и стал первым халифом после его смерти.",
       "name": "Абу Бакр",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "1715",
+        "fameScore": 89.080528,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 573,
+            "month": 1
+          },
+          "end": {
+            "year": 634,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "ali-ibn-abi-talib",
       "reason": "Двоюродный брат Мухаммеда, один из первых принявших ислам и его зять по дочери Фатиме, впоследствии почитаемый мусульманами-шиитами как назначенный им преемник.",
       "name": "Али ибн Абу Талиб",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "405374",
+        "fameScore": 89.311042,
+        "row": 3,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 601,
+            "month": 9
+          },
+          "end": {
+            "year": 661,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "aisha",
       "reason": "Дочь Абу Бакра и третья жена Мухаммеда, в чьих мединских покоях он умер и был похоронен; один из главных передатчиков суннитских хадисов.",
       "name": "Аиша бинт Абу Бакр",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "21552009",
+        "fameScore": 88.085506,
+        "row": 4,
+        "occupationDomain": "public-figure",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 605
+          },
+          "end": {
+            "year": 678,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "umar-ibn-al-khattab",
       "reason": "Влиятельный сподвижник и тесть, поддержавший избрание Абу Бакра первым халифом и впоследствии ставший после него вторым праведным халифом.",
       "name": "Умар ибн аль-Хаттаб",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "80756",
+        "fameScore": 89.271625,
+        "row": 2,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 585,
+            "month": 1
+          },
+          "end": {
+            "year": 644,
+            "month": 11
+          }
+        }
+      }
     },
     {
       "slug": "uthman-ibn-affan",
       "reason": "Один из первых обращённых и зять Мухаммеда, который вёл переговоры с курайшитами при Худайбии, а позже, став третьим халифом, руководил стандартизацией письменного текста Корана.",
       "name": "Усман ибн Аффан",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "80749",
+        "fameScore": 84.337262,
+        "row": 7,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 574,
+            "month": 1
+          },
+          "end": {
+            "year": 656,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "abu-talib-ibn-abd-al-muttalib",
       "reason": "Дядя по отцу и глава рода Бану Хашим, воспитавший осиротевшего Мухаммеда и защищавший его от мекканских противников до 619 года.",
       "name": "Абу Талиб ибн Абд аль-Мутталиб",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "23569239",
+        "fameScore": 79.509065,
+        "row": 12,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 539
+          },
+          "end": {
+            "year": 619,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "abu-sufyan-ibn-harb",
       "reason": "Один из главных противников из числа курайшитов, командовавший мекканскими войсками при Ухуде и в битве у рва, прежде чем сдал Мекку и принял ислам.",
       "name": "Абу Суфьян ибн Харб",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "30876780",
+        "fameScore": 76.77503,
+        "row": 29,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 580
+          },
+          "end": {
+            "year": 641,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "muslim-conquests",
       "reason": "Начал военное и дипломатическое объединение Аравии, которое его преемники после 632 года стремительно распространили на земли Византии и Сасанидов.",
       "name": "Арабские завоевания",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q275918",
+        "fameScore": 74,
+        "row": 2,
+        "category": "war",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 622
+          },
+          "end": {
+            "year": 750
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "18934",
+      "name": "Мухаммед",
+      "lifespan": {
+        "start": {
+          "year": 570
+        },
+        "end": {
+          "year": 632,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 100,
+      "tagline": "арабский религиозный и политический деятель, основатель ислама",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Muhammad",
+      "description": "Муха́ммед, также Муха́ммад, Магоме́т — арабский религиозный, общественный и политический деятель, основатель и центральная фигура ислама. Согласно исламской доктрине, он был пророком, вдохновлённым Богом для проповеди и подтверждения монотеистических учений Адама, Нуха, Ибрахима, Мусы, Исы и других пророков. В исламе считается печатью пророков. Мухаммед объединил Аравию в единое мусульманское государство, а Коран, учения и традиции Мухаммеда стали основой исламской религиозной веры.",
+      "slug": "muhammad",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

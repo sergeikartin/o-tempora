@@ -1,6 +1,7 @@
 ---
-status: accepted
+status: superseded
 supersedes: 0010-search-stays-inside-active-filters-and-payload-tiers.md
+superseded-by: 0023-selection-and-connections-surface-without-raising-detail-level.md
 ---
 
 # Search uses a localized index across Detail Levels

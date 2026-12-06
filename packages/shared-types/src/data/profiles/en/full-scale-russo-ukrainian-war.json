@@ -44,28 +44,110 @@
       "reason": "Russia’s annexation of Crimea in 2014 began the wider conflict, and Russian forces entered southern Ukraine from the occupied peninsula in 2022.",
       "name": "Russian annexation of Crimea",
       "lane": "conflicts",
-      "detailLevel": 4
+      "mark": {
+        "id": "Q15920546",
+        "fameScore": 76,
+        "row": 13,
+        "category": "military-operation",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "period": {
+          "start": {
+            "year": 2014,
+            "month": 2
+          },
+          "end": {
+            "year": 2014,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "vladimir-putin",
       "reason": "Russia’s president announced the invasion on 24 February 2022 and claimed four more Ukrainian regions for Russia that September.",
       "name": "Vladimir Putin",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "32817",
+        "fameScore": 90.032129,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1952,
+            "month": 10
+          }
+        }
+      }
     },
     {
       "slug": "volodymyr-zelenskyy",
       "reason": "Ukraine’s president declared martial law and ordered a general mobilisation on the first day of the full-scale invasion.",
       "name": "Volodymyr Zelenskyy",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "59210523",
+        "fameScore": 79.41122,
+        "row": 16,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1978,
+            "month": 1
+          }
+        }
+      }
     },
     {
       "slug": "united-nations",
       "reason": "The UN General Assembly called for Russia’s withdrawal, and the United Nations later helped broker a deal to resume Ukrainian grain exports.",
       "name": "United Nations",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q1065",
+        "fameScore": 95,
+        "row": 1,
+        "category": "society-administration",
+        "regionTags": [
+          "northern-america"
+        ],
+        "at": {
+          "year": 1945,
+          "month": 10
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "conflicts",
+    "entry": {
+      "id": "Q110999040",
+      "name": "full-scale Russo-Ukrainian war",
+      "category": "war",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 88,
+      "tagline": "full-scale invasion of Ukraine by Russia starting on 24 February 2022, part of Russo-Ukrainian War",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D1%8F%20%D1%83%D0%B4%D0%B0%D1%80%D0%B0%20%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%93%D0%BE%D0%BB%D0%BE%D1%81%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%BC%D1%83%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D1%83%20%D0%9A%D0%B8%D0%B5%D0%B2%D0%B0%20%286%29.jpg",
+      "imageAttribution": "Arrikel, via Wikimedia Commons",
+      "description": "On 24 February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties and tens of thousands of Ukrainian civilian casualties. Russian troops occupy roughly 20% of Ukraine. From a population of 41 million, about 8 million Ukrainians have been internally displaced and 6–7 million have fled the country, creating Europe's largest refugee crisis since World War II.",
+      "at": {
+        "year": 2022,
+        "month": 2
+      },
+      "slug": "full-scale-russo-ukrainian-war",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

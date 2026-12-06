@@ -38,28 +38,117 @@
       "reason": "Robert Oppenheimer directed the Los Alamos laboratory and gave the test its code name, Trinity.",
       "name": "Robert Oppenheimer",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "39034",
+        "fameScore": 90.850395,
+        "row": 18,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1904,
+            "month": 4
+          },
+          "end": {
+            "year": 1967,
+            "month": 2
+          }
+        }
+      }
     },
     {
       "slug": "atomic-bombings-of-hiroshima-and-nagasaki",
       "reason": "Nagasaki was bombed 24 days after Trinity with a weapon of the same design as the one tested in New Mexico.",
       "name": "atomic bombings of Hiroshima and Nagasaki",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q488",
+        "fameScore": 84,
+        "row": 13,
+        "category": "military-operation",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "at": {
+          "year": 1945,
+          "month": 8
+        }
+      }
     },
     {
       "slug": "world-war-ii",
       "reason": "The Manhattan Project built the atomic bomb during World War II and tested it while the war against Japan was still being fought.",
       "name": "World War II",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q362",
+        "fameScore": 97,
+        "row": 0,
+        "category": "war",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1939,
+            "month": 9
+          },
+          "end": {
+            "year": 1945,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "harry-s-truman",
       "reason": "President Truman learned that the first nuclear test had succeeded while he was at the Potsdam Conference in Germany.",
       "name": "Harry S. Truman",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "3418303",
+        "fameScore": 83.606031,
+        "row": 111,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1884,
+            "month": 5
+          },
+          "end": {
+            "year": 1972,
+            "month": 12
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q207342",
+      "name": "First nuclear weapon",
+      "category": "energy-industry",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 87,
+      "tagline": "1945 first detonation of a nuclear weapon",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Trinity%20Test%20Fireball%2016ms.jpg",
+      "description": "Trinity was the first detonation of a nuclear weapon, conducted by the United States Army at 5:29 a.m. Mountain War Time on July 16, 1945, as part of the Manhattan Project. The test was of an implosion-design plutonium bomb, or \"gadget\" – the same design as the Fat Man bomb later detonated over Nagasaki, Japan, on August 9, 1945. Concerns about whether the complex Fat Man design would work led to a decision to conduct the first nuclear test. The code name \"Trinity\" was assigned by J. Robert Oppenheimer, the director of the Los Alamos Laboratory. The name was possibly inspired by the poetry of John Donne.",
+      "at": {
+        "year": 1945,
+        "month": 7
+      },
+      "slug": "first-nuclear-weapon",
+      "row": 9,
+      "hasProfile": true
+    }
+  }
 }

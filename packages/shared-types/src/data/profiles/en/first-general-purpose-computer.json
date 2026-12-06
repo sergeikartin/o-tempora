@@ -38,14 +38,74 @@
       "reason": "The U.S. Army commissioned ENIAC during World War II to speed up the calculation of artillery firing tables.",
       "name": "World War II",
       "lane": "conflicts",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q362",
+        "fameScore": 97,
+        "row": 0,
+        "category": "war",
+        "regionTags": [
+          "eastern-asia"
+        ],
+        "period": {
+          "start": {
+            "year": 1939,
+            "month": 9
+          },
+          "end": {
+            "year": 1945,
+            "month": 9
+          }
+        }
+      }
     },
     {
       "slug": "john-von-neumann",
       "reason": "John von Neumann advised the team that converted ENIAC to run instructions stored in its switches.",
       "name": "John von Neumann",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "15942",
+        "fameScore": 79.929805,
+        "row": 354,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "eastern-europe",
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1903,
+            "month": 12
+          },
+          "end": {
+            "year": 1957,
+            "month": 2
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q169399",
+      "name": "First general-purpose computer",
+      "category": "everyday-technology",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 94,
+      "tagline": "First electronic general-purpose computer",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ENIAC",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Two%20women%20operating%20ENIAC%20%28full%20resolution%29.jpg",
+      "description": "ENIAC was the first programmable, electronic, general-purpose digital computer, completed in 1945. Other computers had some of these features, but ENIAC was the first to have them all. ENIAC was Turing-complete and able to solve \"a large class of numerical problems\" through reprogramming.",
+      "at": {
+        "year": 1946,
+        "month": 2
+      },
+      "slug": "first-general-purpose-computer",
+      "row": 2,
+      "hasProfile": true
+    }
+  }
 }

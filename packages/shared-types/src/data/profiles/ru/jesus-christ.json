@@ -49,35 +49,146 @@
       "reason": "Иоанн Креститель крестил Иисуса в реке Иордан до того, как тот начал проповедовать публично.",
       "name": "Иоанн Креститель",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "16125",
+        "fameScore": 89.066705,
+        "row": 4,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -19
+          },
+          "end": {
+            "year": 31
+          }
+        }
+      }
     },
     {
       "slug": "saint-peter",
       "reason": "Апостол Пётр был одним из двенадцати апостолов, а позднее стал одним из руководителей первой христианской общины в Иерусалиме.",
       "name": "Апостол Пётр",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "31665644",
+        "fameScore": 95.455494,
+        "row": 0,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 0,
+            "month": 1
+          },
+          "end": {
+            "year": 67
+          }
+        }
+      }
     },
     {
       "slug": "pontius-pilatus",
       "reason": "Понтий Пилат, римский префект Иудеи, приказал распять Иисуса.",
       "name": "Понтий Пилат",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "113070",
+        "fameScore": 84.558597,
+        "row": 12,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "southern-europe",
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -11,
+            "month": 12
+          },
+          "end": {
+            "year": 38
+          }
+        }
+      }
     },
     {
       "slug": "mary-magdalene",
       "reason": "Во всех четырёх Евангелиях Нового Завета Мария Магдалина приходит к гробнице Иисуса в то утро, когда её находят пустой.",
       "name": "Мария Магдалина",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "20787",
+        "fameScore": 83.66567,
+        "row": 17,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": -9
+          },
+          "end": {
+            "year": 100
+          }
+        }
+      }
     },
     {
       "slug": "paul-the-apostle",
       "reason": "Апостол Павел проповедовал об Иисусе среди нееврейских общин Восточного Средиземноморья.",
       "name": "Апостол Павел",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "24140",
+        "fameScore": 91.310156,
+        "row": 3,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia",
+          "southern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 5
+          },
+          "end": {
+            "year": 66
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "1095706",
+      "name": "Иисус Христос",
+      "lifespan": {
+        "start": {
+          "year": -3
+        },
+        "end": {
+          "year": 33
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 94.236051,
+      "tagline": "центральная личность в христианстве",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jesus",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spas%20vsederzhitel%20sinay%20%28cropped1%29.jpg",
+      "description": "Иису́с Христо́с — в христианстве Бог Сын, Богочеловек и предсказанный в Ветхом Завете Мессия, ставший искупительной жертвой за грехи людей. Эпитетом Иисуса Христа стал Спаси́тель (Спас). Согласно христианству, в единстве его личности вмещается и вся полнота божественной природы как Бога Сына, и вся конкретность конечной человеческой природы как человека, проповедовавшего в Галилее и распятого на кресте около 30 года н. э. Сын Божий называется Иисусом Христом начиная с боговоплощения. Был иудеем, еврейским проповедником, последователи которого, начиная с апостолов, создали религиозное движение, развившееся в новую религию, отделившуюся от иудаизма — христианство.",
+      "slug": "jesus-christ",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

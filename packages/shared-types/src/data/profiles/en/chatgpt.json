@@ -38,14 +38,63 @@
       "reason": "Researchers used Turing’s imitation game to test whether people in text conversations could distinguish humans from GPT models used in ChatGPT.",
       "name": "Alan Turing",
       "lane": "people",
-      "detailLevel": 3
+      "mark": {
+        "id": "1208",
+        "fameScore": 85.139367,
+        "row": 98,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1912,
+            "month": 6
+          },
+          "end": {
+            "year": 1954,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "world-wide-web",
       "reason": "ChatGPT debuted on the web and later added a search feature that links readers directly to the pages behind its answers.",
       "name": "World Wide Web",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q466",
+        "fameScore": 87,
+        "row": 3,
+        "category": "communication",
+        "regionTags": [],
+        "at": {
+          "year": 1989,
+          "month": 3
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q115564437",
+      "name": "ChatGPT",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 90,
+      "tagline": "artificial intelligence chatbot developed by OpenAI",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ChatGPT",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/ChatGPT%205.2%20Thinking%20Wikipedia%20historia%20PDF%20screenshot.png",
+      "description": "ChatGPT is a generative AI chatbot developed by OpenAI. Originally released on November 30, 2022, the product uses large language models—specifically generative pre-trained transformers (GPTs)—to generate text, speech, and images in response to user prompts. ChatGPT accelerated the AI boom, an ongoing period marked by rapid investment and public attention toward the field of artificial intelligence (AI). OpenAI operates the service on a freemium model. Users can interact with ChatGPT through text, audio, and image prompts.",
+      "at": {
+        "year": 2022,
+        "month": 11
+      },
+      "slug": "chatgpt",
+      "row": 1,
+      "hasProfile": true
+    }
+  }
 }

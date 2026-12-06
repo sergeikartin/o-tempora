@@ -43,35 +43,154 @@
       "reason": "Newton developed his own calculus earlier, and a dispute over who deserved credit occupied Leibniz in his final years.",
       "name": "Isaac Newton",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "14627",
+        "fameScore": 99.439201,
+        "row": 0,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "northern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1643,
+            "month": 1
+          },
+          "end": {
+            "year": 1727,
+            "month": 3
+          }
+        }
+      }
     },
     {
       "slug": "christiaan-huygens",
       "reason": "Huygens tutored Leibniz in mathematics and physics during his years in Paris.",
       "name": "Christiaan Huygens",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "42127",
+        "fameScore": 82.044973,
+        "row": 35,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1629,
+            "month": 4
+          },
+          "end": {
+            "year": 1695,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "blaise-pascal",
       "reason": "Leibniz credited Pascal’s unpublished mathematical papers with helping him conceive his own methods.",
       "name": "Blaise Pascal",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "4068",
+        "fameScore": 91.038048,
+        "row": 5,
+        "occupationDomain": "science-technology",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1623,
+            "month": 6
+          },
+          "end": {
+            "year": 1662,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "george-i-of-great-britain",
       "reason": "Leibniz served George in Hanover and was directed to stay there when George took the British throne in 1714.",
       "name": "George I of Great Britain",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "46852",
+        "fameScore": 78.20171,
+        "row": 74,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1660,
+            "month": 5
+          },
+          "end": {
+            "year": 1727,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "benedictus-de-spinoza",
       "reason": "Leibniz met Spinoza in 1676 and discussed the Ethics with him before it was published.",
       "name": "Benedictus de Spinoza",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "3408",
+        "fameScore": 90.634718,
+        "row": 7,
+        "occupationDomain": "humanities",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1632,
+            "month": 11
+          },
+          "end": {
+            "year": 1677,
+            "month": 2
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "12281",
+      "name": "Gottfried Wilhelm Leibniz",
+      "lifespan": {
+        "start": {
+          "year": 1646,
+          "month": 7
+        },
+        "end": {
+          "year": 1716,
+          "month": 11
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.998728,
+      "tagline": "German mathematician and philosopher (1646–1716)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Christoph%20Bernhard%20Francke%20-%20Bildnis%20des%20Philosophen%20Leibniz%20%28ca.%201695%29.jpg",
+      "description": "Gottfried Wilhelm Leibniz was a German polymath active as a mathematician, philosopher, scientist, and diplomat who is credited, alongside Isaac Newton, with the creation of calculus in addition to many other branches of mathematics, such as binary arithmetic and statistics. Leibniz has been called the \"last universal genius\" due to his vast expertise across fields, which became a rarity after his lifetime with the coming of the Industrial Revolution and the spread of specialized labour. He is a prominent figure in both the history of philosophy and the history of mathematics. He wrote works on philosophy, theology, ethics, politics, law, history, philology, games, music, economics and other studies. Leibniz also made major contributions to physics and technology, and anticipated notions that surfaced much later in probability theory, biology, medicine, geology, psychology, linguistics and computer science.",
+      "slug": "gottfried-wilhelm-leibniz",
+      "row": 4,
+      "hasProfile": true
+    }
+  }
 }

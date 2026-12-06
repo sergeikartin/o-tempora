@@ -49,35 +49,120 @@
       "reason": "Built atop the open World Wide Web, Facebook steered everyday online life into identity-based social feeds and became one of the world's most visited websites.",
       "name": "World Wide Web",
       "lane": "milestones",
-      "detailLevel": 1
+      "mark": {
+        "id": "Q466",
+        "fameScore": 87,
+        "row": 3,
+        "category": "communication",
+        "regionTags": [],
+        "at": {
+          "year": 1989,
+          "month": 3
+        }
+      }
     },
     {
       "slug": "iphone",
       "reason": "The smartphone shift ignited by the iPhone initially rattled Facebook's 2012 IPO before driving its mobile pivot, making Facebook the most downloaded mobile app of the 2010s.",
       "name": "iPhone",
       "lane": "milestones",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q621427",
+        "fameScore": 85,
+        "row": 3,
+        "category": "everyday-technology",
+        "regionTags": [],
+        "at": {
+          "year": 2007,
+          "month": 6
+        }
+      }
     },
     {
       "slug": "arab-spring",
       "reason": "Organizers during the Arab Spring used Facebook pages such as \"We Are All Khaled Said\" to coordinate protests, prompting Egypt's government to block the service in 2011.",
       "name": "Arab Spring",
       "lane": "conflicts",
-      "detailLevel": 2
+      "mark": {
+        "id": "Q33761",
+        "fameScore": 82,
+        "row": 1,
+        "category": "revolution",
+        "regionTags": [],
+        "period": {
+          "start": {
+            "year": 2010,
+            "month": 12
+          },
+          "end": {
+            "year": 2012,
+            "month": 12
+          }
+        }
+      }
     },
     {
       "slug": "donald-trump",
       "reason": "His 2016 presidential campaign spent heavily on targeted Facebook ads alongside political consultancy Cambridge Analytica, whose harvesting of millions of Facebook profiles triggered the platform's defining privacy crisis.",
       "name": "Donald Trump",
       "lane": "people",
-      "detailLevel": 1
+      "mark": {
+        "id": "4848272",
+        "fameScore": 99.267069,
+        "row": 0,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1946,
+            "month": 6
+          }
+        }
+      }
     },
     {
       "slug": "barack-obama",
       "reason": "His 2008 and 2012 presidential campaigns pioneered large-scale political organizing and friend-network data apps on Facebook, aided by co-founder Chris Hughes in 2008.",
       "name": "Barack Obama",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "534366",
+        "fameScore": 81.119823,
+        "row": 46,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "northern-america"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 1961,
+            "month": 8
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "milestones",
+    "entry": {
+      "id": "Q355",
+      "name": "Facebook",
+      "category": "media-culture",
+      "regionTags": [],
+      "fameScore": 97,
+      "tagline": "American online social media and social networking service",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Facebook",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Screen%20of%20Facebook%20%282%29.PNG",
+      "description": "Facebook is an American social networking service owned by the American technology conglomerate Meta Platforms. It was founded in 2004 by Mark Zuckerberg, along with his Harvard College roommates and fellow students Eduardo Saverin, Andrew McCollum, Dustin Moskovitz, and Chris Hughes. The name Facebook derives from the face book directories often given to American university students.",
+      "at": {
+        "year": 2004,
+        "month": 2
+      },
+      "slug": "facebook",
+      "row": 0,
+      "hasProfile": true
+    }
+  }
 }

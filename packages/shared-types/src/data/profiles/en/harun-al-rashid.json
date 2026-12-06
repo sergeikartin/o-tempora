@@ -44,21 +44,105 @@
       "reason": "Harun named his son al-Ma'mun second in line to the throne, and al-Ma'mun became caliph after defeating his half-brother al-Amin in civil war.",
       "name": "al-Maʾmun",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "341374",
+        "fameScore": 77.317069,
+        "row": 22,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 786,
+            "month": 9
+          },
+          "end": {
+            "year": 833,
+            "month": 8
+          }
+        }
+      }
     },
     {
       "slug": "nikephoros-i",
       "reason": "The Byzantine emperor Nikephoros I fought Harun and agreed to pay tribute after an Abbasid invasion in 806.",
       "name": "Nikephoros I",
       "lane": "people",
-      "detailLevel": 4
+      "mark": {
+        "id": "73985",
+        "fameScore": 75.328494,
+        "row": 26,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-asia",
+          "eastern-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 760,
+            "month": 1
+          },
+          "end": {
+            "year": 811,
+            "month": 7
+          }
+        }
+      }
     },
     {
       "slug": "charlemagne",
       "reason": "Charlemagne exchanged envoys with Harun and received his elephant Abul-Abbas at Aachen in 802.",
       "name": "Charlemagne",
       "lane": "people",
-      "detailLevel": 2
+      "mark": {
+        "id": "5314",
+        "fameScore": 89.850895,
+        "row": 1,
+        "occupationDomain": "institutions",
+        "regionTags": [
+          "western-europe"
+        ],
+        "lifespan": {
+          "start": {
+            "year": 748,
+            "month": 4
+          },
+          "end": {
+            "year": 814,
+            "month": 1
+          }
+        }
+      }
     }
-  ]
+  ],
+  "subject": {
+    "lane": "people",
+    "entry": {
+      "id": "78388",
+      "name": "Harun al-Rashid",
+      "lifespan": {
+        "start": {
+          "year": 766,
+          "month": 3
+        },
+        "end": {
+          "year": 809,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 82.196384,
+      "tagline": "5th Abbasid caliph (r. 786–809)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harun_al-Rashid",
+      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Harun%20Al-Rashid%20and%20the%20World%20of%20the%20Thousand%20and%20One%20Nights.jpg",
+      "description": "Abū Jaʿfar Hārūn ibn Muḥammad ar-Rashīd, or simply Hārūn ibn al-Mahdī, famously known as Hārūn al-Rashīd, was the fifth of the Abbasid caliphs, reigning from September 786 until his death in March 809. His reign is traditionally regarded to be the beginning of the Islamic Golden Age. His epithet al-Rashid translates to \"the Just\", \"the Upright\", or \"the Rightly-Guided\".",
+      "slug": "harun-al-rashid",
+      "row": 7,
+      "hasProfile": true
+    }
+  }
 }
