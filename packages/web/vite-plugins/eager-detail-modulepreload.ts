@@ -4,8 +4,7 @@ import { htmlEntry } from './html-entry.ts';
 type BundleOutput = NonNullable<IndexHtmlTransformContext['bundle']>[string];
 type Chunk = Extract<BundleOutput, { type: 'chunk' }>;
 
-const EAGER_DETAIL_DATASET_PATTERN =
-  /\/(?:people|conflicts|milestones)\.detail[12](\.ru)?\.json$/;
+const EAGER_DETAIL_DATASET_PATTERN = /\/marks\.core(\.ru)?\.json$/;
 
 export function eagerDetailChunkLocale(chunk: Chunk): 'en' | 'ru' | null {
   // facadeModuleId isn't pre-normalized (Vite itself always runs it through

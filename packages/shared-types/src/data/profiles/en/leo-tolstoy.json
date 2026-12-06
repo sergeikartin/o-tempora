@@ -43,126 +43,27 @@
       "slug": "mahatma-gandhi",
       "reason": "Gandhi sought Tolstoy's advice on nonviolent resistance while organizing Indians against discriminatory laws in the Transvaal.",
       "name": "Mahatma Gandhi",
-      "lane": "people",
-      "mark": {
-        "id": "19379",
-        "fameScore": 97.707933,
-        "row": 1,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1869,
-            "month": 10
-          },
-          "end": {
-            "year": 1948,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "crimean-war",
       "reason": "Tolstoy served as an artillery officer at Sevastopol and turned his experience of the siege into three stories.",
       "name": "Crimean War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q254106",
-        "fameScore": 81,
-        "row": 2,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1853,
-            "month": 10
-          },
-          "end": {
-            "year": 1856,
-            "month": 2
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "french-invasion-of-russia",
       "reason": "The 1812 invasion of Russia and its aftermath shaped the fortunes of the families Tolstoy followed in War and Peace.",
       "name": "French invasion of Russia",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q179250",
-        "fameScore": 78,
-        "row": 6,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1812,
-            "month": 6
-          },
-          "end": {
-            "year": 1812,
-            "month": 12
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "thomas-edison",
       "reason": "Edison gave Tolstoy a phonograph that he used to dictate letters and record stories.",
       "name": "Thomas Edison",
-      "lane": "people",
-      "mark": {
-        "id": "29778",
-        "fameScore": 91.648295,
-        "row": 9,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1847,
-            "month": 2
-          },
-          "end": {
-            "year": 1931,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "18622119",
-      "name": "Leo Tolstoy",
-      "lifespan": {
-        "start": {
-          "year": 1828,
-          "month": 9
-        },
-        "end": {
-          "year": 1910,
-          "month": 11
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "eastern-europe"
-      ],
-      "fameScore": 89.816152,
-      "tagline": "Russian author (1828–1910)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/L.N.Tolstoy%20Prokudin-Gorsky.jpg",
-      "description": "Count Lev Nikolayevich Tolstoy, usually referred to in English as Leo Tolstoy, was a Russian writer. He is regarded as one of the greatest and most influential authors of all time.",
-      "slug": "leo-tolstoy",
-      "row": 13,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/L.N.Tolstoy%20Prokudin-Gorsky.jpg"
 }

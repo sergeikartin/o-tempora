@@ -1,14 +1,12 @@
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
-  type ConflictEntry,
-  type Milestone,
-  type Person,
+  DETAIL_BUCKET_COUNT,
+  detailBucketForSlug,
+  type EntityDetails,
   PROFILE_LANES,
   type Profile,
   type ProfileConnection,
-  type ProfileConnectionMark,
-  type ProfileEntityRecord,
   type ProfileLane,
 } from '@o-tempora/shared-types';
 import { assertBoldOnlyMarkup } from '../profiles/markup.ts';
@@ -93,6 +91,11 @@ function assertProfileMarkup(profile: StoredProfile, fileName: string): void {
   });
 }
 
+export type ShippedProfileBody = Omit<
+  Profile,
+  'wikipediaUrl' | 'image' | 'imageAttribution'
+>;
+
 // Committed files under `data/raw/profiles/` are the publication truth.
 // Output enforces deterministic invariants: dataset membership, bold-only
 // markup, and warn-and-skip freshness for `meta.subjectDates` and Russian
@@ -102,7 +105,7 @@ export function shipProfiles(
   targets: readonly ProfileTarget[],
   locale: ProfileLocale = 'en',
   { warn = console.warn }: { warn?: (message: string) => void } = {},
-): Map<string, Profile> {
+): Map<string, ShippedProfileBody> {
   const targetByQid = new Map(targets.map((target) => [target.qid, target]));
   const enByQid = new Map<string, RawProfileRecord>();
 
@@ -117,7 +120,7 @@ export function shipProfiles(
     enByQid.set(qid, record);
   }
 
-  const shipped = new Map<string, Profile>();
+  const shipped = new Map<string, ShippedProfileBody>();
   for (const record of records) {
     const { profile, fileName } = record;
     if (profile.meta.locale !== locale) continue;
@@ -213,80 +216,36 @@ export function shipProfiles(
 
 export function withProfileFlags<T extends { slug: string }>(
   entries: T[],
-  profiles: ReadonlyMap<string, Profile>,
+  profiles: ReadonlyMap<string, ShippedProfileBody>,
 ): (T & { hasProfile?: true })[] {
   return entries.map((entry) =>
     profiles.has(entry.slug) ? { ...entry, hasProfile: true as const } : entry,
   );
 }
 
-function toConnectionMark(record: ProfileEntityRecord): ProfileConnectionMark {
-  if (record.lane === 'people') {
-    const { id, fameScore, row, occupationDomain, regionTags, lifespan } =
-      record.entry;
-    return {
-      id,
-      fameScore,
-      ...(row !== undefined ? { row } : {}),
-      occupationDomain,
-      regionTags,
-      lifespan,
-    };
-  }
-  if (record.lane === 'conflicts') {
-    const { id, fameScore, row, category, regionTags } = record.entry;
-    const base = {
-      id,
-      fameScore,
-      ...(row !== undefined ? { row } : {}),
-      category,
-      regionTags,
-    };
-    return 'period' in record.entry
-      ? { ...base, period: record.entry.period }
-      : { ...base, at: record.entry.at };
-  }
-  const { id, fameScore, row, category, regionTags } = record.entry;
-  const base = {
-    id,
-    fameScore,
-    ...(row !== undefined ? { row } : {}),
-    category,
-    regionTags,
-  };
-  return 'period' in record.entry
-    ? { ...base, period: record.entry.period }
-    : { ...base, at: record.entry.at };
-}
-
-export function enrichProfilesWithEntries(
-  profiles: ReadonlyMap<string, Profile>,
-  datasets: {
-    people: readonly Person[];
-    conflicts: readonly ConflictEntry[];
-    milestones: readonly Milestone[];
-  },
+// Attaches detail-panel metadata (`wikipediaUrl`, `image`, `imageAttribution`)
+// directly to each Profile JSON so opening a Profiled entity is always one
+// request (omitting `description`, which Profiles replace).
+export function enrichProfilesWithDetails(
+  profiles: ReadonlyMap<string, ShippedProfileBody>,
+  entries: readonly (EntityDetails & { slug: string })[],
 ): Map<string, Profile> {
-  const bySlug = new Map<string, ProfileEntityRecord>();
-  for (const entry of datasets.people)
-    bySlug.set(entry.slug, { lane: 'people', entry });
-  for (const entry of datasets.conflicts)
-    bySlug.set(entry.slug, { lane: 'conflicts', entry });
-  for (const entry of datasets.milestones)
-    bySlug.set(entry.slug, { lane: 'milestones', entry });
+  const bySlug = new Map<string, EntityDetails>();
+  for (const entry of entries) bySlug.set(entry.slug, entry);
 
   const enriched = new Map<string, Profile>();
   for (const [slug, profile] of profiles) {
-    const subject = bySlug.get(slug);
+    const details = bySlug.get(slug);
+    if (!details) {
+      throw new Error(`Profile ${slug} has no matching dataset entry`);
+    }
     enriched.set(slug, {
       ...profile,
-      ...(subject ? { subject } : {}),
-      connections: profile.connections.map((connection) => {
-        const target = bySlug.get(connection.slug);
-        return target
-          ? { ...connection, mark: toConnectionMark(target) }
-          : connection;
-      }),
+      wikipediaUrl: details.wikipediaUrl,
+      ...(details.image ? { image: details.image } : {}),
+      ...(details.imageAttribution
+        ? { imageAttribution: details.imageAttribution }
+        : {}),
     });
   }
   return enriched;
@@ -340,13 +299,12 @@ function asString(value: unknown, where: string): string {
 
 async function readBuiltTargets(outputDir: string, locale: ProfileLocale) {
   const targets: BuiltTarget[] = [];
-  for (const lane of PROFILE_LANES) {
-    for (const detailLevel of [1, 2, 3, 4] as const) {
-      const file = path.join(
-        outputDir,
-        `${lane}.detail${detailLevel}${locale === 'ru' ? '.ru' : ''}.json`,
-      );
-      const rows = asArray(JSON.parse(await readFile(file, 'utf8')), file);
+  const suffix = locale === 'ru' ? '.ru' : '';
+  for (const tier of ['core', 'extended'] as const) {
+    const file = path.join(outputDir, `marks.${tier}${suffix}.json`);
+    const dataset = asRecord(JSON.parse(await readFile(file, 'utf8')), file);
+    for (const lane of PROFILE_LANES) {
+      const rows = asArray(dataset[lane], `${file}: ${lane}`);
       for (const row of rows) {
         const entity = asRecord(row, file);
         targets.push({
@@ -358,6 +316,47 @@ async function readBuiltTargets(outputDir: string, locale: ProfileLocale) {
     }
   }
   return targets;
+}
+
+async function verifyDetailBuckets(
+  outputDir: string,
+  locale: ProfileLocale,
+  targets: ReadonlyMap<string, BuiltTarget>,
+): Promise<void> {
+  const dir = path.join(outputDir, 'details', locale);
+  let entries: string[];
+  try {
+    entries = await readdir(dir);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return;
+    throw error;
+  }
+  const bucketFiles = new Set(entries.filter((name) => name.endsWith('.json')));
+  const buckets = new Map<string, Record<string, unknown>>();
+  for (let i = 0; i < DETAIL_BUCKET_COUNT; i++) {
+    const id = i.toString(16);
+    const fileName = `${id}.json`;
+    if (!bucketFiles.has(fileName)) {
+      throw new Error(`Missing Detail bucket: ${path.join(dir, fileName)}`);
+    }
+    const file = path.join(dir, fileName);
+    buckets.set(id, asRecord(JSON.parse(await readFile(file, 'utf8')), file));
+  }
+  for (const { slug, hasProfile } of targets.values()) {
+    const bucketId = detailBucketForSlug(slug);
+    const bucket = buckets.get(bucketId);
+    const inBucket = bucket !== undefined && slug in bucket;
+    if (hasProfile && inBucket) {
+      throw new Error(
+        `Profiled entity ${slug} should not appear in Detail bucket ${locale}/${bucketId}.json`,
+      );
+    }
+    if (!hasProfile && !inBucket) {
+      throw new Error(
+        `Missing non-Profile entity ${slug} in Detail bucket ${locale}/${bucketId}.json`,
+      );
+    }
+  }
 }
 
 export async function verifyBuiltProfiles(
@@ -417,5 +416,6 @@ export async function verifyBuiltProfiles(
           );
       }
     }
+    await verifyDetailBuckets(outputDir, locale, targets);
   }
 }

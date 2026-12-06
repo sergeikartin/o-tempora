@@ -37,80 +37,15 @@
       "slug": "johannes-vermeer",
       "reason": "После смерти Яна Вермеера городские власти Делфта поручили Левенгуку управлять имуществом семьи художника, которая не могла расплатиться с долгами.",
       "name": "Ян Вермеер",
-      "lane": "people",
-      "mark": {
-        "id": "43311",
-        "fameScore": 87.283715,
-        "row": 11,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1632,
-            "month": 10
-          },
-          "end": {
-            "year": 1675,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "peter-the-great",
       "reason": "Во время визита Петра I Левенгук подарил царю прибор для наблюдения за кровообращением у живого угря.",
       "name": "Пётр I",
-      "lane": "people",
-      "mark": {
-        "id": "44356",
-        "fameScore": 86.891101,
-        "row": 15,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1672,
-            "month": 6
-          },
-          "end": {
-            "year": 1725,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "42001",
-      "name": "Антони ван Левенгук",
-      "lifespan": {
-        "start": {
-          "year": 1632,
-          "month": 10
-        },
-        "end": {
-          "year": 1723,
-          "month": 8
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 82.464735,
-      "tagline": "нидерландский натуралист и конструктор микроскопов",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Portret%20van%20Antonie%20van%20Leeuwenhoek%2C%20RP-P-1903-A-23563.jpg",
-      "description": "Антони ван Ле́венгук — нидерландский натуралист, конструктор микроскопов, основоположник научной микроскопии, исследовавший с помощью своих микроскопов структуру различных форм живой материи.",
-      "slug": "antonie-van-leeuwenhoek",
-      "row": 37,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Portret%20van%20Antonie%20van%20Leeuwenhoek%2C%20RP-P-1903-A-23563.jpg"
 }

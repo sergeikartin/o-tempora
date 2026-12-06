@@ -43,168 +43,40 @@
       "slug": "the-portuguese-discovery-of-the-sea-route-to-india",
       "reason": "Da Gama’s fleet reached Calicut in 1498 by rounding southern Africa and crossing the Indian Ocean.",
       "name": "The Portuguese discovery of the sea route to India",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q951383",
-        "fameScore": 55,
-        "row": 9,
-        "category": "expedition",
-        "regionTags": [
-          "southern-asia",
-          "southern-europe"
-        ],
-        "at": {
-          "year": 1498
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "manuel-i-of-portugal",
       "reason": "Manuel I sent da Gama on the first India expedition and later made him Count of Vidigueira.",
       "name": "Manuel I of Portugal",
-      "lane": "people",
-      "mark": {
-        "id": "144835",
-        "fameScore": 77.704361,
-        "row": 78,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1469,
-            "month": 5
-          },
-          "end": {
-            "year": 1521,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "bartolomeu-dias",
       "reason": "Dias rounded the Cape of Good Hope in 1488, showing that ships could sail from the Atlantic into waters beyond Africa’s southern tip.",
       "name": "Bartolomeu Dias",
-      "lane": "people",
-      "mark": {
-        "id": "45592",
-        "fameScore": 84.658444,
-        "row": 16,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "southern-europe",
-          "southern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1450,
-            "month": 1
-          },
-          "end": {
-            "year": 1500,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "pedro-alvares-cabral",
       "reason": "Cabral commanded the expedition that followed da Gama’s first voyage and fought the ruler of Calicut before da Gama returned.",
       "name": "Pedro Álvares Cabral",
-      "lane": "people",
-      "mark": {
-        "id": "246843",
-        "fameScore": 80.001112,
-        "row": 65,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1467
-          },
-          "end": {
-            "year": 1520
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "portuguese-india-armadas",
       "reason": "The Portuguese made the route a regular passage for their India fleets, the first and fourth of which da Gama commanded.",
       "name": "Portuguese India Armadas",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q3286250",
-        "fameScore": 51,
-        "row": 10,
-        "category": "expedition",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "at": {
-          "year": 1498,
-          "month": 5
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "john-ii-of-portugal",
       "reason": "John II sent da Gama to seize French ships in 1492 in retaliation for attacks on Portuguese shipping.",
       "name": "John II of Portugal",
-      "lane": "people",
-      "mark": {
-        "id": "147145",
-        "fameScore": 75.955384,
-        "row": 73,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1455,
-            "month": 3
-          },
-          "end": {
-            "year": 1495,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "45080",
-      "name": "Vasco da Gama",
-      "lifespan": {
-        "start": {
-          "year": 1460
-        },
-        "end": {
-          "year": 1524,
-          "month": 12
-        }
-      },
-      "occupationDomain": "exploration",
-      "regionTags": [
-        "southern-europe",
-        "southern-asia"
-      ],
-      "fameScore": 91.063575,
-      "tagline": "Portuguese explorer (c. 1460s – 1524)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ignoto%20portoghese%2C%20ritratto%20di%20un%20cavaliere%20dell%27ordine%20di%20cristo%2C%201525-50%20ca.%2002.jpg",
-      "imageAttribution": "Sailko, via Wikimedia Commons",
-      "description": "Vasco da Gama was a Portuguese mariner, explorer and nobleman. His discovery of the first direct maritime route between Europe and India via the Cape of Good Hope and across the Indian Ocean from Malindi in Kenya to Kozhikode was to open up European exploration of, and commerce with, India, and is considered a landmark event and a turning point in world history.",
-      "slug": "vasco-da-gama",
-      "row": 8,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ignoto%20portoghese%2C%20ritratto%20di%20un%20cavaliere%20dell%27ordine%20di%20cristo%2C%201525-50%20ca.%2002.jpg",
+  "imageAttribution": "Sailko, via Wikimedia Commons"
 }

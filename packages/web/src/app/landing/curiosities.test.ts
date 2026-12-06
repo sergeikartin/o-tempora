@@ -1,31 +1,32 @@
 import {
   DETAIL_LEVEL_FAME_SCORE_FLOORS,
+  type MarkDataset,
   meetsFameScoreFloor,
-  type SearchIndex,
 } from '@o-tempora/shared-types';
 import { expect, test } from 'vitest';
 import { CURIOSITIES, type CuriosityMark } from './curiosities';
 
 interface DatasetEntry {
   slug: string;
+  fameScore: number;
   lifespan?: { start: Month; end?: Month };
   period?: { start: Month; end?: Month };
   at?: Month;
 }
 type Month = { year: number; month?: number };
 
-const modules = import.meta.glob<DatasetEntry[]>(
-  '../../../../shared-types/src/data/{people,conflicts,milestones}.detail?.json',
+const enModules = import.meta.glob<MarkDataset>(
+  '../../../../shared-types/src/data/marks.{core,extended}.json',
   { eager: true, import: 'default' },
 );
 const dataset = new Map<string, DatasetEntry>(
-  Object.values(modules)
-    .flat()
+  Object.values(enModules)
+    .flatMap((tier) => [...tier.people, ...tier.conflicts, ...tier.milestones])
     .map((entry) => [entry.slug, entry]),
 );
 
-const searchIndexes = import.meta.glob<SearchIndex>(
-  '../../../../shared-types/src/data/search-index*.json',
+const markModules = import.meta.glob<MarkDataset>(
+  '../../../../shared-types/src/data/marks.*.json',
   { import: 'default' },
 );
 
@@ -95,18 +96,29 @@ test('each lead is one of its curiosity’s marks', () => {
   }
 });
 
-test.each(['search-index.json', 'search-index.ru.json'])(
-  'each lead is eligible at Deep Cut and listed in %s',
-  async (indexFile) => {
-    const load =
-      searchIndexes[`../../../../shared-types/src/data/${indexFile}`];
-    if (!load) throw new Error(`Missing ${indexFile}`);
-    const index = await load();
+test.each(['', '.ru'] as const)(
+  'each lead is eligible at Deep Cut and listed in marks%s datasets',
+  async (suffix) => {
+    const loadCore =
+      markModules[`../../../../shared-types/src/data/marks.core${suffix}.json`];
+    const loadExtended =
+      markModules[
+        `../../../../shared-types/src/data/marks.extended${suffix}.json`
+      ];
+    if (!loadCore || !loadExtended) {
+      throw new Error(`Missing marks${suffix} datasets`);
+    }
+    const [core, extended] = await Promise.all([loadCore(), loadExtended()]);
+    const combined = {
+      people: [...core.people, ...extended.people],
+      conflicts: [...core.conflicts, ...extended.conflicts],
+      milestones: [...core.milestones, ...extended.milestones],
+    };
     const lanes = ['people', 'conflicts', 'milestones'] as const;
     for (const { lead } of CURIOSITIES) {
       expect(
         lanes.some((lane) =>
-          index[lane].some(
+          combined[lane].some(
             (entry) =>
               entry.slug === lead &&
               meetsFameScoreFloor(

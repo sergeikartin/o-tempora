@@ -37,101 +37,22 @@
       "slug": "trojan-war",
       "reason": "Когда «Илиада» заканчивается, легендарная осада Трои ещё продолжается, а «Одиссея» рассказывает об одном из греков, который после падения города пытается вернуться домой.",
       "name": "Троянская война",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q42937",
-        "fameScore": 82,
-        "row": 2,
-        "category": "military-operation",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": -1257
-          },
-          "end": {
-            "year": -1179
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "virgil",
       "reason": "В «Энеиде» Вергилий опирался на обе поэмы Гомера, отправив уцелевшего троянца Энея за море, а затем на войну в Италии.",
       "name": "Вергилий",
-      "lane": "people",
-      "mark": {
-        "id": "32359",
-        "fameScore": 88.04934,
-        "row": 5,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -69,
-            "month": 10
-          },
-          "end": {
-            "year": -18,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "james-joyce",
       "reason": "В романе «Улисс» Джеймс Джойс переосмыслил эпизоды «Одиссеи», перенеся их в Дублин и уместив в один день.",
       "name": "Джеймс Джойс",
-      "lane": "people",
-      "mark": {
-        "id": "15600",
-        "fameScore": 89.382366,
-        "row": 31,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "northern-europe",
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1882,
-            "month": 2
-          },
-          "end": {
-            "year": 1941,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "13633",
-      "name": "Гомер",
-      "lifespan": {
-        "start": {
-          "year": -799
-        },
-        "end": {
-          "year": -749
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 95.41286,
-      "tagline": "древнегреческий поэт-сказитель",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Homer",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Homer%20bust%2C%20Farnese%20collection%20%28Naples%29.jpg",
-      "imageAttribution": "NikonZ7II, via Wikimedia Commons",
-      "description": "Гоме́р — легендарный древнегреческий поэт-сказитель, создатель эпических поэм «Илиада» и «Одиссея». Жизнь датируется VIII—VII вв. до н. э., однако историчность всё же не бесспорна.Предположительно, был аэдом.",
-      "slug": "homer",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Homer",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Homer%20bust%2C%20Farnese%20collection%20%28Naples%29.jpg",
+  "imageAttribution": "NikonZ7II, via Wikimedia Commons"
 }

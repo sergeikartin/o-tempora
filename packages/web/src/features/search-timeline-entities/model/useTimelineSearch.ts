@@ -13,14 +13,14 @@ import {
   visiblePeople,
 } from '../../../shared/lib/entity';
 import type {
+  MarkDataset,
   OccupationDomain,
   Region,
-  SearchIndex,
 } from '../../../shared/types';
 
 const MAX_RESULTS = 8;
 const DEEPEST_LEVEL = DETAIL_LEVELS[3];
-const EMPTY_INDEX: SearchIndex = { people: [], conflicts: [], milestones: [] };
+const EMPTY_INDEX: MarkDataset = { people: [], conflicts: [], milestones: [] };
 
 export interface SearchResult {
   id: string;
@@ -34,14 +34,20 @@ export interface SearchResult {
 
 interface UseTimelineSearchArgs {
   query: string;
-  index: SearchIndex | null;
+  index: MarkDataset | null;
   selectedDomains: OccupationDomain[];
   selectedRegions: Region[];
   selectedConflictsMilestonesValues: ConflictsMilestonesFilterValue[];
 }
 
 function matchLane(
-  entries: SearchIndex['conflicts'],
+  entries: readonly {
+    id: string;
+    slug: string;
+    name: string;
+    tagline: string;
+    fameScore: number;
+  }[],
   query: string,
   entityType: EntityType,
   lane: FameScoreLane,

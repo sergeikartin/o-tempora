@@ -43,165 +43,39 @@
       "slug": "first-arrival-of-christopher-columbus-to-america",
       "reason": "Высадка на Гуанахани в 1492 году положила начало постоянным контактам между Европой и обеими Америками.",
       "name": "открытие Америки",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q221474",
-        "fameScore": 74,
-        "row": 1,
-        "category": "expedition",
-        "regionTags": [],
-        "at": {
-          "year": 1492,
-          "month": 10
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "isabella-i-of-castile",
       "reason": "Изабелла Кастильская поддержала первое плавание и пообещала Колумбу долю в торговых доходах, которые принесёт экспедиция.",
       "name": "Изабелла I",
-      "lane": "people",
-      "mark": {
-        "id": "23909513",
-        "fameScore": 83.018683,
-        "row": 33,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1451,
-            "month": 4
-          },
-          "end": {
-            "year": 1504,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ferdinand-ii-of-aragon",
       "reason": "По соглашению в Санта-Фе Фердинанд Арагонский вместе с Изабеллой обещал Колумбу должности адмирала и губернатора.",
       "name": "Фердинанд II",
-      "lane": "people",
-      "mark": {
-        "id": "18836110",
-        "fameScore": 80.975851,
-        "row": 57,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1452,
-            "month": 3
-          },
-          "end": {
-            "year": 1516,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "treaty-of-tordesillas",
       "reason": "После первого плавания Колумба договор 1494 года установил границу между землями, на которые претендовали Испания и Португалия.",
       "name": "Тордесильясский договор",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q180897",
-        "fameScore": 74,
-        "row": 2,
-        "category": "law-jurisprudence",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "at": {
-          "year": 1494,
-          "month": 6
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "john-ii-of-portugal",
       "reason": "Жуан II отклонил предложение Колумба, а позднее утверждал, что его плавание нарушило действующий договор между Португалией и Испанией.",
       "name": "Жуан II",
-      "lane": "people",
-      "mark": {
-        "id": "147145",
-        "fameScore": 75.955384,
-        "row": 73,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1455,
-            "month": 3
-          },
-          "end": {
-            "year": 1495,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "marco-polo",
       "reason": "Рассказ Марко Поло о Японии помог Колумбу представить, что он может найти, если поплывёт на запад.",
       "name": "Марко Поло",
-      "lane": "people",
-      "mark": {
-        "id": "19334",
-        "fameScore": 96.207777,
-        "row": 0,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1254,
-            "month": 9
-          },
-          "end": {
-            "year": 1324,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "5635",
-      "name": "Христофор Колумб",
-      "lifespan": {
-        "start": {
-          "year": 1451
-        },
-        "end": {
-          "year": 1506,
-          "month": 5
-        }
-      },
-      "occupationDomain": "exploration",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 94.907907,
-      "tagline": "испанский мореплаватель, первооткрыватель Америки",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christopher_Columbus",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ridolfo%20del%20Ghirlandaio%20-%20Ritratto%20di%20Cristoforo%20Colombo%20%281520%29.jpg",
-      "description": "Христофо́р Колу́мб — испанский мореплаватель генуэзского происхождения, в 1492 году открывший для европейцев Новый Свет (Америку).",
-      "slug": "christopher-columbus",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ridolfo%20del%20Ghirlandaio%20-%20Ritratto%20di%20Cristoforo%20Colombo%20%281520%29.jpg"
 }

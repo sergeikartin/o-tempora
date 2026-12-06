@@ -43,104 +43,21 @@
       "slug": "kublai-khan",
       "reason": "Хубилай принял семью Поло при своём летнем дворе и, по словам Марко, поручал ему поездки в качестве посланника.",
       "name": "Хубилай",
-      "lane": "people",
-      "mark": {
-        "id": "20754760",
-        "fameScore": 91.150456,
-        "row": 2,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1215,
-            "month": 9
-          },
-          "end": {
-            "year": 1294,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "gregory-x",
       "reason": "Григорий X передал семье Поло письма, которые она должна была доставить Хубилаю во время путешествия на восток.",
       "name": "Григорий X",
-      "lane": "people",
-      "mark": {
-        "id": "24199",
-        "fameScore": 80.540561,
-        "row": 20,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1210,
-            "month": 1
-          },
-          "end": {
-            "year": 1276,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "christopher-columbus",
       "reason": "У Христофора Колумба было латинское издание рассказа Поло об Азии, в котором он делал пометки.",
       "name": "Христофор Колумб",
-      "lane": "people",
-      "mark": {
-        "id": "5635",
-        "fameScore": 94.907907,
-        "row": 1,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1451
-          },
-          "end": {
-            "year": 1506,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "19334",
-      "name": "Марко Поло",
-      "lifespan": {
-        "start": {
-          "year": 1254,
-          "month": 9
-        },
-        "end": {
-          "year": 1324,
-          "month": 1
-        }
-      },
-      "occupationDomain": "exploration",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 96.207777,
-      "tagline": "венецианский путешественник",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marco_Polo",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Marco%20Polo%20Mosaic%20from%20Palazzo%20Tursi.jpg",
-      "description": "Ма́рко По́ло — венецианский купец и путешественник, представивший историю своего путешествия по Азии в «Книге о разнообразии мира». Несмотря на сомнения в достоверности фактов, изложенных в книге, она служит ценным источником знаний по географии, этнографии, истории Армении, Ирана, Китая, Казахстана, Монголии, Индии, Индонезии и других стран в Средние века. Книга оказала значительное влияние на мореплавателей, картографов, писателей XIV—XVI веков. В частности, она была на корабле Христофора Колумба во время его поиска маршрута в Индию; по подсчётам исследователей, Колумб сделал на ней 70 пометок.",
-      "slug": "marco-polo",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Marco_Polo",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Marco%20Polo%20Mosaic%20from%20Palazzo%20Tursi.jpg"
 }

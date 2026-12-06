@@ -43,186 +43,45 @@
       "slug": "mongke-khan",
       "reason": "Kublai served his elder brother Möngke in China before Möngke's death left the title of Great Khan contested.",
       "name": "Möngke Khan",
-      "lane": "people",
-      "mark": {
-        "id": "742605",
-        "fameScore": 82.420956,
-        "row": 11,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia",
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1209,
-            "month": 1
-          },
-          "end": {
-            "year": 1259,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "battle-of-yamen",
       "reason": "Kublai's forces ended Southern Song resistance at Yamen and completed the Yuan conquest of China.",
       "name": "Battle of Yamen",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q1078359",
-        "fameScore": 63,
-        "row": 4,
-        "category": "military-operation",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "at": {
-          "year": 1279,
-          "month": 3
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "genghis-khan",
       "reason": "Kublai's grandfather founded the Mongol Empire and established the ruling line from which Kublai claimed the title of Great Khan.",
       "name": "Genghis Khan",
-      "lane": "people",
-      "mark": {
-        "id": "17414699",
-        "fameScore": 98.434181,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1162,
-            "month": 5
-          },
-          "end": {
-            "year": 1227,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mongol-invasions-of-japan",
       "reason": "Kublai sent fleets against Japan in 1274 and 1281, but both invasions failed.",
       "name": "Mongol invasions of Japan",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q208156",
-        "fameScore": 71,
-        "row": 1,
-        "category": "military-operation",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "at": {
-          "year": 1274
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "marco-polo",
       "reason": "Marco Polo's travel account described Kublai's court and its customs to European readers.",
       "name": "Marco Polo",
-      "lane": "people",
-      "mark": {
-        "id": "19334",
-        "fameScore": 96.207777,
-        "row": 0,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1254,
-            "month": 9
-          },
-          "end": {
-            "year": 1324,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "grand-canal",
       "reason": "Under Kublai, work on the Grand Canal improved the route for moving grain toward his northern capital.",
       "name": "Grand Canal",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q31347",
-        "fameScore": 73,
-        "row": 0,
-        "category": "infrastructure",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "at": {
-          "year": 605
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "temur-khan",
       "reason": "Kublai's grandson Temür inherited the Yuan throne after his grandfather's death in 1294.",
       "name": "Temür Khan",
-      "lane": "people",
-      "mark": {
-        "id": "1088738",
-        "fameScore": 79.819809,
-        "row": 14,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1265,
-            "month": 10
-          },
-          "end": {
-            "year": 1307,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "20754760",
-      "name": "Kublai Khan",
-      "lifespan": {
-        "start": {
-          "year": 1215,
-          "month": 9
-        },
-        "end": {
-          "year": 1294,
-          "month": 2
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "eastern-asia"
-      ],
-      "fameScore": 91.150456,
-      "tagline": "founding emperor of the Yuan dynasty, grandson of Genghis Khan (1215–1294)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kublai_Khan",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/YuanEmperorAlbumKhubilaiPortrait.jpg",
-      "description": "Kublai Khan, also known by his temple name as the Emperor Shizu of Yuan and his regnal name Setsen Khan, was the founder and first emperor of the Mongol-led Yuan dynasty of China. He proclaimed the dynastic name \"Great Yuan\" in 1271, and ruled Yuan China until his death in 1294.",
-      "slug": "kublai-khan",
-      "row": 2,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Kublai_Khan",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/YuanEmperorAlbumKhubilaiPortrait.jpg"
 }

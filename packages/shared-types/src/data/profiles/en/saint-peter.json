@@ -43,125 +43,27 @@
       "slug": "jesus-christ",
       "reason": "The Gospels count Peter among the twelve apostles Jesus chose and often show him speaking for the group.",
       "name": "Jesus Christ",
-      "lane": "people",
-      "mark": {
-        "id": "1095706",
-        "fameScore": 94.236051,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -3
-          },
-          "end": {
-            "year": 33
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "paul-the-apostle",
       "reason": "Paul visited Peter in Jerusalem and later challenged him in Antioch over eating with non-Jewish believers.",
       "name": "Paul the Apostle",
-      "lane": "people",
-      "mark": {
-        "id": "24140",
-        "fameScore": 91.310156,
-        "row": 3,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 5
-          },
-          "end": {
-            "year": 66
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "andrew-the-apostle",
       "reason": "In the Gospel of John, Andrew brings his brother Simon Peter to meet Jesus.",
       "name": "Andrew the Apostle",
-      "lane": "people",
-      "mark": {
-        "id": "31663669",
-        "fameScore": 89.095843,
-        "row": 5,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -5
-          },
-          "end": {
-            "year": 70
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "constantine-the-great",
       "reason": "Constantine built the original St. Peter’s Basilica over the site Christians in Rome venerated as Peter’s grave.",
       "name": "Constantine the Great",
-      "lane": "people",
-      "mark": {
-        "id": "7236",
-        "fameScore": 89.004717,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 272,
-            "month": 2
-          },
-          "end": {
-            "year": 337,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "31665644",
-      "name": "Saint Peter",
-      "lifespan": {
-        "start": {
-          "year": 0,
-          "month": 1
-        },
-        "end": {
-          "year": 67
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 95.455494,
-      "tagline": "apostle of Jesus Christ",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Peter",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pope-peter%20pprubens.jpg",
-      "description": "Saint Peter, also known as Peter the Apostle and Simon Peter, or Cephas was one of the Twelve Apostles of Jesus and one of the first leaders of the early Christian Church. He appears repeatedly and prominently in all four New Testament gospels, as well as the Acts of the Apostles. Catholic and Orthodox tradition treats Peter as the first bishop of Rome – or pope – and also as the first bishop of Antioch. According to Christian tradition, Peter was crucified in Rome under Emperor Nero.",
-      "slug": "saint-peter",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Peter",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pope-peter%20pprubens.jpg"
 }

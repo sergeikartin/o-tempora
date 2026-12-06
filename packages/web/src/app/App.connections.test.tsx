@@ -17,7 +17,6 @@ function person(
     regionTags: [],
     fameScore,
     tagline: `tagline of ${id}`,
-    wikipediaUrl: `https://en.wikipedia.org/wiki/${id}`,
     hasProfile: true,
   };
 }
@@ -32,8 +31,7 @@ const base: LocaleDatasets = {
   ],
   ...empty,
 };
-const level3: LocaleDatasets = { people: [person('deeper', 86)], ...empty };
-const level4: LocaleDatasets = { people: [], ...empty };
+const extended: LocaleDatasets = { people: [person('deeper', 86)], ...empty };
 
 const connection = (id: string) => ({
   slug: `slug-of-${id}`,
@@ -67,7 +65,7 @@ const profiles: Record<string, unknown> = {
   },
 };
 
-async function renderApp({ delayLevel3 = false } = {}) {
+async function renderApp({ delayExtended = false } = {}) {
   vi.resetModules();
   vi.stubGlobal(
     'fetch',
@@ -79,19 +77,17 @@ async function renderApp({ delayLevel3 = false } = {}) {
       });
     }),
   );
-  let resolveLevel3 = () => {};
-  const level3DatasetPromise = delayLevel3
+  let resolveExtended = () => {};
+  const extendedDatasetPromise = delayExtended
     ? new Promise<LocaleDatasets>((resolve) => {
-        resolveLevel3 = () => resolve(level3);
+        resolveExtended = () => resolve(extended);
       })
-    : Promise.resolve(level3);
-  const requestLevel3Load = vi.fn();
+    : Promise.resolve(extended);
+  const requestExtendedLoad = vi.fn();
   vi.doMock('./locale-datasets', () => ({
     localeDatasetsPromise: Promise.resolve(base),
-    level3DatasetPromise,
-    level4DatasetPromise: Promise.resolve(level4),
-    requestLevel3Load,
-    requestLevel4Load: () => {},
+    extendedDatasetPromise,
+    requestExtendedLoad,
   }));
   const rtl = await import('@testing-library/react');
   const { App } = await import('./App');
@@ -99,7 +95,7 @@ async function renderApp({ delayLevel3 = false } = {}) {
   await act(async () => {
     view = rtl.render(<App />);
   });
-  return { ...view, rtl, requestLevel3Load, resolveLevel3 };
+  return { ...view, rtl, requestExtendedLoad, resolveExtended };
 }
 
 function panelText(container: HTMLElement) {
@@ -160,23 +156,24 @@ test('opening a Connection pushes a history entry and Back returns to the previo
 });
 
 test('a Connection clicked before its dataset arrives opens when the target loads', async () => {
-  const { container, rtl, requestLevel3Load, resolveLevel3 } = await renderApp({
-    delayLevel3: true,
-  });
+  const { container, rtl, requestExtendedLoad, resolveExtended } =
+    await renderApp({
+      delayExtended: true,
+    });
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of origin'),
   );
   const lengthBefore = window.history.length;
-  requestLevel3Load.mockClear();
+  requestExtendedLoad.mockClear();
 
   await act(async () => {
     rtl.fireEvent.click(connectionButton(container, 'deeper'));
   });
-  expect(requestLevel3Load).toHaveBeenCalled();
+  expect(requestExtendedLoad).toHaveBeenCalled();
   expect(window.location.search).toBe('?e=slug-of-origin');
   expect(window.history.length).toBe(lengthBefore);
 
-  await act(async () => resolveLevel3());
+  await act(async () => resolveExtended());
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of deeper'),
   );
@@ -191,8 +188,8 @@ test('a Connection clicked before its dataset arrives opens when the target load
 });
 
 test('a newer Connection supersedes one waiting on its dataset', async () => {
-  const { container, rtl, resolveLevel3 } = await renderApp({
-    delayLevel3: true,
+  const { container, rtl, resolveExtended } = await renderApp({
+    delayExtended: true,
   });
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of origin'),
@@ -208,7 +205,7 @@ test('a newer Connection supersedes one waiting on its dataset', async () => {
     expect(panelText(container)).toContain('overview of shown'),
   );
 
-  await act(async () => resolveLevel3());
+  await act(async () => resolveExtended());
   expect(panelText(container)).toContain('overview of shown');
   expect(window.location.search).toBe('?e=slug-of-shown');
 });

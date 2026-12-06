@@ -37,139 +37,32 @@
       "slug": "al-ma-mun",
       "reason": "Many Greek works were translated into Arabic under al-Ma’mun and his successors, helping make Abbasid Baghdad a center of scholarship.",
       "name": "al-Maʾmun",
-      "lane": "people",
-      "mark": {
-        "id": "341374",
-        "fameScore": 77.317069,
-        "row": 22,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 786,
-            "month": 9
-          },
-          "end": {
-            "year": 833,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "house-of-wisdom",
       "reason": "The House of Wisdom was a court library in Baghdad during the Abbasid era.",
       "name": "House of Wisdom",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q33018",
-        "fameScore": 71,
-        "row": 2,
-        "category": "philosophy-education",
-        "regionTags": [
-          "western-asia"
-        ],
-        "at": {
-          "year": 800
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "al-kindi",
       "reason": "Al-Kindi worked with translators who brought Greek philosophy into Arabic in ninth-century Baghdad.",
       "name": "Al-Kindi",
-      "lane": "people",
-      "mark": {
-        "id": "272065",
-        "fameScore": 80.390096,
-        "row": 9,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 801,
-            "month": 1
-          },
-          "end": {
-            "year": 866,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "muhammad-ibn-musa-al-khwarizmi",
       "reason": "Al-Khwarizmi worked in Abbasid Baghdad and wrote a treatise that gave algebra its name.",
       "name": "Muḥammad ibn Musa al-Khwarizmi",
-      "lane": "people",
-      "mark": {
-        "id": "649861",
-        "fameScore": 90.618711,
-        "row": 0,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "central-asia",
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 780
-          },
-          "end": {
-            "year": 850
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "siege-of-baghdad",
       "reason": "The Mongol capture of Baghdad in 1258 ended Abbasid rule in the city.",
       "name": "Siege of Baghdad",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q369560",
-        "fameScore": 71,
-        "row": 2,
-        "category": "military-operation",
-        "regionTags": [
-          "western-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1258,
-            "month": 2
-          },
-          "end": {
-            "year": 1258,
-            "month": 2
-          }
-        }
-      }
+      "lane": "conflicts"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q1530",
-      "name": "Baghdad",
-      "category": "society-administration",
-      "regionTags": [
-        "western-asia"
-      ],
-      "fameScore": 90,
-      "tagline": "capital city of Iraq",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baghdad",
-      "description": "Baghdad is the capital and largest city in Iraq. It is located on the banks of the Tigris in central Iraq. With an estimated population of 8 million, it ranks among the most populous and largest cities in the Middle East and the Arab world and constitutes 22% of Iraq's population. Baghdad is a primary financial and commercial center in the region.",
-      "at": {
-        "year": 762
-      },
-      "slug": "baghdad",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Baghdad"
 }

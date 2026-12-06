@@ -48,197 +48,45 @@
       "slug": "rosa-parks",
       "reason": "Parks’s arrest for refusing to give up her bus seat triggered the Montgomery boycott, which brought King to national attention.",
       "name": "Rosa Parks",
-      "lane": "people",
-      "mark": {
-        "id": "26458",
-        "fameScore": 79.143311,
-        "row": 445,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1913,
-            "month": 2
-          },
-          "end": {
-            "year": 2005,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mahatma-gandhi",
       "reason": "Gandhi’s use of nonviolent resistance in India helped shape King’s approach to fighting segregation in the United States.",
       "name": "Mahatma Gandhi",
-      "lane": "people",
-      "mark": {
-        "id": "19379",
-        "fameScore": 97.707933,
-        "row": 1,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1869,
-            "month": 10
-          },
-          "end": {
-            "year": 1948,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "i-have-a-dream",
       "reason": "King delivered this speech from the steps of the Lincoln Memorial during the 1963 March on Washington for Jobs and Freedom.",
       "name": "I Have a Dream",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q192341",
-        "fameScore": 76,
-        "row": 20,
-        "category": "social-movements",
-        "regionTags": [],
-        "at": {
-          "year": 1963,
-          "month": 8
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "lyndon-b-johnson",
       "reason": "Johnson signed the Voting Rights Act of 1965 with King and other civil rights leaders present after the campaign in Selma.",
       "name": "Lyndon B. Johnson",
-      "lane": "people",
-      "mark": {
-        "id": "54533",
-        "fameScore": 79.757304,
-        "row": 363,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1908,
-            "month": 8
-          },
-          "end": {
-            "year": 1973,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "vietnam-war",
       "reason": "In his 1967 “Beyond Vietnam” speech, King argued that the war drained resources from efforts to fight poverty at home.",
       "name": "Vietnam War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q8740",
-        "fameScore": 89,
-        "row": 4,
-        "category": "war",
-        "regionTags": [
-          "south-eastern-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1955,
-            "month": 11
-          },
-          "end": {
-            "year": 1975,
-            "month": 4
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "thich-nhat-hanh",
       "reason": "King nominated the Vietnamese Buddhist monk for the 1967 Nobel Peace Prize after meeting him through their opposition to the war.",
       "name": "Thích Nhất Hạnh",
-      "lane": "people",
-      "mark": {
-        "id": "30769",
-        "fameScore": 77.074199,
-        "row": 717,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "south-eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1926,
-            "month": 10
-          },
-          "end": {
-            "year": 2022,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "martin-luther",
       "reason": "The German Protestant reformer may have inspired King’s father to adopt the name Martin Luther, which he passed on to his son.",
       "name": "Martin Luther",
-      "lane": "people",
-      "mark": {
-        "id": "7567080",
-        "fameScore": 92.768507,
-        "row": 6,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1483,
-            "month": 11
-          },
-          "end": {
-            "year": 1546,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "20076",
-      "name": "Martin Luther King Jr.",
-      "lifespan": {
-        "start": {
-          "year": 1929,
-          "month": 1
-        },
-        "end": {
-          "year": 1968,
-          "month": 4
-        }
-      },
-      "occupationDomain": "public-figure",
-      "regionTags": [
-        "northern-america"
-      ],
-      "fameScore": 92.494023,
-      "tagline": "American Baptist minister and civil rights leader (1929–1968)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Martin%20Luther%20King%2C%20Jr.%20and%20Lyndon%20Johnson%20%28cropped%29.jpg",
-      "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968. He advanced civil rights for people of color in the United States through the use of nonviolent resistance and civil disobedience against Jim Crow laws and other forms of legalized discrimination, which most commonly affected African Americans.",
-      "slug": "martin-luther-king-jr",
-      "row": 13,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Martin%20Luther%20King%2C%20Jr.%20and%20Lyndon%20Johnson%20%28cropped%29.jpg"
 }

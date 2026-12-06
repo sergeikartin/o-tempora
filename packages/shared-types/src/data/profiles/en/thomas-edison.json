@@ -43,129 +43,33 @@
       "slug": "phonograph",
       "reason": "Edison's tinfoil recorder and player made it possible to hear recorded speech again and brought him international fame.",
       "name": "phonograph",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q116434",
-        "fameScore": 76,
-        "row": 16,
-        "category": "communication",
-        "regionTags": [],
-        "at": {
-          "year": 1877
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "incandescent-light-bulb",
       "reason": "Edison's team tested carbon filaments and developed a lamp that could work in a commercial lighting system.",
       "name": "incandescent light bulb",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q47616",
-        "fameScore": 80,
-        "row": 9,
-        "category": "energy-industry",
-        "regionTags": [],
-        "at": {
-          "year": 1879
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "nikola-tesla",
       "reason": "Tesla briefly worked for Edison’s Machine Works before developing alternating-current technology that competed with Edison's direct-current system.",
       "name": "Nikola Tesla",
-      "lane": "people",
-      "mark": {
-        "id": "21473",
-        "fameScore": 91.899779,
-        "row": 10,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "southern-europe",
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1856,
-            "month": 7
-          },
-          "end": {
-            "year": 1943,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "henry-ford",
       "reason": "Ford was Edison's friend and helped finance his search for a plant that could supply American tire makers with rubber.",
       "name": "Henry Ford",
-      "lane": "people",
-      "mark": {
-        "id": "13371",
-        "fameScore": 82.333289,
-        "row": 187,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1863,
-            "month": 7
-          },
-          "end": {
-            "year": 1947,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "invention-of-telephone",
       "reason": "Edison improved early telephones with a carbon transmitter that made speech easier to hear.",
       "name": "invention of telephone",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q13443401",
-        "fameScore": 53,
-        "row": 33,
-        "category": "communication",
-        "regionTags": [],
-        "at": {
-          "year": 1876
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "29778",
-      "name": "Thomas Edison",
-      "lifespan": {
-        "start": {
-          "year": 1847,
-          "month": 2
-        },
-        "end": {
-          "year": 1931,
-          "month": 10
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "northern-america"
-      ],
-      "fameScore": 91.648295,
-      "tagline": "American inventor and businessman (1847–1931)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thomas_Edison",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Thomas%20Edison2.jpg",
-      "description": "Thomas Alva Edison was an American inventor and businessman known for his work on the incandescent light bulb, the phonograph, electric power distribution and early motion pictures. The merger of the Edison General Electric Company and the competitor Thomson-Houston Electric Company resulted in the formation of General Electric. Edison registered 1,093 patents in the United States.",
-      "slug": "thomas-edison",
-      "row": 9,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Thomas_Edison",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Thomas%20Edison2.jpg"
 }

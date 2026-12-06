@@ -48,220 +48,51 @@
       "slug": "julius-caesar",
       "reason": "Supported Cleopatra against Ptolemy XIII and helped restore her rule in Egypt.",
       "name": "Julius Caesar",
-      "lane": "people",
-      "mark": {
-        "id": "15924",
-        "fameScore": 93.777536,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -99,
-            "month": 7
-          },
-          "end": {
-            "year": -43,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mark-antony",
       "reason": "Became Cleopatra’s political ally and partner, sharing defeat at Actium in 31 BC.",
       "name": "Mark Antony",
-      "lane": "people",
-      "mark": {
-        "id": "19960",
-        "fameScore": 83.97165,
-        "row": 9,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -82
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "augustus",
       "reason": "As Octavian, defeated Cleopatra and Antony and annexed Egypt in 30 BC.",
       "name": "Augustus",
-      "lane": "people",
-      "mark": {
-        "id": "1273",
-        "fameScore": 92.030619,
-        "row": 2,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -62
-          },
-          "end": {
-            "year": 14,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "caesarion",
       "reason": "Cleopatra’s son became her co-ruler as Ptolemy XV and was killed after Octavian conquered Egypt.",
       "name": "Caesarion",
-      "lane": "people",
-      "mark": {
-        "id": "75097",
-        "fameScore": 79.176918,
-        "row": 13,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -46,
-            "month": 6
-          },
-          "end": {
-            "year": -29
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ptolemy-xiii-theos-philopator",
       "reason": "Cleopatra’s brother and co-ruler fought her for control of Egypt before his defeat in 47 BC.",
       "name": "Ptolemy XIII Theos Philopator",
-      "lane": "people",
-      "mark": {
-        "id": "83949",
-        "fameScore": 77.298762,
-        "row": 24,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -61,
-            "month": 1
-          },
-          "end": {
-            "year": -46,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "battle-of-actium",
       "reason": "The naval defeat of Cleopatra and Antony in 31 BC opened the way to Octavian’s conquest of Egypt.",
       "name": "Battle of Actium",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q160387",
-        "fameScore": 73,
-        "row": 1,
-        "category": "military-operation",
-        "regionTags": [],
-        "at": {
-          "year": -30,
-          "month": 8
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "ptolemy-xii-auletes",
       "reason": "Cleopatra’s father left the throne to Cleopatra and Ptolemy XIII in 51 BC.",
       "name": "Ptolemy XII Auletes",
-      "lane": "people",
-      "mark": {
-        "id": "206001",
-        "fameScore": 76.019368,
-        "row": 26,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -116,
-            "month": 1
-          },
-          "end": {
-            "year": -50,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "cleopatra-selene-ii",
       "reason": "Cleopatra’s daughter with Antony survived Egypt’s conquest and later ruled Mauretania with Juba II.",
       "name": "Cleopatra Selene II",
-      "lane": "people",
-      "mark": {
-        "id": "2015577",
-        "fameScore": 75.734278,
-        "row": 6,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -39,
-            "month": 12
-          },
-          "end": {
-            "year": 5
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "60827",
-      "name": "Cleopatra",
-      "lifespan": {
-        "start": {
-          "year": -68,
-          "month": 1
-        },
-        "end": {
-          "year": -29,
-          "month": 8
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "northern-africa"
-      ],
-      "fameScore": 98.337383,
-      "tagline": "queen of the Ptolemaic Kingdom of Egypt from 51 to 30 BCE",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cleopatra",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
-      "description": "Cleopatra VII Thea Philopator was Queen of the Ptolemaic Kingdom of Egypt from 51 to 30 BC, and the last active Hellenistic pharaoh. A member of the Ptolemaic dynasty, she was a descendant of its founder Ptolemy I Soter, a Macedonian Greek general and companion of Alexander the Great. Her first language was Koine Greek, and she is the only Ptolemaic ruler known to have learned the Egyptian language, among several others. After her death, Egypt became a province of the Roman Empire, marking the end of the Hellenistic period in the Mediterranean, which had begun during the reign of Alexander.",
-      "slug": "cleopatra",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Cleopatra",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
 }

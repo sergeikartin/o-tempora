@@ -13,7 +13,6 @@ function person(id: string, fameScore: number): Person {
     regionTags: [],
     fameScore,
     tagline: `tagline of ${id}`,
-    wikipediaUrl: `https://en.wikipedia.org/wiki/${id}`,
     hasProfile: true,
   };
 }
@@ -69,10 +68,8 @@ async function renderApp() {
   );
   vi.doMock('./locale-datasets', () => ({
     localeDatasetsPromise: Promise.resolve(base),
-    level3DatasetPromise: Promise.resolve({ ...base, people: [] }),
-    level4DatasetPromise: Promise.resolve({ ...base, people: [] }),
-    requestLevel3Load: () => {},
-    requestLevel4Load: () => {},
+    extendedDatasetPromise: Promise.resolve({ ...base, people: [] }),
+    requestExtendedLoad: () => {},
   }));
   const rtl = await import('@testing-library/react');
   const { App } = await import('./App');

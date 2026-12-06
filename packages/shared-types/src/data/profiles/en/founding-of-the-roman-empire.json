@@ -48,223 +48,58 @@
       "slug": "augustus",
       "reason": "Founded the regime himself, receiving the name Augustus from the Senate in January 27 BC.",
       "name": "Augustus",
-      "lane": "people",
-      "mark": {
-        "id": "1273",
-        "fameScore": 92.030619,
-        "row": 2,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -62
-          },
-          "end": {
-            "year": 14,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "battle-of-actium",
       "reason": "The decisive naval victory over Antony and Cleopatra in 31 BC. Their final defeat in Egypt followed in 30 BC.",
       "name": "Battle of Actium",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q160387",
-        "fameScore": 73,
-        "row": 1,
-        "category": "military-operation",
-        "regionTags": [],
-        "at": {
-          "year": -30,
-          "month": 8
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "mark-antony",
       "reason": "Octavian’s principal rival in the civil war that ended with the conquest of Egypt. He was defeated at Actium and died by suicide in 30 BC.",
       "name": "Mark Antony",
-      "lane": "people",
-      "mark": {
-        "id": "19960",
-        "fameScore": 83.97165,
-        "row": 9,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -82
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "marcus-vipsanius-agrippa",
       "reason": "Commanded the fleet at Actium and shared the consulship and census with Octavian in 28 BC.",
       "name": "Marcus Vipsanius Agrippa",
-      "lane": "people",
-      "mark": {
-        "id": "19747",
-        "fameScore": 79.189552,
-        "row": 20,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -62,
-            "month": 1
-          },
-          "end": {
-            "year": -11,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "cleopatra",
       "reason": "Antony's ally and a Ptolemaic ruler of Egypt. After defeating them both in 30 BC, Octavian annexed Egypt.",
       "name": "Cleopatra",
-      "lane": "people",
-      "mark": {
-        "id": "60827",
-        "fameScore": 98.337383,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -68,
-            "month": 1
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "julius-caesar",
       "reason": "Octavian's adoptive father, whose assassination in 44 BC preceded Octavian's rise to power.",
       "name": "Julius Caesar",
-      "lane": "people",
-      "mark": {
-        "id": "15924",
-        "fameScore": 93.777536,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -99,
-            "month": 7
-          },
-          "end": {
-            "year": -43,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "roman-republic",
       "reason": "The Principate retained republican offices and the Senate under the authority of Augustus.",
       "name": "Roman Republic",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q17167",
-        "fameScore": 83,
-        "row": 1,
-        "category": "society-administration",
-        "regionTags": [],
-        "at": {
-          "year": -509
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "assassination-of-julius-caesar",
       "reason": "Caesar's murder in 44 BC was followed by renewed civil war and, eventually, Octavian's sole rule.",
       "name": "assassination of Julius Caesar",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q1025466",
-        "fameScore": 68,
-        "row": 2,
-        "category": "coup-d-etat",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "at": {
-          "year": -43,
-          "month": 3
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "tiberius",
       "reason": "Augustus's stepson and successor, whose accession in AD 14 showed the new system would outlive its founder.",
       "name": "Tiberius",
-      "lane": "people",
-      "mark": {
-        "id": "30536",
-        "fameScore": 84.827533,
-        "row": 11,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -41,
-            "month": 11
-          },
-          "end": {
-            "year": 37,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q2277",
-      "name": "Founding of the Roman Empire",
-      "category": "society-administration",
-      "regionTags": [],
-      "fameScore": 91,
-      "tagline": "period of Ancient Rome following the Republic",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Empire",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Inscription%20Theatre%20Leptis%20Magna%20Libya.JPG",
-      "imageAttribution": "Papageizichta, via Wikimedia Commons",
-      "description": "The Roman Empire was a state that dominated the Mediterranean and much of Europe, Western Asia, and North Africa during the classical period. The Roman Republic had previously conquered most of these territories, which later came under permanent single-person rule following Octavian's rise to power and the establishment of the Augustan Principate in 27 BC. By the late 3rd century AD, the empire had been divided many times. The Western Roman Empire collapsed in 476 AD, whereas the Eastern Roman Empire persisted until the fall of Constantinople in 1453.",
-      "at": {
-        "year": -26
-      },
-      "slug": "founding-of-the-roman-empire",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Empire",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Inscription%20Theatre%20Leptis%20Magna%20Libya.JPG",
+  "imageAttribution": "Papageizichta, via Wikimedia Commons"
 }

@@ -43,173 +43,39 @@
       "slug": "pierre-de-fermat",
       "reason": "Their 1654 correspondence about dividing the stakes of an unfinished game helped lay the foundations of probability theory.",
       "name": "Pierre de Fermat",
-      "lane": "people",
-      "mark": {
-        "id": "7576966",
-        "fameScore": 83.452422,
-        "row": 28,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1601,
-            "month": 8
-          },
-          "end": {
-            "year": 1665,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "evangelista-torricelli",
       "reason": "Torricelli’s experiments with mercury tubes gave Pascal a way to test how air pressure varies with altitude.",
       "name": "Evangelista Torricelli",
-      "lane": "people",
-      "mark": {
-        "id": "210413",
-        "fameScore": 84.266242,
-        "row": 21,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1608,
-            "month": 10
-          },
-          "end": {
-            "year": 1647,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "first-calculator",
       "reason": "Pascal began developing the calculator known as the Pascaline to ease his father’s tax calculations.",
       "name": "First calculator",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q873501",
-        "fameScore": 83,
-        "row": 3,
-        "category": "everyday-technology",
-        "regionTags": [],
-        "at": {
-          "year": 1642
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "rene-descartes",
       "reason": "Descartes discussed the proposed mountain barometer experiment with Pascal during a visit to Paris in 1647.",
       "name": "René Descartes",
-      "lane": "people",
-      "mark": {
-        "id": "25525",
-        "fameScore": 92.123398,
-        "row": 3,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "western-europe",
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1596,
-            "month": 3
-          },
-          "end": {
-            "year": 1650,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "michel-de-montaigne",
       "reason": "Montaigne’s skepticism gave Pascal a starting point for examining what human reason can establish.",
       "name": "Michel de Montaigne",
-      "lane": "people",
-      "mark": {
-        "id": "44307",
-        "fameScore": 83.657595,
-        "row": 28,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1533,
-            "month": 2
-          },
-          "end": {
-            "year": 1592,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "christina-of-sweden",
       "reason": "Pascal sent the Swedish queen one of his calculating machines in 1652.",
       "name": "Christina of Sweden",
-      "lane": "people",
-      "mark": {
-        "id": "49613",
-        "fameScore": 83.598712,
-        "row": 22,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1626,
-            "month": 12
-          },
-          "end": {
-            "year": 1689,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "4068",
-      "name": "Blaise Pascal",
-      "lifespan": {
-        "start": {
-          "year": 1623,
-          "month": 6
-        },
-        "end": {
-          "year": 1662,
-          "month": 8
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 91.038048,
-      "tagline": "French mathematician, physicist, inventor, writer, and Christian philosopher (1623-1662)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blaise_Pascal",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Blaise%20Pascal%20Versailles.JPG",
-      "description": "Blaise Pascal was a French mathematician, physicist, inventor, philosopher, and Catholic writer.",
-      "slug": "blaise-pascal",
-      "row": 5,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Blaise_Pascal",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Blaise%20Pascal%20Versailles.JPG"
 }

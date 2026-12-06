@@ -1,6 +1,7 @@
 ---
-status: accepted
+status: superseded
 supersedes: 0004-payload-tier-split-defers-low-fame-data.md
+superseded-by: 0011-vertical-mark-detail-split-and-two-tier-chunks.md
 ---
 
 # Detail Level merges Data Depth and Payload Tier into one mechanism

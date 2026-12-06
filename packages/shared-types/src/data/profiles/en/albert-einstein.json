@@ -48,174 +48,39 @@
       "slug": "general-relativity",
       "reason": "Einstein published the equations for his theory of gravity in 1915 and set out the theory in a longer exposition the following year.",
       "name": "general relativity",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q11452",
-        "fameScore": 83,
-        "row": 10,
-        "category": "science-theory",
-        "regionTags": [],
-        "at": {
-          "year": 1916
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "max-planck",
       "reason": "Planck and Walther Nernst persuaded Einstein to move from Zurich to Berlin.",
       "name": "Max Planck",
-      "lane": "people",
-      "mark": {
-        "id": "19848",
-        "fameScore": 85.411235,
-        "row": 81,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1858,
-            "month": 4
-          },
-          "end": {
-            "year": 1947,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "franklin-delano-roosevelt",
       "reason": "Roosevelt wrote back to Einstein in 1939 to say he had set up a committee to study uranium.",
       "name": "Franklin Delano Roosevelt",
-      "lane": "people",
-      "mark": {
-        "id": "10979",
-        "fameScore": 85.916846,
-        "row": 69,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1882,
-            "month": 1
-          },
-          "end": {
-            "year": 1945,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "leo-szilard",
       "reason": "Szilárd helped prepare the 1939 warning that Einstein signed for President Roosevelt.",
       "name": "Leó Szilárd",
-      "lane": "people",
-      "mark": {
-        "id": "56359",
-        "fameScore": 78.219161,
-        "row": 546,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "eastern-europe",
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1898,
-            "month": 2
-          },
-          "end": {
-            "year": 1964,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "bertrand-russell",
       "reason": "Russell asked Einstein to sign a statement warning about nuclear war and presented it in London in 1955.",
       "name": "Bertrand Russell",
-      "lane": "people",
-      "mark": {
-        "id": "4163",
-        "fameScore": 82.68565,
-        "row": 138,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1872,
-            "month": 5
-          },
-          "end": {
-            "year": 1970,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "marie-curie",
       "reason": "Einstein wrote to Curie in 1911 to offer support while she was under attack in the French press.",
       "name": "Marie Curie",
-      "lane": "people",
-      "mark": {
-        "id": "20408",
-        "fameScore": 94.302002,
-        "row": 2,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "eastern-europe",
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1867,
-            "month": 11
-          },
-          "end": {
-            "year": 1934,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "736",
-      "name": "Albert Einstein",
-      "lifespan": {
-        "start": {
-          "year": 1879,
-          "month": 3
-        },
-        "end": {
-          "year": 1955,
-          "month": 4
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "western-europe",
-        "northern-america"
-      ],
-      "fameScore": 94.826997,
-      "tagline": "German-born theoretical physicist (1879–1955)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Einstein",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Albert%20Einstein%20Head%20cleaned.jpg",
-      "description": "Albert Einstein was a German-born theoretical physicist best known for developing the theory of relativity. Einstein also made important contributions to quantum theory. His mass–energy equivalence formula E = mc2, which arises from special relativity, has been called \"the world's most famous equation\". He received the 1921 Nobel Prize in Physics for \"his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\".",
-      "slug": "albert-einstein",
-      "row": 3,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Einstein",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Albert%20Einstein%20Head%20cleaned.jpg"
 }

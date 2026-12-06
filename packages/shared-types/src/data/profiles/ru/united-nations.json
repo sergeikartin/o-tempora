@@ -43,132 +43,33 @@
       "slug": "world-war-ii",
       "reason": "Союзники начали готовить создание Организации Объединённых Наций ещё во время Второй мировой войны.",
       "name": "Вторая мировая война",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q362",
-        "fameScore": 97,
-        "row": 0,
-        "category": "war",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1939,
-            "month": 9
-          },
-          "end": {
-            "year": 1945,
-            "month": 9
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "league-of-nations",
       "reason": "Когда в 1946 году Лига Наций прекратила существование, её штаб-квартира в Женеве перешла к ООН, которая открыла там своё европейское отделение.",
       "name": "Лига Наций",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q38130",
-        "fameScore": 82,
-        "row": 13,
-        "category": "society-administration",
-        "regionTags": [
-          "western-europe"
-        ],
-        "at": {
-          "year": 1919
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "franklin-delano-roosevelt",
       "reason": "Франклин Делано Рузвельт предложил назвать военную коалицию союзников «Объединёнными Нациями».",
       "name": "Франклин Делано Рузвельт",
-      "lane": "people",
-      "mark": {
-        "id": "10979",
-        "fameScore": 85.916846,
-        "row": 69,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1882,
-            "month": 1
-          },
-          "end": {
-            "year": 1945,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "universal-declaration-of-human-rights",
       "reason": "Генеральная Ассамблея приняла Всеобщую декларацию прав человека в Париже в 1948 году.",
       "name": "Всеобщая декларация прав человека",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q7813",
-        "fameScore": 89,
-        "row": 6,
-        "category": "society-administration",
-        "regionTags": [],
-        "at": {
-          "year": 1948,
-          "month": 12
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "suez-crisis",
       "reason": "Суэцкий кризис побудил Генеральную Ассамблею создать первый вооружённый миротворческий контингент ООН.",
       "name": "Суэцкий кризис",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q49101",
-        "fameScore": 79,
-        "row": 0,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1956,
-            "month": 10
-          },
-          "end": {
-            "year": 1956,
-            "month": 11
-          }
-        }
-      }
+      "lane": "conflicts"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q1065",
-      "name": "Организация Объединённых Наций",
-      "category": "society-administration",
-      "regionTags": [
-        "northern-america"
-      ],
-      "fameScore": 95,
-      "tagline": "всемирная межгосударственная организация",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/United_Nations",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Secretary%20Kerry%20Addresses%20Delegates%20Before%20Signing%20the%20COP21%20Climate%20Change%20Agreement%20on%20Earth%20Day%20in%20New%20York%20%2826514585581%29.jpg",
-      "description": "Организа́ция Объединённых На́ций — международная организация, созданная для поддержания и укрепления международного мира и безопасности, а также развития сотрудничества между государствами. ООН считается универсальным форумом, наделённым уникальной легитимностью, несущей конструкцией международной системы коллективной безопасности, главным элементом современной многосторонней дипломатии. Штаб-квартира ООН находится в Нью-Йорке; у ООН также есть отделение в Вене (Австрия), отделение в Женеве (Швейцария) и отделение в Найроби (Кения). Международный суд ООН находится в Гааге.",
-      "at": {
-        "year": 1945,
-        "month": 10
-      },
-      "slug": "united-nations",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/United_Nations",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Secretary%20Kerry%20Addresses%20Delegates%20Before%20Signing%20the%20COP21%20Climate%20Change%20Agreement%20on%20Earth%20Day%20in%20New%20York%20%2826514585581%29.jpg"
 }

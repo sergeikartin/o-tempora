@@ -48,303 +48,74 @@
       "slug": "islam",
       "reason": "Founded the monotheistic faith through the revelations compiled into the Quran and his teachings preserved in the sunnah.",
       "name": "Islam",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q432",
-        "fameScore": 95,
-        "row": 0,
-        "category": "religion-mythology",
-        "regionTags": [],
-        "at": {
-          "year": 631
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "hijra",
       "reason": "Led his followers on this 622 migration from Mecca to Medina, establishing the first Muslim political community and Year 1 of the Islamic calendar.",
       "name": "Hijra",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q131482",
-        "fameScore": 77,
-        "row": 0,
-        "category": "religion-mythology",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 622,
-            "month": 9
-          },
-          "end": {
-            "year": 622,
-            "month": 9
-          }
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "conquest-of-mecca",
       "reason": "Marched 10,000 followers into Mecca in late 629 or early 630, securing the city with minimal fighting and clearing the Kaaba of pre-Islamic idols.",
       "name": "Conquest of Mecca",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q2092033",
-        "fameScore": 68,
-        "row": 5,
-        "category": "military-operation",
-        "regionTags": [
-          "western-asia"
-        ],
-        "at": {
-          "year": 629
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "khadija-bint-khuwaylid",
       "reason": "Employed Muhammad on her Syrian trade caravans before marrying him around 595, becoming his first believer and sole wife until her death in 619.",
       "name": "Khadija bint Khuwaylid",
-      "lane": "people",
-      "mark": {
-        "id": "23727564",
-        "fameScore": 86.559125,
-        "row": 5,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 556,
-            "month": 1
-          },
-          "end": {
-            "year": 619,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "abu-bakr",
       "reason": "Accompanied Muhammad on the perilous flight to Medina in 622 and became the first caliph after his death.",
       "name": "Abu Bakr",
-      "lane": "people",
-      "mark": {
-        "id": "1715",
-        "fameScore": 89.080528,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 573,
-            "month": 1
-          },
-          "end": {
-            "year": 634,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ali-ibn-abi-talib",
       "reason": "Muhammad's cousin, early convert, and son-in-law through his daughter Fatima, later revered by Shia Muslims as his designated successor.",
       "name": "Alī ibn Abī Ṭālib",
-      "lane": "people",
-      "mark": {
-        "id": "405374",
-        "fameScore": 89.311042,
-        "row": 3,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 601,
-            "month": 9
-          },
-          "end": {
-            "year": 661,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "aisha",
       "reason": "Daughter of Abu Bakr and Muhammad's third wife, in whose Medina quarters he died and was buried, and a key transmitter of Sunni hadith.",
       "name": "Aisha",
-      "lane": "people",
-      "mark": {
-        "id": "21552009",
-        "fameScore": 88.085506,
-        "row": 4,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 605
-          },
-          "end": {
-            "year": 678,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "umar-ibn-al-khattab",
       "reason": "Senior companion and father-in-law who championed Abu Bakr's selection as first caliph before succeeding him as the second Rashidun caliph.",
       "name": "Umar ibn Al-Khattāb",
-      "lane": "people",
-      "mark": {
-        "id": "80756",
-        "fameScore": 89.271625,
-        "row": 2,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 585,
-            "month": 1
-          },
-          "end": {
-            "year": 644,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "uthman-ibn-affan",
       "reason": "Early convert and son-in-law who negotiated with the Quraysh at Hudaybiyya and later oversaw the standardization of the written Quran as third caliph.",
       "name": "Uthman ibn Affan",
-      "lane": "people",
-      "mark": {
-        "id": "80749",
-        "fameScore": 84.337262,
-        "row": 7,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 574,
-            "month": 1
-          },
-          "end": {
-            "year": 656,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "abu-talib-ibn-abd-al-muttalib",
       "reason": "Paternal uncle and Banu Hashim clan chief who raised the orphaned Muhammad and shielded him from Meccan rivals until 619.",
       "name": "Abu Talib ibn ‘Abd al-Muttalib",
-      "lane": "people",
-      "mark": {
-        "id": "23569239",
-        "fameScore": 79.509065,
-        "row": 12,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 539
-          },
-          "end": {
-            "year": 619,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "abu-sufyan-ibn-harb",
       "reason": "Leading Quraysh adversary who commanded Meccan forces at Uhud and the Trench before surrendering Mecca and converting to Islam.",
       "name": "Abu Sufyan ibn Harb",
-      "lane": "people",
-      "mark": {
-        "id": "30876780",
-        "fameScore": 76.77503,
-        "row": 29,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 580
-          },
-          "end": {
-            "year": 641,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "muslim-conquests",
       "reason": "Launched the military and diplomatic unification of Arabia that his successors rapidly expanded into Byzantine and Sasanian territory after 632.",
       "name": "Muslim conquests",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q275918",
-        "fameScore": 74,
-        "row": 2,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 622
-          },
-          "end": {
-            "year": 750
-          }
-        }
-      }
+      "lane": "conflicts"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "18934",
-      "name": "Muhammad",
-      "lifespan": {
-        "start": {
-          "year": 570
-        },
-        "end": {
-          "year": 632,
-          "month": 6
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "western-asia"
-      ],
-      "fameScore": 100,
-      "tagline": "Arabian political leader and the founder of Islam (c. 570–632)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Muhammad",
-      "description": "Muhammad was an Arab religious, military, and political leader, and the founder of Islam. According to Islam, he was the final prophet of God who was divinely inspired to preach and confirm the monotheistic teachings of Adam, Noah, Abraham, Moses, Jesus, and other prophets in Islam. He is believed by Muslims to be the Seal of the Prophets, and along with the Quran, his teachings and normative examples form the basis for Islamic religious belief.",
-      "slug": "muhammad",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Muhammad"
 }

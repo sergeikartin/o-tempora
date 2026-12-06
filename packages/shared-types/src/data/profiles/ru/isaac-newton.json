@@ -48,241 +48,57 @@
       "slug": "gottfried-wilhelm-leibniz",
       "reason": "Независимо разработал исчисление бесконечно малых, что вызвало ожесточённый спор о приоритете; в отчёте 1712 года Лондонское королевское общество встало на сторону Ньютона.",
       "name": "Готфрид Вильгельм Лейбниц",
-      "lane": "people",
-      "mark": {
-        "id": "12281",
-        "fameScore": 91.998728,
-        "row": 4,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1646,
-            "month": 7
-          },
-          "end": {
-            "year": 1716,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "edmond-halley",
       "reason": "После визита в 1684 году побудил Ньютона написать «Начала» и оплатил их печать.",
       "name": "Эдмунд Галлей",
-      "lane": "people",
-      "mark": {
-        "id": "36858805",
-        "fameScore": 85.550292,
-        "row": 17,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1656,
-            "month": 10
-          },
-          "end": {
-            "year": 1742
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "robert-hooke",
       "reason": "Соперник Ньютона, критиковавший его теорию света 1672 года и позднее заявлявший о своих заслугах в установлении закона обратных квадратов.",
       "name": "Роберт Гук",
-      "lane": "people",
-      "mark": {
-        "id": "49720",
-        "fameScore": 82.932626,
-        "row": 20,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1635,
-            "month": 7
-          },
-          "end": {
-            "year": 1703,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "philosophi-naturalis-principia-mathematica",
       "reason": "Книга Ньютона 1687 года, в которой изложены законы движения и всемирного тяготения.",
       "name": "Математические начала натуральной философии",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q205921",
-        "fameScore": 75,
-        "row": 0,
-        "category": "science-theory",
-        "regionTags": [],
-        "at": {
-          "year": 1680
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "scientific-revolution",
       "reason": "Математическое описание движения и тяготения, предложенное Ньютоном, стало основой для дальнейшего развития механики.",
       "name": "Революция в науке",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q214078",
-        "fameScore": 75,
-        "row": 8,
-        "category": "science-theory",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1543
-          },
-          "end": {
-            "year": 1687
-          }
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "johannes-kepler",
       "reason": "Ньютон связал идеализированные законы движения планет Кеплера с тяготением, обратно пропорциональным квадрату расстояния.",
       "name": "Иоганн Кеплер",
-      "lane": "people",
-      "mark": {
-        "id": "15736",
-        "fameScore": 89.23672,
-        "row": 7,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1571,
-            "month": 12
-          },
-          "end": {
-            "year": 1630,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "anne-of-great-britain",
       "reason": "В 1705 году посвятила Ньютона в рыцари в Тринити-колледже в Кембридже.",
       "name": "Анна",
-      "lane": "people",
-      "mark": {
-        "id": "46684",
-        "fameScore": 88.36686,
-        "row": 12,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1665,
-            "month": 2
-          },
-          "end": {
-            "year": 1714,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "john-maynard-keynes",
       "reason": "Приобрёл множество алхимических рукописей Ньютона во время продажи 1936 года и после неё и назвал его последним из магов.",
       "name": "Джон Мейнард Кейнс",
-      "lane": "people",
-      "mark": {
-        "id": "37973",
-        "fameScore": 82.766117,
-        "row": 147,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1883,
-            "month": 6
-          },
-          "end": {
-            "year": 1946,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "voltaire",
       "reason": "Опубликовал раннюю версию истории с яблоком в 1727 году.",
       "name": "Вольтер",
-      "lane": "people",
-      "mark": {
-        "id": "32375",
-        "fameScore": 89.440108,
-        "row": 11,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1694,
-            "month": 11
-          },
-          "end": {
-            "year": 1778,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "14627",
-      "name": "Исаак Ньютон",
-      "lifespan": {
-        "start": {
-          "year": 1643,
-          "month": 1
-        },
-        "end": {
-          "year": 1727,
-          "month": 3
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "northern-europe"
-      ],
-      "fameScore": 99.439201,
-      "tagline": "английский физик, математик и астроном, один из создателей классической физики",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Isaac_Newton",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/GodfreyKneller-IsaacNewton-1689.jpg",
-      "description": "Исаа́к Нью́то́н — английский физик, математик, механик и астроном, один из создателей классической физики и математического анализа.",
-      "slug": "isaac-newton",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Isaac_Newton",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/GodfreyKneller-IsaacNewton-1689.jpg"
 }

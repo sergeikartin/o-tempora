@@ -43,166 +43,39 @@
       "slug": "abraham-lincoln",
       "reason": "Lincoln led the United States through the war and made emancipation a Union war aim.",
       "name": "Abraham Lincoln",
-      "lane": "people",
-      "mark": {
-        "id": "307",
-        "fameScore": 87.871169,
-        "row": 30,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1809,
-            "month": 2
-          },
-          "end": {
-            "year": 1865,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ulysses-s-grant",
       "reason": "Grant led the Union campaign that took Vicksburg and later accepted Lee’s surrender at Appomattox.",
       "name": "Ulysses S. Grant",
-      "lane": "people",
-      "mark": {
-        "id": "31752",
-        "fameScore": 89.191514,
-        "row": 16,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1822,
-            "month": 4
-          },
-          "end": {
-            "year": 1885,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "robert-e-lee",
       "reason": "Lee commanded the Confederate Army of Northern Virginia from 1862 until he surrendered it to Grant.",
       "name": "Robert E. Lee",
-      "lane": "people",
-      "mark": {
-        "id": "25740",
-        "fameScore": 75.198076,
-        "row": 288,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1807,
-            "month": 1
-          },
-          "end": {
-            "year": 1870,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "emancipation-proclamation",
       "reason": "Lincoln’s proclamation declared enslaved people free in designated areas in rebellion and authorized Black men to join the Union forces.",
       "name": "Emancipation Proclamation",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q391358",
-        "fameScore": 72,
-        "row": 22,
-        "category": "social-movements",
-        "regionTags": [],
-        "at": {
-          "year": 1862,
-          "month": 9
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "battle-of-gettysburg",
       "reason": "The Union victory at Gettysburg in July 1863 ended Lee’s invasion of Pennsylvania.",
       "name": "Battle of Gettysburg",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q33132",
-        "fameScore": 74,
-        "row": 19,
-        "category": "military-operation",
-        "regionTags": [
-          "northern-america"
-        ],
-        "period": {
-          "start": {
-            "year": 1863,
-            "month": 7
-          },
-          "end": {
-            "year": 1863,
-            "month": 7
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "assassination-of-abraham-lincoln",
       "reason": "Lincoln was assassinated days after Lee surrendered, leaving Andrew Johnson to preside over the first years of postwar Reconstruction.",
       "name": "assassination of Abraham Lincoln",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q1025404",
-        "fameScore": 72,
-        "row": 23,
-        "category": "society-administration",
-        "regionTags": [
-          "northern-america"
-        ],
-        "at": {
-          "year": 1865,
-          "month": 4
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "conflicts",
-    "entry": {
-      "id": "Q8676",
-      "name": "American Civil War",
-      "category": "war",
-      "regionTags": [
-        "northern-america"
-      ],
-      "fameScore": 89,
-      "tagline": "1861–1865 civil war in the United States between the North and the South over the enslavement of African-Americans",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/American_Civil_War",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/CivilWarUSAColl.png",
-      "description": "The American Civil War was a civil war in the United States between the Union and the Confederacy, which was formed in 1861 by states that had seceded from the Union to preserve slavery in the United States. The South saw slavery as threatened because of the election of Abraham Lincoln and the growing abolitionist movement in the North. The war ended with Union victory, the dissolution of the Confederacy and the abolition of slavery, freeing four million African Americans.",
-      "period": {
-        "start": {
-          "year": 1861,
-          "month": 4
-        },
-        "end": {
-          "year": 1865,
-          "month": 4
-        }
-      },
-      "slug": "american-civil-war",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/American_Civil_War",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/CivilWarUSAColl.png"
 }

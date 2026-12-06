@@ -48,241 +48,57 @@
       "slug": "pompey",
       "reason": "Pompey helped Caesar secure his first consulship and later faced him as the opposing commander at Pharsalus.",
       "name": "Pompey",
-      "lane": "people",
-      "mark": {
-        "id": "23867",
-        "fameScore": 87.680662,
-        "row": 4,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -105,
-            "month": 9
-          },
-          "end": {
-            "year": -47,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "augustus",
       "reason": "Caesar named his great-nephew Octavian as his principal heir and adopted him in his will.",
       "name": "Augustus",
-      "lane": "people",
-      "mark": {
-        "id": "1273",
-        "fameScore": 92.030619,
-        "row": 2,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -62
-          },
-          "end": {
-            "year": 14,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "gallic-war",
       "reason": "The Gallic War expanded Roman control across Gaul and gave Caesar the veteran army he later led into Italy.",
       "name": "Gallic War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q202161",
-        "fameScore": 73,
-        "row": 0,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": -57
-          },
-          "end": {
-            "year": -50
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "marcus-junius-brutus",
       "reason": "Brutus fought for Pompey, received Caesar’s pardon and became a leader of the plot to kill him.",
       "name": "Marcus Junius Brutus",
-      "lane": "people",
-      "mark": {
-        "id": "37325",
-        "fameScore": 85.321828,
-        "row": 6,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -84,
-            "month": 1
-          },
-          "end": {
-            "year": -41,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "cleopatra",
       "reason": "Caesar backed Cleopatra in her struggle for the Egyptian throne against her brother Ptolemy XIII.",
       "name": "Cleopatra",
-      "lane": "people",
-      "mark": {
-        "id": "60827",
-        "fameScore": 98.337383,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -68,
-            "month": 1
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "vercingetorix",
       "reason": "Vercingetorix rallied several Gallic peoples against Caesar before surrendering at Alesia.",
       "name": "Vercingetorix",
-      "lane": "people",
-      "mark": {
-        "id": "32802",
-        "fameScore": 79.792149,
-        "row": 16,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -79
-          },
-          "end": {
-            "year": -45
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "julian-calendar",
       "reason": "Caesar introduced the Julian calendar in 45 BC with a regular leap year to keep dates aligned with the seasons.",
       "name": "Julian calendar",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q11184",
-        "fameScore": 83,
-        "row": 0,
-        "category": "science-theory",
-        "regionTags": [],
-        "at": {
-          "year": -44
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "mark-antony",
       "reason": "Mark Antony served under Caesar and used his funeral speech to turn public anger against the assassins.",
       "name": "Mark Antony",
-      "lane": "people",
-      "mark": {
-        "id": "19960",
-        "fameScore": 83.97165,
-        "row": 9,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -82
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "marcus-licinius-crassus",
       "reason": "Crassus backed Caesar’s bid for the consulship and joined him and Pompey in the First Triumvirate.",
       "name": "Marcus Licinius Crassus",
-      "lane": "people",
-      "mark": {
-        "id": "46996",
-        "fameScore": 80.078769,
-        "row": 13,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -114,
-            "month": 1
-          },
-          "end": {
-            "year": -52,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "15924",
-      "name": "Julius Caesar",
-      "lifespan": {
-        "start": {
-          "year": -99,
-          "month": 7
-        },
-        "end": {
-          "year": -43,
-          "month": 3
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 93.777536,
-      "tagline": "Roman general and dictator",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Julius_Caesar",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Retrato%20de%20Julio%20C%C3%A9sar%20%2826724093101%29%20%28cropped%29.jpg",
-      "description": "Gaius Julius Caesar was a Roman general, statesman, and author who was the dictator of the Roman Republic almost continuously from 49 BC until his assassination in 44 BC. A member of the First Triumvirate, he led the Roman armies through the Gallic Wars and defeated his political rival Pompey in Caesar's civil war. He consolidated power and proclaimed himself dictator for life in 44 BC, helping create the political conditions that led to the collapse of the Roman Republic and the emergence of the Roman Empire. For his role in these events, he is regarded as one of history's most influential figures.",
-      "slug": "julius-caesar",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Julius_Caesar",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Retrato%20de%20Julio%20C%C3%A9sar%20%2826724093101%29%20%28cropped%29.jpg"
 }

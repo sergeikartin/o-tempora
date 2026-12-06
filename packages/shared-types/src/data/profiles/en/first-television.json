@@ -43,89 +43,20 @@
       "slug": "john-logie-baird",
       "reason": "Baird built the mechanical apparatus that showed a recognizable moving face to an audience in his London laboratory in 1926.",
       "name": "John Logie Baird",
-      "lane": "people",
-      "mark": {
-        "id": "39570",
-        "fameScore": 75.441399,
-        "row": 946,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1888,
-            "month": 8
-          },
-          "end": {
-            "year": 1946,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "bbc-one",
       "reason": "The service that became BBC One used Baird’s mechanical system on alternate weeks when it began regular broadcasts in 1936.",
       "name": "BBC One",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q191472",
-        "fameScore": 73,
-        "row": 1,
-        "category": "media-culture",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "at": {
-          "year": 1936,
-          "month": 11
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "herbert-hoover",
       "reason": "As U.S. commerce secretary, Hoover appeared in a 1927 Bell Labs demonstration that transmitted his picture and voice from Washington to New York.",
       "name": "Herbert Hoover",
-      "lane": "people",
-      "mark": {
-        "id": "13682",
-        "fameScore": 78.014734,
-        "row": 516,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1874,
-            "month": 8
-          },
-          "end": {
-            "year": 1964,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q1638417",
-      "name": "First television",
-      "category": "communication",
-      "regionTags": [],
-      "fameScore": 91,
-      "tagline": "a television system that relies on a mechanical scanning device, to both scan and reproduce the video signal",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mechanical_television",
-      "description": "Mechanical television or mechanical scan television is an obsolete television system that relies on a mechanical scanning device, such as a rotating disk with holes in it or a rotating mirror drum, to scan the scene and generate the video signal, and a similar mechanical device at the receiver to display the picture. A mechanical television receiver was also called a televisor.",
-      "at": {
-        "year": 1920
-      },
-      "slug": "first-television",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Mechanical_television"
 }

@@ -38,156 +38,33 @@
       "slug": "mary-i",
       "reason": "Елизавета сменила на престоле свою единокровную сестру Марию I в 1558 году и восстановила протестантское богослужение.",
       "name": "Мария I",
-      "lane": "people",
-      "mark": {
-        "id": "20713",
-        "fameScore": 85.224051,
-        "row": 14,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1516,
-            "month": 2
-          },
-          "end": {
-            "year": 1558,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mary-queen-of-scots",
       "reason": "Елизавета подписала ордер на казнь своей кузины, соперницы, претендовавшей на английский престол.",
       "name": "Мария Стюарт",
-      "lane": "people",
-      "mark": {
-        "id": "20603",
-        "fameScore": 84.006274,
-        "row": 20,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1542,
-            "month": 12
-          },
-          "end": {
-            "year": 1587,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "philip-ii-of-spain",
       "reason": "В 1588 году его Армаде не удалось вторгнуться в королевство Елизаветы.",
       "name": "Филипп II",
-      "lane": "people",
-      "mark": {
-        "id": "54386",
-        "fameScore": 84.786874,
-        "row": 21,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1527,
-            "month": 5
-          },
-          "end": {
-            "year": 1598,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "james-vi-and-i",
       "reason": "Уже будучи королём Шотландии, он стал преемником Елизаветы под именем Якова I Английского.",
       "name": "Яков I",
-      "lane": "people",
-      "mark": {
-        "id": "269055",
-        "fameScore": 89.82762,
-        "row": 4,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1566,
-            "month": 6
-          },
-          "end": {
-            "year": 1625,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "francis-drake",
       "reason": "В 1588 году он писал Елизавете о состоянии отступавшего испанского флота.",
       "name": "Фрэнсис Дрейк",
-      "lane": "people",
-      "mark": {
-        "id": "11508",
-        "fameScore": 81.712874,
-        "row": 47,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "northern-europe",
-          "central-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1540,
-            "month": 7
-          },
-          "end": {
-            "year": 1596,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "10128",
-      "name": "Елизавета I",
-      "lifespan": {
-        "start": {
-          "year": 1533,
-          "month": 9
-        },
-        "end": {
-          "year": 1603,
-          "month": 3
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "northern-europe"
-      ],
-      "fameScore": 96.042419,
-      "tagline": "королева Англии и Ирландии в 1558–1603 годах",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Elizabeth1England.jpg",
-      "description": "Елизаве́та I, Елизаве́та Тюдо́р — королева Англии и Ирландии с 1558 года, последний монарх Британских островов из дома Тюдоров, 44-летнее царствование которой составило самостоятельный период в истории страны, известный под её именем.",
-      "slug": "elizabeth-i-of-england",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Elizabeth1England.jpg"
 }

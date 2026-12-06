@@ -43,99 +43,21 @@
       "slug": "albert-einstein",
       "reason": "Альберт Эйнштейн работал вместе с Силардом над холодильной техникой и подписал письмо, которое Силард составил для Рузвельта в 1939 году.",
       "name": "Альберт Эйнштейн",
-      "lane": "people",
-      "mark": {
-        "id": "736",
-        "fameScore": 94.826997,
-        "row": 3,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe",
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1879,
-            "month": 3
-          },
-          "end": {
-            "year": 1955,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "enrico-fermi",
       "reason": "Энрико Ферми и Силард вместе работали над ядерной цепной реакцией, которую продемонстрировали в Чикаго в 1942 году.",
       "name": "Энрико Ферми",
-      "lane": "people",
-      "mark": {
-        "id": "10264",
-        "fameScore": 83.222105,
-        "row": 156,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "southern-europe",
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1901,
-            "month": 9
-          },
-          "end": {
-            "year": 1954,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "first-household-refrigerator",
       "reason": "Когда электрические холодильники уже появились в домах, Силард и Эйнштейн запатентовали холодильник, который работал без механического компрессора.",
       "name": "Первый бытовой холодильник",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q11692568",
-        "fameScore": 83,
-        "row": 9,
-        "category": "energy-industry",
-        "regionTags": [],
-        "at": {
-          "year": 1913
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "56359",
-      "name": "Лео Силард",
-      "lifespan": {
-        "start": {
-          "year": 1898,
-          "month": 2
-        },
-        "end": {
-          "year": 1964,
-          "month": 5
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "eastern-europe",
-        "northern-america"
-      ],
-      "fameScore": 78.219161,
-      "tagline": "американский физик венгерского происхождения",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leo_Szilard",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Leo%20Szilard.jpg",
-      "description": "Ле́о Си́лард — американский учёный, физик-ядерщик венгерско-еврейского происхождения.",
-      "slug": "leo-szilard",
-      "row": 546,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Leo_Szilard",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Leo%20Szilard.jpg"
 }

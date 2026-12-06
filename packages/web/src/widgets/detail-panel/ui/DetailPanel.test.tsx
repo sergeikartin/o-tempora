@@ -1,7 +1,8 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
-import type { Person } from '../../../shared/types';
+import type { EntityDetails, Person } from '../../../shared/types';
 import type { DetailPanelEntity } from '../lib/build-drawer-content';
+import type { EntityDetailsState } from '../model/use-entity-details';
 import {
   DetailPanel,
   type DetailPanelMember,
@@ -15,8 +16,22 @@ const closed = {
   onOpenConnection: () => {},
 };
 
-function open(entity: DetailPanelEntity, isHidden = false) {
-  return { ...closed, member: { entity, isHidden } };
+const napoleonDetails: EntityDetails = {
+  wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
+  image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon.jpg',
+  imageAttribution: 'Jacques-Louis David, via Wikimedia Commons',
+};
+
+function open(
+  entity: DetailPanelEntity,
+  isHidden = false,
+  detailsView: EntityDetailsState = {
+    status: 'ready',
+    details: napoleonDetails,
+  },
+  onRetry?: () => void,
+) {
+  return { ...closed, member: { entity, isHidden, detailsView, onRetry } };
 }
 
 const napoleon: Person = {
@@ -28,9 +43,6 @@ const napoleon: Person = {
   regionTags: [],
   fameScore: 100,
   tagline: 'French military commander and emperor',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
-  image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon.jpg',
-  imageAttribution: 'Jacques-Louis David, via Wikimedia Commons',
 };
 
 test('renders an inert, contentless panel when selected is null', () => {
@@ -76,14 +88,16 @@ test('does not render a date line for a person (tagline already carries dates)',
 });
 
 test('renders description as a body paragraph, below the tagline subtitle, when present', () => {
-  const withDescription = {
-    ...napoleon,
-    description:
-      'Napoleon Bonaparte was a French military commander and political leader.',
-  };
   render(
     <DetailPanel
-      {...open({ entityType: 'person', entity: withDescription })}
+      {...open({ entityType: 'person', entity: napoleon }, false, {
+        status: 'ready',
+        details: {
+          ...napoleonDetails,
+          description:
+            'Napoleon Bonaparte was a French military commander and political leader.',
+        },
+      })}
       onClose={() => {}}
     />,
   );
@@ -118,9 +132,9 @@ test('shows the tagline subtitle alone, with no empty/placeholder body paragraph
 test('omits the image slot entirely when the entity has no image', () => {
   render(
     <DetailPanel
-      {...open({
-        entityType: 'person',
-        entity: { ...napoleon, image: undefined, imageAttribution: undefined },
+      {...open({ entityType: 'person', entity: napoleon }, false, {
+        status: 'ready',
+        details: { wikipediaUrl: napoleonDetails.wikipediaUrl },
       })}
       onClose={() => {}}
     />,
@@ -273,19 +287,20 @@ test('a hidden single member is noted under its tagline', () => {
   expect(screen.getByText('Hidden by filters')).toBeTruthy();
 });
 
-const withProfile = (profileView: ProfileViewState) => ({
+const withProfile = (profileView: ProfileViewState, onRetry?: () => void) => ({
   ...closed,
   member: {
     entity: {
       entityType: 'person' as const,
-      entity: { ...napoleon, description: 'A long description.' },
+      entity: napoleon,
     },
     isHidden: false,
     profileView,
+    onRetry,
   },
 });
 
-test('a loading Profile pins name and tagline over a placeholder, with no Description', () => {
+test('a loading Profile pins name and tagline over a placeholder', () => {
   const { container } = render(
     <DetailPanel {...withProfile({ status: 'loading' })} onClose={() => {}} />,
   );
@@ -295,10 +310,9 @@ test('a loading Profile pins name and tagline over a placeholder, with no Descri
     screen.getByText('French military commander and emperor'),
   ).toBeTruthy();
   expect(container.querySelector('[aria-busy="true"]')).toBeTruthy();
-  expect(screen.queryByText('A long description.')).toBeNull();
 });
 
-test('a loaded Profile replaces the Description and renders **bold** as elements', () => {
+test('a loaded Profile renders **bold** as elements and its Wikipedia link', () => {
   const { container } = render(
     <DetailPanel
       {...withProfile({
@@ -307,6 +321,7 @@ test('a loaded Profile replaces the Description and renders **bold** as elements
           overview: 'Rose from **artillery officer** to emperor.',
           keyMoments: [],
           interestingFacts: [],
+          wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
         },
         color: 'red',
         connections: [],
@@ -319,16 +334,54 @@ test('a loaded Profile replaces the Description and renders **bold** as elements
     'artillery officer',
   );
   expect(container.querySelector('[aria-busy]')).toBeNull();
-  expect(screen.queryByText('A long description.')).toBeNull();
+  expect(screen.getAllByRole('link', { name: /Wikipedia/ })).toHaveLength(1);
 });
 
-test('a failed Profile falls back to the Description in the wide panel', () => {
+test('a failed Profile shows Tagline and a retry button', () => {
+  const onRetry = vi.fn();
   render(
-    <DetailPanel {...withProfile({ status: 'failed' })} onClose={() => {}} />,
+    <DetailPanel
+      {...withProfile({ status: 'failed' }, onRetry)}
+      onClose={() => {}}
+    />,
   );
 
-  expect(screen.getByText('A long description.')).toBeTruthy();
-  expect(screen.getAllByRole('link', { name: /Wikipedia/ })).toHaveLength(1);
+  expect(
+    screen.getByText('French military commander and emperor'),
+  ).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
+  expect(onRetry).toHaveBeenCalledTimes(1);
+});
+
+test('a loading non-Profile shows header and placeholder; a failed one offers retry', () => {
+  const onRetry = vi.fn();
+  const { container, rerender } = render(
+    <DetailPanel
+      {...open(
+        { entityType: 'person', entity: napoleon },
+        false,
+        { status: 'loading' },
+        onRetry,
+      )}
+      onClose={() => {}}
+    />,
+  );
+  expect(screen.getByText('Napoleon')).toBeTruthy();
+  expect(container.querySelector('[aria-busy="true"]')).toBeTruthy();
+
+  rerender(
+    <DetailPanel
+      {...open(
+        { entityType: 'person', entity: napoleon },
+        false,
+        { status: 'failed' },
+        onRetry,
+      )}
+      onClose={() => {}}
+    />,
+  );
+  fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
+  expect(onRetry).toHaveBeenCalledTimes(1);
 });
 
 test('a Profile links each sourced passage and leaves unsourced facts readable', () => {
@@ -353,6 +406,7 @@ test('a Profile links each sourced passage and leaves unsourced facts readable',
             { text: 'Sourced fact.', isLegend: false, sourceUrl: factSource },
             { text: 'Unsourced fact.', isLegend: false },
           ],
+          wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
         },
         connections: [],
       })}

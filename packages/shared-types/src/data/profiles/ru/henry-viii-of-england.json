@@ -48,174 +48,39 @@
       "slug": "english-reformation",
       "reason": "Генрих подчинил Англиканскую церковь короне и закрыл монастыри. Так началась Реформация в Англии.",
       "name": "Реформация в Англии",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q1645505",
-        "fameScore": 68,
-        "row": 10,
-        "category": "religion-mythology",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "at": {
-          "year": 1534,
-          "month": 11
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "catherine-of-aragon",
       "reason": "Екатерина Арагонская была первой женой Генриха и матерью Марии. Попытка Генриха добиться аннулирования брака привела к конфликту с папой.",
       "name": "Екатерина Арагонская",
-      "lane": "people",
-      "mark": {
-        "id": "6942",
-        "fameScore": 81.804332,
-        "row": 47,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1485,
-            "month": 12
-          },
-          "end": {
-            "year": 1536,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ana-bolena",
       "reason": "Анна Болейн стала второй женой Генриха и матерью Елизаветы. В 1536 году Анну казнили по обвинению в государственной измене.",
       "name": "Анна Болейн",
-      "lane": "people",
-      "mark": {
-        "id": "39356",
-        "fameScore": 86.361587,
-        "row": 18,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1501
-          },
-          "end": {
-            "year": 1536,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "edward-vi-of-england",
       "reason": "Эдуард VI был единственным сыном Генриха, пережившим отца, и унаследовал престол в девять лет.",
       "name": "Эдуард VI",
-      "lane": "people",
-      "mark": {
-        "id": "10245",
-        "fameScore": 89.666344,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1537,
-            "month": 10
-          },
-          "end": {
-            "year": 1553,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "elizabeth-i-of-england",
       "reason": "Дочь Генриха и Анны Болейн взошла на престол после Марии и установила новый церковный порядок, закрепивший протестантский характер Англиканской церкви.",
       "name": "Елизавета I",
-      "lane": "people",
-      "mark": {
-        "id": "10128",
-        "fameScore": 96.042419,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1533,
-            "month": 9
-          },
-          "end": {
-            "year": 1603,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mary-i",
       "reason": "Дочь Генриха и Екатерины Арагонской стала королевой в 1553 году и в своё правление восстановила церковное единство с Римом.",
       "name": "Мария I",
-      "lane": "people",
-      "mark": {
-        "id": "20713",
-        "fameScore": 85.224051,
-        "row": 14,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1516,
-            "month": 2
-          },
-          "end": {
-            "year": 1558,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "14187",
-      "name": "Генрих VIII Тюдор",
-      "lifespan": {
-        "start": {
-          "year": 1491,
-          "month": 6
-        },
-        "end": {
-          "year": 1547,
-          "month": 1
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "northern-europe"
-      ],
-      "fameScore": 94.649076,
-      "tagline": "король Англии",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Henry_VIII_of_England",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hans%20Holbein%2C%20the%20Younger%2C%20Around%201497-1543%20-%20Portrait%20of%20Henry%20VIII%20of%20England%20-%20Google%20Art%20Project.jpg",
-      "description": "Ге́нрих VIII — король Англии с 22 апреля 1509, сын и наследник короля Англии Генриха VII, второй английский монарх из династии Тюдоров. С согласия Римской католической церкви английские короли именовались также «Повелителями Ирландии», однако в 1541 году, по требованию отлучённого от католической церкви Генриха VIII, ирландский парламент наделил его титулом «Король Ирландии». Образованный и одарённый, Генрих правил как представитель европейского абсолютизма, к концу царствования жестоко преследовал своих действительных и мнимых политических оппонентов. В поздние годы страдал от ожирения и гангрены ноги.",
-      "slug": "henry-viii-of-england",
-      "row": 2,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Henry_VIII_of_England",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hans%20Holbein%2C%20the%20Younger%2C%20Around%201497-1543%20-%20Portrait%20of%20Henry%20VIII%20of%20England%20-%20Google%20Art%20Project.jpg"
 }

@@ -48,204 +48,46 @@
       "slug": "lech-wa-esa",
       "reason": "The Solidarity leader credited John Paul’s 1979 visit with giving Poles the courage to demand political change.",
       "name": "Lech Wałęsa",
-      "lane": "people",
-      "mark": {
-        "id": "27123535",
-        "fameScore": 82.762177,
-        "row": 146,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1943,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "paul-vi",
       "reason": "Paul VI appointed Wojtyła archbishop of Kraków in 1964 and made him a cardinal in 1967.",
       "name": "Paul VI",
-      "lane": "people",
-      "mark": {
-        "id": "24028",
-        "fameScore": 88.004539,
-        "row": 41,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1897,
-            "month": 9
-          },
-          "end": {
-            "year": 1978,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "john-paul-i",
       "reason": "John Paul I’s death after 33 days as pope prompted the conclave that elected Wojtyła, who took his predecessor’s name.",
       "name": "John Paul I",
-      "lane": "people",
-      "mark": {
-        "id": "24027",
-        "fameScore": 89.796278,
-        "row": 19,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1912,
-            "month": 10
-          },
-          "end": {
-            "year": 1978,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "world-war-ii",
       "reason": "The German occupation of Poland forced Wojtyła to interrupt his university studies and train for the priesthood in secret.",
       "name": "World War II",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q362",
-        "fameScore": 97,
-        "row": 0,
-        "category": "war",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1939,
-            "month": 9
-          },
-          "end": {
-            "year": 1945,
-            "month": 9
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "benedict-xvi",
       "reason": "Benedict XVI succeeded John Paul in 2005 and beatified him six years later.",
       "name": "Benedict XVI",
-      "lane": "people",
-      "mark": {
-        "id": "39660",
-        "fameScore": 93.896537,
-        "row": 5,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1927,
-            "month": 4
-          },
-          "end": {
-            "year": 2022,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mikhail-gorbachev",
       "reason": "The Soviet leader met John Paul at the Vatican in December 1989 as communist rule was collapsing across Eastern Europe.",
       "name": "Mikhail Gorbachev",
-      "lane": "people",
-      "mark": {
-        "id": "20979",
-        "fameScore": 87.633594,
-        "row": 35,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1931,
-            "month": 3
-          },
-          "end": {
-            "year": 2022,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "galileo-galilei",
       "reason": "John Paul commissioned a review of Galileo’s case and publicly discussed the errors of the astronomer’s opponents in 1992.",
       "name": "Galileo Galilei",
-      "lane": "people",
-      "mark": {
-        "id": "29688374",
-        "fameScore": 95.07624,
-        "row": 1,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1564,
-            "month": 2
-          },
-          "end": {
-            "year": 1642,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "23805",
-      "name": "John Paul II",
-      "lifespan": {
-        "start": {
-          "year": 1920,
-          "month": 5
-        },
-        "end": {
-          "year": 2005,
-          "month": 4
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "eastern-europe",
-        "southern-europe"
-      ],
-      "fameScore": 92.563665,
-      "tagline": "264th pope of the Catholic Church (1978–2005)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pope%20John%20Paul%20II%20smile.jpg",
-      "imageAttribution": "Unknown authorUnknown author, via Wikimedia Commons",
-      "description": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005. He was the first non-Italian pope since Adrian VI in the 16th century, as well as the third-longest-serving pope in history, after St. Peter and Pius IX. In addition to this, he was an important philosopher and theologian of the 20th century.",
-      "slug": "john-paul-ii",
-      "row": 7,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pope%20John%20Paul%20II%20smile.jpg",
+  "imageAttribution": "Unknown authorUnknown author, via Wikimedia Commons"
 }

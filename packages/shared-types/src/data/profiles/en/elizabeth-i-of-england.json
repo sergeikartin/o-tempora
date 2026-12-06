@@ -38,156 +38,33 @@
       "slug": "mary-i",
       "reason": "Elizabeth succeeded her half-sister Mary I in 1558 and restored Protestant worship.",
       "name": "Mary I",
-      "lane": "people",
-      "mark": {
-        "id": "20713",
-        "fameScore": 85.224051,
-        "row": 14,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1516,
-            "month": 2
-          },
-          "end": {
-            "year": 1558,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mary-queen-of-scots",
       "reason": "Elizabeth signed the execution warrant for her cousin, a rival claimant to the English throne.",
       "name": "Mary, Queen of Scots",
-      "lane": "people",
-      "mark": {
-        "id": "20603",
-        "fameScore": 84.006274,
-        "row": 20,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1542,
-            "month": 12
-          },
-          "end": {
-            "year": 1587,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "philip-ii-of-spain",
       "reason": "His Armada failed to invade Elizabeth’s kingdom in 1588.",
       "name": "Philip II of Spain",
-      "lane": "people",
-      "mark": {
-        "id": "54386",
-        "fameScore": 84.786874,
-        "row": 21,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1527,
-            "month": 5
-          },
-          "end": {
-            "year": 1598,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "james-vi-and-i",
       "reason": "Already king of Scotland, he succeeded Elizabeth as James I of England.",
       "name": "James VI and I",
-      "lane": "people",
-      "mark": {
-        "id": "269055",
-        "fameScore": 89.82762,
-        "row": 4,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1566,
-            "month": 6
-          },
-          "end": {
-            "year": 1625,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "francis-drake",
       "reason": "He wrote to Elizabeth about the condition of the Spanish fleet as it retreated in 1588.",
       "name": "Francis Drake",
-      "lane": "people",
-      "mark": {
-        "id": "11508",
-        "fameScore": 81.712874,
-        "row": 47,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "northern-europe",
-          "central-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1540,
-            "month": 7
-          },
-          "end": {
-            "year": 1596,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "10128",
-      "name": "Elizabeth I of England",
-      "lifespan": {
-        "start": {
-          "year": 1533,
-          "month": 9
-        },
-        "end": {
-          "year": 1603,
-          "month": 3
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "northern-europe"
-      ],
-      "fameScore": 96.042419,
-      "tagline": "Queen of England and Ireland from 1558 to 1603  (1533-1603)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Elizabeth1England.jpg",
-      "description": "Elizabeth I was Queen of England and Ireland from 17 November 1558 until her death in 1603. She was the last and longest reigning monarch of the House of Tudor. Her eventful reign, and its effect on history and culture, gave name to the Elizabethan era.",
-      "slug": "elizabeth-i-of-england",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Elizabeth1England.jpg"
 }

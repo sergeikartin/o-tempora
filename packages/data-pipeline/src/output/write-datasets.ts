@@ -3,10 +3,16 @@ import type {
   ConflictCategory,
   ConflictEntry,
   ConflictEvent,
+  DetailBucket,
+  EntityDetails,
   Milestone,
   MilestoneCategory,
   Person,
   YearMonth,
+} from '@o-tempora/shared-types';
+import {
+  DETAIL_BUCKET_COUNT,
+  detailBucketForSlug,
 } from '@o-tempora/shared-types';
 import type {
   TaggedConflict,
@@ -14,6 +20,9 @@ import type {
   TaggedPerson,
 } from '../transform/index.ts';
 import { imageFields } from './image-fields.ts';
+
+// Full entity record inside the pipeline before marks and lazy details are split.
+export type BuiltEntity<T> = T extends unknown ? T & EntityDetails : never;
 
 // What the builders return: an entry before `slug` is attached. A slug is
 // unique across every lane (slugs.ts), so it can only be assigned once all
@@ -130,8 +139,8 @@ const MAX_PLAUSIBLE_LIFESPAN_YEARS = 130;
 export function buildPeople(
   rows: TaggedPerson[],
   lang: Lang = 'en',
-): { people: Unslugged<Person>[]; report: DropReport } {
-  const people: Unslugged<Person>[] = [];
+): { people: Unslugged<BuiltEntity<Person>>[]; report: DropReport } {
+  const people: Unslugged<BuiltEntity<Person>>[] = [];
   const reasons: Record<string, number> = {};
 
   for (const row of rows) {
@@ -201,7 +210,7 @@ export function buildPeople(
 // keeps incrementing depth and trips the cap within 4 iterations.
 function validateParentChain(
   id: string,
-  built: ReadonlyMap<string, Unslugged<ConflictEntry>>,
+  built: ReadonlyMap<string, Unslugged<BuiltEntity<ConflictEntry>>>,
 ): { ok: true } | { ok: false; reason: string } {
   let currentId: string | undefined = id;
   let depth = 0;
@@ -226,9 +235,9 @@ function validateParentChain(
 export function buildConflicts(
   rows: TaggedConflict[],
   lang: Lang = 'en',
-): { entries: Unslugged<ConflictEntry>[]; report: DropReport } {
+): { entries: Unslugged<BuiltEntity<ConflictEntry>>[]; report: DropReport } {
   const reasons: Record<string, number> = {};
-  const built = new Map<string, Unslugged<ConflictEntry>>();
+  const built = new Map<string, Unslugged<BuiltEntity<ConflictEntry>>>();
 
   for (const row of rows) {
     const validated = validateEventRow<ConflictCategory>(row, reasons);
@@ -257,7 +266,7 @@ export function buildConflicts(
     };
 
     if (row.endYear !== undefined) {
-      const conflict: Unslugged<Conflict> = {
+      const conflict: Unslugged<BuiltEntity<Conflict>> = {
         ...shared,
         period: {
           start: yearMonth(
@@ -270,7 +279,7 @@ export function buildConflicts(
       };
       built.set(row.id, conflict);
     } else {
-      const conflictEvent: Unslugged<ConflictEvent> = {
+      const conflictEvent: Unslugged<BuiltEntity<ConflictEvent>> = {
         ...shared,
         at: yearMonth(validated.year, validated.month, row.approximateDate),
       };
@@ -278,7 +287,7 @@ export function buildConflicts(
     }
   }
 
-  const entries: Unslugged<ConflictEntry>[] = [];
+  const entries: Unslugged<BuiltEntity<ConflictEntry>>[] = [];
   for (const [id, entry] of built) {
     const result = validateParentChain(id, built);
     if (result.ok) {
@@ -304,8 +313,8 @@ export function buildConflicts(
 export function buildMilestones(
   rows: TaggedMilestone[],
   lang: Lang = 'en',
-): { milestones: Unslugged<Milestone>[]; report: DropReport } {
-  const milestones: Unslugged<Milestone>[] = [];
+): { milestones: Unslugged<BuiltEntity<Milestone>>[]; report: DropReport } {
+  const milestones: Unslugged<BuiltEntity<Milestone>>[] = [];
   const reasons: Record<string, number> = {};
 
   for (const row of rows) {
@@ -359,6 +368,52 @@ export function buildMilestones(
   };
 }
 
+type DistributiveOmit<T, K extends PropertyKey> = T extends unknown
+  ? Omit<T, K>
+  : never;
+
+export function stripDetailFields<T extends EntityDetails>(
+  entry: T,
+): DistributiveOmit<T, keyof EntityDetails> {
+  const {
+    description: _description,
+    wikipediaUrl: _wikipediaUrl,
+    image: _image,
+    imageAttribution: _imageAttribution,
+    ...mark
+  } = entry;
+  return mark as DistributiveOmit<T, keyof EntityDetails>;
+}
+
+export function extractEntityDetails(entry: EntityDetails): EntityDetails {
+  return {
+    ...(entry.description ? { description: entry.description } : {}),
+    wikipediaUrl: entry.wikipediaUrl,
+    ...(entry.image ? { image: entry.image } : {}),
+    ...(entry.imageAttribution
+      ? { imageAttribution: entry.imageAttribution }
+      : {}),
+  };
+}
+
+export function buildDetailBuckets(
+  entries: readonly (EntityDetails & { slug: string; hasProfile?: true })[],
+): Map<string, DetailBucket> {
+  const buckets = new Map<string, DetailBucket>();
+  for (let i = 0; i < DETAIL_BUCKET_COUNT; i++) {
+    buckets.set(i.toString(16), {});
+  }
+  for (const entry of entries) {
+    if (entry.hasProfile) continue;
+    const bucketId = detailBucketForSlug(entry.slug);
+    const bucket = buckets.get(bucketId);
+    if (bucket) {
+      bucket[entry.slug] = extractEntityDetails(entry);
+    }
+  }
+  return buckets;
+}
+
 export function detailLevelOf(
   fameScore: number,
   levelFloors: readonly [number, number, number, number],
@@ -369,33 +424,23 @@ export function detailLevelOf(
   return 4;
 }
 
-export interface DetailLevelDeltas<T> {
-  detail1: T[];
-  detail2: T[];
-  detail3: T[];
-  detail4: T[];
+export interface MarkTierSplit<T> {
+  core: T[];
+  extended: T[];
 }
 
-// Splits a built lane array into the 4 Detail Level delta files (GLOSSARY.md's
-// Detail Level, docs/adr/0006-detail-level-merges-data-depth-and-payload-tier.md),
-// each holding only what is new versus the previous level. `levelFloors` is
-// [level1..level4], highest floor first. Level 4's floor is never a partition
-// boundary (it is only the client-side render floor): detail4 holds everything
-// below level 3's floor with no lower bound, so the 4 deltas' union is the full
-// built array. Separate from the build* functions so it is testable
-// independently of any lane's build rules. Preserves `entries`' order within
-// each delta.
-export function splitByDetailLevel<T extends { fameScore: number }>(
+// Splits a built lane array into the 2 Mark tiers: `core` (Levels 1+2,
+// fameScore >= coreFloor) and `extended` (Levels 3+4, everything below).
+// Preserves `entries`' order within each tier.
+export function splitCoreAndExtended<T extends { fameScore: number }>(
   entries: T[],
-  levelFloors: readonly [number, number, number, number],
-): DetailLevelDeltas<T> {
-  const detail1: T[] = [];
-  const detail2: T[] = [];
-  const detail3: T[] = [];
-  const detail4: T[] = [];
-  const deltas = [detail1, detail2, detail3, detail4];
+  coreFloor: number,
+): MarkTierSplit<T> {
+  const core: T[] = [];
+  const extended: T[] = [];
   for (const entry of entries) {
-    deltas[detailLevelOf(entry.fameScore, levelFloors) - 1]?.push(entry);
+    if (entry.fameScore >= coreFloor) core.push(entry);
+    else extended.push(entry);
   }
-  return { detail1, detail2, detail3, detail4 };
+  return { core, extended };
 }

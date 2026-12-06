@@ -48,277 +48,64 @@
       "slug": "benedict-xvi",
       "reason": "Его отречение в 2013 году повлекло за собой конклав, избравший Франциска; затем бывший папа жил с ним бок о бок в Ватикане как папа на покое вплоть до своей смерти в 2022 году.",
       "name": "Бенедикт XVI",
-      "lane": "people",
-      "mark": {
-        "id": "39660",
-        "fameScore": 93.896537,
-        "row": 5,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1927,
-            "month": 4
-          },
-          "end": {
-            "year": 2022,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "francis-of-assisi",
       "reason": "Бергольо взял папское имя в честь преданности средневекового монаха бедности, миру и творению, а позднее заимствовал из гимна святого название своей климатической энциклики Laudato si'.",
       "name": "Франциск Ассизский",
-      "lane": "people",
-      "mark": {
-        "id": "11638",
-        "fameScore": 87.803789,
-        "row": 5,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1182,
-            "month": 6
-          },
-          "end": {
-            "year": 1226,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "john-paul-ii",
       "reason": "В 2001 году возвёл Бергольо в кардиналы, а в 2014 году Франциск канонизировал его вместе с Иоанном XXIII.",
       "name": "Иоанн Павел II",
-      "lane": "people",
-      "mark": {
-        "id": "23805",
-        "fameScore": 92.563665,
-        "row": 7,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1920,
-            "month": 5
-          },
-          "end": {
-            "year": 2005,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ignatius-of-loyola",
       "reason": "Основатель Общества Иисуса — ордена, в который Бергольо вступил в 1958 году, прежде чем стать первым папой-иезуитом.",
       "name": "Игнатий де Лойола",
-      "lane": "people",
-      "mark": {
-        "id": "23368424",
-        "fameScore": 83.894121,
-        "row": 30,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1491,
-            "month": 10
-          },
-          "end": {
-            "year": 1556,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "leo-xiv",
       "reason": "Роберт Фрэнсис Прево, возведённый Франциском в кардиналы в 2023 году, в мае 2025 года был избран его преемником и стал вторым папой из Америки.",
       "name": "Лев XIV",
-      "lane": "people",
-      "mark": {
-        "id": "54520372",
-        "fameScore": 89.517077,
-        "row": 10,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1955,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "dirty-war",
       "reason": "Будучи провинциалом иезуитов Аргентины во времена военной диктатуры 1970-х, Бергольо столкнулся с вопросами о своих действиях в связи с похищением двух священников-иезуитов в 1976 году, и эти вопросы ещё долго обсуждались, хотя другие утверждали, что он тайно помогал инакомыслящим бежать.",
       "name": "Грязная война",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q75984",
-        "fameScore": 71,
-        "row": 51,
-        "category": "military-operation",
-        "regionTags": [
-          "south-america"
-        ],
-        "period": {
-          "start": {
-            "year": 1955
-          },
-          "end": {
-            "year": 1989
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "barack-obama",
       "reason": "В 2014 году по просьбе Обамы Франциск стал негласным посредником на переговорах, восстановивших полноценные дипломатические отношения между США и Кубой.",
       "name": "Барак Обама",
-      "lane": "people",
-      "mark": {
-        "id": "534366",
-        "fameScore": 81.119823,
-        "row": 46,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1961,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "raul-castro",
       "reason": "Франциск выступил посредником при сближении правительства Кастро и США в 2014 году, а в 2015 году встретился с кубинским лидером, после чего Кастро публично размышлял о возвращении в Католическую церковь.",
       "name": "Рауль Кастро",
-      "lane": "people",
-      "mark": {
-        "id": "221749",
-        "fameScore": 80.27245,
-        "row": 388,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "caribbean"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1931,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "covid-19-pandemic",
       "reason": "Во время итальянского локдауна в марте 2020 года Франциск преподал на площади Святого Петра чрезвычайное благословение Urbi et Orbi и учредил ватиканскую комиссию по преодолению социальных последствий пандемии.",
       "name": "пандемия COVID-19",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q81068910",
-        "fameScore": 91,
-        "row": 0,
-        "category": "public-health",
-        "regionTags": [
-          "eastern-africa",
-          "central-america",
-          "northern-africa",
-          "south-america",
-          "western-europe",
-          "southern-europe",
-          "western-asia",
-          "northern-europe",
-          "eastern-europe",
-          "northern-america",
-          "eastern-asia",
-          "caribbean",
-          "southern-africa",
-          "western-africa",
-          "middle-africa",
-          "south-eastern-asia",
-          "southern-asia",
-          "australia-and-new-zealand",
-          "central-asia"
-        ],
-        "at": {
-          "year": 2019,
-          "month": 12
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "gaza-war",
       "reason": "С октября 2023 года и до кануна своей последней Пасхи Франциск каждый вечер звонил в единственный католический приход Газы, а своё последнее публичное появление использовал, чтобы призвать к прекращению огня и освобождению заложников.",
       "name": "Война в Газе",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q122962941",
-        "fameScore": 83,
-        "row": 5,
-        "category": "war",
-        "regionTags": [
-          "western-asia",
-          "southern-asia"
-        ],
-        "at": {
-          "year": 2023,
-          "month": 10
-        }
-      }
+      "lane": "conflicts"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "1687680",
-      "name": "Франциск",
-      "lifespan": {
-        "start": {
-          "year": 1936,
-          "month": 12
-        },
-        "end": {
-          "year": 2025,
-          "month": 4
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "south-america",
-        "southern-europe"
-      ],
-      "fameScore": 97.042983,
-      "tagline": "папа римский (2013—2025)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pope_Francis",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pope%20Francis%20Korea%20Haemi%20Castle%2019.jpg",
-      "imageAttribution": "Korea.net / Korean Culture and Information Service (Jeon Han), via Wikimedia Commons",
-      "description": "Франци́ск — епископ Римско-католической церкви, папа римский (2013—2025). Первый в истории папа из Нового Света и первый за более чем 1200 лет папа не из Европы. Первый папа-иезуит. Первый папа-монах со времён Григория XVI (1831—1846), состоявший в ордене камальдулов.",
-      "slug": "pope-francis",
-      "row": 2,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Pope_Francis",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pope%20Francis%20Korea%20Haemi%20Castle%2019.jpg",
+  "imageAttribution": "Korea.net / Korean Culture and Information Service (Jeon Han), via Wikimedia Commons"
 }

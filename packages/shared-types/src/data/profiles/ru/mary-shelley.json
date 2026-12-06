@@ -48,122 +48,27 @@
       "slug": "mary-wollstonecraft",
       "reason": "Её мать — философ и одна из основоположниц феминизма, умершая через одиннадцать дней после рождения Мэри; её труды на всю жизнь определили реформистские идеалы дочери.",
       "name": "Мэри Уолстонкрафт",
-      "lane": "people",
-      "mark": {
-        "id": "19834",
-        "fameScore": 76.519739,
-        "row": 141,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1759,
-            "month": 4
-          },
-          "end": {
-            "year": 1797,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "lord-byron",
       "reason": "Поэт-романтик, принимавший Мэри и Перси Шелли на вилле Диодати в 1816 году: он предложил состязание в страшных историях, подарившее идею «Франкенштейна», а позже вдохновил образ одного из главных героев «Последнего человека».",
       "name": "Джордж Гордон Байрон",
-      "lane": "people",
-      "mark": {
-        "id": "17566665",
-        "fameScore": 82.841733,
-        "row": 13,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "northern-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1788,
-            "month": 1
-          },
-          "end": {
-            "year": 1824,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "year-without-a-summer",
       "reason": "Вулканическая зима 1816 года принесла в Швейцарию непрекращающиеся холодные дожди и заперла Мэри Шелли, Перси Шелли, лорда Байрона и Джона Полидори на вилле Диодати, где писательница и задумала «Франкенштейна».",
       "name": "Год без лета",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q209625",
-        "fameScore": 72,
-        "row": 19,
-        "category": "environment-geology",
-        "regionTags": [],
-        "at": {
-          "year": 1816
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "luigi-galvani",
       "reason": "Его опыты с электричеством дали название гальванизму; именно научные беседы об оживлении трупов на вилле Диодати помогли зародить замысел «Франкенштейна».",
       "name": "Луиджи Гальвани",
-      "lane": "people",
-      "mark": {
-        "id": "88344",
-        "fameScore": 80.29077,
-        "row": 53,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1737,
-            "month": 9
-          },
-          "end": {
-            "year": 1798,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "27885687",
-      "name": "Мэри Шелли",
-      "lifespan": {
-        "start": {
-          "year": 1797,
-          "month": 8
-        },
-        "end": {
-          "year": 1851,
-          "month": 2
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "northern-europe"
-      ],
-      "fameScore": 79.460514,
-      "tagline": "английская писательница",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mary_Shelley",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Richard%20Rothwell%20%281800-1868%29%20-%20Mary%20Wollstonecraft%20Shelley%20-%20NPG%201235%20-%20National%20Portrait%20Gallery.jpg",
-      "description": "Мэ́ри Ше́лли — английская писательница, автор готического романа «Франкенштейн, или Современный Прометей» (1818), который считается ранним примером научной фантастики. Она также редактировала и продвигала произведения своего мужа, поэта-романтика и философа Перси Биши Шелли. Ее отцом был политический философ Уильям Годвин, а матерью — философ и активистка-феминистка Мэри Уолстонкрафт.",
-      "slug": "mary-shelley",
-      "row": 146,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Mary_Shelley",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Richard%20Rothwell%20%281800-1868%29%20-%20Mary%20Wollstonecraft%20Shelley%20-%20NPG%201235%20-%20National%20Portrait%20Gallery.jpg"
 }

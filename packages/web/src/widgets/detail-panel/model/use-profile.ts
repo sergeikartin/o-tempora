@@ -1,11 +1,11 @@
 import type { Profile } from '@o-tempora/shared-types';
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { getLocale } from '../../../shared/paraglide/runtime.js';
 import type { ProfileState } from '../lib/profile';
 
 // One request per Profile per page load; a failed one is dropped so reopening
-// the entity retries. Resolved Profiles stay cached synchronously so a Profile
-// pre-fetched during Selection resolution opens without a loading flash.
+// or retrying refetches. Resolved Profiles stay cached synchronously so
+// revisiting an entity opens without a loading flash.
 const requests = new Map<string, Promise<Profile>>();
 const resolvedProfiles = new Map<string, Profile>();
 
@@ -35,16 +35,25 @@ export function loadProfile(
   return request;
 }
 
-export function useProfile(slug: string | null): ProfileState | undefined {
+export function useProfile(slug: string | null): {
+  state: ProfileState | undefined;
+  retry: () => void;
+} {
   const locale = getLocale();
   const key = slug && `${locale}/${slug}`;
   const cached = slug
     ? resolvedProfiles.get(profileUrl(locale, slug))
     : undefined;
+  const [attempt, setAttempt] = useState(0);
   const [settled, setSettled] = useState<{
     key: string;
+    attempt: number;
     state: ProfileState;
   } | null>(null);
+
+  const retry = useCallback(() => {
+    setAttempt((n) => n + 1);
+  }, []);
 
   useEffect(() => {
     if (!slug || !key) return;
@@ -52,18 +61,26 @@ export function useProfile(slug: string | null): ProfileState | undefined {
     let isCurrent = true;
     loadProfile(slug, locale).then(
       (profile) => {
-        if (isCurrent) setSettled({ key, state: { status: 'ready', profile } });
+        if (isCurrent) {
+          setSettled({ key, attempt, state: { status: 'ready', profile } });
+        }
       },
       () => {
-        if (isCurrent) setSettled({ key, state: { status: 'failed' } });
+        if (isCurrent) {
+          setSettled({ key, attempt, state: { status: 'failed' } });
+        }
       },
     );
     return () => {
       isCurrent = false;
     };
-  }, [key, locale, slug]);
+  }, [attempt, key, locale, slug]);
 
-  if (!key) return undefined;
-  if (cached) return { status: 'ready', profile: cached };
-  return settled?.key === key ? settled.state : { status: 'loading' };
+  if (!key) return { state: undefined, retry };
+  if (cached) return { state: { status: 'ready', profile: cached }, retry };
+  const state =
+    settled?.key === key && settled.attempt === attempt
+      ? settled.state
+      : ({ status: 'loading' } as const);
+  return { state, retry };
 }

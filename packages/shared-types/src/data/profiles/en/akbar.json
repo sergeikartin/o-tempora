@@ -48,106 +48,21 @@
       "slug": "babur",
       "reason": "Akbar's grandfather founded the Mughal dynasty, and his memoirs were translated from Turki into Persian under Akbar.",
       "name": "Babur",
-      "lane": "people",
-      "mark": {
-        "id": "4551",
-        "fameScore": 81.602779,
-        "row": 46,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "central-asia",
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1483,
-            "month": 2
-          },
-          "end": {
-            "year": 1530,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "tahmasp-i",
       "reason": "The Safavid shah helped Akbar's father recover his throne, but took the frontier city of Kandahar from the Mughals early in Akbar's reign.",
       "name": "Tahmasp I",
-      "lane": "people",
-      "mark": {
-        "id": "535230",
-        "fameScore": 77.271619,
-        "row": 103,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1514,
-            "month": 2
-          },
-          "end": {
-            "year": 1576,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "shah-jahan",
       "reason": "The future emperor Shah Jahan grew up in his grandfather Akbar's household under the care of Akbar's wife Ruqaiya Sultan Begum.",
       "name": "Shah Jahan",
-      "lane": "people",
-      "mark": {
-        "id": "28752",
-        "fameScore": 75.278962,
-        "row": 122,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1592,
-            "month": 1
-          },
-          "end": {
-            "year": 1666,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "18945005",
-      "name": "Akbar",
-      "lifespan": {
-        "start": {
-          "year": 1542,
-          "month": 10
-        },
-        "end": {
-          "year": 1605,
-          "month": 10
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "southern-asia"
-      ],
-      "fameScore": 92.192552,
-      "tagline": "the third and greatest Mughal emperor from 1556 to 1605",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akbar",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Contemporary%20seated%20portrait%20of%20Akbar%2C%201605.jpg",
-      "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor expand and consolidate Mughal domains in the Indian subcontinent. He is generally considered one of the greatest Mughal emperors.",
-      "slug": "akbar",
-      "row": 5,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Akbar",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Contemporary%20seated%20portrait%20of%20Akbar%2C%201605.jpg"
 }

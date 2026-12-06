@@ -43,118 +43,27 @@
       "slug": "confucius",
       "reason": "Traditional accounts say Confucius sought Laozi's advice on ritual at the Zhou court.",
       "name": "Confucius",
-      "lane": "people",
-      "mark": {
-        "id": "5823",
-        "fameScore": 93.574957,
-        "row": 1,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -550
-          },
-          "end": {
-            "year": -478,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "sima-qian",
       "reason": "Sima Qian preserved several competing accounts of Laozi's identity in his Records of the Grand Historian.",
       "name": "Sima Qian",
-      "lane": "people",
-      "mark": {
-        "id": "27636",
-        "fameScore": 83.524018,
-        "row": 2,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -144,
-            "month": 1
-          },
-          "end": {
-            "year": -85,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "zhuang-zhou",
       "reason": "The Zhuangzi, the philosophical work associated with Zhuang Zhou, depicts Laozi under the name Lao Dan.",
       "name": "Zhuang Zhou",
-      "lane": "people",
-      "mark": {
-        "id": "166152",
-        "fameScore": 81.629309,
-        "row": 10,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -368
-          },
-          "end": {
-            "year": -285
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "founding-of-the-tang-dynasty",
       "reason": "The ruling Li family of the Tang dynasty claimed Laozi as an ancestor and gave his teachings imperial backing.",
       "name": "Founding of the Tang dynasty",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q9683",
-        "fameScore": 83,
-        "row": 1,
-        "category": "society-administration",
-        "regionTags": [],
-        "at": {
-          "year": 618
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "65119",
-      "name": "Laozi",
-      "lifespan": {
-        "start": {
-          "year": -603,
-          "month": 1
-        },
-        "end": {
-          "year": -599,
-          "month": 1
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "eastern-asia"
-      ],
-      "fameScore": 91.854157,
-      "tagline": "6th-century BC semi-legendary Chinese philosopher, founder of Taoism",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laozi",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Zhang%20Lu-Laozi%20Riding%20an%20Ox%20%28cropped%29.jpg",
-      "description": "Laozi was a legendary Chinese philosopher considered to be the author of the Tao Te Ching, one of the foundational texts of Taoism. Modern scholarship generally regards his biographical details as later inventions and his opus a collaboration of various writers, with the name Laozi, literally meaning 'Old Master', likely intended to portray an archaic anonymity that could converse with Confucianism. Traditional accounts addend him as Li Er, born in the 6th-century BC state of Chu during China's Spring and Autumn period. Serving as the royal archivist for the Zhou court at Wangcheng, he met and impressed Confucius on one occasion, composing the Dào Dé Jīng in a single session before retiring into the western wilderness.",
-      "slug": "laozi",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Laozi",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Zhang%20Lu-Laozi%20Riding%20an%20Ox%20%28cropped%29.jpg"
 }

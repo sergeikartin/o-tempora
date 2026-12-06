@@ -1,0 +1,6338 @@
+{
+  "people": [
+    {
+      "id": "18934",
+      "name": "Мухаммед",
+      "lifespan": {
+        "start": {
+          "year": 570
+        },
+        "end": {
+          "year": 632,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 100,
+      "tagline": "арабский религиозный и политический деятель, основатель ислама",
+      "slug": "muhammad",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "3395",
+      "name": "Будда Шакьямуни",
+      "lifespan": {
+        "start": {
+          "year": -565,
+          "month": 4
+        },
+        "end": {
+          "year": -451
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 99.481783,
+      "tagline": "духовный учитель, легендарный основатель буддизма",
+      "slug": "the-buddha",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "14627",
+      "name": "Исаак Ньютон",
+      "lifespan": {
+        "start": {
+          "year": 1643,
+          "month": 1
+        },
+        "end": {
+          "year": 1727,
+          "month": 3
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 99.439201,
+      "tagline": "английский физик, математик и астроном, один из создателей классической физики",
+      "slug": "isaac-newton",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "4848272",
+      "name": "Дональд Трамп",
+      "lifespan": {
+        "start": {
+          "year": 1946,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 99.267069,
+      "tagline": "президент США (2017–2021 и 2025–н.в.), миллиардер",
+      "slug": "donald-trump",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "17414699",
+      "name": "Чингисхан",
+      "lifespan": {
+        "start": {
+          "year": 1162,
+          "month": 5
+        },
+        "end": {
+          "year": 1227,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 98.434181,
+      "tagline": "монгольский полководец, основатель и первый великий хан Монгольской империи",
+      "slug": "genghis-khan",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "60827",
+      "name": "Клеопатра",
+      "lifespan": {
+        "start": {
+          "year": -68,
+          "month": 1
+        },
+        "end": {
+          "year": -29,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 98.337383,
+      "tagline": "царица эллинистического Египта из македонской династии Птолемеев",
+      "slug": "cleopatra",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "19379",
+      "name": "Махатма Ганди",
+      "lifespan": {
+        "start": {
+          "year": 1869,
+          "month": 10
+        },
+        "end": {
+          "year": 1948,
+          "month": 1
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 97.707933,
+      "tagline": "индийский политик и философ, один из руководителей и идеологов движения за независимость Индии от Великобритании",
+      "slug": "mahatma-gandhi",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "1687680",
+      "name": "Франциск",
+      "lifespan": {
+        "start": {
+          "year": 1936,
+          "month": 12
+        },
+        "end": {
+          "year": 2025,
+          "month": 4
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "south-america",
+        "southern-europe"
+      ],
+      "fameScore": 97.042983,
+      "tagline": "папа римский (2013—2025)",
+      "slug": "pope-francis",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "17914",
+      "name": "Людвиг ван Бетховен",
+      "lifespan": {
+        "start": {
+          "year": 1770,
+          "month": 12
+        },
+        "end": {
+          "year": 1827,
+          "month": 3
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 96.8901,
+      "tagline": "выдающийся немецкий композитор, один из трёх венских классиков",
+      "slug": "ludwig-van-beethoven",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "18079",
+      "name": "Леонардо да Винчи",
+      "lifespan": {
+        "start": {
+          "year": 1452,
+          "month": 4
+        },
+        "end": {
+          "year": 1519,
+          "month": 5
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe",
+        "western-europe"
+      ],
+      "fameScore": 96.801826,
+      "tagline": "итальянский художник, учёный, изобретатель, писатель, один из крупнейших представителей искусства Высокого Возрождения (1452–1519)",
+      "slug": "leonardo-da-vinci",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "308",
+      "name": "Аристотель",
+      "lifespan": {
+        "start": {
+          "year": -383
+        },
+        "end": {
+          "year": -320
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 96.252463,
+      "tagline": "древнегреческий философ, ученик Платона",
+      "slug": "aristotle",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "19334",
+      "name": "Марко Поло",
+      "lifespan": {
+        "start": {
+          "year": 1254,
+          "month": 9
+        },
+        "end": {
+          "year": 1324,
+          "month": 1
+        }
+      },
+      "occupationDomain": "exploration",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 96.207777,
+      "tagline": "венецианский путешественник",
+      "slug": "marco-polo",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "10128",
+      "name": "Елизавета I",
+      "lifespan": {
+        "start": {
+          "year": 1533,
+          "month": 9
+        },
+        "end": {
+          "year": 1603,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 96.042419,
+      "tagline": "королева Англии и Ирландии в 1558–1603 годах",
+      "slug": "elizabeth-i-of-england",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "22954",
+      "name": "Платон",
+      "lifespan": {
+        "start": {
+          "year": -426,
+          "month": 5
+        },
+        "end": {
+          "year": -346
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.935845,
+      "tagline": "древнегреческий философ",
+      "slug": "plato",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "783",
+      "name": "Александр Македонский",
+      "lifespan": {
+        "start": {
+          "year": -355,
+          "month": 7
+        },
+        "end": {
+          "year": -322,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe",
+        "western-asia"
+      ],
+      "fameScore": 95.634894,
+      "tagline": "македонский царь, полководец и создатель мировой державы",
+      "slug": "alexander-the-great",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "31665644",
+      "name": "Апостол Пётр",
+      "lifespan": {
+        "start": {
+          "year": 0,
+          "month": 1
+        },
+        "end": {
+          "year": 67
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.455494,
+      "tagline": "один из двенадцати апостолов (учеников) Иисуса Христа",
+      "slug": "saint-peter",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "13633",
+      "name": "Гомер",
+      "lifespan": {
+        "start": {
+          "year": -799
+        },
+        "end": {
+          "year": -749
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.41286,
+      "tagline": "древнегреческий поэт-сказитель",
+      "slug": "homer",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "69880",
+      "name": "Наполеон I",
+      "lifespan": {
+        "start": {
+          "year": 1769,
+          "month": 8
+        },
+        "end": {
+          "year": 1821,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 95.287743,
+      "tagline": "император французов, полководец и государственный деятель",
+      "slug": "napoleon",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "29688374",
+      "name": "Галилео Галилей",
+      "lifespan": {
+        "start": {
+          "year": 1564,
+          "month": 2
+        },
+        "end": {
+          "year": 1642,
+          "month": 1
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.07624,
+      "tagline": "итальянский физик, механик, астроном, философ и математик XVII в.",
+      "slug": "galileo-galilei",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "2731583",
+      "name": "Адольф Гитлер",
+      "lifespan": {
+        "start": {
+          "year": 1889,
+          "month": 4
+        },
+        "end": {
+          "year": 1945,
+          "month": 4
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 94.988012,
+      "tagline": "немецкий политик, диктатор, основоположник и центральная фигура национал-социализма, фюрер и рейхсканцлер Германии (1933—1945)",
+      "slug": "adolf-hitler",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "5635",
+      "name": "Христофор Колумб",
+      "lifespan": {
+        "start": {
+          "year": 1451
+        },
+        "end": {
+          "year": 1506,
+          "month": 5
+        }
+      },
+      "occupationDomain": "exploration",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 94.907907,
+      "tagline": "испанский мореплаватель, первооткрыватель Америки",
+      "slug": "christopher-columbus",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "25664190",
+      "name": "Сократ",
+      "lifespan": {
+        "start": {
+          "year": -469
+        },
+        "end": {
+          "year": -398,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 94.901124,
+      "tagline": "древнегреческий философ из Афинского полиса",
+      "slug": "socrates",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "736",
+      "name": "Альберт Эйнштейн",
+      "lifespan": {
+        "start": {
+          "year": 1879,
+          "month": 3
+        },
+        "end": {
+          "year": 1955,
+          "month": 4
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe",
+        "northern-america"
+      ],
+      "fameScore": 94.826997,
+      "tagline": "физик-теоретик, один из основателей современной теоретической физики, лауреат Нобелевской премии, общественный деятель-гуманист",
+      "slug": "albert-einstein",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "14187",
+      "name": "Генрих VIII Тюдор",
+      "lifespan": {
+        "start": {
+          "year": 1491,
+          "month": 6
+        },
+        "end": {
+          "year": 1547,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 94.649076,
+      "tagline": "король Англии",
+      "slug": "henry-viii-of-england",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "20408",
+      "name": "Мария Склодовская-Кюри",
+      "lifespan": {
+        "start": {
+          "year": 1867,
+          "month": 11
+        },
+        "end": {
+          "year": 1934,
+          "month": 7
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "eastern-europe",
+        "western-europe"
+      ],
+      "fameScore": 94.302002,
+      "tagline": "французско-польский физик и химик (1867—1934)",
+      "slug": "marie-curie",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "1095706",
+      "name": "Иисус Христос",
+      "lifespan": {
+        "start": {
+          "year": -3
+        },
+        "end": {
+          "year": 33
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 94.236051,
+      "tagline": "центральная личность в христианстве",
+      "slug": "jesus-christ",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "15992",
+      "name": "Джимми Картер",
+      "lifespan": {
+        "start": {
+          "year": 1924,
+          "month": 10
+        },
+        "end": {
+          "year": 2024,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 93.903276,
+      "tagline": "39-й президент США (1977—1981)",
+      "slug": "jimmy-carter",
+      "row": 4,
+      "hasProfile": true
+    },
+    {
+      "id": "39660",
+      "name": "Бенедикт XVI",
+      "lifespan": {
+        "start": {
+          "year": 1927,
+          "month": 4
+        },
+        "end": {
+          "year": 2022,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe",
+        "southern-europe"
+      ],
+      "fameScore": 93.896537,
+      "tagline": "265-й папа римский",
+      "slug": "benedict-xvi",
+      "row": 5,
+      "hasProfile": true
+    },
+    {
+      "id": "323592",
+      "name": "Николай Коперник",
+      "lifespan": {
+        "start": {
+          "year": 1473,
+          "month": 2
+        },
+        "end": {
+          "year": 1543,
+          "month": 5
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 93.78406,
+      "tagline": "польский астроном, математик, экономист, каноник эпохи Ренессанса",
+      "slug": "nicolaus-copernicus",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "15924",
+      "name": "Гай Юлий Цезарь",
+      "lifespan": {
+        "start": {
+          "year": -99,
+          "month": 7
+        },
+        "end": {
+          "year": -43,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.777536,
+      "tagline": "древнеримский государственный и политический деятель, диктатор, полководец, писатель",
+      "slug": "julius-caesar",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "5823",
+      "name": "Конфуций",
+      "lifespan": {
+        "start": {
+          "year": -550
+        },
+        "end": {
+          "year": -478,
+          "month": 3
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 93.574957,
+      "tagline": "древний мыслитель и философ Китая",
+      "slug": "confucius",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "21019",
+      "name": "Микеланджело",
+      "lifespan": {
+        "start": {
+          "year": 1475,
+          "month": 3
+        },
+        "end": {
+          "year": 1564,
+          "month": 2
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.544328,
+      "tagline": "итальянский художник, скульптор, поэт, инженер и архитектор эпохи Возрождения",
+      "slug": "michelangelo",
+      "row": 4,
+      "hasProfile": true
+    },
+    {
+      "id": "1844",
+      "name": "Архимед",
+      "lifespan": {
+        "start": {
+          "year": -286
+        },
+        "end": {
+          "year": -211,
+          "month": 1
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.411157,
+      "tagline": "древнегреческий математик, физик и инженер",
+      "slug": "archimedes",
+      "row": 0
+    },
+    {
+      "id": "23275",
+      "name": "Пифагор",
+      "lifespan": {
+        "start": {
+          "year": -569
+        },
+        "end": {
+          "year": -494
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.359732,
+      "tagline": "древнегреческий философ, математик и мистик, создатель школы пифагорейцев",
+      "slug": "pythagoras",
+      "row": 2
+    },
+    {
+      "id": "32603",
+      "name": "Винсент Ван Гог",
+      "lifespan": {
+        "start": {
+          "year": 1853,
+          "month": 3
+        },
+        "end": {
+          "year": 1890,
+          "month": 7
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 93.258266,
+      "tagline": "нидерландский художник-постимпрессионист",
+      "slug": "vincent-van-gogh",
+      "row": 5,
+      "hasProfile": true
+    },
+    {
+      "id": "19577",
+      "name": "Моисей",
+      "lifespan": {
+        "start": {
+          "year": -1392
+        },
+        "end": {
+          "year": -1272
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-africa",
+        "western-asia"
+      ],
+      "fameScore": 93.255134,
+      "tagline": "ветхозаветный пророк и законодатель",
+      "slug": "moses",
+      "row": 0
+    },
+    {
+      "id": "11625",
+      "name": "Фёдор Михайлович Достоевский",
+      "lifespan": {
+        "start": {
+          "year": 1821,
+          "month": 11
+        },
+        "end": {
+          "year": 1881,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 93.202117,
+      "tagline": "русский писатель и философ (1821–1881)",
+      "slug": "fyodor-dostoyevsky",
+      "row": 4
+    },
+    {
+      "id": "29922",
+      "name": "Томас Джефферсон",
+      "lifespan": {
+        "start": {
+          "year": 1743,
+          "month": 4
+        },
+        "end": {
+          "year": 1826,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 93.181084,
+      "tagline": "третий президент США, 1-й Госсекретарь США",
+      "slug": "thomas-jefferson",
+      "row": 3
+    },
+    {
+      "id": "13623554",
+      "name": "Эрнесто Че Гевара",
+      "lifespan": {
+        "start": {
+          "year": 1928,
+          "month": 6
+        },
+        "end": {
+          "year": 1967,
+          "month": 10
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "south-america"
+      ],
+      "fameScore": 93.089165,
+      "tagline": "латиноамериканский революционер, команданте Кубинской революции 1959 года и кубинский государственный деятель",
+      "slug": "che-guevara",
+      "row": 8
+    },
+    {
+      "id": "18553",
+      "name": "Людовик XIV",
+      "lifespan": {
+        "start": {
+          "year": 1638,
+          "month": 9
+        },
+        "end": {
+          "year": 1715,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 93.008697,
+      "tagline": "король Франции и Наварры",
+      "slug": "louis-xiv-of-france",
+      "row": 2
+    },
+    {
+      "id": "1814",
+      "name": "Адам Смит",
+      "lifespan": {
+        "start": {
+          "year": 1723,
+          "month": 6
+        },
+        "end": {
+          "year": 1790,
+          "month": 7
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 92.990597,
+      "tagline": "шотландский экономист, философ-этик",
+      "slug": "adam-smith",
+      "row": 2
+    },
+    {
+      "id": "347105",
+      "name": "мать Тереза",
+      "lifespan": {
+        "start": {
+          "year": 1910,
+          "month": 8
+        },
+        "end": {
+          "year": 1997,
+          "month": 9
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "southern-europe",
+        "southern-asia"
+      ],
+      "fameScore": 92.983731,
+      "tagline": "католическая монахиня, организатор \"домов умирающих\", лауреат Нобелевской премии мира",
+      "slug": "mother-teresa",
+      "row": 6
+    },
+    {
+      "id": "9906294",
+      "name": "Иоганн Себастьян Бах",
+      "lifespan": {
+        "start": {
+          "year": 1685,
+          "month": 3
+        },
+        "end": {
+          "year": 1750,
+          "month": 7
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 92.781625,
+      "tagline": "немецкий композитор (1685—1750)",
+      "slug": "johann-sebastian-bach",
+      "row": 1
+    },
+    {
+      "id": "7567080",
+      "name": "Мартин Лютер",
+      "lifespan": {
+        "start": {
+          "year": 1483,
+          "month": 11
+        },
+        "end": {
+          "year": 1546,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 92.768507,
+      "tagline": "немецкий богослов, основоположник протестантизма",
+      "slug": "martin-luther",
+      "row": 6
+    },
+    {
+      "id": "19914843",
+      "name": "Фернан Магеллан",
+      "lifespan": {
+        "start": {
+          "year": 1480,
+          "month": 10
+        },
+        "end": {
+          "year": 1521,
+          "month": 4
+        }
+      },
+      "occupationDomain": "exploration",
+      "regionTags": [
+        "southern-europe",
+        "south-eastern-asia"
+      ],
+      "fameScore": 92.617648,
+      "tagline": "португальский и испанский мореплаватель, исследователь Индии",
+      "slug": "ferdinand-magellan",
+      "row": 5
+    },
+    {
+      "id": "32897",
+      "name": "Уильям Шекспир",
+      "lifespan": {
+        "start": {
+          "year": 1564,
+          "month": 4
+        },
+        "end": {
+          "year": 1616,
+          "month": 4
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 92.587866,
+      "tagline": "английский драматург и поэт (1564—1616)",
+      "slug": "william-shakespeare",
+      "row": 2
+    },
+    {
+      "id": "23805",
+      "name": "Иоанн Павел II",
+      "lifespan": {
+        "start": {
+          "year": 1920,
+          "month": 5
+        },
+        "end": {
+          "year": 2005,
+          "month": 4
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-europe",
+        "southern-europe"
+      ],
+      "fameScore": 92.563665,
+      "tagline": "папа римский (1978—2005)",
+      "slug": "john-paul-ii",
+      "row": 7
+    },
+    {
+      "id": "20076",
+      "name": "Мартин Лютер Кинг",
+      "lifespan": {
+        "start": {
+          "year": 1929,
+          "month": 1
+        },
+        "end": {
+          "year": 1968,
+          "month": 4
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 92.494023,
+      "tagline": "американский общественный деятель, борец за гражданские права",
+      "slug": "martin-luther-king-jr",
+      "row": 13
+    },
+    {
+      "id": "10823",
+      "name": "Фредерик Шопен",
+      "lifespan": {
+        "start": {
+          "year": 1810,
+          "month": 2
+        },
+        "end": {
+          "year": 1849,
+          "month": 10
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "eastern-europe",
+        "western-europe"
+      ],
+      "fameScore": 92.475538,
+      "tagline": "польский композитор и пианист-виртуоз, педагог",
+      "slug": "frederic-chopin",
+      "row": 2
+    },
+    {
+      "id": "14631",
+      "name": "Иммануил Кант",
+      "lifespan": {
+        "start": {
+          "year": 1724,
+          "month": 4
+        },
+        "end": {
+          "year": 1804,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 92.346663,
+      "tagline": "немецкий философ (1724—1804)",
+      "slug": "immanuel-kant",
+      "row": 4
+    },
+    {
+      "id": "16743",
+      "name": "Карл Маркс",
+      "lifespan": {
+        "start": {
+          "year": 1818,
+          "month": 5
+        },
+        "end": {
+          "year": 1883,
+          "month": 3
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe",
+        "northern-europe"
+      ],
+      "fameScore": 92.238114,
+      "tagline": "немецкий философ, экономист и социолог, основоположник марксизма",
+      "slug": "karl-marx",
+      "row": 6
+    },
+    {
+      "id": "15641",
+      "name": "Иосиф Виссарионович Сталин",
+      "lifespan": {
+        "start": {
+          "year": 1879,
+          "month": 12
+        },
+        "end": {
+          "year": 1953,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia",
+        "eastern-europe"
+      ],
+      "fameScore": 92.218344,
+      "tagline": "российский революционер, советский государственный, военный и партийный деятель, диктатор",
+      "slug": "joseph-stalin",
+      "row": 11
+    },
+    {
+      "id": "18945005",
+      "name": "Акбар I Великий",
+      "lifespan": {
+        "start": {
+          "year": 1542,
+          "month": 10
+        },
+        "end": {
+          "year": 1605,
+          "month": 10
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 92.192552,
+      "tagline": "третий падишах из династии Великих Моголов, тимурид, внук Бабура, прямой потомок Тамерлана",
+      "slug": "akbar",
+      "row": 5
+    },
+    {
+      "id": "8169",
+      "name": "Данте Алигьери",
+      "lifespan": {
+        "start": {
+          "year": 1265,
+          "month": 5
+        },
+        "end": {
+          "year": 1321,
+          "month": 9
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 92.127164,
+      "tagline": "итальянский поэт, писатель и философ XIV века",
+      "slug": "dante-alighieri",
+      "row": 1
+    },
+    {
+      "id": "25525",
+      "name": "Рене Декарт",
+      "lifespan": {
+        "start": {
+          "year": 1596,
+          "month": 3
+        },
+        "end": {
+          "year": 1650,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe",
+        "northern-europe"
+      ],
+      "fameScore": 92.123398,
+      "tagline": "французский философ, математик, механик, физик и физиолог",
+      "slug": "rene-descartes",
+      "row": 3
+    },
+    {
+      "id": "1130",
+      "name": "Ибн Сина",
+      "lifespan": {
+        "start": {
+          "year": 980,
+          "month": 8
+        },
+        "end": {
+          "year": 1037,
+          "month": 6
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "central-asia",
+        "southern-asia"
+      ],
+      "fameScore": 92.047737,
+      "tagline": "средневековый персидский учёный, философ и врач",
+      "slug": "avicenna",
+      "row": 0
+    },
+    {
+      "id": "1273",
+      "name": "Октавиан Август",
+      "lifespan": {
+        "start": {
+          "year": -62
+        },
+        "end": {
+          "year": 14,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 92.030619,
+      "tagline": "римский политический деятель, основатель Римской империи",
+      "slug": "augustus",
+      "row": 2
+    },
+    {
+      "id": "12281",
+      "name": "Готфрид Вильгельм Лейбниц",
+      "lifespan": {
+        "start": {
+          "year": 1646,
+          "month": 7
+        },
+        "end": {
+          "year": 1716,
+          "month": 11
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.998728,
+      "tagline": "немецкий полимат (1646—1716)",
+      "slug": "gottfried-wilhelm-leibniz",
+      "row": 4
+    },
+    {
+      "id": "21473",
+      "name": "Никола Тесла",
+      "lifespan": {
+        "start": {
+          "year": 1856,
+          "month": 7
+        },
+        "end": {
+          "year": 1943,
+          "month": 1
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe",
+        "northern-america"
+      ],
+      "fameScore": 91.899779,
+      "tagline": "сербский физик, инженер, изобретатель",
+      "slug": "nikola-tesla",
+      "row": 10
+    },
+    {
+      "id": "65119",
+      "name": "Лао-цзы",
+      "lifespan": {
+        "start": {
+          "year": -603,
+          "month": 1
+        },
+        "end": {
+          "year": -599,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 91.854157,
+      "tagline": "древнекитайский философ",
+      "slug": "laozi",
+      "row": 0
+    },
+    {
+      "id": "125248",
+      "name": "Карл III",
+      "lifespan": {
+        "start": {
+          "year": 1948,
+          "month": 11
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 91.702925,
+      "tagline": "король Великобритании и Северной Ирландии и королевств Содружества",
+      "slug": "charles-iii",
+      "row": 9
+    },
+    {
+      "id": "29778",
+      "name": "Томас Эдисон",
+      "lifespan": {
+        "start": {
+          "year": 1847,
+          "month": 2
+        },
+        "end": {
+          "year": 1931,
+          "month": 10
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 91.648295,
+      "tagline": "американский изобретатель и предприниматель",
+      "slug": "thomas-edison",
+      "row": 9
+    },
+    {
+      "id": "26992",
+      "name": "Сулейман I",
+      "lifespan": {
+        "start": {
+          "year": 1494,
+          "month": 11
+        },
+        "end": {
+          "year": 1566,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia",
+        "eastern-europe"
+      ],
+      "fameScore": 91.578159,
+      "tagline": "десятый султан Османской империи, правивший с 22 сентября 1520 года, халиф с 1538 года",
+      "slug": "suleiman-the-magnificent",
+      "row": 7
+    },
+    {
+      "id": "15179",
+      "name": "Индира Ганди",
+      "lifespan": {
+        "start": {
+          "year": 1917,
+          "month": 11
+        },
+        "end": {
+          "year": 1984,
+          "month": 10
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 91.535997,
+      "tagline": "индийский политик",
+      "slug": "indira-gandhi",
+      "row": 12
+    },
+    {
+      "id": "11015252",
+      "name": "Владимир Ильич Ленин",
+      "lifespan": {
+        "start": {
+          "year": 1870,
+          "month": 4
+        },
+        "end": {
+          "year": 1924,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 91.505855,
+      "tagline": "российский и советский политик и революционер, лидер Октябрьской революции",
+      "slug": "vladimir-lenin",
+      "row": 8
+    },
+    {
+      "id": "6125",
+      "name": "Карл Фридрих Гаусс",
+      "lifespan": {
+        "start": {
+          "year": 1777,
+          "month": 4
+        },
+        "end": {
+          "year": 1855,
+          "month": 2
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.437654,
+      "tagline": "немецкий учёный; физик, математик, астроном",
+      "slug": "carl-friedrich-gauss",
+      "row": 8
+    },
+    {
+      "id": "26983",
+      "name": "Салах ад-Дин",
+      "lifespan": {
+        "start": {
+          "year": 1138
+        },
+        "end": {
+          "year": 1193
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 91.362265,
+      "tagline": "султан Египта и Сирии, полководец, мусульманский лидер XII века",
+      "slug": "saladin",
+      "row": 1
+    },
+    {
+      "id": "24140",
+      "name": "Апостол Павел",
+      "lifespan": {
+        "start": {
+          "year": 5
+        },
+        "end": {
+          "year": 66
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia",
+        "southern-europe"
+      ],
+      "fameScore": 91.310156,
+      "tagline": "«апостол язычников», не входивший в число Двенадцати",
+      "slug": "paul-the-apostle",
+      "row": 3
+    },
+    {
+      "id": "15941",
+      "name": "Жан-Жак Руссо",
+      "lifespan": {
+        "start": {
+          "year": 1712,
+          "month": 6
+        },
+        "end": {
+          "year": 1778,
+          "month": 7
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.26782,
+      "tagline": "французский деятель эпохи Просвещения",
+      "slug": "jean-jacques-rousseau",
+      "row": 5
+    },
+    {
+      "id": "1329090",
+      "name": "Мустафа Кемаль Ататюрк",
+      "lifespan": {
+        "start": {
+          "year": 1881
+        },
+        "end": {
+          "year": 1938,
+          "month": 11
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe",
+        "western-asia"
+      ],
+      "fameScore": 91.263332,
+      "tagline": "турецкий политик-реформатор и военачальник, первый президент Турецкой Республики",
+      "slug": "mustafa-kemal-ataturk",
+      "row": 15
+    },
+    {
+      "id": "20754760",
+      "name": "Хубилай",
+      "lifespan": {
+        "start": {
+          "year": 1215,
+          "month": 9
+        },
+        "end": {
+          "year": 1294,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 91.150456,
+      "tagline": "монгольский правитель, основатель династии Юань",
+      "slug": "kublai-khan",
+      "row": 2
+    },
+    {
+      "id": "26743",
+      "name": "Зигмунд Фрейд",
+      "lifespan": {
+        "start": {
+          "year": 1856,
+          "month": 5
+        },
+        "end": {
+          "year": 1939,
+          "month": 9
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "eastern-europe",
+        "northern-europe"
+      ],
+      "fameScore": 91.086093,
+      "tagline": "австрийский психолог, психиатр и невролог",
+      "slug": "sigmund-freud",
+      "row": 14
+    },
+    {
+      "id": "45080",
+      "name": "Васко да Гама",
+      "lifespan": {
+        "start": {
+          "year": 1460
+        },
+        "end": {
+          "year": 1524,
+          "month": 12
+        }
+      },
+      "occupationDomain": "exploration",
+      "regionTags": [
+        "southern-europe",
+        "southern-asia"
+      ],
+      "fameScore": 91.063575,
+      "tagline": "португальский мореплаватель",
+      "slug": "vasco-da-gama",
+      "row": 8
+    },
+    {
+      "id": "4068",
+      "name": "Блез Паскаль",
+      "lifespan": {
+        "start": {
+          "year": 1623,
+          "month": 6
+        },
+        "end": {
+          "year": 1662,
+          "month": 8
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.038048,
+      "tagline": "французский математик, физик, литератор и философ (1623–1662)",
+      "slug": "blaise-pascal",
+      "row": 5
+    },
+    {
+      "id": "16509",
+      "name": "Жанна д’Арк",
+      "lifespan": {
+        "start": {
+          "year": 1412
+        },
+        "end": {
+          "year": 1431,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.024858,
+      "tagline": "национальная героиня Франции и святая",
+      "slug": "joan-of-arc",
+      "row": 0
+    },
+    {
+      "id": "1425",
+      "name": "Антонио Вивальди",
+      "lifespan": {
+        "start": {
+          "year": 1678,
+          "month": 3
+        },
+        "end": {
+          "year": 1741,
+          "month": 7
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe",
+        "western-europe"
+      ],
+      "fameScore": 91.000281,
+      "tagline": "итальянский композитор, скрипач, педагог, дирижёр XVIII века",
+      "slug": "antonio-vivaldi",
+      "row": 3
+    },
+    {
+      "id": "44525",
+      "name": "Рафаэль Санти",
+      "lifespan": {
+        "start": {
+          "year": 1483,
+          "month": 4
+        },
+        "end": {
+          "year": 1520,
+          "month": 4
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 90.992706,
+      "tagline": "итальянский художник и архитектор эпохи Возрождения",
+      "slug": "raphael",
+      "row": 9
+    },
+    {
+      "id": "99598",
+      "name": "Цинь Шихуанди",
+      "lifespan": {
+        "start": {
+          "year": -257,
+          "month": 1
+        },
+        "end": {
+          "year": -209,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 90.986823,
+      "tagline": "правитель первого централизованного китайского государства",
+      "slug": "qin-shi-huang",
+      "row": 1
+    },
+    {
+      "id": "19242322",
+      "name": "Иоганн Вольфганг фон Гёте",
+      "lifespan": {
+        "start": {
+          "year": 1749,
+          "month": 8
+        },
+        "end": {
+          "year": 1832,
+          "month": 3
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.964463,
+      "tagline": "немецкий писатель, мыслитель, философ, естествоиспытатель, государственный деятель (1749–1832)",
+      "slug": "johann-wolfgang-von-goethe",
+      "row": 7
+    },
+    {
+      "id": "39034",
+      "name": "Роберт Оппенгеймер",
+      "lifespan": {
+        "start": {
+          "year": 1904,
+          "month": 4
+        },
+        "end": {
+          "year": 1967,
+          "month": 2
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90.850395,
+      "tagline": "американский физик, руководитель Манхэттенского проекта (1904-1967)",
+      "slug": "robert-oppenheimer",
+      "row": 18
+    },
+    {
+      "id": "25439083",
+      "name": "Тамерлан",
+      "lifespan": {
+        "start": {
+          "year": 1336,
+          "month": 4
+        },
+        "end": {
+          "year": 1405,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "central-asia"
+      ],
+      "fameScore": 90.736364,
+      "tagline": "среднеазиатский тюрко-монгольский военачальник и завоеватель",
+      "slug": "timur",
+      "row": 0
+    },
+    {
+      "id": "63747",
+      "name": "Мухаммед Али",
+      "lifespan": {
+        "start": {
+          "year": 1942,
+          "month": 1
+        },
+        "end": {
+          "year": 2016,
+          "month": 6
+        }
+      },
+      "occupationDomain": "sports",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90.722483,
+      "tagline": "американский боксёр-профессионал и общественный деятель",
+      "slug": "muhammad-ali",
+      "row": 14
+    },
+    {
+      "id": "46755",
+      "name": "Георг VI",
+      "lifespan": {
+        "start": {
+          "year": 1895,
+          "month": 12
+        },
+        "end": {
+          "year": 1952,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90.708824,
+      "tagline": "король Соединённого Королевства Великобритании и Северной Ирландии",
+      "slug": "george-vi",
+      "row": 17
+    },
+    {
+      "id": "15872",
+      "name": "Джон Рональд Руэл Толкин",
+      "lifespan": {
+        "start": {
+          "year": 1892,
+          "month": 1
+        },
+        "end": {
+          "year": 1973,
+          "month": 9
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-africa",
+        "northern-europe"
+      ],
+      "fameScore": 90.692073,
+      "tagline": "английский писатель, лингвист, филолог, фантаст, переводчик (1892—1973)",
+      "slug": "j-r-r-tolkien",
+      "row": 16
+    },
+    {
+      "id": "51695",
+      "name": "Франц Иосиф I",
+      "lifespan": {
+        "start": {
+          "year": 1830,
+          "month": 8
+        },
+        "end": {
+          "year": 1916,
+          "month": 11
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.65352,
+      "tagline": "император Австрии (1848—1916)",
+      "slug": "franz-joseph-i-of-austria",
+      "row": 12
+    },
+    {
+      "id": "3408",
+      "name": "Бенедикт Спиноза",
+      "lifespan": {
+        "start": {
+          "year": 1632,
+          "month": 11
+        },
+        "end": {
+          "year": 1677,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.634718,
+      "tagline": "нидерландский философ-рационалист и натуралист",
+      "slug": "benedictus-de-spinoza",
+      "row": 7
+    },
+    {
+      "id": "649861",
+      "name": "Аль-Хорезми",
+      "lifespan": {
+        "start": {
+          "year": 780
+        },
+        "end": {
+          "year": 850
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "central-asia",
+        "western-asia"
+      ],
+      "fameScore": 90.618711,
+      "tagline": "один из крупнейших среднеазиатских персидских учёных IX века, математик, астроном, географ и историк",
+      "slug": "muhammad-ibn-musa-al-khwarizmi",
+      "row": 0
+    },
+    {
+      "id": "4254144",
+      "name": "Рембрандт",
+      "lifespan": {
+        "start": {
+          "year": 1606,
+          "month": 7
+        },
+        "end": {
+          "year": 1669,
+          "month": 10
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.589138,
+      "tagline": "нидерландский художник, рисовальщик и гравёр",
+      "slug": "rembrandt",
+      "row": 6
+    },
+    {
+      "id": "15745",
+      "name": "Иоганн Гутенберг",
+      "lifespan": {
+        "start": {
+          "year": 1394
+        },
+        "end": {
+          "year": 1468,
+          "month": 2
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.576334,
+      "tagline": "немецкий первопечатник",
+      "slug": "johannes-gutenberg",
+      "row": 2
+    },
+    {
+      "id": "51271",
+      "name": "Людовик XVI",
+      "lifespan": {
+        "start": {
+          "year": 1754,
+          "month": 8
+        },
+        "end": {
+          "year": 1793,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.497115,
+      "tagline": "сорок пятый король Франции (1774–1792), король Наварры (1774–1792), свергнутый революцией",
+      "slug": "louis-xvi-of-france",
+      "row": 9
+    },
+    {
+      "id": "21492751",
+      "name": "Нельсон Мандела",
+      "lifespan": {
+        "start": {
+          "year": 1918,
+          "month": 7
+        },
+        "end": {
+          "year": 2013,
+          "month": 12
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "southern-africa"
+      ],
+      "fameScore": 90.452698,
+      "tagline": "южноафриканский политик, борец против апартеида, президент ЮАР (1994-1999)",
+      "slug": "nelson-mandela",
+      "row": 24
+    },
+    {
+      "id": "21444",
+      "name": "Никколо Макиавелли",
+      "lifespan": {
+        "start": {
+          "year": 1469,
+          "month": 5
+        },
+        "end": {
+          "year": 1527,
+          "month": 6
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 90.446188,
+      "tagline": "итальянский мыслитель, философ, писатель, политический деятель",
+      "slug": "niccolo-machiavelli",
+      "row": 10
+    },
+    {
+      "id": "1623",
+      "name": "Эндрю Джексон",
+      "lifespan": {
+        "start": {
+          "year": 1767,
+          "month": 3
+        },
+        "end": {
+          "year": 1845,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90.44513,
+      "tagline": "7-й Президент США",
+      "slug": "andrew-jackson",
+      "row": 10
+    },
+    {
+      "id": "2030",
+      "name": "Аврелий Августин",
+      "lifespan": {
+        "start": {
+          "year": 354,
+          "month": 11
+        },
+        "end": {
+          "year": 430,
+          "month": 8
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 90.392851,
+      "tagline": "епископ Гиппонский, философ, влиятельнейший проповедник, христианский богослов и политик (354—430)",
+      "slug": "augustine-of-hippo",
+      "row": 0
+    },
+    {
+      "id": "9549",
+      "name": "Эдгар Аллан По",
+      "lifespan": {
+        "start": {
+          "year": 1809,
+          "month": 1
+        },
+        "end": {
+          "year": 1849,
+          "month": 10
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90.352532,
+      "tagline": "американский писатель, поэт, литературный критик и редактор (1809—1849)",
+      "slug": "edgar-allan-poe",
+      "row": 5
+    },
+    {
+      "id": "11319",
+      "name": "Фрэнсис Бэкон",
+      "lifespan": {
+        "start": {
+          "year": 1561,
+          "month": 1
+        },
+        "end": {
+          "year": 1626,
+          "month": 4
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90.320483,
+      "tagline": "английский философ, историк, политический деятель, основоположник эмпиризма",
+      "slug": "francis-bacon",
+      "row": 8
+    },
+    {
+      "id": "13486",
+      "name": "Гиппократ",
+      "lifespan": {
+        "start": {
+          "year": -459
+        },
+        "end": {
+          "year": -369
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 90.189807,
+      "tagline": "древнегреческий врач",
+      "slug": "hippocrates",
+      "row": 3
+    },
+    {
+      "id": "10671",
+      "name": "Фридрих Ницше",
+      "lifespan": {
+        "start": {
+          "year": 1844,
+          "month": 10
+        },
+        "end": {
+          "year": 1900,
+          "month": 8
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.16915,
+      "tagline": "немецкий философ и классический филолог, композитор и поэт (1844–1900)",
+      "slug": "friedrich-nietzsche",
+      "row": 18
+    },
+    {
+      "id": "5233",
+      "name": "Карл Линней",
+      "lifespan": {
+        "start": {
+          "year": 1707,
+          "month": 5
+        },
+        "end": {
+          "year": 1778,
+          "month": 1
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90.163455,
+      "tagline": "шведский естествоиспытатель (медик, ботаник, зоолог)",
+      "slug": "carl-linnaeus",
+      "row": 6
+    },
+    {
+      "id": "13550",
+      "name": "Ханс Кристиан Андерсен",
+      "lifespan": {
+        "start": {
+          "year": 1805,
+          "month": 4
+        },
+        "end": {
+          "year": 1875,
+          "month": 8
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90.135241,
+      "tagline": "датский писатель и поэт (1805—1875)",
+      "slug": "hans-christian-andersen",
+      "row": 11
+    },
+    {
+      "id": "13574",
+      "name": "Геродот",
+      "lifespan": {
+        "start": {
+          "year": -483,
+          "month": 1
+        },
+        "end": {
+          "year": -424,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-asia",
+        "southern-europe"
+      ],
+      "fameScore": 90.059145,
+      "tagline": "древнегреческий историк",
+      "slug": "herodotus",
+      "row": 2
+    },
+    {
+      "id": "32817",
+      "name": "Владимир Владимирович Путин",
+      "lifespan": {
+        "start": {
+          "year": 1952,
+          "month": 10
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 90.032129,
+      "tagline": "президент России (2000—2008; 2012 по н. в.)",
+      "slug": "vladimir-putin",
+      "row": 1
+    },
+    {
+      "id": "9331",
+      "name": "Евклид",
+      "lifespan": {
+        "start": {
+          "year": -349
+        },
+        "end": {
+          "year": -239
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 90.017429,
+      "tagline": "древнегреческий математик",
+      "slug": "euclid",
+      "row": 3
+    },
+    {
+      "id": "40112",
+      "name": "Сальвадор Дали",
+      "lifespan": {
+        "start": {
+          "year": 1904,
+          "month": 5
+        },
+        "end": {
+          "year": 1989,
+          "month": 1
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.927535,
+      "tagline": "испанский деятель искусств",
+      "slug": "salvador-dali",
+      "row": 23
+    },
+    {
+      "id": "7426",
+      "name": "Карл I",
+      "lifespan": {
+        "start": {
+          "year": 1600,
+          "month": 11
+        },
+        "end": {
+          "year": 1649,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.903293,
+      "tagline": "король Англии, Шотландии и Ирландии",
+      "slug": "charles-i-of-england",
+      "row": 9
+    },
+    {
+      "id": "5142",
+      "name": "Чарли Чаплин",
+      "lifespan": {
+        "start": {
+          "year": 1889,
+          "month": 4
+        },
+        "end": {
+          "year": 1977,
+          "month": 12
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-europe",
+        "western-europe"
+      ],
+      "fameScore": 89.85111,
+      "tagline": "американский и английский киноактёр (1889–1977)",
+      "slug": "charlie-chaplin",
+      "row": 22
+    },
+    {
+      "id": "5314",
+      "name": "Карл Великий",
+      "lifespan": {
+        "start": {
+          "year": 748,
+          "month": 4
+        },
+        "end": {
+          "year": 814,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.850895,
+      "tagline": "король франков и император Запада",
+      "slug": "charlemagne",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "46823",
+      "name": "Георг V",
+      "lifespan": {
+        "start": {
+          "year": 1865,
+          "month": 6
+        },
+        "end": {
+          "year": 1936,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.84692,
+      "tagline": "король Соединённого Королевства Великобритании и Ирландии",
+      "slug": "george-v",
+      "row": 20
+    },
+    {
+      "id": "269055",
+      "name": "Яков I",
+      "lifespan": {
+        "start": {
+          "year": 1566,
+          "month": 6
+        },
+        "end": {
+          "year": 1625,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.82762,
+      "tagline": "король Шотландии, Англии и Ирландии",
+      "slug": "james-vi-and-i",
+      "row": 4
+    },
+    {
+      "id": "18622119",
+      "name": "Лев Николаевич Толстой",
+      "lifespan": {
+        "start": {
+          "year": 1828,
+          "month": 9
+        },
+        "end": {
+          "year": 1910,
+          "month": 11
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 89.816152,
+      "tagline": "русский писатель (1828—1910)",
+      "slug": "leo-tolstoy",
+      "row": 13,
+      "hasProfile": true
+    },
+    {
+      "id": "24027",
+      "name": "Иоанн Павел I",
+      "lifespan": {
+        "start": {
+          "year": 1912,
+          "month": 10
+        },
+        "end": {
+          "year": 1978,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.796278,
+      "tagline": "папа римский с 26 августа по 28 сентября 1978 года",
+      "slug": "john-paul-i",
+      "row": 19
+    },
+    {
+      "id": "44324",
+      "name": "Коммод",
+      "lifespan": {
+        "start": {
+          "year": 161,
+          "month": 8
+        },
+        "end": {
+          "year": 192,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.793216,
+      "tagline": "18-й римский император (177-192)",
+      "slug": "commodus",
+      "row": 0
+    },
+    {
+      "id": "17949",
+      "name": "Фибоначчи",
+      "lifespan": {
+        "start": {
+          "year": 1170
+        },
+        "end": {
+          "year": 1240
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.73783,
+      "tagline": "Итальянский математик",
+      "slug": "fibonacci",
+      "row": 3
+    },
+    {
+      "id": "12153654",
+      "name": "Елизавета II",
+      "lifespan": {
+        "start": {
+          "year": 1926,
+          "month": 4
+        },
+        "end": {
+          "year": 2022,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.722891,
+      "tagline": "королева Великобритании и королевств Содружества c 1952 по 2022 годы",
+      "slug": "elizabeth-ii",
+      "row": 21
+    },
+    {
+      "id": "46721",
+      "name": "Эдуард VII",
+      "lifespan": {
+        "start": {
+          "year": 1841,
+          "month": 11
+        },
+        "end": {
+          "year": 1910,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.683388,
+      "tagline": "король Соединённого Королевства Великобритании и Ирландии, 2-й император Индии",
+      "slug": "edward-vii",
+      "row": 19
+    },
+    {
+      "id": "10245",
+      "name": "Эдуард VI",
+      "lifespan": {
+        "start": {
+          "year": 1537,
+          "month": 10
+        },
+        "end": {
+          "year": 1553,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.666344,
+      "tagline": "король Англии и Ирландии",
+      "slug": "edward-vi-of-england",
+      "row": 1
+    },
+    {
+      "id": "10858",
+      "name": "Франц Кафка",
+      "lifespan": {
+        "start": {
+          "year": 1883,
+          "month": 7
+        },
+        "end": {
+          "year": 1924,
+          "month": 6
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-europe",
+        "western-europe"
+      ],
+      "fameScore": 89.623495,
+      "tagline": "писатель, основоположник модернизма в литературе (1883—1924)",
+      "slug": "franz-kafka",
+      "row": 21
+    },
+    {
+      "id": "153029",
+      "name": "Елизавета Баварская",
+      "lifespan": {
+        "start": {
+          "year": 1837,
+          "month": 12
+        },
+        "end": {
+          "year": 1898,
+          "month": 9
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.609516,
+      "tagline": "принцесса Баварская, императрица Австрии, супруга Франца Иосифа",
+      "slug": "empress-elisabeth-of-austria",
+      "row": 7
+    },
+    {
+      "id": "2402",
+      "name": "Альбрехт Дюрер",
+      "lifespan": {
+        "start": {
+          "year": 1471,
+          "month": 5
+        },
+        "end": {
+          "year": 1528,
+          "month": 4
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.518004,
+      "tagline": "немецкий живописец и график",
+      "slug": "albrecht-durer",
+      "row": 11
+    },
+    {
+      "id": "54520372",
+      "name": "Лев XIV",
+      "lifespan": {
+        "start": {
+          "year": 1955,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.517077,
+      "tagline": "267-й Папа Римский с 8 мая 2025",
+      "slug": "leo-xiv",
+      "row": 10
+    },
+    {
+      "id": "19046",
+      "name": "Мехмед II",
+      "lifespan": {
+        "start": {
+          "year": 1432,
+          "month": 3
+        },
+        "end": {
+          "year": 1481,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.488811,
+      "tagline": "Седьмой султан Османской империи (1444–1446 и 1451–1481)",
+      "slug": "mehmed-ii",
+      "row": 6
+    },
+    {
+      "id": "32375",
+      "name": "Вольтер",
+      "lifespan": {
+        "start": {
+          "year": 1694,
+          "month": 11
+        },
+        "end": {
+          "year": 1778,
+          "month": 5
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.440108,
+      "tagline": "французский философ-просветитель XVIII века, поэт, прозаик, сатирик, трагик, историк, публицист и правозащитник (1694—1778)",
+      "slug": "voltaire",
+      "row": 11
+    },
+    {
+      "id": "22505048",
+      "name": "Хуан Сяньфань",
+      "lifespan": {
+        "start": {
+          "year": 1899,
+          "month": 11
+        },
+        "end": {
+          "year": 1982,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 89.402982,
+      "tagline": "Chinese historian, ethnologist and educator (1899-1982)",
+      "slug": "huang-xianfan",
+      "row": 25
+    },
+    {
+      "id": "28329",
+      "name": "Соломон",
+      "lifespan": {
+        "start": {
+          "year": -1010,
+          "month": 1
+        },
+        "end": {
+          "year": -930,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.396238,
+      "tagline": "третий еврейский царь, легендарный правитель объединённого Израильского царства",
+      "slug": "solomon",
+      "row": 0
+    },
+    {
+      "id": "24503",
+      "name": "Пётр Ильич Чайковский",
+      "lifespan": {
+        "start": {
+          "year": 1840,
+          "month": 4
+        },
+        "end": {
+          "year": 1893,
+          "month": 10
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 89.387958,
+      "tagline": "русский композитор, дирижёр, педагог, музыкально-общественный деятель, музыкальный журналист",
+      "slug": "pyotr-ilyich-tchaikovsky",
+      "row": 17
+    },
+    {
+      "id": "15600",
+      "name": "Джеймс Джойс",
+      "lifespan": {
+        "start": {
+          "year": 1882,
+          "month": 2
+        },
+        "end": {
+          "year": 1941,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-europe",
+        "western-europe"
+      ],
+      "fameScore": 89.382366,
+      "tagline": "ирландский писатель и поэт (1882—1941)",
+      "slug": "james-joyce",
+      "row": 31
+    },
+    {
+      "id": "26984",
+      "name": "Софокл",
+      "lifespan": {
+        "start": {
+          "year": -496,
+          "month": 1
+        },
+        "end": {
+          "year": -405,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.315575,
+      "tagline": "афинский драматург, трагик",
+      "slug": "sophocles",
+      "row": 4
+    },
+    {
+      "id": "405374",
+      "name": "Али ибн Абу Талиб",
+      "lifespan": {
+        "start": {
+          "year": 601,
+          "month": 9
+        },
+        "end": {
+          "year": 661,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.311042,
+      "tagline": "4-й праведный халиф и имам шиитов (656—661), двоюродный брат, зять и сподвижник пророка Мухаммеда",
+      "slug": "ali-ibn-abi-talib",
+      "row": 3
+    },
+    {
+      "id": "33521",
+      "name": "Уильям Мак-Кинли",
+      "lifespan": {
+        "start": {
+          "year": 1843,
+          "month": 1
+        },
+        "end": {
+          "year": 1901,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.291251,
+      "tagline": "американский политик, президент США с 1897 по 1901 год",
+      "slug": "william-mckinley",
+      "row": 29
+    },
+    {
+      "id": "12958",
+      "name": "Джузеппе Верди",
+      "lifespan": {
+        "start": {
+          "year": 1813,
+          "month": 10
+        },
+        "end": {
+          "year": 1901,
+          "month": 1
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.275173,
+      "tagline": "итальянский композитор (1813–1901)",
+      "slug": "giuseppe-verdi",
+      "row": 23
+    },
+    {
+      "id": "80756",
+      "name": "Умар ибн аль-Хаттаб",
+      "lifespan": {
+        "start": {
+          "year": 585,
+          "month": 1
+        },
+        "end": {
+          "year": 644,
+          "month": 11
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.271625,
+      "tagline": "2-й праведный халиф (634—644), сподвижник и тесть пророка Мухаммеда",
+      "slug": "umar-ibn-al-khattab",
+      "row": 2
+    },
+    {
+      "id": "41906",
+      "name": "Аль Пачино",
+      "lifespan": {
+        "start": {
+          "year": 1940,
+          "month": 4
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.265453,
+      "tagline": "американский актёр (р. 1940)",
+      "slug": "al-pacino",
+      "row": 15
+    },
+    {
+      "id": "17740",
+      "name": "Луи Пастер",
+      "lifespan": {
+        "start": {
+          "year": 1822,
+          "month": 12
+        },
+        "end": {
+          "year": 1895,
+          "month": 9
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.243402,
+      "tagline": "французский микробиолог и химик, открыл метод пастеризации",
+      "slug": "louis-pasteur",
+      "row": 26
+    },
+    {
+      "id": "15736",
+      "name": "Иоганн Кеплер",
+      "lifespan": {
+        "start": {
+          "year": 1571,
+          "month": 12
+        },
+        "end": {
+          "year": 1630,
+          "month": 11
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.23672,
+      "tagline": "немецкий математик, астроном, оптик и астролог",
+      "slug": "johannes-kepler",
+      "row": 7
+    },
+    {
+      "id": "18835362",
+      "name": "Эдуард VIII",
+      "lifespan": {
+        "start": {
+          "year": 1894,
+          "month": 6
+        },
+        "end": {
+          "year": 1972,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe",
+        "western-europe"
+      ],
+      "fameScore": 89.233375,
+      "tagline": "король Великобритании, Ирландии и Британских заморских доминионов, император Индии",
+      "slug": "edward-viii",
+      "row": 33
+    },
+    {
+      "id": "61404",
+      "name": "Сильвестр Сталлоне",
+      "lifespan": {
+        "start": {
+          "year": 1946,
+          "month": 7
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.20221,
+      "tagline": "американский актёр, режиссёр, сценарист и продюсер",
+      "slug": "sylvester-stallone",
+      "row": 20
+    },
+    {
+      "id": "43373",
+      "name": "Клинт Иствуд",
+      "lifespan": {
+        "start": {
+          "year": 1930,
+          "month": 5
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.198867,
+      "tagline": "американский актёр и кинорежиссёр",
+      "slug": "clint-eastwood",
+      "row": 28
+    },
+    {
+      "id": "31752",
+      "name": "Улисс Грант",
+      "lifespan": {
+        "start": {
+          "year": 1822,
+          "month": 4
+        },
+        "end": {
+          "year": 1885,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.191514,
+      "tagline": "американский политический и военный деятель, президент США (1869-1877), командующий Армией США (1864-1869)",
+      "slug": "ulysses-s-grant",
+      "row": 16
+    },
+    {
+      "id": "162276",
+      "name": "Фрида Кало",
+      "lifespan": {
+        "start": {
+          "year": 1907,
+          "month": 7
+        },
+        "end": {
+          "year": 1954,
+          "month": 7
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "central-america"
+      ],
+      "fameScore": 89.132086,
+      "tagline": "мексиканская художница-экспрессионист",
+      "slug": "frida-kahlo",
+      "row": 27
+    },
+    {
+      "id": "42029",
+      "name": "Георг III",
+      "lifespan": {
+        "start": {
+          "year": 1738,
+          "month": 6
+        },
+        "end": {
+          "year": 1820,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.109362,
+      "tagline": "король Великобритании",
+      "slug": "george-iii-of-great-britain",
+      "row": 12
+    },
+    {
+      "id": "19718837",
+      "name": "Ким Ир Сен",
+      "lifespan": {
+        "start": {
+          "year": 1912,
+          "month": 4
+        },
+        "end": {
+          "year": 1994,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 89.104371,
+      "tagline": "северокорейский политик, руководитель КНДР в 1948—1994 годах, вечный президент КНДР",
+      "slug": "kim-il-sung",
+      "row": 29
+    },
+    {
+      "id": "31663669",
+      "name": "Андрей Первозванный",
+      "lifespan": {
+        "start": {
+          "year": -5
+        },
+        "end": {
+          "year": 70
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.095843,
+      "tagline": "апостол Иисуса Христа в Новом Завете",
+      "slug": "andrew-the-apostle",
+      "row": 5
+    },
+    {
+      "id": "1715",
+      "name": "Абу Бакр",
+      "lifespan": {
+        "start": {
+          "year": 573,
+          "month": 1
+        },
+        "end": {
+          "year": 634,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.080528,
+      "tagline": "сподвижник и тесть пророка Мухаммеда, первый праведный халиф (632—634)",
+      "slug": "abu-bakr",
+      "row": 1
+    },
+    {
+      "id": "16125",
+      "name": "Иоанн Креститель",
+      "lifespan": {
+        "start": {
+          "year": -19
+        },
+        "end": {
+          "year": 31
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.066705,
+      "tagline": "святой в христианстве",
+      "slug": "john-the-baptist",
+      "row": 4
+    },
+    {
+      "id": "30072",
+      "name": "Фалес Милетский",
+      "lifespan": {
+        "start": {
+          "year": -622,
+          "month": 1
+        },
+        "end": {
+          "year": -545,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.063814,
+      "tagline": "древнегреческий философ, математик и астроном",
+      "slug": "thales",
+      "row": 3
+    },
+    {
+      "id": "13792",
+      "name": "Гераклит Эфесский",
+      "lifespan": {
+        "start": {
+          "year": -534
+        },
+        "end": {
+          "year": -469
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.053221,
+      "tagline": "древнегреческий философ",
+      "slug": "heraclitus",
+      "row": 3
+    },
+    {
+      "id": "7236",
+      "name": "Константин I Великий",
+      "lifespan": {
+        "start": {
+          "year": 272,
+          "month": 2
+        },
+        "end": {
+          "year": 337,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe",
+        "western-asia"
+      ],
+      "fameScore": 89.004717,
+      "tagline": "Римский император, 324-337",
+      "slug": "constantine-the-great",
+      "row": 0
+    },
+    {
+      "id": "8551",
+      "name": "Давид",
+      "lifespan": {
+        "start": {
+          "year": -1009
+        },
+        "end": {
+          "year": -969,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 88.963352,
+      "tagline": "второй царь Израиля, персонаж Библии",
+      "slug": "david",
+      "row": 1
+    },
+    {
+      "id": "12775",
+      "name": "Георг Фридрих Гендель",
+      "lifespan": {
+        "start": {
+          "year": 1685,
+          "month": 2
+        },
+        "end": {
+          "year": 1759,
+          "month": 4
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe",
+        "northern-europe"
+      ],
+      "fameScore": 88.946267,
+      "tagline": "немецкий и английский композитор эпохи барокко (1685—1759)",
+      "slug": "george-frideric-handel",
+      "row": 10
+    },
+    {
+      "id": "4380457",
+      "name": "Джейн Грей",
+      "lifespan": {
+        "start": {
+          "year": 1537
+        },
+        "end": {
+          "year": 1554,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.923417,
+      "tagline": "некоронованная королева Англии",
+      "slug": "lady-jane-grey",
+      "row": 8
+    },
+    {
+      "id": "19763",
+      "name": "Мартин Ван Бюрен",
+      "lifespan": {
+        "start": {
+          "year": 1782,
+          "month": 12
+        },
+        "end": {
+          "year": 1862,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 88.885885,
+      "tagline": "8-й Президент США",
+      "slug": "martin-van-buren",
+      "row": 15
+    },
+    {
+      "id": "851",
+      "name": "Альфред Нобель",
+      "lifespan": {
+        "start": {
+          "year": 1833,
+          "month": 10
+        },
+        "end": {
+          "year": 1896,
+          "month": 12
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe",
+        "southern-europe"
+      ],
+      "fameScore": 88.857231,
+      "tagline": "шведский химик, инженер, изобретатель динамита",
+      "slug": "alfred-nobel",
+      "row": 27
+    },
+    {
+      "id": "7412236",
+      "name": "Стив Джобс",
+      "lifespan": {
+        "start": {
+          "year": 1955,
+          "month": 2
+        },
+        "end": {
+          "year": 2011,
+          "month": 10
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 88.843294,
+      "tagline": "американский предприниматель, дизайнер и изобретатель, один из основателей, председатель совета директоров и CEO корпорации Apple (1955–2011)",
+      "slug": "steve-jobs",
+      "row": 11
+    },
+    {
+      "id": "30437",
+      "name": "Тутанхамон",
+      "lifespan": {
+        "start": {
+          "year": -1340
+        },
+        "end": {
+          "year": -1322
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 88.82473,
+      "tagline": "фараон Древнего Египта из XVIII династии Нового царства",
+      "slug": "tutankhamun",
+      "row": 1
+    },
+    {
+      "id": "15777",
+      "name": "Йозеф Геббельс",
+      "lifespan": {
+        "start": {
+          "year": 1897,
+          "month": 10
+        },
+        "end": {
+          "year": 1945,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.80714,
+      "tagline": "рейхсминистр народного просвещения и пропаганды нацистской Германии",
+      "slug": "joseph-goebbels",
+      "row": 26
+    },
+    {
+      "id": "444222",
+      "name": "Нарендра Моди",
+      "lifespan": {
+        "start": {
+          "year": 1950,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 88.805741,
+      "tagline": "индийский политический и государственный деятель, 16-й премьер-министр Индии",
+      "slug": "narendra-modi",
+      "row": 31
+    },
+    {
+      "id": "5043192",
+      "name": "Хиллари Клинтон",
+      "lifespan": {
+        "start": {
+          "year": 1947,
+          "month": 10
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 88.790391,
+      "tagline": "американский политик, супруга Билла Клинтона, первая леди США в 1993—2001 годах, бывший сенатор США и государственный секретарь США",
+      "slug": "hillary-clinton",
+      "row": 26
+    },
+    {
+      "id": "33265",
+      "name": "Уинстон Черчилль",
+      "lifespan": {
+        "start": {
+          "year": 1874,
+          "month": 11
+        },
+        "end": {
+          "year": 1965,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.760654,
+      "tagline": "британский государственный и политический деятель, премьер-министр Великобритании (1940—1945, 1951—1955)",
+      "slug": "winston-churchill",
+      "row": 30
+    },
+    {
+      "id": "21490957",
+      "name": "Фома Аквинский",
+      "lifespan": {
+        "start": {
+          "year": 1225,
+          "month": 1
+        },
+        "end": {
+          "year": 1274
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.704528,
+      "tagline": "средневековый итальянский философ и теолог, систематизатор ортодоксальной схоластики, Учитель Церкви (1225—1274)",
+      "slug": "thomas-aquinas",
+      "row": 4
+    },
+    {
+      "id": "19527",
+      "name": "Мао Цзэдун",
+      "lifespan": {
+        "start": {
+          "year": 1893,
+          "month": 12
+        },
+        "end": {
+          "year": 1976,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 88.699607,
+      "tagline": "китайский революционер, государственный и политический деятель (1893–1976)",
+      "slug": "mao-zedong",
+      "row": 32
+    },
+    {
+      "id": "6548",
+      "name": "Клод Моне",
+      "lifespan": {
+        "start": {
+          "year": 1840,
+          "month": 11
+        },
+        "end": {
+          "year": 1926,
+          "month": 12
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.693795,
+      "tagline": "французский художник",
+      "slug": "claude-monet",
+      "row": 28
+    },
+    {
+      "id": "22416",
+      "name": "Отто фон Бисмарк",
+      "lifespan": {
+        "start": {
+          "year": 1815,
+          "month": 4
+        },
+        "end": {
+          "year": 1898,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.6672,
+      "tagline": "князь, политик, государственный деятель, первый канцлер Германской империи",
+      "slug": "otto-von-bismarck",
+      "row": 25
+    },
+    {
+      "id": "46688",
+      "name": "Карл II",
+      "lifespan": {
+        "start": {
+          "year": 1630,
+          "month": 5
+        },
+        "end": {
+          "year": 1685,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.621859,
+      "tagline": "король Англии, Шотландии и Ирландии",
+      "slug": "charles-ii-of-england",
+      "row": 8
+    },
+    {
+      "id": "12963",
+      "name": "Джордано Бруно",
+      "lifespan": {
+        "start": {
+          "year": 1548,
+          "month": 1
+        },
+        "end": {
+          "year": 1600
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.5725,
+      "tagline": "итальянский монах-доминиканец, философ и поэт, представитель пантеизма",
+      "slug": "giordano-bruno",
+      "row": 6
+    },
+    {
+      "id": "19318",
+      "name": "Мэрилин Монро",
+      "lifespan": {
+        "start": {
+          "year": 1926,
+          "month": 6
+        },
+        "end": {
+          "year": 1962,
+          "month": 8
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 88.568268,
+      "tagline": "американская киноактриса, певица, модель и секс-символ 1950-х годов",
+      "slug": "marilyn-monroe",
+      "row": 34
+    },
+    {
+      "id": "50614",
+      "name": "Лев XIII",
+      "lifespan": {
+        "start": {
+          "year": 1810,
+          "month": 3
+        },
+        "end": {
+          "year": 1903,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.506574,
+      "tagline": "папа римский",
+      "slug": "leo-xiii",
+      "row": 24
+    },
+    {
+      "id": "16142",
+      "name": "Джеймс Уатт",
+      "lifespan": {
+        "start": {
+          "year": 1736,
+          "month": 1
+        },
+        "end": {
+          "year": 1819,
+          "month": 8
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.472754,
+      "tagline": "шотландский изобретатель и инженер",
+      "slug": "james-watt",
+      "row": 16
+    },
+    {
+      "id": "50450",
+      "name": "Вильгельм II",
+      "lifespan": {
+        "start": {
+          "year": 1859,
+          "month": 1
+        },
+        "end": {
+          "year": 1941,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.469406,
+      "tagline": "последний германский император и король Пруссии",
+      "slug": "wilhelm-ii",
+      "row": 36
+    },
+    {
+      "id": "1006",
+      "name": "Аарон",
+      "lifespan": {
+        "start": {
+          "year": -1395
+        },
+        "end": {
+          "year": -1273
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 88.466263,
+      "tagline": "библейский персонаж, первый из первосвященников еврейского народа, из рода Левия, брат пророка Моисея и Мариам Пророчицы",
+      "slug": "aaron",
+      "row": 2
+    },
+    {
+      "id": "234264",
+      "name": "Диоген Синопский",
+      "lifespan": {
+        "start": {
+          "year": -403,
+          "month": 1
+        },
+        "end": {
+          "year": -321,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-asia",
+        "southern-europe"
+      ],
+      "fameScore": 88.38345,
+      "tagline": "древнегреческий философ",
+      "slug": "diogenes-of-sinope",
+      "row": 4
+    },
+    {
+      "id": "46684",
+      "name": "Анна",
+      "lifespan": {
+        "start": {
+          "year": 1665,
+          "month": 2
+        },
+        "end": {
+          "year": 1714,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.36686,
+      "tagline": "английская королева",
+      "slug": "anne-of-great-britain",
+      "row": 12
+    },
+    {
+      "id": "19283178",
+      "name": "Бенито Муссолини",
+      "lifespan": {
+        "start": {
+          "year": 1883,
+          "month": 7
+        },
+        "end": {
+          "year": 1945,
+          "month": 4
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.359481,
+      "tagline": "диктатор Италии с 1922 по 1943 год",
+      "slug": "benito-mussolini",
+      "row": 40
+    },
+    {
+      "id": "19376148",
+      "name": "Стивен Хокинг",
+      "lifespan": {
+        "start": {
+          "year": 1942,
+          "month": 1
+        },
+        "end": {
+          "year": 2018,
+          "month": 3
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.355359,
+      "tagline": "английский физик-теоретик и космолог, популяризатор науки (1942–2018)",
+      "slug": "stephen-hawking",
+      "row": 45
+    },
+    {
+      "id": "10152",
+      "name": "Эразм Роттердамский",
+      "lifespan": {
+        "start": {
+          "year": 1466,
+          "month": 10
+        },
+        "end": {
+          "year": 1536,
+          "month": 7
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.327985,
+      "tagline": "голландский философ, мыслитель, теолог, библеист и писатель эпохи Возрождения",
+      "slug": "erasmus",
+      "row": 12
+    },
+    {
+      "id": "15770",
+      "name": "Жюль Верн",
+      "lifespan": {
+        "start": {
+          "year": 1828,
+          "month": 2
+        },
+        "end": {
+          "year": 1905,
+          "month": 3
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.316842,
+      "tagline": "французский писатель (1828—1905)",
+      "slug": "jules-verne",
+      "row": 34
+    },
+    {
+      "id": "20672",
+      "name": "Левий Матфей",
+      "lifespan": {
+        "start": {
+          "year": 10,
+          "month": 1
+        },
+        "end": {
+          "year": 74
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 88.309779,
+      "tagline": "один из двенадцати апостолов, евангелист",
+      "slug": "matthew-the-apostle",
+      "row": 6
+    },
+    {
+      "id": "16094",
+      "name": "Йозеф Гайдн",
+      "lifespan": {
+        "start": {
+          "year": 1732,
+          "month": 3
+        },
+        "end": {
+          "year": 1809,
+          "month": 5
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.300946,
+      "tagline": "австрийский композитор, венский классик",
+      "slug": "joseph-haydn",
+      "row": 14
+    },
+    {
+      "id": "16550",
+      "name": "Иоанн Безземельный",
+      "lifespan": {
+        "start": {
+          "year": 1166,
+          "month": 12
+        },
+        "end": {
+          "year": 1216,
+          "month": 10
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.293996,
+      "tagline": "король Англии (1199-1216)",
+      "slug": "john-king-of-england",
+      "row": 4
+    },
+    {
+      "id": "21463370",
+      "name": "Питер Пауль Рубенс",
+      "lifespan": {
+        "start": {
+          "year": 1577,
+          "month": 6
+        },
+        "end": {
+          "year": 1640,
+          "month": 5
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.287702,
+      "tagline": "фламандский живописец, один из основоположников искусства барокко, дипломат и коллекционер",
+      "slug": "peter-paul-rubens",
+      "row": 12
+    },
+    {
+      "id": "12598",
+      "name": "Георг Вильгельм Фридрих Гегель",
+      "lifespan": {
+        "start": {
+          "year": 1770,
+          "month": 8
+        },
+        "end": {
+          "year": 1831,
+          "month": 11
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.268419,
+      "tagline": "немецкий философ (1770–1831)",
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "row": 17
+    },
+    {
+      "id": "146803",
+      "name": "Лейф Эрикссон",
+      "lifespan": {
+        "start": {
+          "year": 970
+        },
+        "end": {
+          "year": 1020
+        }
+      },
+      "occupationDomain": "exploration",
+      "regionTags": [
+        "northern-europe",
+        "northern-america"
+      ],
+      "fameScore": 88.249918,
+      "tagline": "исландский путешественник-исследователь",
+      "slug": "leif-erikson",
+      "row": 1
+    },
+    {
+      "id": "6046",
+      "name": "Марк Туллий Цицерон",
+      "lifespan": {
+        "start": {
+          "year": -105,
+          "month": 1
+        },
+        "end": {
+          "year": -42,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.192811,
+      "tagline": "древнеримский философ и политик",
+      "slug": "cicero",
+      "row": 3
+    },
+    {
+      "id": "54938",
+      "name": "Николай Чудотворец",
+      "lifespan": {
+        "start": {
+          "year": 270,
+          "month": 3
+        },
+        "end": {
+          "year": 342,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 88.169797,
+      "tagline": "христианский святой, архиепископ Мир Ликийских",
+      "slug": "saint-nicholas",
+      "row": 1
+    },
+    {
+      "id": "25452",
+      "name": "Рихард Вагнер",
+      "lifespan": {
+        "start": {
+          "year": 1813,
+          "month": 5
+        },
+        "end": {
+          "year": 1883,
+          "month": 2
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe",
+        "southern-europe"
+      ],
+      "fameScore": 88.149684,
+      "tagline": "немецкий композитор и теоретик искусства (1813—1883)",
+      "slug": "richard-wagner",
+      "row": 32
+    },
+    {
+      "id": "16912",
+      "name": "Карл Бенц",
+      "lifespan": {
+        "start": {
+          "year": 1844,
+          "month": 11
+        },
+        "end": {
+          "year": 1929,
+          "month": 4
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.122518,
+      "tagline": "немецкий пионер автомобилестроения",
+      "slug": "carl-benz",
+      "row": 35
+    },
+    {
+      "id": "26284",
+      "name": "Ричард III",
+      "lifespan": {
+        "start": {
+          "year": 1452,
+          "month": 10
+        },
+        "end": {
+          "year": 1485,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.097385,
+      "tagline": "Король Англии",
+      "slug": "richard-iii-of-england",
+      "row": 7
+    },
+    {
+      "id": "21552009",
+      "name": "Аиша бинт Абу Бакр",
+      "lifespan": {
+        "start": {
+          "year": 605
+        },
+        "end": {
+          "year": 678,
+          "month": 7
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 88.085506,
+      "tagline": "третья жена Мухаммеда",
+      "slug": "aisha",
+      "row": 4
+    },
+    {
+      "id": "32359",
+      "name": "Вергилий",
+      "lifespan": {
+        "start": {
+          "year": -69,
+          "month": 10
+        },
+        "end": {
+          "year": -18,
+          "month": 9
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.04934,
+      "tagline": "античный римский поэт",
+      "slug": "virgil",
+      "row": 5
+    },
+    {
+      "id": "24028",
+      "name": "Павел VI",
+      "lifespan": {
+        "start": {
+          "year": 1897,
+          "month": 9
+        },
+        "end": {
+          "year": 1978,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.004539,
+      "tagline": "папа римский с 21 июня 1963 года по 6 августа 1978 года",
+      "slug": "paul-vi",
+      "row": 41
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "Q362",
+      "name": "Вторая мировая война",
+      "category": "war",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 97,
+      "tagline": "вооружённый конфликт, начавшийся 1 сентября 1939 года и завершившийся 2 сентября 1945 года",
+      "period": {
+        "start": {
+          "year": 1939,
+          "month": 9
+        },
+        "end": {
+          "year": 1945,
+          "month": 9
+        }
+      },
+      "slug": "world-war-ii",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q361",
+      "name": "Первая мировая война",
+      "category": "war",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 95,
+      "tagline": "мировой вооружённый конфликт 1914—1918 годов между Антантой и Тройственным союзом",
+      "period": {
+        "start": {
+          "year": 1914,
+          "month": 7
+        },
+        "end": {
+          "year": 1918,
+          "month": 11
+        }
+      },
+      "slug": "world-war-i",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q8683",
+      "name": "Холодная война",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 91,
+      "tagline": "конфронтация между СССР и США (1946—1991)",
+      "period": {
+        "start": {
+          "year": 1945
+        },
+        "end": {
+          "year": 1991,
+          "month": 12
+        }
+      },
+      "slug": "cold-war",
+      "row": 5
+    },
+    {
+      "id": "Q6534",
+      "name": "Великая французская революция",
+      "category": "revolution",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90,
+      "tagline": "буржуазная революция во Франции 1789—1799 годов",
+      "period": {
+        "start": {
+          "year": 1789,
+          "month": 7
+        },
+        "end": {
+          "year": 1799,
+          "month": 11
+        }
+      },
+      "slug": "french-revolution",
+      "row": 0
+    },
+    {
+      "id": "Q8676",
+      "name": "Гражданская война в США",
+      "category": "war",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89,
+      "tagline": "гражданская война между США и КША",
+      "period": {
+        "start": {
+          "year": 1861,
+          "month": 4
+        },
+        "end": {
+          "year": 1865,
+          "month": 4
+        }
+      },
+      "slug": "american-civil-war",
+      "row": 1
+    },
+    {
+      "id": "Q8740",
+      "name": "война во Вьетнаме",
+      "category": "war",
+      "regionTags": [
+        "south-eastern-asia"
+      ],
+      "fameScore": 89,
+      "tagline": "вооружённый конфликт в Юго-Восточной Азии",
+      "period": {
+        "start": {
+          "year": 1955,
+          "month": 11
+        },
+        "end": {
+          "year": 1975,
+          "month": 4
+        }
+      },
+      "slug": "vietnam-war",
+      "row": 4
+    },
+    {
+      "id": "Q110999040",
+      "name": "вторжение России на Украину (с 2022)",
+      "category": "war",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 88,
+      "tagline": "нападение российских войск на Украину, начавшееся 24 февраля 2022 года",
+      "at": {
+        "year": 2022,
+        "month": 2
+      },
+      "slug": "full-scale-russo-ukrainian-war",
+      "row": 2
+    },
+    {
+      "id": "Q8663",
+      "name": "Корейская война",
+      "category": "war",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 87,
+      "tagline": "война между Северной и Южной частью Корейского полуострова с 1950-го по 1953 год",
+      "period": {
+        "start": {
+          "year": 1950,
+          "month": 6
+        },
+        "end": {
+          "year": 1953,
+          "month": 7
+        }
+      },
+      "slug": "korean-war",
+      "row": 10
+    },
+    {
+      "id": "Q12546",
+      "name": "Крестовые походы",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "религиозные военные походы XI—XV веков",
+      "period": {
+        "start": {
+          "year": 1095
+        },
+        "end": {
+          "year": 1291
+        }
+      },
+      "slug": "crusades",
+      "row": 0
+    },
+    {
+      "id": "Q8729",
+      "name": "Революция 1917 года в России",
+      "category": "revolution",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "серия событий, произошедших в России в 1917 году, в результате которых был изменён государственный строй в стране",
+      "at": {
+        "year": 1917
+      },
+      "slug": "russian-revolution",
+      "row": 7
+    },
+    {
+      "id": "Q12551",
+      "name": "Столетняя война",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "англо-французские военные конфликты XIV—XV веков",
+      "period": {
+        "start": {
+          "year": 1337,
+          "month": 6
+        },
+        "end": {
+          "year": 1453,
+          "month": 10
+        }
+      },
+      "slug": "hundred-years-war",
+      "row": 1
+    },
+    {
+      "id": "Q37643",
+      "name": "Война в Персидском заливе",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "война международной коалиции во главе с США против Ирака (1990—1991)",
+      "period": {
+        "start": {
+          "year": 1990,
+          "month": 8
+        },
+        "end": {
+          "year": 1991,
+          "month": 2
+        }
+      },
+      "slug": "gulf-war",
+      "row": 8
+    },
+    {
+      "id": "Q40949",
+      "name": "Война за независимость США",
+      "category": "war-of-independence",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "война тринадцати американских колоний, объединившихся в Соединённые Штаты Америки, за независимость от Великобритании (1775—1783)",
+      "parentId": "Q192769",
+      "period": {
+        "start": {
+          "year": 1775,
+          "month": 4
+        },
+        "end": {
+          "year": 1783,
+          "month": 9
+        }
+      },
+      "slug": "american-revolutionary-war",
+      "row": 2
+    },
+    {
+      "id": "Q2487",
+      "name": "Тридцатилетняя война",
+      "category": "war",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "ряд войн, проходивших главным образом в Центральной Европе с 1618 по 1648 год",
+      "period": {
+        "start": {
+          "year": 1618
+        },
+        "end": {
+          "year": 1648
+        }
+      },
+      "slug": "thirty-years-war",
+      "row": 2
+    },
+    {
+      "id": "Q10859",
+      "name": "гражданская война в Испании",
+      "category": "war",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "конфликт между республиканцами и националистами 1936—1939",
+      "period": {
+        "start": {
+          "year": 1936,
+          "month": 7
+        },
+        "end": {
+          "year": 1939,
+          "month": 4
+        }
+      },
+      "slug": "spanish-civil-war",
+      "row": 12
+    },
+    {
+      "id": "Q178810",
+      "name": "Гражданская война в Сирии",
+      "category": "war",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "вооружённые и социальные конфликты на территории Сирии с 2011 года",
+      "period": {
+        "start": {
+          "year": 2011,
+          "month": 3
+        },
+        "end": {
+          "year": 2024,
+          "month": 12
+        }
+      },
+      "slug": "syrian-civil-war",
+      "row": 4
+    },
+    {
+      "id": "Q488",
+      "name": "атомные бомбардировки Хиросимы и Нагасаки",
+      "category": "military-operation",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "бомбардировки США атомными бомбами японских городов 6 и 9 августа 1945 года",
+      "at": {
+        "year": 1945,
+        "month": 8
+      },
+      "slug": "atomic-bombings-of-hiroshima-and-nagasaki",
+      "row": 13
+    },
+    {
+      "id": "Q8690",
+      "name": "культурная революция в Китае",
+      "category": "revolution",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 83,
+      "tagline": "политические события с ноября 1965 по октябрь 1976 года в КНР",
+      "period": {
+        "start": {
+          "year": 1966,
+          "month": 5
+        },
+        "end": {
+          "year": 1976,
+          "month": 10
+        }
+      },
+      "slug": "cultural-revolution",
+      "row": 9
+    },
+    {
+      "id": "Q122962941",
+      "name": "Война в Газе",
+      "category": "war",
+      "regionTags": [
+        "western-asia",
+        "southern-asia"
+      ],
+      "fameScore": 83,
+      "tagline": "вооружённый конфликт в секторе Газа, начавшийся 7 октября 2023 года",
+      "at": {
+        "year": 2023,
+        "month": 10
+      },
+      "slug": "gaza-war",
+      "row": 5
+    },
+    {
+      "id": "Q49077",
+      "name": "Шестидневная война",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "война, длившаяся шесть дней, между Израилем с одной стороны и Египтом, Иорданией и Сирией с другой",
+      "period": {
+        "start": {
+          "year": 1967,
+          "month": 6
+        },
+        "end": {
+          "year": 1967,
+          "month": 6
+        }
+      },
+      "slug": "six-day-war",
+      "row": 6
+    },
+    {
+      "id": "Q38789",
+      "name": "Сталинградская битва",
+      "category": "military-operation",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 83,
+      "tagline": "одно из важнейших сражений Второй мировой войны и ВОВ",
+      "period": {
+        "start": {
+          "year": 1942,
+          "month": 8
+        },
+        "end": {
+          "year": 1943,
+          "month": 2
+        }
+      },
+      "slug": "battle-of-stalingrad",
+      "row": 15
+    },
+    {
+      "id": "Q545449",
+      "name": "Иракская война",
+      "category": "war",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 83,
+      "tagline": "война международной коалиции во главе с США против Саддама Хуссейна и поддерживающих его сил в Ираке (2003-2011)",
+      "period": {
+        "start": {
+          "year": 2003,
+          "month": 3
+        },
+        "end": {
+          "year": 2011,
+          "month": 12
+        }
+      },
+      "slug": "iraq-war",
+      "row": 9
+    },
+    {
+      "id": "Q42976",
+      "name": "Октябрьская революция",
+      "category": "revolution",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 82,
+      "tagline": "социалистическая революция, произошедшая в Российской республике 25-26 октября (по новому стилю 7-8 ноября) 1917 года",
+      "period": {
+        "start": {
+          "year": 1917,
+          "month": 11
+        },
+        "end": {
+          "year": 1917,
+          "month": 11
+        }
+      },
+      "slug": "october-revolution",
+      "row": 12,
+      "hasProfile": true
+    },
+    {
+      "id": "Q33761",
+      "name": "Арабская весна",
+      "category": "revolution",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "волна протестов и восстаний, проходившая в арабском мире в начале 2011 года",
+      "period": {
+        "start": {
+          "year": 2010,
+          "month": 12
+        },
+        "end": {
+          "year": 2012,
+          "month": 12
+        }
+      },
+      "slug": "arab-spring",
+      "row": 1
+    },
+    {
+      "id": "Q42937",
+      "name": "Троянская война",
+      "category": "military-operation",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "античное сражение между ахейцами и троянцами",
+      "period": {
+        "start": {
+          "year": -1257
+        },
+        "end": {
+          "year": -1179
+        }
+      },
+      "slug": "trojan-war",
+      "row": 2
+    },
+    {
+      "id": "Q83085",
+      "name": "Афганская война (1979—1989)",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "военный конфликт между правительством Демократической Республики Афганистан (при поддержке СССР) и афганскими моджахедами",
+      "period": {
+        "start": {
+          "year": 1979,
+          "month": 12
+        },
+        "end": {
+          "year": 1989,
+          "month": 2
+        }
+      },
+      "slug": "soviet-afghan-war",
+      "row": 7
+    },
+    {
+      "id": "Q49100",
+      "name": "Война Судного дня",
+      "category": "war",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 82,
+      "tagline": "военный конфликт в 1973 году между коалицией арабских государств и Израилем",
+      "period": {
+        "start": {
+          "year": 1973,
+          "month": 10
+        },
+        "end": {
+          "year": 1973,
+          "month": 10
+        }
+      },
+      "slug": "yom-kippur-war",
+      "row": 3
+    }
+  ],
+  "milestones": [
+    {
+      "id": "Q355",
+      "name": "Facebook",
+      "category": "media-culture",
+      "regionTags": [],
+      "fameScore": 97,
+      "tagline": "американская социальная сеть",
+      "at": {
+        "year": 2004,
+        "month": 2
+      },
+      "slug": "facebook",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q1065",
+      "name": "Организация Объединённых Наций",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 95,
+      "tagline": "всемирная межгосударственная организация",
+      "at": {
+        "year": 1945,
+        "month": 10
+      },
+      "slug": "united-nations",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "Q432",
+      "name": "ислам",
+      "category": "religion-mythology",
+      "regionTags": [],
+      "fameScore": 95,
+      "tagline": "монотеистическая авраамическая религия",
+      "at": {
+        "year": 631
+      },
+      "slug": "islam",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q10693",
+      "name": "периодическая система химических элементов",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 94,
+      "tagline": "порядок химических элементов по атомной массе",
+      "at": {
+        "year": 1869,
+        "month": 3
+      },
+      "slug": "periodic-table",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q169399",
+      "name": "Первый универсальный компьютер",
+      "category": "everyday-technology",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 94,
+      "tagline": "первый электронный цифровой вычислитель общего назначения, который можно было перепрограммировать для решения широкого спектра задач",
+      "at": {
+        "year": 1946,
+        "month": 2
+      },
+      "slug": "first-general-purpose-computer",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "Q7184",
+      "name": "Организация Североатлантического договора",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 94,
+      "tagline": "международный военно-политический блок",
+      "at": {
+        "year": 1949,
+        "month": 4
+      },
+      "slug": "nato",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "Q656",
+      "name": "Санкт-Петербург",
+      "category": "society-administration",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 93,
+      "tagline": "город федерального значения Российской Федерации",
+      "at": {
+        "year": 1703,
+        "month": 5
+      },
+      "slug": "saint-petersburg",
+      "row": 0
+    },
+    {
+      "id": "Q81068910",
+      "name": "пандемия COVID-19",
+      "category": "public-health",
+      "regionTags": [
+        "eastern-africa",
+        "central-america",
+        "northern-africa",
+        "south-america",
+        "western-europe",
+        "southern-europe",
+        "western-asia",
+        "northern-europe",
+        "eastern-europe",
+        "northern-america",
+        "eastern-asia",
+        "caribbean",
+        "southern-africa",
+        "western-africa",
+        "middle-africa",
+        "south-eastern-asia",
+        "southern-asia",
+        "australia-and-new-zealand",
+        "central-asia"
+      ],
+      "fameScore": 91,
+      "tagline": "пандемия коронавирусной инфекции 2019 года (COVID-19), продолжавшаяся с 2020 по 2023 год",
+      "at": {
+        "year": 2019,
+        "month": 12
+      },
+      "slug": "covid-19-pandemic",
+      "row": 0
+    },
+    {
+      "id": "Q326248",
+      "name": "Первый автомобиль",
+      "category": "transportation",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91,
+      "tagline": "vehicle widely regarded as the first automobile",
+      "at": {
+        "year": 1886,
+        "month": 1
+      },
+      "slug": "first-car",
+      "row": 1
+    },
+    {
+      "id": "Q4916",
+      "name": "Евро",
+      "category": "commerce-finance",
+      "regionTags": [
+        "southern-europe",
+        "western-europe",
+        "western-asia",
+        "eastern-europe",
+        "northern-europe"
+      ],
+      "fameScore": 91,
+      "tagline": "официальная валюта большинства стран еврозоны (Евросоюза)",
+      "at": {
+        "year": 2002,
+        "month": 1
+      },
+      "slug": "euro",
+      "row": 1
+    },
+    {
+      "id": "Q1638417",
+      "name": "Первый телевизор",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 91,
+      "tagline": "разновидность телевидения, использующая электромеханические устройства",
+      "at": {
+        "year": 1920
+      },
+      "slug": "first-television",
+      "row": 1
+    },
+    {
+      "id": "Q2277",
+      "name": "Основание Римской империи",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 91,
+      "tagline": "период в древнеримской истории после Римской республики",
+      "at": {
+        "year": -26
+      },
+      "slug": "founding-of-the-roman-empire",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q12560",
+      "name": "Основание Османской империи",
+      "category": "society-administration",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 91,
+      "tagline": "турецкое историческое государство на Ближнем Востоке и Балканах",
+      "at": {
+        "year": 1299
+      },
+      "slug": "founding-of-the-ottoman-empire",
+      "row": 0
+    },
+    {
+      "id": "Q2763",
+      "name": "Холокост",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91,
+      "tagline": "в узком смысле: массовое уничтожение нацистами евреев",
+      "period": {
+        "start": {
+          "year": 1941
+        },
+        "end": {
+          "year": 1945
+        }
+      },
+      "slug": "the-holocaust",
+      "row": 4
+    },
+    {
+      "id": "Q115564437",
+      "name": "ChatGPT",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 90,
+      "tagline": "сервис на основе ИИ, созданный американской компанией OpenAI",
+      "at": {
+        "year": 2022,
+        "month": 11
+      },
+      "slug": "chatgpt",
+      "row": 1
+    },
+    {
+      "id": "Q43653",
+      "name": "Первая высадка людей на Луну",
+      "category": "expedition",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90,
+      "tagline": "американский пилотируемый космический корабль серии «Аполлон»",
+      "at": {
+        "year": 1969,
+        "month": 7
+      },
+      "slug": "first-humans-on-the-moon",
+      "row": 0
+    },
+    {
+      "id": "Q10806",
+      "name": "Теракты 11 сентября 2001 года",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90,
+      "tagline": "серия террористических атак 11 сентября 2001 года",
+      "at": {
+        "year": 2001,
+        "month": 9
+      },
+      "slug": "september-11-attacks",
+      "row": 2
+    },
+    {
+      "id": "Q1530",
+      "name": "Багдад",
+      "category": "society-administration",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 90,
+      "tagline": "столица Ирака",
+      "at": {
+        "year": 762
+      },
+      "slug": "baghdad",
+      "row": 0
+    },
+    {
+      "id": "Q7191",
+      "name": "Нобелевская премия",
+      "category": "philosophy-education",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90,
+      "tagline": "международная научная премия",
+      "at": {
+        "year": 1901
+      },
+      "slug": "nobel-prize",
+      "row": 2
+    },
+    {
+      "id": "Q182524",
+      "name": "Первый человек в космосе",
+      "category": "expedition",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 89,
+      "tagline": "советский космический корабль на котором Юрий Алексеевич Гагарин полетел в космическое пространство",
+      "at": {
+        "year": 1961,
+        "month": 4
+      },
+      "slug": "first-human-in-space",
+      "row": 7
+    },
+    {
+      "id": "Q12138",
+      "name": "григорианский календарь",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 89,
+      "tagline": "календарь, введённый папой римским Григорием XIII с 15 октября 1582 года",
+      "at": {
+        "year": 1582
+      },
+      "slug": "gregorian-calendar",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q7813",
+      "name": "Всеобщая декларация прав человека",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 89,
+      "tagline": "Документ, содержащий глобальное определение прав всех людей",
+      "at": {
+        "year": 1948,
+        "month": 12
+      },
+      "slug": "universal-declaration-of-human-rights",
+      "row": 6
+    },
+    {
+      "id": "Q243",
+      "name": "Эйфелева башня",
+      "category": "landmarks",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89,
+      "tagline": "архитектурная достопримечательность Парижа",
+      "at": {
+        "year": 1887,
+        "month": 1
+      },
+      "slug": "eiffel-tower",
+      "row": 2
+    },
+    {
+      "id": "Q9141",
+      "name": "Тадж-Махал",
+      "category": "landmarks",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 89,
+      "tagline": "мавзолей-мечеть в Агре, Индия",
+      "period": {
+        "start": {
+          "year": 1632
+        },
+        "end": {
+          "year": 1653
+        }
+      },
+      "slug": "taj-mahal",
+      "row": 0
+    },
+    {
+      "id": "Q12501",
+      "name": "Великая китайская стена",
+      "category": "landmarks",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 89,
+      "tagline": "фортификационное сооружение в Китае",
+      "at": {
+        "year": -700
+      },
+      "slug": "great-wall-of-china",
+      "row": 0
+    },
+    {
+      "id": "Q12548",
+      "name": "Основание Священной Римской империи",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89,
+      "tagline": "межгосударственное образование, существовавшее с 962 по 1806 годы",
+      "at": {
+        "year": 962
+      },
+      "slug": "founding-of-the-holy-roman-empire",
+      "row": 0
+    },
+    {
+      "id": "Q25173",
+      "name": "Титаник",
+      "category": "transportation",
+      "regionTags": [],
+      "fameScore": 89,
+      "tagline": "пассажирский лайнер, затонувший 15 апреля 1912 года в Атлантическом океане",
+      "at": {
+        "year": 1912,
+        "month": 4
+      },
+      "slug": "titanic",
+      "row": 3
+    },
+    {
+      "id": "Q60535862",
+      "name": "Структура ДНК",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 88,
+      "tagline": "the structure formed by double-stranded molecules of nucleic acids such as DNA.",
+      "at": {
+        "year": 1953,
+        "month": 4
+      },
+      "slug": "structure-of-dna",
+      "row": 8
+    },
+    {
+      "id": "Q7391838",
+      "name": "Первое электронное письмо",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 88,
+      "tagline": "first mail transfer agent",
+      "at": {
+        "year": 1971
+      },
+      "slug": "first-email",
+      "row": 1
+    },
+    {
+      "id": "Q466",
+      "name": "всемирная паутина",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "распределенная система, предоставляющая доступ к связанным между собой документам",
+      "at": {
+        "year": 1989,
+        "month": 3
+      },
+      "slug": "world-wide-web",
+      "row": 3
+    },
+    {
+      "id": "Q1264871",
+      "name": "Первый мобильный телефон",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "первый сотовый телефон, получивший сертификат FCC 21 сентября 1983 года",
+      "at": {
+        "year": 1973
+      },
+      "slug": "first-mobile-phone",
+      "row": 2
+    },
+    {
+      "id": "Q1255515",
+      "name": "Первый велосипед",
+      "category": "transportation",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "two-wheeled human-powered vehicle often regarded as the predecessor of the bicycle",
+      "at": {
+        "year": 1817
+      },
+      "slug": "first-bicycle",
+      "row": 0
+    },
+    {
+      "id": "Q899",
+      "name": "Суэцкий канал",
+      "category": "landmarks",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 87,
+      "tagline": "судоходный бесшлюзовый канал в Египте",
+      "at": {
+        "year": 1869,
+        "month": 11
+      },
+      "slug": "suez-canal",
+      "row": 2
+    },
+    {
+      "id": "Q12418",
+      "name": "Мона Лиза",
+      "category": "culture-arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 87,
+      "tagline": "картина Леонардо да Винчи",
+      "at": {
+        "year": 1503
+      },
+      "slug": "mona-lisa",
+      "row": 0
+    },
+    {
+      "id": "Q2269",
+      "name": "промышленная революция",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "Переход от ручного труда к машинному",
+      "period": {
+        "start": {
+          "year": 1760
+        },
+        "end": {
+          "year": 1820
+        }
+      },
+      "slug": "industrial-revolution",
+      "row": 1
+    },
+    {
+      "id": "Q8209",
+      "name": "кириллица",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "тип письменности во многих славянских и некоторых азиатских языках",
+      "at": {
+        "year": 870
+      },
+      "slug": "cyrillic-script",
+      "row": 0
+    },
+    {
+      "id": "Q207342",
+      "name": "Первое ядерное оружие",
+      "category": "energy-industry",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 87,
+      "tagline": "Первое в мире испытание ядерного оружия",
+      "at": {
+        "year": 1945,
+        "month": 7
+      },
+      "slug": "first-nuclear-weapon",
+      "row": 9
+    },
+    {
+      "id": "Q8275",
+      "name": "Илиада",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "эпическая поэма Гомера",
+      "at": {
+        "year": -800
+      },
+      "slug": "iliad",
+      "row": 0
+    },
+    {
+      "id": "Q2225",
+      "name": "Открытие электрона",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "субатомная частица с отрицательным зарядом",
+      "at": {
+        "year": 1897
+      },
+      "slug": "discovery-of-the-electron",
+      "row": 4
+    },
+    {
+      "id": "Q1811550",
+      "name": "Первая бумага",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "aspect of history",
+      "at": {
+        "year": -140,
+        "approximate": true
+      },
+      "slug": "first-paper",
+      "row": 0
+    },
+    {
+      "id": "Q729856",
+      "name": "Первая радиопередача",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "method of communication",
+      "at": {
+        "year": 1896,
+        "month": 6
+      },
+      "slug": "first-radio-transmission",
+      "row": 0
+    },
+    {
+      "id": "Q7350",
+      "name": "Панамский канал",
+      "category": "landmarks",
+      "regionTags": [
+        "central-america"
+      ],
+      "fameScore": 86,
+      "tagline": "судоходный канал, соединяющий Тихий и Атлантический океаны",
+      "at": {
+        "year": 1914,
+        "month": 8
+      },
+      "slug": "panama-canal",
+      "row": 4
+    },
+    {
+      "id": "Q99717",
+      "name": "Протесты на площади Тяньаньмэнь (1989)",
+      "category": "social-movements",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 86,
+      "tagline": "акции протеста в Пекине",
+      "period": {
+        "start": {
+          "year": 1989,
+          "month": 4
+        },
+        "end": {
+          "year": 1989,
+          "month": 6
+        }
+      },
+      "slug": "1989-tiananmen-square-protests-and-massacre",
+      "row": 6
+    },
+    {
+      "id": "Q12506",
+      "name": "Собор Святой Софии",
+      "category": "landmarks",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 86,
+      "tagline": "в прошлом музей, православный собор, ныне мечеть",
+      "at": {
+        "year": 532,
+        "month": 2
+      },
+      "slug": "hagia-sophia",
+      "row": 0
+    },
+    {
+      "id": "Q10285",
+      "name": "Колизей",
+      "category": "landmarks",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 86,
+      "tagline": "амфитеатр в Риме, Италия",
+      "at": {
+        "year": 82
+      },
+      "slug": "colosseum",
+      "row": 0
+    },
+    {
+      "id": "Q12495",
+      "name": "Бурдж-Халифа",
+      "category": "landmarks",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 86,
+      "tagline": "небоскрёб в Дубае (ОАЭ)",
+      "at": {
+        "year": 2004
+      },
+      "slug": "burj-khalifa",
+      "row": 5
+    },
+    {
+      "id": "Q11409",
+      "name": "апартеид",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "официальная политика расовой сегрегации в ЮАР (1948-1994)",
+      "at": {
+        "year": 1948
+      },
+      "slug": "apartheid",
+      "row": 11
+    },
+    {
+      "id": "Q486",
+      "name": "авария на Чернобыльской АЭС",
+      "category": "energy-industry",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 86,
+      "tagline": "крупнейшая катастрофа в истории ядерной энергетики 26 апреля 1986 года",
+      "at": {
+        "year": 1986,
+        "month": 4
+      },
+      "slug": "chernobyl-disaster",
+      "row": 4
+    },
+    {
+      "id": "Q676203",
+      "name": "Мачу-Пикчу",
+      "category": "landmarks",
+      "regionTags": [
+        "south-america"
+      ],
+      "fameScore": 86,
+      "tagline": "древний город инков на территории Перу",
+      "at": {
+        "year": 1450,
+        "approximate": true
+      },
+      "slug": "machu-picchu",
+      "row": 0
+    },
+    {
+      "id": "Q34280",
+      "name": "Первый язык программирования",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "первый в мире высокоуровневый язык программирования, созданный немецким инженером Конрадом Цузе в 1943—1945 году",
+      "at": {
+        "year": 1942
+      },
+      "slug": "first-programming-language",
+      "row": 7
+    },
+    {
+      "id": "Q782919",
+      "name": "Первая видеоигра",
+      "category": "media-culture",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "компьютерная игра 1962 года",
+      "at": {
+        "year": 1962
+      },
+      "slug": "first-video-game",
+      "row": 11
+    },
+    {
+      "id": "Q8276",
+      "name": "Махабхарата",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "древнеиндийский эпос",
+      "at": {
+        "year": 400,
+        "approximate": true
+      },
+      "slug": "mahabharata",
+      "row": 0
+    },
+    {
+      "id": "Q42005",
+      "name": "Чёрная смерть",
+      "category": "public-health",
+      "regionTags": [
+        "eastern-europe",
+        "western-asia"
+      ],
+      "fameScore": 85,
+      "tagline": "пандемия чумы в 1346-1353 гг. в Европе",
+      "period": {
+        "start": {
+          "year": 1346
+        },
+        "end": {
+          "year": 1352
+        }
+      },
+      "slug": "black-death",
+      "row": 0
+    },
+    {
+      "id": "Q621427",
+      "name": "iPhone",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "Смартфон от Apple",
+      "at": {
+        "year": 2007,
+        "month": 6
+      },
+      "slug": "iphone",
+      "row": 3
+    },
+    {
+      "id": "Q25271",
+      "name": "Международная космическая станция",
+      "category": "landmarks",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "космическая станция",
+      "at": {
+        "year": 1998,
+        "month": 11
+      },
+      "slug": "international-space-station",
+      "row": 7
+    },
+    {
+      "id": "Q8698",
+      "name": "Великая депрессия",
+      "category": "commerce-finance",
+      "regionTags": [
+        "western-europe",
+        "northern-europe",
+        "southern-asia",
+        "south-america",
+        "southern-africa",
+        "northern-america",
+        "eastern-europe"
+      ],
+      "fameScore": 85,
+      "tagline": "мировой экономический кризис с 1929 по 1939 год",
+      "period": {
+        "start": {
+          "year": 1929,
+          "month": 10
+        },
+        "end": {
+          "year": 1941,
+          "approximate": true
+        }
+      },
+      "slug": "great-depression",
+      "row": 2
+    },
+    {
+      "id": "Q5086",
+      "name": "Берлинская стена",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 85,
+      "tagline": "пограничная стена вокруг Западного Берлина в 1961—1989 годах",
+      "at": {
+        "year": 1961,
+        "month": 8
+      },
+      "slug": "berlin-wall",
+      "row": 12
+    },
+    {
+      "id": "Q12562",
+      "name": "Реформация",
+      "category": "religion-mythology",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "религиозное и общественное движение в Европе XVI в.",
+      "period": {
+        "start": {
+          "year": 1517,
+          "month": 11
+        },
+        "end": {
+          "year": 1648
+        }
+      },
+      "slug": "protestant-reformation",
+      "row": 1
+    },
+    {
+      "id": "Q11761",
+      "name": "бронзовый век",
+      "category": "archaeology-anthropology",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "эпоха человеческой истории после медного века и перед железным веком",
+      "period": {
+        "start": {
+          "year": -3299
+        },
+        "end": {
+          "year": -1199
+        }
+      },
+      "slug": "bronze-age",
+      "row": 0
+    },
+    {
+      "id": "Q34433",
+      "name": "Оксфордский университет",
+      "category": "philosophy-education",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 85,
+      "tagline": "университет в городе Оксфорд, Англия, Великобритания",
+      "at": {
+        "year": 1096
+      },
+      "slug": "university-of-oxford",
+      "row": 1
+    },
+    {
+      "id": "Q12214",
+      "name": "натуральная оспа",
+      "category": "public-health",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "высокозаразная инфекционная болезнь",
+      "at": {
+        "year": -10000
+      },
+      "slug": "smallpox",
+      "row": 0
+    },
+    {
+      "id": "Q446",
+      "name": "колесо",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "движитель, круглый, свободно вращающийся или закреплённый на оси диск, позволяющий поставленному на него телу катиться, а не скользить",
+      "at": {
+        "year": -3500,
+        "approximate": true
+      },
+      "slug": "wheel",
+      "row": 0
+    },
+    {
+      "id": "Q12557",
+      "name": "Основание Монгольской империи",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "крупнейшее по площади континентальное государство в истории человечества",
+      "at": {
+        "year": 1206
+      },
+      "slug": "founding-of-the-mongol-empire",
+      "row": 1
+    },
+    {
+      "id": "Q1515631",
+      "name": "Первый транзистор",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "first type of solid-state electronic transistor ever constructed",
+      "at": {
+        "year": 1947
+      },
+      "slug": "first-transistor",
+      "row": 14
+    },
+    {
+      "id": "Q8272",
+      "name": "Эпос о Гильгамеше",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "эпическая поэма Древней Месопотамии, одно из старейших сохранившихся литературных произведений в мире",
+      "at": {
+        "year": -2100
+      },
+      "slug": "epic-of-gilgamesh",
+      "row": 1
+    },
+    {
+      "id": "Q37200",
+      "name": "Пирамида Хеопса",
+      "category": "landmarks",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 84,
+      "tagline": "старейшая и самая крупная из трех пирамид в Некрополе Гизы",
+      "at": {
+        "year": -2559,
+        "approximate": true
+      },
+      "slug": "great-pyramid-of-giza",
+      "row": 1
+    },
+    {
+      "id": "Q8736",
+      "name": "Версальский договор",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "мирный договор, официально завершивший Первую мировую войну",
+      "at": {
+        "year": 1920,
+        "month": 1
+      },
+      "slug": "treaty-of-versailles",
+      "row": 8
+    },
+    {
+      "id": "Q11764",
+      "name": "железный век",
+      "category": "archaeology-anthropology",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "эпоха в первобытной и раннеклассовой истории человечества",
+      "at": {
+        "year": -1199
+      },
+      "slug": "iron-age",
+      "row": 1
+    },
+    {
+      "id": "Q39671",
+      "name": "Стоунхендж",
+      "category": "landmarks",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "внесённое в список Всемирного наследия каменное мегалитическое сооружение в графстве Уилтшир (Англия)",
+      "at": {
+        "year": -3000,
+        "approximate": true
+      },
+      "slug": "stonehenge",
+      "row": 1
+    },
+    {
+      "id": "Q43473",
+      "name": "Ангкор-Ват",
+      "category": "landmarks",
+      "regionTags": [
+        "south-eastern-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "буддийский храмовый комплекс на севере Камбоджи",
+      "at": {
+        "year": 802
+      },
+      "slug": "angkor-wat",
+      "row": 0
+    },
+    {
+      "id": "Q2981",
+      "name": "Собор Парижской Богоматери",
+      "category": "landmarks",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "готический католический собор в Париже",
+      "at": {
+        "year": 1163
+      },
+      "slug": "notre-dame-de-paris",
+      "row": 1
+    },
+    {
+      "id": "Q10288",
+      "name": "Парфенон",
+      "category": "landmarks",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "древнегреческий храм, расположенный в афинском Акрополе",
+      "at": {
+        "year": -500
+      },
+      "slug": "parthenon",
+      "row": 0
+    },
+    {
+      "id": "Q8222",
+      "name": "хангыль",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "фонематическое письмо корейского языка",
+      "at": {
+        "year": 1443
+      },
+      "slug": "hangul",
+      "row": 3
+    },
+    {
+      "id": "Q8093",
+      "name": "Nintendo",
+      "category": "sports-entertainment",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "японская компания",
+      "at": {
+        "year": 1889,
+        "month": 9
+      },
+      "slug": "nintendo",
+      "row": 3
+    },
+    {
+      "id": "Q1284532",
+      "name": "Первый танк",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "world's first tank to enter combat",
+      "at": {
+        "year": 1916,
+        "month": 8
+      },
+      "slug": "first-tank",
+      "row": 6
+    },
+    {
+      "id": "Q36288",
+      "name": "Великий шёлковый путь",
+      "category": "commerce-finance",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "Главный торговый путь между Европой и Азией в Античность и Средние века",
+      "at": {
+        "year": -137,
+        "approximate": true
+      },
+      "slug": "silk-road",
+      "row": 1
+    },
+    {
+      "id": "Q16869",
+      "name": "Константинополь",
+      "category": "society-administration",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "столица Византийской, Латинской и Османской империй, сейчас — Стамбул, Турция",
+      "at": {
+        "year": 330
+      },
+      "slug": "constantinople",
+      "row": 0
+    },
+    {
+      "id": "Q40185",
+      "name": "Божественная комедия",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "поэма Данте Алигьери",
+      "at": {
+        "year": 1320,
+        "approximate": true
+      },
+      "slug": "the-divine-comedy",
+      "row": 0
+    },
+    {
+      "id": "Q9903",
+      "name": "Основание династии Мин",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "государство в истории Китая",
+      "at": {
+        "year": 1368
+      },
+      "slug": "founding-of-the-ming-dynasty",
+      "row": 0
+    },
+    {
+      "id": "Q28573",
+      "name": "Основание империи инков",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "индейское раннеклассовое государство в Южной Америке в XI—XVI веках",
+      "at": {
+        "year": 1438,
+        "approximate": true
+      },
+      "slug": "founding-of-the-inca-empire",
+      "row": 2
+    },
+    {
+      "id": "Q33296",
+      "name": "Основание империи Великих Моголов",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "государство, существовавшее на территории современных Индии, Пакистана, Бангладеш и юго-восточного Афганистана в XVI—XIX веках",
+      "at": {
+        "year": 1526
+      },
+      "slug": "founding-of-the-mughal-empire",
+      "row": 0
+    },
+    {
+      "id": "Q80034",
+      "name": "геноцид армян",
+      "category": "society-administration",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "геноцид, организованный и осуществлённый в 1915—1917 гг. Турцией",
+      "period": {
+        "start": {
+          "year": 1915,
+          "month": 4
+        },
+        "end": {
+          "year": 1923
+        }
+      },
+      "slug": "armenian-genocide",
+      "row": 5
+    },
+    {
+      "id": "Q11452",
+      "name": "общая теория относительности",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "геометрическая теория тяготения",
+      "at": {
+        "year": 1916
+      },
+      "slug": "general-relativity",
+      "row": 10
+    },
+    {
+      "id": "Q11692568",
+      "name": "Первый бытовой холодильник",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "First domestic electrical refrigerator",
+      "at": {
+        "year": 1913
+      },
+      "slug": "first-household-refrigerator",
+      "row": 9,
+      "hasProfile": true
+    },
+    {
+      "id": "Q127912",
+      "name": "Декларация независимости США",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 83,
+      "tagline": "исторический документ, в котором британские колонии в Северной Америке объявили независимость от Великобритании",
+      "at": {
+        "year": 1776,
+        "month": 7
+      },
+      "slug": "united-states-declaration-of-independence",
+      "row": 3
+    },
+    {
+      "id": "Q11698",
+      "name": "конституция США",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "основной закон США",
+      "at": {
+        "year": 1787,
+        "month": 9
+      },
+      "slug": "united-states-constitution",
+      "row": 4
+    },
+    {
+      "id": "Q40591",
+      "name": "Манифест коммунистической партии",
+      "category": "philosophy-education",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "декларация целей коммунистических организаций, написанная Карлом Марксом и Фридрихом Энгельсом в 1848 году",
+      "at": {
+        "year": 1848,
+        "month": 2
+      },
+      "slug": "the-communist-manifesto",
+      "row": 0
+    },
+    {
+      "id": "Q7888194",
+      "name": "Выход Великобритании из Европейского Союза",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 83,
+      "tagline": "главная политическая цель консервативной оппозиции и некоторых отдельных лиц в Великобритании",
+      "at": {
+        "year": 2020,
+        "month": 1
+      },
+      "slug": "brexit",
+      "row": 3
+    },
+    {
+      "id": "Q48435",
+      "name": "Храм Святого Семейства",
+      "category": "landmarks",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 83,
+      "tagline": "церковь в Барселоне",
+      "at": {
+        "year": 1882,
+        "month": 3
+      },
+      "slug": "basilica-and-expiatory-church-of-the-holy-family",
+      "row": 5
+    },
+    {
+      "id": "Q11184",
+      "name": "юлианский календарь",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "календарь, разработанный группой александрийских астрономов и введённый Юлием Цезарем с 1 января 45 года до н. э.",
+      "at": {
+        "year": -44
+      },
+      "slug": "julian-calendar",
+      "row": 0
+    },
+    {
+      "id": "Q873501",
+      "name": "Первый калькулятор",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "механический калькулятор",
+      "at": {
+        "year": 1642
+      },
+      "slug": "first-calculator",
+      "row": 3
+    },
+    {
+      "id": "Q6343",
+      "name": "Карфаген",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 83,
+      "tagline": "древний финикийский город-государство",
+      "at": {
+        "year": -814,
+        "approximate": true
+      },
+      "slug": "carthage",
+      "row": 0
+    },
+    {
+      "id": "Q17167",
+      "name": "Римская республика",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "историческая эпоха Древнего Рима (509—27 года до н. э.)",
+      "at": {
+        "year": -509
+      },
+      "slug": "roman-republic",
+      "row": 1
+    },
+    {
+      "id": "Q7209",
+      "name": "Основание династии Хань",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "империя в истории Китая (206 г. до н.э. - 220 г. н.э.)",
+      "at": {
+        "year": -202
+      },
+      "slug": "founding-of-the-han-dynasty",
+      "row": 0
+    },
+    {
+      "id": "Q9683",
+      "name": "Основание династии Тан",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "китайская империя (618-907)",
+      "at": {
+        "year": 618
+      },
+      "slug": "founding-of-the-tang-dynasty",
+      "row": 1
+    },
+    {
+      "id": "Q11455",
+      "name": "специальная теория относительности",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "физическая теория, предложенная Альбертом Эйнштейном в 1905 году",
+      "at": {
+        "year": 1905
+      },
+      "slug": "special-relativity",
+      "row": 11
+    },
+    {
+      "id": "Q3042914",
+      "name": "Открытие пенициллина",
+      "category": "medicine-health",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "aspect of history",
+      "at": {
+        "year": 1928,
+        "month": 9
+      },
+      "slug": "discovery-of-penicillin",
+      "row": 3
+    },
+    {
+      "id": "Q3507866",
+      "name": "Первый четырёхтактный двигатель",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "large stationary single-cylinder internal combustion four-stroke engine",
+      "at": {
+        "year": 1876
+      },
+      "slug": "first-four-stroke-engine",
+      "row": 4
+    },
+    {
+      "id": "Q933263",
+      "name": "Первый лазер",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "solid-state [visible light] laser with ruby as gain medium",
+      "at": {
+        "year": 1960,
+        "month": 5
+      },
+      "slug": "first-laser",
+      "row": 15
+    },
+    {
+      "id": "Q44973",
+      "name": "Первая формула пороха",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "11th century Chinese military manuscript",
+      "at": {
+        "year": 1044
+      },
+      "slug": "first-gunpowder-formula",
+      "row": 0
+    },
+    {
+      "id": "Q12519",
+      "name": "Великая хартия вольностей",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 82,
+      "tagline": "документ на основе требований английской знати к Иоанну Безземельному",
+      "at": {
+        "year": 1215,
+        "month": 6
+      },
+      "slug": "magna-carta",
+      "row": 2
+    },
+    {
+      "id": "Q38130",
+      "name": "Лига Наций",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 82,
+      "tagline": "международная организация, предшественник Организации Объединённых Наций",
+      "at": {
+        "year": 1919
+      },
+      "slug": "league-of-nations",
+      "row": 13
+    },
+    {
+      "id": "Q41644",
+      "name": "Организация Варшавского договора",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "военный союз восточноевропейских социалистических государств при ведущей роли Советского Союза",
+      "at": {
+        "year": 1955,
+        "month": 5
+      },
+      "slug": "warsaw-pact",
+      "row": 16
+    },
+    {
+      "id": "Q5859",
+      "name": "Чичен-Ица",
+      "category": "landmarks",
+      "regionTags": [
+        "central-america"
+      ],
+      "fameScore": 82,
+      "tagline": "древний город майя в Мексике",
+      "at": {
+        "year": 455
+      },
+      "slug": "chichen-itza",
+      "row": 0
+    },
+    {
+      "id": "Q8251",
+      "name": "Искусство войны",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "Древнекитайский трактат о войне",
+      "at": {
+        "year": -499,
+        "approximate": true
+      },
+      "slug": "the-art-of-war",
+      "row": 2
+    },
+    {
+      "id": "Q34777",
+      "name": "Открытие рентгеновских лучей",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "вид электромагнитных волн",
+      "at": {
+        "year": 1895,
+        "month": 11
+      },
+      "slug": "discovery-of-x-rays",
+      "row": 6,
+      "hasProfile": true
+    },
+    {
+      "id": "Q79897",
+      "name": "азбука Морзе",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "способ знакового кодирования двумя знаками",
+      "at": {
+        "year": 1844,
+        "month": 5
+      },
+      "slug": "morse-code",
+      "row": 1
+    },
+    {
+      "id": "Q389688",
+      "name": "Основание державы Ахеменидов",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "древнее государство на Ближнем Востоке",
+      "at": {
+        "year": -550
+      },
+      "slug": "founding-of-the-achaemenid-empire",
+      "row": 0
+    }
+  ]
+}

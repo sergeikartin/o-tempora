@@ -43,123 +43,27 @@
       "slug": "dmitri-mendeleev",
       "reason": "Менделеев опубликовал свою таблицу в 1869 году и по её пустым ячейкам предсказал существование таких элементов, как галлий и германий.",
       "name": "Дмитрий Иванович Менделеев",
-      "lane": "people",
-      "mark": {
-        "id": "60633",
-        "fameScore": 86.91909,
-        "row": 42,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1834,
-            "month": 2
-          },
-          "end": {
-            "year": 1907,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "william-ramsay",
       "reason": "Рамзай участвовал в открытии благородных газов и выступал за то, чтобы отвести им отдельный столбец.",
       "name": "Уильям Рамзай",
-      "lane": "people",
-      "mark": {
-        "id": "48187",
-        "fameScore": 79.112227,
-        "row": 291,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1852,
-            "month": 10
-          },
-          "end": {
-            "year": 1916,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ernest-rutherford",
       "reason": "По модели Резерфорда, положительный заряд атома сосредоточен в крошечном ядре. Именно по заряду ядра впоследствии расположили элементы в таблице.",
       "name": "Эрнест Резерфорд",
-      "lane": "people",
-      "mark": {
-        "id": "9603",
-        "fameScore": 83.661702,
-        "row": 108,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "australia-and-new-zealand",
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1871,
-            "month": 8
-          },
-          "end": {
-            "year": 1937,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "antoine-lavoisier",
       "reason": "Перечень простых веществ Лавуазье, составленный в 1789 году, включал кислород и серу и помог заложить основы для выделения элементов, которые позднее систематизировали в таблицах.",
       "name": "Антуан Лоран Лавуазье",
-      "lane": "people",
-      "mark": {
-        "id": "1822",
-        "fameScore": 86.035947,
-        "row": 25,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1743,
-            "month": 8
-          },
-          "end": {
-            "year": 1794,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q10693",
-      "name": "периодическая система химических элементов",
-      "category": "science-theory",
-      "regionTags": [],
-      "fameScore": 94,
-      "tagline": "порядок химических элементов по атомной массе",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Periodic_table",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Periodic%20table%20%2832-col%2C%20enwiki%29%2C%20black%20and%20white.png",
-      "description": "Периоди́ческая систе́ма хими́ческих элеме́нтов — классификация химических элементов, устанавливающая зависимость различных свойств элементов от заряда их атомного ядра. Периодическая таблица была составлена в 1869 году двумя химиками, независимо друг от друга: сначала русским учёным Дмитрием Менделеевым, а через несколько месяцев немецким Лотаром Мейером и приведена к традиционному графическому виду в 1871 году. Всего предложено несколько сотен вариантов изображения периодической системы. В современном варианте системы предполагается сведение элементов в двумерную таблицу, в которой каждый столбец (группа) определяет основные физико-химические свойства, а строки представляют собой периоды, в определённой мере подобные друг другу.",
-      "at": {
-        "year": 1869,
-        "month": 3
-      },
-      "slug": "periodic-table",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Periodic_table",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Periodic%20table%20%2832-col%2C%20enwiki%29%2C%20black%20and%20white.png"
 }

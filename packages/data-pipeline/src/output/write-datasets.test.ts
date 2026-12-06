@@ -7,9 +7,11 @@ import type {
 } from '../transform/index.ts';
 import {
   buildConflicts,
+  buildDetailBuckets,
   buildMilestones,
   buildPeople,
-  splitByDetailLevel,
+  splitCoreAndExtended,
+  stripDetailFields,
 } from './write-datasets.ts';
 
 function taggedPerson(overrides: Partial<TaggedPerson> = {}): TaggedPerson {
@@ -619,82 +621,71 @@ test("buildMilestones builds a period-shaped entry when the row has an endYear, 
   assert.deepEqual(pointEntry.at, { year: 1928 });
 });
 
-test('splitByDetailLevel partitions entries into 4 non-overlapping deltas whose union reconstructs the input', () => {
-  const entries = [
-    { fameScore: 95 },
-    { fameScore: 90 },
-    { fameScore: 85 },
-    { fameScore: 80 },
-    { fameScore: 70 },
-    { fameScore: 50 },
-  ];
-
-  const { detail1, detail2, detail3, detail4 } = splitByDetailLevel(
-    entries,
-    [92, 88, 82, 80],
-  );
-
-  assert.deepEqual(detail1, [{ fameScore: 95 }]);
-  assert.deepEqual(detail2, [{ fameScore: 90 }]);
-  assert.deepEqual(detail3, [{ fameScore: 85 }]);
-  assert.deepEqual(detail4, [
-    { fameScore: 80 },
-    { fameScore: 70 },
-    { fameScore: 50 },
-  ]);
-
-  const union = [...detail1, ...detail2, ...detail3, ...detail4];
-  assert.equal(union.length, entries.length);
-  for (const entry of entries) {
-    assert.equal(union.filter((candidate) => candidate === entry).length, 1);
-  }
-});
-
-test('splitByDetailLevel preserves input order within each delta', () => {
+test('splitCoreAndExtended partitions entries into core and extended tiers preserving order', () => {
   const entries = [
     { fameScore: 50 },
-    { fameScore: 95 },
-    { fameScore: 60 },
-    { fameScore: 99 },
-  ];
-
-  const { detail1, detail4 } = splitByDetailLevel(entries, [92, 88, 82, 80]);
-
-  assert.deepEqual(detail1, [{ fameScore: 95 }, { fameScore: 99 }]);
-  assert.deepEqual(detail4, [{ fameScore: 50 }, { fameScore: 60 }]);
-});
-
-test("splitByDetailLevel's level 1+2 cumulative set matches a plain floor filter at the level 2 floor — today's Mainstream/tier0 equivalence", () => {
-  const entries = [
     { fameScore: 95 },
     { fameScore: 88 },
     { fameScore: 87 },
-    { fameScore: 50 },
+    { fameScore: 99 },
   ];
 
-  const { detail1, detail2 } = splitByDetailLevel(entries, [92, 88, 82, 80]);
+  const { core, extended } = splitCoreAndExtended(entries, 88);
 
-  assert.deepEqual(
-    [...detail1, ...detail2].sort((a, b) => b.fameScore - a.fameScore),
-    entries.filter((entry) => entry.fameScore >= 88),
-  );
-});
-
-test("splitByDetailLevel's full 4-delta union matches the unfiltered input regardless of the level 4 floor — today's Deep Cut/tier0+tier1 equivalence", () => {
-  const entries = [
+  assert.deepEqual(core, [
     { fameScore: 95 },
     { fameScore: 88 },
-    { fameScore: 79 },
-    { fameScore: 50 },
-  ];
+    { fameScore: 99 },
+  ]);
+  assert.deepEqual(extended, [{ fameScore: 50 }, { fameScore: 87 }]);
+});
 
-  const { detail1, detail2, detail3, detail4 } = splitByDetailLevel(
-    entries,
-    [92, 88, 82, 80],
-  );
+test('stripDetailFields removes description, wikipediaUrl, image, and imageAttribution', () => {
+  const mark = stripDetailFields({
+    id: '1',
+    slug: 'newton',
+    name: 'Isaac Newton',
+    tagline: 'Physicist',
+    fameScore: 95,
+    description: 'Lead paragraph',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Isaac_Newton',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Newton.jpg',
+    imageAttribution: 'CC BY',
+  });
+  assert.deepEqual(mark, {
+    id: '1',
+    slug: 'newton',
+    name: 'Isaac Newton',
+    tagline: 'Physicist',
+    fameScore: 95,
+  });
+});
 
-  assert.equal(
-    detail1.length + detail2.length + detail3.length + detail4.length,
-    entries.length,
-  );
+test('buildDetailBuckets assigns non-profile entities deterministically and excludes profiled ones', () => {
+  const buckets = buildDetailBuckets([
+    {
+      slug: 'profiled-entity',
+      hasProfile: true,
+      description: 'Should be excluded',
+      wikipediaUrl: 'https://en.wikipedia.org/wiki/Profiled',
+    },
+    {
+      slug: 'plain-entity',
+      description: 'Lead text',
+      wikipediaUrl: 'https://en.wikipedia.org/wiki/Plain',
+      image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Plain.jpg',
+    },
+  ]);
+
+  assert.equal(buckets.size, 16);
+  const allEntries = [...buckets.values()].flatMap((b) => Object.entries(b));
+  assert.equal(allEntries.length, 1);
+  assert.deepEqual(allEntries[0], [
+    'plain-entity',
+    {
+      description: 'Lead text',
+      wikipediaUrl: 'https://en.wikipedia.org/wiki/Plain',
+      image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Plain.jpg',
+    },
+  ]);
 });

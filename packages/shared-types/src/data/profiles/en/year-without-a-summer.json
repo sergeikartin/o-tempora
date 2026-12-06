@@ -43,160 +43,40 @@
       "slug": "mary-shelley",
       "reason": "Trapped indoors at Villa Diodati by the incessant June 1816 rain, she conceived Frankenstein during Lord Byron's ghost-story contest.",
       "name": "Mary Shelley",
-      "lane": "people",
-      "mark": {
-        "id": "27885687",
-        "fameScore": 79.460514,
-        "row": 146,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1797,
-            "month": 8
-          },
-          "end": {
-            "year": 1851,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "lord-byron",
       "reason": "He hosted the stormy Villa Diodati gathering, proposed its ghost-story challenge, and wrote the apocalyptic poem Darkness in response to the eerie summer gloom.",
       "name": "Lord Byron",
-      "lane": "people",
-      "mark": {
-        "id": "17566665",
-        "fameScore": 82.841733,
-        "row": 13,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "northern-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1788,
-            "month": 1
-          },
-          "end": {
-            "year": 1824,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "napoleonic-wars",
       "reason": "Having just ended in 1815, the wars left Europe economically strained and far more vulnerable to the 1816–1817 harvest failures and food riots.",
       "name": "Napoleonic Wars",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q78994",
-        "fameScore": 81,
-        "row": 3,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1803
-          },
-          "end": {
-            "year": 1815
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "first-bicycle",
       "reason": "Severe oat shortages for horses during the crisis may have prompted German inventor Karl Drais to create the two-wheeled draisine, a forerunner of the bicycle.",
       "name": "First bicycle",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q1255515",
-        "fameScore": 87,
-        "row": 0,
-        "category": "transportation",
-        "regionTags": [],
-        "at": {
-          "year": 1817
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "joseph-smith",
       "reason": "The 1816 crop failures helped drive his family from Vermont to Palmyra, New York, setting in motion the founding of the Church of Jesus Christ of Latter-day Saints.",
       "name": "Joseph Smith",
-      "lane": "people",
-      "mark": {
-        "id": "32387701",
-        "fameScore": 85.342345,
-        "row": 47,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1805,
-            "month": 12
-          },
-          "end": {
-            "year": 1844,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "justus-von-liebig",
       "reason": "Having lived through the 1816–1817 famine as a child in Darmstadt, he later pioneered plant nutrition research and introduced mineral fertilizers.",
       "name": "Justus von Liebig",
-      "lane": "people",
-      "mark": {
-        "id": "16024",
-        "fameScore": 75.923583,
-        "row": 262,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1803,
-            "month": 5
-          },
-          "end": {
-            "year": 1873,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q209625",
-      "name": "Year Without a Summer",
-      "category": "environment-geology",
-      "regionTags": [],
-      "fameScore": 72,
-      "tagline": "1816, a volcanic winter event during the Little Ice Age",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/1816%20summer.png",
-      "imageAttribution": "Giorgiogp2, via Wikimedia Commons",
-      "description": "The year 1816 is known as the Year Without a Summer because of severe climate abnormalities that caused average global temperatures to decrease by 0.4–0.7 °C (0.7–1 °F). Summer temperatures in Europe that year were the coldest of any on record between 1766 and 2000, resulting in crop failures and major food shortages across the Northern Hemisphere.",
-      "at": {
-        "year": 1816
-      },
-      "slug": "year-without-a-summer",
-      "row": 19,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/1816%20summer.png",
+  "imageAttribution": "Giorgiogp2, via Wikimedia Commons"
 }

@@ -37,159 +37,39 @@
       "slug": "yuri-gagarin",
       "reason": "Yuri Gagarin flew Vostok 1 alone and never went to space again.",
       "name": "Yuri Gagarin",
-      "lane": "people",
-      "mark": {
-        "id": "34226",
-        "fameScore": 87.192296,
-        "row": 49,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1934,
-            "month": 3
-          },
-          "end": {
-            "year": 1968,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "sputnik-1",
       "reason": "The Soviet launch of Sputnik 1 in 1957 put the first artificial satellite into orbit, four years before Gagarin went there himself.",
       "name": "Sputnik 1",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q80811",
-        "fameScore": 78,
-        "row": 17,
-        "category": "transportation",
-        "regionTags": [],
-        "at": {
-          "year": 1957,
-          "month": 10
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "cold-war",
       "reason": "During the Cold War, the Soviet Vostok programme and the American Project Mercury competed to send the first human into space.",
       "name": "Cold War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q8683",
-        "fameScore": 91,
-        "row": 5,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1945
-          },
-          "end": {
-            "year": 1991,
-            "month": 12
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "john-f-kennedy",
       "reason": "Gagarin’s flight helped spur President John F. Kennedy’s decision to call for a crewed Moon landing before the decade was out.",
       "name": "John F. Kennedy",
-      "lane": "people",
-      "mark": {
-        "id": "5119376",
-        "fameScore": 86.011477,
-        "row": 77,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1917,
-            "month": 5
-          },
-          "end": {
-            "year": 1963,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "john-glenn",
       "reason": "John Glenn became the first American to orbit Earth in February 1962, ten months after Gagarin’s flight.",
       "name": "John Glenn",
-      "lane": "people",
-      "mark": {
-        "id": "58702",
-        "fameScore": 81.577066,
-        "row": 232,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1921,
-            "month": 7
-          },
-          "end": {
-            "year": 2016,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "valentina-tereshkova",
       "reason": "Valentina Tereshkova became the first woman in space in 1963 aboard Vostok 6, the last mission of the programme that sent up Gagarin.",
       "name": "Valentina Tereshkova",
-      "lane": "people",
-      "mark": {
-        "id": "192196",
-        "fameScore": 80.959061,
-        "row": 309,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1937,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q182524",
-      "name": "First human in space",
-      "category": "expedition",
-      "regionTags": [
-        "eastern-europe"
-      ],
-      "fameScore": 89,
-      "tagline": "spaceflight of the Vostok programme",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vostok_1",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vostokpanel.JPG",
-      "description": "Vostok 1 was the first spaceflight of the Vostok programme and the first human orbital spaceflight in history. The Vostok 3KA space capsule was launched from Baikonur Cosmodrome on 12 April 1961, with Soviet cosmonaut Yuri Gagarin aboard, making him the first human to reach orbital velocity around the Earth and to complete a full orbit around the Earth.",
-      "at": {
-        "year": 1961,
-        "month": 4
-      },
-      "slug": "first-human-in-space",
-      "row": 7,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Vostok_1",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vostokpanel.JPG"
 }

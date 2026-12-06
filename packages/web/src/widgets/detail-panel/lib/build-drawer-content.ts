@@ -25,24 +25,12 @@ export interface DrawerContent {
   // also need a structured label because taglines can omit the qualifier.
   dateLine?: string;
   tagline: string;
-  // Wikipedia lead-paragraph prose — absent whenever no English Wikipedia
-  // article resolved for this entity. Independent of tagline, never a
-  // fallback for it; the panel renders the tagline subtitle alone when
-  // this is absent, no empty/placeholder body section.
-  description?: string;
-  wikipediaUrl: string;
-  image?: string;
-  imageAttribution?: string;
 }
 
 function personContent(person: Person): DrawerContent {
   return {
     name: person.name,
     tagline: person.tagline,
-    description: person.description,
-    wikipediaUrl: person.wikipediaUrl,
-    image: person.image,
-    imageAttribution: person.imageAttribution,
   };
 }
 
@@ -61,10 +49,6 @@ function conflictEntryContent(entry: ConflictEntry): DrawerContent {
     name: entry.name,
     dateLine: approximateDateLine(entry),
     tagline: entry.tagline,
-    description: entry.description,
-    wikipediaUrl: entry.wikipediaUrl,
-    image: entry.image,
-    imageAttribution: entry.imageAttribution,
   };
 }
 
@@ -79,10 +63,6 @@ function milestoneContent(milestone: Milestone): DrawerContent {
             approximate: milestone.at.approximate ?? milestone.approximateDate,
           }),
     tagline: milestone.tagline,
-    description: milestone.description,
-    wikipediaUrl: milestone.wikipediaUrl,
-    image: milestone.image,
-    imageAttribution: milestone.imageAttribution,
   };
 }
 

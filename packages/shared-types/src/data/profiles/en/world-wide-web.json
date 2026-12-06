@@ -43,61 +43,16 @@
       "slug": "tim-berners-lee",
       "reason": "Tim Berners-Lee proposed the system at CERN and built its first browser and server.",
       "name": "Tim Berners-Lee",
-      "lane": "people",
-      "mark": {
-        "id": "30034",
-        "fameScore": 75.04771,
-        "row": 1114,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1955,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "birth-of-the-internet",
       "reason": "The Internet already linked independent computer networks, giving the Web a way to deliver pages from one machine to another.",
       "name": "Birth of the Internet",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q193315",
-        "fameScore": 73,
-        "row": 28,
-        "category": "communication",
-        "regionTags": [],
-        "at": {
-          "year": 1983,
-          "month": 1
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q466",
-      "name": "World Wide Web",
-      "category": "communication",
-      "regionTags": [],
-      "fameScore": 87,
-      "tagline": "global system of interlinked hypertext documents accessed via the Internet",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_Wide_Web",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Alcal%C3%A1%20de%20Henares%20%28RPS%2008-04-2017%29%20Calle%20WWW%2C%20indicador.png",
-      "imageAttribution": "Raimundo Pastor, via Wikimedia Commons",
-      "description": "The World Wide Web is a global interconnected information system that enables content sharing over the Internet. It facilitates access to documents and other web resources according to specific rules of the Hypertext Transfer Protocol (HTTP).",
-      "at": {
-        "year": 1989,
-        "month": 3
-      },
-      "slug": "world-wide-web",
-      "row": 3,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/World_Wide_Web",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Alcal%C3%A1%20de%20Henares%20%28RPS%2008-04-2017%29%20Calle%20WWW%2C%20indicador.png",
+  "imageAttribution": "Raimundo Pastor, via Wikimedia Commons"
 }

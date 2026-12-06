@@ -43,168 +43,39 @@
       "slug": "jesus-christ",
       "reason": "Paul's mission began with what he described as an encounter with the risen Jesus.",
       "name": "Jesus Christ",
-      "lane": "people",
-      "mark": {
-        "id": "1095706",
-        "fameScore": 94.236051,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -3
-          },
-          "end": {
-            "year": 33
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "saint-peter",
       "reason": "Paul stayed with Peter on an early visit to Jerusalem and later recalled challenging him for withdrawing from meals with non-Jewish believers in Antioch.",
       "name": "Saint Peter",
-      "lane": "people",
-      "mark": {
-        "id": "31665644",
-        "fameScore": 95.455494,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 0,
-            "month": 1
-          },
-          "end": {
-            "year": 67
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "barnabas",
       "reason": "Barnabas helped bring Paul to Antioch and traveled with him on the mission to Cyprus and southern Asia Minor described in Acts.",
       "name": "Barnabas",
-      "lane": "people",
-      "mark": {
-        "id": "4607",
-        "fameScore": 80.44259,
-        "row": 32,
-        "occupationDomain": "institutions",
-        "regionTags": [],
-        "lifespan": {
-          "start": {
-            "year": 1
-          },
-          "end": {
-            "year": 61
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "james-the-just",
       "reason": "Paul named James, the brother of Jesus, as one of the Jerusalem leaders who recognized his mission to non-Jews.",
       "name": "James the Just",
-      "lane": "people",
-      "mark": {
-        "id": "308174",
-        "fameScore": 84.07167,
-        "row": 16,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -19
-          },
-          "end": {
-            "year": 69
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "timothy",
       "reason": "Timothy traveled with Paul and is named alongside him in the opening of the letter to Philemon.",
       "name": "Timothy",
-      "lane": "people",
-      "mark": {
-        "id": "30963",
-        "fameScore": 81.913104,
-        "row": 25,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 17
-          },
-          "end": {
-            "year": 97
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "nero",
       "reason": "Early Christian tradition places Paul's death under Emperor Nero, though its exact date and circumstances are uncertain.",
       "name": "Nero",
-      "lane": "people",
-      "mark": {
-        "id": "21632",
-        "fameScore": 87.187992,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 37,
-            "month": 12
-          },
-          "end": {
-            "year": 68,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "24140",
-      "name": "Paul the Apostle",
-      "lifespan": {
-        "start": {
-          "year": 5
-        },
-        "end": {
-          "year": 66
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "western-asia",
-        "southern-europe"
-      ],
-      "fameScore": 91.310156,
-      "tagline": "Early Christian apostle and missionary (c. AD 5 – c. 64/65)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Giovanni%20Francesco%20Barbieri%20-%20Saint%20Paul.jpg",
-      "description": "Paul, commonly known as Paul the Apostle or Saint Paul, was a Christian apostle who spread the teachings of Jesus in the first century AD. For his contributions towards the New Testament, he is generally regarded as one of the most important figures of the Apostolic Age, and he also founded several Christian communities in Asia Minor and Europe from the mid-40s to the mid-50s AD.",
-      "slug": "paul-the-apostle",
-      "row": 3,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Giovanni%20Francesco%20Barbieri%20-%20Saint%20Paul.jpg"
 }

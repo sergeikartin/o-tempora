@@ -51,7 +51,6 @@ function person(
     regionTags: [],
     fameScore,
     tagline: '',
-    wikipediaUrl: '',
     row,
   };
 }
@@ -112,7 +111,6 @@ test("computeDensityProfile's eventsDepth reflects the merged Conflicts+Mileston
     regionTags: [],
     fameScore: 90,
     tagline: '',
-    wikipediaUrl: '',
     row: 0,
   };
   const milestone = {
@@ -124,7 +122,6 @@ test("computeDensityProfile's eventsDepth reflects the merged Conflicts+Mileston
     regionTags: [],
     fameScore: 90,
     tagline: '',
-    wikipediaUrl: '',
     row: 1,
   };
   const profile = profileFor([], [conflict], [milestone]);

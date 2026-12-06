@@ -48,185 +48,39 @@
       "slug": "carl-jung",
       "reason": "Freud backed Jung as the first president of the International Psychoanalytical Association in 1910 before Jung broke away to develop analytical psychology.",
       "name": "Carl Jung",
-      "lane": "people",
-      "mark": {
-        "id": "42031",
-        "fameScore": 85.595152,
-        "row": 67,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1875,
-            "month": 7
-          },
-          "end": {
-            "year": 1961,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "anna-freud",
       "reason": "Freud’s daughter Anna went into exile with him and helped prepare the standard English edition of his psychological works.",
       "name": "Anna Freud",
-      "lane": "people",
-      "mark": {
-        "id": "206773",
-        "fameScore": 76.603548,
-        "row": 668,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe",
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1895,
-            "month": 12
-          },
-          "end": {
-            "year": 1982,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "alfred-adler",
       "reason": "Adler was one of the doctors who met at Freud’s apartment on Wednesdays before disagreements led him to found his own school of individual psychology.",
       "name": "Alfred Adler",
-      "lane": "people",
-      "mark": {
-        "id": "81590",
-        "fameScore": 81.227653,
-        "row": 259,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe",
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1870,
-            "month": 2
-          },
-          "end": {
-            "year": 1937,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "albert-einstein",
       "reason": "Einstein invited Freud to consider the psychology of warfare in a 1932 exchange of letters later published as Why War?",
       "name": "Albert Einstein",
-      "lane": "people",
-      "mark": {
-        "id": "736",
-        "fameScore": 94.826997,
-        "row": 3,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe",
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1879,
-            "month": 3
-          },
-          "end": {
-            "year": 1955,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "salvador-dali",
       "reason": "Dalí read Freud as a student in Madrid and eventually showed him his Surrealist painting Metamorphosis of Narcissus in London.",
       "name": "Salvador Dalí",
-      "lane": "people",
-      "mark": {
-        "id": "40112",
-        "fameScore": 89.927535,
-        "row": 23,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1904,
-            "month": 5
-          },
-          "end": {
-            "year": 1989,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "stefan-zweig",
       "reason": "Zweig arranged Freud’s meeting with Dalí in exile and spoke at Freud’s funeral in 1939.",
       "name": "Stefan Zweig",
-      "lane": "people",
-      "mark": {
-        "id": "100224",
-        "fameScore": 83.34716,
-        "row": 146,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "western-europe",
-          "south-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1881,
-            "month": 11
-          },
-          "end": {
-            "year": 1942,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "26743",
-      "name": "Sigmund Freud",
-      "lifespan": {
-        "start": {
-          "year": 1856,
-          "month": 5
-        },
-        "end": {
-          "year": 1939,
-          "month": 9
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "eastern-europe",
-        "northern-europe"
-      ],
-      "fameScore": 91.086093,
-      "tagline": "Austrian psychiatrist and founder of psychoanalysis (1856–1939)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sigmund_Freud",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sigmund%20Freud%2C%20by%20Max%20Halberstadt%20%28cropped%29.jpg",
-      "description": "Sigmund Freud was an Austrian neurologist and the founder of psychoanalysis, a clinical method for evaluating and treating pathologies arising from conflicts in the psyche through dialogue between patient and psychoanalyst, and the distinctive theory of mind and human agency derived from it.",
-      "slug": "sigmund-freud",
-      "row": 14,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sigmund%20Freud%2C%20by%20Max%20Halberstadt%20%28cropped%29.jpg"
 }

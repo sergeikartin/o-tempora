@@ -48,168 +48,39 @@
       "slug": "united-states-declaration-of-independence",
       "reason": "Jefferson wrote the main draft of the document in which Congress publicly set out its reasons for breaking with Britain.",
       "name": "United States Declaration of Independence",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q127912",
-        "fameScore": 83,
-        "row": 3,
-        "category": "society-administration",
-        "regionTags": [
-          "northern-america"
-        ],
-        "at": {
-          "year": 1776,
-          "month": 7
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "john-adams",
       "reason": "Adams backed Jefferson as the Declaration’s drafter, lost the presidency to him, and later renewed their friendship by letter.",
       "name": "John Adams",
-      "lane": "people",
-      "mark": {
-        "id": "10410626",
-        "fameScore": 79.353236,
-        "row": 113,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1735,
-            "month": 10
-          },
-          "end": {
-            "year": 1826,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "louisiana-purchase",
       "reason": "The purchase began with Jefferson’s effort to secure American access to New Orleans and ended with France ceding its vast claim west of the Mississippi.",
       "name": "Louisiana Purchase",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q193155",
-        "fameScore": 74,
-        "row": 15,
-        "category": "society-administration",
-        "regionTags": [
-          "northern-america"
-        ],
-        "at": {
-          "year": 1803,
-          "month": 4
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "james-madison",
       "reason": "Madison helped Jefferson organize the Democratic-Republican Party and served as his secretary of state.",
       "name": "James Madison",
-      "lane": "people",
-      "mark": {
-        "id": "15950",
-        "fameScore": 77.175514,
-        "row": 180,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1751,
-            "month": 3
-          },
-          "end": {
-            "year": 1836,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "george-washington",
       "reason": "Washington appointed Jefferson the first U.S. secretary of state, putting him in charge of diplomacy in the new federal government.",
       "name": "George Washington",
-      "lane": "people",
-      "mark": {
-        "id": "11968",
-        "fameScore": 86.034018,
-        "row": 24,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1732,
-            "month": 2
-          },
-          "end": {
-            "year": 1799,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "lewis-and-clark-expedition",
       "reason": "Jefferson commissioned Meriwether Lewis and William Clark to find a route to the Pacific and gather information about the land and its peoples.",
       "name": "Lewis and Clark Expedition",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q505802",
-        "fameScore": 72,
-        "row": 18,
-        "category": "expedition",
-        "regionTags": [
-          "northern-america"
-        ],
-        "period": {
-          "start": {
-            "year": 1804,
-            "month": 5
-          },
-          "end": {
-            "year": 1806,
-            "month": 9
-          }
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "29922",
-      "name": "Thomas Jefferson",
-      "lifespan": {
-        "start": {
-          "year": 1743,
-          "month": 4
-        },
-        "end": {
-          "year": 1826,
-          "month": 7
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "northern-america"
-      ],
-      "fameScore": 93.181084,
-      "tagline": "Founding Father, U.S. president from 1801 to 1809 (1743–1826)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Official%20Presidential%20portrait%20of%20Thomas%20Jefferson%20%28by%20Rembrandt%20Peale%2C%201800%29%28cropped%29.jpg",
-      "description": "Thomas Jefferson was a Founding Father and the third president of the United States from 1801 to 1809. He also served as the second vice president under John Adams from 1797 to 1801. Jefferson was the principal author of the Declaration of Independence in 1776.",
-      "slug": "thomas-jefferson",
-      "row": 3,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Official%20Presidential%20portrait%20of%20Thomas%20Jefferson%20%28by%20Rembrandt%20Peale%2C%201800%29%28cropped%29.jpg"
 }

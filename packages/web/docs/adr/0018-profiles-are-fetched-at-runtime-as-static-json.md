@@ -1,5 +1,6 @@
 ---
-status: accepted
+status: superseded
+superseded-by: 0024-static-runtime-details-and-retry-fallback.md
 ---
 
 # Profiles are fetched at runtime as static JSON from our own server

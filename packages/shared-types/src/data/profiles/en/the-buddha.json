@@ -43,105 +43,22 @@
       "slug": "ananda",
       "reason": "The Buddha’s disciple and attendant appears at his side in the early account of his final journey to Kushinagar.",
       "name": "Ānanda",
-      "lane": "people",
-      "mark": {
-        "id": "1735",
-        "fameScore": 78.774012,
-        "row": 17,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -599,
-            "month": 1
-          },
-          "end": {
-            "year": -499,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "bimbisara",
       "reason": "Early Buddhist texts describe the king of Magadha giving a bamboo grove to the Buddha’s monastic community.",
       "name": "Bimbisara",
-      "lane": "people",
-      "mark": {
-        "id": "812677",
-        "fameScore": 75.928315,
-        "row": 29,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -557,
-            "month": 1
-          },
-          "end": {
-            "year": -490,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ashoka",
       "reason": "The Mauryan emperor visited Lumbini long after Gautama’s death and left a pillar inscription identifying it as the Buddha’s birthplace.",
       "name": "Ashoka",
-      "lane": "people",
-      "mark": {
-        "id": "1239",
-        "fameScore": 85.085104,
-        "row": 6,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -303,
-            "month": 1
-          },
-          "end": {
-            "year": -231,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "3395",
-      "name": "The Buddha",
-      "lifespan": {
-        "start": {
-          "year": -565,
-          "month": 4
-        },
-        "end": {
-          "year": -451
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "southern-asia"
-      ],
-      "fameScore": 99.481783,
-      "tagline": "Indian philosopher and the founder of Buddhism (623 or 563 BCE – 543 or 483 BCE)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gautama_Buddha",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Buddha%20in%20Sarnath%20Museum%20%28Dhammajak%20Mutra%29.jpg",
-      "imageAttribution": "พระมหาเทวประภาส วชิรญาณเมธี (ผู้ถ่าย-ปล่อยสัญญาอนุญาตภาพให้นำไปใช้ได้เพื่อการศึกษาโดยอยู่ภา่ยใต้ cc-by-sa-3.0)  ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย, via Wikimedia Commons",
-      "description": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in the eastern Indo-Gangetic Plains during the 6th or 5th century BCE and founded Buddhism. According to Buddhist legends, he was born in Lumbini, in what is now Nepal, to royal parents of the Shakya clan, but renounced his home life to live as a wandering ascetic. After leading a life of mendicancy, asceticism, and meditation, he attained nirvana at Bodh Gaya in what is now Bihar, India. The Buddha then wandered through the lower Indo-Gangetic Plain, teaching and building a monastic order (sangha). Buddhist tradition holds he died in Kushinagar and reached parinirvana.",
-      "slug": "the-buddha",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Buddha%20in%20Sarnath%20Museum%20%28Dhammajak%20Mutra%29.jpg",
+  "imageAttribution": "พระมหาเทวประภาส วชิรญาณเมธี (ผู้ถ่าย-ปล่อยสัญญาอนุญาตภาพให้นำไปใช้ได้เพื่อการศึกษาโดยอยู่ภา่ยใต้ cc-by-sa-3.0)  ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย, via Wikimedia Commons"
 }

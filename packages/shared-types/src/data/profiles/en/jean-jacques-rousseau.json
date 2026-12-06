@@ -43,180 +43,39 @@
       "slug": "denis-diderot",
       "reason": "Rousseau contributed articles on music and political economy to Diderot’s Encyclopédie, and their early friendship later ended in a bitter quarrel.",
       "name": "Denis Diderot",
-      "lane": "people",
-      "mark": {
-        "id": "8199",
-        "fameScore": 84.310205,
-        "row": 30,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1713,
-            "month": 10
-          },
-          "end": {
-            "year": 1784,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "french-revolution",
       "reason": "French revolutionaries drew on Rousseau’s political ideas and transferred his remains to the Panthéon in 1794.",
       "name": "French Revolution",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q6534",
-        "fameScore": 90,
-        "row": 0,
-        "category": "revolution",
-        "regionTags": [
-          "western-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1789,
-            "month": 7
-          },
-          "end": {
-            "year": 1799,
-            "month": 11
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "voltaire",
       "reason": "In an anonymous pamphlet in 1764, Voltaire revealed that Rousseau, the author of Émile, had sent his own children to a foundling hospital.",
       "name": "Voltaire",
-      "lane": "people",
-      "mark": {
-        "id": "32375",
-        "fameScore": 89.440108,
-        "row": 11,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1694,
-            "month": 11
-          },
-          "end": {
-            "year": 1778,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "david-hume",
       "reason": "Hume helped Rousseau find refuge in England in 1766, but the two fell out after Rousseau came to suspect him of plotting against him.",
       "name": "David Hume",
-      "lane": "people",
-      "mark": {
-        "id": "7925",
-        "fameScore": 83.277366,
-        "row": 33,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1711,
-            "month": 5
-          },
-          "end": {
-            "year": 1776,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "jean-philippe-rameau",
       "reason": "Rousseau defended the expressive power of melody in a debate over opera while Rameau stressed the role of harmony.",
       "name": "Jean-Philippe Rameau",
-      "lane": "people",
-      "mark": {
-        "id": "152682",
-        "fameScore": 79.0537,
-        "row": 59,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1683,
-            "month": 9
-          },
-          "end": {
-            "year": 1764,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "louis-xv-of-france",
       "reason": "Louis XV attended the first performance of Rousseau’s opera The Village Soothsayer at Fontainebleau.",
       "name": "Louis XV of France",
-      "lane": "people",
-      "mark": {
-        "id": "54247",
-        "fameScore": 86.92629,
-        "row": 8,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1710,
-            "month": 2
-          },
-          "end": {
-            "year": 1774,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "15941",
-      "name": "Jean-Jacques Rousseau",
-      "lifespan": {
-        "start": {
-          "year": 1712,
-          "month": 6
-        },
-        "end": {
-          "year": 1778,
-          "month": 7
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 91.26782,
-      "tagline": "Genevan philosopher, writer, and composer (1712-1778)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jean-Jacques%20Rousseau%20%28painted%20portrait%29.jpg",
-      "description": "Jean-Jacques Rousseau was a Genevan philosopher, philosophe, writer, and composer. His political philosophy influenced the progress of the Age of Enlightenment throughout Europe, as well as aspects of the French Revolution and the development of modern political, economic, and educational thought.",
-      "slug": "jean-jacques-rousseau",
-      "row": 5,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jean-Jacques%20Rousseau%20%28painted%20portrait%29.jpg"
 }

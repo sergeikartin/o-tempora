@@ -1,0 +1,6418 @@
+{
+  "people": [
+    {
+      "id": "18934",
+      "name": "Muhammad",
+      "lifespan": {
+        "start": {
+          "year": 570
+        },
+        "end": {
+          "year": 632,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 100,
+      "tagline": "Arabian political leader and the founder of Islam (c. 570–632)",
+      "slug": "muhammad",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "3395",
+      "name": "The Buddha",
+      "lifespan": {
+        "start": {
+          "year": -565,
+          "month": 4
+        },
+        "end": {
+          "year": -451
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 99.481783,
+      "tagline": "Indian philosopher and the founder of Buddhism (623 or 563 BCE – 543 or 483 BCE)",
+      "slug": "the-buddha",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "14627",
+      "name": "Isaac Newton",
+      "lifespan": {
+        "start": {
+          "year": 1643,
+          "month": 1
+        },
+        "end": {
+          "year": 1727,
+          "month": 3
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 99.439201,
+      "tagline": "English mathematician and physicist (1642–1727)",
+      "slug": "isaac-newton",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "4848272",
+      "name": "Donald Trump",
+      "lifespan": {
+        "start": {
+          "year": 1946,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 99.267069,
+      "tagline": "45th and 47th President of the United States (2017–2021; since 2025)",
+      "slug": "donald-trump",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "17414699",
+      "name": "Genghis Khan",
+      "lifespan": {
+        "start": {
+          "year": 1162,
+          "month": 5
+        },
+        "end": {
+          "year": 1227,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 98.434181,
+      "tagline": "founder and first khan of the Mongol Empire (1162–1227)",
+      "slug": "genghis-khan",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "60827",
+      "name": "Cleopatra",
+      "lifespan": {
+        "start": {
+          "year": -68,
+          "month": 1
+        },
+        "end": {
+          "year": -29,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 98.337383,
+      "tagline": "queen of the Ptolemaic Kingdom of Egypt from 51 to 30 BCE",
+      "slug": "cleopatra",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "19379",
+      "name": "Mahatma Gandhi",
+      "lifespan": {
+        "start": {
+          "year": 1869,
+          "month": 10
+        },
+        "end": {
+          "year": 1948,
+          "month": 1
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 97.707933,
+      "tagline": "Indian independence activist (1869–1948)",
+      "slug": "mahatma-gandhi",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "1687680",
+      "name": "Pope Francis",
+      "lifespan": {
+        "start": {
+          "year": 1936,
+          "month": 12
+        },
+        "end": {
+          "year": 2025,
+          "month": 4
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "south-america",
+        "southern-europe"
+      ],
+      "fameScore": 97.042983,
+      "tagline": "266th pope of the Catholic Church from 2013 to 2025 (1936–2025)",
+      "slug": "pope-francis",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "17914",
+      "name": "Ludwig van Beethoven",
+      "lifespan": {
+        "start": {
+          "year": 1770,
+          "month": 12
+        },
+        "end": {
+          "year": 1827,
+          "month": 3
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 96.8901,
+      "tagline": "German composer (1770-1827)",
+      "slug": "ludwig-van-beethoven",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "18079",
+      "name": "Leonardo da Vinci",
+      "lifespan": {
+        "start": {
+          "year": 1452,
+          "month": 4
+        },
+        "end": {
+          "year": 1519,
+          "month": 5
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe",
+        "western-europe"
+      ],
+      "fameScore": 96.801826,
+      "tagline": "Italian Renaissance polymath (1452−1519)",
+      "slug": "leonardo-da-vinci",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "308",
+      "name": "Aristotle",
+      "lifespan": {
+        "start": {
+          "year": -383
+        },
+        "end": {
+          "year": -320
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 96.252463,
+      "tagline": "4th-century BCE Classical Greek philosopher and polymath",
+      "slug": "aristotle",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "19334",
+      "name": "Marco Polo",
+      "lifespan": {
+        "start": {
+          "year": 1254,
+          "month": 9
+        },
+        "end": {
+          "year": 1324,
+          "month": 1
+        }
+      },
+      "occupationDomain": "exploration",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 96.207777,
+      "tagline": "Venetian explorer and merchant who travelled through Asia (1254–1324)",
+      "slug": "marco-polo",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "10128",
+      "name": "Elizabeth I of England",
+      "lifespan": {
+        "start": {
+          "year": 1533,
+          "month": 9
+        },
+        "end": {
+          "year": 1603,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 96.042419,
+      "tagline": "Queen of England and Ireland from 1558 to 1603  (1533-1603)",
+      "slug": "elizabeth-i-of-england",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "22954",
+      "name": "Plato",
+      "lifespan": {
+        "start": {
+          "year": -426,
+          "month": 5
+        },
+        "end": {
+          "year": -346
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.935845,
+      "tagline": "4th-century BCE Greek philosopher",
+      "slug": "plato",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "783",
+      "name": "Alexander the Great",
+      "lifespan": {
+        "start": {
+          "year": -355,
+          "month": 7
+        },
+        "end": {
+          "year": -322,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe",
+        "western-asia"
+      ],
+      "fameScore": 95.634894,
+      "tagline": "king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)",
+      "slug": "alexander-the-great",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "31665644",
+      "name": "Saint Peter",
+      "lifespan": {
+        "start": {
+          "year": 0,
+          "month": 1
+        },
+        "end": {
+          "year": 67
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.455494,
+      "tagline": "apostle of Jesus Christ",
+      "slug": "saint-peter",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "13633",
+      "name": "Homer",
+      "lifespan": {
+        "start": {
+          "year": -799
+        },
+        "end": {
+          "year": -749
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.41286,
+      "tagline": "reputed author of the Iliad and the Odyssey",
+      "slug": "homer",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "69880",
+      "name": "Napoleon",
+      "lifespan": {
+        "start": {
+          "year": 1769,
+          "month": 8
+        },
+        "end": {
+          "year": 1821,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 95.287743,
+      "tagline": "French military leader, French Emperor 1804–1814 and again in 1815 (1769–1821)",
+      "slug": "napoleon",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "29688374",
+      "name": "Galileo Galilei",
+      "lifespan": {
+        "start": {
+          "year": 1564,
+          "month": 2
+        },
+        "end": {
+          "year": 1642,
+          "month": 1
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 95.07624,
+      "tagline": "Italian polymath (1564–1642)",
+      "slug": "galileo-galilei",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "2731583",
+      "name": "Adolf Hitler",
+      "lifespan": {
+        "start": {
+          "year": 1889,
+          "month": 4
+        },
+        "end": {
+          "year": 1945,
+          "month": 4
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 94.988012,
+      "tagline": "dictator of Germany from 1933 to 1945, main instigator of World War II (1889–1945)",
+      "slug": "adolf-hitler",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "5635",
+      "name": "Christopher Columbus",
+      "lifespan": {
+        "start": {
+          "year": 1451
+        },
+        "end": {
+          "year": 1506,
+          "month": 5
+        }
+      },
+      "occupationDomain": "exploration",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 94.907907,
+      "tagline": "Italian navigator, explorer, and colonist (1451–1506)",
+      "slug": "christopher-columbus",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "25664190",
+      "name": "Socrates",
+      "lifespan": {
+        "start": {
+          "year": -469
+        },
+        "end": {
+          "year": -398,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 94.901124,
+      "tagline": "5th-century BCE Greek philosopher",
+      "slug": "socrates",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "736",
+      "name": "Albert Einstein",
+      "lifespan": {
+        "start": {
+          "year": 1879,
+          "month": 3
+        },
+        "end": {
+          "year": 1955,
+          "month": 4
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe",
+        "northern-america"
+      ],
+      "fameScore": 94.826997,
+      "tagline": "German-born theoretical physicist (1879–1955)",
+      "slug": "albert-einstein",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "14187",
+      "name": "Henry VIII of England",
+      "lifespan": {
+        "start": {
+          "year": 1491,
+          "month": 6
+        },
+        "end": {
+          "year": 1547,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 94.649076,
+      "tagline": "King of England from 1509 to 1547 (1491–1547)",
+      "slug": "henry-viii-of-england",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "20408",
+      "name": "Marie Curie",
+      "lifespan": {
+        "start": {
+          "year": 1867,
+          "month": 11
+        },
+        "end": {
+          "year": 1934,
+          "month": 7
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "eastern-europe",
+        "western-europe"
+      ],
+      "fameScore": 94.302002,
+      "tagline": "Polish-born French physicist and chemist (1867–1934)",
+      "slug": "marie-curie",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "1095706",
+      "name": "Jesus Christ",
+      "lifespan": {
+        "start": {
+          "year": -3
+        },
+        "end": {
+          "year": 33
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 94.236051,
+      "tagline": "central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)",
+      "slug": "jesus-christ",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "15992",
+      "name": "Jimmy Carter",
+      "lifespan": {
+        "start": {
+          "year": 1924,
+          "month": 10
+        },
+        "end": {
+          "year": 2024,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 93.903276,
+      "tagline": "president of the United States from 1977 to 1981 (1924–2024)",
+      "slug": "jimmy-carter",
+      "row": 4,
+      "hasProfile": true
+    },
+    {
+      "id": "39660",
+      "name": "Benedict XVI",
+      "lifespan": {
+        "start": {
+          "year": 1927,
+          "month": 4
+        },
+        "end": {
+          "year": 2022,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe",
+        "southern-europe"
+      ],
+      "fameScore": 93.896537,
+      "tagline": "265 th pope of the Catholic Church (2005–2013)",
+      "slug": "benedict-xvi",
+      "row": 5,
+      "hasProfile": true
+    },
+    {
+      "id": "323592",
+      "name": "Nicolaus Copernicus",
+      "lifespan": {
+        "start": {
+          "year": 1473,
+          "month": 2
+        },
+        "end": {
+          "year": 1543,
+          "month": 5
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 93.78406,
+      "tagline": "Polish mathematician and astronomer (1473-1543)",
+      "slug": "nicolaus-copernicus",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "15924",
+      "name": "Julius Caesar",
+      "lifespan": {
+        "start": {
+          "year": -99,
+          "month": 7
+        },
+        "end": {
+          "year": -43,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.777536,
+      "tagline": "Roman general and dictator",
+      "slug": "julius-caesar",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "5823",
+      "name": "Confucius",
+      "lifespan": {
+        "start": {
+          "year": -550
+        },
+        "end": {
+          "year": -478,
+          "month": 3
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 93.574957,
+      "tagline": "5th-century BCE Chinese philosopher and politician",
+      "slug": "confucius",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "21019",
+      "name": "Michelangelo",
+      "lifespan": {
+        "start": {
+          "year": 1475,
+          "month": 3
+        },
+        "end": {
+          "year": 1564,
+          "month": 2
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.544328,
+      "tagline": "Italian artist and architect (1475-1564)",
+      "slug": "michelangelo",
+      "row": 4,
+      "hasProfile": true
+    },
+    {
+      "id": "1844",
+      "name": "Archimedes",
+      "lifespan": {
+        "start": {
+          "year": -286
+        },
+        "end": {
+          "year": -211,
+          "month": 1
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.411157,
+      "tagline": "Greek mathematician and physicist (c. 287 – c. 212 BC)",
+      "slug": "archimedes",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "23275",
+      "name": "Pythagoras",
+      "lifespan": {
+        "start": {
+          "year": -569
+        },
+        "end": {
+          "year": -494
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 93.359732,
+      "tagline": "Greek philosopher and mathematician (c. 570 – c. 495 BC)",
+      "slug": "pythagoras",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "32603",
+      "name": "Vincent van Gogh",
+      "lifespan": {
+        "start": {
+          "year": 1853,
+          "month": 3
+        },
+        "end": {
+          "year": 1890,
+          "month": 7
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 93.258266,
+      "tagline": "Dutch painter (1853–1890)",
+      "slug": "vincent-van-gogh",
+      "row": 5,
+      "hasProfile": true
+    },
+    {
+      "id": "19577",
+      "name": "Moses",
+      "lifespan": {
+        "start": {
+          "year": -1392
+        },
+        "end": {
+          "year": -1272
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-africa",
+        "western-asia"
+      ],
+      "fameScore": 93.255134,
+      "tagline": "Abrahamic prophet said to have led the Israelites out of Egypt",
+      "slug": "moses",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "11625",
+      "name": "Fyodor Dostoyevsky",
+      "lifespan": {
+        "start": {
+          "year": 1821,
+          "month": 11
+        },
+        "end": {
+          "year": 1881,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 93.202117,
+      "tagline": "Russian novelist (1821–1881)",
+      "slug": "fyodor-dostoyevsky",
+      "row": 4,
+      "hasProfile": true
+    },
+    {
+      "id": "29922",
+      "name": "Thomas Jefferson",
+      "lifespan": {
+        "start": {
+          "year": 1743,
+          "month": 4
+        },
+        "end": {
+          "year": 1826,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 93.181084,
+      "tagline": "Founding Father, U.S. president from 1801 to 1809 (1743–1826)",
+      "slug": "thomas-jefferson",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "13623554",
+      "name": "Che Guevara",
+      "lifespan": {
+        "start": {
+          "year": 1928,
+          "month": 6
+        },
+        "end": {
+          "year": 1967,
+          "month": 10
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "south-america"
+      ],
+      "fameScore": 93.089165,
+      "tagline": "Argentine Marxist revolutionary (1928–1967)",
+      "slug": "che-guevara",
+      "row": 8,
+      "hasProfile": true
+    },
+    {
+      "id": "18553",
+      "name": "Louis XIV of France",
+      "lifespan": {
+        "start": {
+          "year": 1638,
+          "month": 9
+        },
+        "end": {
+          "year": 1715,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 93.008697,
+      "tagline": "King of France and Navarre from 1643 to 1715 (1638-1715)",
+      "slug": "louis-xiv-of-france",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "1814",
+      "name": "Adam Smith",
+      "lifespan": {
+        "start": {
+          "year": 1723,
+          "month": 6
+        },
+        "end": {
+          "year": 1790,
+          "month": 7
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 92.990597,
+      "tagline": "Scottish moral philosopher and political economist (1723–1790)",
+      "slug": "adam-smith",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "347105",
+      "name": "Mother Teresa",
+      "lifespan": {
+        "start": {
+          "year": 1910,
+          "month": 8
+        },
+        "end": {
+          "year": 1997,
+          "month": 9
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "southern-europe",
+        "southern-asia"
+      ],
+      "fameScore": 92.983731,
+      "tagline": "Albanian-Indian Catholic nun and missionary (1910–1997)",
+      "slug": "mother-teresa",
+      "row": 6,
+      "hasProfile": true
+    },
+    {
+      "id": "9906294",
+      "name": "Johann Sebastian Bach",
+      "lifespan": {
+        "start": {
+          "year": 1685,
+          "month": 3
+        },
+        "end": {
+          "year": 1750,
+          "month": 7
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 92.781625,
+      "tagline": "German composer (1685–1750)",
+      "slug": "johann-sebastian-bach",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "7567080",
+      "name": "Martin Luther",
+      "lifespan": {
+        "start": {
+          "year": 1483,
+          "month": 11
+        },
+        "end": {
+          "year": 1546,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 92.768507,
+      "tagline": "German priest and theologian (1483–1546)",
+      "slug": "martin-luther",
+      "row": 6,
+      "hasProfile": true
+    },
+    {
+      "id": "19914843",
+      "name": "Ferdinand Magellan",
+      "lifespan": {
+        "start": {
+          "year": 1480,
+          "month": 10
+        },
+        "end": {
+          "year": 1521,
+          "month": 4
+        }
+      },
+      "occupationDomain": "exploration",
+      "regionTags": [
+        "southern-europe",
+        "south-eastern-asia"
+      ],
+      "fameScore": 92.617648,
+      "tagline": "Portuguese explorer in the service of Spain",
+      "slug": "ferdinand-magellan",
+      "row": 5,
+      "hasProfile": true
+    },
+    {
+      "id": "32897",
+      "name": "William Shakespeare",
+      "lifespan": {
+        "start": {
+          "year": 1564,
+          "month": 4
+        },
+        "end": {
+          "year": 1616,
+          "month": 4
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 92.587866,
+      "tagline": "English playwright and poet (1564–1616)",
+      "slug": "william-shakespeare",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "23805",
+      "name": "John Paul II",
+      "lifespan": {
+        "start": {
+          "year": 1920,
+          "month": 5
+        },
+        "end": {
+          "year": 2005,
+          "month": 4
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-europe",
+        "southern-europe"
+      ],
+      "fameScore": 92.563665,
+      "tagline": "264th pope of the Catholic Church (1978–2005)",
+      "slug": "john-paul-ii",
+      "row": 7,
+      "hasProfile": true
+    },
+    {
+      "id": "20076",
+      "name": "Martin Luther King Jr.",
+      "lifespan": {
+        "start": {
+          "year": 1929,
+          "month": 1
+        },
+        "end": {
+          "year": 1968,
+          "month": 4
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 92.494023,
+      "tagline": "American Baptist minister and civil rights leader (1929–1968)",
+      "slug": "martin-luther-king-jr",
+      "row": 13,
+      "hasProfile": true
+    },
+    {
+      "id": "10823",
+      "name": "Frédéric Chopin",
+      "lifespan": {
+        "start": {
+          "year": 1810,
+          "month": 2
+        },
+        "end": {
+          "year": 1849,
+          "month": 10
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "eastern-europe",
+        "western-europe"
+      ],
+      "fameScore": 92.475538,
+      "tagline": "Polish composer and pianist (1810–1849)",
+      "slug": "frederic-chopin",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "14631",
+      "name": "Immanuel Kant",
+      "lifespan": {
+        "start": {
+          "year": 1724,
+          "month": 4
+        },
+        "end": {
+          "year": 1804,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 92.346663,
+      "tagline": "German philosopher (1724-1804)",
+      "slug": "immanuel-kant",
+      "row": 4,
+      "hasProfile": true
+    },
+    {
+      "id": "16743",
+      "name": "Karl Marx",
+      "lifespan": {
+        "start": {
+          "year": 1818,
+          "month": 5
+        },
+        "end": {
+          "year": 1883,
+          "month": 3
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe",
+        "northern-europe"
+      ],
+      "fameScore": 92.238114,
+      "tagline": "German-born philosopher (1818–1883)",
+      "slug": "karl-marx",
+      "row": 6,
+      "hasProfile": true
+    },
+    {
+      "id": "15641",
+      "name": "Joseph Stalin",
+      "lifespan": {
+        "start": {
+          "year": 1879,
+          "month": 12
+        },
+        "end": {
+          "year": 1953,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia",
+        "eastern-europe"
+      ],
+      "fameScore": 92.218344,
+      "tagline": "leader of the Soviet Union from 1924 to 1953",
+      "slug": "joseph-stalin",
+      "row": 11,
+      "hasProfile": true
+    },
+    {
+      "id": "18945005",
+      "name": "Akbar",
+      "lifespan": {
+        "start": {
+          "year": 1542,
+          "month": 10
+        },
+        "end": {
+          "year": 1605,
+          "month": 10
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 92.192552,
+      "tagline": "the third and greatest Mughal emperor from 1556 to 1605",
+      "slug": "akbar",
+      "row": 5,
+      "hasProfile": true
+    },
+    {
+      "id": "8169",
+      "name": "Dante Alighieri",
+      "lifespan": {
+        "start": {
+          "year": 1265,
+          "month": 5
+        },
+        "end": {
+          "year": 1321,
+          "month": 9
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 92.127164,
+      "tagline": "Florentine poet, writer, and philosopher (c. 1265–1321)",
+      "slug": "dante-alighieri",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "25525",
+      "name": "René Descartes",
+      "lifespan": {
+        "start": {
+          "year": 1596,
+          "month": 3
+        },
+        "end": {
+          "year": 1650,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe",
+        "northern-europe"
+      ],
+      "fameScore": 92.123398,
+      "tagline": "French philosopher, mathematician, and scientist (1596–1650)",
+      "slug": "rene-descartes",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "1130",
+      "name": "Avicenna",
+      "lifespan": {
+        "start": {
+          "year": 980,
+          "month": 8
+        },
+        "end": {
+          "year": 1037,
+          "month": 6
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "central-asia",
+        "southern-asia"
+      ],
+      "fameScore": 92.047737,
+      "tagline": "Persian polymath, physician and philosopher (c. 980–1037)",
+      "slug": "avicenna",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "1273",
+      "name": "Augustus",
+      "lifespan": {
+        "start": {
+          "year": -62
+        },
+        "end": {
+          "year": 14,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 92.030619,
+      "tagline": "first emperor of the Roman Empire and founder of the Julio-Claudian dynasty",
+      "slug": "augustus",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "12281",
+      "name": "Gottfried Wilhelm Leibniz",
+      "lifespan": {
+        "start": {
+          "year": 1646,
+          "month": 7
+        },
+        "end": {
+          "year": 1716,
+          "month": 11
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.998728,
+      "tagline": "German mathematician and philosopher (1646–1716)",
+      "slug": "gottfried-wilhelm-leibniz",
+      "row": 4,
+      "hasProfile": true
+    },
+    {
+      "id": "21473",
+      "name": "Nikola Tesla",
+      "lifespan": {
+        "start": {
+          "year": 1856,
+          "month": 7
+        },
+        "end": {
+          "year": 1943,
+          "month": 1
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe",
+        "northern-america"
+      ],
+      "fameScore": 91.899779,
+      "tagline": "Serbian-American engineer and inventor (1856–1943)",
+      "slug": "nikola-tesla",
+      "row": 10,
+      "hasProfile": true
+    },
+    {
+      "id": "65119",
+      "name": "Laozi",
+      "lifespan": {
+        "start": {
+          "year": -603,
+          "month": 1
+        },
+        "end": {
+          "year": -599,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 91.854157,
+      "tagline": "6th-century BC semi-legendary Chinese philosopher, founder of Taoism",
+      "slug": "laozi",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "125248",
+      "name": "Charles III",
+      "lifespan": {
+        "start": {
+          "year": 1948,
+          "month": 11
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 91.702925,
+      "tagline": "King of the United Kingdom since 2022 (born 1948)",
+      "slug": "charles-iii",
+      "row": 9,
+      "hasProfile": true
+    },
+    {
+      "id": "29778",
+      "name": "Thomas Edison",
+      "lifespan": {
+        "start": {
+          "year": 1847,
+          "month": 2
+        },
+        "end": {
+          "year": 1931,
+          "month": 10
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 91.648295,
+      "tagline": "American inventor and businessman (1847–1931)",
+      "slug": "thomas-edison",
+      "row": 9,
+      "hasProfile": true
+    },
+    {
+      "id": "26992",
+      "name": "Suleiman the Magnificent",
+      "lifespan": {
+        "start": {
+          "year": 1494,
+          "month": 11
+        },
+        "end": {
+          "year": 1566,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia",
+        "eastern-europe"
+      ],
+      "fameScore": 91.578159,
+      "tagline": "the tenth and greatest Sultan of Ottoman Empire (1520–1566)",
+      "slug": "suleiman-the-magnificent",
+      "row": 7,
+      "hasProfile": true
+    },
+    {
+      "id": "15179",
+      "name": "Indira Gandhi",
+      "lifespan": {
+        "start": {
+          "year": 1917,
+          "month": 11
+        },
+        "end": {
+          "year": 1984,
+          "month": 10
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 91.535997,
+      "tagline": "Prime Minister of India (1966-1977; 1980-1984)",
+      "slug": "indira-gandhi",
+      "row": 12,
+      "hasProfile": true
+    },
+    {
+      "id": "11015252",
+      "name": "Vladimir Lenin",
+      "lifespan": {
+        "start": {
+          "year": 1870,
+          "month": 4
+        },
+        "end": {
+          "year": 1924,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 91.505855,
+      "tagline": "founding leader of the Soviet Union (1870–1924)",
+      "slug": "vladimir-lenin",
+      "row": 8,
+      "hasProfile": true
+    },
+    {
+      "id": "6125",
+      "name": "Carl Friedrich Gauss",
+      "lifespan": {
+        "start": {
+          "year": 1777,
+          "month": 4
+        },
+        "end": {
+          "year": 1855,
+          "month": 2
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.437654,
+      "tagline": "German mathematician and physicist (1777–1855)",
+      "slug": "carl-friedrich-gauss",
+      "row": 8,
+      "hasProfile": true
+    },
+    {
+      "id": "26983",
+      "name": "Saladin",
+      "lifespan": {
+        "start": {
+          "year": 1138
+        },
+        "end": {
+          "year": 1193
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 91.362265,
+      "tagline": "Sultan of Egypt and founder of the Ayyubid dynasty (1137–1193)",
+      "slug": "saladin",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "24140",
+      "name": "Paul the Apostle",
+      "lifespan": {
+        "start": {
+          "year": 5
+        },
+        "end": {
+          "year": 66
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia",
+        "southern-europe"
+      ],
+      "fameScore": 91.310156,
+      "tagline": "Early Christian apostle and missionary (c. AD 5 – c. 64/65)",
+      "slug": "paul-the-apostle",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "15941",
+      "name": "Jean-Jacques Rousseau",
+      "lifespan": {
+        "start": {
+          "year": 1712,
+          "month": 6
+        },
+        "end": {
+          "year": 1778,
+          "month": 7
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.26782,
+      "tagline": "Genevan philosopher, writer, and composer (1712-1778)",
+      "slug": "jean-jacques-rousseau",
+      "row": 5,
+      "hasProfile": true
+    },
+    {
+      "id": "1329090",
+      "name": "Mustafa Kemal Atatürk",
+      "lifespan": {
+        "start": {
+          "year": 1881
+        },
+        "end": {
+          "year": 1938,
+          "month": 11
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe",
+        "western-asia"
+      ],
+      "fameScore": 91.263332,
+      "tagline": "founding father of the Republic of Turkey (c. 1881–1938)",
+      "slug": "mustafa-kemal-ataturk",
+      "row": 15,
+      "hasProfile": true
+    },
+    {
+      "id": "20754760",
+      "name": "Kublai Khan",
+      "lifespan": {
+        "start": {
+          "year": 1215,
+          "month": 9
+        },
+        "end": {
+          "year": 1294,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 91.150456,
+      "tagline": "founding emperor of the Yuan dynasty, grandson of Genghis Khan (1215–1294)",
+      "slug": "kublai-khan",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "26743",
+      "name": "Sigmund Freud",
+      "lifespan": {
+        "start": {
+          "year": 1856,
+          "month": 5
+        },
+        "end": {
+          "year": 1939,
+          "month": 9
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "eastern-europe",
+        "northern-europe"
+      ],
+      "fameScore": 91.086093,
+      "tagline": "Austrian psychiatrist and founder of psychoanalysis (1856–1939)",
+      "slug": "sigmund-freud",
+      "row": 14,
+      "hasProfile": true
+    },
+    {
+      "id": "45080",
+      "name": "Vasco da Gama",
+      "lifespan": {
+        "start": {
+          "year": 1460
+        },
+        "end": {
+          "year": 1524,
+          "month": 12
+        }
+      },
+      "occupationDomain": "exploration",
+      "regionTags": [
+        "southern-europe",
+        "southern-asia"
+      ],
+      "fameScore": 91.063575,
+      "tagline": "Portuguese explorer (c. 1460s – 1524)",
+      "slug": "vasco-da-gama",
+      "row": 8,
+      "hasProfile": true
+    },
+    {
+      "id": "4068",
+      "name": "Blaise Pascal",
+      "lifespan": {
+        "start": {
+          "year": 1623,
+          "month": 6
+        },
+        "end": {
+          "year": 1662,
+          "month": 8
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.038048,
+      "tagline": "French mathematician, physicist, inventor, writer, and Christian philosopher (1623-1662)",
+      "slug": "blaise-pascal",
+      "row": 5,
+      "hasProfile": true
+    },
+    {
+      "id": "16509",
+      "name": "Joan of Arc",
+      "lifespan": {
+        "start": {
+          "year": 1412
+        },
+        "end": {
+          "year": 1431,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91.024858,
+      "tagline": "French folk heroine (1412–1431), military leader who crowned Charles VII and Roman Catholic saint, canonized 500 years after her death",
+      "slug": "joan-of-arc",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "1425",
+      "name": "Antonio Vivaldi",
+      "lifespan": {
+        "start": {
+          "year": 1678,
+          "month": 3
+        },
+        "end": {
+          "year": 1741,
+          "month": 7
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe",
+        "western-europe"
+      ],
+      "fameScore": 91.000281,
+      "tagline": "Italian composer and violinist (1678-1741)",
+      "slug": "antonio-vivaldi",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "44525",
+      "name": "Raphael",
+      "lifespan": {
+        "start": {
+          "year": 1483,
+          "month": 4
+        },
+        "end": {
+          "year": 1520,
+          "month": 4
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 90.992706,
+      "tagline": "Italian painter and architect (1483–1520)",
+      "slug": "raphael",
+      "row": 9
+    },
+    {
+      "id": "99598",
+      "name": "Qin Shi Huang",
+      "lifespan": {
+        "start": {
+          "year": -257,
+          "month": 1
+        },
+        "end": {
+          "year": -209,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 90.986823,
+      "tagline": "first emperor of Qin Dynasty",
+      "slug": "qin-shi-huang",
+      "row": 1
+    },
+    {
+      "id": "19242322",
+      "name": "Johann Wolfgang von Goethe",
+      "lifespan": {
+        "start": {
+          "year": 1749,
+          "month": 8
+        },
+        "end": {
+          "year": 1832,
+          "month": 3
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.964463,
+      "tagline": "German writer, artist, natural scientist and politician (1749–1832)",
+      "slug": "johann-wolfgang-von-goethe",
+      "row": 7
+    },
+    {
+      "id": "39034",
+      "name": "Robert Oppenheimer",
+      "lifespan": {
+        "start": {
+          "year": 1904,
+          "month": 4
+        },
+        "end": {
+          "year": 1967,
+          "month": 2
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90.850395,
+      "tagline": "American theoretical physicist (1904–1967)",
+      "slug": "robert-oppenheimer",
+      "row": 18
+    },
+    {
+      "id": "25439083",
+      "name": "Timur",
+      "lifespan": {
+        "start": {
+          "year": 1336,
+          "month": 4
+        },
+        "end": {
+          "year": 1405,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "central-asia"
+      ],
+      "fameScore": 90.736364,
+      "tagline": "the founder of the Timurid Empire (1370–1405)",
+      "slug": "timur",
+      "row": 0
+    },
+    {
+      "id": "63747",
+      "name": "Muhammad Ali",
+      "lifespan": {
+        "start": {
+          "year": 1942,
+          "month": 1
+        },
+        "end": {
+          "year": 2016,
+          "month": 6
+        }
+      },
+      "occupationDomain": "sports",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90.722483,
+      "tagline": "American boxer (1942–2016)",
+      "slug": "muhammad-ali",
+      "row": 14
+    },
+    {
+      "id": "46755",
+      "name": "George VI",
+      "lifespan": {
+        "start": {
+          "year": 1895,
+          "month": 12
+        },
+        "end": {
+          "year": 1952,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90.708824,
+      "tagline": "King of the United Kingdom from 1936 to 1952",
+      "slug": "george-vi",
+      "row": 17
+    },
+    {
+      "id": "15872",
+      "name": "J. R. R. Tolkien",
+      "lifespan": {
+        "start": {
+          "year": 1892,
+          "month": 1
+        },
+        "end": {
+          "year": 1973,
+          "month": 9
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-africa",
+        "northern-europe"
+      ],
+      "fameScore": 90.692073,
+      "tagline": "English writer and philologist (1892–1973)",
+      "slug": "j-r-r-tolkien",
+      "row": 16
+    },
+    {
+      "id": "51695",
+      "name": "Franz Joseph I of Austria",
+      "lifespan": {
+        "start": {
+          "year": 1830,
+          "month": 8
+        },
+        "end": {
+          "year": 1916,
+          "month": 11
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.65352,
+      "tagline": "Emperor of Austria and King of Hungary (1830-1916)",
+      "slug": "franz-joseph-i-of-austria",
+      "row": 12
+    },
+    {
+      "id": "3408",
+      "name": "Benedictus de Spinoza",
+      "lifespan": {
+        "start": {
+          "year": 1632,
+          "month": 11
+        },
+        "end": {
+          "year": 1677,
+          "month": 2
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.634718,
+      "tagline": "Dutch philosopher (1632-1677)",
+      "slug": "benedictus-de-spinoza",
+      "row": 7
+    },
+    {
+      "id": "649861",
+      "name": "Muḥammad ibn Musa al-Khwarizmi",
+      "lifespan": {
+        "start": {
+          "year": 780
+        },
+        "end": {
+          "year": 850
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "central-asia",
+        "western-asia"
+      ],
+      "fameScore": 90.618711,
+      "tagline": "9th-century Persian mathematician and astronomer",
+      "slug": "muhammad-ibn-musa-al-khwarizmi",
+      "row": 0
+    },
+    {
+      "id": "4254144",
+      "name": "Rembrandt",
+      "lifespan": {
+        "start": {
+          "year": 1606,
+          "month": 7
+        },
+        "end": {
+          "year": 1669,
+          "month": 10
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.589138,
+      "tagline": "Dutch painter and printmaker (1606–1669)",
+      "slug": "rembrandt",
+      "row": 6
+    },
+    {
+      "id": "15745",
+      "name": "Johannes Gutenberg",
+      "lifespan": {
+        "start": {
+          "year": 1394
+        },
+        "end": {
+          "year": 1468,
+          "month": 2
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.576334,
+      "tagline": "German inventor and craftsman (1400-1468)",
+      "slug": "johannes-gutenberg",
+      "row": 2
+    },
+    {
+      "id": "51271",
+      "name": "Louis XVI of France",
+      "lifespan": {
+        "start": {
+          "year": 1754,
+          "month": 8
+        },
+        "end": {
+          "year": 1793,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.497115,
+      "tagline": "King of France and Navarre from 1774 to 1791, then King of the French from 1791 to 1792 (1754-1793)",
+      "slug": "louis-xvi-of-france",
+      "row": 9
+    },
+    {
+      "id": "21492751",
+      "name": "Nelson Mandela",
+      "lifespan": {
+        "start": {
+          "year": 1918,
+          "month": 7
+        },
+        "end": {
+          "year": 2013,
+          "month": 12
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "southern-africa"
+      ],
+      "fameScore": 90.452698,
+      "tagline": "President of South Africa and anti-apartheid activist (1918–2013)",
+      "slug": "nelson-mandela",
+      "row": 24
+    },
+    {
+      "id": "21444",
+      "name": "Niccolò Machiavelli",
+      "lifespan": {
+        "start": {
+          "year": 1469,
+          "month": 5
+        },
+        "end": {
+          "year": 1527,
+          "month": 6
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 90.446188,
+      "tagline": "Italian diplomat and political and military theorist (1469–1527)",
+      "slug": "niccolo-machiavelli",
+      "row": 10
+    },
+    {
+      "id": "1623",
+      "name": "Andrew Jackson",
+      "lifespan": {
+        "start": {
+          "year": 1767,
+          "month": 3
+        },
+        "end": {
+          "year": 1845,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90.44513,
+      "tagline": "president of the United States from 1829 to 1837",
+      "slug": "andrew-jackson",
+      "row": 10
+    },
+    {
+      "id": "2030",
+      "name": "Augustine of Hippo",
+      "lifespan": {
+        "start": {
+          "year": 354,
+          "month": 11
+        },
+        "end": {
+          "year": 430,
+          "month": 8
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 90.392851,
+      "tagline": "Christian theologian, philosopher, and saint (354–430)",
+      "slug": "augustine-of-hippo",
+      "row": 0
+    },
+    {
+      "id": "9549",
+      "name": "Edgar Allan Poe",
+      "lifespan": {
+        "start": {
+          "year": 1809,
+          "month": 1
+        },
+        "end": {
+          "year": 1849,
+          "month": 10
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90.352532,
+      "tagline": "American writer and literary critic (1809–1849)",
+      "slug": "edgar-allan-poe",
+      "row": 5
+    },
+    {
+      "id": "11319",
+      "name": "Francis Bacon",
+      "lifespan": {
+        "start": {
+          "year": 1561,
+          "month": 1
+        },
+        "end": {
+          "year": 1626,
+          "month": 4
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90.320483,
+      "tagline": "English philosopher and statesman (1561–1626)",
+      "slug": "francis-bacon",
+      "row": 8
+    },
+    {
+      "id": "13486",
+      "name": "Hippocrates",
+      "lifespan": {
+        "start": {
+          "year": -459
+        },
+        "end": {
+          "year": -369
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 90.189807,
+      "tagline": "Greek physician (c. 460 – c. 370 BC)",
+      "slug": "hippocrates",
+      "row": 3
+    },
+    {
+      "id": "10671",
+      "name": "Friedrich Nietzsche",
+      "lifespan": {
+        "start": {
+          "year": 1844,
+          "month": 10
+        },
+        "end": {
+          "year": 1900,
+          "month": 8
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90.16915,
+      "tagline": "German philosopher (1844-1900)",
+      "slug": "friedrich-nietzsche",
+      "row": 18
+    },
+    {
+      "id": "5233",
+      "name": "Carl Linnaeus",
+      "lifespan": {
+        "start": {
+          "year": 1707,
+          "month": 5
+        },
+        "end": {
+          "year": 1778,
+          "month": 1
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90.163455,
+      "tagline": "Swedish botanist, physician, and zoologist (1707–1778)",
+      "slug": "carl-linnaeus",
+      "row": 6
+    },
+    {
+      "id": "13550",
+      "name": "Hans Christian Andersen",
+      "lifespan": {
+        "start": {
+          "year": 1805,
+          "month": 4
+        },
+        "end": {
+          "year": 1875,
+          "month": 8
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90.135241,
+      "tagline": "Danish writer and poet (1805–1875)",
+      "slug": "hans-christian-andersen",
+      "row": 11
+    },
+    {
+      "id": "13574",
+      "name": "Herodotus",
+      "lifespan": {
+        "start": {
+          "year": -483,
+          "month": 1
+        },
+        "end": {
+          "year": -424,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-asia",
+        "southern-europe"
+      ],
+      "fameScore": 90.059145,
+      "tagline": "Greek historian and geographer (c.484–c.425 BC)",
+      "slug": "herodotus",
+      "row": 2
+    },
+    {
+      "id": "32817",
+      "name": "Vladimir Putin",
+      "lifespan": {
+        "start": {
+          "year": 1952,
+          "month": 10
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 90.032129,
+      "tagline": "President of Russian Federation",
+      "slug": "vladimir-putin",
+      "row": 1
+    },
+    {
+      "id": "9331",
+      "name": "Euclid",
+      "lifespan": {
+        "start": {
+          "year": -349
+        },
+        "end": {
+          "year": -239
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 90.017429,
+      "tagline": "ancient Greek mathematician (fl. 300 BC)",
+      "slug": "euclid",
+      "row": 3
+    },
+    {
+      "id": "40112",
+      "name": "Salvador Dalí",
+      "lifespan": {
+        "start": {
+          "year": 1904,
+          "month": 5
+        },
+        "end": {
+          "year": 1989,
+          "month": 1
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.927535,
+      "tagline": "Spanish artist (1904–1989)",
+      "slug": "salvador-dali",
+      "row": 23
+    },
+    {
+      "id": "7426",
+      "name": "Charles I of England",
+      "lifespan": {
+        "start": {
+          "year": 1600,
+          "month": 11
+        },
+        "end": {
+          "year": 1649,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.903293,
+      "tagline": "King of England, Scotland, and Ireland from 1625 to 1649 (1600-1649)",
+      "slug": "charles-i-of-england",
+      "row": 9
+    },
+    {
+      "id": "5142",
+      "name": "Charlie Chaplin",
+      "lifespan": {
+        "start": {
+          "year": 1889,
+          "month": 4
+        },
+        "end": {
+          "year": 1977,
+          "month": 12
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-europe",
+        "western-europe"
+      ],
+      "fameScore": 89.85111,
+      "tagline": "English actor and filmmaker (1889–1977)",
+      "slug": "charlie-chaplin",
+      "row": 22
+    },
+    {
+      "id": "5314",
+      "name": "Charlemagne",
+      "lifespan": {
+        "start": {
+          "year": 748,
+          "month": 4
+        },
+        "end": {
+          "year": 814,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.850895,
+      "tagline": "king of Franks, regarded as the first Holy Roman Emperor (747–814) (742-814)",
+      "slug": "charlemagne",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "46823",
+      "name": "George V",
+      "lifespan": {
+        "start": {
+          "year": 1865,
+          "month": 6
+        },
+        "end": {
+          "year": 1936,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.84692,
+      "tagline": "King of the United Kingdom from 1910 to 1936",
+      "slug": "george-v",
+      "row": 20
+    },
+    {
+      "id": "269055",
+      "name": "James VI and I",
+      "lifespan": {
+        "start": {
+          "year": 1566,
+          "month": 6
+        },
+        "end": {
+          "year": 1625,
+          "month": 3
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.82762,
+      "tagline": "King of Scotland from 1566 to 1625, King of England and Ireland from 1603 to 1625",
+      "slug": "james-vi-and-i",
+      "row": 4
+    },
+    {
+      "id": "18622119",
+      "name": "Leo Tolstoy",
+      "lifespan": {
+        "start": {
+          "year": 1828,
+          "month": 9
+        },
+        "end": {
+          "year": 1910,
+          "month": 11
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 89.816152,
+      "tagline": "Russian author (1828–1910)",
+      "slug": "leo-tolstoy",
+      "row": 13,
+      "hasProfile": true
+    },
+    {
+      "id": "24027",
+      "name": "John Paul I",
+      "lifespan": {
+        "start": {
+          "year": 1912,
+          "month": 10
+        },
+        "end": {
+          "year": 1978,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.796278,
+      "tagline": "pope of the Catholic Church in 1978",
+      "slug": "john-paul-i",
+      "row": 19
+    },
+    {
+      "id": "44324",
+      "name": "Commodus",
+      "lifespan": {
+        "start": {
+          "year": 161,
+          "month": 8
+        },
+        "end": {
+          "year": 192,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.793216,
+      "tagline": "17th Roman Emperor (180–192)",
+      "slug": "commodus",
+      "row": 0
+    },
+    {
+      "id": "17949",
+      "name": "Fibonacci",
+      "lifespan": {
+        "start": {
+          "year": 1170
+        },
+        "end": {
+          "year": 1240
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.73783,
+      "tagline": "Italian mathematician (c.1170–c.1240/50)",
+      "slug": "fibonacci",
+      "row": 3
+    },
+    {
+      "id": "12153654",
+      "name": "Elizabeth II",
+      "lifespan": {
+        "start": {
+          "year": 1926,
+          "month": 4
+        },
+        "end": {
+          "year": 2022,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.722891,
+      "tagline": "Queen of the United Kingdom from 1952 to 2022 (1926–2022)",
+      "slug": "elizabeth-ii",
+      "row": 21
+    },
+    {
+      "id": "46721",
+      "name": "Edward VII",
+      "lifespan": {
+        "start": {
+          "year": 1841,
+          "month": 11
+        },
+        "end": {
+          "year": 1910,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.683388,
+      "tagline": "King of the United Kingdom from 1901 to 1910",
+      "slug": "edward-vii",
+      "row": 19
+    },
+    {
+      "id": "10245",
+      "name": "Edward VI of England",
+      "lifespan": {
+        "start": {
+          "year": 1537,
+          "month": 10
+        },
+        "end": {
+          "year": 1553,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.666344,
+      "tagline": "king of England and Ireland from 1547 to 1553",
+      "slug": "edward-vi-of-england",
+      "row": 1
+    },
+    {
+      "id": "10858",
+      "name": "Franz Kafka",
+      "lifespan": {
+        "start": {
+          "year": 1883,
+          "month": 7
+        },
+        "end": {
+          "year": 1924,
+          "month": 6
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "eastern-europe",
+        "western-europe"
+      ],
+      "fameScore": 89.623495,
+      "tagline": "Bohemian writer from Prague (1883–1924)",
+      "slug": "franz-kafka",
+      "row": 21
+    },
+    {
+      "id": "153029",
+      "name": "Empress Elisabeth of Austria",
+      "lifespan": {
+        "start": {
+          "year": 1837,
+          "month": 12
+        },
+        "end": {
+          "year": 1898,
+          "month": 9
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.609516,
+      "tagline": "Empress of Austria and Queen of Hungary from 1854 to 1898 (1837–1898)",
+      "slug": "empress-elisabeth-of-austria",
+      "row": 7
+    },
+    {
+      "id": "2402",
+      "name": "Albrecht Dürer",
+      "lifespan": {
+        "start": {
+          "year": 1471,
+          "month": 5
+        },
+        "end": {
+          "year": 1528,
+          "month": 4
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.518004,
+      "tagline": "German painter, printmaker, mathematician, and theorist (1471-1528)",
+      "slug": "albrecht-durer",
+      "row": 11
+    },
+    {
+      "id": "54520372",
+      "name": "Leo XIV",
+      "lifespan": {
+        "start": {
+          "year": 1955,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.517077,
+      "tagline": "267th Pope of the Catholic Church (2025–)",
+      "slug": "leo-xiv",
+      "row": 10
+    },
+    {
+      "id": "19046",
+      "name": "Mehmed II",
+      "lifespan": {
+        "start": {
+          "year": 1432,
+          "month": 3
+        },
+        "end": {
+          "year": 1481,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.488811,
+      "tagline": "seventh Sultan of the Ottoman Empire (1444–1446, 1451–1481)",
+      "slug": "mehmed-ii",
+      "row": 6
+    },
+    {
+      "id": "32375",
+      "name": "Voltaire",
+      "lifespan": {
+        "start": {
+          "year": 1694,
+          "month": 11
+        },
+        "end": {
+          "year": 1778,
+          "month": 5
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.440108,
+      "tagline": "French writer, historian and philosopher (1694–1778)",
+      "slug": "voltaire",
+      "row": 11
+    },
+    {
+      "id": "22505048",
+      "name": "Huang Xianfan",
+      "lifespan": {
+        "start": {
+          "year": 1899,
+          "month": 11
+        },
+        "end": {
+          "year": 1982,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 89.402982,
+      "tagline": "Chinese historian, ethnologist and educator (1899-1982)",
+      "slug": "huang-xianfan",
+      "row": 25
+    },
+    {
+      "id": "28329",
+      "name": "Solomon",
+      "lifespan": {
+        "start": {
+          "year": -1010,
+          "month": 1
+        },
+        "end": {
+          "year": -930,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.396238,
+      "tagline": "king of Israel and son of David",
+      "slug": "solomon",
+      "row": 0
+    },
+    {
+      "id": "24503",
+      "name": "Pyotr Ilyich Tchaikovsky",
+      "lifespan": {
+        "start": {
+          "year": 1840,
+          "month": 4
+        },
+        "end": {
+          "year": 1893,
+          "month": 10
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 89.387958,
+      "tagline": "Russian composer (1840–1893)",
+      "slug": "pyotr-ilyich-tchaikovsky",
+      "row": 17
+    },
+    {
+      "id": "15600",
+      "name": "James Joyce",
+      "lifespan": {
+        "start": {
+          "year": 1882,
+          "month": 2
+        },
+        "end": {
+          "year": 1941,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "northern-europe",
+        "western-europe"
+      ],
+      "fameScore": 89.382366,
+      "tagline": "Irish novelist and poet (1882–1941)",
+      "slug": "james-joyce",
+      "row": 31
+    },
+    {
+      "id": "26984",
+      "name": "Sophocles",
+      "lifespan": {
+        "start": {
+          "year": -496,
+          "month": 1
+        },
+        "end": {
+          "year": -405,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.315575,
+      "tagline": "ancient Greek playwright",
+      "slug": "sophocles",
+      "row": 4
+    },
+    {
+      "id": "405374",
+      "name": "Alī ibn Abī Ṭālib",
+      "lifespan": {
+        "start": {
+          "year": 601,
+          "month": 9
+        },
+        "end": {
+          "year": 661,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.311042,
+      "tagline": "4th Rashidun Caliph (r. 656–661) and first Shia Imam",
+      "slug": "ali-ibn-abi-talib",
+      "row": 3
+    },
+    {
+      "id": "33521",
+      "name": "William McKinley",
+      "lifespan": {
+        "start": {
+          "year": 1843,
+          "month": 1
+        },
+        "end": {
+          "year": 1901,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.291251,
+      "tagline": "president of the United States from 1897 to 1901 (1843-1901)",
+      "slug": "william-mckinley",
+      "row": 29
+    },
+    {
+      "id": "12958",
+      "name": "Giuseppe Verdi",
+      "lifespan": {
+        "start": {
+          "year": 1813,
+          "month": 10
+        },
+        "end": {
+          "year": 1901,
+          "month": 1
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.275173,
+      "tagline": "Italian opera composer (1813–1901)",
+      "slug": "giuseppe-verdi",
+      "row": 23
+    },
+    {
+      "id": "80756",
+      "name": "Umar ibn Al-Khattāb",
+      "lifespan": {
+        "start": {
+          "year": 585,
+          "month": 1
+        },
+        "end": {
+          "year": 644,
+          "month": 11
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.271625,
+      "tagline": "2nd Rashidun Caliph from 634 to 644",
+      "slug": "umar-ibn-al-khattab",
+      "row": 2
+    },
+    {
+      "id": "41906",
+      "name": "Al Pacino",
+      "lifespan": {
+        "start": {
+          "year": 1940,
+          "month": 4
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.265453,
+      "tagline": "American actor (born 1940)",
+      "slug": "al-pacino",
+      "row": 15
+    },
+    {
+      "id": "17740",
+      "name": "Louis Pasteur",
+      "lifespan": {
+        "start": {
+          "year": 1822,
+          "month": 12
+        },
+        "end": {
+          "year": 1895,
+          "month": 9
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.243402,
+      "tagline": "French chemist and microbiologist (1822-1895)",
+      "slug": "louis-pasteur",
+      "row": 26
+    },
+    {
+      "id": "15736",
+      "name": "Johannes Kepler",
+      "lifespan": {
+        "start": {
+          "year": 1571,
+          "month": 12
+        },
+        "end": {
+          "year": 1630,
+          "month": 11
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89.23672,
+      "tagline": "German mathematician and astronomer (1571–1630)",
+      "slug": "johannes-kepler",
+      "row": 7
+    },
+    {
+      "id": "18835362",
+      "name": "Edward VIII",
+      "lifespan": {
+        "start": {
+          "year": 1894,
+          "month": 6
+        },
+        "end": {
+          "year": 1972,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe",
+        "western-europe"
+      ],
+      "fameScore": 89.233375,
+      "tagline": "King of the United Kingdom in 1936",
+      "slug": "edward-viii",
+      "row": 33
+    },
+    {
+      "id": "61404",
+      "name": "Sylvester Stallone",
+      "lifespan": {
+        "start": {
+          "year": 1946,
+          "month": 7
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.20221,
+      "tagline": "American actor and filmmaker (born 1946)",
+      "slug": "sylvester-stallone",
+      "row": 20
+    },
+    {
+      "id": "43373",
+      "name": "Clint Eastwood",
+      "lifespan": {
+        "start": {
+          "year": 1930,
+          "month": 5
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.198867,
+      "tagline": "American actor and film director (born 1930)",
+      "slug": "clint-eastwood",
+      "row": 28
+    },
+    {
+      "id": "31752",
+      "name": "Ulysses S. Grant",
+      "lifespan": {
+        "start": {
+          "year": 1822,
+          "month": 4
+        },
+        "end": {
+          "year": 1885,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89.191514,
+      "tagline": "president of the United States from 1869 to 1877",
+      "slug": "ulysses-s-grant",
+      "row": 16
+    },
+    {
+      "id": "162276",
+      "name": "Frida Kahlo",
+      "lifespan": {
+        "start": {
+          "year": 1907,
+          "month": 7
+        },
+        "end": {
+          "year": 1954,
+          "month": 7
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "central-america"
+      ],
+      "fameScore": 89.132086,
+      "tagline": "Mexican painter (1907–1954)",
+      "slug": "frida-kahlo",
+      "row": 27
+    },
+    {
+      "id": "42029",
+      "name": "George III of Great Britain",
+      "lifespan": {
+        "start": {
+          "year": 1738,
+          "month": 6
+        },
+        "end": {
+          "year": 1820,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 89.109362,
+      "tagline": "King of Great Britain and Ireland from 1760 to 1820 (1738–1820)",
+      "slug": "george-iii-of-great-britain",
+      "row": 12
+    },
+    {
+      "id": "19718837",
+      "name": "Kim Il-sung",
+      "lifespan": {
+        "start": {
+          "year": 1912,
+          "month": 4
+        },
+        "end": {
+          "year": 1994,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 89.104371,
+      "tagline": "Supreme Leader of North Korea from 1948 to 1994",
+      "slug": "kim-il-sung",
+      "row": 29
+    },
+    {
+      "id": "31663669",
+      "name": "Andrew the Apostle",
+      "lifespan": {
+        "start": {
+          "year": -5
+        },
+        "end": {
+          "year": 70
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 89.095843,
+      "tagline": "religious figure of the Christian faith",
+      "slug": "andrew-the-apostle",
+      "row": 5
+    },
+    {
+      "id": "1715",
+      "name": "Abu Bakr",
+      "lifespan": {
+        "start": {
+          "year": 573,
+          "month": 1
+        },
+        "end": {
+          "year": 634,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.080528,
+      "tagline": "1st Rashidun Caliph and father-in-law of Muhammad",
+      "slug": "abu-bakr",
+      "row": 1
+    },
+    {
+      "id": "16125",
+      "name": "John the Baptist",
+      "lifespan": {
+        "start": {
+          "year": -19
+        },
+        "end": {
+          "year": 31
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.066705,
+      "tagline": "1st-century Jewish itinerant preacher (Bible)",
+      "slug": "john-the-baptist",
+      "row": 4
+    },
+    {
+      "id": "30072",
+      "name": "Thales",
+      "lifespan": {
+        "start": {
+          "year": -622,
+          "month": 1
+        },
+        "end": {
+          "year": -545,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.063814,
+      "tagline": "ancient Greek philosopher and mathematician",
+      "slug": "thales",
+      "row": 3
+    },
+    {
+      "id": "13792",
+      "name": "Heraclitus",
+      "lifespan": {
+        "start": {
+          "year": -534
+        },
+        "end": {
+          "year": -469
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 89.053221,
+      "tagline": "Greek philosopher (late 6th/early 5th-century BC)",
+      "slug": "heraclitus",
+      "row": 3
+    },
+    {
+      "id": "7236",
+      "name": "Constantine the Great",
+      "lifespan": {
+        "start": {
+          "year": 272,
+          "month": 2
+        },
+        "end": {
+          "year": 337,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe",
+        "western-asia"
+      ],
+      "fameScore": 89.004717,
+      "tagline": "Roman emperor from 306 to 337 and first to convert to Christianity (272–337)",
+      "slug": "constantine-the-great",
+      "row": 0
+    },
+    {
+      "id": "8551",
+      "name": "David",
+      "lifespan": {
+        "start": {
+          "year": -1009
+        },
+        "end": {
+          "year": -969,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 88.963352,
+      "tagline": "king of Israel and Judah",
+      "slug": "david",
+      "row": 1
+    },
+    {
+      "id": "12775",
+      "name": "George Frideric Handel",
+      "lifespan": {
+        "start": {
+          "year": 1685,
+          "month": 2
+        },
+        "end": {
+          "year": 1759,
+          "month": 4
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe",
+        "northern-europe"
+      ],
+      "fameScore": 88.946267,
+      "tagline": "German-British Baroque composer (1685–1759)",
+      "slug": "george-frideric-handel",
+      "row": 10
+    },
+    {
+      "id": "4380457",
+      "name": "Lady Jane Grey",
+      "lifespan": {
+        "start": {
+          "year": 1537
+        },
+        "end": {
+          "year": 1554,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.923417,
+      "tagline": "Queen of England and Ireland in July 1553",
+      "slug": "lady-jane-grey",
+      "row": 8
+    },
+    {
+      "id": "19763",
+      "name": "Martin Van Buren",
+      "lifespan": {
+        "start": {
+          "year": 1782,
+          "month": 12
+        },
+        "end": {
+          "year": 1862,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 88.885885,
+      "tagline": "president of the United States from 1837 to 1841",
+      "slug": "martin-van-buren",
+      "row": 15
+    },
+    {
+      "id": "851",
+      "name": "Alfred Nobel",
+      "lifespan": {
+        "start": {
+          "year": 1833,
+          "month": 10
+        },
+        "end": {
+          "year": 1896,
+          "month": 12
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe",
+        "southern-europe"
+      ],
+      "fameScore": 88.857231,
+      "tagline": "Swedish chemist and inventor (1833–1896)",
+      "slug": "alfred-nobel",
+      "row": 27
+    },
+    {
+      "id": "7412236",
+      "name": "Steve Jobs",
+      "lifespan": {
+        "start": {
+          "year": 1955,
+          "month": 2
+        },
+        "end": {
+          "year": 2011,
+          "month": 10
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 88.843294,
+      "tagline": "American entrepreneur; co-founder of Apple Inc. (1955–2011)",
+      "slug": "steve-jobs",
+      "row": 11
+    },
+    {
+      "id": "30437",
+      "name": "Tutankhamun",
+      "lifespan": {
+        "start": {
+          "year": -1340
+        },
+        "end": {
+          "year": -1322
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 88.82473,
+      "tagline": "14th century BCE (18th dynasty) Egyptian pharaoh",
+      "slug": "tutankhamun",
+      "row": 1
+    },
+    {
+      "id": "15777",
+      "name": "Joseph Goebbels",
+      "lifespan": {
+        "start": {
+          "year": 1897,
+          "month": 10
+        },
+        "end": {
+          "year": 1945,
+          "month": 5
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.80714,
+      "tagline": "Nazi politician and Propaganda Minister (1897–1945)",
+      "slug": "joseph-goebbels",
+      "row": 26
+    },
+    {
+      "id": "444222",
+      "name": "Narendra Modi",
+      "lifespan": {
+        "start": {
+          "year": 1950,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 88.805741,
+      "tagline": "Prime Minister of India since 2014",
+      "slug": "narendra-modi",
+      "row": 31
+    },
+    {
+      "id": "5043192",
+      "name": "Hillary Clinton",
+      "lifespan": {
+        "start": {
+          "year": 1947,
+          "month": 10
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 88.790391,
+      "tagline": "American politician and diplomat (born 1947)",
+      "slug": "hillary-clinton",
+      "row": 26
+    },
+    {
+      "id": "33265",
+      "name": "Winston Churchill",
+      "lifespan": {
+        "start": {
+          "year": 1874,
+          "month": 11
+        },
+        "end": {
+          "year": 1965,
+          "month": 1
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.760654,
+      "tagline": "British statesman, soldier and writer (1874–1965)",
+      "slug": "winston-churchill",
+      "row": 30
+    },
+    {
+      "id": "21490957",
+      "name": "Thomas Aquinas",
+      "lifespan": {
+        "start": {
+          "year": 1225,
+          "month": 1
+        },
+        "end": {
+          "year": 1274
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.704528,
+      "tagline": "Italian Dominican friar, philosopher, Catholic priest, and Doctor of the Church (1225–1274)",
+      "slug": "thomas-aquinas",
+      "row": 4
+    },
+    {
+      "id": "19527",
+      "name": "Mao Zedong",
+      "lifespan": {
+        "start": {
+          "year": 1893,
+          "month": 12
+        },
+        "end": {
+          "year": 1976,
+          "month": 9
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 88.699607,
+      "tagline": "1st chairman of the Chinese Communist Party and founder of the People's Republic of China (1893–1976)",
+      "slug": "mao-zedong",
+      "row": 32
+    },
+    {
+      "id": "6548",
+      "name": "Claude Monet",
+      "lifespan": {
+        "start": {
+          "year": 1840,
+          "month": 11
+        },
+        "end": {
+          "year": 1926,
+          "month": 12
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.693795,
+      "tagline": "French painter (1840–1926)",
+      "slug": "claude-monet",
+      "row": 28
+    },
+    {
+      "id": "22416",
+      "name": "Otto von Bismarck",
+      "lifespan": {
+        "start": {
+          "year": 1815,
+          "month": 4
+        },
+        "end": {
+          "year": 1898,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.6672,
+      "tagline": "German statesman and Chancellor (1815-1898)",
+      "slug": "otto-von-bismarck",
+      "row": 25
+    },
+    {
+      "id": "46688",
+      "name": "Charles II of England",
+      "lifespan": {
+        "start": {
+          "year": 1630,
+          "month": 5
+        },
+        "end": {
+          "year": 1685,
+          "month": 2
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.621859,
+      "tagline": "King of England, Scotland, and Ireland  (1630-1685)",
+      "slug": "charles-ii-of-england",
+      "row": 8
+    },
+    {
+      "id": "12963",
+      "name": "Giordano Bruno",
+      "lifespan": {
+        "start": {
+          "year": 1548,
+          "month": 1
+        },
+        "end": {
+          "year": 1600
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.5725,
+      "tagline": "Italian Dominican friar, philosopher and mathematician (1548–1600)",
+      "slug": "giordano-bruno",
+      "row": 6
+    },
+    {
+      "id": "19318",
+      "name": "Marilyn Monroe",
+      "lifespan": {
+        "start": {
+          "year": 1926,
+          "month": 6
+        },
+        "end": {
+          "year": 1962,
+          "month": 8
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 88.568268,
+      "tagline": "American actress and model (1926–1962)",
+      "slug": "marilyn-monroe",
+      "row": 34
+    },
+    {
+      "id": "50614",
+      "name": "Leo XIII",
+      "lifespan": {
+        "start": {
+          "year": 1810,
+          "month": 3
+        },
+        "end": {
+          "year": 1903,
+          "month": 7
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.506574,
+      "tagline": "Pope of the Catholic Church from 1878 to 1903 (1810–1903)",
+      "slug": "leo-xiii",
+      "row": 24
+    },
+    {
+      "id": "16142",
+      "name": "James Watt",
+      "lifespan": {
+        "start": {
+          "year": 1736,
+          "month": 1
+        },
+        "end": {
+          "year": 1819,
+          "month": 8
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.472754,
+      "tagline": "British engineer (1736–1819)",
+      "slug": "james-watt",
+      "row": 16
+    },
+    {
+      "id": "50450",
+      "name": "Wilhelm II",
+      "lifespan": {
+        "start": {
+          "year": 1859,
+          "month": 1
+        },
+        "end": {
+          "year": 1941,
+          "month": 6
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.469406,
+      "tagline": "as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)",
+      "slug": "wilhelm-ii",
+      "row": 36
+    },
+    {
+      "id": "1006",
+      "name": "Aaron",
+      "lifespan": {
+        "start": {
+          "year": -1395
+        },
+        "end": {
+          "year": -1273
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 88.466263,
+      "tagline": "male human biblical and quranic figure, brother of Moses",
+      "slug": "aaron",
+      "row": 2
+    },
+    {
+      "id": "234264",
+      "name": "Diogenes of Sinope",
+      "lifespan": {
+        "start": {
+          "year": -403,
+          "month": 1
+        },
+        "end": {
+          "year": -321,
+          "month": 1
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-asia",
+        "southern-europe"
+      ],
+      "fameScore": 88.38345,
+      "tagline": "4th-century BC Greek Cynic philosopher",
+      "slug": "diogenes-of-sinope",
+      "row": 4
+    },
+    {
+      "id": "46684",
+      "name": "Anne of Great Britain",
+      "lifespan": {
+        "start": {
+          "year": 1665,
+          "month": 2
+        },
+        "end": {
+          "year": 1714,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.36686,
+      "tagline": "Queen of Great Britain and Ireland from 1702 to 1714 (1665–1714)",
+      "slug": "anne-of-great-britain",
+      "row": 12
+    },
+    {
+      "id": "19283178",
+      "name": "Benito Mussolini",
+      "lifespan": {
+        "start": {
+          "year": 1883,
+          "month": 7
+        },
+        "end": {
+          "year": 1945,
+          "month": 4
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.359481,
+      "tagline": "dictator of Italy from 1922 to 1945",
+      "slug": "benito-mussolini",
+      "row": 40
+    },
+    {
+      "id": "19376148",
+      "name": "Stephen Hawking",
+      "lifespan": {
+        "start": {
+          "year": 1942,
+          "month": 1
+        },
+        "end": {
+          "year": 2018,
+          "month": 3
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.355359,
+      "tagline": "British theoretical physicist, cosmologist and author (1942–2018)",
+      "slug": "stephen-hawking",
+      "row": 45
+    },
+    {
+      "id": "10152",
+      "name": "Erasmus",
+      "lifespan": {
+        "start": {
+          "year": 1466,
+          "month": 10
+        },
+        "end": {
+          "year": 1536,
+          "month": 7
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.327985,
+      "tagline": "Dutch Renaissance humanist, Catholic priest, and theologian (1466-1536)",
+      "slug": "erasmus",
+      "row": 12
+    },
+    {
+      "id": "15770",
+      "name": "Jules Verne",
+      "lifespan": {
+        "start": {
+          "year": 1828,
+          "month": 2
+        },
+        "end": {
+          "year": 1905,
+          "month": 3
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.316842,
+      "tagline": "French writer (1828–1905)",
+      "slug": "jules-verne",
+      "row": 34
+    },
+    {
+      "id": "20672",
+      "name": "Matthew the Apostle",
+      "lifespan": {
+        "start": {
+          "year": 10,
+          "month": 1
+        },
+        "end": {
+          "year": 74
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 88.309779,
+      "tagline": "Christian evangelist and apostle (10-74)",
+      "slug": "matthew-the-apostle",
+      "row": 6
+    },
+    {
+      "id": "16094",
+      "name": "Joseph Haydn",
+      "lifespan": {
+        "start": {
+          "year": 1732,
+          "month": 3
+        },
+        "end": {
+          "year": 1809,
+          "month": 5
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.300946,
+      "tagline": "Austrian composer (1732–1809)",
+      "slug": "joseph-haydn",
+      "row": 14
+    },
+    {
+      "id": "16550",
+      "name": "John, King of England",
+      "lifespan": {
+        "start": {
+          "year": 1166,
+          "month": 12
+        },
+        "end": {
+          "year": 1216,
+          "month": 10
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.293996,
+      "tagline": "King of England from 1199 to 1216",
+      "slug": "john-king-of-england",
+      "row": 4
+    },
+    {
+      "id": "21463370",
+      "name": "Peter Paul Rubens",
+      "lifespan": {
+        "start": {
+          "year": 1577,
+          "month": 6
+        },
+        "end": {
+          "year": 1640,
+          "month": 5
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.287702,
+      "tagline": "Flemish painter (1577–1640)",
+      "slug": "peter-paul-rubens",
+      "row": 12
+    },
+    {
+      "id": "12598",
+      "name": "Georg Wilhelm Friedrich Hegel",
+      "lifespan": {
+        "start": {
+          "year": 1770,
+          "month": 8
+        },
+        "end": {
+          "year": 1831,
+          "month": 11
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.268419,
+      "tagline": "German philosopher and theologian (1770–1831)",
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "row": 17
+    },
+    {
+      "id": "146803",
+      "name": "Leif Erikson",
+      "lifespan": {
+        "start": {
+          "year": 970
+        },
+        "end": {
+          "year": 1020
+        }
+      },
+      "occupationDomain": "exploration",
+      "regionTags": [
+        "northern-europe",
+        "northern-america"
+      ],
+      "fameScore": 88.249918,
+      "tagline": "norse explorer (c. 970 – c. 1020)",
+      "slug": "leif-erikson",
+      "row": 1
+    },
+    {
+      "id": "6046",
+      "name": "Cicero",
+      "lifespan": {
+        "start": {
+          "year": -105,
+          "month": 1
+        },
+        "end": {
+          "year": -42,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.192811,
+      "tagline": "Roman statesman, lawyer, orator, and philosopher (106–43 BC)",
+      "slug": "cicero",
+      "row": 3
+    },
+    {
+      "id": "54938",
+      "name": "Saint Nicholas",
+      "lifespan": {
+        "start": {
+          "year": 270,
+          "month": 3
+        },
+        "end": {
+          "year": 342,
+          "month": 12
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 88.169797,
+      "tagline": "4th-century Christian bishop and saint",
+      "slug": "saint-nicholas",
+      "row": 1
+    },
+    {
+      "id": "25452",
+      "name": "Richard Wagner",
+      "lifespan": {
+        "start": {
+          "year": 1813,
+          "month": 5
+        },
+        "end": {
+          "year": 1883,
+          "month": 2
+        }
+      },
+      "occupationDomain": "arts",
+      "regionTags": [
+        "western-europe",
+        "southern-europe"
+      ],
+      "fameScore": 88.149684,
+      "tagline": "German composer (1813–1883)",
+      "slug": "richard-wagner",
+      "row": 32
+    },
+    {
+      "id": "16912",
+      "name": "Carl Benz",
+      "lifespan": {
+        "start": {
+          "year": 1844,
+          "month": 11
+        },
+        "end": {
+          "year": 1929,
+          "month": 4
+        }
+      },
+      "occupationDomain": "science-technology",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 88.122518,
+      "tagline": "German automotive and engine designer and manufacturer (1844–1929)",
+      "slug": "carl-benz",
+      "row": 35
+    },
+    {
+      "id": "26284",
+      "name": "Richard III of England",
+      "lifespan": {
+        "start": {
+          "year": 1452,
+          "month": 10
+        },
+        "end": {
+          "year": 1485,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 88.097385,
+      "tagline": "king of England from 1483 to 1485",
+      "slug": "richard-iii-of-england",
+      "row": 7
+    },
+    {
+      "id": "21552009",
+      "name": "Aisha",
+      "lifespan": {
+        "start": {
+          "year": 605
+        },
+        "end": {
+          "year": 678,
+          "month": 7
+        }
+      },
+      "occupationDomain": "public-figure",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 88.085506,
+      "tagline": "Muhammad's third wife (c. 613/614 – 678)",
+      "slug": "aisha",
+      "row": 4
+    },
+    {
+      "id": "32359",
+      "name": "Virgil",
+      "lifespan": {
+        "start": {
+          "year": -69,
+          "month": 10
+        },
+        "end": {
+          "year": -18,
+          "month": 9
+        }
+      },
+      "occupationDomain": "humanities",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.04934,
+      "tagline": "Roman poet (1st century BC)",
+      "slug": "virgil",
+      "row": 5
+    },
+    {
+      "id": "24028",
+      "name": "Paul VI",
+      "lifespan": {
+        "start": {
+          "year": 1897,
+          "month": 9
+        },
+        "end": {
+          "year": 1978,
+          "month": 8
+        }
+      },
+      "occupationDomain": "institutions",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 88.004539,
+      "tagline": "pope of the Catholic Church from 1963 to 1978 (1897–1978)",
+      "slug": "paul-vi",
+      "row": 41
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "Q362",
+      "name": "World War II",
+      "category": "war",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 97,
+      "tagline": "1939–1945 global conflict",
+      "period": {
+        "start": {
+          "year": 1939,
+          "month": 9
+        },
+        "end": {
+          "year": 1945,
+          "month": 9
+        }
+      },
+      "slug": "world-war-ii",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q361",
+      "name": "World War I",
+      "category": "war",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 95,
+      "tagline": "1914–1918 global conflict",
+      "period": {
+        "start": {
+          "year": 1914,
+          "month": 7
+        },
+        "end": {
+          "year": 1918,
+          "month": 11
+        }
+      },
+      "slug": "world-war-i",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q8683",
+      "name": "Cold War",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 91,
+      "tagline": "1947–1991 tension between the Soviet Union and the United States and their respective allies",
+      "period": {
+        "start": {
+          "year": 1945
+        },
+        "end": {
+          "year": 1991,
+          "month": 12
+        }
+      },
+      "slug": "cold-war",
+      "row": 5,
+      "hasProfile": true
+    },
+    {
+      "id": "Q6534",
+      "name": "French Revolution",
+      "category": "revolution",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 90,
+      "tagline": "A period of political and societal change in France from 1789 to 1799",
+      "period": {
+        "start": {
+          "year": 1789,
+          "month": 7
+        },
+        "end": {
+          "year": 1799,
+          "month": 11
+        }
+      },
+      "slug": "french-revolution",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q8676",
+      "name": "American Civil War",
+      "category": "war",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 89,
+      "tagline": "1861–1865 civil war in the United States between the North and the South over the enslavement of African-Americans",
+      "period": {
+        "start": {
+          "year": 1861,
+          "month": 4
+        },
+        "end": {
+          "year": 1865,
+          "month": 4
+        }
+      },
+      "slug": "american-civil-war",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "Q8740",
+      "name": "Vietnam War",
+      "category": "war",
+      "regionTags": [
+        "south-eastern-asia"
+      ],
+      "fameScore": 89,
+      "tagline": "armed conflict in Vietnam, Laos, and Cambodia between North Vietnam and South Vietnam, from 1955 to 1975",
+      "period": {
+        "start": {
+          "year": 1955,
+          "month": 11
+        },
+        "end": {
+          "year": 1975,
+          "month": 4
+        }
+      },
+      "slug": "vietnam-war",
+      "row": 4,
+      "hasProfile": true
+    },
+    {
+      "id": "Q110999040",
+      "name": "full-scale Russo-Ukrainian war",
+      "category": "war",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 88,
+      "tagline": "full-scale invasion of Ukraine by Russia starting on 24 February 2022, part of Russo-Ukrainian War",
+      "at": {
+        "year": 2022,
+        "month": 2
+      },
+      "slug": "full-scale-russo-ukrainian-war",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "Q8663",
+      "name": "Korean War",
+      "category": "war",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 87,
+      "tagline": "war between North and South Korea, 1950–1953",
+      "period": {
+        "start": {
+          "year": 1950,
+          "month": 6
+        },
+        "end": {
+          "year": 1953,
+          "month": 7
+        }
+      },
+      "slug": "korean-war",
+      "row": 10,
+      "hasProfile": true
+    },
+    {
+      "id": "Q12546",
+      "name": "Crusades",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "mass military expeditions and wars initiated by the Catholic Church in the High Middle Ages",
+      "period": {
+        "start": {
+          "year": 1095
+        },
+        "end": {
+          "year": 1291
+        }
+      },
+      "slug": "crusades",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q8729",
+      "name": "Russian Revolution",
+      "category": "revolution",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "1917-1922 political change in Russia",
+      "at": {
+        "year": 1917
+      },
+      "slug": "russian-revolution",
+      "row": 7
+    },
+    {
+      "id": "Q12551",
+      "name": "Hundred Years' War",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "series of conflicts and wars between England and France between 1337 and 1453",
+      "period": {
+        "start": {
+          "year": 1337,
+          "month": 6
+        },
+        "end": {
+          "year": 1453,
+          "month": 10
+        }
+      },
+      "slug": "hundred-years-war",
+      "row": 1
+    },
+    {
+      "id": "Q37643",
+      "name": "Gulf War",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "1990–1991 conflict between Iraq and a 42-country coalition",
+      "period": {
+        "start": {
+          "year": 1990,
+          "month": 8
+        },
+        "end": {
+          "year": 1991,
+          "month": 2
+        }
+      },
+      "slug": "gulf-war",
+      "row": 8
+    },
+    {
+      "id": "Q40949",
+      "name": "American Revolutionary War",
+      "category": "war-of-independence",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "1775–1783 war between Great Britain and the Thirteen Colonies, which won independence as the United States of America",
+      "parentId": "Q192769",
+      "period": {
+        "start": {
+          "year": 1775,
+          "month": 4
+        },
+        "end": {
+          "year": 1783,
+          "month": 9
+        }
+      },
+      "slug": "american-revolutionary-war",
+      "row": 2
+    },
+    {
+      "id": "Q2487",
+      "name": "Thirty Years' War",
+      "category": "war",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "war principally fought in Central Europe from 1618 to 1648",
+      "period": {
+        "start": {
+          "year": 1618
+        },
+        "end": {
+          "year": 1648
+        }
+      },
+      "slug": "thirty-years-war",
+      "row": 2
+    },
+    {
+      "id": "Q10859",
+      "name": "Spanish Civil War",
+      "category": "war",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "war between the Republicans and the Nationalists in Spain from 1936 to 1939",
+      "period": {
+        "start": {
+          "year": 1936,
+          "month": 7
+        },
+        "end": {
+          "year": 1939,
+          "month": 4
+        }
+      },
+      "slug": "spanish-civil-war",
+      "row": 12
+    },
+    {
+      "id": "Q178810",
+      "name": "Syrian Civil War",
+      "category": "war",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "2011–2024 armed conflict in Syria",
+      "period": {
+        "start": {
+          "year": 2011,
+          "month": 3
+        },
+        "end": {
+          "year": 2024,
+          "month": 12
+        }
+      },
+      "slug": "syrian-civil-war",
+      "row": 4
+    },
+    {
+      "id": "Q488",
+      "name": "atomic bombings of Hiroshima and Nagasaki",
+      "category": "military-operation",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "1945 use of nuclear weapons against Japan in World War II",
+      "at": {
+        "year": 1945,
+        "month": 8
+      },
+      "slug": "atomic-bombings-of-hiroshima-and-nagasaki",
+      "row": 13
+    },
+    {
+      "id": "Q8690",
+      "name": "Cultural Revolution",
+      "category": "revolution",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 83,
+      "tagline": "1966–1976 Maoist sociopolitical movement in China",
+      "period": {
+        "start": {
+          "year": 1966,
+          "month": 5
+        },
+        "end": {
+          "year": 1976,
+          "month": 10
+        }
+      },
+      "slug": "cultural-revolution",
+      "row": 9
+    },
+    {
+      "id": "Q122962941",
+      "name": "Gaza War",
+      "category": "war",
+      "regionTags": [
+        "western-asia",
+        "southern-asia"
+      ],
+      "fameScore": 83,
+      "tagline": "armed conflict around the Gaza Strip that started on 7 October 2023",
+      "at": {
+        "year": 2023,
+        "month": 10
+      },
+      "slug": "gaza-war",
+      "row": 5
+    },
+    {
+      "id": "Q49077",
+      "name": "Six-Day War",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "1967 war between Israel and Egypt, Jordan, and Syria",
+      "period": {
+        "start": {
+          "year": 1967,
+          "month": 6
+        },
+        "end": {
+          "year": 1967,
+          "month": 6
+        }
+      },
+      "slug": "six-day-war",
+      "row": 6
+    },
+    {
+      "id": "Q38789",
+      "name": "Battle of Stalingrad",
+      "category": "military-operation",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 83,
+      "tagline": "1942 major battle of World War II",
+      "period": {
+        "start": {
+          "year": 1942,
+          "month": 8
+        },
+        "end": {
+          "year": 1943,
+          "month": 2
+        }
+      },
+      "slug": "battle-of-stalingrad",
+      "row": 15
+    },
+    {
+      "id": "Q545449",
+      "name": "Iraq War",
+      "category": "war",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 83,
+      "tagline": "2003–2011 war after an American-led invasion",
+      "period": {
+        "start": {
+          "year": 2003,
+          "month": 3
+        },
+        "end": {
+          "year": 2011,
+          "month": 12
+        }
+      },
+      "slug": "iraq-war",
+      "row": 9
+    },
+    {
+      "id": "Q42976",
+      "name": "October Revolution",
+      "category": "revolution",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 82,
+      "tagline": "second of two 1917 revolutions in Russia",
+      "period": {
+        "start": {
+          "year": 1917,
+          "month": 11
+        },
+        "end": {
+          "year": 1917,
+          "month": 11
+        }
+      },
+      "slug": "october-revolution",
+      "row": 12,
+      "hasProfile": true
+    },
+    {
+      "id": "Q33761",
+      "name": "Arab Spring",
+      "category": "revolution",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "protests and revolutions in the Arab world in the 2010s",
+      "period": {
+        "start": {
+          "year": 2010,
+          "month": 12
+        },
+        "end": {
+          "year": 2012,
+          "month": 12
+        }
+      },
+      "slug": "arab-spring",
+      "row": 1
+    },
+    {
+      "id": "Q42937",
+      "name": "Trojan War",
+      "category": "military-operation",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "legendary war in Greek mythology",
+      "period": {
+        "start": {
+          "year": -1257
+        },
+        "end": {
+          "year": -1179
+        }
+      },
+      "slug": "trojan-war",
+      "row": 2
+    },
+    {
+      "id": "Q83085",
+      "name": "Soviet-Afghan War",
+      "category": "war",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "1979–1989 war between the Soviet Union and Afghan insurgents",
+      "period": {
+        "start": {
+          "year": 1979,
+          "month": 12
+        },
+        "end": {
+          "year": 1989,
+          "month": 2
+        }
+      },
+      "slug": "soviet-afghan-war",
+      "row": 7
+    },
+    {
+      "id": "Q49100",
+      "name": "Yom Kippur War",
+      "category": "war",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 82,
+      "tagline": "October 1973 war between Egypt and Syria at one side and Israel on the other side",
+      "period": {
+        "start": {
+          "year": 1973,
+          "month": 10
+        },
+        "end": {
+          "year": 1973,
+          "month": 10
+        }
+      },
+      "slug": "yom-kippur-war",
+      "row": 3
+    }
+  ],
+  "milestones": [
+    {
+      "id": "Q355",
+      "name": "Facebook",
+      "category": "media-culture",
+      "regionTags": [],
+      "fameScore": 97,
+      "tagline": "American online social media and social networking service",
+      "at": {
+        "year": 2004,
+        "month": 2
+      },
+      "slug": "facebook",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q1065",
+      "name": "United Nations",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 95,
+      "tagline": "global international and intergovernmental organization",
+      "at": {
+        "year": 1945,
+        "month": 10
+      },
+      "slug": "united-nations",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "Q432",
+      "name": "Islam",
+      "category": "religion-mythology",
+      "regionTags": [],
+      "fameScore": 95,
+      "tagline": "monotheistic Abrahamic religion founded by Muhammad",
+      "at": {
+        "year": 631
+      },
+      "slug": "islam",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q10693",
+      "name": "periodic table",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 94,
+      "tagline": "table systematically placing elements based on atomic number and recurrent properties",
+      "at": {
+        "year": 1869,
+        "month": 3
+      },
+      "slug": "periodic-table",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q169399",
+      "name": "First general-purpose computer",
+      "category": "everyday-technology",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 94,
+      "tagline": "First electronic general-purpose computer",
+      "at": {
+        "year": 1946,
+        "month": 2
+      },
+      "slug": "first-general-purpose-computer",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "Q7184",
+      "name": "NATO",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 94,
+      "tagline": "intergovernmental military alliance between 32 member states",
+      "at": {
+        "year": 1949,
+        "month": 4
+      },
+      "slug": "nato",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "Q656",
+      "name": "Saint Petersburg",
+      "category": "society-administration",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 93,
+      "tagline": "federal city and former capital of Russia",
+      "at": {
+        "year": 1703,
+        "month": 5
+      },
+      "slug": "saint-petersburg",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q81068910",
+      "name": "COVID-19 pandemic",
+      "category": "public-health",
+      "regionTags": [
+        "eastern-africa",
+        "central-america",
+        "northern-africa",
+        "south-america",
+        "western-europe",
+        "southern-europe",
+        "western-asia",
+        "northern-europe",
+        "eastern-europe",
+        "northern-america",
+        "eastern-asia",
+        "caribbean",
+        "southern-africa",
+        "western-africa",
+        "middle-africa",
+        "south-eastern-asia",
+        "southern-asia",
+        "australia-and-new-zealand",
+        "central-asia"
+      ],
+      "fameScore": 91,
+      "tagline": "pandemic caused by SARS-CoV-2 (2019–2023)",
+      "at": {
+        "year": 2019,
+        "month": 12
+      },
+      "slug": "covid-19-pandemic",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q326248",
+      "name": "First car",
+      "category": "transportation",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91,
+      "tagline": "vehicle widely regarded as the first automobile",
+      "at": {
+        "year": 1886,
+        "month": 1
+      },
+      "slug": "first-car",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "Q4916",
+      "name": "Euro",
+      "category": "commerce-finance",
+      "regionTags": [
+        "southern-europe",
+        "western-europe",
+        "western-asia",
+        "eastern-europe",
+        "northern-europe"
+      ],
+      "fameScore": 91,
+      "tagline": "currency of most countries in the European Union",
+      "at": {
+        "year": 2002,
+        "month": 1
+      },
+      "slug": "euro",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "Q1638417",
+      "name": "First television",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 91,
+      "tagline": "a television system that relies on a mechanical scanning device, to both scan and reproduce the video signal",
+      "at": {
+        "year": 1920
+      },
+      "slug": "first-television",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "Q2277",
+      "name": "Founding of the Roman Empire",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 91,
+      "tagline": "period of Ancient Rome following the Republic",
+      "at": {
+        "year": -26
+      },
+      "slug": "founding-of-the-roman-empire",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q12560",
+      "name": "Founding of the Ottoman Empire",
+      "category": "society-administration",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 91,
+      "tagline": "empire with the monarchs from the Ottoman dynasty (1299–1922)",
+      "at": {
+        "year": 1299
+      },
+      "slug": "founding-of-the-ottoman-empire",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q2763",
+      "name": "The Holocaust",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 91,
+      "tagline": "genocide of around 6 million Jews by Nazi Germany, other Axis powers and local collaborators in occupied territories",
+      "period": {
+        "start": {
+          "year": 1941
+        },
+        "end": {
+          "year": 1945
+        }
+      },
+      "slug": "the-holocaust",
+      "row": 4,
+      "hasProfile": true
+    },
+    {
+      "id": "Q115564437",
+      "name": "ChatGPT",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 90,
+      "tagline": "artificial intelligence chatbot developed by OpenAI",
+      "at": {
+        "year": 2022,
+        "month": 11
+      },
+      "slug": "chatgpt",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "Q43653",
+      "name": "First humans on the Moon",
+      "category": "expedition",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90,
+      "tagline": "first Moon landing and fifth crewed flight of the United States Apollo program",
+      "at": {
+        "year": 1969,
+        "month": 7
+      },
+      "slug": "first-humans-on-the-moon",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q10806",
+      "name": "September 11 attacks",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 90,
+      "tagline": "2001 attacks in the United States",
+      "at": {
+        "year": 2001,
+        "month": 9
+      },
+      "slug": "september-11-attacks",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "Q1530",
+      "name": "Baghdad",
+      "category": "society-administration",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 90,
+      "tagline": "capital city of Iraq",
+      "at": {
+        "year": 762
+      },
+      "slug": "baghdad",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q7191",
+      "name": "Nobel Prize",
+      "category": "philosophy-education",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 90,
+      "tagline": "set of annual international awards, primarily 5 established in 1895 by Alfred Nobel",
+      "at": {
+        "year": 1901
+      },
+      "slug": "nobel-prize",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "Q182524",
+      "name": "First human in space",
+      "category": "expedition",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 89,
+      "tagline": "spaceflight of the Vostok programme",
+      "at": {
+        "year": 1961,
+        "month": 4
+      },
+      "slug": "first-human-in-space",
+      "row": 7,
+      "hasProfile": true
+    },
+    {
+      "id": "Q12138",
+      "name": "Gregorian calendar",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 89,
+      "tagline": "internationally accepted civil calendar, first used in 1582",
+      "at": {
+        "year": 1582
+      },
+      "slug": "gregorian-calendar",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q7813",
+      "name": "Universal Declaration of Human Rights",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 89,
+      "tagline": "declaration adopted in 1948 by the United Nations General Assembly",
+      "at": {
+        "year": 1948,
+        "month": 12
+      },
+      "slug": "universal-declaration-of-human-rights",
+      "row": 6,
+      "hasProfile": true
+    },
+    {
+      "id": "Q243",
+      "name": "Eiffel Tower",
+      "category": "landmarks",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89,
+      "tagline": "tower located on the Champ de Mars in Paris, France",
+      "at": {
+        "year": 1887,
+        "month": 1
+      },
+      "slug": "eiffel-tower",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "Q9141",
+      "name": "Taj Mahal",
+      "category": "landmarks",
+      "regionTags": [
+        "southern-asia"
+      ],
+      "fameScore": 89,
+      "tagline": "marble mausoleum in Agra, India",
+      "period": {
+        "start": {
+          "year": 1632
+        },
+        "end": {
+          "year": 1653
+        }
+      },
+      "slug": "taj-mahal",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q12501",
+      "name": "Great Wall of China",
+      "category": "landmarks",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 89,
+      "tagline": "series of fortifications built along the historical border of China",
+      "at": {
+        "year": -700
+      },
+      "slug": "great-wall-of-china",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q12548",
+      "name": "Founding of the Holy Roman Empire",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 89,
+      "tagline": "multi-ethnic complex of territories in Western and Central Europe (800/962–1806)",
+      "at": {
+        "year": 962
+      },
+      "slug": "founding-of-the-holy-roman-empire",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q25173",
+      "name": "Titanic",
+      "category": "transportation",
+      "regionTags": [],
+      "fameScore": 89,
+      "tagline": "British transatlantic passenger liner, launched and foundered in 1912",
+      "at": {
+        "year": 1912,
+        "month": 4
+      },
+      "slug": "titanic",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "Q60535862",
+      "name": "Structure of DNA",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 88,
+      "tagline": "the structure formed by double-stranded molecules of nucleic acids such as DNA.",
+      "at": {
+        "year": 1953,
+        "month": 4
+      },
+      "slug": "structure-of-dna",
+      "row": 8,
+      "hasProfile": true
+    },
+    {
+      "id": "Q7391838",
+      "name": "First email",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 88,
+      "tagline": "first mail transfer agent",
+      "at": {
+        "year": 1971
+      },
+      "slug": "first-email",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "Q466",
+      "name": "World Wide Web",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "global system of interlinked hypertext documents accessed via the Internet",
+      "at": {
+        "year": 1989,
+        "month": 3
+      },
+      "slug": "world-wide-web",
+      "row": 3,
+      "hasProfile": true
+    },
+    {
+      "id": "Q1264871",
+      "name": "First mobile phone",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "first certificated mobile phone model",
+      "at": {
+        "year": 1973
+      },
+      "slug": "first-mobile-phone",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "Q1255515",
+      "name": "First bicycle",
+      "category": "transportation",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "two-wheeled human-powered vehicle often regarded as the predecessor of the bicycle",
+      "at": {
+        "year": 1817
+      },
+      "slug": "first-bicycle",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q899",
+      "name": "Suez Canal",
+      "category": "landmarks",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 87,
+      "tagline": "artificial sea-level waterway in Egypt",
+      "at": {
+        "year": 1869,
+        "month": 11
+      },
+      "slug": "suez-canal",
+      "row": 2,
+      "hasProfile": true
+    },
+    {
+      "id": "Q12418",
+      "name": "Mona Lisa",
+      "category": "culture-arts",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 87,
+      "tagline": "oil painting by Leonardo da Vinci in the Louvre, Paris",
+      "at": {
+        "year": 1503
+      },
+      "slug": "mona-lisa",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q2269",
+      "name": "Industrial Revolution",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "transition to new manufacturing processes in Europe and the United States, in the 18th-19th centuries",
+      "period": {
+        "start": {
+          "year": 1760
+        },
+        "end": {
+          "year": 1820
+        }
+      },
+      "slug": "industrial-revolution",
+      "row": 1,
+      "hasProfile": true
+    },
+    {
+      "id": "Q8209",
+      "name": "Cyrillic script",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "writing system developed in Bulgaria and used for various Eurasian languages",
+      "at": {
+        "year": 870
+      },
+      "slug": "cyrillic-script",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q207342",
+      "name": "First nuclear weapon",
+      "category": "energy-industry",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 87,
+      "tagline": "1945 first detonation of a nuclear weapon",
+      "at": {
+        "year": 1945,
+        "month": 7
+      },
+      "slug": "first-nuclear-weapon",
+      "row": 9,
+      "hasProfile": true
+    },
+    {
+      "id": "Q8275",
+      "name": "Iliad",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 87,
+      "tagline": "epic poem attributed to Homer",
+      "at": {
+        "year": -800
+      },
+      "slug": "iliad",
+      "row": 0,
+      "hasProfile": true
+    },
+    {
+      "id": "Q2225",
+      "name": "Discovery of the electron",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "subatomic particle with negative charge",
+      "at": {
+        "year": 1897
+      },
+      "slug": "discovery-of-the-electron",
+      "row": 4
+    },
+    {
+      "id": "Q1811550",
+      "name": "First paper",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "aspect of history",
+      "at": {
+        "year": -140,
+        "approximate": true
+      },
+      "slug": "first-paper",
+      "row": 0
+    },
+    {
+      "id": "Q729856",
+      "name": "First radio transmission",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "method of communication",
+      "at": {
+        "year": 1896,
+        "month": 6
+      },
+      "slug": "first-radio-transmission",
+      "row": 0
+    },
+    {
+      "id": "Q7350",
+      "name": "Panama Canal",
+      "category": "landmarks",
+      "regionTags": [
+        "central-america"
+      ],
+      "fameScore": 86,
+      "tagline": "large canal in Panama",
+      "at": {
+        "year": 1914,
+        "month": 8
+      },
+      "slug": "panama-canal",
+      "row": 4
+    },
+    {
+      "id": "Q99717",
+      "name": "1989 Tiananmen Square protests and massacre",
+      "category": "social-movements",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 86,
+      "tagline": "Chinese pro-democracy movement and subsequent massacre",
+      "period": {
+        "start": {
+          "year": 1989,
+          "month": 4
+        },
+        "end": {
+          "year": 1989,
+          "month": 6
+        }
+      },
+      "slug": "1989-tiananmen-square-protests-and-massacre",
+      "row": 6
+    },
+    {
+      "id": "Q12506",
+      "name": "Hagia Sophia",
+      "category": "landmarks",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 86,
+      "tagline": "mosque, museum, and former church in Istanbul, Turkey",
+      "at": {
+        "year": 532,
+        "month": 2
+      },
+      "slug": "hagia-sophia",
+      "row": 0
+    },
+    {
+      "id": "Q10285",
+      "name": "Colosseum",
+      "category": "landmarks",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 86,
+      "tagline": "ancient Roman amphitheatre, a landmark of Rome, Italy",
+      "at": {
+        "year": 82
+      },
+      "slug": "colosseum",
+      "row": 0
+    },
+    {
+      "id": "Q12495",
+      "name": "Burj Khalifa",
+      "category": "landmarks",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 86,
+      "tagline": "skyscraper in Dubai, United Arab Emirates",
+      "at": {
+        "year": 2004
+      },
+      "slug": "burj-khalifa",
+      "row": 5
+    },
+    {
+      "id": "Q11409",
+      "name": "apartheid",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "system of racial segregation in South Africa",
+      "at": {
+        "year": 1948
+      },
+      "slug": "apartheid",
+      "row": 11
+    },
+    {
+      "id": "Q486",
+      "name": "Chernobyl disaster",
+      "category": "energy-industry",
+      "regionTags": [
+        "eastern-europe"
+      ],
+      "fameScore": 86,
+      "tagline": "1986 nuclear accident in the Soviet Union",
+      "at": {
+        "year": 1986,
+        "month": 4
+      },
+      "slug": "chernobyl-disaster",
+      "row": 4
+    },
+    {
+      "id": "Q676203",
+      "name": "Machu Picchu",
+      "category": "landmarks",
+      "regionTags": [
+        "south-america"
+      ],
+      "fameScore": 86,
+      "tagline": "15th-century Inca citadel in the Peruvian Andes and UNESCO World Heritage Site",
+      "at": {
+        "year": 1450,
+        "approximate": true
+      },
+      "slug": "machu-picchu",
+      "row": 0
+    },
+    {
+      "id": "Q34280",
+      "name": "First programming language",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "programming language designed 1942 to 1945",
+      "at": {
+        "year": 1942
+      },
+      "slug": "first-programming-language",
+      "row": 7
+    },
+    {
+      "id": "Q782919",
+      "name": "First video game",
+      "category": "media-culture",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "1962 space combat video game",
+      "at": {
+        "year": 1962
+      },
+      "slug": "first-video-game",
+      "row": 11
+    },
+    {
+      "id": "Q8276",
+      "name": "Mahabharata",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 86,
+      "tagline": "ancient Sanskrit epic by Vyasa",
+      "at": {
+        "year": 400,
+        "approximate": true
+      },
+      "slug": "mahabharata",
+      "row": 0
+    },
+    {
+      "id": "Q42005",
+      "name": "Black Death",
+      "category": "public-health",
+      "regionTags": [
+        "eastern-europe",
+        "western-asia"
+      ],
+      "fameScore": 85,
+      "tagline": "1346–1353 pandemic in Eurasia and North Africa",
+      "period": {
+        "start": {
+          "year": 1346
+        },
+        "end": {
+          "year": 1352
+        }
+      },
+      "slug": "black-death",
+      "row": 0
+    },
+    {
+      "id": "Q621427",
+      "name": "iPhone",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "first smartphone of the iPhone line by Apple Inc.",
+      "at": {
+        "year": 2007,
+        "month": 6
+      },
+      "slug": "iphone",
+      "row": 3
+    },
+    {
+      "id": "Q25271",
+      "name": "International Space Station",
+      "category": "landmarks",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "modular space station in low Earth orbit",
+      "at": {
+        "year": 1998,
+        "month": 11
+      },
+      "slug": "international-space-station",
+      "row": 7
+    },
+    {
+      "id": "Q8698",
+      "name": "Great Depression",
+      "category": "commerce-finance",
+      "regionTags": [
+        "western-europe",
+        "northern-europe",
+        "southern-asia",
+        "south-america",
+        "southern-africa",
+        "northern-america",
+        "eastern-europe"
+      ],
+      "fameScore": 85,
+      "tagline": "worldwide economic depression (1929–1939)",
+      "period": {
+        "start": {
+          "year": 1929,
+          "month": 10
+        },
+        "end": {
+          "year": 1941,
+          "approximate": true
+        }
+      },
+      "slug": "great-depression",
+      "row": 2
+    },
+    {
+      "id": "Q5086",
+      "name": "Berlin Wall",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 85,
+      "tagline": "barrier constructed by the German Democratic Republic, enclosing West Berlin (1961–1989)",
+      "at": {
+        "year": 1961,
+        "month": 8
+      },
+      "slug": "berlin-wall",
+      "row": 12
+    },
+    {
+      "id": "Q12562",
+      "name": "Protestant Reformation",
+      "category": "religion-mythology",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "16th-century movement in Western Christianity",
+      "period": {
+        "start": {
+          "year": 1517,
+          "month": 11
+        },
+        "end": {
+          "year": 1648
+        }
+      },
+      "slug": "protestant-reformation",
+      "row": 1
+    },
+    {
+      "id": "Q11761",
+      "name": "Bronze Age",
+      "category": "archaeology-anthropology",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "prehistoric period and age studied in archaeology, part of the Holocene Epoch",
+      "period": {
+        "start": {
+          "year": -3299
+        },
+        "end": {
+          "year": -1199
+        }
+      },
+      "slug": "bronze-age",
+      "row": 0
+    },
+    {
+      "id": "Q34433",
+      "name": "University of Oxford",
+      "category": "philosophy-education",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 85,
+      "tagline": "collegiate research university in Oxford, England",
+      "at": {
+        "year": 1096
+      },
+      "slug": "university-of-oxford",
+      "row": 1
+    },
+    {
+      "id": "Q12214",
+      "name": "smallpox",
+      "category": "public-health",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "eradicated human disease",
+      "at": {
+        "year": -10000
+      },
+      "slug": "smallpox",
+      "row": 0
+    },
+    {
+      "id": "Q446",
+      "name": "wheel",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "circular item that rotates about an axial bearing; one of the six simple machines",
+      "at": {
+        "year": -3500,
+        "approximate": true
+      },
+      "slug": "wheel",
+      "row": 0
+    },
+    {
+      "id": "Q12557",
+      "name": "Founding of the Mongol Empire",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 85,
+      "tagline": "13th- and 14th-century empire originating in Mongolia",
+      "at": {
+        "year": 1206
+      },
+      "slug": "founding-of-the-mongol-empire",
+      "row": 1
+    },
+    {
+      "id": "Q1515631",
+      "name": "First transistor",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "first type of solid-state electronic transistor ever constructed",
+      "at": {
+        "year": 1947
+      },
+      "slug": "first-transistor",
+      "row": 14
+    },
+    {
+      "id": "Q8272",
+      "name": "Epic of Gilgamesh",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "epic poem from Mesopotamia, is amongst the earliest surviving works of literature",
+      "at": {
+        "year": -2100
+      },
+      "slug": "epic-of-gilgamesh",
+      "row": 1
+    },
+    {
+      "id": "Q37200",
+      "name": "Great Pyramid of Giza",
+      "category": "landmarks",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 84,
+      "tagline": "oldest and largest of the three pyramids in the Giza Necropolis; one of the seven ancient wonders of the world",
+      "at": {
+        "year": -2559,
+        "approximate": true
+      },
+      "slug": "great-pyramid-of-giza",
+      "row": 1
+    },
+    {
+      "id": "Q8736",
+      "name": "Treaty of Versailles",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "most important of the peace treaties of the First World War which ended the state of war between Germany and the Allied Powers",
+      "at": {
+        "year": 1920,
+        "month": 1
+      },
+      "slug": "treaty-of-versailles",
+      "row": 8
+    },
+    {
+      "id": "Q11764",
+      "name": "Iron Age",
+      "category": "archaeology-anthropology",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "archaeological period",
+      "at": {
+        "year": -1199
+      },
+      "slug": "iron-age",
+      "row": 1
+    },
+    {
+      "id": "Q39671",
+      "name": "Stonehenge",
+      "category": "landmarks",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "Neolithic henge monument in Amesbury, Wiltshire, England, UK",
+      "at": {
+        "year": -3000,
+        "approximate": true
+      },
+      "slug": "stonehenge",
+      "row": 1
+    },
+    {
+      "id": "Q43473",
+      "name": "Angkor Wat",
+      "category": "landmarks",
+      "regionTags": [
+        "south-eastern-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "Hindu-Buddhist temple complex in Cambodia",
+      "at": {
+        "year": 802
+      },
+      "slug": "angkor-wat",
+      "row": 0
+    },
+    {
+      "id": "Q2981",
+      "name": "Notre-Dame de Paris",
+      "category": "landmarks",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "cathedral in Paris",
+      "at": {
+        "year": 1163
+      },
+      "slug": "notre-dame-de-paris",
+      "row": 1
+    },
+    {
+      "id": "Q10288",
+      "name": "Parthenon",
+      "category": "landmarks",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 84,
+      "tagline": "former temple of Athena on the Athenian Acropolis, Greece",
+      "at": {
+        "year": -500
+      },
+      "slug": "parthenon",
+      "row": 0
+    },
+    {
+      "id": "Q8222",
+      "name": "Hangul",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "unicameral alphabetic writing system natively used for the Korean languages",
+      "at": {
+        "year": 1443
+      },
+      "slug": "hangul",
+      "row": 3
+    },
+    {
+      "id": "Q8093",
+      "name": "Nintendo",
+      "category": "sports-entertainment",
+      "regionTags": [
+        "eastern-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "Japanese multinational video game and consumer electronics company",
+      "at": {
+        "year": 1889,
+        "month": 9
+      },
+      "slug": "nintendo",
+      "row": 3
+    },
+    {
+      "id": "Q1284532",
+      "name": "First tank",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "world's first tank to enter combat",
+      "at": {
+        "year": 1916,
+        "month": 8
+      },
+      "slug": "first-tank",
+      "row": 6
+    },
+    {
+      "id": "Q36288",
+      "name": "Silk Road",
+      "category": "commerce-finance",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "trade routes through Asia connecting China to the Mediterranean Sea",
+      "at": {
+        "year": -137,
+        "approximate": true
+      },
+      "slug": "silk-road",
+      "row": 1
+    },
+    {
+      "id": "Q16869",
+      "name": "Constantinople",
+      "category": "society-administration",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turkey",
+      "at": {
+        "year": 330
+      },
+      "slug": "constantinople",
+      "row": 0
+    },
+    {
+      "id": "Q40185",
+      "name": "The Divine Comedy",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "Italian narrative poem by Dante Alighieri",
+      "at": {
+        "year": 1320,
+        "approximate": true
+      },
+      "slug": "the-divine-comedy",
+      "row": 0
+    },
+    {
+      "id": "Q9903",
+      "name": "Founding of the Ming dynasty",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "imperial dynasty of China from 1368 to 1644",
+      "at": {
+        "year": 1368
+      },
+      "slug": "founding-of-the-ming-dynasty",
+      "row": 0
+    },
+    {
+      "id": "Q28573",
+      "name": "Founding of the Inca Empire",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "1438–1533 empire in South America",
+      "at": {
+        "year": 1438,
+        "approximate": true
+      },
+      "slug": "founding-of-the-inca-empire",
+      "row": 2
+    },
+    {
+      "id": "Q33296",
+      "name": "Founding of the Mughal Empire",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 84,
+      "tagline": "great Turkic descent empire ruling India (1526–1857)",
+      "at": {
+        "year": 1526
+      },
+      "slug": "founding-of-the-mughal-empire",
+      "row": 0
+    },
+    {
+      "id": "Q80034",
+      "name": "Armenian Genocide",
+      "category": "society-administration",
+      "regionTags": [
+        "western-asia"
+      ],
+      "fameScore": 84,
+      "tagline": "systematic destruction of the Armenian people and identity in the Ottoman Empire during World War I implemented by the Ottoman authorities through mass murder",
+      "period": {
+        "start": {
+          "year": 1915,
+          "month": 4
+        },
+        "end": {
+          "year": 1923
+        }
+      },
+      "slug": "armenian-genocide",
+      "row": 5
+    },
+    {
+      "id": "Q11452",
+      "name": "general relativity",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "standard and classical physics theory of gravity and space",
+      "at": {
+        "year": 1916
+      },
+      "slug": "general-relativity",
+      "row": 10
+    },
+    {
+      "id": "Q11692568",
+      "name": "First household refrigerator",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "First domestic electrical refrigerator",
+      "at": {
+        "year": 1913
+      },
+      "slug": "first-household-refrigerator",
+      "row": 9,
+      "hasProfile": true
+    },
+    {
+      "id": "Q127912",
+      "name": "United States Declaration of Independence",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-america"
+      ],
+      "fameScore": 83,
+      "tagline": "1776 assertion of colonial America's independence from Great Britain",
+      "at": {
+        "year": 1776,
+        "month": 7
+      },
+      "slug": "united-states-declaration-of-independence",
+      "row": 3
+    },
+    {
+      "id": "Q11698",
+      "name": "United States Constitution",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "supreme law of the United States of America since March 4th, 1789",
+      "at": {
+        "year": 1787,
+        "month": 9
+      },
+      "slug": "united-states-constitution",
+      "row": 4
+    },
+    {
+      "id": "Q40591",
+      "name": "The Communist Manifesto",
+      "category": "philosophy-education",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "1848 publication written by Karl Marx and Friedrich Engels",
+      "at": {
+        "year": 1848,
+        "month": 2
+      },
+      "slug": "the-communist-manifesto",
+      "row": 0
+    },
+    {
+      "id": "Q7888194",
+      "name": "Brexit",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 83,
+      "tagline": "withdrawal of the United Kingdom from the European Union",
+      "at": {
+        "year": 2020,
+        "month": 1
+      },
+      "slug": "brexit",
+      "row": 3
+    },
+    {
+      "id": "Q48435",
+      "name": "Basilica and Expiatory Church of the Holy Family",
+      "category": "landmarks",
+      "regionTags": [
+        "southern-europe"
+      ],
+      "fameScore": 83,
+      "tagline": "basilica under construction since 1882 in Barcelona, Spain",
+      "at": {
+        "year": 1882,
+        "month": 3
+      },
+      "slug": "basilica-and-expiatory-church-of-the-holy-family",
+      "row": 5
+    },
+    {
+      "id": "Q11184",
+      "name": "Julian calendar",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "calendar introduced by Julius Caesar in 45 BC",
+      "at": {
+        "year": -44
+      },
+      "slug": "julian-calendar",
+      "row": 0
+    },
+    {
+      "id": "Q873501",
+      "name": "First calculator",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "mechanical calculator",
+      "at": {
+        "year": 1642
+      },
+      "slug": "first-calculator",
+      "row": 3
+    },
+    {
+      "id": "Q6343",
+      "name": "Carthage",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-africa"
+      ],
+      "fameScore": 83,
+      "tagline": "historical city in Tunisia",
+      "at": {
+        "year": -814,
+        "approximate": true
+      },
+      "slug": "carthage",
+      "row": 0
+    },
+    {
+      "id": "Q17167",
+      "name": "Roman Republic",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "period of ancient Roman civilization (509 BC–27 BC)",
+      "at": {
+        "year": -509
+      },
+      "slug": "roman-republic",
+      "row": 1
+    },
+    {
+      "id": "Q7209",
+      "name": "Founding of the Han dynasty",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "imperial dynasty in China from 202 BC to 220 AD",
+      "at": {
+        "year": -202
+      },
+      "slug": "founding-of-the-han-dynasty",
+      "row": 0
+    },
+    {
+      "id": "Q9683",
+      "name": "Founding of the Tang dynasty",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 83,
+      "tagline": "empire in the China proper between 618 and 907 AD",
+      "at": {
+        "year": 618
+      },
+      "slug": "founding-of-the-tang-dynasty",
+      "row": 1
+    },
+    {
+      "id": "Q11455",
+      "name": "special relativity",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "physical theory of measurement in an inertial frame of reference proposed in 1905 by Albert Einstein",
+      "at": {
+        "year": 1905
+      },
+      "slug": "special-relativity",
+      "row": 11
+    },
+    {
+      "id": "Q3042914",
+      "name": "Discovery of penicillin",
+      "category": "medicine-health",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "aspect of history",
+      "at": {
+        "year": 1928,
+        "month": 9
+      },
+      "slug": "discovery-of-penicillin",
+      "row": 3
+    },
+    {
+      "id": "Q3507866",
+      "name": "First four-stroke engine",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "large stationary single-cylinder internal combustion four-stroke engine",
+      "at": {
+        "year": 1876
+      },
+      "slug": "first-four-stroke-engine",
+      "row": 4
+    },
+    {
+      "id": "Q933263",
+      "name": "First laser",
+      "category": "everyday-technology",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "solid-state [visible light] laser with ruby as gain medium",
+      "at": {
+        "year": 1960,
+        "month": 5
+      },
+      "slug": "first-laser",
+      "row": 15
+    },
+    {
+      "id": "Q44973",
+      "name": "First gunpowder formula",
+      "category": "energy-industry",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "11th century Chinese military manuscript",
+      "at": {
+        "year": 1044
+      },
+      "slug": "first-gunpowder-formula",
+      "row": 0
+    },
+    {
+      "id": "Q12519",
+      "name": "Magna Carta",
+      "category": "society-administration",
+      "regionTags": [
+        "northern-europe"
+      ],
+      "fameScore": 82,
+      "tagline": "charter of rights agreed between King John of England and the nobility in 1215",
+      "at": {
+        "year": 1215,
+        "month": 6
+      },
+      "slug": "magna-carta",
+      "row": 2
+    },
+    {
+      "id": "Q38130",
+      "name": "League of Nations",
+      "category": "society-administration",
+      "regionTags": [
+        "western-europe"
+      ],
+      "fameScore": 82,
+      "tagline": "20th-century international organisation, predecessor to the United Nations",
+      "at": {
+        "year": 1919
+      },
+      "slug": "league-of-nations",
+      "row": 13
+    },
+    {
+      "id": "Q41644",
+      "name": "Warsaw Pact",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "European Eastern Military Alliance (1954 – 1991)",
+      "at": {
+        "year": 1955,
+        "month": 5
+      },
+      "slug": "warsaw-pact",
+      "row": 16
+    },
+    {
+      "id": "Q5859",
+      "name": "Chichen Itza",
+      "category": "landmarks",
+      "regionTags": [
+        "central-america"
+      ],
+      "fameScore": 82,
+      "tagline": "pre-Columbian Maya city in Mexico",
+      "at": {
+        "year": 455
+      },
+      "slug": "chichen-itza",
+      "row": 0
+    },
+    {
+      "id": "Q8251",
+      "name": "The Art of War",
+      "category": "culture-arts",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "5th century BC Chinese military treatise",
+      "at": {
+        "year": -499,
+        "approximate": true
+      },
+      "slug": "the-art-of-war",
+      "row": 2
+    },
+    {
+      "id": "Q34777",
+      "name": "Discovery of X-rays",
+      "category": "science-theory",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "electromagnetic radiation of wavelength ranging from 10 pm to 10 nm",
+      "at": {
+        "year": 1895,
+        "month": 11
+      },
+      "slug": "discovery-of-x-rays",
+      "row": 6,
+      "hasProfile": true
+    },
+    {
+      "id": "Q79897",
+      "name": "Morse code",
+      "category": "communication",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "communication code with signals representing letters, punctuation marks and numbers",
+      "at": {
+        "year": 1844,
+        "month": 5
+      },
+      "slug": "morse-code",
+      "row": 1
+    },
+    {
+      "id": "Q389688",
+      "name": "Founding of the Achaemenid Empire",
+      "category": "society-administration",
+      "regionTags": [],
+      "fameScore": 82,
+      "tagline": "Iranian (Persian) empire (550–330 BC)",
+      "at": {
+        "year": -550
+      },
+      "slug": "founding-of-the-achaemenid-empire",
+      "row": 0
+    }
+  ]
+}

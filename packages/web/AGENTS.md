@@ -1,6 +1,6 @@
 # packages/web
 
-Frontend: React 19 + TypeScript + Vite + D3. Reads static JSON (from `packages/shared-types`) — no live/changing data. Each lane's dataset loads as 4 build-time-bundled chunks (Detail Level's per-level delta files, `docs/config-variables.md`) fetched over the network at different times rather than one inlined blob. An entity with `hasProfile` loads its static `profiles/<locale>/<slug>.json` from the same origin when opened (`docs/adr/0018-profiles-are-fetched-at-runtime-as-static-json.md`).
+Frontend: React 19 + TypeScript + Vite + D3. Reads static JSON (from `packages/shared-types`) — no live/changing data. Lean Mark datasets load as 2 build-time-bundled chunks per locale (`marks.core` eager, `marks.extended` idle-prefetched/on-demand; `docs/adr/0011-vertical-mark-detail-split-and-two-tier-chunks.md`). Opening an entity fetches either its static `profiles/<locale>/<slug>.json` (when `hasProfile` is set) or its static Detail bucket `details/<locale>/<0..f>.json` from the same origin (`docs/adr/0024-static-runtime-details-and-retry-fallback.md`).
 
 - Entry Points: `src/main.tsx` (timeline; app composition in `src/app/`) and `src/landing.tsx` (landing page, `src/app/landing/`)
 

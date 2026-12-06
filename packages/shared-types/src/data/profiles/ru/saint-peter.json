@@ -43,125 +43,27 @@
       "slug": "jesus-christ",
       "reason": "В Евангелиях Пётр входит в число двенадцати апостолов, которых избрал Иисус, и часто говорит от их имени.",
       "name": "Иисус Христос",
-      "lane": "people",
-      "mark": {
-        "id": "1095706",
-        "fameScore": 94.236051,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -3
-          },
-          "end": {
-            "year": 33
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "paul-the-apostle",
       "reason": "Апостол Павел посетил Петра в Иерусалиме, а позже в Антиохии возразил ему в споре о трапезах с верующими из других народов.",
       "name": "Апостол Павел",
-      "lane": "people",
-      "mark": {
-        "id": "24140",
-        "fameScore": 91.310156,
-        "row": 3,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 5
-          },
-          "end": {
-            "year": 66
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "andrew-the-apostle",
       "reason": "В Евангелии от Иоанна Андрей Первозванный приводит своего брата Симона Петра к Иисусу.",
       "name": "Андрей Первозванный",
-      "lane": "people",
-      "mark": {
-        "id": "31663669",
-        "fameScore": 89.095843,
-        "row": 5,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -5
-          },
-          "end": {
-            "year": 70
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "constantine-the-great",
       "reason": "Константин I Великий построил первую базилику Святого Петра над местом, которое римские христиане почитали как могилу Петра.",
       "name": "Константин I Великий",
-      "lane": "people",
-      "mark": {
-        "id": "7236",
-        "fameScore": 89.004717,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 272,
-            "month": 2
-          },
-          "end": {
-            "year": 337,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "31665644",
-      "name": "Апостол Пётр",
-      "lifespan": {
-        "start": {
-          "year": 0,
-          "month": 1
-        },
-        "end": {
-          "year": 67
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 95.455494,
-      "tagline": "один из двенадцати апостолов (учеников) Иисуса Христа",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Peter",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pope-peter%20pprubens.jpg",
-      "description": "Апо́стол Пётр в христианстве — один из двенадцати апостолов Иисуса Христа. Вместе с апостолом Павлом называется «первоверховным апостолом». Святой Православной и Католической церквей; память — 12 июля (православие), 29 июня. В Католической церкви — первый папа римский.",
-      "slug": "saint-peter",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Peter",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pope-peter%20pprubens.jpg"
 }

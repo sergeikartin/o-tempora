@@ -43,194 +43,45 @@
       "slug": "assassination-of-archduke-franz-ferdinand",
       "reason": "The killing of the Austro-Hungarian heir and his wife in Sarajevo set off the July Crisis that led to war.",
       "name": "assassination of Archduke Franz Ferdinand",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q192050",
-        "fameScore": 76,
-        "row": 24,
-        "category": "society-administration",
-        "regionTags": [
-          "western-europe"
-        ],
-        "at": {
-          "year": 1914,
-          "month": 6
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "treaty-of-versailles",
       "reason": "The peace treaty required Germany to give up territory, limit its armed forces and pay reparations.",
       "name": "Treaty of Versailles",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q8736",
-        "fameScore": 84,
-        "row": 8,
-        "category": "society-administration",
-        "regionTags": [
-          "western-europe"
-        ],
-        "at": {
-          "year": 1920,
-          "month": 1
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "october-revolution",
       "reason": "After taking power in Russia, the Bolsheviks made a separate peace with the Central Powers.",
       "name": "October Revolution",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q42976",
-        "fameScore": 82,
-        "row": 12,
-        "category": "revolution",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1917,
-            "month": 11
-          },
-          "end": {
-            "year": 1917,
-            "month": 11
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "battle-of-verdun",
       "reason": "Germany’s attack on the French fortress city in 1916 turned into a battle that lasted nearly ten months.",
       "name": "Battle of Verdun",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q130847",
-        "fameScore": 77,
-        "row": 23,
-        "category": "military-operation",
-        "regionTags": [
-          "western-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1916,
-            "month": 2
-          },
-          "end": {
-            "year": 1916,
-            "month": 12
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "gallipoli-campaign",
       "reason": "The Allies failed to seize control of the Dardanelles from the Ottoman Empire and evacuated their troops.",
       "name": "Gallipoli Campaign",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q164983",
-        "fameScore": 77,
-        "row": 22,
-        "category": "military-operation",
-        "regionTags": [
-          "western-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1915,
-            "month": 4
-          },
-          "end": {
-            "year": 1916,
-            "month": 1
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "woodrow-wilson",
       "reason": "As U.S. president, he asked Congress to declare war on Germany and later proposed the League of Nations.",
       "name": "Woodrow Wilson",
-      "lane": "people",
-      "mark": {
-        "id": "33523",
-        "fameScore": 79.927034,
-        "row": 235,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1856,
-            "month": 12
-          },
-          "end": {
-            "year": 1924,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "marie-curie",
       "reason": "She organized mobile X-ray units to help doctors locate shrapnel in wounded soldiers.",
       "name": "Marie Curie",
-      "lane": "people",
-      "mark": {
-        "id": "20408",
-        "fameScore": 94.302002,
-        "row": 2,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "eastern-europe",
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1867,
-            "month": 11
-          },
-          "end": {
-            "year": 1934,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "conflicts",
-    "entry": {
-      "id": "Q361",
-      "name": "World War I",
-      "category": "war",
-      "regionTags": [
-        "eastern-asia"
-      ],
-      "fameScore": 95,
-      "tagline": "1914–1918 global conflict",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_I",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/WWImontage.jpg",
-      "description": "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I resulted in an estimated 15 to 22 million deaths, including those in war crimes and genocides. The war also helped spread the Spanish flu pandemic. The conflict saw important developments in weaponry, including the first large-scale use of machine guns, artillery, aircraft, chemical weapons, and tanks.",
-      "period": {
-        "start": {
-          "year": 1914,
-          "month": 7
-        },
-        "end": {
-          "year": 1918,
-          "month": 11
-        }
-      },
-      "slug": "world-war-i",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_I",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/WWImontage.jpg"
 }

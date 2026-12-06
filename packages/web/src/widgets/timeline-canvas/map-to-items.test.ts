@@ -27,7 +27,6 @@ const person: Person = {
   regionTags: [],
   fameScore: 317,
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Aristotle',
 };
 
 const personWithoutDeathYear: Person = {
@@ -74,7 +73,6 @@ const conflictWithEndYear: Conflict = {
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Korean_War',
 };
 
 const conflictZeroWidth: Conflict = {
@@ -93,7 +91,6 @@ const battle: ConflictEvent = {
   regionTags: ['northern-america'],
   fameScore: 250,
   tagline: 'ancient battle',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo',
 };
 
 test('mapConflicts maps a Conflict to a range item (isPoint: false)', () => {
@@ -154,7 +151,6 @@ const milestone: Milestone = {
   regionTags: ['western-europe'],
   fameScore: 386,
   tagline: 'device for applying pressure to transfer ink onto paper',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Printing_press',
 };
 
 test('mapMilestones maps a milestone to a point item at its at.year', () => {
@@ -187,7 +183,6 @@ const blackDeath: Milestone = {
   regionTags: ['western-europe'],
   fameScore: 84,
   tagline: '1346-1353 pandemic in Eurasia and North Africa',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Black_Death',
 };
 
 test('mapMilestones maps a period-shaped milestone to a range item (isPoint: false)', () => {

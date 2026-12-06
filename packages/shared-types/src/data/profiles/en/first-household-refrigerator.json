@@ -37,72 +37,14 @@
       "slug": "albert-einstein",
       "reason": "Einstein worked with Szilárd on a household refrigerator designed to reduce the risk of refrigerant leaks.",
       "name": "Albert Einstein",
-      "lane": "people",
-      "mark": {
-        "id": "736",
-        "fameScore": 94.826997,
-        "row": 3,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe",
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1879,
-            "month": 3
-          },
-          "end": {
-            "year": 1955,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "leo-szilard",
       "reason": "Szilárd and Einstein patented a heat-driven refrigerator in 1930 that needed no mechanical compressor.",
       "name": "Leó Szilárd",
-      "lane": "people",
-      "mark": {
-        "id": "56359",
-        "fameScore": 78.219161,
-        "row": 546,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "eastern-europe",
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1898,
-            "month": 2
-          },
-          "end": {
-            "year": 1964,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q11692568",
-      "name": "First household refrigerator",
-      "category": "energy-industry",
-      "regionTags": [],
-      "fameScore": 83,
-      "tagline": "First domestic electrical refrigerator",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/DOMELRE",
-      "description": "DOMELRE was one of the first domestic electrical refrigerators, invented by Frederick William Wolf Jr. (1879–1954) in 1913 and produced starting in 1914 by Wolf's Mechanical Refrigerator Company in Chicago. Several hundred units were sold, which made it the most commercially successful product out of several competing designs of its time. The unit replaced the block of ice in the icebox with an electrical-powered cooling device, and was completely automatic.",
-      "at": {
-        "year": 1913
-      },
-      "slug": "first-household-refrigerator",
-      "row": 9,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/DOMELRE"
 }

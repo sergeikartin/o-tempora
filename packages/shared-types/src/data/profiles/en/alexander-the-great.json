@@ -43,129 +43,27 @@
       "slug": "philip-ii-of-macedon",
       "reason": "His father Philip II built the Macedonian army Alexander took into Asia.",
       "name": "Philip II of Macedon",
-      "lane": "people",
-      "mark": {
-        "id": "54204",
-        "fameScore": 83.146196,
-        "row": 6,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -381,
-            "month": 1
-          },
-          "end": {
-            "year": -335,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "darius-iii",
       "reason": "The Persian king Darius III faced Alexander at both Issus and Gaugamela.",
       "name": "Darius III",
-      "lane": "people",
-      "mark": {
-        "id": "47122",
-        "fameScore": 81.713592,
-        "row": 8,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -379
-          },
-          "end": {
-            "year": -329,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ptolemy-i-soter",
       "reason": "Ptolemy campaigned with Alexander and founded a dynasty in Egypt after his death.",
       "name": "Ptolemy I Soter",
-      "lane": "people",
-      "mark": {
-        "id": "84096",
-        "fameScore": 80.860991,
-        "row": 11,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -366,
-            "month": 1
-          },
-          "end": {
-            "year": -282,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "aristotle",
       "reason": "Aristotle tutored the young Alexander at Mieza before he became king.",
       "name": "Aristotle",
-      "lane": "people",
-      "mark": {
-        "id": "308",
-        "fameScore": 96.252463,
-        "row": 1,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -383
-          },
-          "end": {
-            "year": -320
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "783",
-      "name": "Alexander the Great",
-      "lifespan": {
-        "start": {
-          "year": -355,
-          "month": 7
-        },
-        "end": {
-          "year": -322,
-          "month": 6
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "southern-europe",
-        "western-asia"
-      ],
-      "fameScore": 95.634894,
-      "tagline": "king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexander_the_Great",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Alexander%20the%20Great%20mosaic%20%28cropped%29.jpg",
-      "description": "Alexander III of Macedon, most commonly known as Alexander the Great, was king of the ancient Greek kingdom of Macedon. He succeeded his father Philip II to the throne in 336 BC at the age of 20, and spent most of his reign conducting a lengthy military campaign throughout Asia and Egypt. By the age of 30, he had created one of the largest empires in history, stretching from Greece to northwestern India. He was undefeated in battle and is widely considered to be one of history's greatest and most successful military commanders.",
-      "slug": "alexander-the-great",
-      "row": 2,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Alexander%20the%20Great%20mosaic%20%28cropped%29.jpg"
 }

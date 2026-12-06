@@ -16,9 +16,6 @@ const napoleon: Person = {
   regionTags: ['western-europe'],
   fameScore: 100,
   tagline: 'French military commander and emperor',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
-  image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon.jpg',
-  imageAttribution: 'Jacques-Louis David, via Wikimedia Commons',
 };
 
 const koreanWar: Conflict = {
@@ -30,7 +27,6 @@ const koreanWar: Conflict = {
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Korean_War',
 };
 
 const battle: ConflictEvent = {
@@ -42,7 +38,6 @@ const battle: ConflictEvent = {
   regionTags: ['northern-america'],
   fameScore: 250,
   tagline: 'major battle of the American Civil War',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Battle_of_Gettysburg',
 };
 
 const printingPress: Milestone = {
@@ -54,12 +49,9 @@ const printingPress: Milestone = {
   regionTags: ['western-europe'],
   fameScore: 386,
   tagline: 'device for applying pressure to transfer ink onto paper',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Printing_press',
-  image:
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Printing_press.jpg',
 };
 
-test('person: name/tagline/image/imageAttribution pass through, no dateLine (tagline already carries dates)', () => {
+test('person: name and tagline pass through, no dateLine (tagline already carries dates)', () => {
   const content = buildDrawerContent({
     entityType: 'person',
     entity: napoleon,
@@ -67,36 +59,6 @@ test('person: name/tagline/image/imageAttribution pass through, no dateLine (tag
   expect(content.name).toBe('Napoleon');
   expect(content.dateLine).toBeUndefined();
   expect(content.tagline).toBe('French military commander and emperor');
-  expect(content.wikipediaUrl).toBe('https://en.wikipedia.org/wiki/Napoleon');
-  expect(content.image).toBe(
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon.jpg',
-  );
-  expect(content.imageAttribution).toBe(
-    'Jacques-Louis David, via Wikimedia Commons',
-  );
-});
-
-test('person: description passes through when present', () => {
-  const withDescription: Person = {
-    ...napoleon,
-    description:
-      'Napoleon Bonaparte was a French military commander and political leader.',
-  };
-  const content = buildDrawerContent({
-    entityType: 'person',
-    entity: withDescription,
-  });
-  expect(content.description).toBe(
-    'Napoleon Bonaparte was a French military commander and political leader.',
-  );
-});
-
-test('person: description is undefined when absent (no Wikipedia article resolved)', () => {
-  const content = buildDrawerContent({
-    entityType: 'person',
-    entity: napoleon,
-  });
-  expect(content.description).toBeUndefined();
 });
 
 test('Conflict: no dateLine (tagline already carries dates)', () => {
@@ -105,49 +67,6 @@ test('Conflict: no dateLine (tagline already carries dates)', () => {
     entity: koreanWar,
   });
   expect(content.dateLine).toBeUndefined();
-});
-
-test('Conflict: image/imageAttribution pass through when present', () => {
-  const conflictWithImage: Conflict = {
-    ...koreanWar,
-    image: 'https://example.com/x.jpg',
-    imageAttribution: 'x',
-  };
-  const content = buildDrawerContent({
-    entityType: 'conflict',
-    entity: conflictWithImage,
-  });
-  expect(content.image).toBe('https://example.com/x.jpg');
-  expect(content.imageAttribution).toBe('x');
-});
-
-test('Conflict: image/imageAttribution are undefined when absent', () => {
-  const content = buildDrawerContent({
-    entityType: 'conflict',
-    entity: koreanWar,
-  });
-  expect(content.image).toBeUndefined();
-  expect(content.imageAttribution).toBeUndefined();
-});
-
-test('Conflict: description passes through when present', () => {
-  const conflictWithDescription: Conflict = {
-    ...koreanWar,
-    description: 'A war fought on the Korean peninsula.',
-  };
-  const content = buildDrawerContent({
-    entityType: 'conflict',
-    entity: conflictWithDescription,
-  });
-  expect(content.description).toBe('A war fought on the Korean peninsula.');
-});
-
-test('Conflict: description is undefined when absent (no Wikipedia article resolved)', () => {
-  const content = buildDrawerContent({
-    entityType: 'conflict',
-    entity: koreanWar,
-  });
-  expect(content.description).toBeUndefined();
 });
 
 test('ConflictEvent: no dateLine (tagline already carries dates)', () => {
@@ -183,7 +102,6 @@ const blackDeath: Milestone = {
   regionTags: ['western-europe'],
   fameScore: 84,
   tagline: '1346-1353 pandemic in Eurasia and North Africa',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Black_Death',
 };
 
 test('Milestone: no dateLine for a period-shaped milestone (tagline already carries the range)', () => {
@@ -192,38 +110,6 @@ test('Milestone: no dateLine for a period-shaped milestone (tagline already carr
     entity: blackDeath,
   });
   expect(content.dateLine).toBeUndefined();
-});
-
-test('Milestone: image passes through', () => {
-  const content = buildDrawerContent({
-    entityType: 'milestone',
-    entity: printingPress,
-  });
-  expect(content.image).toBe(
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Printing_press.jpg',
-  );
-});
-
-test('Milestone: description passes through when present', () => {
-  const withDescription: Milestone = {
-    ...printingPress,
-    description: 'A device for transferring text or images onto paper via ink.',
-  };
-  const content = buildDrawerContent({
-    entityType: 'milestone',
-    entity: withDescription,
-  });
-  expect(content.description).toBe(
-    'A device for transferring text or images onto paper via ink.',
-  );
-});
-
-test('Milestone: description is undefined when absent (no Wikipedia article resolved)', () => {
-  const content = buildDrawerContent({
-    entityType: 'milestone',
-    entity: printingPress,
-  });
-  expect(content.description).toBeUndefined();
 });
 
 test('shows a qualifier only on the estimated end of a conflict', () => {

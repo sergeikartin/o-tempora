@@ -43,128 +43,27 @@
       "slug": "leo-iii",
       "reason": "Pope Leo III sought Charlemagne's help after an attack in Rome and crowned him emperor at Christmas Mass in 800.",
       "name": "Leo III",
-      "lane": "people",
-      "mark": {
-        "id": "23803",
-        "fameScore": 79.884405,
-        "row": 10,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 750
-          },
-          "end": {
-            "year": 816,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "pepin-the-short",
       "reason": "Pepin the Short was Charlemagne's father and divided the Frankish kingdom between Charlemagne and his brother Carloman.",
       "name": "Pepin the Short",
-      "lane": "people",
-      "mark": {
-        "id": "2192581",
-        "fameScore": 83.381406,
-        "row": 3,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 715
-          },
-          "end": {
-            "year": 768,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "louis-the-pious",
       "reason": "Charlemagne made his son Louis the Pious co-emperor in 813.",
       "name": "Louis the Pious",
-      "lane": "people",
-      "mark": {
-        "id": "17972",
-        "fameScore": 81.562106,
-        "row": 5,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 778,
-            "month": 4
-          },
-          "end": {
-            "year": 840,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "harun-al-rashid",
       "reason": "The Abbasid caliph Harun al-Rashid sent Charlemagne a live elephant named Abul-Abbas, which reached Aachen in 802.",
       "name": "Harun al-Rashid",
-      "lane": "people",
-      "mark": {
-        "id": "78388",
-        "fameScore": 82.196384,
-        "row": 7,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 766,
-            "month": 3
-          },
-          "end": {
-            "year": 809,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "5314",
-      "name": "Charlemagne",
-      "lifespan": {
-        "start": {
-          "year": 748,
-          "month": 4
-        },
-        "end": {
-          "year": 814,
-          "month": 1
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 89.850895,
-      "tagline": "king of Franks, regarded as the first Holy Roman Emperor (747–814) (742-814)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charlemagne",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Charlemagne%20denier%20Mayence%20812%20814.jpg",
-      "description": "Charlemagne was King of the Franks from 768, King of the Lombards from 774, and Emperor of what is now known as the Carolingian Empire from 800. He united most of Western and Central Europe and was the first recognised emperor to rule from the west after the fall of the Western Roman Empire approximately three centuries earlier. Charlemagne's reign was marked by political and social changes that had lasting influence on Europe throughout the Middle Ages.",
-      "slug": "charlemagne",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Charlemagne",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Charlemagne%20denier%20Mayence%20812%20814.jpg"
 }

@@ -48,174 +48,39 @@
       "slug": "general-relativity",
       "reason": "В 1915 году Эйнштейн опубликовал уравнения своей теории гравитации, а в следующем году дал более развёрнутое изложение теории.",
       "name": "общая теория относительности",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q11452",
-        "fameScore": 83,
-        "row": 10,
-        "category": "science-theory",
-        "regionTags": [],
-        "at": {
-          "year": 1916
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "max-planck",
       "reason": "Планк и Вальтер Нернст убедили Эйнштейна переехать из Цюриха в Берлин.",
       "name": "Макс Планк",
-      "lane": "people",
-      "mark": {
-        "id": "19848",
-        "fameScore": 85.411235,
-        "row": 81,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1858,
-            "month": 4
-          },
-          "end": {
-            "year": 1947,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "franklin-delano-roosevelt",
       "reason": "В ответном письме в 1939 году Рузвельт сообщил Эйнштейну, что создал комитет по изучению урана.",
       "name": "Франклин Делано Рузвельт",
-      "lane": "people",
-      "mark": {
-        "id": "10979",
-        "fameScore": 85.916846,
-        "row": 69,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1882,
-            "month": 1
-          },
-          "end": {
-            "year": 1945,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "leo-szilard",
       "reason": "Силард помог подготовить подписанное Эйнштейном письмо 1939 года с предупреждением для президента Рузвельта.",
       "name": "Лео Силард",
-      "lane": "people",
-      "mark": {
-        "id": "56359",
-        "fameScore": 78.219161,
-        "row": 546,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "eastern-europe",
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1898,
-            "month": 2
-          },
-          "end": {
-            "year": 1964,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "bertrand-russell",
       "reason": "Рассел попросил Эйнштейна подписать заявление с предупреждением об опасности ядерной войны и представил это заявление в Лондоне в 1955 году.",
       "name": "Бертран Рассел",
-      "lane": "people",
-      "mark": {
-        "id": "4163",
-        "fameScore": 82.68565,
-        "row": 138,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1872,
-            "month": 5
-          },
-          "end": {
-            "year": 1970,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "marie-curie",
       "reason": "В 1911 году Эйнштейн написал Кюри, чтобы поддержать её, когда она подвергалась нападкам во французской прессе.",
       "name": "Мария Склодовская-Кюри",
-      "lane": "people",
-      "mark": {
-        "id": "20408",
-        "fameScore": 94.302002,
-        "row": 2,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "eastern-europe",
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1867,
-            "month": 11
-          },
-          "end": {
-            "year": 1934,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "736",
-      "name": "Альберт Эйнштейн",
-      "lifespan": {
-        "start": {
-          "year": 1879,
-          "month": 3
-        },
-        "end": {
-          "year": 1955,
-          "month": 4
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "western-europe",
-        "northern-america"
-      ],
-      "fameScore": 94.826997,
-      "tagline": "физик-теоретик, один из основателей современной теоретической физики, лауреат Нобелевской премии, общественный деятель-гуманист",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Einstein",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Albert%20Einstein%20Head%20cleaned.jpg",
-      "description": "Альбе́рт Эйнште́йн — швейцарский, немецкий и американский физик-теоретик и общественный деятель-гуманист, один из основателей современной теоретической физики. Лауреат Нобелевской премии по физике 1921 года. Его теория относительности изменила основания физики, заменив классическую механику и закон всемирного тяготения Ньютона. Персона XX века по версии журнала Time.",
-      "slug": "albert-einstein",
-      "row": 3,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Einstein",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Albert%20Einstein%20Head%20cleaned.jpg"
 }

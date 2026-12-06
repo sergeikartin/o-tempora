@@ -36,144 +36,34 @@
       "slug": "plato",
       "reason": "Plato names Pythagoras in the Republic as the founder of a way of life that his followers continued to practice.",
       "name": "Plato",
-      "lane": "people",
-      "mark": {
-        "id": "22954",
-        "fameScore": 95.935845,
-        "row": 0,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -426,
-            "month": 5
-          },
-          "end": {
-            "year": -346
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "philolaus",
       "reason": "Philolaus developed a later Pythagorean model in which Earth and the other heavenly bodies circle a central fire.",
       "name": "Philolaus",
-      "lane": "people",
-      "mark": {
-        "id": "242753",
-        "fameScore": 75.47706,
-        "row": 33,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -469,
-            "month": 1
-          },
-          "end": {
-            "year": -389,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "aristotle",
       "reason": "Fragments of Aristotle’s lost work on the Pythagoreans preserve some of the short rules attributed to the group.",
       "name": "Aristotle",
-      "lane": "people",
-      "mark": {
-        "id": "308",
-        "fameScore": 96.252463,
-        "row": 1,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -383
-          },
-          "end": {
-            "year": -320
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "xenophanes",
       "reason": "Xenophanes satirized Pythagoras’s belief that a human soul could be reborn as an animal.",
       "name": "Xenophanes",
-      "lane": "people",
-      "mark": {
-        "id": "223339",
-        "fameScore": 80.904281,
-        "row": 18,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "western-asia",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -569,
-            "month": 1
-          },
-          "end": {
-            "year": -474,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "elements",
       "reason": "The first book of Euclid’s Elements contains a proof of the right triangle theorem named for Pythagoras.",
       "name": "Elements",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q172891",
-        "fameScore": 76,
-        "row": 1,
-        "category": "science-theory",
-        "regionTags": [],
-        "at": {
-          "year": -300,
-          "approximate": true
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "23275",
-      "name": "Pythagoras",
-      "lifespan": {
-        "start": {
-          "year": -569
-        },
-        "end": {
-          "year": -494
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 93.359732,
-      "tagline": "Greek philosopher and mathematician (c. 570 – c. 495 BC)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pythagoras",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kapitolinischer%20Pythagoras.jpg",
-      "imageAttribution": "The original uploader was Galilea at German Wikipedia., via Wikimedia Commons",
-      "description": "Pythagoras of Samos was an ancient Ionian Greek philosopher, polymath, and the eponymous founder of Pythagoreanism. His political and religious teachings were well known in Magna Graecia and influenced the philosophies of Plato, Aristotle, and, through them, Western philosophy. Modern scholars disagree regarding Pythagoras's education and influences, but most agree that he travelled to Croton in southern Italy around 530 BC, where he founded a school in which initiates were allegedly sworn to secrecy and lived a communal, ascetic lifestyle.",
-      "slug": "pythagoras",
-      "row": 2,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Pythagoras",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kapitolinischer%20Pythagoras.jpg",
+  "imageAttribution": "The original uploader was Galilea at German Wikipedia., via Wikimedia Commons"
 }

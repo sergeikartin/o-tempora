@@ -32,7 +32,6 @@ const aristotle: Person = {
   regionTags: [],
   fameScore: 317,
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Aristotle',
 };
 
 const koreanWar: Conflict = {
@@ -44,7 +43,6 @@ const koreanWar: Conflict = {
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Korean_War',
 };
 
 const battleOfMegiddo: ConflictEvent = {
@@ -56,7 +54,6 @@ const battleOfMegiddo: ConflictEvent = {
   regionTags: ['western-asia'],
   fameScore: 120,
   tagline: 'ancient battle',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo',
 };
 
 function parseFragment(html: string): HTMLElement {

@@ -48,152 +48,33 @@
       "slug": "andrea-del-verrocchio",
       "reason": "Обучал Леонардо во Флоренции. В создании «Крещения Христа» отмечают вклад обоих художников.",
       "name": "Андреа Верроккьо",
-      "lane": "people",
-      "mark": {
-        "id": "214865",
-        "fameScore": 80.200362,
-        "row": 30,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1435
-          },
-          "end": {
-            "year": 1488
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "francis-i-of-france",
       "reason": "По его приглашению Леонардо в 1516 году переехал во Францию и служил у него живописцем, архитектором и инженером.",
       "name": "Франциск I",
-      "lane": "people",
-      "mark": {
-        "id": "50012",
-        "fameScore": 82.837286,
-        "row": 37,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1494,
-            "month": 9
-          },
-          "end": {
-            "year": 1547,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "cesare-borgia",
       "reason": "Леонардо служил у него архитектором и инженером, когда обследовал укрепления и составлял карту Имолы.",
       "name": "Чезаре Борджиа",
-      "lane": "people",
-      "mark": {
-        "id": "7504",
-        "fameScore": 80.492969,
-        "row": 63,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1475,
-            "month": 9
-          },
-          "end": {
-            "year": 1507,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "raphael",
       "reason": "Галерея Уффици отмечает большое сходство написанных им портретов Аньоло и Маддалены Дони с «Моной Лизой».",
       "name": "Рафаэль Санти",
-      "lane": "people",
-      "mark": {
-        "id": "44525",
-        "fameScore": 90.992706,
-        "row": 9,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1483,
-            "month": 4
-          },
-          "end": {
-            "year": 1520,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "vitruvius",
       "reason": "В заметках к «Витрувианскому человеку» Леонардо ссылался на текст Витрувия о пропорциях человеческого тела.",
       "name": "Марк Витрувий Поллион",
-      "lane": "people",
-      "mark": {
-        "id": "32794",
-        "fameScore": 82.457828,
-        "row": 12,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -74
-          },
-          "end": {
-            "year": -14
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "18079",
-      "name": "Леонардо да Винчи",
-      "lifespan": {
-        "start": {
-          "year": 1452,
-          "month": 4
-        },
-        "end": {
-          "year": 1519,
-          "month": 5
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "southern-europe",
-        "western-europe"
-      ],
-      "fameScore": 96.801826,
-      "tagline": "итальянский художник, учёный, изобретатель, писатель, один из крупнейших представителей искусства Высокого Возрождения (1452–1519)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Francesco%20Melzi%20-%20Portrait%20of%20Leonardo.png",
-      "description": "Леона́рдо ди сер Пье́ро да Ви́нчи — итальянский художник, учёный, изобретатель, писатель, музыкант, один из крупнейших представителей искусства Высокого Возрождения, яркий пример «универсального человека».",
-      "slug": "leonardo-da-vinci",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Francesco%20Melzi%20-%20Portrait%20of%20Leonardo.png"
 }

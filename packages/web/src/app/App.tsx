@@ -21,17 +21,14 @@ import {
   laneColor,
   type ProfileViewState,
   type ResolvedConnection,
+  useEntityDetails,
   useProfile,
 } from '../widgets/detail-panel';
 import { TimelineCanvas } from '../widgets/timeline-canvas';
 import { TopBar } from '../widgets/top-bar';
 import styles from './App.module.css';
 import { type LocaleDatasets, localeDatasetsPromise } from './locale-datasets';
-import { useSearchIndex } from './use-search-index';
-import {
-  connectionMarksToDatasets,
-  useSelectionNavigation,
-} from './use-selection-navigation';
+import { useSelectionNavigation } from './use-selection-navigation';
 
 // Both paint nothing until opened; lazy-loading keeps their code out of the
 // bundle that must parse and execute before the initial timeline paint.
@@ -91,9 +88,16 @@ function isEntityHidden(selection: DetailPanelEntity, filters: ActiveFilters) {
 }
 
 function AppContent({ initialDatasets }: AppProps) {
-  const level1And2 = initialDatasets ?? use(localeDatasetsPromise);
-  const navigation = useSelectionNavigation(level1And2);
-  const { datasets, detailLevel, fameScoreValues, selectedEntity } = navigation;
+  const coreDatasets = initialDatasets ?? use(localeDatasetsPromise);
+  const navigation = useSelectionNavigation(coreDatasets);
+  const {
+    datasets,
+    detailLevel,
+    extendedStatus,
+    fameScoreValues,
+    requestExtended,
+    selectedEntity,
+  } = navigation;
   const { selectedDomains, toggleDomain } = useOccupationDomainFilter();
   const { selectedRegions, toggleRegion } = useRegionFilter();
   const {
@@ -101,11 +105,23 @@ function AppContent({ initialDatasets }: AppProps) {
     toggleValue: toggleConflictsMilestonesValue,
   } = useConflictsMilestonesFilter();
   const [searchQuery, setSearchQuery] = useState('');
-  const { index: searchIndex, status: searchStatus } =
-    useSearchIndex(searchQuery);
+  const hasSearchQuery = searchQuery.trim().length > 0;
+
+  useEffect(() => {
+    if (hasSearchQuery) requestExtended();
+  }, [hasSearchQuery, requestExtended]);
+
+  const searchStatus = !hasSearchQuery
+    ? undefined
+    : extendedStatus === 'ready'
+      ? 'ready'
+      : extendedStatus === 'failed'
+        ? 'unavailable'
+        : 'loading';
+
   const searchResults = useTimelineSearch({
     query: searchQuery,
-    index: searchIndex,
+    index: extendedStatus === 'ready' ? datasets : null,
     selectedDomains,
     selectedRegions,
     selectedConflictsMilestonesValues,
@@ -132,42 +148,25 @@ function AppContent({ initialDatasets }: AppProps) {
     return () => document.removeEventListener('keydown', handleKeyDown);
   }, []);
 
-  const profileState = useProfile(
-    selectedEntity?.entity.hasProfile ? selectedEntity.entity.slug : null,
+  const hasProfile = Boolean(selectedEntity?.entity.hasProfile);
+  const { state: profileState, retry: retryProfile } = useProfile(
+    hasProfile && selectedEntity ? selectedEntity.entity.slug : null,
   );
-  const { anchor, findBySlug, registerProfile } = navigation;
+  const { state: detailsState, retry: retryDetails } = useEntityDetails(
+    !hasProfile && selectedEntity ? selectedEntity.entity.slug : null,
+  );
+  const { anchor, findBySlug } = navigation;
 
+  // On Save-Data/2G, `extended` does not idle-prefetch. If an open Profile has
+  // Connections in `extended`, load it so their Marks surface on the timeline.
   useEffect(() => {
-    if (profileState?.status === 'ready') {
-      registerProfile(profileState.profile);
+    if (profileState?.status !== 'ready') return;
+    if (
+      profileState.profile.connections.some((conn) => !findBySlug(conn.slug))
+    ) {
+      requestExtended();
     }
-  }, [profileState, registerProfile]);
-
-  const connectionMarks = useMemo(
-    () =>
-      profileState?.status === 'ready'
-        ? connectionMarksToDatasets(profileState.profile.connections)
-        : undefined,
-    [profileState],
-  );
-
-  const canvasDatasets = useMemo<LocaleDatasets>(() => {
-    if (!connectionMarks) return datasets;
-    const appendUnique = <T extends { slug: string }>(
-      base: T[],
-      extra: T[],
-    ) => {
-      if (extra.length === 0) return base;
-      const seen = new Set(base.map((item) => item.slug));
-      const additions = extra.filter((item) => !seen.has(item.slug));
-      return additions.length === 0 ? base : base.concat(additions);
-    };
-    return {
-      people: appendUnique(datasets.people, connectionMarks.people),
-      conflicts: appendUnique(datasets.conflicts, connectionMarks.conflicts),
-      milestones: appendUnique(datasets.milestones, connectionMarks.milestones),
-    };
-  }, [datasets, connectionMarks]);
+  }, [profileState, findBySlug, requestExtended]);
 
   const surfacedSlugs = useMemo(() => {
     if (!selectedEntity) return undefined;
@@ -203,31 +202,7 @@ function AppContent({ initialDatasets }: AppProps) {
     if (profileState?.status === 'ready') {
       const { connections: shipped, ...profile } = profileState.profile;
       const connections: ResolvedConnection[] = shipped.map((connection) => {
-        const target =
-          findBySlug(connection.slug) ??
-          (connectionMarks
-            ? (() => {
-                const person = connectionMarks.people.find(
-                  (entry) => entry.slug === connection.slug,
-                );
-                if (person)
-                  return { entityType: 'person' as const, entity: person };
-                const conflict = connectionMarks.conflicts.find(
-                  (entry) => entry.slug === connection.slug,
-                );
-                if (conflict)
-                  return { entityType: 'conflict' as const, entity: conflict };
-                const milestone = connectionMarks.milestones.find(
-                  (entry) => entry.slug === connection.slug,
-                );
-                if (milestone)
-                  return {
-                    entityType: 'milestone' as const,
-                    entity: milestone,
-                  };
-                return null;
-              })()
-            : null);
+        const target = findBySlug(connection.slug);
         return {
           slug: connection.slug,
           name: connection.name,
@@ -250,13 +225,18 @@ function AppContent({ initialDatasets }: AppProps) {
       entity: selectedEntity,
       isHidden: isEntityHidden(selectedEntity, filters),
       profileView,
+      detailsView: hasProfile ? undefined : detailsState,
+      onRetry: hasProfile ? retryProfile : retryDetails,
       anchor: anchor ?? undefined,
     };
   }, [
     selectedEntity,
     profileState,
+    detailsState,
+    hasProfile,
+    retryProfile,
+    retryDetails,
     findBySlug,
-    connectionMarks,
     anchor,
     filters,
   ]);
@@ -309,9 +289,9 @@ function AppContent({ initialDatasets }: AppProps) {
           }
         >
           <TimelineCanvas
-            people={canvasDatasets.people}
-            conflicts={canvasDatasets.conflicts}
-            milestones={canvasDatasets.milestones}
+            people={datasets.people}
+            conflicts={datasets.conflicts}
+            milestones={datasets.milestones}
             fameScoreValues={fameScoreValues}
             selectedDomains={selectedDomains}
             selectedRegions={selectedRegions}
@@ -319,7 +299,7 @@ function AppContent({ initialDatasets }: AppProps) {
               selectedConflictsMilestonesValues
             }
             surfacedSlugs={surfacedSlugs}
-            onEntityClick={(ref) => navigation.openMark(ref, connectionMarks)}
+            onEntityClick={navigation.openMark}
             selectedEntity={navigation.selectedRef}
             selectedSpan={selectedSpan}
             searchJumpTarget={navigation.panTarget}

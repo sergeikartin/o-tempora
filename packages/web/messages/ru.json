@@ -35,6 +35,8 @@
   "closeDetailsAriaLabel": "Закрыть подробности",
   "detailsAriaLabel": "Подробнее: {name}",
   "readOnWikipedia": "Читать в Википедии →",
+  "detailsLoadFailed": "Не удалось загрузить подробности.",
+  "detailsRetry": "Повторить",
   "hiddenByFiltersNote": "Скрыто фильтрами",
   "profileKeyMomentsHeading": "Ключевые моменты",
   "profileInterestingFactsHeading": "Интересные факты",

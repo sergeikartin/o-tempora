@@ -43,155 +43,33 @@
       "slug": "jawaharlal-nehru",
       "reason": "Gandhi named Nehru as his political successor in 1942, five years before Nehru became independent India's first prime minister.",
       "name": "Jawaharlal Nehru",
-      "lane": "people",
-      "mark": {
-        "id": "16243",
-        "fameScore": 78.986427,
-        "row": 417,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1889,
-            "month": 11
-          },
-          "end": {
-            "year": 1964,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mohammad-ali-jinnah",
       "reason": "Gandhi and the Muslim League leader met repeatedly in 1944 but failed to agree on whether British India should be partitioned.",
       "name": "Mohammad Ali Jinnah",
-      "lane": "people",
-      "mark": {
-        "id": "37486661",
-        "fameScore": 86.882721,
-        "row": 50,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1876,
-            "month": 12
-          },
-          "end": {
-            "year": 1948,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "b-r-ambedkar",
       "reason": "Gandhi's opposition to separate electorates for Dalits led to negotiations with Ambedkar and the Poona Pact, which reserved seats within a joint electorate.",
       "name": "B. R. Ambedkar",
-      "lane": "people",
-      "mark": {
-        "id": "197522",
-        "fameScore": 80.466257,
-        "row": 345,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1891,
-            "month": 4
-          },
-          "end": {
-            "year": 1956,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "leo-tolstoy",
       "reason": "Gandhi corresponded with Tolstoy about nonviolent resistance and helped found a community near Johannesburg that bore the writer's name.",
       "name": "Leo Tolstoy",
-      "lane": "people",
-      "mark": {
-        "id": "18622119",
-        "fameScore": 89.816152,
-        "row": 13,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1828,
-            "month": 9
-          },
-          "end": {
-            "year": 1910,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "martin-luther-king-jr",
       "reason": "King drew on Gandhi's example of nonviolent resistance during the Montgomery bus boycott and traveled to India in 1959 to learn more about his work.",
       "name": "Martin Luther King Jr.",
-      "lane": "people",
-      "mark": {
-        "id": "20076",
-        "fameScore": 92.494023,
-        "row": 13,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1929,
-            "month": 1
-          },
-          "end": {
-            "year": 1968,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "19379",
-      "name": "Mahatma Gandhi",
-      "lifespan": {
-        "start": {
-          "year": 1869,
-          "month": 10
-        },
-        "end": {
-          "year": 1948,
-          "month": 1
-        }
-      },
-      "occupationDomain": "public-figure",
-      "regionTags": [
-        "southern-asia"
-      ],
-      "fameScore": 97.707933,
-      "tagline": "Indian independence activist (1869–1948)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mahatma-Gandhi%2C%20studio%2C%201931.jpg",
-      "description": "Mohandas Karamchand Gandhi was an Indian lawyer, anti-colonial nationalist and political ethicist who employed nonviolent resistance to lead the successful campaign for India's independence from British rule, and to later inspire movements for civil rights and freedom across the world. The honorific Mahātmā, first applied to him in 1914 in South Africa, is now used throughout the world.",
-      "slug": "mahatma-gandhi",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mahatma-Gandhi%2C%20studio%2C%201931.jpg"
 }

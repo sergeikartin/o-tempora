@@ -35,6 +35,8 @@
   "closeDetailsAriaLabel": "Close details",
   "detailsAriaLabel": "{name} details",
   "readOnWikipedia": "Read on Wikipedia →",
+  "detailsLoadFailed": "Couldn’t load details.",
+  "detailsRetry": "Try again",
   "hiddenByFiltersNote": "Hidden by filters",
   "profileKeyMomentsHeading": "Key moments",
   "profileInterestingFactsHeading": "Interesting facts",

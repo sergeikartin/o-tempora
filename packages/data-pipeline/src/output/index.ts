@@ -1,15 +1,13 @@
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  type ConflictEntry,
   DETAIL_LEVEL_FAME_SCORE_FLOORS,
-  type Milestone,
-  meetsFameScoreFloor,
-  type Person,
+  type DetailBucket,
+  type MarkDataset,
   type ProfileLane,
-  type SearchIndex,
 } from '@o-tempora/shared-types';
+import { SUBJECTS_CACHE_FILENAME } from '../profiles/paths.ts';
 import {
   buildProfileSubjects,
   formatDates,
@@ -23,7 +21,7 @@ import {
   transformPeople,
 } from '../transform/index.ts';
 import {
-  enrichProfilesWithEntries,
+  enrichProfilesWithDetails,
   type ProfileTarget,
   readRawProfiles,
   shipProfiles,
@@ -38,10 +36,12 @@ import {
 import { assignSlugs } from './slugs.ts';
 import {
   buildConflicts,
+  buildDetailBuckets,
   buildMilestones,
   buildPeople,
   type DropReport,
-  splitByDetailLevel,
+  splitCoreAndExtended,
+  stripDetailFields,
 } from './write-datasets.ts';
 
 // The pipeline owns its own output — generating a dataset is a separate,
@@ -75,41 +75,41 @@ async function writeDataset(fileName: string, data: unknown): Promise<void> {
   await writeFile(path.join(DATA_DIR, fileName), JSON.stringify(data, null, 2));
 }
 
-function searchFields({
-  id,
-  slug,
-  name,
-  tagline,
-  fameScore,
-  regionTags,
-}: SearchIndex['conflicts'][number]): SearchIndex['conflicts'][number] {
-  return { id, slug, name, tagline, fameScore, regionTags };
+async function cleanStaleTopLevelDatasets(dir: string): Promise<void> {
+  let entries: string[];
+  try {
+    entries = await readdir(dir);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return;
+    throw error;
+  }
+  for (const name of entries) {
+    if (!name.endsWith('.json')) continue;
+    if (name === SUBJECTS_CACHE_FILENAME) continue;
+    await rm(path.join(dir, name), { force: true });
+  }
 }
 
-function buildSearchIndex(
-  people: Person[],
-  conflicts: ConflictEntry[],
-  milestones: Milestone[],
-): SearchIndex {
-  const floors = DETAIL_LEVEL_FAME_SCORE_FLOORS;
-  return {
-    people: people
-      .filter((entry) => meetsFameScoreFloor(entry, 'people', floors.people[3]))
-      .map((entry) => ({
-        ...searchFields(entry),
-        occupationDomain: entry.occupationDomain,
-      })),
-    conflicts: conflicts
-      .filter((entry) =>
-        meetsFameScoreFloor(entry, 'conflicts', floors.conflicts[3]),
-      )
-      .map(searchFields),
-    milestones: milestones
-      .filter((entry) =>
-        meetsFameScoreFloor(entry, 'milestones', floors.milestones[3]),
-      )
-      .map((entry) => ({ ...searchFields(entry), category: entry.category })),
-  };
+async function writeDetailBucketsDir(
+  outputDir: string,
+  enBuckets: ReadonlyMap<string, DetailBucket>,
+  ruBuckets: ReadonlyMap<string, DetailBucket>,
+): Promise<void> {
+  const detailsDir = path.join(outputDir, 'details');
+  await rm(detailsDir, { recursive: true, force: true });
+  for (const [locale, buckets] of [
+    ['en', enBuckets],
+    ['ru', ruBuckets],
+  ] as const) {
+    const localeDir = path.join(detailsDir, locale);
+    await mkdir(localeDir, { recursive: true });
+    for (const [bucketId, bucket] of buckets) {
+      await writeFile(
+        path.join(localeDir, `${bucketId}.json`),
+        JSON.stringify(bucket),
+      );
+    }
+  }
 }
 
 function withSlugs<T extends { id: string }>(
@@ -122,7 +122,7 @@ function withSlugs<T extends { id: string }>(
   }));
 }
 
-// Assign rows before splitting deltas so opening a deeper Detail Level cannot move existing marks.
+// Assign rows before splitting tiers so loading extended marks cannot move existing marks.
 function withRows<T extends { id: string }>(
   entries: T[],
   rowOf: ReadonlyMap<string, number>,
@@ -130,22 +130,37 @@ function withRows<T extends { id: string }>(
   return entries.map((entry) => ({ ...entry, row: rowOf.get(entry.id) ?? 0 }));
 }
 
-async function writeDetailLevelDataset<T extends { fameScore: number }>(
-  fileNameFor: (level: 1 | 2 | 3 | 4) => string,
-  entries: T[],
-  levelFloors: readonly [number, number, number, number],
+async function writeMarkDatasets(
+  suffix: '' | '.ru',
+  datasets: MarkDataset,
 ): Promise<void> {
-  const { detail1, detail2, detail3, detail4 } = splitByDetailLevel(
-    entries,
-    levelFloors,
+  const people = splitCoreAndExtended(
+    datasets.people,
+    DETAIL_LEVEL_FAME_SCORE_FLOORS.people[1],
   );
-  await writeDataset(fileNameFor(1), detail1);
-  await writeDataset(fileNameFor(2), detail2);
-  await writeDataset(fileNameFor(3), detail3);
-  await writeDataset(fileNameFor(4), detail4);
+  const conflicts = splitCoreAndExtended(
+    datasets.conflicts,
+    DETAIL_LEVEL_FAME_SCORE_FLOORS.conflicts[1],
+  );
+  const milestones = splitCoreAndExtended(
+    datasets.milestones,
+    DETAIL_LEVEL_FAME_SCORE_FLOORS.milestones[1],
+  );
+  const core: MarkDataset = {
+    people: people.core,
+    conflicts: conflicts.core,
+    milestones: milestones.core,
+  };
+  const extended: MarkDataset = {
+    people: people.extended,
+    conflicts: conflicts.extended,
+    milestones: milestones.extended,
+  };
+  await writeDataset(`marks.core${suffix}.json`, core);
+  await writeDataset(`marks.extended${suffix}.json`, extended);
   console.log(
-    `  -> ${fileNameFor(1)}: ${detail1.length}, ${fileNameFor(2)}: ${detail2.length}, ` +
-      `${fileNameFor(3)}: ${detail3.length}, ${fileNameFor(4)}: ${detail4.length}`,
+    `  -> marks.core${suffix}.json: ${core.people.length}p/${core.conflicts.length}c/${core.milestones.length}m, ` +
+      `marks.extended${suffix}.json: ${extended.people.length}p/${extended.conflicts.length}c/${extended.milestones.length}m`,
   );
 }
 
@@ -254,16 +269,6 @@ async function main(): Promise<void> {
     withRows(peopleRu, personRowOf),
     profilesRu,
   );
-  await writeDetailLevelDataset(
-    (level) => `people.detail${level}.json`,
-    peopleWithRows,
-    DETAIL_LEVEL_FAME_SCORE_FLOORS.people,
-  );
-  await writeDetailLevelDataset(
-    (level) => `people.detail${level}.ru.json`,
-    peopleRuWithRows,
-    DETAIL_LEVEL_FAME_SCORE_FLOORS.people,
-  );
 
   // Conflicts and Milestones share the same row space. Reserve room for the widest
   // label across locales so row identities can stay shared.
@@ -290,59 +295,47 @@ async function main(): Promise<void> {
     profilesRu,
   );
 
-  const enrichedProfiles = enrichProfilesWithEntries(profiles, {
-    people: peopleWithRows,
-    conflicts: conflictsWithRows,
-    milestones: milestonesWithRows,
-  });
-  const enrichedProfilesRu = enrichProfilesWithEntries(profilesRu, {
-    people: peopleRuWithRows,
-    conflicts: conflictsRuWithRows,
-    milestones: milestonesRuWithRows,
-  });
+  await cleanStaleTopLevelDatasets(DATA_DIR);
+
+  const allEn = [
+    ...peopleWithRows,
+    ...conflictsWithRows,
+    ...milestonesWithRows,
+  ];
+  const allRu = [
+    ...peopleRuWithRows,
+    ...conflictsRuWithRows,
+    ...milestonesRuWithRows,
+  ];
+
+  const enrichedProfiles = enrichProfilesWithDetails(profiles, allEn);
+  const enrichedProfilesRu = enrichProfilesWithDetails(profilesRu, allRu);
   await writeProfiles(DATA_DIR, enrichedProfiles, enrichedProfilesRu);
-  await writeDataset('profile-slugs.json', [...enrichedProfiles.keys()].sort());
-  await writeDataset(
-    'profile-slugs.ru.json',
-    [...enrichedProfilesRu.keys()].sort(),
-  );
   console.log(
     `profiles: shipped ${enrichedProfiles.size} en, ${enrichedProfilesRu.size} ru`,
   );
 
-  await writeDetailLevelDataset(
-    (level) => `conflicts.detail${level}.json`,
-    conflictsWithRows,
-    DETAIL_LEVEL_FAME_SCORE_FLOORS.conflicts,
+  await writeDetailBucketsDir(
+    DATA_DIR,
+    buildDetailBuckets(allEn),
+    buildDetailBuckets(allRu),
   );
-  await writeDetailLevelDataset(
-    (level) => `conflicts.detail${level}.ru.json`,
-    conflictsRuWithRows,
-    DETAIL_LEVEL_FAME_SCORE_FLOORS.conflicts,
-  );
-  await writeDetailLevelDataset(
-    (level) => `milestones.detail${level}.json`,
-    milestonesWithRows,
-    DETAIL_LEVEL_FAME_SCORE_FLOORS.milestones,
-  );
-  await writeDetailLevelDataset(
-    (level) => `milestones.detail${level}.ru.json`,
-    milestonesRuWithRows,
-    DETAIL_LEVEL_FAME_SCORE_FLOORS.milestones,
-  );
+  console.log('details: wrote 16 buckets per locale (en + ru)');
 
-  await writeDataset(
-    'search-index.json',
-    buildSearchIndex(people, conflicts, milestones),
-  );
-  await writeDataset(
-    'search-index.ru.json',
-    buildSearchIndex(peopleRu, conflictsRu, milestonesRu),
-  );
+  await writeMarkDatasets('', {
+    people: peopleWithRows.map(stripDetailFields),
+    conflicts: conflictsWithRows.map(stripDetailFields),
+    milestones: milestonesWithRows.map(stripDetailFields),
+  });
+  await writeMarkDatasets('.ru', {
+    people: peopleRuWithRows.map(stripDetailFields),
+    conflicts: conflictsRuWithRows.map(stripDetailFields),
+    milestones: milestonesRuWithRows.map(stripDetailFields),
+  });
 
   await verifyBuiltProfiles(DATA_DIR);
   console.log(
-    `Wrote Detail Level delta files for people, conflicts, and milestones (en + ru) to ${DATA_DIR}`,
+    `Wrote core/extended Mark datasets, Detail buckets, and Profiles (en + ru) to ${DATA_DIR}`,
   );
   console.log(
     'Run `npm run publish-data --workspace packages/data-pipeline` to publish to packages/shared-types.',

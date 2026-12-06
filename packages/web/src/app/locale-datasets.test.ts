@@ -11,7 +11,6 @@ function person(overrides: Partial<Person> = {}): Person {
     name: 'Ada Lovelace',
     fameScore: 50,
     tagline: 'Mathematician',
-    wikipediaUrl: 'https://en.wikipedia.org/wiki/Ada_Lovelace',
     occupationDomain: 'science-technology',
     regionTags: ['western-europe'],
     lifespan: { start: { year: 1815 }, end: { year: 1852 } },

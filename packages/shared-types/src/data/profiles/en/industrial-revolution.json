@@ -43,86 +43,21 @@
       "slug": "james-watt",
       "reason": "Watt’s separate condenser let his steam engine waste less heat than the mining engines it improved on.",
       "name": "James Watt",
-      "lane": "people",
-      "mark": {
-        "id": "16142",
-        "fameScore": 88.472754,
-        "row": 16,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1736,
-            "month": 1
-          },
-          "end": {
-            "year": 1819,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "cotton-gin",
       "reason": "By making upland cotton easier to process, the cotton gin helped American plantations meet mill demand and expand slavery.",
       "name": "cotton gin",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q1136790",
-        "fameScore": 67,
-        "row": 20,
-        "category": "food-agriculture",
-        "regionTags": [],
-        "at": {
-          "year": 1793
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "first-steam-locomotive",
       "reason": "Trevithick’s locomotive carried iron from a Welsh works in 1804, demonstrating how steam could move freight by rail.",
       "name": "First steam locomotive",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q11762476",
-        "fameScore": 77,
-        "row": 10,
-        "category": "transportation",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "at": {
-          "year": 1804,
-          "month": 2
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q2269",
-      "name": "Industrial Revolution",
-      "category": "energy-industry",
-      "regionTags": [],
-      "fameScore": 87,
-      "tagline": "transition to new manufacturing processes in Europe and the United States, in the 18th-19th centuries",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Industrial_Revolution",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/M%C3%A9moires%20de%20la%20Soci%C3%A9t%C3%A9%20g%C3%A9ologique%20de%20France%20%28IA%20meymoiresdelaso00socig%29.pdf",
-      "description": "The Industrial Revolution, sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution, was a transitional period of the global economy toward more widespread, efficient and stable manufacturing processes, succeeding the Second Agricultural Revolution. Beginning in Great Britain around 1760, the Industrial Revolution had spread to continental Europe and the United States by about 1840. Economic historians agree that the onset of the Industrial Revolution is the most important event in human history, comparable only to the adoption of agriculture for material advancement.",
-      "period": {
-        "start": {
-          "year": 1760
-        },
-        "end": {
-          "year": 1820
-        }
-      },
-      "slug": "industrial-revolution",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/M%C3%A9moires%20de%20la%20Soci%C3%A9t%C3%A9%20g%C3%A9ologique%20de%20France%20%28IA%20meymoiresdelaso00socig%29.pdf"
 }

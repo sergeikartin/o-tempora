@@ -3,6 +3,9 @@ export type {
   ConflictCategory,
   ConflictEntry,
   ConflictEvent,
+  DetailBucket,
+  EntityDetails,
+  MarkDataset,
   Milestone,
   MilestoneCategory,
   MilestoneCategoryGroup,
@@ -11,12 +14,12 @@ export type {
   Person,
   PointInTime,
   Region,
-  SearchIndex,
   YearMonth,
 } from '@o-tempora/shared-types';
 export {
   AVG_CHAR_WIDTH_PX,
   CONFLICT_CATEGORIES,
+  detailBucketForSlug,
   estimateLabelWidthPx,
   MILESTONE_CATEGORIES,
   MILESTONE_CATEGORY_GROUPS,

@@ -17,7 +17,7 @@ A short Wikidata description shown below an entity’s name, such as “American
 _Avoid_: Description (a different field), subtitle, blurb
 
 **Description**:
-The Wikipedia lead paragraph shown in the detail panel when a **Profile** is unavailable.
+The Wikipedia lead paragraph shown in the detail panel when an entity has no **Profile** in the visitor’s **Locale**.
 _Avoid_: Summary, extract, blurb (bare — ambiguous with Tagline)
 
 **Milestone Category**:

@@ -48,153 +48,33 @@
       "slug": "james-vi-and-i",
       "reason": "James granted Shakespeare’s playing company royal patronage in 1603, making it the King’s Men.",
       "name": "James VI and I",
-      "lane": "people",
-      "mark": {
-        "id": "269055",
-        "fameScore": 89.82762,
-        "row": 4,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1566,
-            "month": 6
-          },
-          "end": {
-            "year": 1625,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "anne-hathaway",
       "reason": "Shakespeare married Anne Hathaway at 18, and they had three children, Susanna and the twins Hamnet and Judith.",
       "name": "Anne Hathaway",
-      "lane": "people",
-      "mark": {
-        "id": "898632",
-        "fameScore": 80.6012,
-        "row": 45,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1556,
-            "month": 1
-          },
-          "end": {
-            "year": 1623,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "plutarch",
       "reason": "Shakespeare drew on Thomas North’s English translation of Plutarch’s Parallel Lives for Julius Caesar and other Roman plays.",
       "name": "Plutarch",
-      "lane": "people",
-      "mark": {
-        "id": "24517",
-        "fameScore": 83.512754,
-        "row": 9,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 46
-          },
-          "end": {
-            "year": 127
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "richard-iii-of-england",
       "reason": "Shakespeare made Richard III’s rise and fall the subject of one of his earliest history plays.",
       "name": "Richard III of England",
-      "lane": "people",
-      "mark": {
-        "id": "26284",
-        "fameScore": 88.097385,
-        "row": 7,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1452,
-            "month": 10
-          },
-          "end": {
-            "year": 1485,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ovid",
       "reason": "Ovid’s Metamorphoses helped shape Shakespeare’s narrative poems Venus and Adonis and The Rape of Lucrece.",
       "name": "Ovid",
-      "lane": "people",
-      "mark": {
-        "id": "37802",
-        "fameScore": 86.871618,
-        "row": 7,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe",
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -42,
-            "month": 3
-          },
-          "end": {
-            "year": 17
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "32897",
-      "name": "William Shakespeare",
-      "lifespan": {
-        "start": {
-          "year": 1564,
-          "month": 4
-        },
-        "end": {
-          "year": 1616,
-          "month": 4
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "northern-europe"
-      ],
-      "fameScore": 92.587866,
-      "tagline": "English playwright and poet (1564–1616)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/William_Shakespeare",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Shakespeare.jpg",
-      "description": "William Shakespeare was an English playwright, poet and actor. He is widely regarded as the greatest writer in the English language and the world's pre-eminent dramatist. He is often called England's national poet and the \"Bard of Avon\" or simply \"the Bard\". His extant works, including collaborations, consist of some 39 plays, 154 sonnets, three long narrative poems and a few other verses, some of uncertain authorship. His plays have been translated into every major living language and are performed more often than those of any other playwright. Shakespeare remains arguably the most influential writer in the English language, and his works continue to be studied and reinterpreted.",
-      "slug": "william-shakespeare",
-      "row": 2,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/William_Shakespeare",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Shakespeare.jpg"
 }

@@ -48,152 +48,33 @@
       "slug": "andrea-del-verrocchio",
       "reason": "Trained Leonardo in Florence and shares credit with him for The Baptism of Christ.",
       "name": "Andrea del Verrocchio",
-      "lane": "people",
-      "mark": {
-        "id": "214865",
-        "fameScore": 80.200362,
-        "row": 30,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1435
-          },
-          "end": {
-            "year": 1488
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "francis-i-of-france",
       "reason": "At his invitation, Leonardo moved to France in 1516 and served him as painter, architect and engineer.",
       "name": "Francis I of France",
-      "lane": "people",
-      "mark": {
-        "id": "50012",
-        "fameScore": 82.837286,
-        "row": 37,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1494,
-            "month": 9
-          },
-          "end": {
-            "year": 1547,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "cesare-borgia",
       "reason": "Employed Leonardo as an architect and engineer while Leonardo was surveying strongholds and mapping Imola.",
       "name": "Cesare Borgia",
-      "lane": "people",
-      "mark": {
-        "id": "7504",
-        "fameScore": 80.492969,
-        "row": 63,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1475,
-            "month": 9
-          },
-          "end": {
-            "year": 1507,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "raphael",
       "reason": "The Uffizi notes a close resemblance between his portraits of Agnolo and Maddalena Doni and the Mona Lisa.",
       "name": "Raphael",
-      "lane": "people",
-      "mark": {
-        "id": "44525",
-        "fameScore": 90.992706,
-        "row": 9,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1483,
-            "month": 4
-          },
-          "end": {
-            "year": 1520,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "vitruvius",
       "reason": "Leonardo cited Vitruvius’s writing on human proportions in the notes to Vitruvian Man.",
       "name": "Vitruvius",
-      "lane": "people",
-      "mark": {
-        "id": "32794",
-        "fameScore": 82.457828,
-        "row": 12,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -74
-          },
-          "end": {
-            "year": -14
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "18079",
-      "name": "Leonardo da Vinci",
-      "lifespan": {
-        "start": {
-          "year": 1452,
-          "month": 4
-        },
-        "end": {
-          "year": 1519,
-          "month": 5
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "southern-europe",
-        "western-europe"
-      ],
-      "fameScore": 96.801826,
-      "tagline": "Italian Renaissance polymath (1452−1519)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Francesco%20Melzi%20-%20Portrait%20of%20Leonardo.png",
-      "description": "Leonardo di ser Piero da Vinci was an Italian polymath of the High Renaissance who was active as a painter, draughtsman, engineer, scientist, theorist, sculptor, and architect. While his fame initially rested on his achievements as a painter, he has also become known for his notebooks, in which he made drawings and notes on a variety of subjects, including anatomy, astronomy, botany, cartography, painting, and palaeontology. Leonardo is widely regarded as a genius who epitomised the Renaissance humanist ideal, and his collective works contributed to the development of European art to an extent rivalled only by that of his younger contemporary Michelangelo.",
-      "slug": "leonardo-da-vinci",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Francesco%20Melzi%20-%20Portrait%20of%20Leonardo.png"
 }

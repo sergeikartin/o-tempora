@@ -43,132 +43,33 @@
       "slug": "world-war-ii",
       "reason": "The Allies began designing the United Nations while World War II was still being fought.",
       "name": "World War II",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q362",
-        "fameScore": 97,
-        "row": 0,
-        "category": "war",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1939,
-            "month": 9
-          },
-          "end": {
-            "year": 1945,
-            "month": 9
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "league-of-nations",
       "reason": "When the League of Nations dissolved in 1946, the UN inherited its headquarters in Geneva and opened a European office there.",
       "name": "League of Nations",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q38130",
-        "fameScore": 82,
-        "row": 13,
-        "category": "society-administration",
-        "regionTags": [
-          "western-europe"
-        ],
-        "at": {
-          "year": 1919
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "franklin-delano-roosevelt",
       "reason": "Franklin D. Roosevelt suggested the name United Nations for the wartime Allied coalition.",
       "name": "Franklin Delano Roosevelt",
-      "lane": "people",
-      "mark": {
-        "id": "10979",
-        "fameScore": 85.916846,
-        "row": 69,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1882,
-            "month": 1
-          },
-          "end": {
-            "year": 1945,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "universal-declaration-of-human-rights",
       "reason": "The General Assembly adopted the Universal Declaration of Human Rights in Paris in 1948.",
       "name": "Universal Declaration of Human Rights",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q7813",
-        "fameScore": 89,
-        "row": 6,
-        "category": "society-administration",
-        "regionTags": [],
-        "at": {
-          "year": 1948,
-          "month": 12
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "suez-crisis",
       "reason": "The Suez Crisis prompted the General Assembly to establish the first armed UN peacekeeping force.",
       "name": "Suez Crisis",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q49101",
-        "fameScore": 79,
-        "row": 0,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1956,
-            "month": 10
-          },
-          "end": {
-            "year": 1956,
-            "month": 11
-          }
-        }
-      }
+      "lane": "conflicts"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q1065",
-      "name": "United Nations",
-      "category": "society-administration",
-      "regionTags": [
-        "northern-america"
-      ],
-      "fameScore": 95,
-      "tagline": "global international and intergovernmental organization",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/United_Nations",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Secretary%20Kerry%20Addresses%20Delegates%20Before%20Signing%20the%20COP21%20Climate%20Change%20Agreement%20on%20Earth%20Day%20in%20New%20York%20%2826514585581%29.jpg",
-      "description": "The United Nations (UN) is an international intergovernmental organization established by the signing of the Charter of the United Nations on 26 June 1945 with the articulated mission of maintaining international peace and security, to develop friendly relations among states, to promote international cooperation, and to serve as a centre for harmonizing the actions of states in achieving those goals.",
-      "at": {
-        "year": 1945,
-        "month": 10
-      },
-      "slug": "united-nations",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/United_Nations",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Secretary%20Kerry%20Addresses%20Delegates%20Before%20Signing%20the%20COP21%20Climate%20Change%20Agreement%20on%20Earth%20Day%20in%20New%20York%20%2826514585581%29.jpg"
 }

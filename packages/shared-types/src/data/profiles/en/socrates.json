@@ -43,151 +43,33 @@
       "slug": "plato",
       "reason": "Plato studied with Socrates and made him a central speaker in dialogues such as the Republic.",
       "name": "Plato",
-      "lane": "people",
-      "mark": {
-        "id": "22954",
-        "fameScore": 95.935845,
-        "row": 0,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -426,
-            "month": 5
-          },
-          "end": {
-            "year": -346
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "xenophon",
       "reason": "Xenophon was a follower who defended Socrates against the charges that led to his death in the Memorabilia.",
       "name": "Xenophon",
-      "lane": "people",
-      "mark": {
-        "id": "34155",
-        "fameScore": 82.05332,
-        "row": 9,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -429,
-            "month": 1
-          },
-          "end": {
-            "year": -353,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "aristophanes",
       "reason": "Aristophanes lampooned Socrates in Clouds, and Plato’s Apology shows him answering the caricature years later.",
       "name": "Aristophanes",
-      "lane": "people",
-      "mark": {
-        "id": "1028",
-        "fameScore": 84.465544,
-        "row": 8,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -447
-          },
-          "end": {
-            "year": -385
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "peloponnesian-war",
       "reason": "Socrates served on the Athenian side in the Peloponnesian War, fighting at Delium and Amphipolis.",
       "name": "Peloponnesian War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q33745",
-        "fameScore": 78,
-        "row": 0,
-        "category": "war",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "period": {
-          "start": {
-            "year": -430
-          },
-          "end": {
-            "year": -403,
-            "month": 4
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "alcibiades",
       "reason": "In Plato’s Symposium, the Athenian general Alcibiades recalls serving alongside Socrates and admits that the philosopher made him ashamed of how he lived.",
       "name": "Alcibiades",
-      "lane": "people",
-      "mark": {
-        "id": "61322",
-        "fameScore": 79.335,
-        "row": 19,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -449,
-            "month": 1
-          },
-          "end": {
-            "year": -403,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "25664190",
-      "name": "Socrates",
-      "lifespan": {
-        "start": {
-          "year": -469
-        },
-        "end": {
-          "year": -398,
-          "month": 2
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 94.901124,
-      "tagline": "5th-century BCE Greek philosopher",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Socrates",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Socrates%20Louvre.jpg",
-      "description": "Socrates was an ancient Greek philosopher from Classical Athens, perhaps the first Western moral philosopher, and a major inspiration on his student Plato, who largely founded the tradition of Western philosophy. An enigmatic figure, Socrates authored no texts and is known mainly through the posthumous accounts of classical writers, particularly his students Plato and Xenophon. These accounts are written as dialogues, in which Socrates and his interlocutors examine a subject in the style of question and answer; they gave rise to the Socratic dialogue literary genre. Contradictory accounts of Socrates make a reconstruction of his philosophy nearly impossible, a situation known as the Socratic problem. Socrates was a polarizing figure in Athenian society. In 399 BC, he was accused of impiety and corrupting the youth. After a trial that lasted a day, he was sentenced to death. As related by Plato, he was put to death by administration of poison after refusing offers from allies to help him escape.",
-      "slug": "socrates",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Socrates",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Socrates%20Louvre.jpg"
 }

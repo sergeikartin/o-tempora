@@ -138,8 +138,8 @@ export interface PointInTime {
   at: YearMonth;
 }
 
-// Keep the pipeline’s delta boundaries and the web switch in sync. Indices run
-// from Legendary to Deep Cut. The floors target ratios of entity counts.
+// Keep the pipeline’s core/extended split (index 1 = Mainstream floor) and the
+// web Detail Level switch in sync. Indices run from Legendary to Deep Cut.
 export const DETAIL_LEVEL_FAME_SCORE_FLOORS = {
   people: [91, 88, 84, 80],
   conflicts: [86, 82, 78, 64],
@@ -162,15 +162,17 @@ export function meetsFameScoreFloor(
   );
 }
 
-type SearchEntry = Pick<
-  Person,
-  'id' | 'slug' | 'name' | 'tagline' | 'fameScore' | 'regionTags'
->;
+export const DETAIL_BUCKET_COUNT = 16;
 
-export interface SearchIndex {
-  people: (SearchEntry & Pick<Person, 'occupationDomain'>)[];
-  conflicts: SearchEntry[];
-  milestones: (SearchEntry & Pick<Milestone, 'category'>)[];
+// Deterministic FNV-1a bucket (`0`..`f`) shared by data-pipeline (writing
+// `details/<locale>/<bucket>.json`) and web (fetching on demand).
+export function detailBucketForSlug(slug: string): string {
+  let hash = 2166136261;
+  for (let i = 0; i < slug.length; i++) {
+    hash ^= slug.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return ((hash >>> 0) % DETAIL_BUCKET_COUNT).toString(16);
 }
 
 export interface TimelineEntry {
@@ -181,6 +183,16 @@ export interface TimelineEntry {
   name: string;
   fameScore: number;
   tagline: string;
+  // Rows come from the full dataset, so filters, zoom and Detail Level never
+  // reassign them. Shipped entries must have a finite row. Tests may omit it.
+  row?: number;
+  // A Profile is fetched only when the pipeline marks it as shipped for this locale.
+  hasProfile?: true;
+}
+
+// Detail-panel-only fields fetched lazily for non-Profile entities from
+// `details/<locale>/<bucket>.json`.
+export interface EntityDetails {
   // Wikipedia lead paragraph in the dataset’s language. A missing Description
   // does not prevent the entity from shipping.
   description?: string;
@@ -189,11 +201,14 @@ export interface TimelineEntry {
   image?: string;
   // Set only when the Commons license requires the image to be credited.
   imageAttribution?: string;
-  // Rows come from the full dataset, so filters, zoom and Detail Level never
-  // reassign them. Shipped entries must have a finite row. Tests may omit it.
-  row?: number;
-  // A Profile is fetched only when the pipeline marks it as shipped for this locale.
-  hasProfile?: true;
+}
+
+export type DetailBucket = Record<string, EntityDetails>;
+
+export interface MarkDataset {
+  people: Person[];
+  conflicts: ConflictEntry[];
+  milestones: Milestone[];
 }
 
 // Allow only bold runs so the panel can render markup as elements without injecting HTML.
@@ -214,60 +229,24 @@ export const PROFILE_LANES = ['people', 'conflicts', 'milestones'] as const;
 
 export type ProfileLane = (typeof PROFILE_LANES)[number];
 
-export type ProfileEntityRecord =
-  | { lane: 'people'; entry: Person }
-  | { lane: 'conflicts'; entry: ConflictEntry }
-  | { lane: 'milestones'; entry: Milestone };
-
-export type ConnectionPersonMark = Pick<
-  Person,
-  'id' | 'fameScore' | 'row' | 'occupationDomain' | 'regionTags' | 'lifespan'
->;
-
-export type ConnectionConflictMark =
-  | Pick<
-      Conflict,
-      'id' | 'fameScore' | 'row' | 'category' | 'regionTags' | 'period'
-    >
-  | Pick<
-      ConflictEvent,
-      'id' | 'fameScore' | 'row' | 'category' | 'regionTags' | 'at'
-    >;
-
-export type ConnectionMilestoneMark =
-  | Pick<
-      MilestonePeriod,
-      'id' | 'fameScore' | 'row' | 'category' | 'regionTags' | 'period'
-    >
-  | Pick<
-      MilestonePoint,
-      'id' | 'fameScore' | 'row' | 'category' | 'regionTags' | 'at'
-    >;
-
-export type ProfileConnectionMark =
-  | ConnectionPersonMark
-  | ConnectionConflictMark
-  | ConnectionMilestoneMark;
-
-// Output resolves Connection targets against the dataset and embeds only the
-// mark/filter fields needed to draw the Connection on the timeline without
-// fetching deeper Detail Level chunks.
 export interface ProfileConnection {
   slug: string;
   reason: string;
   name: string;
   lane: ProfileLane;
-  mark?: ProfileConnectionMark;
 }
 
-// Connections are ordered by importance. `subject` embeds the Profile’s own
-// timeline record so cold Entity Links and Search picks skip deeper chunks.
+// Connections are ordered by importance. Profile JSONs carry the subject’s
+// detail-panel metadata directly (omitting Description) so opening a Profiled
+// entity is always one request.
 export interface Profile {
   overview: string;
   keyMoments: readonly ProfileKeyMoment[];
   interestingFacts: readonly ProfileInterestingFact[];
   connections: readonly ProfileConnection[];
-  subject?: ProfileEntityRecord;
+  wikipediaUrl: string;
+  image?: string;
+  imageAttribution?: string;
 }
 
 // People use Pantheon HPI as their Fame Score.

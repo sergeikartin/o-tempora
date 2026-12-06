@@ -43,128 +43,27 @@
       "slug": "leo-iii",
       "reason": "После нападения в Риме папа Лев III обратился за помощью к Карлу Великому, а на рождественской мессе 800 года короновал его императором.",
       "name": "Лев III",
-      "lane": "people",
-      "mark": {
-        "id": "23803",
-        "fameScore": 79.884405,
-        "row": 10,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 750
-          },
-          "end": {
-            "year": 816,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "pepin-the-short",
       "reason": "Пипин Короткий, отец Карла Великого, разделил Франкское королевство между Карлом и его братом Карломаном.",
       "name": "Пипин Короткий",
-      "lane": "people",
-      "mark": {
-        "id": "2192581",
-        "fameScore": 83.381406,
-        "row": 3,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 715
-          },
-          "end": {
-            "year": 768,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "louis-the-pious",
       "reason": "В 813 году Карл Великий возвёл своего сына Людовика I Благочестивого в императорский сан и сделал его соправителем.",
       "name": "Людовик I Благочестивый",
-      "lane": "people",
-      "mark": {
-        "id": "17972",
-        "fameScore": 81.562106,
-        "row": 5,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 778,
-            "month": 4
-          },
-          "end": {
-            "year": 840,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "harun-al-rashid",
       "reason": "Аббасидский халиф Харун ар-Рашид послал Карлу Великому живого слона по имени Абуль-Аббас, которого доставили в Ахен в 802 году.",
       "name": "Харун ар-Рашид",
-      "lane": "people",
-      "mark": {
-        "id": "78388",
-        "fameScore": 82.196384,
-        "row": 7,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 766,
-            "month": 3
-          },
-          "end": {
-            "year": 809,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "5314",
-      "name": "Карл Великий",
-      "lifespan": {
-        "start": {
-          "year": 748,
-          "month": 4
-        },
-        "end": {
-          "year": 814,
-          "month": 1
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 89.850895,
-      "tagline": "король франков и император Запада",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charlemagne",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Charlemagne%20denier%20Mayence%20812%20814.jpg",
-      "description": "Карл Вели́кий — король франков с 768 года, король лангобардов с 774 года, герцог Баварии c 788 года, император Запада с 800 года.",
-      "slug": "charlemagne",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Charlemagne",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Charlemagne%20denier%20Mayence%20812%20814.jpg"
 }

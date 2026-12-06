@@ -12,13 +12,14 @@ const profile = {
   keyMoments: [],
   interestingFacts: [],
   connections: [],
+  wikipediaUrl: 'https://en.wikipedia.org/wiki/Test',
 };
 
 test('is undefined for an entity without a Profile and never fetches', () => {
   const fetchMock = vi.fn();
   vi.stubGlobal('fetch', fetchMock);
   const { result } = renderHook(() => useProfile(null));
-  expect(result.current).toBeUndefined();
+  expect(result.current.state).toBeUndefined();
   expect(fetchMock).not.toHaveBeenCalled();
 });
 
@@ -29,25 +30,23 @@ test('loads, then holds the fetched Profile', async () => {
   });
   vi.stubGlobal('fetch', fetchMock);
   const { result } = renderHook(() => useProfile('ok-slug'));
-  expect(result.current).toEqual({ status: 'loading' });
+  expect(result.current.state).toEqual({ status: 'loading' });
   await waitFor(() =>
-    expect(result.current).toEqual({ status: 'ready', profile }),
+    expect(result.current.state).toEqual({ status: 'ready', profile }),
   );
   expect(fetchMock).toHaveBeenCalledWith('/profiles/en/ok-slug.json');
 });
 
-test('fails on a non-OK response, and retries on the next open', async () => {
+test('fails on a non-OK response, and retries on retry() or next open', async () => {
   const fetchMock = vi
     .fn()
     .mockResolvedValueOnce({ ok: false, status: 404 })
     .mockResolvedValueOnce({ ok: true, json: () => Promise.resolve(profile) });
   vi.stubGlobal('fetch', fetchMock);
-  const first = renderHook(() => useProfile('retry-slug'));
-  await waitFor(() => expect(first.result.current?.status).toBe('failed'));
-  first.unmount();
-  await act(async () => {});
+  const { result } = renderHook(() => useProfile('retry-slug'));
+  await waitFor(() => expect(result.current.state?.status).toBe('failed'));
 
-  const second = renderHook(() => useProfile('retry-slug'));
-  await waitFor(() => expect(second.result.current?.status).toBe('ready'));
+  act(() => result.current.retry());
+  await waitFor(() => expect(result.current.state?.status).toBe('ready'));
   expect(fetchMock).toHaveBeenCalledTimes(2);
 });

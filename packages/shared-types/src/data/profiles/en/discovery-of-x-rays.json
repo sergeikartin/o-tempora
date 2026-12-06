@@ -43,123 +43,27 @@
       "slug": "wilhelm-rontgen",
       "reason": "Röntgen discovered the rays in Würzburg and received the first Nobel Prize in Physics for the discovery.",
       "name": "Wilhelm Röntgen",
-      "lane": "people",
-      "mark": {
-        "id": "61325",
-        "fameScore": 87.145968,
-        "row": 43,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1845,
-            "month": 3
-          },
-          "end": {
-            "year": 1923,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "antoine-henri-becquerel",
       "reason": "The discovery prompted Becquerel to test glowing materials for similar rays, leading him to discover that uranium salts gave off radiation even without exposure to light.",
       "name": "Antoine Henri Becquerel",
-      "lane": "people",
-      "mark": {
-        "id": "53711",
-        "fameScore": 84.072515,
-        "row": 99,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1852,
-            "month": 12
-          },
-          "end": {
-            "year": 1908,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "max-von-laue",
       "reason": "Von Laue proposed the experiment that showed crystals diffract X-rays, laying the groundwork for using them to study atomic arrangements.",
       "name": "Max von Laue",
-      "lane": "people",
-      "mark": {
-        "id": "396454",
-        "fameScore": 77.543656,
-        "row": 522,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1879,
-            "month": 10
-          },
-          "end": {
-            "year": 1960,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "marie-curie",
       "reason": "Curie organized mobile X-ray units during World War I so doctors could locate bullets and bone fractures in wounded soldiers.",
       "name": "Marie Curie",
-      "lane": "people",
-      "mark": {
-        "id": "20408",
-        "fameScore": 94.302002,
-        "row": 2,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "eastern-europe",
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1867,
-            "month": 11
-          },
-          "end": {
-            "year": 1934,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q34777",
-      "name": "Discovery of X-rays",
-      "category": "science-theory",
-      "regionTags": [],
-      "fameScore": 82,
-      "tagline": "electromagnetic radiation of wavelength ranging from 10 pm to 10 nm",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/X-ray",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/X-ray%20by%20Wilhelm%20R%C3%B6ntgen%20of%20Albert%20von%20K%C3%B6lliker%27s%20hand%20-%2018960123-02.jpg",
-      "description": "An X-ray is a form of high-energy electromagnetic radiation with a wavelength shorter than those of ultraviolet rays and longer than those of gamma rays. Roughly, X-rays have a wavelength ranging from 10 nanometers to 10 picometers, corresponding to frequencies in the range of 30 petahertz to 30 exahertz (3×1016 Hz to 3×1019 Hz) and photon energies in the range of 100 eV to 100 keV, respectively.",
-      "at": {
-        "year": 1895,
-        "month": 11
-      },
-      "slug": "discovery-of-x-rays",
-      "row": 6,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/X-ray",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/X-ray%20by%20Wilhelm%20R%C3%B6ntgen%20of%20Albert%20von%20K%C3%B6lliker%27s%20hand%20-%2018960123-02.jpg"
 }

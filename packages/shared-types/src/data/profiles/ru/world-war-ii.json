@@ -48,386 +48,94 @@
       "slug": "adolf-hitler",
       "reason": "Под его руководством нацистская Германия вторглась в Польшу, положив начало войне в Европе.",
       "name": "Адольф Гитлер",
-      "lane": "people",
-      "mark": {
-        "id": "2731583",
-        "fameScore": 94.988012,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1889,
-            "month": 4
-          },
-          "end": {
-            "year": 1945,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "winston-churchill",
       "reason": "Стал премьер-министром Великобритании в 1940 году и привёл страну к победе в Европе.",
       "name": "Уинстон Черчилль",
-      "lane": "people",
-      "mark": {
-        "id": "33265",
-        "fameScore": 88.760654,
-        "row": 30,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1874,
-            "month": 11
-          },
-          "end": {
-            "year": 1965,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "franklin-delano-roosevelt",
       "reason": "Президент США, который подписал закон о ленд-лизе, разрешивший оказание помощи союзникам, и обратился к Конгрессу с просьбой объявить войну Японии после нападения на Пёрл-Харбор. Он умер в апреле 1945 года.",
       "name": "Франклин Делано Рузвельт",
-      "lane": "people",
-      "mark": {
-        "id": "10979",
-        "fameScore": 85.916846,
-        "row": 69,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1882,
-            "month": 1
-          },
-          "end": {
-            "year": 1945,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "joseph-stalin",
       "reason": "Советский руководитель, при котором правительство СССР заключило в 1939 году пакт с нацистской Германией. Возглавлял Советский Союз в войне против Германии после её вторжения в 1941 году.",
       "name": "Иосиф Виссарионович Сталин",
-      "lane": "people",
-      "mark": {
-        "id": "15641",
-        "fameScore": 92.218344,
-        "row": 11,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia",
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1879,
-            "month": 12
-          },
-          "end": {
-            "year": 1953,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "the-holocaust",
       "reason": "Нацистская Германия и её пособники убили около шести миллионов европейских евреев в ходе Холокоста.",
       "name": "Холокост",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q2763",
-        "fameScore": 91,
-        "row": 4,
-        "category": "society-administration",
-        "regionTags": [
-          "western-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1941
-          },
-          "end": {
-            "year": 1945
-          }
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "1939-invasion-of-poland",
       "reason": "Нападение Германии 1 сентября 1939 года положило начало войне в Европе.",
       "name": "вторжение в Польшу",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q150812",
-        "fameScore": 78,
-        "row": 23,
-        "category": "military-operation",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1939,
-            "month": 9
-          },
-          "end": {
-            "year": 1939,
-            "month": 10
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "operation-barbarossa",
       "reason": "Вторжение Германии в Советский Союз в июне 1941 года открыло Восточный фронт.",
       "name": "операция «Барбаросса»",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q83055",
-        "fameScore": 80,
-        "row": 20,
-        "category": "military-operation",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1941,
-            "month": 6
-          },
-          "end": {
-            "year": 1941,
-            "month": 12
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "battle-of-stalingrad",
       "reason": "Разгром германской Шестой армии в начале 1943 года стал переломным моментом на Восточном фронте.",
       "name": "Сталинградская битва",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q38789",
-        "fameScore": 83,
-        "row": 15,
-        "category": "military-operation",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1942,
-            "month": 8
-          },
-          "end": {
-            "year": 1943,
-            "month": 2
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "attack-on-pearl-harbor",
       "reason": "Удар Японии по Гавайям в декабре 1941 года привёл к вступлению США в войну.",
       "name": "нападение на Перл-Харбор",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q52418",
-        "fameScore": 81,
-        "row": 18,
-        "category": "military-operation",
-        "regionTags": [
-          "northern-america"
-        ],
-        "at": {
-          "year": 1941,
-          "month": 12
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "normandy-landings",
       "reason": "Высадка союзников 6 июня 1944 года открыла фронт на севере Франции.",
       "name": "высадка в Нормандии",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q16470",
-        "fameScore": 78,
-        "row": 24,
-        "category": "military-operation",
-        "regionTags": [
-          "western-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1944,
-            "month": 6
-          },
-          "end": {
-            "year": 1944,
-            "month": 8
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "atomic-bombings-of-hiroshima-and-nagasaki",
       "reason": "США подвергли бомбардировке Хиросиму и Нагасаки в августе 1945 года. Япония объявила о капитуляции в том же месяце и официально подписала акт о капитуляции 2 сентября.",
       "name": "атомные бомбардировки Хиросимы и Нагасаки",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q488",
-        "fameScore": 84,
-        "row": 13,
-        "category": "military-operation",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "at": {
-          "year": 1945,
-          "month": 8
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "cold-war",
       "reason": "После 1945 года союзники по войне стали соперниками. Их соперничество касалось, в частности, политического будущего Европы.",
       "name": "Холодная война",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q8683",
-        "fameScore": 91,
-        "row": 5,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1945
-          },
-          "end": {
-            "year": 1991,
-            "month": 12
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "world-war-i",
       "reason": "Недовольство Версальским договором помогло нацистской партии заручиться поддержкой в Германии.",
       "name": "Первая мировая война",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q361",
-        "fameScore": 95,
-        "row": 0,
-        "category": "war",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1914,
-            "month": 7
-          },
-          "end": {
-            "year": 1918,
-            "month": 11
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "second-sino-japanese-war",
       "reason": "Полномасштабная война между Японией и Китаем началась в 1937 году и продолжалась во время более масштабной войны на Тихом океане.",
       "name": "японо-китайская война",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q170314",
-        "fameScore": 80,
-        "row": 16,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1937,
-            "month": 7
-          },
-          "end": {
-            "year": 1945,
-            "month": 9
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "hirohito",
       "reason": "Император Японии объявил о капитуляции страны по радио 15 августа 1945 года.",
       "name": "Император Сёва",
-      "lane": "people",
-      "mark": {
-        "id": "10287",
-        "fameScore": 85.248573,
-        "row": 93,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1901,
-            "month": 4
-          },
-          "end": {
-            "year": 1989,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "conflicts",
-    "entry": {
-      "id": "Q362",
-      "name": "Вторая мировая война",
-      "category": "war",
-      "regionTags": [
-        "eastern-asia"
-      ],
-      "fameScore": 97,
-      "tagline": "вооружённый конфликт, начавшийся 1 сентября 1939 года и завершившийся 2 сентября 1945 года",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_II",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Infobox%20collage%20for%20WWII.PNG",
-      "imageAttribution": "User:Staberinde, via Wikimedia Commons",
-      "description": "Вторая мировая война — война двух мировых военно-политических коалиций, ставшая крупнейшим вооружённым конфликтом в истории человечества. В этой войне участвовали 61 государство. Боевые действия велись на территории Евразии и Африки и в водах всех океанов. Это единственный конфликт, в котором было применено ядерное оружие. В результате войны погибло более 70 миллионов человек, большинство из которых — мирные жители.",
-      "period": {
-        "start": {
-          "year": 1939,
-          "month": 9
-        },
-        "end": {
-          "year": 1945,
-          "month": 9
-        }
-      },
-      "slug": "world-war-ii",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_II",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Infobox%20collage%20for%20WWII.PNG",
+  "imageAttribution": "User:Staberinde, via Wikimedia Commons"
 }

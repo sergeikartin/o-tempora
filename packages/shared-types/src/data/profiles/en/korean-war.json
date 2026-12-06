@@ -43,124 +43,27 @@
       "slug": "kim-il-sung",
       "reason": "Kim Il-sung led North Korea when it invaded the South in June 1950.",
       "name": "Kim Il-sung",
-      "lane": "people",
-      "mark": {
-        "id": "19718837",
-        "fameScore": 89.104371,
-        "row": 29,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1912,
-            "month": 4
-          },
-          "end": {
-            "year": 1994,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "united-nations",
       "reason": "The UN Security Council called on member states to help South Korea and authorized a United States-led unified command.",
       "name": "United Nations",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q1065",
-        "fameScore": 95,
-        "row": 1,
-        "category": "society-administration",
-        "regionTags": [
-          "northern-america"
-        ],
-        "at": {
-          "year": 1945,
-          "month": 10
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "mao-zedong",
       "reason": "Mao Zedong led China when it sent forces into North Korea in October 1950, reversing the UN coalition’s advance.",
       "name": "Mao Zedong",
-      "lane": "people",
-      "mark": {
-        "id": "19527",
-        "fameScore": 88.699607,
-        "row": 32,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1893,
-            "month": 12
-          },
-          "end": {
-            "year": 1976,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "douglas-macarthur",
       "reason": "Douglas MacArthur commanded the UN coalition and directed the landing at Incheon in September 1950.",
       "name": "Douglas MacArthur",
-      "lane": "people",
-      "mark": {
-        "id": "48596",
-        "fameScore": 78.036498,
-        "row": 523,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1880,
-            "month": 1
-          },
-          "end": {
-            "year": 1964,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "conflicts",
-    "entry": {
-      "id": "Q8663",
-      "name": "Korean War",
-      "category": "war",
-      "regionTags": [
-        "eastern-asia"
-      ],
-      "fameScore": 87,
-      "tagline": "war between North and South Korea, 1950–1953",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Korean_War",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Korean%20War%20Montage%202.png",
-      "description": "The Korean War was an armed conflict fought on the Korean Peninsula between North Korea and South Korea and their allies. North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC).",
-      "period": {
-        "start": {
-          "year": 1950,
-          "month": 6
-        },
-        "end": {
-          "year": 1953,
-          "month": 7
-        }
-      },
-      "slug": "korean-war",
-      "row": 10,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Korean_War",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Korean%20War%20Montage%202.png"
 }

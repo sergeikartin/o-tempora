@@ -37,75 +37,15 @@
       "slug": "world-war-ii",
       "reason": "Во время Второй мировой войны армия США заказала ЭНИАК, чтобы ускорить вычисление артиллерийских таблиц стрельбы.",
       "name": "Вторая мировая война",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q362",
-        "fameScore": 97,
-        "row": 0,
-        "category": "war",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1939,
-            "month": 9
-          },
-          "end": {
-            "year": 1945,
-            "month": 9
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "john-von-neumann",
       "reason": "Джон фон Нейман консультировал команду, которая переделала ЭНИАК так, чтобы он выполнял команды, заданные переключателями.",
       "name": "Джон фон Нейман",
-      "lane": "people",
-      "mark": {
-        "id": "15942",
-        "fameScore": 79.929805,
-        "row": 354,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "eastern-europe",
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1903,
-            "month": 12
-          },
-          "end": {
-            "year": 1957,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q169399",
-      "name": "Первый универсальный компьютер",
-      "category": "everyday-technology",
-      "regionTags": [
-        "northern-america"
-      ],
-      "fameScore": 94,
-      "tagline": "первый электронный цифровой вычислитель общего назначения, который можно было перепрограммировать для решения широкого спектра задач",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/ENIAC",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Two%20women%20operating%20ENIAC%20%28full%20resolution%29.jpg",
-      "description": "ЭНИАК — первый электронный цифровой вычислитель общего назначения, который можно было перепрограммировать для решения широкого спектра задач.",
-      "at": {
-        "year": 1946,
-        "month": 2
-      },
-      "slug": "first-general-purpose-computer",
-      "row": 2,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/ENIAC",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Two%20women%20operating%20ENIAC%20%28full%20resolution%29.jpg"
 }

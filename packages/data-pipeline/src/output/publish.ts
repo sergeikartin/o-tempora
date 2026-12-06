@@ -23,14 +23,26 @@ const DEST_DIR = path.join(
 );
 
 // Copies `sourceDir` into `destDir`, returning the published paths relative to
-// `destDir`. A subdirectory (`profiles/`) replaces its counterpart wholesale,
-// so a file dropped from the source does not linger in the published data.
+// `destDir`. Subdirectories (`profiles/`, `details/`) and top-level `.json`
+// files replace their counterparts wholesale so retired datasets do not linger.
 export async function publishFiles(
   sourceDir: string,
   destDir: string,
 ): Promise<string[]> {
   const entries = await readdir(sourceDir, { withFileTypes: true });
   await mkdir(destDir, { recursive: true });
+
+  const sourceNames = new Set(entries.map((entry) => entry.name));
+  const existingDest = await readdir(destDir, { withFileTypes: true });
+  for (const existing of existingDest) {
+    if (
+      !existing.isDirectory() &&
+      existing.name.endsWith('.json') &&
+      !sourceNames.has(existing.name)
+    ) {
+      await rm(path.join(destDir, existing.name), { force: true });
+    }
+  }
 
   const published: string[] = [];
   for (const entry of entries) {

@@ -43,160 +43,40 @@
       "slug": "mary-shelley",
       "reason": "В июне 1816 года беспрерывный дождь не давал ей выйти из дома на вилле Диодати. Замысел «Франкенштейна» родился во время состязания в сочинении историй о привидениях, которое предложил лорд Байрон.",
       "name": "Мэри Шелли",
-      "lane": "people",
-      "mark": {
-        "id": "27885687",
-        "fameScore": 79.460514,
-        "row": 146,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1797,
-            "month": 8
-          },
-          "end": {
-            "year": 1851,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "lord-byron",
       "reason": "Он принимал гостей на вилле Диодати в ненастную пору, предложил им сочинить истории о привидениях, а под впечатлением от зловещего летнего сумрака написал апокалиптическую поэму «Тьма».",
       "name": "Джордж Гордон Байрон",
-      "lane": "people",
-      "mark": {
-        "id": "17566665",
-        "fameScore": 82.841733,
-        "row": 13,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "northern-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1788,
-            "month": 1
-          },
-          "end": {
-            "year": 1824,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "napoleonic-wars",
       "reason": "Наполеоновские войны закончились лишь в 1815 году. Войны ослабили экономику Европы и сделали её гораздо уязвимее перед неурожаями и продовольственными бунтами 1816–1817 годов.",
       "name": "Наполеоновские войны",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q78994",
-        "fameScore": 81,
-        "row": 3,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1803
-          },
-          "end": {
-            "year": 1815
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "first-bicycle",
       "reason": "Острый дефицит овса для лошадей в годы кризиса, возможно, подтолкнул немецкого изобретателя Карла Дреза к созданию двухколёсной дрезины, предшественницы велосипеда.",
       "name": "Первый велосипед",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q1255515",
-        "fameScore": 87,
-        "row": 0,
-        "category": "transportation",
-        "regionTags": [],
-        "at": {
-          "year": 1817
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "joseph-smith",
       "reason": "Неурожай 1816 года стал одной из причин переезда его семьи из Вермонта в Пальмиру, штат Нью-Йорк. С этого переезда началась цепь событий, которая привела к основанию Церкви Иисуса Христа Святых последних дней.",
       "name": "Джозеф Смит",
-      "lane": "people",
-      "mark": {
-        "id": "32387701",
-        "fameScore": 85.342345,
-        "row": 47,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1805,
-            "month": 12
-          },
-          "end": {
-            "year": 1844,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "justus-von-liebig",
       "reason": "Ребёнком он пережил голод 1816–1817 годов в Дармштадте. Впоследствии он стал одним из первых исследователей питания растений и ввёл в употребление минеральные удобрения.",
       "name": "Юстус фон Либих",
-      "lane": "people",
-      "mark": {
-        "id": "16024",
-        "fameScore": 75.923583,
-        "row": 262,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1803,
-            "month": 5
-          },
-          "end": {
-            "year": 1873,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q209625",
-      "name": "Год без лета",
-      "category": "environment-geology",
-      "regionTags": [],
-      "fameScore": 72,
-      "tagline": "1816, a volcanic winter event during the Little Ice Age",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/1816%20summer.png",
-      "imageAttribution": "Giorgiogp2, via Wikimedia Commons",
-      "description": "«Год без ле́та» — 1816 год, в котором в Западной Европе и Северной Америке была необычайно холодная погода. До сегодняшнего дня он остаётся самым холодным годом с начала документирования погодных наблюдений. В США ему дали название «тысяча восемьсот насмерть замёрзший».",
-      "at": {
-        "year": 1816
-      },
-      "slug": "year-without-a-summer",
-      "row": 19,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/1816%20summer.png",
+  "imageAttribution": "Giorgiogp2, via Wikimedia Commons"
 }

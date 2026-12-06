@@ -43,209 +43,45 @@
       "slug": "october-revolution",
       "reason": "Lenin pressed the Bolsheviks to overthrow the Provisional Government and headed the government formed after the uprising.",
       "name": "October Revolution",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q42976",
-        "fameScore": 82,
-        "row": 12,
-        "category": "revolution",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1917,
-            "month": 11
-          },
-          "end": {
-            "year": 1917,
-            "month": 11
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "russian-civil-war",
       "reason": "The civil war forced Lenin’s government to defend its hold on power and helped prompt the wartime turn to forced grain requisitioning.",
       "name": "Russian Civil War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q79911",
-        "fameScore": 81,
-        "row": 14,
-        "category": "war",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1917,
-            "month": 11
-          },
-          "end": {
-            "year": 1922,
-            "month": 10
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "leon-trotsky",
       "reason": "Trotsky led the Petrograd Soviet during the Bolshevik takeover and organized the Red Army under Lenin’s government.",
       "name": "Leon Trotsky",
-      "lane": "people",
-      "mark": {
-        "id": "17888",
-        "fameScore": 86.248639,
-        "row": 68,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-europe",
-          "central-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1879,
-            "month": 11
-          },
-          "end": {
-            "year": 1940,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "joseph-stalin",
       "reason": "Lenin called for Stalin’s removal as Communist Party general secretary in a late addition to his Testament.",
       "name": "Joseph Stalin",
-      "lane": "people",
-      "mark": {
-        "id": "15641",
-        "fameScore": 92.218344,
-        "row": 11,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia",
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1879,
-            "month": 12
-          },
-          "end": {
-            "year": 1953,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "nadezhda-krupskaya",
       "reason": "Krupskaya married Lenin in Siberian exile and later worked as his secretary while he wrote for the underground newspaper Iskra.",
       "name": "Nadezhda Krupskaya",
-      "lane": "people",
-      "mark": {
-        "id": "460888",
-        "fameScore": 76.76231,
-        "row": 494,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1869,
-            "month": 2
-          },
-          "end": {
-            "year": 1939,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "karl-marx",
       "reason": "Lenin took Marx’s critique of capitalism as the basis for his own theory of revolution in Russia.",
       "name": "Karl Marx",
-      "lane": "people",
-      "mark": {
-        "id": "16743",
-        "fameScore": 92.238114,
-        "row": 6,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe",
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1818,
-            "month": 5
-          },
-          "end": {
-            "year": 1883,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "alexander-kerensky",
       "reason": "Kerensky headed the Provisional Government that Lenin’s Bolsheviks overthrew in 1917.",
       "name": "Alexander Kerensky",
-      "lane": "people",
-      "mark": {
-        "id": "2543",
-        "fameScore": 78.86192,
-        "row": 413,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-europe",
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1881,
-            "month": 4
-          },
-          "end": {
-            "year": 1970,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "11015252",
-      "name": "Vladimir Lenin",
-      "lifespan": {
-        "start": {
-          "year": 1870,
-          "month": 4
-        },
-        "end": {
-          "year": 1924,
-          "month": 1
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "eastern-europe"
-      ],
-      "fameScore": 91.505855,
-      "tagline": "founding leader of the Soviet Union (1870–1924)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vladimir%20Lenin%20in%20July%201920%20by%20Pavel%20Zhukov.jpg",
-      "description": "Vladimir Ilyich Ulyanov, better known as Vladimir Lenin, was a Russian revolutionary, politician, and political theorist. He served as the first and founding head of government of Soviet Russia from 1917 to 1924 and of the Soviet Union from 1922 to 1924. Ideologically a Marxist, his developments to the ideology are called Leninism.",
-      "slug": "vladimir-lenin",
-      "row": 8,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vladimir%20Lenin%20in%20July%201920%20by%20Pavel%20Zhukov.jpg"
 }

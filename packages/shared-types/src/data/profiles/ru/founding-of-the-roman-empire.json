@@ -48,223 +48,58 @@
       "slug": "augustus",
       "reason": "Сам установил этот строй и получил от сената имя Август в январе 27 года до н. э.",
       "name": "Октавиан Август",
-      "lane": "people",
-      "mark": {
-        "id": "1273",
-        "fameScore": 92.030619,
-        "row": 2,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -62
-          },
-          "end": {
-            "year": 14,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "battle-of-actium",
       "reason": "Решающая победа над Антонием и Клеопатрой на море в 31 году до н. э. Окончательное поражение они потерпели в Египте в 30 году до н. э.",
       "name": "Сражение при Акциуме",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q160387",
-        "fameScore": 73,
-        "row": 1,
-        "category": "military-operation",
-        "regionTags": [],
-        "at": {
-          "year": -30,
-          "month": 8
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "mark-antony",
       "reason": "Главный соперник Октавиана в гражданской войне, завершившейся завоеванием Египта. Потерпел поражение при Акции и покончил с собой в 30 году до н. э.",
       "name": "Марк Антоний",
-      "lane": "people",
-      "mark": {
-        "id": "19960",
-        "fameScore": 83.97165,
-        "row": 9,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -82
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "marcus-vipsanius-agrippa",
       "reason": "Командовал флотом при Акции, а в 28 году до н. э. вместе с Октавианом был консулом и проводил перепись.",
       "name": "Марк Випсаний Агриппа",
-      "lane": "people",
-      "mark": {
-        "id": "19747",
-        "fameScore": 79.189552,
-        "row": 20,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -62,
-            "month": 1
-          },
-          "end": {
-            "year": -11,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "cleopatra",
       "reason": "Союзница Антония и правительница Египта из династии Птолемеев. После победы над ними обоими в 30 году до н. э. Октавиан присоединил Египет.",
       "name": "Клеопатра",
-      "lane": "people",
-      "mark": {
-        "id": "60827",
-        "fameScore": 98.337383,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -68,
-            "month": 1
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "julius-caesar",
       "reason": "Приёмный отец Октавиана. Его убийство в 44 году до н. э. предшествовало возвышению Октавиана.",
       "name": "Гай Юлий Цезарь",
-      "lane": "people",
-      "mark": {
-        "id": "15924",
-        "fameScore": 93.777536,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -99,
-            "month": 7
-          },
-          "end": {
-            "year": -43,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "roman-republic",
       "reason": "При принципате сохранились республиканские должности и сенат, подчинённые власти Августа.",
       "name": "Римская республика",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q17167",
-        "fameScore": 83,
-        "row": 1,
-        "category": "society-administration",
-        "regionTags": [],
-        "at": {
-          "year": -509
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "assassination-of-julius-caesar",
       "reason": "После убийства Цезаря в 44 году до н. э. гражданская война возобновилась, а со временем Октавиан стал единоличным правителем.",
       "name": "убийство Гая Юлия Цезаря",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q1025466",
-        "fameScore": 68,
-        "row": 2,
-        "category": "coup-d-etat",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "at": {
-          "year": -43,
-          "month": 3
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "tiberius",
       "reason": "Пасынок и преемник Августа. Его приход к власти в 14 году н. э. показал, что новый строй переживёт своего основателя.",
       "name": "Тиберий",
-      "lane": "people",
-      "mark": {
-        "id": "30536",
-        "fameScore": 84.827533,
-        "row": 11,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -41,
-            "month": 11
-          },
-          "end": {
-            "year": 37,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q2277",
-      "name": "Основание Римской империи",
-      "category": "society-administration",
-      "regionTags": [],
-      "fameScore": 91,
-      "tagline": "период в древнеримской истории после Римской республики",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Empire",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Inscription%20Theatre%20Leptis%20Magna%20Libya.JPG",
-      "imageAttribution": "Papageizichta, via Wikimedia Commons",
-      "description": "Ри́мская импе́рия — постреспубликанский период истории Древнего Рима. Как государство Римская империя включала в себя большие территориальные владения вокруг Средиземного моря в Европе, Северной Африке и Западной Азии, управлявшиеся императорами. От восшествия на престол Цезаря Августа в качестве первого римского императора до военной анархии третьего века Римская империя была принципатом с Италией в качестве метрополии своих провинций и городом Римом в качестве единственной столицы. Позже империей правили несколько императоров, которые разделяли контроль над Западной Римской империей и Восточной Римской империей. Рим оставался номинальной столицей обеих частей до 476 года нашей эры, когда имперские знаки отличия были отправлены в Константинополь после захвата западной столицы Равенны германскими варварами под предводительством Одоакра и последующего низложения Ромула Августула. Принятие христианства в качестве государственной религии Римской империи в 380 году нашей эры и падение Западной Римской империи под власть германских королей условно знаменует собой конец классической античности и начало Средневековья. Из-за этих событий, наряду с постепенной эллинизацией Восточной Римской империи, историки выделяют средневековую Римскую империю, оставшуюся в восточных провинциях, как Византийскую империю.",
-      "at": {
-        "year": -26
-      },
-      "slug": "founding-of-the-roman-empire",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Empire",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Inscription%20Theatre%20Leptis%20Magna%20Libya.JPG",
+  "imageAttribution": "Papageizichta, via Wikimedia Commons"
 }

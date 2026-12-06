@@ -1,18 +1,20 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { DetailLevelId } from '../shared/config';
 import {
+  extendedDatasetPromise,
   type LocaleDatasets,
-  level3DatasetPromise,
-  level4DatasetPromise,
-  requestLevel3Load,
-  requestLevel4Load,
+  requestExtendedLoad,
 } from './locale-datasets';
+
+export type ExtendedDatasetStatus = 'loading' | 'ready' | 'failed';
 
 interface DetailLevelDatasetsResult {
   datasets: LocaleDatasets;
+  extendedStatus: ExtendedDatasetStatus;
   loadingLevelIds: DetailLevelId[];
   failedLevelIds: DetailLevelId[];
   requestLevel: (levelId: DetailLevelId) => void;
+  requestExtended: () => void;
 }
 
 function mergeDatasets(
@@ -27,21 +29,25 @@ function mergeDatasets(
   };
 }
 
-// Chunk membership controls delivery. The Fame Score filter alone controls visibility.
+const EXTENDED_LEVEL_IDS: DetailLevelId[] = ['specialized', 'deep-cut'];
+
+// Chunk membership controls delivery (`core` eager, `extended` idle/on-demand).
+// The Fame Score filter alone controls visibility.
 export function useDetailLevelDatasets(
   base: LocaleDatasets,
 ): DetailLevelDatasetsResult {
-  const [level3, setLevel3] = useState<LocaleDatasets | 'failed' | null>(null);
-  const [level4, setLevel4] = useState<LocaleDatasets | 'failed' | null>(null);
+  const [extended, setExtended] = useState<LocaleDatasets | 'failed' | null>(
+    null,
+  );
 
   useEffect(() => {
     let cancelled = false;
-    level3DatasetPromise.then(
+    extendedDatasetPromise.then(
       (data) => {
-        if (!cancelled) setLevel3(data);
+        if (!cancelled) setExtended(data);
       },
       () => {
-        if (!cancelled) setLevel3('failed');
+        if (!cancelled) setExtended('failed');
       },
     );
     return () => {
@@ -49,44 +55,36 @@ export function useDetailLevelDatasets(
     };
   }, []);
 
-  useEffect(() => {
-    let cancelled = false;
-    level4DatasetPromise.then(
-      (data) => {
-        if (!cancelled) setLevel4(data);
-      },
-      () => {
-        if (!cancelled) setLevel4('failed');
-      },
-    );
-    return () => {
-      cancelled = true;
-    };
+  const requestExtended = useCallback(() => {
+    requestExtendedLoad();
   }, []);
 
   const requestLevel = useCallback((levelId: DetailLevelId) => {
-    if (levelId === 'specialized') requestLevel3Load();
-    if (levelId === 'deep-cut') requestLevel4Load();
+    if (levelId === 'specialized' || levelId === 'deep-cut') {
+      requestExtendedLoad();
+    }
   }, []);
 
   const datasets = useMemo(
-    () =>
-      mergeDatasets(
-        mergeDatasets(base, level3 === 'failed' ? null : level3),
-        level4 === 'failed' ? null : level4,
-      ),
-    [base, level3, level4],
+    () => mergeDatasets(base, extended === 'failed' ? null : extended),
+    [base, extended],
   );
 
-  const loadingLevelIds: DetailLevelId[] = [
-    ...(level3 === null ? (['specialized'] as const) : []),
-    ...(level4 === null ? (['deep-cut'] as const) : []),
-  ];
+  const extendedStatus: ExtendedDatasetStatus =
+    extended === null ? 'loading' : extended === 'failed' ? 'failed' : 'ready';
 
-  const failedLevelIds: DetailLevelId[] = [
-    ...(level3 === 'failed' ? (['specialized'] as const) : []),
-    ...(level4 === 'failed' ? (['deep-cut'] as const) : []),
-  ];
+  const loadingLevelIds: DetailLevelId[] =
+    extended === null ? EXTENDED_LEVEL_IDS : [];
 
-  return { datasets, loadingLevelIds, failedLevelIds, requestLevel };
+  const failedLevelIds: DetailLevelId[] =
+    extended === 'failed' ? EXTENDED_LEVEL_IDS : [];
+
+  return {
+    datasets,
+    extendedStatus,
+    loadingLevelIds,
+    failedLevelIds,
+    requestLevel,
+    requestExtended,
+  };
 }

@@ -3,9 +3,9 @@ import { expect, test } from 'vitest';
 import type {
   Conflict,
   ConflictEvent,
+  MarkDataset,
   Milestone,
   Person,
-  SearchIndex,
 } from '../../../shared/types';
 import { useTimelineSearch } from './useTimelineSearch';
 
@@ -18,7 +18,6 @@ const person: Person = {
   regionTags: ['eastern-europe'],
   fameScore: 90,
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Aristotle',
 };
 
 const conflict: Conflict = {
@@ -30,7 +29,6 @@ const conflict: Conflict = {
   regionTags: ['eastern-asia'],
   fameScore: 85,
   tagline: 'war on the Korean peninsula',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Korean_War',
 };
 
 const battle: ConflictEvent = {
@@ -42,7 +40,6 @@ const battle: ConflictEvent = {
   regionTags: ['western-asia'],
   fameScore: 65,
   tagline: 'ancient battle',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo',
 };
 
 const milestone: Milestone = {
@@ -54,10 +51,9 @@ const milestone: Milestone = {
   regionTags: ['western-europe'],
   fameScore: 95,
   tagline: 'device for applying pressure to transfer ink onto paper',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Printing_press',
 };
 
-const index: SearchIndex = {
+const index: MarkDataset = {
   people: [person],
   conflicts: [
     conflict,

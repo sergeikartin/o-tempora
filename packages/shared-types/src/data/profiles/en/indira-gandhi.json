@@ -43,180 +43,39 @@
       "slug": "jawaharlal-nehru",
       "reason": "Her father, India's first prime minister, brought her into the daily life of his government as his official hostess and a companion on diplomatic trips.",
       "name": "Jawaharlal Nehru",
-      "lane": "people",
-      "mark": {
-        "id": "16243",
-        "fameScore": 78.986427,
-        "row": 417,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1889,
-            "month": 11
-          },
-          "end": {
-            "year": 1964,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "bangladesh-liberation-war",
       "reason": "Gandhi backed the Bengali independence movement and led India into the war that ended Pakistani rule in Bangladesh.",
       "name": "Bangladesh Liberation War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q371394",
-        "fameScore": 75,
-        "row": 21,
-        "category": "war-of-independence",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1971,
-            "month": 3
-          },
-          "end": {
-            "year": 1971,
-            "month": 12
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "richard-nixon",
       "reason": "Nixon's backing of Pakistan during the Bangladesh Liberation War strained Gandhi's relations with the United States.",
       "name": "Richard Nixon",
-      "lane": "people",
-      "mark": {
-        "id": "25473",
-        "fameScore": 82.643846,
-        "row": 165,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1913,
-            "month": 1
-          },
-          "end": {
-            "year": 1994,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mahatma-gandhi",
       "reason": "Mahatma Gandhi publicly defended her right to marry Feroze Gandhi, who was no relation to him.",
       "name": "Mahatma Gandhi",
-      "lane": "people",
-      "mark": {
-        "id": "19379",
-        "fameScore": 97.707933,
-        "row": 1,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1869,
-            "month": 10
-          },
-          "end": {
-            "year": 1948,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "rabindranath-tagore",
       "reason": "Gandhi studied at Tagore's school in Santiniketan before going to Oxford.",
       "name": "Rabindranath Tagore",
-      "lane": "people",
-      "mark": {
-        "id": "5052533",
-        "fameScore": 83.468237,
-        "row": 131,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1861,
-            "month": 5
-          },
-          "end": {
-            "year": 1941,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "fidel-castro",
       "reason": "Gandhi succeeded Castro as chair of the Non-Aligned Movement at its 1983 summit in New Delhi.",
       "name": "Fidel Castro",
-      "lane": "people",
-      "mark": {
-        "id": "38301",
-        "fameScore": 85.85837,
-        "row": 63,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "caribbean"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1926,
-            "month": 8
-          },
-          "end": {
-            "year": 2016,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "15179",
-      "name": "Indira Gandhi",
-      "lifespan": {
-        "start": {
-          "year": 1917,
-          "month": 11
-        },
-        "end": {
-          "year": 1984,
-          "month": 10
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "southern-asia"
-      ],
-      "fameScore": 91.535997,
-      "tagline": "Prime Minister of India (1966-1977; 1980-1984)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Face%20detail%2C%20Premier%20Indira%20Gandhi%20%28Congrespartij%29%2C%20Bestanddeelnr%20929-0811%20%28cropped%29.jpg",
-      "description": "Indira Priyadarshini Gandhi was an Indian stateswoman who twice served as the prime minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984. She was India's first and only female prime minister, and a central figure in Indian politics as the leader of the Indian National Congress (INC). She also served as chair of the Non-Aligned Movement from 1983 to 1984. She was the daughter of Jawaharlal Nehru, the first prime minister of India, and the mother of Rajiv Gandhi, who succeeded her as prime minister. Her cumulative tenure of 15 years and 350 days makes her the second-longest-serving Indian prime minister after her father.",
-      "slug": "indira-gandhi",
-      "row": 12,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Face%20detail%2C%20Premier%20Indira%20Gandhi%20%28Congrespartij%29%2C%20Bestanddeelnr%20929-0811%20%28cropped%29.jpg"
 }

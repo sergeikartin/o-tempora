@@ -48,194 +48,45 @@
       "slug": "plato",
       "reason": "Aristotle's teacher at the Academy for nearly twenty years, whose theory of separate abstract Forms became the central foil for Aristotle's own empirical philosophy.",
       "name": "Plato",
-      "lane": "people",
-      "mark": {
-        "id": "22954",
-        "fameScore": 95.935845,
-        "row": 0,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -426,
-            "month": 5
-          },
-          "end": {
-            "year": -346
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "alexander-the-great",
       "reason": "The Macedonian prince whom Aristotle tutored in his early teens and whose death in 323 BC triggered the anti-Macedonian backlash in Athens that drove Aristotle into exile.",
       "name": "Alexander the Great",
-      "lane": "people",
-      "mark": {
-        "id": "783",
-        "fameScore": 95.634894,
-        "row": 2,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -355,
-            "month": 7
-          },
-          "end": {
-            "year": -322,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "philip-ii-of-macedon",
       "reason": "The Macedonian king who summoned Aristotle to Pella around 343 BC to educate his son Alexander, extending ties that began when Aristotle's father served as court physician to Philip's father.",
       "name": "Philip II of Macedon",
-      "lane": "people",
-      "mark": {
-        "id": "54204",
-        "fameScore": 83.146196,
-        "row": 6,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -381,
-            "month": 1
-          },
-          "end": {
-            "year": -335,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "theophrastus",
       "reason": "Theophrastus studied nature with Aristotle on Lesbos and succeeded him as head of the Lyceum.",
       "name": "Theophrastus",
-      "lane": "people",
-      "mark": {
-        "id": "98409",
-        "fameScore": 80.187278,
-        "row": 13,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -370
-          },
-          "end": {
-            "year": -286
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "platonic-academy",
       "reason": "The Athenian philosophical school where Aristotle studied and taught from around 367 to 347 BC before leaving Greece after Plato's death.",
       "name": "Platonic Academy",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q193093",
-        "fameScore": 73,
-        "row": 0,
-        "category": "philosophy-education",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "at": {
-          "year": -386
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "thomas-aquinas",
       "reason": "The thirteenth-century theologian who integrated Aristotle's treatises into Christian scholasticism in his Summa Theologica, referring to him simply as The Philosopher.",
       "name": "Thomas Aquinas",
-      "lane": "people",
-      "mark": {
-        "id": "21490957",
-        "fameScore": 88.704528,
-        "row": 4,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1225,
-            "month": 1
-          },
-          "end": {
-            "year": 1274
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "averroes",
       "reason": "The twelfth-century Andalusian scholar whose extensive Arabic commentaries on Aristotle helped ignite the medieval European revival of Aristotelian thought.",
       "name": "Averroes",
-      "lane": "people",
-      "mark": {
-        "id": "47836",
-        "fameScore": 86.054286,
-        "row": 8,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1126,
-            "month": 4
-          },
-          "end": {
-            "year": 1198,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "308",
-      "name": "Aristotle",
-      "lifespan": {
-        "start": {
-          "year": -383
-        },
-        "end": {
-          "year": -320
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 96.252463,
-      "tagline": "4th-century BCE Classical Greek philosopher and polymath",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aristotle",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Aristotle%20Altemps%20Inv8575.jpg",
-      "description": "Aristotle was an ancient Greek philosopher and polymath. His writings span the natural sciences, philosophy, linguistics, economics, politics, psychology, and the arts. As the founder of the Peripatetic school of philosophy in the Lyceum in Athens, he began the wider Aristotelian tradition that followed, which set the groundwork for the development of modern science.",
-      "slug": "aristotle",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Aristotle",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Aristotle%20Altemps%20Inv8575.jpg"
 }

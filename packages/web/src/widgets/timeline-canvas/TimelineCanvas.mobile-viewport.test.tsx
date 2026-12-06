@@ -36,7 +36,6 @@ const aristotle: Person = {
   regionTags: [],
   fameScore: 317,
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Aristotle',
 };
 
 const defaultFameScoreValues = { people: 90, conflicts: 100, milestones: 200 };

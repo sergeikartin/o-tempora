@@ -22,7 +22,6 @@ const koreanWar: Conflict = {
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Korean_War',
 };
 
 const battleOfMegiddo: ConflictEvent = {
@@ -34,7 +33,6 @@ const battleOfMegiddo: ConflictEvent = {
   regionTags: ['western-asia'],
   fameScore: 120,
   tagline: 'ancient battle',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo',
 };
 
 const football: Milestone = {
@@ -46,7 +44,6 @@ const football: Milestone = {
   regionTags: [],
   fameScore: 296,
   tagline: 'sport that is practiced between two teams of eleven players',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Association_football',
 };
 
 const blackDeath: Milestone = {
@@ -58,7 +55,6 @@ const blackDeath: Milestone = {
   regionTags: ['western-europe'],
   fameScore: 84,
   tagline: '1346-1353 pandemic in Eurasia and North Africa',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Black_Death',
 };
 
 const brazil: Milestone = {
@@ -70,7 +66,6 @@ const brazil: Milestone = {
   regionTags: ['northern-america'],
   fameScore: 386,
   tagline: 'country in South America',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Brazil',
 };
 
 test('renders a range line for a Conflict (a Period)', () => {

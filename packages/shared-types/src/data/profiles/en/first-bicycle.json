@@ -37,62 +37,15 @@
       "slug": "nicephore-niepce",
       "reason": "Niépce’s own running machine illustrates how quickly inventors in France took up Drais’s design.",
       "name": "Nicéphore Niépce",
-      "lane": "people",
-      "mark": {
-        "id": "143000",
-        "fameScore": 77.968321,
-        "row": 166,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1765,
-            "month": 3
-          },
-          "end": {
-            "year": 1833,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "year-without-a-summer",
       "reason": "The crop failures of 1816 made horses harder to feed, a shortage that may have encouraged Drais to develop transport powered by the rider.",
       "name": "Year Without a Summer",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q209625",
-        "fameScore": 72,
-        "row": 19,
-        "category": "environment-geology",
-        "regionTags": [],
-        "at": {
-          "year": 1816
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q1255515",
-      "name": "First bicycle",
-      "category": "transportation",
-      "regionTags": [],
-      "fameScore": 87,
-      "tagline": "two-wheeled human-powered vehicle often regarded as the predecessor of the bicycle",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dandy_horse",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Draisine1817.jpg",
-      "description": "The dandy horse, an English nickname for what was first called a Laufmaschine, then a vélocipède or draisienne, and then a pedestrian curricle or hobby-horse, or swiftwalker, is a human-powered vehicle that, as the first two-wheeled vehicle, is regarded as the first bicycle. The dandy horse is powered by the rider's feet on the ground instead of the pedals of later bicycles.",
-      "at": {
-        "year": 1817
-      },
-      "slug": "first-bicycle",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Dandy_horse",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Draisine1817.jpg"
 }

@@ -43,151 +43,33 @@
       "slug": "juan-sebastian-elcano",
       "reason": "Elcano took the Victoria west from the Spice Islands and brought it back to Spain, finishing the expedition Magellan had begun.",
       "name": "Juan Sebastián Elcano",
-      "lane": "people",
-      "mark": {
-        "id": "189733",
-        "fameScore": 77.908229,
-        "row": 86,
-        "occupationDomain": "exploration",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1476,
-            "month": 11
-          },
-          "end": {
-            "year": 1526,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "charles-v",
       "reason": "As Charles I of Spain, he backed Magellan’s plan to reach the Spice Islands by sailing west.",
       "name": "Charles V",
-      "lane": "people",
-      "mark": {
-        "id": "70716",
-        "fameScore": 87.504983,
-        "row": 13,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1500,
-            "month": 2
-          },
-          "end": {
-            "year": 1558,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "lapulapu",
       "reason": "Lapulapu led the forces that resisted the expedition at Mactan, where Magellan was killed.",
       "name": "Lapulapu",
-      "lane": "people",
-      "mark": {
-        "id": "302170",
-        "fameScore": 79.655758,
-        "row": 69,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "south-eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1491,
-            "month": 1
-          },
-          "end": {
-            "year": 1542,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "treaty-of-tordesillas",
       "reason": "Magellan argued that the Spice Islands fell on Spain’s side of the global division implied by this treaty.",
       "name": "Treaty of Tordesillas",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q180897",
-        "fameScore": 74,
-        "row": 2,
-        "category": "law-jurisprudence",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "at": {
-          "year": 1494,
-          "month": 6
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "manuel-i-of-portugal",
       "reason": "Manuel refused to back Magellan’s proposed expedition, prompting the navigator to seek Spanish patronage.",
       "name": "Manuel I of Portugal",
-      "lane": "people",
-      "mark": {
-        "id": "144835",
-        "fameScore": 77.704361,
-        "row": 78,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1469,
-            "month": 5
-          },
-          "end": {
-            "year": 1521,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "19914843",
-      "name": "Ferdinand Magellan",
-      "lifespan": {
-        "start": {
-          "year": 1480,
-          "month": 10
-        },
-        "end": {
-          "year": 1521,
-          "month": 4
-        }
-      },
-      "occupationDomain": "exploration",
-      "regionTags": [
-        "southern-europe",
-        "south-eastern-asia"
-      ],
-      "fameScore": 92.617648,
-      "tagline": "Portuguese explorer in the service of Spain",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Retrato%20de%20Hernando%20de%20Magallanes.jpg",
-      "description": "Ferdinand Magellan was a Portuguese explorer best known for planning and leading the 1519–1522 Spanish expedition to the East Indies. During this expedition, he became the first European to encounter the Strait of Magellan, performed the first European crossing of the Pacific Ocean, and made the first known European contact with the Philippines. Magellan was killed in battle in the Philippines in 1521, but his crew, commanded by Spanish navigator Juan Sebastián Elcano, completed the return trip to Spain in 1522, achieving the first circumnavigation of Earth in history.",
-      "slug": "ferdinand-magellan",
-      "row": 5,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Retrato%20de%20Hernando%20de%20Magallanes.jpg"
 }

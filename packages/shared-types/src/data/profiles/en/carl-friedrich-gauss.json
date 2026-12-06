@@ -43,182 +43,39 @@
       "slug": "wilhelm-eduard-weber",
       "reason": "Wilhelm Weber worked with Gauss to measure Earth's magnetic field and build a telegraph line across Göttingen.",
       "name": "Wilhelm Eduard Weber",
-      "lane": "people",
-      "mark": {
-        "id": "191803",
-        "fameScore": 75.43195,
-        "row": 353,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1804,
-            "month": 10
-          },
-          "end": {
-            "year": 1891,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "heinrich-wilhelm-olbers",
       "reason": "Heinrich Wilhelm Olbers independently recovered Ceres in Bremen near the position Gauss had predicted.",
       "name": "Heinrich Wilhelm Olbers",
-      "lane": "people",
-      "mark": {
-        "id": "179495",
-        "fameScore": 80.294676,
-        "row": 101,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1758,
-            "month": 10
-          },
-          "end": {
-            "year": 1840,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "alexander-von-humboldt",
       "reason": "Alexander von Humboldt shared Gauss's interest in Earth's magnetic field and promoted a network of stations to measure it.",
       "name": "Alexander von Humboldt",
-      "lane": "people",
-      "mark": {
-        "id": "70631",
-        "fameScore": 83.377877,
-        "row": 72,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1769,
-            "month": 9
-          },
-          "end": {
-            "year": 1859,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "bernhard-riemann",
       "reason": "Bernhard Riemann studied under Gauss at Göttingen and extended the study of curved surfaces to spaces of more dimensions.",
       "name": "Bernhard Riemann",
-      "lane": "people",
-      "mark": {
-        "id": "41980",
-        "fameScore": 85.316855,
-        "row": 1,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1826,
-            "month": 9
-          },
-          "end": {
-            "year": 1866,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "sophie-germain",
       "reason": "Gauss recommended Sophie Germain for an honorary doctorate at Göttingen shortly before her death.",
       "name": "Sophie Germain",
-      "lane": "people",
-      "mark": {
-        "id": "27791",
-        "fameScore": 75.672789,
-        "row": 208,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1776,
-            "month": 4
-          },
-          "end": {
-            "year": 1831,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "friedrich-bessel",
       "reason": "Gauss helped his fellow astronomer Friedrich Bessel obtain an honorary doctorate when Bessel's lack of a degree caused trouble at Königsberg.",
       "name": "Friedrich Bessel",
-      "lane": "people",
-      "mark": {
-        "id": "11574",
-        "fameScore": 75.633364,
-        "row": 240,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe",
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1784,
-            "month": 7
-          },
-          "end": {
-            "year": 1846,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "6125",
-      "name": "Carl Friedrich Gauss",
-      "lifespan": {
-        "start": {
-          "year": 1777,
-          "month": 4
-        },
-        "end": {
-          "year": 1855,
-          "month": 2
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 91.437654,
-      "tagline": "German mathematician and physicist (1777–1855)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Carl%20Friedrich%20Gauss.jpg",
-      "description": "Johann Carl Friedrich Gauss was a German mathematician, astronomer, geodesist, and physicist, who contributed to many fields in mathematics and science. His mathematical contributions spanned the branches of number theory, algebra, analysis, geometry, statistics, and probability. Gauss was director of the Göttingen Observatory in Germany and professor of astronomy from 1807 until his death in 1855.",
-      "slug": "carl-friedrich-gauss",
-      "row": 8,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Carl%20Friedrich%20Gauss.jpg"
 }

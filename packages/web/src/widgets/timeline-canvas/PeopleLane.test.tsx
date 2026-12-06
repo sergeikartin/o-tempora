@@ -17,7 +17,6 @@ const aristotle: Person = {
   regionTags: [],
   fameScore: 317,
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Aristotle',
 };
 
 const caesar: Person = {
@@ -29,7 +28,6 @@ const caesar: Person = {
   regionTags: [],
   fameScore: 400,
   tagline: 'Roman general and statesman',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Julius_Caesar',
 };
 
 test('renders one lifespan line per person, with the name labeled above it', () => {

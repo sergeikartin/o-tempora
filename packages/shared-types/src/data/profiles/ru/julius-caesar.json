@@ -48,241 +48,57 @@
       "slug": "pompey",
       "reason": "Гней Помпей Великий помог Цезарю впервые стать консулом, а позднее командовал войском противника в битве при Фарсале.",
       "name": "Гней Помпей Великий",
-      "lane": "people",
-      "mark": {
-        "id": "23867",
-        "fameScore": 87.680662,
-        "row": 4,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -105,
-            "month": 9
-          },
-          "end": {
-            "year": -47,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "augustus",
       "reason": "Цезарь назвал своего внучатого племянника Октавиана Августа главным наследником и усыновил его по завещанию.",
       "name": "Октавиан Август",
-      "lane": "people",
-      "mark": {
-        "id": "1273",
-        "fameScore": 92.030619,
-        "row": 2,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -62
-          },
-          "end": {
-            "year": 14,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "gallic-war",
       "reason": "Галльская война расширила власть Рима в Галлии и дала Цезарю закалённое в боях войско, которое он позднее повёл в Италию.",
       "name": "Галльская война",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q202161",
-        "fameScore": 73,
-        "row": 0,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": -57
-          },
-          "end": {
-            "year": -50
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "marcus-junius-brutus",
       "reason": "Марк Юний Брут воевал на стороне Помпея, получил прощение Цезаря, а затем стал одним из руководителей заговора с целью его убить.",
       "name": "Марк Юний Брут",
-      "lane": "people",
-      "mark": {
-        "id": "37325",
-        "fameScore": 85.321828,
-        "row": 6,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -84,
-            "month": 1
-          },
-          "end": {
-            "year": -41,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "cleopatra",
       "reason": "Цезарь поддержал Клеопатру в борьбе за египетский престол против её брата Птолемея XIII.",
       "name": "Клеопатра",
-      "lane": "people",
-      "mark": {
-        "id": "60827",
-        "fameScore": 98.337383,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -68,
-            "month": 1
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "vercingetorix",
       "reason": "Верцингеториг объединил несколько галльских народов против Цезаря, а затем сдался при Алезии.",
       "name": "Верцингеториг",
-      "lane": "people",
-      "mark": {
-        "id": "32802",
-        "fameScore": 79.792149,
-        "row": 16,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -79
-          },
-          "end": {
-            "year": -45
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "julian-calendar",
       "reason": "В 45 году до н. э. Цезарь ввёл юлианский календарь, в котором регулярно наступал високосный год, чтобы даты соответствовали смене времён года.",
       "name": "юлианский календарь",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q11184",
-        "fameScore": 83,
-        "row": 0,
-        "category": "science-theory",
-        "regionTags": [],
-        "at": {
-          "year": -44
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "mark-antony",
       "reason": "Марк Антоний служил под началом Цезаря и своей речью на его похоронах обратил гнев народа против убийц.",
       "name": "Марк Антоний",
-      "lane": "people",
-      "mark": {
-        "id": "19960",
-        "fameScore": 83.97165,
-        "row": 9,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -82
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "marcus-licinius-crassus",
       "reason": "Марк Лициний Красс поддержал кандидатуру Цезаря в консулы и вместе с ним и Помпеем вошёл в первый триумвират.",
       "name": "Марк Лициний Красс",
-      "lane": "people",
-      "mark": {
-        "id": "46996",
-        "fameScore": 80.078769,
-        "row": 13,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -114,
-            "month": 1
-          },
-          "end": {
-            "year": -52,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "15924",
-      "name": "Гай Юлий Цезарь",
-      "lifespan": {
-        "start": {
-          "year": -99,
-          "month": 7
-        },
-        "end": {
-          "year": -43,
-          "month": 3
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 93.777536,
-      "tagline": "древнеримский государственный и политический деятель, диктатор, полководец, писатель",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Julius_Caesar",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Retrato%20de%20Julio%20C%C3%A9sar%20%2826724093101%29%20%28cropped%29.jpg",
-      "description": "Гай Ю́лий Це́зарь — древнеримский государственный и политический деятель, полководец, писатель. Консул 59, 48, 46, 45 и 44 гг. до н. э., диктатор 49, 48–47 и 46–44 гг. до н. э., великий понтифик с 63 г. до н. э.",
-      "slug": "julius-caesar",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Julius_Caesar",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Retrato%20de%20Julio%20C%C3%A9sar%20%2826724093101%29%20%28cropped%29.jpg"
 }

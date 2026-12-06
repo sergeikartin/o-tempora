@@ -22,7 +22,6 @@ function person(overrides: Partial<Person> = {}): Person {
     regionTags: [],
     fameScore: 90,
     tagline: '4th-century BCE Classical Greek philosopher and polymath',
-    wikipediaUrl: 'https://en.wikipedia.org/wiki/Aristotle',
     ...overrides,
   };
 }
@@ -37,7 +36,6 @@ function conflict(overrides: Partial<Conflict> = {}): Conflict {
     regionTags: [],
     fameScore: 80,
     tagline: 'war on the Korean peninsula',
-    wikipediaUrl: 'https://en.wikipedia.org/wiki/Korean_War',
     ...overrides,
   };
 }
@@ -52,7 +50,6 @@ function milestone(overrides: Partial<Milestone> = {}): Milestone {
     regionTags: [],
     fameScore: 80,
     tagline: 'device for applying pressure to transfer ink onto paper',
-    wikipediaUrl: 'https://en.wikipedia.org/wiki/Printing_press',
     ...overrides,
   };
 }
@@ -255,7 +252,6 @@ test('assignConflictsMilestonesRows gives an overlapping, more-famous ConflictEv
     regionTags: [],
     fameScore: 95,
     tagline: 'a battle',
-    wikipediaUrl: 'https://en.wikipedia.org/wiki/Battle',
   };
   const rows = assignConflictsMilestonesRows(
     [battle],

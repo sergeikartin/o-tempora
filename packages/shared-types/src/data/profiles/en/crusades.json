@@ -43,116 +43,27 @@
       "slug": "first-crusade",
       "reason": "The first expedition captured Jerusalem in 1099 and laid the foundations for Crusader rule in the eastern Mediterranean.",
       "name": "First Crusade",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q51649",
-        "fameScore": 78,
-        "row": 2,
-        "category": "military-operation",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1096
-          },
-          "end": {
-            "year": 1099
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "saladin",
       "reason": "Saladin retook Jerusalem after his victory at Hattin and later negotiated a truce with Richard I that gave Christian pilgrims access to the city.",
       "name": "Saladin",
-      "lane": "people",
-      "mark": {
-        "id": "26983",
-        "fameScore": 91.362265,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1138
-          },
-          "end": {
-            "year": 1193
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "urban-ii",
       "reason": "Urban II preached the expedition at Clermont and sent Bishop Adhemar of Le Puy as his representative.",
       "name": "Urban II",
-      "lane": "people",
-      "mark": {
-        "id": "24284",
-        "fameScore": 82.488533,
-        "row": 2,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1042
-          },
-          "end": {
-            "year": 1099,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "fourth-crusade",
       "reason": "The Fourth Crusade sacked Constantinople in 1204 and founded a Latin Empire in the Byzantine capital.",
       "name": "Fourth Crusade",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q51656",
-        "fameScore": 76,
-        "row": 3,
-        "category": "military-operation",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1202
-          },
-          "end": {
-            "year": 1204
-          }
-        }
-      }
+      "lane": "conflicts"
     }
   ],
-  "subject": {
-    "lane": "conflicts",
-    "entry": {
-      "id": "Q12546",
-      "name": "Crusades",
-      "category": "war",
-      "regionTags": [],
-      "fameScore": 87,
-      "tagline": "mass military expeditions and wars initiated by the Catholic Church in the High Middle Ages",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crusades",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Combat%20deuxi%C3%A8me%20croisade.jpg",
-      "description": "The Crusades were a series of military campaigns launched by the papacy between 1095 and 1291 against Muslim rulers for the recovery and defence of the Holy Land, as part of a wider crusading movement. The First Crusade was proclaimed by Pope Urban II at the Council of Clermont in November 1095—a call to arms for Christians to reconquer Jerusalem from the Muslims, with promises of spiritual reward. By this time, the papacy's position as head of the Catholic Church had strengthened, and earlier conflicts with secular rulers and wars on the frontiers of Western Christendom had prepared it for the direction of armed force in religious causes. The successes of the First Crusade led to the establishment of four Crusader states in the Levant, whose defence required further expeditions from Catholic Europe. The organisation of such large-scale campaigns demanded complex religious, social, and economic institutions, including crusade indulgences, military orders, and the taxation of clerical income. Over time, the crusading movement expanded to include campaigns against pagans, Christian dissidents, and other enemies of the papacy, promoted with similar spiritual rewards and continuing into the 18th century.",
-      "period": {
-        "start": {
-          "year": 1095
-        },
-        "end": {
-          "year": 1291
-        }
-      },
-      "slug": "crusades",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Crusades",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Combat%20deuxi%C3%A8me%20croisade.jpg"
 }

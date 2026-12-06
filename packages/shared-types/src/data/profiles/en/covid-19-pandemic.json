@@ -43,131 +43,28 @@
       "slug": "xi-jinping",
       "reason": "China enforced lockdowns and mass testing under Xi Jinping's zero-COVID policy before his government eased the restrictions in December 2022.",
       "name": "Xi Jinping",
-      "lane": "people",
-      "mark": {
-        "id": "2017814",
-        "fameScore": 82.814295,
-        "row": 83,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1953,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "donald-trump",
       "reason": "Donald Trump's administration launched Operation Warp Speed to accelerate the development and rollout of COVID-19 vaccines in the United States.",
       "name": "Donald Trump",
-      "lane": "people",
-      "mark": {
-        "id": "4848272",
-        "fameScore": 99.267069,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1946,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "joe-biden",
       "reason": "Joe Biden signed the American Rescue Plan in 2021, funding pandemic relief and expanding federal support for testing and vaccination.",
       "name": "Joe Biden",
-      "lane": "people",
-      "mark": {
-        "id": "145422",
-        "fameScore": 86.002628,
-        "row": 68,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1942,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "shinzo-abe",
       "reason": "As Japan's prime minister, Shinzō Abe agreed with Olympic organizers to postpone the 2020 Summer Games by a year.",
       "name": "Shinzō Abe",
-      "lane": "people",
-      "mark": {
-        "id": "2634434",
-        "fameScore": 78.561757,
-        "row": 328,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1954,
-            "month": 9
-          },
-          "end": {
-            "year": 2022,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q81068910",
-      "name": "COVID-19 pandemic",
-      "category": "public-health",
-      "regionTags": [
-        "eastern-africa",
-        "central-america",
-        "northern-africa",
-        "south-america",
-        "western-europe",
-        "southern-europe",
-        "western-asia",
-        "northern-europe",
-        "eastern-europe",
-        "northern-america",
-        "eastern-asia",
-        "caribbean",
-        "southern-africa",
-        "western-africa",
-        "middle-africa",
-        "south-eastern-asia",
-        "southern-asia",
-        "australia-and-new-zealand",
-        "central-asia"
-      ],
-      "fameScore": 91,
-      "tagline": "pandemic caused by SARS-CoV-2 (2019–2023)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Covid-19%20SP%20-%20UTI%20V.%20Nova%20Cachoeirinha.jpg",
-      "imageAttribution": "Gustavo Basso, via Wikimedia Commons",
-      "description": "The global COVID-19 pandemic, caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), began with an outbreak in Wuhan, China, in December 2019. It spread to other parts of Asia and then worldwide in early 2020. The World Health Organization (WHO) declared the outbreak a public health emergency of international concern (PHEIC) on 30 January 2020 and assessed it as having become a pandemic on 11 March. The WHO declared that the public health emergency caused by COVID-19 had ended in May 2023, while noting that COVID-19 continued to be a global health threat.",
-      "at": {
-        "year": 2019,
-        "month": 12
-      },
-      "slug": "covid-19-pandemic",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Covid-19%20SP%20-%20UTI%20V.%20Nova%20Cachoeirinha.jpg",
+  "imageAttribution": "Gustavo Basso, via Wikimedia Commons"
 }

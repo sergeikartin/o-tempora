@@ -48,156 +48,33 @@
       "slug": "carl-philipp-emanuel-bach",
       "reason": "Bach’s son Carl Philipp Emanuel helped preserve his unpublished manuscripts and co-wrote his obituary.",
       "name": "Carl Philipp Emanuel Bach",
-      "lane": "people",
-      "mark": {
-        "id": "58237",
-        "fameScore": 75.019341,
-        "row": 138,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1714,
-            "month": 3
-          },
-          "end": {
-            "year": 1788,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "antonio-vivaldi",
       "reason": "Bach absorbed features of the Italian concerto by arranging Vivaldi’s works for organ and harpsichord.",
       "name": "Antonio Vivaldi",
-      "lane": "people",
-      "mark": {
-        "id": "1425",
-        "fameScore": 91.000281,
-        "row": 3,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "southern-europe",
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1678,
-            "month": 3
-          },
-          "end": {
-            "year": 1741,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "felix-mendelssohn",
       "reason": "Mendelssohn’s 1829 performance of the St Matthew Passion helped revive public interest in Bach’s choral music.",
       "name": "Felix Mendelssohn",
-      "lane": "people",
-      "mark": {
-        "id": "76370",
-        "fameScore": 83.514418,
-        "row": 63,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1809,
-            "month": 2
-          },
-          "end": {
-            "year": 1847,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "frederick-ii-of-prussia",
       "reason": "Frederick played Bach the theme that became the basis for the Musical Offering.",
       "name": "Frederick II of Prussia",
-      "lane": "people",
-      "mark": {
-        "id": "99613",
-        "fameScore": 85.796897,
-        "row": 20,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1712,
-            "month": 1
-          },
-          "end": {
-            "year": 1786,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "dietrich-buxtehude",
       "reason": "Bach traveled from Arnstadt to Lübeck to hear Buxtehude play and stayed away for about four months.",
       "name": "Dietrich Buxtehude",
-      "lane": "people",
-      "mark": {
-        "id": "87145",
-        "fameScore": 78.137945,
-        "row": 71,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "northern-europe",
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1637
-          },
-          "end": {
-            "year": 1707,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "9906294",
-      "name": "Johann Sebastian Bach",
-      "lifespan": {
-        "start": {
-          "year": 1685,
-          "month": 3
-        },
-        "end": {
-          "year": 1750,
-          "month": 7
-        }
-      },
-      "occupationDomain": "arts",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 92.781625,
-      "tagline": "German composer (1685–1750)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Johann%20Sebastian%20Bach.png",
-      "description": "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St. Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St. Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music.",
-      "slug": "johann-sebastian-bach",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Johann%20Sebastian%20Bach.png"
 }

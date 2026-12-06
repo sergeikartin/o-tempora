@@ -43,171 +43,39 @@
       "slug": "adolf-hitler",
       "reason": "Adolf Hitler led the Nazi regime that turned antisemitic persecution into a program to murder Europe’s Jews.",
       "name": "Adolf Hitler",
-      "lane": "people",
-      "mark": {
-        "id": "2731583",
-        "fameScore": 94.988012,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1889,
-            "month": 4
-          },
-          "end": {
-            "year": 1945,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "world-war-ii",
       "reason": "World War II brought much of Europe under German or Axis control and ended with Allied forces liberating the camps and defeating Nazi Germany.",
       "name": "World War II",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q362",
-        "fameScore": 97,
-        "row": 0,
-        "category": "war",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1939,
-            "month": 9
-          },
-          "end": {
-            "year": 1945,
-            "month": 9
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "operation-barbarossa",
       "reason": "Germany’s 1941 invasion of the Soviet Union marked a sharp escalation as German forces and their auxiliaries began mass shootings of Jewish communities in occupied Soviet territories.",
       "name": "Operation Barbarossa",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q83055",
-        "fameScore": 80,
-        "row": 20,
-        "category": "military-operation",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1941,
-            "month": 6
-          },
-          "end": {
-            "year": 1941,
-            "month": 12
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "reinhard-heydrich",
       "reason": "Reinhard Heydrich convened the Wannsee Conference to secure cooperation across German government agencies in carrying out the genocide.",
       "name": "Reinhard Heydrich",
-      "lane": "people",
-      "mark": {
-        "id": "25914",
-        "fameScore": 81.739824,
-        "row": 216,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe",
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1904,
-            "month": 3
-          },
-          "end": {
-            "year": 1942,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "anne-frank",
       "reason": "Anne Frank’s diary records life in hiding in Nazi-occupied Amsterdam before she was arrested and deported.",
       "name": "Anne Frank",
-      "lane": "people",
-      "mark": {
-        "id": "804581",
-        "fameScore": 85.306782,
-        "row": 84,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1929,
-            "month": 6
-          },
-          "end": {
-            "year": 1945,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "united-nations",
       "reason": "In 1948 the United Nations adopted the Genocide Convention in the aftermath of the Nazi atrocities.",
       "name": "United Nations",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q1065",
-        "fameScore": 95,
-        "row": 1,
-        "category": "society-administration",
-        "regionTags": [
-          "northern-america"
-        ],
-        "at": {
-          "year": 1945,
-          "month": 10
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q2763",
-      "name": "The Holocaust",
-      "category": "society-administration",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 91,
-      "tagline": "genocide of around 6 million Jews by Nazi Germany, other Axis powers and local collaborators in occupied territories",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Holocaust",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Selection%20on%20the%20ramp%20at%20Auschwitz-Birkenau%2C%201944%20%28Auschwitz%20Album%29%201b.jpg",
-      "description": "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs.",
-      "period": {
-        "start": {
-          "year": 1941
-        },
-        "end": {
-          "year": 1945
-        }
-      },
-      "slug": "the-holocaust",
-      "row": 4,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Holocaust",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Selection%20on%20the%20ramp%20at%20Auschwitz-Birkenau%2C%201944%20%28Auschwitz%20Album%29%201b.jpg"
 }

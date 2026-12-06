@@ -48,386 +48,94 @@
       "slug": "adolf-hitler",
       "reason": "Nazi Germany invaded Poland under his leadership, starting the war in Europe.",
       "name": "Adolf Hitler",
-      "lane": "people",
-      "mark": {
-        "id": "2731583",
-        "fameScore": 94.988012,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1889,
-            "month": 4
-          },
-          "end": {
-            "year": 1945,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "winston-churchill",
       "reason": "Became British prime minister in 1940 and led Britain to victory in Europe.",
       "name": "Winston Churchill",
-      "lane": "people",
-      "mark": {
-        "id": "33265",
-        "fameScore": 88.760654,
-        "row": 30,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1874,
-            "month": 11
-          },
-          "end": {
-            "year": 1965,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "franklin-delano-roosevelt",
       "reason": "US president who signed Lend-Lease to authorize aid to the Allies and asked Congress to declare war on Japan after Pearl Harbor. He died in April 1945.",
       "name": "Franklin Delano Roosevelt",
-      "lane": "people",
-      "mark": {
-        "id": "10979",
-        "fameScore": 85.916846,
-        "row": 69,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1882,
-            "month": 1
-          },
-          "end": {
-            "year": 1945,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "joseph-stalin",
       "reason": "Soviet leader whose government concluded the 1939 pact with Nazi Germany. He led the Soviet Union during the war against Germany after its invasion in 1941.",
       "name": "Joseph Stalin",
-      "lane": "people",
-      "mark": {
-        "id": "15641",
-        "fameScore": 92.218344,
-        "row": 11,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia",
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1879,
-            "month": 12
-          },
-          "end": {
-            "year": 1953,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "the-holocaust",
       "reason": "Nazi Germany and its collaborators murdered about six million European Jews during the Holocaust.",
       "name": "The Holocaust",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q2763",
-        "fameScore": 91,
-        "row": 4,
-        "category": "society-administration",
-        "regionTags": [
-          "western-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1941
-          },
-          "end": {
-            "year": 1945
-          }
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "1939-invasion-of-poland",
       "reason": "The German attack on 1 September 1939 that began the war in Europe.",
       "name": "1939 Invasion of Poland",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q150812",
-        "fameScore": 78,
-        "row": 23,
-        "category": "military-operation",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1939,
-            "month": 9
-          },
-          "end": {
-            "year": 1939,
-            "month": 10
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "operation-barbarossa",
       "reason": "Germany's June 1941 invasion of the Soviet Union opened the Eastern Front.",
       "name": "Operation Barbarossa",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q83055",
-        "fameScore": 80,
-        "row": 20,
-        "category": "military-operation",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1941,
-            "month": 6
-          },
-          "end": {
-            "year": 1941,
-            "month": 12
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "battle-of-stalingrad",
       "reason": "The defeat of the German Sixth Army in early 1943 was a turning point on the Eastern Front.",
       "name": "Battle of Stalingrad",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q38789",
-        "fameScore": 83,
-        "row": 15,
-        "category": "military-operation",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1942,
-            "month": 8
-          },
-          "end": {
-            "year": 1943,
-            "month": 2
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "attack-on-pearl-harbor",
       "reason": "Japan's December 1941 strike on Hawaii brought the United States into the war.",
       "name": "Attack on Pearl Harbor",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q52418",
-        "fameScore": 81,
-        "row": 18,
-        "category": "military-operation",
-        "regionTags": [
-          "northern-america"
-        ],
-        "at": {
-          "year": 1941,
-          "month": 12
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "normandy-landings",
       "reason": "The Allied landings on 6 June 1944 opened a front in northern France.",
       "name": "Normandy landings",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q16470",
-        "fameScore": 78,
-        "row": 24,
-        "category": "military-operation",
-        "regionTags": [
-          "western-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1944,
-            "month": 6
-          },
-          "end": {
-            "year": 1944,
-            "month": 8
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "atomic-bombings-of-hiroshima-and-nagasaki",
       "reason": "The United States bombed Hiroshima and Nagasaki in August 1945. Japan announced its surrender that month and signed it formally on 2 September.",
       "name": "atomic bombings of Hiroshima and Nagasaki",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q488",
-        "fameScore": 84,
-        "row": 13,
-        "category": "military-operation",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "at": {
-          "year": 1945,
-          "month": 8
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "cold-war",
       "reason": "Wartime allies became rivals after 1945, including over the political future of Europe.",
       "name": "Cold War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q8683",
-        "fameScore": 91,
-        "row": 5,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1945
-          },
-          "end": {
-            "year": 1991,
-            "month": 12
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "world-war-i",
       "reason": "Resentment over the Treaty of Versailles helped the Nazi Party gain support in Germany.",
       "name": "World War I",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q361",
-        "fameScore": 95,
-        "row": 0,
-        "category": "war",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1914,
-            "month": 7
-          },
-          "end": {
-            "year": 1918,
-            "month": 11
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "second-sino-japanese-war",
       "reason": "Full-scale war between Japan and China began in 1937 and continued during the wider war in the Pacific.",
       "name": "Second Sino-Japanese War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q170314",
-        "fameScore": 80,
-        "row": 16,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1937,
-            "month": 7
-          },
-          "end": {
-            "year": 1945,
-            "month": 9
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "hirohito",
       "reason": "Japan's emperor announced the country's surrender by radio on 15 August 1945.",
       "name": "Hirohito",
-      "lane": "people",
-      "mark": {
-        "id": "10287",
-        "fameScore": 85.248573,
-        "row": 93,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1901,
-            "month": 4
-          },
-          "end": {
-            "year": 1989,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "conflicts",
-    "entry": {
-      "id": "Q362",
-      "name": "World War II",
-      "category": "war",
-      "regionTags": [
-        "eastern-asia"
-      ],
-      "fameScore": 97,
-      "tagline": "1939–1945 global conflict",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_II",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Infobox%20collage%20for%20WWII.PNG",
-      "imageAttribution": "User:Staberinde, via Wikimedia Commons",
-      "description": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries participated, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease, and genocides including the Holocaust. After the Allied victory, Germany, Austria, Japan, and Korea were occupied, and German and Japanese leaders were tried for war crimes.",
-      "period": {
-        "start": {
-          "year": 1939,
-          "month": 9
-        },
-        "end": {
-          "year": 1945,
-          "month": 9
-        }
-      },
-      "slug": "world-war-ii",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_II",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Infobox%20collage%20for%20WWII.PNG",
+  "imageAttribution": "User:Staberinde, via Wikimedia Commons"
 }

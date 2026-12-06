@@ -48,277 +48,64 @@
       "slug": "benedict-xvi",
       "reason": "His 2013 resignation triggered the conclave that elected Francis, who then lived alongside him in the Vatican as pope emeritus until Benedict's death in 2022.",
       "name": "Benedict XVI",
-      "lane": "people",
-      "mark": {
-        "id": "39660",
-        "fameScore": 93.896537,
-        "row": 5,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1927,
-            "month": 4
-          },
-          "end": {
-            "year": 2022,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "francis-of-assisi",
       "reason": "Bergoglio took his papal name in honor of the medieval friar's devotion to poverty, peace, and creation, later drawing the title of his climate encyclical Laudato si' from the saint's canticle.",
       "name": "Francis of Assisi",
-      "lane": "people",
-      "mark": {
-        "id": "11638",
-        "fameScore": 87.803789,
-        "row": 5,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1182,
-            "month": 6
-          },
-          "end": {
-            "year": 1226,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "john-paul-ii",
       "reason": "He elevated Bergoglio to cardinal in 2001, and Francis canonized him alongside John XXIII in 2014.",
       "name": "John Paul II",
-      "lane": "people",
-      "mark": {
-        "id": "23805",
-        "fameScore": 92.563665,
-        "row": 7,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1920,
-            "month": 5
-          },
-          "end": {
-            "year": 2005,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "ignatius-of-loyola",
       "reason": "Founder of the Society of Jesus, the religious order Bergoglio entered in 1958 before becoming the first Jesuit pope.",
       "name": "Ignatius of Loyola",
-      "lane": "people",
-      "mark": {
-        "id": "23368424",
-        "fameScore": 83.894121,
-        "row": 30,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1491,
-            "month": 10
-          },
-          "end": {
-            "year": 1556,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "leo-xiv",
       "reason": "Elevated to cardinal by Francis in 2023, Robert Francis Prevost was elected in May 2025 as his successor and the second pope from the Americas.",
       "name": "Leo XIV",
-      "lane": "people",
-      "mark": {
-        "id": "54520372",
-        "fameScore": 89.517077,
-        "row": 10,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1955,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "dirty-war",
       "reason": "As Argentina's Jesuit provincial superior during the 1970s military dictatorship, Bergoglio faced lasting scrutiny over the 1976 abduction of two Jesuit priests while others credited him with secretly helping dissidents escape.",
       "name": "Dirty War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q75984",
-        "fameScore": 71,
-        "row": 51,
-        "category": "military-operation",
-        "regionTags": [
-          "south-america"
-        ],
-        "period": {
-          "start": {
-            "year": 1955
-          },
-          "end": {
-            "year": 1989
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "barack-obama",
       "reason": "At Obama's request in 2014, Francis acted as a behind-the-scenes mediator in the talks that restored full diplomatic relations between the United States and Cuba.",
       "name": "Barack Obama",
-      "lane": "people",
-      "mark": {
-        "id": "534366",
-        "fameScore": 81.119823,
-        "row": 46,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1961,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "raul-castro",
       "reason": "Francis helped broker the 2014 US–Cuba diplomatic thaw with Castro's government and met the Cuban leader in 2015, after which Castro publicly mused about returning to the Catholic Church.",
       "name": "Raúl Castro",
-      "lane": "people",
-      "mark": {
-        "id": "221749",
-        "fameScore": 80.27245,
-        "row": 388,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "caribbean"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1931,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "covid-19-pandemic",
       "reason": "During Italy's March 2020 lockdown, Francis delivered an extraordinary Urbi et Orbi blessing in St. Peter's Square and created a Vatican commission to respond to the pandemic's social fallout.",
       "name": "COVID-19 pandemic",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q81068910",
-        "fameScore": 91,
-        "row": 0,
-        "category": "public-health",
-        "regionTags": [
-          "eastern-africa",
-          "central-america",
-          "northern-africa",
-          "south-america",
-          "western-europe",
-          "southern-europe",
-          "western-asia",
-          "northern-europe",
-          "eastern-europe",
-          "northern-america",
-          "eastern-asia",
-          "caribbean",
-          "southern-africa",
-          "western-africa",
-          "middle-africa",
-          "south-eastern-asia",
-          "southern-asia",
-          "australia-and-new-zealand",
-          "central-asia"
-        ],
-        "at": {
-          "year": 2019,
-          "month": 12
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "gaza-war",
       "reason": "From October 2023 until the night before his final Easter, Francis phoned Gaza's sole Catholic parish every evening and used his last public appearance to call for a ceasefire and the release of hostages.",
       "name": "Gaza War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q122962941",
-        "fameScore": 83,
-        "row": 5,
-        "category": "war",
-        "regionTags": [
-          "western-asia",
-          "southern-asia"
-        ],
-        "at": {
-          "year": 2023,
-          "month": 10
-        }
-      }
+      "lane": "conflicts"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "1687680",
-      "name": "Pope Francis",
-      "lifespan": {
-        "start": {
-          "year": 1936,
-          "month": 12
-        },
-        "end": {
-          "year": 2025,
-          "month": 4
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "south-america",
-        "southern-europe"
-      ],
-      "fameScore": 97.042983,
-      "tagline": "266th pope of the Catholic Church from 2013 to 2025 (1936–2025)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pope_Francis",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pope%20Francis%20Korea%20Haemi%20Castle%2019.jpg",
-      "imageAttribution": "Korea.net / Korean Culture and Information Service (Jeon Han), via Wikimedia Commons",
-      "description": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from 13 March 2013 until his death in 2025. He was the first Jesuit pope, the first Latin American, and the first pope born or raised outside Europe since the 8th-century Syrian pope Gregory III.",
-      "slug": "pope-francis",
-      "row": 2,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Pope_Francis",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pope%20Francis%20Korea%20Haemi%20Castle%2019.jpg",
+  "imageAttribution": "Korea.net / Korean Culture and Information Service (Jeon Han), via Wikimedia Commons"
 }

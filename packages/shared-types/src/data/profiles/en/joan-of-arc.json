@@ -43,201 +43,45 @@
       "slug": "charles-vii-of-france",
       "reason": "Joan rallied troops for Charles and urged him to go to Reims for his coronation.",
       "name": "Charles VII of France",
-      "lane": "people",
-      "mark": {
-        "id": "76701",
-        "fameScore": 80.461612,
-        "row": 36,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1403,
-            "month": 2
-          },
-          "end": {
-            "year": 1461,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "hundred-years-war",
       "reason": "Joan’s relief of Orléans was a turning point in the struggle over who would rule France.",
       "name": "Hundred Years' War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q12551",
-        "fameScore": 84,
-        "row": 1,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1337,
-            "month": 6
-          },
-          "end": {
-            "year": 1453,
-            "month": 10
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "philip-iii-the-good",
       "reason": "The Duke of Burgundy’s forces captured Joan at Compiègne before she was transferred to his English allies.",
       "name": "Philip III the Good",
-      "lane": "people",
-      "mark": {
-        "id": "606972",
-        "fameScore": 77.088949,
-        "row": 59,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1396,
-            "month": 7
-          },
-          "end": {
-            "year": 1467,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "henry-vi-of-england",
       "reason": "The English claimed the French throne for the young Henry VI, whose supporters held a rival coronation after Joan helped bring Charles to Reims.",
       "name": "Henry VI of England",
-      "lane": "people",
-      "mark": {
-        "id": "46858",
-        "fameScore": 87.028624,
-        "row": 3,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1421,
-            "month": 12
-          },
-          "end": {
-            "year": 1471,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "callixtus-iii",
       "reason": "Callixtus III authorized the proceedings that overturned Joan’s conviction in 1456.",
       "name": "Callixtus III",
-      "lane": "people",
-      "mark": {
-        "id": "24221",
-        "fameScore": 81.780682,
-        "row": 21,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1379,
-            "month": 1
-          },
-          "end": {
-            "year": 1458,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "benedict-xv",
       "reason": "Benedict XV canonized Joan in 1920, nearly five centuries after her execution.",
       "name": "Benedict XV",
-      "lane": "people",
-      "mark": {
-        "id": "147855",
-        "fameScore": 85.962264,
-        "row": 63,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1854,
-            "month": 11
-          },
-          "end": {
-            "year": 1922,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "christine-de-pizan",
       "reason": "Christine celebrated Joan’s victories and support for Charles in a poem written shortly after the coronation.",
       "name": "Christine de Pizan",
-      "lane": "people",
-      "mark": {
-        "id": "7628",
-        "fameScore": 75.097842,
-        "row": 67,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe",
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1365
-          },
-          "end": {
-            "year": 1430
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "16509",
-      "name": "Joan of Arc",
-      "lifespan": {
-        "start": {
-          "year": 1412
-        },
-        "end": {
-          "year": 1431,
-          "month": 5
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 91.024858,
-      "tagline": "French folk heroine (1412–1431), military leader who crowned Charles VII and Roman Catholic saint, canonized 500 years after her death",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Joan_of_Arc",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Contemporaine%20afb%20jeanne%20d%20arc.png",
-      "description": "Joan of Arc is a patron saint of France, honored as a defender of the French nation for her role in the siege of Orléans and her insistence on the coronation of Charles VII of France during the Hundred Years' War. Stating that she acted under divine guidance, she became a military leader who gained recognition as a savior of France.",
-      "slug": "joan-of-arc",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Contemporaine%20afb%20jeanne%20d%20arc.png"
 }

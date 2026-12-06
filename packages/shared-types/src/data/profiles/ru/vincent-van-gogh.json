@@ -48,173 +48,40 @@
       "slug": "paul-gauguin",
       "reason": "Жил и писал картины вместе с Ван Гогом в Жёлтом доме в Арле.",
       "name": "Поль Гоген",
-      "lane": "people",
-      "mark": {
-        "id": "64719",
-        "fameScore": 85.145882,
-        "row": 78,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "western-europe",
-          "polynesia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1848,
-            "month": 6
-          },
-          "end": {
-            "year": 1903,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "the-starry-night",
       "reason": "Ван Гог написал этот ночной пейзаж, пока находился в клинике в Сен-Реми.",
       "name": "Звёздная ночь",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q45585",
-        "fameScore": 79,
-        "row": 8,
-        "category": "culture-arts",
-        "regionTags": [],
-        "at": {
-          "year": 1889
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "jean-francois-millet",
       "reason": "Ван Гог написал своего «Молотильщика», взяв за образец торцовую гравюру на дереве, выполненную по работе Милле.",
       "name": "Жан-Франсуа Милле",
-      "lane": "people",
-      "mark": {
-        "id": "16312",
-        "fameScore": 79.167982,
-        "row": 192,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1814,
-            "month": 10
-          },
-          "end": {
-            "year": 1875,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "claude-monet",
       "reason": "Его картины были среди произведений современного искусства, с которыми Тео ван Гог познакомил Винсента в Париже.",
       "name": "Клод Моне",
-      "lane": "people",
-      "mark": {
-        "id": "6548",
-        "fameScore": 88.693795,
-        "row": 28,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1840,
-            "month": 11
-          },
-          "end": {
-            "year": 1926,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "henri-de-toulouse-lautrec",
       "reason": "Познакомился с Ван Гогом в мастерской Фернана Кормона и написал пастелью его портрет со стаканом абсента на столе.",
       "name": "Анри де Тулуз-Лотрек",
-      "lane": "people",
-      "mark": {
-        "id": "64689",
-        "fameScore": 80.509717,
-        "row": 158,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1864,
-            "month": 11
-          },
-          "end": {
-            "year": 1901,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "eugene-delacroix",
       "reason": "Ван Гог создал свою цветную версию «Доброго самаритянина» Делакруа по чёрно-белой репродукции.",
       "name": "Эжен Делакруа",
-      "lane": "people",
-      "mark": {
-        "id": "169832",
-        "fameScore": 83.918563,
-        "row": 65,
-        "occupationDomain": "arts",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1798,
-            "month": 4
-          },
-          "end": {
-            "year": 1863,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "32603",
-      "name": "Винсент Ван Гог",
-      "lifespan": {
-        "start": {
-          "year": 1853,
-          "month": 3
-        },
-        "end": {
-          "year": 1890,
-          "month": 7
-        }
-      },
-      "occupationDomain": "arts",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 93.258266,
-      "tagline": "нидерландский художник-постимпрессионист",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Self-portrait%20-%20Vincent%20van%20Gogh.jpg",
-      "imageAttribution": "Vincent van Gogh, via Wikimedia Commons",
-      "description": "Винсе́нт Ви́ллем ван Гог — нидерландский живописец и график, один из величайших художников «прекрасной эпохи», общепризнанный лидер постимпрессионистского движения, чьё творчество оказало значительное влияние на живопись XX века.",
-      "slug": "vincent-van-gogh",
-      "row": 5,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Self-portrait%20-%20Vincent%20van%20Gogh.jpg",
+  "imageAttribution": "Vincent van Gogh, via Wikimedia Commons"
 }

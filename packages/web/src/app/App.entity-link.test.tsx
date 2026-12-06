@@ -18,7 +18,6 @@ function person(
     regionTags: [],
     fameScore,
     tagline: `tagline of ${id}`,
-    wikipediaUrl: `https://en.wikipedia.org/wiki/${id}`,
   };
 }
 
@@ -49,7 +48,6 @@ const base: LocaleDatasets = {
   ],
   ...empty,
 };
-const level3: LocaleDatasets = { people: [person('level3', 86)], ...empty };
 const maryShelley = {
   ...person('shelley', 79.460514, 'Mary Shelley'),
   slug: 'mary-shelley',
@@ -64,61 +62,42 @@ const yearWithoutASummer = {
   regionTags: [],
   fameScore: 72,
   tagline: '1816 volcanic winter',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Year_Without_a_Summer',
 };
 const shelleyProfile = {
   overview: 'Mary Shelley overview',
   keyMoments: [],
   interestingFacts: [],
-  subject: { lane: 'people' as const, entry: maryShelley },
+  wikipediaUrl: 'https://en.wikipedia.org/wiki/Mary_Shelley',
   connections: [
     {
       slug: 'year-without-a-summer',
       name: 'Year Without a Summer',
       reason: '1816 volcanic winter',
       lane: 'milestones' as const,
-      mark: {
-        id: yearWithoutASummer.id,
-        fameScore: yearWithoutASummer.fameScore,
-        category: yearWithoutASummer.category,
-        regionTags: yearWithoutASummer.regionTags,
-        at: yearWithoutASummer.at,
-      },
     },
   ],
 };
-const level4: LocaleDatasets = {
-  people: [person('level4', 81), maryShelley],
-  ...empty,
+const extended: LocaleDatasets = {
+  people: [person('level3', 86), person('level4', 81), maryShelley],
+  conflicts: [],
+  milestones: [yearWithoutASummer],
 };
 
-// Fresh module graph per test: the real module's level 3/4 promises resolve
-// once and stay resolved, which would leak progressive-loading state between
+// Fresh module graph per test: the real module's extended promise resolves
+// once and stays resolved, which would leak progressive-loading state between
 // tests.
 async function renderApp({ delayOnDemand = false } = {}) {
   vi.resetModules();
-  const requestLevel3Load = vi.fn();
-  const requestLevel4Load = vi.fn();
-  let resolveLevel3: () => void = () => {};
-  let resolveLevel4: () => void = () => {};
+  const requestExtendedLoad = vi.fn();
+  let resolveExtended: () => void = () => {};
   vi.doMock('./locale-datasets', () => ({
     localeDatasetsPromise: Promise.resolve(base),
-    level3DatasetPromise: new Promise((resolve) => {
-      resolveLevel3 = () => resolve(level3);
+    extendedDatasetPromise: new Promise((resolve) => {
+      resolveExtended = () => resolve(extended);
     }),
-    level4DatasetPromise: new Promise((resolve) => {
-      resolveLevel4 = () => resolve(level4);
-    }),
-    requestLevel3Load: () => {
-      requestLevel3Load();
-      if (!delayOnDemand) resolveLevel3();
-    },
-    requestLevel4Load: () => {
-      requestLevel4Load();
-      if (!delayOnDemand) {
-        resolveLevel3();
-        resolveLevel4();
-      }
+    requestExtendedLoad: () => {
+      requestExtendedLoad();
+      if (!delayOnDemand) resolveExtended();
     },
   }));
   const rtl = await import('@testing-library/react');
@@ -130,10 +109,8 @@ async function renderApp({ delayOnDemand = false } = {}) {
   return {
     ...view,
     rtl,
-    requestLevel3Load,
-    requestLevel4Load,
-    resolveLevel3,
-    resolveLevel4,
+    requestExtendedLoad,
+    resolveExtended,
   };
 }
 
@@ -162,91 +139,58 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-test('a search finds an unloaded result and waits for its full Detail Level before selecting it', async () => {
-  const fetchIndex = vi.fn().mockResolvedValue({
-    ok: true,
-    json: async () => level4,
-  });
-  vi.stubGlobal('fetch', fetchIndex);
-  const {
-    container,
-    rtl,
-    requestLevel3Load,
-    requestLevel4Load,
-    resolveLevel3,
-    resolveLevel4,
-  } = await renderApp({ delayOnDemand: true });
+test('a search requests extended marks, shows results without level badges, and opens without raising Detail Level', async () => {
+  const { container, rtl, requestExtendedLoad, resolveExtended } =
+    await renderApp({ delayOnDemand: true });
   const view = rtl.within(container);
-  expect(fetchIndex).not.toHaveBeenCalled();
+  expect(requestExtendedLoad).not.toHaveBeenCalled();
 
   rtl.fireEvent.change(view.getByRole('combobox'), {
     target: { value: 'level4' },
   });
+  expect(requestExtendedLoad).toHaveBeenCalled();
+
+  await act(async () => resolveExtended());
   const option = await view.findByRole('option', { name: /level4/i });
   expect(option.textContent).not.toContain('Appears at');
-  expect(fetchIndex).toHaveBeenCalledTimes(1);
-  expect(requestLevel3Load).not.toHaveBeenCalled();
-  expect(requestLevel4Load).not.toHaveBeenCalled();
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
 
   const search = view.getByRole('combobox');
   rtl.fireEvent.keyDown(search, { key: 'ArrowDown' });
   rtl.fireEvent.keyDown(search, { key: 'Enter' });
-  expect(requestLevel4Load).toHaveBeenCalled();
-  expect(view.getByRole('status').textContent).toContain(
-    'Loading timeline data',
-  );
-
-  await act(async () => resolveLevel4());
-  expect(panelText(container)).toContain('tagline of level4');
-  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-  expect(window.location.search).toBe('?e=slug-of-level4');
-  expect(markOf(container, 'level4')).toBeTruthy();
-
-  await act(async () => resolveLevel3());
-  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-});
-
-test('opens an entity already loaded at Mainstream without loading deeper levels', async () => {
-  window.history.replaceState(null, '', '/?e=slug-of-mainstream');
-  const { container, requestLevel3Load } = await renderApp();
-
-  await waitFor(() =>
-    expect(panelText(container)).toContain('tagline of mainstream'),
-  );
-  expect(requestLevel3Load).not.toHaveBeenCalled();
-  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-});
-
-test('loads level 3 for a non-Profile slug only found there without raising Detail Level', async () => {
-  window.history.replaceState(null, '', '/?e=slug-of-level3');
-  const { container, requestLevel4Load } = await renderApp();
-
-  await waitFor(() =>
-    expect(panelText(container)).toContain('tagline of level3'),
-  );
-  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-  expect(markOf(container, 'level3')).toBeTruthy();
-  expect(requestLevel4Load).not.toHaveBeenCalled();
-});
-
-test('loads level 4 after level 3 for a non-Profile slug only found there without raising Detail Level', async () => {
-  window.history.replaceState(null, '', '/?e=slug-of-level4');
-  const { container, requestLevel3Load, requestLevel4Load } = await renderApp();
 
   await waitFor(() =>
     expect(panelText(container)).toContain('tagline of level4'),
   );
-  expect(requestLevel3Load).toHaveBeenCalled();
-  expect(requestLevel4Load).toHaveBeenCalled();
-  expect(
-    requestLevel3Load.mock.invocationCallOrder[0] ?? Infinity,
-  ).toBeLessThan(requestLevel4Load.mock.invocationCallOrder[0] ?? -Infinity);
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
+  expect(window.location.search).toBe('?e=slug-of-level4');
+  expect(markOf(container, 'level4')).toBeTruthy();
+});
+
+test('opens an entity already loaded in core without loading extended marks', async () => {
+  window.history.replaceState(null, '', '/?e=slug-of-mainstream');
+  const { container, requestExtendedLoad } = await renderApp();
+
+  await waitFor(() =>
+    expect(panelText(container)).toContain('tagline of mainstream'),
+  );
+  expect(requestExtendedLoad).not.toHaveBeenCalled();
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
+});
+
+test('loads extended marks for an off-level slug without raising Detail Level', async () => {
+  window.history.replaceState(null, '', '/?e=slug-of-level4');
+  const { container, requestExtendedLoad } = await renderApp();
+
+  await waitFor(() =>
+    expect(panelText(container)).toContain('tagline of level4'),
+  );
+  expect(requestExtendedLoad).toHaveBeenCalled();
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
   expect(markOf(container, 'level4')).toBeTruthy();
 });
 
-test('the landing link loads Mary Shelley from her Profile without fetching level 3/4 or raising Detail Level, and surfaces her Connection', async () => {
+test('the landing link loads Mary Shelley and surfaces her Connection without raising Detail Level', async () => {
   vi.stubGlobal(
     'fetch',
     vi.fn((url: string) =>
@@ -257,17 +201,17 @@ test('the landing link loads Mary Shelley from her Profile without fetching leve
     ),
   );
   window.history.replaceState(null, '', '/timeline/?e=mary-shelley#moment-2');
-  const { container, rtl, requestLevel3Load, requestLevel4Load } =
-    await renderApp();
+  const { container, rtl, requestExtendedLoad } = await renderApp();
 
   await waitFor(() => expect(panelText(container)).toContain('Mary Shelley'));
 
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-  expect(requestLevel3Load).not.toHaveBeenCalled();
-  expect(requestLevel4Load).not.toHaveBeenCalled();
+  expect(requestExtendedLoad).toHaveBeenCalled();
   expect(panelText(container)).not.toContain('Hidden by filters');
   expect(markOf(container, maryShelley.id)).toBeTruthy();
-  expect(markOf(container, yearWithoutASummer.id)).toBeTruthy();
+  await waitFor(() =>
+    expect(markOf(container, yearWithoutASummer.id)).toBeTruthy(),
+  );
 
   await act(async () => {
     rtl.fireEvent.click(
@@ -284,21 +228,17 @@ test('the landing link loads Mary Shelley from her Profile without fetching leve
   });
 });
 
-test('Search finds Mary Shelley without a level badge and opens her from her Profile without raising Detail Level', async () => {
+test('Search finds Mary Shelley without a level badge and opens her without raising Detail Level', async () => {
   vi.stubGlobal(
     'fetch',
     vi.fn((url: string) =>
       Promise.resolve({
-        ok: true,
-        json: async () =>
-          url.endsWith('profiles/en/mary-shelley.json')
-            ? shelleyProfile
-            : level4,
+        ok: url.endsWith('profiles/en/mary-shelley.json'),
+        json: async () => shelleyProfile,
       }),
     ),
   );
-  const { container, rtl, requestLevel3Load, requestLevel4Load } =
-    await renderApp();
+  const { container, rtl } = await renderApp();
   const view = rtl.within(container);
   const search = view.getByRole('combobox');
   rtl.fireEvent.change(search, { target: { value: 'Mary Shelley' } });
@@ -310,19 +250,19 @@ test('Search finds Mary Shelley without a level badge and opens her from her Pro
 
   await waitFor(() => expect(panelText(container)).toContain('Mary Shelley'));
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-  expect(requestLevel3Load).not.toHaveBeenCalled();
-  expect(requestLevel4Load).not.toHaveBeenCalled();
   expect(panelText(container)).not.toContain('Hidden by filters');
   expect(markOf(container, maryShelley.id)).toBeTruthy();
-  expect(markOf(container, yearWithoutASummer.id)).toBeTruthy();
+  await waitFor(() =>
+    expect(markOf(container, yearWithoutASummer.id)).toBeTruthy(),
+  );
 });
 
 test('an unknown slug opens the timeline with no panel and drops the slug from the URL', async () => {
   window.history.replaceState(null, '', '/?e=no-such-slug');
-  const { container, requestLevel4Load } = await renderApp();
+  const { container, requestExtendedLoad } = await renderApp();
 
   await waitFor(() => expect(window.location.search).toBe(''));
-  expect(requestLevel4Load).toHaveBeenCalled();
+  expect(requestExtendedLoad).toHaveBeenCalled();
   expect(panelText(container)).not.toContain('tagline of');
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
 });

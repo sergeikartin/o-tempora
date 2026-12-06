@@ -16,7 +16,6 @@ function person(id: string, startYear: number, endYear: number): Person {
     regionTags: [],
     fameScore: 90,
     tagline: '',
-    wikipediaUrl: '',
   };
 }
 

@@ -16,7 +16,7 @@ import {
   type StoredProfile,
 } from '../profiles/schemas.ts';
 import {
-  enrichProfilesWithEntries,
+  enrichProfilesWithDetails,
   type ProfileTarget,
   parseRawProfile,
   type RawProfileRecord,
@@ -287,7 +287,7 @@ test('Connections resolve to slug, name, lane and skip unknown/self/dupes', () =
   ]);
 });
 
-test('enrichProfilesWithEntries embeds subject and Connection timeline records', () => {
+test('enrichProfilesWithDetails attaches wikipediaUrl and image metadata, omitting description', () => {
   const profiles = shipProfiles(
     [
       rawRecord({
@@ -296,47 +296,27 @@ test('enrichProfilesWithEntries embeds subject and Connection timeline records',
     ],
     TARGETS,
   );
-  const newton = {
-    id: '1',
-    slug: 'isaac-newton',
-    name: 'Isaac Newton',
-    fameScore: 95,
-    tagline: 'Physicist',
-    wikipediaUrl: 'https://en.wikipedia.org/wiki/Isaac_Newton',
-    occupationDomain: 'science-technology' as const,
-    regionTags: ['northern-europe' as const],
-    lifespan: { start: { year: 1643 }, end: { year: 1727 } },
-    row: 0,
-    hasProfile: true as const,
-  };
-  const leibniz = {
-    id: '2',
-    slug: 'gottfried-wilhelm-leibniz',
-    name: 'Gottfried Wilhelm Leibniz',
-    fameScore: 86,
-    tagline: 'Mathematician',
-    wikipediaUrl: 'https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz',
-    occupationDomain: 'science-technology' as const,
-    regionTags: ['western-europe' as const],
-    lifespan: { start: { year: 1646 }, end: { year: 1716 } },
-    row: 4,
-  };
 
-  const enriched = enrichProfilesWithEntries(profiles, {
-    people: [newton, leibniz],
-    conflicts: [],
-    milestones: [],
-  });
+  const enriched = enrichProfilesWithDetails(profiles, [
+    {
+      slug: 'isaac-newton',
+      description: 'Should not be embedded on Profile',
+      wikipediaUrl: 'https://en.wikipedia.org/wiki/Isaac_Newton',
+      image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Newton.jpg',
+      imageAttribution: 'Public domain',
+    },
+  ]);
   const shipped = enriched.get('isaac-newton');
-  assert.deepEqual(shipped?.subject, { lane: 'people', entry: newton });
-  assert.deepEqual(shipped?.connections[0]?.mark, {
-    id: '2',
-    fameScore: 86,
-    row: 4,
-    occupationDomain: 'science-technology',
-    regionTags: ['western-europe'],
-    lifespan: { start: { year: 1646 }, end: { year: 1716 } },
-  });
+  assert.equal(
+    shipped?.wikipediaUrl,
+    'https://en.wikipedia.org/wiki/Isaac_Newton',
+  );
+  assert.equal(
+    shipped?.image,
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Newton.jpg',
+  );
+  assert.equal(shipped?.imageAttribution, 'Public domain');
+  assert.equal('description' in (shipped ?? {}), false);
 });
 
 test('bad markup in any reader-facing text field throws', () => {
@@ -388,22 +368,21 @@ test('writeProfiles clears old files and verifyBuiltProfiles enforces parity', a
         reason: 'Connected',
       },
     ],
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Source',
   };
   for (const localeSuffix of ['', '.ru']) {
-    for (const lane of ['people', 'conflicts', 'milestones']) {
-      for (const level of [1, 2, 3, 4]) {
-        const rows =
-          lane === 'people' && level === 1
-            ? [{ slug: 'source', hasProfile: true }]
-            : lane === 'milestones' && level === 2
-              ? [{ slug: 'target' }]
-              : [];
-        await writeFile(
-          path.join(directory, `${lane}.detail${level}${localeSuffix}.json`),
-          JSON.stringify(rows),
-        );
-      }
-    }
+    await writeFile(
+      path.join(directory, `marks.core${localeSuffix}.json`),
+      JSON.stringify({
+        people: [{ slug: 'source', hasProfile: true }],
+        conflicts: [],
+        milestones: [{ slug: 'target' }],
+      }),
+    );
+    await writeFile(
+      path.join(directory, `marks.extended${localeSuffix}.json`),
+      JSON.stringify({ people: [], conflicts: [], milestones: [] }),
+    );
   }
   const profiles = new Map([['source', profile]]);
   await writeProfiles(directory, profiles, profiles);

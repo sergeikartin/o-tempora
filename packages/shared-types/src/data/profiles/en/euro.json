@@ -37,63 +37,15 @@
       "slug": "maastricht-treaty",
       "reason": "The treaty laid the groundwork for the common currency and set the economic conditions for joining it.",
       "name": "Maastricht Treaty",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q11146",
-        "fameScore": 76,
-        "row": 22,
-        "category": "society-administration",
-        "regionTags": [
-          "western-europe"
-        ],
-        "at": {
-          "year": 1992,
-          "month": 2
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "2007-2008-financial-crisis",
       "reason": "The global crash was followed by a debt crisis in the euro area that hit Greece particularly hard.",
       "name": "2007–2008 financial crisis",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q896666",
-        "fameScore": 76,
-        "row": 18,
-        "category": "commerce-finance",
-        "regionTags": [],
-        "at": {
-          "year": 2007
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q4916",
-      "name": "Euro",
-      "category": "commerce-finance",
-      "regionTags": [
-        "southern-europe",
-        "western-europe",
-        "western-asia",
-        "eastern-europe",
-        "northern-europe"
-      ],
-      "fameScore": 91,
-      "tagline": "currency of most countries in the European Union",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Euro",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Euro%20Series%20Banknotes%20%282019%29%20-%20centered.png",
-      "description": "The euro is the official currency of 21 of the 27 member states of the European Union. This group of states is officially known as the euro area, more commonly named the eurozone. Each euro is subdivided into 100 cents.",
-      "at": {
-        "year": 2002,
-        "month": 1
-      },
-      "slug": "euro",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Euro",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Euro%20Series%20Banknotes%20%282019%29%20-%20centered.png"
 }

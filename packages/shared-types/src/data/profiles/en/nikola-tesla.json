@@ -43,156 +43,33 @@
       "slug": "thomas-edison",
       "reason": "Tesla spent about six months troubleshooting electrical installations and improving generators for Edison Machine Works after arriving in New York in 1884.",
       "name": "Thomas Edison",
-      "lane": "people",
-      "mark": {
-        "id": "29778",
-        "fameScore": 91.648295,
-        "row": 9,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1847,
-            "month": 2
-          },
-          "end": {
-            "year": 1931,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "guglielmo-marconi",
       "reason": "Marconi’s wireless telegraphy competed with Tesla’s Wardenclyffe project for investors.",
       "name": "Guglielmo Marconi",
-      "lane": "people",
-      "mark": {
-        "id": "12104",
-        "fameScore": 83.409382,
-        "row": 141,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1874,
-            "month": 4
-          },
-          "end": {
-            "year": 1937,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "heinrich-hertz",
       "reason": "Tesla expanded on Hertz’s experiments with electromagnetic waves while developing the device later known as the Tesla coil.",
       "name": "Heinrich Hertz",
-      "lane": "people",
-      "mark": {
-        "id": "13445",
-        "fameScore": 82.337023,
-        "row": 153,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1857,
-            "month": 2
-          },
-          "end": {
-            "year": 1894,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "wilhelm-rontgen",
       "reason": "After Röntgen announced the discovery of X-rays, Tesla explored ways to generate the rays and make images with them.",
       "name": "Wilhelm Röntgen",
-      "lane": "people",
-      "mark": {
-        "id": "61325",
-        "fameScore": 87.145968,
-        "row": 43,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1845,
-            "month": 3
-          },
-          "end": {
-            "year": 1923,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mark-twain",
       "reason": "Twain befriended Tesla and visited his New York laboratory, where he posed for a photograph in 1894.",
       "name": "Mark Twain",
-      "lane": "people",
-      "mark": {
-        "id": "154450",
-        "fameScore": 83.938248,
-        "row": 98,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1835,
-            "month": 11
-          },
-          "end": {
-            "year": 1910,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "21473",
-      "name": "Nikola Tesla",
-      "lifespan": {
-        "start": {
-          "year": 1856,
-          "month": 7
-        },
-        "end": {
-          "year": 1943,
-          "month": 1
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "southern-europe",
-        "northern-america"
-      ],
-      "fameScore": 91.899779,
-      "tagline": "Serbian-American engineer and inventor (1856–1943)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nikola_Tesla",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tesla%20circa%201890.jpeg",
-      "description": "Nikola Tesla was a Serbian-American engineer, futurist, and inventor. He is known for his contributions to the design of the modern alternating current (AC) electricity supply system.",
-      "slug": "nikola-tesla",
-      "row": 10,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tesla%20circa%201890.jpeg"
 }

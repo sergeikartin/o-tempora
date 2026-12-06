@@ -37,37 +37,21 @@ function asset(fileName: string) {
 }
 
 const bundle = {
-  'assets/people.detail1-abc.js': chunk(
-    'assets/people.detail1-abc.js',
-    '/repo/packages/shared-types/src/data/people.detail1.json',
+  'assets/marks.core-abc.js': chunk(
+    'assets/marks.core-abc.js',
+    '/repo/packages/shared-types/src/data/marks.core.json',
   ),
-  'assets/conflicts.detail1-def.js': chunk(
-    'assets/conflicts.detail1-def.js',
-    '/repo/packages/shared-types/src/data/conflicts.detail1.json',
+  'assets/marks.core.ru-jkl.js': chunk(
+    'assets/marks.core.ru-jkl.js',
+    '/repo/packages/shared-types/src/data/marks.core.ru.json',
   ),
-  'assets/milestones.detail2-ghi.js': chunk(
-    'assets/milestones.detail2-ghi.js',
-    '/repo/packages/shared-types/src/data/milestones.detail2.json',
+  'assets/marks.extended-stu.js': chunk(
+    'assets/marks.extended-stu.js',
+    '/repo/packages/shared-types/src/data/marks.extended.json',
   ),
-  'assets/people.detail1.ru-jkl.js': chunk(
-    'assets/people.detail1.ru-jkl.js',
-    '/repo/packages/shared-types/src/data/people.detail1.ru.json',
-  ),
-  'assets/conflicts.detail2.ru-mno.js': chunk(
-    'assets/conflicts.detail2.ru-mno.js',
-    '/repo/packages/shared-types/src/data/conflicts.detail2.ru.json',
-  ),
-  'assets/milestones.detail1.ru-pqr.js': chunk(
-    'assets/milestones.detail1.ru-pqr.js',
-    '/repo/packages/shared-types/src/data/milestones.detail1.ru.json',
-  ),
-  'assets/people.detail3-stu.js': chunk(
-    'assets/people.detail3-stu.js',
-    '/repo/packages/shared-types/src/data/people.detail3.json',
-  ),
-  'assets/people.detail4-abc2.js': chunk(
-    'assets/people.detail4-abc2.js',
-    '/repo/packages/shared-types/src/data/people.detail4.json',
+  'assets/marks.extended.ru-abc2.js': chunk(
+    'assets/marks.extended.ru-abc2.js',
+    '/repo/packages/shared-types/src/data/marks.extended.ru.json',
   ),
   'assets/main-vwx.js': chunk('assets/main-vwx.js', '/repo/src/main.tsx'),
   'assets/archivo-latin-400-normal-yz1.woff2': asset(
@@ -98,19 +82,15 @@ function preloadedHrefs(path: string, transformBundle: Bundle | undefined) {
   return result.map((tag) => tag.attrs.href);
 }
 
-test('preloads only the EN level 1+2 chunks for the EN entry html, not level 3/4', () => {
+test('preloads only the EN core chunk for the EN entry html, not extended', () => {
   expect(preloadedHrefs('/timeline/index.html', bundle).sort()).toEqual([
-    '/assets/conflicts.detail1-def.js',
-    '/assets/milestones.detail2-ghi.js',
-    '/assets/people.detail1-abc.js',
+    '/assets/marks.core-abc.js',
   ]);
 });
 
-test('preloads only the RU level 1+2 chunks for the RU entry html', () => {
+test('preloads only the RU core chunk for the RU entry html', () => {
   expect(preloadedHrefs('/ru/timeline/index.html', bundle).sort()).toEqual([
-    '/assets/conflicts.detail2.ru-mno.js',
-    '/assets/milestones.detail1.ru-pqr.js',
-    '/assets/people.detail1.ru-jkl.js',
+    '/assets/marks.core.ru-jkl.js',
   ]);
 });
 
@@ -125,12 +105,12 @@ test('returns nothing when no bundle is present (dev server)', () => {
 
 test('matches a chunk whose facadeModuleId uses Windows-style backslashes', () => {
   const windowsBundle = {
-    'assets/people.detail1-abc.js': chunk(
-      'assets/people.detail1-abc.js',
-      'C:\\repo\\packages\\shared-types\\src\\data\\people.detail1.json',
+    'assets/marks.core-abc.js': chunk(
+      'assets/marks.core-abc.js',
+      'C:\\repo\\packages\\shared-types\\src\\data\\marks.core.json',
     ),
   } as unknown as Bundle;
   expect(preloadedHrefs('/timeline/index.html', windowsBundle)).toEqual([
-    '/assets/people.detail1-abc.js',
+    '/assets/marks.core-abc.js',
   ]);
 });

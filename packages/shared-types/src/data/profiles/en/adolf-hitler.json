@@ -43,180 +43,40 @@
       "slug": "the-holocaust",
       "reason": "Hitler authorized the systematic murder of Europe’s Jews, which Nazi Germany and its collaborators carried out during the war.",
       "name": "The Holocaust",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q2763",
-        "fameScore": 91,
-        "row": 4,
-        "category": "society-administration",
-        "regionTags": [
-          "western-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1941
-          },
-          "end": {
-            "year": 1945
-          }
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "world-war-ii",
       "reason": "Hitler’s invasion of Poland in September 1939 brought Britain and France into the war against Germany.",
       "name": "World War II",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q362",
-        "fameScore": 97,
-        "row": 0,
-        "category": "war",
-        "regionTags": [
-          "eastern-asia"
-        ],
-        "period": {
-          "start": {
-            "year": 1939,
-            "month": 9
-          },
-          "end": {
-            "year": 1945,
-            "month": 9
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "paul-von-hindenburg",
       "reason": "As Germany’s president, Hindenburg appointed Hitler chancellor in January 1933.",
       "name": "Paul von Hindenburg",
-      "lane": "people",
-      "mark": {
-        "id": "40548",
-        "fameScore": 81.905195,
-        "row": 181,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1847,
-            "month": 10
-          },
-          "end": {
-            "year": 1934,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "joseph-stalin",
       "reason": "Stalin agreed to a secret plan with Hitler’s Germany to partition Poland, then led the Soviet Union against Germany after Hitler invaded it in 1941.",
       "name": "Joseph Stalin",
-      "lane": "people",
-      "mark": {
-        "id": "15641",
-        "fameScore": 92.218344,
-        "row": 11,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-asia",
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1879,
-            "month": 12
-          },
-          "end": {
-            "year": 1953,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "heinrich-himmler",
       "reason": "As head of the SS, Himmler led the organization that carried out much of the Nazi regime’s mass murder.",
       "name": "Heinrich Himmler",
-      "lane": "people",
-      "mark": {
-        "id": "13436",
-        "fameScore": 84.857107,
-        "row": 92,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1900,
-            "month": 10
-          },
-          "end": {
-            "year": 1945,
-            "month": 5
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "benito-mussolini",
       "reason": "Mussolini’s March on Rome inspired Hitler’s attempted coup in Munich, and the two dictators later became wartime allies.",
       "name": "Benito Mussolini",
-      "lane": "people",
-      "mark": {
-        "id": "19283178",
-        "fameScore": 88.359481,
-        "row": 40,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1883,
-            "month": 7
-          },
-          "end": {
-            "year": 1945,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "2731583",
-      "name": "Adolf Hitler",
-      "lifespan": {
-        "start": {
-          "year": 1889,
-          "month": 4
-        },
-        "end": {
-          "year": 1945,
-          "month": 4
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 94.988012,
-      "tagline": "dictator of Germany from 1933 to 1945, main instigator of World War II (1889–1945)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Adolf_Hitler",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Adolf%20Hitler%20cropped%20restored%203x4.jpg",
-      "imageAttribution": "Unknown authorUnknown author, via Wikimedia Commons",
-      "description": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945. He rose to power as the leader of the Nazi Party, becoming the chancellor of Germany in 1933 and then taking the title of Führer und Reichskanzler in 1934. Germany's invasion of Poland on 1 September 1939 under his leadership marked the outbreak of the Second World War. Throughout the ensuing conflict, Hitler was closely involved in the direction of German military operations and was central to the perpetration of the genocide of about six million Jews in the Holocaust as well as the deaths of millions of other victims.",
-      "slug": "adolf-hitler",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Adolf%20Hitler%20cropped%20restored%203x4.jpg",
+  "imageAttribution": "Unknown authorUnknown author, via Wikimedia Commons"
 }

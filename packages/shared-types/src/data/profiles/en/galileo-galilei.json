@@ -43,121 +43,27 @@
       "slug": "copernican-heliocentrism",
       "reason": "Galileo openly backed this model in his 1613 Letters on Sunspots.",
       "name": "Copernican heliocentrism",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q3984081",
-        "fameScore": 59,
-        "row": 6,
-        "category": "science-theory",
-        "regionTags": [],
-        "at": {
-          "year": 1543
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "johannes-kepler",
       "reason": "He welcomed Galileo’s telescopic findings in a published response to Starry Messenger.",
       "name": "Johannes Kepler",
-      "lane": "people",
-      "mark": {
-        "id": "15736",
-        "fameScore": 89.23672,
-        "row": 7,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1571,
-            "month": 12
-          },
-          "end": {
-            "year": 1630,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "urban-viii",
       "reason": "Galileo came away from meetings with Urban VIII believing he could discuss Copernicus’s theory as a hypothesis, and the pope later ordered the Holy Office to question him.",
       "name": "Urban VIII",
-      "lane": "people",
-      "mark": {
-        "id": "24308",
-        "fameScore": 83.693143,
-        "row": 24,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1568,
-            "month": 4
-          },
-          "end": {
-            "year": 1644,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "evangelista-torricelli",
       "reason": "He extended Galileo’s work on the paths of projectiles and later joined him as an assistant at Arcetri.",
       "name": "Evangelista Torricelli",
-      "lane": "people",
-      "mark": {
-        "id": "210413",
-        "fameScore": 84.266242,
-        "row": 21,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1608,
-            "month": 10
-          },
-          "end": {
-            "year": 1647,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "29688374",
-      "name": "Galileo Galilei",
-      "lifespan": {
-        "start": {
-          "year": 1564,
-          "month": 2
-        },
-        "end": {
-          "year": 1642,
-          "month": 1
-        }
-      },
-      "occupationDomain": "science-technology",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 95.07624,
-      "tagline": "Italian polymath (1564–1642)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Galileo_Galilei",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galileo.arp.300pix.jpg",
-      "description": "Galileo di Vincenzo Bonaiuti de' Galilei, commonly referred to as Galileo Galilei or mononymously as Galileo, was an Italian astronomer, physicist, engineer and polymath. He was born in Pisa, then part of the Duchy of Florence. Galileo has been called the father of observational astronomy, classical physics, the scientific method, and modern science.",
-      "slug": "galileo-galilei",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galileo.arp.300pix.jpg"
 }

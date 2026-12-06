@@ -43,112 +43,27 @@
       "slug": "joe-biden",
       "reason": "Biden defeated Trump in the 2020 presidential election and served in the White House between Trump’s two terms.",
       "name": "Joe Biden",
-      "lane": "people",
-      "mark": {
-        "id": "145422",
-        "fameScore": 86.002628,
-        "row": 68,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1942,
-            "month": 11
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "hillary-clinton",
       "reason": "Clinton was Trump’s Democratic opponent in 2016 and won more votes nationwide while losing in the Electoral College.",
       "name": "Hillary Clinton",
-      "lane": "people",
-      "mark": {
-        "id": "5043192",
-        "fameScore": 88.790391,
-        "row": 26,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1947,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "january-6-united-states-capitol-attack",
       "reason": "The attack interrupted the count of electoral votes in Trump’s reelection defeat and led to his second impeachment.",
       "name": "January 6 United States Capitol attack",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q104705419",
-        "fameScore": 78,
-        "row": 7,
-        "category": "rebellion",
-        "regionTags": [
-          "northern-america"
-        ],
-        "at": {
-          "year": 2021,
-          "month": 1
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "fred-trump",
       "reason": "Trump began working full time in his father Fred’s real estate business after graduating from college.",
       "name": "Fred Trump",
-      "lane": "people",
-      "mark": {
-        "id": "1203316",
-        "fameScore": 76.266503,
-        "row": 817,
-        "occupationDomain": "business-law",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1905,
-            "month": 10
-          },
-          "end": {
-            "year": 1999,
-            "month": 6
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "4848272",
-      "name": "Donald Trump",
-      "lifespan": {
-        "start": {
-          "year": 1946,
-          "month": 6
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "northern-america"
-      ],
-      "fameScore": 99.267069,
-      "tagline": "45th and 47th President of the United States (2017–2021; since 2025)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Donald_Trump",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Official%20Presidential%20Portrait%20of%20President%20Donald%20J.%20Trump%20%282025%29%20%28cropped%29%282%29.jpg",
-      "description": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.",
-      "slug": "donald-trump",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Donald_Trump",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Official%20Presidential%20Portrait%20of%20President%20Donald%20J.%20Trump%20%282025%29%20%28cropped%29%282%29.jpg"
 }

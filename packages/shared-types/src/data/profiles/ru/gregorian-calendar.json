@@ -48,159 +48,40 @@
       "slug": "gregory-xiii",
       "reason": "Обнародовал реформу в булле Inter gravissimas в феврале 1582 года; календарь носит его имя.",
       "name": "Григорий XIII",
-      "lane": "people",
-      "mark": {
-        "id": "24244",
-        "fameScore": 84.420282,
-        "row": 31,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1502,
-            "month": 1
-          },
-          "end": {
-            "year": 1585,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "julian-calendar",
       "reason": "Календарь, которому пришёл на смену григорианский: его год был примерно на 11 минут длиннее нужного, что вызывало смещение, исправленное реформой.",
       "name": "юлианский календарь",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q11184",
-        "fameScore": 83,
-        "row": 0,
-        "category": "science-theory",
-        "regionTags": [],
-        "at": {
-          "year": -44
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "julius-caesar",
       "reason": "Юлианский календарь Цезаря, вступивший в силу в 45 году до н. э., был системой, которую исправляла григорианская реформа.",
       "name": "Гай Юлий Цезарь",
-      "lane": "people",
-      "mark": {
-        "id": "15924",
-        "fameScore": 93.777536,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -99,
-            "month": 7
-          },
-          "end": {
-            "year": -43,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "first-council-of-nicaea",
       "reason": "Реформаторы стремились вернуть для расчёта Пасхи ту дату равноденствия, которую связывали с Никейским собором.",
       "name": "Первый Никейский собор",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q133331",
-        "fameScore": 78,
-        "row": 1,
-        "category": "religion-mythology",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 325,
-            "month": 5
-          },
-          "end": {
-            "year": 325,
-            "month": 7
-          }
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "council-of-trent",
       "reason": "Передал папе решение вопросов календарной и богослужебной реформы, открыв путь для комиссии Григория XIII.",
       "name": "Тридентский собор",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q172991",
-        "fameScore": 76,
-        "row": 3,
-        "category": "religion-mythology",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1545
-          },
-          "end": {
-            "year": 1563
-          }
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "october-revolution",
       "reason": "Произошла 7 ноября по григорианскому календарю, который большевистское правительство затем приняло в 1918 году.",
       "name": "Октябрьская революция",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q42976",
-        "fameScore": 82,
-        "row": 12,
-        "category": "revolution",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1917,
-            "month": 11
-          },
-          "end": {
-            "year": 1917,
-            "month": 11
-          }
-        }
-      }
+      "lane": "conflicts"
     }
   ],
-  "subject": {
-    "lane": "milestones",
-    "entry": {
-      "id": "Q12138",
-      "name": "григорианский календарь",
-      "category": "society-administration",
-      "regionTags": [],
-      "fameScore": 89,
-      "tagline": "календарь, введённый папой римским Григорием XIII с 15 октября 1582 года",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gregorian_calendar",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ewiger%20Kalender%20gregorianisch.png",
-      "imageAttribution": "Karl Nimtsch, via Wikimedia Commons",
-      "description": "Григориа́нский календа́рь — система исчисления времени, основанная на циклическом обращении Земли вокруг Солнца. Средняя продолжительность года принята равной 365,2425 суток; содержит 97 високосных лет на 400 лет.",
-      "at": {
-        "year": 1582
-      },
-      "slug": "gregorian-calendar",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Gregorian_calendar",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ewiger%20Kalender%20gregorianisch.png",
+  "imageAttribution": "Karl Nimtsch, via Wikimedia Commons"
 }

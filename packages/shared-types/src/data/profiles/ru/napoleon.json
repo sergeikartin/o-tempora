@@ -43,181 +43,45 @@
       "slug": "french-revolution",
       "reason": "В годы Великой французской революции Наполеон выдвинулся как полководец, а в 1799 году помог свергнуть Директорию в ходе переворота.",
       "name": "Великая французская революция",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q6534",
-        "fameScore": 90,
-        "row": 0,
-        "category": "revolution",
-        "regionTags": [
-          "western-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1789,
-            "month": 7
-          },
-          "end": {
-            "year": 1799,
-            "month": 11
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "napoleonic-wars",
       "reason": "Войны Франции со сменявшими друг друга европейскими коалициями во многом определили взлёт и падение империи Наполеона.",
       "name": "Наполеоновские войны",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q78994",
-        "fameScore": 81,
-        "row": 3,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1803
-          },
-          "end": {
-            "year": 1815
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "civil-code-of-the-french",
       "reason": "Наполеон участвовал в обсуждении кодекса, который установил единые для всей Франции нормы гражданского права.",
       "name": "Кодекс Наполеона",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q151060",
-        "fameScore": 72,
-        "row": 17,
-        "category": "law-jurisprudence",
-        "regionTags": [],
-        "at": {
-          "year": 1804,
-          "month": 3
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "battle-of-waterloo",
       "reason": "Поражение при Ватерлоо привело к тому, что всего через четыре дня после битвы Наполеон окончательно отрёкся от престола.",
       "name": "Битва при Ватерлоо",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q48314",
-        "fameScore": 81,
-        "row": 2,
-        "category": "military-operation",
-        "regionTags": [
-          "western-europe"
-        ],
-        "at": {
-          "year": 1815,
-          "month": 6
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "alexander-i-of-russia",
       "reason": "Александр I отказался заключать мир после того, как Наполеон занял Москву в 1812 году.",
       "name": "Александр I",
-      "lane": "people",
-      "mark": {
-        "id": "27126603",
-        "fameScore": 80.619594,
-        "row": 94,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "eastern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1777,
-            "month": 12
-          },
-          "end": {
-            "year": 1825,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "haitian-revolution",
       "reason": "Наполеон отправил экспедицию, чтобы восстановить контроль Франции над Сан-Доминго, но колония добилась независимости и стала Гаити.",
       "name": "Гаитянская революция",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q689128",
-        "fameScore": 74,
-        "row": 9,
-        "category": "revolution",
-        "regionTags": [
-          "caribbean"
-        ],
-        "period": {
-          "start": {
-            "year": 1791,
-            "month": 8
-          },
-          "end": {
-            "year": 1804,
-            "month": 1
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "louisiana-purchase",
       "reason": "В 1803 году правительство Наполеона за плату уступило Соединённым Штатам притязания Франции на Луизиану.",
       "name": "Луизианская покупка",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q193155",
-        "fameScore": 74,
-        "row": 15,
-        "category": "society-administration",
-        "regionTags": [
-          "northern-america"
-        ],
-        "at": {
-          "year": 1803,
-          "month": 4
-        }
-      }
+      "lane": "milestones"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "69880",
-      "name": "Наполеон I",
-      "lifespan": {
-        "start": {
-          "year": 1769,
-          "month": 8
-        },
-        "end": {
-          "year": 1821,
-          "month": 5
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 95.287743,
-      "tagline": "император французов, полководец и государственный деятель",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Napoleon",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jacques-Louis%20David%20-%20The%20Emperor%20Napoleon%20in%20His%20Study%20at%20the%20Tuileries%20-%20Google%20Art%20Project.jpg",
-      "description": "Наполео́н I Бонапа́рт — император французов в 1804—1814 и 1815 годах, полководец и государственный деятель, заложивший основы современного французского государства, один из наиболее выдающихся деятелей в истории Запада.",
-      "slug": "napoleon",
-      "row": 1,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Napoleon",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jacques-Louis%20David%20-%20The%20Emperor%20Napoleon%20in%20His%20Study%20at%20the%20Tuileries%20-%20Google%20Art%20Project.jpg"
 }

@@ -43,172 +43,40 @@
       "slug": "julius-caesar",
       "reason": "Caesar named Octavian his principal heir, giving the young man a claim to lead Caesar’s supporters after the assassination.",
       "name": "Julius Caesar",
-      "lane": "people",
-      "mark": {
-        "id": "15924",
-        "fameScore": 93.777536,
-        "row": 1,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -99,
-            "month": 7
-          },
-          "end": {
-            "year": -43,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "mark-antony",
       "reason": "Antony first shared power with Octavian in the Second Triumvirate and later fought him for control of Rome’s territories.",
       "name": "Mark Antony",
-      "lane": "people",
-      "mark": {
-        "id": "19960",
-        "fameScore": 83.97165,
-        "row": 9,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe",
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -82
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "cleopatra",
       "reason": "Cleopatra backed Antony with Egypt’s resources, and Octavian annexed her kingdom after defeating them.",
       "name": "Cleopatra",
-      "lane": "people",
-      "mark": {
-        "id": "60827",
-        "fameScore": 98.337383,
-        "row": 0,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-africa"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -68,
-            "month": 1
-          },
-          "end": {
-            "year": -29,
-            "month": 8
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "marcus-vipsanius-agrippa",
       "reason": "Agrippa commanded the fleet that won Octavian’s decisive victory at Actium.",
       "name": "Marcus Vipsanius Agrippa",
-      "lane": "people",
-      "mark": {
-        "id": "19747",
-        "fameScore": 79.189552,
-        "row": 20,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -62,
-            "month": 1
-          },
-          "end": {
-            "year": -11,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "tiberius",
       "reason": "Augustus adopted his stepson Tiberius, who became Rome’s second emperor.",
       "name": "Tiberius",
-      "lane": "people",
-      "mark": {
-        "id": "30536",
-        "fameScore": 84.827533,
-        "row": 11,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -41,
-            "month": 11
-          },
-          "end": {
-            "year": 37,
-            "month": 3
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "battle-of-actium",
       "reason": "Octavian’s victory at Actium cleared the way for his conquest of Egypt the following year.",
       "name": "Battle of Actium",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q160387",
-        "fameScore": 73,
-        "row": 1,
-        "category": "military-operation",
-        "regionTags": [],
-        "at": {
-          "year": -30,
-          "month": 8
-        }
-      }
+      "lane": "conflicts"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "1273",
-      "name": "Augustus",
-      "lifespan": {
-        "start": {
-          "year": -62
-        },
-        "end": {
-          "year": 14,
-          "month": 8
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 92.030619,
-      "tagline": "first emperor of the Roman Empire and founder of the Julio-Claudian dynasty",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Augustus",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Augustus%20of%20Prima%20Porta%20%28inv.%202290%29.jpg",
-      "imageAttribution": "Joel Bellviure, via Wikimedia Commons",
-      "description": "Augustus, also known as Octavian, was the founder of the Roman Empire and the first Roman emperor from 27 BC until his death in AD 14. The reign of Augustus initiated an imperial cult and an era of imperial peace when the Roman world was largely free of armed conflict. The principate, a style of government in which the emperor showed nominal deference to the Senate, was established during his reign and lasted until the Crisis of the Third Century.",
-      "slug": "augustus",
-      "row": 2,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Augustus",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Augustus%20of%20Prima%20Porta%20%28inv.%202290%29.jpg",
+  "imageAttribution": "Joel Bellviure, via Wikimedia Commons"
 }

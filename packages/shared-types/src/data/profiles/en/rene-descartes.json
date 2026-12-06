@@ -43,150 +43,33 @@
       "slug": "marin-mersenne",
       "reason": "Marin Mersenne helped Descartes gather objections from other thinkers for publication alongside Meditations on First Philosophy.",
       "name": "Marin Mersenne",
-      "lane": "people",
-      "mark": {
-        "id": "72947",
-        "fameScore": 75.057444,
-        "row": 112,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1588,
-            "month": 9
-          },
-          "end": {
-            "year": 1648,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "galileo-affair",
       "reason": "News of the Inquisition’s condemnation of Galileo prompted Descartes to shelve his own treatise, The World.",
       "name": "Galileo affair",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q2517983",
-        "fameScore": 61,
-        "row": 6,
-        "category": "science-theory",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "at": {
-          "year": 1633
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "pierre-de-fermat",
       "reason": "Pierre de Fermat independently developed ways to use algebra to study curves, helping establish analytic geometry alongside Descartes.",
       "name": "Pierre de Fermat",
-      "lane": "people",
-      "mark": {
-        "id": "7576966",
-        "fameScore": 83.452422,
-        "row": 28,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1601,
-            "month": 8
-          },
-          "end": {
-            "year": 1665,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "christina-of-sweden",
       "reason": "Queen Christina invited Descartes to Stockholm in 1649, where he drafted statutes for a royal academy at her request.",
       "name": "Christina of Sweden",
-      "lane": "people",
-      "mark": {
-        "id": "49613",
-        "fameScore": 83.598712,
-        "row": 22,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "northern-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1626,
-            "month": 12
-          },
-          "end": {
-            "year": 1689,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "thomas-hobbes",
       "reason": "Thomas Hobbes wrote one of the sets of objections that Descartes published with his replies alongside the Meditations.",
       "name": "Thomas Hobbes",
-      "lane": "people",
-      "mark": {
-        "id": "29823",
-        "fameScore": 85.750019,
-        "row": 16,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "northern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1588,
-            "month": 4
-          },
-          "end": {
-            "year": 1679,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "25525",
-      "name": "René Descartes",
-      "lifespan": {
-        "start": {
-          "year": 1596,
-          "month": 3
-        },
-        "end": {
-          "year": 1650,
-          "month": 2
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "western-europe",
-        "northern-europe"
-      ],
-      "fameScore": 92.123398,
-      "tagline": "French philosopher, mathematician, and scientist (1596–1650)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/René_Descartes",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Frans%20Hals%20-%20Portret%20van%20Ren%C3%A9%20Descartes.jpg",
-      "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously separate fields of geometry and algebra into analytic geometry; science, including physics, optics, mechanics, cosmology, and meteorology; physiology; and medicine. He has been credited as the father of modern philosophy, particularly due to his transformation of methodology by introducing a systematic, method-based approach to pursuing knowledge.",
-      "slug": "rene-descartes",
-      "row": 3,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/René_Descartes",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Frans%20Hals%20-%20Portret%20van%20Ren%C3%A9%20Descartes.jpg"
 }

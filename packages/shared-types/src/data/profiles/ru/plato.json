@@ -37,77 +37,16 @@
       "slug": "socrates",
       "reason": "Платон учился у Сократа в Афинах и сделал учителя главным собеседником во многих своих диалогах.",
       "name": "Сократ",
-      "lane": "people",
-      "mark": {
-        "id": "25664190",
-        "fameScore": 94.901124,
-        "row": 1,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -469
-          },
-          "end": {
-            "year": -398,
-            "month": 2
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "aristotle",
       "reason": "Аристотель учился в Академии Платона и впоследствии оспорил теорию идей своего учителя.",
       "name": "Аристотель",
-      "lane": "people",
-      "mark": {
-        "id": "308",
-        "fameScore": 96.252463,
-        "row": 1,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": -383
-          },
-          "end": {
-            "year": -320
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "22954",
-      "name": "Платон",
-      "lifespan": {
-        "start": {
-          "year": -426,
-          "month": 5
-        },
-        "end": {
-          "year": -346
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "southern-europe"
-      ],
-      "fameScore": 95.935845,
-      "tagline": "древнегреческий философ",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plato",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Plato%20Silanion%20Musei%20Capitolini%20MC1377.jpg",
-      "imageAttribution": "Marie-Lan Nguyen, via Wikimedia Commons",
-      "description": "Плато́н, настоящее имя Аристо́кл — афинский философ классического периода Древней Греции, основатель платонической школы мысли и Академии, первого высшего учебного заведения в западном мире.",
-      "slug": "plato",
-      "row": 0,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Plato",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Plato%20Silanion%20Musei%20Capitolini%20MC1377.jpg",
+  "imageAttribution": "Marie-Lan Nguyen, via Wikimedia Commons"
 }

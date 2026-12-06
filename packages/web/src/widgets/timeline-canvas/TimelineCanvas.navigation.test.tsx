@@ -24,7 +24,6 @@ const aristotle: Person = {
   regionTags: [],
   fameScore: 317,
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Aristotle',
 };
 
 const VIEWPORT_WIDTH_PX = 1000;

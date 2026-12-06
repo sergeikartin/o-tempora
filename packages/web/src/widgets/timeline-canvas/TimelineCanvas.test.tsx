@@ -31,7 +31,6 @@ const aristotle: Person = {
   regionTags: [],
   fameScore: 317,
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Aristotle',
 };
 
 const fixturePeople: Person[] = [aristotle];
@@ -46,7 +45,6 @@ const fixtureConflicts: ConflictEntry[] = [
     regionTags: ['eastern-asia'],
     fameScore: 143,
     tagline: 'war between North and South Korea, 1950–1953',
-    wikipediaUrl: 'https://en.wikipedia.org/wiki/Korean_War',
   },
 ];
 
@@ -60,7 +58,6 @@ const fixtureMilestones: Milestone[] = [
     regionTags: [],
     fameScore: 296,
     tagline: 'sport that is practiced between two teams of eleven players',
-    wikipediaUrl: 'https://en.wikipedia.org/wiki/Association_football',
   },
 ];
 

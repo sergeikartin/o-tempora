@@ -43,126 +43,27 @@
       "slug": "mahatma-gandhi",
       "reason": "Махатма Ганди организовывал сопротивление индийцев дискриминационным законам Трансвааля и обращался к Толстому за советом, как вести эту борьбу без насилия.",
       "name": "Махатма Ганди",
-      "lane": "people",
-      "mark": {
-        "id": "19379",
-        "fameScore": 97.707933,
-        "row": 1,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "southern-asia"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1869,
-            "month": 10
-          },
-          "end": {
-            "year": 1948,
-            "month": 1
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "crimean-war",
       "reason": "Толстой служил в Севастополе офицером артиллерии и написал три рассказа о том, что пережил во время осады.",
       "name": "Крымская война",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q254106",
-        "fameScore": 81,
-        "row": 2,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1853,
-            "month": 10
-          },
-          "end": {
-            "year": 1856,
-            "month": 2
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "french-invasion-of-russia",
       "reason": "Нашествие на Россию в 1812 году и его последствия повлияли на судьбы семей, о которых Толстой рассказал в «Войне и мире».",
       "name": "Отечественная война 1812 года",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q179250",
-        "fameScore": 78,
-        "row": 6,
-        "category": "war",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1812,
-            "month": 6
-          },
-          "end": {
-            "year": 1812,
-            "month": 12
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "thomas-edison",
       "reason": "Томас Эдисон подарил Толстому фонограф, с помощью которого писатель диктовал письма и записывал рассказы.",
       "name": "Томас Эдисон",
-      "lane": "people",
-      "mark": {
-        "id": "29778",
-        "fameScore": 91.648295,
-        "row": 9,
-        "occupationDomain": "science-technology",
-        "regionTags": [
-          "northern-america"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1847,
-            "month": 2
-          },
-          "end": {
-            "year": 1931,
-            "month": 10
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "18622119",
-      "name": "Лев Николаевич Толстой",
-      "lifespan": {
-        "start": {
-          "year": 1828,
-          "month": 9
-        },
-        "end": {
-          "year": 1910,
-          "month": 11
-        }
-      },
-      "occupationDomain": "humanities",
-      "regionTags": [
-        "eastern-europe"
-      ],
-      "fameScore": 89.816152,
-      "tagline": "русский писатель (1828—1910)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/L.N.Tolstoy%20Prokudin-Gorsky.jpg",
-      "description": "Граф Лев Никола́евич Толсто́й — один из наиболее известных русских писателей и мыслителей, один из величайших в мире писателей‑романистов.",
-      "slug": "leo-tolstoy",
-      "row": 13,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/L.N.Tolstoy%20Prokudin-Gorsky.jpg"
 }

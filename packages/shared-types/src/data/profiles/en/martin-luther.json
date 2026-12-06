@@ -43,219 +43,51 @@
       "slug": "protestant-reformation",
       "reason": "Luther's challenge to papal authority helped set off the religious movement that produced new Protestant churches across Europe.",
       "name": "Protestant Reformation",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q12562",
-        "fameScore": 85,
-        "row": 1,
-        "category": "religion-mythology",
-        "regionTags": [],
-        "period": {
-          "start": {
-            "year": 1517,
-            "month": 11
-          },
-          "end": {
-            "year": 1648
-          }
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "ninety-five-theses",
       "reason": "Luther sent these propositions to his archbishop to challenge how indulgences were being preached and sold.",
       "name": "Ninety-five Theses",
-      "lane": "milestones",
-      "mark": {
-        "id": "Q157506",
-        "fameScore": 76,
-        "row": 2,
-        "category": "religion-mythology",
-        "regionTags": [],
-        "at": {
-          "year": 1517,
-          "month": 11
-        }
-      }
+      "lane": "milestones"
     },
     {
       "slug": "leo-x",
       "reason": "Pope Leo X excommunicated Luther in 1521 after he refused to retract condemned statements from his writings.",
       "name": "Leo X",
-      "lane": "people",
-      "mark": {
-        "id": "37870",
-        "fameScore": 84.219664,
-        "row": 29,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1475,
-            "month": 12
-          },
-          "end": {
-            "year": 1521,
-            "month": 12
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "charles-v",
       "reason": "Charles V presided over the assembly at Worms and outlawed Luther after he refused to recant.",
       "name": "Charles V",
-      "lane": "people",
-      "mark": {
-        "id": "70716",
-        "fameScore": 87.504983,
-        "row": 13,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe",
-          "southern-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1500,
-            "month": 2
-          },
-          "end": {
-            "year": 1558,
-            "month": 9
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "philipp-melanchthon",
       "reason": "Melanchthon helped translate Luther's German Bible and presented the Augsburg Confession while Luther stayed at Coburg for his safety.",
       "name": "Philipp Melanchthon",
-      "lane": "people",
-      "mark": {
-        "id": "39209",
-        "fameScore": 79.753525,
-        "row": 71,
-        "occupationDomain": "institutions",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1497,
-            "month": 2
-          },
-          "end": {
-            "year": 1560,
-            "month": 4
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "erasmus",
       "reason": "Erasmus's defense of free will prompted Luther to write On the Bondage of the Will in response.",
       "name": "Erasmus",
-      "lane": "people",
-      "mark": {
-        "id": "10152",
-        "fameScore": 88.327985,
-        "row": 12,
-        "occupationDomain": "humanities",
-        "regionTags": [
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1466,
-            "month": 10
-          },
-          "end": {
-            "year": 1536,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     },
     {
       "slug": "german-peasants-war",
       "reason": "Luther acknowledged some of the peasants' grievances before urging rulers to put down the revolt by force.",
       "name": "German Peasants' War",
-      "lane": "conflicts",
-      "mark": {
-        "id": "Q154031",
-        "fameScore": 71,
-        "row": 4,
-        "category": "war",
-        "regionTags": [
-          "western-europe"
-        ],
-        "period": {
-          "start": {
-            "year": 1524
-          },
-          "end": {
-            "year": 1525
-          }
-        }
-      }
+      "lane": "conflicts"
     },
     {
       "slug": "jan-hus",
       "reason": "At the Leipzig debate in 1519, Luther's opponent Johann Eck compared his challenge to church authority to that of the condemned Bohemian reformer.",
       "name": "Jan Hus",
-      "lane": "people",
-      "mark": {
-        "id": "16028",
-        "fameScore": 84.256463,
-        "row": 6,
-        "occupationDomain": "public-figure",
-        "regionTags": [
-          "eastern-europe",
-          "western-europe"
-        ],
-        "lifespan": {
-          "start": {
-            "year": 1369,
-            "month": 1
-          },
-          "end": {
-            "year": 1415,
-            "month": 7
-          }
-        }
-      }
+      "lane": "people"
     }
   ],
-  "subject": {
-    "lane": "people",
-    "entry": {
-      "id": "7567080",
-      "name": "Martin Luther",
-      "lifespan": {
-        "start": {
-          "year": 1483,
-          "month": 11
-        },
-        "end": {
-          "year": 1546,
-          "month": 2
-        }
-      },
-      "occupationDomain": "institutions",
-      "regionTags": [
-        "western-europe"
-      ],
-      "fameScore": 92.768507,
-      "tagline": "German priest and theologian (1483–1546)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Martin_Luther",
-      "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lucas%20Cranach%20d.%C3%84.%20-%20Martin%20Luther%2C%201528%20%28Veste%20Coburg%29.jpg",
-      "description": "Martin Luther was a German priest, theologian, author, hymnwriter, professor, and former Augustinian friar. Luther was the seminal figure of the Protestant Reformation, and his theological beliefs form the basis of Lutheranism. He is considered one of the most influential figures in Western and Christian history.",
-      "slug": "martin-luther",
-      "row": 6,
-      "hasProfile": true
-    }
-  }
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Martin_Luther",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lucas%20Cranach%20d.%C3%84.%20-%20Martin%20Luther%2C%201528%20%28Veste%20Coburg%29.jpg"
 }
