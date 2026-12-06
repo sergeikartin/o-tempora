@@ -1,8 +1,18 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import {
+  mkdtemp,
+  readdir,
+  readFile,
+  rm,
+  utimes,
+  writeFile,
+} from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { promisify } from 'node:util';
 import { applyProfilePatch, applyProfilePolishPatch } from './patch.ts';
 import { workFile } from './paths.ts';
 import {
@@ -348,6 +358,131 @@ test('fetchSource caches clean markdown, indexes redirects, and rejects bot wall
     }),
     /Unsupported content-type/i,
   );
+});
+
+test('fetchSource preserves all entries under concurrent overlapping fetches', async (t) => {
+  const dir = await mkdtemp(path.join(tmpdir(), 'profiles-sources-conc-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+
+  const longBody = 'Concurrent historical source content. '.repeat(20);
+  const urls = [
+    { url: 'https://example.org/slow-first', delayMs: 80 },
+    { url: 'https://example.org/fast-second', delayMs: 10 },
+    { url: 'https://example.org/medium-a', delayMs: 40 },
+    { url: 'https://example.org/medium-b', delayMs: 40 },
+    { url: 'https://example.org/fast-third', delayMs: 15 },
+    { url: 'https://example.org/slow-last', delayMs: 70 },
+  ];
+  const delays = new Map(urls.map((u) => [u.url, u.delayMs]));
+
+  const mockFetch = (async (input: string | URL | Request) => {
+    const url = String(input);
+    const delayMs = delays.get(url) ?? 0;
+    await new Promise((resolve) => setTimeout(resolve, delayMs));
+    return new Response(
+      `<html><head><title>${url}</title></head><body><h1>${url}</h1><p>${longBody}</p></body></html>`,
+      {
+        status: 200,
+        headers: { 'content-type': 'text/html; charset=utf-8' },
+      },
+    );
+  }) as unknown as typeof fetch;
+
+  await Promise.all(
+    urls.map(({ url }) =>
+      fetchSource(url, { sourcesDir: dir, fetchImpl: mockFetch }),
+    ),
+  );
+
+  const index = await readSourceIndex(dir);
+  for (const { url } of urls) {
+    assert.ok(index[url], `missing index entry for ${url}`);
+  }
+  const files = await readdir(dir);
+  assert.ok(
+    !files.some((name) => name.endsWith('.lock') || name.endsWith('.tmp')),
+    `unexpected leftover lock/temp files: ${files.join(', ')}`,
+  );
+});
+
+test('fetchSource preserves all entries across concurrent processes', async (t) => {
+  const dir = await mkdtemp(path.join(tmpdir(), 'profiles-sources-proc-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+
+  const execFileAsync = promisify(execFile);
+  const sourcesModuleUrl = pathToFileURL(
+    path.join(path.dirname(fileURLToPath(import.meta.url)), 'sources.ts'),
+  ).href;
+
+  const urls = [
+    'https://example.org/proc-1',
+    'https://example.org/proc-2',
+    'https://example.org/proc-3',
+    'https://example.org/proc-4',
+  ];
+
+  const script = `
+    import { fetchSource } from ${JSON.stringify(sourcesModuleUrl)};
+    const [url, dir] = process.argv.slice(1);
+    const body = 'Cross-process historical source content. '.repeat(20);
+    const mockFetch = async () => new Response(
+      '<html><head><title>' + url + '</title></head><body><p>' + body + '</p></body></html>',
+      { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } },
+    );
+    await fetchSource(url, { sourcesDir: dir, fetchImpl: mockFetch });
+  `;
+
+  await Promise.all(
+    urls.map((url) =>
+      execFileAsync(process.execPath, [
+        '--input-type=module',
+        '-e',
+        script,
+        url,
+        dir,
+      ]),
+    ),
+  );
+
+  const index = await readSourceIndex(dir);
+  for (const url of urls) {
+    assert.ok(index[url], `missing cross-process index entry for ${url}`);
+  }
+  const files = await readdir(dir);
+  assert.ok(
+    !files.some((name) => name.endsWith('.lock') || name.endsWith('.tmp')),
+    `unexpected leftover lock/temp files: ${files.join(', ')}`,
+  );
+});
+
+test('fetchSource recovers from a stale index lock file', async (t) => {
+  const dir = await mkdtemp(path.join(tmpdir(), 'profiles-sources-stale-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+
+  const lockPath = path.join(dir, 'index.json.lock');
+  await writeFile(lockPath, '{"pid":999999}\n', 'utf8');
+  const staleTime = new Date(Date.now() - 60_000);
+  await utimes(lockPath, staleTime, staleTime);
+
+  const longBody = 'Stale lock recovery source content. '.repeat(20);
+  const mockFetch = (async () =>
+    new Response(
+      `<html><head><title>Recovered</title></head><body><p>${longBody}</p></body></html>`,
+      {
+        status: 200,
+        headers: { 'content-type': 'text/html; charset=utf-8' },
+      },
+    )) as unknown as typeof fetch;
+
+  await fetchSource('https://example.org/recovered', {
+    sourcesDir: dir,
+    fetchImpl: mockFetch,
+  });
+
+  const index = await readSourceIndex(dir);
+  assert.ok(index['https://example.org/recovered']);
+  const files = await readdir(dir);
+  assert.ok(!files.includes('index.json.lock'));
 });
 
 test('validateDraft checks English cached URLs, dates, markup, and Connections', () => {

@@ -1,5 +1,13 @@
-import { createHash } from 'node:crypto';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { createHash, randomUUID } from 'node:crypto';
+import {
+  mkdir,
+  open,
+  readFile,
+  rename,
+  rm,
+  stat,
+  writeFile,
+} from 'node:fs/promises';
 import path from 'node:path';
 import { NodeHtmlMarkdown } from 'node-html-markdown';
 import { SOURCES_DIR } from './paths.ts';
@@ -10,6 +18,10 @@ const USER_AGENT =
 const FETCH_TIMEOUT_MS = 20_000;
 const MIN_CONTENT_CHARS = 200;
 const WIKIPEDIA_MIN_GAP_MS = 350;
+const INDEX_LOCK_TIMEOUT_MS = 10_000;
+const INDEX_LOCK_STALE_MS = 30_000;
+const INDEX_LOCK_RETRY_MIN_MS = 10;
+const INDEX_LOCK_RETRY_MAX_MS = 40;
 
 const BOT_WALL_PATTERNS = [
   /just a moment\.\.\./i,
@@ -337,15 +349,93 @@ export async function readSourceIndex(
   return {};
 }
 
-async function writeSourceIndex(
-  index: SourceIndex,
-  sourcesDir: string,
+async function writeFileAtomic(
+  filePath: string,
+  content: string,
 ): Promise<void> {
+  await mkdir(path.dirname(filePath), { recursive: true });
+  const tempPath = `${filePath}.${process.pid}.${randomUUID()}.tmp`;
+  try {
+    await writeFile(tempPath, content, 'utf8');
+    await rename(tempPath, filePath);
+  } catch (error) {
+    await rm(tempPath, { force: true });
+    throw error;
+  }
+}
+
+async function withIndexLock<T>(
+  sourcesDir: string,
+  fn: () => Promise<T>,
+): Promise<T> {
   await mkdir(sourcesDir, { recursive: true });
-  await writeFile(
-    path.join(sourcesDir, 'index.json'),
-    JSON.stringify(index, null, 2),
-  );
+  const lockPath = path.join(sourcesDir, 'index.json.lock');
+  const deadline = Date.now() + INDEX_LOCK_TIMEOUT_MS;
+
+  while (true) {
+    let handle: Awaited<ReturnType<typeof open>>;
+    try {
+      handle = await open(lockPath, 'wx');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException)?.code !== 'EEXIST') throw error;
+
+      try {
+        const info = await stat(lockPath);
+        if (Date.now() - info.mtimeMs >= INDEX_LOCK_STALE_MS) {
+          await rm(lockPath, { force: true });
+          continue;
+        }
+      } catch (statError) {
+        if ((statError as NodeJS.ErrnoException)?.code === 'ENOENT') {
+          continue;
+        }
+        throw statError;
+      }
+
+      if (Date.now() >= deadline) {
+        throw new Error(`Timed out waiting for source index lock: ${lockPath}`);
+      }
+      const delayMs =
+        INDEX_LOCK_RETRY_MIN_MS +
+        Math.floor(
+          Math.random() *
+            (INDEX_LOCK_RETRY_MAX_MS - INDEX_LOCK_RETRY_MIN_MS + 1),
+        );
+      await new Promise((resolve) => setTimeout(resolve, delayMs));
+      continue;
+    }
+
+    try {
+      try {
+        await handle.writeFile(
+          JSON.stringify({
+            pid: process.pid,
+            createdAt: new Date().toISOString(),
+          }),
+          'utf8',
+        );
+      } finally {
+        await handle.close();
+      }
+      return await fn();
+    } finally {
+      await rm(lockPath, { force: true });
+    }
+  }
+}
+
+async function updateSourceIndex(
+  sourcesDir: string,
+  entries: SourceIndex,
+): Promise<void> {
+  await withIndexLock(sourcesDir, async () => {
+    const current = await readSourceIndex(sourcesDir);
+    const next: SourceIndex = { ...current, ...entries };
+    await writeFileAtomic(
+      path.join(sourcesDir, 'index.json'),
+      JSON.stringify(next, null, 2),
+    );
+  });
 }
 
 let lastWikipediaRequestMs = 0;
@@ -376,8 +466,9 @@ export async function fetchSource(
     throw new Error(`Unsupported source URL: ${rawUrl}`);
   }
   const requestedKey = canonicalSourceKey(rawUrl);
-  const index = await readSourceIndex(sourcesDir);
-  const existing = !refresh ? index[requestedKey] : undefined;
+  const existing = !refresh
+    ? (await readSourceIndex(sourcesDir))[requestedKey]
+    : undefined;
   if (existing) {
     const filePath = path.join(sourcesDir, existing.file);
     try {
@@ -461,8 +552,7 @@ export async function fetchSource(
     '',
   ].join('\n');
 
-  await mkdir(sourcesDir, { recursive: true });
-  await writeFile(filePath, document, 'utf8');
+  await writeFileAtomic(filePath, document);
 
   const lineCount = document.split('\n').length;
   const entry: SourceIndexEntry = {
@@ -474,9 +564,10 @@ export async function fetchSource(
     fetchedAt,
     lineCount,
   };
-  index[requestedKey] = entry;
-  index[finalKey] = entry;
-  await writeSourceIndex(index, sourcesDir);
+  await updateSourceIndex(sourcesDir, {
+    [requestedKey]: entry,
+    [finalKey]: entry,
+  });
 
   return {
     requestedUrl: requestedKey,
