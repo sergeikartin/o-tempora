@@ -1,0 +1,51 @@
+{
+  "overview": "Before bicycles had pedals, the rider pushed off the ground. In 1817, German inventor Karl Drais built a wooden running machine with two wheels in line and a front wheel the rider could steer. Copies spread to France and Britain, and English speakers nicknamed the machine the dandy horse. It established the basic riding technique of a bicycle: balancing on two wheels and steering the front one.",
+  "keyMoments": [
+    {
+      "date": "12 June 1817",
+      "title": "Drais takes to the road",
+      "text": "On his wooden **running machine**, Karl Drais rode from his home in Mannheim to a horse relay station in what is now Rheinau and back. He covered **about 14 kilometres in an hour**. On a machine he powered by pushing his feet against the ground, he travelled faster than a stagecoach.",
+      "sourceUrl": "https://www.helmholtz.de/newsroom/artikel/die-zukunft-hat-zwei-raeder/"
+    },
+    {
+      "date": "1819",
+      "title": "London remakes the dandy horse",
+      "text": "During a **brief vogue in Britain and France**, makers began turning out versions of Drais’s machine. Among them was **Denis Johnson**, a London coachmaker who reshaped the wooden frame into a curve. The curve gave him room to fit larger wheels while keeping the seat between them.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dandy_horse"
+    },
+    {
+      "date": "1860s",
+      "title": "Pedals reach the front wheel",
+      "text": "The running machine gave French makers a layout to build on. They attached **cranks and pedals** to the hub of the **front wheel**, so a rider could keep both feet on the machine while moving. On this early pedal bicycle, the same wheel was responsible for both steering and driving it forward.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dandy_horse"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Most people know Nicéphore Niépce for his experiments in photography, but he also made a version of the running machine in 1818. He gave it an **adjustable saddle** and tried it on local country roads. A letter to his brother took the experiment a step further: Niépce was already thinking about **giving it a motor**.",
+      "isLegend": false,
+      "sourceUrl": "https://bicentennial-of-photography.org/velocipede-invention-niepce/"
+    },
+    {
+      "text": "Drais licensed other craftsmen to build his machine. One made in 1818 for the son of the Grand Duke of Weimar has **Drais’s coat of arms on its steering bar**, a mark of the license. Its seat and steering bar could be adjusted to fit, but the owner still had to push and balance a machine weighing **23.5 kilograms**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.klassik-stiftung.de/startseite/digital/sammlungshighlights/laufmaschine/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "nicephore-niepce",
+      "reason": "Niépce’s own running machine illustrates how quickly inventors in France took up Drais’s design.",
+      "name": "Nicéphore Niépce",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "year-without-a-summer",
+      "reason": "The crop failures of 1816 made horses harder to feed, a shortage that may have encouraged Drais to develop transport powered by the rider.",
+      "name": "Year Without a Summer",
+      "lane": "milestones",
+      "detailLevel": 4
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "overview": "By the early 1950s, scientists knew the chemical building blocks of DNA but were still working out how they fit together. In 1953, James Watson and Francis Crick proposed a double helix, drawing on chemical evidence and X-ray research by Rosalind Franklin, Raymond Gosling, Maurice Wilkins and their colleagues. In their model, two strands wind around each other like the sides of a twisted ladder, and pairs of chemical bases form the rungs. Each base pairs with a specific partner, so the shape suggested how a cell could copy its genetic information using either strand as a template.",
+  "keyMoments": [
+    {
+      "date": "1952",
+      "title": "An X in the photograph",
+      "text": "At King’s College London, **Rosalind Franklin and Raymond Gosling** recorded the pattern made when X-rays scattered from DNA fibers. The image, known as **Photo 51**, showed an X-shaped arrangement of dark spots, a clue that the molecule was wound in a helix. The image would appear in print the following year, in the same journal issue as Watson and Crick’s model.",
+      "sourceUrl": "https://digital.sciencehistory.org/works/mjir8wn"
+    },
+    {
+      "date": "April 1953",
+      "title": "The two strands fit together",
+      "text": "Watson and Crick published their model in Nature on April 25. The two strands carried their chemical bases on the inside, where **adenine paired with thymine** and **cytosine with guanine**. This explained why the amounts of the bases roughly matched in pairs, a pattern Erwin Chargaff had measured, and suggested that either strand could serve as a guide for building its partner.",
+      "sourceUrl": "https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix"
+    },
+    {
+      "date": "1958",
+      "title": "Bacteria test the copying idea",
+      "text": "Matthew Meselson and Franklin Stahl used **E. coli bacteria** to test what happened to the original DNA when a cell made a copy. Their results showed that each new DNA molecule contained **one old strand and one new strand**. The experiment confirmed a prediction of the double helix model: each of the original strands guided the construction of a new partner.",
+      "sourceUrl": "https://www.genome.gov/25520258/online-education-kit-1958-semiconservative-replication-of-dna"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Watson and Crick worked out how the pieces of the molecule might fit with **paper cutouts and metal scraps**. The cutouts represented the bases, the parts that had to meet in pairs inside the helix. At a scale where nobody could see DNA’s parts directly, a model built from ordinary materials gave the researchers something they could rearrange by hand.",
+      "isLegend": false,
+      "sourceUrl": "https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix"
+    },
+    {
+      "text": "Before the double helix appeared in print, Linus Pauling and Robert Corey proposed a DNA model with **three intertwined strands**. They placed negatively charged phosphate groups close together in the center, where Watson and Crick pointed out that they would repel each other. Pauling had already worked out how some proteins coil into helices, but that success did not settle how DNA was put together.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nature.com/articles/171737a0"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "rosalind-franklin",
+      "reason": "Her X-ray studies with Raymond Gosling gave the researchers crucial clues to the shape and dimensions of DNA.",
+      "name": "Rosalind Franklin",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "james-watson",
+      "reason": "He and Francis Crick built and published the model showing how two DNA strands fit together.",
+      "name": "James Watson",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "linus-pauling",
+      "reason": "He and Robert Corey put forward a competing three-strand model shortly before the double helix appeared in print.",
+      "name": "Linus Pauling",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

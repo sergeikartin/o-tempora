@@ -1,0 +1,58 @@
+{
+  "overview": "Mughal emperor Shah Jahan ordered the Taj Mahal after his wife Mumtaz Mahal died in childbirth. On the bank of the Yamuna in Agra, builders drew on earlier Mughal garden tombs to create a white marble mausoleum set beyond a long reflecting pool. Work began in 1632 and continued on the grounds and outbuildings into the 1650s. The complex became an emblem of Mughal architecture and one of India's most recognizable landmarks.",
+  "keyMoments": [
+    {
+      "date": "1632",
+      "title": "A site on the Yamuna",
+      "text": "After Mumtaz Mahal died in **Burhanpur**, where she was first buried, Shah Jahan had her body brought to Agra. He acquired a plot on the **Yamuna River** from Raja Jai Singh, and construction began there in 1632. Mumtaz was buried provisionally on the grounds while workers prepared the platform that would hold her permanent tomb.",
+      "sourceUrl": "https://www.islam.museum/en/building/taj-mahal/"
+    },
+    {
+      "date": "c. 1653",
+      "title": "A tomb becomes a complex",
+      "text": "Work continued around the mausoleum for years after the main building was finished. By about 1653 the **formal garden** and its surrounding buildings formed a single composition, with water running along the sightline between the gateway and the tomb. Two **matching sandstone buildings** bracketed the marble tomb from east and west, even though only one was a mosque.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    },
+    {
+      "date": "1666",
+      "title": "The emperor joins Mumtaz",
+      "text": "Shah Jahan spent his last years under house arrest in **Agra Fort** after his son Aurangzeb took the throne. When he died, he was buried beside Mumtaz in the mausoleum he had built for her. Her memorial occupies the **center of the chamber**, while his larger one stands to the west, interrupting the symmetry that guides visitors to the room.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Qur'anic verses frame the gateway arches in dark stone inlaid against white marble. The lettering on the **higher panels is deliberately larger** than the lettering closer to the ground. From below, the extra size compensates for the greater distance, making the script look more uniform to someone standing at the gate.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    },
+    {
+      "text": "The tomb's upkeep depended in part on **shops and caravan inns** around the complex. An imperial order assigned income from those businesses and from **thirty villages** in the Agra district to maintain the mausoleum. A monument to one member of the royal household thus drew on commerce and village revenues across the surrounding district.",
+      "isLegend": false,
+      "sourceUrl": "https://www.islam.museum/en/building/taj-mahal/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "shah-jahan",
+      "reason": "Shah Jahan commissioned the mausoleum for his wife and was later buried beside her.",
+      "name": "Shah Jahan",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "mumtaz-mahal",
+      "reason": "Mumtaz Mahal's death in childbirth prompted the commission, and her memorial marks the center of the tomb chamber.",
+      "name": "Mumtaz Mahal",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "akbar",
+      "reason": "The slender minarets at the gateway of Akbar's tomb anticipated those that flank the Taj Mahal.",
+      "name": "Akbar",
+      "lane": "people",
+      "detailLevel": 1
+    }
+  ]
+}

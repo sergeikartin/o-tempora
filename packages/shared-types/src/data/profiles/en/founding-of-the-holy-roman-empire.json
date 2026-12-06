@@ -1,0 +1,71 @@
+{
+  "overview": "Charlemagne had revived the Roman imperial title in Western Europe in AD 800, but his realm broke apart and the title eventually fell vacant. In 962, Pope John XII crowned Otto I, the Saxon king of East Francia, emperor in Rome. The coronation is a conventional starting point for the Holy Roman Empire because it durably linked the German kingdom to Italy and the papacy. The empire grew into a patchwork of territories whose rulers retained considerable power under an emperor, and it lasted until 1806.",
+  "keyMoments": [
+    {
+      "date": "AD 800",
+      "title": "A Frankish precedent",
+      "text": "On Christmas Day in Rome, **Pope Leo III** crowned Charlemagne, the Frankish king who had conquered the Lombard kingdom in Italy. The ceremony revived the **imperial title in the West** while the Eastern Roman Empire still stood. Charlemagne's realm later fragmented and the title fell vacant after 924, leaving a precedent that Otto could claim more than a century after the Christmas coronation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Roman_Empire"
+    },
+    {
+      "date": "AD 951",
+      "title": "A marriage in Pavia",
+      "text": "After the Italian king Lothair died, his successor Berengar II imprisoned Lothair's widow, **Adelaide**, who refused to marry Berengar's son. She escaped and sought help from Otto, who crossed the Alps and entered **Pavia** as Berengar withdrew. Otto took the title of king of Italy and married Adelaide there, giving his claim a link to the royal family Berengar had displaced.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Otto_the_Great"
+    },
+    {
+      "date": "2 February AD 962",
+      "title": "An emperor in Rome",
+      "text": "When Berengar II threatened papal territory, **John XII** called on Otto for help. Otto returned to Italy and reached Rome, where John crowned him at **Old St. Peter's Basilica**. John also anointed Adelaide as empress, so the Italian queen who had once appealed to Otto for help now shared his new imperial rank.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Otto_the_Great"
+    },
+    {
+      "date": "AD 963",
+      "title": "The alliance breaks",
+      "text": "As Otto's authority grew in Italy, John XII opened talks with **Adalbert**, Berengar II's son. Otto marched on Rome and convened a council that deposed John and installed **Leo VIII**. In 964, Leo was driven from Rome and John regained the papacy, showing how quickly the alliance behind the coronation had become a contest over who could govern the Church.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Otto_the_Great"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "For centuries after Otto, the empire was governed by a **court that travelled**. Rulers moved between imperial palaces and could spend weeks or months at one of them, settling legal and administrative matters before moving on. Otto favored Magdeburg, but a town's time at the center of government could last only as long as the ruler's stay.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Roman_Empire"
+    },
+    {
+      "text": "The famous imperial crown preserved in Vienna is built from **eight hinged plates**, with jewels alternating with enamel pictures. Its original circlet could be taken apart, and iron strips added later held it in an octagon. Scholars still disagree about when its different components were made, even though its use at the empire's last coronation in 1792 is known.",
+      "isLegend": false,
+      "sourceUrl": "https://www.projekt-reichskrone.at/en/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "otto-i-the-great",
+      "reason": "Otto linked his kingdom north of the Alps to Italy through his marriage to Adelaide and his imperial coronation in Rome.",
+      "name": "Otto I the Great",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "john-xii",
+      "reason": "John XII sought Otto's help against Berengar II and crowned him emperor before the two fell out.",
+      "name": "John XII",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "charlemagne",
+      "reason": "Charlemagne's coronation in 800 set the precedent for Otto's claim to the Roman imperial title in the West.",
+      "name": "Charlemagne",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "battle-of-lechfeld",
+      "reason": "Otto's victory over the Magyars near Augsburg strengthened his rule north of the Alps before his return to Italy.",
+      "name": "Battle of Lechfeld",
+      "lane": "conflicts",
+      "detailLevel": 4
+    }
+  ]
+}

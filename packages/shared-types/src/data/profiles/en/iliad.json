@@ -1,0 +1,64 @@
+{
+  "overview": "The Iliad is an ancient Greek poem traditionally attributed to Homer. Drawing on older stories about the Trojan War, it follows a few weeks late in the siege, when Achilles quarrels with the Greek commander Agamemnon and stops fighting. When the Trojan prince Hector kills his companion Patroclus, Achilles returns to battle, and the poem follows his anger from a dispute over honor to a reckoning with grief. Along with the Odyssey, it became a cornerstone of Greek education and a model for later poets such as Virgil.",
+  "keyMoments": [
+    {
+      "date": "8th–7th century BC",
+      "title": "An epic takes shape",
+      "text": "Greek poets inherited stories about a war at **Troy**, set in a world several centuries older than their own. The poem that emerged in the **Archaic period** opens late in the siege and follows the consequences of one quarrel. Its language mixes forms from different Greek dialects, and scholars still debate when and how the work took its written form.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iliad"
+    },
+    {
+      "date": "5th century BC",
+      "title": "From festival to schoolroom",
+      "text": "By the end of the fifth century BC, the Iliad and its companion poem, the **Odyssey**, were familiar across the Greek world and had become central to education in classical Athens. The poems also belonged to public life. At the **Panathenaic festival**, held in honor of Athena, audiences could hear professional reciters perform Homeric verse.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iliad"
+    },
+    {
+      "date": "10th century AD",
+      "title": "A poem with crowded margins",
+      "text": "A Byzantine copy now called the **Venetus A** became the oldest complete manuscript of the poem to survive. Its vellum pages typically carry about 25 lines of verse, surrounded by layers of **ancient commentary**. Much of the scholarship behind those notes is otherwise lost, so even the writing squeezed around the verses helps scholars recover how earlier readers understood the poem.",
+      "sourceUrl": "https://www.homermultitext.org/manuscripts/venetusA/"
+    },
+    {
+      "date": "1488–1489",
+      "title": "The Greek text goes to press",
+      "text": "In Florence, the scholar Demetrius Chalkokondyles edited the Iliad and Odyssey for the **first printed edition of Homer in Greek**. The project was an early large undertaking for Greek printing, and its text provided the basis for the **Aldine edition of 1504**. Even the new type recalled the world of pen and ink, since its shapes followed the handwriting of a Greek scribe.",
+      "sourceUrl": "https://library.chethams.com/collections/101-treasures-of-chethams/homer-editio-princeps/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The **Trojan Horse** never appears in the Iliad. That episode belongs to the wider Troy tradition and is recalled in the Odyssey. The Iliad instead ends with **Hector’s funeral**, after his father Priam has persuaded Achilles to give back the body, leaving the city on its feet and the war unresolved.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iliad"
+    },
+    {
+      "text": "In the 1930s, scholars Milman Parry and Albert Lord recorded South Slavic epic singers on **aluminum discs** to learn how poets could compose long verses as they performed. Their work helped explain why phrases like **swift-footed Achilles** recur in Homer. A familiar phrase already fit a particular stretch of the poetic rhythm, giving a singer something to build with in the moment.",
+      "isLegend": false,
+      "sourceUrl": "https://cyber.harvard.edu/homer/unit1.html"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "homer",
+      "reason": "Greek tradition credits Homer with the Iliad and its companion epic, the Odyssey.",
+      "name": "Homer",
+      "lane": "people",
+      "detailLevel": 1
+    },
+    {
+      "slug": "trojan-war",
+      "reason": "The legendary siege of Troy supplies the setting for Achilles’ quarrel with Agamemnon and his return to battle.",
+      "name": "Trojan War",
+      "lane": "conflicts",
+      "detailLevel": 2
+    },
+    {
+      "slug": "virgil",
+      "reason": "Virgil drew on the Iliad for the battles in the Aeneid, which follows the Trojan survivor Aeneas to Italy.",
+      "name": "Virgil",
+      "lane": "people",
+      "detailLevel": 2
+    }
+  ]
+}

@@ -445,7 +445,8 @@
       "month": 12
     },
     "slug": "universal-declaration-of-human-rights",
-    "row": 6
+    "row": 6,
+    "hasProfile": true
   },
   {
     "id": "Q243",
@@ -464,7 +465,8 @@
       "month": 1
     },
     "slug": "eiffel-tower",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "Q9141",
@@ -488,7 +490,8 @@
       }
     },
     "slug": "taj-mahal",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q12501",
@@ -507,7 +510,8 @@
       "year": -700
     },
     "slug": "great-wall-of-china",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q12548",
@@ -524,7 +528,8 @@
       "year": 962
     },
     "slug": "founding-of-the-holy-roman-empire",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q25173",
@@ -541,7 +546,8 @@
       "month": 4
     },
     "slug": "titanic",
-    "row": 3
+    "row": 3,
+    "hasProfile": true
   },
   {
     "id": "Q60535862",
@@ -559,7 +565,8 @@
       "month": 4
     },
     "slug": "structure-of-dna",
-    "row": 8
+    "row": 8,
+    "hasProfile": true
   },
   {
     "id": "Q7391838",
@@ -574,7 +581,8 @@
       "year": 1971
     },
     "slug": "first-email",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "Q466",
@@ -592,7 +600,8 @@
       "month": 3
     },
     "slug": "world-wide-web",
-    "row": 3
+    "row": 3,
+    "hasProfile": true
   },
   {
     "id": "Q1264871",
@@ -609,7 +618,8 @@
       "year": 1973
     },
     "slug": "first-mobile-phone",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "Q1255515",
@@ -625,7 +635,8 @@
       "year": 1817
     },
     "slug": "first-bicycle",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q899",
@@ -645,7 +656,8 @@
       "month": 11
     },
     "slug": "suez-canal",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "Q12418",
@@ -663,7 +675,8 @@
       "year": 1503
     },
     "slug": "mona-lisa",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q2269",
@@ -684,7 +697,8 @@
       }
     },
     "slug": "industrial-revolution",
-    "row": 1
+    "row": 1,
+    "hasProfile": true
   },
   {
     "id": "Q8209",
@@ -701,7 +715,8 @@
       "year": 870
     },
     "slug": "cyrillic-script",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   },
   {
     "id": "Q207342",
@@ -720,7 +735,8 @@
       "month": 7
     },
     "slug": "first-nuclear-weapon",
-    "row": 9
+    "row": 9,
+    "hasProfile": true
   },
   {
     "id": "Q8275",
@@ -736,6 +752,7 @@
       "year": -800
     },
     "slug": "iliad",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   }
 ]

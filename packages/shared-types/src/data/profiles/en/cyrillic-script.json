@@ -1,0 +1,58 @@
+{
+  "overview": "Before Cyrillic, the Byzantine missionaries Cyril and Methodius used an alphabet called Glagolitic to put Slavic speech into writing for Christian worship. Their followers in medieval Bulgaria are generally credited with developing Cyrillic, combining Greek letterforms with signs for sounds Greek lacked. The new script spread with religious books and was adapted to write other languages. Today it is the basis of distinct alphabets for Bulgarian, Ukrainian, Russian, Mongolian and many other languages.",
+  "keyMoments": [
+    {
+      "date": "Late 9th century AD",
+      "title": "A new alphabet in Bulgaria",
+      "text": "Scholars at **Preslav**, a Bulgarian center for translating Byzantine works, are thought to have devised a new way to write Slavic texts. They drew on the **large, rounded capitals** used in Greek manuscripts. Those letters could only take them so far, so they added signs for sounds the Greek alphabet could not represent, including the sh sound written Ш.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrillic_script"
+    },
+    {
+      "date": "Late 10th century AD",
+      "title": "Books travel north",
+      "text": "When **Prince Vladimir adopted Christianity**, religious books from Bulgaria made their way to Kievan Rus’. Cyrillic came with them, giving local readers access to the church’s literature in Slavonic. The script took on other jobs as it spread. Farther north in Novgorod, some of the writing that survives is on **birch bark**, where the letters record everyday life beyond the church.",
+      "sourceUrl": "https://www.ijors.net/issue2_2_2013/articles/iliev.html"
+    },
+    {
+      "date": "1708–1710",
+      "title": "New type for Russian books",
+      "text": "**Peter the Great** reworked the letters that Russian printers used for books outside the church. The **civil script** eliminated some old letters and gave others simpler shapes modeled on Western European type. The older lettering survived in Church Slavonic books, so reform left readers with two recognizable styles for different kinds of reading.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrillic_script"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A medieval Cyrillic letter could stand for a sound or **double as a number**. А was worth one, but the next letter in the alphabet, Б, had no numerical value, and В was worth two. The apparent gap made sense to scribes who knew Greek, because the number values followed the Greek letters from which the signs were borrowed.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrillic_script"
+    },
+    {
+      "text": "Look closely at a euro banknote from the Europa series and you’ll find **ЕВРО** alongside the Latin and Greek spellings. The first series used only Latin and Greek for the currency’s name. Bulgaria’s entry into the European Union prompted the addition, giving the medieval script a place on banknotes across the euro area.",
+      "isLegend": false,
+      "sourceUrl": "https://www.ecb.europa.eu/euro/banknotes/current/design/html/index.en.html"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "simeon-i-of-bulgaria",
+      "reason": "Cyrillic is thought to have taken shape at Preslav during Simeon I’s reign in Bulgaria.",
+      "name": "Simeon I of Bulgaria",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "christianization-of-kievan-rus",
+      "reason": "The conversion brought Bulgarian Christian books and Cyrillic writing to Kievan Rus’.",
+      "name": "Christianization of Kievan Rus'",
+      "lane": "milestones",
+      "detailLevel": 4
+    },
+    {
+      "slug": "peter-the-great",
+      "reason": "Peter introduced civil type for Russian secular printing, giving Cyrillic a new set of letterforms.",
+      "name": "Peter the Great",
+      "lane": "people",
+      "detailLevel": 3
+    }
+  ]
+}

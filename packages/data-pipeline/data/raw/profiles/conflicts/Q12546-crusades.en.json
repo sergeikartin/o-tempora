@@ -1,0 +1,74 @@
+{
+  "overview": "The Crusades were a series of expeditions called by Catholic popes to take and defend Jerusalem and other places in the Holy Land. Pope Urban II issued the first call in 1095 after the Byzantine emperor asked the West for military help, and armies from Catholic Europe captured Jerusalem from its Fatimid rulers in 1099, establishing one of four Crusader states in the eastern Mediterranean. Saladin retook Jerusalem in 1187, and later expeditions fought in places as far apart as Egypt and Constantinople, where crusaders sacked the capital of their fellow Christians. The Mamluks of Egypt seized the remaining mainland strongholds in 1291, although popes continued to call crusades in other regions.",
+  "keyMoments": [
+    {
+      "date": "1095",
+      "title": "The call at Clermont",
+      "text": "The Byzantine emperor Alexios I sent envoys to ask for troops as Turkish rulers gained ground in Anatolia. Later that year, at a church council in France, **Pope Urban II** called for an expedition to aid eastern Christians and offered **spiritual rewards** to those who joined. Bishop Adhemar of Le Puy took the cross and soon became the pope’s representative on the expedition.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Crusades"
+    },
+    {
+      "date": "1099",
+      "title": "The capture of Jerusalem",
+      "text": "The army of the **First Crusade** reached the city in June, after years on the march from Europe. Genoese craftsmen helped the crusaders build the siege towers they used to break into the city in July. Crusaders killed many inhabitants and chose **Godfrey of Bouillon** to govern, but most who had fulfilled their vows then left for home.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Crusades"
+    },
+    {
+      "date": "1187",
+      "title": "Saladin reverses the conquest",
+      "text": "At the **Battle of Hattin**, Saladin defeated the combined army of the Kingdom of Jerusalem and took its king, Guy of Lusignan, prisoner. Without its field army, the kingdom could do little to defend the city, which **surrendered in October** after a short siege. Tyre held out, and its archbishop carried the appeal for help to Western Europe as the pope called the Third Crusade.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Crusades"
+    },
+    {
+      "date": "1291",
+      "title": "Acre falls",
+      "text": "The Mamluk sultan **al-Ashraf Khalil** took the port in May after a six-week siege. The remaining Crusader strongholds along the coast were soon lost or abandoned. In August the Knights Templar withdrew to Cyprus, and the Mamluks took their last mainland fortress, **Château Pèlerin**, without a fight.",
+      "sourceUrl": "https://crusadesatlas.org/en/olay/tortosa-ve-atlitin-tahliyesi"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The Venetians built a fleet for the Fourth Crusade, but too few crusaders turned up to **pay the agreed price**. In exchange for help with their debt, the expedition captured **Zara**, a Christian port on the Adriatic held by the king of Hungary. Many of the crusaders who had signed up to fight for Jerusalem ended up fighting for Venice instead.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Crusades"
+    },
+    {
+      "text": "When Holy Roman Emperor Frederick II set out for the Sixth Crusade, he was still **excommunicated** for abandoning an earlier departure after illness struck his army. In 1229 he negotiated the **return of Jerusalem** with the Egyptian sultan al-Kamil without a battle for the city. Inside the Church of the Holy Sepulchre, Frederick placed the royal crown on his own head.",
+      "isLegend": false,
+      "sourceUrl": "https://crusadesatlas.org/en/kisi/ii-friedrich"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q51649",
+      "reason": "The first expedition captured Jerusalem in 1099 and laid the foundations for Crusader rule in the eastern Mediterranean."
+    },
+    {
+      "qid": "Q8581",
+      "reason": "Saladin retook Jerusalem after his victory at Hattin and later negotiated a truce with Richard I that gave Christian pilgrims access to the city."
+    },
+    {
+      "qid": "Q30578",
+      "reason": "Urban II preached the expedition at Clermont and sent Bishop Adhemar of Le Puy as his representative."
+    },
+    {
+      "qid": "Q51656",
+      "reason": "The Fourth Crusade sacked Constantinople in 1204 and founded a Latin Empire in the Byzantine capital."
+    }
+  ],
+  "meta": {
+    "qid": "Q12546",
+    "locale": "en",
+    "subjectDates": "1095–1291",
+    "approvedAt": "2026-12-06T08:16:40.641Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gpt-6.2-sol",
+    "checkerThinkingLevel": "high",
+    "harness": "codex",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

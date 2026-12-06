@@ -1,0 +1,65 @@
+{
+  "overview": "During World War II, the Manhattan Project set out to build an atomic bomb before Germany could. On July 16, 1945, after Germany had surrendered but the war with Japan continued, the U.S. Army detonated the world's first nuclear weapon in the New Mexico desert. The test, code-named Trinity, sent radioactive fallout beyond the military range and proved that the bomb design later used at Nagasaki worked. The explosion opened an era in which the power to destroy whole cities with a single weapon would shape relations between nations.",
+  "keyMoments": [
+    {
+      "date": "July 16, 1945",
+      "title": "A flash before sunrise",
+      "text": "Rain and lightning delayed the experiment on the Jornada del Muerto desert plain. At 5:29 a.m., the team led by physicist **Kenneth Bainbridge** witnessed the **first nuclear detonation**. People far beyond the military range saw the sky light up, and radioactive fallout reached areas where nearby residents had been left in their homes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)"
+    },
+    {
+      "date": "July 21, 1945",
+      "title": "The report reaches Potsdam",
+      "text": "While Allied leaders were meeting in Germany, **Harry S. Truman** received a detailed report on the explosion from Manhattan Project chief **Leslie Groves**. It followed a series of coded messages that had already signaled the test had succeeded. One of those messages read like a doctor's update after an operation, a disguise for news that the United States had a working atomic bomb.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)"
+    },
+    {
+      "date": "August 6–9, 1945",
+      "title": "Atomic weapons used in war",
+      "text": "The United States dropped an atomic bomb on **Hiroshima** on August 6 and another on **Nagasaki** three days later. Tens of thousands died immediately in Hiroshima, and the Nagasaki bombing killed or injured about 60 percent of the city's population. Tens of thousands more died from the effects of the two bombings in the months and years that followed. A Red Cross delegate who reached Hiroshima later that month reported that most hospitals had been destroyed or badly damaged.",
+      "sourceUrl": "https://www.icrc.org/en/document/protect-all-humanity-ratifying-nuclear-weapon-ban-treaty"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The flash was visible far outside the test site, so the Army needed an explanation it could release that morning. It blamed a fireball witnessed across the region on an **ammunition store explosion**, and the local press carried the account. In Clovis, readers were told that the Army might move some people out of their homes, but no evacuation took place.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cabq.gov/artsculture/albuquerque-museum/exhibitions/trinity-exhibition/the-beginning"
+    },
+    {
+      "text": "The desert floor had a new surface after the blast. Heat fused the sand into a pale green, glassy material that took its name from the test, **trinitite**. The material was itself radioactive, so the blast left behind a physical record of both its heat and its contamination.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cabq.gov/artsculture/albuquerque-museum/exhibitions/trinity-exhibition/the-beginning"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "robert-oppenheimer",
+      "reason": "Robert Oppenheimer directed the Los Alamos laboratory and gave the test its code name, Trinity.",
+      "name": "Robert Oppenheimer",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "atomic-bombings-of-hiroshima-and-nagasaki",
+      "reason": "Nagasaki was bombed 24 days after Trinity with a weapon of the same design as the one tested in New Mexico.",
+      "name": "atomic bombings of Hiroshima and Nagasaki",
+      "lane": "conflicts",
+      "detailLevel": 2
+    },
+    {
+      "slug": "world-war-ii",
+      "reason": "The Manhattan Project built the atomic bomb during World War II and tested it while the war against Japan was still being fought.",
+      "name": "World War II",
+      "lane": "conflicts",
+      "detailLevel": 1
+    },
+    {
+      "slug": "harry-s-truman",
+      "reason": "President Truman learned that the first nuclear test had succeeded while he was at the Potsdam Conference in Germany.",
+      "name": "Harry S. Truman",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

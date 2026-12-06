@@ -1,0 +1,64 @@
+{
+  "overview": "The Great Wall of China began as separate ramparts built by ancient states to guard their borders. After unifying China, Qin Shi Huang ordered sections of the northern defenses joined and extended to protect his empire from the Xiongnu. Later dynasties built walls along different routes, and the familiar brick and stone stretches near Beijing are largely the work of the Ming dynasty. The walls, towers, and gates guarded the frontier and helped regulate trade and travel, and their surviving stretches became a symbol of China.",
+  "keyMoments": [
+    {
+      "date": "c. 700 BC",
+      "title": "Rival states raise barriers",
+      "text": "Centuries before China had an emperor, states such as Qi and Chu built **separate defenses** to guard their own territory. The ramparts followed the borders of kingdoms that would later be swallowed up by a single empire. Some builders used stone, while others packed earth and gravel between boards, leaving **solid earthen walls** when the frames came away.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+    },
+    {
+      "date": "After 221 BC",
+      "title": "An empire redraws the frontier",
+      "text": "After the Qin conquered its rivals, **Qin Shi Huang** ordered barriers that divided the old states to be torn down. In the north, he called for new walls to link some of the existing defenses against the **Xiongnu**. Much of that work has eroded, so the exact course of the first emperor’s wall can no longer be traced.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+    },
+    {
+      "date": "15th–16th centuries",
+      "title": "The Ming shore up the north",
+      "text": "A crushing defeat by the **Oirats**, a western Mongol power, helped turn the Ming toward new fixed defenses along their northern border. Builders used **brick and stone** extensively and reinforced the approaches to Beijing with watchtowers. In the Ordos region, the new wall followed the southern edge of the desert, leaving the great bend of the Yellow River beyond it.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+    },
+    {
+      "date": "1644",
+      "title": "An alliance at Shanhai Pass",
+      "text": "When rebels under **Li Zicheng** seized Beijing, Ming commander Wu Sangui made common cause with the Manchus and admitted them through the fortified pass at the coast. The Manchu forces went on to take Beijing for the **Qing dynasty**. As the Qing expanded their empire beyond the wall, they stopped building it as a frontier defense.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In a Chinese legend, **Meng Jiangnü** sets out with winter clothes for her husband, who has been forced to work on the first emperor’s wall. By the time she arrives, he has died and been buried in it. **Her weeping brings down a section** of the wall, freeing his bones so she can give him a burial.",
+      "isLegend": true,
+      "sourceUrl": "https://uwapress.uw.edu/book/9780295987835/meng-jiangnu-brings-down-the-great-wall/"
+    },
+    {
+      "text": "**Yang Liwei, China’s first astronaut**, reported that he couldn’t pick out the wall from orbit. The landmark is generally too hard to distinguish with the unaided eye even from low Earth orbit, despite the old claim that it can be seen from the Moon. A photograph taken from the International Space Station did capture small stretches, with the help of a telephoto lens.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nasa.gov/space-science-and-astrobiology-at-ames/interesting-fact-of-the-month-current/interesting-fact-of-the-month-2020/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "qin-shi-huang",
+      "reason": "After unifying China, the first Qin emperor ordered northern walls joined and extended to defend his new empire.",
+      "name": "Qin Shi Huang",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "founding-of-the-ming-dynasty",
+      "reason": "The dynasty established in 1368 built the best-known stretches of wall, including the fortified approaches to Beijing.",
+      "name": "Founding of the Ming dynasty",
+      "lane": "milestones",
+      "detailLevel": 2
+    },
+    {
+      "slug": "silk-road",
+      "reason": "Frontier controls along the wall let officials collect duties on goods traveling the overland trade routes.",
+      "name": "Silk Road",
+      "lane": "milestones",
+      "detailLevel": 2
+    }
+  ]
+}

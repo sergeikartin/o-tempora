@@ -1,0 +1,58 @@
+{
+  "overview": "After World War II, the United Nations Charter pledged respect for human rights without spelling out what those rights were. A committee chaired by Eleanor Roosevelt helped draw up a declaration that applied the same rights to everyone, from freedom of belief to the right to education. The United Nations General Assembly adopted its 30 articles in 1948 as a common standard. The Declaration had no binding force as a treaty, but it shaped later human rights treaties and national constitutions.",
+  "keyMoments": [
+    {
+      "date": "1947",
+      "title": "The first drafts take shape",
+      "text": "The UN Commission on Human Rights entrusted the drafting to a committee led by **Eleanor Roosevelt**. Canadian lawyer John Peters Humphrey prepared a blueprint, which French jurist René Cassin used to shape a draft. In Roosevelt’s account of an early meeting, China’s **Peng-chun Chang** urged the group to draw on ideas beyond the West and suggested the UN staff spend a few months studying Confucianism.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
+    },
+    {
+      "date": "10 December 1948",
+      "title": "The vote in Paris",
+      "text": "Delegates gathered at the Palais de Chaillot to decide whether to adopt a common statement of rights. The **General Assembly** accepted the text as a standard for governments and peoples, giving its protections a reach beyond any one country’s constitution. Of the 58 member states, **48 voted in favour**, eight abstained, and two did not vote. None voted against.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
+    },
+    {
+      "date": "1966",
+      "title": "Two treaties follow",
+      "text": "The General Assembly adopted two covenants that turned many of the Declaration’s principles into treaty obligations. One covered **civil and political rights**, including freedom of expression, while the other covered **economic, social and cultural rights**, including education. Both entered into force in 1976 and became binding on the states that joined them.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The Declaration’s first article could have opened with ‘All men are born free and equal.’ Indian delegate **Hansa Mehta** is widely credited with changing the opening phrase to **‘All human beings’**. The edit made explicit that the promise of equal dignity and rights included women.",
+      "isLegend": false,
+      "sourceUrl": "https://www.un.org/en/observances/human-rights-day/women-who-shaped-the-universal-declaration"
+    },
+    {
+      "text": "René Cassin explained the Declaration by likening it to a **Greek temple entrance**. The preamble formed the steps, the first two articles laid the foundation, and four pillars held up the roof. In this picture, economic, social and cultural rights were a **supporting pillar** alongside civil and political freedoms.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "eleanor-roosevelt",
+      "reason": "Eleanor Roosevelt chaired the drafting committee and helped win support for the Declaration in the General Assembly.",
+      "name": "Eleanor Roosevelt",
+      "lane": "people",
+      "detailLevel": 3
+    },
+    {
+      "slug": "united-nations",
+      "reason": "The United Nations adopted the Declaration to spell out the rights its founding Charter had pledged to promote.",
+      "name": "United Nations",
+      "lane": "milestones",
+      "detailLevel": 1
+    },
+    {
+      "slug": "world-war-ii",
+      "reason": "The atrocities of World War II prompted calls for a statement of rights that would apply to everyone.",
+      "name": "World War II",
+      "lane": "conflicts",
+      "detailLevel": 1
+    }
+  ]
+}

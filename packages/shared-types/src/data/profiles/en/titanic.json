@@ -1,0 +1,71 @@
+{
+  "overview": "The White Star Line commissioned Titanic to compete for transatlantic passengers with size and comfort. Built in Belfast, the British liner left Southampton for New York in April 1912 with wealthy travelers and hundreds of emigrants aboard. On that first voyage, it struck an iceberg and sank in the North Atlantic, killing about 1,500 passengers and crew. The disaster exposed gaps in maritime safety rules and helped prompt international standards for lifeboats and shipboard radio watches.",
+  "keyMoments": [
+    {
+      "date": "10 April 1912",
+      "title": "The maiden voyage begins",
+      "text": "At noon, Captain **Edward Smith** took the liner out of Southampton, bound for New York by way of Cherbourg and Queenstown. As it passed two moored ships, the movement of the water snapped the lines holding the **SS New York** and swung its stern into the liner's path. A tug towed the drifting ship clear while Smith ordered his engines reversed, averting a collision within minutes of setting out.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
+    },
+    {
+      "date": "14–15 April 1912",
+      "title": "Iceberg in the North Atlantic",
+      "text": "Shortly before midnight on 14 April, lookout Frederick Fleet spotted ice ahead and alerted the bridge. The liner turned too late, and the collision opened seams along its starboard side, flooding more **watertight compartments** than the ship could survive. Its lifeboats had room for only about half the people aboard. The **Carpathia** answered the wireless distress calls and arrived after the liner had gone down, picking up survivors from the boats.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
+    },
+    {
+      "date": "1914",
+      "title": "Safety rules are rewritten",
+      "text": "British and American inquiries into the sinking recommended that ships carry **lifeboat places for everyone aboard** and hold regular drills. The first **International Convention for the Safety of Life at Sea** incorporated many of the recommendations. It also addressed how ships called for help, requiring a continuous radio watch so a distress signal could be heard at any hour.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
+    },
+    {
+      "date": "1 September 1985",
+      "title": "A boiler gives away the wreck",
+      "text": "A joint French and American expedition led by Jean-Louis Michel and Robert Ballard searched the seabed with sonar and cameras. From the research ship Knorr, Ballard's team towed a camera vehicle called **Argo**, looking for scattered wreckage that could be easier to spot than the hull itself. The first fragments appeared shortly before midnight, and a recognizable **steam boiler** in the trail told the team what they had found.",
+      "sourceUrl": "https://sanctuaries.noaa.gov/maritime/titanic/past_expeditions.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The letters RMS stood for Royal Mail Ship, and the liner had a working **post office at sea**. Three American and two British clerks sorted mail in shifts of thirteen hours a day, handling up to 60,000 items daily. The crossing doubled as a sorting run, with thousands of letters already being routed before the ship reached land.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
+    },
+    {
+      "text": "Audiences could see the disaster dramatized within a month of the sinking. The silent film **Saved from the Titanic** starred Dorothy Gibson, an actress who had survived the voyage. The film is now considered lost, leaving no known copy of a reenactment made while the experience was still fresh in its star's memory.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "edward-smith",
+      "reason": "Edward Smith commanded the ship on its maiden voyage and died in the sinking.",
+      "name": "Edward Smith",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "thomas-andrews",
+      "reason": "Thomas Andrews helped oversee the liner's design and sailed aboard to observe how the new ship performed.",
+      "name": "Thomas Andrews",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "guglielmo-marconi",
+      "reason": "Guglielmo Marconi's company supplied the wireless equipment and the two operators who sent the ship's distress calls.",
+      "name": "Guglielmo Marconi",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "james-cameron",
+      "reason": "James Cameron dived to the wreck and used footage from his expedition in his 1997 film Titanic.",
+      "name": "James Cameron",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

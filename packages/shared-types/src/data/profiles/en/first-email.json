@@ -1,0 +1,51 @@
+{
+  "overview": "Before 1971, people sharing a computer could already leave electronic messages for one another. That year, Ray Tomlinson, an engineer at Bolt Beranek and Newman in Cambridge, Massachusetts, adapted an existing mail program so it could deliver messages between computers on ARPANET, an early research network. He used @ to separate a recipient’s username from the name of their computer, a convention that still makes it possible to give someone a single address for email.",
+  "keyMoments": [
+    {
+      "date": "1971",
+      "title": "A message crosses the network",
+      "text": "Ray Tomlinson started with **SNDMSG**, a program that let people using the same computer leave messages in each other’s mailboxes. His changes let it deliver mail to an account on a different computer over **ARPANET**. The first test message went between two computers operated by his employer, Bolt Beranek and Newman.",
+      "sourceUrl": "https://www.internethalloffame.org/2022/07/19/meet-man-who-put-your-e-mail-0/"
+    },
+    {
+      "date": "1972",
+      "title": "Research sites get mail",
+      "text": "By 1972, Tomlinson and Bolt Beranek and Newman had sent the updated **SNDMSG** program to other research sites on **ARPANET**. With the new addresses, each message could name the recipient and the computer that held their mailbox. Researchers using the program could now exchange messages with colleagues at other institutions.",
+      "sourceUrl": "https://www.internethalloffame.org/2022/07/19/meet-man-who-put-your-e-mail-0/"
+    },
+    {
+      "date": "September 1973",
+      "title": "Mail gets a shared format",
+      "text": "Early network mail programs could deliver a message and still struggle to tell who sent it because different systems labeled the sender in different ways. Tomlinson and three colleagues proposed a common format in **RFC 561**, so receiving programs could identify the same information in every message. Their example contains three familiar fields: **From, Date and Subject**.",
+      "sourceUrl": "https://www.rfc-editor.org/info/rfc561/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Tomlinson could recall trying out the program by typing whatever came to hand on the keyboard. By the time people wanted to know what the **first message** said, he could no longer distinguish it from the other test messages. The words of the first network email remain unknown.",
+      "isLegend": false,
+      "sourceUrl": "https://www.internethalloffame.org/2022/07/19/meet-man-who-put-your-e-mail-0/"
+    },
+    {
+      "text": "In 2010 New York’s Museum of Modern Art added the **@ sign** to its design collection, crediting Tomlinson for putting an existing character to a new use. The acquisition puzzled some readers, who suspected an early April Fools’ joke. The curators’ point was that a museum could recognize a design that anyone could use without having to possess a physical object.",
+      "isLegend": false,
+      "sourceUrl": "https://typographica.org/on-typography/type-design-in-the-museum-acquiring-the-immaterial/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "arpanet",
+      "reason": "ARPANET carried Tomlinson’s first test message and gave researchers at separate institutions a network on which to use his mail program.",
+      "name": "ARPANET",
+      "lane": "milestones",
+      "detailLevel": 4
+    },
+    {
+      "slug": "birth-of-the-internet",
+      "reason": "ARPANET’s switch to TCP/IP in 1983 marked the emergence of the internet, which carried email beyond the original research network.",
+      "name": "Birth of the Internet",
+      "lane": "milestones",
+      "detailLevel": 4
+    }
+  ]
+}

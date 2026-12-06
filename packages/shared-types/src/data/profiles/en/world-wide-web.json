@@ -1,0 +1,57 @@
+{
+  "overview": "Researchers at CERN worked on many different computers, making it hard to find and share one another’s documents. In 1989, computer scientist Tim Berners-Lee proposed a system in which a link in one document could take a reader straight to another, even if it lived on a different computer. He built the first browser and server, and CERN later let anyone use the software without paying royalties. The Web built on the existing Internet and became a way for people around the world to publish, navigate, and use information.",
+  "keyMoments": [
+    {
+      "date": "March 1989",
+      "title": "A proposal for linked documents",
+      "text": "CERN’s records could be hard to track down as people came and went and projects changed. **Tim Berners-Lee** proposed using **hypertext**, in which a reader could follow links directly from one document to another. Those links could cross between independent computers, so the laboratory’s collaborators could share information without moving it into a single filing system.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/World_Wide_Web"
+    },
+    {
+      "date": "1990",
+      "title": "The prototype goes live",
+      "text": "By the end of the year, Berners-Lee had a **browser** that could display pages and a **server** at CERN that could send them. The system gave each page an address and used a common set of rules to request it. The first website doubled as a guide to the project, with instructions for setting up a server so readers could start publishing their own pages.",
+      "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    },
+    {
+      "date": "August 1991",
+      "title": "An invitation beyond CERN",
+      "text": "Berners-Lee announced the software on **Internet newsgroups**, opening the project to people far beyond the laboratory. The release included a simple text browser written by CERN student **Nicola Pellow**. The original browser ran only on NeXT computers, but Pellow’s version meant people using other types of machine could also follow links.",
+      "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    },
+    {
+      "date": "April 1993",
+      "title": "CERN opens the software",
+      "text": "CERN put the project’s **source code** in the **public domain**, so anyone could use the software and build on it without paying royalties. The decision came as browsers such as Mosaic were making the Web easier to explore. The laboratory released the tools for publishing new sites as well as the tools for reading them.",
+      "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The first web server was the **NeXT computer in Berners-Lee’s office**, where he also wrote code. Switching off his workstation would take the site offline. A handwritten warning in red ink told anyone near the computer to leave its power on.",
+      "isLegend": false,
+      "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    },
+    {
+      "text": "The first browser was also a **page editor**. It let Berners-Lee change a page from inside the same program he used to read it. A visitor to the early Web could use a single tool to go from following someone else’s links to writing a page with links of their own.",
+      "isLegend": false,
+      "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "tim-berners-lee",
+      "reason": "Tim Berners-Lee proposed the system at CERN and built its first browser and server.",
+      "name": "Tim Berners-Lee",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "birth-of-the-internet",
+      "reason": "The Internet already linked independent computer networks, giving the Web a way to deliver pages from one machine to another.",
+      "name": "Birth of the Internet",
+      "lane": "milestones",
+      "detailLevel": 4
+    }
+  ]
+}

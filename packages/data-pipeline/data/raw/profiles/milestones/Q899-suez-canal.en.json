@@ -1,0 +1,74 @@
+{
+  "overview": "Before the Suez Canal opened in 1869, ships bound from Europe for the Indian Ocean generally had to sail around southern Africa. A company led by the French diplomat Ferdinand de Lesseps, with permission from Egypt’s ruler, spent a decade cutting a channel from the Mediterranean to the Red Sea. The waterway shortened the sea route between Europe and Asia, and control of the passage became a source of international rivalry. Egypt nationalized the canal company in 1956, and the route remains central to world shipping.",
+  "keyMoments": [
+    {
+      "date": "1859–1864",
+      "title": "The digging begins",
+      "text": "The first excavation began on the Mediterranean shore at the site of **Port Said** in April 1859. Ferdinand de Lesseps’s company planned a sea-level channel that ships could sail through without locks to raise or lower them. Much of the early digging fell to **Egyptian laborers conscripted for the job**, a practice that ended in 1864 while the canal was still under construction.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal"
+    },
+    {
+      "date": "17 November 1869",
+      "title": "A royal convoy sails through",
+      "text": "Egypt’s ruler **Isma’il Pasha** welcomed dignitaries to Port Said, where a temporary mosque and church stood side by side for the opening ceremonies. The French Empress Eugénie’s yacht led the procession into the canal. Near Lake Timsah, the French ship **Péluse ran aground**, and most ships behind it had to anchor in the channel overnight.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal"
+    },
+    {
+      "date": "1956",
+      "title": "Egypt takes over the canal",
+      "text": "After the United States and Britain withdrew their offer to help fund the Aswan High Dam, President Gamal Abdel Nasser **nationalized the canal company** and intended to use canal revenues to pay for the dam. Israel, Britain, and France invaded Egypt that autumn. A ceasefire and withdrawal followed, leaving the canal in **Egyptian hands**, and traffic resumed the next spring after clearance with United Nations assistance.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal"
+    },
+    {
+      "date": "March 2021",
+      "title": "One ship stops traffic",
+      "text": "The container ship **Ever Given** ran aground on 23 March and ended up sideways across the canal. Ships queued at both ends while shipping companies weighed the long detour around southern Africa. Traffic resumed after the vessel was **refloated six days later**, and the canal had a backlog of hundreds of ships to clear.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Giuseppe Verdi declined a request to write a piece for the canal’s inauguration, though his music was heard in Cairo during the opening month. The new opera house opened in November 1869 with **Rigoletto**, a work he had written years earlier. **Aida**, the opera often associated with the canal’s opening, premiered at the same theater in December 1871.",
+      "isLegend": false,
+      "sourceUrl": "https://www.fondazionefrancozeffirelli.com/en/la-storia-esotica-e-remunerativa-dellaida-di-verdi-en/"
+    },
+    {
+      "text": "When war closed the canal in 1967, cargo ships carrying goods from around the world were stranded in the Great Bitter Lake. Dust and sand gathered on their decks, earning them the nickname **Yellow Fleet**. Over the eight years before the canal reopened, crews rotated in and out, traded provisions between ships, and designed their own postage stamps.",
+      "isLegend": false,
+      "sourceUrl": "https://www.aljazeera.com/video/al-jazeera-world/2019/11/20/suez-the-yellow-fleet-trapped-by-the-1967-arab-israeli-war"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q49101",
+      "reason": "Egypt’s nationalization of the canal company in 1956 set off the crisis in which Israel, Britain, and France invaded Egypt."
+    },
+    {
+      "qid": "Q39524",
+      "reason": "Nasser transferred the operation of the canal to an Egyptian state authority and intended to use its tolls to fund the Aswan High Dam."
+    },
+    {
+      "qid": "Q49077",
+      "reason": "Egypt closed the canal as the war began in 1967, and ships could not use the passage again until 1975."
+    },
+    {
+      "qid": "Q7350",
+      "reason": "Ferdinand de Lesseps, who led the company that built the Suez Canal, also directed the first French effort to build a canal across Panama."
+    }
+  ],
+  "meta": {
+    "qid": "Q899",
+    "locale": "en",
+    "subjectDates": "1869",
+    "approvedAt": "2026-12-06T08:04:53.436Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

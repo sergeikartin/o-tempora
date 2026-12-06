@@ -171,7 +171,8 @@
       "month": 2
     },
     "slug": "full-scale-russo-ukrainian-war",
-    "row": 2
+    "row": 2,
+    "hasProfile": true
   },
   {
     "id": "Q8663",
@@ -196,7 +197,8 @@
       }
     },
     "slug": "korean-war",
-    "row": 10
+    "row": 10,
+    "hasProfile": true
   },
   {
     "id": "Q12546",
@@ -217,6 +219,7 @@
       }
     },
     "slug": "crusades",
-    "row": 0
+    "row": 0,
+    "hasProfile": true
   }
 ]

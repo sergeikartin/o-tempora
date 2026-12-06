@@ -1,0 +1,76 @@
+{
+  "overview": "To mark a century since the French Revolution, Paris staged the 1889 World's Fair and gave its skyline a new centerpiece. Engineers Maurice Koechlin and Émile Nouguier sketched the tower for Gustave Eiffel's firm, and architect Stephen Sauvestre helped turn the design into a monument. Construction began in 1887, and when the iron tower opened two years later it stood 300 metres tall, higher than any previous structure. Built with a concession that ran for just 20 years after the fair, it found a purpose in wireless communication and became a symbol of Paris.",
+  "keyMoments": [
+    {
+      "date": "January–February 1887",
+      "title": "The project breaks ground",
+      "text": "Crews began digging the foundations on the Champ de Mars in January, weeks after **Gustave Eiffel signed the construction contract**. In February, artists including the writer Guy de Maupassant published **a protest in Le Temps**, arguing that a metal tower would overwhelm the city's monuments. They asked readers to picture an enormous smokestack casting its shadow across Paris.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    },
+    {
+      "date": "March 1888",
+      "title": "The four legs meet",
+      "text": "The iron pieces came ready to assemble from a factory in Levallois-Perret, but the four inward-slanting legs still had to line up with the beams of the first platform. Workers used **hydraulic jacks at the foot of each leg** and temporary supports resting on sand to make fine adjustments. By the end of March they had **joined the legs at the first level**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    },
+    {
+      "date": "May 1889",
+      "title": "The public climbs the tower",
+      "text": "When the tower **opened to fairgoers on 15 May**, the lifts still weren't ready. Visitors could reach the summit on foot, a climb of **1,710 steps**. Nearly 30,000 people made the climb before the lifts went into service later that month, taking in a view that no building in Paris had offered before.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    },
+    {
+      "date": "1909",
+      "title": "Wireless gives it a future",
+      "text": "As Eiffel's original concession was running out, the tower had proved its value as a **wireless telegraph antenna**. A permanent radio centre was built underground near the south leg in 1909, and the city allowed the tower to stay. From 1910 the Paris Observatory used it to **transmit the time to ships at sea**, turning a fairground attraction into a service people could use far beyond Paris.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Fairgoers could buy a souvenir of their visit still fresh from the press. On 15 May 1889, the day the tower opened to the public, the Paris newspaper Le Figaro issued **a souvenir edition printed on the tower itself**. The paper had brought a printing press up to the second level and set up shop there.",
+      "isLegend": false,
+      "sourceUrl": "https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm%3AEADC%3Aa1418083"
+    },
+    {
+      "text": "In the original lift system, going from the second level to the summit meant taking two separate cars. Each car covered only half the distance, so riders had to **step across a short gangway** to switch cars partway up. The transfer happened in the open framework of the tower, high above the fairgrounds.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    },
+    {
+      "text": "Look up at the edge of the first level and you'll see **72 names**. Eiffel chose French scientists, engineers and mathematicians such as André-Marie Ampère and Antoine Lavoisier to honor on the frieze. The names were painted over in the early twentieth century and only recovered their place on the tower during a restoration in the 1980s.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "gustave-eiffel",
+      "reason": "Eiffel backed his engineers' design and took on the contract to build and operate the tower.",
+      "name": "Gustave Eiffel",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "french-revolution",
+      "reason": "The Paris fair that commissioned the tower marked the centenary of the French Revolution.",
+      "name": "French Revolution",
+      "lane": "conflicts",
+      "detailLevel": 1
+    },
+    {
+      "slug": "guy-de-maupassant",
+      "reason": "Maupassant signed the artists' public protest against the tower as construction got underway.",
+      "name": "Guy de Maupassant",
+      "lane": "people",
+      "detailLevel": 4
+    },
+    {
+      "slug": "thomas-edison",
+      "reason": "Edison brought Eiffel a phonograph when he visited the engineer's rooms at the top during the 1889 fair.",
+      "name": "Thomas Edison",
+      "lane": "people",
+      "detailLevel": 1
+    }
+  ]
+}

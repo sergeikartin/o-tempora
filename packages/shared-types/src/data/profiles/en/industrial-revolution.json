@@ -1,0 +1,64 @@
+{
+  "overview": "Before the Industrial Revolution, many British families spun yarn and wove cloth at home, using hand tools to make goods for merchants. From around 1760, mill owners such as Richard Arkwright brought workers and water-powered machines together in factories, while engineers such as James Watt made steam power practical for more kinds of work. Factories made cloth in far greater quantities, industrial towns grew, and demand for cotton helped expand slavery in the United States. As factory production spread across Europe and North America, it changed where people worked and how the goods they used every day were made.",
+  "keyMoments": [
+    {
+      "date": "1761",
+      "title": "Coal by canal",
+      "text": "The Duke of Bridgewater backed a new waterway to carry coal from his mines at Worsley to the growing town of Manchester. On the **Bridgewater Canal**, a horse could tow a barge carrying far more than it could pull in a cart. Within a year, **the price of coal in Manchester fell by half**, showing other investors what a canal could do for a town’s fuel supply.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+    },
+    {
+      "date": "1771",
+      "title": "Spinning moves into the mill",
+      "text": "Richard Arkwright put his spinning machines to work at **Cromford** in Derbyshire, where a waterwheel supplied the power. The **water frame** made cotton yarn strong enough for the lengthwise threads that a loom keeps under tension. British weavers could now make cloth entirely from cotton using this machine-spun yarn for those threads, a job for which they had often used linen.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+    },
+    {
+      "date": "1780s",
+      "title": "Steam turns factory machinery",
+      "text": "Earlier steam engines were used chiefly to pump water out of mines. **James Watt and Matthew Boulton** brought a more economical engine to market, and Watt developed a version that could keep a shaft turning. The **rotary engine** could drive machinery in a mill, giving manufacturers a source of power that did not depend on a river turning a wheel.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+    },
+    {
+      "date": "1804",
+      "title": "Steam takes to the rails",
+      "text": "In South Wales, **Richard Trevithick** sent a locomotive down a tramroad linking the Penydarren ironworks to the canal wharf at Abercynon. The trip showed that a steam engine could move a heavy load along rails under its own power. On that **first recorded railway journey by steam**, the locomotive hauled ten tons of iron, and about seventy people hitched a ride.",
+      "sourceUrl": "https://museum.wales/swansea/whatson/10191/Penydarren---Steam-Day/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The cast-iron arch over the River Severn borrowed a trick from woodworkers. The people who built the Iron Bridge fitted some of its metal parts together with **dovetail joints**, the same kind of interlocking joint a carpenter could cut in wood. Most of the bridge’s parts, including its large castings, were made individually to fit.",
+      "isLegend": false,
+      "sourceUrl": "https://www.english-heritage.org.uk/visit/places/iron-bridge/history/"
+    },
+    {
+      "text": "An 1811 proclamation threatened anyone who told officials who had smashed Nottinghamshire knitting frames. It claimed to speak for **King Ludd**, the imaginary leader whose name textile workers used as they protested employers who cut wages or displaced skilled hands. The surviving note shows how a fictional figure gave real protesters a name they could put to a warning without signing their own.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-proclamation-of-ned-ludd/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "james-watt",
+      "reason": "Watt’s separate condenser let his steam engine waste less heat than the mining engines it improved on.",
+      "name": "James Watt",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "cotton-gin",
+      "reason": "By making upland cotton easier to process, the cotton gin helped American plantations meet mill demand and expand slavery.",
+      "name": "cotton gin",
+      "lane": "milestones",
+      "detailLevel": 4
+    },
+    {
+      "slug": "first-steam-locomotive",
+      "reason": "Trevithick’s locomotive carried iron from a Welsh works in 1804, demonstrating how steam could move freight by rail.",
+      "name": "First steam locomotive",
+      "lane": "milestones",
+      "detailLevel": 3
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "overview": "After Japan’s defeat in 1945, a temporary division of Korea into Soviet and American occupation zones hardened into two rival states, each claiming the whole peninsula. North Korea invaded South Korea in June 1950, drawing in a United States-led United Nations coalition on the South’s side and Chinese forces alongside the North, which also received Soviet backing. The front swept up and down the peninsula before settling into a stalemate that inflicted heavy civilian losses and left much of North Korea’s urban infrastructure in ruins. The 1953 armistice stopped the fighting, created the Demilitarized Zone and left Korea divided without a peace treaty.",
+  "keyMoments": [
+    {
+      "date": "June 1950",
+      "title": "Seoul falls in three days",
+      "text": "North Korean troops crossed the **38th parallel** on June 25 after months of clashes along the border. They captured Seoul three days later, the same day South Korean forces blew up a bridge over the Han River while refugees were still crossing. The **UN Security Council** called on member states to help South Korea repel the invasion, and the United States led the resulting coalition.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Korean_War"
+    },
+    {
+      "date": "September 1950",
+      "title": "The front turns at Incheon",
+      "text": "By late summer, South Korean and UN forces had been driven into a pocket around the southeastern port of **Busan**. On September 15, troops under Douglas MacArthur landed at Incheon, near Seoul, while forces in the south broke out of the pocket in the days that followed. The counteroffensive **retook Seoul** by the end of September and forced North Korean troops to retreat.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Korean_War"
+    },
+    {
+      "date": "October–December 1950",
+      "title": "China enters the war",
+      "text": "In October, South Korean and UN forces moved into North Korea and captured its capital, Pyongyang. As they advanced toward the Chinese border, the **Chinese People’s Volunteer Army** crossed the Yalu River to join the war on North Korea’s side. China’s late November offensive reversed the advance, forcing the **UN coalition to withdraw** from much of the territory it had taken.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Korean_War"
+    },
+    {
+      "date": "July 27, 1953",
+      "title": "An armistice fixes the front",
+      "text": "After two years of negotiations, representatives of the UN Command and the North Korean and Chinese armies signed a **ceasefire at Panmunjom**. The truce took effect that evening, twelve hours after the delegates signed official copies in Korean, Chinese and English. The agreement made each side pull back two kilometers from the agreed line, turning the front into a **four-kilometer-wide buffer**.",
+      "sourceUrl": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Sweden sent a **Red Cross field hospital** instead of combat troops. Its staff set up near a commercial high school in Busan and stayed in the city throughout the war as the front moved north and south. Their first patients were wounded American soldiers, but the staff also treated Korean civilians and North Korean and Chinese prisoners of war.",
+      "isLegend": false,
+      "sourceUrl": "https://koreanska.se/veteraner/about-the-swedish-hospital/"
+    },
+    {
+      "text": "The armistice drew a distinction between prisoners who asked to return to their own side and those who did not. The armies had sixty days to send the first group directly back and had to hand the rest over to a **neutral commission**. For a prisoner who refused to go back, the ceasefire offered a way out of enemy custody without an immediate return to the army they had left.",
+      "isLegend": false,
+      "sourceUrl": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "kim-il-sung",
+      "reason": "Kim Il-sung led North Korea when it invaded the South in June 1950.",
+      "name": "Kim Il-sung",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "united-nations",
+      "reason": "The UN Security Council called on member states to help South Korea and authorized a United States-led unified command.",
+      "name": "United Nations",
+      "lane": "milestones",
+      "detailLevel": 1
+    },
+    {
+      "slug": "mao-zedong",
+      "reason": "Mao Zedong led China when it sent forces into North Korea in October 1950, reversing the UN coalition’s advance.",
+      "name": "Mao Zedong",
+      "lane": "people",
+      "detailLevel": 2
+    },
+    {
+      "slug": "douglas-macarthur",
+      "reason": "Douglas MacArthur commanded the UN coalition and directed the landing at Incheon in September 1950.",
+      "name": "Douglas MacArthur",
+      "lane": "people",
+      "detailLevel": 4
+    }
+  ]
+}

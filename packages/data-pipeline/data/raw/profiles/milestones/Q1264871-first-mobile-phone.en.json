@@ -1,0 +1,60 @@
+{
+  "overview": "Before the handheld cell phone, most people who wanted to make a call on the move needed a telephone installed in a car. In 1973, Motorola engineer Martin Cooper made the first publicized call from a handheld cellular prototype on a New York City street. A decade of work on the handset and the network behind it yielded the DynaTAC 8000X, the first commercially available handheld cell phone. Its arrival made it possible to take a telephone along on foot and opened the way for the pocket phones that followed.",
+  "keyMoments": [
+    {
+      "date": "April 3, 1973",
+      "title": "A call from the sidewalk",
+      "text": "Just before a scheduled demonstration in New York City, **Martin Cooper** picked up Motorola's prototype on the street and placed a call. Bringing the handset outdoors showed that a caller could leave both the office and the car behind. Cooper chose a listener who knew exactly what the demonstration meant: **Joel Engel**, his counterpart at rival Bell Labs.",
+      "sourceUrl": "https://insight.ieeeusa.org/articles/your-engineering-heritage-the-foundations-of-mobile-and-cellular-telephony/"
+    },
+    {
+      "date": "October 1981",
+      "title": "Room on the airwaves",
+      "text": "A prototype could show what one caller could do, but commercial service needed dedicated radio frequencies. The **Federal Communications Commission** announced it would set aside two bands for cellular calls. It also chose to award **two licenses per market**, reserving one for an existing landline company and opening the other to a competitor.",
+      "sourceUrl": "https://insight.ieeeusa.org/articles/your-engineering-heritage-the-foundations-of-mobile-and-cellular-telephony/"
+    },
+    {
+      "date": "1983–1984",
+      "title": "A handset goes on sale",
+      "text": "U.S. regulators **approved the DynaTAC 8000X** in September 1983, and Motorola began producing it in quantity the following April. It was the first handheld cellular phone customers could buy, with a display that let them call up to 30 stored numbers. The price of carrying a phone away from the car was **$3,995**, before the cost of service.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/DynaTAC"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before customers ever saw the phone, Motorola's designers had given their chosen concept a nickname of their own. Industrial design director Rudy Krolopp recalled that his team picked the shape after bringing their designs to a restaurant for dinner. The outline reminded them of a boot, so they called it the **shoe phone**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.motorolasolutions.com/en_us/about/history/explore-motorola-heritage/cell-phone-development.html"
+    },
+    {
+      "text": "A fully charged DynaTAC could get through about **30 minutes of conversation** before it needed power again. The standard charger took about **10 hours** to give it that half hour back. An optional desktop charger could do the job in an hour, though charging the battery that quickly could make it quite hot.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/DynaTAC"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q46904",
+      "reason": "The Global System for Mobile Communications standardized a later generation of digital networks that followed the DynaTAC's original analog service."
+    },
+    {
+      "qid": "Q621427",
+      "reason": "The first iPhone built on handheld cellular calling by putting a web browser and other computing functions on the same pocket device."
+    }
+  ],
+  "meta": {
+    "qid": "Q1264871",
+    "locale": "en",
+    "subjectDates": "1973",
+    "approvedAt": "2026-12-06T08:04:49.656Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

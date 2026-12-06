@@ -1,0 +1,74 @@
+{
+  "overview": "Leonardo da Vinci began the Mona Lisa around 1503 in Florence, probably portraying Lisa del Giocondo, the wife of a silk merchant. He turned her slightly toward the viewer and softened the shadows around her eyes and mouth, giving the impression that her expression could change at any moment. The portrait became a model for other Renaissance painters, including Raphael, and made its way from the French royal collection to the Louvre. A theft in 1911 drew international attention to a painting already admired for centuries.",
+  "keyMoments": [
+    {
+      "date": "1503",
+      "title": "A portrait takes shape",
+      "text": "Leonardo was working on a likeness of **Lisa del Giocondo** in Florence by October. In the painting generally identified with that portrait, he set a seated woman with folded hands against a landscape that stretches back to misty mountains. He blurred the boundaries between light and shadow with a technique called **sfumato**, leaving no hard line to tell the eye exactly where her smile ends.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mona_Lisa"
+    },
+    {
+      "date": "1516–1519",
+      "title": "Leonardo takes the portrait to France",
+      "text": "King **Francis I** invited the painter to live and work near the royal château at Amboise in 1516. Leonardo is thought to have brought the panel with him and may still have been refining it during his French years. The portrait never went to the Giocondo family and instead entered the **French royal collection**, setting it on the path from an Italian workshop to a museum in Paris.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mona_Lisa"
+    },
+    {
+      "date": "1797",
+      "title": "From palace to public gallery",
+      "text": "The portrait had hung at the royal palaces of Fontainebleau and **Versailles** before the French Revolution. It went on permanent display at the **Louvre** in 1797, making a work once kept at court available to museum visitors. Its time in the gallery would have a curious interruption when the picture briefly hung in Napoleon’s bedroom at the Tuileries Palace.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mona_Lisa"
+    },
+    {
+      "date": "1911–1914",
+      "title": "A theft makes headlines",
+      "text": "When the portrait vanished from the Louvre in August 1911, newspaper coverage made the disappearance an international story. The search lasted more than two years before **Vincenzo Peruggia**, a former Louvre worker, tried to sell it in Florence. It was displayed there before **returning to Paris** in January 1914, by which time the search had made the portrait familiar to readers who had never set foot in the Louvre.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mona_Lisa"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "One of the best clues to the sitter’s identity turned up in **the margin of a book by Cicero**. In October 1503, the Florentine official Agostino Vespucci jotted down that Leonardo was working on a likeness of Lisa del Giocondo. A librarian came across the note while cataloguing the volume, recovering a few lines from someone who knew what Leonardo had on his easel.",
+      "isLegend": false,
+      "sourceUrl": "https://www.uni-heidelberg.de/press/news/press552e.html"
+    },
+    {
+      "text": "Leonardo painted on **a panel of poplar wood**. Over the centuries the wood warped and a crack developed, turning the material beneath the portrait into a conservation problem of its own. The glass case that keeps visitors at a distance also keeps the temperature and humidity steady around the panel.",
+      "isLegend": false,
+      "sourceUrl": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q762",
+      "reason": "Leonardo da Vinci used gradual transitions between light and shadow to give the sitter her elusive expression."
+    },
+    {
+      "qid": "Q129857",
+      "reason": "Francis I invited Leonardo to France in 1516 and acquired the portrait for his royal collection."
+    },
+    {
+      "qid": "Q5597",
+      "reason": "Raphael sketched a version of the composition around 1505 and borrowed elements of the pose for his own portraits."
+    },
+    {
+      "qid": "Q5912",
+      "reason": "Marcel Duchamp turned a reproduction into a Dada parody in 1919 by drawing on a moustache and goatee."
+    }
+  ],
+  "meta": {
+    "qid": "Q12418",
+    "locale": "en",
+    "subjectDates": "1503",
+    "approvedAt": "2026-12-06T08:04:48.699Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}
