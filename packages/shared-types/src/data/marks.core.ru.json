@@ -1436,7 +1436,8 @@
       "fameScore": 91.578159,
       "tagline": "десятый султан Османской империи, правивший с 22 сентября 1520 года, халиф с 1538 года",
       "slug": "suleiman-the-magnificent",
-      "row": 7
+      "row": 7,
+      "hasProfile": true
     },
     {
       "id": "15179",
@@ -1458,7 +1459,8 @@
       "fameScore": 91.535997,
       "tagline": "индийский политик",
       "slug": "indira-gandhi",
-      "row": 12
+      "row": 12,
+      "hasProfile": true
     },
     {
       "id": "11015252",
@@ -1480,7 +1482,8 @@
       "fameScore": 91.505855,
       "tagline": "российский и советский политик и революционер, лидер Октябрьской революции",
       "slug": "vladimir-lenin",
-      "row": 8
+      "row": 8,
+      "hasProfile": true
     },
     {
       "id": "6125",
@@ -1502,7 +1505,8 @@
       "fameScore": 91.437654,
       "tagline": "немецкий учёный; физик, математик, астроном",
       "slug": "carl-friedrich-gauss",
-      "row": 8
+      "row": 8,
+      "hasProfile": true
     },
     {
       "id": "26983",
@@ -1522,7 +1526,8 @@
       "fameScore": 91.362265,
       "tagline": "султан Египта и Сирии, полководец, мусульманский лидер XII века",
       "slug": "saladin",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "24140",
@@ -1543,7 +1548,8 @@
       "fameScore": 91.310156,
       "tagline": "«апостол язычников», не входивший в число Двенадцати",
       "slug": "paul-the-apostle",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "15941",
@@ -1565,7 +1571,8 @@
       "fameScore": 91.26782,
       "tagline": "французский деятель эпохи Просвещения",
       "slug": "jean-jacques-rousseau",
-      "row": 5
+      "row": 5,
+      "hasProfile": true
     },
     {
       "id": "1329090",
@@ -1587,7 +1594,8 @@
       "fameScore": 91.263332,
       "tagline": "турецкий политик-реформатор и военачальник, первый президент Турецкой Республики",
       "slug": "mustafa-kemal-ataturk",
-      "row": 15
+      "row": 15,
+      "hasProfile": true
     },
     {
       "id": "20754760",
@@ -1609,7 +1617,8 @@
       "fameScore": 91.150456,
       "tagline": "монгольский правитель, основатель династии Юань",
       "slug": "kublai-khan",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "26743",
@@ -1632,7 +1641,8 @@
       "fameScore": 91.086093,
       "tagline": "австрийский психолог, психиатр и невролог",
       "slug": "sigmund-freud",
-      "row": 14
+      "row": 14,
+      "hasProfile": true
     },
     {
       "id": "45080",
@@ -1654,7 +1664,8 @@
       "fameScore": 91.063575,
       "tagline": "португальский мореплаватель",
       "slug": "vasco-da-gama",
-      "row": 8
+      "row": 8,
+      "hasProfile": true
     },
     {
       "id": "4068",
@@ -1676,7 +1687,8 @@
       "fameScore": 91.038048,
       "tagline": "французский математик, физик, литератор и философ (1623–1662)",
       "slug": "blaise-pascal",
-      "row": 5
+      "row": 5,
+      "hasProfile": true
     },
     {
       "id": "16509",
@@ -1697,7 +1709,8 @@
       "fameScore": 91.024858,
       "tagline": "национальная героиня Франции и святая",
       "slug": "joan-of-arc",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "1425",
@@ -1720,7 +1733,8 @@
       "fameScore": 91.000281,
       "tagline": "итальянский композитор, скрипач, педагог, дирижёр XVIII века",
       "slug": "antonio-vivaldi",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "44525",
@@ -4233,7 +4247,8 @@
         }
       },
       "slug": "cold-war",
-      "row": 5
+      "row": 5,
+      "hasProfile": true
     },
     {
       "id": "Q6534",
@@ -4255,7 +4270,8 @@
         }
       },
       "slug": "french-revolution",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q8676",
@@ -4277,7 +4293,8 @@
         }
       },
       "slug": "american-civil-war",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "Q8740",
@@ -4299,7 +4316,8 @@
         }
       },
       "slug": "vietnam-war",
-      "row": 4
+      "row": 4,
+      "hasProfile": true
     },
     {
       "id": "Q110999040",
@@ -4315,7 +4333,8 @@
         "month": 2
       },
       "slug": "full-scale-russo-ukrainian-war",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "Q8663",
@@ -4337,7 +4356,8 @@
         }
       },
       "slug": "korean-war",
-      "row": 10
+      "row": 10,
+      "hasProfile": true
     },
     {
       "id": "Q12546",
@@ -4355,7 +4375,8 @@
         }
       },
       "slug": "crusades",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q8729",
@@ -4865,7 +4886,8 @@
         "month": 12
       },
       "slug": "covid-19-pandemic",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q326248",
@@ -4881,7 +4903,8 @@
         "month": 1
       },
       "slug": "first-car",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "Q4916",
@@ -4901,7 +4924,8 @@
         "month": 1
       },
       "slug": "euro",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "Q1638417",
@@ -4914,7 +4938,8 @@
         "year": 1920
       },
       "slug": "first-television",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "Q2277",
@@ -4943,7 +4968,8 @@
         "year": 1299
       },
       "slug": "founding-of-the-ottoman-empire",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q2763",
@@ -4963,7 +4989,8 @@
         }
       },
       "slug": "the-holocaust",
-      "row": 4
+      "row": 4,
+      "hasProfile": true
     },
     {
       "id": "Q115564437",
@@ -4977,7 +5004,8 @@
         "month": 11
       },
       "slug": "chatgpt",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "Q43653",
@@ -4993,7 +5021,8 @@
         "month": 7
       },
       "slug": "first-humans-on-the-moon",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q10806",
@@ -5009,7 +5038,8 @@
         "month": 9
       },
       "slug": "september-11-attacks",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "Q1530",
@@ -5024,7 +5054,8 @@
         "year": 762
       },
       "slug": "baghdad",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q7191",
@@ -5039,7 +5070,8 @@
         "year": 1901
       },
       "slug": "nobel-prize",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "Q182524",
@@ -5055,7 +5087,8 @@
         "month": 4
       },
       "slug": "first-human-in-space",
-      "row": 7
+      "row": 7,
+      "hasProfile": true
     },
     {
       "id": "Q12138",
@@ -5083,7 +5116,8 @@
         "month": 12
       },
       "slug": "universal-declaration-of-human-rights",
-      "row": 6
+      "row": 6,
+      "hasProfile": true
     },
     {
       "id": "Q243",
@@ -5099,7 +5133,8 @@
         "month": 1
       },
       "slug": "eiffel-tower",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "Q9141",
@@ -5119,7 +5154,8 @@
         }
       },
       "slug": "taj-mahal",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q12501",
@@ -5134,7 +5170,8 @@
         "year": -700
       },
       "slug": "great-wall-of-china",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q12548",
@@ -5149,7 +5186,8 @@
         "year": 962
       },
       "slug": "founding-of-the-holy-roman-empire",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q25173",
@@ -5163,7 +5201,8 @@
         "month": 4
       },
       "slug": "titanic",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "Q60535862",
@@ -5177,7 +5216,8 @@
         "month": 4
       },
       "slug": "structure-of-dna",
-      "row": 8
+      "row": 8,
+      "hasProfile": true
     },
     {
       "id": "Q7391838",
@@ -5190,7 +5230,8 @@
         "year": 1971
       },
       "slug": "first-email",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "Q466",
@@ -5204,7 +5245,8 @@
         "month": 3
       },
       "slug": "world-wide-web",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "Q1264871",
@@ -5217,7 +5259,8 @@
         "year": 1973
       },
       "slug": "first-mobile-phone",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "Q1255515",
@@ -5230,7 +5273,8 @@
         "year": 1817
       },
       "slug": "first-bicycle",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q899",
@@ -5246,7 +5290,8 @@
         "month": 11
       },
       "slug": "suez-canal",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "Q12418",
@@ -5261,7 +5306,8 @@
         "year": 1503
       },
       "slug": "mona-lisa",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q2269",
@@ -5279,7 +5325,8 @@
         }
       },
       "slug": "industrial-revolution",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "Q8209",
@@ -5292,7 +5339,8 @@
         "year": 870
       },
       "slug": "cyrillic-script",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q207342",
@@ -5308,7 +5356,8 @@
         "month": 7
       },
       "slug": "first-nuclear-weapon",
-      "row": 9
+      "row": 9,
+      "hasProfile": true
     },
     {
       "id": "Q8275",
@@ -5321,7 +5370,8 @@
         "year": -800
       },
       "slug": "iliad",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "Q2225",
