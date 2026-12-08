@@ -3,7 +3,7 @@ import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
-import { publishFiles } from './publish.ts';
+import { formatPublishSummary, publishFiles } from './publish.ts';
 
 test('publishFiles copies datasets and skips the private subject cache', async () => {
   const root = await mkdtemp(path.join(tmpdir(), 'publish-test-'));
@@ -33,6 +33,27 @@ test('publishFiles copies datasets and skips the private subject cache', async (
   await rm(root, { recursive: true, force: true });
 });
 
+test('formatPublishSummary summarizes datasets, details, and profiles', () => {
+  const lines = formatPublishSummary(
+    [
+      'marks.extended.json',
+      'marks.core.json',
+      'details/en/0.json',
+      'details/en/1.json',
+      'details/ru/0.json',
+      'profiles/en/newton.json',
+      'profiles/ru/newton.json',
+    ],
+    '/tmp/dest',
+  );
+  assert.deepEqual(lines, [
+    'Published 7 files to /tmp/dest:',
+    '    datasets: 2 (marks.core.json, marks.extended.json)',
+    '    details: 2 en, 1 ru',
+    '    profiles: 1 en, 1 ru',
+  ]);
+});
+
 test("publishFiles creates the destination directory if it doesn't already exist", async () => {
   const root = await mkdtemp(path.join(tmpdir(), 'publish-test-'));
   const sourceDir = path.join(root, 'source');
@@ -45,6 +66,27 @@ test("publishFiles creates the destination directory if it doesn't already exist
   assert.equal(await readFile(path.join(destDir, 'data.json'), 'utf8'), '{}');
 
   await rm(root, { recursive: true, force: true });
+});
+
+test('formatPublishSummary summarizes datasets, details, and profiles', () => {
+  const lines = formatPublishSummary(
+    [
+      'marks.extended.json',
+      'marks.core.json',
+      'details/en/0.json',
+      'details/en/1.json',
+      'details/ru/0.json',
+      'profiles/en/newton.json',
+      'profiles/ru/newton.json',
+    ],
+    '/tmp/dest',
+  );
+  assert.deepEqual(lines, [
+    'Published 7 files to /tmp/dest:',
+    '    datasets: 2 (marks.core.json, marks.extended.json)',
+    '    details: 2 en, 1 ru',
+    '    profiles: 1 en, 1 ru',
+  ]);
 });
 
 test('publishFiles copies nested folders and replaces them wholesale', async () => {
@@ -68,4 +110,25 @@ test('publishFiles copies nested folders and replaces them wholesale', async () 
   );
 
   await rm(root, { recursive: true, force: true });
+});
+
+test('formatPublishSummary summarizes datasets, details, and profiles', () => {
+  const lines = formatPublishSummary(
+    [
+      'marks.extended.json',
+      'marks.core.json',
+      'details/en/0.json',
+      'details/en/1.json',
+      'details/ru/0.json',
+      'profiles/en/newton.json',
+      'profiles/ru/newton.json',
+    ],
+    '/tmp/dest',
+  );
+  assert.deepEqual(lines, [
+    'Published 7 files to /tmp/dest:',
+    '    datasets: 2 (marks.core.json, marks.extended.json)',
+    '    details: 2 en, 1 ru',
+    '    profiles: 1 en, 1 ru',
+  ]);
 });

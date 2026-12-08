@@ -79,10 +79,42 @@ export async function publishBuiltData(
   return fileNames;
 }
 
+function countByLocale(
+  fileNames: readonly string[],
+  prefix: string,
+): { en: number; ru: number; other: number } {
+  let en = 0;
+  let ru = 0;
+  let other = 0;
+  for (const name of fileNames) {
+    if (!name.startsWith(prefix)) continue;
+    const rest = name.slice(prefix.length);
+    if (rest.startsWith('en/')) en += 1;
+    else if (rest.startsWith('ru/')) ru += 1;
+    else other += 1;
+  }
+  return { en, ru, other };
+}
+
+export function formatPublishSummary(
+  fileNames: readonly string[],
+  destDir: string,
+): string[] {
+  const topLevel = fileNames.filter((name) => !name.includes('/')).sort();
+  const details = countByLocale(fileNames, 'details/');
+  const profiles = countByLocale(fileNames, 'profiles/');
+  return [
+    `Published ${fileNames.length} files to ${destDir}:`,
+    `    datasets: ${topLevel.length}${topLevel.length > 0 ? ` (${topLevel.join(', ')})` : ''}`,
+    `    details: ${details.en} en, ${details.ru} ru${details.other > 0 ? `, ${details.other} other` : ''}`,
+    `    profiles: ${profiles.en} en, ${profiles.ru} ru${profiles.other > 0 ? `, ${profiles.other} other` : ''}`,
+  ];
+}
+
 async function main(): Promise<void> {
   const fileNames = await publishBuiltData(SOURCE_DIR, DEST_DIR);
-  for (const fileName of fileNames) {
-    console.log(`Published ${fileName} to ${DEST_DIR}`);
+  for (const line of formatPublishSummary(fileNames, DEST_DIR)) {
+    console.log(line);
   }
 }
 

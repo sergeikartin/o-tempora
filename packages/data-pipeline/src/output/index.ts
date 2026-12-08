@@ -22,6 +22,7 @@ import {
 } from '../transform/index.ts';
 import {
   enrichProfilesWithDetails,
+  formatProfilesByDetailLevel,
   type ProfileTarget,
   readRawProfiles,
   shipProfiles,
@@ -314,6 +315,13 @@ async function main(): Promise<void> {
   console.log(
     `profiles: shipped ${enrichedProfiles.size} en, ${enrichedProfilesRu.size} ru`,
   );
+  for (const line of formatProfilesByDetailLevel(
+    profileTargets,
+    enrichedProfiles,
+    enrichedProfilesRu,
+  )) {
+    console.log(line);
+  }
 
   await writeDetailBucketsDir(
     DATA_DIR,

@@ -17,6 +17,7 @@ import {
 } from '../profiles/schemas.ts';
 import {
   enrichProfilesWithDetails,
+  formatProfilesByDetailLevel,
   type ProfileTarget,
   parseRawProfile,
   type RawProfileRecord,
@@ -405,5 +406,19 @@ test('writeProfiles clears old files and verifyBuiltProfiles enforces parity', a
   await rm(orphan);
   assert.deepEqual(await readdir(path.join(directory, 'profiles', 'en')), [
     'source.json',
+  ]);
+});
+
+test('formatProfilesByDetailLevel counts shipped en/ru profiles and totals per level', () => {
+  const lines = formatProfilesByDetailLevel(
+    TARGETS,
+    new Set(['isaac-newton', 'gottfried-wilhelm-leibniz', 'world-war-ii']),
+    new Set(['isaac-newton', 'world-war-ii']),
+  );
+  assert.deepEqual(lines, [
+    '    L1 Legendary:   2 en, 2 ru (of 2)',
+    '    L2 Mainstream:  0 en, 0 ru (of 0)',
+    '    L3 Specialized: 1 en, 0 ru (of 1)',
+    '    L4 Deep Cut:    0 en, 0 ru (of 1)',
   ]);
 });

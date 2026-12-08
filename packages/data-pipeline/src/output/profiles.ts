@@ -2,6 +2,7 @@ import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
   DETAIL_BUCKET_COUNT,
+  DETAIL_LEVEL_FAME_SCORE_FLOORS,
   detailBucketForSlug,
   type EntityDetails,
   PROFILE_LANES,
@@ -20,6 +21,7 @@ import {
   type CommittedProfileRecord,
   readCommittedProfiles,
 } from '../profiles/store.ts';
+import { detailLevelOf } from './write-datasets.ts';
 
 export type RawProfileRecord = CommittedProfileRecord;
 
@@ -357,6 +359,42 @@ async function verifyDetailBuckets(
       );
     }
   }
+}
+
+const DETAIL_LEVELS = [
+  [1, 'L1 Legendary'],
+  [2, 'L2 Mainstream'],
+  [3, 'L3 Specialized'],
+  [4, 'L4 Deep Cut'],
+] as const;
+
+export function formatProfilesByDetailLevel(
+  targets: readonly Pick<ProfileTarget, 'slug' | 'lane' | 'fameScore'>[],
+  enSlugs: ReadonlySet<string> | ReadonlyMap<string, unknown>,
+  ruSlugs: ReadonlySet<string> | ReadonlyMap<string, unknown>,
+): string[] {
+  const counts = new Map<
+    1 | 2 | 3 | 4,
+    { total: number; en: number; ru: number }
+  >(DETAIL_LEVELS.map(([level]) => [level, { total: 0, en: 0, ru: 0 }]));
+
+  for (const target of targets) {
+    const level = detailLevelOf(
+      target.fameScore,
+      DETAIL_LEVEL_FAME_SCORE_FLOORS[target.lane],
+    );
+    const bucket = counts.get(level);
+    if (!bucket) continue;
+    bucket.total += 1;
+    if (enSlugs.has(target.slug)) bucket.en += 1;
+    if (ruSlugs.has(target.slug)) bucket.ru += 1;
+  }
+
+  return DETAIL_LEVELS.map(([level, name]) => {
+    const bucket = counts.get(level) ?? { total: 0, en: 0, ru: 0 };
+    const label = `${name}:`.padEnd(16);
+    return `    ${label}${bucket.en} en, ${bucket.ru} ru (of ${bucket.total})`;
+  });
 }
 
 export async function verifyBuiltProfiles(
