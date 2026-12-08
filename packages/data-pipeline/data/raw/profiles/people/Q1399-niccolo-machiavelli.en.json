@@ -1,0 +1,70 @@
+{
+  "overview": "Niccolò Machiavelli was a Renaissance Florentine diplomat and writer who spent fourteen years in the service of the Florentine Republic. After the Medici returned to power and dismissed him, he wrote The Prince, a blunt examination of how rulers gain and keep power, even when doing so requires breaking promises or using force. In the Discourses on Livy, he turned to ancient Rome to ask how republics sustain their liberty. The two books helped shape modern debates about political power, while his name entered everyday language as a byword for cunning.",
+  "keyMoments": [
+    {
+      "date": "1498",
+      "title": "A post in the republic",
+      "text": "In the months after the fall of the preacher Girolamo Savonarola, the republic appointed Machiavelli to lead its **second chancery**, an office that drafted official documents. He also became secretary to the council responsible for **diplomacy and war**. The job soon took him from composing letters in Florence to explaining the republic’s failed assault on Pisa at the court of Louis XII of France.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli"
+    },
+    {
+      "date": "1502",
+      "title": "At the court of Cesare Borgia",
+      "text": "A mission for Florence brought Machiavelli into close contact with a duke carving out a state in central Italy. He was at **Senigallia** when Borgia seized commanders who had rebelled against him, and he wrote an account of the episode. In **The Prince**, the duke’s rise and sudden loss of power became a case through which Machiavelli examined what skill could achieve when fortune turned against a ruler.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli"
+    },
+    {
+      "date": "1512–1513",
+      "title": "A fallen republic, a new book",
+      "text": "After the **Medici** returned to Florence, they dismissed Machiavelli from office. Suspected of joining a plot against them, he was imprisoned and tortured in early 1513. After his release he withdrew to the family farm and began writing **The Prince**. By offering advice on ruling to the family that had dismissed him, he hoped to find his way back into public life.",
+      "sourceUrl": "https://plato.stanford.edu/entries/machiavelli/#Biog"
+    },
+    {
+      "date": "1520–1525",
+      "title": "An invitation from the Medici",
+      "text": "Cardinal **Giulio de’ Medici** hired the former republican official to write a history of Florence. The commission meant that the family that had ended his diplomatic career was now paying him to explain the city’s past. By the time he delivered the **Florentine Histories** in Rome in 1525, the cardinal who had hired him had become Pope Clement VII.",
+      "sourceUrl": "https://plato.stanford.edu/entries/machiavelli/#Biog"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In a letter to his friend Francesco Vettori, Machiavelli described spending his afternoons at the village inn, arguing over games that might cost him a penny. At night, he would shed his muddy clothes and put on **court dress** before opening his books. He imagined questioning the figures he read about as though he were still an envoy, now received at courts that had vanished centuries before.",
+      "isLegend": false,
+      "sourceUrl": "https://courses.washington.edu/rome250/gallery/ROME%20250/Machiavelli%20as%20humanist.htm"
+    },
+    {
+      "text": "Machiavelli wrote a stage comedy, **The Mandrake**, in which a suitor masquerades as a doctor and offers a man a potion that will supposedly help his wife conceive. He claims the potion will also kill the first man who sleeps with her afterward. Eager for an heir, the husband agrees to let a stranger take the risk, giving the disguised suitor exactly the opportunity he wanted.",
+      "isLegend": false,
+      "sourceUrl": "https://www.treccani.it/enciclopedia/mandragola/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q187998",
+      "reason": "Machiavelli observed Borgia as a Florentine envoy and later examined his rise and fall in The Prince."
+    },
+    {
+      "qid": "Q2039",
+      "reason": "Machiavelli used Livy’s account of ancient Rome to explore the institutions and conflicts that help a republic stay free."
+    },
+    {
+      "qid": "Q83159",
+      "reason": "As Cardinal Giulio de’ Medici, the future pope commissioned the Florentine Histories from Machiavelli in 1520."
+    }
+  ],
+  "meta": {
+    "qid": "Q1399",
+    "locale": "en",
+    "subjectDates": "1469–1527",
+    "approvedAt": "2026-12-08T16:13:25.165Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

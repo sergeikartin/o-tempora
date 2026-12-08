@@ -1,0 +1,78 @@
+{
+  "overview": "Andrew Jackson won national fame as the general who defeated the British at New Orleans and served as the seventh U.S. president from 1829 to 1837. His supporters built the Democratic Party at a time when more white men were gaining the right to vote. In office, Jackson asserted presidential power by challenging the Second Bank of the United States and confronting South Carolina over its attempt to override federal tariffs. Jackson, a plantation owner who enslaved people, also drove the forced removal of Native nations from their homelands, opening land to white settlement and the expansion of slavery.",
+  "keyMoments": [
+    {
+      "date": "January 1815",
+      "title": "Victory at New Orleans",
+      "text": "When British troops attacked on January 8, Jackson's defenders included regular soldiers, militia, free Black men, Native Americans, and a band of smugglers. Their victory at the **Battle of New Orleans** made Jackson famous across the United States. American and British negotiators had already signed the **Treaty of Ghent** in Belgium, but news of the agreement had yet to reach the armies.",
+      "sourceUrl": "https://thehermitage.com/military-life"
+    },
+    {
+      "date": "1828",
+      "title": "The rematch with Adams",
+      "text": "Jackson had led the field in 1824 without winning an electoral majority, leaving the House of Representatives to choose **John Quincy Adams**. By their next contest, Jackson had an organization that drew support from the North and South. His opponents circulated pamphlets illustrated with coffins to accuse him of wrongful executions, but he defeated Adams by a wide margin. The coalition behind him took shape as the **Democratic Party**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_Jackson"
+    },
+    {
+      "date": "May 1830",
+      "title": "A law for Native removal",
+      "text": "The **Indian Removal Act** authorized Jackson to negotiate treaties exchanging Native lands in the East for land west of the Mississippi. In practice, his administration used the law to press Native nations to give up their homelands. A treaty ratified during his presidency provided for the removal of the Cherokee over widespread opposition among them. Thousands died during the resulting **Trail of Tears**, carried out under Jackson's successor.",
+      "sourceUrl": "https://www.archives.gov/milestone-documents/jacksons-message-to-congress-on-indian-removal"
+    },
+    {
+      "date": "July 1832",
+      "title": "A veto against the bank",
+      "text": "Congress voted to renew the charter of the **Second Bank of the United States**, the institution that held federal deposits. Jackson vetoed the bill, arguing that the bank gave wealthy interests special privileges. His challenger **Henry Clay** had backed early renewal in the hope that a veto would cost Jackson votes. Jackson won reelection that fall and took it as a mandate to continue his fight against the bank.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_Jackson"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1813 the War Department ordered Jackson to dismiss his Tennessee volunteers at Natchez, hundreds of miles from home, without funding their return. He kept them together for the march back to Tennessee and shared the hardships of the trip. His men compared his toughness to hickory wood, giving him the nickname **Old Hickory**.",
+      "isLegend": false,
+      "sourceUrl": "https://thehermitage.com/military-life"
+    },
+    {
+      "text": "Jackson survived the first known assassination attempt on a U.S. president while attending a funeral at the Capitol in 1835. The assailant, a house painter named Richard Lawrence, tried to shoot him twice, but **both pistols misfired**. Jackson raised his walking cane and charged at Lawrence before bystanders tackled him.",
+      "isLegend": false,
+      "sourceUrl": "https://www.senate.gov/artandhistory/history/minute/Attempt_to_kill_King_Andrew.htm"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q26013",
+      "reason": "Jackson's victory over British troops at New Orleans in the War of 1812 made him a national figure."
+    },
+    {
+      "qid": "Q11816",
+      "reason": "Adams defeated Jackson in the House vote that decided the election of 1824, then lost to him in 1828."
+    },
+    {
+      "qid": "Q11820",
+      "reason": "Van Buren helped organize Jackson's supporters, served as his vice president, and oversaw the forced removal of the Cherokee as his successor."
+    },
+    {
+      "qid": "Q319630",
+      "reason": "Clay backed Adams in the House in 1825 and pushed to renew the national bank's charter as he challenged Jackson for the presidency in 1832."
+    },
+    {
+      "qid": "Q1186260",
+      "reason": "Jackson defeated the Red Stick faction at Horseshoe Bend, then imposed a treaty that took land from both his Muscogee opponents and allies."
+    }
+  ],
+  "meta": {
+    "qid": "Q11817",
+    "locale": "en",
+    "subjectDates": "1767–1845",
+    "approvedAt": "2026-12-08T16:13:24.672Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

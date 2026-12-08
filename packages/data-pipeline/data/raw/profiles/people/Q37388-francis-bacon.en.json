@@ -1,0 +1,74 @@
+{
+  "overview": "Francis Bacon was an English lawyer, essayist, and philosopher who rose to become Lord Chancellor under James I and lost office after admitting to taking gifts from litigants. In The Advancement of Learning and Novum Organum, he argued that investigators should gather observations, design experiments, and test explanations before drawing broad conclusions about nature. He wanted researchers to work together and put their discoveries to practical use. His proposals helped shape the culture of experimental research that took hold in seventeenth-century England.",
+  "keyMoments": [
+    {
+      "date": "1601",
+      "title": "The crown’s case against Essex",
+      "text": "The Earl of Essex had backed Bacon for high legal office and given him a property after those efforts failed. When Essex led a failed rising against **Elizabeth I**, Bacon joined the team that prosecuted his former patron for **treason**. After Essex’s execution, Elizabeth commissioned Bacon to write the official account of the affair, then helped revise his draft before it appeared in print.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_Bacon#Final_years_of_Elizabeth's_reign"
+    },
+    {
+      "date": "1605",
+      "title": "Taking stock of knowledge",
+      "text": "Bacon dedicated **The Advancement of Learning** to James I in the early years of the king’s English reign. The first of its two books defended the value of learning, and the second surveyed what people knew and where their knowledge fell short. He gave the survey an unusual organizing principle, matching **history, poetry, and philosophy** to three powers of the mind: memory, imagination, and reason.",
+      "sourceUrl": "https://plato.stanford.edu/archives/win2025/entries/francis-bacon/#DivSci"
+    },
+    {
+      "date": "1620",
+      "title": "A test for explanations",
+      "text": "The title **Novum Organum** took aim at Aristotle’s Organon, a collection of works on logic. Bacon proposed comparing cases where a phenomenon appeared, where it was absent, and where it varied in degree, using those differences to **rule out explanations**. In his inquiry into heat, he set the warmth of sunlight alongside the apparent coolness of moonlight to show why light itself could not explain heat.",
+      "sourceUrl": "https://plato.stanford.edu/archives/win2025/entries/francis-bacon/#NewOrg"
+    },
+    {
+      "date": "1621",
+      "title": "The chancellor falls",
+      "text": "The man who had become England’s **Lord Chancellor** faced a parliamentary inquiry into corruption. Bacon acknowledged accepting gifts from litigants but maintained that they had never influenced his judgments. He was sent to the **Tower of London** and fined £40,000. James I remitted the fine and Bacon spent only a few days in the Tower, but his career in public office was over.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_Bacon#Lord_Chancellor_and_public_disgrace"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A page printed in two styles of type could carry a second message. In Bacon’s **biliteral cipher**, each letter of that message corresponded to five marks of two kinds, which could be ordinary and italic letters in an otherwise readable text. Centuries later, cryptographer William Friedman encoded **“knowledge is power”** in a group photograph by having people face toward or away from the camera.",
+      "isLegend": false,
+      "sourceUrl": "https://folgerpedia.folger.edu/Decoding_the_Renaissance_exhibition_item_list#Sir_Francis_Bacon"
+    },
+    {
+      "text": "In the fictional island society of New Atlantis, Bacon gave scientists their own institution, **Salomon’s House**. Its fellows included “Merchants of Light,” who traveled abroad to learn about inventions, and colleagues who turned experimental results into broader findings. The fellows met to choose which discoveries to publish and swore to keep the others secret, sometimes even from their own government.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/archives/win2025/entries/francis-bacon/#SalHouInsSetForNatPhi"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q79972",
+      "reason": "James appointed Bacon Lord Chancellor in 1618 and received the dedication of both The Advancement of Learning and Bacon’s 1620 volume on the reform of knowledge."
+    },
+    {
+      "qid": "Q868",
+      "reason": "Bacon named Novum Organum after Aristotle’s Organon to signal his intention to replace the older system of logic as a guide to studying nature."
+    },
+    {
+      "qid": "Q7207",
+      "reason": "Elizabeth made Bacon one of her legal advisers and commissioned him to write the official account of the Earl of Essex’s failed rebellion."
+    },
+    {
+      "qid": "Q46830",
+      "reason": "Hooke drew on Bacon’s approach to experimental inquiry in Micrographia, his illustrated account of observations made with the microscope."
+    }
+  ],
+  "meta": {
+    "qid": "Q37388",
+    "locale": "en",
+    "subjectDates": "1561–1626",
+    "approvedAt": "2026-12-08T16:13:26.174Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "overview": "Al-Khwarizmi was a ninth-century mathematician, astronomer and geographer who worked in Abbasid Baghdad under Caliph al-Maʾmun. In his Arabic treatise The Compendious Book on Calculation by Completion and Balancing, he set out general rules for solving equations with one unknown and showed how to use them in everyday problems. He also compiled astronomical tables, reworked Ptolemy’s geography and explained how to calculate with numerals developed in India. Latin versions of his mathematical works helped spread algebra and decimal place value in medieval Europe.",
+  "keyMoments": [
+    {
+      "date": "c. AD 820",
+      "title": "Handbook for the sky",
+      "text": "Al-Khwarizmi dedicated the **Zīj al-Sindhind** to Caliph al-Maʾmun. Drawing on Indian astronomy, he brought together tables and instructions for tasks such as finding **the positions of the Sun, Moon and planets** and calculating eclipses. Astronomers from Baghdad to al-Andalus built on or challenged his tables, and Latin versions of later revisions outlived the Arabic original.",
+      "sourceUrl": "https://www.islamsci.mcgill.ca/RASI/BEA/Khwarizmi_BEA.htm"
+    },
+    {
+      "date": "c. AD 820",
+      "title": "A rule for each equation",
+      "text": "In his book on algebra, al-Khwarizmi took problems that looked different and reduced them to **six standard forms**. He wrote the calculations out in words and used diagrams to show why the rules worked. In one diagram, he fills four empty corners with little squares to make one large square, turning a calculation into a picture of **completing the square**.",
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+    },
+    {
+      "date": "c. AD 825",
+      "title": "Arithmetic with place value",
+      "text": "In a separate book on Indian reckoning, al-Khwarizmi explained how to compute with **decimal numerals**. A digit could stand for units, tens or hundreds depending on where it appeared, and **zero held an empty place**. The Arabic text is lost, but its methods survived in medieval Latin adaptations, helping readers in Europe learn to calculate with the digits they now use every day.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi#Arithmetic"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The word **algorithm** preserves a Latin version of al-Khwarizmi’s name. Medieval writers used **algorism** for arithmetic with Hindu–Arabic numerals, and the term eventually took on the broader meaning of a procedure for solving a problem. The name that once went with a particular way of doing sums now appears in discussions of everything from sorting lists to running a search engine.",
+      "isLegend": false,
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Miller/mathword/a/"
+    },
+    {
+      "text": "Al-Khwarizmi wrote a short guide to **the Jewish calendar** that explains how to work out the weekday on which its new year begins. It also describes the 19-year cycle that keeps lunar months in step with the seasons by adding an extra month in certain years. The same calendar dates also served as inputs in his calculations of the Sun and Moon’s motion.",
+      "isLegend": false,
+      "sourceUrl": "https://www.islamsci.mcgill.ca/RASI/BEA/Khwarizmi_BEA.htm"
+    },
+    {
+      "text": "Al-Khwarizmi’s Book of the Description of the Earth records **coordinates for 2,402 places and features**. No world map survives with the text, but a modern researcher plotted the coordinates on graph paper and joined the points. That turned a long list of numbers back into recognizable coastlines and rivers.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi#Geography"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q61056",
+      "reason": "Al-Khwarizmi dedicated both his algebra book and his astronomical handbook to this Abbasid caliph, who supported his work in Baghdad."
+    },
+    {
+      "qid": "Q33018",
+      "reason": "Al-Khwarizmi was attached to this caliphal library in Baghdad during his scholarly career."
+    },
+    {
+      "qid": "Q5869513",
+      "reason": "His book on Indian reckoning helped transmit this system of decimal place value to Latin readers."
+    },
+    {
+      "qid": "Q34943",
+      "reason": "Al-Khwarizmi used Ptolemy’s Geography as the starting point for his own catalogue of coordinates."
+    },
+    {
+      "qid": "Q202943",
+      "reason": "The figures for average celestial motions in al-Khwarizmi’s astronomical tables derive from Brahmagupta’s work."
+    },
+    {
+      "qid": "Q11826",
+      "reason": "Al-Biruni devoted three treatises to al-Khwarizmi’s astronomical handbook, including one defending it against a critic."
+    }
+  ],
+  "meta": {
+    "qid": "Q9038",
+    "locale": "en",
+    "subjectDates": "AD 780–850",
+    "approvedAt": "2026-12-08T16:13:28.685Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

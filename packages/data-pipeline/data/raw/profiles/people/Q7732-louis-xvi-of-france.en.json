@@ -1,0 +1,82 @@
+{
+  "overview": "Louis XVI became king of France in 1774 and backed the American struggle for independence while his own government struggled with mounting debt. When efforts to overhaul taxation failed, he summoned the Estates General, a gathering of clergy, nobles and commoners that soon became the starting point of the French Revolution. Louis accepted a constitution that limited his authority, but his failed attempt to flee Paris had already damaged public trust in him. In 1792 the revolutionaries abolished the monarchy and established the French First Republic, whose National Convention condemned the former king to death.",
+  "keyMoments": [
+    {
+      "date": "1778",
+      "title": "France joins the American war",
+      "text": "The French crown had already sent supplies to the American rebels in secret when it signed a **Treaty of Alliance** with the United States. Louis and his ministers saw a chance to weaken Britain, France’s rival in the **Seven Years’ War**. French troops and ships helped force a British surrender at Yorktown in 1781, but the war added to the debts that Louis’s government would struggle to finance.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XVI_of_France"
+    },
+    {
+      "date": "June 1789",
+      "title": "Deputies claim the right to govern",
+      "text": "To address the financial crisis, Louis called the **Estates General** to Versailles for its first meeting since 1614. A dispute over voting led the deputies who represented commoners, joined by some clergy, to declare themselves a **National Assembly**. Finding their usual meeting hall shut, they moved to a nearby indoor tennis court, where they pledged to stay together until France had a constitution.",
+      "sourceUrl": "https://en.chateauversailles.fr/discover/history/key-dates/versailles-heart-french-revolution"
+    },
+    {
+      "date": "June 1791",
+      "title": "The flight to Varennes",
+      "text": "Louis and Marie Antoinette slipped out of Paris with their children, heading for **Montmédy**, a fortress town near the northeastern border. They were stopped at **Varennes** and brought back to the capital under guard. The National Assembly initially presented the escape as a kidnapping, even though Louis had left behind a written declaration explaining why he had chosen to leave.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XVI_of_France"
+    },
+    {
+      "date": "January 1793",
+      "title": "A former king faces judgment",
+      "text": "After the abolition of the monarchy, Louis stood trial before the **National Convention** under the name Louis Capet. The deputies found him guilty and sentenced him to death, and on 21 January he was executed by guillotine in the **Place de la Révolution**. Among those who had voted for his death was his own cousin, the Duke of Orléans, who now went by the name Philippe Égalité.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XVI_of_France"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Louis took an interest in maps and navigation and sent **La Pérouse** to explore the Pacific as part of a voyage around the world. The two frigates carried scientific instruments and a substantial library, but no word reached France after their stop in Australia in 1788. Both vessels had been wrecked at **Vanikoro**, where traces of the expedition turned up decades later.",
+      "isLegend": false,
+      "sourceUrl": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/comte-perouse"
+    },
+    {
+      "text": "After Louis signed the **Edict of Toleration** in 1787, French Protestants could go before a royal judge to register marriages, births and deaths. Catholicism remained the official religion, and Protestants still faced restrictions on public employment. Yet couples who had already married in Protestant ceremonies could now have those unions recognized in law.",
+      "isLegend": false,
+      "sourceUrl": "https://museeprotestant.org/en/notice/the-edict-of-toleration-november-29th-1787/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q6534",
+      "reason": "The Revolution stripped Louis of his absolute authority, abolished his throne and put him on trial."
+    },
+    {
+      "qid": "Q47365",
+      "reason": "Louis married the Austrian archduchess in 1770, and the two attempted to leave Paris together during the Revolution."
+    },
+    {
+      "qid": "Q40949",
+      "reason": "Louis allied France with the United States in 1778 and financed an intervention that helped the Americans win independence."
+    },
+    {
+      "qid": "Q7738",
+      "reason": "Louis was nineteen when he inherited the French throne from his grandfather in 1774."
+    },
+    {
+      "qid": "Q218747",
+      "reason": "Mirabeau secretly worked with the crown to preserve a role for royal power within a constitutional monarchy."
+    },
+    {
+      "qid": "Q7750",
+      "reason": "After the Bourbon Restoration, Louis’s younger brother had his remains and those of Marie Antoinette reinterred at Saint-Denis."
+    }
+  ],
+  "meta": {
+    "qid": "Q7732",
+    "locale": "en",
+    "subjectDates": "1754–1793",
+    "approvedAt": "2026-12-08T16:21:35.757Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

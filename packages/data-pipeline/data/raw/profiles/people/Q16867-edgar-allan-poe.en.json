@@ -1,0 +1,83 @@
+{
+  "overview": "Edgar Allan Poe was an American poet, short story writer and critic who made his living in the magazine trade of the early nineteenth century. His poem “The Raven” made him famous, and stories such as “The Tell-Tale Heart” and “The Fall of the House of Usher” made fear and obsession central to his brand of Gothic fiction. In “The Murders in the Rue Morgue,” he put a detective’s reasoning at the center of the plot, giving later mystery writers a model that would help shape Sherlock Holmes.",
+  "keyMoments": [
+    {
+      "date": "1835",
+      "title": "A foothold in magazines",
+      "text": "A prize for the short story **“MS. Found in a Bottle”** brought Poe to the attention of the Baltimore writer John P. Kennedy, who introduced him to a Richmond editor. Poe became assistant editor of the **Southern Literary Messenger** in 1835. The job gave him an outlet for his stories and poems, and his sharp book reviews helped establish him as a critic.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe#Publishing_career"
+    },
+    {
+      "date": "1841",
+      "title": "A detective takes the lead",
+      "text": "Graham’s Magazine published **“The Murders in the Rue Morgue,”** a story about two women killed in an apparently locked room in Paris. The police are baffled, but **C. Auguste Dupin** works out what happened by examining clues others overlook. Poe brought him back for two more stories, establishing a pattern familiar to mystery readers today: a new case and the same detective.",
+      "sourceUrl": "https://www.pbs.org/video/in-search-of-edgar-allan-poe-part-1-jqnuaw/"
+    },
+    {
+      "date": "1845",
+      "title": "Fame in a single refrain",
+      "text": "A man mourning Lenore puts increasingly desperate questions to a raven whose only reply is **“Nevermore.”** New York’s Evening Mirror printed “The Raven” in January under Poe’s own name. The poem also appeared in the American Review, signed **Quarles**. Newspapers quickly reprinted it, making Poe’s name familiar to readers well beyond New York.",
+      "sourceUrl": "https://www.eapoe.org/works/mabbott/tom1p084.htm"
+    },
+    {
+      "date": "1849",
+      "title": "Death in Baltimore",
+      "text": "On October 3, a man found Poe in distress in Baltimore and sent for help. Poe was taken to **Washington Medical College**, where he died four days later at the age of 40. Newspapers reported inflammation or congestion of the brain, but the **cause of his death** remains unknown and the relevant medical records have been lost.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe#Death"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Poe’s first book, Tamerlane and Other Poems, appeared in 1827 under the byline **“A Bostonian.”** He was eighteen, and the slim volume attracted little notice. Only about fifty copies are thought to have been printed. In 2009, one stained and frayed survivor sold for **US$662,500 at auction**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.abc.net.au/news/2009-12-05/first-edition-poe-poems-sell-for-725k/1170884"
+    },
+    {
+      "text": "In “The Gold-Bug,” a scrap of parchment reveals a **coded message** leading to Captain Kidd’s buried treasure. Poe printed the jumble of symbols in the tale, giving readers the same puzzle his characters had to solve. The story earned him **a $100 prize** from Philadelphia’s Dollar Newspaper, which printed it in two parts in 1843.",
+      "isLegend": false,
+      "sourceUrl": "https://www.eapoe.org/works/mabbott/tom3t003.htm"
+    },
+    {
+      "text": "In 1844, the New York Sun announced that a **balloon had crossed the Atlantic in three days**, flying from Wales to the South Carolina coast. Poe drew on the accounts of a real balloonist to write the report, complete with a passenger list and an account of the voyage. Two days later the paper **retracted the story**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nysoclib.org/blog/frauds-stacks"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q501",
+      "reason": "Baudelaire’s translations brought Poe’s short stories to a wide French readership."
+    },
+    {
+      "qid": "Q35610",
+      "reason": "Doyle acknowledged Poe’s role in creating detective fiction and had Watson compare Sherlock Holmes to Dupin in A Study in Scarlet."
+    },
+    {
+      "qid": "Q5686",
+      "reason": "Poe reviewed Dickens’s Barnaby Rudge and later asked him for help finding a British publisher for his tales."
+    },
+    {
+      "qid": "Q33977",
+      "reason": "Verne wrote An Antarctic Mystery as a sequel to Poe’s novel The Narrative of Arthur Gordon Pym of Nantucket."
+    },
+    {
+      "qid": "Q169566",
+      "reason": "Lovecraft drew on Poe’s horror stories in his own fiction and devoted a section of Supernatural Horror in Literature to Poe’s influence."
+    }
+  ],
+  "meta": {
+    "qid": "Q16867",
+    "locale": "en",
+    "subjectDates": "1809–1849",
+    "approvedAt": "2026-12-08T16:13:25.673Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

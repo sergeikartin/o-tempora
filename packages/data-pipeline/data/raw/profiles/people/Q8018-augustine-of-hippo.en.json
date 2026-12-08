@@ -1,0 +1,83 @@
+{
+  "overview": "Augustine of Hippo was a teacher of rhetoric who became a Christian bishop in Roman North Africa, in what is now Algeria. In Confessions he examined his own conversion and the workings of memory and desire. In The City of God he asked what Christians owed to earthly societies and where they should place their hopes as Roman power faltered. His writings on free will, original sin, and the need for divine grace shaped Western Christianity for centuries, influencing both medieval Catholic thinkers and Protestant reformers.",
+  "keyMoments": [
+    {
+      "date": "AD 386–387",
+      "title": "Conversion in Milan",
+      "text": "While teaching rhetoric in Milan, Augustine heard **Ambrose** preach and found in his sermons new ways to read the Bible. Augustine later recalled hearing a childlike voice in a garden urging him to pick up a book and read, so he opened the letters of Paul. He gave up his teaching post, and at **Easter 387** Ambrose baptized him and his son Adeodatus together.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Augustine_of_Hippo"
+    },
+    {
+      "date": "c. AD 396",
+      "title": "Bishop of Hippo",
+      "text": "After returning to North Africa, Augustine had been ordained a priest in the port of **Hippo Regius**, now Annaba. About five years later he succeeded the local bishop, taking on duties that ranged from preaching to settling disputes. The skills he had once used to train public speakers now served him in **sermons for an ordinary congregation**, where he had to make difficult ideas clear to people with little formal education.",
+      "sourceUrl": "https://plato.stanford.edu/entries/augustine/index.html"
+    },
+    {
+      "date": "c. AD 397–400",
+      "title": "A life examined in writing",
+      "text": "As bishop, Augustine wrote **Confessions**, recounting his youth and conversion in the form of a prayer addressed to God. He tried to understand his past through the Christian idea of **grace**, help that God gives without anyone earning it. Eventually the story of his life gives way to questions about memory and time, and the book ends with Augustine reading the opening of Genesis.",
+      "sourceUrl": "https://plato.stanford.edu/entries/augustine/index.html"
+    },
+    {
+      "date": "c. AD 413–426",
+      "title": "Two cities, two loves",
+      "text": "After the **sack of Rome in 410**, some defenders of Rome’s traditional religion blamed the disaster on the abandonment of its gods. Augustine answered them in **The City of God**, then widened the argument into an account of human history. He described two communities defined by what people love most, God or themselves, whose members live side by side in earthly societies.",
+      "sourceUrl": "https://plato.stanford.edu/entries/augustine/index.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "One of Augustine’s most searching accounts of wrongdoing begins with **stolen pears**. In Confessions he recalls that he and his friends raided a tree at night and threw most of the fruit to pigs, even though he had better pears at home. He doubts he would have done it alone and uses the incident to ask why doing something wrong can feel like a way to belong.",
+      "isLegend": false,
+      "sourceUrl": "https://www.newadvent.org/fathers/110102.htm"
+    },
+    {
+      "text": "According to his fellow bishop and biographer Possidius, Augustine had **a verse on his dining table** warning guests against speaking ill of anyone who was absent. At one meal some fellow bishops ignored it. Possidius was there when Augustine told them that either the verse would have to go or he would leave the table.",
+      "isLegend": false,
+      "sourceUrl": "https://www.tertullian.org/fathers/possidius_life_of_augustine_02_text.htm"
+    },
+    {
+      "text": "Late in life Augustine became his own reviewer. In the **Retractations** he went back through 93 of his works in chronological order, explaining and correcting passages he now found misleading or wrong. The result lets readers see where his thinking changed, with the older bishop commenting on books he had written before he was even a priest.",
+      "isLegend": false,
+      "sourceUrl": "https://ccel.org/ccel/schaff/npnf101/npnf101.iv.4.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q43689",
+      "reason": "Ambrose’s preaching helped Augustine rethink Christianity in Milan, and Ambrose baptized him there in 387."
+    },
+    {
+      "qid": "Q234689",
+      "reason": "Augustine’s mother Monica opposed his adherence to Manichaeism and followed him to Milan, where she witnessed his turn to Christianity."
+    },
+    {
+      "qid": "Q1463845",
+      "reason": "The sack of Rome prompted Augustine to begin The City of God, his response to claims that Christianity had brought disaster on the city."
+    },
+    {
+      "qid": "Q203922",
+      "reason": "Augustine followed the religion founded by Mani for about nine years and later wrote books arguing against it."
+    },
+    {
+      "qid": "Q1541",
+      "reason": "Reading Cicero’s now largely lost dialogue Hortensius as a student in Carthage awakened Augustine’s interest in philosophy."
+    }
+  ],
+  "meta": {
+    "qid": "Q8018",
+    "locale": "en",
+    "subjectDates": "AD 354–430",
+    "approvedAt": "2026-12-08T16:13:27.194Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}
