@@ -1,0 +1,74 @@
+{
+  "overview": "Muhammad Ali was an American boxer from Louisville, Kentucky, who won Olympic gold as Cassius Clay and went on to win the world heavyweight title three times. He brought quick footwork and a gift for provocation to bouts with Sonny Liston, Joe Frazier, and George Foreman, including the Rumble in the Jungle in Zaire and the Thrilla in Manila. His refusal to serve during the Vietnam War cost him his title and made him a prominent voice in American debates over war, race, and religious conviction. After retiring, he used his fame for humanitarian work, including as a United Nations Messenger of Peace.",
+  "keyMoments": [
+    {
+      "date": "1960",
+      "title": "From Rome to the paid ranks",
+      "text": "At 18, Cassius Clay traveled to the Olympics a few months out of high school. He reached the **light heavyweight final**, where he beat the Polish veteran Zbigniew Pietrzykowski for **Olympic gold**. By the end of October he had left amateur boxing behind, winning a six-round decision over Tunney Hunsaker in his first professional bout.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+    },
+    {
+      "date": "1964",
+      "title": "The Liston upset",
+      "text": "Few expected the 22-year-old challenger to leave Miami Beach with the heavyweight crown. He used his speed to get clear of **Sonny Liston** and had the better of the sixth round. When Liston failed to come out for the seventh, the title went to Cassius Clay. The new champion soon made his ties to the **Nation of Islam** public and took the name Muhammad Ali.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+    },
+    {
+      "date": "1967–1971",
+      "title": "The cost of refusing the draft",
+      "text": "At an induction center in Houston, Ali stayed put when his name was called, citing his faith and opposition to the **Vietnam War**. A jury convicted him of refusing induction, and boxing authorities stripped him of his title and suspended his license. He lost more than three years in the ring but returned to boxing while his appeal was still pending. The **U.S. Supreme Court** overturned his conviction in 1971.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+    },
+    {
+      "date": "1974",
+      "title": "A second heavyweight crown",
+      "text": "George Foreman entered the **Rumble in the Jungle** in Zaire as the unbeaten favorite. Ali spent much of the bout along the ropes, covering up and letting Foreman tire himself in a tactic remembered as the **rope-a-dope**. He knocked Foreman out in the eighth round to regain the title. The fight was scheduled for before dawn in Kinshasa to reach U.S. viewers the previous evening.",
+      "sourceUrl": "https://origins.osu.edu/milestones/the-rumble-in-the-jungle"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Months before facing Sonny Liston for the title, Ali put his prediction of victory on vinyl. Released in 1963 under the name Cassius Clay, **I Am the Greatest!** captured his rhymes and boasts, complete with audience reactions and occasional musical backing. The record earned the heavyweight contender a Grammy nomination for comedy.",
+      "isLegend": false,
+      "sourceUrl": "https://alicenter.org/muhammad-ali-renaissance-man/"
+    },
+    {
+      "text": "Lighting the cauldron at the 1996 Atlanta Olympics was only the first of Ali’s appearances at those Games. During halftime of the men’s basketball final, Olympic committee president Juan Antonio Samaranch handed him a **replacement gold medal**. Ali had won the original in Rome 36 years earlier, and its whereabouts remain unknown.",
+      "isLegend": false,
+      "sourceUrl": "https://alicenter.org/muhammad-ali-an-olympic-life/"
+    },
+    {
+      "text": "Look up for Ali’s star on the **Hollywood Walk of Fame**. When the chamber of commerce honored him in 2002 in the live performance category, it mounted his star at eye level outside the theater that hosts the Academy Awards. Ali had asked that people never walk on his name because he shared it with the Islamic prophet Muhammad.",
+      "isLegend": false,
+      "sourceUrl": "https://www.abc.net.au/news/2016-06-06/muhammad-ali-a-unique-star-even-on-hollywood-boulevard/7479772"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "malcolm-x",
+      "reason": "Malcolm X mentored Ali in the Nation of Islam before their friendship broke when Malcolm left the movement.",
+      "name": "Malcolm X",
+      "lane": "people"
+    },
+    {
+      "slug": "vietnam-war",
+      "reason": "Ali’s refusal to enter the U.S. military during the Vietnam War led to a criminal conviction and cost him his heavyweight title.",
+      "name": "Vietnam War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "mobutu-sese-seko",
+      "reason": "Mobutu financed the fight between Ali and George Foreman on the condition that it take place in Zaire.",
+      "name": "Mobutu Sese Seko",
+      "lane": "people"
+    },
+    {
+      "slug": "toni-morrison",
+      "reason": "As an editor at Random House, Toni Morrison worked on Ali’s 1975 autobiography, The Greatest.",
+      "name": "Toni Morrison",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Muhammad%20Ali%2C%20gtfy.00140.jpg"
+}

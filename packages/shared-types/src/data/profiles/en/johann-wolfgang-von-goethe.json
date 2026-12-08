@@ -1,0 +1,74 @@
+{
+  "overview": "Johann Wolfgang von Goethe was a German poet, novelist, and playwright who spent most of his adult life in Weimar, where he advised a duke and directed the court theater. He gained European fame with The Sorrows of Young Werther, a novel told largely through the letters of a young man in love with a woman promised to someone else. In Faust, a verse drama he worked on for decades, a restless scholar makes a bargain with the devil. His friendship with Friedrich Schiller helped make Weimar a center of German literature, and his writing went on to inspire composers from Franz Schubert to Gustav Mahler.",
+  "keyMoments": [
+    {
+      "date": "1774",
+      "title": "A novel built from letters",
+      "text": "While working in law in Wetzlar, Goethe grew close to **Charlotte Buff**, who was engaged to another man. In **The Sorrows of Young Werther**, he drew on that experience and on the death of an acquaintance to tell the story of a young man consumed by an impossible love. The book brought him fame across Europe, though its success earned him little money.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+    },
+    {
+      "date": "1775",
+      "title": "A place at court",
+      "text": "The eighteen-year-old **Duke Karl August** invited the novelist to Weimar, where his mother, Duchess Anna Amalia, had already made the court a gathering place for artists. Goethe settled there and became the duke’s adviser, taking on work far from the writing desk. He sat on the privy council and dealt with roads and mines, even overseeing **the reopening of silver mines** in nearby Ilmenau.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+    },
+    {
+      "date": "1794",
+      "title": "The start of a literary friendship",
+      "text": "In June, **Friedrich Schiller** wrote to invite Goethe to contribute to his new journal, Die Horen. The invitation opened a correspondence in which each writer offered criticism as the other worked, with Goethe developing Wilhelm Meister’s Apprenticeship and Schiller shaping his Wallenstein trilogy. By Schiller’s death in 1805, the two had exchanged **more than a thousand letters**.",
+      "sourceUrl": "https://100schaetze.klassik-stiftung.de/objekt/briefwechsel-zwischen-schiller-und-goethe-1794-1805/"
+    },
+    {
+      "date": "1808",
+      "title": "A scholar wagers his soul",
+      "text": "Goethe published the first part of **Faust**, the play he would keep working on until the end of his life. Its scholar has exhausted what books can teach him and turns to **Mephistopheles** for experiences that might satisfy him. The wager turns on a single moment: if Faust ever enjoys one enough to ask it to stay, he loses.",
+      "sourceUrl": "https://germanhistorydocs.org/the-holy-roman-empire-1648-1815/johann-wolfgang-von-goethe-excerpts-from-faust-1808"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Goethe traveled to Italy **incognito** in 1786, when he was already a famous writer. In Rome he stayed with the painter Johann Heinrich Wilhelm Tischbein, who painted him reclining among the ruins they had visited together. The portrait became one of Goethe’s best known likenesses, though if you look closely, he seems to have **two left feet**.",
+      "isLegend": false,
+      "sourceUrl": "https://sammlung.staedelmuseum.de/en/work/goethe-in-the-roman-campagna"
+    },
+    {
+      "text": "Goethe put **magenta** opposite green on his color wheel, giving a place to a hue absent from Newton’s spectrum. His way of thinking about color caught the eye of J. M. W. Turner. The painter wrote notes in his copy of Goethe’s book and carried the poet’s name into the title of a painting, **Light and Colour (Goethe’s Theory)**.",
+      "isLegend": false,
+      "sourceUrl": "https://physicstoday.aip.org/features/exploratory-experimentation-goethe-land-and-color-theory"
+    },
+    {
+      "text": "The Persian poet **Hafez** inspired Goethe to write the West-Eastern Divan, a collection of poems published in 1819. A living correspondent helped shape it, too. **Marianne von Willemer** exchanged letters with Goethe and wrote some of the poems that appeared in the book.",
+      "isLegend": false,
+      "sourceUrl": "https://goethe.klassik-stiftung.de/de/objekt/gnd/4125009-6/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "friedrich-schiller",
+      "reason": "Goethe and Schiller critiqued each other’s work, and Goethe premiered Schiller’s plays at the Weimar court theater.",
+      "name": "Friedrich Schiller",
+      "lane": "people"
+    },
+    {
+      "slug": "johann-gottfried-herder",
+      "reason": "Herder met Goethe while the younger writer was studying law in Strasbourg and encouraged his interest in Shakespeare and folk poetry.",
+      "name": "Johann Gottfried Herder",
+      "lane": "people"
+    },
+    {
+      "slug": "hafez",
+      "reason": "Hafez’s collected Persian poems inspired Goethe’s West-Eastern Divan.",
+      "name": "Hafez",
+      "lane": "people"
+    },
+    {
+      "slug": "ludwig-van-beethoven",
+      "reason": "Beethoven composed incidental music for Goethe’s play Egmont and met him in 1812.",
+      "name": "Ludwig van Beethoven",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Goethe%20%28Stieler%201828%29.jpg"
+}

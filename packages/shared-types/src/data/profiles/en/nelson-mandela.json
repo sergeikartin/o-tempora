@@ -1,0 +1,75 @@
+{
+  "overview": "Nelson Mandela was a South African lawyer and leader of the African National Congress (ANC), which fought apartheid, the system of racial segregation that kept power in white hands. He organized civil disobedience and later helped found an armed opposition group, eventually spending 27 years in prison. After his release he helped negotiate an end to white minority rule with President F. W. de Klerk and became South Africa’s first Black president in 1994. During his one term, South Africa adopted a new constitution and set up the Truth and Reconciliation Commission to investigate abuses committed under apartheid.",
+  "keyMoments": [
+    {
+      "date": "1952",
+      "title": "Civil disobedience goes national",
+      "text": "The African National Congress and the South African Indian Congress brought volunteers together to openly break six laws used to enforce apartheid. As national volunteer leader of the **Defiance Campaign**, Mandela became one of the country’s best-known opponents of segregation. The government prosecuted him and other organizers under the **Suppression of Communism Act**. He received a suspended sentence of nine months’ hard labor for his part in a campaign of nonviolent protest.",
+      "sourceUrl": "https://www.nelsonmandela.org/biography"
+    },
+    {
+      "date": "1964",
+      "title": "A defense from the dock",
+      "text": "Already serving a prison term, Mandela faced new charges of sabotage at the **Rivonia Trial**. With the death penalty a possibility, he told the court that a democratic society with equal opportunities was an ideal he was prepared to die for. Eight defendants were sentenced to **life in prison**. Seven, including Mandela, were taken to Robben Island, while Denis Goldberg, the only white man among those sentenced, was sent to Pretoria Prison.",
+      "sourceUrl": "https://www.nelsonmandela.org/biography"
+    },
+    {
+      "date": "1990",
+      "title": "Out of prison after 27 years",
+      "text": "After his government lifted the ban on the African National Congress, President **F. W. de Klerk** ordered Mandela’s unconditional release. Television cameras showed Mandela walking out of Victor Verster Prison hand in hand with his wife, Winnie Madikizela-Mandela. Hours later at Cape Town’s City Hall, he called for **negotiations** and insisted that the country’s Black majority must have the right to vote.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+    },
+    {
+      "date": "1994",
+      "title": "A government of former rivals",
+      "text": "Mandela cast a ballot at Ohlange High School in South Africa’s **first national election open to voters of all races**. The ANC won a majority, and the new National Assembly elected him president. After his May inauguration in Pretoria, he led a **Government of National Unity** that included the National Party, the same party that had put apartheid into law.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Mandela traveled abroad in 1962 to seek support for the anti-apartheid movement, Ethiopia issued him a passport under the name **David Motsamayi**. It was decades before he received his first **South African passport**, in his own name. His country issued it eight days after he walked out of prison in 1990.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nelsonmandela.org/news/entry/passports-tell-a-story"
+    },
+    {
+      "text": "On Robben Island, fellow prisoner Sonny Venkatrathnam disguised his **collected Shakespeare** with Diwali cards so that it would pass for a Hindu holy book. He invited other prisoners to sign beside a passage of their choosing. In December 1977, Mandela put his name beside lines in **Julius Caesar** where Caesar says that those who are afraid die many times, while the brave die only once.",
+      "isLegend": false,
+      "sourceUrl": "https://www.folger.edu/podcasts/shakespeare-unlimited/robben-island-shakespeare/"
+    },
+    {
+      "text": "When South Africa won the 1995 Rugby World Cup at home, Mandela handed the trophy to captain François Pienaar wearing a **Springbok jersey with Pienaar’s number 6**. Rugby and the Springbok emblem had long been associated with white South Africa. By wearing the same number as the captain, the country’s first Black president made the jersey a visible gesture of reconciliation.",
+      "isLegend": false,
+      "sourceUrl": "https://www.world.rugby/news/568693/el-dia-que-pienaar-y-mandela-se-vistieron-de-verde?lang=en"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "apartheid",
+      "reason": "Mandela organized resistance to apartheid and helped negotiate the end of the white minority government that enforced it.",
+      "name": "apartheid",
+      "lane": "milestones"
+    },
+    {
+      "slug": "mahatma-gandhi",
+      "reason": "Gandhi’s approach to nonviolent resistance helped shape the 1952 Defiance Campaign that Mandela organized.",
+      "name": "Mahatma Gandhi",
+      "lane": "people"
+    },
+    {
+      "slug": "haile-selassie-i",
+      "reason": "Mandela met Ethiopia’s emperor in Addis Ababa in 1962 while seeking international support for the anti-apartheid movement.",
+      "name": "Haile Selassie I",
+      "lane": "people"
+    },
+    {
+      "slug": "william-shakespeare",
+      "reason": "On Robben Island, Mandela signed his name beside a passage from Shakespeare’s Julius Caesar in a book shared by prisoners.",
+      "name": "William Shakespeare",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nelson%20Mandela%201994.jpg",
+  "imageAttribution": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel, via Wikimedia Commons"
+}

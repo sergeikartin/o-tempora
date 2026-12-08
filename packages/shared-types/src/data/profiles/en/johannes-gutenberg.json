@@ -1,0 +1,62 @@
+{
+  "overview": "Johannes Gutenberg was a fifteenth-century craftsman from Mainz who developed a system for printing with movable metal type in Europe, where books were still largely copied by hand. Movable type had already been used in East Asia. Gutenberg's workshop combined reusable letters, oil-based ink and a press to produce many copies of the same text, most famously the Gutenberg Bible. Printing spread through Europe in the decades that followed, making books cheaper to produce and helping ideas circulate during the Renaissance and Reformation.",
+  "keyMoments": [
+    {
+      "date": "1439",
+      "title": "A workshop secret goes to court",
+      "text": "When Gutenberg's business partner Andreas Dritzehn died in Strasbourg, his brothers sued to recover what he had invested or take his place. Witnesses in the **Strasbourg lawsuit** mentioned lead, molds and a **wooden press** made for the workshop. The records offer a rare glimpse of the tools Gutenberg was working with in the 1430s, though they leave open whether he had printed anything with them yet.",
+      "sourceUrl": "https://www.gutenberg-gesellschaft.de/en/johannes-gutenberg/gutenberg-in-strasbourg/seite"
+    },
+    {
+      "date": "1454–1455",
+      "title": "The Bible comes off the press",
+      "text": "Gutenberg brought out a large **Latin Bible** in Mainz with funding from Johann Fust. The text was set in dense black letters modeled on handwriting, and the workshop produced an estimated 160 to 185 copies on paper and parchment. The **42-line Bible** owes its name to the layout the printers settled on while they worked: in some copies, early pages still show 40 or 41 lines.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gutenberg_Bible"
+    },
+    {
+      "date": "November 1455",
+      "title": "Fust demands repayment",
+      "text": "Gutenberg's backer went to court in Mainz over **two advances of 800 guilders** each. The money had paid for a workshop and financed the Bible venture, but Johann Fust now wanted repayment and interest. The exact terms of the judgment are unclear, and Gutenberg probably lost much of the equipment for the Bible. The surviving **notary's record** gives historians a rare account of how the venture was financed.",
+      "sourceUrl": "https://www.mainz.de/en/microsite/gutenberg/zeit/zeitleiste_gutenberg"
+    },
+    {
+      "date": "1465",
+      "title": "A place at court",
+      "text": "Archbishop Adolf of Nassau took the printer into his household as a **gentleman of the court**. The appointment exempted Gutenberg from the usual **taxes and duties** owed by Mainz citizens. Its rewards were also practical: a court outfit and yearly provisions of grain and wine, benefits he was to receive for the rest of his life.",
+      "sourceUrl": "https://www.mainz.de/en/microsite/gutenberg/zeit/zeitleiste_gutenberg"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before he printed Bibles, Gutenberg set out to make **metal mirrors for pilgrims**. People who traveled to Aachen to see the city's holy relics believed a mirror could catch their blessing and carry it home. Gutenberg and his partners geared up for the crowds they expected in 1439, but the pilgrimage took place a year later.",
+      "isLegend": false,
+      "sourceUrl": "https://www.gutenberg-gesellschaft.de/en/johannes-gutenberg/gutenberg-in-strasbourg/seite"
+    },
+    {
+      "text": "Some early sheets of the Gutenberg Bible show an experiment with **printing in red as well as black**. Gutenberg abandoned the experiment for most of the run and left gaps where headings and initials belonged. Scribes filled in those spaces by hand, so a book that showed how a press could reproduce text in quantity still needed the same finishing skills as a manuscript.",
+      "isLegend": false,
+      "sourceUrl": "https://sites.utexas.edu/ransomcentermagazine/2017/07/05/instructions-for-reading-aloud-the-gutenberg-bible/"
+    },
+    {
+      "text": "The bronze Gutenberg in Mainz holds two pieces of type in one hand and a Bible in the other. The sculptor Bertel Thorvaldsen gave him a beard and the clothes of a well-to-do man, though **no portrait from Gutenberg's lifetime** survives. The statue unveiled in 1837 uses the tools and the book to identify a face no one could verify.",
+      "isLegend": false,
+      "sourceUrl": "https://www.mainz.de/en/angebote-entdecken/zu-gast-in-mainz/sehenswertes/gutenberg-denkmal"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "gutenberg-bible",
+      "reason": "Gutenberg's Mainz workshop used movable metal type to print this large Latin Bible on paper and parchment.",
+      "name": "Gutenberg Bible",
+      "lane": "milestones"
+    },
+    {
+      "slug": "pius-ii",
+      "reason": "The future Pope Pius II wrote in 1455 that he had seen sample sheets of Gutenberg's Bible and praised their legibility.",
+      "name": "Pius II",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gutenberg.jpg"
+}

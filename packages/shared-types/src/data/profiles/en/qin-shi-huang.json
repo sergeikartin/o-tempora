@@ -1,0 +1,69 @@
+{
+  "overview": "Qin Shi Huang began as king of Qin, one of seven major states vying for control of ancient China. After conquering its six rivals by 221 BC, he founded the Qin dynasty and became China’s first emperor. His government standardized writing, weights and measures, connected older fortifications along the northern frontier, and built the burial complex now known for its Terracotta Army. The dynasty fell within a few years of his death, but the centralized government he established became a model for later Chinese dynasties.",
+  "keyMoments": [
+    {
+      "date": "c. 246 BC",
+      "title": "A boy inherits Qin",
+      "text": "When **King Zhuangxiang** died, his son Zheng inherited a kingdom already at war with its neighbors. He was still a boy, so the prime minister, **Lü Buwei**, governed as regent. The man now running Qin had made his fortune as a merchant before helping Zheng’s father secure the very throne the boy had inherited.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
+    },
+    {
+      "date": "221 BC",
+      "title": "The first emperor",
+      "text": "Qin had already defeated five of its six rival kingdoms when **Qi** surrendered, ending the Warring States period. King Zheng adopted a new title, **huangdi**, usually translated as emperor, and called himself the First Emperor. He intended his heirs to follow as Second Emperor, Third Emperor, and onward, a numbering scheme that lasted only through his immediate successor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
+    },
+    {
+      "date": "213 BC",
+      "title": "The order to burn books",
+      "text": "Acting on the advice of his minister **Li Si**, the emperor ordered **privately held copies of certain classics and philosophical works** destroyed. The Han historian Sima Qian records that practical books on subjects such as medicine and agriculture were spared. Li Si even proposed that anyone who wanted to pursue learning should take government officials as their teachers.",
+      "sourceUrl": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-lisi-legalist-memorials.htm"
+    },
+    {
+      "date": "210 BC",
+      "title": "A death kept secret",
+      "text": "The emperor fell ill on a tour of eastern China and died far from his capital. In **Sima Qian’s account**, Chancellor Li Si kept the death quiet and conspired with the court official Zhao Gao to put a younger son, **Huhai**, on the throne. As the party traveled home, the smell of fish carried near the imperial carriage masked the smell of the body.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The gray and reddish clay figures familiar from the burial pits once stood in **brightly painted uniforms**. Qin artisans painted the warriors’ faces pink or pale yellow and used colors such as green, blue, and purple on their clothes. On senior officers, painted geometric patterns along the edges of the armor even reproduced the look of woven fabric.",
+      "isLegend": false,
+      "sourceUrl": "https://ajaonline.org/online-museum-review/369/"
+    },
+    {
+      "text": "The emperor made the **banliang** a standard coin of his new empire. The small round piece had a **square hole** in the middle and carried an inscription stating its value. That design lasted about two thousand years in China, long after the dynasty that spread it had disappeared.",
+      "isLegend": false,
+      "sourceUrl": "https://networksofthepast.csmvs.in/object/qin-dynasty-coin/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "founding-of-the-qin-dynasty",
+      "reason": "His conquest of the six rival states transformed the kingdom of Qin into the first unified Chinese empire.",
+      "name": "Founding of the Qin dynasty",
+      "lane": "milestones"
+    },
+    {
+      "slug": "terracotta-army",
+      "reason": "Farmers digging for water in 1974 found fragments of the life-size clay soldiers buried near his tomb.",
+      "name": "Terracotta Army",
+      "lane": "milestones"
+    },
+    {
+      "slug": "great-wall-of-china",
+      "reason": "He ordered older northern defenses linked into a frontier barrier that preceded the surviving Great Wall.",
+      "name": "Great Wall of China",
+      "lane": "milestones"
+    },
+    {
+      "slug": "sima-qian",
+      "reason": "His history of the Qin court preserved Li Si’s argument for burning books and the account of the emperor’s death in secret.",
+      "name": "Sima Qian",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Qinshihuangdi3.jpg"
+}

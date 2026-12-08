@@ -1,0 +1,69 @@
+{
+  "overview": "Benedictus de Spinoza, also known as Baruch Spinoza, was a seventeenth-century Dutch philosopher who grew up in Amsterdam’s Portuguese Jewish community and earned money grinding lenses. In the Ethics, he argued that God and nature are one reality and that understanding what causes our emotions can make us less subject to them. His Theological-Political Treatise read the Bible in light of its history and defended freedom of thought as essential to public peace. Both works shaped later debates about how to read scripture and what it means to be free.",
+  "keyMoments": [
+    {
+      "date": "1656",
+      "title": "Cast out at twenty-three",
+      "text": "On July 27, the leaders of Amsterdam’s **Portuguese Jewish congregation** issued a formal ban, known as a **herem**, against the young merchant. Their decree denounced his conduct and beliefs without specifying exactly what he had said or done. The congregation never lifted the ban, and Spinoza left Amsterdam within a few years. His major works, which might help explain what alarmed the leaders, were still unwritten.",
+      "sourceUrl": "https://plato.stanford.edu/entries/spinoza/"
+    },
+    {
+      "date": "1663",
+      "title": "A philosopher goes into print",
+      "text": "Spinoza set out to explain **René Descartes’s system** by arranging its arguments as a chain of definitions, axioms, and proofs. This **geometric method** gave readers a way to follow each claim from its starting assumptions, and Spinoza went on to use the same structure for his own Ethics. The book that first brought his name into print explained another philosopher’s ideas.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Baruch_Spinoza"
+    },
+    {
+      "date": "1670",
+      "title": "An anonymous defense of free inquiry",
+      "text": "Spinoza published the **Theological-Political Treatise** without putting his name on it. He argued that people should be free to think and speak about religion, and he approached **scripture as a historical text**, asking what its language revealed about when and by whom it was written. One clue he offered against Moses’s authorship of the entire Torah was right there in the text: it tells of events that took place after Moses’s death.",
+      "sourceUrl": "https://plato.stanford.edu/entries/spinoza/"
+    },
+    {
+      "date": "1677",
+      "title": "Friends bring the Ethics to press",
+      "text": "After Spinoza died in The Hague, friends gathered his **unpublished writings** and put them into print. The collection included his **Ethics**, which leads readers from definitions and proofs about nature to an account of human happiness. A Dutch translation appeared alongside the Latin edition, whose title page identified the author by his initials and omitted the names of the publisher and city.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Baruch_Spinoza"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1673, the Elector Palatine offered Spinoza a **professorship at Heidelberg** and promised him wide latitude to philosophize. The invitation also expressed the expectation that he would leave the established religion undisturbed. Spinoza declined, writing that he could not tell where the boundary lay between what he might teach and what might be taken as an attack on religion.",
+      "isLegend": false,
+      "sourceUrl": "https://www.ub.uni-heidelberg.de/Englisch/ausstellungen/juden_unihd2002/sektion-a/019.html"
+    },
+    {
+      "text": "Spinoza marked his letters with a seal bearing his initials, a **rose with thorns**, and the Latin word **Caute**, meaning ‘with caution.’ The design may play on his surname, since espina means ‘thorn’ in Spanish. It leaves an open question about who was meant to tread carefully: the writer of the letter or the person opening it.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cambridge.org/core/books/interpreting-spinoza/F90C93DE3F5AE7555B6787241222F27E/listing"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "rene-descartes",
+      "reason": "Spinoza published a geometric exposition of Descartes’s Principles of Philosophy before using the same method in his Ethics.",
+      "name": "René Descartes",
+      "lane": "people"
+    },
+    {
+      "slug": "thomas-hobbes",
+      "reason": "Hobbes’s account of why people agree to live under a common authority influenced the political argument of Spinoza’s Theological-Political Treatise.",
+      "name": "Thomas Hobbes",
+      "lane": "people"
+    },
+    {
+      "slug": "gottfried-wilhelm-leibniz",
+      "reason": "Leibniz corresponded with Spinoza and visited him in The Hague in 1676 to discuss philosophy.",
+      "name": "Gottfried Wilhelm Leibniz",
+      "lane": "people"
+    },
+    {
+      "slug": "christiaan-huygens",
+      "reason": "Their shared interest in optics brought them into contact, and Huygens praised the quality of Spinoza’s lenses.",
+      "name": "Christiaan Huygens",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Baruch_Spinoza",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spinoza.jpg"
+}

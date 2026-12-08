@@ -1756,7 +1756,8 @@
       "fameScore": 90.992706,
       "tagline": "Italian painter and architect (1483–1520)",
       "slug": "raphael",
-      "row": 9
+      "row": 9,
+      "hasProfile": true
     },
     {
       "id": "99598",
@@ -1778,7 +1779,8 @@
       "fameScore": 90.986823,
       "tagline": "first emperor of Qin Dynasty",
       "slug": "qin-shi-huang",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "19242322",
@@ -1800,7 +1802,8 @@
       "fameScore": 90.964463,
       "tagline": "German writer, artist, natural scientist and politician (1749–1832)",
       "slug": "johann-wolfgang-von-goethe",
-      "row": 7
+      "row": 7,
+      "hasProfile": true
     },
     {
       "id": "39034",
@@ -1822,7 +1825,8 @@
       "fameScore": 90.850395,
       "tagline": "American theoretical physicist (1904–1967)",
       "slug": "robert-oppenheimer",
-      "row": 18
+      "row": 18,
+      "hasProfile": true
     },
     {
       "id": "25439083",
@@ -1844,7 +1848,8 @@
       "fameScore": 90.736364,
       "tagline": "the founder of the Timurid Empire (1370–1405)",
       "slug": "timur",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "63747",
@@ -1866,7 +1871,8 @@
       "fameScore": 90.722483,
       "tagline": "American boxer (1942–2016)",
       "slug": "muhammad-ali",
-      "row": 14
+      "row": 14,
+      "hasProfile": true
     },
     {
       "id": "46755",
@@ -1888,7 +1894,8 @@
       "fameScore": 90.708824,
       "tagline": "King of the United Kingdom from 1936 to 1952",
       "slug": "george-vi",
-      "row": 17
+      "row": 17,
+      "hasProfile": true
     },
     {
       "id": "15872",
@@ -1911,7 +1918,8 @@
       "fameScore": 90.692073,
       "tagline": "English writer and philologist (1892–1973)",
       "slug": "j-r-r-tolkien",
-      "row": 16
+      "row": 16,
+      "hasProfile": true
     },
     {
       "id": "51695",
@@ -1933,7 +1941,8 @@
       "fameScore": 90.65352,
       "tagline": "Emperor of Austria and King of Hungary (1830-1916)",
       "slug": "franz-joseph-i-of-austria",
-      "row": 12
+      "row": 12,
+      "hasProfile": true
     },
     {
       "id": "3408",
@@ -1955,7 +1964,8 @@
       "fameScore": 90.634718,
       "tagline": "Dutch philosopher (1632-1677)",
       "slug": "benedictus-de-spinoza",
-      "row": 7
+      "row": 7,
+      "hasProfile": true
     },
     {
       "id": "649861",
@@ -1976,7 +1986,8 @@
       "fameScore": 90.618711,
       "tagline": "9th-century Persian mathematician and astronomer",
       "slug": "muhammad-ibn-musa-al-khwarizmi",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "4254144",
@@ -1998,7 +2009,8 @@
       "fameScore": 90.589138,
       "tagline": "Dutch painter and printmaker (1606–1669)",
       "slug": "rembrandt",
-      "row": 6
+      "row": 6,
+      "hasProfile": true
     },
     {
       "id": "15745",
@@ -2019,7 +2031,8 @@
       "fameScore": 90.576334,
       "tagline": "German inventor and craftsman (1400-1468)",
       "slug": "johannes-gutenberg",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "51271",
@@ -2041,7 +2054,8 @@
       "fameScore": 90.497115,
       "tagline": "King of France and Navarre from 1774 to 1791, then King of the French from 1791 to 1792 (1754-1793)",
       "slug": "louis-xvi-of-france",
-      "row": 9
+      "row": 9,
+      "hasProfile": true
     },
     {
       "id": "21492751",
@@ -2063,7 +2077,8 @@
       "fameScore": 90.452698,
       "tagline": "President of South Africa and anti-apartheid activist (1918–2013)",
       "slug": "nelson-mandela",
-      "row": 24
+      "row": 24,
+      "hasProfile": true
     },
     {
       "id": "21444",
@@ -2085,7 +2100,8 @@
       "fameScore": 90.446188,
       "tagline": "Italian diplomat and political and military theorist (1469–1527)",
       "slug": "niccolo-machiavelli",
-      "row": 10
+      "row": 10,
+      "hasProfile": true
     },
     {
       "id": "1623",
@@ -2107,7 +2123,8 @@
       "fameScore": 90.44513,
       "tagline": "president of the United States from 1829 to 1837",
       "slug": "andrew-jackson",
-      "row": 10
+      "row": 10,
+      "hasProfile": true
     },
     {
       "id": "2030",
@@ -2129,7 +2146,8 @@
       "fameScore": 90.392851,
       "tagline": "Christian theologian, philosopher, and saint (354–430)",
       "slug": "augustine-of-hippo",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "9549",
@@ -2151,7 +2169,8 @@
       "fameScore": 90.352532,
       "tagline": "American writer and literary critic (1809–1849)",
       "slug": "edgar-allan-poe",
-      "row": 5
+      "row": 5,
+      "hasProfile": true
     },
     {
       "id": "11319",
@@ -2173,7 +2192,8 @@
       "fameScore": 90.320483,
       "tagline": "English philosopher and statesman (1561–1626)",
       "slug": "francis-bacon",
-      "row": 8
+      "row": 8,
+      "hasProfile": true
     },
     {
       "id": "13486",
@@ -2193,7 +2213,8 @@
       "fameScore": 90.189807,
       "tagline": "Greek physician (c. 460 – c. 370 BC)",
       "slug": "hippocrates",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "10671",
@@ -2215,7 +2236,8 @@
       "fameScore": 90.16915,
       "tagline": "German philosopher (1844-1900)",
       "slug": "friedrich-nietzsche",
-      "row": 18
+      "row": 18,
+      "hasProfile": true
     },
     {
       "id": "5233",
@@ -2237,7 +2259,8 @@
       "fameScore": 90.163455,
       "tagline": "Swedish botanist, physician, and zoologist (1707–1778)",
       "slug": "carl-linnaeus",
-      "row": 6
+      "row": 6,
+      "hasProfile": true
     },
     {
       "id": "13550",
@@ -2259,7 +2282,8 @@
       "fameScore": 90.135241,
       "tagline": "Danish writer and poet (1805–1875)",
       "slug": "hans-christian-andersen",
-      "row": 11
+      "row": 11,
+      "hasProfile": true
     },
     {
       "id": "13574",
@@ -2282,7 +2306,8 @@
       "fameScore": 90.059145,
       "tagline": "Greek historian and geographer (c.484–c.425 BC)",
       "slug": "herodotus",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "32817",

@@ -1,0 +1,74 @@
+{
+  "overview": "Rembrandt van Rijn was a painter and printmaker of the Dutch Golden Age who began his career in Leiden and made his name in Amsterdam. In The Night Watch and The Anatomy Lesson of Dr. Nicolaes Tulp, he turned group portraits into scenes of people absorbed in what they were doing. His biblical paintings, etchings, and self-portraits used light, shadow, and the texture of paint or ink to draw attention to a face or gesture. His prints circulated widely, and his workshops trained Dutch painters such as Gerrit Dou and Ferdinand Bol.",
+  "keyMoments": [
+    {
+      "date": "1632",
+      "title": "A commission from the surgeons",
+      "text": "Soon after moving to Amsterdam, Rembrandt won a major commission from the city’s **surgeons’ guild**. In **The Anatomy Lesson of Dr. Nicolaes Tulp**, he built the group portrait around a public dissection. The painting helped establish his reputation as a portraitist in his new city. The doctors in dark clothes crowd around the pale body as Tulp shows them the workings of an exposed forearm.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp"
+    },
+    {
+      "date": "1642",
+      "title": "A militia portrait in motion",
+      "text": "Amsterdam’s civic guards commissioned a large painting for their headquarters, and Rembrandt chose the instant **Captain Frans Banninck Cocq** signals his lieutenant to get the company moving. In **The Night Watch**, figures overlap and turn as the guards assemble. The light picks out the captain’s outstretched hand and, among the men, a girl with a dead chicken dangling from her waist.",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544"
+    },
+    {
+      "date": "1656–1658",
+      "title": "The collection goes to auction",
+      "text": "Under pressure from creditors, Rembrandt **declared insolvency** in 1656. His possessions went up for sale, and in 1658 his Amsterdam house was sold at auction, forcing his household to move to **more modest lodgings on the Rozengracht**. The inventory gives a glimpse of what he had assembled over the years, from drawings by Renaissance artists to armor, coral, and two lion skins.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rembrandt#Insolvency"
+    },
+    {
+      "date": "1662",
+      "title": "A portrait that looks back",
+      "text": "After his financial troubles, Rembrandt still secured a commission from the **Amsterdam drapers’ guild**. The sitters in **The Syndics** were wardens who checked the quality of cloth, and he painted them around a table with an open sample book. Their eyes turn outward in the same moment, as though someone arriving at the table has interrupted the meeting. That someone seems to be the viewer.",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/The-Sampling-Officials-of-the-Amsterdam-Drapers-Guild-Known-as-The-Syndics--575b43f479d021359fb5f63b32f7c234"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "**The Hundred Guilder Print** takes its name from an eye-catching price. An Antwerp print dealer was already complaining about the cost in 1654, only a few years after Rembrandt completed the etching. The image brings several episodes from the Gospel of Matthew into one crowd, including a camel at the right edge that calls to mind the saying about a rich man and the eye of a needle.",
+      "isLegend": false,
+      "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Studies-for-the-Sick-Woman-in-the-Hundred-Guilder-Print--7d629feb0875efc4dbe6205293f04288"
+    },
+    {
+      "text": "Portraits from **Mughal India** reached Amsterdam aboard Dutch trading ships. Rembrandt studied their costumes and poses and made his own versions on Asian paper, including a rider with a brilliant halo and four Muslim scholars seated beneath a tree. **Twenty-three of his Mughal drawings survive**, a record of what an artist working in Amsterdam could learn from paintings that had crossed oceans.",
+      "isLegend": false,
+      "sourceUrl": "https://www.getty.edu/art/exhibitions/rembrandt_india/inner.html"
+    },
+    {
+      "text": "When The Night Watch was moved to Amsterdam’s town hall in or shortly after 1715, the canvas was **cut down to fit between two doors**. A small copy attributed to Gerrit Lundens preserves the earlier arrangement. It shows two entire figures on the left that disappeared from Rembrandt’s canvas and more of the drummer at the other edge.",
+      "isLegend": false,
+      "sourceUrl": "https://www.rijksmuseum.nl/en/story/the-missing-pieces-of-the-night-watch-article"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "peter-paul-rubens",
+      "reason": "Rubens’s dramatic biblical paintings helped shape early Amsterdam works such as Rembrandt’s The Blinding of Samson.",
+      "name": "Peter Paul Rubens",
+      "lane": "people"
+    },
+    {
+      "slug": "raphael",
+      "reason": "Rembrandt sketched Raphael’s portrait of Baldassare Castiglione and took cues from it for his own painted and etched self-portraits.",
+      "name": "Raphael",
+      "lane": "people"
+    },
+    {
+      "slug": "titian",
+      "reason": "Rembrandt modeled the turn of his body and the prominent sleeve in his 1640 self-portrait on Titian’s Portrait of a Man.",
+      "name": "Titian",
+      "lane": "people"
+    },
+    {
+      "slug": "shah-jahan",
+      "reason": "Shah Jahan appears in eight of Rembrandt’s surviving drawings after Mughal portraits, including two on horseback.",
+      "name": "Shah Jahan",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Rembrandt",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rembrandt%20van%20Rijn%20-%20Self-Portrait%20-%20Google%20Art%20Project.jpg"
+}

@@ -1,0 +1,63 @@
+{
+  "overview": "J. R. R. Tolkien was a twentieth-century English writer and Oxford professor who studied the history of languages and the literature they carried. In The Hobbit and The Lord of the Rings, he sent unlikely heroes into Middle-earth, a world he had given its own languages, poems, and ancient histories. The books helped make that kind of fully imagined world a hallmark of modern fantasy.",
+  "keyMoments": [
+    {
+      "date": "1916–1917",
+      "title": "An early story of Middle-earth",
+      "text": "Tolkien served as a British army signals officer at the **Battle of the Somme** until trench fever sent him back to England. During his recovery in Staffordshire, he began writing about a hidden city of Elves that falls to an enemy army. **The Fall of Gondolin** became the first of his Book of Lost Tales, an early attempt to set down the legends behind his invented world.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
+    },
+    {
+      "date": "1936",
+      "title": "A defense of the monsters",
+      "text": "Scholars had often mined the Old English poem Beowulf for historical evidence and regarded its monsters as a distraction. In his lecture **Beowulf: The Monsters and the Critics**, Tolkien argued that the poem needed those creatures to tell its story about human courage and mortality. The lecture helped change how scholars read the poem by putting **its art as poetry** at the center of the discussion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
+    },
+    {
+      "date": "1937",
+      "title": "Bilbo finds his readers",
+      "text": "Susan Dagnall, who worked for a London publisher, persuaded Tolkien to submit a story he had written for his children. **The Hobbit** reached readers with maps and illustrations drawn by the author himself in its early editions. Children and adults took to Bilbo Baggins’s adventure, and the publishers’ request for **a sequel** gave Tolkien a reason to return to Middle-earth.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
+    },
+    {
+      "date": "1954–1955",
+      "title": "A larger Middle-earth",
+      "text": "The requested follow-up grew into a darker novel that drew on legends Tolkien had been writing for years. More than a decade of work produced **The Lord of the Rings**, published in three volumes with maps and appendices tracing the world beyond the main story. Readers could even see **the One Ring’s inscription** in Tolkien’s own calligraphy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Tolkien’s eldest child asked where Father Christmas lived, a letter arrived with a painting of his house. Over the years Tolkien turned these replies into an illustrated account of **life at the North Pole**. One letter blamed a spectacular burst of the Northern Lights on the **North Polar Bear**, whose own sketch showed the reindeer bolting and presents spilling from the sleigh.",
+      "isLegend": false,
+      "sourceUrl": "https://www.tolkienestate.com/painting/for-children/"
+    },
+    {
+      "text": "A walk with his wife Edith in a Yorkshire wood gave Tolkien the idea for Lúthien, the immortal elf who falls in love with a mortal man in The Silmarillion. After Edith died, Tolkien had **Lúthien** added to her gravestone. In a letter to their son Michael, he cast himself as the mortal Beren and grieved that he had no way to bring her back.",
+      "isLegend": false,
+      "sourceUrl": "https://www.tolkienestate.com/writing/catherine-mcilwaine-beren-and-luthien/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "c-s-lewis",
+      "reason": "A close friend and fellow member of the Inklings, Lewis encouraged Tolkien through the long writing of The Lord of the Rings.",
+      "name": "C. S. Lewis",
+      "lane": "people"
+    },
+    {
+      "slug": "battle-of-the-somme",
+      "reason": "Tolkien served on the Somme as a signals officer in the Lancashire Fusiliers before trench fever forced him back to England.",
+      "name": "Battle of the Somme",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "w-h-auden",
+      "reason": "Auden heard Tolkien recite Beowulf as a student and later told his former teacher that he had sounded like Gandalf.",
+      "name": "W. H. Auden",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/J.%20R.%20R.%20Tolkien%2C%20ca.%201925.jpg"
+}

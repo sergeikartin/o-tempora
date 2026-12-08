@@ -1,0 +1,74 @@
+{
+  "overview": "Hans Christian Andersen was a nineteenth-century Danish writer who grew up in Odense and went to Copenhagen as a teenager to try his luck in the theater. He wrote novels, plays, poems, and travel books, but became best known for fairy tales such as The Little Mermaid, The Ugly Duckling, and The Emperor’s New Clothes. His tales sound like stories told aloud, whether they follow a child who sees through a ruler’s vanity or give a tin soldier a life of his own. Translations made his work an international success in his lifetime, and the tales have since been adapted for ballet, theater, and film.",
+  "keyMoments": [
+    {
+      "date": "1819–1822",
+      "title": "From the stage to school",
+      "text": "At fourteen, the son of a shoemaker and a washerwoman left Odense for Copenhagen, hoping to make a living as a performer. He tried his luck at the **Royal Danish Theatre**, but his singing voice changed and he turned his attention to writing. Theater director **Jonas Collin** persuaded King Frederick VI to help pay for his schooling. By the time he went to grammar school in Slagelse, he had already published a ghost story.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+    },
+    {
+      "date": "1835",
+      "title": "Four stories in a booklet",
+      "text": "A Copenhagen publisher issued the first installment of **Fairy Tales Told for Children** as a slim booklet. Three of the four tales drew on stories Andersen had heard as a child, including **The Princess and the Pea**. The fourth, Little Ida’s Flowers, was a story of his own about flowers that come alive at night. Some Danish critics objected to the informal style, the very quality that made the stories sound as if someone were telling them in the room.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+    },
+    {
+      "date": "1846",
+      "title": "A new audience in Britain",
+      "text": "A year before Andersen first visited England, readers there could buy his fairy tales in **English translation**. One of the early translators, **Mary Howitt**, called her collection Wonderful Stories for Children. More editions followed as the tales found an audience. Some translators worked from versions already published in German, so a story could pass through two languages before it reached an English child.",
+      "sourceUrl": "https://museumodense.dk/udgivelser/hans-christian-andersen-an-infectious-genius/"
+    },
+    {
+      "date": "1867",
+      "title": "Odense welcomes him home",
+      "text": "On 6 December, Andersen returned to the town hall he had visited as a child to receive the title of **honorary citizen**. In his speech, he compared himself to Aladdin, looking out from his palace at the streets where he had once walked as a poor boy. That evening the town’s artisans came to the square in a **torchlight procession**, and he listened to them sing from an open window.",
+      "sourceUrl": "https://museumodense.dk/udgivelser/aeresborger/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1857, Andersen went to stay with **Charles Dickens** in Kent for at most a fortnight and ended up staying five weeks. Ten years earlier Dickens had given him a copy of The Chimes inscribed to him from a friend and admirer. After the visit Dickens put up a different kind of note in the house, saying that those five weeks had felt like ages to the family.",
+      "isLegend": false,
+      "sourceUrl": "https://dickensmuseum.com/blogs/charles-dickens-museum/hans-christian-andersen-the-eccentric-guest"
+    },
+    {
+      "text": "Andersen could make a little scene with **paper and scissors**. In the summer of 1874, he gave a pastor’s daughter a bouquet and decided it needed wrapping. She watched as he took scissors and paper from his pocket and made a holder then and there. Even the wrapping became a picture, with a butterfly and dancing girls.",
+      "isLegend": false,
+      "sourceUrl": "https://www.kb.dk/en/inspiration/hans-christian-andersens-manuscripts-and-letters/hans-christian-andersens-own-hand"
+    },
+    {
+      "text": "In 2012, a local historian going through a family’s papers found a copy of **The Tallow Candle**, a story scholars believe Andersen wrote as a schoolboy. Its hero is a neglected candle that finds its purpose when a tinderbox lights it. Years before he wrote The Steadfast Tin Soldier, Andersen was already imagining what an ordinary household object might feel.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/books/2012/dec/13/hans-christian-andersen-first-fairytale"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "frederick-vi-of-denmark",
+      "reason": "Frederick VI helped pay for Andersen’s schooling after the theater director Jonas Collin intervened on his behalf.",
+      "name": "Frederick VI of Denmark",
+      "lane": "people"
+    },
+    {
+      "slug": "hans-christian-rsted",
+      "reason": "The physicist mentored Andersen and predicted that his fairy tales would outlast the fame of his first novel.",
+      "name": "Hans Christian Ørsted",
+      "lane": "people"
+    },
+    {
+      "slug": "charles-dickens",
+      "reason": "Andersen admired Dickens’s novels, met him on his first visit to England, and later stayed at his home in Kent.",
+      "name": "Charles Dickens",
+      "lane": "people"
+    },
+    {
+      "slug": "s-ren-kierkegaard",
+      "reason": "Kierkegaard devoted his first book to a critique of Andersen as a novelist, focusing on Only a Fiddler.",
+      "name": "Søren Kierkegaard",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Hans_Christian_Andersen",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hans%20Christian%20Andersen%20by%20Thora%20Hallager%201869.jpg"
+}

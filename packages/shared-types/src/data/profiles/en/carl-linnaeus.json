@@ -1,0 +1,79 @@
+{
+  "overview": "Carl Linnaeus was an eighteenth-century Swedish botanist and physician who gave naturalists a common way to name living things. In Species Plantarum and Systema Naturae, he made consistent use of two-part names, combining the name of a group called a genus with a word that distinguishes the species within it. He also sorted organisms into a hierarchy, fitting species into increasingly broad groups. Scientists still use the two-part naming convention even as new evidence reshapes the groups themselves.",
+  "keyMoments": [
+    {
+      "date": "1732",
+      "title": "Fieldwork in Lapland",
+      "text": "Linnaeus left Uppsala with a journal and sheets of paper for **pressing plants**. He traveled around the Gulf of Bothnia and made trips inland, sometimes dismounting to inspect a flower or a rock. His observations became the basis of **Flora Lapponica**, a catalogue that recorded where plants grew as well as what they looked like.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Linnaeus"
+    },
+    {
+      "date": "1735",
+      "title": "Nature on a page",
+      "text": "While in the Dutch Republic, Linnaeus published the first edition of **Systema Naturae**. It divided nature into **three kingdoms**, one each for plants, animals, and minerals, and sorted each kingdom into smaller groups. A reader could take in the arrangement of an entire kingdom on a two-page table. His contemporaries compared the tables to maps that could be hung on a wall.",
+      "sourceUrl": "https://www.linnean.org/research-collections/on-display/staircase/naming-nature"
+    },
+    {
+      "date": "1753",
+      "title": "Plant names in two words",
+      "text": "Naturalists had often referred to plants by strings of Latin words that described their features. In **Species Plantarum**, Linnaeus gave thousands of plants short names while keeping descriptions alongside them. A plantain once identified by a phrase about its hairy leaves and cylindrical flower spike could now be called **Plantago media**. The book became the starting point for the scientific names of most plants.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Species_Plantarum"
+    },
+    {
+      "date": "1758",
+      "title": "A name for our species",
+      "text": "The tenth edition of Systema Naturae applied two-part names consistently to animals and helped set the starting point for modern zoological naming. It gave humans the name **Homo sapiens** and placed them among the **primates**, the new name for the group in which Linnaeus had already put humans alongside apes. The edition also assigned stereotypes about behavior to geographic groups of humans, helping lay the groundwork for scientific racism.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Linnaeus"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In Hamburg in 1735, a collector was trying to sell the supposed remains of a **seven-headed hydra**. When Linnaeus examined it, he found teeth like those of weasels or ferrets and a body covered in snakeskin. The forgery had already made it into print the year before, complete with an illustration in a natural history book.",
+      "isLegend": false,
+      "sourceUrl": "https://royalsociety.org/blog/2022/01/redacting-the-hamburg-hydra/"
+    },
+    {
+      "text": "Linnaeus noticed that some flowers opened and closed at regular hours, and he proposed using their different schedules as a **flower clock**. The time would be read from which flowers were open. The idea depended on local conditions, since a plant that opened at a certain hour in Sweden might keep a different schedule at another latitude.",
+      "isLegend": false,
+      "sourceUrl": "https://www.linnean.org/news/2013/03/04/march-2013-linnaeus-floral-clock"
+    },
+    {
+      "text": "At the Dutch estate of George Clifford, Linnaeus mimicked tropical growing conditions and coaxed a **banana plant** into flower and fruit. Word spread that a banana had fruited in Holland, and Linnaeus eventually devoted an entire book, Musa Cliffortiana, to the plant.",
+      "isLegend": false,
+      "sourceUrl": "https://www.linnean.org/research-collections/on-display/staircase/naming-nature"
+    },
+    {
+      "text": "A **type specimen** is the individual to which a species name is formally tied. In 1959, the botanist William Stearn designated Linnaeus himself as the type for the human species. The man who gave our species its scientific name thus became its reference specimen, more than two centuries after he published the name.",
+      "isLegend": false,
+      "sourceUrl": "https://www.iczn.org/outreach/faqs"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "first-voyage-of-james-cook",
+      "reason": "Linnaeus's former student Daniel Solander joined the Endeavour expedition as a naturalist, taking his training in botanical classification to the Pacific.",
+      "name": "first voyage of James Cook",
+      "lane": "milestones"
+    },
+    {
+      "slug": "maria-sibylla-merian",
+      "reason": "Linnaeus used Maria Sibylla Merian's illustrated work on Suriname insects to classify plants, including the yellow granadilla passionflower.",
+      "name": "Maria Sibylla Merian",
+      "lane": "people"
+    },
+    {
+      "slug": "adolf-fredrik-of-sweden",
+      "reason": "Adolf Fredrik granted Linnaeus noble status, after which the naturalist took the name Carl von Linné.",
+      "name": "Adolf Fredrik of Sweden",
+      "lane": "people"
+    },
+    {
+      "slug": "anders-celsius",
+      "reason": "Linnaeus commissioned a thermometer that used Anders Celsius's calibration points with freezing at zero, the direction the scale uses today.",
+      "name": "Anders Celsius",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Carl%20von%20Linn%C3%A9.jpg"
+}

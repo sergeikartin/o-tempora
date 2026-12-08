@@ -1756,7 +1756,8 @@
       "fameScore": 90.992706,
       "tagline": "итальянский художник и архитектор эпохи Возрождения",
       "slug": "raphael",
-      "row": 9
+      "row": 9,
+      "hasProfile": true
     },
     {
       "id": "99598",
@@ -1778,7 +1779,8 @@
       "fameScore": 90.986823,
       "tagline": "правитель первого централизованного китайского государства",
       "slug": "qin-shi-huang",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "19242322",
@@ -1800,7 +1802,8 @@
       "fameScore": 90.964463,
       "tagline": "немецкий писатель, мыслитель, философ, естествоиспытатель, государственный деятель (1749–1832)",
       "slug": "johann-wolfgang-von-goethe",
-      "row": 7
+      "row": 7,
+      "hasProfile": true
     },
     {
       "id": "39034",
@@ -1822,7 +1825,8 @@
       "fameScore": 90.850395,
       "tagline": "американский физик, руководитель Манхэттенского проекта (1904-1967)",
       "slug": "robert-oppenheimer",
-      "row": 18
+      "row": 18,
+      "hasProfile": true
     },
     {
       "id": "25439083",
@@ -1844,7 +1848,8 @@
       "fameScore": 90.736364,
       "tagline": "среднеазиатский тюрко-монгольский военачальник и завоеватель",
       "slug": "timur",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "63747",
@@ -1866,7 +1871,8 @@
       "fameScore": 90.722483,
       "tagline": "американский боксёр-профессионал и общественный деятель",
       "slug": "muhammad-ali",
-      "row": 14
+      "row": 14,
+      "hasProfile": true
     },
     {
       "id": "46755",
@@ -1888,7 +1894,8 @@
       "fameScore": 90.708824,
       "tagline": "король Соединённого Королевства Великобритании и Северной Ирландии",
       "slug": "george-vi",
-      "row": 17
+      "row": 17,
+      "hasProfile": true
     },
     {
       "id": "15872",
@@ -1911,7 +1918,8 @@
       "fameScore": 90.692073,
       "tagline": "английский писатель, лингвист, филолог, фантаст, переводчик (1892—1973)",
       "slug": "j-r-r-tolkien",
-      "row": 16
+      "row": 16,
+      "hasProfile": true
     },
     {
       "id": "51695",
@@ -1933,7 +1941,8 @@
       "fameScore": 90.65352,
       "tagline": "император Австрии (1848—1916)",
       "slug": "franz-joseph-i-of-austria",
-      "row": 12
+      "row": 12,
+      "hasProfile": true
     },
     {
       "id": "3408",
@@ -1955,7 +1964,8 @@
       "fameScore": 90.634718,
       "tagline": "нидерландский философ-рационалист и натуралист",
       "slug": "benedictus-de-spinoza",
-      "row": 7
+      "row": 7,
+      "hasProfile": true
     },
     {
       "id": "649861",
@@ -1976,7 +1986,8 @@
       "fameScore": 90.618711,
       "tagline": "один из крупнейших среднеазиатских персидских учёных IX века, математик, астроном, географ и историк",
       "slug": "muhammad-ibn-musa-al-khwarizmi",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "4254144",
@@ -1998,7 +2009,8 @@
       "fameScore": 90.589138,
       "tagline": "нидерландский художник, рисовальщик и гравёр",
       "slug": "rembrandt",
-      "row": 6
+      "row": 6,
+      "hasProfile": true
     },
     {
       "id": "15745",
@@ -2019,7 +2031,8 @@
       "fameScore": 90.576334,
       "tagline": "немецкий первопечатник",
       "slug": "johannes-gutenberg",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "51271",
@@ -2041,7 +2054,8 @@
       "fameScore": 90.497115,
       "tagline": "сорок пятый король Франции (1774–1792), король Наварры (1774–1792), свергнутый революцией",
       "slug": "louis-xvi-of-france",
-      "row": 9
+      "row": 9,
+      "hasProfile": true
     },
     {
       "id": "21492751",
@@ -2063,7 +2077,8 @@
       "fameScore": 90.452698,
       "tagline": "южноафриканский политик, борец против апартеида, президент ЮАР (1994-1999)",
       "slug": "nelson-mandela",
-      "row": 24
+      "row": 24,
+      "hasProfile": true
     },
     {
       "id": "21444",
@@ -2085,7 +2100,8 @@
       "fameScore": 90.446188,
       "tagline": "итальянский мыслитель, философ, писатель, политический деятель",
       "slug": "niccolo-machiavelli",
-      "row": 10
+      "row": 10,
+      "hasProfile": true
     },
     {
       "id": "1623",
@@ -2107,7 +2123,8 @@
       "fameScore": 90.44513,
       "tagline": "7-й Президент США",
       "slug": "andrew-jackson",
-      "row": 10
+      "row": 10,
+      "hasProfile": true
     },
     {
       "id": "2030",
@@ -2129,7 +2146,8 @@
       "fameScore": 90.392851,
       "tagline": "епископ Гиппонский, философ, влиятельнейший проповедник, христианский богослов и политик (354—430)",
       "slug": "augustine-of-hippo",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "9549",
@@ -2151,7 +2169,8 @@
       "fameScore": 90.352532,
       "tagline": "американский писатель, поэт, литературный критик и редактор (1809—1849)",
       "slug": "edgar-allan-poe",
-      "row": 5
+      "row": 5,
+      "hasProfile": true
     },
     {
       "id": "11319",
@@ -2173,7 +2192,8 @@
       "fameScore": 90.320483,
       "tagline": "английский философ, историк, политический деятель, основоположник эмпиризма",
       "slug": "francis-bacon",
-      "row": 8
+      "row": 8,
+      "hasProfile": true
     },
     {
       "id": "13486",
@@ -2193,7 +2213,8 @@
       "fameScore": 90.189807,
       "tagline": "древнегреческий врач",
       "slug": "hippocrates",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "10671",
@@ -2215,7 +2236,8 @@
       "fameScore": 90.16915,
       "tagline": "немецкий философ и классический филолог, композитор и поэт (1844–1900)",
       "slug": "friedrich-nietzsche",
-      "row": 18
+      "row": 18,
+      "hasProfile": true
     },
     {
       "id": "5233",
@@ -2237,7 +2259,8 @@
       "fameScore": 90.163455,
       "tagline": "шведский естествоиспытатель (медик, ботаник, зоолог)",
       "slug": "carl-linnaeus",
-      "row": 6
+      "row": 6,
+      "hasProfile": true
     },
     {
       "id": "13550",
@@ -2259,7 +2282,8 @@
       "fameScore": 90.135241,
       "tagline": "датский писатель и поэт (1805—1875)",
       "slug": "hans-christian-andersen",
-      "row": 11
+      "row": 11,
+      "hasProfile": true
     },
     {
       "id": "13574",
@@ -2282,7 +2306,8 @@
       "fameScore": 90.059145,
       "tagline": "древнегреческий историк",
       "slug": "herodotus",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "32817",

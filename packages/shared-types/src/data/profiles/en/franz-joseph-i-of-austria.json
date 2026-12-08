@@ -1,0 +1,98 @@
+{
+  "overview": "Franz Joseph ruled the Habsburg lands from Vienna for nearly 68 years. He took the Austrian throne amid the revolutions of 1848 and resisted limits on his authority, but after military defeats he agreed to the Compromise of 1867. It created Austria-Hungary, whose two halves governed their own domestic affairs under the same monarch. In 1914 he authorized the declaration of war on Serbia that helped set World War I in motion, and the monarchy broke apart two years after his death.",
+  "keyMoments": [
+    {
+      "date": "1848",
+      "title": "An emperor at eighteen",
+      "text": "The Habsburg court had taken refuge in Olomouc, in Moravia, when **Ferdinand I abdicated** on 2 December. His brother Franz Karl gave up his own claim, opening the way for his eighteen-year-old son to become emperor. The court hoped a new ruler could restore its authority during the **revolutions of 1848**. In Hungary, the parliament refused to recognize him as king and called the country to arms.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria"
+    },
+    {
+      "date": "1866",
+      "title": "Prussia takes the lead",
+      "text": "The struggle for leadership among the German states turned on Austria’s defeat at **Königgrätz**. Franz Joseph accepted peace terms that recognized the dissolution of the **German Confederation**, which Austria had led. The terms cleared the way for a new federation of northern German states under Prussia, with the Habsburg monarchy left outside it.",
+      "sourceUrl": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/ghdi%3Adocument-1846"
+    },
+    {
+      "date": "1867",
+      "title": "Two governments, one monarch",
+      "text": "On 8 June, Franz Joseph and Elisabeth were crowned king and queen of Hungary. Under the **Austro-Hungarian Compromise**, Hungary gained its own parliament and government for domestic affairs, while the two halves continued to handle **foreign policy and military affairs** together. Franz Joseph now ruled one half as emperor and the other as king.",
+      "sourceUrl": "https://www.habsburger.net/en/chapter/empire-two-halves-compromise-hungary"
+    },
+    {
+      "date": "1914",
+      "title": "A declaration by telegram",
+      "text": "After his nephew and heir Franz Ferdinand was killed in Sarajevo, Franz Joseph authorized Foreign Minister Leopold Berchtold to **declare war on Serbia**. The draft telegram he approved cited a reported **Serbian attack near Kovin** on the Danube. When the report proved false, Berchtold struck the claim and sent the declaration on 28 July without consulting the emperor again.",
+      "sourceUrl": "https://wk1.staatsarchiv.at/diplomatie-zwischen-krieg-und-frieden/kriegserklaerung-oesterreich-ungarns-an-serbien-1914/index.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Vienna’s **Votivkirche** began as an offering of thanks after Franz Joseph survived an attempt on his life in 1853. His brother Maximilian appealed for donations from across the monarchy. About 300,000 people contributed, and the Wiener Zeitung printed donors’ names daily as the campaign went on. Most of the money came from Vienna and helped build a church in the style of a **French Gothic cathedral**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.habsburger.net/de/kapitel/gott-erhielt-den-kaiser-wien-die-votivkirche"
+    },
+    {
+      "text": "In his bedroom at Schönbrunn Palace, Franz Joseph often rose at **3:30 in the morning** and washed in cold water at a washstand. His private rooms had no bathroom with running water, and a flush toilet was installed beside the bedroom in 1899. The emperor spent his final hours in the **plain bed** that still stands in the corner.",
+      "isLegend": false,
+      "sourceUrl": "https://www.schoenbrunn.at/en/about-schoenbrunn/the-palace/tour-of-the-palace/franz-josephs-bedroom"
+    },
+    {
+      "text": "When cardinals met to elect a pope in 1903, Franz Joseph invoked a privilege claimed by certain Catholic monarchs and **vetoed Cardinal Mariano Rampolla**, one of the leading candidates. The cardinals elected **Pius X**, who barred secular rulers from intervening that way again. The emperor’s veto was the last of its kind.",
+      "isLegend": false,
+      "sourceUrl": "https://time.com/7098621/real-life-papal-conclave-controversies/"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "empress-elisabeth-of-austria",
+      "reason": "His wife Elisabeth supported an agreement with Hungary and was crowned alongside him in 1867.",
+      "name": "Empress Elisabeth of Austria",
+      "lane": "people"
+    },
+    {
+      "slug": "assassination-of-archduke-franz-ferdinand",
+      "reason": "The killing of his nephew and heir in Sarajevo set off the July Crisis, in which Franz Joseph authorized war on Serbia.",
+      "name": "assassination of Archduke Franz Ferdinand",
+      "lane": "milestones"
+    },
+    {
+      "slug": "world-war-i",
+      "reason": "Franz Joseph led Austria-Hungary into the war in 1914 and died while it was still being fought.",
+      "name": "World War I",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "austro-prussian-war",
+      "reason": "His defeat in this war ended Austria’s leadership among the German states and strengthened the case for a settlement with Hungary.",
+      "name": "Austro-Prussian War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "ferdinand-i-of-austria",
+      "reason": "His uncle Ferdinand abdicated in 1848, clearing the way for Franz Joseph to take the Austrian throne.",
+      "name": "Ferdinand I of Austria",
+      "lane": "people"
+    },
+    {
+      "slug": "charles-i-of-austria",
+      "reason": "His grandnephew Charles inherited the throne in 1916 and remained monarch until Austria-Hungary broke apart in 1918.",
+      "name": "Charles I of Austria",
+      "lane": "people"
+    },
+    {
+      "slug": "nicholas-i-of-russia",
+      "reason": "Nicholas sent Russian troops at Franz Joseph’s request to help defeat the Hungarian revolution in 1849.",
+      "name": "Nicholas I of Russia",
+      "lane": "people"
+    },
+    {
+      "slug": "maximilian-i-of-mexico",
+      "reason": "Franz Joseph’s younger brother raised money for Vienna’s Votivkirche and later became emperor of Mexico.",
+      "name": "Maximilian I of Mexico",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Franz%20Joseph%20I%20of%20Austria.1910%20%28cropped%29.jpg"
+}
