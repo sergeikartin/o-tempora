@@ -1,0 +1,79 @@
+{
+  "overview": "Friedrich Nietzsche was a nineteenth-century German philosopher who taught ancient Greek and Roman literature in Switzerland before becoming an independent writer. His declaration in The Gay Science that “God is dead” raised the question of what could give life meaning as Christian belief lost its hold on European society. In On the Genealogy of Morality he traced how values and feelings such as guilt took shape, while in Thus Spoke Zarathustra he imagined what it might take to create new values. His mix of argument, aphorism and storytelling influenced writers and philosophers from Albert Camus to Michel Foucault.",
+  "keyMoments": [
+    {
+      "date": "1872",
+      "title": "A quarrel among classicists",
+      "text": "While teaching at Basel, the young professor argued in **The Birth of Tragedy** that Greek tragedy grew out of a union between the measured forms he associated with Apollo and the wild energy he associated with Dionysus. He found hope for a modern revival of tragedy in **Richard Wagner’s music**. Wagner praised the book, but a fellow classicist, Ulrich von Wilamowitz-Möllendorff, published a pamphlet attacking its scholarship.",
+      "sourceUrl": "https://plato.stanford.edu/entries/nietzsche-life-works/"
+    },
+    {
+      "date": "1879",
+      "title": "Leaving Basel",
+      "text": "At 34, recurring headaches and trouble with his eyesight made regular teaching untenable, and Nietzsche **resigned his professorship**. A university pension helped him live as an **independent writer**. He looked for places where his health might improve, spending many summers in the Swiss village of Sils Maria and many winters in cities such as Genoa and Nice.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
+    },
+    {
+      "date": "1883–1885",
+      "title": "Philosophy in the voice of a prophet",
+      "text": "In **Thus Spoke Zarathustra**, Nietzsche gave his ideas to a solitary sage who speaks in parables. The book poses the challenge of **eternal recurrence**. Could you embrace your life if you had to live every detail of it again and again? Nietzsche borrows the rhythms and imagery of scripture even as his prophet calls inherited values into question.",
+      "sourceUrl": "https://plato.stanford.edu/entries/nietzsche-life-works/"
+    },
+    {
+      "date": "1889",
+      "title": "His writing comes to an end",
+      "text": "After suffering a **breakdown in Turin**, Nietzsche sent friends a series of alarming letters, some signed “Dionysus.” His former Basel colleague **Franz Overbeck** came to Italy and took him back to Switzerland for treatment. The cause of the breakdown remains uncertain, but it ended Nietzsche’s writing career, and his mother and then his sister cared for him in his remaining years.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "With eyesight so poor that he struggled to read his own handwriting, Nietzsche tried a **writing ball** with keys arranged on a dome. His sister Elisabeth sent it to him in Genoa in 1882. In a playful poem he typed entirely in capital letters, he imagined that both he and the machine were made of iron and could still get bent out of shape on a journey.",
+      "isLegend": false,
+      "sourceUrl": "https://www.klassik-stiftung.de/en/home/digital/collection-highlights/friedrich-nietzsches-writing-ball/"
+    },
+    {
+      "text": "In a **posed photograph from 1882**, Lou Andreas-Salomé kneels in a cart holding a whip tipped with a sprig of lilac. Nietzsche and his friend Paul Rée stand in the shafts as though they are pulling it. The three discussed setting up a household where they could study and work together, a plan that never came to pass.",
+      "isLegend": false,
+      "sourceUrl": "https://www.neh.gov/humanities/2012/julyaugust/feature/nietzsche-dead"
+    },
+    {
+      "text": "A year after Nietzsche died, readers could buy a book called **The Will to Power** under his name. He had considered a book with that title, but the work that appeared in 1901 was **assembled from unpublished notes** by editors including his sister Elisabeth. Their arrangement gave private and sometimes tentative ideas the appearance of a finished philosophical work.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1511",
+      "reason": "Wagner’s music inspired Nietzsche’s first book, but their friendship soured and Nietzsche later attacked the composer in The Case of Wagner."
+    },
+    {
+      "qid": "Q38193",
+      "reason": "Reading Schopenhauer’s The World as Will and Representation as a student drew Nietzsche toward philosophy, though he eventually rejected its pessimism."
+    },
+    {
+      "qid": "Q38873",
+      "reason": "Salomé became Nietzsche’s friend and intellectual companion in 1882 and later wrote an early study of how his thought developed."
+    },
+    {
+      "qid": "Q46083",
+      "reason": "Nietzsche cared for wounded soldiers as a medical orderly during the Franco-Prussian War and contracted diphtheria and dysentery."
+    }
+  ],
+  "meta": {
+    "qid": "Q9358",
+    "locale": "en",
+    "subjectDates": "1844–1900",
+    "approvedAt": "2026-12-08T16:38:51.872Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

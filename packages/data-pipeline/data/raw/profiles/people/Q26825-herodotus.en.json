@@ -1,0 +1,73 @@
+{
+  "overview": "Herodotus was a fifth-century BC Greek historian from Halicarnassus, a city on the coast of what is now Turkey that was then under Persian rule. In the Histories, he traced the rise of the Persian Empire and asked how it came to fight the Greek city-states. He made room for the customs and stories of many peoples, producing one of the earliest surviving works of history in Greek and a major source for the Greco-Persian Wars.",
+  "keyMoments": [
+    {
+      "date": "c. 450 BC",
+      "title": "Up the Nile",
+      "text": "In the second book of the Histories, Herodotus says he traveled as far as **Elephantine**, an island near Egypt’s southern frontier. He distinguishes what he saw for himself from what he learned by asking about the country farther upriver. The distinction comes just as he describes the powerful current beyond Elephantine, where boats, he says, had to be **roped on both sides like oxen in a harness**.",
+      "sourceUrl": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/2A*.html"
+    },
+    {
+      "date": "c. 443 BC",
+      "title": "A new home in Italy",
+      "text": "Herodotus appears to have joined the settlers of **Thurii**, a Greek colony in southern Italy backed by Athens. The move gave him a second civic identity, visible in the way ancient readers knew his work. The surviving text of the Histories opens by naming him as a native of Halicarnassus. Aristotle quotes a version that calls him **Herodotus of Thurii**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Herodotus"
+    },
+    {
+      "date": "c. 430 BC",
+      "title": "Writing the Histories",
+      "text": "The surviving text mentions incidents from the opening years of the **Peloponnesian War**, when Athens and Sparta were fighting each other. Those references place Herodotus at work roughly half a century after Xerxes invaded Greece, when some of the events he studied were still within living memory. In his opening lines he asks **why the Greeks and their opponents went to war** and promises to preserve the deeds of both sides.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Herodotus"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To Herodotus, some **maps of the world** looked suspiciously neat. He laughed at mapmakers who drew the land as a perfect circle with an ocean running around it and made Europe and Asia the same size. He questioned the neat outline itself, pointing out that no one knew whether Europe was surrounded by sea.",
+      "isLegend": false,
+      "sourceUrl": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/4B*.html"
+    },
+    {
+      "text": "In a story Herodotus tells about **funeral customs**, the Persian king Darius asks a group of Greeks what he would have to pay them to eat their dead fathers. They refuse at any price. Then he asks the Callatiae, who are said to eat their dead, how much it would take for them to cremate their fathers. They are just as horrified, which is Herodotus’s point about how natural our own customs seem to us.",
+      "isLegend": false,
+      "sourceUrl": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/3A*.html"
+    },
+    {
+      "text": "According to a legend told centuries later by the writer Lucian, Herodotus brought his manuscript to the **Olympic Games**. He saw the crowds from across Greece as a ready audience and read his work aloud. In Lucian’s telling, the performance made the historian famous in a single visit, among crowds who had come to watch the athletes.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Herodotus"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q76026",
+      "reason": "Herodotus made the causes and course of the conflict between Persia and the Greek cities the central inquiry of the Histories."
+    },
+    {
+      "qid": "Q129165",
+      "reason": "Xerxes I’s invasion of Greece occupies the closing books of the Histories and is the setting for Herodotus’s accounts of Thermopylae and Salamis."
+    },
+    {
+      "qid": "Q184462",
+      "reason": "Herodotus uses Croesus’s defeat by Cyrus to shift the early narrative from Lydia to the expansion of the Persian Empire."
+    },
+    {
+      "qid": "Q242270",
+      "reason": "Herodotus retells how the earlier Greek geographer Hecataeus traced his ancestry to a god and was challenged by priests in Egyptian Thebes."
+    }
+  ],
+  "meta": {
+    "qid": "Q26825",
+    "locale": "en",
+    "subjectDates": "484–425 BC",
+    "approvedAt": "2026-12-08T16:38:50.312Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

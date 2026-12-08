@@ -1,0 +1,64 @@
+{
+  "overview": "Hippocrates was a physician and teacher from the Greek island of Kos who became the best-known name in classical Greek medicine. The Hippocratic Corpus, a collection by several writers, preserves a tradition of watching how illness changes over time and looking for causes in the body and its surroundings. Its writers disagreed on some points, and historians cannot say with certainty which texts Hippocrates himself wrote. The collection also includes the Hippocratic Oath, whose promises to protect patients from harm and respect their privacy still shape modern medical pledges.",
+  "keyMoments": [
+    {
+      "date": "c. 460 BC",
+      "title": "A family trade",
+      "text": "Born on the Greek island of **Kos**, Hippocrates belonged to the **Asclepiads**, a family that traced its lineage to the healing god Asclepius. According to later accounts, his father and grandfather taught him medicine, and he went on to teach his own sons as well as paying pupils from outside the family. Plato could use him as a familiar example of someone a student might pay to learn a profession.",
+      "sourceUrl": "https://asu-ghi.sorbonne-universite.fr/en/parutions/hippocrate"
+    },
+    {
+      "date": "Late 5th–early 4th century BC",
+      "title": "Illness on the page",
+      "text": "The first book of **Epidemics** records what happened to individual patients as their symptoms changed. A man named Philiscus, who lived by the wall on Thasos, seemed free of fever on the morning of his third day in bed. The fever returned by evening, and he died on the sixth day. The **day-by-day account** preserved the brief improvement as carefully as the final decline, giving other physicians a case they could compare with their own.",
+      "sourceUrl": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0627.tlg006.perseus-eng3%3A1/"
+    },
+    {
+      "date": "2nd century AD",
+      "title": "Galen takes up the tradition",
+      "text": "Centuries later, the physician **Galen** adopted the Hippocratic notion that health depended on the balance of **bodily fluids** such as blood and bile. He combined it with anatomical findings from Alexandria and with experiments of his own, including investigations of the spinal cord. Medical scholars in Europe and the Middle East would take Galen's writings as a guide to Greek medicine for centuries.",
+      "sourceUrl": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The ancient Hippocratic Oath gave a doctor's teacher a place in the family. The person swearing it promised to **care for the teacher as a parent** and to teach the teacher's sons medicine for free if they wished to learn. The pledge made learning medicine the start of an obligation that could pass to the next generation.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html"
+    },
+    {
+      "text": "In the medieval Travels of Sir John Mandeville, the goddess Diana turns **Hippocrates's daughter into a dragon** that lives in a deserted castle. A knight's kiss can break the spell, and in the Gaelic version a knight from Rhodes rides out to try. He loses his nerve at the sight of her, and the daughter of Greece's famous doctor throws him into the sea.",
+      "isLegend": true,
+      "sourceUrl": "https://celt.ucc.ie/published/T305000/text034.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8778",
+      "reason": "Galen adopted Hippocratic ideas about bodily fluids and passed them on through his own medical writings."
+    },
+    {
+      "qid": "Q859",
+      "reason": "Plato names Hippocrates in Protagoras and discusses his approach to understanding the body in Phaedrus."
+    },
+    {
+      "qid": "Q868",
+      "reason": "Aristotle used Hippocrates as his example of a physician whose stature in his profession had nothing to do with his height."
+    }
+  ],
+  "meta": {
+    "qid": "Q5264",
+    "locale": "en",
+    "subjectDates": "460–370 BC",
+    "approvedAt": "2026-12-08T16:38:50.791Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}
