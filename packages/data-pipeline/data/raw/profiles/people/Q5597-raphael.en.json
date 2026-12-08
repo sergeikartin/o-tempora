@@ -1,0 +1,91 @@
+{
+  "overview": "Raphael was an Italian painter and architect of the High Renaissance who grew up at the court of Urbino and spent the last years of his life working for the popes in Rome. He gave religious paintings such as the Sistine Madonna the warmth of a human encounter, and in The School of Athens he gathered ancient philosophers in a vast hall that seems to extend beyond the Vatican wall. The carefully balanced groupings in his frescoes and altarpieces became models for later painters, and engravings carried his designs far beyond Italy.",
+  "keyMoments": [
+    {
+      "date": "1500–1501",
+      "title": "A commission in his own name",
+      "text": "At seventeen, Raphael was named a **master** in the contract for an altarpiece in Città di Castello. His partner on the work, Evangelista da Pian di Meleto, had worked for Raphael’s father, the court painter of Urbino. The **Baronci Altarpiece** is Raphael’s earliest documented commission, though only fragments of the painting survive.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Raphael"
+    },
+    {
+      "date": "c. 1506–1507",
+      "title": "A more intimate Madonna",
+      "text": "A small panel from Raphael’s years of studying Florentine art shows how freely he adapted **Leonardo da Vinci’s Benois Madonna**. In the **Madonna of the Pinks**, Mary and the infant Christ sit in a bedchamber, their attention fixed on the flowers passing between them. The carnations hint at Christ’s suffering to come, but at first glance the painting catches the familiar sight of a mother delighting her child.",
+      "sourceUrl": "https://www.nationalgallery.org.uk/paintings/raphael-the-madonna-of-the-pinks-la-madonna-dei-garofani/"
+    },
+    {
+      "date": "1508–1511",
+      "title": "A room in the papal palace",
+      "text": "Pope **Julius II** brought Raphael to Rome and gave him the walls of a room intended as his private library. Raphael painted **The School of Athens** there, setting a gathering of ancient thinkers beneath towering arches. On the other walls he gave poetry and Christian theology their own scenes, and the pope went on to entrust him with more rooms.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Raphael"
+    },
+    {
+      "date": "1514",
+      "title": "From frescoes to a basilica",
+      "text": "When Donato Bramante died, Raphael took over as **architect of the new St. Peter’s**. He had to carry forward an unfinished project that would continue long after his own death. Later architects substantially changed his design, but surviving drawings preserve something of his vision for the vast church, including a nave lined with **massive piers**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Raphael"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Leo X wanted tapestries of the lives of Peter and Paul for the lower walls of the Sistine Chapel. Raphael supplied **full-size paintings on paper** to weavers in Brussels, whose looms reversed the design. He had to plan each scene so that even a figure’s outstretched hand would point where he meant it to once the scene hung in **mirror image** in the chapel.",
+      "isLegend": false,
+      "sourceUrl": "https://www.vam.ac.uk/articles/story-of-the-raphael-cartoons"
+    },
+    {
+      "text": "Albrecht Dürer sent Raphael a self-portrait painted in watercolor on fine cloth. Raphael sent him a **red chalk study of nude figures**, one of which he used for a commander in a Vatican fresco. Dürer wrote on the sheet himself, explaining that the drawing had been sent to Nuremberg to show him how Raphael drew.",
+      "isLegend": false,
+      "sourceUrl": "https://sammlungenonline.albertina.at/objects/26262/zwei-mannerakte-mit-kopfstudie-studie-fur-die-schlacht-von"
+    },
+    {
+      "text": "The architect helping rebuild St. Peter’s was also put in charge of **antiquities unearthed around Rome**. Excavators had three days to report finds to Raphael, and stonemasons needed permission before destroying inscriptions. As the papacy looked to reuse ancient stone in the new basilica, Raphael urged Leo X to protect the city’s monuments and record them in a survey he did not live to finish.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Raphael"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q80516",
+      "reason": "Julius summoned Raphael to Rome in 1508 and commissioned the Vatican frescoes that include The School of Athens."
+    },
+    {
+      "qid": "Q49237",
+      "reason": "Leo kept Raphael at work in the Vatican after Julius’s death and commissioned his Sistine Chapel tapestry designs."
+    },
+    {
+      "qid": "Q762",
+      "reason": "Leonardo’s compositions shaped Raphael’s paintings of the Virgin and Child, including the Madonna of the Pinks."
+    },
+    {
+      "qid": "Q5827",
+      "reason": "Raphael probably worked in Perugino’s workshop, and his early altarpieces show the older painter’s influence."
+    },
+    {
+      "qid": "Q5592",
+      "reason": "Michelangelo painted the Sistine ceiling while Raphael worked in the papal rooms, and the ceiling’s powerful figures influenced Raphael’s own frescoes."
+    },
+    {
+      "qid": "Q7793",
+      "reason": "Raphael succeeded Bramante as architect of the new St. Peter’s Basilica in 1514."
+    },
+    {
+      "qid": "Q5580",
+      "reason": "Dürer exchanged works with Raphael and wrote an inscription on the figure study he received from him."
+    }
+  ],
+  "meta": {
+    "qid": "Q5597",
+    "locale": "en",
+    "subjectDates": "1483–1520",
+    "approvedAt": "2026-12-08T15:47:15.277Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gpt-6.2-sol",
+    "checkerThinkingLevel": "high",
+    "harness": "codex",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

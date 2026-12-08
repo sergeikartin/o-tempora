@@ -1,0 +1,95 @@
+{
+  "overview": "George VI became king of the United Kingdom in 1936 when his older brother, Edward VIII, gave up the throne to marry Wallis Simpson. Born Prince Albert, he worked with speech therapist Lionel Logue to manage a stammer and grew into a public voice for Britain during the Second World War, broadcasting to the country and visiting towns hit by air raids. His reign also saw British India become the independent states of India and Pakistan, and he became the first Head of the Commonwealth. His elder daughter succeeded him as Elizabeth II in 1952.",
+  "keyMoments": [
+    {
+      "date": "1925–1927",
+      "title": "From Wembley to Canberra",
+      "text": "Prince Albert struggled through a public speech at the British Empire Exhibition in 1925. He turned to the Australian speech therapist **Lionel Logue**, who worked with him on breathing exercises, while his wife Elizabeth helped him rehearse. By 1927 he could speak with less hesitation, and on a tour of Australia he gave the opening address at the new **Parliament House in Canberra**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_VI"
+    },
+    {
+      "date": "December 1936",
+      "title": "His brother's crown",
+      "text": "Prince Albert had spent most of his life expecting his older brother to reign. Less than a year after their father's death, **Edward VIII abdicated** so he could marry Wallis Simpson, whose prospective marriage to the king the government opposed. Albert privately broke down when he told his mother what had happened. In public he chose the name **George VI** to signal continuity with his father, George V.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_VI"
+    },
+    {
+      "date": "13 September 1940",
+      "title": "Bombs fall on the palace",
+      "text": "As German air raids pounded London during **the Blitz**, the king and queen were at **Buckingham Palace** when they heard a plane overhead. Two bombs exploded in the courtyard, and the couple dashed into a corridor away from the windows. Later that day they visited bomb damage in London's East End, where residents had already endured nearly a week of raids.",
+      "sourceUrl": "https://www.royal.uk/80th-anniversary-bombing-buckingham-palace-during-blitz"
+    },
+    {
+      "date": "April 1949",
+      "title": "A new role for the crown",
+      "text": "Independent India wanted to become a republic and still belong to the Commonwealth, whose members owed allegiance to the crown. The **London Declaration** let India stay as a republic and recognised George VI as **Head of the Commonwealth**. He could now represent the association as a whole even when some of its members had a head of state of their own.",
+      "sourceUrl": "https://thecommonwealth.org/london-declaration-1949"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "George VI once played in **Wimbledon's men's doubles**. He entered as Duke of York in 1926, having already won the Royal Air Force doubles title six years earlier. This time he went out **in straight sets in the first round**, and his only appearance in the tournament was over after a single match.",
+      "isLegend": false,
+      "sourceUrl": "https://www.gresham.ac.uk/watch-now/king-george-vi"
+    },
+    {
+      "text": "At her wedding to the future king in 1923, Elizabeth Bowes-Lyon laid her bridal bouquet on the **grave of the Unknown Warrior** at Westminster Abbey. The grave honours the war dead, and for Elizabeth it held a personal meaning: her brother Fergus had been killed at the Battle of Loos in 1915. Later royal brides followed her example by sending their bouquets to the same grave.",
+      "isLegend": false,
+      "sourceUrl": "https://www.westminster-abbey.org/abbey-news/princess-eugenie-wedding-bouquet"
+    },
+    {
+      "text": "Days after a formal White House dinner in 1939, the king and queen were served **hot dogs on a cottage porch** at Franklin D. Roosevelt's estate in Hyde Park, New York. The president wanted Americans to warm to Britain as war loomed in Europe. The picnic made the front page of The New York Times, even as the king and president held private talks about the crisis.",
+      "isLegend": false,
+      "sourceUrl": "https://www.fdrlibrary.org/royal-visit"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q590227",
+      "reason": "His older brother's abdication in 1936 brought him to the throne."
+    },
+    {
+      "qid": "Q10633",
+      "reason": "His wife helped him rehearse his speeches and joined him on visits to bombed towns during the war."
+    },
+    {
+      "qid": "Q9682",
+      "reason": "His elder daughter took on more royal duties as his health declined and succeeded him in 1952."
+    },
+    {
+      "qid": "Q362",
+      "reason": "His broadcasts and visits to bombed neighbourhoods made him a public symbol of Britain's wartime resolve."
+    },
+    {
+      "qid": "Q8016",
+      "reason": "The king and his wartime prime minister discussed the war in private over regular lunches."
+    },
+    {
+      "qid": "Q269412",
+      "reason": "He chose his father's name as king to signal continuity after the abdication crisis."
+    },
+    {
+      "qid": "Q129053",
+      "reason": "British India became independent India and Pakistan in 1947, and he formally relinquished the title of Emperor of India the following year."
+    },
+    {
+      "qid": "Q8007",
+      "reason": "The president hosted him on a 1939 visit that helped strengthen ties between Britain and the United States before the war."
+    }
+  ],
+  "meta": {
+    "qid": "Q280856",
+    "locale": "en",
+    "subjectDates": "1895–1952",
+    "approvedAt": "2026-12-08T15:41:16.343Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "xhigh",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}

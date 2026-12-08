@@ -1,0 +1,91 @@
+{
+  "overview": "Timur, also known as Tamerlane, was a Central Asian conqueror who made Samarkand the capital of the Timurid Empire. He brought much of Central Asia and Iran under his rule, defeated the Golden Horde and the Ottoman sultan Bayezid I, and sacked cities including Delhi and Damascus. He ordered skilled artisans from conquered lands to work in Samarkand, where his building projects helped lay the foundations for a flowering of art and architecture under his descendants. He died in 1405 on his way to invade Ming China, and rival princes fought for his empire.",
+  "keyMoments": [
+    {
+      "date": "1370",
+      "title": "An empire takes shape",
+      "text": "After defeating his former ally Amir Husayn, Timur took control of the western Chagatai Khanate and made **Samarkand** his capital. Mongol custom reserved the title of khan for descendants of Genghis Khan, so he installed a **figurehead khan** and ruled as emir. He also married the princess Saray Mulk Khanum, whose ancestry let him claim the title of royal son-in-law.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timur"
+    },
+    {
+      "date": "1395",
+      "title": "A former ally defeated",
+      "text": "Timur had helped **Tokhtamysh** gain power in the Golden Horde, but their interests collided in the Caucasus. He defeated Tokhtamysh decisively at the **Terek River**, ending years of war between them. His forces went on to devastate Sarai, the Horde’s capital on the lower Volga, and Astrakhan, disrupting trade along the river.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timur"
+    },
+    {
+      "date": "1398",
+      "title": "The sack of Delhi",
+      "text": "The **Delhi Sultanate** had already lost much of its territory when Timur crossed the Indus. He defeated the sultan’s forces outside the capital in December, then his army **plundered the city**, killing and enslaving residents. The campaign left Delhi badly weakened, and Timur returned to Central Asia without making northern India part of his empire.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timur"
+    },
+    {
+      "date": "July 1402",
+      "title": "An Ottoman sultan captured",
+      "text": "As **Bayezid I** extended Ottoman rule across Anatolia, some of the local rulers he displaced turned to Timur for protection. The two armies met at the **Battle of Ankara**, where Timur defeated Bayezid and took him prisoner. The sultan died in captivity, and his sons spent more than a decade fighting for his throne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timur"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The historian Ibn Khaldun wrote that he was **lowered from the walls of Damascus** to meet Timur during the siege of 1401. Through an interpreter they discussed how states rise and fall, but Timur also pressed him about the geography of North Africa. He asked for a description of its rivers, mountains, and towns so detailed that he could picture the region himself.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cambridge.org/core/journals/itinerario/article/islamic-world-and-the-making-of-the-portuguese-empire-14501520/D929E374D7ABBFD7145A0369C4E5CB16"
+    },
+    {
+      "text": "When Soviet researchers opened Timur’s tomb in 1941, they found that his right thighbone had fused to his kneecap, a condition that would have made him limp. They also found signs of an old injury to his right arm. The bones bore out the nickname **Timur the Lame**, which gave English the name **Tamerlane**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timur"
+    },
+    {
+      "text": "Samarkand’s **Gur-e-Amir mausoleum** was built for Timur’s grandson and intended heir, Muhammad Sultan, who died before him. When Timur himself died, he was buried there in the tomb meant for his successor. It became the family burial place, and another grandson, Ulugh Beg, brought back the dark green jade that marks Timur’s grave.",
+      "isLegend": false,
+      "sourceUrl": "https://sam.uz/en/history"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q720",
+      "reason": "Timur invoked Genghis Khan’s legacy and married one of his descendants to strengthen his claim to power."
+    },
+    {
+      "qid": "Q309585",
+      "reason": "Timur helped Tokhtamysh rise to power in the Golden Horde before defeating him at the Terek River."
+    },
+    {
+      "qid": "Q209387",
+      "reason": "Timur’s victory at Ankara led to a struggle among the Ottoman princes for their father’s throne."
+    },
+    {
+      "qid": "Q128358",
+      "reason": "The Ottoman sultan clashed with Timur over Anatolia and died in his captivity."
+    },
+    {
+      "qid": "Q9294",
+      "reason": "Ibn Khaldun’s account of their conversations outside Damascus preserves a firsthand portrait of Timur."
+    },
+    {
+      "qid": "Q486088",
+      "reason": "Timur’s grandson Ulugh Beg governed Samarkand and established an observatory in the city his grandfather had made his capital."
+    },
+    {
+      "qid": "Q797848",
+      "reason": "Babur carried Timur’s dynastic line into northern India when he founded the Mughal Empire."
+    }
+  ],
+  "meta": {
+    "qid": "Q8462",
+    "locale": "en",
+    "subjectDates": "1336–1405",
+    "approvedAt": "2026-12-08T15:47:16.255Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gpt-6.2-sol",
+    "checkerThinkingLevel": "high",
+    "harness": "codex",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

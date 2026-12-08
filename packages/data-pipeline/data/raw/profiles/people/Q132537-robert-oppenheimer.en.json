@@ -1,0 +1,87 @@
+{
+  "overview": "J. Robert Oppenheimer was an American theoretical physicist who led the Manhattan Project’s Los Alamos laboratory during World War II. His team developed the first atomic bombs, one detonated in the Trinity test and two used against the Japanese cities of Hiroshima and Nagasaki. Before the war, he trained a generation of physicists at Berkeley and helped develop the Born–Oppenheimer approximation, a method that simplifies calculations of how molecules behave. After the war, he pressed for international control of atomic energy, lost his security clearance during the Red Scare, and became a lasting symbol of the dilemma scientists face when their work enables weapons of mass destruction.",
+  "keyMoments": [
+    {
+      "date": "1942–1943",
+      "title": "A laboratory on a mesa",
+      "text": "General Leslie Groves picked a theoretical physicist with little experience running large projects to lead the **Manhattan Project’s weapons laboratory**. Oppenheimer knew the New Mexico country from years of riding there and proposed a mesa near Santa Fe where a private boys’ school stood. When the laboratory opened in 1943, researchers arrived at a remote site that still used buildings from the **Los Alamos Ranch School**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
+    },
+    {
+      "date": "July 16, 1945",
+      "title": "Trinity at dawn",
+      "text": "In the early morning darkness of the New Mexico desert, Oppenheimer watched from a control bunker as years of work culminated in the **first nuclear detonation**. General Thomas Farrell recalled him gripping a post as the countdown ended, then visibly relaxing after the flash and roar. Within a month, the United States had used atomic bombs against **Hiroshima and Nagasaki**, and the secret project became public knowledge.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
+    },
+    {
+      "date": "October 1949",
+      "title": "A warning against escalation",
+      "text": "The Soviet Union’s first atomic test sharpened a debate in Washington over whether to build a far more powerful **hydrogen bomb**. The advisory committee Oppenheimer chaired recommended against developing it, citing doubts about feasibility and the prospect of mass civilian deaths. President **Harry Truman** ordered the program to proceed in January 1950, setting aside that advice.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
+    },
+    {
+      "date": "June 29, 1954",
+      "title": "Cut off from nuclear policy",
+      "text": "When his clearance was suspended, Oppenheimer requested a hearing where officials scrutinized his past Communist associations and his opposition to the hydrogen bomb program. The hearing board found no evidence of disloyalty, but its majority recommended against restoring his access. The **Atomic Energy Commission** voted 4 to 1 to deny him **security clearance**, effectively ending his role as a government adviser on nuclear policy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "While teaching physics at Berkeley, Oppenheimer spent winter evenings at the home of Sanskrit scholar Arthur Ryder, learning to read the **Bhagavad Gita** in its original language. He gave copies to friends and carried the poem’s lines into settings far removed from those lessons. At a Los Alamos memorial for Franklin D. Roosevelt, he read from his own translation of a verse about how a person is shaped by their faith.",
+      "isLegend": false,
+      "sourceUrl": "https://news.ufl.edu/2023/08/the-conversation-oppenheimer-bhagavad-gita/"
+    },
+    {
+      "text": "In 1939, Oppenheimer and his graduate student Hartland Snyder calculated what could happen when the core of a massive star kept collapsing under its own gravity. From far away, the star would look progressively redder and fainter as it became an object from which **even light could not escape**. Their paper attracted little attention for years, until astrophysicists returned to the idea of what we now call a black hole.",
+      "isLegend": false,
+      "sourceUrl": "https://physics.aps.org/story/v13/st23"
+    },
+    {
+      "text": "Nine years after Oppenheimer lost his clearance, the Atomic Energy Commission selected him for its **Enrico Fermi Award**. President Lyndon B. Johnson presented it in December 1963, soon after the assassination of John F. Kennedy, who had approved the award. The government was honoring Oppenheimer’s wartime leadership while its decision barring his access to classified work still stood.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q207342",
+      "reason": "Oppenheimer led the Los Alamos team whose work culminated in the Trinity test in New Mexico."
+    },
+    {
+      "qid": "Q488",
+      "reason": "The two bombings were the wartime use of weapons developed under Oppenheimer’s scientific direction at Los Alamos."
+    },
+    {
+      "qid": "Q58978",
+      "reason": "Born supervised Oppenheimer’s doctorate at Göttingen and coauthored the Born–Oppenheimer approximation with him."
+    },
+    {
+      "qid": "Q6733",
+      "reason": "Teller worked at Los Alamos, championed the hydrogen bomb, and gave testimony that undermined Oppenheimer’s case at the security hearing."
+    },
+    {
+      "qid": "Q8753",
+      "reason": "Fermi and Oppenheimer served on the scientific advisory panel that considered how the United States should use the atomic bomb in 1945."
+    },
+    {
+      "qid": "Q937",
+      "reason": "Einstein was a colleague at the Institute for Advanced Study in Princeton during Oppenheimer’s tenure as director."
+    }
+  ],
+  "meta": {
+    "qid": "Q132537",
+    "locale": "en",
+    "subjectDates": "1904–1967",
+    "approvedAt": "2026-12-08T15:41:15.234Z",
+    "writerModel": "gpt-6.2-sol",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "xhigh",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": false
+  }
+}
