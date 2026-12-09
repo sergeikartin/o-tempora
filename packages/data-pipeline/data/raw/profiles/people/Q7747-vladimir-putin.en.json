@@ -1,0 +1,104 @@
+{
+  "overview": "Vladimir Putin is a Russian politician and former KGB intelligence officer who has led Russia since 1999, serving as president from 1999 to 2008 and again since 2012, with a four-year term as prime minister in between under Dmitry Medvedev. Appointed prime minister by Boris Yeltsin in August 1999 and elected president in March 2000, he reasserted federal control over Chechnya and centralized authority over Russia’s regions, television networks, and business elites while rising oil and gas prices lifted living standards. Over the following decades, he transformed Russia’s political system into an authoritarian state marked by suppressed opposition, tightly controlled elections, and 2020 constitutional changes allowing him to seek reelection until 2036. Abroad, Putin moved to reassert Moscow’s influence over former Soviet states and challenge the United States and NATO, overseeing the 2008 war in Georgia, a 2015 intervention in Syria, the 2014 annexation of Crimea, and a full-scale invasion of Ukraine in 2022 that brought sweeping Western sanctions, economic and diplomatic isolation, and an International Criminal Court arrest warrant.",
+  "keyMoments": [
+    {
+      "date": "1999–2000",
+      "title": "From security chief to the Kremlin",
+      "text": "Named prime minister in August 1999 after heading the **Federal Security Service**, Putin was endorsed by President **Boris Yeltsin** as his preferred successor. Capitalizing on a law-and-order reputation and a military campaign against **Chechen separatists**, he overtook Communist front-runner Gennady Zyuganov in the polls by autumn. After Yeltsin resigned, Putin became acting president and won election to his first full term less than three months later, in March 2000.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+    },
+    {
+      "date": "2012",
+      "title": "Back in the Kremlin",
+      "text": "Barred by term limits from a third consecutive presidency in 2008, Putin spent four years as prime minister under **Dmitry Medvedev** before reclaiming the top office in 2012. Allegations of election fraud fueled **mass protests**, and his administration answered with sweeping legal restrictions. Authorities applied a **foreign agents law** to organizations receiving international funding, toughened penalties on public assembly, and curtailed liberal media outlets that had previously operated fairly independently.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+    },
+    {
+      "date": "March 2014",
+      "title": "Crossing a post-Soviet border",
+      "text": "Following the February 2014 ouster of Ukrainian president **Viktor Yanukovych**, Russian forces occupied Crimea and Moscow annexed the peninsula in March. Putin also backed an armed insurgency in eastern Ukraine, declaring Crimea an inseparable part of Russia and blaming the upheaval on the West. The **annexation of Crimea** brought Russia’s suspension from the **G8** and Western sanctions that compounded a financial crisis alongside falling oil prices, yet Putin’s domestic approval reached 87 percent.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+    },
+    {
+      "date": "February 2022",
+      "title": "Ordering troops across the border",
+      "text": "In February 2022, Putin launched a **full-scale invasion of Ukraine**, prompting international condemnation and sweeping new sanctions. In September 2022, he announced a **partial mobilization** and claimed the annexation of four Ukrainian regions that Russian forces did not fully control. Wartime censorship laws brought thousands of prosecutions at home for criticizing the conflict, while the **International Criminal Court** issued a March 2023 arrest warrant over alleged war crimes involving the unlawful deportation of Ukrainian children.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Decades before Vladimir Putin joined the KGB, his family already held trusted access inside the Soviet leadership. His grandfather, **Spiridon Putin**, survived the Russian Revolution to serve as a **chef for Vladimir Lenin**, later cooking for Lenin’s widow and for Joseph Stalin as well. Because such posts required the highest security clearance, observers generally assume Spiridon worked for the Soviet secret police, the NKVD.",
+      "isLegend": false,
+      "sourceUrl": "https://claremontreviewofbooks.com/portrait-of-power/"
+    },
+    {
+      "text": "An East German **Stasi identity card** made out to “Maj Vladimir Putin” and stamped valid through 1989 surfaced in Dresden’s Stasi archives among Soviet-era personnel files. The archive head noted it was unclear whether the card meant he worked directly for East Germany’s secret police, though it would have let the **KGB officer** enter Stasi offices unhindered and made recruiting agents easier without disclosing his Soviet affiliation. The Kremlin said ID exchanges could not be ruled out, since the agencies were partner services.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/world/2018/dec/11/valdimir-putin-east-german-identity-card-found-in-stasi-archives-report"
+    },
+    {
+      "text": "In 1997, Putin received an economics degree in Saint Petersburg for a dissertation on strategic resource planning prepared during his time as deputy mayor. In 2006, Brookings Institution researchers reported that **more than 16 pages** of text and at least six diagrams and tables were lifted directly or slightly modified, without attribution, from a Russian translation of the **American textbook** Strategic Planning and Policy. The scholars concluded the paper was likely bought rather than written by Putin, who rarely mentioned the degree.",
+      "isLegend": false,
+      "sourceUrl": "https://www.rferl.org/a/1067113.html"
+    },
+    {
+      "text": "During a 2007 meeting in Sochi, Putin’s **black Labrador Koni** walked right up to German Chancellor **Angela Merkel** in front of photographers. In her memoir, Merkel wrote that she feared dogs, had asked aides beforehand to keep Koni away, and wondered whether the encounter was a “small demonstration of power.” Putin publicly apologized in 2024, denying he had known of her phobia—even though he had given her a stuffed dog in 2006 remarking that it did not bite.",
+      "isLegend": false,
+      "sourceUrl": "https://www.straitstimes.com/world/europe/putin-denies-he-tried-to-frighten-merkel-with-dog-koni"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q34453",
+      "reason": "Yeltsin appointed Putin prime minister in August 1999 and resigned at the end of the year, making Putin acting president and his chosen successor."
+    },
+    {
+      "qid": "Q110999040",
+      "reason": "Putin launched the full-scale invasion of Ukraine in February 2022, declaring the annexation of four Ukrainian regions later that year and drawing sweeping Western sanctions and an International Criminal Court arrest warrant."
+    },
+    {
+      "qid": "Q15920546",
+      "reason": "Under Putin’s direction, Russian forces occupied Crimea in early 2014 and Moscow annexed the peninsula, prompting Russia’s suspension from the G8."
+    },
+    {
+      "qid": "Q23530",
+      "reason": "Medvedev served as Russia’s president from 2008 to 2012 while Putin acted as prime minister, then traded roles again when Putin returned to the presidency."
+    },
+    {
+      "qid": "Q3874799",
+      "reason": "As president of Ukraine, Zelenskyy met Putin in Paris in 2019 for Donbas peace talks and later led Ukraine’s resistance after Putin ordered the 2022 invasion."
+    },
+    {
+      "qid": "Q15031",
+      "reason": "Putin deepened Moscow’s economic, energy, and diplomatic partnership with Xi as Russia grew more reliant on China under Western sanctions."
+    },
+    {
+      "qid": "Q620735",
+      "reason": "While serving as prime minister in August 2008, Putin oversaw Russia’s military intervention in Georgia after Georgian forces moved into breakaway South Ossetia."
+    },
+    {
+      "qid": "Q44329",
+      "reason": "Putin ordered Russian military intervention in Syria in 2015 to back his ally Assad during the civil war, securing long-term air and naval bases on the Mediterranean."
+    },
+    {
+      "qid": "Q7184",
+      "reason": "Putin repeatedly opposed NATO’s eastward expansion and missile-defense plans in Central Europe, citing the alliance in his confrontation with Ukraine and Western powers."
+    }
+  ],
+  "meta": {
+    "qid": "Q7747",
+    "locale": "en",
+    "subjectDates": "1952–present",
+    "approvedAt": "2026-12-09T15:39:07.622Z",
+    "writerModel": "gemini-4-hydrogen",
+    "writerThinkingLevel": "medium",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "overview": "Salvador Dalí was a twentieth-century Catalan Spanish artist whose hyper-detailed dreamscapes, including The Persistence of Memory, helped define Surrealism. Trained in classical draftsmanship in Madrid, he paired traditional oil-painting technique with Freudian symbolism, melting clocks, and bizarre objects such as the Lobster Telephone, as well as landmark collaborations in cinema, fashion, and sculpture. He joined the Parisian Surrealists in 1929 and popularized his \"paranoiac-critical method\" of mining deliberately induced hallucinations for double images, though his later commercial flair and public backing for Francisco Franco's regime alienated former allies including André Breton and Luis Buñuel. By turning his own eccentric persona—complete with upturned mustache and theatrical public stunts—into part of his output, he helped pioneer modern celebrity artist branding and influenced movements from pop art to contemporary art.",
+  "keyMoments": [
+    {
+      "date": "1929",
+      "title": "Joining the Surrealists",
+      "text": "Co-writing the silent short **Un Chien Andalou** with filmmaker **Luis Buñuel**, the young Catalan painter jolted avant-garde audiences with an opening scene of a razor slashing an eyeball. Later that year his first Paris solo exhibition won praise from **André Breton**, bringing him officially into the Surrealist circle. That August he also met Gala, then married to poet Paul Éluard, who became his lifelong muse and business manager—fueling a rupture that saw his father throw him out of the family home that December.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+    },
+    {
+      "date": "1931",
+      "title": "Melting watches on canvas",
+      "text": "Applying his **paranoiac-critical method** of deliberately inducing hallucinations, the painter turned dream logic into razor-sharp realism in **The Persistence of Memory**. Against Catalonia's Cap de Creus coast, three limp timepieces drape across the scene—one over a distorted self-portrait—while a solid, ant-swarmed orange watch rests face-down on a block. After a 1931 Paris debut, dealer Julien Levy bought the painting for $250 and exhibited it in New York in 1932. Donated to the **Museum of Modern Art** in 1934, it became Surrealism's signature icon.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory"
+    },
+    {
+      "date": "1939",
+      "title": "Expelled from Surrealism",
+      "text": "Political friction had simmered since 1934, when the artist refused to denounce fascism and narrowly survived a trial before André Breton's leftist circle. Staying noncommittal during the **Spanish Civil War**—even after Nationalist forces executed his close friend Federico García Lorca—he praised Catholicism and the Falange upon **Francisco Franco**'s victory, prompting Luis Buñuel to sever ties. Breton banished him that May and later coined the derisive anagram **Avida Dollars** for his appetite for fame and fortune.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+    },
+    {
+      "date": "1948–1954",
+      "title": "Homecoming and nuclear mysticism",
+      "text": "After eight years of commercial success in the United States, the painter resettled in Port Lligat and publicly embraced the **Catholic faith** alongside Francisco Franco's regime. That political allegiance outraged anti-Franco peers—Pablo Picasso refused ever to mention his name again—even as his studio output took a sharp turn. Blending classicism, Christian iconography, and atomic physics, he forged **Nuclear Mysticism** in works such as **Christ of Saint John of the Cross** and The Disintegration of the Persistence of Memory.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "At London's 1936 International Surrealist Exhibition, the artist delivered a lecture wearing a **deep-sea diving suit** and helmet while carrying a billiard cue and leading two Russian wolfhounds. What began as theatrical flair turned perilous as he gasped for breath inside the helmet until it was unscrewed. Unfazed, he explained afterward that he simply wanted to show he was \"**plunging deeply into the human mind**.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+    },
+    {
+      "text": "Having failed to meet **Sigmund Freud** on trips to Vienna, the artist finally visited the 82-year-old refugee at his London home on 19 July 1938. Freud exclaimed \"What a fanatic!\", leaving his guest convinced the meeting failed, yet wrote the next day to intermediary Stefan Zweig praising Dalí's **undeniable technical mastery** and reconsidering his view of Surrealists as \"95 percent, like alcohol, cranks.\" Zweig thought the resulting portrait looked like a skull, and no record suggests Freud ever saw it.",
+      "isLegend": false,
+      "sourceUrl": "https://www.freud.org.uk/2019/02/04/when-dali-met-freud/"
+    },
+    {
+      "text": "An unlikely Hollywood partnership produced **Destino**, an animated short that took **58 years** to complete. Beginning in late 1945, the painter spent eight months storyboarding floating telephones, a melted watch, and a dancer amid surreal landscapes with Walt Disney studio artist John Hench before financial strain froze work after a 17-second test. Disney's nephew Roy E. Disney revived the project in 1999, guiding animators—aided by Gala's journals—to finish the seven-minute film for an Oscar-nominated debut in 2003.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Destino"
+    },
+    {
+      "text": "His birthplace and grave sit just 450 meters apart in Figueres, closing a circle **beneath the stage** of the **Dalí Theatre-Museum**. Opened in 1974 inside the former municipal theater where he had held his first public exhibition in 1918—and where he spent his final years living in an annex—the museum stands directly across from the church of his baptism, first communion, and funeral.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q161955",
+      "reason": "Surrealism's co-founder welcomed Dalí into the Paris group in 1929 before expelling him in 1939 over politics and later coining the derisive anagram \"Avida Dollars.\""
+    },
+    {
+      "qid": "Q51545",
+      "reason": "Residencia de Estudiantes friend who co-created the Surrealist films Un Chien Andalou and L'Age d'Or with Dalí before breaking with him in 1939 over Dalí's praise for the Falange."
+    },
+    {
+      "qid": "Q41408",
+      "reason": "Poet and playwright whom Dalí befriended in Madrid, designed stage sets for in Mariana Pineda, and referenced throughout his art and writings after Lorca's 1936 execution."
+    },
+    {
+      "qid": "Q9215",
+      "reason": "Psychoanalysis founder whose writings on dreams shaped Dalí's symbolism and who praised the artist's technical mastery after their July 1938 meeting in London."
+    },
+    {
+      "qid": "Q10859",
+      "reason": "Pre-war turmoil inspired Dalí's early-1936 Soft Construction with Boiled Beans (Premonition of Civil War); the conflict later claimed his friend Lorca's life and precipitated Dalí's break with Buñuel and the Surrealists after Franco's victory."
+    },
+    {
+      "qid": "Q29179",
+      "reason": "Spanish dictator whose 1939 victory and regime Dalí publicly backed after returning to Spain in 1948, alienating Picasso and former Surrealist allies."
+    },
+    {
+      "qid": "Q152384",
+      "reason": "Fellow Catalan painter who introduced Dalí to Parisian Surrealists, influenced his early style, and shared a dual 1941–1942 retrospective with him at the Museum of Modern Art."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Germany's 1940 invasion of France drove Dalí and Gala to flee to the United States, beginning an eight-year stay, while the war's atomic bombings helped spark his nuclear-age imagery."
+    },
+    {
+      "qid": "Q297",
+      "reason": "Seventeenth-century Spanish master whose classical technique inspired Dalí's craft and whose upturned mustache Dalí emulated as his own trademark."
+    },
+    {
+      "qid": "Q8704",
+      "reason": "Animation pioneer who enlisted Dalí in 1945 to storyboard the surrealist short Destino, a project left unfinished until Roy E. Disney completed it in 2003."
+    },
+    {
+      "qid": "Q7374",
+      "reason": "Film director who enlisted Dalí in 1944 to design the dream sequence for his 1945 psychological thriller Spellbound."
+    },
+    {
+      "qid": "Q5603",
+      "reason": "Pop art figure who proclaimed Dalí an important influence on the movement and similarly embraced commercial media and celebrity persona."
+    }
+  ],
+  "meta": {
+    "qid": "Q5577",
+    "locale": "en",
+    "subjectDates": "1904–1989",
+    "approvedAt": "2026-12-09T15:39:09.966Z",
+    "writerModel": "gemini-4-hydrogen",
+    "writerThinkingLevel": "medium",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

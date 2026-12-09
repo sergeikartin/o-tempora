@@ -1,0 +1,90 @@
+{
+  "overview": "Euclid was an ancient Greek mathematician generally thought to have worked in Alexandria, Egypt, around 300 BC, though almost nothing certain survives about his life. He is chiefly known for the Elements, a thirteen-book treatise that built plane geometry, number theory, and solid geometry step by step from a small set of definitions, postulates, and common notions, organizing earlier work by thinkers such as Eudoxus and Theaetetus into a unified deductive system. He also wrote surviving works on perspective (Optics), spherical astronomy (Phaenomena), and geometric problems (Data), establishing mathematical foundations in optics as well as geometry. Translated and taught across the medieval Islamic world and Europe for more than two millennia, the Elements remained the benchmark for geometric reasoning until the 19th century, when non-Euclidean geometries and modern axiomatics showed that other consistent systems were possible.",
+  "keyMoments": [
+    {
+      "date": "c. 300 BC",
+      "title": "Establishing a school in Egypt",
+      "text": "After **Ptolemy I** consolidated power in Alexandria, the newly founded city became a magnet for Greek scholarship. Later ancient writers placed Euclid there under Ptolemy's reign, bridging the geometry of Plato's Athens with a new **Alexandrian tradition** often linked to the Musaeum. Although contemporaries left no record of his life, **Apollonius of Perga** later studied with Euclid's pupils in the city—evidence of a lasting school whose master left almost no personal trace.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Euclid"
+    },
+    {
+      "date": "c. 300 BC",
+      "title": "Building a system from ten assumptions",
+      "text": "Across the thirteen books of the **Elements**, Euclid reworked theorems from predecessors such as Eudoxus and Theaetetus into one continuous deductive chain. Beginning Book I with foundational definitions, **five postulates**, and **five common notions**, he derived hundreds of propositions—spanning plane geometry, number theory, the infinitude of prime numbers, and the five regular polyhedra. His synthesis proved so comprehensive that most of the earlier Greek handbooks it drew upon fell out of use and were lost.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Euclid%27s_Elements"
+    },
+    {
+      "date": "c. 300 BC",
+      "title": "Turning vision into mathematical rules",
+      "text": "Where earlier Greek thinkers focused on the physical nature of sight, Euclid's **Optics** broke new ground by analyzing **perspective** through pure deduction. Starting from seven postulates, he modeled seeing as straight **visual rays** diverging from the eye in a cone, proving why distant objects appear smaller and closer ones look sharper. That framework laid foundations for classical optics and later guided Renaissance artists such as Brunelleschi and Alberti.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Euclid%27s_Optics"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A 1650s painting depicts **Euclid of Megara** dressed as a woman so he could slip into Athens to hear Socrates teach—with **mathematical objects** arranged on his table. For centuries, medieval and early Renaissance scholars conflated the geometer with that earlier philosopher, so early printed editions of the Elements carried the wrong man's name. Later Renaissance critics finally untangled the chronology and proved they were two different Greeks.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Euclid"
+    },
+    {
+      "text": "Less than one percent of the Elements survives in Greek from before AD 888, the year of the oldest dated complete manuscript. Yet one of its earliest surviving diagrams—accompanying Book II's fifth proposition around AD 75–125—was dug from an **ancient rubbish pile** at Oxyrhynchus, Egypt. Copied in informal capitals on rough glued papyrus with an unlabeled, redrawn figure and no proof, the scrap looks like a **private reader's study sheet**.",
+      "isLegend": false,
+      "sourceUrl": "https://personal.math.ubc.ca/~cass/euclid/papyrus/"
+    },
+    {
+      "text": "In a story preserved centuries later by Proclus, King Ptolemy asked Euclid whether there was a quicker path to geometry than working through the Elements. Euclid allegedly replied that there is **no royal road to geometry**. Even as later tradition, the remark endured as a **classic rebuke to shortcuts** for monarchs and beginners alike.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Euclid"
+    },
+    {
+      "text": "Four of Euclid's opening postulates are brief and intuitive, yet his **fifth postulate**—a complex rule specifying when two straight lines meet—troubled mathematicians for centuries. Generations tried and failed to derive it from the first four assumptions alone, suspecting it was redundant. In the early 19th century, modifying that single rule instead unlocked valid **non-Euclidean geometries**, reshaping mathematics and later helping make general relativity possible.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Euclid%27s_Elements"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q172891",
+      "reason": "The Elements, Euclid's thirteen-book treatise, is his defining work, organizing Greek geometry and number theory into an axiomatic system studied for over two millennia."
+    },
+    {
+      "qid": "Q185150",
+      "reason": "Eudoxus of Cnidus developed the general theory of proportions and method of exhaustion that Euclid incorporated into Books V and XII of the Elements."
+    },
+    {
+      "qid": "Q8739",
+      "reason": "Working a generation after Euclid, Archimedes relied on propositions found in the Elements and stands alongside him among antiquity's foremost mathematicians."
+    },
+    {
+      "qid": "Q180109",
+      "reason": "Apollonius of Perga studied with Euclid's pupils in Alexandria, made the earliest surviving original reference to him, and wrote the Conics that superseded Euclid's lost work on conic sections."
+    },
+    {
+      "qid": "Q168261",
+      "reason": "Later ancient accounts place Euclid's teaching career in Alexandria during the reign of Ptolemy I, who transformed the newly founded city into a center of Greek learning."
+    },
+    {
+      "qid": "Q271809",
+      "reason": "Proclus's fifth-century Commentary on the First Book of Euclid's Elements preserves the primary surviving ancient account of Euclid's approximate era and placement under Ptolemy I."
+    },
+    {
+      "qid": "Q41585",
+      "reason": "In the late 19th century, David Hilbert uncovered unstated assumptions in the Elements and published a modern axiomatization of Euclid's geometry."
+    }
+  ],
+  "meta": {
+    "qid": "Q8747",
+    "locale": "en",
+    "subjectDates": "350–240 BC",
+    "approvedAt": "2026-12-09T15:39:08.783Z",
+    "writerModel": "gemini-4-hydrogen",
+    "writerThinkingLevel": "medium",
+    "checkerModel": "gemini-4-hydrogen",
+    "checkerThinkingLevel": "medium",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}
