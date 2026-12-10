@@ -7,7 +7,9 @@ test('parseQidsFlag returns undefined when --qids is absent', () => {
 });
 
 test('parseQidsFlag returns the requested QIDs', () => {
-  assert.deepEqual([...parseQidsFlag(['--qids=Q1, Q42'])!], ['Q1', 'Q42']);
+  const qids = parseQidsFlag(['--qids=Q1, Q42']);
+  assert.ok(qids);
+  assert.deepEqual([...qids], ['Q1', 'Q42']);
 });
 
 test('parseQidsFlag throws on a malformed or empty value', () => {

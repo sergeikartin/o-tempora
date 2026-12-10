@@ -434,20 +434,20 @@ export function findEntities(
       nameNorm === needle ||
       slugNorm === needle ||
       wikiNorm === needle ||
-      (ruNorm && ruNorm === needle)
+      ruNorm === needle
     ) {
       rank = 4;
     } else if (
       nameNorm.startsWith(needle) ||
       slugNorm.startsWith(needle) ||
-      (ruNorm && ruNorm.startsWith(needle))
+      ruNorm.startsWith(needle)
     ) {
       rank = 3;
     } else if (
       nameNorm.includes(needle) ||
       slugNorm.includes(needle) ||
       wikiNorm.includes(needle) ||
-      (ruNorm && ruNorm.includes(needle))
+      ruNorm.includes(needle)
     ) {
       rank = 2;
     } else if (taglineNorm.includes(needle)) {

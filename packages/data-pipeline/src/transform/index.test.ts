@@ -13,7 +13,7 @@ function stubRawFiles(
   t: TestContext,
   filesByBasename: Record<string, unknown>,
 ): void {
-  t.mock.method(fs, 'readFileSync', (filePath: string, ...rest: unknown[]) => {
+  t.mock.method(fs, 'readFileSync', (filePath: string, ..._rest: unknown[]) => {
     const basename = path.basename(filePath);
     if (basename in filesByBasename) {
       const fixture = filesByBasename[basename];

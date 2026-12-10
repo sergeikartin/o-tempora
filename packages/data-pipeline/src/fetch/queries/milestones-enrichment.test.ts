@@ -26,7 +26,7 @@ test('requires wikibase:sitelinks, and leaves a per-language article title, coun
   assert.match(query, /\?event wikibase:sitelinks \?sitelinks \./);
   assert.equal(PAGEVIEWS_LANGUAGES.length, 7);
   for (const lang of PAGEVIEWS_LANGUAGES) {
-    const varName = `article${lang[0]!.toUpperCase()}${lang.slice(1)}`;
+    const varName = `article${lang.charAt(0).toUpperCase()}${lang.slice(1)}`;
     const pattern = new RegExp(
       `OPTIONAL \\{ \\?${varName} schema:about \\?event; schema:isPartOf <https://${lang}\\.wikipedia\\.org/>\\. \\}`,
     );
@@ -107,7 +107,7 @@ test("binds ?endDate's precision the same way via P582's statement value node, i
 test('selects sitelinks/per-language article title vars/country/image/name(en+ru)/tagline(en+ru)/date/datePrecision/endDate/endDatePrecision', () => {
   const query = buildMilestonesEnrichmentQuery(['Q1']);
   const articleVars = PAGEVIEWS_LANGUAGES.map(
-    (lang) => `\\?article${lang[0]!.toUpperCase()}${lang.slice(1)}`,
+    (lang) => `\\?article${lang.charAt(0).toUpperCase()}${lang.slice(1)}`,
   ).join(' ');
   const pattern = new RegExp(
     `SELECT \\?event \\?sitelinks ${articleVars} \\?country \\?image \\?nameEn \\?nameRu \\?tagline \\?taglineRu \\?date \\?datePrecision \\?endDate \\?endDatePrecision \\?dateCirca \\?endDateCirca WHERE`,

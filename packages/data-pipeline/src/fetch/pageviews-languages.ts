@@ -11,7 +11,7 @@ export const PAGEVIEWS_LANGUAGES = [
 export type PageviewsLanguage = (typeof PAGEVIEWS_LANGUAGES)[number];
 
 export function articleVar(lang: PageviewsLanguage): string {
-  return `article${lang[0]!.toUpperCase()}${lang.slice(1)}`;
+  return `article${lang.charAt(0).toUpperCase()}${lang.slice(1)}`;
 }
 
 function isPageviewsLanguage(value: string): value is PageviewsLanguage {

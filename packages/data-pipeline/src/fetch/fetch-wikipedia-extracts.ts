@@ -182,14 +182,15 @@ async function runExtractPass(
 
   console.log(
     `Fetching ${lang} Wikipedia extracts for ${lanes
-      .map((l) => `${entriesByLane.get(l)!.length} ${l}`)
+      .map((l) => `${entriesByLane.get(l)?.length ?? 0} ${l}`)
       .join(' + ')} (paced ~2/sec, this takes a while)...`,
   );
 
   const allEntries = lanes.flatMap((l) =>
-    entriesByLane
-      .get(l)!
-      .map((entry) => ({ ...entry, id: `${l}:${entry.id}` })),
+    (entriesByLane.get(l) ?? []).map((entry) => ({
+      ...entry,
+      id: `${l}:${entry.id}`,
+    })),
   );
 
   const extractByPrefixedId = await batchedWikipediaExtractFetch(
@@ -208,7 +209,7 @@ async function runExtractPass(
 
   await Promise.all(
     lanes.map(async (l) => {
-      const extracts = extractsByLane.get(l)!;
+      const extracts = extractsByLane.get(l) ?? new Map<string, string>();
       const outputPath = path.join(
         RAW_DIR,
         `${l}-wikipedia-extracts${fileSuffix}.raw.json`,

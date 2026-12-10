@@ -32,7 +32,7 @@ export function buildAttributionDisplayString(
   info: CommonsImageInfo,
 ): string | undefined {
   const meta = info.extmetadata;
-  if (!meta || meta.AttributionRequired?.value !== 'true') return undefined;
+  if (meta?.AttributionRequired?.value !== 'true') return undefined;
   const credit = meta.Artist?.value ?? meta.Credit?.value;
   if (!credit) return undefined;
   const plainCredit = stripHtml(credit);

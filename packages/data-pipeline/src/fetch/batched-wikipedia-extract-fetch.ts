@@ -62,8 +62,7 @@ export async function batchedWikipediaExtractFetch(
 
   const extractById = new Map<string, string>();
 
-  for (let i = 0; i < titles.length; i++) {
-    const title = titles[i]!;
+  for (const [i, title] of titles.entries()) {
     try {
       const summary = await fetchWikipediaSummary(title, lang);
       const cleaned = cleanExtract(summary);

@@ -85,7 +85,8 @@ export async function batchedPageviewsFetch(
 
     let resolved = 0;
     results.forEach((result, index) => {
-      const call = batch[index]!;
+      const call = batch[index];
+      if (!call) return;
       if (result.status === 'fulfilled') {
         totals.set(call.id, (totals.get(call.id) ?? 0) + result.value);
         resolved += 1;
