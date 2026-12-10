@@ -43,6 +43,8 @@
   "profileConnectionsHeading": "Связи",
   "profileLegendBadge": "Легенда",
   "profileSourceLink": "Источник ↗",
+  "profileInProgressHeading": "Профиль в работе",
+  "profileInProgressBody": "Ключевые моменты, интересные факты и связи для этой записи ещё готовятся.",
   "entityAppearsAtLevel": "Появляется на уровне «{level}»",
   "switchLanguageLabel": "English",
   "aboutLabel": "О проекте",

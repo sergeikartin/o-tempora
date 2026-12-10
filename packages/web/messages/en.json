@@ -43,6 +43,8 @@
   "profileConnectionsHeading": "Connections",
   "profileLegendBadge": "Legend",
   "profileSourceLink": "Source ↗",
+  "profileInProgressHeading": "Profile in progress",
+  "profileInProgressBody": "Key moments, interesting facts, and connections for this entry are still being written.",
   "entityAppearsAtLevel": "Appears at {level}",
   "switchLanguageLabel": "Русский",
   "aboutLabel": "About",

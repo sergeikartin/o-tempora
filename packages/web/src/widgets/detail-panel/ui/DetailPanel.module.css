@@ -168,6 +168,31 @@
   outline-offset: 2px;
 }
 
+.profileInProgress {
+  margin-top: 24px;
+  padding: 14px 16px;
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-base);
+}
+
+.profileInProgressHeading {
+  margin-bottom: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  word-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.profileInProgressBody {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
 .hiddenNote {
   font-size: 12px;
   color: var(--color-accent-selected);

@@ -426,3 +426,42 @@ test('a Profile links each sourced passage and leaves unsourced facts readable',
   }
   expect(screen.getByText('Unsourced fact.')).toBeTruthy();
 });
+
+test('shows a profile-in-progress notice for entities without a Profile, and hides it when a Profile is shown', () => {
+  const { rerender } = render(
+    <DetailPanel
+      {...open({ entityType: 'person', entity: napoleon })}
+      onClose={() => {}}
+    />,
+  );
+
+  expect(
+    screen.getByRole('heading', { name: 'Profile in progress' }),
+  ).toBeTruthy();
+  expect(
+    screen.getByText(
+      'Key moments, interesting facts, and connections for this entry are still being written.',
+    ),
+  ).toBeTruthy();
+
+  rerender(
+    <DetailPanel
+      {...withProfile({
+        status: 'profile',
+        color: 'currentColor',
+        profile: {
+          overview: 'Overview.',
+          keyMoments: [],
+          interestingFacts: [],
+          wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
+        },
+        connections: [],
+      })}
+      onClose={() => {}}
+    />,
+  );
+
+  expect(
+    screen.queryByRole('heading', { name: 'Profile in progress' }),
+  ).toBeNull();
+});

@@ -310,6 +310,14 @@ export function DetailPanel({
                       {m.readOnWikipedia()}
                     </a>
                   )}
+                  <section className={styles.profileInProgress}>
+                    <h3 className={styles.profileInProgressHeading}>
+                      {m.profileInProgressHeading()}
+                    </h3>
+                    <p className={styles.profileInProgressBody}>
+                      {m.profileInProgressBody()}
+                    </p>
+                  </section>
                 </>
               )}
             </div>
