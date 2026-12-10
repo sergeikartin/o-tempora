@@ -13,8 +13,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
-import { applyProfilePatch, applyProfilePolishPatch } from './patch.ts';
-import { workFile } from './paths.ts';
+import { applyProfilePatch } from './patch.ts';
 import {
   type CheckVerdict,
   CheckVerdictSchema,
@@ -33,15 +32,14 @@ import {
   readSourceIndex,
   resolveDraftSourcePaths,
 } from './sources.ts';
-import { writeJsonFile } from './store.ts';
+import { workFile, writeJsonFile } from './store.ts';
 import { findEntities, formatDates, type ProfileSubject } from './subjects.ts';
-import { validateCheck, validateDraft } from './validate.ts';
 import {
-  computeLocalePromptHash,
-  getProfileStatus,
-  prepareProfiles,
-  promoteProfile,
-} from './workflow.ts';
+  checkProfileFreshness,
+  validateCheck,
+  validateDraft,
+} from './validate.ts';
+import { computeLocalePromptHash, createProfileWorkspace } from './workflow.ts';
 
 const EINSTEIN: ProfileSubject = {
   qid: 'Q937',
@@ -640,18 +638,17 @@ test('applyProfilePatch enforces blocker paths and preserves untouched passages 
     overview: 'Changed overview sneakily.',
   });
   assert.throws(
-    () => applyProfilePatch(draft, check, disallowedPatch),
+    () => applyProfilePatch(draft, disallowedPatch, { mode: 'revise', check }),
     /unflagged path\(s\): overview/,
   );
 
   const dropPatch = ProfilePatchSchema.parse({
     interestingFacts: { '0': null },
   });
-  const { draft: merged, patchedPaths } = applyProfilePatch(
-    draft,
+  const { draft: merged, patchedPaths } = applyProfilePatch(draft, dropPatch, {
+    mode: 'revise',
     check,
-    dropPatch,
-  );
+  });
   assert.deepEqual(patchedPaths, ['interestingFacts.0']);
   assert.equal(merged.overview, draft.overview);
   assert.deepEqual(merged.keyMoments, draft.keyMoments);
@@ -662,13 +659,12 @@ test('status tracks revision verdicts and gives rechecks precedence', async (t) 
   const root = await mkdtemp(path.join(tmpdir(), 'profiles-status-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   const workDir = path.join(root, '.work');
-  const options = {
-    locale: 'en' as const,
-    qids: ['Q937'],
+  const workspace = createProfileWorkspace({
     subjects: SUBJECTS,
     rawProfilesDir: path.join(root, 'raw'),
     workDir,
-  };
+  });
+  const options = { locale: 'en' as const, qids: ['Q937'] };
   await writeJsonFile(
     workFile('Q937', 'en.draft.json', workDir),
     sampleEnDraft(),
@@ -683,14 +679,14 @@ test('status tracks revision verdicts and gives rechecks precedence', async (t) 
     }),
   );
   assert.equal(
-    (await getProfileStatus(options)).items[0]?.stage,
+    (await workspace.status(options)).items[0]?.stage,
     'needs-review',
   );
   await writeJsonFile(
     workFile('Q937', 'en.recheck.json', workDir),
     sampleCheck(),
   );
-  assert.equal((await getProfileStatus(options)).items[0]?.stage, 'missing');
+  assert.equal((await workspace.status(options)).items[0]?.stage, 'missing');
 });
 
 test('prepare, promote, and status work end-to-end across EN and RU', async (t) => {
@@ -720,15 +716,18 @@ test('prepare, promote, and status work end-to-end across EN and RU', async (t) 
     );
   }) as unknown as typeof fetch;
 
-  // 1. Prepare EN
-  const enPrepared = await prepareProfiles({
-    qids: ['Q937'],
-    locale: 'en',
+  const workspace = createProfileWorkspace({
     subjects: SUBJECTS,
     rawProfilesDir,
     workDir,
     sourcesDir,
     fetchImpl: mockFetch,
+  });
+
+  // 1. Prepare EN
+  const enPrepared = await workspace.prepare({
+    qids: ['Q937'],
+    locale: 'en',
   });
   assert.equal(enPrepared.length, 1);
   assert.ok(enPrepared[0]?.wikipediaPath);
@@ -756,25 +755,15 @@ test('prepare, promote, and status work end-to-end across EN and RU', async (t) 
     }),
   );
 
-  const needsReviewStatus = await getProfileStatus({
+  const needsReviewStatus = await workspace.status({
     locale: 'en',
     qids: ['Q937'],
-    subjects: SUBJECTS,
-    rawProfilesDir,
-    workDir,
   });
   assert.equal(needsReviewStatus.items[0]?.stage, 'needs-review');
 
   // Cannot promote without --human-approved while escalated
   await assert.rejects(
-    promoteProfile({
-      qid: 'Q937',
-      locale: 'en',
-      subjects: SUBJECTS,
-      rawProfilesDir,
-      workDir,
-      sourcesDir,
-    }),
+    workspace.promote({ qid: 'Q937', locale: 'en' }),
     /latest verdict is "escalate"/,
   );
 
@@ -783,16 +772,12 @@ test('prepare, promote, and status work end-to-end across EN and RU', async (t) 
     workFile('Q937', 'en.check.json', workDir),
     sampleCheck(),
   );
-  const promoted = await promoteProfile({
+  const promoted = await workspace.promote({
     qid: 'Q937',
     locale: 'en',
-    subjects: SUBJECTS,
     writerModel: 'gpt-6.2-astra',
     checkerModel: 'gpt-6.2-astra',
     harness: 'codex',
-    rawProfilesDir,
-    workDir,
-    sourcesDir,
   });
   const storedRaw = JSON.parse(await readFile(promoted.filePath, 'utf8'));
   const stored = StoredProfileSchema.parse(storedRaw);
@@ -808,26 +793,14 @@ test('prepare, promote, and status work end-to-end across EN and RU', async (t) 
 
   // Overwrite guard without --force
   await assert.rejects(
-    promoteProfile({
-      qid: 'Q937',
-      locale: 'en',
-      subjects: SUBJECTS,
-      rawProfilesDir,
-      workDir,
-      sourcesDir,
-    }),
+    workspace.promote({ qid: 'Q937', locale: 'en' }),
     /Pass --force to overwrite/,
   );
 
   // 3. Prepare RU fetches Russian Wikipedia + includes connectionNamesRu
-  const ruPrepared = await prepareProfiles({
+  const ruPrepared = await workspace.prepare({
     qids: ['Q937'],
     locale: 'ru',
-    subjects: SUBJECTS,
-    rawProfilesDir,
-    workDir,
-    sourcesDir,
-    fetchImpl: mockFetch,
   });
   const ruFirst = ruPrepared[0];
   assert.ok(ruFirst?.wikipediaPath);
@@ -896,72 +869,56 @@ test('promoteProfile requires model provenance and records revised/human approva
     checkWithoutModel,
   );
 
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir,
+    workDir,
+    sourcesDir,
+  });
+
   await assert.rejects(
-    promoteProfile({
-      qid: 'Q937',
-      locale: 'en',
-      subjects: SUBJECTS,
-      rawProfilesDir,
-      workDir,
-      sourcesDir,
-    }),
+    workspace.promote({ qid: 'Q937', locale: 'en' }),
     /Missing writerModel/,
   );
 
   await assert.rejects(
-    promoteProfile({
+    workspace.promote({
       qid: 'Q937',
       locale: 'en',
-      subjects: SUBJECTS,
       writerModel: 'gpt-6.2-astra',
-      rawProfilesDir,
-      workDir,
-      sourcesDir,
     }),
     /Missing writerThinkingLevel/,
   );
 
   await assert.rejects(
-    promoteProfile({
+    workspace.promote({
       qid: 'Q937',
       locale: 'en',
-      subjects: SUBJECTS,
       writerModel: 'gpt-6.2-astra',
       writerThinkingLevel: 'high',
-      rawProfilesDir,
-      workDir,
-      sourcesDir,
     }),
     /Missing checkerModel/,
   );
 
   await assert.rejects(
-    promoteProfile({
+    workspace.promote({
       qid: 'Q937',
       locale: 'en',
-      subjects: SUBJECTS,
       writerModel: 'gpt-6.2-astra',
       writerThinkingLevel: 'high',
       checkerModel: 'claude-opus-4-6',
-      rawProfilesDir,
-      workDir,
-      sourcesDir,
     }),
     /Missing checkerThinkingLevel/,
   );
 
   await assert.rejects(
-    promoteProfile({
+    workspace.promote({
       qid: 'Q937',
       locale: 'en',
-      subjects: SUBJECTS,
       writerModel: 'gpt-6.2-astra',
       writerThinkingLevel: 'high',
       checkerModel: 'pro',
       checkerThinkingLevel: 'medium',
-      rawProfilesDir,
-      workDir,
-      sourcesDir,
     }),
     /Invalid checkerModel "pro"/,
   );
@@ -978,18 +935,14 @@ test('promoteProfile requires model provenance and records revised/human approva
     }),
   );
 
-  const promotedRevised = await promoteProfile({
+  const promotedRevised = await workspace.promote({
     qid: 'Q937',
     locale: 'en',
-    subjects: SUBJECTS,
     writerModel: 'gpt-6.2-astra',
     writerThinkingLevel: 'high',
     checkerModel: 'claude-opus-4-6',
     checkerThinkingLevel: 'medium',
     harness: 'claude',
-    rawProfilesDir,
-    workDir,
-    sourcesDir,
   });
   const storedRevised = StoredProfileSchema.parse(
     JSON.parse(await readFile(promotedRevised.filePath, 'utf8')),
@@ -1007,14 +960,10 @@ test('promoteProfile requires model provenance and records revised/human approva
     workFile('Q937', 'en.draft.json', workDir),
     sampleEnDraft({ writerThinkingLevel: 'xhigh' }),
   );
-  const promotedFromFiles = await promoteProfile({
+  const promotedFromFiles = await workspace.promote({
     qid: 'Q937',
     locale: 'en',
-    subjects: SUBJECTS,
     force: true,
-    rawProfilesDir,
-    workDir,
-    sourcesDir,
   });
   const storedFromFiles = StoredProfileSchema.parse(
     JSON.parse(await readFile(promotedFromFiles.filePath, 'utf8')),
@@ -1023,16 +972,12 @@ test('promoteProfile requires model provenance and records revised/human approva
   assert.equal(storedFromFiles.meta.checkerThinkingLevel, 'low');
 
   // Human-approved promote allows omitting checkerModel and records approval: "human"
-  const promotedHuman = await promoteProfile({
+  const promotedHuman = await workspace.promote({
     qid: 'Q937',
     locale: 'en',
-    subjects: SUBJECTS,
     force: true,
     humanApproved: true,
     writerModel: 'gpt-6.2-astra',
-    rawProfilesDir,
-    workDir,
-    sourcesDir,
   });
   const storedHuman = StoredProfileSchema.parse(
     JSON.parse(await readFile(promotedHuman.filePath, 'utf8')),
@@ -1089,13 +1034,15 @@ test('htmlToCleanMarkdown strips Wikipedia boilerplate, internal links, and refe
   assert.ok(otherMd.includes('## References'));
 });
 
-test('applyProfilePolishPatch applies Russian polish without check verdict and forbids drops', () => {
+test('applyProfilePatch polish mode applies Russian polish without check verdict and forbids drops', () => {
   const draft = sampleEnDraft();
   const patch = ProfilePatchSchema.parse({
     overview: 'Polished **overview**.',
     connections: { '0': { qid: 'Q9021', reason: 'Polished reason.' } },
   });
-  const { draft: merged, patchedPaths } = applyProfilePolishPatch(draft, patch);
+  const { draft: merged, patchedPaths } = applyProfilePatch(draft, patch, {
+    mode: 'polish',
+  });
   assert.deepEqual(patchedPaths, ['connections.0', 'overview']);
   assert.equal(merged.overview, 'Polished **overview**.');
   assert.equal(merged.connections[0]?.reason, 'Polished reason.');
@@ -1106,7 +1053,7 @@ test('applyProfilePolishPatch applies Russian polish without check verdict and f
     interestingFacts: { '0': null },
   });
   assert.throws(
-    () => applyProfilePolishPatch(draft, dropPatch),
+    () => applyProfilePatch(draft, dropPatch, { mode: 'polish' }),
     /cannot drop array item: interestingFacts\.0/,
   );
 });
@@ -1117,6 +1064,12 @@ test('promoteProfile allows Russian direct polish pass without recheck while enf
   const rawProfilesDir = path.join(root, 'raw');
   const workDir = path.join(root, '.work');
   const sourcesDir = path.join(workDir, 'sources');
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir,
+    workDir,
+    sourcesDir,
+  });
 
   const en = sampleStoredEn();
   const sourceHash = computeEnglishSourceHash(en);
@@ -1173,14 +1126,7 @@ test('promoteProfile allows Russian direct polish pass without recheck while enf
     }),
   );
   await assert.rejects(
-    promoteProfile({
-      qid: 'Q937',
-      locale: 'ru',
-      subjects: SUBJECTS,
-      rawProfilesDir,
-      workDir,
-      sourcesDir,
-    }),
+    workspace.promote({ qid: 'Q937', locale: 'ru' }),
     /Missing checker verdict: ru\.recheck\.json/,
   );
 
@@ -1189,14 +1135,7 @@ test('promoteProfile allows Russian direct polish pass without recheck while enf
     workFile('Q937', 'ru.check.json', workDir),
     sampleCheck({ locale: 'ru', verdict: 'pass', checkerModel: 'ru-checker' }),
   );
-  const promotedRu = await promoteProfile({
-    qid: 'Q937',
-    locale: 'ru',
-    subjects: SUBJECTS,
-    rawProfilesDir,
-    workDir,
-    sourcesDir,
-  });
+  const promotedRu = await workspace.promote({ qid: 'Q937', locale: 'ru' });
   const storedRu = StoredProfileSchema.parse(
     JSON.parse(await readFile(promotedRu.filePath, 'utf8')),
   );
@@ -1234,15 +1173,259 @@ test('promoteProfile allows Russian direct polish pass without recheck while enf
     sampleCheck({ locale: 'en', verdict: 'pass' }),
   );
   await assert.rejects(
-    promoteProfile({
-      qid: 'Q937',
-      locale: 'en',
-      subjects: SUBJECTS,
-      force: true,
-      rawProfilesDir,
-      workDir,
-      sourcesDir,
-    }),
+    workspace.promote({ qid: 'Q937', locale: 'en', force: true }),
     /Missing checker verdict: en\.recheck\.json/,
   );
+});
+
+test('workspace.validate covers patch, check, recheck, draft, and lazy subjects loading', async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), 'profiles-validate-ws-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const rawProfilesDir = path.join(root, 'raw');
+  const workDir = path.join(root, '.work');
+  const sourcesDir = path.join(workDir, 'sources');
+
+  let subjectsCalls = 0;
+  const workspace = createProfileWorkspace({
+    subjects: () => {
+      subjectsCalls += 1;
+      return SUBJECTS;
+    },
+    rawProfilesDir,
+    workDir,
+    sourcesDir,
+  });
+
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
+    overview: 'Updated **overview**.',
+  });
+  await writeJsonFile(
+    workFile('Q937', 'en.check.json', workDir),
+    sampleCheck(),
+  );
+  await writeJsonFile(
+    workFile('Q937', 'en.recheck.json', workDir),
+    sampleCheck(),
+  );
+
+  const patchRes = await workspace.validate({
+    qid: 'Q937',
+    locale: 'en',
+    kind: 'patch',
+  });
+  assert.equal(patchRes.ok, true);
+  const checkRes = await workspace.validate({
+    qid: 'Q937',
+    locale: 'en',
+    kind: 'check',
+  });
+  assert.equal(checkRes.ok, true);
+  const recheckRes = await workspace.validate({
+    qid: 'Q937',
+    locale: 'en',
+    kind: 'recheck',
+  });
+  assert.equal(recheckRes.ok, true);
+  assert.equal(subjectsCalls, 0);
+
+  // Draft validation loads subjects once and resolves cached source paths
+  const longPage = 'Einstein biography details and sources. '.repeat(15);
+  const mockFetch = (async () =>
+    new Response(
+      `<html><head><title>Page</title></head><body><h1>Section</h1><p>${longPage}</p></body></html>`,
+      { status: 200, headers: { 'content-type': 'text/html' } },
+    )) as unknown as typeof fetch;
+  await fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein', {
+    sourcesDir,
+    fetchImpl: mockFetch,
+  });
+  await fetchSource('https://example.org/eclipse', {
+    sourcesDir,
+    fetchImpl: mockFetch,
+  });
+  await fetchSource('https://example.org/fridge', {
+    sourcesDir,
+    fetchImpl: mockFetch,
+  });
+
+  const explicitDraftPath = path.join(root, 'custom.draft.json');
+  await writeJsonFile(explicitDraftPath, sampleEnDraft());
+
+  const draftRes = await workspace.validate({
+    locale: 'en',
+    kind: 'draft',
+    filePath: explicitDraftPath,
+  });
+  assert.equal(draftRes.ok, true);
+  assert.equal(draftRes.qid, 'Q937');
+  assert.ok(draftRes.sources && Object.keys(draftRes.sources).length >= 3);
+  assert.equal(subjectsCalls, 1);
+});
+
+test('workspace.applyPatch handles revise, post-patch validation failure, and RU polish', async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), 'profiles-apply-patch-ws-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const rawProfilesDir = path.join(root, 'raw');
+  const workDir = path.join(root, '.work');
+  const sourcesDir = path.join(workDir, 'sources');
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir,
+    workDir,
+    sourcesDir,
+  });
+
+  const longPage = 'Einstein biography details and sources. '.repeat(15);
+  const mockFetch = (async () =>
+    new Response(
+      `<html><head><title>Page</title></head><body><h1>Section</h1><p>${longPage}</p></body></html>`,
+      { status: 200, headers: { 'content-type': 'text/html' } },
+    )) as unknown as typeof fetch;
+  await fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein', {
+    sourcesDir,
+    fetchImpl: mockFetch,
+  });
+  await fetchSource('https://example.org/eclipse', {
+    sourcesDir,
+    fetchImpl: mockFetch,
+  });
+  await fetchSource('https://example.org/fridge', {
+    sourcesDir,
+    fetchImpl: mockFetch,
+  });
+
+  await assert.rejects(
+    workspace.applyPatch({ qid: 'Q937', locale: 'en', polish: true }),
+    /--polish is only supported for --locale=ru/,
+  );
+
+  const originalDraft = sampleEnDraft();
+  const draftPath = workFile('Q937', 'en.draft.json', workDir);
+  await writeJsonFile(draftPath, originalDraft);
+  await writeJsonFile(
+    workFile('Q937', 'en.check.json', workDir),
+    sampleCheck({
+      verdict: 'revise',
+      blockers: [
+        { path: 'overview', issue: 'Clarify wording.', fix: 'Rewrite.' },
+      ],
+    }),
+  );
+
+  // Invalid markup in patch fails post-validation and leaves draft untouched
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
+    overview: 'Broken *italic* markup.',
+  });
+  const badResult = await workspace.applyPatch({ qid: 'Q937', locale: 'en' });
+  assert.equal(badResult.ok, false);
+  assert.ok(badResult.issues.some((issue) => issue.includes('**bold**')));
+  const untouched = JSON.parse(await readFile(draftPath, 'utf8'));
+  assert.equal(untouched.overview, originalDraft.overview);
+
+  // Valid revise patch writes merged draft
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
+    overview: 'Revised **overview** for Albert Einstein.',
+  });
+  const okResult = await workspace.applyPatch({ qid: 'Q937', locale: 'en' });
+  assert.equal(okResult.ok, true);
+  assert.deepEqual(okResult.patchedPaths, ['overview']);
+  const updated = JSON.parse(await readFile(draftPath, 'utf8'));
+  assert.equal(updated.overview, 'Revised **overview** for Albert Einstein.');
+
+  // RU direct polish patch succeeds without ru.check.json
+  const en = sampleStoredEn();
+  const sourceHash = computeEnglishSourceHash(en);
+  await writeJsonFile(
+    path.join(rawProfilesDir, 'people', 'Q937-albert-einstein.en.json'),
+    en,
+  );
+  const ruDraftPath = workFile('Q937', 'ru.draft.json', workDir);
+  await writeJsonFile(ruDraftPath, {
+    qid: 'Q937',
+    subjectDates: '1879–1955',
+    sourceHash,
+    overview: 'Альберт Эйнштейн изменил **современную физику**.',
+    keyMoments: [
+      {
+        date: '1905',
+        title: 'Год чудес',
+        text: 'Он опубликовал **специальную теорию относительности** в Берне.',
+        sourceUrl: en.keyMoments[0]?.sourceUrl,
+      },
+      {
+        date: '1915–1919',
+        title: 'Подтверждение затмением',
+        text: 'Общая теория прошла проверку во время **затмения 1919 года**.',
+        sourceUrl: en.keyMoments[1]?.sourceUrl,
+      },
+    ],
+    interestingFacts: [
+      {
+        text: 'В **1930** году он запатентовал холодильник с Лео Силардом.',
+        isLegend: false,
+        sourceUrl: en.interestingFacts[0]?.sourceUrl,
+      },
+    ],
+    connections: [
+      { qid: 'Q9021', reason: 'Планк убедил Эйнштейна переехать в Берлин.' },
+    ],
+  });
+  await writeJsonFile(workFile('Q937', 'ru.patch.json', workDir), {
+    overview: 'Альберт Эйнштейн преобразил **современную физику**.',
+  });
+
+  const ruPolishResult = await workspace.applyPatch({
+    qid: 'Q937',
+    locale: 'ru',
+    polish: true,
+  });
+  assert.equal(ruPolishResult.ok, true);
+  const polishedRu = JSON.parse(await readFile(ruDraftPath, 'utf8'));
+  assert.equal(
+    polishedRu.overview,
+    'Альберт Эйнштейн преобразил **современную физику**.',
+  );
+});
+
+test('checkProfileFreshness and workspace.status flag RU structure-length mismatch as stale', async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), 'profiles-freshness-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const rawProfilesDir = path.join(root, 'raw');
+  const workDir = path.join(root, '.work');
+
+  const en = sampleStoredEn();
+  const sourceHash = computeEnglishSourceHash(en);
+  const ruLengthMismatch: StoredProfile = {
+    ...en,
+    keyMoments: en.keyMoments.slice(0, 1),
+    meta: {
+      ...en.meta,
+      locale: 'ru',
+      sourceHash,
+    },
+  };
+
+  const freshness = checkProfileFreshness(ruLengthMismatch, '1879–1955', en);
+  assert.equal(freshness.fresh, false);
+  if (!freshness.fresh) {
+    assert.equal(freshness.code, 'structure-length-mismatch');
+  }
+
+  await writeJsonFile(
+    path.join(rawProfilesDir, 'people', 'Q937-albert-einstein.en.json'),
+    en,
+  );
+  await writeJsonFile(
+    path.join(rawProfilesDir, 'people', 'Q937-albert-einstein.ru.json'),
+    ruLengthMismatch,
+  );
+
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir,
+    workDir,
+  });
+  const ruStatus = await workspace.status({ locale: 'ru', qids: ['Q937'] });
+  assert.equal(ruStatus.items[0]?.stage, 'stale');
+  assert.match(ruStatus.items[0]?.reason ?? '', /structure length/);
 });

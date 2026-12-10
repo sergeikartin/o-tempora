@@ -1,7 +1,7 @@
 import { copyFile, mkdir, readdir, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SUBJECTS_CACHE_FILENAME } from '../profiles/paths.ts';
+import { SUBJECTS_CACHE_FILENAME } from '../profiles/store.ts';
 
 import { verifyBuiltProfiles } from './profiles.ts';
 

@@ -1,4 +1,3 @@
-import { assertBoldOnlyMarkup } from './markup.ts';
 import {
   type CheckVerdict,
   CheckVerdictSchema,
@@ -13,6 +12,124 @@ import {
 } from './schemas.ts';
 import { canonicalSourceKey, type SourceIndex } from './sources.ts';
 import { formatDates, type ProfileSubject } from './subjects.ts';
+
+// A shipped Profile's text is `**bold**` and plain prose; web renders the bold
+// runs as elements and everything else as text, so markup it would not render
+// has to be caught here.
+const MARKDOWN_LINK = /\[[^\]]*\]\([^)]*\)/;
+
+function excerpt(text: string): string {
+  return text.length > 60 ? `${text.slice(0, 60)}…` : text;
+}
+
+export function assertBoldOnlyMarkup(text: string, where: string): void {
+  if (text.split('**').length % 2 === 0) {
+    throw new Error(`${where}: unpaired "**" in "${excerpt(text)}"`);
+  }
+  const withoutBold = text.replaceAll('**', '');
+  if (
+    withoutBold.includes('<') ||
+    withoutBold.includes('`') ||
+    withoutBold.includes('*') ||
+    MARKDOWN_LINK.test(withoutBold)
+  ) {
+    throw new Error(
+      `${where}: markup other than **bold** in "${excerpt(text)}"`,
+    );
+  }
+}
+
+export interface ProfileMarkupContent {
+  overview: string;
+  keyMoments: readonly { date: string; title: string; text: string }[];
+  interestingFacts: readonly { text: string }[];
+  connections: readonly { reason: string }[];
+}
+
+export function forEachProfileTextField(
+  content: ProfileMarkupContent,
+  visit: (text: string, fieldPath: string) => void,
+): void {
+  visit(content.overview, 'overview');
+  content.keyMoments.forEach((moment, i) => {
+    visit(moment.date, `keyMoments.${i}.date`);
+    visit(moment.title, `keyMoments.${i}.title`);
+    visit(moment.text, `keyMoments.${i}.text`);
+  });
+  content.interestingFacts.forEach((fact, i) => {
+    visit(fact.text, `interestingFacts.${i}.text`);
+  });
+  content.connections.forEach((conn, i) => {
+    visit(conn.reason, `connections.${i}.reason`);
+  });
+}
+
+export function assertProfileMarkup(
+  content: ProfileMarkupContent,
+  prefix: string,
+): void {
+  forEachProfileTextField(content, (text, fieldPath) => {
+    assertBoldOnlyMarkup(text, `${prefix}: ${fieldPath}`);
+  });
+}
+
+export type ProfileFreshnessResult =
+  | { fresh: true }
+  | {
+      fresh: false;
+      code:
+        | 'subject-dates-mismatch'
+        | 'missing-or-stale-english'
+        | 'source-hash-mismatch'
+        | 'structure-length-mismatch';
+      reason: string;
+    };
+
+export function checkProfileFreshness(
+  profile: StoredProfile,
+  expectedDates: string,
+  englishProfile?: StoredProfile,
+): ProfileFreshnessResult {
+  if (profile.meta.subjectDates !== expectedDates) {
+    return {
+      fresh: false,
+      code: 'subject-dates-mismatch',
+      reason: `subjectDates "${profile.meta.subjectDates}" != dataset "${expectedDates}"`,
+    };
+  }
+  if (profile.meta.locale === 'ru') {
+    if (!englishProfile || englishProfile.meta.subjectDates !== expectedDates) {
+      return {
+        fresh: false,
+        code: 'missing-or-stale-english',
+        reason: englishProfile
+          ? 'English Profile is stale'
+          : 'No approved English Profile',
+      };
+    }
+    const expectedHash = computeEnglishSourceHash(englishProfile);
+    if (profile.meta.sourceHash !== expectedHash) {
+      return {
+        fresh: false,
+        code: 'source-hash-mismatch',
+        reason: `sourceHash "${profile.meta.sourceHash ?? ''}" != English "${expectedHash}"`,
+      };
+    }
+    if (
+      profile.keyMoments.length !== englishProfile.keyMoments.length ||
+      profile.interestingFacts.length !==
+        englishProfile.interestingFacts.length ||
+      profile.connections.length !== englishProfile.connections.length
+    ) {
+      return {
+        fresh: false,
+        code: 'structure-length-mismatch',
+        reason: 'structure length does not match English',
+      };
+    }
+  }
+  return { fresh: true };
+}
 
 export interface ValidationResult<T = unknown> {
   ok: boolean;
@@ -123,20 +240,15 @@ export function validateDraft(
     );
   }
 
-  checkBoldMarkup(draft.overview, 'overview', issues);
-  draft.keyMoments.forEach((moment, i) => {
-    checkBoldMarkup(moment.date, `keyMoments.${i}.date`, issues);
-    checkBoldMarkup(moment.title, `keyMoments.${i}.title`, issues);
-    checkBoldMarkup(moment.text, `keyMoments.${i}.text`, issues);
-    checkDateLabel(moment.date, `keyMoments.${i}.date`, issues);
+  forEachProfileTextField(draft, (text, fieldPath) => {
+    checkBoldMarkup(text, fieldPath, issues);
   });
-  draft.interestingFacts.forEach((fact, i) => {
-    checkBoldMarkup(fact.text, `interestingFacts.${i}.text`, issues);
+  draft.keyMoments.forEach((moment, i) => {
+    checkDateLabel(moment.date, `keyMoments.${i}.date`, issues);
   });
 
   const seenConnections = new Set<string>();
   draft.connections.forEach((connection, i) => {
-    checkBoldMarkup(connection.reason, `connections.${i}.reason`, issues);
     if (connection.qid === subject.qid) {
       issues.push(`connections.${i}.qid: cannot connect subject to itself`);
     } else if (!subjectByQid.has(connection.qid)) {

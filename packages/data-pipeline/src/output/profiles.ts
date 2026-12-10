@@ -10,9 +10,7 @@ import {
   type ProfileConnection,
   type ProfileLane,
 } from '@o-tempora/shared-types';
-import { assertBoldOnlyMarkup } from '../profiles/markup.ts';
 import {
-  computeEnglishSourceHash,
   type ProfileLocale,
   type StoredProfile,
   StoredProfileSchema,
@@ -21,6 +19,10 @@ import {
   type CommittedProfileRecord,
   readCommittedProfiles,
 } from '../profiles/store.ts';
+import {
+  assertProfileMarkup,
+  checkProfileFreshness,
+} from '../profiles/validate.ts';
 import { detailLevelOf } from './write-datasets.ts';
 
 export type RawProfileRecord = CommittedProfileRecord;
@@ -78,21 +80,6 @@ function resolveConnections(
   return resolved;
 }
 
-function assertProfileMarkup(profile: StoredProfile, fileName: string): void {
-  assertBoldOnlyMarkup(profile.overview, `${fileName}: overview`);
-  profile.keyMoments.forEach((moment, i) => {
-    assertBoldOnlyMarkup(moment.date, `${fileName}: keyMoments[${i}].date`);
-    assertBoldOnlyMarkup(moment.title, `${fileName}: keyMoments[${i}].title`);
-    assertBoldOnlyMarkup(moment.text, `${fileName}: keyMoments[${i}].text`);
-  });
-  profile.interestingFacts.forEach((fact, i) => {
-    assertBoldOnlyMarkup(fact.text, `${fileName}: interestingFacts[${i}].text`);
-  });
-  profile.connections.forEach((conn, i) => {
-    assertBoldOnlyMarkup(conn.reason, `${fileName}: connections[${i}].reason`);
-  });
-}
-
 export type ShippedProfileBody = Omit<
   Profile,
   'wikipediaUrl' | 'image' | 'imageAttribution'
@@ -139,42 +126,24 @@ export function shipProfiles(
       );
     }
 
-    if (profile.meta.subjectDates !== subject.dates) {
-      warn(
-        `Skipping stale ${locale} Profile ${fileName}: subjectDates "${profile.meta.subjectDates}" != dataset "${subject.dates}"`,
-      );
+    const enRecord =
+      locale === 'ru' ? enByQid.get(profile.meta.qid) : undefined;
+    const freshness = checkProfileFreshness(
+      profile,
+      subject.dates,
+      enRecord?.profile,
+    );
+    if (!freshness.fresh) {
+      const label =
+        locale === 'ru'
+          ? freshness.code === 'missing-or-stale-english'
+            ? 'Russian'
+            : 'stale Russian'
+          : 'stale en';
+      warn(`Skipping ${label} Profile ${fileName}: ${freshness.reason}`);
       continue;
     }
-
-    let authoritativeEn: StoredProfile | undefined;
-    if (locale === 'ru') {
-      const enRecord = enByQid.get(profile.meta.qid);
-      if (!enRecord || enRecord.profile.meta.subjectDates !== subject.dates) {
-        warn(
-          `Skipping Russian Profile ${fileName}: no current English Profile for ${profile.meta.qid}`,
-        );
-        continue;
-      }
-      authoritativeEn = enRecord.profile;
-      const expectedHash = computeEnglishSourceHash(authoritativeEn);
-      if (profile.meta.sourceHash !== expectedHash) {
-        warn(
-          `Skipping stale Russian Profile ${fileName}: sourceHash "${profile.meta.sourceHash ?? ''}" != English "${expectedHash}"`,
-        );
-        continue;
-      }
-      if (
-        profile.keyMoments.length !== authoritativeEn.keyMoments.length ||
-        profile.interestingFacts.length !==
-          authoritativeEn.interestingFacts.length ||
-        profile.connections.length !== authoritativeEn.connections.length
-      ) {
-        warn(
-          `Skipping Russian Profile ${fileName}: structure length does not match English`,
-        );
-        continue;
-      }
-    }
+    const authoritativeEn = enRecord?.profile;
 
     assertProfileMarkup(profile, fileName);
 

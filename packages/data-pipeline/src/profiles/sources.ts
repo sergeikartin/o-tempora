@@ -10,8 +10,8 @@ import {
 } from 'node:fs/promises';
 import path from 'node:path';
 import { NodeHtmlMarkdown } from 'node-html-markdown';
-import { SOURCES_DIR } from './paths.ts';
 import { isSafePublicHttpUrl } from './schemas.ts';
+import { SOURCES_DIR } from './store.ts';
 
 const USER_AGENT =
   'O-Tempora-DataPipeline/2.0 (https://github.com/o-tempora; historical timeline)';

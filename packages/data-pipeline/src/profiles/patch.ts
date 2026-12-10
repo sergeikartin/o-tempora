@@ -31,6 +31,10 @@ export interface ApplyPatchResult {
   patchedPaths: string[];
 }
 
+export type ApplyProfilePatchOptions =
+  | { mode?: 'revise'; check: CheckVerdict }
+  | { mode: 'polish' };
+
 function isTargetAllowed(
   target: string,
   allowedTargets: ReadonlySet<string>,
@@ -40,23 +44,30 @@ function isTargetAllowed(
   return section !== undefined && allowedTargets.has(section);
 }
 
-// Applies a field-only revision patch strictly within the paths flagged in `check.blockers`.
-// Untouched passages remain verbatim identical.
+// Applies a field-only patch to a Profile draft:
+// - `revise` mode restricts edits strictly to paths flagged in `check.blockers`.
+// - `polish` mode (Russian language/calque polish) applies without a `revise`
+//   verdict and rejects `null` drops so array lengths stay aligned with English.
 export function applyProfilePatch(
   draft: ProfileDraft,
-  check: CheckVerdict,
   patch: ProfilePatch,
+  options: ApplyProfilePatchOptions,
 ): ApplyPatchResult {
-  if (check.verdict !== 'revise' || check.blockers.length === 0) {
-    throw new Error(
-      `Cannot apply patch when check verdict is "${check.verdict}" with ${check.blockers.length} blockers`,
-    );
-  }
+  const isPolish = options.mode === 'polish';
+  let allowedTargets: Set<string> | undefined;
 
-  const allowedTargets = new Set<string>();
-  for (const blocker of check.blockers) {
-    const normalized = normalizePatchTarget(blocker.path);
-    if (normalized) allowedTargets.add(normalized);
+  if (!isPolish) {
+    const { check } = options;
+    if (check.verdict !== 'revise' || check.blockers.length === 0) {
+      throw new Error(
+        `Cannot apply patch when check verdict is "${check.verdict}" with ${check.blockers.length} blockers`,
+      );
+    }
+    allowedTargets = new Set<string>();
+    for (const blocker of check.blockers) {
+      const normalized = normalizePatchTarget(blocker.path);
+      if (normalized) allowedTargets.add(normalized);
+    }
   }
 
   const touchedPaths: string[] = [];
@@ -64,7 +75,7 @@ export function applyProfilePatch(
 
   if (patch.overview !== undefined) {
     touchedPaths.push('overview');
-    if (!isTargetAllowed('overview', allowedTargets)) {
+    if (allowedTargets && !isTargetAllowed('overview', allowedTargets)) {
       disallowed.push('overview');
     }
   }
@@ -90,7 +101,7 @@ export function applyProfilePatch(
       const index = Number(key);
       const target = `${section}.${index}`;
       touchedPaths.push(target);
-      if (!isTargetAllowed(target, allowedTargets)) {
+      if (allowedTargets && !isTargetAllowed(target, allowedTargets)) {
         disallowed.push(target);
         continue;
       }
@@ -100,13 +111,18 @@ export function applyProfilePatch(
         );
       }
       if (value === null) {
+        if (isPolish) {
+          throw new Error(`Polish patch cannot drop array item: ${target}`);
+        }
         dropIndices.add(index);
       } else {
         updated[index] = value;
       }
     }
 
-    return updated.filter((_, index) => !dropIndices.has(index));
+    return dropIndices.size > 0
+      ? updated.filter((_, index) => !dropIndices.has(index))
+      : updated;
   }
 
   next.keyMoments = applySection(
@@ -125,77 +141,11 @@ export function applyProfilePatch(
     next.connections,
   );
 
-  if (disallowed.length > 0) {
+  if (allowedTargets && disallowed.length > 0) {
     throw new Error(
       `Patch modifies unflagged path(s): ${disallowed.join(', ')}. Allowed blocker paths: ${[...allowedTargets].sort().join(', ')}`,
     );
   }
-
-  return { draft: next, patchedPaths: touchedPaths.sort() };
-}
-
-// Applies a Russian language/calque polish patch directly without a prior `revise` verdict.
-// Rejects `null` drops so Russian array lengths stay aligned with English; callers must
-// still run full `validateDraft` before saving.
-export function applyProfilePolishPatch(
-  draft: ProfileDraft,
-  patch: ProfilePatch,
-): ApplyPatchResult {
-  const touchedPaths: string[] = [];
-
-  if (patch.overview !== undefined) {
-    touchedPaths.push('overview');
-  }
-
-  const next: ProfileDraft = {
-    ...draft,
-    ...(patch.overview !== undefined ? { overview: patch.overview } : {}),
-    keyMoments: [...draft.keyMoments],
-    interestingFacts: [...draft.interestingFacts],
-    connections: [...draft.connections],
-  };
-
-  function applyPolishSection<T>(
-    section: 'keyMoments' | 'interestingFacts' | 'connections',
-    entries: Record<string, T | null> | undefined,
-    items: T[],
-  ): T[] {
-    if (!entries) return items;
-    const updated = [...items];
-
-    for (const [key, value] of Object.entries(entries)) {
-      const index = Number(key);
-      const target = `${section}.${index}`;
-      touchedPaths.push(target);
-      if (!Number.isInteger(index) || index < 0 || index >= updated.length) {
-        throw new Error(
-          `Patch index out of range: ${target} (draft has ${updated.length} items)`,
-        );
-      }
-      if (value === null) {
-        throw new Error(`Polish patch cannot drop array item: ${target}`);
-      }
-      updated[index] = value;
-    }
-
-    return updated;
-  }
-
-  next.keyMoments = applyPolishSection(
-    'keyMoments',
-    patch.keyMoments,
-    next.keyMoments,
-  );
-  next.interestingFacts = applyPolishSection(
-    'interestingFacts',
-    patch.interestingFacts,
-    next.interestingFacts,
-  );
-  next.connections = applyPolishSection(
-    'connections',
-    patch.connections,
-    next.connections,
-  );
 
   return { draft: next, patchedPaths: touchedPaths.sort() };
 }

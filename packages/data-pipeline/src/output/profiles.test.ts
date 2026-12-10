@@ -10,11 +10,11 @@ import {
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
-import { assertBoldOnlyMarkup } from '../profiles/markup.ts';
 import {
   computeEnglishSourceHash,
   type StoredProfile,
 } from '../profiles/schemas.ts';
+import { assertBoldOnlyMarkup } from '../profiles/validate.ts';
 import {
   enrichProfilesWithDetails,
   formatProfilesByDetailLevel,

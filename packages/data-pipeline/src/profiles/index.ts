@@ -1,32 +1,18 @@
 import { fileURLToPath } from 'node:url';
-import { applyProfilePatch, applyProfilePolishPatch } from './patch.ts';
-import { RAW_PROFILES_DIR, SOURCES_DIR, WORK_DIR, workFile } from './paths.ts';
 import {
-  formatZodIssues,
-  ProfileDraftSchema,
   type ProfileHarness,
   ProfileHarnessSchema,
   type ProfileLocale,
   ProfileLocaleSchema,
 } from './schemas.ts';
-import {
-  fetchSource,
-  readSourceIndex,
-  resolveDraftSourcePaths,
-} from './sources.ts';
-import {
-  findCommittedProfile,
-  readJsonIfExists,
-  writeJsonFile,
-} from './store.ts';
+import { fetchSource } from './sources.ts';
+import { SOURCES_DIR } from './store.ts';
 import { findEntities, loadSubjects } from './subjects.ts';
-import { validateCheck, validateDraft, validatePatch } from './validate.ts';
 import {
-  getProfileStatus,
+  createProfileWorkspace,
   type ProfileStage,
-  prepareProfiles,
-  promoteProfile,
   type StatusScope,
+  type WorkArtifactKind,
 } from './workflow.ts';
 
 interface ParsedArgs {
@@ -91,6 +77,23 @@ function parseHarness(
   return parsed.data;
 }
 
+function parseWorkArtifactKind(
+  flags: Record<string, string | true>,
+): WorkArtifactKind {
+  const raw = flagString(flags, 'kind') ?? 'draft';
+  if (
+    raw === 'draft' ||
+    raw === 'patch' ||
+    raw === 'check' ||
+    raw === 'recheck'
+  ) {
+    return raw;
+  }
+  throw new Error(
+    `Unknown --kind="${raw}" (expected draft|patch|check|recheck)`,
+  );
+}
+
 const HELP = `Usage: npm run profiles --workspace packages/data-pipeline -- <command> [options]
 
 Commands:
@@ -135,14 +138,15 @@ async function main(argv: string[]): Promise<void> {
       if (limit !== undefined && (!Number.isInteger(limit) || limit < 1)) {
         throw new Error(`Invalid --limit="${limitRaw}"`);
       }
-      const subjects = loadSubjects({ readOnly: true });
-      const result = await getProfileStatus({
+      const workspace = createProfileWorkspace({
+        subjects: () => loadSubjects({ readOnly: true }),
+      });
+      const result = await workspace.status({
         locale,
         scope: scopeRaw as StatusScope,
         qids: qids.length > 0 ? qids : undefined,
         stages,
         limit,
-        subjects,
       });
       console.log(JSON.stringify(result, null, 2));
       return;
@@ -154,11 +158,12 @@ async function main(argv: string[]): Promise<void> {
       if (qids.length === 0) {
         throw new Error('prepare requires --qids=Q1,Q2 or positional QIDs');
       }
-      const subjects = loadSubjects();
-      const result = await prepareProfiles({
+      const workspace = createProfileWorkspace({
+        subjects: () => loadSubjects(),
+      });
+      const result = await workspace.prepare({
         qids,
         locale,
-        subjects,
         refresh: flags.refresh === true,
       });
       console.log(JSON.stringify({ locale, prepared: result }, null, 2));
@@ -196,107 +201,13 @@ async function main(argv: string[]): Promise<void> {
     case 'validate': {
       const qid = positional[0] ?? flagString(flags, 'qid');
       const locale = parseLocale(flags);
-      const kind = flagString(flags, 'kind') ?? 'draft';
-      const explicitFile = flagString(flags, 'file');
-      if (!qid && !explicitFile) {
-        throw new Error('validate requires <qid> or --file=<path>');
-      }
-      const filePath =
-        explicitFile ??
-        workFile(
-          qid as string,
-          kind === 'draft'
-            ? `${locale}.draft.json`
-            : kind === 'patch'
-              ? `${locale}.patch.json`
-              : kind === 'recheck'
-                ? `${locale}.recheck.json`
-                : `${locale}.check.json`,
-          WORK_DIR,
-        );
-      const raw = await readJsonIfExists(filePath);
-      if (raw === undefined) {
-        throw new Error(`File not found: ${filePath}`);
-      }
-
-      if (kind === 'patch') {
-        const result = validatePatch(raw);
-        console.log(
-          JSON.stringify(
-            { ok: result.ok, kind, filePath, issues: result.issues },
-            null,
-            2,
-          ),
-        );
-        if (!result.ok) process.exitCode = 1;
-        return;
-      }
-
-      if (kind === 'check' || kind === 'recheck') {
-        const result = validateCheck(raw, qid ? { qid, locale } : undefined);
-        console.log(
-          JSON.stringify(
-            { ok: result.ok, kind, filePath, issues: result.issues },
-            null,
-            2,
-          ),
-        );
-        if (!result.ok) process.exitCode = 1;
-        return;
-      }
-
-      if (kind !== 'draft') {
-        throw new Error(
-          `Unknown --kind="${kind}" (expected draft|patch|check|recheck)`,
-        );
-      }
-
-      const subjects = loadSubjects();
-      const subjectByQid = new Map(subjects.map((s) => [s.qid, s]));
-      const targetQid =
-        qid ??
-        (raw &&
-        typeof raw === 'object' &&
-        'qid' in raw &&
-        typeof raw.qid === 'string'
-          ? raw.qid
-          : undefined);
-      const subject = targetQid ? subjectByQid.get(targetQid) : undefined;
-      if (!subject) {
-        throw new Error(`Unknown dataset QID: ${targetQid ?? '(missing)'}`);
-      }
-      const sourceIndex =
-        locale === 'en' ? await readSourceIndex(SOURCES_DIR) : undefined;
-      const englishProfile =
-        locale === 'ru'
-          ? (await findCommittedProfile(subject.qid, 'en', RAW_PROFILES_DIR))
-              ?.profile
-          : undefined;
-      const result = validateDraft(raw, {
-        locale,
-        subject,
-        subjectByQid,
-        sourceIndex,
-        englishProfile,
+      const kind = parseWorkArtifactKind(flags);
+      const filePath = flagString(flags, 'file');
+      const workspace = createProfileWorkspace({
+        subjects: () => loadSubjects(),
       });
-      const sources = sourceIndex
-        ? resolveDraftSourcePaths(raw, sourceIndex, SOURCES_DIR)
-        : undefined;
-      console.log(
-        JSON.stringify(
-          {
-            ok: result.ok,
-            kind,
-            qid: subject.qid,
-            locale,
-            filePath,
-            ...(sources ? { sources } : {}),
-            issues: result.issues,
-          },
-          null,
-          2,
-        ),
-      );
+      const result = await workspace.validate({ qid, locale, kind, filePath });
+      console.log(JSON.stringify(result, null, 2));
       if (!result.ok) process.exitCode = 1;
       return;
     }
@@ -305,104 +216,16 @@ async function main(argv: string[]): Promise<void> {
       const qid = positional[0] ?? flagString(flags, 'qid');
       if (!qid) throw new Error('apply-patch requires <qid>');
       const locale = parseLocale(flags);
-      const polish = flags.polish === true;
-      if (polish && locale !== 'ru') {
-        throw new Error('--polish is only supported for --locale=ru');
-      }
-      const draftPath = workFile(qid, `${locale}.draft.json`, WORK_DIR);
-      const checkPath = workFile(qid, `${locale}.check.json`, WORK_DIR);
-      const patchPath = workFile(qid, `${locale}.patch.json`, WORK_DIR);
-
-      const [draftRaw, checkRaw, patchRaw] = await Promise.all([
-        readJsonIfExists(draftPath),
-        polish ? Promise.resolve(undefined) : readJsonIfExists(checkPath),
-        readJsonIfExists(patchPath),
-      ]);
-      if (draftRaw === undefined)
-        throw new Error(`Missing draft: ${draftPath}`);
-      if (!polish && checkRaw === undefined)
-        throw new Error(`Missing check: ${checkPath}`);
-      if (patchRaw === undefined)
-        throw new Error(`Missing patch: ${patchPath}`);
-
-      const patchResult = validatePatch(patchRaw);
-      if (!patchResult.ok || !patchResult.data) {
-        throw new Error(`Invalid patch: ${patchResult.issues.join('; ')}`);
-      }
-
-      const subjects = loadSubjects();
-      const subjectByQid = new Map(subjects.map((s) => [s.qid, s]));
-      const subject = subjectByQid.get(qid);
-      if (!subject) throw new Error(`Unknown dataset QID: ${qid}`);
-
-      const initialDraft = ProfileDraftSchema.safeParse(draftRaw);
-      if (!initialDraft.success) {
-        throw new Error(
-          `Invalid base draft: ${formatZodIssues(initialDraft.error).join('; ')}`,
-        );
-      }
-
-      let merged: ReturnType<typeof applyProfilePatch>['draft'];
-      let patchedPaths: string[];
-      if (polish) {
-        ({ draft: merged, patchedPaths } = applyProfilePolishPatch(
-          initialDraft.data,
-          patchResult.data,
-        ));
-      } else {
-        const checkResult = validateCheck(checkRaw, { qid, locale });
-        if (!checkResult.ok || !checkResult.data) {
-          throw new Error(
-            `Invalid check verdict: ${checkResult.issues.join('; ')}`,
-          );
-        }
-        ({ draft: merged, patchedPaths } = applyProfilePatch(
-          initialDraft.data,
-          checkResult.data,
-          patchResult.data,
-        ));
-      }
-
-      const sourceIndex =
-        locale === 'en' ? await readSourceIndex(SOURCES_DIR) : undefined;
-      const englishProfile =
-        locale === 'ru'
-          ? (await findCommittedProfile(qid, 'en', RAW_PROFILES_DIR))?.profile
-          : undefined;
-
-      const postValidation = validateDraft(merged, {
-        locale,
-        subject,
-        subjectByQid,
-        sourceIndex,
-        englishProfile,
+      const workspace = createProfileWorkspace({
+        subjects: () => loadSubjects(),
       });
-      if (!postValidation.ok) {
-        console.log(
-          JSON.stringify(
-            {
-              ok: false,
-              qid,
-              locale,
-              patchedPaths,
-              issues: postValidation.issues,
-            },
-            null,
-            2,
-          ),
-        );
-        process.exitCode = 1;
-        return;
-      }
-
-      await writeJsonFile(draftPath, merged);
-      console.log(
-        JSON.stringify(
-          { ok: true, qid, locale, patchedPaths, draftPath },
-          null,
-          2,
-        ),
-      );
+      const result = await workspace.applyPatch({
+        qid,
+        locale,
+        polish: flags.polish === true,
+      });
+      console.log(JSON.stringify(result, null, 2));
+      if (!result.ok) process.exitCode = 1;
       return;
     }
 
@@ -411,11 +234,12 @@ async function main(argv: string[]): Promise<void> {
       if (!qid) throw new Error('promote requires <qid>');
       const locale = parseLocale(flags);
       const harness = parseHarness(flags);
-      const subjects = loadSubjects();
-      const result = await promoteProfile({
+      const workspace = createProfileWorkspace({
+        subjects: () => loadSubjects(),
+      });
+      const result = await workspace.promote({
         qid,
         locale,
-        subjects,
         force: flags.force === true,
         humanApproved: flags['human-approved'] === true,
         writerModel: flagString(flags, 'writer-model'),

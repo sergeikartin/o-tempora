@@ -27,7 +27,7 @@ import {
   transformMilestones,
   transformPeople,
 } from '../transform/index.ts';
-import { PACKAGE_DIR, SUBJECTS_CACHE_PATH } from './paths.ts';
+import { PACKAGE_DIR, SUBJECTS_CACHE_PATH } from './store.ts';
 
 export interface ProfileSubjectRu {
   name?: string;

@@ -7,7 +7,7 @@ import {
   type MarkDataset,
   type ProfileLane,
 } from '@o-tempora/shared-types';
-import { SUBJECTS_CACHE_FILENAME } from '../profiles/paths.ts';
+import { SUBJECTS_CACHE_FILENAME } from '../profiles/store.ts';
 import {
   buildProfileSubjects,
   formatDates,
