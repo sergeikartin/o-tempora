@@ -1,0 +1,87 @@
+{
+  "overview": "Fibonacci, also known as Leonardo Bonacci or Leonardo of Pisa, was an Italian mathematician from the Republic of Pisa born around 1170. After learning the Hindu–Arabic numeral system in North Africa while traveling with his merchant father, he completed Liber Abaci (Book of Calculation) in 1202, helping popularize decimal positional arithmetic using ten digits including zero across Europe. In the same treatise, he presented Western readers with the number sequence later named for him—earlier described by Indian mathematicians—through a puzzle about rabbit breeding. By showing how positional numerals simplified currency exchange, interest, and bookkeeping compared with Roman numerals and the abacus, his work made commercial calculation easier and supported the growth of European banking and accounting.",
+  "keyMoments": [
+    {
+      "date": "Late 12th century",
+      "title": "Numeral lessons in North Africa",
+      "text": "As a boy, Fibonacci traveled with his father Guglielmo, a Pisan merchant and customs official directing a trading post in **Bugia**, in modern-day Algeria. Educated there in the **Hindu–Arabic numeral system**, he later journeyed along the Mediterranean coast to meet traders and study how they computed. Recognizing how place-value notation simplified arithmetic compared with **Roman numerals**, he gathered the methods he would later bring to Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fibonacci"
+    },
+    {
+      "date": "1202",
+      "title": "A manual built for everyday trade",
+      "text": "In 1202, Fibonacci completed **Liber Abaci**, an influential explanation of decimal arithmetic using what he called the **method of the Indians**: ten digits including a zero arranged by place value. Focusing on practical problems, the treatise demonstrated how positional numerals worked in commercial bookkeeping, currency exchange, weights and measures, and interest. Though European adoption unfolded gradually, the work made business calculation easier and faster and assisted the growth of **banking and accounting**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fibonacci"
+    },
+    {
+      "date": "c. 1225–1226",
+      "title": "A challenge from an imperial scholar",
+      "text": "Around 1225–1226, Fibonacci met **Emperor Frederick II** in Pisa, where court philosopher **John of Palermo** posed a series of difficult mathematical questions. Fibonacci included answers to some of those challenges alongside other problems in his undated work Flos, offering a pioneering approximation to a cubic equation. He also dedicated **Liber quadratorum** to the emperor, tackling a court puzzle about a square number that remains a square when 5 is added or subtracted.",
+      "sourceUrl": "https://www.treccani.it/enciclopedia/leonardo-fibonacci_(Dizionario-Biografico)/"
+    },
+    {
+      "date": "c. 1240–1241",
+      "title": "Public recognition in later life",
+      "text": "Around 1240–1241, the **Republic of Pisa** recorded a grant awarding the mathematician an annual **civic stipend** for his service to the city. Addressing him as Master Leonardo Bigollo—an epithet scholars interpret as “traveler”—the document honored his work as an **accounting advisor** on municipal estimates and calculations. Nothing further is documented about his final years, and the exact date and circumstances of his death remain uncertain, though he probably died in Pisa after receiving the stipend.",
+      "sourceUrl": "https://www.treccani.it/enciclopedia/leonardo-fibonacci_(Dizionario-Biografico)/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Although remembered as Fibonacci today, the mathematician is **not known to have used that nickname himself**, appearing in contemporary records as Leonardo of Pisa or Leonardo Bigollo. Nor did the label originate with nineteenth-century historians such as Guglielmo Libri, who used it in 1838. As early as **1506**, a notary of the Holy Roman Empire named Perizolo already wrote of “Lionardo Fibonacci.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fibonacci"
+    },
+    {
+      "text": "Today’s textbook opening—0, 1, 1, 2, 3—is not how the famous sequence appears in Liber Abaci. Tracking his breeding rabbits from the starting pair through twelve months, Fibonacci began with **1, 2, 3**—omitting both the 0 and the first 1—and ended at **377 pairs** for the year. Nor did his rabbit problem link the sequence to the golden ratio, a connection only noted centuries later.",
+      "isLegend": false,
+      "sourceUrl": "https://www.math.utah.edu/~beebe/software/java/fibonacci/liber-abaci.html"
+    },
+    {
+      "text": "Despite his lasting fame, **no authentic portraits or contemporary descriptions** of Fibonacci are known to survive. Both modern engravings of him and the **nineteenth-century statue** standing in the Camposanto, Pisa’s historic cemetery on the Piazza dei Miracoli, were created without any historical likeness to guide the artists. Anyone looking at an image of Fibonacci today is seeing a likeness imagined centuries after his death.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fibonacci"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q2044496",
+      "reason": "Fibonacci completed Liber Abaci in 1202, helping spread Hindu–Arabic numerals and commercial arithmetic across Europe while also posing the rabbit puzzle behind the Fibonacci sequence."
+    },
+    {
+      "qid": "Q130221",
+      "reason": "Emperor Frederick II hosted Fibonacci at court, where John of Palermo posed mathematical challenges for him, and received the dedication of Fibonacci’s Liber quadratorum."
+    },
+    {
+      "qid": "Q5869513",
+      "reason": "Fibonacci learned the Hindu–Arabic numeral system in North Africa and helped popularize its ten positional digits with zero across Europe."
+    },
+    {
+      "qid": "Q9038",
+      "reason": "Al-Khwarizmi’s algebraic methods and work on Hindu–Arabic calculation formed part of the Arabic mathematical tradition Fibonacci studied and cited in Liber Abaci."
+    },
+    {
+      "qid": "Q172891",
+      "reason": "Fibonacci wrote a now-lost commentary on Book X of Euclid’s Elements and drew on Euclidean geometry throughout his mathematical treatises."
+    },
+    {
+      "qid": "Q87620",
+      "reason": "Luca Pacioli drew extensively on Fibonacci’s Liber Abaci and cited Leonardo of Pisa in his 1494 printed treatise Summa de arithmetica."
+    }
+  ],
+  "meta": {
+    "qid": "Q8763",
+    "locale": "en",
+    "subjectDates": "1170–1240",
+    "approvedAt": "2026-12-10T10:09:56.087Z",
+    "writerModel": "gemini-4-neon",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-neon",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

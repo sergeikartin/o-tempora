@@ -1,0 +1,103 @@
+{
+  "overview": "Born in 1566 to Mary, Queen of Scots, James VI and I became King of Scotland in 1567 and united the Scottish, English, and Irish crowns in 1603 upon the death of Elizabeth I. A prolific writer who argued for the divine right of kings in The True Law of Free Monarchies and Basilikon Doron, he also sponsored the 1611 King James Version of the Bible and patronized a flourishing era of English drama and letters that included William Shakespeare and Francis Bacon. His reign brought peace with Spain, survival after the 1605 Gunpowder Plot, the Plantation of Ulster in Ireland, and England's first permanent North American colony at Jamestown. Although he worked to keep England out of Europe's Thirty Years' War—extending only limited support to his son-in-law Frederick V—and reigned in Scotland for over fifty-seven years, his court spending, reliance on royal favorites, and clashes with the English Parliament over taxes and royal power strained the monarchy his son Charles I inherited.",
+  "keyMoments": [
+    {
+      "date": "July 1567",
+      "title": "A crown in the cradle",
+      "text": "Five months after his father's murder, Scottish Protestant rebels forced **Mary, Queen of Scots** to abdicate in favor of her thirteen-month-old son. Anointed at Stirling's Church of the Holy Rude with reformer **John Knox** preaching, James was raised a Protestant at Stirling Castle while Mary fled to England, remaining confined there until her 1587 execution without ever seeing him again. As regents managed a turbulent minority, his senior tutor **George Buchanan** beat the boy king regularly yet instilled a lifelong passion for literature and learning.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_VI_and_I"
+    },
+    {
+      "date": "March 1603",
+      "title": "Succeeding the last Tudor",
+      "text": "When **Elizabeth I** died childless on 24 March, James—a great-great-grandson of Henry VII—became the first monarch to rule England, Scotland, and Ireland together. Arranged in advance with English minister Robert Cecil, this **Union of the Crowns** passed peacefully. Moving south to London, James proclaimed himself **King of Great Britain** the next year, though both parliaments resisted full political merger. Amazed by England's wealth, he remarked he had swapped a stony couch for a deep feather bed, returning to Scotland only once.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_VI_and_I"
+    },
+    {
+      "date": "November 1605",
+      "title": "Treason before the state opening",
+      "text": "On the night of 4–5 November, **Guy Fawkes** was caught in the cellars of the parliament buildings guarding wood beside thirty-six barrels of gunpowder meant to kill the king and those attending Parliament. Exposure of the **Gunpowder Plot** rallied national relief and enabled chief minister Robert Cecil to win rare subsidies. After Fawkes and his co-conspirators were executed, James approved harsher anti-Catholic laws, introducing a 1606 **Oath of Allegiance** that could require subjects to swear loyalty and deny papal power to depose him.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_VI_and_I"
+    },
+    {
+      "date": "December 1621",
+      "title": "Defending the royal prerogative",
+      "text": "Summoned to fund an expedition after Catholic forces ousted James's son-in-law in the **Thirty Years' War**, the House of Commons granted limited subsidies while petitioning for war with Spain and a Protestant bride for Prince Charles. Rebuked by the king for interfering in state affairs, members recorded a formal **Protestation** asserting parliamentary **freedom of speech**. Unwilling to yield royal prerogative, James ripped the protest from the record book and dissolved Parliament in January 1622, deepening constitutional disputes that later troubled his successor Charles I.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_VI_and_I"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Elizabethan readers favored the **Geneva Bible**, whose printed margins carried annotations James considered dangerous to royal authority. He singled out notes praising Hebrew midwives who defied Pharaoh and faulting King Asa for not executing his grandmother Maachah—called his mother in the passage. When about 47 translators prepared the 1611 Bible, royal rules barred explanatory commentary, leaving only **linguistic notes and cross-references**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/King_James_Version"
+    },
+    {
+      "text": "In **A Counterblaste to Tobacco** (1604)—one of the earliest anti-smoking tracts—James condemned smoking as \"hatefull to the Nose\" and compared its black fumes to the bottomless pit. He backed his tract with an impost of six shillings and eight pence per pound added to the existing duty. Yet persistent English demand made the crop vital to colonial trade, so in 1624 James restricted imports to tobacco from **Virginia and the Somers Islands** to support those colonies.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/A_Counterblaste_to_Tobacco"
+    },
+    {
+      "text": "After storms disrupted the sea voyages around his 1589 marriage to Anne of Denmark, a stay in Denmark sparked James's intense study of witchcraft. Back in Scotland, he attended the **North Berwick witch trials**—where suspects were convicted of raising tempests against his ship—personally supervised the torture of accused women, and published **Daemonologie** (1597), a tract later drawn on in Shakespeare's Macbeth. Yet after 1599 James grew skeptical, later urging his son Henry to notice how wary judges should be in trusting such accusations.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_VI_and_I"
+    },
+    {
+      "text": "The **lion and unicorn** on the British royal coat of arms trace back to James's accession in 1603. To symbolize the union of crowns, he replaced the **Tudor red dragon** on the English version with a Scottish unicorn and added Ireland's harp for the first time. To settle rival claims of rank, James kept separate official designs giving each kingdom precedence at home: England's lion took the senior side in England, while Scotland's unicorn stood first in Scotland.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_VI_and_I"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "mary-queen-of-scots",
+      "reason": "James's mother, who was forced to abdicate the Scottish throne in favor of her thirteen-month-old son in 1567 and never saw him again.",
+      "name": "Mary, Queen of Scots",
+      "lane": "people"
+    },
+    {
+      "slug": "elizabeth-i-of-england",
+      "reason": "Cousin and predecessor who kept James's mother imprisoned until her 1587 execution, paid James an annual subsidy, and left him the English and Irish crowns in 1603.",
+      "name": "Elizabeth I of England",
+      "lane": "people"
+    },
+    {
+      "slug": "charles-i-of-england",
+      "reason": "Second son who succeeded James in 1625, inheriting the three kingdoms along with his father's belief in divine right and unresolved clashes with Parliament.",
+      "name": "Charles I of England",
+      "lane": "people"
+    },
+    {
+      "slug": "guy-fawkes",
+      "reason": "Catholic conspirator caught beneath Parliament on 4–5 November 1605 guarding thirty-six barrels of gunpowder meant to kill James and those attending its state opening.",
+      "name": "Guy Fawkes",
+      "lane": "people"
+    },
+    {
+      "slug": "william-shakespeare",
+      "reason": "Playwright whose acting company became the King's Men under James's royal patronage in 1603 and whose tragedy Macbeth drew on James's treatise Daemonologie.",
+      "name": "William Shakespeare",
+      "lane": "people"
+    },
+    {
+      "slug": "jamestown",
+      "reason": "First permanent English settlement in North America, founded and named for James in 1607 by colonists operating under the Virginia Company charter he granted in 1606.",
+      "name": "Jamestown",
+      "lane": "milestones"
+    },
+    {
+      "slug": "thirty-years-war",
+      "reason": "European conflict that ousted James's Protestant son-in-law Frederick V from Bohemia in 1620, straining James's peace policy and fueling his 1621 clash with Parliament.",
+      "name": "Thirty Years' War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "francis-bacon",
+      "reason": "Philosopher and statesman who served James as Attorney General and Lord Chancellor and advised him on the legal bounds of his Great Britain title.",
+      "name": "Francis Bacon",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/James_VI_and_I",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/John%20de%20Critz%20-%20James%20VI%20and%20I%2C%201566%20-%201625.%20King%20of%20Scotland%201567%20-%201625.%20King%20of%20England%20and%20Ireland%201603%20-%201625%20-%20PG%20561%20-%20National%20Galleries%20of%20Scotland.jpg"
+}

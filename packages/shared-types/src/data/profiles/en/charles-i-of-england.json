@@ -1,0 +1,115 @@
+{
+  "overview": "Charles I was King of England, Scotland, and Ireland from 1625 until his execution in 1649. Convinced that monarchs answered only to God, he governed England without Parliament for eleven years, levied disputed taxes such as ship money, and provoked the Bishops’ Wars by imposing a new prayer book on the Church of Scotland. When a newly summoned Parliament moved to curb his powers, his failed armed attempt to arrest five members of the House of Commons in 1642 helped trigger the English Civil War. Defeated by Parliament’s New Model Army, he was tried for high treason and beheaded in London, leading to the abolition of the English monarchy until his son Charles II was restored to the throne in 1660.",
+  "keyMoments": [
+    {
+      "date": "1629",
+      "title": "Parliament dissolved for eleven years",
+      "text": "When disputes over customs duties and religion peaked, members of the Commons held Speaker **Sir John Finch** down in his chair on 2 March to pass protest resolutions before an adjournment took effect. Charles shut down the legislature and jailed nine protest leaders, inaugurating the **Personal Rule** that lasted until 1640. Cut off from parliamentary subsidies, the crown revived long-dormant knighthood fines and expanded **ship money**—once a coastal wartime tax—across inland England in peacetime.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_I_of_England"
+    },
+    {
+      "date": "1637–1640",
+      "title": "A prayer book sparks war in Scotland",
+      "text": "Without consulting Edinburgh’s assembly or Parliament, Charles ordered an English-style liturgy read in his northern kingdom in 1637, igniting riots and uniting Scots behind the **National Covenant**. When Scotland abolished bishops, the ensuing **Bishops’ Wars** ended with Covenanter veterans defeating English troops at Newburn and occupying Newcastle. Under the Treaty of Ripon, Charles agreed to pay the occupying Scots £850 a day, forcing him to summon the hostile **Long Parliament**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_I_of_England"
+    },
+    {
+      "date": "January 1642",
+      "title": "Armed raid on the Commons",
+      "text": "Accusing five opposition lawmakers of high treason, Charles marched into England’s lower chamber with soldiers on 4 January to seize them himself—an unprecedented breach by a reigning monarch. Forewarned, the **Five Members** escaped by boat, and Speaker **William Lenthall** famously knelt to tell the king he could speak only as the House directed him. Charles left muttering that “all my birds have flown” and fled London days later, shattering his support as England slid toward **civil war**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_I_of_England"
+    },
+    {
+      "date": "January 1649",
+      "title": "Tried and beheaded at Whitehall",
+      "text": "After Royalist armies fell and troops purged moderate lawmakers, the **Rump Parliament** created a special court in Westminster Hall to charge Charles with high treason. Refusing to plead, he denied any earthly tribunal could judge a God-appointed king, while commissioners ruled the crown an office bound by law. Condemned as a “tyrant, traitor, murderer, and public enemy,” he mounted a scaffold outside the **Banqueting House** on 30 January and died in one blow, ushering in the **Commonwealth** republic.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_I_of_England"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before leaving St James’s Palace on the cold morning of 30 January 1649, Charles insisted on wearing **two shirts**. As he explained to his attendant, the winter chill could make him shake—and he refused to let spectators **mistake shivering for cowardice**. Layered up beneath his black clothes, the condemned king carefully protected his composure to the very end.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Execution_of_Charles_I"
+    },
+    {
+      "text": "Because Charles could not sit in person for Rome’s celebrated sculptor **Gian Lorenzo Bernini**, court painter Anthony van Dyck sent a **triple portrait** across Europe in 1636. The single canvas shows the king from left profile, straight on, and three-quarter view, even varying his lace collars and costume colors. Ironically, Bernini’s finished marble bust burned in the 1698 Whitehall fire, while the three-faced painting survived with his heirs until around 1802.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_I_in_Three_Positions"
+    },
+    {
+      "text": "As heir to the throne in 1623, Charles tried to force a royal marriage alliance by slipping across Europe incognito with the Duke of Buckingham as “**Thomas and John Smith**.” Appearing unannounced in Madrid, the pair startled England’s own ambassador and the Spanish court alike. The romantic gamble collapsed over Spain’s demand for religious concessions, yet Charles returned to England without a bride to **open public delight**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_match"
+    },
+    {
+      "text": "Ten days after his execution, a purported royal memoir titled **Eikon Basilike** went on sale and became a publishing sensation, running through thirty-six editions in 1649 alone. Parliament commissioned poet John Milton to write a rebuttal, yet his counterattack failed to blunt the book’s portrait of a pious sovereign. After the 1660 Restoration, the Church of England added **King Charles the Martyr** to its liturgical calendar, maintaining an annual fast until 1859.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eikon_Basilike"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "english-civil-war",
+      "reason": "Charles fought Parliament’s forces from 1642 until his defeat, captivity, and eventual execution in 1649.",
+      "name": "English Civil War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "oliver-cromwell",
+      "reason": "As a leading New Model Army commander, Cromwell defeated Royalist forces, opposed further negotiations in 1648, and helped drive Charles’s trial and execution.",
+      "name": "Oliver Cromwell",
+      "lane": "people"
+    },
+    {
+      "slug": "james-vi-and-i",
+      "reason": "Charles’s father united the English and Scottish crowns in 1603 and left his son a large fiscal deficit alongside a staunch belief in royal prerogative.",
+      "name": "James VI and I",
+      "lane": "people"
+    },
+    {
+      "slug": "henrietta-maria-of-france",
+      "reason": "Charles’s marriage to the Catholic French princess in 1625 deepened Puritan suspicion of his court, though she later became his devoted partner and close adviser.",
+      "name": "Henrietta Maria of France",
+      "lane": "people"
+    },
+    {
+      "slug": "bishops-wars",
+      "reason": "Triggered by Charles’s attempt to impose an English-style prayer book on Scotland, these defeats forced him to end Personal Rule and summon Parliament.",
+      "name": "Bishops' Wars",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "charles-ii-of-england",
+      "reason": "Charles’s eldest surviving son regained the throne when the monarchy was restored in 1660 after eleven years of republican rule.",
+      "name": "Charles II of England",
+      "lane": "people"
+    },
+    {
+      "slug": "james-ii-of-england",
+      "reason": "Charles’s second surviving son later became King James II and VII, reigning from 1685 to 1688.",
+      "name": "James II of England",
+      "lane": "people"
+    },
+    {
+      "slug": "anthony-van-dyck",
+      "reason": "As Charles’s principal court painter, Van Dyck shaped the king’s regal image in equestrian canvases and the triple portrait sent to Rome.",
+      "name": "Anthony van Dyck",
+      "lane": "people"
+    },
+    {
+      "slug": "peter-paul-rubens",
+      "reason": "Charles commissioned Rubens to paint the ceiling of Whitehall’s Banqueting House, the palace hall outside which the king was later executed.",
+      "name": "Peter Paul Rubens",
+      "lane": "people"
+    },
+    {
+      "slug": "john-milton",
+      "reason": "Parliament commissioned Milton in 1649 to write Eikonoklastes to counter the royalist image of Charles in Eikon Basilike.",
+      "name": "John Milton",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_I_of_England",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Anthony%20van%20Dyck%20%281599-1641%29%20-%20Charles%20I%20%281600-1649%29%20-%20RCIN%20404398%20-%20Royal%20Collection.jpg"
+}

@@ -1,0 +1,103 @@
+{
+  "overview": "Commodus was Roman emperor from AD 177 to 192, serving first as co-ruler with his father, Marcus Aurelius, before taking sole power in AD 180. Rejecting his father’s frontier campaigns and austere example, he made peace with the Danubian tribes, devalued Rome’s silver coinage, and left daily government largely to palace favorites as conspiracies multiplied around the throne. Seeking popularity with soldiers and city crowds while taxing and sidelining the Senate, he styled himself as the demigod Hercules and scandalized Romans by performing in the Colosseum as a gladiator. His assassination on 31 December 192 ended the Nerva–Antonine dynasty, triggered the civil strife of the Year of the Five Emperors, and is commonly viewed as marking the end of the Pax Romana.",
+  "keyMoments": [
+    {
+      "date": "AD 177",
+      "title": "Elevated to share the throne",
+      "text": "Born while his father already ruled Rome, Commodus broke the adoptive succession of the Five Good Emperors. After accompanying **Marcus Aurelius** to the Danubian frontier during the Marcomannic Wars and touring the eastern provinces, he took office in January 177 as Rome’s youngest **consul** at fifteen. Months later he held the full rank of co-emperor, returning the Roman state to **hereditary rule**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
+    },
+    {
+      "date": "AD 180",
+      "title": "A hasty frontier retreat",
+      "text": "When Marcus Aurelius died on campaign on 17 March, his eighteen-year-old son inherited **sole rule** with little appetite for government administration. Rather than press the **Marcomannic Wars**, he negotiated a **peace treaty** with the Danubian tribes and returned to Rome for an October triumph. Almost immediately, he trimmed the weight and silver purity of the denarius while leaving daily state affairs to palace favorites.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
+    },
+    {
+      "date": "AD 182–190",
+      "title": "Bloody purges and a fallen favorite",
+      "text": "In 182, Commodus survived an assassination attempt at a Roman theater organized by his eldest sister, **Lucilla**, who was exiled to Capri and later killed. Shaken by repeated plots, the emperor withdrew to country estates while leaving power first to praetorian prefect Perennis—executed in 185—and then to the freedman **Cleander**, who openly sold offices and army commands. When a **grain-shortage mob** besieged Commodus outside Rome in 190, he saved himself by ordering Cleander’s execution.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
+    },
+    {
+      "date": "AD 192",
+      "title": "Final spectacles and New Year’s murder",
+      "text": "Late in 192, styling himself the Roman Hercules, Commodus killed animals in morning arena displays at the Plebeian Games and fought staged gladiatorial bouts in the afternoon. When he announced plans to open 193 as both consul and gladiator—and his mistress **Marcia** found herself, prefect Laetus, and chamberlain Eclectus on a death list—the trio acted. After poison failed on 31 December, the wrestler **Narcissus** strangled him in his bath, ending the **Nerva–Antonine dynasty**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In his eyewitness account, senator and historian Cassius Dio wrote that Commodus killed an ostrich in the arena, cut off its head, and walked up to the senators’ seats holding the **severed ostrich head** and his bloody sword, gesturing that they were next. Finding the scene more ridiculous than terrifying—yet knowing laughter meant death—Dio plucked **laurel leaves** from his garland and urged colleagues beside him to chew steadily, masking their suppressed grins behind moving jaws.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
+    },
+    {
+      "text": "After a major fire damaged Rome late in his reign, Commodus declared himself a new Romulus and sought to remake the capital in his own image. He renamed the city **Colonia Lucia Annia Commodiana**, attached his name to the Senate, the legions, and the African grain fleet, and renamed **all twelve months** after his twelve titles—from Lucius and Commodus to Herculeus, Amazonius, and Invictus—before the Senate wiped the changes away after his death.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
+    },
+    {
+      "text": "Upon his assassination in 192, the Senate condemned Commodus as a **public enemy**, toppled his statues, and erased his name from public inscriptions. A few years later, however, Emperor Septimius Severus pressed the Senate to **deify the murdered ruler**, reinforcing his claimed kinship with Marcus Aurelius’s family by turning the disgraced emperor into a state god.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
+    },
+    {
+      "text": "Because Commodus’s passion for the arena clashed so starkly with Marcus Aurelius’s Stoic restraint, gossip sought another father for the prince. According to **popular rumor**, his mother Faustina had taken a **gladiator** as her lover at the coastal resort of Caieta, explaining why the heir seemed born for blood sport rather than philosophy.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "marcus-aurelius",
+      "reason": "Commodus’s father made him co-emperor in AD 177, ending the adoptive succession of the Five Good Emperors before dying on the Danubian frontier in 180.",
+      "name": "Marcus Aurelius",
+      "lane": "people"
+    },
+    {
+      "slug": "pertinax",
+      "reason": "Appointed governor of Britain and later City Prefect of Rome under Commodus, Pertinax succeeded him as emperor after the assassination on 31 December 192.",
+      "name": "Pertinax",
+      "lane": "people"
+    },
+    {
+      "slug": "septimius-severus",
+      "reason": "Appointed suffect consul in AD 190 under Cleander, Severus emerged victorious from the civil wars following Commodus’s death and had Commodus deified to reinforce his claimed kinship with Marcus Aurelius.",
+      "name": "Septimius Severus",
+      "lane": "people"
+    },
+    {
+      "slug": "colosseum",
+      "reason": "Rome’s main amphitheater served as the stage where Commodus slaughtered exotic animals and fought as a gladiator before horrified senators.",
+      "name": "Colosseum",
+      "lane": "milestones"
+    },
+    {
+      "slug": "cassius-dio",
+      "reason": "A senator who watched Commodus’s spectacles firsthand, Dio wrote one of the primary surviving historical accounts of his reign.",
+      "name": "Cassius Dio",
+      "lane": "people"
+    },
+    {
+      "slug": "galen",
+      "reason": "As Marcus Aurelius’s court physician, Galen looked after the young Commodus and treated his childhood illnesses.",
+      "name": "Galen",
+      "lane": "people"
+    },
+    {
+      "slug": "lucius-verus",
+      "reason": "Co-emperor with Marcus Aurelius until AD 169, Verus was the first husband of Commodus’s eldest sister Lucilla, who later led the 182 plot against Commodus.",
+      "name": "Lucius Verus",
+      "lane": "people"
+    },
+    {
+      "slug": "didius-julianus",
+      "reason": "Accused under Commodus of complicity in Salvius Julianus’s alleged plot and acquitted, Julianus later reigned briefly as emperor in AD 193.",
+      "name": "Didius Julianus",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Commodus",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Commodus%20Musei%20Capitolini%20MC1120.jpg"
+}

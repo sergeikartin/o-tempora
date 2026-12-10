@@ -1,0 +1,97 @@
+{
+  "overview": "Charlie Chaplin was an English comic actor, filmmaker, and composer who rose from childhood poverty in London to global fame in the silent-film era as the Tramp. Writing, directing, and editing most of his films—and composing the scores for his features, including The Kid, The Gold Rush, City Lights, Modern Times, and his Hitler satire The Great Dictator—he fused slapstick with emotional warmth and social critique. By co-founding United Artists in 1919, he won creative independence and helped popularize feature-length comedy. After political scrutiny and personal scandals turned U.S. opinion against him, he settled in Switzerland following the 1952 revocation of his American re-entry permit.",
+  "keyMoments": [
+    {
+      "date": "1914",
+      "title": "A wardrobe of contradictions",
+      "text": "Soon after joining **Keystone Studios** in Los Angeles, Chaplin walked into the dressing room and dressed his second screen role in opposites: baggy trousers, a tight coat, oversized shoes, a small hat, and a tiny moustache. **The Tramp** debuted to audiences in Kid Auto Races at Venice that February and proved an instant hit. When Chaplin clashed with studio directors who dismissed his ideas, exhibitor demand for his comedies convinced studio boss **Mack Sennett** to let him direct himself.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+    },
+    {
+      "date": "1919",
+      "title": "Breaking free of studio control",
+      "text": "Frustrated by distributors who favored speed over quality, Chaplin partnered with fellow stars Douglas Fairbanks and Mary Pickford alongside director D. W. Griffith to launch **United Artists**. Unlike major Hollywood studios, the new company let its four founders finance and distribute their own pictures without outside interference. Once Chaplin fulfilled his remaining First National contract, that **creative independence** allowed him to spend 15 months filming The Gold Rush and 21 months perfecting **City Lights**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+    },
+    {
+      "date": "1940",
+      "title": "Turning comedy on fascism",
+      "text": "After holding out against dialogue pictures for over a decade, Chaplin finally embraced spoken lines in **The Great Dictator**, playing both a Jewish barber and the dictator Adenoid Hynkel. Filming began six days after Britain declared war on Germany, driven by his determination to mock **Adolf Hitler**. Though the satire drew huge crowds and five Academy Award nominations, its five-minute **closing speech** against war and fascism alienated many viewers and marked the start of his declining popularity in America.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+    },
+    {
+      "date": "1952",
+      "title": "A one-way voyage to Europe",
+      "text": "By the early 1950s, **FBI scrutiny** over suspected communist sympathies, his failure to take U.S. citizenship, and earlier personal scandals had sparked calls for Chaplin's deportation. On 19 September 1952, the day after he sailed for London to premiere Limelight, the U.S. Attorney General revoked his **re-entry permit** and demanded an interview over his politics and moral conduct. Fed up with the hostility, Chaplin gave up his U.S. residence, settled permanently in **Switzerland**, and did not return to the United States for twenty years.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The day after Chaplin arrived in Japan in 1932, ultra-nationalists assassinated Prime Minister Inukai Tsuyoshi. The plotters had originally intended to **kill Chaplin at a welcome reception**, hoping that murdering the famous Hollywood figure would **provoke war with the United States**—even though Chaplin was British. A delay in publicly announcing the reception's date foiled that part of the scheme.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+    },
+    {
+      "text": "Although Chaplin taught himself piano, violin, and cello, he **could not read sheet music**. He composed his film scores by singing or playing improvised tunes on the piano for trained musicians to arrange, producing melodies that included Nat King Cole's hit Smile. For all his fame as an actor and director, **his only competitive Academy Award** came for his music—winning in 1973 for Limelight, more than twenty years after the film's premiere.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+    },
+    {
+      "text": "As Tramp impersonators proliferated during his early stardom, Chaplin turned to the courts to defend his signature persona. His 1928 victory in **Chaplin v. Amador** held that a performer's distinctive outfit and style—down to the decrepit derby, oversized shoes, and flexible cane—could not be mimicked to deceive the public. The ruling became a landmark step toward U.S. recognition of a **common-law right of publicity**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+    },
+    {
+      "text": "Two months after Chaplin was buried in Switzerland following his death on Christmas Day 1977, thieves **dug up his coffin** on 1 March 1978 and tried to extort a ransom from his widow, Oona. A large police operation caught the pair that May and recovered the casket from a field in the nearby village of Noville. When Chaplin was laid back to rest in Corsier-sur-Vevey, his grave was sealed inside a **reinforced concrete vault**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "mary-pickford",
+      "reason": "Pickford joined Chaplin, Douglas Fairbanks, and D. W. Griffith in 1919 to co-found United Artists, giving the four partners independence to fund and distribute their own films.",
+      "name": "Mary Pickford",
+      "lane": "people"
+    },
+    {
+      "slug": "d-w-griffith",
+      "reason": "The pioneering director partnered with Chaplin, Mary Pickford, and Douglas Fairbanks in 1919 to establish United Artists and free filmmakers from studio oversight.",
+      "name": "D. W. Griffith",
+      "lane": "people"
+    },
+    {
+      "slug": "adolf-hitler",
+      "reason": "Chaplin directly satirized the German dictator—born four days apart from him and wearing a similar small moustache—in his 1940 film The Great Dictator.",
+      "name": "Adolf Hitler",
+      "lane": "people"
+    },
+    {
+      "slug": "buster-keaton",
+      "reason": "Chaplin's fellow silent-film comedian joined him for a pantomime stage routine in Limelight in 1952, marking their only collaboration in a feature film.",
+      "name": "Buster Keaton",
+      "lane": "people"
+    },
+    {
+      "slug": "great-depression",
+      "reason": "Concerns over industrial unemployment and mechanized factory work during the Great Depression inspired Chaplin's 1936 satire Modern Times.",
+      "name": "Great Depression",
+      "lane": "milestones"
+    },
+    {
+      "slug": "cold-war",
+      "reason": "Early Cold War anti-communist suspicion in the United States fueled an FBI investigation, calls for his deportation, and the 1952 revocation of Chaplin's re-entry permit.",
+      "name": "Cold War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "orson-welles",
+      "reason": "Welles originated the idea for a dark comedy based on French serial killer Henri Désiré Landru and sold the concept to Chaplin for $5,000, which Chaplin turned into Monsieur Verdoux in 1947.",
+      "name": "Orson Welles",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Charlie%20Chaplin%20portrait%20Getty%201739411952.jpg"
+}

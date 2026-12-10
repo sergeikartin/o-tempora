@@ -1,0 +1,109 @@
+{
+  "overview": "Edward VII (1841–1910) was King of the United Kingdom and Emperor of India from 1901 until his death, giving his name to the Edwardian era at the turn of the twentieth century. As Queen Victoria's eldest son, he was Prince of Wales for nearly 60 years; largely excluded from political influence during her reign, he made his mark instead as a fashion arbiter, sportsman, and royal envoy across Europe, North America, and India. Upon taking the throne at age 59, he restored public royal pageantry, backed modernization of the British Army and Royal Navy, and used personal diplomacy—most notably a 1903 visit to Paris that helped prepare the Anglo-French Entente Cordiale. Though popularly called \"Peacemaker,\" his difficult relationship with his nephew German Emperor Wilhelm II deepened Anglo-German tensions, and his death amid the People's Budget standoff left Britain locked in a constitutional crisis resolved the next year by curbing the House of Lords' veto.",
+  "keyMoments": [
+    {
+      "date": "1861",
+      "title": "Estranged from the throne",
+      "text": "During army maneuvers in Ireland, the prince spent three nights with actress Nellie Clifden, prompting his ailing father, **Prince Albert**, to travel to Cambridge to reprimand him. Albert died less than three weeks later in December, and **Queen Victoria** blamed her son, telling her eldest daughter she could never look at him \"without a shudder.\" Even as ministers later widened his access to government papers, she **denied him a substantive governing role** until 1898, leaving him to pioneer royal ceremonial duties.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII"
+    },
+    {
+      "date": "1901",
+      "title": "A long-awaited accession",
+      "text": "After nearly 60 years as **heir apparent**, the 59-year-old prince succeeded Queen Victoria in January, refusing the double name Albert Edward so his father's name would \"stand alone.\" He restored full pageantry to the **State Opening of Parliament**, broadened court society, backed **Army reform** after the Second Boer War, and separately supported Royal Navy modernization. Long dismissed as a playboy, he lifted royal popularity to levels a contemporary compared with the 1660s—and, his private secretary claimed, became the first British heir to accede out of debt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII"
+    },
+    {
+      "date": "1903–1904",
+      "title": "A thaw across the Channel",
+      "text": "Fluent in French and German, the king reinvented royal diplomacy through state visits, notably a May 1903 trip to Paris as guest of President Émile Loubet. His warmth helped create the atmosphere for the 1904 **Entente Cordiale**, settling colonial disputes—above all over British interests in Egypt and French interests in Morocco—and bringing Britain and France closer. The accord ended centuries of rivalry and Britain's \"**splendid isolation**\" from Europe, while feeding the suspicion of his nephew **Wilhelm II**, who later blamed him for World War I.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII"
+    },
+    {
+      "date": "1909–1910",
+      "title": "Caught in a constitutional storm",
+      "text": "When the Conservative-dominated **House of Lords** rejected the Liberal **People's Budget** in November 1909, a bitter battle over peers' powers engulfed the crown. Liberal ministers floated creating new peers to break the deadlock, which the king refused to contemplate without another election. Dispirited by the class hostility, he introduced his son as \"the last King of England.\" Though the budget passed in April 1910, he died on 6 May mid-crisis, leaving the **Parliament Act 1911** to curb the Lords' veto.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Two days before his coronation scheduled for 26 June 1902, Edward was diagnosed with **appendicitis**, a life-threatening condition then rarely treated on the operating table. Using antiseptic techniques, surgeon Frederick Treves drained a pint of pus from the king's abdomen; by the next day, the patient was sitting up in bed smoking a cigar. The emergency postponed the crowning to August and helped push **appendix surgery** into the medical mainstream.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII#Accession"
+    },
+    {
+      "text": "At Sandringham House, his Norfolk country retreat, Edward set his own schedule by bending the clock itself. An enthusiastic hunter, he ordered every timepiece on the estate run half an hour ahead to gain extra daylight for shooting. Known as **Sandringham time**, that **30-minute head start** outlasted him for decades until his grandson Edward VIII abolished it in 1936.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII#Heir_apparent"
+    },
+    {
+      "text": "During the first **North American tour** by a Prince of Wales in 1860, vast crowds greeted Edward across Canada and the United States. While he stayed with President James Buchanan at the White House, the two visited Mount Vernon to pay respects at the tomb of George Washington, who had fought Edward's great-grandfather George III. In New York, Trinity Church even offered **prayers for the royal family**, reflecting the warmth of his American reception.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII"
+    },
+    {
+      "text": "British officials' mistreatment of Indians drew sharp anger from the prince during his tour of the Indian subcontinent in 1875–1876. Appalled by the **racial slurs** he heard, he wrote home that having \"a black face and a different religion from our own\" was no reason anyone should be \"treated as a brute.\" His protest brought results: Secretary of State for India Lord Salisbury issued new guidance, and **at least one resident was removed** from office.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII#Heir_apparent"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "victoria",
+      "reason": "His mother and royal predecessor, who kept Edward largely excluded from government and political influence throughout her long reign.",
+      "name": "Victoria",
+      "lane": "people"
+    },
+    {
+      "slug": "wilhelm-ii",
+      "reason": "His nephew, the German Emperor, whose personal hostility toward Edward heightened Anglo-German tensions in the decade before World War I.",
+      "name": "Wilhelm II",
+      "lane": "people"
+    },
+    {
+      "slug": "alexandra-of-denmark",
+      "reason": "His wife from 1863 and queen consort, who hosted lavish royal society alongside him and tolerated his lifelong affairs.",
+      "name": "Alexandra of Denmark",
+      "lane": "people"
+    },
+    {
+      "slug": "george-v",
+      "reason": "His second and only surviving son, whom Edward closely prepared to succeed him as king in 1910.",
+      "name": "George V",
+      "lane": "people"
+    },
+    {
+      "slug": "prince-albert-of-saxe-coburg-and-gotha",
+      "reason": "His father, who designed Edward's strict childhood education and died in December 1861 less than three weeks after reprimanding him at Cambridge.",
+      "name": "Prince Albert of Saxe-Coburg and Gotha",
+      "lane": "people"
+    },
+    {
+      "slug": "second-boer-war",
+      "reason": "Conflict whose military setbacks led Edward to champion British Army reforms—and sparked a 1900 assassination attempt against him in Belgium.",
+      "name": "Second Boer War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "nicholas-ii-of-russia",
+      "reason": "His nephew by marriage, whom Edward visited in 1908 on the first trip to Russia by a reigning British monarch as the Triple Entente took shape.",
+      "name": "Nicholas II of Russia",
+      "lane": "people"
+    },
+    {
+      "slug": "world-war-i",
+      "reason": "War that erupted four years after his death, which Wilhelm II blamed in part on Edward's Triple Entente diplomacy and naval reforms.",
+      "name": "World War I",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "william-ewart-gladstone",
+      "reason": "British prime minister who enjoyed warm relations with the prince and secretly sent him government papers while Queen Victoria withheld originals.",
+      "name": "William Ewart Gladstone",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Edward_VII",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/King-Edward-VII%20%28cropped%29.jpg"
+}

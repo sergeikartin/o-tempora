@@ -1,0 +1,97 @@
+{
+  "overview": "Born into Bavaria’s Wittelsbach dynasty in 1837, Elisabeth of Austria—known to her family as Sisi—became empress at sixteen in 1854 when she married her cousin Emperor Franz Joseph I, going on to hold the title for 44 years. Unsuited to the strict etiquette of Vienna’s Hofburg court and clashing with her mother-in-law, Archduchess Sophie, she backed a political settlement with Hungary and was crowned its queen beside Franz Joseph under the 1867 Austro-Hungarian Compromise. For decades she escaped official duties through restless travel and strict diet and exercise routines, retreating into lasting mourning after her only son, Crown Prince Rudolf, died in the 1889 Mayerling murder-suicide. After an Italian anarchist stabbed the 60-year-old empress to death in Geneva in 1898, monuments, postcards, and later films turned a reclusive, often unhappy monarch into an enduring Central European cultural icon.",
+  "keyMoments": [
+    {
+      "date": "1853–1854",
+      "title": "An unexpected imperial match",
+      "text": "**Archduchess Sophie** intended her niece Helene as bride for Emperor **Franz Joseph I**, but at an 1853 meeting in Bad Ischl the emperor defied his mother and chose Helene’s fifteen-year-old sister instead. Married in Vienna on 24 April 1854 after hurried preparation, Elisabeth found life inside the **Hofburg** suffocating and devoid of privacy. When her first daughters arrived, Sophie took over the nursery—even naming the eldest baby after herself without consulting the young mother—deepening Elisabeth’s isolation at court.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria"
+    },
+    {
+      "date": "1867",
+      "title": "A second crown in June",
+      "text": "Having learned Hungarian and championed the Magyars against resistance at the Viennese court, Elisabeth urged her husband to appoint **Gyula Andrássy** as premier and grant Hungary equal standing. Her lobbying helped secure the **Austro-Hungarian Compromise**, creating a dual monarchy in which she and Franz Joseph were crowned queen and king of Hungary in June. Gifted **Gödöllő Palace**, she spent long stretches in Hungary and bore her fourth child, Marie Valerie, in Buda the next spring—finally raising a daughter on her own terms.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria"
+    },
+    {
+      "date": "1889",
+      "title": "Retreat from the Habsburg court",
+      "text": "Her only son, **Crown Prince Rudolf**, and his mistress Mary Vetsera were found dead in a murder-suicide at his **Mayerling** hunting lodge in Lower Austria. Coming amid a decade of losses that began with her father’s death in 1888 and later took two sisters, her mother, and confidant Gyula Andrássy, the shock deepened Elisabeth’s recurring depression. Withdrawing from court duties into restless travel away from her family, she commissioned the **Achilleion** palace on Corfu—only to lose interest in that refuge as well.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria"
+    },
+    {
+      "date": "1898",
+      "title": "Death on a lakeside promenade",
+      "text": "Traveling incognito in Switzerland, Elisabeth was named in local newspapers, drawing the 25-year-old Italian anarchist **Luigi Lucheni** after his intended royal target left town. On 10 September, as she hurried toward a Lake Geneva steamer, Lucheni struck her chest with a **sharpened triangular file**. Thinking she had only been punched, she walked aboard before collapsing as blood slowly filled the sac around her heart. The boat returned to shore, and she died of **cardiac tamponade** at the Hôtel Beau-Rivage.",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s10354-024-01042-y"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Fresh milk was central to Elisabeth’s strict diet, yet she insisted on drinking only from animals she kept herself—often taking **goats and sheep** along on her European journeys. In 1895 she established her own dairy farm, the **Kammermeierei**, on the grounds of Schönbrunn Palace, soon housing 26 cattle brought from across Austria, Hungary, and Corfu. Inside the complex, she fitted out a private dining room decorated like a Hungarian farmhouse.",
+      "isLegend": false,
+      "sourceUrl": "https://www.habsburger.net/en/chapter/fresh-milk-happy-cows-kammermeierei"
+    },
+    {
+      "text": "Care for Elisabeth’s floor-length chestnut hair consumed hours each day, so she turned the sitting into study time—learning **modern Greek** alongside her Hungarian, English, and French. Her hairdresser, Franziska Feifalik, had to wear white gloves, remove all rings, and present every fallen strand in a **silver bowl** for inspection. Once every two weeks, all activities were canceled for the day so her hair could be washed with eggs and cognac.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria"
+    },
+    {
+      "text": "Determined to preserve the legend of her beauty, Elisabeth sat for only a few chosen artists and photographers, leaving virtually no authentic portraits from her later years. Instead, most likenesses circulating in public were **retouched variants and photomontages** of older sittings. Whenever the reclusive empress stepped outside in her final decades, she hid her face behind **veils, fans, or parasols** so no unguarded portrait could spoil the illusion.",
+      "isLegend": false,
+      "sourceUrl": "https://www.habsburger.net/en/chapter/elisabeths-eccentric-lifestyle"
+    },
+    {
+      "text": "Defying royal convention inside her own marriage, Elisabeth actively fostered Franz Joseph’s close companionship with the actress **Katharina Schratt**. While the arrangement freed the restless empress from marital obligations during her long absences abroad, it was not simply indifference. Knowing her husband’s loneliness, Elisabeth sought to leave the aging emperor “**in good hands**” with someone who gave him the everyday warmth she could not offer.",
+      "isLegend": false,
+      "sourceUrl": "https://www.habsburger.net/en/chapter/elisabeth-outsider"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "franz-joseph-i-of-austria",
+      "reason": "Her cousin and husband from 1854 until her death, Emperor Franz Joseph indulged her long absences from court while she pressed him to negotiate a settlement with Hungary and work with Andrássy.",
+      "name": "Franz Joseph I of Austria",
+      "lane": "people"
+    },
+    {
+      "slug": "rudolf-crown-prince-of-austria",
+      "reason": "Elisabeth fought to rescue her only son from harsh military schooling, and his 1889 murder-suicide at Mayerling drove her into lasting mourning.",
+      "name": "Rudolf, Crown Prince of Austria",
+      "lane": "people"
+    },
+    {
+      "slug": "gyula-andrassy",
+      "reason": "Elisabeth urged the emperor to make the Hungarian statesman prime minister under the 1867 Compromise and counted him her closest confidant until his death in 1890.",
+      "name": "Gyula Andrássy",
+      "lane": "people"
+    },
+    {
+      "slug": "princess-sophie-of-bavaria",
+      "reason": "Her aunt and domineering mother-in-law, Archduchess Sophie, clashed with Elisabeth over Viennese court protocol and took over the raising of her older children.",
+      "name": "Princess Sophie of Bavaria",
+      "lane": "people"
+    },
+    {
+      "slug": "archduchess-marie-valerie-of-austria",
+      "reason": "Born in Buda ten months after the 1867 coronation, Elisabeth’s youngest daughter was the only child she raised herself and spoke Hungarian with from infancy.",
+      "name": "Archduchess Marie Valerie of Austria",
+      "lane": "people"
+    },
+    {
+      "slug": "archduchess-sophie-friederike-of-austria",
+      "reason": "The death of her firstborn daughter at age two during an 1857 trip to Hungary deepened Elisabeth’s depression and led her to turn away from her surviving child.",
+      "name": "Archduchess Sophie Friederike of Austria",
+      "lane": "people"
+    },
+    {
+      "slug": "ludwig-ii-of-bavaria",
+      "reason": "Her favorite Wittelsbach cousin and poetic correspondent, the Bavarian king shared Elisabeth’s distaste for court routine and love of solitary retreats.",
+      "name": "Ludwig II of Bavaria",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Isabel%20da%20%C3%81ustria%201867.jpg"
+}

@@ -1,0 +1,112 @@
+{
+  "overview": "Elizabeth II (1926–2022) was Queen of the United Kingdom and other Commonwealth realms from 1952 until her death, reigning for 70 years and 214 days—longer than any other British monarch. Born without expectation of wearing the crown, she became heir presumptive at age ten when her uncle Edward VIII abdicated and her father took the throne as George VI, and she became queen at 25 after training as a driver and mechanic in the Auxiliary Territorial Service during the Second World War. Across seven decades as a constitutional monarch, she reigned over 32 sovereign states during her lifetime—15 at her death—was advised by more than 170 prime ministers, and saw the British Empire transform into the Commonwealth alongside decolonization and devolution in Wales and Scotland. Despite family marital breakdowns and sharp criticism of the monarchy in the 1990s, she retained broad public support while undertaking hundreds of overseas tours and diplomatic milestones—including the first British monarch's state visit to the Republic of Ireland in 2011—before dying at 96 and being succeeded by her eldest son, Charles III.",
+  "keyMoments": [
+    {
+      "date": "1936",
+      "title": "An unexpected path to the crown",
+      "text": "During her grandfather's reign, Elizabeth stood behind both her father and an uncle expected to marry and raise his own heirs. After George V died in 1936, **Edward VIII** abdicated later that year to marry the divorced American socialite Wallis Simpson, placing her father on the throne as **George VI**. Because she had no brothers, the ten-year-old became **heir presumptive** and received private tutoring in constitutional history—though any younger brother born later would still have displaced her.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_II"
+    },
+    {
+      "date": "1952",
+      "title": "A sudden accession abroad",
+      "text": "En route to Australia and New Zealand via Kenya, the 25-year-old princess returned from a night at Treetops Hotel to Sagana Lodge and learned there later that day from **Prince Philip** that **George VI** had died. Proclaimed queen across her realms, Elizabeth chose to keep her given name as Elizabeth II—provoking objections from some Scots, as no previous Elizabeth had ruled Scotland. Resisting proposals from Philip and his uncle Louis Mountbatten to rename the dynasty, she declared the royal house would remain **Windsor**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_II"
+    },
+    {
+      "date": "August–September 1997",
+      "title": "Breaking royal silence",
+      "text": "When **Diana, Princess of Wales**, died in a Paris car crash a year after divorcing Charles, Elizabeth kept her grandsons William and Harry at **Balmoral Castle** for five days to shield them from press intrusion. Yet the palace's seclusion and failure to fly a flag at half-mast pushed discontent with the monarchy to a peak. Returning to London under pressure, Elizabeth delivered a rare **live television broadcast** on 5 September, praising Diana and expressing her feelings as a grandmother as public hostility eased.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_II"
+    },
+    {
+      "date": "September 2022",
+      "title": "The end of a seventy-year reign",
+      "text": "Months after her Platinum Jubilee, the 96-year-old queen appointed **Liz Truss** at **Balmoral Castle** as her fifteenth British prime minister—more than any other British monarch, and the only one received outside Buckingham Palace. Two days later, on 8 September, she died there, the first monarch to die in Scotland since James V in 1542. An estimated 250,000 people filed past her coffin in Westminster Hall before her **state funeral** at Westminster Abbey, the first for a monarch there since 1760.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_II"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "On **Victory in Europe Day** in 1945, Elizabeth and her sister Margaret asked their parents for permission to mingle **incognito** with the celebrating crowds in London. In a rare 1985 interview, the queen recalled that they had been terrified of recognition once they stepped into the streets. Instead, lines of strangers linked arms and swept the two princesses down Whitehall on a tide of happiness and relief.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_II"
+    },
+    {
+      "text": "When more than 8,000 guests representing 129 nations and territories gathered at Westminster Abbey in 1953, Elizabeth's ceremony became the **first British coronation to be televised**. By Royal Household estimates, **27 million people** across the United Kingdom watched on television, while 11 million listened on the radio. For many viewers in Britain, the telecast was their first television experience.",
+      "isLegend": false,
+      "sourceUrl": "https://www.royal.uk/100-coronation-facts"
+    },
+    {
+      "text": "Elizabeth helped modernize the monarchy's public face in 1970 with her first **royal walkabout**, meeting ordinary spectators during a tour of Australia and New Zealand. Her wardrobe evolved for function rather than fashion: in public she wore **solid-color overcoats and decorative hats** so crowds could spot her easily. By the end of her reign, nearly one-third of Britons had seen or met her in person.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_II"
+    },
+    {
+      "text": "At 86, Elizabeth shared the screen with Daniel Craig's **James Bond** in a short film for the opening ceremony of the 2012 London Summer Olympics. Having already presided over Montreal's 1976 Games, she also became the **first head of state to open two Olympic Games** in two countries. For her patronage of the film industry, she received an honorary BAFTA award in 2013—and was hailed at Windsor Castle as \"the most memorable Bond girl yet.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_II"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q280856",
+      "reason": "Her father became king after his brother's 1936 abdication, making ten-year-old Elizabeth heir presumptive until his death in 1952 placed her on the throne."
+    },
+    {
+      "qid": "Q80976",
+      "reason": "Married in 1947, her husband of 73 years broke the news of her 1952 accession in Kenya and was praised by Elizabeth as her \"strength and stay.\""
+    },
+    {
+      "qid": "Q43274",
+      "reason": "Her eldest son became heir apparent at age three in 1952, took on more royal duties in her later years, and succeeded her as king in 2022."
+    },
+    {
+      "qid": "Q590227",
+      "reason": "Her uncle's 1936 abdication to marry Wallis Simpson ended his reign and placed Elizabeth's father and descendants directly in line for the throne."
+    },
+    {
+      "qid": "Q10633",
+      "reason": "Her mother oversaw Elizabeth's home education, refused to evacuate her daughters from wartime Britain, and remained a close support until her death in 2002."
+    },
+    {
+      "qid": "Q9685",
+      "reason": "The collapse of her marriage to Charles and public anger after her 1997 death triggered the sharpest modern backlash against the monarchy."
+    },
+    {
+      "qid": "Q153815",
+      "reason": "Her only sibling shared her wartime seclusion at Windsor Castle and later abandoned plans to marry divorcé Peter Townsend amid political opposition and Church of England rules against remarriage after divorce."
+    },
+    {
+      "qid": "Q8016",
+      "reason": "Serving as the first of her fifteen British prime ministers when she acceded in 1952, he backed retaining the House of Windsor against proposals to rename the royal house."
+    },
+    {
+      "qid": "Q7416",
+      "reason": "Despite reports of friction during Thatcher's premiership over domestic unrest and South Africa sanctions, Elizabeth awarded her the Order of Merit and the Order of the Garter after she left office."
+    },
+    {
+      "qid": "Q362",
+      "reason": "During the war she broadcast to evacuated children, trained as a driver and mechanic in the Auxiliary Territorial Service, and joined VE Day crowds in London incognito."
+    },
+    {
+      "qid": "Q9439",
+      "reason": "Elizabeth surpassed her great-great-grandmother's longevity record in 2007 and her reign length in 2015 to become Britain's longest-reigning monarch."
+    }
+  ],
+  "meta": {
+    "qid": "Q9682",
+    "locale": "en",
+    "subjectDates": "1926–2022",
+    "approvedAt": "2026-12-10T10:08:06.207Z",
+    "writerModel": "gemini-4-neon",
+    "writerThinkingLevel": "high",
+    "checkerModel": "gemini-4-neon",
+    "checkerThinkingLevel": "high",
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5900996525de0953",
+    "approval": "checker",
+    "revised": true
+  }
+}

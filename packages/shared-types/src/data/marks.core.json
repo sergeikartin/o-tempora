@@ -2325,7 +2325,8 @@
       "fameScore": 90.032129,
       "tagline": "President of Russian Federation",
       "slug": "vladimir-putin",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "9331",
@@ -2345,7 +2346,8 @@
       "fameScore": 90.017429,
       "tagline": "ancient Greek mathematician (fl. 300 BC)",
       "slug": "euclid",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "40112",
@@ -2367,7 +2369,8 @@
       "fameScore": 89.927535,
       "tagline": "Spanish artist (1904–1989)",
       "slug": "salvador-dali",
-      "row": 23
+      "row": 23,
+      "hasProfile": true
     },
     {
       "id": "7426",
@@ -2389,7 +2392,8 @@
       "fameScore": 89.903293,
       "tagline": "King of England, Scotland, and Ireland from 1625 to 1649 (1600-1649)",
       "slug": "charles-i-of-england",
-      "row": 9
+      "row": 9,
+      "hasProfile": true
     },
     {
       "id": "5142",
@@ -2412,7 +2416,8 @@
       "fameScore": 89.85111,
       "tagline": "English actor and filmmaker (1889–1977)",
       "slug": "charlie-chaplin",
-      "row": 22
+      "row": 22,
+      "hasProfile": true
     },
     {
       "id": "5314",
@@ -2457,7 +2462,8 @@
       "fameScore": 89.84692,
       "tagline": "King of the United Kingdom from 1910 to 1936",
       "slug": "george-v",
-      "row": 20
+      "row": 20,
+      "hasProfile": true
     },
     {
       "id": "269055",
@@ -2479,7 +2485,8 @@
       "fameScore": 89.82762,
       "tagline": "King of Scotland from 1566 to 1625, King of England and Ireland from 1603 to 1625",
       "slug": "james-vi-and-i",
-      "row": 4
+      "row": 4,
+      "hasProfile": true
     },
     {
       "id": "18622119",
@@ -2524,7 +2531,8 @@
       "fameScore": 89.796278,
       "tagline": "pope of the Catholic Church in 1978",
       "slug": "john-paul-i",
-      "row": 19
+      "row": 19,
+      "hasProfile": true
     },
     {
       "id": "44324",
@@ -2546,7 +2554,8 @@
       "fameScore": 89.793216,
       "tagline": "17th Roman Emperor (180–192)",
       "slug": "commodus",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "17949",
@@ -2566,7 +2575,8 @@
       "fameScore": 89.73783,
       "tagline": "Italian mathematician (c.1170–c.1240/50)",
       "slug": "fibonacci",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "12153654",
@@ -2588,7 +2598,8 @@
       "fameScore": 89.722891,
       "tagline": "Queen of the United Kingdom from 1952 to 2022 (1926–2022)",
       "slug": "elizabeth-ii",
-      "row": 21
+      "row": 21,
+      "hasProfile": true
     },
     {
       "id": "46721",
@@ -2610,7 +2621,8 @@
       "fameScore": 89.683388,
       "tagline": "King of the United Kingdom from 1901 to 1910",
       "slug": "edward-vii",
-      "row": 19
+      "row": 19,
+      "hasProfile": true
     },
     {
       "id": "10245",
@@ -2677,7 +2689,8 @@
       "fameScore": 89.609516,
       "tagline": "Empress of Austria and Queen of Hungary from 1854 to 1898 (1837–1898)",
       "slug": "empress-elisabeth-of-austria",
-      "row": 7
+      "row": 7,
+      "hasProfile": true
     },
     {
       "id": "2402",

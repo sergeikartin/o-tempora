@@ -1,0 +1,121 @@
+{
+  "overview": "George V reigned as King of the United Kingdom and the British Dominions, and Emperor of India, from 1910 to 1936, guiding the British crown through constitutional upheaval, world war, and imperial restructuring. Trained from boyhood for the Royal Navy, he entered the direct line of succession when his elder brother, Prince Albert Victor, died in 1892, and inherited the throne amid a bitter deadlock between the Commons and the House of Lords. Over the next quarter-century, he saw the Parliament Act 1911 break the Lords' veto, renamed his German-rooted dynasty the House of Windsor during the First World War while his cousins Tsar Nicholas II and Kaiser Wilhelm II lost their thrones, and navigated Irish partition and Britain's first Labour government. By pairing strict constitutional neutrality with a dutiful family image and pioneering radio broadcasts, he kept the monarchy anchored as the Dominions evolved into self-governing Commonwealth nations.",
+  "keyMoments": [
+    {
+      "date": "1892–1893",
+      "title": "Unexpected path to the throne",
+      "text": "George joined the Royal Navy at twelve, expecting a life at sea rather than the crown. In January 1892, his elder brother **Prince Albert Victor** died of pneumonia during an influenza pandemic, weeks after George himself survived typhoid fever. Leaving active command behind, George became Duke of York and married his brother's former fiancée, **Mary of Teck**, in 1893. Though shy in speech, he found a lifelong adviser who later read his state papers and helped write his speeches.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_V"
+    },
+    {
+      "date": "1910–1911",
+      "title": "Curtailing the House of Lords",
+      "text": "Taking the crown in May 1910, George immediately confronted a constitutional deadlock between Prime Minister **H. H. Asquith**'s Liberal government and Conservative peers blocking reform. Split by opposing advice from his own private secretaries, the inexperienced monarch reluctantly promised to create enough Liberal peers to outvote the upper chamber if voters backed Asquith in December's election. Rather than see its ranks flooded, the upper house relented and passed the **Parliament Act 1911**. Though George felt browbeaten by his ministers, the measure permanently broke the peers' absolute veto and cemented the supremacy of the elected **House of Commons**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_V#National_politics"
+    },
+    {
+      "date": "1917",
+      "title": "Rebranding the royal dynasty",
+      "text": "Wartime anger at Germany—ruled by his first cousin **Kaiser Wilhelm II**—exposed the crown's heritage in the House of **Saxe-Coburg and Gotha**. When H. G. Wells mocked Britain's \"alien and uninspiring court,\" George retorted, \"I may be uninspiring, but I'll be damned if I'm alien.\" In July 1917, he renamed the dynasty the **House of Windsor** and renounced German titles for himself and his British kin. Relatives took English surnames like Mountbatten and Cambridge, shedding German trappings as Europe's other monarchies fell.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_V#First_World_War"
+    },
+    {
+      "date": "1926–1931",
+      "title": "From empire to Commonwealth",
+      "text": "As Britain's self-governing Dominions outgrew colonial oversight, George hosted the 1926 **Imperial Conference** in London, where leaders declared them equal communities not subordinate to one another. Five years later, the **Statute of Westminster 1931** codified their legislative independence and barred altering the royal succession without every Dominion parliament's consent. Ending Westminster's supremacy left the crown as their central constitutional bond. The statute redefined the monarch as the symbol of free association across the **British Commonwealth of Nations**, united by common allegiance.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_V#Post-war_reign"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Behind an outwardly conventional, traditionalist reign, George V carried vivid souvenirs from his teenage naval years. During an 1881 voyage to Japan aboard HMS Bacchante, a local artist tattooed a **blue and red dragon** on his arm. In Jerusalem the next year, he got a **Jerusalem Cross** from the same tattooist who had marked his father two decades earlier, writing, \"I was tattooed by the same man who tattooed Papa.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_V#Naval_service"
+    },
+    {
+      "text": "When a courtier asked in 1904 if the future king had seen \"that some damned fool had paid as much as £1,400 for one stamp,\" George calmly owned up: \"I was that damned fool!\" He had just set a world record by paying £1,450 for a rare **Mauritius two pence blue**. Over decades of meticulous collecting, George filled 328 red albums and built the **Royal Philatelic Collection** into the most comprehensive collection of British and Commonwealth stamps.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Royal_Philatelic_Collection#George_V"
+    },
+    {
+      "text": "Skeptical of the still-untried medium of radio, George V hesitated when BBC director-general John Reith proposed a holiday address in 1932. Reassured after visiting the BBC that summer, the king broadcast live on Christmas Day from a converted office at Sandringham, reading a two-and-a-half-minute script by **Rudyard Kipling**: \"I speak now from my home and from my heart to you all.\" That message launched the annual **Christmas Broadcast** that British monarchs still deliver today.",
+      "isLegend": false,
+      "sourceUrl": "https://www.royal.uk/the-christmas-broadcast"
+    },
+    {
+      "text": "Official bulletins on 20 January 1936 announced that George V's life was \"moving peacefully towards its close.\" Fifty years later, the private diary of his physician **Lord Dawson of Penn** revealed that Dawson had actually hastened the king's death at 11:55 pm with **morphine and cocaine**. He wrote that he acted to spare the family prolonged strain and to ensure the news broke in the morning edition of The Times rather than \"less appropriate\" evening journals.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bertrand_Dawson,_1st_Viscount_Dawson_of_Penn#Death_of_George_V"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "world-war-i",
+      "reason": "Britain's 1914–1918 conflict against Germany reshaped George V's reign, leading him to visit troops and hospitals hundreds of times and rename his dynasty the House of Windsor in 1917.",
+      "name": "World War I",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "mary-of-teck",
+      "reason": "Originally engaged to George's late elder brother, she married George in 1893 and served for decades as his closest confidante, reading state papers and helping write his speeches.",
+      "name": "Mary of Teck",
+      "lane": "people"
+    },
+    {
+      "slug": "edward-viii",
+      "reason": "George V's eldest son and successor, whose affairs with married women led George to predict in 1935 that he would ruin himself within twelve months of his father's death—a forecast fulfilled when Edward abdicated in December 1936.",
+      "name": "Edward VIII",
+      "lane": "people"
+    },
+    {
+      "slug": "george-vi",
+      "reason": "George V's second son, whom the king openly favored over his eldest brother and who inherited the crown in December 1936 after Edward VIII's abdication.",
+      "name": "George VI",
+      "lane": "people"
+    },
+    {
+      "slug": "edward-vii",
+      "reason": "George V's father and royal predecessor, who unlike Queen Victoria granted his heir broad access to state papers to prepare him for the throne George inherited in 1910.",
+      "name": "Edward VII",
+      "lane": "people"
+    },
+    {
+      "slug": "nicholas-ii-of-russia",
+      "reason": "George V's maternal first cousin, whose 1917 British asylum offer George opposed according to his private secretary's letters out of fear of domestic unrest, before the Romanovs were killed in 1918.",
+      "name": "Nicholas II of Russia",
+      "lane": "people"
+    },
+    {
+      "slug": "wilhelm-ii",
+      "reason": "George V's paternal first cousin and wartime adversary as German Emperor, whose empire's war with Britain sparked the anti-German outcry that pushed George to drop his German dynastic name.",
+      "name": "Wilhelm II",
+      "lane": "people"
+    },
+    {
+      "slug": "victoria",
+      "reason": "George V's paternal grandmother, who encouraged his marriage to Mary of Teck after Albert Victor's death and whose 1901 passing made George heir apparent.",
+      "name": "Victoria",
+      "lane": "people"
+    },
+    {
+      "slug": "alexandra-of-denmark",
+      "reason": "George V's Danish-born mother, who shared his distrust of German ties and pressed him during the First World War to strip his German relations' Garter banners from Windsor Castle.",
+      "name": "Alexandra of Denmark",
+      "lane": "people"
+    },
+    {
+      "slug": "elizabeth-ii",
+      "reason": "George V's eldest granddaughter, whom he nicknamed \"Lilibet\" and prayed would one day follow her father onto the British throne.",
+      "name": "Elizabeth II",
+      "lane": "people"
+    },
+    {
+      "slug": "russian-revolution",
+      "reason": "The 1917 upheaval that toppled his cousin Nicholas II, stoked fears of republican unrest in Britain, and created the fraught dilemma over sheltering the deposed Russian imperial family.",
+      "name": "Russian Revolution",
+      "lane": "conflicts"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/George_V",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/King%20George%201923%20LCCN2014715558%20%28cropped%29.jpg"
+}
