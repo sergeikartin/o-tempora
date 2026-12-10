@@ -404,7 +404,7 @@ test('adopts a prerendered, unbound .d3-point-group node instead of destroying a
   reference.unmount();
 
   // Mount with nothing first, so `g.points` exists but is empty, then
-  // hand-inject a fixture matching mark-shape.ts's POINT_MARK_SHAPE
+  // hand-inject a fixture matching mark-renderer.ts's POINT_MARK
   // directly into it — simulating the DOM a prerendered page would already
   // have before hydration's first real join runs. React never manages
   // g.points's children (D3 does, imperatively), so this bypasses React

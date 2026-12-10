@@ -10,7 +10,7 @@ Run `npm run build` from the repo root. Vite writes four HTML entries and shared
 
 - `eager-detail-modulepreload.ts` preloads each timeline’s first two dataset levels for its locale. `landing-timeline-prefetch.ts` writes a per-locale manifest for the timeline page, entry assets and eager datasets. The landing CTA triggers prefetch on hover, focus or touch.
 - `critical-font-preload.ts` preloads above-the-fold latin-subset fonts. The timeline uses Archivo 400/600/700 and Fraunces 600. The landing uses Archivo 400 and Fraunces 600. The build sets `font-display: block` for Fontsource faces.
-- `prerender-default-viewport.ts` renders landing and timeline markup into `#root` for each locale. The timeline uses the same opening range and fame floors as `App.tsx`. React hydrates the static markup and D3 adopts existing marks using the shared `mark-shape-html.ts` descriptors. [Prerender decision](../packages/web/docs/adr/0013-prerender-default-viewport-for-lcp.md)
+- `prerender-default-viewport.ts` renders landing and timeline markup into `#root` for each locale. The timeline uses the same opening range and fame floors as `App.tsx`. React hydrates the static markup and D3 adopts existing marks using the shared `mark-renderer.ts` descriptors. [Prerender decision](../packages/web/docs/adr/0013-prerender-default-viewport-for-lcp.md)
 - `critical-css.ts` runs after prerendering so Beasties sees the actual markup. It inlines critical CSS and font faces, defers the remaining stylesheet, and force-includes the wrapper rules needed for first layout measurement.
 
 ## Profiles

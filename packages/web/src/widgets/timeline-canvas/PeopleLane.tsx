@@ -18,16 +18,14 @@ import {
   pinnedLabelX,
 } from './map-to-items';
 import {
-  attachMarkJoin,
-  ensureHaloChild,
-  toggleSelectionHighlight,
-} from './mark-join';
-import { PERSON_MARK_SHAPE } from './mark-shape';
-import { renderPeopleMarkupHtml } from './mark-shape-html';
+  PERSON_MARK,
+  renderMarksHtml,
+  syncMarkJoin,
+  syncSelectionHighlight,
+  zoomCounterScaleSelector,
+} from './mark-renderer';
 import {
-  HIT_AREA_PADDING_PX,
   type LabelPinningHandle,
-  PERIOD_LINE_HEIGHT,
   personLaneHeight,
   zoomAnimationCounterScaleAttr,
   zoomAnimationGroupTransformAttr,
@@ -49,6 +47,8 @@ interface PeopleLaneProps {
 }
 
 const NO_IDS: readonly string[] = [];
+const PERSON_MARKS = [PERSON_MARK] as const;
+const PERSON_ZOOM_TARGETS = zoomCounterScaleSelector(PERSON_MARKS);
 
 const personLabelSelector = (id: string) => `.d3-name[data-entity-id="${id}"]`;
 const writeLabelX = (label: SVGTextElement, x: number) =>
@@ -86,13 +86,13 @@ const PeopleLaneImpl = forwardRef<LabelPinningHandle, PeopleLaneProps>(
     );
 
     // Frozen at mount: g.people's starting content, identical on server and
-    // client (same layout, same templater, mark-shape-html.ts), so first paint shows
+    // client (same layout, same templater, mark-renderer.ts), so first paint shows
     // real marks. The D3 join owns every update after mount. The whole `{ __html }`
     // object is frozen because React re-applies dangerouslySetInnerHTML when its
     // reference changes, and a fresh literal per render would revert every D3
     // update.
     const [initialPeopleHtmlProp] = useState(() => ({
-      __html: renderPeopleMarkupHtml(layout, styles),
+      __html: renderMarksHtml(PERSON_MARK, layout, styles),
     }));
 
     // Frozen at mount like initialPeopleHtmlProp: without a height, the <svg> is
@@ -128,7 +128,7 @@ const PeopleLaneImpl = forwardRef<LabelPinningHandle, PeopleLaneProps>(
       // (real x/y attrs plus identity transform) is atomic and marks never flash at
       // the wrong position.
       svg.select('g.people').attr('transform', null).style('will-change', null);
-      svg.selectAll('.d3-name-zoom').attr('transform', null);
+      svg.selectAll(PERSON_ZOOM_TARGETS).attr('transform', null);
       zoomNamesSelectionRef.current = null;
 
       // Row 0 sits at the bottom of the svg (personLabelYForRow/
@@ -146,59 +146,18 @@ const PeopleLaneImpl = forwardRef<LabelPinningHandle, PeopleLaneProps>(
 
       // g.people's children already exist before this effect first runs (rendered by
       // initialPeopleHtml on server and client) but carry no bound data;
-      // attachMarkJoin seeds it from each node's data-entity-id, so the join adopts
+      // syncMarkJoin seeds it from each node's data-entity-id, so the join adopts
       // them as `update` instead of tearing them down and fading in a fresh `enter`.
-      // A person's label sits above its line (hit rect grows up from labelY), the
-      // opposite of ConflictsMilestonesLane's ranges; see LineMarkGeometry.
-      attachMarkJoin(
-        svgRef.current,
-        { groupSelector: 'g.people', nodeClass: 'd3-person' },
-        PERSON_MARK_SHAPE,
-        styles,
-        layout,
-        {
-          hitX1: (d) => d.x1,
-          hitY: (d) => d.labelY - HIT_AREA_PADDING_PX,
-          hitHeight: (d) =>
-            d.lineY +
-            PERIOD_LINE_HEIGHT / 2 -
-            d.labelY +
-            HIT_AREA_PADDING_PX * 2,
-          centerY: (d) => d.lineY,
-          labelX: (d) => d.x1,
-          entityType: () => 'person',
-        },
-      );
+      syncMarkJoin(svgRef.current, PERSON_MARK, layout, styles);
       setPinnedLabelItems(layout);
     }, [layout, totalHeight, setPinnedLabelItems]);
 
-    // A DOM class toggle independent of the join: it re-scans marks by the
-    // data-entity-id the click listener reads whenever the selection or mark set
-    // changes. The halo line, the real .d3-line (outline plus grow-to-hover) and
-    // .d3-name get different classes; see PeopleLane.module.css's
-    // .searchHighlight/.searchHighlightLabel.
+    // A DOM class toggle independent of the join: it re-scans marks by
+    // data-entity-id whenever the selection changes, lazily creating halos for
+    // prerendered marks and toggling highlight classes.
     useLayoutEffect(() => {
       if (!svgRef.current) return;
-      for (const id of selectedIds) {
-        ensureHaloChild(
-          svgRef.current,
-          '.d3-line',
-          PERSON_MARK_SHAPE[1],
-          styles,
-          id,
-          ['x1', 'x2', 'y1', 'y2'],
-        );
-      }
-      // The classes exist in the compiled CSS module; indexed access reads as
-      // possibly undefined only because of noUncheckedIndexedAccess.
-      toggleSelectionHighlight(
-        svgRef.current,
-        '.d3-line-halo[data-entity-id], .d3-line[data-entity-id]',
-        '.d3-name[data-entity-id]',
-        selectedIds,
-        styles.searchHighlight as string,
-        styles.searchHighlightLabel as string,
-      );
+      syncSelectionHighlight(svgRef.current, PERSON_MARKS, styles, selectedIds);
     }, [selectedIds]);
 
     // Called every frame by TimelineCanvas's single rAF driver (mechanism in
@@ -222,7 +181,7 @@ const PeopleLaneImpl = forwardRef<LabelPinningHandle, PeopleLaneProps>(
             .select('g.people')
             .attr('transform', zoomAnimationGroupTransformAttr(transform));
           zoomNamesSelectionRef.current ??= svg.selectAll<SVGGElement, unknown>(
-            '.d3-name-zoom',
+            PERSON_ZOOM_TARGETS,
           );
           zoomNamesSelectionRef.current.attr(
             'transform',
@@ -245,7 +204,7 @@ const PeopleLaneImpl = forwardRef<LabelPinningHandle, PeopleLaneProps>(
         >
           <g
             className="people"
-            // biome-ignore lint/security/noDangerouslySetInnerHtml: initialPeopleHtmlProp is our own pure templater's output (mark-shape-html.ts), not user input — see its own comment for why this exists at all.
+            // biome-ignore lint/security/noDangerouslySetInnerHtml: initialPeopleHtmlProp is our own pure templater's output (mark-renderer.ts), not user input — see its own comment for why this exists at all.
             dangerouslySetInnerHTML={initialPeopleHtmlProp}
           />
         </svg>
