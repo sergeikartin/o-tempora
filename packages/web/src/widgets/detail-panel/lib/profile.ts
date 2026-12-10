@@ -4,11 +4,6 @@ import type { Profile } from '@o-tempora/shared-types';
 // loaded datasets into ResolvedConnection rows instead.
 export type ProfileBody = Omit<Profile, 'connections'>;
 
-export type ProfileState =
-  | { status: 'loading' }
-  | { status: 'failed' }
-  | { status: 'ready'; profile: Profile };
-
 export interface ResolvedConnection {
   slug: string;
   name: string;

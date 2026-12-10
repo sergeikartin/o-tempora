@@ -2,12 +2,8 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import type { EntityDetails, Person } from '../../../shared/types';
 import type { DetailPanelEntity } from '../lib/build-drawer-content';
-import type { EntityDetailsState } from '../model/use-entity-details';
-import {
-  DetailPanel,
-  type DetailPanelMember,
-  type ProfileViewState,
-} from './DetailPanel';
+import type { DetailPanelContentState } from '../model/use-detail-panel-content';
+import { DetailPanel, type DetailPanelMember } from './DetailPanel';
 
 afterEach(cleanup);
 
@@ -25,13 +21,13 @@ const napoleonDetails: EntityDetails = {
 function open(
   entity: DetailPanelEntity,
   isHidden = false,
-  detailsView: EntityDetailsState = {
-    status: 'ready',
+  content: DetailPanelContentState = {
+    status: 'details',
     details: napoleonDetails,
   },
   onRetry?: () => void,
 ) {
-  return { ...closed, member: { entity, isHidden, detailsView, onRetry } };
+  return { ...closed, member: { entity, isHidden, content, onRetry } };
 }
 
 const napoleon: Person = {
@@ -91,7 +87,7 @@ test('renders description as a body paragraph, below the tagline subtitle, when 
   render(
     <DetailPanel
       {...open({ entityType: 'person', entity: napoleon }, false, {
-        status: 'ready',
+        status: 'details',
         details: {
           ...napoleonDetails,
           description:
@@ -133,7 +129,7 @@ test('omits the image slot entirely when the entity has no image', () => {
   render(
     <DetailPanel
       {...open({ entityType: 'person', entity: napoleon }, false, {
-        status: 'ready',
+        status: 'details',
         details: { wikipediaUrl: napoleonDetails.wikipediaUrl },
       })}
       onClose={() => {}}
@@ -287,7 +283,10 @@ test('a hidden single member is noted under its tagline', () => {
   expect(screen.getByText('Hidden by filters')).toBeTruthy();
 });
 
-const withProfile = (profileView: ProfileViewState, onRetry?: () => void) => ({
+const withProfile = (
+  content: DetailPanelContentState,
+  onRetry?: () => void,
+) => ({
   ...closed,
   member: {
     entity: {
@@ -295,14 +294,17 @@ const withProfile = (profileView: ProfileViewState, onRetry?: () => void) => ({
       entity: napoleon,
     },
     isHidden: false,
-    profileView,
+    content,
     onRetry,
   },
 });
 
 test('a loading Profile pins name and tagline over a placeholder', () => {
   const { container } = render(
-    <DetailPanel {...withProfile({ status: 'loading' })} onClose={() => {}} />,
+    <DetailPanel
+      {...withProfile({ status: 'loading', kind: 'profile' })}
+      onClose={() => {}}
+    />,
   );
 
   expect(screen.getByText('Napoleon')).toBeTruthy();
@@ -316,7 +318,7 @@ test('a loaded Profile renders **bold** as elements and its Wikipedia link', () 
   const { container } = render(
     <DetailPanel
       {...withProfile({
-        status: 'ready',
+        status: 'profile',
         profile: {
           overview: 'Rose from **artillery officer** to emperor.',
           keyMoments: [],
@@ -360,7 +362,7 @@ test('a loading non-Profile shows header and placeholder; a failed one offers re
       {...open(
         { entityType: 'person', entity: napoleon },
         false,
-        { status: 'loading' },
+        { status: 'loading', kind: 'details' },
         onRetry,
       )}
       onClose={() => {}}
@@ -390,7 +392,7 @@ test('a Profile links each sourced passage and leaves unsourced facts readable',
   render(
     <DetailPanel
       {...withProfile({
-        status: 'ready',
+        status: 'profile',
         color: 'currentColor',
         profile: {
           overview: 'Overview.',

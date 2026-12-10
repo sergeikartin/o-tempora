@@ -1,6 +1,7 @@
 import {
   CONFLICT_COLOR,
   DOMAIN_COLORS,
+  type FameScoreLane,
   MILESTONE_CATEGORY_GROUP_COLORS,
 } from '../../../shared/config';
 import {
@@ -76,6 +77,12 @@ export function buildDrawerContent(selected: DetailPanelEntity): DrawerContent {
       return milestoneContent(selected.entity);
   }
 }
+
+export const LANE_FALLBACK_COLOR: Record<FameScoreLane, string> = {
+  people: 'var(--color-domain-public-figure)',
+  conflicts: 'var(--color-conflict)',
+  milestones: 'var(--color-text-secondary)',
+};
 
 export function laneColor(selected: DetailPanelEntity): string {
   switch (selected.entityType) {

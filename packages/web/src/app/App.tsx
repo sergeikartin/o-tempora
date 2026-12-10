@@ -3,7 +3,6 @@ import { useOccupationDomainFilter } from '../features/filter-by-occupation-doma
 import { useRegionFilter } from '../features/filter-by-region';
 import { useConflictsMilestonesFilter } from '../features/filter-conflicts-milestones';
 import { useTimelineSearch } from '../features/search-timeline-entities';
-import type { FameScoreLane } from '../shared/config';
 import {
   type ActiveFilters,
   entitySpan,
@@ -18,11 +17,7 @@ import { ErrorBoundary } from '../shared/ui';
 import {
   type DetailPanelEntity,
   type DetailPanelMember,
-  laneColor,
-  type ProfileViewState,
-  type ResolvedConnection,
-  useEntityDetails,
-  useProfile,
+  useDetailPanelContent,
 } from '../widgets/detail-panel';
 import { TimelineCanvas } from '../widgets/timeline-canvas';
 import { TopBar } from '../widgets/top-bar';
@@ -69,12 +64,6 @@ export function App({ initialDatasets }: AppProps = {}) {
     </>
   );
 }
-
-const LANE_FALLBACK_COLOR: Record<FameScoreLane, string> = {
-  people: 'var(--color-domain-public-figure)',
-  conflicts: 'var(--color-conflict)',
-  milestones: 'var(--color-text-secondary)',
-};
 
 function isEntityHidden(selection: DetailPanelEntity, filters: ActiveFilters) {
   switch (selection.entityType) {
@@ -148,36 +137,29 @@ function AppContent({ initialDatasets }: AppProps) {
     return () => document.removeEventListener('keydown', handleKeyDown);
   }, []);
 
-  const hasProfile = Boolean(selectedEntity?.entity.hasProfile);
-  const { state: profileState, retry: retryProfile } = useProfile(
-    hasProfile && selectedEntity ? selectedEntity.entity.slug : null,
-  );
-  const { state: detailsState, retry: retryDetails } = useEntityDetails(
-    !hasProfile && selectedEntity ? selectedEntity.entity.slug : null,
-  );
   const { anchor, findBySlug } = navigation;
+  const {
+    content: detailContent,
+    retry: retryDetail,
+    connectionSlugs,
+  } = useDetailPanelContent(selectedEntity, findBySlug);
 
   // On Save-Data/2G, `extended` does not idle-prefetch. If an open Profile has
   // Connections in `extended`, load it so their Marks surface on the timeline.
   useEffect(() => {
-    if (profileState?.status !== 'ready') return;
-    if (
-      profileState.profile.connections.some((conn) => !findBySlug(conn.slug))
-    ) {
+    if (connectionSlugs.some((slug) => !findBySlug(slug))) {
       requestExtended();
     }
-  }, [profileState, findBySlug, requestExtended]);
+  }, [connectionSlugs, findBySlug, requestExtended]);
 
   const surfacedSlugs = useMemo(() => {
     if (!selectedEntity) return undefined;
     const slugs = new Set<string>([selectedEntity.entity.slug]);
-    if (profileState?.status === 'ready') {
-      for (const connection of profileState.profile.connections) {
-        slugs.add(connection.slug);
-      }
+    for (const slug of connectionSlugs) {
+      slugs.add(slug);
     }
     return slugs;
-  }, [selectedEntity, profileState]);
+  }, [selectedEntity, connectionSlugs]);
 
   const filters = useMemo<ActiveFilters>(
     () => ({
@@ -198,48 +180,14 @@ function AppContent({ initialDatasets }: AppProps) {
 
   const panelMember = useMemo<DetailPanelMember | null>(() => {
     if (!selectedEntity) return null;
-    let profileView: ProfileViewState | undefined;
-    if (profileState?.status === 'ready') {
-      const { connections: shipped, ...profile } = profileState.profile;
-      const connections: ResolvedConnection[] = shipped.map((connection) => {
-        const target = findBySlug(connection.slug);
-        return {
-          slug: connection.slug,
-          name: connection.name,
-          reason: connection.reason,
-          color: target
-            ? laneColor(target)
-            : LANE_FALLBACK_COLOR[connection.lane],
-        };
-      });
-      profileView = {
-        status: 'ready',
-        profile,
-        color: laneColor(selectedEntity),
-        connections,
-      };
-    } else {
-      profileView = profileState;
-    }
     return {
       entity: selectedEntity,
       isHidden: isEntityHidden(selectedEntity, filters),
-      profileView,
-      detailsView: hasProfile ? undefined : detailsState,
-      onRetry: hasProfile ? retryProfile : retryDetails,
+      content: detailContent,
+      onRetry: retryDetail,
       anchor: anchor ?? undefined,
     };
-  }, [
-    selectedEntity,
-    profileState,
-    detailsState,
-    hasProfile,
-    retryProfile,
-    retryDetails,
-    findBySlug,
-    anchor,
-    filters,
-  ]);
+  }, [selectedEntity, detailContent, retryDetail, anchor, filters]);
 
   const selectedSpan = useMemo(
     () =>

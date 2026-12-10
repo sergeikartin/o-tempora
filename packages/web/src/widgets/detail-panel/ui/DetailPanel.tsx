@@ -5,8 +5,7 @@ import {
   buildDrawerContent,
   type DetailPanelEntity,
 } from '../lib/build-drawer-content';
-import type { ProfileBody, ResolvedConnection } from '../lib/profile';
-import type { EntityDetailsState } from '../model/use-entity-details';
+import type { DetailPanelContentState } from '../model/use-detail-panel-content';
 import styles from './DetailPanel.module.css';
 import { ProfileView } from './ProfileView';
 
@@ -14,26 +13,14 @@ export interface DetailPanelMember {
   entity: DetailPanelEntity;
   // Filtered out of the canvas by Detail Level or filters; it stays selected.
   isHidden: boolean;
-  // Present when the entity has a Profile; loaded lazily from static JSON.
-  profileView?: ProfileViewState;
-  // Present when the entity does not have a Profile; loaded lazily from static Detail buckets.
-  detailsView?: EntityDetailsState;
+  // Loaded lazily from static Profile JSON or Detail buckets.
+  content?: DetailPanelContentState;
   // Retries the active Profile or Detail bucket fetch after a network failure.
   onRetry?: () => void;
   // The Key Moment or Interesting Fact a Landing Page link named; the Profile scrolls
   // to it and accents it.
   anchor?: ProfileAnchor;
 }
-
-export type ProfileViewState =
-  | { status: 'loading' }
-  | { status: 'failed' }
-  | {
-      status: 'ready';
-      profile: ProfileBody;
-      color: string;
-      connections: readonly ResolvedConnection[];
-    };
 
 interface DetailPanelProps {
   member: DetailPanelMember | null;
@@ -104,8 +91,7 @@ export function DetailPanel({
   if (member && member !== lastMember) setLastMember(member);
   const displayedMember = member ?? lastMember;
   const displayedEntity = displayedMember?.entity ?? null;
-  const profileView = displayedMember?.profileView;
-  const detailsView = displayedMember?.detailsView;
+  const contentState = displayedMember?.content;
 
   const selectedEntityId = displayedEntity?.entity.id ?? null;
   if (portraitImage.entityId !== selectedEntityId) {
@@ -188,11 +174,12 @@ export function DetailPanel({
 
   const content = displayedEntity ? buildDrawerContent(displayedEntity) : null;
   const media =
-    profileView?.status === 'ready'
-      ? profileView.profile
-      : detailsView?.status === 'ready'
-        ? detailsView.details
+    contentState?.status === 'profile'
+      ? contentState.profile
+      : contentState?.status === 'details'
+        ? contentState.details
         : null;
+  const isProfile = contentState?.status === 'profile';
   const showImage =
     Boolean(media?.image) && displayedEntity?.entity.id !== failedEntityId;
   const panelClassName = [styles.panel, isOpen && styles.open]
@@ -231,7 +218,7 @@ export function DetailPanel({
             </button>
             {showImage && media?.image && (
               <div
-                className={`${styles.imageSlot} ${profileView ? styles.imageSlotProfile : ''} ${imageLoaded.loaded ? '' : styles.imageSlotLoading}`}
+                className={`${styles.imageSlot} ${isProfile ? styles.imageSlotProfile : ''} ${imageLoaded.loaded ? '' : styles.imageSlotLoading}`}
               >
                 {/* biome-ignore lint/a11y/noNoninteractiveElementInteractions: onLoad/onError are resource-loading callbacks, not user-interaction handlers */}
                 <img
@@ -273,19 +260,26 @@ export function DetailPanel({
               {displayedMember?.isHidden && (
                 <p className={styles.hiddenNote}>{m.hiddenByFiltersNote()}</p>
               )}
-              {profileView?.status === 'ready' && (
+              {contentState?.status === 'profile' && (
                 <ProfileView
-                  profile={profileView.profile}
-                  color={profileView.color}
-                  connections={profileView.connections}
+                  profile={contentState.profile}
+                  color={contentState.color}
+                  connections={contentState.connections}
                   anchor={displayedMember?.anchor}
                   onOpenConnection={onOpenConnection}
                 />
               )}
-              {profileView?.status === 'loading' && (
-                <div className={styles.profilePlaceholder} aria-busy="true" />
+              {contentState?.status === 'loading' && (
+                <div
+                  className={
+                    contentState.kind === 'profile'
+                      ? styles.profilePlaceholder
+                      : styles.detailsPlaceholder
+                  }
+                  aria-busy="true"
+                />
               )}
-              {profileView?.status === 'failed' && (
+              {contentState?.status === 'failed' && (
                 <div className={styles.loadError}>
                   <p>{m.detailsLoadFailed()}</p>
                   {displayedMember?.onRetry && (
@@ -299,33 +293,16 @@ export function DetailPanel({
                   )}
                 </div>
               )}
-              {!profileView && detailsView?.status === 'loading' && (
-                <div className={styles.detailsPlaceholder} aria-busy="true" />
-              )}
-              {!profileView && detailsView?.status === 'failed' && (
-                <div className={styles.loadError}>
-                  <p>{m.detailsLoadFailed()}</p>
-                  {displayedMember?.onRetry && (
-                    <button
-                      type="button"
-                      className={styles.retryButton}
-                      onClick={displayedMember.onRetry}
-                    >
-                      {m.detailsRetry()}
-                    </button>
-                  )}
-                </div>
-              )}
-              {!profileView && detailsView?.status === 'ready' && (
+              {contentState?.status === 'details' && (
                 <>
-                  {detailsView.details?.description && (
+                  {contentState.details?.description && (
                     <p className={styles.description}>
-                      {detailsView.details.description}
+                      {contentState.details.description}
                     </p>
                   )}
-                  {detailsView.details?.wikipediaUrl && (
+                  {contentState.details?.wikipediaUrl && (
                     <a
-                      href={detailsView.details.wikipediaUrl}
+                      href={contentState.details.wikipediaUrl}
                       target="_blank"
                       rel="noreferrer"
                       className={styles.wikipediaButton}
@@ -336,11 +313,11 @@ export function DetailPanel({
                 </>
               )}
             </div>
-            {profileView?.status === 'ready' &&
-              profileView.profile.wikipediaUrl && (
+            {contentState?.status === 'profile' &&
+              contentState.profile.wikipediaUrl && (
                 <div className={styles.footer}>
                   <a
-                    href={profileView.profile.wikipediaUrl}
+                    href={contentState.profile.wikipediaUrl}
                     target="_blank"
                     rel="noreferrer"
                     className={styles.footerButton}
