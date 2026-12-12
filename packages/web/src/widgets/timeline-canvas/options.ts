@@ -251,16 +251,13 @@ const ARRIVAL_FIT_PADDING_RATIO = 0.1;
 /**
  * Where an Entity Link's arrival puts the viewport: the union of the
  * Selection's spans plus padding, clamped to the zoom limits, sized to the
- * canvas minus the `coveredWidthPx` the detail drawer hides on its right.
- * `centerYear` is the year to center the whole canvas on so the union's
- * midpoint lands in the middle of the uncovered part.
+ * visible canvas width.
  */
 export function arrivalFitViewport(
   union: { startYear: number; endYear: number },
   canvasWidthPx: number,
-  coveredWidthPx: number,
 ): { pixelsPerYear: number; centerYear: number } {
-  const uncoveredWidthPx = Math.max(canvasWidthPx - coveredWidthPx, 1);
+  const effectiveWidthPx = Math.max(canvasWidthPx, 1);
   const paddedYears =
     (union.endYear - union.startYear) * (1 + 2 * ARRIVAL_FIT_PADDING_RATIO);
   const visibleYears = Math.min(
@@ -268,13 +265,13 @@ export function arrivalFitViewport(
     Math.max(ZOOM_MIN_YEARS, paddedYears),
   );
   const pixelsPerYear = clampPixelsPerYear(
-    uncoveredWidthPx / visibleYears,
-    canvasWidthPx,
+    effectiveWidthPx / visibleYears,
+    effectiveWidthPx,
   );
   const midYear = (union.startYear + union.endYear) / 2;
   return {
     pixelsPerYear,
-    centerYear: midYear + coveredWidthPx / 2 / pixelsPerYear,
+    centerYear: midYear,
   };
 }
 

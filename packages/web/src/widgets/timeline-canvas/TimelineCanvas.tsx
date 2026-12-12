@@ -288,20 +288,9 @@ export function TimelineCanvas({
     () => buildXScale(pixelsPerYear),
     [pixelsPerYear],
   );
-  // While a Selection is open the desktop detail drawer covers the right
-  // DETAIL_DRAWER_WIDTH_PX of the canvas, and the timeline ends at the present,
-  // so anything recent would sit under it with no way to pan clear. The scroll
-  // width grows by that much, as empty space after the present, for as long as
-  // the Selection is open. Phones get a bottom sheet over the lanes' lower edge
-  // instead, which needs no room to the right.
   const hasSelection = selectedEntity !== null;
-  const trailingSlackPx =
-    hasSelection && !isMobileViewport ? DETAIL_DRAWER_WIDTH_PX : 0;
-  const scrollWidth = totalWidth + trailingSlackPx;
-  // A ref, not a dependency of the commit effect below: that effect also
-  // re-positions the viewport, which opening a Selection must not do.
-  const scrollWidthRef = useRef(scrollWidth);
-  scrollWidthRef.current = scrollWidth;
+  const totalWidthRef = useRef(totalWidth);
+  totalWidthRef.current = totalWidth;
   // Read in the pan debounce's setTimeout callback, which fires after the
   // render that scheduled it and would otherwise close over a stale scale.
   const scaleRef = useRef(scale);
@@ -322,7 +311,7 @@ export function TimelineCanvas({
     if (!container) return;
     const hasMoreLeft = String(currentScrollLeft > 1);
     const hasMoreRight = String(
-      currentScrollLeft < scrollWidthRef.current - container.clientWidth - 1,
+      currentScrollLeft < totalWidthRef.current - container.clientWidth - 1,
     );
     for (const lane of [
       peopleLaneRef.current,
@@ -403,20 +392,27 @@ export function TimelineCanvas({
       }
     };
   }, [mirrorLaneScrollLeft]);
-  // The scroll range changes without a scroll event when a Selection opens or
-  // closes (trailing slack) and when the viewport resizes.
-  // biome-ignore lint/correctness/useExhaustiveDependencies: scrollWidth isn't read in the body — it's a trigger to re-derive the right fade when the scroll range changes
+  // Keep viewportWidthPx, mirrored lane scroll, and horizontal edge fades in
+  // sync when the scroll container resizes (window resize or desktop drawer
+  // opening/closing) or when totalWidth changes (zoom).
+  // biome-ignore lint/correctness/useExhaustiveDependencies: totalWidth isn't read in the body — it's a trigger to re-derive the right fade when the scroll range changes
   useLayoutEffect(() => {
     const container = scrollRef.current;
     if (!container) return;
     updateHorizontalFades(container.scrollLeft);
     if (typeof ResizeObserver === 'undefined') return;
-    const observer = new ResizeObserver(() =>
-      updateHorizontalFades(container.scrollLeft),
-    );
+    const observer = new ResizeObserver(() => {
+      if (container.clientWidth > 0) {
+        setViewportWidthPx(container.clientWidth);
+        mirrorLaneScrollLeft(container.scrollLeft);
+        setScrollLeft(container.scrollLeft);
+      } else {
+        updateHorizontalFades(container.scrollLeft);
+      }
+    });
     observer.observe(container);
     return () => observer.disconnect();
-  }, [scrollWidth, updateHorizontalFades]);
+  }, [totalWidth, updateHorizontalFades, mirrorLaneScrollLeft]);
   const effectiveViewportWidthPx =
     viewportWidthPx || FALLBACK_VIEWPORT_WIDTH_PX;
   const viewportBufferPx = effectiveViewportWidthPx * VIEWPORT_BUFFER_RATIO;
@@ -643,7 +639,7 @@ export function TimelineCanvas({
         : scale(DEFAULT_VIEWPORT_START_YEAR);
     const nextScrollLeft = Math.max(
       0,
-      Math.min(targetScrollLeft, scrollWidthRef.current - clientWidthPx),
+      Math.min(targetScrollLeft, totalWidthRef.current - clientWidthPx),
     );
     syncScrollLeft(nextScrollLeft);
     setScrollLeft(nextScrollLeft);
@@ -831,10 +827,7 @@ export function TimelineCanvas({
       const dtMs = previousTimeMs === null ? 0 : nowMs - previousTimeMs;
       previousTimeMs = nowMs;
       const step = inertiaStep(velocityPxPerMs, dtMs);
-      const maxScrollLeft = Math.max(
-        scrollWidthRef.current - el.clientWidth,
-        0,
-      );
+      const maxScrollLeft = Math.max(totalWidthRef.current - el.clientWidth, 0);
       position = Math.min(
         Math.max(position + step.distancePx, 0),
         maxScrollLeft,
@@ -899,7 +892,7 @@ export function TimelineCanvas({
     const container = scrollRef.current;
     if (!container) return null;
     const maxScrollLeft = Math.max(
-      scrollWidthRef.current - container.clientWidth,
+      totalWidthRef.current - container.clientWidth,
       0,
     );
     return Math.min(
@@ -969,9 +962,8 @@ export function TimelineCanvas({
     scrollMarkToLaneCenter(searchJumpTarget);
   }, [searchJumpTarget]);
 
-  // An Entity Link fits the viewport to the entity's span, measured
-  // against the part of the canvas the desktop detail drawer leaves uncovered
-  // (the phone sheet only covers the bottom, so the full width is free). A zoom
+  // An Entity Link fits the viewport to the entity's span against the canvas's
+  // visible width (already narrowed beside the desktop detail drawer). A zoom
   // change commits through the pixelsPerYear layout effect, which re-centers on
   // pendingCenterYearRef; an unchanged zoom just pans.
   // biome-ignore lint/correctness/useExhaustiveDependencies: only arrivalFit should retrigger a fit — see searchJumpTarget's note above
@@ -980,12 +972,7 @@ export function TimelineCanvas({
     const container = scrollRef.current;
     if (!container) return;
     const canvasWidthPx = container.clientWidth || FALLBACK_VIEWPORT_WIDTH_PX;
-    const drawerWidthPx = isMobileViewport ? 0 : DETAIL_DRAWER_WIDTH_PX;
-    const fit = arrivalFitViewport(
-      arrivalFit.years,
-      canvasWidthPx,
-      drawerWidthPx,
-    );
+    const fit = arrivalFitViewport(arrivalFit.years, canvasWidthPx);
     if (fit.pixelsPerYear === pixelsPerYear) {
       handleTrackJump(scale(fit.centerYear) - canvasWidthPx / 2);
     } else {
@@ -1281,7 +1268,7 @@ export function TimelineCanvas({
   function clampedScrollLeft(target: number): number {
     const container = scrollRef.current;
     const maxScrollLeft = Math.max(
-      scrollWidthRef.current - (container?.clientWidth ?? 0),
+      totalWidthRef.current - (container?.clientWidth ?? 0),
       0,
     );
     return Math.min(Math.max(target, 0), maxScrollLeft);
@@ -1355,7 +1342,12 @@ export function TimelineCanvas({
 
   return (
     <div
-      className={styles.wrapper}
+      className={
+        hasSelection
+          ? `${styles.wrapper} ${styles.wrapperDrawerOpen}`
+          : styles.wrapper
+      }
+      data-drawer-open={hasSelection ? 'true' : undefined}
       style={
         {
           '--lane-caption-gutter': `${LANE_CAPTION_GUTTER_PX}px`,
@@ -1436,13 +1428,8 @@ export function TimelineCanvas({
             personRowFor={personRowFor}
             selectedIds={selectedPersonIds}
           />
-          <div
-            className={styles.trailingSlack}
-            style={{ width: scrollWidth }}
-            aria-hidden="true"
-          />
         </section>
-        <div className={styles.yearAxis} style={{ width: scrollWidth }}>
+        <div className={styles.yearAxis} style={{ width: totalWidth }}>
           <YearAxis
             ref={yearAxisMiddleAnimRef}
             xScale={scale}
@@ -1469,11 +1456,6 @@ export function TimelineCanvas({
             xScale={scale}
             eventsRowFor={eventsRowFor}
             selectedIds={selectedEventIds}
-          />
-          <div
-            className={styles.trailingSlack}
-            style={{ width: scrollWidth }}
-            aria-hidden="true"
           />
         </section>
       </div>

@@ -12,7 +12,7 @@
 ## Axis and navigation
 
 - The Year Axis uses CSS background gradients for ticks and windows decade labels out when spacing is too tight. The century tab, bold tick, lane seam and Minimap ticks share `--color-border-emphasis`. [Year Axis](adr/0012-year-axis-as-plain-css-ruler.md)
-- The Focus Range above the lanes shows the selected span or the visible span. The Top Bar is in normal flow. The desktop detail panel starts below it and adds its width as pan space past the present, while the visible-year heading remains capped at today.
+- The Focus Range above the lanes shows the selected span or the visible span. The Top Bar is in normal flow. On desktop, opening the detail panel narrows the timeline canvas by the panel’s width so the Minimap, zoom controls, lane scrollbars, and Focus Range stay unobstructed.
 - Phones get a 24px Scrubber under the Focus Range in place of the desktop Minimap. Both use `centuryStripTicks`. A track tap eases to a year and dragging pans directly, clamped by the canvas. Reserve the slot on first paint and use the `ScrubberHandle` during animated zoom to update the thumb without rerendering marks. The thumb is at least 16px wide and its hit area extends upwards to 44px.
 
 ## Input

@@ -1262,3 +1262,17 @@ test('the Focus Range names the selected entity span, floored to whole years', (
   expect(container.textContent).toContain('1769');
   expect(container.textContent).toContain('1821');
 });
+
+test('marks the canvas wrapper as docked when a selection is open', () => {
+  const { container: closedContainer } = renderCanvas({
+    selectedEntity: null,
+  });
+  expect(closedContainer.querySelector('[data-drawer-open="true"]')).toBeNull();
+
+  const { container: openContainer } = renderCanvas({
+    selectedEntity: { id: 'Q868', entityType: 'person' },
+  });
+  expect(
+    openContainer.querySelector('[data-drawer-open="true"]'),
+  ).not.toBeNull();
+});

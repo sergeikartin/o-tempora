@@ -7,6 +7,21 @@
   min-height: 0;
 }
 
+/* On desktop the detail panel occupies the right --detail-drawer-width of the
+   viewport, so the canvas narrows to sit beside it — keeping the Minimap, zoom
+   controls, lane scrollbars, and right edge fades unobstructed. Below the
+   mobile breakpoint the panel becomes a bottom sheet, so the full width stays
+   available. */
+.wrapperDrawerOpen {
+  margin-right: var(--detail-drawer-width);
+}
+
+@media (max-width: 960px) {
+  .wrapperDrawerOpen {
+    margin-right: 0;
+  }
+}
+
 /* Reserves the Minimap's footprint (Minimap.module.css's .wrapper: 20px
    centuryStrip + 56px track + 1px border each side + 12px bottom inset) while
    its mount is idle-deferred (TimelineCanvas.tsx); otherwise .scrollContainer
@@ -360,10 +375,4 @@
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
-}
-
-/* Widens a lane's scrollable width past its svg (TimelineCanvas.tsx's
-   trailingSlackPx) so the lane can pan as far as the Year Axis does. */
-.trailingSlack {
-  height: 0;
 }
