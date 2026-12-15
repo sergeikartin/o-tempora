@@ -63,6 +63,8 @@ export const ProfileDraftSchema = ProfileContentSchema.extend({
   sourceHash: z.string().trim().min(1).optional(),
   writerModel: z.string().trim().min(1).optional(),
   writerThinkingLevel: z.string().trim().min(1).optional(),
+  translatorModel: z.string().trim().min(1).optional(),
+  translatorThinkingLevel: z.string().trim().min(1).optional(),
 });
 export type ProfileDraft = z.infer<typeof ProfileDraftSchema>;
 
@@ -73,6 +75,8 @@ const NumericIndexKey = z
 // Shared field-only patch schema for the 1-round revision loop.
 export const ProfilePatchSchema = z
   .strictObject({
+    revisorModel: z.string().trim().min(1).optional(),
+    revisorThinkingLevel: z.string().trim().min(1).optional(),
     overview: z.string().trim().min(1).optional(),
     keyMoments: z
       .record(NumericIndexKey, KeyMomentSchema.nullable())
@@ -147,12 +151,30 @@ export type ProfileHarness = z.infer<typeof ProfileHarnessSchema>;
 export const ProfileApprovalSchema = z.enum(['checker', 'human']);
 export type ProfileApproval = z.infer<typeof ProfileApprovalSchema>;
 
+export const ProfileRoleModelSchema = z.strictObject({
+  model: z.string().trim().min(1),
+  thinkingLevel: z.string().trim().min(1).optional(),
+});
+export type ProfileRoleModel = z.infer<typeof ProfileRoleModelSchema>;
+
+export const ProfileRolesSchema = z.strictObject({
+  writer: ProfileRoleModelSchema.optional(),
+  translator: ProfileRoleModelSchema.optional(),
+  checker: ProfileRoleModelSchema.optional(),
+  revisor: ProfileRoleModelSchema.optional(),
+  polisher: ProfileRoleModelSchema.optional(),
+  rechecker: ProfileRoleModelSchema.optional(),
+});
+export type ProfileRoles = z.infer<typeof ProfileRolesSchema>;
+
 export const ProfileMetaSchema = z.strictObject({
   qid: QidSchema,
   locale: ProfileLocaleSchema,
   subjectDates: z.string().trim().min(1),
   approvedAt: z.string().trim().min(1),
   sourceHash: z.string().trim().min(1).optional(),
+  roles: ProfileRolesSchema.optional(),
+  // Legacy flat fields kept optional so previously committed Profiles remain valid.
   writerModel: z.string().trim().min(1).optional(),
   writerThinkingLevel: z.string().trim().min(1).optional(),
   checkerModel: z.string().trim().min(1).optional(),
@@ -175,6 +197,33 @@ export const StoredProfileSchema = ProfileContentSchema.extend({
       path: ['meta', 'sourceHash'],
       message: 'Russian Profiles must record meta.sourceHash',
     });
+  }
+  const roles = value.meta.roles;
+  if (roles) {
+    if (value.meta.locale === 'en') {
+      if (roles.translator) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['meta', 'roles', 'translator'],
+          message:
+            'English Profiles should use meta.roles.writer, not translator',
+        });
+      }
+      if (roles.polisher) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['meta', 'roles', 'polisher'],
+          message: 'English Profiles cannot record meta.roles.polisher',
+        });
+      }
+    } else if (roles.writer) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['meta', 'roles', 'writer'],
+        message:
+          'Russian Profiles should use meta.roles.translator, not writer',
+      });
+    }
   }
 });
 export type StoredProfile = z.infer<typeof StoredProfileSchema>;

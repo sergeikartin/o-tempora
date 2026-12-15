@@ -74,8 +74,14 @@
     "subjectDates": "1914–1918",
     "approvedAt": "2026-11-28T05:58:28.948Z",
     "sourceHash": "6edf73e5fbe471aa",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "translator": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "ef6033b5dec9f77a",

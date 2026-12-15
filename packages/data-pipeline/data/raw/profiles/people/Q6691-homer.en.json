@@ -51,8 +51,14 @@
     "locale": "en",
     "subjectDates": "800–750 BC",
     "approvedAt": "2026-11-28T12:31:05.661Z",
-    "writerModel": "gpt-6.2-astra",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-astra"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "7f016c0cfe73a044",

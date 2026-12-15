@@ -74,8 +74,14 @@
     "locale": "en",
     "subjectDates": "1879–1955",
     "approvedAt": "2026-11-24T12:35:46.003Z",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "promptVersion": 1
   }
 }

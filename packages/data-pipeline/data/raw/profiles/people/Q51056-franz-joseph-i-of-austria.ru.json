@@ -83,10 +83,16 @@
     "subjectDates": "1830–1916",
     "approvedAt": "2026-12-08T17:05:47.964Z",
     "sourceHash": "00d80871b869c325",
-    "writerModel": "gemini-4-neon",
-    "writerThinkingLevel": "medium",
-    "checkerModel": "gemini-4-neon",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "translator": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "f6eeb00469704f6e",

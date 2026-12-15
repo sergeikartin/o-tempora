@@ -99,10 +99,16 @@
     "locale": "en",
     "subjectDates": "1865–1936",
     "approvedAt": "2026-12-09T16:03:05.263Z",
-    "writerModel": "gemini-4-neon",
-    "writerThinkingLevel": "high",
-    "checkerModel": "gemini-4-neon",
-    "checkerThinkingLevel": "high",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",

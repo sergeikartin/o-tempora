@@ -62,10 +62,16 @@
     "subjectDates": "1678–1741",
     "approvedAt": "2026-12-07T13:24:41.244Z",
     "sourceHash": "88b2c9a2509df047",
-    "writerModel": "gpt-6.2-sol",
-    "writerThinkingLevel": "medium",
-    "checkerModel": "gpt-6.2-sol",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "translator": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "medium"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "codex",
     "promptVersion": 4,
     "promptHash": "f6eeb00469704f6e",

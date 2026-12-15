@@ -75,10 +75,16 @@
     "subjectDates": "1724–1804",
     "approvedAt": "2026-12-06T10:26:18.698Z",
     "sourceHash": "2294d2ccf3338b67",
-    "writerModel": "gemini-4-neon",
-    "writerThinkingLevel": "medium",
-    "checkerModel": "gemini-4-neon",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "translator": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "f6eeb00469704f6e",

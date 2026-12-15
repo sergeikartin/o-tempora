@@ -70,8 +70,14 @@
     "locale": "en",
     "subjectDates": "2004",
     "approvedAt": "2026-11-26T17:23:15.246Z",
-    "writerModel": "gemini-4-neon",
-    "checkerModel": "gemini-4-neon",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon"
+      },
+      "checker": {
+        "model": "gemini-4-neon"
+      }
+    },
     "harness": "agy",
     "promptVersion": 2,
     "promptHash": "8e354b94bf94d919",

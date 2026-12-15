@@ -61,8 +61,14 @@
     "locale": "en",
     "subjectDates": "1828–1910",
     "approvedAt": "2026-11-28T03:21:55.484Z",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "7f016c0cfe73a044",

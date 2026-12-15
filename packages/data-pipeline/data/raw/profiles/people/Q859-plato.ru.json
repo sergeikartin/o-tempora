@@ -48,8 +48,14 @@
     "subjectDates": "427–347 BC",
     "approvedAt": "2026-11-27T06:09:53.111Z",
     "sourceHash": "550af8b1a842c224",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "translator": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "ed9aaf1706c9e4ce",

@@ -71,8 +71,14 @@
     "subjectDates": "1452–1519",
     "approvedAt": "2026-11-23T11:07:32.575Z",
     "sourceHash": "fc4676c39f8205c8",
-    "writerModel": "agent (model unreported)",
-    "checkerModel": "agent (model unreported)",
+    "roles": {
+      "translator": {
+        "model": "agent (model unreported)"
+      },
+      "checker": {
+        "model": "agent (model unreported)"
+      }
+    },
     "promptVersion": 1
   }
 }

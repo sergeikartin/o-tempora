@@ -27,13 +27,14 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 ## Output Contracts (Zod-validated)
 
 ### Mode: `draft`
-Write `packages/data-pipeline/.work/<QID>/ru.draft.json` using the unified `ProfileDraftSchema` (identical shape to English, plus `sourceHash` from `ru.brief.json`, and optional `writerModel`):
+Write `packages/data-pipeline/.work/<QID>/ru.draft.json` using the unified `ProfileDraftSchema` (identical shape to English, plus `sourceHash` from `ru.brief.json`, and your exact `translatorModel` and `translatorThinkingLevel` — never a generic tier alias like `flash` or `sonnet`):
 ```json
 {
   "qid": "Q937",
   "subjectDates": "1879–1955",
   "sourceHash": "<sourceHash from ru.brief.json>",
-  "writerModel": "<your model name if known>",
+  "translatorModel": "<exact model ID>",
+  "translatorThinkingLevel": "<exact thinking/reasoning level>",
   "overview": "...",
   "keyMoments": [
     { "date": "1905", "title": "...", "text": "...", "sourceUrl": "https://..." }
@@ -55,7 +56,7 @@ Fix every reported issue until exit `0`.
 ### Mode: `revise` (1-round patch only)
 Read `ru.draft.json` and `ru.check.json`. Rewrite **ONLY** the fields/indices listed in `ru.check.json`’s `blockers[].path` (never drop items from Russian — structure must keep matching English).
 
-Write `packages/data-pipeline/.work/<QID>/ru.patch.json`, then run:
+Write `packages/data-pipeline/.work/<QID>/ru.patch.json` (including your exact `revisorModel` and `revisorThinkingLevel`), then run:
 ```bash
 npm run profiles --workspace packages/data-pipeline -- apply-patch <QID> --locale=ru
 ```

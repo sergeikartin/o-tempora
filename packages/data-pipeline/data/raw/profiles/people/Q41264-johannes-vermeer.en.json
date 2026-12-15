@@ -62,8 +62,14 @@
     "locale": "en",
     "subjectDates": "1632–1675",
     "approvedAt": "2026-11-28T02:46:27.143Z",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "7f016c0cfe73a044",

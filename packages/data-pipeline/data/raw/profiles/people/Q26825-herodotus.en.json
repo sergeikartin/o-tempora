@@ -60,10 +60,16 @@
     "locale": "en",
     "subjectDates": "484–425 BC",
     "approvedAt": "2026-12-08T16:38:50.312Z",
-    "writerModel": "gpt-6.2-sol",
-    "writerThinkingLevel": "high",
-    "checkerModel": "gemini-4-hydrogen",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",

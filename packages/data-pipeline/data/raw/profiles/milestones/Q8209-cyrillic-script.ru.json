@@ -52,10 +52,16 @@
     "subjectDates": "AD 870",
     "approvedAt": "2026-12-07T13:44:21.375Z",
     "sourceHash": "05bff287d59ac893",
-    "writerModel": "gpt-6.2-sol",
-    "writerThinkingLevel": "medium",
-    "checkerModel": "gpt-6.2-sol",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "translator": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "medium"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "codex",
     "promptVersion": 4,
     "promptHash": "f6eeb00469704f6e",

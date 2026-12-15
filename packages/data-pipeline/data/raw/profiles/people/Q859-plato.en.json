@@ -47,8 +47,14 @@
     "locale": "en",
     "subjectDates": "427–347 BC",
     "approvedAt": "2026-11-27T06:07:51.571Z",
-    "writerModel": "gpt-6.2-astra",
-    "checkerModel": "gpt-6.2-astra",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-astra"
+      },
+      "checker": {
+        "model": "gpt-6.2-astra"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "17a76b7a240ef292",

@@ -48,8 +48,14 @@
     "subjectDates": "1913",
     "approvedAt": "2026-11-27T15:19:45.350Z",
     "sourceHash": "39c3b76abea98741",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "translator": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "ef6033b5dec9f77a",

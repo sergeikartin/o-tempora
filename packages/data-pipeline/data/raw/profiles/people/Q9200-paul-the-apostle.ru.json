@@ -70,10 +70,16 @@
     "subjectDates": "AD 5–66",
     "approvedAt": "2026-12-07T13:22:46.477Z",
     "sourceHash": "34c9d817ea97d72f",
-    "writerModel": "gpt-6.2-sol",
-    "writerThinkingLevel": "medium",
-    "checkerModel": "gpt-6.2-sol",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "translator": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "medium"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "codex",
     "promptVersion": 4,
     "promptHash": "f6eeb00469704f6e",

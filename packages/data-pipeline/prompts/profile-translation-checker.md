@@ -51,7 +51,8 @@ Write `packages/data-pipeline/.work/<QID>/ru.check.json` (or `ru.recheck.json` i
   "qid": "Q937",
   "locale": "ru",
   "verdict": "pass",
-  "checkerModel": "<your model name if known>",
+  "checkerModel": "<exact model ID, never a tier alias like flash/sonnet>",
+  "checkerThinkingLevel": "<exact thinking/reasoning level, e.g. medium/high>",
   "checks": [
     { "path": "overview", "status": "pass", "note": "Accurate, natural Russian." }
   ],

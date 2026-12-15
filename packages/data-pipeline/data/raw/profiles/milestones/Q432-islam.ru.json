@@ -70,8 +70,14 @@
     "subjectDates": "AD 631",
     "approvedAt": "2026-11-28T13:17:45.247Z",
     "sourceHash": "be61859c7a9beb5a",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "translator": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "ef6033b5dec9f77a",

@@ -783,8 +783,12 @@ test('prepare, promote, and status work end-to-end across EN and RU', async (t) 
   const stored = StoredProfileSchema.parse(storedRaw);
   assert.equal(stored.meta.qid, 'Q937');
   assert.equal(stored.meta.subjectDates, '1879–1955');
-  assert.equal(stored.meta.writerModel, 'gpt-6.2-astra');
-  assert.equal(stored.meta.checkerModel, 'gpt-6.2-astra');
+  assert.deepEqual(stored.meta.roles, {
+    writer: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
+    checker: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
+  });
+  assert.equal(stored.meta.writerModel, undefined);
+  assert.equal(stored.meta.checkerModel, undefined);
   assert.equal(stored.meta.harness, 'codex');
   assert.equal(stored.meta.promptVersion, CURRENT_PROMPT_VERSION);
   assert.equal(stored.meta.promptHash, await computeLocalePromptHash('en'));
@@ -923,7 +927,7 @@ test('promoteProfile requires model provenance and records revised/human approva
     /Invalid checkerModel "pro"/,
   );
 
-  // Patch present + recheck pass records revised: true
+  // Patch present + recheck pass requires revisor & rechecker provenance and preserves initial checker
   await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
     overview: 'Updated **overview**.',
   });
@@ -935,6 +939,32 @@ test('promoteProfile requires model provenance and records revised/human approva
     }),
   );
 
+  await assert.rejects(
+    workspace.promote({
+      qid: 'Q937',
+      locale: 'en',
+      writerModel: 'gpt-6.2-astra',
+      writerThinkingLevel: 'high',
+      checkerModel: 'claude-opus-4-6',
+      checkerThinkingLevel: 'medium',
+    }),
+    /Missing revisorModel/,
+  );
+
+  await assert.rejects(
+    workspace.promote({
+      qid: 'Q937',
+      locale: 'en',
+      writerModel: 'gpt-6.2-astra',
+      writerThinkingLevel: 'high',
+      checkerModel: 'claude-opus-4-6',
+      checkerThinkingLevel: 'medium',
+      revisorModel: 'opus',
+      revisorThinkingLevel: 'high',
+    }),
+    /Invalid revisorModel "opus"/,
+  );
+
   const promotedRevised = await workspace.promote({
     qid: 'Q937',
     locale: 'en',
@@ -942,24 +972,47 @@ test('promoteProfile requires model provenance and records revised/human approva
     writerThinkingLevel: 'high',
     checkerModel: 'claude-opus-4-6',
     checkerThinkingLevel: 'medium',
+    revisorModel: 'gpt-6.2-sol',
+    revisorThinkingLevel: 'high',
+    recheckerModel: 'gemini-4-neon',
+    recheckerThinkingLevel: 'high',
     harness: 'claude',
   });
   const storedRevised = StoredProfileSchema.parse(
     JSON.parse(await readFile(promotedRevised.filePath, 'utf8')),
   );
-  assert.equal(storedRevised.meta.writerModel, 'gpt-6.2-astra');
-  assert.equal(storedRevised.meta.writerThinkingLevel, 'high');
-  assert.equal(storedRevised.meta.checkerModel, 'claude-opus-4-6');
-  assert.equal(storedRevised.meta.checkerThinkingLevel, 'medium');
+  assert.deepEqual(storedRevised.meta.roles, {
+    writer: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
+    checker: { model: 'claude-opus-4-6', thinkingLevel: 'medium' },
+    revisor: { model: 'gpt-6.2-sol', thinkingLevel: 'high' },
+    rechecker: { model: 'gemini-4-neon', thinkingLevel: 'high' },
+  });
   assert.equal(storedRevised.meta.harness, 'claude');
   assert.equal(storedRevised.meta.approval, 'checker');
   assert.equal(storedRevised.meta.revised, true);
 
-  // Draft/verdict thinking levels are preserved when CLI overrides are omitted
+  // Draft, initial check, patch, and recheck self-reported models/thinking levels are read when CLI overrides are omitted
   await writeJsonFile(
     workFile('Q937', 'en.draft.json', workDir),
-    sampleEnDraft({ writerThinkingLevel: 'xhigh' }),
+    sampleEnDraft({
+      writerModel: 'draft-writer-model',
+      writerThinkingLevel: 'xhigh',
+    }),
   );
+  await writeJsonFile(
+    workFile('Q937', 'en.check.json', workDir),
+    sampleCheck({
+      verdict: 'revise',
+      checkerModel: 'initial-checker-model',
+      checkerThinkingLevel: 'high',
+      blockers: [{ path: 'overview', issue: 'Fix', fix: 'Fix' }],
+    }),
+  );
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
+    revisorModel: 'patch-revisor-model',
+    revisorThinkingLevel: 'medium',
+    overview: 'Updated **overview**.',
+  });
   const promotedFromFiles = await workspace.promote({
     qid: 'Q937',
     locale: 'en',
@@ -968,10 +1021,14 @@ test('promoteProfile requires model provenance and records revised/human approva
   const storedFromFiles = StoredProfileSchema.parse(
     JSON.parse(await readFile(promotedFromFiles.filePath, 'utf8')),
   );
-  assert.equal(storedFromFiles.meta.writerThinkingLevel, 'xhigh');
-  assert.equal(storedFromFiles.meta.checkerThinkingLevel, 'low');
+  assert.deepEqual(storedFromFiles.meta.roles, {
+    writer: { model: 'draft-writer-model', thinkingLevel: 'xhigh' },
+    checker: { model: 'initial-checker-model', thinkingLevel: 'high' },
+    revisor: { model: 'patch-revisor-model', thinkingLevel: 'medium' },
+    rechecker: { model: 'recheck-self-report', thinkingLevel: 'low' },
+  });
 
-  // Human-approved promote allows omitting checkerModel and records approval: "human"
+  // Human-approved promote allows omitting checker/revisor/rechecker and records approval: "human"
   const promotedHuman = await workspace.promote({
     qid: 'Q937',
     locale: 'en',
@@ -983,9 +1040,23 @@ test('promoteProfile requires model provenance and records revised/human approva
     JSON.parse(await readFile(promotedHuman.filePath, 'utf8')),
   );
   assert.equal(storedHuman.meta.approval, 'human');
-  assert.equal(storedHuman.meta.checkerModel, undefined);
-  assert.equal(storedHuman.meta.checkerThinkingLevel, undefined);
+  assert.deepEqual(storedHuman.meta.roles, {
+    writer: { model: 'gpt-6.2-astra', thinkingLevel: 'xhigh' },
+  });
   assert.equal(storedHuman.meta.revised, true);
+
+  // Locale-mismatched roles are rejected by StoredProfileSchema
+  assert.throws(() =>
+    StoredProfileSchema.parse({
+      ...storedHuman,
+      meta: {
+        ...storedHuman.meta,
+        roles: {
+          translator: { model: 'gpt-6.2-astra', thinkingLevel: 'medium' },
+        },
+      },
+    }),
+  );
 });
 
 test('htmlToCleanMarkdown strips Wikipedia boilerplate, internal links, and reference tails', () => {
@@ -1133,14 +1204,63 @@ test('promoteProfile allows Russian direct polish pass without recheck while enf
   // Passing ru.check.json after direct --polish promotes without ru.recheck.json
   await writeJsonFile(
     workFile('Q937', 'ru.check.json', workDir),
-    sampleCheck({ locale: 'ru', verdict: 'pass', checkerModel: 'ru-checker' }),
+    sampleCheck({
+      locale: 'ru',
+      verdict: 'pass',
+      checkerModel: 'ru-checker',
+      checkerThinkingLevel: 'medium',
+    }),
   );
   const promotedRu = await workspace.promote({ qid: 'Q937', locale: 'ru' });
   const storedRu = StoredProfileSchema.parse(
     JSON.parse(await readFile(promotedRu.filePath, 'utf8')),
   );
   assert.equal(storedRu.meta.revised, true);
-  assert.equal(storedRu.meta.checkerModel, 'ru-checker');
+  assert.deepEqual(storedRu.meta.roles, {
+    translator: { model: 'test-translator', thinkingLevel: 'medium' },
+    checker: { model: 'ru-checker', thinkingLevel: 'medium' },
+    polisher: { model: 'ru-checker', thinkingLevel: 'medium' },
+  });
+
+  // Russian revise + recheck records distinct translator, checker, revisor, and rechecker roles
+  await writeJsonFile(
+    workFile('Q937', 'ru.check.json', workDir),
+    sampleCheck({
+      locale: 'ru',
+      verdict: 'revise',
+      checkerModel: 'ru-initial-checker',
+      checkerThinkingLevel: 'medium',
+      blockers: [{ path: 'overview', issue: 'Wrong fact', fix: 'Fix fact' }],
+    }),
+  );
+  await writeJsonFile(workFile('Q937', 'ru.patch.json', workDir), {
+    revisorModel: 'ru-revisor',
+    revisorThinkingLevel: 'high',
+    overview: 'Альберт Эйнштейн преобразил **современную физику**.',
+  });
+  await writeJsonFile(
+    workFile('Q937', 'ru.recheck.json', workDir),
+    sampleCheck({
+      locale: 'ru',
+      verdict: 'pass',
+      checkerModel: 'ru-rechecker',
+      checkerThinkingLevel: 'high',
+    }),
+  );
+  const promotedRuRevised = await workspace.promote({
+    qid: 'Q937',
+    locale: 'ru',
+    force: true,
+  });
+  const storedRuRevised = StoredProfileSchema.parse(
+    JSON.parse(await readFile(promotedRuRevised.filePath, 'utf8')),
+  );
+  assert.deepEqual(storedRuRevised.meta.roles, {
+    translator: { model: 'test-translator', thinkingLevel: 'medium' },
+    checker: { model: 'ru-initial-checker', thinkingLevel: 'medium' },
+    revisor: { model: 'ru-revisor', thinkingLevel: 'high' },
+    rechecker: { model: 'ru-rechecker', thinkingLevel: 'high' },
+  });
 
   // English with patch + passing en.check.json (no en.recheck.json) MUST still be rejected
   const longPage = 'Einstein historical text paragraph. '.repeat(15);

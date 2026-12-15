@@ -71,8 +71,14 @@
     "subjectDates": "2004",
     "approvedAt": "2026-11-26T17:28:16.691Z",
     "sourceHash": "6d742dd0080cb4e3",
-    "writerModel": "gemini-4-hydrogen",
-    "checkerModel": "gemini-4-hydrogen",
+    "roles": {
+      "translator": {
+        "model": "gemini-4-hydrogen"
+      },
+      "checker": {
+        "model": "gemini-4-hydrogen"
+      }
+    },
     "harness": "agy",
     "promptVersion": 2,
     "promptHash": "f650e826bd13b8c8",

@@ -80,10 +80,16 @@
     "subjectDates": "1912–1978",
     "approvedAt": "2026-12-10T15:49:25.702Z",
     "sourceHash": "ab5c68e6e51b1de0",
-    "writerModel": "gemini-4-hydrogen",
-    "writerThinkingLevel": "medium",
-    "checkerModel": "gemini-4-hydrogen",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "translator": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      },
+      "checker": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "f6eeb00469704f6e",

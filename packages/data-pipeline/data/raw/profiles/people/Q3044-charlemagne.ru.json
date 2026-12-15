@@ -62,8 +62,14 @@
     "subjectDates": "AD 748–814",
     "approvedAt": "2026-11-28T05:26:43.202Z",
     "sourceHash": "019b35750b58f3dc",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "translator": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "ef6033b5dec9f77a",

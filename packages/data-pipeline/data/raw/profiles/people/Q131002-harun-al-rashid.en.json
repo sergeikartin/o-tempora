@@ -57,8 +57,14 @@
     "locale": "en",
     "subjectDates": "AD 766–809",
     "approvedAt": "2026-11-28T05:24:31.420Z",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "7f016c0cfe73a044",

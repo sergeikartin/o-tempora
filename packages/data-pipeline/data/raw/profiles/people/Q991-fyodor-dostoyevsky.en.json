@@ -82,8 +82,14 @@
     "locale": "en",
     "subjectDates": "1821–1881",
     "approvedAt": "2026-12-04T14:10:05.373Z",
-    "writerModel": "pro",
-    "checkerModel": "pro",
+    "roles": {
+      "writer": {
+        "model": "pro"
+      },
+      "checker": {
+        "model": "pro"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",

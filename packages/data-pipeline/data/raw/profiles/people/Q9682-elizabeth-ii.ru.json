@@ -100,10 +100,16 @@
     "subjectDates": "1926–2022",
     "approvedAt": "2026-12-10T15:52:57.219Z",
     "sourceHash": "52b0044b04ffa52e",
-    "writerModel": "gemini-4-hydrogen",
-    "writerThinkingLevel": "medium",
-    "checkerModel": "gemini-4-hydrogen",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "translator": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      },
+      "checker": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "f6eeb00469704f6e",

@@ -11,6 +11,8 @@ import {
   ProfileDraftSchema,
   type ProfileHarness,
   type ProfileLocale,
+  type ProfileRoleModel,
+  type ProfileRoles,
   type StoredProfile,
 } from './schemas.ts';
 import {
@@ -137,8 +139,16 @@ export interface PromoteOptions {
   humanApproved?: boolean;
   writerModel?: string;
   writerThinkingLevel?: string;
+  translatorModel?: string;
+  translatorThinkingLevel?: string;
   checkerModel?: string;
   checkerThinkingLevel?: string;
+  revisorModel?: string;
+  revisorThinkingLevel?: string;
+  polisherModel?: string;
+  polisherThinkingLevel?: string;
+  recheckerModel?: string;
+  recheckerThinkingLevel?: string;
   harness?: ProfileHarness;
 }
 
@@ -194,15 +204,77 @@ const GENERIC_MODEL_ALIASES = new Set([
   'gpt',
 ]);
 
-function assertExactModelId(
-  model: string,
-  field: 'writerModel' | 'checkerModel',
-): void {
+type ProfileRoleName = keyof ProfileRoles;
+
+function firstNonEmpty(...values: (string | undefined)[]): string | undefined {
+  for (const value of values) {
+    const trimmed = value?.trim();
+    if (trimmed) return trimmed;
+  }
+  return undefined;
+}
+
+function assertExactModelId(model: string, field: string): void {
   if (GENERIC_MODEL_ALIASES.has(model.trim().toLowerCase())) {
     throw new Error(
       `Invalid ${field} "${model}": pass an exact model ID (not a tier alias like "pro" or "opus").`,
     );
   }
+}
+
+function resolveRequiredRole({
+  role,
+  qid,
+  locale,
+  model,
+  thinkingLevel,
+  fileHint,
+}: {
+  role: ProfileRoleName;
+  qid: string;
+  locale: ProfileLocale;
+  model?: string;
+  thinkingLevel?: string;
+  fileHint: string;
+}): ProfileRoleModel {
+  const trimmedModel = model?.trim();
+  const modelField = `${role}Model`;
+  const thinkingField = `${role}ThinkingLevel`;
+  if (!trimmedModel) {
+    throw new Error(
+      `Missing ${modelField} for ${qid} (${locale}): pass --${role}-model=<model> (or set ${fileHint})`,
+    );
+  }
+  assertExactModelId(trimmedModel, modelField);
+  const trimmedThinking = thinkingLevel?.trim();
+  if (!trimmedThinking) {
+    throw new Error(
+      `Missing ${thinkingField} for ${qid} (${locale}): pass --${role}-thinking-level=<level> (or set ${fileHint})`,
+    );
+  }
+  return { model: trimmedModel, thinkingLevel: trimmedThinking };
+}
+
+function resolveOptionalRole(
+  role: ProfileRoleName,
+  model?: string,
+  thinkingLevel?: string,
+): ProfileRoleModel | undefined {
+  const trimmedModel = model?.trim();
+  const trimmedThinking = thinkingLevel?.trim();
+  if (!trimmedModel && !trimmedThinking) return undefined;
+  if (!trimmedModel) {
+    throw new Error(
+      `Missing ${role}Model: pass --${role}-model=<model> alongside --${role}-thinking-level`,
+    );
+  }
+  assertExactModelId(trimmedModel, `${role}Model`);
+  if (!trimmedThinking) {
+    throw new Error(
+      `Missing ${role}ThinkingLevel: pass --${role}-thinking-level=<level> alongside --${role}-model`,
+    );
+  }
+  return { model: trimmedModel, thinkingLevel: trimmedThinking };
 }
 
 async function readCheckState(
@@ -721,8 +793,16 @@ export function createProfileWorkspace({
     humanApproved = false,
     writerModel,
     writerThinkingLevel,
+    translatorModel,
+    translatorThinkingLevel,
     checkerModel: checkerModelOverride,
     checkerThinkingLevel: checkerThinkingLevelOverride,
+    revisorModel,
+    revisorThinkingLevel,
+    polisherModel,
+    polisherThinkingLevel,
+    recheckerModel,
+    recheckerThinkingLevel,
     harness,
   }: PromoteOptions): Promise<PromoteResult> {
     const byQid = getSubjectByQid();
@@ -762,24 +842,30 @@ export function createProfileWorkspace({
       );
     }
 
-    const patchExists =
-      (await readJsonIfExists(
-        workFile(qid, `${locale}.patch.json`, workDir),
-      )) !== undefined;
+    const patchFileName = `${locale}.patch.json`;
+    const checkFileName = `${locale}.check.json`;
+    const recheckFileName = `${locale}.recheck.json`;
+    const [patchRaw, checkRaw, recheckRaw] = await Promise.all([
+      readJsonIfExists(workFile(qid, patchFileName, workDir)),
+      readJsonIfExists(workFile(qid, checkFileName, workDir)),
+      readJsonIfExists(workFile(qid, recheckFileName, workDir)),
+    ]);
 
-    let verdictCheckerModel: string | undefined;
-    let verdictCheckerThinkingLevel: string | undefined;
-    let verdictFileName = `${locale}.check.json`;
+    const patchExists = patchRaw !== undefined;
+    const patchData =
+      patchRaw !== undefined ? validatePatch(patchRaw).data : undefined;
+    const initialCheckValidation =
+      checkRaw !== undefined
+        ? validateCheck(checkRaw, { qid, locale })
+        : undefined;
+    const initialCheckData = initialCheckValidation?.ok
+      ? initialCheckValidation.data
+      : undefined;
+
+    let recheckData: CheckVerdict | undefined;
+    let ruDirectPolish = false;
     if (!humanApproved) {
-      const recheckFileName = `${locale}.recheck.json`;
-      const checkFileName = `${locale}.check.json`;
-      const recheckRaw = await readJsonIfExists(
-        workFile(qid, recheckFileName, workDir),
-      );
-      const checkRaw = await readJsonIfExists(
-        workFile(qid, checkFileName, workDir),
-      );
-
+      let verdictFileName = checkFileName;
       let chosenRaw: unknown;
       if (recheckRaw !== undefined) {
         verdictFileName = recheckFileName;
@@ -788,13 +874,8 @@ export function createProfileWorkspace({
         // Russian supports direct language-polish patches (`apply-patch --locale=ru --polish`)
         // followed by a passing `ru.check.json` from the translation checker. Any English patch
         // or a Russian `revise` verdict still requires an independent `recheck.json`.
-        const ruDirectPolish =
-          locale === 'ru' &&
-          checkRaw !== undefined &&
-          (() => {
-            const parsed = validateCheck(checkRaw, { qid, locale });
-            return parsed.ok && parsed.data?.verdict === 'pass';
-          })();
+        ruDirectPolish =
+          locale === 'ru' && initialCheckData?.verdict === 'pass';
         if (ruDirectPolish) {
           verdictFileName = checkFileName;
           chosenRaw = checkRaw;
@@ -825,42 +906,138 @@ export function createProfileWorkspace({
           `Cannot promote ${qid} (${locale}): latest verdict is "${verdict.verdict}" (${verdict.blockers.length} blocker(s))`,
         );
       }
-      verdictCheckerModel = verdict.checkerModel;
-      verdictCheckerThinkingLevel = verdict.checkerThinkingLevel;
+      if (recheckRaw !== undefined) {
+        recheckData = verdict;
+      }
     }
 
     const draft = draftValidation.data;
-    const resolvedWriterModel = writerModel?.trim() || draft.writerModel;
-    if (!resolvedWriterModel) {
-      throw new Error(
-        `Missing writerModel for ${qid} (${locale}): pass --writer-model=<model> (or set writerModel in ${locale}.draft.json)`,
-      );
+    const roles: ProfileRoles = {};
+
+    if (locale === 'en') {
+      roles.writer = resolveRequiredRole({
+        role: 'writer',
+        qid,
+        locale,
+        model: firstNonEmpty(writerModel, draft.writerModel),
+        thinkingLevel: firstNonEmpty(
+          writerThinkingLevel,
+          draft.writerThinkingLevel,
+        ),
+        fileHint: `writerModel/writerThinkingLevel in ${locale}.draft.json`,
+      });
+    } else {
+      roles.translator = resolveRequiredRole({
+        role: 'translator',
+        qid,
+        locale,
+        model: firstNonEmpty(
+          translatorModel,
+          writerModel,
+          draft.translatorModel,
+          draft.writerModel,
+        ),
+        thinkingLevel: firstNonEmpty(
+          translatorThinkingLevel,
+          writerThinkingLevel,
+          draft.translatorThinkingLevel,
+          draft.writerThinkingLevel,
+        ),
+        fileHint: `translatorModel/translatorThinkingLevel in ${locale}.draft.json`,
+      });
     }
-    assertExactModelId(resolvedWriterModel, 'writerModel');
-    const resolvedWriterThinkingLevel =
-      writerThinkingLevel?.trim() || draft.writerThinkingLevel;
-    if (!resolvedWriterThinkingLevel) {
-      throw new Error(
-        `Missing writerThinkingLevel for ${qid} (${locale}): pass --writer-thinking-level=<level> (or set writerThinkingLevel in ${locale}.draft.json)`,
+
+    if (!humanApproved) {
+      roles.checker = resolveRequiredRole({
+        role: 'checker',
+        qid,
+        locale,
+        model: firstNonEmpty(
+          checkerModelOverride,
+          initialCheckData?.checkerModel,
+        ),
+        thinkingLevel: firstNonEmpty(
+          checkerThinkingLevelOverride,
+          initialCheckData?.checkerThinkingLevel,
+        ),
+        fileHint: `checkerModel/checkerThinkingLevel in ${checkFileName}`,
+      });
+
+      if (ruDirectPolish) {
+        const resolvedPolisherModel =
+          firstNonEmpty(
+            polisherModel,
+            revisorModel,
+            patchData?.revisorModel,
+            roles.checker.model,
+          ) ?? roles.checker.model;
+        assertExactModelId(resolvedPolisherModel, 'polisherModel');
+        const resolvedPolisherThinking =
+          firstNonEmpty(
+            polisherThinkingLevel,
+            revisorThinkingLevel,
+            patchData?.revisorThinkingLevel,
+            roles.checker.thinkingLevel,
+          ) ?? roles.checker.thinkingLevel;
+        roles.polisher = {
+          model: resolvedPolisherModel,
+          thinkingLevel: resolvedPolisherThinking,
+        };
+      } else {
+        if (patchExists) {
+          roles.revisor = resolveRequiredRole({
+            role: 'revisor',
+            qid,
+            locale,
+            model: firstNonEmpty(revisorModel, patchData?.revisorModel),
+            thinkingLevel: firstNonEmpty(
+              revisorThinkingLevel,
+              patchData?.revisorThinkingLevel,
+            ),
+            fileHint: `revisorModel/revisorThinkingLevel in ${patchFileName}`,
+          });
+        }
+        if (recheckRaw !== undefined) {
+          roles.rechecker = resolveRequiredRole({
+            role: 'rechecker',
+            qid,
+            locale,
+            model: firstNonEmpty(recheckerModel, recheckData?.checkerModel),
+            thinkingLevel: firstNonEmpty(
+              recheckerThinkingLevel,
+              recheckData?.checkerThinkingLevel,
+            ),
+            fileHint: `checkerModel/checkerThinkingLevel in ${recheckFileName}`,
+          });
+        }
+      }
+    } else {
+      const explicitChecker = resolveOptionalRole(
+        'checker',
+        checkerModelOverride,
+        checkerThinkingLevelOverride,
       );
-    }
-    const resolvedCheckerModel =
-      checkerModelOverride?.trim() || verdictCheckerModel;
-    if (!humanApproved && !resolvedCheckerModel) {
-      throw new Error(
-        `Missing checkerModel for ${qid} (${locale}): pass --checker-model=<model> (or set checkerModel in ${verdictFileName})`,
+      if (explicitChecker) roles.checker = explicitChecker;
+      const explicitRevisor = resolveOptionalRole(
+        'revisor',
+        revisorModel,
+        revisorThinkingLevel,
       );
-    }
-    if (resolvedCheckerModel) {
-      assertExactModelId(resolvedCheckerModel, 'checkerModel');
-    }
-    const resolvedCheckerThinkingLevel = humanApproved
-      ? undefined
-      : checkerThinkingLevelOverride?.trim() || verdictCheckerThinkingLevel;
-    if (!humanApproved && !resolvedCheckerThinkingLevel) {
-      throw new Error(
-        `Missing checkerThinkingLevel for ${qid} (${locale}): pass --checker-thinking-level=<level> (or set checkerThinkingLevel in ${verdictFileName})`,
+      if (explicitRevisor) roles.revisor = explicitRevisor;
+      if (locale === 'ru') {
+        const explicitPolisher = resolveOptionalRole(
+          'polisher',
+          polisherModel,
+          polisherThinkingLevel,
+        );
+        if (explicitPolisher) roles.polisher = explicitPolisher;
+      }
+      const explicitRechecker = resolveOptionalRole(
+        'rechecker',
+        recheckerModel,
+        recheckerThinkingLevel,
       );
+      if (explicitRechecker) roles.rechecker = explicitRechecker;
     }
 
     const promptHash = await computeLocalePromptHash(locale, promptsDir);
@@ -877,14 +1054,7 @@ export function createProfileWorkspace({
         ...(locale === 'ru' && draft.sourceHash
           ? { sourceHash: draft.sourceHash }
           : {}),
-        writerModel: resolvedWriterModel,
-        ...(resolvedWriterThinkingLevel
-          ? { writerThinkingLevel: resolvedWriterThinkingLevel }
-          : {}),
-        ...(resolvedCheckerModel ? { checkerModel: resolvedCheckerModel } : {}),
-        ...(resolvedCheckerThinkingLevel
-          ? { checkerThinkingLevel: resolvedCheckerThinkingLevel }
-          : {}),
+        roles,
         ...(harness ? { harness } : {}),
         promptVersion: CURRENT_PROMPT_VERSION,
         promptHash,

@@ -74,8 +74,14 @@
     "locale": "en",
     "subjectDates": "1724–1804",
     "approvedAt": "2026-12-04T15:01:06.791Z",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "pro",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "pro"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",

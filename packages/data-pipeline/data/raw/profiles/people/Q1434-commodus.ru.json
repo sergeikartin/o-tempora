@@ -88,10 +88,16 @@
     "subjectDates": "AD 161–192",
     "approvedAt": "2026-12-10T15:50:00.810Z",
     "sourceHash": "ec4a4858ad955786",
-    "writerModel": "gemini-4-hydrogen",
-    "writerThinkingLevel": "medium",
-    "checkerModel": "gemini-4-hydrogen",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "translator": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      },
+      "checker": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "f6eeb00469704f6e",

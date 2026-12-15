@@ -82,8 +82,14 @@
     "locale": "en",
     "subjectDates": "1638–1715",
     "approvedAt": "2026-12-04T14:01:26.411Z",
-    "writerModel": "pro",
-    "checkerModel": "pro",
+    "roles": {
+      "writer": {
+        "model": "pro"
+      },
+      "checker": {
+        "model": "pro"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",

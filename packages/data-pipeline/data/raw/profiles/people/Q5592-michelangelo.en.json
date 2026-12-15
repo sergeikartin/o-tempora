@@ -70,8 +70,14 @@
     "locale": "en",
     "subjectDates": "1475–1564",
     "approvedAt": "2026-11-25T04:00:27.242Z",
-    "writerModel": "gpt-6.2-astra",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-astra"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "promptVersion": 1
   }
 }

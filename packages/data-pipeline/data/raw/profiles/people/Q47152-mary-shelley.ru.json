@@ -67,8 +67,14 @@
     "subjectDates": "1797–1851",
     "approvedAt": "2026-11-27T09:47:50.372Z",
     "sourceHash": "05c4154d88d41461",
-    "writerModel": "gemini-4-hydrogen",
-    "checkerModel": "gemini-4-hydrogen",
+    "roles": {
+      "translator": {
+        "model": "gemini-4-hydrogen"
+      },
+      "checker": {
+        "model": "gemini-4-hydrogen"
+      }
+    },
     "harness": "agy",
     "promptVersion": 3,
     "promptHash": "ed9aaf1706c9e4ce",

@@ -61,10 +61,16 @@
     "locale": "en",
     "subjectDates": "1095–1291",
     "approvedAt": "2026-12-06T08:16:40.641Z",
-    "writerModel": "gpt-6.2-sol",
-    "writerThinkingLevel": "high",
-    "checkerModel": "gpt-6.2-sol",
-    "checkerThinkingLevel": "high",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "high"
+      }
+    },
     "harness": "codex",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",

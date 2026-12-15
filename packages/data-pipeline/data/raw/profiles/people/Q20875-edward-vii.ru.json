@@ -92,10 +92,16 @@
     "subjectDates": "1841–1910",
     "approvedAt": "2026-12-10T15:52:41.266Z",
     "sourceHash": "4d982e232696865d",
-    "writerModel": "gemini-4-hydrogen",
-    "writerThinkingLevel": "medium",
-    "checkerModel": "gemini-4-hydrogen",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "translator": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      },
+      "checker": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "f6eeb00469704f6e",

@@ -75,8 +75,14 @@
     "subjectDates": "1867–1934",
     "approvedAt": "2026-11-23T13:58:11.385Z",
     "sourceHash": "3c5128ea2b21fd9b",
-    "writerModel": "agent (model unreported)",
-    "checkerModel": "agent (model unreported)",
+    "roles": {
+      "translator": {
+        "model": "agent (model unreported)"
+      },
+      "checker": {
+        "model": "agent (model unreported)"
+      }
+    },
     "promptVersion": 1
   }
 }

@@ -91,8 +91,14 @@
     "subjectDates": "1936–2025",
     "approvedAt": "2026-11-26T16:57:23.892Z",
     "sourceHash": "6970b2c90fb7be3a",
-    "writerModel": "claude-opus-5.5",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "translator": {
+        "model": "claude-opus-5.5"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 2,
     "promptHash": "f650e826bd13b8c8",

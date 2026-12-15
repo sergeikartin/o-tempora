@@ -91,10 +91,16 @@
     "locale": "en",
     "subjectDates": "1952–present",
     "approvedAt": "2026-12-09T15:39:07.622Z",
-    "writerModel": "gemini-4-hydrogen",
-    "writerThinkingLevel": "medium",
-    "checkerModel": "gemini-4-hydrogen",
-    "checkerThinkingLevel": "medium",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      },
+      "checker": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "medium"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",

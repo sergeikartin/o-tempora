@@ -60,8 +60,14 @@
     "locale": "en",
     "subjectDates": "1265–1321",
     "approvedAt": "2026-12-04T15:29:07.202Z",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "pro",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "pro"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",

@@ -74,8 +74,14 @@
     "subjectDates": "1769–1821",
     "approvedAt": "2026-11-28T12:43:15.341Z",
     "sourceHash": "6b2b31ac20f86bfb",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gpt-6.2-sol",
+    "roles": {
+      "translator": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "ef6033b5dec9f77a",

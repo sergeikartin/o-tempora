@@ -87,8 +87,14 @@
     "subjectDates": "1643–1727",
     "approvedAt": "2026-11-17T08:39:12.076Z",
     "sourceHash": "9ea10c2e02da126d",
-    "writerModel": "gpt-6.1-sol",
-    "checkerModel": "gpt-6.1-sol",
+    "roles": {
+      "translator": {
+        "model": "gpt-6.1-sol"
+      },
+      "checker": {
+        "model": "gpt-6.1-sol"
+      }
+    },
     "promptVersion": 1
   }
 }

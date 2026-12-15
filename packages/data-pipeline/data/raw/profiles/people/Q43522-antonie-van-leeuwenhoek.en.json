@@ -47,8 +47,14 @@
     "locale": "en",
     "subjectDates": "1632–1723",
     "approvedAt": "2026-11-27T15:09:28.390Z",
-    "writerModel": "gpt-6.2-astra",
-    "checkerModel": "gpt-6.2-astra",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-astra"
+      },
+      "checker": {
+        "model": "gpt-6.2-astra"
+      }
+    },
     "harness": "codex",
     "promptVersion": 3,
     "promptHash": "7f016c0cfe73a044",

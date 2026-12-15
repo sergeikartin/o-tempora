@@ -40,7 +40,8 @@ Write `packages/data-pipeline/.work/<QID>/en.check.json` (in `check` mode) or `e
   "qid": "Q937",
   "locale": "en",
   "verdict": "pass",
-  "checkerModel": "<your model name if known>",
+  "checkerModel": "<exact model ID, never a tier alias like pro/opus>",
+  "checkerThinkingLevel": "<exact thinking/reasoning level, e.g. high/medium>",
   "checks": [
     { "path": "overview", "status": "pass", "note": "Matches cached Wikipedia and dataset dates 1879–1955." },
     { "path": "keyMoments.0", "status": "pass", "note": "Verified against ETH Zurich cached source." },

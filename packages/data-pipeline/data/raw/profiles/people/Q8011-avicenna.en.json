@@ -78,8 +78,14 @@
     "locale": "en",
     "subjectDates": "AD 980–1037",
     "approvedAt": "2026-12-05T16:46:15.964Z",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "pro",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "pro"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",

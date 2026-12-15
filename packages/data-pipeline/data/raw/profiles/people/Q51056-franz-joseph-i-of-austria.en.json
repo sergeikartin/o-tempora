@@ -82,10 +82,16 @@
     "locale": "en",
     "subjectDates": "1830–1916",
     "approvedAt": "2026-12-08T15:47:16.750Z",
-    "writerModel": "gpt-6.2-sol",
-    "writerThinkingLevel": "high",
-    "checkerModel": "gpt-6.2-sol",
-    "checkerThinkingLevel": "high",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "high"
+      }
+    },
     "harness": "codex",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",

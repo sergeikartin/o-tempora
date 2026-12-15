@@ -75,7 +75,8 @@ Write `packages/data-pipeline/.work/<QID>/en.draft.json`:
 {
   "qid": "Q937",
   "subjectDates": "1879–1955",
-  "writerModel": "<your model name if known>",
+  "writerModel": "<exact model ID, never a tier alias like pro/opus>",
+  "writerThinkingLevel": "<exact thinking/reasoning level, e.g. high/medium>",
   "overview": "...",
   "keyMoments": [
     { "date": "1905", "title": "...", "text": "...", "sourceUrl": "https://..." }
@@ -97,9 +98,11 @@ Fix every reported issue until `validate` exits `0`.
 ### Mode: `revise` (1-round patch only)
 Read `en.draft.json` and `en.check.json`. Rewrite or drop **ONLY** the fields/indices listed in `en.check.json`’s `blockers[].path`. Prefer cutting or replacing a shaky optional detail or Interesting Fact over piling on caveats. If you cite any new URL, cache it via `fetch-source` first.
 
-Write `packages/data-pipeline/.work/<QID>/en.patch.json` containing **only** the flagged keys (`null` drops an array item):
+Write `packages/data-pipeline/.work/<QID>/en.patch.json` containing **only** the flagged keys (`null` drops an array item), plus your exact `revisorModel` and `revisorThinkingLevel` (never a generic tier alias like `pro` or `opus`):
 ```json
 {
+  "revisorModel": "<exact model ID>",
+  "revisorThinkingLevel": "<exact thinking/reasoning level>",
   "interestingFacts": {
     "1": { "text": "...", "isLegend": false, "sourceUrl": "https://..." }
   }

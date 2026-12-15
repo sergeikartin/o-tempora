@@ -78,8 +78,14 @@
     "locale": "en",
     "subjectDates": "1949",
     "approvedAt": "2026-12-04T10:15:24.541Z",
-    "writerModel": "gpt-6.2-sol",
-    "checkerModel": "gemini-4-neon",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol"
+      },
+      "checker": {
+        "model": "gemini-4-neon"
+      }
+    },
     "harness": "agy",
     "promptVersion": 3,
     "promptHash": "7f016c0cfe73a044",

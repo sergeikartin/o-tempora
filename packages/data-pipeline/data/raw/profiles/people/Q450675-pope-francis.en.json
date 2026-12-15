@@ -90,8 +90,14 @@
     "locale": "en",
     "subjectDates": "1936–2025",
     "approvedAt": "2026-11-26T13:59:58.822Z",
-    "writerModel": "gemini-4-neon",
-    "checkerModel": "claude-opus-5.5",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon"
+      },
+      "checker": {
+        "model": "claude-opus-5.5"
+      }
+    },
     "harness": "agy",
     "promptVersion": 2,
     "promptHash": "8e354b94bf94d919",

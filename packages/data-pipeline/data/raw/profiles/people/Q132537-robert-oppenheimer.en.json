@@ -74,10 +74,16 @@
     "locale": "en",
     "subjectDates": "1904–1967",
     "approvedAt": "2026-12-08T15:41:15.234Z",
-    "writerModel": "gpt-6.2-sol",
-    "writerThinkingLevel": "high",
-    "checkerModel": "gemini-4-hydrogen",
-    "checkerThinkingLevel": "xhigh",
+    "roles": {
+      "writer": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-hydrogen",
+        "thinkingLevel": "xhigh"
+      }
+    },
     "harness": "agy",
     "promptVersion": 4,
     "promptHash": "5900996525de0953",
