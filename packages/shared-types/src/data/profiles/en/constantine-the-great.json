@@ -1,0 +1,134 @@
+{
+  "overview": "Constantine I was a Roman emperor from AD 306 to 337 who rose from the four-emperor Tetrarchy to become the empire’s sole ruler in 324. The first Roman emperor to convert to Christianity, he helped issue the Edict of Milan in 313 to decriminalize the faith, summoned the First Council of Nicaea in 325, and sponsored major churches including Old St. Peter’s Basilica and the Church of the Holy Sepulchre. He also separated civil and military authority, introduced the gold solidus coin, and refounded the Greek city of Byzantium as Constantinople, creating an eastern imperial capital that lasted more than a millennium. By replacing the Tetrarchy with dynastic succession and tying imperial rule to Christian orthodoxy, his reign marked a decisive shift from classical antiquity toward the Middle Ages.",
+  "keyMoments": [
+    {
+      "date": "AD 306",
+      "title": "Proclaimed emperor in Britain",
+      "text": "After years as a virtual hostage at the eastern court, Constantine joined his father, **Constantius**, on campaign in 305. When his father died at Eboracum (modern York) on 25 July 306, the Alamannic king Chrocus and troops loyal to his father broke with the **Tetrarchy**’s succession rules and hailed Constantine as senior ruler. Fearing outright war, the eastern emperor Galerius compromised by sending imperial purple robes that recognized him as **caesar**, junior ruler of Britain, Gaul, and Spain.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
+    },
+    {
+      "date": "AD 312",
+      "title": "Victory at the Milvian Bridge",
+      "text": "Ignoring his generals and unfavorable omens, Constantine crossed the Alps in spring 312 with roughly 40,000 troops to challenge **Maxentius**. Sweeping northern Italy, he met an army twice his size on 28 October just outside Rome—marching, according to Lactantius, with the Christian **Chi-Rho** painted on his soldiers’ shields. Maxentius’s fleeing troops crowded him off a pontoon bridge to drown in the Tiber, leaving Constantine to enter Rome, disband the **Praetorian Guard**, and skip the traditional Capitoline sacrifices.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
+    },
+    {
+      "date": "AD 325",
+      "title": "Summoning the Council of Nicaea",
+      "text": "After defeating his eastern co-ruler **Licinius** in 324 to unite the empire under one throne, Constantine moved to mend fractures within the Church. In 325 he gathered bishops at the **First Council of Nicaea** to confront Arianism, issue the **Nicene Creed**, and standardize the date of Easter independently of Jewish Passover calculations. Addressing the Greek-speaking assembly in Latin through translators, he established an enduring precedent for emperors enforcing Christian orthodoxy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
+    },
+    {
+      "date": "AD 330",
+      "title": "A new capital on the Bosporus",
+      "text": "Recognizing that imperial wealth and the Danube and Persian frontiers lay in the East, Constantine chose the Greek city of **Byzantium**—commanding traffic between the Black Sea and Mediterranean—as his permanent seat. Begun in 324 and dedicated on 11 May 330, the rebuilt metropolis was styled New Rome while taking the name **Constantinople**, or Constantine’s City. Honored on special commemorative coins, it shifted the empire’s center eastward and served the **Eastern Roman Empire** for more than a millennium.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Even after legalizing Christianity, building major churches, and commissioning a church-shaped tent for a planned Persian campaign, Constantine postponed **baptism until his deathbed** in May 337. He put off the rite believing it would cleanse a lifetime of sins committed while governing the empire, having hoped to be baptized in the Jordan River. Stricken near Nicomedia, he finally accepted baptism from the Arian bishop **Eusebius of Nicomedia**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
+    },
+    {
+      "text": "To supply increased minting of his **gold solidus**—struck at 72 coins to a pound of gold—Constantine ordered the confiscation of pagan temple statues between 331 and 336. Two imperial commissioners in each province stripped gold, silver, and bronze images from shrines, melting down precious-metal works for coin while sending bronze statues to adorn Constantinople. As one late-Roman treatise observed, this gold standard also **widened the class divide**, giving the rich stable purchasing power while the poor relied on steadily devalued bronze coins.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
+    },
+    {
+      "text": "Constantine had his eldest son **Crispus** and wife **Fausta** executed within weeks in 326—Crispus at Pola (modern Croatia), with later accounts claiming poison for him and an overheated bath for her. The emperor then erased their names from inscriptions and official memory, leading even his admirer Eusebius to scrub praise of Crispus from later copies of his Church History and omit both from Constantine’s biography. Because contemporary sources fell silent and later rumors prove unreliable, historians still debate what drove the purge.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
+    },
+    {
+      "text": "An eighth-century forgery known as the **Donation of Constantine** claimed the emperor, supposedly cured of leprosy and baptized in Rome by Pope Sylvester I, had granted the papacy rule over Rome, Italy, and the western regions. During the High Middle Ages, the document was widely accepted as the basis for papal temporal power, even as Dante lamented its effects. In 1440 the Catholic priest and scholar **Lorenzo Valla** proved the text was a fake.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "edict-of-milan",
+      "reason": "Constantine and his eastern co-ruler Licinius agreed on this 313 proclamation in Milan, decriminalizing Christianity and restoring confiscated Church property across the empire.",
+      "name": "Edict of Milan",
+      "lane": "milestones"
+    },
+    {
+      "slug": "constantinople",
+      "reason": "Refounded on the site of Byzantium in 324 and dedicated on 11 May 330 as New Rome, the city bore Constantine’s name and served as the eastern imperial capital for over a millennium.",
+      "name": "Constantinople",
+      "lane": "milestones"
+    },
+    {
+      "slug": "battle-of-the-milvian-bridge",
+      "reason": "Constantine defeated Maxentius north of Rome in October 312, seizing Italy after a battle that Christian writers linked to his adoption of the Chi-Rho symbol.",
+      "name": "Battle of the Milvian Bridge",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "first-council-of-nicaea",
+      "reason": "As sole emperor, Constantine summoned Christian bishops to Nicaea in 325 to confront Arianism and issue the Nicene Creed.",
+      "name": "First Council of Nicaea",
+      "lane": "milestones"
+    },
+    {
+      "slug": "maxentius",
+      "reason": "Constantine’s brother-in-law and rival ruler in Italy, whom he defeated in 312 at the Battle of the Milvian Bridge before dismantling Maxentius’s regime in Rome.",
+      "name": "Maxentius",
+      "lane": "people"
+    },
+    {
+      "slug": "licinius",
+      "reason": "Married Constantine’s half-sister Constantia and joined him on the 313 Edict of Milan before losing the civil war of 324 and being executed on Constantine’s orders in 325.",
+      "name": "Licinius",
+      "lane": "people"
+    },
+    {
+      "slug": "diocletian",
+      "reason": "Founder of the four-emperor Tetrarchy whose court at Nicomedia educated Constantine and held him as a virtual hostage, and whose system Constantine eventually replaced with dynastic rule.",
+      "name": "Diocletian",
+      "lane": "people"
+    },
+    {
+      "slug": "constantius-chlorus",
+      "reason": "Constantine’s father and western Tetrarchic emperor whose death at Eboracum in 306 triggered the troops’ proclamation of Constantine as senior ruler.",
+      "name": "Constantius Chlorus",
+      "lane": "people"
+    },
+    {
+      "slug": "galerius",
+      "reason": "Eastern emperor who passed Constantine over in the 305 Tetrarchic succession and grudgingly accepted him only as junior caesar after his 306 acclamation in Britain.",
+      "name": "Galerius",
+      "lane": "people"
+    },
+    {
+      "slug": "helena-augusta",
+      "reason": "Constantine’s mother, a Greek woman of low birth later canonized as a saint, whose relationship with her son sparked competing traditions over who converted whom to Christianity.",
+      "name": "Helena Augusta",
+      "lane": "people"
+    },
+    {
+      "slug": "maximian",
+      "reason": "Former western emperor who elevated Constantine to augustus and wed him to his daughter Fausta in 307, then rebelled against him in Gaul and died by suicide in 310.",
+      "name": "Maximian",
+      "lane": "people"
+    },
+    {
+      "slug": "eusebius-of-caesarea",
+      "reason": "Christian bishop and scholar whose eulogistic biography, Vita Constantini, remains the primary contemporary narrative of Constantine’s religious policies.",
+      "name": "Eusebius of Caesarea",
+      "lane": "people"
+    },
+    {
+      "slug": "constantius-ii",
+      "reason": "Constantine’s son whom he made a caesar to help govern the empire and dispatched to guard the eastern frontier in 335 before the succession.",
+      "name": "Constantius II",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/0%20Gaius%20Flavius%20Valerius%20Constantinus%2C%20Palatino.jpg",
+  "imageAttribution": "unknown, via Wikimedia Commons"
+}

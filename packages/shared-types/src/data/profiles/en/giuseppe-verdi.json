@@ -1,0 +1,133 @@
+{
+  "overview": "Giuseppe Verdi was an Italian composer who came to dominate nineteenth-century Italian opera after the generation of Gioachino Rossini, Vincenzo Bellini, and Gaetano Donizetti. Born near Busseto in 1813, he broke through in Milan with Nabucco in 1842 and reshaped the art form across five decades — from taut middle-period dramas such as Rigoletto, Il trovatore, and La traviata to Aida, his 1874 Requiem, Otello, and Falstaff. Sympathetic to Italian unification, he saw his name and early choruses adopted as Risorgimento symbols and briefly served in the first Italian parliament in 1861. More than a century after his death in Milan in 1901, his operas remain among the most frequently performed works in the global repertoire, prized for their dramatic urgency and direct emotional force.",
+  "keyMoments": [
+    {
+      "date": "1842",
+      "title": "Breakthrough out of personal ruin",
+      "text": "Starting in 1838, Verdi lost both his young children and his wife Margherita, then saw his second opera, the comedy Un giorno di regno, fold after a single night. Persuaded back to composing by La Scala impresario **Bartolomeo Merelli**, he turned to a libretto already rejected by composer Otto Nicolai. Premiered in March 1842, **Nabucco** launched Verdi's career overnight, returning that autumn for an unequalled **57-performance run** at La Scala and reaching stages from Vienna to Paris within three years.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+    },
+    {
+      "date": "1851–1853",
+      "title": "A defining mid-career trilogy",
+      "text": "By the early 1850s, financial independence and post-1848 censorship steered Verdi from patriotic spectacle to intimate drama. In 1851, **Rigoletto** broke old conventions after Verdi defended its hunchbacked hero, appeasing officials over a royal murder plot by demoting the king to a duke. **Il trovatore** and **La traviata** followed in 1853 — the former electrifying traditional closed forms with Romantic urgency, the latter bringing sharp contemporary realism onstage. Though La traviata failed at its Venice premiere, revisions soon carried it across Europe alongside its already triumphant predecessors.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+    },
+    {
+      "date": "1859–1861",
+      "title": "Entering the arena of unification",
+      "text": "As the Risorgimento surged in 1859, the slogan **Viva VERDI** spread from Naples across Italy as an acronym cheering **Victor Emmanuel II** as future Italian king. Drawn into active politics, Verdi led a provincial delegation to Turin and met unification architect **Camillo Cavour**, who urged him to stand for office. Elected in February 1861 to what became Italy's first national parliament, he accepted on condition he could resign within months — and scarcely attended after Cavour died later that year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+    },
+    {
+      "date": "1887–1893",
+      "title": "An unexpected final act",
+      "text": "Appearing to retire to his estate after the 1874 Requiem, Verdi went more than fifteen years without a new opera following Aida. Reconciled by publisher Giulio Ricordi with former critic **Arrigo Boito**, the aging composer quietly returned to Shakespeare's plays. At La Scala, **Otello** (1887) and **Falstaff** (1893) — his only comedy since the early flop Un giorno di regno — capped his stage career at age 79, drawing hour-long applause in Milan and crowds of well-wishers in Rome that forced him into a station tool-shed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The **Milan Conservatory** that turned Verdi away as a young applicant now carries his name. Denied admission in his youth, he studied privately with a former La Scala musician instead and rose to dominate Italian opera. Today, four Italian conservatories honour him, including the **very institution** that rejected him.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+    },
+    {
+      "text": "Verdi once objected to casting soprano Eugenia Tadolini as Lady Macbeth because she looked and sang far too well. Writing to the director about his 1847 Macbeth, he insisted the character's voice should sound **raw, choked, and hollow** rather than angelic, even wishing she would scarcely sing at all. For Verdi, **dramatic truth** mattered more than pretty vocalizing.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+    },
+    {
+      "text": "While supervising rehearsals for Aida in Naples, Verdi amused himself by composing a String Quartet. Devoted almost exclusively to stage and choral music throughout his life, he even put his youthful fugue training to work in its sprightly finale. Remarkably for an opera composer, that side project remains his **only surviving chamber piece** — and the **sole major Italian string quartet** of the nineteenth century.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+    },
+    {
+      "text": "Late in life, Verdi planned, built, and endowed Milan's **Casa di Riposo per Musicisti**, a retirement home for musicians still operating today. After a private burial in 1901, his body was moved a month later to the home's crypt. On that occasion, an estimated **300,000 people** gathered as Arturo Toscanini conducted an 820-singer chorus in Nabucco's Va, pensiero.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "unification-of-italy",
+      "reason": "Verdi sympathized with the Risorgimento, saw his name become the patriotic acronym 'Viva VERDI', and served briefly in Italy's first national parliament in 1861.",
+      "name": "Unification of Italy",
+      "lane": "milestones"
+    },
+    {
+      "slug": "gioachino-rossini",
+      "reason": "Rossini established the Italian operatic forms Verdi inherited and transformed, and Verdi later wrote the 'Libera Me' section of an aborted collective Requiem in his memory.",
+      "name": "Gioachino Rossini",
+      "lane": "people"
+    },
+    {
+      "slug": "richard-wagner",
+      "reason": "Born the same year, Wagner served as Verdi's chief European operatic foil, with Verdi rejecting his 'philosophical' aesthetic even as critics compared Don Carlos and Otello to Wagner's style.",
+      "name": "Richard Wagner",
+      "lane": "people"
+    },
+    {
+      "slug": "william-shakespeare",
+      "reason": "Shakespeare supplied the plays behind Verdi's Macbeth, Otello, and Falstaff, as well as a lifelong, unrealized dream to set King Lear.",
+      "name": "William Shakespeare",
+      "lane": "people"
+    },
+    {
+      "slug": "gaetano-donizetti",
+      "reason": "An immediate predecessor whose operas shaped Verdi's early style and who warmly championed the younger composer during Verdi's 1843 Vienna visit.",
+      "name": "Gaetano Donizetti",
+      "lane": "people"
+    },
+    {
+      "slug": "vincenzo-bellini",
+      "reason": "Verdi studied Bellini's operas closely at La Scala in the 1830s and built his early style on the vocal templates Bellini helped establish.",
+      "name": "Vincenzo Bellini",
+      "lane": "people"
+    },
+    {
+      "slug": "camillo-benso-di-cavour",
+      "reason": "The unification statesman met Verdi in 1859 and persuaded him to run for Italy's first parliament in 1861, though Cavour's death that year ended Verdi's engagement.",
+      "name": "Camillo Benso di Cavour",
+      "lane": "people"
+    },
+    {
+      "slug": "victor-emmanuel-ii-of-italy",
+      "reason": "Patriots turned Verdi's surname into an acronym for 'Viva Vittorio Emanuele Re d'Italia', and Verdi led a provincial delegation to meet the king in Turin in 1859.",
+      "name": "Victor Emmanuel II of Italy",
+      "lane": "people"
+    },
+    {
+      "slug": "european-revolutions-of-1848",
+      "reason": "The 1848 uprisings drew Verdi back to Milan in celebration and inspired La battaglia di Legnano, while their defeat tightened theatre censorship across Italy.",
+      "name": "European Revolutions of 1848",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "friedrich-schiller",
+      "reason": "Four of Schiller's dramas were adapted into Verdi operas: Giovanna d'Arco, I masnadieri, Luisa Miller, and Don Carlos.",
+      "name": "Friedrich Schiller",
+      "lane": "people"
+    },
+    {
+      "slug": "alexandre-dumas-fils",
+      "reason": "Attending Dumas fils's play The Lady of the Camellias in Paris in 1852 immediately inspired Verdi to compose La traviata.",
+      "name": "Alexandre Dumas fils",
+      "lane": "people"
+    },
+    {
+      "slug": "giuseppe-mazzini",
+      "reason": "The Italian nationalist leader met Verdi in London in 1847 and commissioned a patriotic hymn from him during the upheavals of 1848.",
+      "name": "Giuseppe Mazzini",
+      "lane": "people"
+    },
+    {
+      "slug": "suez-canal",
+      "reason": "The Cairo opera house built to celebrate the canal's 1869 opening debuted with Verdi's Rigoletto and prompted the Egyptian government's commission for Aida.",
+      "name": "Suez Canal",
+      "lane": "milestones"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Giuseppi%20Verdi%20by%20Ferdinand%20Mulnier%20c1870.jpg"
+}

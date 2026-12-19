@@ -1,0 +1,127 @@
+{
+  "overview": "George III reigned over Great Britain and Ireland from 1760 to 1820, the first Hanoverian monarch born in Great Britain and raised with English as his first language. Early in his rule Britain defeated France in the Seven Years' War to become the dominant European power in North America and India, only to lose thirteen of its American colonies in the American War of Independence, in which rebels denounced him as a tyrant. His later reign spanned the 1801 union of Great Britain and Ireland, the 1807 ban on the British Empire's transatlantic slave trade, and wars against revolutionary and Napoleonic France ending at Waterloo in 1815. A final relapse in late 1810 soon left him permanently incapacitated, forcing his eldest son to govern as Prince Regent from 1811 while the monarchy lost political power and grew as a symbol of national morality.",
+  "keyMoments": [
+    {
+      "date": "1760",
+      "title": "Claiming a British identity",
+      "text": "At twenty-two, George succeeded his grandfather **George II** on 25 October 1760, becoming the first ruler of the House of Hanover born in Great Britain and raised speaking English as his first language. Into Lord Hardwicke's draft for his opening speech to Parliament, he inserted the line: \"Born and educated in this country, I glory in the name of Britain.\" He also placed the **Crown Estate** under Parliamentary control in exchange for a **civil list annuity**—and never once visited Hanover.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom"
+    },
+    {
+      "date": "1775–1783",
+      "title": "Loss of the American colonies",
+      "text": "When fighting erupted at Lexington and Concord in April 1775, George branded rebel leaders traitors and ignored Congressional petitions. The following year's **Declaration of Independence** listed twenty-seven grievances against king and legislature before France and Spain joined the war. George kept Prime Minister **Lord North** in office until the 1781 surrender at **Yorktown** broke parliamentary support. After drafting an undelivered abdication notice, the king authorized peace talks recognizing the United States and privately conceded, \"America is lost!\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom#American_War_of_Independence"
+    },
+    {
+      "date": "1801",
+      "title": "Two realms merged, a reform blocked",
+      "text": "On 1 January 1801, parliamentary acts uniting Great Britain and Ireland created the **United Kingdom**, and George used the occasion to drop the centuries-old title **King of France**. He turned down the title of emperor, yet stood firm when Prime Minister **William Pitt the Younger** sought to lift legal restrictions on Catholics. Insisting that emancipation would violate his coronation oath to uphold Protestantism, George opposed the plan; faced with royal and public resistance, Pitt left office in March.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom#War_in_Europe"
+    },
+    {
+      "date": "1810–1811",
+      "title": "Seclusion and the Prince Regent",
+      "text": "Already nearly blind from cataracts, George suffered a severe mental relapse in late 1810 that he blamed on stress after his youngest daughter **Princess Amelia** died. Accepting the **Regency Act 1811**, he yielded royal authority to his eldest son, the future **George IV**. After briefly rallying in May, he became permanently incapacitated by year's end and retreated to Windsor Castle, where blindness, deafness, and dementia later kept him from grasping his elevation as King of Hanover in 1814 or his wife's death in 1818.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom#Final_years_and_death"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The first British monarch to study science systematically, George had the King's Observatory built in Richmond-upon-Thames to watch the 1769 transit of Venus. That enthusiasm shaped astronomy when William Herschel discovered **Uranus** in 1781 and initially named the planet **Georgium Sidus**—\"George's Star\"—in the king's honor. George later financed the construction and upkeep of Herschel's 1785 40-foot telescope, then the largest ever built.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom"
+    },
+    {
+      "text": "During his episodes of acute mania, George sometimes talked nonstop until his voice went hoarse and wrote sprawling **sentences of over 400 words**. For decades after 1966, many researchers blamed the blood disorder **porphyria**—a theory popularized by stage and film dramatizations and later linked to high arsenic levels found in the king's hair. Since 2010, however, scholars have increasingly discounted porphyria, arguing instead for bipolar disorder.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom#Illness"
+    },
+    {
+      "text": "In the 1750s, young George wrote a document denouncing arguments for slavery as \"absurd,\" and he never bought or sold enslaved people or invested in slaving firms. During the American war, roughly **20,000 formerly enslaved people** joined British forces after royal officials offered freedom to those who escaped rebel masters. Yet as king, he backed West India planters in **delaying abolition** of the British slave trade for nearly twenty years before signing the 1807 ban.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom#Slavery"
+    },
+    {
+      "text": "Satirists dubbed the king \"**Farmer George**\"—at first mocking his taste for mundane everyday matters over politics, before turning the nickname into praise for a **man of the people**. Unlike his father, grandfather, and sons, George never took a mistress, preferring quiet family life at retreats like Buckingham House. Over time, that homely thrift endeared him to Britons, especially in contrast with his heir's grandiosity.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "american-revolutionary-war",
+      "reason": "Britain's defeat in the eight-year war cost George III thirteen North American colonies and led him to draft an undelivered abdication notice.",
+      "name": "American Revolutionary War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "george-iv-of-the-united-kingdom",
+      "reason": "George III's eldest son governed as Prince Regent from 1811 during the king's permanent mental incapacity and succeeded him upon George III's death in 1820.",
+      "name": "George IV of the United Kingdom",
+      "lane": "people"
+    },
+    {
+      "slug": "napoleonic-wars",
+      "reason": "During the 1803 invasion scare, George III reviewed 27,000 volunteers in Hyde Park and readied his field beds before Britain and its allies defeated Napoleon in 1815.",
+      "name": "Napoleonic Wars",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "frederick-north-2nd-earl-of-guilford",
+      "reason": "As prime minister from 1770 to 1782, Lord North directed Britain's American policy and remained in office at George III's insistence until defeat at Yorktown.",
+      "name": "Frederick North, 2nd Earl of Guilford",
+      "lane": "people"
+    },
+    {
+      "slug": "charlotte-of-mecklenburg-strelitz",
+      "reason": "Married to George III from 1761 until her death in 1818, Queen Charlotte bore him fifteen children in a faithful marriage later shadowed by his mental illness.",
+      "name": "Charlotte of Mecklenburg-Strelitz",
+      "lane": "people"
+    },
+    {
+      "slug": "united-states-declaration-of-independence",
+      "reason": "The 1776 declaration listed twenty-seven grievances against the British king and legislature, cementing George III's lasting image as a tyrant in the United States.",
+      "name": "United States Declaration of Independence",
+      "lane": "milestones"
+    },
+    {
+      "slug": "seven-years-war",
+      "reason": "Britain's 1763 victory early in George III's reign won Canada and European dominance in India before colonial defense costs triggered disputes over parliamentary taxation.",
+      "name": "Seven Years' War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "george-ii-of-great-britain",
+      "reason": "George III's paternal grandfather created him Prince of Wales in 1751 and left him the crown upon dying suddenly in October 1760.",
+      "name": "George II of Great Britain",
+      "lane": "people"
+    },
+    {
+      "slug": "louis-xvi-of-france",
+      "reason": "France's king allied with the United States in 1778, transforming George III's colonial war into a global struggle that threatened Britain with invasion.",
+      "name": "Louis XVI of France",
+      "lane": "people"
+    },
+    {
+      "slug": "william-herschel",
+      "reason": "George III funded Herschel's 40-foot telescope after the astronomer initially named his 1781 discovery of Uranus Georgium Sidus in the king's honor.",
+      "name": "William Herschel",
+      "lane": "people"
+    },
+    {
+      "slug": "john-adams",
+      "reason": "Received by George III in 1785 as the first U.S. minister to London, Adams heard the king pledge friendship to the newly independent United States.",
+      "name": "John Adams",
+      "lane": "people"
+    },
+    {
+      "slug": "victoria",
+      "reason": "George III's granddaughter inherited the throne in 1837 after two of his sons reigned and died without surviving legitimate children.",
+      "name": "Victoria",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Allan%20Ramsay%20%281713-84%29%20-%20George%20III%20%281738-1820%29%20-%20RCIN%20405307%20-%20Royal%20Collection.jpg"
+}

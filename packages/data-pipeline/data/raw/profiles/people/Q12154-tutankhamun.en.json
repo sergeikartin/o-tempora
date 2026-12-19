@@ -1,0 +1,106 @@
+{
+  "overview": "Tutankhamun was a pharaoh of ancient Egypt’s Eighteenth Dynasty who took the throne at around age eight or nine and ruled from roughly 1332 to 1323 BC. Born Tutankhaten during the upheaval of Akhenaten’s reign, he and his advisors ended state worship of the god Aten, restored the traditional cults led by Amun, and shifted the court from Amarna to Memphis while reviving Thebes as the religious center. After dying around nineteen without surviving heirs—likely from complications of a leg fracture and severe malaria—his royal bloodline ended, and the later king Horemheb usurped his buildings and erased his name from official monuments. Though overshadowed in life by longer-reigning pharaohs, Tutankhamun became ancient Egypt’s best-known ruler in 1922 when Howard Carter unearthed his nearly intact tomb in the Valley of the Kings, yielding more than 5,000 artifacts including his gold funerary mask.",
+  "keyMoments": [
+    {
+      "date": "c. 1332 BC",
+      "title": "Boy king of a waning era",
+      "text": "At eight or nine years old, following the brief reigns of **Smenkhkare** and the female ruler **Neferneferuaten**, young Tutankhaten ascended Egypt’s throne under the royal name Nebkheperure. Guided by senior courtiers, he married **Ankhesenpaaten**, a daughter of Akhenaten, while the royal court still operated from Akhenaten’s capital at Amarna. Even his original name—meaning “living image of Aten”—carried the stamp of the fading religious experiment his reign would soon undo.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
+    },
+    {
+      "date": "c. 1330–1329 BC",
+      "title": "Return to the old temples",
+      "text": "By his third regnal year, Tutankhamun’s government ended state worship of the Aten, lifted the ban on **Amun**, and abandoned Amarna—administering Egypt from Memphis while reviving **Thebes** as its religious heart. Shedding their Aten-linked names, the king and queen became Tutankhamun and Ankhesenamun, and the **Restoration Stela** recorded lavish endowments for neglected cults. At Karnak, royal builders even adapted sphinxes made for Akhenaten and Nefertiti by adding new ram heads and statues of the young pharaoh.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
+    },
+    {
+      "date": "c. 1323 BC",
+      "title": "Sudden loss and a borrowed grave",
+      "text": "Around age nineteen, Tutankhamun died unexpectedly—likely from a compound leg fracture worsened by severe malaria—leaving no heir after two daughters died at or soon after birth. Because his grander royal tomb remained unfinished, he was buried in a small non-royal tomb adapted for the purpose while his elder official **Ay** presided over the funeral and claimed the throne. His passing ended the **Eighteenth Dynasty royal bloodline**, and commander-in-chief **Horemheb** later took power and erased Tutankhamun’s name from official monuments.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
+    },
+    {
+      "date": "1922–1923",
+      "title": "Forgotten steps beneath the valley",
+      "text": "After a systematic search begun in 1915 with patron **Lord Carnarvon**, British archaeologist **Howard Carter** uncovered the entrance staircase of tomb KV62 on 4 November 1922 and broke its inner seal the following February. Though raided twice soon after burial, it remained the only royal tomb in the Valley of the Kings found **nearly intact**, holding the king’s undisturbed mummy and 5,398 objects. Ten years of cataloging transformed an erased teenage ruler into a modern global sensation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Nestled among Tutankhamun’s royal weaponry was a richly decorated golden dagger whose iron blade had been forged from a **meteorite**. Scientific testing of the tomb’s other iron treasures—including tiny chisel blades set into wooden handles, a miniature headrest, and an **Eye of Horus amulet**—revealed that all were crafted from similar space-derived metal, preserving rare clues about ancient Mediterranean metalworking.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
+    },
+    {
+      "text": "Tutankhamun’s tomb remained hidden for over three millennia through an accident of **ancient construction debris**. More than 150 years after his burial, crews cutting the nearby tomb KV9 buried his entrance beneath mounds of rubble and built workmen’s huts on top. Modern diggers skipped the patch until 1922 so trenches would not block **tourist access** to KV9—even after concession-holder Theodore Davis, who unearthed Tutankhamun’s embalming cache (KV54) and objects bearing his name in KV58, declared the valley exhausted.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
+    },
+    {
+      "text": "Many of Tutankhamun’s glittering funerary treasures were not originally made for him, but **adapted from earlier royal owners**—probably Smenkhkare or Neferneferuaten. Beneath Tutankhamun’s reinscribed cartouches on his golden Nut pectoral and four miniature golden canopic coffins, traces of the original names of **Neferneferuaten** remain visible, preserving a feminine phrase meaning “One Who is Beneficial for Her Husband” from the brief female ruler who preceded him.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
+    },
+    {
+      "text": "While Egyptian pharaohs were normally deified only after death, Tutankhamun was one of the rare kings worshiped as a **living god** during his reign. Temples at Faras and Kawa in Nubia honored him as a local incarnation of Amun, while Karnak’s **Stela of Huy** preserves a hymn praising his royal spirit alongside Amun-Re. His Kawa sanctuary stayed active for roughly two centuries, and centuries later the Kushite ruler Taharqa ordered its sand-buried walls rebuilt.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q81794",
+      "reason": "Amarna-period pharaoh during whose reign Tutankhamun was born and often identified as his father, whose worship of the Aten Tutankhamun dismantled while reburying his remains in the Valley of the Kings."
+    },
+    {
+      "qid": "Q133682",
+      "reason": "British archaeologist who uncovered Tutankhamun’s nearly intact tomb (KV62) in November 1922 and spent ten years cataloging its 5,398 artifacts."
+    },
+    {
+      "qid": "Q157995",
+      "reason": "Commander-in-chief of Tutankhamun’s armed forces who later became pharaoh, usurped his monuments, and erased Tutankhamun and other Amarna rulers from official records."
+    },
+    {
+      "qid": "Q42606",
+      "reason": "Tutankhamun’s grandfather according to DNA testing, whose Luxor Temple entrance colonnade Tutankhamun finished decorating and whose during-life deification precedent he adapted for Amun."
+    },
+    {
+      "qid": "Q40930",
+      "reason": "Akhenaten’s Great Royal Wife at Amarna who has been proposed by some historians as Tutankhamun’s mother, and whose Karnak sphinxes he later adapted with ram heads."
+    },
+    {
+      "qid": "Q158003",
+      "reason": "Tutankhamun’s brief Amarna-period predecessor, proposed by some scholars as an alternative candidate for his father and as an earlier owner of burial goods reused in his tomb."
+    }
+  ],
+  "meta": {
+    "qid": "Q12154",
+    "locale": "en",
+    "subjectDates": "1341–1323 BC",
+    "approvedAt": "2026-12-19T17:07:00.824Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

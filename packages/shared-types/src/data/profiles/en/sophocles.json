@@ -1,0 +1,98 @@
+{
+  "overview": "Sophocles was a fifth-century BC Athenian playwright who wrote more than 120 dramas and dominated Athens's tragic stage for nearly half a century; ancient accounts credit him with up to 24 victories and say he never finished below second. Working between the careers of Aeschylus and Euripides, he is best known for Oedipus Rex, Antigone, and Oedipus at Colonus, three of the seven tragedies of his that survive complete. He developed deeper individual characters than earlier playwrights and was credited by Aristotle with adding a third actor, shrinking the chorus's role to sharpen onstage conflict. Aristotle's Poetics later drew on Oedipus Rex as a recurring model for tragedy, reflecting Sophocles's lasting stature in the tragic tradition.",
+  "keyMoments": [
+    {
+      "date": "468 BC",
+      "title": "Upset at the spring festival",
+      "text": "In 468 BC, Sophocles took first prize at Athens's **City Dionysia**, defeating **Aeschylus**, who had long dominated the tragic stage. According to Plutarch, the presiding magistrate broke with the usual lottery for jurors and asked the general **Cimon** and his fellow commanders to pick the winner. Although modern scholars think the younger poet had likely debuted two years earlier, this triumph launched nearly half a century of theatrical preeminence. Plutarch adds that Aeschylus left Athens for Sicily soon after the defeat.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sophocles#Life"
+    },
+    {
+      "date": "443–439 BC",
+      "title": "High civic and military office",
+      "text": "Beyond the theater, Sophocles participated in public life during **Pericles**'s ascendancy, serving in 443/2 BC as one of the Hellenotamiai, the treasurers overseeing **Delian League** tribute from Athens's allies. Ancient sources add that he was elected one of ten generals for 441/0 BC, serving alongside Pericles in the 440–439 BC **Samian campaign**. That role placed him inside Athens's governing circle at its height. Later lore even claimed Antigone won him the generalship, a link modern scholars find improbable.",
+      "sourceUrl": "https://livingpoets.awh.durham.ac.uk/w/index.php/Sophocles:_A_Guide_to_Selected_Sources#Sophocles_and_Politics"
+    },
+    {
+      "date": "413–411 BC",
+      "title": "Steadying Athens in wartime crisis",
+      "text": "After Athens lost its expeditionary force in **Sicily** in 413 BC during the **Peloponnesian War**, the city appointed ten respected elders as **probouloi**—emergency commissioners empowered to bypass the assembly and expedite the war effort. Sophocles, then in his eighties, served on this board, which later played a role in the oligarchic coup of the Four Hundred in 411 BC. Having lived through the Persian Wars as a youth, the aging dramatist now confronted Athens's deepening wartime turmoil from inside the government.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Proboulos"
+    },
+    {
+      "date": "401 BC",
+      "title": "Posthumous premiere in Athens",
+      "text": "After Sophocles died at age ninety or ninety-one, his grandson—a fellow playwright also named Sophocles—brought **Oedipus at Colonus** to the stage in 401 BC. The drama follows the banished **King Oedipus** and his daughter **Antigone** to Colonus, where the exiled ruler finds protection in Athens and dies peacefully. Alongside Philoctetes from 409 BC, it is one of only two surviving plays by Sophocles with a secure performance date. Fittingly, the playwright set his final work in the rural Attic community where he was likely born.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sophocles#Works_and_legacy"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Readers often encounter Oedipus Rex, Oedipus at Colonus, and Antigone bound together as the Theban plays, yet Sophocles **never wrote them as a trilogy**. Scholars conventionally date them across **several decades** out of story order—Antigone, then Oedipus Rex, then Oedipus at Colonus—for separate festival entries whose companion plays are lost. Never meant as one continuous work, the plots even contradict each other over whether Creon or Oedipus's sons rule Thebes.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sophocles#Theban_plays"
+    },
+    {
+      "text": "In April 2005, **infrared technology originally used for satellite imaging** allowed classicists to recover lost lines from **Epigoni**, Sophocles's tragedy about the second siege of Thebes. Only a handful of his plays survived antiquity intact, leaving more than a hundred known chiefly as titles or fragments. Nearly a century earlier, a 1907 discovery in Egypt similarly restored roughly half of Ichneutae, making it the best-preserved ancient satyr play after Euripides's Cyclops.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sophocles#Fragmentary_plays"
+    },
+    {
+      "text": "According to later patriotic lore, the **Battle of Salamis** in 480 BC linked all three classical Athenian tragedians in a single moment. In the story, Aeschylus fought against Persia, a young Sophocles led the **boys' chorus** celebrating the victory, and Euripides was born that very day. Together, the tale turns Athens's defining naval triumph into the symbolic hinge of its tragic stage.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Euripides#A_fabled_life"
+    },
+    {
+      "text": "Later ancient stories could not agree on how Sophocles died, inventing **three incompatible tales**. One claimed he died straining to recite a long sentence from Antigone without pausing for breath, another said he **choked on grapes** at the Anthesteria festival, and a third held that he died of happiness after a final Dionysia victory. Months later, a contemporary comedy titled The Muses instead praised him as a fortunate poet who ended his long life without misfortune.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sophocles#Life"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "aeschylus",
+      "reason": "Older Athenian tragedian whom Sophocles defeated at the City Dionysia in 468 BC; Plutarch preserves a report that Sophocles emulated his style early on, and Aeschylus later used three actors in his own plays.",
+      "name": "Aeschylus",
+      "lane": "people"
+    },
+    {
+      "slug": "euripides",
+      "reason": "Younger Athenian tragic rival who won four festival crowns in his lifetime (plus one posthumously) while ancient accounts vary on Sophocles's total, and who completes with Aeschylus and Sophocles the trio of tragedians with multiple surviving full plays.",
+      "name": "Euripides",
+      "lane": "people"
+    },
+    {
+      "slug": "pericles",
+      "reason": "Athenian statesman alongside whom Sophocles served as a fellow general during the Samian campaign (440–439 BC), after serving as a Delian League treasurer during Pericles's political ascendancy in 443/2 BC.",
+      "name": "Pericles",
+      "lane": "people"
+    },
+    {
+      "slug": "aristotle",
+      "reason": "Greek philosopher whose Poetics credited Sophocles with introducing the third actor and painted scenery and used Oedipus Rex as a model for several features of tragedy, including reversal and recognition.",
+      "name": "Aristotle",
+      "lane": "people"
+    },
+    {
+      "slug": "peloponnesian-war",
+      "reason": "Conflict between Athens and Sparta during which Sophocles served on the board of emergency commissioners (probouloi) appointed after the 413 BC Sicilian disaster and tied to the crisis of 411 BC.",
+      "name": "Peloponnesian War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "battle-of-salamis",
+      "reason": "Greek naval victory over Persia in 480 BC that ancient biographical tradition connects to Sophocles by depicting him leading a boys' choral paean in celebration.",
+      "name": "Battle of Salamis",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "plutarch",
+      "reason": "Greek biographer and essayist whose writings preserve accounts of Sophocles's 468 BC triumph over Aeschylus and his reflections on his own three-stage growth as a dramatist.",
+      "name": "Plutarch",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Sophocles",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ny%20Carlsberg%20Glyptothek%20-%20Sophokles.jpg",
+  "imageAttribution": "Wolfgang Sauber, via Wikimedia Commons"
+}

@@ -1,0 +1,113 @@
+{
+  "overview": "Thales was a sixth-century BC Greek philosopher, mathematician, and astronomer from the Ionian port of Miletus, in modern-day Turkey, and one of Greece’s Seven Sages. Because none of his writings survive, his thought is known only through later authors such as Aristotle and Herodotus, most famously his proposal that water is the single originating principle of all things and that earthquakes occur when waves rock a floating Earth. Ancient accounts also credit him with early geometric theorems and predicting a solar eclipse in 585 BC, though modern scholars caution that later writers likely reconstructed formal proofs and question whether he could have forecast such an eclipse. By seeking physical explanations inside nature itself rather than in divine whims, Thales launched the Milesian school—carried forward by Anaximander and Anaximenes—and came to be regarded as the first natural philosopher in the Western tradition.",
+  "keyMoments": [
+    {
+      "date": "6th century BC",
+      "title": "Explaining the cosmos without myth",
+      "text": "Rather than blaming earthquakes on divine anger, Thales sought physical causes inside the world itself. Aristotle later reported that Thales named **water** the single underlying principle of all things and held that Earth floats on water, while later ancient accounts add that waves rocking a flat Earth caused earthquakes. With no surviving book by Thales, Aristotle had to infer Thales’s reasoning from the moisture of seeds and nourishment. Still, this search for natural unity inspired **Anaximander and Anaximenes**, establishing the **Milesian school**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
+    },
+    {
+      "date": "6th century BC",
+      "title": "Foundations of Greek geometry",
+      "text": "Drawing on Eudemus’s lost history, the later writer Proclus credited Thales with bringing the study of mathematics to the Greeks after supposed travels in **Egypt**. Ancient authors linked him to basic propositions—that a diameter bisects a circle, that vertical angles match, and the **inscribed right-triangle theorem** (Thales’s theorem)—alongside tales of measuring pyramids by their shadows. Modern scholars doubt either the Egyptian journeys or formal deductive proofs in his lifetime, viewing those proofs as later reconstructions akin to **Euclid’s Elements**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
+    },
+    {
+      "date": "585 BC",
+      "title": "Darkness over an Anatolian battlefield",
+      "text": "In the sixth year of war between **King Alyattes** of Lydia and Cyaxares of Media, Herodotus writes, day suddenly turned into night during combat, prompting both sides to **make peace**. Herodotus added that Thales had foretold the year of the eclipse, which astronomers match to **28 May 585 BC**—the only total solar eclipse over Anatolia in that era. Ancient chronologers used the date to fix Thales’s prime, though modern historians doubt he could have predicted it.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
+    },
+    {
+      "date": "c. 582 BC",
+      "title": "Ranked foremost among the wise",
+      "text": "Diogenes Laërtius traces the **Seven Sages** to the archonship of Damasias at Athens, placing Thales ahead of civic figures such as **Solon** of Athens and Pittacus of Mytilene. Each sage became linked to a maxim at the **Temple of Apollo at Delphi**, with one tradition attributing “know thyself” to Thales. Yet while the others served mainly as lawgivers, Plutarch observed that Thales stood apart by carrying inquiry beyond practical affairs into speculative philosophy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Ancient writers, including Aristotle, reported that Thales believed **“all things are full of gods,”** reasoning that anything able to cause motion on its own must hold a soul. He pointed to magnetism in lodestones and static electricity in amber as signs that even stone and resin were ensouled. That ancient tie to static electricity earned the sixth-century BC thinker an unlikely monument at **Washington Union Station**: a 1908 sculpture titled “Thales (Electricity).”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
+    },
+    {
+      "text": "Mocked for his poverty as proof that philosophy was useless, Thales turned winter weather forecasts into a windfall—according to an anecdote told by Aristotle. Expecting a bumper olive crop, he quietly reserved **all the olive presses** in Miletus and rented them out at high prices when harvest demand peaked. Aristotle explained he sought only to prove philosophers could get rich if they chose, in a tale often viewed as history’s first **futures or options** strategy.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
+    },
+    {
+      "text": "Gazing upward to study the stars, Thales failed to watch his path and tumbled straight into a well—or so Plato tells the tale. A witty Thracian servant girl mocked him for wanting to know what lay in the heavens while missing what stood right beneath his feet. Her sharp quip fixed the **absent-minded stargazer** as an enduring caricature of **philosophers lost in thought**.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q42458",
+      "reason": "Thales’s younger fellow Milesian and traditional successor in the Milesian school, who argued that the underlying principle of nature was the unlimited apeiron rather than water."
+    },
+    {
+      "qid": "Q80612",
+      "reason": "The third philosopher of the Milesian school, who succeeded Anaximander and proposed air as the single originating substance much as Thales had chosen water."
+    },
+    {
+      "qid": "Q868",
+      "reason": "Preserved the earliest surviving philosophical account of Thales’s water thesis in the Metaphysics and championed him as the first natural philosopher."
+    },
+    {
+      "qid": "Q26825",
+      "reason": "Recorded the earliest surviving narrative of Thales in the Histories, including the account that he foretold the 585 BC solar eclipse during the Lydian–Median war."
+    },
+    {
+      "qid": "Q859",
+      "reason": "Preserved the famous account of Thales falling into a well while watching the stars and paired him with Anacharsis for practical ingenuity."
+    },
+    {
+      "qid": "Q10261",
+      "reason": "A younger Greek philosopher and mathematician whom later ancient accounts claimed Thales met and advised to study in Egypt."
+    },
+    {
+      "qid": "Q133337",
+      "reason": "Joined Thales in the canonical core of Greece’s Seven Sages and, according to Plutarch, visited him in Miletus."
+    },
+    {
+      "qid": "Q172891",
+      "reason": "Euclid’s treatise formally proved the inscribed right-triangle proposition later known as Thales’s theorem."
+    },
+    {
+      "qid": "Q59138",
+      "reason": "Compiled the fullest surviving ancient biography of Thales—including his Seven Sages anecdotes, ancestry, and death—some eight centuries later."
+    }
+  ],
+  "meta": {
+    "qid": "Q36303",
+    "locale": "en",
+    "subjectDates": "623–546 BC",
+    "approvedAt": "2026-12-19T16:25:27.345Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

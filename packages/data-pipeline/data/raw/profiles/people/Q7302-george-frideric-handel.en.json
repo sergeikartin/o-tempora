@@ -1,0 +1,114 @@
+{
+  "overview": "George Frideric Handel was a German-born Baroque composer who worked in Hamburg and Italy before settling in London in 1712 and becoming a British subject. He wrote dozens of Italian operas such as Giulio Cesare while serving the British crown with works like Water Music and Zadok the Priest, sung at every British coronation since 1727. When rival companies and a 1737 physical breakdown reshaped his career, he turned to English-language oratorios—dramatic works for choir and soloists performed without costumes or staging—including Messiah and its Hallelujah chorus. Buried at Westminster Abbey before roughly 3,000 mourners, Handel became a lasting fixture of British musical life and drew admiration from later composers including Haydn, Mozart, and Beethoven.",
+  "keyMoments": [
+    {
+      "date": "1706–1709",
+      "title": "Making his name in Italy",
+      "text": "Leaving Hamburg around 1706, Handel honed his dramatic style in Florence, Rome, and Venice. With opera temporarily banned in the Papal States, he composed sacred pieces such as **Dixit Dominus** for church patrons before breaking through on the stage. In 1709 his Venetian opera **Agrippina** ran for 27 consecutive nights. Thunderstruck by the score’s grandeur, audiences cheered the young German as **“Il caro Sassone”**—the dear Saxon.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Frideric_Handel#From_Hamburg_to_Italy"
+    },
+    {
+      "date": "1710–1712",
+      "title": "A new home in London",
+      "text": "Appointed court music director in Hanover in June 1710, Handel left before the year was out for England. There he scored an immediate hit with **Rinaldo**, an Italian opera assembled rapidly from his earlier scores. After returning to Hanover in 1711, he settled permanently in London the following year. By 1713, **Queen Anne** had granted him a £200 annual income for his **Utrecht Te Deum and Jubilate**, securing his standing in Britain.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Frideric_Handel#Arrival"
+    },
+    {
+      "date": "1719–1728",
+      "title": "Impresario of the opera stage",
+      "text": "Aristocratic patrons founded the **Royal Academy of Music** in 1719 and sent Handel to Dresden to recruit star singers. Over twelve months in 1724–1725, he delivered three successful operas—**Giulio Cesare**, Tamerlano, and Rodelinda—for the company. Yet tastes shifted in 1728 when John Gay’s **The Beggar’s Opera** parodied Italian stage conventions and ran for 62 consecutive performances, then a theater record. After nine years the Academy folded, pushing Handel to form new companies.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Frideric_Handel#In_London"
+    },
+    {
+      "date": "1741–1742",
+      "title": "Turning from stage to oratorio",
+      "text": "When his last opera **Deidamia** ran for only three performances in 1741, Handel turned decisively toward English choral works. Between 22 August and 14 September that year he composed **Messiah** in London, then traveled to Ireland at the Duke of Devonshire’s invitation to lead hospital benefit concerts. The oratorio premiered in **Dublin** on 13 April 1742 with 26 boys and five men from two local cathedral choirs. After its success, Handel never composed another Italian opera.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Frideric_Handel#In_London"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Hoping his son would study law, Handel’s father reportedly banned musical instruments from the house. According to an early biography by John Mainwaring, the boy **smuggled a small clavichord into an attic** and stole upstairs to practice while the family slept. Later biographers treat the nocturnal concerts as an unproven legend—though Handel clearly gained enough early skill to stun **Duke Johann Adolf I** on a palace chapel organ as a boy.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Frideric_Handel#Early_years"
+    },
+    {
+      "text": "A sudden quarrel with fellow composer Johann Mattheson during a 1704 opera performance in Hamburg nearly cost Handel his life. When the dispute turned into a sword fight, **a large button** deflected Mattheson’s blade. The two musicians quickly reconciled and corresponded for life; after Handel died, Mattheson even translated his friend’s first biography into German and **paid to publish it himself**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Frideric_Handel#From_Hamburg_to_Italy"
+    },
+    {
+      "text": "Even for his own era, Handel stood out for **borrowing music on an unmatched scale**. He reworked not only his own older scores with uncanny exactitude, but also pieces by numerous other composers, including Georg Philipp Telemann and Domenico Scarlatti. Contemporaries faulted the practice, yet musicologist John H. Roberts argued his stature should be judged not by his methods, but by **the effects he achieved**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Frideric_Handel#Borrowings"
+    },
+    {
+      "text": "While Handel’s Italian operas faded from stages for generations after his death, his English oratorios grew into monumental public spectacles. Throughout the nineteenth century, amateur choirs across the English-speaking world made works like Messiah a staple of solemn civic gatherings. Marking the centenary of his death in 1859, London’s **Crystal Palace** staged a festival featuring Messiah and Israel in Egypt with **over 2,700 singers and 460 instrumentalists**, drawing more than 81,000 visitors across three concerts and a rehearsal.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Handel_Festival_1857#Subsequent_festivals"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q130805",
+      "reason": "Employed Handel as music director in Hanover in 1710 and later heard Water Music performed for him on the River Thames as king."
+    },
+    {
+      "qid": "Q131981",
+      "reason": "Commissioned four anthems for his 1727 coronation, including Zadok the Priest, sung at every British coronation since."
+    },
+    {
+      "qid": "Q119702",
+      "reason": "Granted Handel a £200 annual pension after he composed the Utrecht Te Deum and Jubilate for her in 1713."
+    },
+    {
+      "qid": "Q75854",
+      "reason": "A friend from Handel’s student years who exchanged letters with him on melody and saw his own works borrowed by Handel."
+    },
+    {
+      "qid": "Q164475",
+      "reason": "Italian Baroque master from whom Handel learned key techniques of writing for instrumental ensembles."
+    },
+    {
+      "qid": "Q223744",
+      "reason": "Star castrato hired by the rival Opera of the Nobility, whose success helped undermine Handel’s London opera company."
+    },
+    {
+      "qid": "Q1339",
+      "reason": "Fellow German composer born the same year who tried unsuccessfully to meet Handel in Halle and adapted some of his music."
+    },
+    {
+      "qid": "Q255",
+      "reason": "Called Handel the greatest composer who ever lived and published piano-and-cello variations on a melody from Judas Maccabaeus."
+    }
+  ],
+  "meta": {
+    "qid": "Q7302",
+    "locale": "en",
+    "subjectDates": "1685–1759",
+    "approvedAt": "2026-12-19T17:13:42.991Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "overview": "Kim Il-sung was a Korean communist guerrilla and dictator who founded the Democratic People's Republic of Korea (North Korea) in 1948 and ruled it until his death in 1994. Installed by the Soviet Union after World War II, he launched the 1950 invasion of South Korea that triggered the three-year Korean War and hardened the peninsula's division. After the 1953 armistice, Kim purged political rivals and built a totalitarian state around his self-reliance ideology of Juche and an all-encompassing personality cult, though North Korea's economy faltered toward famine once Soviet aid vanished in 1991. By grooming his son Kim Jong-il as his heir, he established the Kim dynasty that turned a communist republic into a hereditary regime.",
+  "keyMoments": [
+    {
+      "date": "June 1937",
+      "title": "Rising from the Manchurian resistance",
+      "text": "At 25, Kim led 200 guerrillas in a **raid on Poch'onbo** on 4 June 1937, destroying local government offices and burning a Japanese police station and post office. Just as important was his political coordination with the **Korean Fatherland Restoration Association**, an anti-Japanese united front based in Manchuria. The strike put the **\"Tiger\"** on Japanese wanted lists and earned him stature among Chinese guerrillas—a modest skirmish North Korean biographies later inflated into a great national victory.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung#Communist_and_guerrilla_activities"
+    },
+    {
+      "date": "1945–1948",
+      "title": "Taking power in the divided north",
+      "text": "After 26 years in exile, the 33-year-old **Soviet Red Army** captain landed at Wonsan in September 1945 with Korean so rusty that Soviet officials coached him through a speech. With **Joseph Stalin**'s backing, Kim sidelined rivals to lead the northern administration in 1946, redistributing over half the farmland and nationalizing heavy industry. When Korea split into rival states in 1948, he became premier of the **Democratic People's Republic of Korea**, where his first statues soon appeared.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung"
+    },
+    {
+      "date": "1950–1953",
+      "title": "A bid to unify the peninsula",
+      "text": "In June 1950, with Stalin's approval and Mao Zedong's reluctant consent, Kim launched an **invasion of South Korea** that quickly captured Seoul. A U.S.-led **United Nations counteroffensive** reversed the war, seizing Pyongyang in October and forcing Kim's government to flee north until Chinese troops crossed the Yalu River. Grinding trench warfare ended in a **1953 armistice** near the 38th parallel after an estimated 2.5 million or more deaths—yet Kim declared victory at home.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung#Korean_War"
+    },
+    {
+      "date": "May 1967",
+      "title": "The turn to total orthodoxy",
+      "text": "After surviving a leadership challenge from veterans in the **Kapsan faction incident**, Kim instituted the **Monolithic Ideological System** in May 1967 to make his rule absolute. Citizens needed travel certificates to leave their home county, his portraits were mass-produced nationwide, and printing his name in bold or larger type became mandatory. Even Soviet Pravda and China's People's Daily were banned, while works by **Karl Marx, Vladimir Lenin, and Mao Zedong** were pulled from libraries.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung#Introduction_of_the_Monolithic_Ideological_System"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "On 1 March 1946, months after returning from Soviet exile, Kim was speaking at a rally marking the March First Movement when a member of the anti-communist **White Shirts Society** lobbed a grenade at his podium. Soviet officer **Yakov Novichenko** seized the grenade and absorbed the blast with his own body. Kim and the bystanders escaped unharmed, preserving the life of Moscow's chosen leader in northern Korea.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung#Return_to_Korea"
+    },
+    {
+      "text": "Though he later led a rigid communist state, Kim recalled growing up in an active **Presbyterian Christian family**. His maternal grandfather was a Protestant minister, while his father attended a missionary school and served as a church elder. In his writings, Kim even rejected comrades' dogmatic reading of Karl Marx's \"opium of the people,\" calling any faith that prayed against Japanese rule a **\"patriotic religion.\"**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung"
+    },
+    {
+      "text": "Starting in the 1970s, Kim developed a **calcinosis growth** on the right side of the back of his neck that swelled to the size of a baseball by the late 1980s. Long believed inoperable near his brain and spinal cord, it went untreated—though a defected bodyguard for Fidel Castro later claimed Kim's own paranoia prevented surgery. To hide the lump from official portraits and newsreels, North Korean photographers were ordered to stand **slightly to his left**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung#Health"
+    },
+    {
+      "text": "When Kim died in 1994, his son Kim Jong-il did not inherit the presidency. Instead, a 1998 constitutional amendment wrote the office out of the constitution and named Kim Il-sung North Korea's **\"Eternal President\"** in its preamble. His embalmed body lies on view in a **glass coffin** at the Kumsusan Palace of the Sun, resting on a traditional Korean pillow under the Workers' Party flag.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung#Death"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "korean-war",
+      "reason": "Kim initiated the June 1950 invasion of South Korea that sparked the three-year war, which devastated the North and ended in a 1953 armistice near the 38th parallel.",
+      "name": "Korean War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "kim-jong-il",
+      "reason": "Kim publicly designated his eldest son as his heir at the 1980 Workers' Party Congress and transferred control of the armed forces to him in the early 1990s before dying in 1994.",
+      "name": "Kim Jong-il",
+      "lane": "people"
+    },
+    {
+      "slug": "joseph-stalin",
+      "reason": "Stalin approved installing Kim to lead Soviet-occupied northern Korea in 1945 and later supplied Soviet arms and backing for Kim's 1950 invasion of South Korea.",
+      "name": "Joseph Stalin",
+      "lane": "people"
+    },
+    {
+      "slug": "mao-zedong",
+      "reason": "Mao reluctantly agreed to Kim's 1950 invasion plan and later sent Chinese troops across the Yalu River in October 1950, saving Kim's regime after UN forces captured Pyongyang.",
+      "name": "Mao Zedong",
+      "lane": "people"
+    },
+    {
+      "slug": "korea-under-japanese-rule",
+      "reason": "Japanese colonial repression drove Kim's family into Manchuria in 1919 and shaped his early career as an anti-Japanese guerrilla commander.",
+      "name": "Korea under Japanese rule",
+      "lane": "milestones"
+    },
+    {
+      "slug": "syngman-rhee",
+      "reason": "As founding president of South Korea from 1948, Rhee led the rival government that Kim sought to topple by force during the Korean War.",
+      "name": "Syngman Rhee",
+      "lane": "people"
+    },
+    {
+      "slug": "nikita-khrushchev",
+      "reason": "Kim rejected Khrushchev's 1956 de-Stalinization campaign and defied Soviet pressure to split his party and government posts, asserting North Korea's political independence.",
+      "name": "Nikita Khrushchev",
+      "lane": "people"
+    },
+    {
+      "slug": "park-chung-hee",
+      "reason": "Kim directed an attempt to storm the Blue House and assassinate South Korea's president in the 1960s before opening talks that led to the 1972 joint reunification statement.",
+      "name": "Park Chung-hee",
+      "lane": "people"
+    },
+    {
+      "slug": "dissolution-of-the-soviet-union",
+      "reason": "The USSR's 1991 breakup ended Soviet economic aid and subsidized oil supplies to North Korea, worsening an economic slump and contributing to widespread famine in 1994.",
+      "name": "dissolution of the Soviet Union",
+      "lane": "milestones"
+    },
+    {
+      "slug": "jimmy-carter",
+      "reason": "The former U.S. president visited Pyongyang in June 1994 and persuaded Kim to agree to halt his nuclear research program shortly before Kim's death.",
+      "name": "Jimmy Carter",
+      "lane": "people"
+    },
+    {
+      "slug": "nicolae-ceausescu",
+      "reason": "Romania's communist dictator developed close ties with Kim and modeled aspects of his own ideology and personality cult on North Korea.",
+      "name": "Nicolae Ceaușescu",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kim%20Il-sung%20in%201950.jpg"
+}

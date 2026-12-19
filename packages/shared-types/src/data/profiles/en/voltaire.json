@@ -1,0 +1,103 @@
+{
+  "overview": "François-Marie Arouet, known by his pen name Voltaire, was an eighteenth-century French writer, historian, and Enlightenment philosopher. Across plays, histories, philosophical essays, and his satirical novella Candide, he attacked religious intolerance, censorship, and clerical abuses while arguing for freedom of speech and empirical science. Imprisoned twice in the Bastille and exiled to England as a young man, he spent his later decades near the Swiss border at Ferney, where he campaigned to overturn wrongful convictions such as that of Jean Calas. His writings helped reshape European debates over civil liberties and critical inquiry, and in 1791 French revolutionaries enshrined his remains in the Paris Panthéon.",
+  "keyMoments": [
+    {
+      "date": "1726–1729",
+      "title": "Exile across the Channel",
+      "text": "After a quarrel with the nobleman Guy Auguste de Rohan-Chabot landed him back in the Bastille, Voltaire chose banishment to **England** rather than indefinite detention. Over more than two years in London, he met writers such as Jonathan Swift, observed Britain’s constitutional monarchy and religious toleration, and absorbed **Isaac Newton’s physics**. Those observations fueled his **Philosophical Letters**, an unlicensed book publicly burned and banned in 1734.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Voltaire"
+    },
+    {
+      "date": "1734–1738",
+      "title": "Science and refuge in Champagne",
+      "text": "Fleeing arrest over his banned letters, Voltaire took shelter at the Château de Cirey with **Émilie du Châtelet**, a mathematician who became his partner for sixteen years. Together they amassed roughly 21,000 books and challenged French Cartesian orthodoxy, while Voltaire performed experiments in optics. His 1738 **Elements of the Philosophy of Newton**, praised in a review by du Châtelet in the Journal des savants, helped bring about general acceptance of **Newton’s theories of light and gravity** in France.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Voltaire"
+    },
+    {
+      "date": "1759",
+      "title": "A dark satire on optimism",
+      "text": "Writing near Geneva after the **1755 Lisbon earthquake** and the outbreak of the Seven Years’ War, Voltaire published his novella **Candide** anonymously in 1759. Following its naive hero through battle, shipwreck, and Lisbon’s ruins, the tale mocked **Gottfried Leibniz’s philosophy** that everything happens in the best of all possible worlds. Banned in Geneva and Paris within weeks, it still sold an estimated 20,000 to 30,000 copies that year and ended with a sober maxim: we must cultivate our garden.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Candide"
+    },
+    {
+      "date": "1762–1765",
+      "title": "Fighting a wrongful execution",
+      "text": "After the Protestant merchant **Jean Calas** was tortured and broken on the wheel in Toulouse in 1762 on an unfounded charge of murdering his son, Voltaire turned his fame toward legal activism. Investigating the case himself, he mounted a relentless campaign and held up the injustice in his 1763 **Treatise on Tolerance**. His pressure paid off: the original sentence was annulled in 1764, a retrial **exonerated Calas posthumously** in 1765, and King Louis XV paid the family 36,000 livres in compensation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jean_Calas"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before sparring with kings, Voltaire built his fortune by **gaming a state lottery**—legally. In 1729, mathematician Charles-Marie de La Condamine spotted a math flaw in a Paris municipal bond draw: ticket prices scaled with bond size, yet each pot carried a 500,000-livre state bonus. Buying cheap-bond tickets through a syndicate, Voltaire won an estimated half a million livres—and kept **lifelong financial independence** when a royal council ruled no rules were broken.",
+      "isLegend": false,
+      "sourceUrl": "https://www.laphamsquarterly.org/luck/voltaires-luck"
+    },
+    {
+      "text": "Born François-Marie Arouet, the writer adopted his famous pen name in 1718—its exact origin remains uncertain, though one proposed derivation makes it **an anagram of “AROVET LI”**, an abbreviated form of Arouet l(e) j(eune) (“the young”) using interchangeable u/v and i/j letters. Nor did he stop there: over a sixty-year career, he hid behind **roughly 175 different pseudonyms**. He even inserted footnotes that contradicted his own text, turning literary disguise into a signature weapon.",
+      "isLegend": false,
+      "sourceUrl": "https://www.voltaire.ox.ac.uk/who-was-voltaire/"
+    },
+    {
+      "text": "**“I disapprove of what you say, but I will defend to the death your right to say it”** is the most famous line linked to Voltaire—yet he never wrote it. In her 1906 book The Friends of Voltaire, English writer **Evelyn Beatrice Hall** put quotation marks around her own summary of how he stood up for Claude-Adrien Helvétius after Helvétius’s book was publicly burned. Readers mistook her paraphrase for Voltaire’s words, a confusion that persisted even after she clarified in a 1939 letter that the line was hers.",
+      "isLegend": false,
+      "sourceUrl": "https://quoteinvestigator.com/2015/06/01/defend-say/"
+    },
+    {
+      "text": "After Voltaire’s death, **Catherine the Great** bought his library from his niece for French livres equivalent to 30,000 gold roubles, plus furs, jewels, and a diamond-studded portrait. She planned a replica of his Ferney château for the **6,814 volumes (including manuscripts)**, but they went instead to Saint Petersburg, arranged by his secretary. Intact today at the National Library of Russia, more than a third of the printed books bear his handwritten notes. Playing-card bookmarks and coffee stains survive among the pages too.",
+      "isLegend": false,
+      "sourceUrl": "https://nlr.ru/voltaire/RA417/history-library-Voltaire?l=eng"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "jean-jacques-rousseau",
+      "reason": "Voltaire’s chief Enlightenment rival, whose writings on inequality and religion sparked years of public polemics before both were enshrined in the Paris Panthéon.",
+      "name": "Jean-Jacques Rousseau",
+      "lane": "people"
+    },
+    {
+      "slug": "frederick-ii-of-prussia",
+      "reason": "Prussian king who hosted Voltaire at Potsdam from 1750 to 1753 and exchanged more than 700 letters with him despite an acrimonious break.",
+      "name": "Frederick II of Prussia",
+      "lane": "people"
+    },
+    {
+      "slug": "isaac-newton",
+      "reason": "English physicist whose theories Voltaire popularized in his 1738 Elements of the Philosophy of Newton to challenge Cartesian orthodoxy in France.",
+      "name": "Isaac Newton",
+      "lane": "people"
+    },
+    {
+      "slug": "gottfried-wilhelm-leibniz",
+      "reason": "German philosopher whose claim that this is the best of all possible worlds became the central target of Voltaire’s satire in Candide.",
+      "name": "Gottfried Wilhelm Leibniz",
+      "lane": "people"
+    },
+    {
+      "slug": "catherine-ii-of-russia",
+      "reason": "Russian empress who corresponded with Voltaire from 1763 until his death and purchased his intact library.",
+      "name": "Catherine II of Russia",
+      "lane": "people"
+    },
+    {
+      "slug": "encyclopedie",
+      "reason": "Enlightenment encyclopedia for which Voltaire contributed articles and mounted campaigns when French authorities tried to suppress it.",
+      "name": "Encyclopédie",
+      "lane": "milestones"
+    },
+    {
+      "slug": "1755-lisbon-earthquake",
+      "reason": "Catastrophe that pushed Voltaire to reject philosophical optimism in his Poem on the Lisbon Disaster and helped inspire Candide.",
+      "name": "1755 Lisbon earthquake",
+      "lane": "milestones"
+    },
+    {
+      "slug": "french-revolution",
+      "reason": "Upheaval whose leaders claimed Voltaire as a philosophical forerunner and transferred his remains to the Paris Panthéon in 1791.",
+      "name": "French Revolution",
+      "lane": "conflicts"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Voltaire",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nicolas%20de%20Largilli%C3%A8re%20-%20Portrait%20de%20Voltaire%20%281694-1778%29%20en%201718%20-%20P208%20-%20Mus%C3%A9e%20Carnavalet%20-%202.jpg"
+}

@@ -1,0 +1,128 @@
+{
+  "overview": "Born into a wealthy Meccan clan around AD 573, Abu Bakr was a cloth merchant, one of Muhammad's earliest converts, and the first caliph to lead the Muslim community after the prophet's death. During a reign lasting just over two years from 632 to 634, he crushed sweeping tribal revolts in the Ridda Wars and unified the Arabian Peninsula under Medina's rule. He is also traditionally credited with commissioning the first written compilation of the Quran, and he sent expeditions into Sasanian Iraq and Byzantine Syria, setting in motion the conquests expanded by his chosen successor, Umar. While Sunni Muslims revere him as the first of the Rightly Guided Caliphs, his contested appointment ahead of Muhammad's cousin Ali remains central to the historic Sunni–Shia divide.",
+  "keyMoments": [
+    {
+      "date": "622",
+      "title": "The flight to Medina",
+      "text": "Already a trusted early backer who had endured Quraysh persecution and brought future leaders like Uthman into Islam, Abu Bakr accompanied Muhammad on the 622 **Hijra**. Avoiding the main road north, the fugitives hid five miles south in a cave on **Jabal Thawr** while search parties combed the area. Abu Bakr's son and daughter secretly brought news and meals, and the Quran later recalled him as **\"the second of the two\"**—a bond deepened in Medina when his daughter Aisha joined Muhammad's household.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abu_Bakr#Companionship_of_Muhammad"
+    },
+    {
+      "date": "632",
+      "title": "Claiming leadership at Saqifa",
+      "text": "When Muhammad died in 632, panic gripped Medina until Abu Bakr steadied the mosque, declaring that Muhammad had died while God alone is immortal. Learning that Medinan clans were meeting at **Saqifa** to choose their own chief, he and **Umar** hurried there and warned that only Muhammad's Quraysh tribe could command wide loyalty. As the debate grew heated, Umar abruptly seized Abu Bakr's hand to swear allegiance, creating the **first caliph**—a rushed settlement that left Muhammad's cousin Ali withholding recognition for six months.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abu_Bakr"
+    },
+    {
+      "date": "632–633",
+      "title": "Crushing revolts across Arabia",
+      "text": "Within months of his accession, tribes across the peninsula broke away from the young state, some withholding taxes and others backing rival prophetic claimants such as **Musaylima**. Abu Bakr sent columns across Oman, Yemen, and eastern Arabia, entrusting general **Khalid ibn al-Walid** with the crucial campaign against Musaylima's forces. Pairing fierce fighting with land grants and marriage alliances for repentant chiefs, he ended the **Ridda Wars** and placed the entire Arabian Peninsula under Medina's rule.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abu_Bakr#Ridda_wars"
+    },
+    {
+      "date": "633–634",
+      "title": "Striking two weakened empires",
+      "text": "With Arabia united behind the caliphate, Abu Bakr turned outward in 633, sending small armies into **Sasanian Mesopotamia** and **Byzantine Syria**. Exhausted by war against each other, both superpowers lost frontier towns to the raids, though Abu Bakr did not live to witness the Sasanians' collapse or Byzantium's loss of the Levant and Egypt. Bedridden with a high fever in August 634, he dictated a testament naming **Umar** his successor before being buried beside Muhammad in Medina—having set a vast imperial expansion in motion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abu_Bakr"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "For one of the most consequential rulers in early Islamic history, Abu Bakr went through life under a **childhood nickname**. Spending his early years among Bedouins who called themselves \"the people of the camel,\" he grew devoted to goats and young camels. His boyhood affection stuck, leaving him with an Arabic byname meaning **\"father of the camel's calf.\"**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abu_Bakr#Early_life"
+    },
+    {
+      "text": "In Mecca, free converts kept their clan's protection, while enslaved believers faced persecution with none. Abu Bakr used his wealth to buy and emancipate enslaved Muslims—including **Bilal ibn Rabah**, later Islam's first caller to prayer—focusing largely on women and elderly, frail men. When his father asked why he did not free strong youths who could bolster his own backing, Abu Bakr answered that he liberated them **for God's sake, not his own**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abu_Bakr#Subsequent_life_in_Mecca"
+    },
+    {
+      "text": "After heavy losses among Quran memorizers at al-Yamama in 632, Abu Bakr **initially resisted** Umar's call to compile the revelations in writing, unwilling to do what Muhammad had left undone. Relenting, he ordered scribe Zayd ibn Thabit to gather verses from **palm-branch ribs, leather scraps, stone tablets**, and living memory. That codex later passed through Umar and his daughter Hafsa to anchor Uthman's standardized Quran—though Twelver Shia tradition rejects this origin, pointing instead to a codex held by Ali.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abu_Bakr"
+    },
+    {
+      "text": "After becoming caliph, Abu Bakr **gave up his cloth trade** and agreed to draw a public salary only on the advice of Umar and Abu Ubayda. Yet according to Islamic tradition, he never kept that income in his estate: upon his death in 634, **his entire caliphal allowance was returned** to the state treasury.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abu_Bakr"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "muhammad",
+      "reason": "Abu Bakr was one of Muhammad's earliest converts, accompanied him on the 622 flight to Medina, and succeeded him in 632 as leader of the Muslim community.",
+      "name": "Muhammad",
+      "lane": "people"
+    },
+    {
+      "slug": "umar-ibn-al-khattab",
+      "reason": "Allied closely with Abu Bakr to secure his selection as first caliph at Saqifa and urged him to compile the Quran before succeeding him in 634.",
+      "name": "Umar ibn Al-Khattāb",
+      "lane": "people"
+    },
+    {
+      "slug": "ali-ibn-abi-talib",
+      "reason": "Muhammad's cousin and son-in-law, whose six-month refusal to pledge allegiance to Abu Bakr after Saqifa became a defining episode in the Sunni–Shia split.",
+      "name": "Alī ibn Abī Ṭālib",
+      "lane": "people"
+    },
+    {
+      "slug": "hijra",
+      "reason": "Abu Bakr accompanied Muhammad on this 622 escape from Mecca to Medina, hiding together in a cave on Mount Thawr while his family smuggled food and news.",
+      "name": "Hijra",
+      "lane": "milestones"
+    },
+    {
+      "slug": "islam",
+      "reason": "Serving as the new faith's first caliph from 632 to 634, Abu Bakr held the community together in Arabia and is traditionally credited with initiating the compilation of the Quran.",
+      "name": "Islam",
+      "lane": "milestones"
+    },
+    {
+      "slug": "muslim-conquests",
+      "reason": "After unifying Arabia in the Ridda Wars, Abu Bakr dispatched the 633 expeditions into Iraq and Syria that set this vast imperial expansion in motion.",
+      "name": "Muslim conquests",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "aisha",
+      "reason": "Abu Bakr's daughter, whose marriage to Muhammad in Medina deepened the bond between the two men and who later preserved vivid descriptions of her father.",
+      "name": "Aisha",
+      "lane": "people"
+    },
+    {
+      "slug": "khalid-ibn-al-walid",
+      "reason": "General whom Abu Bakr dispatched to defeat Musaylima in the Ridda Wars before sending him into Sasanian Mesopotamia and Byzantine Syria.",
+      "name": "Khalid ibn al-Walid",
+      "lane": "people"
+    },
+    {
+      "slug": "uthman-ibn-affan",
+      "reason": "Early convert brought to Islam by Abu Bakr who later transcribed the dying caliph's testament and, as third caliph, standardized the Quran from sheets traditionally compiled under Abu Bakr.",
+      "name": "Uthman ibn Affan",
+      "lane": "people"
+    },
+    {
+      "slug": "bilal-ibn-ribah",
+      "reason": "Persecuted Meccan convert whom Abu Bakr purchased and emancipated from slavery, and who became Islam's first muezzin.",
+      "name": "Bilal ibn Ribah",
+      "lane": "people"
+    },
+    {
+      "slug": "fatima",
+      "reason": "Muhammad's daughter, whose dispute with Abu Bakr over the Fadak estate remained a prominent grievance in Shia accounts of his caliphate.",
+      "name": "Fatima",
+      "lane": "people"
+    },
+    {
+      "slug": "muslim-conquest-of-persia",
+      "reason": "Abu Bakr opened this campaign in 633 by sending Arab forces into Sasanian-ruled Iraq, capturing frontier towns before his death.",
+      "name": "Muslim conquest of Persia",
+      "lane": "conflicts"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Bakr",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rashidun%20Caliph%20Abu%20Bakr%20as-%C8%98idd%C4%ABq%20%28Abdullah%20ibn%20Abi%20Quhafa%29%20-%20%D8%A3%D8%A8%D9%88%20%D8%A8%D9%83%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A8%D9%86%20%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%AA%D9%8A%D9%85%D9%8A%20%D8%A7%D9%84%D9%82%D8%B1%D8%B4%D9%8A%20%D8%A3%D9%88%D9%84%20%D8%A7%D9%84%D8%AE%D9%84%D9%81%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B1%D8%A7%D8%B4%D8%AF%D9%8A%D9%86.svg",
+  "imageAttribution": "Petermaleh, via Wikimedia Commons"
+}

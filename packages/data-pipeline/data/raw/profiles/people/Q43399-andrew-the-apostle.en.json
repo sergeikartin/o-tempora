@@ -1,0 +1,96 @@
+{
+  "overview": "Andrew the Apostle was a first-century Jewish fisherman from Bethsaida in Galilee, the brother of Simon Peter, and one of Jesus’s twelve apostles. In the New Testament Gospels, he leaves his nets beside the Sea of Galilee to follow Jesus, and the Gospel of John portrays him as the first disciple to recognize Jesus as the Messiah and bring Peter to meet him. Early Christian writers credited him with missionary travels around the Black Sea and Greece before tradition placed his martyrdom by crucifixion at Patras around AD 60–70. Honored in Eastern Christianity as the “First-Called” and traditional founder of the church of Constantinople, he later became patron saint of Scotland, Russia, Romania, and Ukraine, and gave his name to the X-shaped saltire cross.",
+  "keyMoments": [
+    {
+      "date": "c. AD 28–30",
+      "title": "The first summons",
+      "text": "In the Gospel of John, Andrew starts out as a follower of **John the Baptist** before John’s testimony prompts him to seek out Jesus. Matthew and Mark instead place the call beside the Sea of Galilee, where Jesus finds Andrew and **Simon Peter** fishing and promises to make them **fishers of men**. Yet it was John’s account—recognizing the Messiah and bringing his brother along—that earned Andrew the Eastern Orthodox title Protokletos, “the first called.”",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#With_Jesus"
+    },
+    {
+      "date": "AD 30s–60s",
+      "title": "Missions beyond Galilee",
+      "text": "Outside the New Testament, early Christian writers preserved traditions of distant preaching after Jesus’s death. Third-century scholar **Origen**, quoted by historian Eusebius, placed Andrew in **Scythia**, while Hippolytus of Rome reported him preaching in Thrace. Later tradition went further, claiming he founded the church of **Byzantium** in AD 38 under bishop Stachys—the diocese that became the Patriarchate of Constantinople.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Life"
+    },
+    {
+      "date": "c. AD 60–70",
+      "title": "Death in Roman Achaea",
+      "text": "Christian tradition places Andrew’s execution at **Patras** around AD 60, though scholars treat the exact year within that decade as uncertain. Early accounts, including the Acts of Andrew known to Gregory of Tours in the sixth century, describe him **bound rather than nailed** to an ordinary upright cross. Only centuries later did tradition and medieval art standardize the **X-shaped cross**—supposedly requested out of humility, because he deemed himself unworthy to die on the same form of cross as Jesus.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Life"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Despite being born into a Jewish family in Galilean Bethsaida, Andrew has **no Hebrew or Aramaic name** anywhere in surviving records. His name comes from the Greek word andreia, meaning **manly or brave**, which had become common among Hellenized Jews in the centuries before his birth. That Greek name is a striking historical clue: even in rural Galilee, Greek language and culture sat close to everyday family life.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Early_life"
+    },
+    {
+      "text": "After Ottoman forces overran the Morea in 1460, the Byzantine despot Thomas Palaiologos fled Greece for Italy with a **purported skull relic** of the apostle from Patras, presenting it in 1462 to Pope Pius II, who enshrined it in St. Peter’s Basilica. Over five centuries later, in September 1964, **Pope Paul VI** returned it to Patras as a gesture of goodwill toward the Greek Orthodox Church. A cross relic kept in Marseille since the Crusades followed in 1980.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Relics"
+    },
+    {
+      "text": "Scotland’s **Saltire flag**—a white X on a blue field—owes its origin story to a battlefield legend set in AD 832 near Athelstaneford. Sixteenth-century Scottish chronicles claim an outnumbered King Óengus II saw **white clouds form an X** above the Picts and Scots and vowed to make Andrew Scotland’s patron saint if victory followed. Historical evidence shows Andrew was already venerated in Scotland by the eighth century, and the 1320 Declaration of Arbroath later invoked him as “the first to be an Apostle.”",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Scotland"
+    },
+    {
+      "text": "Standing on the hills above the future site of **Kiev**, Andrew supposedly blessed the land and foretold a city of many churches before heading north toward **Novgorod**. Recorded in the twelfth-century Primary Chronicle, this story of a journey from Crimea through Eastern Europe lacks historical evidence. Yet the medieval legend became a shared apostolic origin claim in both Russian and Ukrainian Orthodox tradition.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Russia_and_Ukraine"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q302",
+      "reason": "Andrew was one of Jesus’s twelve apostles and, in the Gospel of John, one of the first two disciples to follow him—and the first named to recognize him as the Messiah."
+    },
+    {
+      "qid": "Q33923",
+      "reason": "Andrew’s brother and fellow Galilean fisherman; in John’s Gospel, Andrew introduces Simon Peter to Jesus after recognizing him as the Messiah."
+    },
+    {
+      "qid": "Q40662",
+      "reason": "According to the Gospel of John, Andrew was a disciple of John the Baptist whose testimony first led him to follow Jesus."
+    },
+    {
+      "qid": "Q46418",
+      "reason": "Around AD 357, the Roman emperor ordered most of the relics venerated as Andrew’s remains transferred from Patras to Constantinople."
+    },
+    {
+      "qid": "Q16975",
+      "reason": "In September 1964, Pope Paul VI returned the skull relic of Andrew from St. Peter’s Basilica to Patras as a gesture of goodwill toward the Greek Orthodox Church."
+    }
+  ],
+  "meta": {
+    "qid": "Q43399",
+    "locale": "en",
+    "subjectDates": "6 BC–AD 70",
+    "approvedAt": "2026-12-15T15:32:08.001Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

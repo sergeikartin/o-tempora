@@ -1,0 +1,98 @@
+{
+  "overview": "Born Robert Francis Prevost in Chicago, Leo XIV became the 267th pope of the Catholic Church in May 2025, making history as the first pontiff born in the United States, the first Peruvian citizen to hold the office, and the first member of the Order of Saint Augustine. Before his election, he spent roughly two decades in northern Peru as a missionary, seminary leader, and bishop, served two terms in Rome as global head of the Augustinians, and was appointed by Pope Francis in 2023 to lead the Vatican office overseeing bishop appointments. Taking the name Leo XIV after Leo XIII to apply Catholic social teaching to the rise of artificial intelligence, he devoted his first encyclical, Magnifica humanitas, to human dignity while pressing governments on migrant rights, climate policy, and armed conflicts. Though he wore traditional papal vestments and returned to live in the Apostolic Palace, his early pontificate has carried forward Francis's focus on synodality and the marginalized across journeys in Africa and Latin America while confronting a 2026 rupture with the Society of Saint Pius X that produced the church's largest schism in at least 156 years.",
+  "keyMoments": [
+    {
+      "date": "1985–1998",
+      "title": "Missionary years in Peru",
+      "text": "Robert Francis Prevost arrived in Chulucanas in 1985, focusing initially on disaster relief after **El Niño rainstorms**. Returning in 1988 after earning his canon law doctorate, he spent a decade leading the Augustinian seminary in **Trujillo**, ministering to outskirts parishes and recruiting local friars. Amid political violence and corruption under President **Alberto Fujimori**, he defended local communities against both army abuses and Shining Path guerrillas. That decade turned a Chicago math graduate into a fluent Spanish speaker with lasting Latin American roots.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
+    },
+    {
+      "date": "2023",
+      "title": "Vetting the world's bishops",
+      "text": "Although early friction with Cardinal Jorge Bergoglio in Buenos Aires in 2004 once led Prevost to doubt he would ever lead a diocese, the two reconciled and he went on to serve in Peru's Diocese of Chiclayo. In January 2023, **Pope Francis** summoned him to Rome as prefect of the **Dicastery for Bishops**, despite Prevost's preference to stay in Peru. Elevated to **cardinal** that September, he evaluated episcopal candidates worldwide—turning a low-profile missionary into a serious papal contender.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
+    },
+    {
+      "date": "May 2025",
+      "title": "A dark-horse conclave victory",
+      "text": "Having texted a friend, \"I'm an American, I can't be elected,\" Prevost won the papacy on May 8, 2025, on the fourth ballot. Wearing the traditional stole and mozzetta Francis had skipped, he addressed up to 150,000 people from St. Peter's loggia in Italian and greeted his former Peruvian diocese in Spanish. The **first US-born pontiff** and first from the **Order of Saint Augustine** took the name Leo XIV after **Leo XIII**, signaling a focus on social justice and artificial intelligence.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
+    },
+    {
+      "date": "July 2026",
+      "title": "Break with traditionalist bishops",
+      "text": "Defying two papal appeals, the **Society of Saint Pius X** consecrated four new prelates in Écône, Switzerland, on July 1, 2026, without Rome's mandate. Echoing Archbishop Marcel Lefebvre's 1988 rupture, the Vatican declared both consecrating bishops and the four new prelates under **automatic excommunication** the next day. A doctrinal declaration published in December with Leo's approval confirmed that ruling and stated SSPX priests lacked the usual faculties to hear confessions or assist at marriages validly. Without full records, officials estimated 300,000 to 600,000 followers—not all formally adherent—in what historians called the church's **largest schism since at least 1870**.",
+      "sourceUrl": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/01/261201d.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "During the years he lived in Rome as global head of the Augustinians, Chicago native Robert Prevost attended Game 1 of the 2005 World Series at U.S. Cellular Field. A lifelong fan of Major League Baseball's **Chicago White Sox**, he kept his hometown sports loyalty through decades of ministry abroad. After his 2025 election as pope, a **commemorative plaque** was placed at the seat where he watched the game.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
+    },
+    {
+      "text": "Robert Prevost's Illinois voting record crossed party lines with his address: registered in Cook County, he requested Democratic primary ballots in 2008 and 2010, then Republican ones in 2012, 2014, and 2016 after moving to suburban Will County. Retaining that Will County registration as pope, he submitted a **mail-in ballot** for the 2026 midterms, with the Vatican citing a citizen's right and duty to participate. The vote made Leo XIV the **first sitting pope to vote in a U.S. general election**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.pbs.org/newshour/politics/leo-xiv-has-become-the-first-pope-in-history-to-vote-in-a-u-s-general-election"
+    },
+    {
+      "text": "The first pope of the **Baby Boomer** generation, Leo XIV brought everyday digital habits to the papacy. He wears an **Apple Watch**, plays Wordle with a different starting word each day, and regularly faces his older brother John in Words with Friends. Yet that openness had clear limits: he refused to sanction an AI replica of himself to answer questions about the faith, saying the pope belonged high on the list of people who should not be represented by an avatar.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
+    },
+    {
+      "text": "Despite the global spread of English, Leo XIV became only the **second native English speaker** ever to hold the papacy. Nearly nine centuries separated him from the first, the English-born **Pope Adrian IV** (1154–1159), who would have spoken Middle English rather than the modern tongue.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "pope-francis",
+      "reason": "After overcoming early 2004 friction in Buenos Aires, Pope Francis appointed Prevost Bishop of Chiclayo in 2015, summoned him to Rome in 2023 to lead the Dicastery for Bishops, made him a cardinal, and preceded him as pontiff.",
+      "name": "Pope Francis",
+      "lane": "people"
+    },
+    {
+      "slug": "leo-xiii",
+      "reason": "Prevost adopted the papal name Leo XIV in honor of Leo XIII, echoing his predecessor's Rerum novarum social teaching for an era reshaped by artificial intelligence.",
+      "name": "Leo XIII",
+      "lane": "people"
+    },
+    {
+      "slug": "augustine-of-hippo",
+      "reason": "Prevost joined the Order of Saint Augustine in 1977, served two terms as its global prior general, based his doctoral thesis on Augustine's concept of authority as service, and became the first pope from the order.",
+      "name": "Augustine of Hippo",
+      "lane": "people"
+    },
+    {
+      "slug": "donald-trump",
+      "reason": "Leo XIV repeatedly criticized the second Trump administration's treatment of detained migrants and 2026 war threats against Iran, prompting direct public criticism from the US president.",
+      "name": "Donald Trump",
+      "lane": "people"
+    },
+    {
+      "slug": "alberto-fujimori",
+      "reason": "During his missionary years in Peru, Prevost criticized corruption and military abuses under Fujimori's government and later opposed the former president's 2017 pardon.",
+      "name": "Alberto Fujimori",
+      "lane": "people"
+    },
+    {
+      "slug": "i-bartholomeos",
+      "reason": "On his first apostolic journey in November 2025, Leo XIV traveled to Turkey to commemorate the 1,700th anniversary of the Council of Nicaea alongside Patriarch Bartholomew.",
+      "name": "I. Bartholomeos",
+      "lane": "people"
+    },
+    {
+      "slug": "first-council-of-nicaea",
+      "reason": "The 1,700th anniversary of the First Council of Nicaea was the centerpiece of Leo XIV's first apostolic journey abroad, drawing him to Turkey in November 2025 for joint commemorations with Eastern Orthodox leaders.",
+      "name": "First Council of Nicaea",
+      "lane": "milestones"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Leo%20XIV%20%2813%20October%202025%29.jpg",
+  "imageAttribution": "Ricardo Stuckert, via Wikimedia Commons"
+}

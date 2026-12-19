@@ -1,0 +1,115 @@
+{
+  "overview": "Johannes Kepler (1571–1630) was a German mathematician, astronomer, and astrologer who served as imperial mathematician in Prague and helped drive the 17th-century Scientific Revolution. Working with Tycho Brahe's detailed planetary observations, he overturned centuries of circular-orbit astronomy by discovering the three laws of planetary motion, showing in Astronomia Nova and Harmonice Mundi that planets trace ellipses around the Sun and obey precise links between distance, speed, and orbital period. Beyond planetary theory, he laid foundations of modern optics in Astronomiae Pars Optica, designed an improved refracting telescope building on Galileo Galilei's instrument, and completed the Rudolphine Tables to forecast planetary positions. By uniting geometry with physical causes in the heavens, Kepler provided a vital foundation for Isaac Newton's theory of universal gravitation.",
+  "keyMoments": [
+    {
+      "date": "1600–1601",
+      "title": "Joining the Prague observatory",
+      "text": "After a 1600 Catholic decree forced Protestants to convert or leave Graz, Kepler relocated to Bohemia to assist the Danish astronomer **Tycho Brahe** near Prague. When Tycho died unexpectedly in October 1601, Emperor Rudolf II named Kepler **imperial mathematician**, giving the Lutheran scholar religious shelter at the Habsburg court. Although Tycho's heirs claimed legal ownership of his manuscripts, Kepler retained and worked from Tycho's closely guarded **observations of Mars** amid years of custody disputes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    },
+    {
+      "date": "1609",
+      "title": "The first two planetary laws",
+      "text": "Wrestling with Tycho's Mars data, Kepler refused to overlook an eight-arcminute error in his traditional orbit model. Using his equal-area speed rule, he endured roughly forty failed trials with egg-shaped ovals before realizing the planet traces an **ellipse** with the Sun at one focus. Delayed by disputes with Tycho's heirs, **Astronomia Nova** appeared in 1609, breaking ancient circular astronomy by treating orbits as **physical paths** shaped by solar force.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    },
+    {
+      "date": "1618–1619",
+      "title": "The third law in Harmonice Mundi",
+      "text": "Moving to Linz after losing his first wife and royal patron, Kepler soon faced the outbreak of the **Thirty Years' War**, Lutheran excommunication, and a daughter's death. Setting aside tedious astronomical tables during those years, he returned to an earlier search for musical proportions across the cosmos. In **Harmonice Mundi**, Kepler revealed his **third law**—discovered in March 1618—showing that a planet's squared orbital period is proportional to the cube of its mean solar distance, a ratio Newton later used to derive inverse-square gravity.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    },
+    {
+      "date": "1627",
+      "title": "Completing the Rudolphine Tables",
+      "text": "Decades of calculation, negotiations with Tycho's heirs, and a 1626 peasant siege that burned his Linz printing works nearly derailed Kepler's crowning astronomical catalog. With his manuscript spared from the flames, he relocated to Ulm and printed the **Rudolphine Tables** in 1627 after streamlining his math with **logarithms**. Four years later, astronomer Pierre Gassendi vindicated those planetary predictions by catching the **1631 transit of Mercury** on the scheduled day—the first such transit ever observed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Studying eclipses and pinhole cameras for his 1604 optics treatise led Kepler to trace how light enters the human eye. Widely credited as the first to show that the eye projects images **inverted and reversed onto the retina**, he instantly faced an obvious question: why don't we see upside down? Treating post-retinal perception as **outside optics**, Kepler left natural philosophers to explain how the mind or soul perceives the picture upright.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    },
+    {
+      "text": "For a 1611 New Year's gift to imperial councillor Johann Matthäus Wackher von Wackenfels, Kepler composed a playful pamphlet offering the **first scientific inquiry** into why snowflakes have six-sided symmetry. Searching for an explanation in how tiny spheres stack together, he proposed the densest possible way to pack equal spheres. That festive essay launched the Kepler conjecture, a deceptively simple puzzle that **did not receive a published formal proof until 2017**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    },
+    {
+      "text": "While buying wine in 1613, Kepler balked at seeing merchants price barrels by poking a single measuring rod diagonally from the opening to the bottom. Investigating how cask shapes affect volume, he brought a printer to Austria and self-funded the **first book printed in Linz**. His 1615 wine-barrel geometry marked a key step toward **integral calculus**, where Simpson's rule is still called Kepler's barrel rule in German.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    },
+    {
+      "text": "To let skeptical readers picture a moving Earth from an alien vantage point, Kepler wrote Somnium (The Dream), an allegorical **trip to the Moon** published posthumously in 1634. Sometimes described as the **first work of science fiction**, the manuscript imagined a spirit-assisted lunar journey to illustrate non-geocentric astronomy. Kepler later added 223 footnotes—several times longer than the tale itself—spelling out the lunar geography and physics inside.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "tycho-brahe",
+      "reason": "Invited Kepler to Prague as his assistant in 1600 and left behind the unmatched Mars observations that Kepler retained and, despite custody disputes with Tycho's heirs, used to discover elliptical orbits.",
+      "name": "Tycho Brahe",
+      "lane": "people"
+    },
+    {
+      "slug": "nicolaus-copernicus",
+      "reason": "Proposed the sun-centered planetary model that Kepler championed from his student days in Tübingen and modernized by replacing circular epicycles with elliptical laws.",
+      "name": "Nicolaus Copernicus",
+      "lane": "people"
+    },
+    {
+      "slug": "isaac-newton",
+      "reason": "Derived Kepler's three laws of planetary motion from his theory of universal gravitation in the 1687 Principia Mathematica, completing the celestial physics Kepler had sought.",
+      "name": "Isaac Newton",
+      "lane": "people"
+    },
+    {
+      "slug": "galileo-galilei",
+      "reason": "Exchanged astronomical treatises with Kepler after publishing Sidereus Nuncius in 1610, prompting Kepler to improve the refracting telescope design even as Galileo ignored Kepler's elliptical orbits.",
+      "name": "Galileo Galilei",
+      "lane": "people"
+    },
+    {
+      "slug": "emperor-rudolf-ii",
+      "reason": "Appointed Kepler imperial mathematician in Prague in 1601, giving the Lutheran astronomer court protection, astrological commissions, and patronage during his most productive scientific decade.",
+      "name": "Emperor Rudolf II",
+      "lane": "people"
+    },
+    {
+      "slug": "scientific-revolution",
+      "reason": "Kepler was a central architect of this intellectual transformation, replacing ancient celestial spheres with physical planetary laws, modern optics, and mathematical descriptions of nature.",
+      "name": "Scientific Revolution",
+      "lane": "milestones"
+    },
+    {
+      "slug": "ferdinand-ii-holy-roman-emperor",
+      "reason": "As ruler of Inner Austria, Ferdinand issued the 1600 decree forcing Protestant inhabitants including Kepler to convert or leave Graz, yet as emperor he retained Kepler as court mathematician and exempted him from Upper Austria's 1624 banishment of Protestant clergy and teachers.",
+      "name": "Ferdinand II, Holy Roman Emperor",
+      "lane": "people"
+    },
+    {
+      "slug": "thirty-years-war",
+      "reason": "Threatened Kepler's position and safety in Linz after erupting in 1618, forcing him to relocate his family temporarily when Bavarian troops marched through in 1620.",
+      "name": "Thirty Years' War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "albrecht-von-wallenstein",
+      "reason": "Repeatedly consulted Kepler for horoscopes and sheltered the astronomer in his Silesian duchy of Sagan from 1628 to 1630, where Kepler operated his own printing press.",
+      "name": "Albrecht von Wallenstein",
+      "lane": "people"
+    },
+    {
+      "slug": "john-napier",
+      "reason": "Published the invention of logarithms in 1614, giving Kepler a mathematical shortcut that he rederived from arithmetic principles to simplify calculations for the Rudolphine Tables.",
+      "name": "John Napier",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Johannes%20Kepler%20by%20Hans%20von%20Aachen.jpg"
+}

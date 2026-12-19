@@ -1,0 +1,97 @@
+{
+  "overview": "Lady Jane Grey was an English noblewoman and committed Protestant who reigned as uncrowned queen of England and Ireland for nine days in July 1553 before being deposed and executed at age 16 or 17. A great-granddaughter of Henry VII and newly wed daughter-in-law of Edward VI's chief minister, John Dudley, Duke of Northumberland, she was named heir by the dying teenage king ahead of his half-sisters Mary and Elizabeth to preserve a Protestant succession. Mary quickly rallied support and the Privy Council switched sides, leaving Jane imprisoned in the Tower of London until her father joined Wyatt's Rebellion in 1554 and sealed her execution. Known ever since as the \"Nine Days Queen,\" Jane became an enduring figure of Protestant martyrdom in John Foxe's Book of Martyrs and Tudor political history.",
+  "keyMoments": [
+    {
+      "date": "25 May 1553",
+      "title": "A political match at Durham House",
+      "text": "As King Edward VI's health faltered in spring 1553, England's most powerful minister moved to bind his family to a Protestant Tudor heir. In a **triple wedding** on 25 May, **John Dudley, Duke of Northumberland**, married his younger son **Lord Guildford Dudley** to Jane, while linking Jane's sister and his own daughter to major earldoms. Raised in classical humanist scholarship and committed to the reformed church, the teenage noblewoman had been placed squarely in position for the throne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jane_Grey#Contracts_for_marriage"
+    },
+    {
+      "date": "June–10 July 1553",
+      "title": "A dying king's altered succession",
+      "text": "Determined to prevent a Catholic restoration, **Edward VI** issued **letters patent** in June 1553 bypassing both his half-sisters **Mary and Elizabeth** to settle the crown on Jane and her male heirs. After the young monarch's death on 6 July, councilors summoned a reluctant Jane to Syon House and pressed her to accept the throne. Proclaimed sovereign on 10 July to murmurs of public unease, she still held her ground inside the Tower, refusing Guildford's demand to be made king and offering him only a dukedom.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jane_Grey#Claim_to_the_throne_and_accession"
+    },
+    {
+      "date": "19 July 1553",
+      "title": "Toppled after nine days",
+      "text": "While Jane awaited coronation in London, **Mary Tudor** rallied East Anglian gentry and an army of nearly 20,000 at Framlingham Castle. Once Northumberland marched out with 1,500 troops to confront her, members of the **Privy Council** withdrew to Baynard's Castle on 19 July and staged a swift **coup d'état** in Mary's favor. Jane's own father relinquished command of the Tower to proclaim her rival on Tower Hill, turning the young monarch from sovereign to prisoner inside the same fortress walls.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jane_Grey#Claim_to_the_throne_and_accession"
+    },
+    {
+      "date": "12 February 1554",
+      "title": "Execution on Tower Green",
+      "text": "Though convicted of high treason in November 1553, Jane initially had her sentence suspended by Queen Mary, who viewed the teenager as Northumberland's pawn. That mercy ended in January 1554 when **Wyatt's Rebellion** erupted against Mary's planned marriage to **Philip of Spain** and Jane's father joined the uprising. Deeming her survival too dangerous, the Crown beheaded Guildford on 12 February; after watching his body return past her window, the 16- or 17-year-old recited Psalm 51 and went to the block on **Tower Green**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jane_Grey#Trial_and_execution"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Preferring academic study to hunting parties, the teenage Jane famously met the visiting scholar Roger Ascham while **reading Plato**. Able to speak Latin and Greek from childhood and tutored in Hebrew and Italian, she ranked among the most learned young women of her day. According to Ascham's account, she lamented that her parents' unforgiving discipline—including **\"pinches, nips and bobs\"**—made life in their presence feel like hell.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jane_Grey#Early_life_and_education"
+    },
+    {
+      "text": "Jane scribbled farewell notes to her father and the Tower's lieutenant in a **pocket prayer book**—messages that may have stayed little known in the 16th century. Three other prison letters reached print shortly after her death: one written to her sister Katherine in a Greek New Testament, one to a lapsed Protestant convert, and her account of debating Benedictine monk John Feckenham (issued as a pamphlet as early as 1554). Those editions made her the **first female author** whose spiritual letters were printed in England.",
+      "isLegend": false,
+      "sourceUrl": "https://www.bl.uk/stories/blogs/posts/lady-jane-greys-letters-from-the-tower-of-london"
+    },
+    {
+      "text": "Jane has long stood apart among 16th-century English monarchs for having **no confirmed portrait painted from life**, and a contemporary likeness recorded in a 1590 inventory is now lost. One painting long identified as Jane proved to be Henry VIII's last wife, **Catherine Parr**, and was reattributed only in 1996. Even a scratched 1590s portrait inscribed \"Lady Jayne,\" surfaced from a London attic in 2005, remains disputed—with one historian tentatively proposing it too was adapted from a likeness of Parr.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Streatham_portrait"
+    },
+    {
+      "text": "Nearly three centuries after her death, French painter Paul Delaroche fixed Jane's image in public memory with **The Execution of Lady Jane Grey**, a monumental 1833 canvas showing her blindfolded in white satin and groping for the block. Though an immediate Paris Salon sensation, the scene took theatrical liberties, moving her outdoor Tower Green beheading indoors. Damaged when the **1928 Thames flood** inundated London's Tate Gallery, the work was presumed destroyed for decades until a chance basement rediscovery in 1973 returned it to public view.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nationalgallery.org.uk/paintings/paul-delaroche-the-execution-of-lady-jane-grey"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "mary-i",
+      "reason": "Jane's Catholic cousin and rival claimant, who rallied East Anglian support to depose her after nine days and ordered her execution after Wyatt's Rebellion in 1554.",
+      "name": "Mary I",
+      "lane": "people"
+    },
+    {
+      "slug": "edward-vi-of-england",
+      "reason": "Jane's dying teenage cousin, whose June 1553 letters patent bypassed his half-sisters Mary and Elizabeth to name Jane and her male heirs to the English throne.",
+      "name": "Edward VI of England",
+      "lane": "people"
+    },
+    {
+      "slug": "english-reformation",
+      "reason": "The religious upheaval that motivated Edward VI to choose a committed Protestant heir in 1553 and later cast Jane's execution as Protestant martyrdom.",
+      "name": "English Reformation",
+      "lane": "milestones"
+    },
+    {
+      "slug": "henry-viii-of-england",
+      "reason": "Jane's great-uncle, whose 1544 Succession Act and will placed the descendants of his younger sister Mary Tudor in the English line of succession.",
+      "name": "Henry VIII of England",
+      "lane": "people"
+    },
+    {
+      "slug": "catherine-parr",
+      "reason": "Henry VIII's widow, in whose courtly household at Sudeley Castle Jane lived until Catherine's death in September 1548, when Jane served as chief mourner at her funeral.",
+      "name": "Catherine Parr",
+      "lane": "people"
+    },
+    {
+      "slug": "mary-tudor",
+      "reason": "Jane's maternal grandmother and Henry VIII's younger sister, through whose Tudor line Jane inherited her place in the English succession.",
+      "name": "Mary Tudor",
+      "lane": "people"
+    },
+    {
+      "slug": "philip-ii-of-spain",
+      "reason": "His planned marriage to Queen Mary I sparked Wyatt's Rebellion in January 1554, drawing in Jane's father and prompting the Crown to carry out her suspended death sentence.",
+      "name": "Philip II of Spain",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Lady_Jane_Grey",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Streathamladyjayne.jpg"
+}

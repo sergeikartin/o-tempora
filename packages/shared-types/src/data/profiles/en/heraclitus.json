@@ -1,0 +1,104 @@
+{
+  "overview": "Heraclitus was an early Greek philosopher active around 500 BC in Ephesus, an Ionian city on the coast of Asia Minor then under Persian rule. In a single papyrus work later known as On Nature—surviving only in over a hundred quoted fragments—he argued that reality is in constant change, bound together by the tension of opposites, ordered by a rational principle he called the logos, and embodied by ever-living fire. His riddling, oracle-like sayings and disdain for conventional beliefs earned him ancient nicknames such as “the Obscure” and “the weeping philosopher.” His ideas helped shape Plato’s Theory of Forms, underpinned Stoic physics, and later inspired thinkers from Georg Wilhelm Friedrich Hegel to Friedrich Nietzsche and Martin Heidegger.",
+  "keyMoments": [
+    {
+      "date": "c. 500 BC",
+      "title": "One book against the crowd",
+      "text": "Flourishing near the end of the sixth century BC in Persian-ruled **Ephesus**, Heraclitus denounced his fellow citizens and attacked poets and thinkers from Homer to Pythagoras. Calling himself self-taught, he compressed his views on flux, fire, and the logos into a single papyrus roll later known as **On Nature**. According to Diogenes Laërtius, he dedicated the manuscript inside the **Temple of Artemis**, opening the roll with a riddling rebuke comparing waking ignorance to sleep.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
+    },
+    {
+      "date": "4th century BC",
+      "title": "Athens turns flux into philosophy",
+      "text": "In the dialogues of Plato—who learned Heraclitean ideas through the follower Cratylus—ever-shifting physical things offered no reliable anchor for knowledge, helping prompt the **Theory of Forms**. Aristotle criticized Heraclitus for denying the **law of noncontradiction** and treated him as a materialist of fire—a physical reading that influenced the **Stoics**. So extreme did Cratylus push his teacher’s doctrine that Aristotle reported he stopped speaking altogether and merely moved his finger.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
+    },
+    {
+      "date": "2nd–6th centuries AD",
+      "title": "The book vanishes into fragments",
+      "text": "Heraclitus’s scroll remained accessible into the second century AD, when **Plutarch** and the Christian writer **Clement of Alexandria**—the largest single source of his surviving lines—quoted directly from it. By the sixth century AD, the scholar Simplicius mentioned Heraclitus thirty-two times in his Aristotle commentaries without quoting a word firsthand. The omission suggests the papyrus had grown so scarce that even philosophers at Athens’s **Platonic Academy** could no longer consult it, leaving his thought to survive only in scattered quotations.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Heraclitus’s best-known catchphrase—**panta rhei**, “everything flows”—never appears under that exact wording in his surviving lines. Plato credited him with “everything moves” in the Cratylus, yet the precise Greek slogan was not pinned to him until Simplicius wrote in the sixth century AD. Even his famous **river paradox** survives in three different ancient versions, one of which emphasizes that different waters keep flowing onto those who step into the same rivers.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
+    },
+    {
+      "text": "In Parts of Animals, Aristotle relays a story in which strangers came to visit Heraclitus, found him **warming himself at a kitchen furnace**, and hesitated to go in. Heraclitus called them inside without fear, telling them that **even in that kitchen divinities were present**. Aristotle borrowed the homely scene to urge naturalists to examine every kind of animal without distaste, since each reveals something natural and beautiful.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
+    },
+    {
+      "text": "Literature and art long paired Heraclitus, the “weeping philosopher,” with the atomist Democritus, the “laughing philosopher,” as opposite reactions to human folly. When **Raphael** painted The School of Athens in 1511, he captured that solitary, melancholic reputation by giving Heraclitus the likeness of his contemporary **Michelangelo**. Baroque painters including Peter Paul Rubens and Hendrik ter Brugghen likewise painted the crying sage.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
+    },
+    {
+      "text": "“The waking have one common world,” Heraclitus wrote, “but the sleeping turn aside each into a world of his own.” In the 1950s, psychologists including Ludwig Binswanger and Rollo May revived his Greek contrast between the shared koinos kosmos and the **idios kosmos**—“private world”—to describe the experience of people with delusions. Science-fiction novelist **Philip K. Dick** also drew on the concept in his views on schizophrenia, carrying an archaic maxim into modern debates over reality.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "parmenides",
+      "reason": "Parmenides championed a philosophy of static, unchanging being that served as the classic foil to Heraclitus’s doctrine of constant flux.",
+      "name": "Parmenides",
+      "lane": "people"
+    },
+    {
+      "slug": "plato",
+      "reason": "Plato learned Heraclitus’s teachings through Cratylus and invoked constant physical change to help justify his Theory of Forms.",
+      "name": "Plato",
+      "lane": "people"
+    },
+    {
+      "slug": "aristotle",
+      "reason": "Aristotle preserved fragments and stories about Heraclitus while framing him as a materialist of fire and criticizing his rejection of the law of noncontradiction.",
+      "name": "Aristotle",
+      "lane": "people"
+    },
+    {
+      "slug": "marcus-aurelius",
+      "reason": "Marcus Aurelius drew deeply on Heraclitus in his Stoic writings, understanding the logos as the rational principle governing all things.",
+      "name": "Marcus Aurelius",
+      "lane": "people"
+    },
+    {
+      "slug": "pythagoras",
+      "reason": "Heraclitus named his older contemporary Pythagoras in surviving fragments, criticizing his wide-ranging learning as failing to teach understanding and dismissing it as fraudulent artifice.",
+      "name": "Pythagoras",
+      "lane": "people"
+    },
+    {
+      "slug": "democritus",
+      "reason": "Democritus shared the view that everything is in motion and became paired with Heraclitus in later literature and art as the laughing philosopher opposite the weeping sage.",
+      "name": "Democritus",
+      "lane": "people"
+    },
+    {
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "reason": "Hegel treated Heraclitus’s idea of becoming as a pivotal step in philosophy and remarked in his lectures that he had adopted every proposition of Heraclitus in his Logic.",
+      "name": "Georg Wilhelm Friedrich Hegel",
+      "lane": "people"
+    },
+    {
+      "slug": "friedrich-nietzsche",
+      "reason": "Friedrich Nietzsche preferred Heraclitus above all other pre-Socratic philosophers, viewing him as a proud, solitary truth-finder.",
+      "name": "Friedrich Nietzsche",
+      "lane": "people"
+    },
+    {
+      "slug": "diogenes-laertius",
+      "reason": "Diogenes Laërtius compiled the main surviving ancient biography of Heraclitus, recording anecdotes about his life in Ephesus and his dedication of On Nature.",
+      "name": "Diogenes Laërtius",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Heraclitus",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ca%27%20Rezzonico%20-%20Eraclito%201705%20-%20Giuseppe%20Torretti.jpg",
+  "imageAttribution": "Didier Descouens, via Wikimedia Commons"
+}

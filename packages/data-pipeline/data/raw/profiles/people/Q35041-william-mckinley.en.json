@@ -1,0 +1,110 @@
+{
+  "overview": "William McKinley served as the 25th president of the United States from 1897 until his assassination in 1901, presiding over economic recovery and the country's turn toward overseas empire. A Civil War veteran and longtime Ohio congressman who championed high protective tariffs, he defeated Democrat William Jennings Bryan in 1896 on a gold-standard platform that inaugurated decades of Republican dominance. In 1898 his administration led the United States to a quick victory in the Spanish–American War, acquiring Puerto Rico, Guam, and the Philippines alongside the annexation of Hawaii, while advancing the Open Door Policy in China. Reelected in 1900, McKinley was fatally shot in Buffalo, New York, by anarchist Leon Czolgosz in September 1901, elevating Vice President Theodore Roosevelt and prompting regular Secret Service protection for U.S. presidents.",
+  "keyMoments": [
+    {
+      "date": "1861–1865",
+      "title": "From private to brevet major",
+      "text": "Joining the 23rd Ohio Infantry in 1861, McKinley fought through the **American Civil War** and formed a lifelong political alliance with his officer and mentor **Rutherford B. Hayes**. Under heavy fire at the **Battle of Antietam** in 1862, he delivered rations to soldiers on the line, an action that won him a lieutenant's commission. Leaving the army in 1865 as a brevet major, he became the last Civil War veteran to serve as president.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley#Civil_War"
+    },
+    {
+      "date": "1896",
+      "title": "A campaign from home",
+      "text": "Backed by Ohio organizer **Mark Hanna**, McKinley won the 1896 Republican nomination amid a deep depression. Rather than match rival William Jennings Bryan's whistle-stop tour, he championed tariffs and the **gold standard** in a scripted **Front Porch Campaign**. He took about 51 percent of the nationwide popular vote, drawing strong support in the Northeast and much of the Midwest to end the post-Civil War stalemate. In Canton, subsidized rail fares brought so many delegations that visitors whittled pieces off his porch as souvenirs.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley#General_election_campaign"
+    },
+    {
+      "date": "1898",
+      "title": "A sudden imperial turn",
+      "text": "When the battleship USS Maine exploded in Havana in February 1898 and talks with Spain collapsed, McKinley referred the crisis to Congress, which declared the **Spanish–American War**. Directing troops and fleets by telegraph and telephone, he oversaw U.S. victories in Cuba and Manila Bay and signed the **annexation of Hawaii** that summer. Under the December **Treaty of Paris**, Spain relinquished Cuba and ceded Puerto Rico, Guam, and the Philippines. In 1899, after Washington asserted sovereignty over the islands, U.S. troops fought Filipino independence forces.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley"
+    },
+    {
+      "date": "September 1901",
+      "title": "An assassin in the receiving line",
+      "text": "Reelected in 1900, McKinley visited the **Pan-American Exposition** in Buffalo, refusing his secretary's requests to drop the public reception. On September 6, 1901, anarchist **Leon Czolgosz** hid a gun in a handkerchief and fired twice at close range, sending one bullet into the president's stomach. As a mob set upon his attacker, McKinley urged aides to call them off and tell his wife, Ida, gently. He died eight days later, making **Theodore Roosevelt** president.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley#Assassination"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To unseat McKinley after his controversial 1890 tariff bill, Ohio Democrats gerrymandered his district and sent **fake peddlers** knocking on doors as a campaign tactic. Young partisans offered housewives 25-cent tinware for 50 cents, blaming the doubled price on the McKinley Tariff. McKinley lost the close race by about 300 votes, leaving Congress before winning **the Ohio governorship** the following year.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley#Gerrymandering_and_defeat_for_reelection"
+    },
+    {
+      "text": "Blindly signing loan guarantees nearly ended McKinley's career in February 1893, when a Youngstown friend failed after deceiving the governor into backing **over $100,000 in debt**. McKinley prepared to resign, but he and his wife, Ida, instead entrusted their property to fund trustees, including Mark Hanna, while wealthy supporters raised money to pay off the notes. When he asked to repay the debt, **the donor list was refused**; public sympathy grew, and he easily won reelection that November.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley"
+    },
+    {
+      "text": "In 1896, a gold prospector gave McKinley's name to North America's tallest peak, 20,310-foot **Denali**. Alaska's geographic board reverted to the mountain's local name in 1975, and the U.S. Interior Department followed suit in 2015 under Barack Obama. On January 20, 2025, Donald Trump issued an executive order to **restore McKinley's name**, extending a century-long battle over what to call the summit.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley#Other_memorials"
+    },
+    {
+      "text": "Surgeons treating McKinley at the Buffalo fair's aid station failed to locate the second bullet inside him. Ironically, a **primitive X-ray machine** was on exhibit elsewhere on the very same exposition grounds, yet it went unused. Doctors instead issued upbeat recovery bulletins for days, unaware that **undetected gangrene** was slowly poisoning his blood.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley#Assassination"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q12583",
+      "reason": "McKinley directed the 1898 war against Spain by telegraph and telephone from the White House, ending Spanish rule in Cuba and winning Puerto Rico, Guam, and the Philippines."
+    },
+    {
+      "qid": "Q205282",
+      "reason": "Bryan lost to McKinley in both the 1896 and 1900 presidential elections, championing free silver and anti-imperialism against McKinley's gold-standard and tariff program."
+    },
+    {
+      "qid": "Q33866",
+      "reason": "McKinley reluctantly named Roosevelt assistant navy secretary in 1897 and ran with him as vice president in 1900, leaving Roosevelt to take office upon McKinley's assassination."
+    },
+    {
+      "qid": "Q348187",
+      "reason": "The anarchist shot McKinley twice at close range during a public reception at the 1901 Pan-American Exposition, causing the president's death eight days later."
+    },
+    {
+      "qid": "Q214456",
+      "reason": "Starting in 1899, U.S. forces already in the archipelago fought the First Philippine Republic after McKinley's administration asserted U.S. control over the Philippines."
+    },
+    {
+      "qid": "Q8676",
+      "reason": "Enlisting in the 23rd Ohio Infantry in 1861, McKinley rose from private to brevet major and later became the last Civil War veteran elected president."
+    },
+    {
+      "qid": "Q150229",
+      "reason": "In 1900, McKinley deployed U.S. troops without consulting Congress to join a multinational expedition that relieved besieged foreign legations in Beijing in August, alongside his Open Door Policy in China."
+    }
+  ],
+  "meta": {
+    "qid": "Q35041",
+    "locale": "en",
+    "subjectDates": "1843–1901",
+    "approvedAt": "2026-12-19T16:48:57.754Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

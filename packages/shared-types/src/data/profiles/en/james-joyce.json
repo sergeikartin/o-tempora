@@ -1,0 +1,127 @@
+{
+  "overview": "James Joyce (1882–1941) was an Irish novelist and poet who reshaped 20th-century fiction while spending most of his adult life in self-imposed exile across Europe. Across his short-story collection Dubliners (1914) and the novels A Portrait of the Artist as a Young Man (1916), Ulysses (1922), and Finnegans Wake (1939), he centered his fictional universe on the streets and citizens of his native Dublin. Ulysses compressed a single day in 1904 Dublin onto the structure of Homer's Odyssey, sparking obscenity bans in the United Kingdom and the United States that drove smuggling and pirated editions until publication became legal in the mid-1930s. By trading conventional plot for interior monologue, intricate wordplay, and meticulous everyday detail, Joyce transformed modernist writing and influenced later generations of authors, painters, and filmmakers.",
+  "keyMoments": [
+    {
+      "date": "1904",
+      "title": "Crossing into European exile",
+      "text": "In June 1904, Joyce took his first outing with **Nora Barnacle**, a Galway chambermaid who remained his partner until his death. That October, weeks after leaving a Martello tower near Dublin after a late-night shooting incident, the couple departed Ireland on borrowed funds. Settling by 1905 in **Trieste**, he made the city his main base until 1920—and immortalized that June date as the setting of **Ulysses**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_Joyce"
+    },
+    {
+      "date": "1914–1916",
+      "title": "Literary breakthrough",
+      "text": "For over eight years, nervous firms blocked **Dubliners** over fears of indecency and libel—after Dublin publisher Maunsel and Company refused to issue it in 1912, its printer destroyed the sheets. Joyce's luck turned in June 1914 when London publisher Grant Richards released the stories, just as **Ezra Pound** began championing his career. Pound persuaded The Egoist to serialize **A Portrait of the Artist as a Young Man** before its 1916 book release, cementing Joyce's place in the modernist movement.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_Joyce"
+    },
+    {
+      "date": "1922",
+      "title": "A defiant debut in Paris",
+      "text": "After a New York trial fined magazine editors for printing obscene instalments, American publishers backed away and no English printer would touch Joyce's Homeric novel. Bookshop owner **Sylvia Beach** stepped in, releasing **Ulysses** in 1922 through her Rive Gauche store, **Shakespeare and Company**. Postal officials in both countries soon confiscated mailed copies, turning the novel into contraband smuggled past customs until bans lifted in the mid-1930s.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_Joyce"
+    },
+    {
+      "date": "1923–1939",
+      "title": "Completing Finnegans Wake",
+      "text": "Beginning in 1923, Joyce spent 16 years building an experimental novel from multilingual puns, even as worsening eye problems left him practically blind in his left eye despite repeated operations. When early serial chapters drew criticism from supporters including Ezra Pound and his brother Stanislaus, **Samuel Beckett** and fellow writers published essays defending the work. Aided by **T. S. Eliot**, Faber and Faber issued **Finnegans Wake** in 1939—a cyclical narrative whose final words loop directly back into its opening line.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_Joyce"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before leaving Ireland, Joyce considered a singing career and **pawned his books** to enter Dublin's 1904 Feis Ceoil music competition. After delivering two songs well, the gifted tenor refused to sight-read the required third piece—yet won the **third-place medal** anyway. His voice teacher later wrote that contest judge Luigi Denza, composer of Funiculì, Funiculà, would have awarded him first place with sight-reading and fuller training, though Joyce turned down free lessons afterward.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_Joyce"
+    },
+    {
+      "text": "Few readers picture Joyce as a film entrepreneur, yet in 1909 he helped launch **one of Dublin's earliest cinemas**. Backed by Italian partners after seeing Trieste's picture houses, he opened the **Volta Cinematograph** on Mary Street that December. Its European and Italian lineup struggled with Dublin audiences, and the original partnership soon sold the venture—though the theatre carried on under new owners, reopening as the Lyceum Picture Theatre before closing in 1948.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volta_Cinematograph"
+    },
+    {
+      "text": "**If Dublin were destroyed**, Joyce claimed, the city could be rebuilt using Ulysses as a model. Writing from exile across continental Europe, he pinned down street-level detail by pairing his own memory and others' recollections with the 1904 edition of **Thom's Directory**. That reference listed the owner and tenant of every residential and commercial property in Dublin, letting him reconstruct a city he had left behind.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_Joyce"
+    },
+    {
+      "text": "Although Joyce had backed early Sinn Féin, he **kept his British passport** instead of taking an Irish one, renewing it in 1935. Dismayed by Irish political violence and the Free State's alignment with the Catholic Church, he died a British subject in Zurich in 1941. The only diplomat at his funeral was the British minister to Berne, despite two Irish diplomats being in Switzerland, while Dublin cabled asking **if he died a Catholic?**",
+      "isLegend": false,
+      "sourceUrl": "https://www.irishtimes.com/culture/books/remembering-james-joyce-77-years-to-the-day-after-his-death-1.3347837"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "ezra-pound",
+      "reason": "Became Joyce's chief promoter from 1913, securing serial publication for A Portrait of the Artist as a Young Man and Ulysses and arranging his move to Paris.",
+      "name": "Ezra Pound",
+      "lane": "people"
+    },
+    {
+      "slug": "homer",
+      "reason": "Traditionally attributed author of the Odyssey, whose episodes and heroes provided the 18-chapter framework and character parallels for Joyce's landmark novel Ulysses.",
+      "name": "Homer",
+      "lane": "people"
+    },
+    {
+      "slug": "henrik-ibsen",
+      "reason": "Inspired Joyce's first publication in a literary journal—a 1900 review of When We Dead Awaken—and served as his early model for cosmopolitan drama over Irish populism.",
+      "name": "Henrik Ibsen",
+      "lane": "people"
+    },
+    {
+      "slug": "t-s-eliot",
+      "reason": "Assisted in bringing Joyce's final novel, Finnegans Wake, into print through London publisher Faber and Faber in 1939.",
+      "name": "T. S. Eliot",
+      "lane": "people"
+    },
+    {
+      "slug": "samuel-beckett",
+      "reason": "Joined Joyce's Paris circle and contributed to the essay collection organized to defend and promote the early drafts of Finnegans Wake.",
+      "name": "Samuel Beckett",
+      "lane": "people"
+    },
+    {
+      "slug": "carl-jung",
+      "reason": "Treated Joyce's daughter Lucia in Switzerland after Joyce himself had declined to undergo psychoanalysis with Jung in Zurich.",
+      "name": "Carl Jung",
+      "lane": "people"
+    },
+    {
+      "slug": "world-war-i",
+      "reason": "Drove Joyce from Austro-Hungarian Trieste to neutral Zurich in 1915, where he spent the war years under surveillance while drafting Ulysses.",
+      "name": "World War I",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "world-war-ii",
+      "reason": "Drove Joyce from France to neutral Zurich in late 1940, where he died early the following year.",
+      "name": "World War II",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "thomas-aquinas",
+      "reason": "Exposed Joyce to scholastic philosophy during his university years in Dublin, leaving a strong influence on his thought for the rest of his life.",
+      "name": "Thomas Aquinas",
+      "lane": "people"
+    },
+    {
+      "slug": "giambattista-vico",
+      "reason": "Provided the cyclical theory of history—rising from chaos and returning to it—that structures the narrative of Finnegans Wake.",
+      "name": "Giambattista Vico",
+      "lane": "people"
+    },
+    {
+      "slug": "giordano-bruno",
+      "reason": "Supplied the metaphysics of interplaying and transforming identities that Joyce wove into Finnegans Wake.",
+      "name": "Giordano Bruno",
+      "lane": "people"
+    },
+    {
+      "slug": "oscar-wilde",
+      "reason": "Influenced Joyce's individualist anarchist views through The Soul of Man Under Socialism, while Joyce's Zurich theatre troupe staged The Importance of Being Earnest.",
+      "name": "Oscar Wilde",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/James_Joyce",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/James%20Joyce%20by%20Alex%20Ehrenzweig%2C%201915%20cropped.jpg"
+}

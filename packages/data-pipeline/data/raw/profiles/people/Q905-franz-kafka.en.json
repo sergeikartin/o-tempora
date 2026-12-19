@@ -1,0 +1,138 @@
+{
+  "overview": "Franz Kafka was a German-language Jewish writer from Prague whose fiction fused realism with the surreal to depict isolated figures confronting arbitrary, incomprehensible systems of power. Trained as a lawyer, he earned his living as an insurance official while writing outside office hours, seeing only a small portion of his work—most notably the novella The Metamorphosis—in print before dying of tuberculosis in 1924 at age 40. Virtually unknown during his lifetime, he instructed his friend and literary executor Max Brod to burn all his remaining papers unread; instead, Brod defied the request and published the unfinished novels The Trial, The Castle, and Amerika. Rising rapidly to international prominence after World War II, Kafka shaped twentieth-century modernist literature and inspired the word \"Kafkaesque\" for labyrinthine, disorienting, and absurd situations.",
+  "keyMoments": [
+    {
+      "date": "1908",
+      "title": "A desk job built for writing",
+      "text": "After earning a law doctorate and enduring ten-hour days at a private insurer, the young writer joined the **Bohemian workers' accident insurance institute** in July 1908. Finishing at 2 p.m. finally gave him free afternoons for literature, even though his father dismissed the post as a mere bread job. Rapidly promoted, he handled appeals from factory owners, wrote well-received **annual reports**, and processed compensation claims for **industrial injuries**—including fingers and limbs lost to unguarded lathes and rotary saws.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Kafka"
+    },
+    {
+      "date": "1912",
+      "title": "Breakthrough in Prague",
+      "text": "On 13 August 1912, the writer met **Felice Bauer** of Berlin at Max Brod's home, sparking a five-year correspondence and two engagements without marriage. On the night of 22 September, he wrote **The Judgment** in one sitting—calling it a \"complete opening of body and soul\"—and that year also drafted **The Metamorphosis**, turning a traveling salesman into a monstrous vermin. Although his first book, Contemplation, appeared at year's end, his early work attracted scant public attention.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Kafka"
+    },
+    {
+      "date": "1917–1922",
+      "title": "Illness and country recovery",
+      "text": "Diagnosed with **tuberculosis** in 1917, the writer spent much of the next seven months on **sick leave** in the Bohemian village of Zürau, where his sister Ottla managed a brother-in-law's farm. Rather than approve his retirement requests, his employer repeatedly extended his absence as he slept beside an open winter window and cleared ice from his washbasin. Returning to work in April 1918, he alternated office stints with sanatorium stays until the insurer finally granted **early retirement** on 1 July 1922.",
+      "sourceUrl": "https://kafkamuseum.cz/en/paths-to-recovery"
+    },
+    {
+      "date": "1924–1939",
+      "title": "A final instruction overturned",
+      "text": "Following the writer's death in June 1924, his friend **Max Brod** refused written orders to burn the remaining papers and manuscripts. Publishing a long justification, Brod edited the archive into print, bringing out **The Trial, The Castle, and Amerika** among five major works and collections by 1937. When Nazi forces threatened Prague in March 1939, he fled on one of the last trains with the papers in **a suitcase**, sailing across the Mediterranean to refuge in Tel Aviv.",
+      "sourceUrl": "https://visit.bodleian.ox.ac.uk/franz-kafka-and-the-bodleian-libraries"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Although his name became shorthand for suffocating dread, Kafka saw dark humor even inside his bleakest scenes. When he read the opening chapter of **The Trial** aloud to friends, listeners \"laughed quite immoderately\" despite the story's grim premise, Max Brod recalled. At moments, the author himself **laughed so hard** he could not go on.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Kafka"
+    },
+    {
+      "text": "Fiction and reality converged with grim irony in Kafka's final weeks as he corrected proofs for his last four-story collection, **A Hunger Artist**. Its title story—first published in 1922, roughly two years earlier—follows a professional faster whose craft loses public favor. As the dying author worked on the book in 1924, **laryngeal tuberculosis** left his throat so swollen that swallowing food or drink became painfully difficult.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/A_Hunger_Artist"
+    },
+    {
+      "text": "Kafka also sketched extensively, though Max Brod recalled that the writer felt even more hostile toward his drawings than his prose. According to Brod, he **rescued sketches from the wastebasket** whenever possible, while anything he missed was destroyed following Kafka's request in his testament. Hidden for decades in a private collection, a trove recovered in 2019 contained **more than 100 newly discovered drawings**, published in the 2022 English edition of Franz Kafka: The Drawings.",
+      "isLegend": false,
+      "sourceUrl": "https://yalebooks.yale.edu/book/9780300260663/franz-kafka/"
+    },
+    {
+      "text": "Unlike the manuscripts Max Brod saved, another secret cache of Kafka's papers was lost during the Nazi era. Defying the writer's instructions to destroy his work, his final partner Dora Diamant quietly kept **20 notebooks and 35 letters**, which the **Gestapo confiscated in 1933**. Scholars continue searching for those missing papers, joined by an official international effort launched in 1998 to recover his last writings.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Kafka"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q28480",
+      "reason": "Lifelong friend from Prague university days and literary executor who defied Kafka's dying instructions to burn his papers, instead editing and publishing The Trial, The Castle, and Amerika."
+    },
+    {
+      "qid": "Q361",
+      "reason": "Triggered a 1915 military draft notice deferred only because Kafka's insurance post was deemed essential work, while prompting his married sisters' return home in 1914 so he could move into an apartment alone for the first time."
+    },
+    {
+      "qid": "Q2763",
+      "reason": "Claimed the lives of Kafka's three sisters—Gabriele, Valerie, and his favorite sister Ottilie—during World War II."
+    },
+    {
+      "qid": "Q991",
+      "reason": "Russian novelist whom Kafka considered one of his four literary \"true blood brothers,\" and whose treatment of crime and punishment Milan Kundera saw Kafka inverting in The Trial."
+    },
+    {
+      "qid": "Q43444",
+      "reason": "French novelist counted among Kafka's \"true blood brothers,\" whose L'éducation sentimentale and The Temptation of Saint Anthony Kafka suggested reading in French with Max Brod."
+    },
+    {
+      "qid": "Q5879",
+      "reason": "Deeply fond of Goethe's writing, Kafka nevertheless remarked ambivalently that the power of Goethe's works probably held back the development of the German language."
+    },
+    {
+      "qid": "Q84423",
+      "reason": "Published Kafka's story \"Jackals and Arabs\" in his periodical Der Jude in 1917 and later told Max Brod that Kafka's fiction showed how to live marginally with complete integrity."
+    },
+    {
+      "qid": "Q61078",
+      "reason": "Early critical champion who resisted narrow religious readings of Kafka's stories and emphasized that his work belonged to the whole world."
+    },
+    {
+      "qid": "Q60025",
+      "reason": "Argued in a 1944 Partisan Review essay that Kafka belonged to the world rather than being a purely religious figure, and later edited the first English translation of his diaries for Schocken Books in New York."
+    },
+    {
+      "qid": "Q34670",
+      "reason": "Devoted an essay in The Myth of Sisyphus and Other Essays to \"Hope and the Absurd in the Work of Franz Kafka,\" tying Kafka's fiction to existentialism."
+    },
+    {
+      "qid": "Q909",
+      "reason": "Argentine author influenced by Kafka who paid homage to him in the 1941 short story \"The Lottery in Babylon\" through a reference to \"a sacred latrine called Qaphqa.\""
+    },
+    {
+      "qid": "Q93166",
+      "reason": "Czech-born novelist strongly influenced by Kafka who highlighted the surreal humor in his fiction and compared Kafka's imagined situations to the later lived experience of totalitarianism."
+    },
+    {
+      "qid": "Q24829",
+      "reason": "Directed the 1962 film adaptation of The Trial, later declaring it his greatest work—even greater than Citizen Kane."
+    },
+    {
+      "qid": "Q134798",
+      "reason": "Paid homage to Kafka in his 2002 novel Kafka on the Shore—whose protagonist bears the author's name—and echoed The Metamorphosis in his short story \"Samsa in Love.\""
+    }
+  ],
+  "meta": {
+    "qid": "Q905",
+    "locale": "en",
+    "subjectDates": "1883–1924",
+    "approvedAt": "2026-12-19T16:32:46.675Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gpt-6.2-sol",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "overview": "Born into Mecca’s Quraysh tribe, Umar ibn al-Khattab fiercely opposed the prophet Muhammad before converting to Islam in 616 and becoming one of his closest companions and advisers. After Muhammad died in 632, Umar championed Abu Bakr as the first caliph and succeeded him two years later as the second Rashidun caliph. During his ten-year reign (634–644), Muslim armies shattered Sasanian power and seized Syria, Jerusalem, and Egypt from the Byzantine Empire, while Umar organized an empire-wide administration with a central treasury, salaried governors, and garrison towns such as Basra and Kufa. Assassinated in Medina in November 644, he left behind lasting institutions—including the Hijri calendar—and a divided legacy, revered in Sunni Islam as a model of just rule yet viewed negatively in Twelver Shia tradition over the early succession disputes surrounding Ali.",
+  "keyMoments": [
+    {
+      "date": "616",
+      "title": "A sudden conversion in Mecca",
+      "text": "Early Islamic accounts tell that Umar set out with a sword to kill **Muhammad**, only to learn from a clansman that his own sister Fatima had joined the new faith. Confronting her at home, he threw her down—then, seeing her bleed, felt ashamed, read the **Surah Ta-Ha** passage she held, and converted. Traditional reports credit his conversion with emboldening Mecca’s Muslims to pray openly at the **Kaaba**, and in 622 he migrated to Medina.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Umar"
+    },
+    {
+      "date": "632",
+      "title": "Brokering the first caliphate",
+      "text": "When Muhammad died in June 632 without an undisputed successor, Medina’s local tribes met at **Saqifa** to choose a leader while his kinsmen arranged his burial. Racing there with **Abu Bakr**, Umar played on rivalries among the Medinan clans and clasped his companion’s hand to seal his acclamation as first caliph. Umar later called the rushed pact a precipitate deal, and it alienated supporters of **Ali**, yet it steadied the state and led Abu Bakr to name him successor before dying in 634.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Umar"
+    },
+    {
+      "date": "637",
+      "title": "Terms outside the Holy Sepulchre",
+      "text": "After Muslim armies broke Byzantine rule in Syria at the **Battle of the Yarmuk** in 636, Jerusalem’s defenders insisted on surrendering to the caliph in person. Umar traveled from Medina to meet Patriarch **Sophronius**, sparing the Christian population and leaving the Church of the Holy Sepulchre untouched. Finding the **Temple Mount** strewn with refuse, he ordered it cleared for a wooden mosque, and prayed outside the church where a mosque later took his name.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Umar"
+    },
+    {
+      "date": "November 644",
+      "title": "Assassination in Medina",
+      "text": "While leading congregational prayer at the Prophet’s Mosque, Umar was fatally stabbed with a double-bladed dagger by **Abu Lu’lu’a Firuz**, a Persian slave whose motive medieval accounts link to a tax dispute. Before dying, he excluded his cousin Sa’id ibn Zayd under a rule against appointing relatives and tasked a six-man **shura** of senior companions to pick the next caliph. Buried beside Muhammad and Abu Bakr, Umar was succeeded by **Uthman**, chosen from a council that also included Ali.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Umar"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Arabians once named years after memorable events rather than numbering them. Traditional accounts trace the shift to around 638, when an official in Basra complained that Umar’s dispatches carried **no year dates**, making it impossible to tell which instructions were newest. Consulting his advisers, Umar anchored Year 1 to Muhammad’s 622 migration to Medina—starting the calendar in **Muharram**, the customary first month, rather than the later months when the journey occurred.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Islamic_calendar"
+    },
+    {
+      "text": "Arabic histories of Umar’s rule were written down roughly two centuries later, and no surviving contemporary coin or seal bears a caliphal title. Yet his name still appears in **seventh-century rock inscriptions** in Arabia. One reads only “Umar ibn al-Khattab,” a possible personal autograph, while another carved by a man named Zuhayr records **“the time Umar died”** in “year four and twenty.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Umar"
+    },
+    {
+      "text": "Despite heading a rapidly expanding state, Umar is depicted in classical biographical and legal sources as living frugally rather than leaving a large private fortune. He placed his most prized property—the palm grove Thamgh at Khaybar—into a **charitable endowment**, a waqf under terms forbidding it ever to be **sold, gifted, or inherited**. Its yields went to the poor, relatives, travelers, and guests, with administration entrusted first to his daughter Hafsa.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Umar"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "muhammad",
+      "reason": "The prophet of Islam whom Umar initially opposed before converting in 616, becoming his close companion, military supporter, and father-in-law.",
+      "name": "Muhammad",
+      "lane": "people"
+    },
+    {
+      "slug": "abu-bakr",
+      "reason": "Mentor and ally whom Umar championed at Saqifa as the first Rashidun caliph, advised during the Ridda Wars, and succeeded in 634.",
+      "name": "Abu Bakr",
+      "lane": "people"
+    },
+    {
+      "slug": "muslim-conquests",
+      "reason": "Under Umar’s caliphate (634–644), these campaigns carried Islamic rule out of Arabia across Byzantine Syria, Jerusalem, Egypt, and Sasanian Mesopotamia and Persia.",
+      "name": "Muslim conquests",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "ali-ibn-abi-talib",
+      "reason": "Muhammad’s cousin and son-in-law who sat on Umar’s 644 succession council, advised on adopting the Hijri epoch, and whose supporters contested the 632 settlement at Saqifa.",
+      "name": "Alī ibn Abī Ṭālib",
+      "lane": "people"
+    },
+    {
+      "slug": "uthman-ibn-affan",
+      "reason": "Chosen by Umar’s six-man succession council to follow him as the third Rashidun caliph after Umar’s assassination in November 644.",
+      "name": "Uthman ibn Affan",
+      "lane": "people"
+    },
+    {
+      "slug": "muslim-conquest-of-persia",
+      "reason": "Campaigns directed during Umar’s reign—including decisive victories at al-Qadisiyyah and Nahavand—that shattered Sasanian rule in Iraq and Iran.",
+      "name": "Muslim conquest of Persia",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "battle-of-yarmouk",
+      "reason": "The 636 victory under Umar’s caliphate that collapsed Byzantine control of Syria and opened the road to Jerusalem.",
+      "name": "Battle of Yarmouk",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "khalid-ibn-al-walid",
+      "reason": "Prominent Muslim commander on the Syrian front whom Umar removed from supreme command in favor of Abu Ubayda ibn al-Jarrah.",
+      "name": "Khalid ibn al-Walid",
+      "lane": "people"
+    },
+    {
+      "slug": "hijra",
+      "reason": "Umar migrated to Medina during this 622 journey and later anchored the Islamic Hijri calendar to its year.",
+      "name": "Hijra",
+      "lane": "milestones"
+    },
+    {
+      "slug": "hafsa-bint-umar-ibn-al-khattab",
+      "reason": "Umar’s daughter, who married Muhammad and was entrusted by Umar with administering his Khaybar charitable endowment.",
+      "name": "Hafsa bint Umar ibn Al-Khattab",
+      "lane": "people"
+    },
+    {
+      "slug": "heraclius",
+      "reason": "Byzantine emperor whose armies lost Syria and Jerusalem to Muslim forces during Umar’s caliphate.",
+      "name": "Heraclius",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Umar",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rashidun%20Caliphs%20Umar%20ibn%20Al-Khatt%C4%81b%20-%20%D8%B9%D9%8F%D9%85%D8%B1%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%AE%D8%B7%D9%91%D8%A7%D8%A8%20%D8%AB%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D8%AE%D9%84%D9%81%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B1%D8%A7%D8%B4%D8%AF%D9%8A%D9%86.svg",
+  "imageAttribution": "Petermaleh, via Wikimedia Commons"
+}

@@ -1,0 +1,85 @@
+{
+  "overview": "Louis Pasteur was a nineteenth-century French chemist and microbiologist whose experiments reshaped chemistry, medicine, and public health. Beginning with the discovery that certain crystals and molecules exist in mirror-image forms, he went on to show that living microorganisms drive fermentation, spoil drinks, and do not arise spontaneously from sterile broth. That insight produced pasteurization—controlled heating to kill microbes in wine, beer, and milk—and helped bring germ theory into clinical medicine, inspiring antiseptic surgery and vaccines against anthrax and rabies. His breakthroughs led to the founding of the Pasteur Institute in Paris and laid foundations for modern hygiene, bacteriology, and immunology.",
+  "keyMoments": [
+    {
+      "date": "1848",
+      "title": "Sorting mirror-image crystals",
+      "text": "Chemists could not explain why tartaric acid derived from living things rotated **polarized light** while racemic (paratartaric) acid—an industrial byproduct from refining wine tartar—did not. Inspecting its sodium-ammonium salts, Pasteur spotted tiny asymmetric faces on the crystals and separated the **left- and right-handed forms** into two piles. Dissolved separately, one pile twisted light to the left and the other to the right, canceling out when mixed equally. The experiment gave the first demonstration of **molecular chirality**, launching the study of optical isomerism.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur#Molecular_asymmetry"
+    },
+    {
+      "date": "1856–1858",
+      "title": "Living yeasts in Lille",
+      "text": "Asked by a local distiller in 1856 why batches of beetroot alcohol were spoiling, Pasteur turned his laboratory to **fermentation**. Prominent chemists including **Justus von Liebig** argued that the process was purely chemical decomposition, yet Pasteur showed that living yeast produced alcohol while stray microbes turned fermenting vats sour with lactic acid. Tracing spoilage to microorganisms later led him to patent controlled heating for wine in 1865, launching **pasteurization** and reshaping ideas about infection.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur#Fermentation_and_germ_theory_of_diseases"
+    },
+    {
+      "date": "1862",
+      "title": "Broth that never spoiled",
+      "text": "To settle a fierce scientific debate over **spontaneous generation**, Pasteur set out to test whether microorganisms could emerge on their own inside sterile liquid. Boiling broth inside **swan-neck flasks** whose long curved tubes admitted air while trapping dust, he showed that nothing grew unless the liquid was tilted to touch the contaminated neck. Flasks opened at high altitudes, where air carried less dust, also showed far less growth. His results won the **Alhumbert Prize** and anchored germ theory.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur#Spontaneous_generation"
+    },
+    {
+      "date": "1885",
+      "title": "A gamble outside the law",
+      "text": "In July 1885, Pasteur risked prosecution for practicing medicine without a license by authorizing an experimental **rabies vaccine** for **Joseph Meister**, a nine-year-old boy badly mauled by a rabid dog. Using a method developed in his lab with Émile Roux from dried rabbit nerve tissue, physician Jacques-Joseph Grancher administered 13 inoculations over 11 days with progressively less weakened virus. Meister survived, making Pasteur an international hero and sparking global donations that founded the **Pasteur Institute** in 1887.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur#Rabies"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1878, Pasteur told his family never to show his **laboratory notebooks** to anyone, keeping them sealed until decades after his death. They eventually revealed a surprise behind his celebrated 1881 anthrax demonstration at Pouilly-le-Fort, where vaccinated sheep and goats survived before over 200 spectators while untreated ones died. Though Pasteur reported using a live vaccine, his team had secretly switched to a **chemically killed vaccine** similar to one developed by rival veterinarian Henry Toussaint.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur#Controversies"
+    },
+    {
+      "text": "The scientist who reshaped nineteenth-century chemistry earned only a **mediocre grade in chemistry** on his 1842 bachelor's degree. In his youth, Pasteur was an average student far more absorbed by fishing and drawing **pastel portraits** of family and neighbors than by coursework. Later that same year, he withdrew from the entrance exam for the École Normale Supérieure over a low ranking, returning to Paris for another year of study before passing with a high ranking in 1843.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur#Early_life_and_education"
+    },
+    {
+      "text": "As administrator and director of scientific studies at the École Normale Supérieure from 1857 to 1867, Pasteur enforced **quasi-military discipline** that repeatedly set students against him. He sought to expel anyone caught smoking indoors, and in 1863 students staged the **bean revolt** by refusing an inedible mutton stew. His tenure ended in 1867, when a student's published letter praising critic Sainte-Beuve for defending writers deemed subversive sparked a scandal that forced Pasteur to resign his administrative post.",
+      "isLegend": false,
+      "sourceUrl": "https://bib.ens.psl.eu/ulm-lsh-jourdan-shs/collections/livre-du-mois-pasteur"
+    },
+    {
+      "text": "Pasteur's landmark work on vaccines came after an **1868 stroke** paralyzed the left side of his body. Although he recovered well enough to stay at the helm of his research, he could no longer perform experiments himself. Instead, he directed the laboratory work through assistants **Émile Roux** and Charles Chamberland, who carried out the day-to-day testing behind his later anthrax and rabies breakthroughs.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "robert-koch",
+      "reason": "Fellow founder of modern bacteriology who identified the anthrax bacterium in 1876 and clashed publicly with Pasteur over vaccine testing and laboratory methods.",
+      "name": "Robert Koch",
+      "lane": "people"
+    },
+    {
+      "slug": "joseph-lister",
+      "reason": "British surgeon who applied Pasteur's germ theory of microbial contamination to pioneer antiseptic methods in surgery.",
+      "name": "Joseph Lister",
+      "lane": "people"
+    },
+    {
+      "slug": "pasteurization",
+      "reason": "Food-safety heating process named after Pasteur, who developed it in the 1860s to kill spoilage microbes in wine before later work extended it to beer and milk.",
+      "name": "pasteurization",
+      "lane": "milestones"
+    },
+    {
+      "slug": "edward-jenner",
+      "reason": "Pioneer of cowpox smallpox vaccination in whose honor Pasteur coined the generic term 'vaccine' for his own artificially weakened pathogens.",
+      "name": "Edward Jenner",
+      "lane": "people"
+    },
+    {
+      "slug": "justus-von-liebig",
+      "reason": "German chemist whose chemical-decomposition theory of fermentation Pasteur disproved by showing that living yeast turns sugar into alcohol.",
+      "name": "Justus von Liebig",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Louis%20Pasteur%20%281822%20-%201895%29%2C%20microbiologist%20and%20chemist%20Wellcome%20V0026980.jpg"
+}

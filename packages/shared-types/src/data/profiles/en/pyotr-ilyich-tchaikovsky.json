@@ -1,0 +1,91 @@
+{
+  "overview": "Pyotr Ilyich Tchaikovsky (1840–1893) was a Russian composer of the Romantic era and the first Russian composer to make a lasting international impression. After joining the inaugural class of the Saint Petersburg Conservatory in 1862 and resigning from his salaried civil service post the following year, he fused Western European symphonic craft with Russian melody and intense emotional drama. His works remain staples of the classical repertoire, including the ballets Swan Lake, The Sleeping Beauty, and The Nutcracker, the opera Eugene Onegin, the First Piano Concerto, the Violin Concerto, the 1812 Overture, and his Sixth Symphony. Supported for thirteen years by patroness Nadezhda von Meck, he composed full-time and conducted across Europe and the United States despite recurring depression, a brief failed marriage, and a sudden death at 53—usually attributed to cholera, though the cause remains debated.",
+  "keyMoments": [
+    {
+      "date": "1862–1866",
+      "title": "Leaving law for formal music training",
+      "text": "While still at the **Ministry of Justice**, Tchaikovsky entered the new **Saint Petersburg Conservatory** in 1862 and resigned his salaried post in April 1863 as studies intensified. Under Nikolai Zaremba and **Anton Rubinstein**, he absorbed the European craft behind his mature style. In September 1865—before graduation earned him a silver medal for a Schiller Ode to Joy cantata—Nikolay Rubinstein offered him a 50-ruble monthly post teaching Moscow's Russian Musical Society classes. Tchaikovsky began in January 1866, months before they formally became the Moscow Conservatory.",
+      "sourceUrl": "https://en.tchaikovsky-research.net/pages/Tchaikovsky:_A_Life"
+    },
+    {
+      "date": "1869–1870",
+      "title": "A breakthrough between rival camps",
+      "text": "Russian music was divided between Western-style conservatories and **The Five**, a nationalist circle that dismissed formal training. Bridging that split, Tchaikovsky composed the fantasy-overture **Romeo and Juliet** in 1869 following **Mily Balakirev**'s structural plan and key scheme. Balakirev called the love theme \"delightful\" yet faulted the opening and main themes, tempering the praise that greeted the sketches. Though the March 1870 Moscow premiere went largely unnoticed, the circle praised the work while noting flaws in its form, prompting major summer revisions.",
+      "sourceUrl": "https://en.tchaikovsky-research.net/pages/Romeo"
+    },
+    {
+      "date": "1877–1878",
+      "title": "Marital collapse and creative renewal",
+      "text": "At 37 in July 1877, Tchaikovsky married former student **Antonina Miliukova**, yet they separated permanently less than three months later, after two brief stays punctuated by roughly six weeks he spent alone at Kamenka. Leaving Moscow in acute distress for Switzerland and Italy, he found steady backing from patron **Nadezhda von Meck**, who offered him a regular allowance that October. Abroad in early 1878, he finished **Eugene Onegin** and the Fourth Symphony's orchestration, and composed the Violin Concerto.",
+      "sourceUrl": "https://en.tchaikovsky-research.net/pages/Chronology"
+    },
+    {
+      "date": "1884–1888",
+      "title": "Imperial honors and court backing",
+      "text": "After years of restless travel, Tchaikovsky secured official recognition in 1884 when Emperor **Alexander III** conferred on him the **Order of Saint Vladimir**, fourth class, carrying hereditary nobility. That October, amid imperial theater reforms supporting Russian opera, Eugene Onegin had its Saint Petersburg debut—drawing 22 performances in one season before new scenery and added dances enriched the ball scene in 1885. A **3,000-ruble annual lifetime pension** followed in 1888, cementing his standing at court.",
+      "sourceUrl": "https://www.takte-online.de/en/music-theatre/detail/artikel/pjotr-tschaikowskys-eugen-onegin-bei-baerenreiter/index.htm"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Tchaikovsky thought poorly of his **1812 Overture**, completing the commemorative score in six weeks in 1880 at Nikolai Rubinstein's urging. He told Nadezhda von Meck it would be \"very loud and noisy\" and confessed \"there will probably be no artistic merits in it,\" while warning conductor Eduard Nápravník it might prove \"unsuitable for symphony concerts.\" Ironically, its **use of cannon** made it his best-known piece for many audiences.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky#Rise_to_prominence_and_travel_years"
+    },
+    {
+      "text": "Tchaikovsky disliked the idea of being preserved by **early sound recording**, reportedly refusing Julius Block's request on one visit with the words: \"I am a bad pianist and my voice is raspy. Why should one eternalize it?\" Even so, an **1890 cylinder made for Thomas Edison** still captured a lively Moscow gathering with Anton Rubinstein and Vasily Safonov. On it, a voice tentatively identified as Tchaikovsky's quips: \"Block is a good fellow, but Edison is even better.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky#Voice_recording"
+    },
+    {
+      "text": "After earlier Moscow conducting attempts went poorly, Tchaikovsky still doubted his gift for the baton—yet friends persuaded him to lead the **January 1887 premiere** of Cherevichki at the Bolshoi Theater. At his first orchestral rehearsal a month earlier, the 46-year-old surprised himself: \"Now I know that I can conduct.\" That planned debut helped overcome his painful shyness and launched a late-blooming conducting career abroad, reaching New York in May 1891 for his Festival Coronation March on **Carnegie Hall's opening night**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.tchaikovsky-research.net/pages/Cherevichki"
+    },
+    {
+      "text": "Piano tutor **Rudolph Kündinger**, hired in 1855 to teach the teenage Tchaikovsky, later recalled advising his father against a musical career during their three years of lessons. He admitted he missed the future composer's genius, even while noticing his striking improvisations and harmonic instinct. Kündinger had also felt firsthand how Russian society **looked down on professional musicians** as social inferiors—yet ironically, Tchaikovsky later credited this very teacher with helping him realize music was his true vocation.",
+      "isLegend": false,
+      "sourceUrl": "https://www.tchaikov.ru/memuar015.html"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "alexander-iii-of-russia",
+      "reason": "As Emperor of Russia, he awarded Tchaikovsky the Order of Saint Vladimir in 1884, backed Eugene Onegin's Saint Petersburg debut that October, and granted him a 3,000-ruble annual lifetime pension in 1888.",
+      "name": "Alexander III of Russia",
+      "lane": "people"
+    },
+    {
+      "slug": "nikolai-rimsky-korsakov",
+      "reason": "A composer of The Five and later the Belyayev circle, he welcomed Tchaikovsky into his Saint Petersburg group from 1887 until Tchaikovsky's death and referred conservatory students to Tchaikovsky's orchestration.",
+      "name": "Nikolai Rimsky-Korsakov",
+      "lane": "people"
+    },
+    {
+      "slug": "modest-petrovich-mussorgsky",
+      "reason": "As part of the nationalist Five, he opposed Western-style conservatory training and criticized Tchaikovsky's opera The Oprichnik for pandering to the public, though the group praised Romeo and Juliet.",
+      "name": "Modest Petrovich Mussorgsky",
+      "lane": "people"
+    },
+    {
+      "slug": "fyodor-dostoyevsky",
+      "reason": "His June 1880 Pushkin celebration speech on Tatyana inspired soprano Mariya Klimentova's view of the role and prompted Tchaikovsky to cut Prince Gremin's entrance from the finale of Eugene Onegin.",
+      "name": "Fyodor Dostoyevsky",
+      "lane": "people"
+    },
+    {
+      "slug": "robert-schumann",
+      "reason": "He stood out among Tchaikovsky's Western Romantic influences in formal structure, harmony, piano writing, and musical dramaturgy, even as Tchaikovsky faulted his orchestration in reviews.",
+      "name": "Robert Schumann",
+      "lane": "people"
+    },
+    {
+      "slug": "johann-strauss-ii",
+      "reason": "He conducted the first public performance of one of Tchaikovsky's works, leading Characteristic Dances at Pavlovsk Park on 11 September 1865 and lifting the young composer's morale.",
+      "name": "Johann Strauss II",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Portr%C3%A4t%20des%20Komponisten%20Pjotr%20I.%20Tschaikowski%20%281840-1893%29.jpg"
+}
