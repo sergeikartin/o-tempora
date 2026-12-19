@@ -2644,7 +2644,8 @@
       "fameScore": 89.666344,
       "tagline": "король Англии и Ирландии",
       "slug": "edward-vi-of-england",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "10858",
@@ -2667,7 +2668,8 @@
       "fameScore": 89.623495,
       "tagline": "писатель, основоположник модернизма в литературе (1883—1924)",
       "slug": "franz-kafka",
-      "row": 21
+      "row": 21,
+      "hasProfile": true
     },
     {
       "id": "153029",
@@ -2712,7 +2714,8 @@
       "fameScore": 89.518004,
       "tagline": "немецкий живописец и график",
       "slug": "albrecht-durer",
-      "row": 11
+      "row": 11,
+      "hasProfile": true
     },
     {
       "id": "54520372",
@@ -2730,7 +2733,8 @@
       "fameScore": 89.517077,
       "tagline": "267-й Папа Римский с 8 мая 2025",
       "slug": "leo-xiv",
-      "row": 10
+      "row": 10,
+      "hasProfile": true
     },
     {
       "id": "19046",
@@ -2752,7 +2756,8 @@
       "fameScore": 89.488811,
       "tagline": "Седьмой султан Османской империи (1444–1446 и 1451–1481)",
       "slug": "mehmed-ii",
-      "row": 6
+      "row": 6,
+      "hasProfile": true
     },
     {
       "id": "32375",
@@ -2774,7 +2779,8 @@
       "fameScore": 89.440108,
       "tagline": "французский философ-просветитель XVIII века, поэт, прозаик, сатирик, трагик, историк, публицист и правозащитник (1694—1778)",
       "slug": "voltaire",
-      "row": 11
+      "row": 11,
+      "hasProfile": true
     },
     {
       "id": "22505048",
@@ -2796,7 +2802,8 @@
       "fameScore": 89.402982,
       "tagline": "Chinese historian, ethnologist and educator (1899-1982)",
       "slug": "huang-xianfan",
-      "row": 25
+      "row": 25,
+      "hasProfile": true
     },
     {
       "id": "28329",
@@ -2818,7 +2825,8 @@
       "fameScore": 89.396238,
       "tagline": "третий еврейский царь, легендарный правитель объединённого Израильского царства",
       "slug": "solomon",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "24503",
@@ -2840,7 +2848,8 @@
       "fameScore": 89.387958,
       "tagline": "русский композитор, дирижёр, педагог, музыкально-общественный деятель, музыкальный журналист",
       "slug": "pyotr-ilyich-tchaikovsky",
-      "row": 17
+      "row": 17,
+      "hasProfile": true
     },
     {
       "id": "15600",
@@ -2863,7 +2872,8 @@
       "fameScore": 89.382366,
       "tagline": "ирландский писатель и поэт (1882—1941)",
       "slug": "james-joyce",
-      "row": 31
+      "row": 31,
+      "hasProfile": true
     },
     {
       "id": "26984",
@@ -2885,7 +2895,8 @@
       "fameScore": 89.315575,
       "tagline": "афинский драматург, трагик",
       "slug": "sophocles",
-      "row": 4
+      "row": 4,
+      "hasProfile": true
     },
     {
       "id": "405374",
@@ -2907,7 +2918,8 @@
       "fameScore": 89.311042,
       "tagline": "4-й праведный халиф и имам шиитов (656—661), двоюродный брат, зять и сподвижник пророка Мухаммеда",
       "slug": "ali-ibn-abi-talib",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "33521",
@@ -2929,7 +2941,8 @@
       "fameScore": 89.291251,
       "tagline": "американский политик, президент США с 1897 по 1901 год",
       "slug": "william-mckinley",
-      "row": 29
+      "row": 29,
+      "hasProfile": true
     },
     {
       "id": "12958",
@@ -2951,7 +2964,8 @@
       "fameScore": 89.275173,
       "tagline": "итальянский композитор (1813–1901)",
       "slug": "giuseppe-verdi",
-      "row": 23
+      "row": 23,
+      "hasProfile": true
     },
     {
       "id": "80756",
@@ -2973,7 +2987,8 @@
       "fameScore": 89.271625,
       "tagline": "2-й праведный халиф (634—644), сподвижник и тесть пророка Мухаммеда",
       "slug": "umar-ibn-al-khattab",
-      "row": 2
+      "row": 2,
+      "hasProfile": true
     },
     {
       "id": "41906",
@@ -2991,7 +3006,8 @@
       "fameScore": 89.265453,
       "tagline": "американский актёр (р. 1940)",
       "slug": "al-pacino",
-      "row": 15
+      "row": 15,
+      "hasProfile": true
     },
     {
       "id": "17740",
@@ -3013,7 +3029,8 @@
       "fameScore": 89.243402,
       "tagline": "французский микробиолог и химик, открыл метод пастеризации",
       "slug": "louis-pasteur",
-      "row": 26
+      "row": 26,
+      "hasProfile": true
     },
     {
       "id": "15736",
@@ -3035,7 +3052,8 @@
       "fameScore": 89.23672,
       "tagline": "немецкий математик, астроном, оптик и астролог",
       "slug": "johannes-kepler",
-      "row": 7
+      "row": 7,
+      "hasProfile": true
     },
     {
       "id": "18835362",
