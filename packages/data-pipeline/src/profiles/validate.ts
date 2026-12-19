@@ -162,7 +162,7 @@ const ROMAN_VALUES: Record<string, number> = {
 
 function extractNumbers(text: string, includeRoman: boolean): Set<string> {
   const values = new Set<string>();
-  const normalized = text.replace(/(\d)[,\u00A0\s](?=\d{3}\b)/g, '$1');
+  const normalized = text.replace(/(\d)[,\u00A0\s](?=\d{3}(?!\d))/g, '$1');
   for (const match of normalized.matchAll(/\d+/g)) {
     values.add(String(Number(match[0])));
   }
