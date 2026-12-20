@@ -1,0 +1,114 @@
+{
+  "overview": "Anne (1665–1714) was Queen of England, Scotland, and Ireland from 1702 until the Acts of Union 1707 merged England and Scotland, making her the first monarch of Great Britain (and Queen of Ireland) until her death in 1714. During her reign, Britain fought France and Bourbon Spain in the War of the Spanish Succession as Tory and Whig rivalries matured into two-party politics, while her longtime friendship with Sarah Churchill, Duchess of Marlborough, collapsed in a bitter political rift. Plagued by chronic illness, Anne endured at least 17 pregnancies and died without surviving children—making her the last monarch of the House of Stuart and bringing her second cousin George I of Hanover to the throne under the Act of Settlement 1701. Long caricatured as weak because of Sarah Churchill's hostile memoirs, she has since been reassessed as a stubborn, engaged sovereign who presided over Britain's rise as a united state and major European power.",
+  "keyMoments": [
+    {
+      "date": "1688",
+      "title": "Breaking with her father",
+      "text": "When **William of Orange** invaded in November 1688, Anne—raised Anglican on Charles II's orders—refused to support the Catholic king and wrote approving the landing. After John Churchill and her husband deserted, **James II** ordered **Sarah Churchill** put under house arrest, so both women fled Whitehall down a back staircase. Learning of the betrayal, James lamented that even his children had forsaken him before escaping to France in December. Told in London that he had fled, Anne simply asked for her usual game of cards.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain"
+    },
+    {
+      "date": "1700–1701",
+      "title": "A Protestant succession secured",
+      "text": "In July 1700, Anne's sole surviving child, **Prince William, Duke of Gloucester**, died at age 11, six months after her final stillbirth. With William III childless, she was the last heir remaining under the 1689 Bill of Rights. To bar a Catholic restoration, England's Parliament passed the **Act of Settlement 1701**, placing **Sophia of Hanover** and her Protestant descendants behind Anne in the succession. Over 50 Catholics with stronger claims were excluded—and Anne had already accepted the settlement when her exiled father died in September 1701.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain"
+    },
+    {
+      "date": "1707",
+      "title": "Forging Great Britain",
+      "text": "Because England's Act of Settlement did not bind Scotland, the Scottish Estates passed the Act of Security, threatening a separate Protestant monarch unless granted free trade. England answered with the **Alien Act 1705**, threatening sanctions unless Scotland repealed the measure or negotiated union. The resulting **Acts of Union** took effect on 1 May 1707, merging both kingdoms into **Great Britain**—with one parliament and Europe's largest free trade area. At St Paul's thanksgiving service, a Scottish witness wrote that nobody appeared more sincerely devout and thankful than the Queen.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain"
+    },
+    {
+      "date": "1710–1713",
+      "title": "Turning toward peace",
+      "text": "As the costly War of the Spanish Succession soured in 1710, Anne dismissed key Whigs and backed **Robert Harley** to negotiate with France. To overturn an anti-treaty majority in the House of Lords, she took the unprecedented step of creating twelve new peers at once—and dismissed the **Duke of Marlborough** from army command the same day. The maneuver cleared the **Peace of Utrecht**, ending Britain's fighting. Even then, Anne protested that ennobling Abigail Masham's husband would cost her a useful servant, insisting she had never meant to make Abigail a great lady.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "On 11 March 1708, Anne withheld royal assent from the **Scottish Militia Bill** on her ministers' advice—the **last British monarch to veto** an act of Parliament. That very day, news arrived that a Franco-Jacobite invasion fleet was sailing toward Scotland, fueling fears that a newly armed militia could turn disloyal. Her predecessor, William III, had vetoed bills six times, yet since Anne's refusal royal assent has been treated as a constitutional formality.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Scottish_Militia_Bill_1708"
+    },
+    {
+      "text": "William III and Mary II refused to perform the **royal touch**—the ancient belief that a monarch's hand cured scrofula—dismissing it as superstition. Anne promptly revived it in 1702, fasting the day before as spiritual preparation and performing it until April 1714, three months before her death. Among those she touched was the young **Samuel Johnson**—later famous for his English dictionary—before George I permanently ended the ceremony in Britain.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Royal_touch"
+    },
+    {
+      "text": "Out riding from Windsor Castle in 1711, Anne came upon an open stretch of heathland that struck her as ideal for horses to gallop at full stretch. That outing led to the founding of **Ascot Racecourse**, whose first meeting ran on 11 August 1711 before the Queen and her court—with the seven-horse opening plate won by a horse named Doctor. More than three centuries later, Royal Ascot still opens with the **Queen Anne Stakes**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ascot_Racecourse"
+    },
+    {
+      "text": "To speak as equals without royal rank getting in the way, Anne and Sarah Churchill called each other **Mrs. Morley** and **Mrs. Freeman**. Years later, when politics shattered their friendship, that private intimacy became leverage. Facing disgrace, Sarah compiled Anne's old letters—including promises never to part with her—into a threatened book titled \"History of Mrs Morley,\" forcing a tense standoff before Anne stripped her of her court offices in January 1711.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sarah_Churchill,_Duchess_of_Marlborough"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q193515",
+      "reason": "Merged England and Scotland into Great Britain in 1707, fulfilling a union Anne actively championed despite opposition on both sides of the border."
+    },
+    {
+      "qid": "Q150701",
+      "reason": "Under Anne, England and later Great Britain fought France and Bourbon Spain from May 1702 until the Peace of Utrecht, shaping two-party politics and Britain's rise as a European land power."
+    },
+    {
+      "qid": "Q126188",
+      "reason": "Her Catholic father, whom Anne broke with during the 1688 invasion and whose exiled line threatened her Protestant succession."
+    },
+    {
+      "qid": "Q189508",
+      "reason": "The 1688 upheaval in which Anne backed William of Orange against her father, placing her next in line behind William and Mary."
+    },
+    {
+      "qid": "Q130812",
+      "reason": "Her elder sister and predecessor, with whom Anne shared a Protestant upbringing before their bitter estrangement over finances and Sarah Churchill."
+    },
+    {
+      "qid": "Q129987",
+      "reason": "Her Dutch brother-in-law who reigned until 1702; after Mary's death, Anne became his heir apparent and eventually succeeded him."
+    },
+    {
+      "qid": "Q130805",
+      "reason": "Her second cousin from Hanover who succeeded her in 1714 under the Act of Settlement 1701, ending the House of Stuart."
+    },
+    {
+      "qid": "Q57224",
+      "reason": "Designated as Anne's Protestant heir by the Act of Settlement 1701, though she died two months before Anne."
+    },
+    {
+      "qid": "Q7742",
+      "reason": "Her principal foreign rival, who sheltered her exiled father and half-brother before recognizing the Hanoverian succession in the Treaty of Utrecht."
+    },
+    {
+      "qid": "Q122553",
+      "reason": "Her uncle, who instructed that Anne and Mary be raised Anglican and arranged Anne's marriage to Prince George of Denmark."
+    }
+  ],
+  "meta": {
+    "qid": "Q119702",
+    "locale": "en",
+    "subjectDates": "1665–1714",
+    "approvedAt": "2026-12-20T13:00:07.439Z",
+    "roles": {
+      "writer": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "checker": {
+        "model": "unknown",
+        "thinkingLevel": "1.00"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": false
+  }
+}

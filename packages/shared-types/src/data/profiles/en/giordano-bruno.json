@@ -1,0 +1,104 @@
+{
+  "overview": "Born Filippo Bruno in Nola near Naples, Giordano Bruno (1548–1600) was an Italian Dominican friar, philosopher, astronomer, and esotericist who became famous first for his art of memory and later for his radical cosmology. Pushing beyond Nicolaus Copernicus's Sun-centered model and earlier speculation by Nicholas of Cusa, his 1584 dialogues—including The Ash Wednesday Supper and On the Infinite, Universe and Worlds—argued that the universe is infinite and centerless, that stars are distant suns with planets, and that other worlds might carry life. Arrested in Venice in 1592 and sent to Rome, he was tried by the Roman Inquisition for heresy over core Catholic doctrines—such as the Trinity, Christ's divinity, and transubstantiation—alongside reincarnation and multiple worlds, and burned alive in Campo de' Fiori in 1600. Though historians still debate whether cosmology or theology weighed more heavily in the verdict, Bruno became an enduring symbol of free thought, and all his works were placed on the Catholic Index of Prohibited Books in 1603.",
+  "keyMoments": [
+    {
+      "date": "1576",
+      "title": "Flight from the Dominican monastery",
+      "text": "After joining the order in Naples at seventeen, Bruno quickly drew suspicion for forbidden books and free thinking. In later testimony, he said superiors twice opened proceedings against him—for casting away saints' images and for pointing a novice to controversial texts. Then he was reported for defending the **Arian heresy**, and an annotated copy of banned **Erasmus** writings turned up hidden in the latrine. Learning an indictment was being prepared, he shed his habit and **escaped Naples**, starting years on the move across Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
+    },
+    {
+      "date": "1584",
+      "title": "The cosmological dialogues in London",
+      "text": "Living at the French embassy under ambassador Michel de Castelnau, Bruno turned a brief English stay into his most productive period. In **The Ash Wednesday Supper** and **On the Infinite, Universe and Worlds**, he rejected solid planetary spheres and pictured an endless cosmos of distant suns and inhabited worlds, drawing on Nicholas of Cusa, while Thomas Digges had already published an infinite-universe model in 1576. The sharp tone of those works offended readers and cost him friends. Some were printed secretly by **John Charlewood**, bearing false Venice or Paris title pages.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
+    },
+    {
+      "date": "1592–1593",
+      "title": "Betrayal in Venice and transfer to Rome",
+      "text": "Drawn back from the Holy Roman Empire, Bruno applied unsuccessfully for a Padua mathematics chair that went to **Galileo Galilei** a year later. Moving to Venice in March 1592 to teach memory techniques to patrician **Giovanni Mocenigo**, he let slip heterodox ideas within about two months, and his host denounced him. Arrested in May, Bruno defended his views as philosophical rather than dogmatic. Venetian authorities resisted extraditing him for months, yet finally yielded to the **Roman Inquisition** and sent him to Rome in January 1593.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
+    },
+    {
+      "date": "1600",
+      "title": "Sentence and execution at Campo de' Fiori",
+      "text": "After seven years of Roman confinement, Bruno refused Inquisitor **Cardinal Bellarmine**'s demand for a full recantation, holding to his cosmology against charges over Catholic doctrine, magic, reincarnation, and multiple worlds. On 20 January 1600, **Pope Clement VIII** declared him a heretic and ordered him handed over to the secular arm. When the Inquisition formally read his death sentence on 8 February, he reportedly replied that they perhaps pronounced it with greater fear than he received it. On 17 February, stripped naked with his tongue imprisoned, he was **burned alive**, his ashes thrown into the Tiber.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "After arriving in Paris, Bruno grew so renowned for his memory that **King Henry III** summoned him to test whether the talent was natural or achieved by magic. By Bruno's own account, he convinced the monarch it came from organized knowledge rather than sorcery and dedicated his 1582 book The Shadows of Ideas to him. Henry rewarded him with a **salaried lectureship**, launching Bruno into Europe's most powerful courts.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
+    },
+    {
+      "text": "Drop a stone from the mast of a smoothly moving ship, and it lands straight at the foot rather than lagging behind. In The Ash Wednesday Supper, Bruno used that thought experiment—now known as **Galileo's ship**—to answer critics who claimed winds and clouds would give away a spinning Earth. Because air and objects on the planet share its motion, like passengers aboard a vessel, his argument **anticipated the relativity principle** later associated with Galileo.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
+    },
+    {
+      "text": "In 1889, nearly three centuries after the execution, Rome raised a hooded statue of Bruno on the site where he burned, overcoming sharp opposition from the clerical party. The monument became possible only after the Kingdom of Italy's **1870 capture of Rome** ended papal temporal rule over the city. Dedicated by **the age he predicted, here where the pyre burned**, the statue cemented a condemned heretic's afterlife as a civic symbol of free thought.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
+    },
+    {
+      "text": "Beyond Earth, the sky now bears Bruno's name. On the **far side of the Moon** sits a 22-kilometer impact crater called Giordano Bruno, joined by main-belt asteroids 5148 Giordano and 13223 Cenaceneri, named after The Ash Wednesday Supper. Fittingly for a philosopher who imagined inhabited worlds, the **SETI League** established an annual award—proposed in 1995 on the 395th anniversary of his death—for advancing the search for extraterrestrial intelligence, with a trophy called a Bruno. The organization last listed a recipient in 2013 and ended active operations in 2024.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "nicolaus-copernicus",
+      "reason": "His Sun-centered model gave Bruno the foundation he extended into an infinite universe of distant suns and orbiting worlds.",
+      "name": "Nicolaus Copernicus",
+      "lane": "people"
+    },
+    {
+      "slug": "galileo-galilei",
+      "reason": "Won the Padua mathematics chair Bruno had sought, shared the Copernican view and the moving-ship argument Bruno anticipated, and later faced Cardinal Bellarmine before recanting.",
+      "name": "Galileo Galilei",
+      "lane": "people"
+    },
+    {
+      "slug": "clement-viii",
+      "reason": "As pope, he declared Bruno a heretic on 20 January 1600, preceding the Inquisition's death sentence.",
+      "name": "Clement VIII",
+      "lane": "people"
+    },
+    {
+      "slug": "henry-iii-of-france",
+      "reason": "Granted Bruno a salaried lectureship in Paris after testing his memory and wrote the letters of recommendation that opened England to him.",
+      "name": "Henry III of France",
+      "lane": "people"
+    },
+    {
+      "slug": "nicholas-of-cusa",
+      "reason": "Suggested an infinite universe and possible alien life in On Learned Ignorance (1440), inspiring Bruno to call him \"the divine Cusanus\" and credit him on multiple worlds.",
+      "name": "Nicholas of Cusa",
+      "lane": "people"
+    },
+    {
+      "slug": "aristotle",
+      "reason": "Defined the geocentric natural philosophy Bruno challenged across Europe, including in 120 Parisian theses that sparked a violent quarrel in 1586.",
+      "name": "Aristotle",
+      "lane": "people"
+    },
+    {
+      "slug": "erasmus",
+      "reason": "An annotated copy of Erasmus's banned writings, found hidden in the Naples monastery latrine, contributed to Bruno's flight from the Dominican Order in 1576.",
+      "name": "Erasmus",
+      "lane": "people"
+    },
+    {
+      "slug": "james-joyce",
+      "reason": "Built Bruno's principle of the \"coincidence of contraries\" into Finnegans Wake, weaving puns on his name and birthplace throughout the novel.",
+      "name": "James Joyce",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Portrait%20of%20Giordano%20Bruno%20in%20%22Opere%22%20Wellcome%20L0015152%20%28cropped%29.jpg",
+  "imageAttribution": "https://wellcomeimages.org/indexplus/obf_images/bc/3d/265d1be073eb34224006d0d35b02.jpg\n\nGallery: https://wellcomeimages.org/indexplus/image/L0015152.html\nWellcome Collection gallery (2018-04-01): https://wellcomecollection.org/works/qgt4dt8k CC-BY-4.0, via Wikimedia Commons"
+}

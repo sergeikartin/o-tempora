@@ -1,0 +1,92 @@
+{
+  "overview": "Aaron is a prophet and the first High Priest of Israel in the Hebrew Bible, best known as the elder brother and spokesman of Moses during the Exodus from Egypt. In the Torah, God grants Aaron and his male descendants an exclusive hereditary priesthood, making him the traditional ancestor of Jewish priests known as kohanim. Historians have no evidence for Aaron outside religious texts, and many think priestly families claiming his descent rose to dominance only in the Second Temple period. He is also venerated as a saint in several Christian traditions and honored as the prophet Harun in the Quran.",
+  "keyMoments": [
+    {
+      "date": "Before the Exodus",
+      "title": "Speaking for Moses",
+      "text": "Raised in the Land of Goshen while Moses grew up in the royal court, Aaron stepped forward when his younger brother protested that he could not speak well. God appointed Aaron as **his brother’s prophet** to carry their demands before **Egypt’s king**. At Moses’s command, Aaron’s rod turned into a snake and brought on the **first three plagues**, after which Moses began acting and speaking largely on his own.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aaron"
+    },
+    {
+      "date": "At Mount Sinai",
+      "title": "The golden calf",
+      "text": "During Moses’s prolonged absence on the summit, the Israelites pressed Aaron to make an **idol of gold**. God nearly destroyed the nation in anger until Moses intervened and led loyal **Levites** to execute many culprits, with a plague striking the rest. Yet Deuteronomy says Aaron escaped punishment because Moses interceded for him. Later traditions softened the blot even further: rabbinic commentators excused him, and the **Quran** blames a figure named Samiri instead.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aaron"
+    },
+    {
+      "date": "After the Sinai revelation",
+      "title": "Founding the priesthood",
+      "text": "At the wilderness sanctuary, Moses anointed Aaron and his sons, dressed them in sacred robes, and gave them the **Urim and Thummim** to discern God’s will. His family received a **monopoly over altar offerings**, leaving the rest of the tribe of Levi in subordinate duties. After Aaron completed the first offerings, fire from the Lord consumed the sacrifice as the crowd fell on their faces—yet that same day, divine fire killed his eldest sons, **Nadab and Abihu**, for offering “strange” incense.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aaron"
+    },
+    {
+      "date": "End of the wilderness journey",
+      "title": "Death on Mount Hor",
+      "text": "Barred from entering Canaan after Moses struck a rock twice for water instead of speaking to it, Aaron reached his final days in the fortieth year after leaving Egypt. In the Book of Numbers, Moses led Aaron and his son **Eleazar** up Mount Hor, stripped Aaron of his **priestly garments**, and dressed Eleazar in them before Aaron died at age 123, mourned for thirty days. Deuteronomy, however, places his death and burial at **Moserah**—seven travel stages away in Numbers’ own itinerary.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aaron"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1979, excavators recovered two tiny silver scrolls from a Jerusalem burial cave after a **13-year-old volunteer** revealed that a long-ago ceiling collapse had preserved one chamber’s contents. They carry a version of the Priestly Blessing that the Book of Numbers instructs Aaron and his sons to recite over Israel, and—dated to just before Jerusalem’s fall around 587/6 BC—hold the **oldest known surviving citations** of text found in the Hebrew Bible. Scholars note, though, that the amulets prove the blessing’s antiquity, not necessarily that the full Book of Numbers existed yet.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls"
+    },
+    {
+      "text": "In the late 1990s, geneticists tested whether male kohanim—traditionally patrilineal descendants of Aaron—shared a Y-chromosome signature, dubbing a common six-marker pattern the **Cohen Modal Haplotype**. Early dating placed a shared ancestor roughly 3,000 years ago, sparking excitement over a possible “Y-chromosomal Aaron.” Higher-resolution studies later showed there was **no single biblical-era founder**: in a 2009 sample, about 46% of kohanim belonged to one Near Eastern lineage, all sampled kohanim spanned 21 haplogroups, and Samaritan priests carried a different lineage entirely.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Y-chromosomal_Aaron"
+    },
+    {
+      "text": "One of pop culture’s most recognizable hand gestures comes straight from the **Aaronic blessing**, which the Book of Numbers instructs Aaron and his sons to speak over Israel. During the ceremony, priests cover their heads and hands with prayer shawls and split the four fingers of each hand into two pairs, forming the Hebrew letter shin. In the mid-1960s, actor **Leonard Nimoy** remembered peeking from under his father’s shawl as a child and adapted that shape into Spock’s raised-hand Vulcan salute on Star Trek.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Priestly_Blessing"
+    },
+    {
+      "text": "A twin-peaked mountain near Petra in Jordan, **Jebel Harun** (“Mountain of the Prophet Aaron”), preserves centuries of overlapping reverence across faiths. Because the first-century historian Josephus placed Aaron’s death on a mountain near Petra, tradition later identified this peak as biblical Mount Hor. Today a **Mamluk-period mosque** marking his traditional tomb crowns the summit over remains of a Byzantine church, while a fifth-century memorial church in the western saddle anchored a monastic pilgrimage center once called “the House of our Lord the Saint High-Priest Aaron.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Hor"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "moses",
+      "reason": "Younger brother whom Aaron served as spokesman before Pharaoh and alongside whom he led the Israelites during the Exodus and wilderness years.",
+      "name": "Moses",
+      "lane": "people"
+    },
+    {
+      "slug": "joshua",
+      "reason": "Replaced Aaron as Moses’s assistant after Mount Sinai, when Aaron shifted to serving as the first High Priest of Israel.",
+      "name": "Joshua",
+      "lane": "people"
+    },
+    {
+      "slug": "john-the-baptist",
+      "reason": "Described in the Gospel of Luke as a descendant of Aaron through both parents, Zechariah and Elizabeth.",
+      "name": "John the Baptist",
+      "lane": "people"
+    },
+    {
+      "slug": "babylonian-captivity",
+      "reason": "Marks the era when Aaronide priestly claims become prominent in biblical texts, leading many scholars to date their dominance to the Second Temple period.",
+      "name": "Babylonian captivity",
+      "lane": "milestones"
+    },
+    {
+      "slug": "ezekiel",
+      "reason": "Focuses heavily on priestly hierarchy but names Zadokites rather than Aaronides, key evidence in debates over when Aaron’s line gained control.",
+      "name": "Ezekiel",
+      "lane": "people"
+    },
+    {
+      "slug": "josephus",
+      "reason": "First-century historian who placed biblical Mount Hor among the mountains near Petra, grounding the later tradition identifying Aaron’s tomb with Jebel Harun.",
+      "name": "Josephus",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Aaron",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jacques%20Berg%C3%A9%2C%20Aaron-%20Aaron%2C%20KBS-FRB.jpg",
+  "imageAttribution": "Jacques Bergé, via Wikimedia Commons"
+}

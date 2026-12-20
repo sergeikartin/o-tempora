@@ -1,0 +1,114 @@
+{
+  "overview": "Hillary Clinton (born 1947) is an American politician, lawyer, and diplomat whose career spans more than three decades at the center of U.S. public life. She served as First Lady from 1993 to 2001 during the presidency of her husband, Bill Clinton, represented New York in the U.S. Senate from 2001 to 2009, and led the State Department as Secretary of State under President Barack Obama from 2009 to 2013. In 2016, she became the first woman nominated for president by a major U.S. political party, winning the national popular vote but losing the Electoral College to Donald Trump. She remains the only First Lady to have run for or held elected office, leaving a prominent record across health care, children’s legislation, women’s rights diplomacy, and U.S. foreign policy.",
+  "keyMoments": [
+    {
+      "date": "1993–1994",
+      "title": "“Hillarycare” dies without a vote",
+      "text": "In January 1993, President Bill Clinton placed his wife in a West Wing office to chair the **National Health Care Reform** task force. Its sweeping proposal for employer-mandated coverage drew fierce opposition and split Democrats; by September 1994 it collapsed without a floor vote in either chamber despite Democratic majorities. Afterward, Republicans campaigned heavily against the plan in the **1994 midterm elections**, while her approval rating sank from the high 50s to **35 percent**, prompting the White House to downplay her policy role.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hillary_Clinton"
+    },
+    {
+      "date": "September 1995",
+      "title": "A defiant speech in Beijing",
+      "text": "Before delegates from more than **180 countries** at the Fourth World Conference on Women, Clinton resisted both **Chinese and internal administration pressure** to soften her remarks. Condemning abuses against women worldwide and inside China itself, she declared that human rights are women’s rights and **women’s rights are human rights**. The address became a defining moment of her diplomacy and gave global advocates a line still echoed years later.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hillary_Clinton"
+    },
+    {
+      "date": "2011",
+      "title": "Pushing for intervention in Libya",
+      "text": "As the 2011 Arab Spring erupted into civil war against **Muammar Gaddafi**, Clinton joined UN ambassador Susan Rice and National Security Council official Samantha Power in backing military force. Her shift proved a **key turning point**, overcoming opposition from Defense Secretary **Robert Gates** and senior security advisers to secure Arab and UN approval. Rebels toppled Gaddafi later that year, yet the country collapsed into a failed state, leaving the operation’s wisdom fiercely debated ever since.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hillary_Clinton"
+    },
+    {
+      "date": "November 2016",
+      "title": "Defeat in the 2016 presidential race",
+      "text": "Entering autumn as the **first woman** nominated by a major U.S. party, Clinton faced relentless coverage of her private email server—the race’s top topic—revived October 28 when **FBI Director James Comey** alerted Congress to newly found emails before reaffirming the bureau’s July conclusion on November 6. She won the popular vote by **more than 2.8 million ballots** yet lost the Electoral College to Donald Trump, 306 to 232 initially. Only four prior U.S. candidates had won the popular vote and still lost.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hillary_Clinton"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Decades before leading the Democratic ticket, a young Hillary Rodham belonged squarely to the other party. Raised in a conservative household outside Chicago, she volunteered for **Barry Goldwater**’s 1964 presidential campaign and became president of the **Wellesley Young Republicans** as a college freshman, calling herself “a mind conservative and a heart liberal.” Shifts over civil rights, Vietnam, and the 1968 Republican convention led her to leave the GOP for good.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hillary_Clinton"
+    },
+    {
+      "text": "Alongside her political offices, Clinton owns a **Grammy Award**. At the 1997 ceremony, the audio edition of her bestselling book “It Takes a Village” won **Best Spoken Word or Non-Musical Album**, beating Garrison Keillor, Charles Kuralt, and a Hollywood cast featuring Lauren Bacall, Jack Lemmon, Martin Landau, and Gregory Peck—who had recorded an album about former president Harry S. Truman.",
+      "isLegend": false,
+      "sourceUrl": "https://www.grammy.com/awards/categories/best-spoken-word-or-non-musical-album/1997/"
+    },
+    {
+      "text": "A quirk of the U.S. political calendar briefly left Clinton holding **both roles at once**. Sworn in to represent New York in the U.S. Senate on January 3, 2001, she began her term **17 days before** Bill Clinton left office at George W. Bush’s inauguration—making her the first person in U.S. history to serve simultaneously as First Lady and a sitting senator.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hillary_Clinton"
+    },
+    {
+      "text": "In March 2009 in Geneva, Clinton marked a bid to thaw U.S.–Russia ties by handing Foreign Minister Sergey Lavrov a **red button**—the type used for industrial emergency stops—marked “reset” in English. Alongside it sat the Russian word **“peregruzka,” which means “overload,”** rather than “perezagruzka,” meaning “reset.” After Clinton smoothed over the slip politely, the two diplomats pressed the button together.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Russian_reset"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1124",
+      "reason": "Her husband and political partner, during whose presidency (1993–2001) she served as First Lady and led major healthcare and child-welfare initiatives."
+    },
+    {
+      "qid": "Q76",
+      "reason": "Defeated her in the 2008 Democratic presidential primaries and appointed her Secretary of State, in which role she served during his first term (2009–2013)."
+    },
+    {
+      "qid": "Q22686",
+      "reason": "Republican rival who defeated her in the 2016 presidential election, winning the Electoral College despite her popular-vote lead of more than 2.8 million ballots."
+    },
+    {
+      "qid": "Q545449",
+      "reason": "She voted for the October 2002 resolution authorizing military force against Iraq, a decision that hurt her 2008 primary campaign and that she later called a mistake."
+    },
+    {
+      "qid": "Q359442",
+      "reason": "Vermont senator who mounted an unexpectedly strong challenge to her in the 2016 Democratic primaries before endorsing her in July 2016 ahead of the party convention."
+    },
+    {
+      "qid": "Q33761",
+      "reason": "Wave of Middle East and North African uprisings that shaped her tenure as Secretary of State, including her push for military intervention in Libya."
+    },
+    {
+      "qid": "Q10806",
+      "reason": "Defined her first Senate term, when she helped secure $21 billion in World Trade Center redevelopment funds and investigated first responders’ health problems."
+    },
+    {
+      "qid": "Q1317",
+      "reason": "During 2011 deliberations she argued in favor of the Pakistan raid that killed him and afterward played a key role in withholding photographs of his body."
+    }
+  ],
+  "meta": {
+    "qid": "Q6294",
+    "locale": "en",
+    "subjectDates": "1947–present",
+    "approvedAt": "2026-12-20T04:48:45.055Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

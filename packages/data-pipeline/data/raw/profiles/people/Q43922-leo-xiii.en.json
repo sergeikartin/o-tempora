@@ -1,0 +1,106 @@
+{
+  "overview": "Leo XIII (1810–1903) led the Catholic Church from 1878 to 1903, becoming the first pope in over a millennium to govern without the Papal States. Facing rapid industrialization and secular politics, he engaged the modern world through diplomacy—reaching compromises that eased anti-Catholic tensions in Bismarck's Germany—and scholarship, reviving the philosophy of Thomas Aquinas in Aeterni Patris (1879) and opening the Vatican Secret Archives to researchers. He also reaffirmed opposition to Freemasonry in Humanum genus (1884) and wrote 86 encyclicals, including 11 promoting the rosary. His most enduring document, Rerum novarum (1891), rejected both atheistic communism and unrestrained capitalism while defending private property and workers' rights to fair wages, safe conditions, and trade unions, establishing the foundations of modern Catholic social teaching.",
+  "keyMoments": [
+    {
+      "date": "1878",
+      "title": "A conclave without a kingdom",
+      "text": "Following the death of Pius IX in February 1878, cardinals gathered in Rome to elect a leader for a Church stripped of the **Papal States** by 1870. On the third ballot, Cardinal Pecci won **44 of 61 votes** and chose his regnal name to honor **Leo XII**, admiring his support for education and diplomatic conciliation. Crowned on 3 March, he became the first pope since the 8th century never to hold temporal territory, steering the office toward persuasion and diplomacy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIII"
+    },
+    {
+      "date": "1879",
+      "title": "Back to medieval reason",
+      "text": "On 4 August 1879, Leo XIII issued **Aeterni Patris**, designating the medieval thought of **Thomas Aquinas** as the Catholic Church's official philosophical and theological system. The encyclical made Thomism normative not only for training priests but also for educating lay students at universities. That October he established the Pontifical Academy of St. Thomas Aquinas and commissioned a critical edition of the medieval thinker's complete works, the **Leonine Edition**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIII"
+    },
+    {
+      "date": "1881",
+      "title": "Letting historians in",
+      "text": "Long kept restricted partly out of concern that Protestant scholars would use them to embarrass the Church, the **Vatican Secret Archives** gained a reading room for researchers on 1 January 1881. Two years later, German Protestant historian **Theodor von Sickel** published archival findings defending the Church against forgery charges, reinforcing the pope's confidence. Leo XIII formally backed impartial research that August and soon told visiting scholars that the Vatican did not fear having its documents published.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vatican_Apostolic_Archive"
+    },
+    {
+      "date": "1891",
+      "title": "A charter for industrial labor",
+      "text": "On 15 May 1891, Leo XIII issued **Rerum novarum**, warning that unchecked competition and concentrated wealth had forced on impoverished workers a yoke \"little better than that of slavery itself.\" The encyclical rejected **socialist calls** to abolish private property, arguing instead that wage-earners needed secure ownership and sufficient pay to support their families. By backing **workingmen's unions** as a natural right alongside employer duties toward labor, it placed the papacy squarely inside the debate over modern industrial capitalism.",
+      "sourceUrl": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Long before modern drug bans, Leo XIII drank **Vin Mariani**, a Bordeaux wine steeped with coca leaves that extracted 6 milligrams of cocaine per fluid ounce—rising to 7.2 in export bottles. He even appeared on a promotional poster endorsing the tonic and awarded its Corsican-born French creator, Angelo Mariani, a **Vatican gold medal**. That same coca wine apparently inspired the 1885 drink that became Coca-Cola.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vin_Mariani"
+    },
+    {
+      "text": "In 1898, inventor W. K. Dickson captured the first motion picture of a pope, filming Leo XIII on a throne, arriving in a horse-drawn carriage, sitting on a bench, and **blessing the camera**. Because he was born in 1810, he may be the **earliest-born known person** ever to appear on film. He was also the first pope whose voice was recorded, praying the Ave Maria.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIII"
+    },
+    {
+      "text": "After Pius IX's 31-year pontificate, many cardinals reportedly backed the 67-year-old Pecci in 1878 assuming his age and health meant a **brief transitional reign**. Instead, he served for 25 years—the first pope born in the 19th century and the first to die in the 20th—reaching 93 as the **oldest verified pope** in office. When rumors about his health circulated late in life, he was known to mischievously walk about briskly to dispel them.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIII"
+    },
+    {
+      "text": "According to a popular legend, after celebrating Mass on 13 October 1884, Leo XIII had a **vision of the devil** and Saint Michael driving demons back to Hell—prompting him to compose the **Prayer to Saint Michael** and mandate it after every Low Mass. In reality, the prayer first appeared under Pius IX during the Franco-Prussian War. Leo XIII revised and expanded its use, yet extensive records of his decision mention no vision.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIII"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q43720",
+      "reason": "Leo XIII's immediate predecessor as pope, who elevated him to cardinal in 1853 and appointed him Camerlengo in 1877; Leo continued his self-imposed confinement in the Vatican and his ban on Italian Catholics voting or holding elected office."
+    },
+    {
+      "qid": "Q9438",
+      "reason": "Leo XIII revived Aquinas's medieval system, Thomism, as the Catholic Church's official philosophical and theological foundation in Aeterni Patris (1879) and launched the critical Leonine Edition of his works."
+    },
+    {
+      "qid": "Q51122",
+      "reason": "The unification movement dissolved the Papal States by 1870, leaving Leo XIII as the first pope since the 8th century without temporal territory and shaping much of his foreign policy."
+    },
+    {
+      "qid": "Q8442",
+      "reason": "As German Chancellor, Bismarck waged the anti-Catholic Kulturkampf; during Leo XIII's pontificate, informal compromises were reached and restrictions on German Catholics subsided."
+    },
+    {
+      "qid": "Q43734",
+      "reason": "Pope Gregory XVI launched Pecci's early career, naming him personal prelate, papal legate to Benevento and Perugia, and archbishop and nuncio to Belgium in 1843."
+    },
+    {
+      "qid": "Q43739",
+      "reason": "Leo XIII elevated Giuseppe Sarto to the College of Cardinals in 1893, ten years before Sarto succeeded him as Pope Pius X."
+    },
+    {
+      "qid": "Q43727",
+      "reason": "Cardinal Pecci chose the regnal name Leo XIII in memory of Leo XII, whose support for education and conciliatory diplomacy he admired."
+    },
+    {
+      "qid": "Q6109517",
+      "reason": "Elected pope in 2025, Robert Francis Prevost took the name Leo XIV in honor of Leo XIII, citing the social justice encyclical Rerum novarum as a main reason."
+    }
+  ],
+  "meta": {
+    "qid": "Q43922",
+    "locale": "en",
+    "subjectDates": "1810–1903",
+    "approvedAt": "2026-12-20T04:49:00.189Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": false
+  }
+}

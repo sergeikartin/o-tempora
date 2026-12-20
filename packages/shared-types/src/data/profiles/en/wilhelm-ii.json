@@ -1,0 +1,109 @@
+{
+  "overview": "Wilhelm II (1859–1941) was the last German Emperor and King of Prussia, reigning from 1888 until his abdication in 1918. After forcing out longtime Chancellor Otto von Bismarck in 1890, he presided over Germany's rise as Europe's largest manufacturer, sponsored scientific institutes, acquired colonies in China and the Pacific, and launched a naval arms race with Britain—yet impulsive statements and crises like his 1905 intervention in Morocco left Germany increasingly isolated. During the July Crisis of 1914, his guarantee of military support to Austria-Hungary helped plunge Europe into World War I, in which effective control of the war effort passed to Field Marshal Paul von Hindenburg and General Erich Ludendorff by 1916. Facing military defeat and revolution in November 1918, he fled into exile in the Netherlands, ending the German Empire and centuries of Hohenzollern rule over Prussia.",
+  "keyMoments": [
+    {
+      "date": "1890",
+      "title": "Break with Bismarck",
+      "text": "After clashing over **anti-Socialist laws** and labor reforms for striking miners, Wilhelm turned on the aging chancellor who had built the empire. Furious to learn that **Otto von Bismarck** had opened coalition talks with the Catholic Centre Party without consulting the throne, the emperor confronted him and forced his resignation in March 1890. Choosing more pliant civil servants to pursue his **New Course**, Wilhelm claimed direct sway over policy—a rupture immortalized two weeks later by Punch's famous cartoon \"Dropping the Pilot.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#Dismissal_of_Bismarck"
+    },
+    {
+      "date": "1897–1900",
+      "title": "Launching the naval arms race",
+      "text": "Determined to build a fleet to rival Britain's Royal Navy, the emperor appointed Admiral **Alfred von Tirpitz** in 1897 to lead Germany's shipbuilding drive. Backed by Wilhelm, Tirpitz pushed through **naval bills** in 1898 and 1900 under his **Risk Theory**, aiming to threaten Britain into accepting German demands with a powerful battlefleet concentrated in the North Sea. The buildup backfired diplomatically, making Germany Britain's most feared rival, and severely strained German finances once construction shifted to costly dreadnoughts.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#Naval_arms_race_with_Britain"
+    },
+    {
+      "date": "June–July 1914",
+      "title": "The blank cheque to Vienna",
+      "text": "Shocked by Archduke Franz Ferdinand's June 1914 assassination, Wilhelm backed Austria-Hungary's use of force against Serbia—a pledge remembered as the **blank cheque**. After his North Sea cruise, he returned on 27 July and read Serbia's reply the next morning, judging every pretext for war gone. Yet his belated push to restrain Vienna was overtaken hours later when **Austria-Hungary** declared war on Serbia, triggering Russian mobilization. When General **Helmuth von Moltke** insisted Germany could not redirect its attack from France, a panicked Wilhelm told him his famous uncle would have answered differently.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#World_War_I"
+    },
+    {
+      "date": "November 1918",
+      "title": "Abdication and exile",
+      "text": "As Germany's collapse deepened and mutiny hit his prized **Imperial Navy**, Wilhelm remained at headquarters in Spa, Belgium, hoping to surrender the imperial crown while keeping Prussia's. The constitution tied both thrones together, however, and on 9 November Chancellor Prince Max of Baden announced he had yielded both—hours before a **republic** was proclaimed in Berlin. Told by General Wilhelm Groener that the army would no longer fight for him, Wilhelm crossed into the neutral **Netherlands** the next day and formally abdicated on 28 November.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#Abdication_and_exile"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Following a traumatic breech birth in 1859, Wilhelm grew up with **Erb's palsy**, leaving his left arm withered and roughly six inches shorter than his right. In Prussian military society, he worked hard to disguise the disability on camera—resting the hand on a sword hilt, gripping a cane, or holding **a pair of white gloves** in his left hand to make the limb appear longer.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#Traumatic_birth"
+    },
+    {
+      "text": "Bidding farewell in 1900 to German troops leaving for the Boxer Rebellion in China, Wilhelm urged them to give **no quarter** and forge a fearsome name like Attila's Huns. Although Germany's Foreign Office cut that inflammatory paragraph from its official version, the unedited speech survived—and during World War I, Allied anti-German propaganda turned **\"Hun\"** into its favored epithet for German soldiers.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#Hun_speech_of_1900"
+    },
+    {
+      "text": "On 8 June 1913, marking 25 years on the throne, The New York Times devoted a special supplement to Wilhelm under the banner headline **Kaiser, 25 Years a Ruler, Hailed as Chief Peacemaker**. Its story praised him as the **\"greatest factor for peace that our time can show\"** and credited him with repeatedly rescuing Europe from the brink of war—just over a year before World War I began.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#Historiography"
+    },
+    {
+      "text": "Meant to foster Anglo-German friendship, an October 1908 Daily Telegraph article instead quoted Wilhelm calling the English **\"mad, mad, mad as March hares.\"** Drawn from his private remarks, it alienated Britain, France, Russia, and Japan at once—claiming he belonged to a pro-British minority, had rebuffed French and Russian calls to humiliate Britain in the Second Boer War, and aimed his fleet at Japan. The uproar triggered serious calls to **curb his constitutional powers** and diminished his influence for the rest of his reign.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "world-war-i",
+      "reason": "Wilhelm's 1914 backing of Austria-Hungary helped spark World War I, which stripped him of real command by 1916 and ended his empire in defeat.",
+      "name": "World War I",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "otto-von-bismarck",
+      "reason": "Wilhelm forced out the empire's founding chancellor in March 1890 to claim direct control over policy, turning his former idol into a bitter critic.",
+      "name": "Otto von Bismarck",
+      "lane": "people"
+    },
+    {
+      "slug": "paul-von-hindenburg",
+      "reason": "Field Marshal Hindenburg ran Germany's effective wartime dictatorship from 1916 and eventually advised the emperor to abdicate in November 1918.",
+      "name": "Paul von Hindenburg",
+      "lane": "people"
+    },
+    {
+      "slug": "erich-ludendorff",
+      "reason": "Alongside Hindenburg, General Ludendorff sidelined Wilhelm from wartime strategy and dictated key appointments such as Chancellor Georg Michaelis in 1917.",
+      "name": "Erich Ludendorff",
+      "lane": "people"
+    },
+    {
+      "slug": "franz-joseph-i-of-austria",
+      "reason": "Austria-Hungary's emperor received Wilhelm's backing against Serbia in July 1914 and signed the declaration of war that ignited the wider conflict.",
+      "name": "Franz Joseph I of Austria",
+      "lane": "people"
+    },
+    {
+      "slug": "george-v",
+      "reason": "Wilhelm's British first cousin stood opposite him in World War I, renamed his royal house Windsor in 1917, and opposed Prime Minister David Lloyd George's proposal to hang him.",
+      "name": "George V",
+      "lane": "people"
+    },
+    {
+      "slug": "nicholas-ii-of-russia",
+      "reason": "Russia's last tsar attended the 1913 wedding of Wilhelm's daughter and once posed in German uniform beside him, before Russia's 1914 mobilization pitted their empires against each other.",
+      "name": "Nicholas II of Russia",
+      "lane": "people"
+    },
+    {
+      "slug": "victoria",
+      "reason": "Wilhelm was the eldest of Queen Victoria's 42 grandchildren and hurried to Osborne House to be at her bedside when she died in January 1901.",
+      "name": "Victoria",
+      "lane": "people"
+    },
+    {
+      "slug": "treaty-of-versailles",
+      "reason": "Article 227 of the treaty called for prosecuting Wilhelm \"for a supreme offence against international morality and the sanctity of treaties,\" though the Dutch refused to extradite him.",
+      "name": "Treaty of Versailles",
+      "lane": "milestones"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kaiser%20Wilhelm%20II%20of%20Germany%20-%201902.jpg"
+}

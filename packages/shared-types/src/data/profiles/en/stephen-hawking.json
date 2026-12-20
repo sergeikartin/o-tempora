@@ -1,0 +1,80 @@
+{
+  "overview": "Stephen Hawking (1942–2018) was a British theoretical physicist, cosmologist, and author who served as Cambridge's Lucasian Professor of Mathematics from 1979 to 2009. Working at the intersection of general relativity and quantum mechanics, he collaborated with Roger Penrose on gravitational singularity theorems, predicted that black holes emit radiation (now called Hawking radiation), and brought cosmology to millions of readers through A Brief History of Time (1988). Diagnosed at 21 with an early-onset, slow-progressing form of motor neurone disease that gradually paralyzed him and left him unable to speak after a 1985 tracheotomy, he kept working for more than five decades, eventually communicating through a speech-generating device. His work reshaped how physicists understand black holes, spacetime, and the origin of the universe.",
+  "keyMoments": [
+    {
+      "date": "1963",
+      "title": "A diagnosis at twenty-one",
+      "text": "Growing clumsiness at Oxford and slightly slurred speech at Cambridge led to medical tests in 1963 that identified a rare, slow-progressing form of **motor neurone disease** (ALS). Doctors initially gave him two years to live, plunging him briefly into depression before his supervisor **Dennis Sciama** drew him back to cosmology. Hawking later recalled that facing an early death made life seem worth living. He went on to outlive that estimate by **more than 50 years**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking#Disability"
+    },
+    {
+      "date": "1965–1970",
+      "title": "Reversing a black hole proof",
+      "text": "Amid debate between Big Bang and Steady-state cosmology, Hawking adapted **Roger Penrose**'s work on black hole singularities to the expanding universe in his 1965 thesis. His essay won an auxiliary 1966 **Adams Prize** (while Penrose took the main prize), and in 1970 the pair published a **joint proof** that—without assuming the perfect symmetry of Alexander Friedmann's models—an expanding universe obeying general relativity must contain a singularity under broad energy and causality conditions. When Cambridge placed that thesis online in 2017, it quickly became the repository's most requested item.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking#Career"
+    },
+    {
+      "date": "1974",
+      "title": "Finding a leak in black holes",
+      "text": "After meeting Yakov Zeldovich and Alexei Starobinsky in Moscow, Hawking tried checking their claim that rotating black holes shed particles through quantum uncertainty. Annoyed when his calculations clashed with his own black hole area law—yet backed Jacob Bekenstein's entropy idea—he announced in 1974 that black holes emit **Hawking radiation** and may eventually evaporate. By the late 1970s, physicists widely accepted the once-controversial result as a **major breakthrough**, even though physicist John G. Taylor had dismissed it after a lecture as \"absolute rubbish.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking#Career"
+    },
+    {
+      "date": "1988",
+      "title": "Turning cosmology into a bestseller",
+      "text": "To fund his children's education, Hawking skipped academic presses and signed with mass-market publisher Bantam Books to write for general readers. After a 1985 tracheotomy took his remaining speech, one of his first messages on a new **speech-generating device** asked an assistant to help finish the draft. Pushed through repeated non-technical rewrites by editor Peter Guzzardi, **A Brief History of Time** appeared in 1988, stayed on the Sunday Times bestseller list for a record-breaking **237 weeks**, and had Newsweek dubbing him \"Master of the Universe.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking#Career"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Hawking called his December 1974 bet with Kip Thorne an **insurance policy** against his own life's work. Though he studied black holes, he wagered that the X-ray source Cygnus X-1 was not one: if black holes did not exist, he would win four years of Private Eye; if they did, Thorne won a year of Penthouse. When evidence swung against him, Hawking conceded—according to Thorne, by slipping into Thorne's office while he was in Russia and **signing the framed bet**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cygnus_X-1#Stephen_Hawking_and_Kip_Thorne"
+    },
+    {
+      "text": "Built in 1988 and rooted in MIT researcher Dennis Klatt's early text-to-speech technology, the **CallText 5010** synthesizer produced the distinctive voice long associated with Hawking. Long after newer software appeared, his assistant explained in 2011 that Hawking kept the aging device simply because he identified with it and preferred it to any replacement. A team from Cambridge and Palo Alto eventually **emulated the hardware on a Raspberry Pi**, letting him carry the same voice from January 2018 until his death in March.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/DECtalk"
+    },
+    {
+      "text": "On June 28, 2009, balloons, champagne, and snacks waited inside Gonville and Caius College at Cambridge—yet the invitations went out only **the following day**. Hawking staged the reception for **time travelers**, hoping copies of the invitation and coordinates might survive for millennia so guests from the future could return via a wormhole. After waiting alone in the room for a few hours, he cheerfully treated the empty party as experimental evidence that backward time travel does not work.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hawking%27s_time_traveller_party"
+    },
+    {
+      "text": "Beneath a slate stone carved with concentric rings around a dark ellipse, Hawking's ashes lie in Westminster Abbey near the graves of **Isaac Newton and Charles Darwin**. The memorial adapts Newton's own Latin gravestone inscription into English: \"Here lies what was mortal of Stephen Hawking 1942–2018.\" Below his name sits a ten-character **black hole temperature equation**, condensing his signature idea that black holes are not entirely black but emit a glow.",
+      "isLegend": false,
+      "sourceUrl": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/stephen-hawking"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "general-relativity",
+      "reason": "Einstein's theory of gravity provided the framework for Hawking's singularity theorems with Roger Penrose and his decades-long effort to unite gravity with quantum mechanics.",
+      "name": "general relativity",
+      "lane": "milestones"
+    },
+    {
+      "slug": "gravitational-wave",
+      "reason": "Hawking's second law of black hole mechanics predicted that merging black holes radiating gravitational waves cannot shrink in total horizon area, a prediction confirmed by LIGO's GW250114 observation in 2025.",
+      "name": "gravitational wave",
+      "lane": "milestones"
+    },
+    {
+      "slug": "isaac-newton",
+      "reason": "Hawking held Cambridge's Lucasian Professorship of Mathematics—once occupied by Newton—from 1979 to 2009, and his Westminster Abbey gravestone translates a Latin line from Newton's own epitaph.",
+      "name": "Isaac Newton",
+      "lane": "people"
+    },
+    {
+      "slug": "peter-higgs",
+      "reason": "Hawking publicly debated Higgs and bet that the Higgs boson would never be found, then conceded in 2012 and endorsed Higgs for the Nobel Prize.",
+      "name": "Peter Higgs",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stephen%20Hawking.StarChild.jpg",
+  "imageAttribution": "Tanya Hart, via Wikimedia Commons"
+}

@@ -1,0 +1,138 @@
+{
+  "overview": "Winston Churchill (1874–1965) was a British statesman, soldier, and writer who served as Prime Minister of the United Kingdom during the Second World War (1940–1945) and again from 1951 to 1955. Born into the aristocratic Spencer family, he entered Parliament in 1900, switched twice between the Conservative and Liberal parties, oversaw the disastrous 1915 Gallipoli campaign in the First World War, and spent the 1930s out of office warning against Nazi Germany and appeasement. Taking charge in May 1940, he formed an all-party war government, rallied the public with wartime speeches, and partnered with Franklin D. Roosevelt and Joseph Stalin to defeat the Axis powers—though his record also drew criticism for staunch imperialism, views on race, area bombing, and Britain’s response to the 1943 Bengal famine. Voted out weeks after victory in Europe, he sounded an early Cold War warning about a Soviet “iron curtain” in 1946 and won the 1953 Nobel Prize in Literature for his histories, biographies, and oratory.",
+  "keyMoments": [
+    {
+      "date": "1915",
+      "title": "Fall over Gallipoli",
+      "text": "As First Lord of the Admiralty, Churchill pushed to force the **Dardanelles** and knock the Ottoman Empire out of the First World War. After mines halted an Anglo-French fleet in March, Allied landings stalled in an eight-month campaign claiming **more than 100,000 lives**, with Ottoman totals still disputed. Conservatives demanded his removal from the navy to join a coalition government in May. By November he had resigned from cabinet, soon trading Whitehall for command of an infantry battalion on the **Western Front**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gallipoli_campaign"
+    },
+    {
+      "date": "May 1940",
+      "title": "Refusing peace talks",
+      "text": "On 10 May 1940, as Germany invaded Belgium, Luxembourg, and the Netherlands, Churchill replaced Neville Chamberlain and formed an all-party **war cabinet**. His first speech to Parliament offered only “blood, toil, tears and sweat” in pursuit of victory. Weeks later, with Allied forces retreating to Dunkirk, Foreign Secretary **Lord Halifax** proposed exploring a settlement through still-neutral Italy. Unsure of Chamberlain’s backing, Churchill won solid support from the **outer cabinet**, swinging Chamberlain to fight on and leaving Halifax isolated.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Winston_Churchill"
+    },
+    {
+      "date": "July 1945",
+      "title": "Voted out mid-summit",
+      "text": "Ten weeks after Germany’s surrender, Churchill opened the **Potsdam Conference** with Harry S. Truman and Joseph Stalin, bringing Labour leader **Clement Attlee** alongside him. Nine days in, he flew home for the delayed count of Britain’s 5 July general election, where voters prioritized postwar reform. On 26 July, Labour’s **landslide victory** ended his premiership—sending Attlee back to finish the talks in his seat. When Clementine suggested defeat might be “a blessing in disguise,” Churchill replied: “At the moment it seems very effectively disguised.”",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Winston_Churchill"
+    },
+    {
+      "date": "5 March 1946",
+      "title": "Warning in Missouri",
+      "text": "Introduced by President **Harry S. Truman** at Westminster College in Fulton, Churchill spoke as a private citizen and turned a Midwestern gymnasium into a world stage. Reviewing Europe’s postwar divide, he declared that **“an iron curtain”** had descended from Stettin in the Baltic to Trieste in the Adriatic, placing Central and Eastern capitals under growing Moscow control. To keep peace alongside the United Nations, he proposed a **“special relationship”** between the British Commonwealth and the United States—giving the coming standoff between East and West its defining image.",
+      "sourceUrl": "https://www.nationalchurchillmuseum.org/sinews-of-peace-iron-curtain-speech.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In the 1890s, readers kept mixing up Churchill’s books with those of an unrelated—and far more famous—American namesake whose 1899 historical novel Richard Carvel became a major bestseller and eventually sold roughly two million copies. After the Briton wrote to address the confusion, they agreed he would sign his work Winston Spencer Churchill, soon shortened to **Winston S. Churchill**. Uncannily, both men also attended military colleges, served briefly as officers in the same era, painted as keen amateurs, and entered politics.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Winston_Churchill_(novelist)"
+    },
+    {
+      "text": "Captured after Boer artillery derailed his train in 1899, Churchill argued he should be freed as a non-combatant war correspondent—only to be told he had forfeited that protection by **carrying a revolver**. That December he escaped his Pretoria prison camp, dodging captors by **stowing aboard freight trains** and hiding in a mine until he reached Portuguese East Africa. The flight attracted widespread publicity, and the following October, aged 25, he won his first seat in Parliament.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Winston_Churchill"
+    },
+    {
+      "text": "Few speakers are remembered for more commanding delivery, yet Churchill grew up with a **lateral lisp** that made sibilant “s” sounds a childhood hurdle. By drilling pronunciation exercises, he not only overcame the obstacle but turned it into a rhetorical trademark. His signature touch was calling Hitler a **“Nar-zee”**, stressing the “z” (to rhyme with “khazi”) instead of the usual “ts” in “Nazi.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Winston_Churchill"
+    },
+    {
+      "text": "Members of Parliament funded 1,000 guineas for **Graham Sutherland** to paint Churchill’s 80th-birthday portrait in 1954, intending it for Westminster after his death. Churchill privately called the slumped, scowling canvas “filthy” and “malignant,” yet dryly described it at the unveiling as **“a remarkable example of modern art.”** Hidden in the cellars at Chartwell, the painting was burned within a year—long blamed on Clementine, though later audio recordings attribute the act to secretary Grace Hamblin and her brother, with Clementine’s approval the next morning.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portrait_of_Winston_Churchill_(Sutherland)"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q362",
+      "reason": "Served as Britain’s wartime prime minister from May 1940 until 1945, steering the country against the Axis powers."
+    },
+    {
+      "qid": "Q8007",
+      "reason": "Partnered with Churchill on Lend-Lease aid, the 1941 Atlantic Charter, and Allied strategy prioritizing Germany’s defeat."
+    },
+    {
+      "qid": "Q855",
+      "reason": "Joined Churchill and Roosevelt at Tehran and Yalta before becoming the focus of Churchill’s 1946 “iron curtain” warning."
+    },
+    {
+      "qid": "Q352",
+      "reason": "Nazi dictator whose rearmament Churchill warned against in the 1930s and whose terms he refused to explore in 1940."
+    },
+    {
+      "qid": "Q10664",
+      "reason": "Prime minister whose appeasement Churchill attacked, before Chamberlain recalled him to the Admiralty in 1939 and stepped down for him in May 1940."
+    },
+    {
+      "qid": "Q154720",
+      "reason": "Air battle over Britain during Churchill’s first summer as prime minister, when he immortalized RAF pilots as “the few.”"
+    },
+    {
+      "qid": "Q164983",
+      "reason": "Disastrous 1915 offensive backed by Churchill as First Lord of the Admiralty, costing him his post and shadowing his career."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "Postwar standoff whose defining Western metaphor Churchill popularized in his March 1946 speech in Fulton, Missouri."
+    },
+    {
+      "qid": "Q361",
+      "reason": "Conflict in which Churchill ran the Royal Navy, fell over the Dardanelles, commanded a battalion on the Western Front, and returned as Minister of Munitions."
+    },
+    {
+      "qid": "Q522837",
+      "reason": "Wartime famine in British India for which Churchill’s government faced lasting criticism over limiting grain imports amid shipping shortages."
+    },
+    {
+      "qid": "Q154255",
+      "reason": "Pact allowing Germany to annex the Sudetenland, which Churchill condemned in the Commons as “a total and unmitigated defeat.”"
+    },
+    {
+      "qid": "Q2042",
+      "reason": "Free French leader whose tense wartime partnership with Churchill ruptured during the 1945 Levant Crisis in Syria."
+    },
+    {
+      "qid": "Q1001",
+      "reason": "Indian independence leader whom Churchill fiercely opposed, resigning from the Conservative Shadow Cabinet in 1931 over Indian Dominion status."
+    },
+    {
+      "qid": "Q215112",
+      "reason": "South African war where Churchill’s capture and 1899 prison escape drew widespread publicity shortly before his first election to Parliament."
+    }
+  ],
+  "meta": {
+    "qid": "Q8016",
+    "locale": "en",
+    "subjectDates": "1874–1965",
+    "approvedAt": "2026-12-20T04:48:52.461Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

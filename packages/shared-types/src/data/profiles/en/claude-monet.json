@@ -1,0 +1,121 @@
+{
+  "overview": "Claude Monet (1840–1926) was a French painter and a founder of Impressionism, the late-19th-century movement that broke with official academic painting to capture fleeting light outdoors. Raised in Normandy and working across northern France, from Paris and Argenteuil to his sprawling garden estate in Giverny, he painted rapid, luminous scenes such as Impression, Sunrise—the work that gave Impressionism its name—alongside serial studies of haystacks, Rouen Cathedral, and the foggy Thames in London. During his final decades, his monumental Water Lilies dispensed with traditional horizons to focus on water, sky, and shifting reflections. By putting direct visual perception ahead of polished academic finish, Monet bridged traditional landscape painting and 20th-century abstraction, leaving a lasting imprint on artists from his Impressionist peers to the postwar Abstract Expressionists.",
+  "keyMoments": [
+    {
+      "date": "c. 1858",
+      "title": "Learning to paint outdoors",
+      "text": "As a teenager in Le Havre, Monet earned money drawing caricatures and portraits of acquaintances until the landscape artist **Eugène Boudin** took him on excursions along the coast. Boudin urged him to abandon studio formulas and work **directly from nature** in changing seaside light, redirecting the young artist’s ambitions for good. By 1859, Monet had moved to Paris to pursue painting seriously, defying his merchant father’s wishes. Years later, he still credited Boudin as the master to whom he **owed everything**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Claude_Monet"
+    },
+    {
+      "date": "1874",
+      "title": "An insult names a movement",
+      "text": "In April 1874, Monet helped lead Degas, Pissarro, Renoir, and Sisley in an **independent Paris exhibition**, showing over two hundred works by thirty artists. Among his entries was **Impression, Sunrise**, a misty 1872 view of Le Havre harbor painted from a hotel room. Reviewing the show for Le Charivari, critic **Louis Leroy** seized on the title to mock the group, declaring embryonic wallpaper more finished than that seascape. Intended to ridicule the painters, his coinage stuck as the name of their movement.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Impression,_Sunrise"
+    },
+    {
+      "date": "1890–1895",
+      "title": "Chasing changing weather across repeated subjects",
+      "text": "Restless with Impressionism’s limits, Monet began returning to the same motif—**haystacks, poplars, and Rouen Cathedral**—over and over under shifting skies. As conditions changed through the day, he rotated between as many as **eight canvases at once**, spending roughly an hour on each before the light moved on. Exhibiting 15 haystack views in 1891 and 20 cathedral façades in 1895 brought him major critical and financial triumph. Rather than solid stacks or stone, the real subject had become **time itself** moving across a single form.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Claude_Monet"
+    },
+    {
+      "date": "1922",
+      "title": "Designing the Orangerie Water Lilies",
+      "text": "In the wake of World War I, Monet’s friend **Georges Clemenceau** steered his state gift of massive pond murals away from the Musée Rodin to Paris’s old citrus conservatory, the Orangerie. Once the donation was finalized in 1922, Monet collaborated with architect **Camille Lefèvre** on **two skylight-lit oval rooms** shaped like an infinity symbol to display eight two-meter-high panels spanning 91 meters. Oriented east to west along the sun’s path, the gallery opened in May 1927—months after Monet’s death—as the Musée Claude Monet.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Orangerie"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Convert Impression, Sunrise to black and white and its blazing orange sun **nearly disappears**. Measured with a photometer, the disc shares the **same luminance as the sky** around it. Color vision makes the sun glow vividly out of the fog, while brightness-sensitive pathways in the brain barely separate it from the haze—an optical effect that gives the misty harbor its shimmering realism.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Impression,_Sunrise"
+    },
+    {
+      "text": "Monet’s serene Giverny pond nearly stalled over a **local feud about cattle**. After buying land beyond the railway line in 1893, he asked officials to divert water from the Ru, a branch of the Epte, to expand its pool. Villagers objected, fearing exotic plants would taint the stream and **poison their livestock**. Furious at the delay, Monet won approval three months later—then went on to paint roughly 250 canvases of the garden they had tried to block.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nationalgallery.org.uk/paintings/claude-monet-the-water-lily-pond"
+    },
+    {
+      "text": "Yellowing cataracts muddied blues and greens in the 1910s, forcing Monet to **label his paint tubes** in block letters and paint with fiery reds and yellows. Fearful after failed eye surgeries ruined fellow painter Mary Cassatt’s vision, he delayed treatment until 1923, when doctors removed the clouded lens from one eye. Because normal human lenses filter out ultraviolet rays, its removal **may have let him perceive UV light**—possibly explaining the bluish, violet glows in his late water lilies.",
+      "isLegend": false,
+      "sourceUrl": "https://www.sciencehistory.org/stories/magazine/could-claude-monet-see-like-a-bee/"
+    },
+    {
+      "text": "When Monet died of lung cancer in December 1926, he insisted on a simple burial in the Giverny church cemetery, attended by only about fifty people. At the ceremony, his friend **Georges Clemenceau** pulled off the black cloth draped over the coffin. **“No black for Monet!”** he declared, covering it in floral fabric instead.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Claude_Monet"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "pierre-auguste-renoir",
+      "reason": "Fellow student in Charles Gleyre’s studio who painted alongside Monet, joined the 1874 independent exhibition, and remained a lifelong friend and travel companion.",
+      "name": "Pierre-Auguste Renoir",
+      "lane": "people"
+    },
+    {
+      "slug": "georges-clemenceau",
+      "reason": "Close friend who championed the Orangerie Water Lilies donation, urged Monet to undergo cataract surgery, and replaced his coffin’s black cloth with floral fabric.",
+      "name": "Georges Clemenceau",
+      "lane": "people"
+    },
+    {
+      "slug": "camille-pissarro",
+      "reason": "Friend from the Académie Suisse and fellow 1874 exhibitor whom Monet helped financially in 1892 to buy a house in Éragny-sur-Epte.",
+      "name": "Camille Pissarro",
+      "lane": "people"
+    },
+    {
+      "slug": "edouard-manet",
+      "reason": "Slightly older contemporary who inspired Monet’s circle, painted him in Argenteuil in 1874, and had Monet serve as a pallbearer at his 1883 funeral.",
+      "name": "Édouard Manet",
+      "lane": "people"
+    },
+    {
+      "slug": "franco-prussian-war",
+      "reason": "Drove Monet into exile in London and the Netherlands in 1870–1871, where he encountered Turner’s misty Thames scenes and met his primary dealer, Paul Durand-Ruel.",
+      "name": "Franco-Prussian War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "edgar-degas",
+      "reason": "Core figure alongside Monet in organizing the 1874 independent exhibition that gave Impressionism its name.",
+      "name": "Edgar Degas",
+      "lane": "people"
+    },
+    {
+      "slug": "paul-cezanne",
+      "reason": "Fellow exhibitor in the 1874 independent show whom Monet and Renoir visited in L’Estaque in 1883, and who praised Monet’s extraordinary eye for color.",
+      "name": "Paul Cézanne",
+      "lane": "people"
+    },
+    {
+      "slug": "alfred-sisley",
+      "reason": "Peer from Charles Gleyre’s studio who frequently painted outdoors alongside Monet and took part in the 1874 independent exhibition.",
+      "name": "Alfred Sisley",
+      "lane": "people"
+    },
+    {
+      "slug": "berthe-morisot",
+      "reason": "Founding exhibitor alongside Monet in the 1874 independent show who shared the group’s rejection of academic Salon juries.",
+      "name": "Berthe Morisot",
+      "lane": "people"
+    },
+    {
+      "slug": "j-m-w-turner",
+      "reason": "English painter whose atmospheric depictions of fog on the Thames impressed Monet during his 1870–1871 exile in London.",
+      "name": "J. M. W. Turner",
+      "lane": "people"
+    },
+    {
+      "slug": "world-war-i",
+      "reason": "Drew Monet’s younger son Michel into service and prompted Monet’s Weeping Willow tribute series and his postwar Water Lilies gift to the French state.",
+      "name": "World War I",
+      "lane": "conflicts"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Claude_Monet",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Claude%20Monet%201899%20Nadar%20crop.jpg"
+}

@@ -1,0 +1,116 @@
+{
+  "overview": "Narendra Modi (born 1950 in present-day Gujarat) has served as prime minister of India since May 2014, leading the Hindu nationalist Bharatiya Janata Party (BJP) after serving as chief minister of Gujarat from 2001 to 2014. A member of the Rashtriya Swayamsevak Sangh (RSS) since childhood, he became the first Indian prime minister born after independence in 1947 and won national elections in 2014, 2019, and 2024—though the BJP lost its outright majority in the third. His governments combined higher foreign investment, transport infrastructure spending, digital services, the Goods and Services Tax, a nationwide sanitation campaign, and a controversial 2016 banknote demonetisation with Hindu nationalist measures such as revoking Jammu and Kashmir's special status and enacting the Citizenship Amendment Act. India's longest-serving prime minister outside the Indian National Congress, Modi has maintained high approval ratings and shifted politics to the right, while facing sustained domestic and international criticism over the 2002 Gujarat violence—for which a Supreme Court-authorised investigation found no evidence to prosecute him—alongside democratic backsliding and what critics call an exclusionary, majoritarian agenda.",
+  "keyMoments": [
+    {
+      "date": "2002",
+      "title": "Communal riots engulf Gujarat",
+      "text": "Months after Modi became chief minister, a **train fire near Godhra** killed about 60 passengers, many of them Hindu pilgrims returning from Ayodhya. Modi publicly blamed local Muslims, and after a statewide strike call the next day, anti-Muslim violence swept the state; officials recorded 790 Muslim and 254 Hindu deaths, while independent estimates exceeded 2,000 killed and roughly 150,000 displaced. Scholars consider the state government complicit, though a **Special Investigation Team** appointed by the Supreme Court found no evidence to prosecute Modi—a finding upheld in 2022.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Narendra_Modi#2002_Gujarat_violence"
+    },
+    {
+      "date": "2014",
+      "title": "A single-party landslide reshapes Indian politics",
+      "text": "Bypassing resistance from party veterans such as L. K. Advani, the Bharatiya Janata Party chose Modi as its prime ministerial candidate for the national election, turning the race into an unusually personal campaign. Focusing on Gujarat's economic growth and corruption scandals under the incumbent Congress government, he reached voters through social media and **more than 1,000 hologram rallies**. The BJP captured **282 parliamentary seats** on 31 percent of the vote—India's first single-party majority since 1984—making Modi the first prime minister born after independence.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Narendra_Modi#2014_Indian_general_election"
+    },
+    {
+      "date": "2019",
+      "title": "Jammu and Kashmir loses its special status",
+      "text": "Soon after winning a second term, Modi's government acted on a longstanding goal of the RSS by repealing **Article 370** of the constitution, ending Jammu and Kashmir's autonomy. It also abolished the region's statehood, reorganising it into two **union territories**: Jammu and Kashmir, and Ladakh. Authorities placed the region under lockdown and detained thousands, including hundreds of political leaders, while internet services were not completely restored until **February 2021**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Narendra_Modi#Hindutva"
+    },
+    {
+      "date": "2024",
+      "title": "Coalition politics returns in a third term",
+      "text": "Seeking a third consecutive mandate under the Modi Ki Guarantee slogan, Modi saw a decade of single-party BJP rule give way to coalition bargaining. Although his broader **National Democratic Alliance** won 293 Lok Sabha seats—21 above a simple majority—the BJP itself fell to **240 seats** and could no longer govern alone. In Varanasi, Modi retained his own seat by **152,513 votes**, one of the narrowest margins in percentage points recorded for a sitting Indian prime minister.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "At 18, Modi entered a traditional arranged marriage with 17-year-old Jashodaben Chimanlal Modi, but the union was **never consummated** and he soon left home without divorcing her. For decades, he kept the marriage out of his public statements, acknowledging his wife only in **April 2014**—weeks before the election that made him prime minister. A biographer attributed the long silence to a celibacy requirement that had once applied to full-time RSS campaigners.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Narendra_Modi#Early_life_and_education"
+    },
+    {
+      "text": "Before he ever held elected office, Modi spent the **1975–1977 Emergency** underground in Gujarat after Indira Gandhi banned the RSS. Serving as general secretary of a committee coordinating resistance, he printed anti-government pamphlets, built a network of safe houses, and evaded arrest by travelling in disguise—once as a **Sikh** and once as a monk. He later chronicled those clandestine years in a Gujarati book, Sangharsh Ma Gujarat.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Narendra_Modi#Early_political_career"
+    },
+    {
+      "text": "In March 2005, the United States rejected Modi's diplomatic visa request for a conference and revoked his tourist/business visa under a religious-freedom clause (INA § 212(a)(2)(G)) over the 2002 Gujarat violence—leaving him widely reported as the **only person** publicly sanctioned under that clause. The UK and EU imposed no formal entry bans, instead keeping informal diplomatic boycotts that ended in October 2012 and early 2013. Elected prime minister in 2014, Modi qualified for a head-of-government visa and was invited to **Washington, D.C.**",
+      "isLegend": false,
+      "sourceUrl": "https://tif.ssrc.org/2014/05/15/the-complicated-case-of-narendra-modis-visa/"
+    },
+    {
+      "text": "An unlikely brush with global pop music arrived when **Abundance in Millets**, a track by musicians Falu and Gaurav Shah, featured a speech by Modi promoting the grain. The song earned a nomination for **Best Global Music Performance** at the 2024 Grammy Awards. It was not his only artistic credit: in 2023, Modi also penned the lyrics for two Gujarati garba songs released for autumn Navratri.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Narendra_Modi#Writing_career"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "manmohan-singh",
+      "reason": "Modi succeeded him as prime minister in 2014 after attacking his government on corruption and anti-terror policy, yet continued his foreign-policy approach of multi-alignment.",
+      "name": "Manmohan Singh",
+      "lane": "people"
+    },
+    {
+      "slug": "indian-national-congress",
+      "reason": "As the BJP's chief rival, the party lost power to Modi's 2014 landslide; he is India's longest-serving prime minister from outside its ranks.",
+      "name": "Indian National Congress",
+      "lane": "milestones"
+    },
+    {
+      "slug": "indira-gandhi",
+      "reason": "Her 1975–1977 Emergency pushed Modi underground in Gujarat after the RSS was banned, raising his political profile; critics later compared his centralised style to hers.",
+      "name": "Indira Gandhi",
+      "lane": "people"
+    },
+    {
+      "slug": "covid-19-pandemic",
+      "reason": "Triggered Modi's three-week 2020 total lockdown and a devastating 2021 second wave marked by oxygen shortages, alongside a vaccination drive reaching roughly 1.7 billion doses by January 2022.",
+      "name": "COVID-19 pandemic",
+      "lane": "milestones"
+    },
+    {
+      "slug": "jawaharlal-nehru",
+      "reason": "India's first prime minister became an ideological foil for Modi's political realignment, with government-approved history textbooks under Modi de-emphasising Nehru's role.",
+      "name": "Jawaharlal Nehru",
+      "lane": "people"
+    },
+    {
+      "slug": "donald-trump",
+      "reason": "Built close ties with Modi across the 2019 Howdy Modi rally in Houston and the Namaste Trump rally in Ahmedabad, awarding him the Legion of Merit in December 2020.",
+      "name": "Donald Trump",
+      "lane": "people"
+    },
+    {
+      "slug": "vladimir-putin",
+      "reason": "Deepened defence ties with Modi through the S-400 missile purchase and a 2021 military-cooperation agreement; Modi kept India neutral on Russia's 2022 invasion of Ukraine and received the Order of St. Andrew in 2024.",
+      "name": "Vladimir Putin",
+      "lane": "people"
+    },
+    {
+      "slug": "xi-jinping",
+      "reason": "China's leader during the 2020 border skirmishes along the Line of Actual Control in Ladakh and Sikkim, which sharply strained China–India relations.",
+      "name": "Xi Jinping",
+      "lane": "people"
+    },
+    {
+      "slug": "bangladesh-liberation-war",
+      "reason": "Prompted Modi's first recorded adult political act in 1971—a New Delhi protest supporting Bangladesh's independence—after which he became a full-time RSS campaigner.",
+      "name": "Bangladesh Liberation War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "swami-vivekananda",
+      "reason": "The Hindu monk and philosopher has been a major influence on Modi, who visited Belur Math and the Ramakrishna Ashram in Almora during his late-1960s travels.",
+      "name": "Swami Vivekananda",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Narendra_Modi",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Prime%20Minister%20Of%20Bharat%20Shri%20Narendra%20Damodardas%20Modi.jpg",
+  "imageAttribution": "Prime Minister's Office, via Wikimedia Commons"
+}

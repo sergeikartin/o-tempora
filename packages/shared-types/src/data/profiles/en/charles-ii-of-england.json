@@ -1,0 +1,103 @@
+{
+  "overview": "Charles II (1630–1685) was King of Scotland from 1649 to 1651 and King of England, Scotland, and Ireland from the 1660 Restoration until his death. Driven into nine years of European exile after Oliver Cromwell defeated him during the English Civil War, he returned to public acclaim in London following Cromwell's death and presided over a reign marked by the Great Plague, the Great Fire of London, the Second and Third Anglo-Dutch Wars, and the reopening of England's theatres. Financially pinched and often at odds with Parliament, he struck a secret alliance with his cousin Louis XIV of France and ruled without Parliament from 1681 to 1685 after defeating efforts to exclude his Catholic brother James from the throne. Remembered as a witty patron of the arts and sciences—chartering the Royal Society and founding the Royal Observatory at Greenwich—he left no legitimate heir, setting up the religious crisis that cost James the crown three years after Charles's death.",
+  "keyMoments": [
+    {
+      "date": "3 September 1651",
+      "title": "Defeat at Worcester",
+      "text": "After Scottish Covenanters crowned him at Scone in January 1651, Charles led a largely Scottish army south into England against the republican regime. Religious divisions excluded many experienced soldiers, and few English Royalists joined. **Oliver Cromwell** crushed the invasion, forcing Charles to escape to Normandy six weeks later and begin **nine years in exile**. Carrying a **£1,000 bounty**—with death awaiting anyone who sheltered him—he had to evade capture despite standing over six feet tall.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"
+    },
+    {
+      "date": "May 1660",
+      "title": "Return to the throne",
+      "text": "Cromwell's death in 1658 left England under his inexperienced son Richard, who resigned the following year amid unrest. **George Monck**, Governor of Scotland, marched into London and forced Parliament to clear the way for a new election. Charles answered with the **Declaration of Breda**, pledging parliamentary cooperation, liberty of conscience, and broad pardons. Reaching London to public acclaim on **29 May**, his 30th birthday, he spared most former foes—yet ten regicides were executed that October, with three more in 1662, and Cromwell's body was posthumously decapitated.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"
+    },
+    {
+      "date": "1670",
+      "title": "The secret French pact",
+      "text": "Short of funds after the Second Anglo-Dutch War, Charles turned to his cousin **Louis XIV of France**. Under the **Treaty of Dover**, Louis pledged two million livres in two instalments plus 6,000 troops to suppress opposition if Charles announced his **conversion to Catholicism** \"as soon as the welfare of his kingdom will permit,\" and three million livres a year (roughly £225,000–£230,000) to fight the Dutch. Charles kept the pact—especially that clause—secret. Whether he meant to convert remains unclear, yet his French alignment alienated Parliament.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"
+    },
+    {
+      "date": "1679–1681",
+      "title": "The Exclusion Crisis",
+      "text": "Fabricated warnings of a \"Popish Plot\" against the king ignited anti-Catholic hysteria over his Catholic brother and heir, **James, Duke of York**. Parliamentary bills aiming to bar James from the throne split politics into **Whigs and Tories**, backing and opposing exclusion respectively. Rather than concede, Charles dissolved Parliament repeatedly—ending the final Oxford session in March 1681 after just days—and ruled alone until his death. Following the foiled 1683 **Rye House Plot** against him and James, Whig leaders were executed, two on flimsy evidence, or forced into exile.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Fleeing after Worcester in September 1651, Charles spent a full day inside a **pollarded oak tree** beside Boscobel House in Shropshire, watching Parliamentarian soldiers search the wood below. That night he hid in a Catholic priest hole beneath the attic stairs before escaping in disguise. When he reclaimed the throne on 29 May 1660, the date became **Oak Apple Day**—and the pensions he granted the Penderel family who sheltered him are still paid to their descendants.",
+      "isLegend": false,
+      "sourceUrl": "https://www.english-heritage.org.uk/visit/places/boscobel-house-and-the-royal-oak/history/"
+    },
+    {
+      "text": "One of modern India's great hubs passed from Portugal to England as a wedding dowry—and then out of royal hands at a startling price. After receiving the **Seven Islands of Bombay** through his marriage to Catherine of Braganza, Charles leased them in 1668 to the East India Company for **£10 a year**, receiving a £50,000 loan at 6% interest in return. Merged by land reclamation by 1845, those seven islands now form the southern part of Mumbai.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Seven_Islands_of_Bombay"
+    },
+    {
+      "text": "Charles granted the **Royal Society** its charter in 1662, yet never attended a meeting and laughed at fellows trying to **\"weigh air\"**—preferring practical experiments. Keen on hands-on tinkering, he kept a private chemistry laboratory near his Whitehall bedroom. When gout later curtailed his daily walks, he spent whole mornings working with mercury; heating it in an open crucible releases toxic vapour that may have contributed to his declining health.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"
+    },
+    {
+      "text": "Having no legitimate heir, Charles acknowledged at least 12 children by seven mistresses—earning the lifetime nickname **\"Old Rowley\"** after his favourite racehorse, a stallion. Though subjects resented taxes spent on his mistresses and their titled offspring, four present British dukes still descend from him in the unbroken male line. Both Diana Spencer and Camilla Shand also count him as an ancestor, leaving William, Prince of Wales, likely to become the **first British monarch descended from him**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "charles-i-of-england",
+      "reason": "His father, whose execution in January 1649 left Charles claiming the English crown and exiled in Europe after 1651.",
+      "name": "Charles I of England",
+      "lane": "people"
+    },
+    {
+      "slug": "oliver-cromwell",
+      "reason": "Defeated Charles at the Battle of Worcester in 1651 and ruled Britain as Lord Protector during Charles's nine years in exile.",
+      "name": "Oliver Cromwell",
+      "lane": "people"
+    },
+    {
+      "slug": "james-ii-of-england",
+      "reason": "His younger brother and Catholic heir, whose place in the succession triggered the Exclusion Crisis before he succeeded Charles in 1685.",
+      "name": "James II of England",
+      "lane": "people"
+    },
+    {
+      "slug": "louis-xiv-of-france",
+      "reason": "His first cousin, who sheltered him in exile and promised French subsidies under the secret 1670 Treaty of Dover in return for war against the Dutch and a declared conversion to Catholicism.",
+      "name": "Louis XIV of France",
+      "lane": "people"
+    },
+    {
+      "slug": "english-civil-war",
+      "reason": "The conflict that made him titular head of Royalist forces in the West Country before driving him into exile abroad.",
+      "name": "English Civil War",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "william-iii-of-england",
+      "reason": "His Dutch nephew, whom Charles married to his niece Mary to calm anti-Catholic fears and who later deposed Charles's brother James.",
+      "name": "William III of England",
+      "lane": "people"
+    },
+    {
+      "slug": "east-india-company",
+      "reason": "Received five royal charters from Charles granting sovereign powers in India, along with the 1668 lease of Bombay for £10 a year.",
+      "name": "East India Company",
+      "lane": "milestones"
+    },
+    {
+      "slug": "glorious-revolution",
+      "reason": "The 1688 revolution that dethroned his Catholic brother James three years after Charles died without a legitimate heir.",
+      "name": "Glorious Revolution",
+      "lane": "conflicts"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sir%20Peter%20Lely%20%281618-80%29%20-%20Charles%20II%20%281630-1685%29%20-%20RCIN%20405672%20-%20Royal%20Collection.jpg"
+}

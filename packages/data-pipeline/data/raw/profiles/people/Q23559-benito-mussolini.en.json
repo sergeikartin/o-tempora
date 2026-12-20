@@ -1,0 +1,122 @@
+{
+  "overview": "Benito Mussolini (1883–1945) was an Italian politician and journalist who founded the Fascist movement, ruled Italy as prime minister and dictator—known as Il Duce—from 1922 until his ouster in 1943, and then headed a German-backed puppet state in northern Italy until 1945. Once a prominent socialist editor who broke with his party to support World War I, he rode Blackshirt violence and the 1922 March on Rome into power, dismantled parliamentary democracy into a one-party state, signed the 1929 Lateran Treaty establishing Vatican City, and waged brutal colonial campaigns in Libya and Ethiopia. His alliance with Adolf Hitler drew Italy into World War II in 1940, leading to sweeping defeats, Allied invasion, and civil war before Italian partisans captured and executed him in April 1945. As the founder of the first fascist movement to seize power, he created a blueprint for totalitarian dictatorship, mass propaganda, and ultranationalist violence that inspired far-right regimes across interwar Europe.",
+  "keyMoments": [
+    {
+      "date": "October 1922",
+      "title": "March on Rome",
+      "text": "In late October 1922, nearly 30,000 fascist militants gathered across northern Italy and outside the capital to demand Prime Minister Luigi Facta's resignation. Facta prepared a **state of siege** order to stop them, but **King Victor Emmanuel III** refused to sign it, fearing civil war. On 30 October the monarch instead appointed Mussolini to form a cabinet, transferring power through constitutional channels rather than outright conquest. Even the heroic image was staged: Mussolini stayed behind during most of the operation, yet posed for photographs marching alongside the **Blackshirts**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini#March_on_Rome"
+    },
+    {
+      "date": "January 1925",
+      "title": "End of parliamentary democracy",
+      "text": "The June 1924 killing of socialist deputy **Giacomo Matteotti**, days after he exposed fascist election fraud and violence, plunged the regime into crisis. Opposition lawmakers walked out in the **Aventine Secession** as evidence pointed straight to Mussolini's inner circle. Facing an ultimatum from his own militia commanders, he addressed the Chamber on 3 January 1925 and claimed responsibility for squad violence without mentioning Matteotti. Over 1925–1926, strict press censorship, government-appointed local officials (podestàs), and bans on opposition parties turned Italy into a **one-party state**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini"
+    },
+    {
+      "date": "1935–1936",
+      "title": "Conquest of Ethiopia",
+      "text": "In October 1935, Mussolini launched a war against Emperor Haile Selassie despite condemnation from the **League of Nations**, personally radioing operational orders—including directives involving **chemical weapons**. After Italian troops entered Addis Ababa in May 1936, he proclaimed the Italian Empire from Rome at the height of his domestic popularity. Yet sanctions alienated him from Britain and France, nudging him into the **Rome-Berlin Axis** with Adolf Hitler, while soaring costs led his own trade undersecretary to warn that the empire was swallowing Italy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini#Foreign_policy"
+    },
+    {
+      "date": "July 1943",
+      "title": "Dismissal and arrest",
+      "text": "Following defeats in North Africa and the **Allied invasion of Sicily**, senior fascists forced Mussolini to convene the Grand Council—its first meeting since entering the war. Early on 25 July, after an overnight session, members voted 19–7 (with one abstention) to restore royal authority, yet Mussolini treated it as merely advisory and worked later that day. That afternoon, **Victor Emmanuel III** dismissed him and had police whisk him away in a **Red Cross ambulance**. When radio announced his downfall that evening, crowds rejoiced, hoping the war would end.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini#Dismissal_and_arrest"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Italy's future fascist dictator bore a Spanish first name because his father, a socialist blacksmith, named him after liberal Mexican president **Benito Juárez**. His middle names, Amilcare and Andrea, honored Italian socialists Amilcare Cipriani and Andrea Costa. In return, his devoutly Catholic mother insisted the boy be **baptized at birth**—an unlikely starting point for a ruler remembered as the architect of European fascism.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini#Early_life"
+    },
+    {
+      "text": "Before he ever reconciled with the papacy, Mussolini tried his hand at fiction. From January to May 1910, the Trento newspaper Il Popolo serialized **The Cardinal's Mistress**, a bitterly anticlerical novel he co-wrote with Santi Corvaja after working in the city as a socialist journalist in 1909. Years later, after he struck a truce with the Vatican as dictator, the book was **withdrawn from circulation**—an awkward relic from a man who had once raged against the Church.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini"
+    },
+    {
+      "text": "Starting in autumn 1917, Mussolini spent at least a year on **British intelligence's payroll**, taking £100 a week to publish pro-war propaganda and keep Italy fighting alongside the Allies. He also promised his handler, **Sir Samuel Hoare**, to send veterans to beat up peace protesters in Milan—a dry run for his later Blackshirts. In 1935, their paths crossed again when Hoare, by then Britain's foreign secretary, proposed an unpopular pact offering Italy control over roughly two-thirds of Ethiopia.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/world/2009/oct/13/benito-mussolini-recruited-mi5-italy"
+    },
+    {
+      "text": "In April 1937—after his troops had used mustard gas in Ethiopia—Switzerland's **University of Lausanne**, where Mussolini briefly studied in 1904, awarded him an honorary doctorate. Over protests from students and academics, the citation praised his social organization as leaving a profound mark on history. After a 2022 review, the university acknowledged it had failed its academic values yet chose **not to revoke** the title—keeping it on the books as a permanent warning rather than erasing the mistake.",
+      "isLegend": false,
+      "sourceUrl": "https://www.asiaone.com/world/mussolinis-honorary-doctorate-subject-swiss-university-exhibition"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q352",
+      "reason": "Forged the Rome-Berlin Axis and the 1939 Pact of Steel with Mussolini, fought beside him in World War II, and later installed him as figurehead of the German-backed Italian Social Republic."
+    },
+    {
+      "qid": "Q150642",
+      "reason": "Appointed Mussolini prime minister after refusing to declare a state of siege during the 1922 March on Rome, then dismissed him and ordered his arrest in July 1943."
+    },
+    {
+      "qid": "Q468823",
+      "reason": "The October 1922 Blackshirt mobilization that pressured King Victor Emmanuel III into handing Mussolini the premiership."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Mussolini entered the conflict alongside Germany in June 1940, leading to defeats across North Africa, Greece, and Sicily that toppled his regime and ended in his 1945 execution."
+    },
+    {
+      "qid": "Q361",
+      "reason": "Advocating Italian intervention got Mussolini expelled from the Socialist Party in 1914, and his frontline service completed his turn toward revolutionary nationalism."
+    },
+    {
+      "qid": "Q94916",
+      "reason": "The mid-1930s invasion launched by Mussolini won him peak popularity at home while drawing League of Nations sanctions that pushed Italy into Germany's orbit."
+    },
+    {
+      "qid": "Q10859",
+      "reason": "Mussolini dispatched Italian military aid to support Francisco Franco's forces, draining resources needed for modernization and widening his breach with Britain and France."
+    },
+    {
+      "qid": "Q42323",
+      "reason": "Signed the 1929 Lateran Treaty ending the decades-long standoff between Italy and the papacy, and acclaimed Mussolini as a man sent by Providence."
+    },
+    {
+      "qid": "Q200085",
+      "reason": "Served as Mussolini's chief military commander before replacing him as prime minister in July 1943 and signing the armistice with the Allies."
+    },
+    {
+      "qid": "Q41178",
+      "reason": "Ethiopian emperor whose appeal to the League of Nations failed to halt Mussolini's 1935 invasion, which culminated in Italian troops entering Addis Ababa in May 1936."
+    }
+  ],
+  "meta": {
+    "qid": "Q23559",
+    "locale": "en",
+    "subjectDates": "1883–1945",
+    "approvedAt": "2026-12-20T13:02:15.447Z",
+    "roles": {
+      "writer": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "checker": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "revisor": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "rechecker": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}
