@@ -3076,7 +3076,8 @@
       "fameScore": 89.233375,
       "tagline": "король Великобритании, Ирландии и Британских заморских доминионов, император Индии",
       "slug": "edward-viii",
-      "row": 33
+      "row": 33,
+      "hasProfile": true
     },
     {
       "id": "61404",
@@ -3094,7 +3095,8 @@
       "fameScore": 89.20221,
       "tagline": "американский актёр, режиссёр, сценарист и продюсер",
       "slug": "sylvester-stallone",
-      "row": 20
+      "row": 20,
+      "hasProfile": true
     },
     {
       "id": "43373",
@@ -3112,7 +3114,8 @@
       "fameScore": 89.198867,
       "tagline": "американский актёр и кинорежиссёр",
       "slug": "clint-eastwood",
-      "row": 28
+      "row": 28,
+      "hasProfile": true
     },
     {
       "id": "31752",
@@ -3134,7 +3137,8 @@
       "fameScore": 89.191514,
       "tagline": "американский политический и военный деятель, президент США (1869-1877), командующий Армией США (1864-1869)",
       "slug": "ulysses-s-grant",
-      "row": 16
+      "row": 16,
+      "hasProfile": true
     },
     {
       "id": "162276",
@@ -3156,7 +3160,8 @@
       "fameScore": 89.132086,
       "tagline": "мексиканская художница-экспрессионист",
       "slug": "frida-kahlo",
-      "row": 27
+      "row": 27,
+      "hasProfile": true
     },
     {
       "id": "42029",
@@ -3178,7 +3183,8 @@
       "fameScore": 89.109362,
       "tagline": "король Великобритании",
       "slug": "george-iii-of-great-britain",
-      "row": 12
+      "row": 12,
+      "hasProfile": true
     },
     {
       "id": "19718837",
@@ -3200,7 +3206,8 @@
       "fameScore": 89.104371,
       "tagline": "северокорейский политик, руководитель КНДР в 1948—1994 годах, вечный президент КНДР",
       "slug": "kim-il-sung",
-      "row": 29
+      "row": 29,
+      "hasProfile": true
     },
     {
       "id": "31663669",
@@ -3220,7 +3227,8 @@
       "fameScore": 89.095843,
       "tagline": "апостол Иисуса Христа в Новом Завете",
       "slug": "andrew-the-apostle",
-      "row": 5
+      "row": 5,
+      "hasProfile": true
     },
     {
       "id": "1715",
@@ -3242,7 +3250,8 @@
       "fameScore": 89.080528,
       "tagline": "сподвижник и тесть пророка Мухаммеда, первый праведный халиф (632—634)",
       "slug": "abu-bakr",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "16125",
@@ -3262,7 +3271,8 @@
       "fameScore": 89.066705,
       "tagline": "святой в христианстве",
       "slug": "john-the-baptist",
-      "row": 4
+      "row": 4,
+      "hasProfile": true
     },
     {
       "id": "30072",
@@ -3284,7 +3294,8 @@
       "fameScore": 89.063814,
       "tagline": "древнегреческий философ, математик и астроном",
       "slug": "thales",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "13792",
@@ -3304,7 +3315,8 @@
       "fameScore": 89.053221,
       "tagline": "древнегреческий философ",
       "slug": "heraclitus",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "7236",
@@ -3327,7 +3339,8 @@
       "fameScore": 89.004717,
       "tagline": "Римский император, 324-337",
       "slug": "constantine-the-great",
-      "row": 0
+      "row": 0,
+      "hasProfile": true
     },
     {
       "id": "8551",
@@ -3348,7 +3361,8 @@
       "fameScore": 88.963352,
       "tagline": "второй царь Израиля, персонаж Библии",
       "slug": "david",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "12775",
@@ -3371,7 +3385,8 @@
       "fameScore": 88.946267,
       "tagline": "немецкий и английский композитор эпохи барокко (1685—1759)",
       "slug": "george-frideric-handel",
-      "row": 10
+      "row": 10,
+      "hasProfile": true
     },
     {
       "id": "4380457",
@@ -3392,7 +3407,8 @@
       "fameScore": 88.923417,
       "tagline": "некоронованная королева Англии",
       "slug": "lady-jane-grey",
-      "row": 8
+      "row": 8,
+      "hasProfile": true
     },
     {
       "id": "19763",
@@ -3414,7 +3430,8 @@
       "fameScore": 88.885885,
       "tagline": "8-й Президент США",
       "slug": "martin-van-buren",
-      "row": 15
+      "row": 15,
+      "hasProfile": true
     },
     {
       "id": "851",
@@ -3437,7 +3454,8 @@
       "fameScore": 88.857231,
       "tagline": "шведский химик, инженер, изобретатель динамита",
       "slug": "alfred-nobel",
-      "row": 27
+      "row": 27,
+      "hasProfile": true
     },
     {
       "id": "7412236",
@@ -3459,7 +3477,8 @@
       "fameScore": 88.843294,
       "tagline": "американский предприниматель, дизайнер и изобретатель, один из основателей, председатель совета директоров и CEO корпорации Apple (1955–2011)",
       "slug": "steve-jobs",
-      "row": 11
+      "row": 11,
+      "hasProfile": true
     },
     {
       "id": "30437",
@@ -3479,7 +3498,8 @@
       "fameScore": 88.82473,
       "tagline": "фараон Древнего Египта из XVIII династии Нового царства",
       "slug": "tutankhamun",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "15777",
