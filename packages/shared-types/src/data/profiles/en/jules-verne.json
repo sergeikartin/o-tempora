@@ -1,0 +1,103 @@
+{
+  "overview": "Jules Verne (1828–1905) was a French novelist, poet, and playwright born in Nantes who became one of the defining adventure writers of the 19th century. Working with publisher Pierre-Jules Hetzel, he created the Voyages extraordinaires, a bestselling series rooted in contemporary science and technology that includes Journey to the Center of the Earth (1864), Twenty Thousand Leagues Under the Seas (1869–1870), and Around the World in Eighty Days (1872). Long dismissed in the English-speaking world as a children's author because of heavily abridged and altered translations, he gained wide recognition across Europe as a major literary figure who influenced the avant-garde and surrealism. Often called a \"father of science fiction,\" he has also stood behind only Agatha Christie as the second most-translated author in UNESCO's Index Translationum since 1979—a reach far beyond the \"technological prophet\" label he rejected.",
+  "keyMoments": [
+    {
+      "date": "January 1852",
+      "title": "Refusing the family law practice",
+      "text": "Pierre Verne long expected his eldest son to leave Paris and settle into a secure legal career in Nantes. Early breaks—a comedy staged in 1850 through **Alexandre Dumas** and his son, plus two adventure stories in the magazine Musée des familles—tipped the balance toward literature instead. When his father offered to hand over his law office in January 1852, Verne turned it down and immersed himself in research at the **Bibliothèque nationale de France**. As he told his father, knowing who he was meant knowing what he could become.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jules_Verne#Literary_debut"
+    },
+    {
+      "date": "1862–1863",
+      "title": "A life-changing deal with Hetzel",
+      "text": "After years as a Paris stockbroker writing before dawn, Verne met **Pierre-Jules Hetzel**, the publisher of Victor Hugo and George Sand. Hetzel accepted an adventure manuscript in 1862, and Verne delivered the revised **Five Weeks in a Balloon** two weeks later, published in January 1863. A long-term contract soon guaranteed him a flat fee for three volumes a year, giving him a steady income and a reliable outlet at last. Serialized in the publisher's family magazine, those books grew into the **Voyages extraordinaires**, launched three years later to chart science and the universe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jules_Verne#Hetzel"
+    },
+    {
+      "date": "1869",
+      "title": "The standoff over Captain Nemo",
+      "text": "Verne had long accommodated his publisher's edits—even rewriting the ending of Captain Hatteras so the title character survived—until **Twenty Thousand Leagues Under the Seas** broke that harmony around 1869. He originally designed the submariner as a Polish scientist avenging his family, killed by Russians during the **January Uprising**. Worried about losing the lucrative Russian market, Hetzel insisted the hero fight the slave trade instead. Verne resisted fiercely before forging a compromise that **left Nemo's past mysterious**, cooling the partnership—after which he often rejected Hetzel's suggestions outright.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jules_Verne#Hetzel"
+    },
+    {
+      "date": "1886–1887",
+      "title": "A shooting and two major losses",
+      "text": "On 9 March 1886, as Verne returned home, his 26-year-old nephew Gaston fired twice at him with a pistol. The first shot missed, but the second struck Verne's left leg and left him with a **permanent limp**. Kept largely out of the press, the attack ended with Gaston confined to a **mental asylum** for the rest of his life. **Hetzel** died eight days later, followed by Verne's mother in February 1887—losses that ushered in a final period marked by darker works.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jules_Verne#Later_years"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Apollo 11's command module took the name **Columbia** partly from its ties to American history, and partly as a nod to Columbiad—the cannon in Verne's From the Earth to the Moon. Yet the tribute quietly echoed a lasting mix-up. People routinely remember Columbiad as the spacecraft itself, when Verne actually called the capsule carrying his travelers simply \"**the projectile**.\"",
+      "isLegend": false,
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_18-17_Call_Signs.htm"
+    },
+    {
+      "text": "English readers long met Twenty Thousand Leagues Under the Seas through Reverend Lewis Page Mercier's 1872 translation, which cut **nearly a quarter** of the French text and introduced hundreds of errors. Mercier turned Verne's diving suit into a \"cork-jacket\" and dropped portraits of freedom fighters like Daniel O'Connell from Captain Nemo's wall. Nearly a century later, when a critic dismissed the novel's diving gear as outdated, editors noted the blunders were **Mercier's, not Verne's**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas"
+    },
+    {
+      "text": "Long before such fixtures became ordinary, Verne imagined a 1960 Paris filled with skyscrapers, gas-powered cabs, paved asphalt roads, electric city lights, and **picture-telegraphs** resembling fax machines—where classic literature is forgotten and a young poet collapses penniless in the snow. Pierre-Jules Hetzel rejected Paris in the Twentieth Century, warning that its pessimism would harm Verne's booming career and advising him to wait 20 years. Shelved in his lifetime, the novel went **unpublished until 1994**—89 years after his death.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Paris_in_the_Twentieth_Century"
+    },
+    {
+      "text": "According to a famous family legend, an 11-year-old Verne slipped aboard the three-mast ship Coralie in 1839 as a cabin boy, bound for the Indies to bring back a **coral necklace** for his cousin Caroline. When the vessel stopped first at Paimbœuf, his father supposedly caught up with him and made him promise to travel \"**only in his imagination**.\" In reality, Verne's niece invented the exaggerated tale in an early biography, though a real incident may have inspired it.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jules_Verne#Early_life"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "alexandre-dumas",
+      "reason": "Befriended Verne in Paris salons in 1849, helped bring his 1850 debut comedy to the stage through his son, and reportedly encouraged his plan for a \"novel of science.\"",
+      "name": "Alexandre Dumas",
+      "lane": "people"
+    },
+    {
+      "slug": "alexandre-dumas-fils",
+      "reason": "Became a close friend who revised Verne's debut comedy Les Pailles rompues (1850) with him, helped arrange its premiere, and introduced him to Théâtre Lyrique director Jules Seveste.",
+      "name": "Alexandre Dumas fils",
+      "lane": "people"
+    },
+    {
+      "slug": "h-g-wells",
+      "reason": "Fellow pioneer often bracketed with Verne as a \"father of science fiction\" and paired with him in 20th-century English-language criticism.",
+      "name": "H. G. Wells",
+      "lane": "people"
+    },
+    {
+      "slug": "george-sand",
+      "reason": "Fellow Hetzel author and one of the earliest prominent French writers to admire Verne's novels after his debut.",
+      "name": "George Sand",
+      "lane": "people"
+    },
+    {
+      "slug": "emile-zola",
+      "reason": "Prominent contemporary novelist whose dismissive criticism exemplified the French literary establishment's refusal to grant Verne serious status during his lifetime.",
+      "name": "Émile Zola",
+      "lane": "people"
+    },
+    {
+      "slug": "roland-barthes",
+      "reason": "French critic whose influential essay The Nautilus and the Drunken Boat helped spark Verne's 1960s–1970s literary rehabilitation in France.",
+      "name": "Roland Barthes",
+      "lane": "people"
+    },
+    {
+      "slug": "neil-armstrong",
+      "reason": "As Apollo 11 commander in July 1969, paid tribute to From the Earth to the Moon on live television while returning from the Moon.",
+      "name": "Neil Armstrong",
+      "lane": "people"
+    },
+    {
+      "slug": "yuri-gagarin",
+      "reason": "First human in space, who acknowledged Verne's novels as an inspiration.",
+      "name": "Yuri Gagarin",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Jules_Verne",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/F%C3%A9lix%20Nadar%201820-1910%20portraits%20Jules%20Verne.jpg"
+}

@@ -1,0 +1,103 @@
+{
+  "overview": "Richard Wagner was a 19th-century German composer, conductor, theatre director, and essayist who transformed opera by writing both the music and the libretti for every stage work he created. Guided by his ideal of the Gesamtkunstwerk (“total work of art”), he fused poetry, visual staging, and continuous, richly orchestrated music built around recurring motifs tied to characters and ideas—culminating in masterpieces such as Tristan und Isolde, Die Meistersinger von Nürnberg, Parsifal, and the four-opera cycle Der Ring des Nibelungen. To stage them on his own terms, he built a dedicated opera house, the Bayreuth Festspielhaus, whose annual festival remains devoted exclusively to his mature works. His harmonic innovations helped open the door to 20th-century modernism and modern film scoring, while his outspoken antisemitism and the Nazis’ later appropriation of his music keep him one of the most fiercely debated figures in Western culture.",
+  "keyMoments": [
+    {
+      "date": "1849",
+      "title": "Flight from Dresden",
+      "text": "After playing a minor supporting role in the failed **May Uprising**, Wagner faced an arrest warrant in May 1849 and went into exile in Zürich, staying out of Germany for over a decade. Cut off from German opera houses and steady pay, he turned to essays such as “The Artwork of the Future” and “Opera and Drama,” laying out his vision of **music drama** while also publishing his first antisemitic polemic, **“Judaism in Music.”** His friend Franz Liszt kept his name alive by staging Lohengrin in Weimar in his absence.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Wagner"
+    },
+    {
+      "date": "1864–1865",
+      "title": "Rescued by a teenage king",
+      "text": "Deep in debt and unable to mount his newest score in Vienna—where it gained a reputation as “impossible” to sing—Wagner’s fortunes flipped when the 18-year-old **King Ludwig II** took the Bavarian throne in 1864. An ardent admirer, Ludwig cleared his considerable debts and summoned him to Munich to stage his operas. The following June, **Tristan und Isolde** premiered there, stretching traditional harmony toward atonality—even as Wagner’s affair with **Cosima**, the conductor’s wife, scandalized the court and soon forced him out of the city.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Wagner"
+    },
+    {
+      "date": "1876",
+      "title": "The complete Ring premieres",
+      "text": "Saved from looming collapse by a royal loan, Wagner inaugurated his custom-built **Bayreuth Festspielhaus** in August 1876 with the first full staging of **Der Ring des Nibelungen**—twenty-eight years after he drafted its earliest libretto. Monarchs and composers including Tchaikovsky filled the hall for the roughly fifteen-hour cycle, drawing both rapture and a French newspaper’s verdict dismissing it as the dream of a lunatic. Yet **Friedrich Nietzsche** began breaking with Wagner over the festival’s German nationalism, and the triumph ended roughly 150,000 marks in debt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Wagner"
+    },
+    {
+      "date": "1882",
+      "title": "A final work built for Bayreuth",
+      "text": "In January 1882 Wagner completed **Parsifal**, the only opera written specifically for his own theater, weaving Holy Grail legend with Buddhist renunciation drawn from **Arthur Schopenhauer**. Dogged by severe angina attacks, he watched it launch the second Bayreuth Festival on 26 July. At the sixteenth and final performance on 29 August, he slipped unseen into the pit in Act 3, took the baton from conductor **Hermann Levi**, and led the score to its close—dying of a heart attack in Venice the following February.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Parsifal"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The world’s quintessential bridal-entrance march, **“Here Comes the Bride,”** comes from Act III of Lohengrin, where a chorus sings it after the ceremony to escort newlyweds who part on their wedding night, never to meet again on earth. Princess Victoria did not actually walk down the aisle to it in 1858—she entered to Handel, and Wagner’s piece played only at that evening’s palace concert. Later British royal weddings and a **1915 silent film** title cemented its aisle-march role, despite decades of church objections and bans over its operatic origins.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cambridge.org/core/journals/journal-of-the-royal-musical-association/article/wagners-bridal-chorus-from-lohengrin-and-its-use-as-a-wedding-march/738B2A0E2532426774AF0B20270C2A01"
+    },
+    {
+      "text": "On Christmas morning 1870, Cosima awoke at Villa Tribschen on Lake Lucerne to hear thirteen musicians playing the **Siegfried Idyll** on the staircase outside her bedroom—a secret birthday gift celebrating their young son, nicknamed Fidi. Conductor Hans Richter reportedly learned the trumpet just for its **thirteen-measure part**, sailing out to the center of the lake to practice unheard. Wagner meant the intimate piece to remain strictly private, but financial pressure later forced him to sell it for publication.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Siegfried_Idyll"
+    },
+    {
+      "text": "At the Bayreuth Festspielhaus, Wagner paired a double proscenium with an orchestra recessed under the stage and covered by a hood, creating what he called a **“mystic gulf”** so audiences focused on the drama rather than the musicians. He also replaced traditional horseshoe tiers with one steeply sloped **wedge of seating**, a design many modern movie theaters later adopted for uninterrupted views. Yet the dark, reverberant pit makes synchronization treacherous, forcing conductors to ignore cues from the singers.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bayreuth_Festspielhaus"
+    },
+    {
+      "text": "Trying to win over Paris after **164 rehearsals** in 1861, Wagner agreed to add a ballet to Tannhäuser as the Paris Opéra required—but put it in Act 1 instead of the customary Act 2. Wealthy **Jockey Club** members, who expected to dine late and stroll in for the dancers, rebelled; combined with hostility toward the opera’s Austrian sponsors, loud disruptions broke out, halting the third performance for up to fifteen minutes at a time. Wagner withdrew the opera after just three nights, abandoning his Paris hopes.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tannh%C3%A4user_(opera)"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "ludwig-ii-of-bavaria",
+      "reason": "The young king rescued Wagner from crushing debt in 1864, sponsored the Munich premieres of Tristan und Isolde and Die Meistersinger, and later loaned the funds that saved the Bayreuth Festspielhaus.",
+      "name": "Ludwig II of Bavaria",
+      "lane": "people"
+    },
+    {
+      "slug": "franz-liszt",
+      "reason": "A lifelong friend and later Wagner’s father-in-law, Liszt championed the exiled composer and conducted the 1850 Weimar premiere of Lohengrin.",
+      "name": "Franz Liszt",
+      "lane": "people"
+    },
+    {
+      "slug": "arthur-schopenhauer",
+      "reason": "Wagner called discovering Schopenhauer’s philosophy the most important event of his life, and its emphasis on music and renunciation reshaped Tristan und Isolde, the later Ring, and Parsifal.",
+      "name": "Arthur Schopenhauer",
+      "lane": "people"
+    },
+    {
+      "slug": "friedrich-nietzsche",
+      "reason": "Initially part of Wagner’s inner circle, the philosopher praised him in The Birth of Tragedy before breaking away after the 1876 Bayreuth Festival over Wagner’s nationalism and turn toward Christianity.",
+      "name": "Friedrich Nietzsche",
+      "lane": "people"
+    },
+    {
+      "slug": "ludwig-van-beethoven",
+      "reason": "Hearing Beethoven’s Seventh and Ninth Symphonies as a teenager set Wagner’s musical ambitions in motion and led him to make a piano transcription of the Ninth.",
+      "name": "Ludwig van Beethoven",
+      "lane": "people"
+    },
+    {
+      "slug": "johannes-brahms",
+      "reason": "Brahms became the standard-bearer for musical conservatives who opposed Wagner’s break with traditional forms, splitting 19th-century German musical life into rival camps.",
+      "name": "Johannes Brahms",
+      "lane": "people"
+    },
+    {
+      "slug": "adolf-hitler",
+      "reason": "An ardent admirer who visited Bayreuth regularly from 1923, Hitler claimed Wagner’s operas glorified German heroism, and the Nazi regime appropriated selected parts of his legacy for propaganda.",
+      "name": "Adolf Hitler",
+      "lane": "people"
+    },
+    {
+      "slug": "gustav-mahler",
+      "reason": "Devoted to Wagner’s music after seeking him out in Vienna in 1875, Mahler became a celebrated Wagner conductor and carried Wagner’s vast scale into the symphony.",
+      "name": "Gustav Mahler",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_Wagner",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RichardWagner.jpg"
+}

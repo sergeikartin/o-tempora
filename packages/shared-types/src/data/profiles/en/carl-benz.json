@@ -1,0 +1,79 @@
+{
+  "overview": "Carl Benz (1844–1929) was a German mechanical engineer and industrialist who built the three-wheeled Benz Patent-Motorwagen, widely regarded as the first practical automobile. Patented in 1886 as an integrated chassis and gasoline engine rather than a converted carriage, it drew on his earlier stationary two-stroke motor and patents for battery spark ignition, a spark plug, and a carburetor. Through his Mannheim company, Benz & Cie., he moved cars into series production with four-wheel models such as the Benz Velo, making the firm the world’s largest automaker by 1899. In 1926, Benz & Cie. merged with Gottlieb Daimler’s company to form Daimler-Benz, launching the Mercedes-Benz brand and helping establish the modern automobile industry.",
+  "keyMoments": [
+    {
+      "date": "1886",
+      "title": "Patenting the first practical car",
+      "text": "Designing a purpose-built three-wheeler around a compact four-stroke engine, Benz applied on 29 January 1886 for **patent DRP 37435** covering a vehicle powered by gas. The patent was granted that November, after he had already driven an improved **Benz Patent-Motorwagen** publicly around Mannheim that July. That outing stood in sharp contrast to his demonstration outside the factory the previous autumn, when the stubborn prototype finally started and **crashed into a wall**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+    },
+    {
+      "date": "August 1888",
+      "title": "A secret road trip proves the car",
+      "text": "Reluctant to risk a bold public test, Benz was outdone by his wife, **Bertha**, who departed around dawn on 5 August 1888 with their sons Eugen and Richard—without telling him. Covering over 100 kilometers from Mannheim to Pforzheim, she made the **first long-distance trip** in an internal-combustion car, refueling at a Wiesloch pharmacy and having a cobbler nail leather onto the wooden brakes. Her arrival telegram drew wide attention and spurred **brake linings** and a hill-climbing gear.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bertha_Benz"
+    },
+    {
+      "date": "1894",
+      "title": "Turning the car into a factory product",
+      "text": "After perfecting two-wheel steering for four-wheeled cars, Benz followed his larger, pricier carriages in 1894 with a compact successor: the **Benz Velo**, officially named the Velocipede. Built on light wire wheels—67 that first year and 134 in 1895—it reached **over 1,200 units** through 1902, becoming the world’s first standardized, series-produced automobile. Reaching up to 19 km/h (12 mph), the model soon spread well beyond Germany and became the **first car in South Africa**, demonstrated before President Paul Kruger in January 1897.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benz_Velo"
+    },
+    {
+      "date": "1926",
+      "title": "Uniting two rivals under one badge",
+      "text": "Strained by Germany’s postwar economic crisis and hyperinflation, longtime rivals Benz & Cie. and Daimler-Motoren-Gesellschaft pooled their operations through a 1924 agreement before formally merging on 28 June 1926 as **Daimler-Benz**. Their cars adopted the combined **Mercedes-Benz** name, pairing Benz’s surname with DMG’s flagship Mercedes model, beneath a new badge wrapping Daimler’s three-pointed star in Benz’s traditional laurels. Benz—who had stepped back from daily design decades earlier—sat on the new board until his death in 1929.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Benz"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Working roughly 100 kilometers apart in Mannheim and Stuttgart, Benz and **Gottlieb Daimler** independently developed their first gasoline automobiles in the same year, 1886—yet the two pioneers **never met**. Even as their rival companies shaped a brand-new industry, their paths never crossed before Daimler died in 1900. Twenty-six years later, those firms united as Daimler-Benz, permanently linking the names of two founders who had never shaken hands.",
+      "isLegend": false,
+      "sourceUrl": "https://group.mercedes-benz.com/company/tradition/company-history/1886-1920.html"
+    },
+    {
+      "text": "Few memorials capture historical irony quite like Rheinstraße 22 in Karlsruhe’s Mühlburg district. The building **presumed to be Benz’s birth house** no longer stands: it was demolished in the 1950s **to make way for additional car lanes**. Today, a monument sits beside the very traffic descended from the three-wheeled machine he patented decades earlier.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Benz"
+    },
+    {
+      "text": "Even after Benz stepped back from active design at Benz & Cie., his namesake company built the record-breaking 1909 **Blitzen Benz**. Only six were made, each pairing improved aerodynamics with a colossal 21.5-liter, 200-horsepower engine. On 23 April 1911, Bob Burman ran one over a mile at Daytona Beach at **228.1 km/h (141.7 mph)**—setting an unofficial speed mark unmatched on land, sea, or air at the time, and unbeaten on land until 1919.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Blitzen_Benz"
+    },
+    {
+      "text": "The famous first half of **Mercedes-Benz** has nothing to do with Benz or Daimler’s own families. When Daimler-Motoren-Gesellschaft set out to build a special series of racing cars specified by businessman and dealer **Emil Jellinek**, he stipulated the model be named after his daughter, Mercédès. That car became so defining that when the two German firms merged in 1926, her first name ended up beside Benz’s surname on every vehicle they sold.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Benz"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "first-car",
+      "reason": "Benz designed and built the three-wheeled Benz Patent-Motorwagen, patented in 1886 and widely regarded as the first practical automobile.",
+      "name": "First car",
+      "lane": "milestones"
+    },
+    {
+      "slug": "gottlieb-daimler",
+      "reason": "A rival German pioneer whom Benz never met, Daimler founded the Stuttgart company that merged with Benz & Cie. in 1926 to form Daimler-Benz.",
+      "name": "Gottlieb Daimler",
+      "lane": "people"
+    },
+    {
+      "slug": "nicolaus-otto",
+      "reason": "Otto patented the four-stroke engine adapted in Benz’s Motorwagen, and court challenges to Otto’s patent helped spur Benz to file his own 1886 application.",
+      "name": "Nicolaus Otto",
+      "lane": "people"
+    },
+    {
+      "slug": "first-four-stroke-engine",
+      "reason": "Benz adapted the four-stroke internal combustion cycle introduced by this 1876 stationary engine into the compact motor powering his Patent-Motorwagen.",
+      "name": "First four-stroke engine",
+      "lane": "milestones"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Karl_Benz",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Carl%20Benz%20c.%201889.jpg"
+}

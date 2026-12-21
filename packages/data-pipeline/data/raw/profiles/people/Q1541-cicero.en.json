@@ -1,0 +1,122 @@
+{
+  "overview": "Marcus Tullius Cicero was a Roman statesman, lawyer, orator, and philosopher during the final decades of the Roman Republic. Born to a wealthy provincial family outside the Roman nobility, he won the consulship in 63 BC and suppressed the Catilinarian conspiracy, while his speeches and treatises adapted Greek philosophy into classical Latin prose. After Julius Caesar’s assassination in 44 BC, Cicero rallied the Senate against Mark Antony in speeches called the Philippics, but Antony, Octavian, and Lepidus formed the Second Triumvirate and had Cicero executed in 43 BC. His surviving speeches, treatises, and private letters helped spark the Renaissance revival of classical learning, influenced Enlightenment political thinkers, and remain a vital eyewitness record of the Republic’s collapse.",
+  "keyMoments": [
+    {
+      "date": "70 BC",
+      "title": "Making his name in court",
+      "text": "At the request of Sicilians outraged by extortion and temple looting, Cicero prosecuted the island’s former governor, **Gaius Verres**. Verres hired the renowned orator **Quintus Hortensius**, who tried to stall the trial until a friendlier judge took office in 69 BC. Cicero sidestepped the delays by shifting the trial’s format to bring witnesses and evidence forward much sooner, opening with a brief, devastating speech. Nine days later, Hortensius **abandoned the defense** and advised Verres to leave the country, leaving the defendant convicted and fined three million sesterces.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gaius_Verres"
+    },
+    {
+      "date": "63 BC",
+      "title": "Suppressing a plot against Rome",
+      "text": "As consul, Cicero denounced senator **Catiline** before the Senate, driving him out of the city to join an armed uprising. With help from envoys of a Gallic tribe, Cicero exposed five co-conspirators in Rome who confessed their guilt. **Julius Caesar** urged custody or life imprisonment, but Cato the Younger swung the Senate toward death. Cicero had the five men **executed without trial**, earning the title father of the fatherland—and a fatal vulnerability that would later send him into exile.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Catilinarian_conspiracy"
+    },
+    {
+      "date": "58–57 BC",
+      "title": "Exile and recall",
+      "text": "Tribune **Publius Clodius Pulcher** targeted Cicero’s 63 BC executions with a retroactive law punishing anyone who killed a Roman citizen without trial. With Clodius’s mobs breaking up his rallies and after declining Caesar’s offer of a legate post carrying immunity, Cicero left Rome. Clodius promptly passed a ban aimed at Cicero personally, seized his Palatine Hill house to turn it into a **shrine to Libertas**, and blocked his return. After Pompey rallied supporters across Italy, the Senate voted **416–1** to bring Cicero home—Clodius alone dissenting.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Publius_Clodius_Pulcher"
+    },
+    {
+      "date": "44–43 BC",
+      "title": "A final stand against Antony",
+      "text": "After Julius Caesar’s assassination, Cicero backed Caesar’s young heir, **Octavian**, to check Mark Antony. In 14 speeches called the **Philippics**—echoing Demosthenes’s attacks on Philip II of Macedon—he helped push the Senate to declare Antony a public enemy. The gamble failed when Antony, Octavian, and Lepidus formed the **Second Triumvirate** and added Cicero to their death list. Caught leaving his Formiae villa in 43 BC, he bared his neck to a soldier; Antony had his hands removed as well, and both head and hands were displayed in the Roman Forum.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Philippicae"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "His surname derives from cicer, the Latin word for **chickpea**. According to Plutarch, the nickname began with an ancestor whose nose had a chickpea-like cleft at its tip. Urged by friends to change it when entering politics, Cicero reportedly refused, promising to make his name more glorious than proud surnames like Scaurus and Catulus. While dedicating a silver offering in Sicily, he is even said to have told the engraver to **engrave an image of one** instead of writing out his surname.",
+      "isLegend": true,
+      "sourceUrl": "https://classics.mit.edu/Plutarch/cicero.html"
+    },
+    {
+      "text": "While serving as a financial magistrate in Sicily, Cicero tracked down what was presumed to be the forgotten **tomb of Archimedes** near Syracuse’s Agrigentine gate. Found overgrown with bushes, the monument bore a sculpture honoring the mathematician’s favorite proof: that a sphere’s volume and surface area are **two-thirds** those of an enclosing cylinder, including its bases. Cicero had the tomb cleaned up and was able to inspect the carving and read some of the inscribed verses.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Archimedes"
+    },
+    {
+      "text": "English words like quality, evidence, and infinity trace back to Latin terms Cicero helped introduce. While adapting Hellenistic philosophy for Roman readers, he coined neologisms such as qualitas, evidentia, and infinitio—**dozens of new terms** created to translate Greek philosophical concepts. That effort helped transform Latin from a modest, utilitarian language into **a versatile literary medium** capable of expressing complex abstract thought clearly.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cicero"
+    },
+    {
+      "text": "Nearly sixteen centuries after Cicero’s death, his writings turned up in an unexpected place: **Nicolaus Copernicus’s** 1543 astronomy treatise. Searching ancient authors for precedents of a moving Earth, Copernicus recalled that he **first found in Cicero** a philosopher—named “Nicetus,” believed to be Hicetas of Syracuse—who held that the sky, Sun, Moon, and stars stayed still while Earth spun swiftly on its axis.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hicetas"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1048",
+      "reason": "Caesar invited Cicero to join the First Triumvirate in 60 BC and pardoned him after defeating Pompey at Pharsalus."
+    },
+    {
+      "qid": "Q51673",
+      "reason": "Cicero attacked Antony in 14 Philippic speeches, and Antony ordered Cicero’s execution and the display of his head and hands in the Roman Forum."
+    },
+    {
+      "qid": "Q1405",
+      "reason": "As Caesar’s young heir Octavian, Augustus rose with Cicero’s Senate backing before joining the Second Triumvirate that agreed to Cicero’s proscription."
+    },
+    {
+      "qid": "Q125414",
+      "reason": "Pompey helped secure Cicero’s recall from exile in 57 BC, and Cicero later joined his side against Julius Caesar in the civil war."
+    },
+    {
+      "qid": "Q75826",
+      "reason": "Catiline led the 63 BC conspiracy that prompted Cicero, as consul, to drive him from Rome and execute five co-conspirators without trial."
+    },
+    {
+      "qid": "Q1025466",
+      "reason": "Though not part of the plot, Cicero brokered the Senate amnesty afterward and stepped into the power struggle that ended with his death."
+    },
+    {
+      "qid": "Q17167",
+      "reason": "Cicero spent his career defending the Republic’s constitution, and his writings remain one of the richest records of its final decades."
+    },
+    {
+      "qid": "Q193506",
+      "reason": "During the 63 BC Catilinarian debate, Cato swung the Senate toward executing five arrested conspirators, sharing credit for defeating the plot."
+    },
+    {
+      "qid": "Q117253",
+      "reason": "The Athenian orator served as Cicero’s model for the Philippics against Mark Antony and was the standard against which Cicero’s eloquence was measured."
+    },
+    {
+      "qid": "Q1401",
+      "reason": "Petrarch’s rediscovery of Cicero’s letters in the 14th century is often credited with helping launch the Renaissance revival of humanism and Roman culture."
+    }
+  ],
+  "meta": {
+    "qid": "Q1541",
+    "locale": "en",
+    "subjectDates": "106–43 BC",
+    "approvedAt": "2026-12-21T14:13:17.193Z",
+    "roles": {
+      "writer": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "checker": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "revisor": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "rechecker": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

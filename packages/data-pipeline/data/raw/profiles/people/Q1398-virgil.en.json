@@ -1,0 +1,114 @@
+{
+  "overview": "Publius Vergilius Maro, known in English as Virgil (70–19 BC), was a Roman poet of the Augustan period who worked under the patronage of Gaius Maecenas and the emperor Augustus. Across three major poems in dactylic hexameter, he reshaped Latin literature: the pastoral Eclogues, the farming poem Georgics, and the twelve-book epic Aeneid, which follows the Trojan refugee Aeneas to Italy to establish the lineage of Rome. Acclaimed during his lifetime, his works rapidly replaced earlier texts as standard Roman schoolbooks and anchored Western literary education for centuries. Their reach extended through later classics from Dante Alighieri's Divine Comedy—in which Virgil guides Dante through Hell and Purgatory—to John Milton's Paradise Lost.",
+  "keyMoments": [
+    {
+      "date": "c. 42–38 BC",
+      "title": "Turning to pastoral verse",
+      "text": "After Julius Caesar's assassins fell at Philippi in 42 BC, Octavian expropriated northern Italian farmland to pay his veterans. Virgil drew on the Greek poet Theocritus to compose the **Eclogues**, ten hexameter poems long read—dubiously, modern scholars say—as a petition to save his family farm. The collection vividly registers rural upheaval and established **Arcadia** as a lasting literary ideal. Its fourth poem, picturing a child ushering in a **golden age**, was later interpreted by Christians as prophesying Jesus.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Virgil"
+    },
+    {
+      "date": "c. 37–29 BC",
+      "title": "Didactic verse on the land",
+      "text": "Probably before 37 BC, Virgil entered the circle of **Gaius Maecenas**, Octavian's political adviser, alongside fellow poets **Horace** and Varius Rufus. At his patron's urging, according to tradition, he spent perhaps eight years writing the **Georgics**, four books on crops, trees, livestock, and beekeeping. Its tone wavers between optimism and pessimism, culminating in the myths of Aristaeus and Orpheus's journey to the underworld. Virgil and Maecenas are said to have taken turns reading it to Octavian upon his return from defeating Antony and Cleopatra at Actium.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Virgil"
+    },
+    {
+      "date": "29–19 BC",
+      "title": "Rome's Trojan origin story",
+      "text": "Under **Augustus**'s patronage, Virgil devoted his last eleven years to a twelve-book hexameter epic modeled on **Homer**'s Odyssey and Iliad. The **Aeneid** follows the Trojan refugee Aeneas to Italy to establish Rome's lineage, threading prophecies of Roman history throughout—including a shield depicting the Battle of Actium. Yet the hero loses emotional control in the closing duel, killing Turnus despite his pleas for mercy. That moment sharpens an enduring debate over whether the poem celebrates the Augustan regime or subverts it.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Virgil"
+    },
+    {
+      "date": "19 BC",
+      "title": "Saved from the flames",
+      "text": "According to tradition, Virgil sailed to Greece in about 19 BC to revise his unfinished manuscript. After meeting Augustus in Athens, he caught a fever near Megara, crossed back to Italy by ship, and died in Apulia on 21 September 19 BC. He wished that the unedited **Aeneid**—still containing metrically incomplete lines—be burned. **Augustus** overruled that dying wish, ordering literary executors **Lucius Varius Rufus and Plotius Tucca** to publish it with as few changes as possible.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Virgil"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The modern Welsh word for pharmacist—**fferyllydd**—traces back to Virgil. Starting in 12th-century Naples, European folklore cast the poet as a magician, a reputation probably encouraged by confusing his mother's family name, Magius (genitive Magi), with the Latin word for sorcerer. In medieval Wales, his adapted name **Fferyllt** became a generic term for a magic-worker and survived into everyday vocabulary at the pharmacy.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Virgil"
+    },
+    {
+      "text": "Readers spent centuries opening Virgil's poems at random to divine the future, a practice known as the **Sortes Vergilianae** (\"Virgilian Lots\"). Possibly as early as the 2nd century AD, Roman imperial histories record emperors including Hadrian treating chance lines of the Aeneid as omens. A celebrated 17th-century account even has King Charles I opening to **Dido's curse** against Aeneas in Oxford—a passage contemporaries later took as foretelling his beheading in 1649.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sortes_Vergilianae"
+    },
+    {
+      "text": "Despite his standing in Rome, Virgil withdrew from the capital to live chiefly in Campania, at Naples or nearby Nola. An ancient biography records that he was known in Naples as **Parthenias**—meaning **\"virgin\"**—reflecting his modest, retiring character. That quiet, secluded figure contrasts sharply with the revered guide Dante later cast in the Divine Comedy.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Virgil"
+    },
+    {
+      "text": "According to a popular medieval legend, the poet became infatuated with a Roman woman—sometimes named Lucretia and cast as the emperor's daughter or mistress—who agreed to let him sneak inside her house at night in a large **basket** lowered from a window. Once he climbed in, she hoisted him halfway up the wall and left him trapped until morning, exposed to **public ridicule**. The tale became a staple of the \"Power of Women\" theme, depicted by artists such as Lucas van Leyden.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Virgil"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1405",
+      "reason": "Patron who encouraged the Aeneid and overruled Virgil's dying wish to burn it, ordering its publication."
+    },
+    {
+      "qid": "Q6691",
+      "reason": "Greek epic poet whose Odyssey and Iliad modeled the two six-book halves of the Aeneid."
+    },
+    {
+      "qid": "Q6197",
+      "reason": "Fellow Roman poet in Gaius Maecenas's circle who became Virgil's friend and frequently mentioned him in his verse."
+    },
+    {
+      "qid": "Q1067",
+      "reason": "Florentine poet who made Virgil his guide through Hell and Purgatory in the Divine Comedy, crediting him for his poetic style."
+    },
+    {
+      "qid": "Q160387",
+      "reason": "Decisive 31 BC victory by Augustus over Mark Antony and Cleopatra, depicted on Aeneas's prophetic shield in the Aeneid."
+    },
+    {
+      "qid": "Q44233",
+      "reason": "Archaic Greek poet whose Works and Days provided the didactic model for Virgil's farming poem, the Georgics."
+    },
+    {
+      "qid": "Q47154",
+      "reason": "Roman poet whose De rerum natura served as Virgil's primary Latin model in genre and meter for the Georgics."
+    },
+    {
+      "qid": "Q7198",
+      "reason": "Younger Augustan poet who parodied the opening of the Aeneid and retold Aeneas's story in Book 14 of the Metamorphoses."
+    }
+  ],
+  "meta": {
+    "qid": "Q1398",
+    "locale": "en",
+    "subjectDates": "70–19 BC",
+    "approvedAt": "2026-12-21T14:23:54.117Z",
+    "roles": {
+      "writer": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "checker": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "revisor": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "rechecker": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

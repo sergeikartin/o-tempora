@@ -1,0 +1,85 @@
+{
+  "overview": "Leif Erikson was a Norse explorer from the late 10th and early 11th centuries who is widely considered the first known European to set foot in continental North America, roughly five centuries before Christopher Columbus. Raised in Greenland on the frontier settlement founded by his father, Erik the Red, he sailed west around AD 1000 and established a temporary base in a coastal region he named Vinland. Medieval Icelandic sagas preserve conflicting accounts of the journey—whether a storm drove him off course or he retraced an earlier sighting—and a Norse outpost excavated at L'Anse aux Meadows in Newfoundland has confirmed a Viking Age presence across the Atlantic. Though the Norse never built lasting colonies there, Leif's voyage opened the westernmost reach of their North Atlantic expansion and later made him a centerpiece of Nordic heritage in North America.",
+  "keyMoments": [
+    {
+      "date": "986",
+      "title": "Moving to the Greenland frontier",
+      "text": "Banished from Iceland—just as his own father had once been forced out of Norway for manslaughter—**Erik the Red** led colonists west to found Greenland's first **permanent Norse settlement**. Leif, likely born in Iceland in the 970s, grew up at the estate of **Brattahlíð** with his two brothers, a sister, and Tyrker, a trusted thrall the sagas say he called his foster father. Raised on that remote fjord farm on the far rim of the Norse world, he came of age within sailing reach of the North American coast.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leif_Erikson"
+    },
+    {
+      "date": "c. 1000",
+      "title": "Conversion in Norway",
+      "text": "Sailing east to serve **King Olaf Tryggvason**, Leif was driven off course to the Hebrides, where saga accounts say a summer romance with the noblewoman Thorgunna left him a son, Thorgils. At Olaf's court he accepted **Christianity**, and later sagas claim the king charged him with converting Greenland, though scholars suspect that mission was a later invention. According to the Saga of Erik the Red, the faith divided his parents: his mother converted, while **Erik the Red** reacted coldly.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leif_Erikson"
+    },
+    {
+      "date": "c. 1000",
+      "title": "First European landing in North America",
+      "text": "Two sagas written around 1200 disagree on how the westward crossing began. The Saga of Erik the Red says storms blew Leif off course from Norway to a shore bearing wild grapes, self-sown wheat, and maples. The Saga of the Greenlanders instead has him buy **Bjarni Herjólfsson's** ship—after Bjarni sighted the coast without landing—and lead 35 men past rocky Helluland and forested Markland to build a winter camp, **Leifsbudir**, in **Vinland**. Leif never returned, yet his voyage drew later Norse expeditions westward.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leif_Erikson"
+    },
+    {
+      "date": "c. 1000–1020",
+      "title": "Ruling the Greenland colony",
+      "text": "The winter after Leif returned from Vinland, Erik the Red died, elevating his son to **paramount chief** of Greenland. Remaining there to govern rather than sailing west again, Leif stayed behind while others from Greenland and Iceland—including **Thorfinn Karlsefni**—launched short-lived attempts to settle the new coast. Surviving sagas last record Leif alive in 1018, and by 1025 authority over Eiriksfjord had passed to his son **Thorkell**. Fittingly for a figure known mainly through later tales, his own death went unrecorded.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leif_Erikson"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "His famous nickname had nothing to do with reaching North America. Both major Vinland sagas say he earned **Leif the Lucky** on the voyage home to Greenland after rescuing a **shipwrecked crew**—with the Saga of Erik the Red adding his role introducing Christianity to the colony. Long before modern audiences knew him as a transatlantic explorer, medieval storytellers tied his epithet to that stroke of fortune at sea.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leif_Erikson"
+    },
+    {
+      "text": "In 1961, workers starting construction on a school at Brattahlíð—the Greenland estate where Leif grew up—accidentally unearthed a **human skull**. Excavations revealed **Thjodhild's Church**, traditionally identified with the turf-insulated wooden chapel built by Leif's mother after she converted to Christianity. Measuring just 2 by 3.5 meters (6.6 by 11 feet) inside and ringed by the remains of 144 buried individuals with no grave goods or inscribed markers, the tiny structure is likely the oldest known church in the Americas.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brattahl%C3%AD%C3%B0"
+    },
+    {
+      "text": "For decades, radiocarbon dating could place the Norse outpost at L'Anse aux Meadows only across and beyond the Viking Age. In 2021, scientists pinned down a single year using a global **cosmic radiation event** in AD 993 that spiked carbon-14 in tree rings worldwide. Counting outward to the bark edge on three metal-cut wood pieces pointed to **AD 1021** as the felling year—the earliest known year by which human migration had encircled the planet, though whether that visit belonged to Leif remains unknown.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nature.com/articles/s41586-021-03972-8"
+    },
+    {
+      "text": "Every October 9, U.S. presidents proclaim **Leif Erikson Day**—yet the date marks nothing from the explorer's own life. Because the sagas say only that he reached North America in autumn, advocate Christian A. Hoen proposed borrowing a different milestone: on October 9, 1825, the ship **Restauration** reached New York Harbor from Stavanger, beginning a wave of Norwegian immigration to the United States. First marked federally for 1935 alone, it became an annual presidential proclamation by law in 1964.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leif_Erikson_Day"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "erik-the-red",
+      "reason": "Leif's father, who founded Greenland's first permanent Norse settlement, where Leif grew up and succeeded him as chieftain.",
+      "name": "Erik the Red",
+      "lane": "people"
+    },
+    {
+      "slug": "vinland",
+      "reason": "The coastal North American region Leif reached and named around AD 1000, establishing a temporary winter camp called Leifsbudir.",
+      "name": "Vinland",
+      "lane": "milestones"
+    },
+    {
+      "slug": "olaf-i-of-norway",
+      "reason": "The Norwegian king (Olaf Tryggvason) whose court converted Leif to Christianity and, in saga accounts, sent him to preach in Greenland.",
+      "name": "Olaf I of Norway",
+      "lane": "people"
+    },
+    {
+      "slug": "thorfinn-karlsefni",
+      "reason": "The Icelandic explorer who followed Leif's trail to lead a short-lived attempt to colonize Vinland.",
+      "name": "Thorfinn Karlsefni",
+      "lane": "people"
+    },
+    {
+      "slug": "viking-age",
+      "reason": "The era of Norse expansion whose farthest known westward reach across the Atlantic began with Leif's voyage to Vinland.",
+      "name": "Viking Age",
+      "lane": "milestones"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Leif_Erikson",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Viking%20at%20MN%20Capitol.jpg"
+}

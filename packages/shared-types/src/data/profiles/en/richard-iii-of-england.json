@@ -1,0 +1,109 @@
+{
+  "overview": "Richard III (1452–1485) ruled England from 1483 to 1485 as the last king of both the Plantagenet dynasty and the House of York. After loyally serving his older brother Edward IV during the Wars of the Roses, he became Lord Protector for his 12-year-old nephew, Edward V, following Edward IV's death in April 1483, then claimed the crown after the late king's marriage was declared invalid; Edward V and his younger brother soon disappeared from the Tower of London, becoming known as the \"Princes in the Tower.\" Killed by Henry Tudor's forces at the Battle of Bosworth Field in 1485, Richard was the last English king to die in battle, ending over three centuries of Plantagenet rule and opening the Tudor era under Henry VII. Tudor writers and William Shakespeare's play Richard III cemented his image as a deformed, ruthless villain, a verdict historians still weigh against his brief reign and the unresolved fate of his nephews.",
+  "keyMoments": [
+    {
+      "date": "1471",
+      "title": "Winning back the Yorkist throne",
+      "text": "Forced into exile in Burgundy by the Earl of Warwick's rebellion, the 18-year-old Richard returned to England with **Edward IV** in March 1471. His followers brought some of the earliest reinforcements, and he fought hard at **Barnet and Tewkesbury** to end Lancastrian resistance. Two days after Tewkesbury, as Constable of England, he helped sentence captured Lancastrians. Soon after, he received Warwick's forfeited castle at **Middleham**—where Richard himself had been raised—cementing his rise as northern England's dominant lord.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_III_of_England"
+    },
+    {
+      "date": "April–July 1483",
+      "title": "Claiming the crown",
+      "text": "After Edward IV died in April 1483, Richard became **Lord Protector** for the 12-year-old **Edward V**. Before a coronation could occur, he arrested the boy's uncle, Earl Rivers, and had Lord Hastings executed on conspiracy charges. On 22 June, a sermon outside Old St. Paul's declared Edward IV's marriage invalid—barring his sons from the throne. An assembly proclaimed Richard king, and he was crowned at **Westminster Abbey** on 6 July; later that summer, the two young princes vanished from the Tower of London.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_III_of_England"
+    },
+    {
+      "date": "October–November 1483",
+      "title": "Crushing his first major rising",
+      "text": "Within months of the coronation, former supporters of Edward IV plotted a revolt nominally led by Richard's one-time ally, the **Duke of Buckingham**. Buckingham raised troops in Wales and the Marches while **Henry Tudor** sailed from Brittany to join them. A storm scattered Henry's ships and stalled Buckingham's army, which deserted as Richard closed in; caught in disguise, the duke was beheaded in **Salisbury** on 2 November. The plot collapsed, yet Henry later fled to Paris and secured French troops for another invasion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_III_of_England"
+    },
+    {
+      "date": "22 August 1485",
+      "title": "Last king killed in battle",
+      "text": "Richard met **Henry Tudor**'s smaller force at the **Battle of Bosworth Field** in Leicestershire. When Baron Stanley stood aside and his brother **Sir William Stanley** joined Tudor's side, Richard gambled on a cavalry charge straight at his rival. He killed Henry's standard-bearer and reportedly came within a sword's length of him before Stanley's men surrounded and killed him. His death ended 331 years of Plantagenet rule; his naked corpse was carried to Leicester tied across a horse and hastily buried in Greyfriars Church.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_III_of_England"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "After Greyfriars was dissolved in 1538 and later demolished, a 1611 account convinced many that Richard's remains had been dumped in Leicester's River Soar. Yet in August 2012, archaeologists digging in a **Leicester council car park**—putting the odds of finding the grave at nine-to-one against—uncovered the skeleton's legs on day one, in a grave slightly too small for the body. Mitochondrial DNA matched **Michael Ibsen**, a Canadian-born cabinetmaker descended along the maternal line from Richard's eldest sister; Ibsen also built the king's oak coffin.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England"
+    },
+    {
+      "text": "Centuries of drama—most famously William Shakespeare's Richard III—turned the king into a hunchback with a withered arm. Examination of the excavated skeleton revealed a different picture: severe, **adolescent-onset scoliosis** that curved his spine sideways, likely raising his right shoulder higher than his left and reducing his apparent height. It would not have produced a modern \"hunchback\" or stopped him leading an active life, and his bones showed **no sign of a withered arm**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England"
+    },
+    {
+      "text": "While maternal-line DNA helped confirm Richard's identity, his **Y chromosome** delivered a surprise: it failed to match four living male-line descendants of Edward III through John of Gaunt. That mismatch points to a **false-paternity event** somewhere in the 19 generations linking Richard and the 18th-century 5th Duke of Beaufort. Depending on which branch from Edward III held the break, the finding could touch Yorkist, Lancastrian, or even Tudor claims to the crown.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nature.com/articles/ncomms6631"
+    },
+    {
+      "text": "For all his dark reputation, Richard's brief reign left a surprising **record of legal reform**. He set up a venue for poor litigants that grew into the Court of Requests and strengthened bail to protect suspects from pretrial imprisonment and property seizure, while Parliament ended forced levies called benevolences. Even the statesman and writer Francis Bacon called him \"**a good lawmaker for the ease and solace of the common people**.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_III_of_England"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "edward-iv-of-england",
+      "reason": "Richard's older brother, whom he helped restore to the throne at Barnet and Tewkesbury in 1471 before serving as Lord Protector after Edward's death.",
+      "name": "Edward IV of England",
+      "lane": "people"
+    },
+    {
+      "slug": "henry-vii-of-england",
+      "reason": "Rival claimant whose forces killed Richard at Bosworth Field in 1485, ending Plantagenet rule and launching the Tudor dynasty.",
+      "name": "Henry VII of England",
+      "lane": "people"
+    },
+    {
+      "slug": "edward-v-of-england",
+      "reason": "Richard's 12-year-old nephew, briefly king under Richard's protectorship until he was declared illegitimate and vanished from the Tower of London with his younger brother.",
+      "name": "Edward V of England",
+      "lane": "people"
+    },
+    {
+      "slug": "battle-of-bosworth-field",
+      "reason": "The 1485 Leicestershire battle where Richard was killed leading a charge toward Henry Tudor, ending over three centuries of Plantagenet rule.",
+      "name": "Battle of Bosworth Field",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "wars-of-the-roses",
+      "reason": "The dynastic conflict between the Houses of York and Lancaster that shaped Richard's upbringing, military career, reign, and death.",
+      "name": "Wars of the Roses",
+      "lane": "conflicts"
+    },
+    {
+      "slug": "william-shakespeare",
+      "reason": "Playwright whose Richard III cemented the popular image of the king as a deformed, ruthless usurper more than a century after his death.",
+      "name": "William Shakespeare",
+      "lane": "people"
+    },
+    {
+      "slug": "thomas-more",
+      "reason": "Tudor writer whose portrayal of Richard's physical deformities and accusations over the princes strongly shaped Shakespeare's play.",
+      "name": "Thomas More",
+      "lane": "people"
+    },
+    {
+      "slug": "elizabeth-of-york",
+      "reason": "Edward IV's eldest daughter and Richard's niece, who married Henry VII after Bosworth, linking the Tudor king to the Yorkist line.",
+      "name": "Elizabeth of York",
+      "lane": "people"
+    },
+    {
+      "slug": "george-plantagenet-1st-duke-of-clarence",
+      "reason": "Richard's elder brother, who joined Warwick's rebellion against Edward IV and clashed with Richard over the Neville inheritance before being executed for treason in 1478.",
+      "name": "George Plantagenet, 1st Duke of Clarence",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Richard%20III%20earliest%20surviving%20portrait.jpg"
+}

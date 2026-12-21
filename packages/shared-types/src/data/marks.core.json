@@ -3970,7 +3970,8 @@
       "fameScore": 88.316842,
       "tagline": "French writer (1828–1905)",
       "slug": "jules-verne",
-      "row": 34
+      "row": 34,
+      "hasProfile": true
     },
     {
       "id": "20672",
@@ -3991,7 +3992,8 @@
       "fameScore": 88.309779,
       "tagline": "Christian evangelist and apostle (10-74)",
       "slug": "matthew-the-apostle",
-      "row": 6
+      "row": 6,
+      "hasProfile": true
     },
     {
       "id": "16094",
@@ -4013,7 +4015,8 @@
       "fameScore": 88.300946,
       "tagline": "Austrian composer (1732–1809)",
       "slug": "joseph-haydn",
-      "row": 14
+      "row": 14,
+      "hasProfile": true
     },
     {
       "id": "16550",
@@ -4035,7 +4038,8 @@
       "fameScore": 88.293996,
       "tagline": "King of England from 1199 to 1216",
       "slug": "john-king-of-england",
-      "row": 4
+      "row": 4,
+      "hasProfile": true
     },
     {
       "id": "21463370",
@@ -4057,7 +4061,8 @@
       "fameScore": 88.287702,
       "tagline": "Flemish painter (1577–1640)",
       "slug": "peter-paul-rubens",
-      "row": 12
+      "row": 12,
+      "hasProfile": true
     },
     {
       "id": "12598",
@@ -4079,7 +4084,8 @@
       "fameScore": 88.268419,
       "tagline": "German philosopher and theologian (1770–1831)",
       "slug": "georg-wilhelm-friedrich-hegel",
-      "row": 17
+      "row": 17,
+      "hasProfile": true
     },
     {
       "id": "146803",
@@ -4100,7 +4106,8 @@
       "fameScore": 88.249918,
       "tagline": "norse explorer (c. 970 – c. 1020)",
       "slug": "leif-erikson",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "6046",
@@ -4122,7 +4129,8 @@
       "fameScore": 88.192811,
       "tagline": "Roman statesman, lawyer, orator, and philosopher (106–43 BC)",
       "slug": "cicero",
-      "row": 3
+      "row": 3,
+      "hasProfile": true
     },
     {
       "id": "54938",
@@ -4144,7 +4152,8 @@
       "fameScore": 88.169797,
       "tagline": "4th-century Christian bishop and saint",
       "slug": "saint-nicholas",
-      "row": 1
+      "row": 1,
+      "hasProfile": true
     },
     {
       "id": "25452",
@@ -4167,7 +4176,8 @@
       "fameScore": 88.149684,
       "tagline": "German composer (1813–1883)",
       "slug": "richard-wagner",
-      "row": 32
+      "row": 32,
+      "hasProfile": true
     },
     {
       "id": "16912",
@@ -4189,7 +4199,8 @@
       "fameScore": 88.122518,
       "tagline": "German automotive and engine designer and manufacturer (1844–1929)",
       "slug": "carl-benz",
-      "row": 35
+      "row": 35,
+      "hasProfile": true
     },
     {
       "id": "26284",
@@ -4211,7 +4222,8 @@
       "fameScore": 88.097385,
       "tagline": "king of England from 1483 to 1485",
       "slug": "richard-iii-of-england",
-      "row": 7
+      "row": 7,
+      "hasProfile": true
     },
     {
       "id": "21552009",
@@ -4232,7 +4244,8 @@
       "fameScore": 88.085506,
       "tagline": "Muhammad's third wife (c. 613/614 – 678)",
       "slug": "aisha",
-      "row": 4
+      "row": 4,
+      "hasProfile": true
     },
     {
       "id": "32359",
@@ -4254,7 +4267,8 @@
       "fameScore": 88.04934,
       "tagline": "Roman poet (1st century BC)",
       "slug": "virgil",
-      "row": 5
+      "row": 5,
+      "hasProfile": true
     },
     {
       "id": "24028",
@@ -4276,7 +4290,8 @@
       "fameScore": 88.004539,
       "tagline": "pope of the Catholic Church from 1963 to 1978 (1897–1978)",
       "slug": "paul-vi",
-      "row": 41
+      "row": 41,
+      "hasProfile": true
     }
   ],
   "conflicts": [

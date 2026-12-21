@@ -1,0 +1,109 @@
+{
+  "overview": "John ruled as King of England from 1199 until his death in 1216, presiding over the collapse of his family's Angevin Empire across England and western France. The youngest son of Henry II and Eleanor of Aquitaine, he succeeded his brother Richard I but lost Normandy, Anjou, and Poitou to King Philip II of France by 1204, tilting the balance of power toward France's Capetian dynasty. Years of heavy taxation, arbitrary justice, and a prolonged clash with Pope Innocent III—followed by the failure of his 1214 campaign in France—drove English barons into revolt, culminating in Magna Carta at Runnymede in 1215. Neither side kept the agreement and John died of dysentery during the resulting First Barons' War, yet Magna Carta was reissued under his son Henry III to anchor later constitutional tradition, while folklore eventually recast John as the villain of the Robin Hood legend.",
+  "keyMoments": [
+    {
+      "date": "1204",
+      "title": "Collapse of continental rule",
+      "text": "When war with **Philip II of France** resumed in 1202, John captured his nephew Arthur of Brittany at Mirebeau. Harsh treatment of noble prisoners and rumours of Arthur's murder alienated regional nobles in Anjou and Brittany, driving them to Philip. After John's relief attempt failed, the key fortress of **Château Gaillard** fell in March 1204—just before his mother Eleanor died. By August, Philip held Normandy, Anjou, and Poitou, leaving John only the Duchy of **Aquitaine**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John,_King_of_England"
+    },
+    {
+      "date": "1208–1213",
+      "title": "Clash with the papacy",
+      "text": "Refusing to accept **Stephen Langton** as Archbishop of Canterbury provoked **Pope Innocent III**, who barred most English church services in 1208 and excommunicated John in November 1209. John retaliated by seizing church revenues—about 14 percent of the English church's annual income—until French invasion fears mounted in 1213. At Dover that May, he reversed course, surrendering England and Ireland as **papal fiefs** for 1,000 marks annually. Though some chroniclers viewed it as humiliation, Innocent became a firm ally who pressed Philip to abandon his invasion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John,_King_of_England"
+    },
+    {
+      "date": "15 June 1215",
+      "title": "Sealing Magna Carta at Runnymede",
+      "text": "After John's coalition lost at **Bouvines** in July 1214, rebellious barons renounced their allegiance and entered London in May 1215. Cornered, John met them on a Thames meadow and sealed a charter advised by **Stephen Langton**, confirming English church liberties, limiting feudal inheritance fees, and granting rights to free men under the watch of **25 barons**. The peace quickly collapsed: in late August, papal bulls declared the charter null and void, plunging England into civil war by September.",
+      "sourceUrl": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/"
+    },
+    {
+      "date": "1216",
+      "title": "Final campaign and death",
+      "text": "After **Prince Louis of France** landed in Kent in May 1216 to aid the rebels, John pushed across eastern England in September, relieving Lincoln and reaching Lynn, likely to order continental supplies. Contracting dysentery there, he died at **Newark Castle** on the night of 18–19 October 1216, leaving a military stalemate to his nine-year-old son, **Henry III**. Under protector William Marshal, loyalists defeated Louis in 1217 and reissued an edited Magna Carta, ensuring the charter's survival.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John,_King_of_England"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "One of Britain's future great seaports began with a royal recruitment notice. On **28 August 1207**, John issued letters patent creating a new borough called \"Livpul\" and inviting settlers to take up plots, likely seeking an Irish Sea port free of the Earl of Chester's control for troops heading to Ireland. Laid out across **just seven streets**, it remained a small town of 1,000 or fewer residents into the 16th century before becoming a global port.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_Liverpool"
+    },
+    {
+      "text": "Henry II jokingly called his youngest son **John Lackland** because he seemed unlikely to inherit substantial estates. After his older brothers died, John ended up ruling an entire empire anyway—only to lose most of its French lands. Following his 1200 peace treaty with Philip II, some English chroniclers stuck him with an even harsher label, **John Softsword**, contrasting his compromise with Richard I's aggressive campaigning.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John,_King_of_England"
+    },
+    {
+      "text": "According to chronicler Roger of Wendover, writing after John's death, disaster struck in October 1216 as the ailing king's baggage train crossed a tidal estuary emptying into **The Wash**. Quicksand and whirlpools supposedly swallowed his treasures, including the **English Crown Jewels**. Yet chroniclers' accounts differ wildly and the site has never been pinpointed, so historians suggest the real loss may have been only a few pack-horses.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John,_King_of_England"
+    },
+    {
+      "text": "In 16th-century Tudor England, John enjoyed a startling image reversal. Seizing on his clash with the papacy, Protestant writers including **John Foxe**, William Tyndale, and Robert Barnes recast him as an early Protestant hero defending royal authority against Rome. Foxe even placed the excommunicated king in his **Book of Martyrs**—briefly rehabilitating a ruler many medieval chroniclers had condemned, until 19th-century Victorian writers turned sharply back against him.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John,_King_of_England"
+    }
+  ],
+  "connections": [
+    {
+      "slug": "magna-carta",
+      "reason": "John sealed this landmark charter at Runnymede in June 1215 to halt a baronial revolt; although Pope Innocent III annulled it in August, reissues after John's death anchored English constitutional law.",
+      "name": "Magna Carta",
+      "lane": "milestones"
+    },
+    {
+      "slug": "philip-ii-of-france",
+      "reason": "John's chief foreign rival, Philip seized Normandy, Anjou, and Poitou by 1204 and defeated John's allies at Bouvines in 1214, dismantling most of the Angevin Empire.",
+      "name": "Philip II of France",
+      "lane": "people"
+    },
+    {
+      "slug": "richard-i-of-england",
+      "reason": "John's older brother and predecessor, Richard forgave John's failed rebellion during the Third Crusade; John then claimed the throne ahead of their nephew Arthur when Richard died in 1199.",
+      "name": "Richard I of England",
+      "lane": "people"
+    },
+    {
+      "slug": "innocent-iii",
+      "reason": "Pope during most of John's reign, he excommunicated John over Canterbury's archbishopric in 1209, then became a key ally after John made England a papal fief in 1213 and annulled Magna Carta in 1215.",
+      "name": "Innocent III",
+      "lane": "people"
+    },
+    {
+      "slug": "henry-ii-of-england",
+      "reason": "John's father, Henry nicknamed him Lackland and favoured him after older brothers rebelled, appointing the young prince Lord of Ireland in 1177.",
+      "name": "Henry II of England",
+      "lane": "people"
+    },
+    {
+      "slug": "eleanor-of-aquitaine",
+      "reason": "John's mother, Eleanor helped secure his accession in 1199, and her death in April 1204 weakened Angevin alliances in southern France as Normandy collapsed.",
+      "name": "Eleanor of Aquitaine",
+      "lane": "people"
+    },
+    {
+      "slug": "louis-viii-of-france",
+      "reason": "As Prince Louis of France, Philip II's son invaded England in May 1216 at the invitation of rebel barons, fighting John's forces until loyalists defeated him in 1217.",
+      "name": "Louis VIII of France",
+      "lane": "people"
+    },
+    {
+      "slug": "henry-iii-of-england",
+      "reason": "John's eldest legitimate son succeeded him at age nine in October 1216, and his regency reissued Magna Carta in 1216 and 1217 to rally support and end the civil war.",
+      "name": "Henry III of England",
+      "lane": "people"
+    },
+    {
+      "slug": "otto-iv-holy-roman-emperor",
+      "reason": "John's nephew and continental ally, Otto led the coalition force defeated by Philip II at the Battle of Bouvines in 1214, ending John's hopes of retaking Normandy.",
+      "name": "Otto IV, Holy Roman Emperor",
+      "lane": "people"
+    }
+  ],
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/John,_King_of_England",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/King%20John%20hunting%20-%20Statutes%20of%20England%20%2814th%20C%29%2C%20f.116%20-%20BL%20Cotton%20MS%20Claudius%20D%20II.jpg"
+}

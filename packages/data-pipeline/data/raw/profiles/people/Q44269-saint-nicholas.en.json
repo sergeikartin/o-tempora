@@ -1,0 +1,114 @@
+{
+  "overview": "Saint Nicholas of Myra was a fourth-century Greek Christian bishop in Lycia, on the southern coast of modern Turkey, though no contemporary writings about him survive. Revered in Eastern and Western Christianity as a miracle worker, he became known through later accounts for secret charity—most famously tossing gold through a window to supply dowries for three poor sisters—and for protecting sailors, children, and the wrongly condemned. After Italian sailors seized most of his bones from Myra in 1087 and brought them to Bari, Crusaders carried his veneration across western Europe, making him one of Christianity's most popular saints. His reputation for anonymous gift-giving around his feast day of 6 December fed the Dutch tradition of Sinterklaas, which in turn shaped the modern figure of Santa Claus.",
+  "keyMoments": [
+    {
+      "date": "AD 325",
+      "title": "Debated seat at Nicaea",
+      "text": "An early sixth-century list names Nicholas among the bishops at the **First Council of Nicaea**, convened to settle the dispute over **Arianism**. Yet neither Athanasius of Alexandria nor the historian Eusebius—both present—ever mentions him, and his name appears only on longer attendee rolls, leaving historians divided over whether he took part. Over a millennium afterward, folklore claimed he lost his temper and **slapped an unnamed Arian**—subsequently turned into Arius himself—and was stripped of his bishop's vestments.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Nicholas"
+    },
+    {
+      "date": "5th–6th century",
+      "title": "Cult spreads to Constantinople",
+      "text": "Under Emperor **Theodosius II**, Myra became capital of Lycia, and later tradition credited him with ordering a church over Nicholas's tomb, though excavated basilica remains date from about AD 520 over a fourth-century site. In Constantinople, the historian Procopius records **Justinian I** establishing a **joint shrine to Saints Priscus and Nicholas**, pushing its foundations out into the water. The late-sixth-century life of a local abbot, Nicholas of Sion, mentions visiting his tomb—rare early evidence of a historical bishop.",
+      "sourceUrl": "https://roger-pearse.com/weblog/2013/12/24/ancient-literary-sources-for-st-nicholas-of-myra/"
+    },
+    {
+      "date": "1087",
+      "title": "Bones seized by Bari sailors",
+      "text": "After the **Battle of Manzikert** in 1071 left Myra under Seljuk Turkish rule—and following the 1054 East–West Schism—merchants and sailors from Bari worried access to the tomb might become difficult. In spring 1087 they removed most of the skeleton from the sarcophagus over the objections of Orthodox monks and carried it back to southern Italy. Two years later **Pope Urban II** personally placed the remains beneath the altar of a new basilica, drawing **First Crusade** troops who spread the cult across western Europe. Orthodox Christians and Turks long called it theft; Bari insisted it was a rescue.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Nicholas"
+    },
+    {
+      "date": "1812–1823",
+      "title": "Reinvented as Santa Claus",
+      "text": "New York writers recast the Anatolian bishop to tame a rowdy holiday. In the 1812 revision of \"A History of New York\" (first published in 1809), **Washington Irving** depicted a pipe-smoking Dutch burgher riding over treetops in a wagon, dropping presents down chimneys. An 1821 booklet added a sleigh with a **flying reindeer** on Christmas Eve. Two years later, \"**A Visit from St. Nicholas**\"—commonly credited to Clement Clarke Moore, though authorship is disputed—sent a plump, jolly elf down the chimney himself.",
+      "sourceUrl": "https://historyguild.org/revisiting-the-knickerbocker-origin-story-of-santa-claus/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to a late medieval tale with no historical basis, Nicholas resurrected three children whom a butcher had murdered and packed in a **brine barrel** to sell as ham during a famine. As artists shortened the macabre scene to Nicholas standing beside three naked children and a wooden tub, the original story faded from memory. Historian Adam C. English argues that later viewers misread those leftover props, turning him into the patron saint of both **children and brewers**.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Nicholas"
+    },
+    {
+      "text": "During a rare 1950s examination of the Bari skeleton, an anatomy professor took thousands of measurements and X-rays, finding a slender man over seventy with **severe chronic arthritis** in his spine and pelvis. Decades later, forensic specialists used that data to rebuild his face, highlighting a **partially healed broken nose**—a far cry from the jolly modern Santa. Some link the injury to stories of beatings under Emperor Diocletian, though the earliest surviving accounts never mention his imprisonment.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Nicholas"
+    },
+    {
+      "text": "Many religious relics scientists test turn out to be younger than tradition claims. When Oxford researchers radiocarbon-dated a micro-sample from a **pelvis fragment** from Lyon—now kept by an Illinois priest—it returned a surprise: the bone dates to the **fourth century AD**, matching Nicholas's lifetime. Intriguingly, it is a left pubic bone while Bari's collection holds only the upper left hip bone (ilium), though without DNA testing no one can prove both belonged to the same man.",
+      "isLegend": false,
+      "sourceUrl": "https://www.sciencedaily.com/releases/2017/12/171205203041.htm"
+    },
+    {
+      "text": "In 2005, the mayor of Demre—the Turkish town standing over ancient Myra—swapped out a solemn bronze statue of Nicholas donated by Russia for a **red-suited plastic Santa Claus**, reasoning that foreign tourists would recognize it more easily. Protests from the Russian government forced a reversal: the bronze saint went back near the church, though stripped of its **tall original pedestal** and tucked into a corner.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Nicholas"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q133331",
+      "reason": "Early bishop lists place Nicholas at this AD 325 council against Arianism, though eyewitnesses never mention him and the famous slapping tale first appeared a millennium later."
+    },
+    {
+      "qid": "Q51649",
+      "reason": "Norman and Frankish crusaders mustering at Bari in 1096 adopted Nicholas as a protector after encountering his newly enshrined relics, carrying his cult across western Europe."
+    },
+    {
+      "qid": "Q30578",
+      "reason": "In 1089 he inaugurated the Basilica di San Nicola in Bari and personally placed Nicholas's newly seized relics beneath its altar."
+    },
+    {
+      "qid": "Q160353",
+      "reason": "Under his rule Myra became the capital of Lycia, and later tradition credits him with ordering an early Church of Saint Nicholas built over the bishop's tomb."
+    },
+    {
+      "qid": "Q8413",
+      "reason": "Later legends cast the emperor as the ruler who freed Nicholas from prison and heard his warnings in a dream to spare three condemned generals."
+    },
+    {
+      "qid": "Q200032",
+      "reason": "Byzantine defeat here left Myra under Seljuk Turkish rule, providing the backdrop for Bari sailors to remove Nicholas's bones in 1087."
+    },
+    {
+      "qid": "Q51648",
+      "reason": "Growing division after the 1054 split between Rome and Constantinople framed the 1087 transfer of Nicholas's relics from Orthodox monks in Myra to Italian Bari."
+    },
+    {
+      "qid": "Q41866",
+      "reason": "Sixth-century historian Procopius recorded that Justinian established a joint shrine in Constantinople to Saints Priscus and Nicholas, one of the earliest secure testimonies to Nicholas's veneration in the imperial capital."
+    }
+  ],
+  "meta": {
+    "qid": "Q44269",
+    "locale": "en",
+    "subjectDates": "AD 270–342",
+    "approvedAt": "2026-12-21T14:19:27.823Z",
+    "roles": {
+      "writer": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "checker": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "revisor": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "rechecker": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

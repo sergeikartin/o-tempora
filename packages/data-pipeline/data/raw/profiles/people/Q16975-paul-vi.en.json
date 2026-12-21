@@ -1,0 +1,122 @@
+{
+  "overview": "Born Giovanni Battista Montini in northern Italy, Paul VI led the Catholic Church from 1963 to 1978 after three decades in the Vatican’s Secretariat of State and nearly a decade as Archbishop of Milan. Succeeding John XXIII, he guided the Second Vatican Council to its close in 1965 and implemented its wide-ranging reforms, revising the Roman Missal, internationalizing the Roman Curia, and restricting papal-conclave voting to cardinals under age 80. Known as “the Pilgrim Pope,” he became the first reigning pontiff to travel by airplane, visiting six continents, addressing the United Nations, and joining Ecumenical Patriarch Athenagoras I to lift the mutual excommunications of the 1054 East–West Schism. Steering a middle course drew criticism from both sides: traditionalists protested his liturgical changes, while his 1968 encyclical Humanae vitae reaffirmed the ban on artificial birth control and sparked widespread dissent, before he was canonized as a saint in 2018.",
+  "keyMoments": [
+    {
+      "date": "1939–1945",
+      "title": "Coordinating Vatican wartime relief",
+      "text": "Serving under Pope Pius XII as a senior official in the Secretariat of State during World War II, Montini created an **information office for prisoners of war and refugees** that received almost ten million requests and issued over eleven million replies between 1939 and 1947. He also helped establish the Pontifical Commission for Assistance, which handed out nearly two million portions of free food in Rome during 1944 alone. The effort extended **Church asylum** to Jews, Allied escapees, anti-Fascists, and other displaced people, supporting some **15,000 refugees at Castel Gandolfo**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Paul_VI"
+    },
+    {
+      "date": "1963–1965",
+      "title": "Completing the unfinished council",
+      "text": "Six days after his election in June 1963, Paul VI announced he would reconvene the **Second Vatican Council**, left suspended during the interregnum without tangible results. Over three sessions he mediated between rival factions, issuing a note affirming papal primacy while postponing the vote on religious freedom until the fourth session in 1965, a year after the decree on ecumenism passed. In September 1965 he founded the permanent **Synod of Bishops**, and on 8 December the assembly closed with every final text approved, centered on what he called its ultimate aim: the **universal call to holiness**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Paul_VI"
+    },
+    {
+      "date": "January 1964",
+      "title": "Opening the papacy to the world",
+      "text": "Leaving Italy for the first time by a pope in more than a century, Paul VI visited **Jordan and Israel** in January 1964—the first reigning pontiff to travel by airplane. On 6 January, on the Mount of Olives in Jordanian-controlled East Jerusalem, he met **Ecumenical Patriarch Athenagoras I**, restoring high-level contact with Eastern Orthodoxy after centuries apart. That encounter produced the **joint declaration of 7 December 1965**, read simultaneously in Rome and Istanbul to rescind the mutual excommunications of 1054 without formally ending the Great Schism.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Paul_VI"
+    },
+    {
+      "date": "July 1968",
+      "title": "Reaffirming the ban on contraception",
+      "text": "After two years of study, Paul VI set aside a consultative commission report backed by **64 members** and aligned instead with a **four-member minority** fearing that reversal would discredit earlier papal teaching. Dated 25 July 1968, his encyclical **Humanae vitae** prohibited artificial birth control while allowing couples to rely on natural infertile cycles. While drawing notable support in Latin America, the letter prompted theologians to appeal to individual conscience within two days and triggered the twentieth century’s first widespread, open lay dissent against Church teaching.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Humanae_vitae"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Paul VI’s 1963 coronation was the **last in papal history**; his successor John Paul I chose an inauguration instead. Late in 1964, he stepped down from his throne in St. Peter’s Basilica and laid the **papal tiara** given by Milan on the altar as a symbol of renouncing worldly power. Announced for sale to benefit charity, it was instead brought to the United States as a gift honoring American Catholics’ charitable aid—touring to raise funds for the poor—before going on permanent display in Washington, D.C., at the Basilica of the National Shrine of the Immaculate Conception.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Paul_VI"
+    },
+    {
+      "text": "Sealed inside an aluminum case on the **Sea of Tranquility**, a silicon disc roughly the size of a 50-cent piece carries a message signed by Paul VI for Vatican City. Etched at **1/200 scale** among statements from 73 countries for NASA’s 1969 Apollo 11 mission, it traveled in Buzz Aldrin’s shoulder pocket. As Aldrin climbed the lunar module ladder to finish the moonwalk, Neil Armstrong reminded him of the package—and Aldrin dropped it onto the lunar surface.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11_goodwill_messages"
+    },
+    {
+      "text": "Shortly after arriving at **Manila International Airport** on 27 November 1970, Paul VI was rushed by a crew-cut man dressed in a cassock who tried to attack him with a knife. His private secretary, Pasquale Macchi, pushed the assailant away, and police identified him as Bolivian artist Benjamín Mendoza y Amor Flores, then living in the Philippines. Paul VI thanked Macchi and **continued his trip**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Paul_VI"
+    },
+    {
+      "text": "Less than two years into his papacy, on 2 May 1965, Paul VI informed the dean of the College of Cardinals in writing that he would **renounce his office** if prolonged illness or serious impediment ever blocked his ministry. He later asked bishops and cardinals to offer their resignations at 75. Yet when asked near the end of his reign whether he would retire at 80, he answered: **“Kings can abdicate, Popes cannot.”**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Paul_VI"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q23873",
+      "reason": "Predecessor who elevated Montini to cardinal in December 1958 and convened the Second Vatican Council that Paul VI reconvened and concluded in 1965."
+    },
+    {
+      "qid": "Q2604",
+      "reason": "Mentor whom Montini served as a close aide in the Secretariat of State from 1939 to 1954 and who appointed him Archbishop of Milan in 1954."
+    },
+    {
+      "qid": "Q51648",
+      "reason": "On 7 December 1965, Paul VI and Ecumenical Patriarch Athenagoras I issued a joint declaration rescinding the mutual excommunications of this 1054 split between Rome and Constantinople."
+    },
+    {
+      "qid": "Q989",
+      "reason": "Elevated to cardinal by Paul VI in 1967, he later reaffirmed Humanae vitae in Evangelium vitae and opened Paul VI’s beatification process in 1993."
+    },
+    {
+      "qid": "Q171834",
+      "reason": "Former Italian prime minister and friend since student days, for whom Paul VI wrote a personal plea to the Red Brigades during his 1978 kidnapping before presiding over his solemn memorial Mass at St. John Lateran on 13 May 1978 after Moro’s family declined a state funeral."
+    },
+    {
+      "qid": "Q362",
+      "reason": "During the conflict, Montini created the Vatican’s prisoner-of-war and refugee information office and helped found the Pontifical Commission for Assistance to aid displaced people in Rome."
+    },
+    {
+      "qid": "Q37278",
+      "reason": "Named a cardinal by Paul VI in 1973, he succeeded him in 1978 and chose a papal inauguration instead of the traditional coronation, setting a precedent followed by later popes (though Paul VI’s 1975 election rules still provided for a coronation)."
+    },
+    {
+      "qid": "Q2494",
+      "reason": "Created a cardinal in Paul VI’s final consistory in June 1977, he proclaimed Paul VI venerable in December 2012."
+    },
+    {
+      "qid": "Q450675",
+      "reason": "Beatified Paul VI in October 2014 and canonized him as a saint on 14 October 2018."
+    },
+    {
+      "qid": "Q1065",
+      "reason": "Addressed by Paul VI in New York City in October 1965, where he appealed for peace during the escalating Vietnam War with the plea, “No more war, never again war.”"
+    }
+  ],
+  "meta": {
+    "qid": "Q16975",
+    "locale": "en",
+    "subjectDates": "1897–1978",
+    "approvedAt": "2026-12-21T14:30:37.305Z",
+    "roles": {
+      "writer": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "checker": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "revisor": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      },
+      "rechecker": {
+        "model": "unknown",
+        "thinkingLevel": "unknown"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}
