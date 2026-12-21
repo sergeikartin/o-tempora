@@ -7,9 +7,9 @@
     "node": ">=26.0.0"
   },
   "scripts": {
-    "predev": "npm run paraglide:compile",
+    "predev": "npm run paraglide:compile && npm run ensure-data",
     "dev": "vite",
-    "prebuild": "npm run paraglide:compile",
+    "prebuild": "npm run paraglide:compile && npm run ensure-data",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "pretypecheck": "npm run paraglide:compile",
@@ -17,12 +17,13 @@
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "lint:boundaries": "steiger ./src",
-    "pretest": "npm run paraglide:compile",
+    "pretest": "npm run paraglide:compile && npm run ensure-data",
     "test": "vitest run",
     "prea11y": "npm run build",
     "a11y": "node scripts/a11y.mjs",
     "preshot": "npm run build",
     "shot": "node scripts/shot.mjs",
+    "ensure-data": "npm --prefix ../data-pipeline run ensure-data --silent",
     "paraglide:compile": "paraglide-js compile --project ./project.inlang --outdir ./src/shared/paraglide --strategy url baseLocale --emit-ts-declarations"
   },
   "dependencies": {
@@ -39,6 +40,7 @@
     "@biomejs/biome": "^2.5.9",
     "@feature-sliced/steiger-plugin": "^0.7.0",
     "@inlang/paraglide-js": "^2.23.2",
+    "@o-tempora/data-pipeline": "^0.1.0",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/react": "^16.3.2",
     "@types/d3": "^7.4.3",

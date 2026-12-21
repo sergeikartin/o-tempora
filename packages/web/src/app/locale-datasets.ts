@@ -52,12 +52,12 @@ type Importer = () => Promise<DatasetModule>;
 // Vite needs literal import paths to emit one chunk per tier and locale.
 const IMPORTERS: Record<MarkTier, Record<Locale, Importer>> = {
   core: {
-    en: () => import('@o-tempora/shared-types/src/data/marks.core.json'),
-    ru: () => import('@o-tempora/shared-types/src/data/marks.core.ru.json'),
+    en: () => import('@o-tempora/data-pipeline/data/marks.core.json'),
+    ru: () => import('@o-tempora/data-pipeline/data/marks.core.ru.json'),
   },
   extended: {
-    en: () => import('@o-tempora/shared-types/src/data/marks.extended.json'),
-    ru: () => import('@o-tempora/shared-types/src/data/marks.extended.ru.json'),
+    en: () => import('@o-tempora/data-pipeline/data/marks.extended.json'),
+    ru: () => import('@o-tempora/data-pipeline/data/marks.extended.ru.json'),
   },
 };
 

@@ -1,13 +1,13 @@
 import { mkdir, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import {
   DETAIL_LEVEL_FAME_SCORE_FLOORS,
   type DetailBucket,
   type MarkDataset,
   type ProfileLane,
 } from '@o-tempora/shared-types';
-import { SUBJECTS_CACHE_FILENAME } from '../profiles/store.ts';
+import { BUILT_DATA_DIR } from '../data-dir.ts';
+import { PACKAGE_DIR, RAW_PROFILES_DIR } from '../profiles/store.ts';
 import {
   buildProfileSubjects,
   formatDates,
@@ -20,6 +20,11 @@ import {
   transformMilestones,
   transformPeople,
 } from '../transform/index.ts';
+import {
+  computeInputsHash,
+  isBuildFresh,
+  writeBuildStamp,
+} from './freshness.ts';
 import {
   enrichProfilesWithDetails,
   formatProfilesByDetailLevel,
@@ -45,24 +50,15 @@ import {
   stripDetailFields,
 } from './write-datasets.ts';
 
-// The pipeline owns its own output — generating a dataset is a separate,
-// inspectable step from publishing it for consumers to read. `publish.ts`
-// copies this directory's contents into packages/shared-types/src/data/.
-const DATA_DIR = path.join(
-  path.dirname(fileURLToPath(import.meta.url)),
-  '..',
-  '..',
-  'data',
-  'output',
-);
-const RAW_PROFILES_DIR = path.join(
-  path.dirname(fileURLToPath(import.meta.url)),
-  '..',
-  '..',
-  'data',
-  'raw',
-  'profiles',
-);
+// The pipeline owns its gitignored build output at dist/data/, exposed to
+// consumers via package.json exports.
+const DATA_DIR = BUILT_DATA_DIR;
+const STAMP_PATH = path.join(PACKAGE_DIR, 'dist', '.build-stamp.json');
+const FRESHNESS_INPUTS = [
+  path.join(PACKAGE_DIR, 'data', 'raw'),
+  path.join(PACKAGE_DIR, 'src'),
+  path.join(PACKAGE_DIR, '..', 'shared-types', 'src', 'index.ts'),
+] as const;
 
 function logReport(label: string, kept: number, report: DropReport): void {
   console.log(`${label}: kept ${kept}, dropped ${report.dropped}`);
@@ -86,7 +82,6 @@ async function cleanStaleTopLevelDatasets(dir: string): Promise<void> {
   }
   for (const name of entries) {
     if (!name.endsWith('.json')) continue;
-    if (name === SUBJECTS_CACHE_FILENAME) continue;
     await rm(path.join(dir, name), { force: true });
   }
 }
@@ -166,6 +161,15 @@ async function writeMarkDatasets(
 }
 
 async function main(): Promise<void> {
+  const ifStale = process.argv.includes('--if-stale');
+  const inputsHash = await computeInputsHash(
+    FRESHNESS_INPUTS,
+    path.join(PACKAGE_DIR, '..'),
+  );
+  if (ifStale && (await isBuildFresh(DATA_DIR, STAMP_PATH, inputsHash))) {
+    return;
+  }
+
   // Every lane is built in both languages first: slugs are unique across
   // lanes, so they can only be assigned once all three are built. Both
   // language builds resolve from the same rows and decide inclusion off
@@ -342,11 +346,9 @@ async function main(): Promise<void> {
   });
 
   await verifyBuiltProfiles(DATA_DIR);
+  await writeBuildStamp(STAMP_PATH, inputsHash);
   console.log(
     `Wrote core/extended Mark datasets, Detail buckets, and Profiles (en + ru) to ${DATA_DIR}`,
-  );
-  console.log(
-    'Run `npm run publish-data --workspace packages/data-pipeline` to publish to packages/shared-types.',
   );
 }
 

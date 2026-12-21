@@ -1,8 +1,8 @@
 import { cpSync, existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { BUILT_DATA_DIR } from '@o-tempora/data-pipeline/data-dir';
 import type { Plugin } from 'vite';
 
-const DATA_DIR = resolve(import.meta.dirname, '../../shared-types/src/data');
 const STATIC_DATA_DIRS = ['profiles', 'details'] as const;
 
 // The panel fetches shipped Profiles (`profiles/<locale>/<slug>.json`) and
@@ -22,7 +22,7 @@ export function profilesStaticPlugin(): Plugin {
         if (!/^\/(?:profiles|details)\/[a-z]+\/[^/]+\.json$/.test(pathname)) {
           return next();
         }
-        const file = resolve(DATA_DIR, pathname.slice(1));
+        const file = resolve(BUILT_DATA_DIR, pathname.slice(1));
         if (!existsSync(file)) return next();
         res.setHeader('Content-Type', 'application/json; charset=utf-8');
         res.end(readFileSync(file));
@@ -30,8 +30,12 @@ export function profilesStaticPlugin(): Plugin {
     },
     writeBundle() {
       for (const dirName of STATIC_DATA_DIRS) {
-        const source = resolve(DATA_DIR, dirName);
-        if (!existsSync(source)) continue;
+        const source = resolve(BUILT_DATA_DIR, dirName);
+        if (!existsSync(source)) {
+          throw new Error(
+            `Missing built data directory "${source}". Run "npm run build-data --workspace packages/data-pipeline".`,
+          );
+        }
         cpSync(source, resolve(outDir, dirName), { recursive: true });
       }
     },

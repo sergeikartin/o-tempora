@@ -1,5 +1,6 @@
 ---
-status: accepted
+status: superseded
+superseded-by: ../../../../docs/adr/0012-pipeline-owns-built-dataset-artifact.md
 ---
 
 # Output writes to a pipeline-owned directory; publishing is a separate step

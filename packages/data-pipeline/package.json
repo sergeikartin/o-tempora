@@ -6,10 +6,32 @@
   "engines": {
     "node": ">=26.0.0"
   },
+  "exports": {
+    "./data-dir": {
+      "types": "./src/data-dir.ts",
+      "default": "./src/data-dir.ts"
+    },
+    "./data/marks.core.json": {
+      "types": "./src/data-marks.d.ts",
+      "default": "./dist/data/marks.core.json"
+    },
+    "./data/marks.core.ru.json": {
+      "types": "./src/data-marks.d.ts",
+      "default": "./dist/data/marks.core.ru.json"
+    },
+    "./data/marks.extended.json": {
+      "types": "./src/data-marks.d.ts",
+      "default": "./dist/data/marks.extended.json"
+    },
+    "./data/marks.extended.ru.json": {
+      "types": "./src/data-marks.d.ts",
+      "default": "./dist/data/marks.extended.ru.json"
+    }
+  },
   "scripts": {
     "fetch": "NODE_USE_ENV_PROXY=1 node src/fetch/index.ts",
     "build-data": "node src/output/index.ts",
-    "publish-data": "node src/output/publish.ts",
+    "ensure-data": "node src/output/index.ts --if-stale",
     "profiles": "NODE_USE_ENV_PROXY=1 node src/profiles/index.ts",
     "typecheck": "tsc --noEmit",
     "test": "node --test 'src/transform/**/*.test.ts' 'src/output/**/*.test.ts' 'src/fetch/**/*.test.ts' 'src/profiles/**/*.test.ts'",

@@ -16,7 +16,7 @@ interface DatasetEntry {
 type Month = { year: number; month?: number };
 
 const enModules = import.meta.glob<MarkDataset>(
-  '../../../../shared-types/src/data/marks.{core,extended}.json',
+  '../../../../data-pipeline/dist/data/marks.{core,extended}.json',
   { eager: true, import: 'default' },
 );
 const dataset = new Map<string, DatasetEntry>(
@@ -26,7 +26,7 @@ const dataset = new Map<string, DatasetEntry>(
 );
 
 const markModules = import.meta.glob<MarkDataset>(
-  '../../../../shared-types/src/data/marks.*.json',
+  '../../../../data-pipeline/dist/data/marks.*.json',
   { import: 'default' },
 );
 
@@ -37,7 +37,7 @@ interface ShippedProfile {
 }
 
 const profiles = import.meta.glob<ShippedProfile>(
-  '../../../../shared-types/src/data/profiles/{en,ru}/*.json',
+  '../../../../data-pipeline/dist/data/profiles/{en,ru}/*.json',
   { import: 'default' },
 );
 
@@ -100,10 +100,12 @@ test.each(['', '.ru'] as const)(
   'each lead is eligible at Deep Cut and listed in marks%s datasets',
   async (suffix) => {
     const loadCore =
-      markModules[`../../../../shared-types/src/data/marks.core${suffix}.json`];
+      markModules[
+        `../../../../data-pipeline/dist/data/marks.core${suffix}.json`
+      ];
     const loadExtended =
       markModules[
-        `../../../../shared-types/src/data/marks.extended${suffix}.json`
+        `../../../../data-pipeline/dist/data/marks.extended${suffix}.json`
       ];
     if (!loadCore || !loadExtended) {
       throw new Error(`Missing marks${suffix} datasets`);
@@ -140,7 +142,7 @@ test.each(['en', 'ru'] as const)(
     for (const curiosity of CURIOSITIES) {
       const { kind, index } = curiosity.anchor;
       for (const mark of curiosity.marks) {
-        const path = `../../../../shared-types/src/data/profiles/${locale}/${mark.slug}.json`;
+        const path = `../../../../data-pipeline/dist/data/profiles/${locale}/${mark.slug}.json`;
         const load = profiles[path];
         expect(load, path).toBeDefined();
         if (mark.slug !== curiosity.lead || !load) continue;

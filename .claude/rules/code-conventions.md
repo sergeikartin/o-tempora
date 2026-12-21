@@ -7,7 +7,7 @@
 
 ## Data and Storage
 
-- No database, no backend. `packages/shared-types/src/data/*.json` is the only data the app reads, and it's always pipeline-generated — never hand-edited.
+- No database, no backend. `packages/data-pipeline/dist/data/` is the only dataset the app reads, built offline from committed `packages/data-pipeline/data/raw/` — never hand-edited.
 
 
 ## Comments 

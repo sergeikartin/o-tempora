@@ -20,6 +20,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-This license covers the source code of this repository only. The generated
-data in `packages/shared-types/src/data/*.json` is licensed separately — see
+This license covers the source code of this repository only. The dataset
+built from `packages/data-pipeline/data/raw/` is licensed separately — see
 `packages/shared-types/LICENSE-DATA.md`.

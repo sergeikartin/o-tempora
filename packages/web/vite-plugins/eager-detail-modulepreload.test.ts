@@ -39,19 +39,19 @@ function asset(fileName: string) {
 const bundle = {
   'assets/marks.core-abc.js': chunk(
     'assets/marks.core-abc.js',
-    '/repo/packages/shared-types/src/data/marks.core.json',
+    '/repo/packages/data-pipeline/dist/data/marks.core.json',
   ),
   'assets/marks.core.ru-jkl.js': chunk(
     'assets/marks.core.ru-jkl.js',
-    '/repo/packages/shared-types/src/data/marks.core.ru.json',
+    '/repo/packages/data-pipeline/dist/data/marks.core.ru.json',
   ),
   'assets/marks.extended-stu.js': chunk(
     'assets/marks.extended-stu.js',
-    '/repo/packages/shared-types/src/data/marks.extended.json',
+    '/repo/packages/data-pipeline/dist/data/marks.extended.json',
   ),
   'assets/marks.extended.ru-abc2.js': chunk(
     'assets/marks.extended.ru-abc2.js',
-    '/repo/packages/shared-types/src/data/marks.extended.ru.json',
+    '/repo/packages/data-pipeline/dist/data/marks.extended.ru.json',
   ),
   'assets/main-vwx.js': chunk('assets/main-vwx.js', '/repo/src/main.tsx'),
   'assets/archivo-latin-400-normal-yz1.woff2': asset(
@@ -107,7 +107,7 @@ test('matches a chunk whose facadeModuleId uses Windows-style backslashes', () =
   const windowsBundle = {
     'assets/marks.core-abc.js': chunk(
       'assets/marks.core-abc.js',
-      'C:\\repo\\packages\\shared-types\\src\\data\\marks.core.json',
+      'C:\\repo\\packages\\data-pipeline\\dist\\data\\marks.core.json',
     ),
   } as unknown as Bundle;
   expect(preloadedHrefs('/timeline/index.html', windowsBundle)).toEqual([

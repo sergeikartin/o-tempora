@@ -8,13 +8,13 @@ Read-only interactive timeline of world history with People, Conflicts, and Mile
 
 ## Packages
 
-Data flows from `data-pipeline` through `shared-types` to `web`.
+`data-pipeline` builds the dataset artifact from raw snapshots and exports it to `web`; both packages share contracts from `shared-types`.
 
 | Package | Role |
 |---|---|
-| `packages/data-pipeline` | Offline Node pipeline; the only place data is fetched/generated |
-| `packages/shared-types` | The published dataset (JSON) plus the TypeScript types/constants both other packages read |
-| `packages/web` | React/D3 frontend that renders the published dataset |
+| `packages/data-pipeline` | Offline Node pipeline; fetches raw snapshots into `data/raw/` and builds the gitignored dataset artifact in `dist/data/` |
+| `packages/shared-types` | Shared TypeScript types and constants read by both `data-pipeline` and `web` |
+| `packages/web` | React/D3 frontend that consumes the built dataset artifact from `data-pipeline` |
 
 Read the package’s `AGENTS.md` before working there. Edit `AGENTS.md` as the source for its `CLAUDE.md` import.
 

@@ -13,8 +13,8 @@ History is often learned in silos, making it difficult to visualize which histor
 This is an npm workspaces monorepo:
 
 - `packages/web` — the React + TypeScript + Vite + D3 frontend
-- `packages/shared-types` — shared types and the generated data the app reads
-- `packages/data-pipeline` — the offline pipeline that generates that data
+- `packages/shared-types` — shared TypeScript types and constants
+- `packages/data-pipeline` — the offline pipeline that builds the static dataset artifact (`dist/data/`) from committed raw snapshots
 
 On a clean Ubuntu, `scripts/setup-ubuntu.sh` installs everything below plus the CLI tools and Playwright Chromium the Claude workflow uses. Node 26 or newer is required.
 
@@ -27,11 +27,11 @@ npm run dev
 
 Run `npm run build` to build the frontend and `npm run lint` to lint it.
 
-See [`packages/web/AGENTS.md`](packages/web/AGENTS.md) for the full set of build/test/lint commands. `packages/shared-types/src/data/*.json` ships pre-built in the repo, so you don't need to run the data pipeline to work on `web` — only when changing the underlying data (see [`packages/data-pipeline/AGENTS.md`](packages/data-pipeline/AGENTS.md)).
+See [`packages/web/AGENTS.md`](packages/web/AGENTS.md) for the full set of build/test/lint commands. Running `dev`, `test`, or `build` automatically builds `packages/data-pipeline/dist/data/` offline from committed raw snapshots whenever inputs change (see [`packages/data-pipeline/AGENTS.md`](packages/data-pipeline/AGENTS.md)).
 
 ## Data & attribution
 
-The app's data (`packages/shared-types/src/data/*.json`) is derived from third-party datasets (Pantheon 2.0, Wikidata) and carries its own license terms, separate from the source code — see [`packages/shared-types/LICENSE-DATA.md`](packages/shared-types/LICENSE-DATA.md). The same attribution is also surfaced in-app via the "About" link.
+The app's dataset (built from `packages/data-pipeline/data/raw/`) is derived from third-party datasets (Pantheon 2.0, Wikidata) and carries its own license terms, separate from the source code — see [`packages/shared-types/LICENSE-DATA.md`](packages/shared-types/LICENSE-DATA.md). The same attribution is also surfaced in-app via the "About" link.
 
 ## License
 

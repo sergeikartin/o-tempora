@@ -16,6 +16,8 @@
     "types": ["node"]
   },
   "include": [
+    "src/data-dir.ts",
+    "src/data-marks.d.ts",
     "src/fetch/**/*.ts",
     "src/transform/**/*.ts",
     "src/output/**/*.ts",

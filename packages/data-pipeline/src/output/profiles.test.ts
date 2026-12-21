@@ -1,12 +1,5 @@
 import assert from 'node:assert/strict';
-import {
-  mkdir,
-  mkdtemp,
-  readdir,
-  readFile,
-  rm,
-  writeFile,
-} from 'node:fs/promises';
+import { mkdir, mkdtemp, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
@@ -27,7 +20,6 @@ import {
   withProfileFlags,
   writeProfiles,
 } from './profiles.ts';
-import { publishBuiltData } from './publish.ts';
 
 const TARGETS: ProfileTarget[] = [
   {
@@ -388,14 +380,6 @@ test('writeProfiles clears old files and verifyBuiltProfiles enforces parity', a
   const profiles = new Map([['source', profile]]);
   await writeProfiles(directory, profiles, profiles);
   await verifyBuiltProfiles(directory);
-
-  const destination = await mkdtemp(
-    path.join(tmpdir(), 'profile-parity-publish-'),
-  );
-  t.after(() => rm(destination, { recursive: true, force: true }));
-  await publishBuiltData(directory, destination);
-  const published = path.join(destination, 'profiles', 'ru', 'source.json');
-  assert.deepEqual(JSON.parse(await readFile(published, 'utf8')), profile);
 
   const orphan = path.join(directory, 'profiles', 'ru', 'orphan.json');
   await writeFile(orphan, JSON.stringify(profile));

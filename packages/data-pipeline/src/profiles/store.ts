@@ -39,8 +39,7 @@ export const SOURCES_DIR = path.join(WORK_DIR, 'sources');
 export const SUBJECTS_CACHE_FILENAME = 'profile-subjects.cache.json';
 export const SUBJECTS_CACHE_PATH = path.join(
   PACKAGE_DIR,
-  'data',
-  'output',
+  'dist',
   SUBJECTS_CACHE_FILENAME,
 );
 
