@@ -338,8 +338,6 @@
 
 .tooltip {
   position: absolute;
-  top: calc(100% + 6px);
-  transform: translateX(-50%);
   max-width: 280px;
   padding: 5px 9px;
   border-radius: var(--radius-sm);
@@ -354,6 +352,14 @@
   color: var(--color-text-primary);
   pointer-events: none;
   z-index: 30;
+}
+
+.tooltipAbove {
+  transform: translate(-50%, -100%);
+}
+
+.tooltipBelow {
+  transform: translateX(-50%);
 }
 
 .tooltipTitle {

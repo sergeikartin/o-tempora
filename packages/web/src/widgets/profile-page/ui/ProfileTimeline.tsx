@@ -62,6 +62,8 @@ export interface HoveredTimelineConnection {
 
 interface TimelineTooltip {
   x: number;
+  y: number;
+  placement: 'above' | 'below';
   title: string;
   dates: string;
   note?: string;
@@ -174,6 +176,31 @@ export function ProfileTimeline({
   const hoveringBottomLaneRef = useRef(false);
   const totalWidth = useContainerWidth(containerRef);
   const [markTooltip, setMarkTooltip] = useState<TimelineTooltip | null>(null);
+
+  function showTooltipForMark(
+    target: SVGGElement,
+    fallbackX: number,
+    content: Pick<TimelineTooltip, 'title' | 'dates' | 'note'>,
+  ) {
+    const cardEl = containerRef.current;
+    if (!cardEl) return;
+    const cardRect = cardEl.getBoundingClientRect();
+    const markRect = target.getBoundingClientRect();
+    const rawX =
+      markRect.width > 0
+        ? markRect.left + markRect.width / 2 - cardRect.left
+        : fallbackX;
+    const preferBelow = markRect.top < 96;
+    const y = preferBelow
+      ? markRect.bottom - cardRect.top + 8
+      : markRect.top - cardRect.top - 8;
+    setMarkTooltip({
+      x: rawX,
+      y,
+      placement: preferBelow ? 'below' : 'above',
+      ...content,
+    });
+  }
 
   // Domain fitted to subject's timeline window with generous horizontal padding
   // clearing the left laneCaption gutter and edge fades.
@@ -681,10 +708,9 @@ export function ProfileTimeline({
                       onClickMoment(item.moment.index);
                     }
                   }}
-                  onMouseEnter={() => {
+                  onMouseEnter={(e) => {
                     onHoverMoment(item.moment.index);
-                    setMarkTooltip({
-                      x: item.midX,
+                    showTooltipForMark(e.currentTarget, item.midX, {
                       title: item.moment.title,
                       dates: item.moment.ageLabel
                         ? `${item.moment.date} · ${item.moment.ageLabel}`
@@ -873,6 +899,7 @@ export function ProfileTimeline({
           data-profile-events-lane
           data-has-more-left={eventsOverflowLeft ? 'true' : undefined}
           data-has-more-right={eventsOverflowRight ? 'true' : undefined}
+          onScroll={() => setMarkTooltip(null)}
         >
           <svg
             width={totalWidth}
@@ -897,11 +924,10 @@ export function ProfileTimeline({
                       onClickEvent(item.event);
                     }
                   }}
-                  onMouseEnter={() => {
+                  onMouseEnter={(e) => {
                     hoveringBottomLaneRef.current = true;
                     onHoverEvent(item.event.id);
-                    setMarkTooltip({
-                      x: item.midX,
+                    showTooltipForMark(e.currentTarget, item.midX, {
                       title: item.event.name,
                       dates: item.event.ageLabel
                         ? `${item.event.dateLabel} · ${item.event.ageLabel}`
@@ -990,13 +1016,14 @@ export function ProfileTimeline({
         </div>
       </div>
 
-      {/* Tooltip anchored below the card so sticky top: 0 never clips it */}
+      {/* Tooltip anchored directly to the hovered mark */}
       {markTooltip && (
         <div
-          className={styles.tooltip}
+          className={`${styles.tooltip} ${markTooltip.placement === 'above' ? styles.tooltipAbove : styles.tooltipBelow}`}
           role="tooltip"
           style={{
-            left: Math.max(130, Math.min(totalWidth - 130, markTooltip.x)),
+            left: Math.max(140, Math.min(totalWidth - 140, markTooltip.x)),
+            top: markTooltip.y,
           }}
         >
           <div className={styles.tooltipTitle}>{markTooltip.title}</div>
