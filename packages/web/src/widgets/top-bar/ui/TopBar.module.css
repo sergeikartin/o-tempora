@@ -94,6 +94,12 @@
   font-weight: 600;
 }
 
+/* On pages without Detail Level / Filters (e.g. Profile Page), push Help and
+   the language link to the trailing edge of the Top Bar. */
+.search + .helpButton {
+  margin-inline-start: auto;
+}
+
 .languageLink {
   flex: none;
   text-decoration: none;
@@ -138,6 +144,10 @@
   .detailLevel {
     grid-column: 2 / -1;
     grid-row: 2;
+    margin-inline-start: 0;
+  }
+
+  .search + .helpButton {
     margin-inline-start: 0;
   }
 }

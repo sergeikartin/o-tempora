@@ -384,8 +384,10 @@ export function ProfileTimeline({
       if (clipsLeft) overflowLeft = true;
       if (clipsRight) overflowRight = true;
 
-      // Let overflowing period bars bleed past the edge into the lane fade mask.
-      const x1 = clipsLeft ? 0 : Math.max(leftEdge, Math.min(rightEdge, rawX1));
+      // Let overflowing period bars bleed into the lane fade mask without entering the caption gutter.
+      const x1 = clipsLeft
+        ? LANE_CAPTION_GUTTER_PX
+        : Math.max(leftEdge, Math.min(rightEdge, rawX1));
       const x2 = isPeriod
         ? clipsRight
           ? totalWidth
@@ -498,7 +500,7 @@ export function ProfileTimeline({
     const extendsLeft = rawX1 < leftEdge;
     const extendsRight = rawX2 > rightEdge;
     const x1 = extendsLeft
-      ? 0
+      ? LANE_CAPTION_GUTTER_PX
       : Math.max(leftEdge, Math.min(rightEdge - 8, rawX1));
     const x2 = extendsRight
       ? totalWidth
@@ -838,132 +840,134 @@ export function ProfileTimeline({
       </div>
 
       {/* 3. Bottom Lane: World Events */}
-      <div
-        ref={bottomLaneRef}
-        className={styles.bottomLane}
-        data-profile-events-lane
-        data-has-more-left={eventsOverflowLeft ? 'true' : undefined}
-        data-has-more-right={eventsOverflowRight ? 'true' : undefined}
-      >
+      <div className={styles.bottomLaneWrap}>
         <div className={styles.laneCaption} aria-hidden="true">
           <span className={styles.laneCaptionText}>
             {m.profileTimelineWorldEventsLane()}
           </span>
         </div>
 
-        <svg
-          width={totalWidth}
-          height={bottomLaneHeight}
-          className={styles.svg}
-          aria-label={m.profileTimelineWorldEventsLane()}
+        <div
+          ref={bottomLaneRef}
+          className={styles.bottomLane}
+          data-profile-events-lane
+          data-has-more-left={eventsOverflowLeft ? 'true' : undefined}
+          data-has-more-right={eventsOverflowRight ? 'true' : undefined}
         >
-          {eventMarks.map((item) => {
-            const isSelected = highlightedEventId === item.event.id;
-            return (
-              // biome-ignore lint/a11y/useSemanticElements: SVG mark group acts as interactive timeline trigger matching TimelineCanvas
-              <g
-                key={item.event.id}
-                role="button"
-                tabIndex={0}
-                aria-label={`${item.event.name} (${item.event.dateLabel})`}
-                className={`${styles.markGroup} ${isSelected ? styles.markSelected : ''}`}
-                onClick={() => onClickEvent(item.event)}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    onClickEvent(item.event);
-                  }
-                }}
-                onMouseEnter={() => {
-                  hoveringBottomLaneRef.current = true;
-                  onHoverEvent(item.event.id);
-                  setMarkTooltip({
-                    x: item.midX,
-                    title: item.event.name,
-                    dates: item.event.ageLabel
-                      ? `${item.event.dateLabel} · ${item.event.ageLabel}`
-                      : item.event.dateLabel,
-                    note: item.event.connection?.reason ?? item.event.tagline,
-                  });
-                }}
-                onMouseLeave={() => {
-                  hoveringBottomLaneRef.current = false;
-                  onHoverEvent(null);
-                  setMarkTooltip(null);
-                }}
-                onFocus={() => onHoverEvent(item.event.id)}
-                onBlur={() => onHoverEvent(null)}
-              >
-                <rect
-                  className={styles.hitArea}
-                  x={item.hitX}
-                  y={item.markerY - POINT_RADIUS - 4}
-                  width={item.hitWidth}
-                  height={EVENT_ROW_PITCH}
-                />
-                {item.isPeriod ? (
-                  <>
-                    <line
-                      className={styles.lineHalo}
-                      x1={item.x1}
-                      x2={item.x2}
-                      y1={item.markerY}
-                      y2={item.markerY}
-                      strokeWidth={
-                        SELECTED_LINE_HEIGHT_PX + 2 * SELECTION_HALO_PX
-                      }
-                      strokeLinecap="round"
-                    />
-                    <line
-                      className={styles.line}
-                      x1={item.x1}
-                      x2={item.x2}
-                      y1={item.markerY}
-                      y2={item.markerY}
-                      stroke={item.event.color}
-                      strokeWidth={PERIOD_LINE_HEIGHT}
-                      strokeLinecap="round"
-                    />
-                    <text
-                      className={`${styles.label} ${styles.rangeLabel} ${item.labelAnchor === 'end' ? styles.rangeLabelEnd : ''}`}
-                      x={item.labelX}
-                      y={item.labelY}
-                      textAnchor={item.labelAnchor}
-                      dominantBaseline="hanging"
-                    >
-                      {item.event.name}
-                    </text>
-                  </>
-                ) : (
-                  <>
-                    <circle
-                      className={styles.dotHalo}
-                      cx={item.x1}
-                      cy={item.markerY}
-                      r={SELECTED_POINT_RADIUS_PX + SELECTION_HALO_PX}
-                    />
-                    <circle
-                      className={styles.dot}
-                      cx={item.x1}
-                      cy={item.markerY}
-                      r={POINT_RADIUS}
-                      fill={item.event.color}
-                    />
-                    <text
-                      className={`${styles.label} ${styles.pointLabel} ${item.labelAnchor === 'end' ? styles.labelEnd : ''}`}
-                      x={item.labelX}
-                      y={item.markerY}
-                      textAnchor={item.labelAnchor}
-                      dominantBaseline="central"
-                    >
-                      {item.event.name}
-                    </text>
-                  </>
-                )}
-              </g>
-            );
-          })}
-        </svg>
+          <svg
+            width={totalWidth}
+            height={bottomLaneHeight}
+            className={styles.svg}
+            aria-label={m.profileTimelineWorldEventsLane()}
+          >
+            {eventMarks.map((item) => {
+              const isSelected = highlightedEventId === item.event.id;
+              return (
+                // biome-ignore lint/a11y/useSemanticElements: SVG mark group acts as interactive timeline trigger matching TimelineCanvas
+                <g
+                  key={item.event.id}
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`${item.event.name} (${item.event.dateLabel})`}
+                  className={`${styles.markGroup} ${isSelected ? styles.markSelected : ''}`}
+                  onClick={() => onClickEvent(item.event)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      onClickEvent(item.event);
+                    }
+                  }}
+                  onMouseEnter={() => {
+                    hoveringBottomLaneRef.current = true;
+                    onHoverEvent(item.event.id);
+                    setMarkTooltip({
+                      x: item.midX,
+                      title: item.event.name,
+                      dates: item.event.ageLabel
+                        ? `${item.event.dateLabel} · ${item.event.ageLabel}`
+                        : item.event.dateLabel,
+                      note: item.event.connection?.reason ?? item.event.tagline,
+                    });
+                  }}
+                  onMouseLeave={() => {
+                    hoveringBottomLaneRef.current = false;
+                    onHoverEvent(null);
+                    setMarkTooltip(null);
+                  }}
+                  onFocus={() => onHoverEvent(item.event.id)}
+                  onBlur={() => onHoverEvent(null)}
+                >
+                  <rect
+                    className={styles.hitArea}
+                    x={item.hitX}
+                    y={item.markerY - POINT_RADIUS - 4}
+                    width={item.hitWidth}
+                    height={EVENT_ROW_PITCH}
+                  />
+                  {item.isPeriod ? (
+                    <>
+                      <line
+                        className={styles.lineHalo}
+                        x1={item.x1}
+                        x2={item.x2}
+                        y1={item.markerY}
+                        y2={item.markerY}
+                        strokeWidth={
+                          SELECTED_LINE_HEIGHT_PX + 2 * SELECTION_HALO_PX
+                        }
+                        strokeLinecap="round"
+                      />
+                      <line
+                        className={styles.line}
+                        x1={item.x1}
+                        x2={item.x2}
+                        y1={item.markerY}
+                        y2={item.markerY}
+                        stroke={item.event.color}
+                        strokeWidth={PERIOD_LINE_HEIGHT}
+                        strokeLinecap="round"
+                      />
+                      <text
+                        className={`${styles.label} ${styles.rangeLabel} ${item.labelAnchor === 'end' ? styles.rangeLabelEnd : ''}`}
+                        x={item.labelX}
+                        y={item.labelY}
+                        textAnchor={item.labelAnchor}
+                        dominantBaseline="hanging"
+                      >
+                        {item.event.name}
+                      </text>
+                    </>
+                  ) : (
+                    <>
+                      <circle
+                        className={styles.dotHalo}
+                        cx={item.x1}
+                        cy={item.markerY}
+                        r={SELECTED_POINT_RADIUS_PX + SELECTION_HALO_PX}
+                      />
+                      <circle
+                        className={styles.dot}
+                        cx={item.x1}
+                        cy={item.markerY}
+                        r={POINT_RADIUS}
+                        fill={item.event.color}
+                      />
+                      <text
+                        className={`${styles.label} ${styles.pointLabel} ${item.labelAnchor === 'end' ? styles.labelEnd : ''}`}
+                        x={item.labelX}
+                        y={item.markerY}
+                        textAnchor={item.labelAnchor}
+                        dominantBaseline="central"
+                      >
+                        {item.event.name}
+                      </text>
+                    </>
+                  )}
+                </g>
+              );
+            })}
+          </svg>
+        </div>
       </div>
 
       {/* Tooltip anchored below the card so sticky top: 0 never clips it */}
