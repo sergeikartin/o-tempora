@@ -42,8 +42,23 @@ export interface DropReport {
 // entity set.
 export type Lang = 'en' | 'ru';
 
+// Wikidata labels and taglines frequently start with a lowercase letter (e.g.
+// "general relativity", "город федерального значения Российской Федерации").
+// Sentence-case the leading letter at output time while preserving brand/camelCase
+// tokens ("iPhone", "mRNA") and nobiliary/Arabic particles ("al-Maʾmun",
+// "аз-Зубайр", "д’Артаньян") where an uppercase letter follows the prefix.
+const PRESERVE_LEADING_LOWERCASE = /^\p{Ll}+(?:\p{Lu}|[-'’]\p{Lu})/u;
+
+export function capitalizeInitial(text: string): string {
+  if (text.length === 0) return text;
+  if (PRESERVE_LEADING_LOWERCASE.test(text)) return text;
+  const [first] = text;
+  if (!first || !/^\p{Ll}$/u.test(first)) return text;
+  return first.toUpperCase() + text.slice(first.length);
+}
+
 function resolveField(en: string, ru: string | undefined, lang: Lang): string {
-  return lang === 'ru' ? (ru ?? en) : en;
+  return capitalizeInitial(lang === 'ru' ? (ru ?? en) : en);
 }
 
 function resolveOptionalField(

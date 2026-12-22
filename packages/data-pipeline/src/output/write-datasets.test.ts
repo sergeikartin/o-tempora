@@ -10,6 +10,7 @@ import {
   buildDetailBuckets,
   buildMilestones,
   buildPeople,
+  capitalizeInitial,
   splitCoreAndExtended,
   stripDetailFields,
 } from './write-datasets.ts';
@@ -183,7 +184,7 @@ test('buildPeople uses the Russian name/tagline when lang is ru and a Russian va
     'ru',
   );
   assert.equal(ru.people[0]?.name, 'Ада Лавлейс');
-  assert.equal(ru.people[0]?.tagline, 'английский математик');
+  assert.equal(ru.people[0]?.tagline, 'Английский математик');
 
   const ruFallback = buildPeople(
     [taggedPerson({ nameRu: undefined, taglineRu: undefined })],
@@ -312,7 +313,7 @@ test('buildConflicts defaults to English name/tagline when no lang argument is p
     }),
   ]);
   assert.equal(entries[0]?.name, 'French Revolution');
-  assert.equal(entries[0]?.tagline, 'revolution in France');
+  assert.equal(entries[0]?.tagline, 'Revolution in France');
 });
 
 test('buildConflicts uses the Russian name/tagline when lang is ru and a Russian value resolved', () => {
@@ -328,7 +329,7 @@ test('buildConflicts uses the Russian name/tagline when lang is ru and a Russian
     'ru',
   );
   assert.equal(entries[0]?.name, 'Великая французская революция');
-  assert.equal(entries[0]?.tagline, 'революция во Франции');
+  assert.equal(entries[0]?.tagline, 'Революция во Франции');
 });
 
 test('buildConflicts falls back to the English name/tagline when lang is ru but no Russian value resolved', () => {
@@ -344,7 +345,7 @@ test('buildConflicts falls back to the English name/tagline when lang is ru but 
     'ru',
   );
   assert.equal(entries[0]?.name, 'Peloponnesian War');
-  assert.equal(entries[0]?.tagline, 'war fought between Athens and Sparta');
+  assert.equal(entries[0]?.tagline, 'War fought between Athens and Sparta');
 });
 
 test('buildConflicts uses the Russian description when lang is ru and it resolved, and falls back to English otherwise', () => {
@@ -493,6 +494,31 @@ test('buildConflicts drops a chain exceeding 3 levels deep', () => {
   assert.equal(report.reasons['nesting depth exceeded'], 1);
 });
 
+test('capitalizeInitial sentence-cases Latin and Cyrillic text while preserving camelCase and nobiliary/Arabic particles', () => {
+  assert.equal(
+    capitalizeInitial('город федерального значения Российской Федерации'),
+    'Город федерального значения Российской Федерации',
+  );
+  assert.equal(capitalizeInitial('general relativity'), 'General relativity');
+  assert.equal(
+    capitalizeInitial('японо-китайская война'),
+    'Японо-китайская война',
+  );
+  assert.equal(
+    capitalizeInitial('1687 work by Isaac Newton'),
+    '1687 work by Isaac Newton',
+  );
+  assert.equal(capitalizeInitial('iPhone'), 'iPhone');
+  assert.equal(capitalizeInitial('mRNA vaccine'), 'mRNA vaccine');
+  assert.equal(capitalizeInitial('al-Maʾmun'), 'al-Maʾmun');
+  assert.equal(
+    capitalizeInitial('аз-Зубайр ибн аль-Аввам'),
+    'аз-Зубайр ибн аль-Аввам',
+  );
+  assert.equal(capitalizeInitial('д’Артаньян'), 'д’Артаньян');
+  assert.equal(capitalizeInitial(''), '');
+});
+
 test('buildMilestones uses the Russian name/tagline when lang is ru and a Russian value resolved, and falls back to English otherwise', () => {
   const ru = buildMilestones(
     [
@@ -506,7 +532,7 @@ test('buildMilestones uses the Russian name/tagline when lang is ru and a Russia
     'ru',
   );
   assert.equal(ru.milestones[0]?.name, 'Пенициллин');
-  assert.equal(ru.milestones[0]?.tagline, 'открытие 1928 года');
+  assert.equal(ru.milestones[0]?.tagline, 'Открытие 1928 года');
 
   const ruFallback = buildMilestones(
     [

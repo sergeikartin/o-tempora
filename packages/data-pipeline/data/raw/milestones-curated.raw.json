@@ -82,7 +82,11 @@
     {
       "id": "Q205921",
       "name": "Philosophiæ Naturalis Principia Mathematica",
-      "category": "science-theory"
+      "category": "science-theory",
+      "date": {
+        "year": 1687,
+        "month": 7
+      }
     },
     {
       "id": "Q11455",
@@ -1260,7 +1264,11 @@
     {
       "id": "Q35045",
       "name": "Potosí",
-      "category": "commerce-finance"
+      "category": "commerce-finance",
+      "displayName": {
+        "en": "Founding of Potosí",
+        "ru": "Основание Потоси"
+      }
     },
     {
       "id": "Q48537",
@@ -1429,7 +1437,11 @@
     {
       "id": "Q154255",
       "name": "Munich agreement",
-      "category": "society-administration"
+      "category": "society-administration",
+      "date": {
+        "year": 1938,
+        "month": 9
+      }
     },
     {
       "id": "Q167634",
@@ -2016,7 +2028,11 @@
     {
       "id": "Q323813",
       "name": "Jamestown",
-      "category": "society-administration"
+      "category": "society-administration",
+      "displayName": {
+        "en": "Founding of Jamestown",
+        "ru": "Основание Джеймстауна"
+      }
     },
     {
       "id": "Q3099902",
@@ -2046,7 +2062,11 @@
         "en": "First supersonic flight",
         "ru": "Первый сверхзвуковой полёт"
       },
-      "fameSource": "Q1031651"
+      "fameSource": "Q1031651",
+      "date": {
+        "year": 1947,
+        "month": 10
+      }
     },
     {
       "id": "Q1284532",
@@ -2243,7 +2263,11 @@
     {
       "id": "Q3042917",
       "name": "discovery of Brazil",
-      "category": "expedition"
+      "category": "expedition",
+      "date": {
+        "year": 1500,
+        "month": 4
+      }
     },
     {
       "id": "Q1122859",
@@ -2769,6 +2793,10 @@
       "id": "Q6343",
       "name": "Carthage",
       "category": "society-administration",
+      "displayName": {
+        "en": "Founding of Carthage",
+        "ru": "Основание Карфагена"
+      },
       "date": {
         "year": -814,
         "approximate": true
@@ -2885,6 +2913,10 @@
       "id": "Q16869",
       "name": "Constantinople",
       "category": "society-administration",
+      "displayName": {
+        "en": "Founding of Constantinople",
+        "ru": "Основание Константинополя"
+      },
       "date": {
         "year": 330
       }
@@ -2922,6 +2954,10 @@
       "id": "Q1530",
       "name": "Baghdad",
       "category": "society-administration",
+      "displayName": {
+        "en": "Founding of Baghdad",
+        "ru": "Основание Багдада"
+      },
       "date": {
         "year": 762
       }
@@ -3046,6 +3082,10 @@
       "id": "Q13695",
       "name": "Tenochtitlan",
       "category": "society-administration",
+      "displayName": {
+        "en": "Founding of Tenochtitlan",
+        "ru": "Основание Теночтитлана"
+      },
       "date": {
         "year": 1325,
         "approximate": true
@@ -3167,6 +3207,10 @@
       "id": "Q656",
       "name": "Saint Petersburg",
       "category": "society-administration",
+      "displayName": {
+        "en": "Founding of Saint Petersburg",
+        "ru": "Основание Санкт-Петербурга"
+      },
       "date": {
         "year": 1703,
         "month": 5
