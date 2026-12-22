@@ -203,13 +203,18 @@ async function main(argv: string[]): Promise<void> {
       const limitRaw = flagString(flags, 'limit');
       const limit = limitRaw !== undefined ? Number(limitRaw) : 5;
       const subjects = loadSubjects();
-      const results = Object.fromEntries(
-        positional.map((query) => [
-          query,
-          findEntities(subjects, query, limit),
-        ]),
-      );
-      console.log(JSON.stringify(results, null, 2));
+      const matches: Record<string, ReturnType<typeof findEntities>> = {};
+      const noMatch: string[] = [];
+      for (const query of positional) {
+        const hits = findEntities(subjects, query, limit);
+        if (hits.length > 0) {
+          matches[query] = hits;
+        } else {
+          noMatch.push(query);
+        }
+      }
+      const output = noMatch.length > 0 ? { ...matches, noMatch } : matches;
+      console.log(JSON.stringify(output, null, 2));
       return;
     }
 

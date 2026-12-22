@@ -1,4 +1,5 @@
 import { createHash, randomUUID } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import {
   mkdir,
   open,
@@ -23,18 +24,13 @@ const INDEX_LOCK_STALE_MS = 30_000;
 const INDEX_LOCK_RETRY_MIN_MS = 10;
 const INDEX_LOCK_RETRY_MAX_MS = 40;
 
-const KNOWN_BOT_WALL_HOSTS = [
-  'atlasobscura.com',
-  'britannica.com',
-  'iaea.org',
-  'metmuseum.org',
-  'nih.gov',
-  'science.org',
-  'smarthistory.org',
-  'smithsonianmag.com',
-  'whc.unesco.org',
-  'worldhistory.org',
-];
+const KNOWN_BOT_WALL_HOSTS = readFileSync(
+  new URL('./bot-wall-hosts.txt', import.meta.url),
+  'utf8',
+)
+  .split(/\r?\n/)
+  .map((line) => line.trim().toLowerCase())
+  .filter((line) => line.length > 0 && !line.startsWith('#'));
 
 function findKnownBotWallHost(url: string): string | undefined {
   const host = new URL(url).hostname.toLowerCase();

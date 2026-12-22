@@ -57,9 +57,10 @@ Write `packages/data-pipeline/.work/<QID>/ru.check.json` (or `ru.recheck.json` i
     { "path": "overview", "status": "pass", "note": "Accurate, natural Russian." }
   ],
   "blockers": [],
-  "suggestions": []
+  "suggestions": ["keyMoments.1: Optional phrasing note (plain string, not an object)."]
 }
 ```
+`suggestions` MUST be an array of plain strings (use `[]` when there are none).
 Validate before finishing:
 ```bash
 npm run profiles --workspace packages/data-pipeline -- validate <QID> --locale=ru --kind=check
