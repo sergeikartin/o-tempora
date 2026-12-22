@@ -1,0 +1,114 @@
+{
+  "overview": "Sweeping across Europe, West Asia, and North Africa from 1346 into the early 1350s, the Black Death was one of the deadliest pandemics in human history. Caused by the bacterium Yersinia pestis—the same pathogen behind the sixth-century Plague of Justinian—it struck societies linked by dense maritime trade and, in Europe, previously shaken by the Great Famine of 1315–1317. Carried mainly by fleas, though also spreading directly between people in its pneumonic form, the disease raced from the Black Sea across the Mediterranean and inland, reaching northern Russia in 1352 and Moscow the following year, killing an estimated 30% to 60% of Europe’s population and about a third of the Middle East. The sudden loss of tens of millions reshaped labor, weakened feudal ties, fueled brutal scapegoating of Jewish communities, and triggered recurring plague waves for centuries.",
+  "keyMoments": [
+    {
+      "date": "1346–1347",
+      "title": "Infection breaches Caffa",
+      "text": "When plague struck the Golden Horde army besieging the Genoese Black Sea port of **Caffa** in Crimea, Khan **Jani Beg**’s forces suffered devastating losses and lifted the blockade in 1347. A widely repeated chronicle claimed the attackers catapulted infected corpses over the walls, though archival records show its Italian notary author never left Piacenza during the siege. However the bacterium entered the port, fleeing Genoese ships carried the contagion across the Black Sea, turning a regional siege into a Mediterranean catastrophe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Siege_of_Caffa"
+    },
+    {
+      "date": "October 1347–June 1348",
+      "title": "Maritime routes carry the plague across Europe",
+      "text": "Twelve Genoese galleys docked in **Sicily** in October 1347, seeding an epidemic that quickly crossed to Genoa, Venice, Pisa, and Marseille in early 1348. By June 1348, outbreaks had struck France, Spain, Portugal, and England, tearing through crowded cities where half or more of residents could perish. In Siena, the chronicler **Agnolo di Tura** wrote that no one could be found to bury the dead for money or friendship—and that he buried **five of his own children** with his own hands.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Death"
+    },
+    {
+      "date": "September 1348–January 1349",
+      "title": "Cairo suffers a devastating outbreak",
+      "text": "Having spread inland from Alexandria, the disease hit the Mamluk capital—then the largest city in the Mediterranean world—and reached its deadliest peak between October 1348 and January 1349. The sultan **an-Nasir Hasan** fled to his residence outside **Egypt**’s capital until late December while burials overwhelmed public order. An estimated **200,000 residents**, roughly a third of the city’s population, died during the wave, leaving entire quarters as empty ruins for a century.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Death_in_the_Middle_East"
+    },
+    {
+      "date": "February 1349",
+      "title": "Scapegoating culminates in the Strasbourg massacre",
+      "text": "Driven by false rumors of well poisoning—backed by confessions extracted under torture—a mob led by local guilds and indebted nobles overthrew the council protecting the city’s **Jews**. On **14 February 1349**, St. Valentine’s Day, an estimated **2,000 people** were burned on a wooden platform in the Jewish cemetery, even though the plague had not yet reached the city. Christian debts to the victims were canceled and their cash divided among artisans, yet that summer the epidemic arrived anyway and killed an estimated 16,000 residents.",
+      "sourceUrl": "https://sourcebooks.fordham.edu/jewish/1348-jewsblackdeath.asp"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In **Kyrgyzstan**’s Chüy Valley near Lake Issyk-Kul, nineteenth-century excavators uncovered Christian tombstones showing a sharp spike in burials during 1338 and 1339, with Syriac inscriptions blaming “pestilence.” More than a century later, researchers recovered ancient **Yersinia pestis** DNA from three individuals at the Kara-Djigach cemetery. Genetic analysis showed the strain was the direct ancestor of the fourteenth-century lineages behind the Black Death—placing the pandemic’s likely origins in Central Asia, eight years before outbreaks hit the Black Sea.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nature.com/articles/s41586-022-04800-3"
+    },
+    {
+      "text": "The grain fleets that saved Italian cities from starving in 1347 may also have carried the plague ashore. Ice-core and tree-ring evidence points to a likely **volcanic eruption**—or cluster of eruptions—around 1345, triggering consecutive cold summers, Mediterranean famine, and eighty-year-high wheat prices. Venice and Genoa lifted an embargo to import Black Sea grain from the Golden Horde, likely shipping **infected fleas** alongside it. According to Bauch and Büntgen (2025), largely self-sufficient Milan and Rome appear to have avoided that initial 1347–1348 wave.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nature.com/articles/s43247-025-02964-0"
+    },
+    {
+      "text": "Separating healthy-looking travelers after possible exposure owes its name to a **forty-day** maritime rule forged against returning waves of plague. In 1377, the Adriatic city-state of **Ragusa** (modern Dubrovnik) required newcomers from infected areas to wait thirty days—a “trentino”—on nearby islands before entering the walls. Venetian authorities later lengthened that hold to forty days, called a “quarantena,” giving English the word “quarantine.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Quarantine"
+    },
+    {
+      "text": "Survivors in fourteenth-century Europe never called it the “Black Death.” No European language labeled this specific outbreak “black” until the sixteenth century, when the Swedish term “swarta dödhen” appeared, followed by the Danish “**sorte død**” in 1603. The English name appeared only in **1755**, via a translation of a natural history of Norway—borrowing an older metaphor that linked death in general with blackness, as in Latin “mors atra.”",
+      "isLegend": false,
+      "sourceUrl": "https://www.wordorigins.org/big-list-entries/black-death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q821711",
+      "reason": "The sixth-century first plague pandemic, caused by an earlier lineage of the same Yersinia pestis bacterium that drove the Black Death."
+    },
+    {
+      "qid": "Q1988505",
+      "reason": "The earlier natural disaster of Europe’s fourteenth-century crisis, striking a generation before the Black Death devastated the continent."
+    },
+    {
+      "qid": "Q1402",
+      "reason": "Florentine writer who recorded the pandemic’s deadly buboes and social breakdown in his contemporary account."
+    },
+    {
+      "qid": "Q170863",
+      "reason": "Avignon pope who issued two 1348 bulls condemning well-poisoning accusations against Jews, sheltered them in Avignon, and had agents estimate Europe’s dead."
+    },
+    {
+      "qid": "Q498871",
+      "reason": "English uprising fueled in part by anger over post-plague wage caps and labor restrictions imposed in the 1349 ordinance and 1351 Statute of Labourers."
+    },
+    {
+      "qid": "Q7331",
+      "reason": "Moroccan traveler who passed through Syria, Palestine, and Egypt in 1348, documenting the pandemic’s toll from Damascus to Cairo on his journey home."
+    },
+    {
+      "qid": "Q53457",
+      "reason": "King of Poland who welcomed and protected Jewish refugees fleeing Black Death persecutions and massacres in Western Europe."
+    },
+    {
+      "qid": "Q129247",
+      "reason": "English king who tried to hold wages and worker mobility at pre-plague levels through the Ordinance of Labourers of 1349 and the Statute of Labourers of 1351."
+    }
+  ],
+  "meta": {
+    "qid": "Q42005",
+    "locale": "en",
+    "subjectDates": "1346–1352",
+    "approvedAt": "2026-12-22T17:19:50.444Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "e0abe8d9ae4d8ffd",
+    "approval": "checker",
+    "revised": true
+  }
+}

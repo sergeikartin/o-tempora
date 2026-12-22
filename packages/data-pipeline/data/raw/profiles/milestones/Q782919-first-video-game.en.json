@@ -1,0 +1,86 @@
+{
+  "overview": "Earlier interactive electronic games appeared in the 1950s—such as OXO (1952) and Tennis for Two (1958)—but each remained confined to a single machine at one institution. In 1962, Steve Russell, Martin Graetz, Wayne Wiitanen, and other members of MIT’s programming community created Spacewar! on a Digital Equipment Corporation PDP-1 minicomputer, making it widely regarded as the first video game to spread beyond one laboratory to multiple computer installations. Two players piloted rival spaceships, known as the needle and the wedge, firing torpedoes while maneuvering around a central star’s gravity well on a round cathode-ray tube display. Shared freely in the public domain, it directly inspired the first coin-operated arcade video games—Galaxy Game and Computer Space (1971)—and helped launch the modern video game industry.",
+  "keyMoments": [
+    {
+      "date": "1961–early 1962",
+      "title": "Space operas meet a new minicomputer",
+      "text": "Anticipating MIT’s new **DEC PDP-1** minicomputer, Steve Russell, Martin Graetz, and Wayne Wiitanen conceived a dogfight inspired by E. E. “Doc” Smith’s Lensman novels. Russell initially stalled on programming it, claiming no trigonometric routine existed to calculate ship trajectories. **Alan Kotok** drove to Digital Equipment Corporation, picked up a tape holding an existing **trigonometric routine**, and slammed it down in front of him. Out of excuses, Russell began coding at the end of December 1961 and had rotatable ships running by February 1962.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spacewar!#Development"
+    },
+    {
+      "date": "Spring 1962",
+      "title": "Collaborative upgrades and a public debut",
+      "text": "Because MIT programmers freely shared and modified code, Russell’s basic shooter expanded quickly over the spring. Graduate student **Dan Edwards** optimized the drawing routines to introduce a central star’s **gravity well**, while Martin Graetz added a **hyperspace** jump to escape enemy fire. Showcased at MIT’s Science Open House in late April and presented at a user-group meeting in May, the finished game proved so popular that the host laboratory soon restricted play to lunch breaks and after hours.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spacewar!#Development"
+    },
+    {
+      "date": "1963–late 1960s",
+      "title": "Spreading beyond one laboratory",
+      "text": "Leaving the code in the public domain let departing programmers carry it to other institutions and adapt it to newer machines. Russell installed a version at **Stanford’s Artificial Intelligence Laboratory** in 1963, where demand grew so heavy that researchers created a 1966 time-sharing mode—dubbed “Spacewar mode”—so games could run alongside research jobs. After 1967, as computers with displays multiplied beyond a few dozen, outside variants introduced **space mines**, cloaking devices, and two-screen cockpit views.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spacewar!"
+    },
+    {
+      "date": "1971",
+      "title": "The leap into coin-operated arcades",
+      "text": "For nearly a decade, the program circulated free of charge among labs and universities, far from any consumer market. In 1971, Bill Pitts and Hugh Tuck adapted it into **Galaxy Game**, a coin-operated machine at Stanford driven by a PDP-11 minicomputer; far pricier than typical arcade equipment, it never moved past prototypes. That same year, **Nolan Bushnell** and Ted Dabney replaced general-purpose computers with purpose-built hardware to release **Computer Space**, the first commercially sold arcade video game.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Early_history_of_video_games#A_new_industry"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Early players crouched over the PDP-1’s front-panel test switches, wearing them out, accidentally tripping power controls, and complaining of **“Space War Elbow.”** In March 1962, Bob Saunders built detached controllers to end the strain—adding a **silent torpedo button** so opponents could not hear players trying to fire during the weapon’s cooldown.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spacewar!"
+    },
+    {
+      "text": "Annoyed by the game’s fake, randomly scattered background stars, programmer Peter Samson encoded real astronomical charts of stars between 22.5° north and 22.5° south down to about fifth magnitude, scrolling slowly at their relative brightness. He dubbed the module **“Expensive Planetarium”**—a dry nod to running a sky map on a **$120,000** computer, matching an MIT tradition of joke names like Expensive Typewriter.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spacewar!#Development"
+    },
+    {
+      "text": "In October 1972, Stewart Brand staged the **“Intergalactic Spacewar Olympics”** at Stanford’s AI Lab, gathering about two dozen programmers for five-player free-for-all, team, and singles matches. Bruce Baumgart, who spent his days building sensing intelligence for a robot vehicle, won the free-for-all while Annie Leibovitz photographed the chaos. The event ran on free beer, with an advertised grand prize of a **year’s subscription to Rolling Stone**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.wheels.org/spacewar/stone/rolling_stone.html"
+    },
+    {
+      "text": "Out of 53 PDP-1s delivered, only **three** are known to survive today, all housed at the Computer History Museum in Mountain View, California. When MIT’s original machine reached the collection, a late paper-tape copy of the game was still **tucked inside the case**. Another survivor, serial number 55—the last PDP-1 produced—has been restored to working order and still runs live demonstrations.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/PDP-1"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1515631",
+      "reason": "Solid-state transistors enabled compact, real-time minicomputers like the 2,700-transistor DEC PDP-1 that made Spacewar! possible."
+    },
+    {
+      "qid": "Q223493",
+      "reason": "In 1977, Byte magazine published an Intel 8080 assembly port of Spacewar! for the Altair 8800, bringing the minicomputer classic to early microcomputers."
+    },
+    {
+      "qid": "Q1932",
+      "reason": "The Cold War Space Race framed Spacewar!’s orbital-combat premise, with one ship design evoking the PGM-11 Redstone rocket."
+    }
+  ],
+  "meta": {
+    "qid": "Q782919",
+    "locale": "en",
+    "subjectDates": "1962",
+    "approvedAt": "2026-12-22T17:17:14.462Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "e0abe8d9ae4d8ffd",
+    "approval": "checker",
+    "revised": false
+  }
+}

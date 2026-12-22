@@ -1,0 +1,110 @@
+{
+  "overview": "The Mahabharata is one of ancient India's two major Sanskrit epics, alongside the Ramayana, and is traditionally attributed to the sage Vyasa. Built over centuries from oral tales before reaching its classic form by the early Gupta period (c. AD 400), it traces a dynastic struggle for the throne of Hastinapura between rival princely cousins, the Pandavas and the Kauravas, culminating in the Kurukshetra War. Over time it grew past 100,000 couplets—roughly ten times the length of the Iliad and Odyssey combined—absorbing embedded tales, debates on ethics and governance, and the Bhagavad Gita, Krishna's dialogue with Prince Arjuna on duty (dharma). Sometimes called the \"fifth Veda,\" it has shaped religion, literature, performing arts, and politics from India to Southeast Asia.",
+  "keyMoments": [
+    {
+      "date": "c. 400 BC",
+      "title": "First external mentions",
+      "text": "Long before manuscripts existed, charioteer bards carried a dynamic war tale likely rooted in **Iron Age Kuru** politics of northern India. Two early Sanskrit works—Panini's grammar **Ashtadhyayi** and the ritual manual **Ashvalayana Grihyasutra**—preserve the oldest known mentions of the terms Bharata and Mahabharata. Scholars caution, however, that Panini's wording may not yet prove he knew the full poem. Unlike the Vedas, memorized letter for letter, this popular narrative shifted continuously as reciters updated its language and wove in new episodes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mahabharata"
+    },
+    {
+      "date": "c. AD 400",
+      "title": "Consolidation under the Guptas",
+      "text": "Centuries of expansion and redaction settled the epic into **18 books (parvas)** shaped around formal numerical patterns. Philosophical discourses—including the **Bhagavad Gita** on the eve of battle and discussions of just war (dharmayuddha) barring poisoned arrows and attacks on people in distress—now stood alongside the dynastic feud. A **copper-plate inscription** issued by Maharaja Sharvanatha at Khoh in AD 533–534 confirms the work's vast dimensions, describing it as a collection of 100,000 verses.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mahabharata"
+    },
+    {
+      "date": "1582–1586",
+      "title": "A Mughal court translation",
+      "text": "In 1582 Emperor Akbar ordered the Sanskrit epic rendered into Persian, the literary language of his empire, at Fatehpur Sikri's House of Translation. Hindu scholars explained the verses in Hindi, while **Naqib Khan**, poet Faizi, and historian **Abd al-Qadir Badayuni** turned them into Persian over 1584–1586. Akbar titled the result **Razmnama (\"Book of War\")** and ordered illustrated copies distributed among his nobles. Badayuni resented the assignment, privately dismissing the epic in his chronicle as a \"stock of useless fables.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Razmnama"
+    },
+    {
+      "date": "1919–1966",
+      "title": "The Pune critical edition",
+      "text": "Beginning in April 1919, scholars at the **Bhandarkar Oriental Research Institute** spent nearly five decades collating surviving versions of the epic into a single scholarly text. Editors consulted **1,259 manuscripts**, reconstructing a core constituted text across 18 books while recording variant readings in an extensive apparatus. Released on September 22, 1966, the 19-volume set filled more than 15,000 pages—and spurred a catalog of over 150,000 index cards mapping the epic's cultural world.",
+      "sourceUrl": "https://bori.ac.in/mahabharata/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Near the opening of the poem, the storyteller Vaisampayana makes a bold claim about its reach: whatever the Mahabharata teaches on religion, profit, pleasure, and salvation may be seen elsewhere, **but what is not contained in it is nowhere to be found**. He adds that anyone who gives a copy to someone asking for it acquires the merit of presenting the entire Earth with all its seas.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Mahabharata/Book_1:_Adi_Parva/Section_LXII"
+    },
+    {
+      "text": "A rare physical clue to the epic's growth turned up far from India in 1906, inside the **Kizil Caves** along the northern Silk Road in Xinjiang, China. Among over 1,000 palm-leaf fragments dated roughly AD 80–230—the **Spitzer Manuscript**—scholars found an early numbered table of contents for the Mahabharata. Two canonical books, the Virata and Anushasana parvas, are absent from the list, suggesting the poem was still expanding or organized under different titles.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spitzer_manuscript"
+    },
+    {
+      "text": "According to later tradition inserted into the opening book, the sage Vyasa recruited the elephant-headed god **Ganesha** to transcribe the poem as he dictated it. Ganesha agreed only if Vyasa recited **without pausing**, so whenever the sage needed rest he delivered verses so complex that Ganesha had to stop and ask for clarifications. Editors of the Critical Edition relegated the episode to an appendix, and South Indian manuscripts omit it altogether.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ganesha"
+    },
+    {
+      "text": "Centuries later, a passage from the Mahabharata echoed over the dawn of the nuclear age. Physicist **J. Robert Oppenheimer**, who learned Sanskrit at Berkeley in 1933 to read the Bhagavad Gita in the original, kept a worn copy on the bookshelf by his desk and turned to it while directing Los Alamos. Recalling the July 1945 Trinity test in a 1965 interview, he remembered the deity taking on a multi-armed form to declare, **\"Now I am become Death, the destroyer of worlds.\"**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q715607",
+      "reason": "Attributed author of the Ramayana, ancient India's other major Sanskrit epic, which appears in an abbreviated version inside the Mahabharata."
+    },
+    {
+      "qid": "Q8597",
+      "reason": "Mughal emperor who commissioned the Persian Razmnama translation (1582–1586) and ordered copies distributed to his nobles."
+    },
+    {
+      "qid": "Q1001",
+      "reason": "Indian independence leader who published his Gujarati rendering of the Bhagavad Gita (Anasaktiyoga) in 1930 and drew on it to inspire resistance to British rule."
+    },
+    {
+      "qid": "Q189725",
+      "reason": "Ancient Sanskrit grammarian whose Ashtadhyayi preserves one of the earliest known external mentions of the terms Bharata and Mahabharata."
+    },
+    {
+      "qid": "Q7011",
+      "reason": "Classical Sanskrit dramatist whose play Abhijnanashakuntala builds on the Shakuntala story found in the epic's opening book."
+    },
+    {
+      "qid": "Q11359",
+      "reason": "Mathematician and astronomer whose Kali Yuga calculation placed the Kurukshetra War at 3102 BC, a date widely adopted in Indian tradition."
+    },
+    {
+      "qid": "Q132537",
+      "reason": "Manhattan Project director who learned Sanskrit to read the Bhagavad Gita and recalled its cosmic-form verse after the 1945 Trinity atomic test."
+    }
+  ],
+  "meta": {
+    "qid": "Q8276",
+    "locale": "en",
+    "subjectDates": "c. AD 400",
+    "approvedAt": "2026-12-22T17:19:56.055Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "e0abe8d9ae4d8ffd",
+    "approval": "checker",
+    "revised": true
+  }
+}
