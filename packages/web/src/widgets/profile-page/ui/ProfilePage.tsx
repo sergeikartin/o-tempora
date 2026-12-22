@@ -101,9 +101,9 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
   const [highlightedMoment, setHighlightedMoment] = useState<number | null>(
     anchor?.kind === 'moment' ? anchor.index - 1 : null,
   );
-  const [highlightedEventId, setHighlightedEventId] = useState<string | null>(
-    null,
-  );
+  const [hoveredEventId, setHoveredEventId] = useState<string | null>(null);
+  const [pinnedEventId, setPinnedEventId] = useState<string | null>(null);
+  const activeEventId = hoveredEventId ?? pinnedEventId;
   const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>(
     {},
   );
@@ -173,25 +173,8 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
     });
   }
 
-  function openEventPeek(ev: LifetimeEvent) {
-    setPeek((prev) =>
-      prev?.id === ev.id
-        ? null
-        : {
-            id: ev.id,
-            name: ev.name,
-            dates: ev.ageLabel
-              ? `${ev.dateLabel} · ${ev.ageLabel}`
-              : ev.dateLabel,
-            tagline: ev.connection?.reason ?? ev.tagline,
-            slug: ev.slug,
-          },
-    );
-  }
-
   function focusEvent(ev: LifetimeEvent) {
-    setHighlightedEventId(ev.id);
-    if (!ev.hasProfile) openEventPeek(ev);
+    setPinnedEventId(ev.id);
     const el = eventRefs.current[ev.id];
     if (el) {
       const prefersReducedMotion = window.matchMedia?.(
@@ -663,11 +646,11 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
         env={env}
         events={displayedEvents}
         highlightedMomentIndex={highlightedMoment}
-        highlightedEventId={highlightedEventId}
+        highlightedEventId={activeEventId}
         hoveredConnection={hoveredConnection}
         onHoverMoment={setHighlightedMoment}
         onClickMoment={focusMoment}
-        onHoverEvent={setHighlightedEventId}
+        onHoverEvent={setHoveredEventId}
         onClickEvent={focusEvent}
       />
 
@@ -890,7 +873,10 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                       ? styles.evFilterActive
                       : styles.evFilterBtn
                   }
-                  onClick={() => setEventMode(key)}
+                  onClick={() => {
+                    setEventMode(key);
+                    setPinnedEventId(null);
+                  }}
                 >
                   {label}
                 </button>
@@ -902,98 +888,40 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
             ) : (
               <ol className={styles.eventLedger}>
                 {displayedEvents.map((ev) => {
-                  const isEvHighlighted = highlightedEventId === ev.id;
+                  const isEvHighlighted = activeEventId === ev.id;
                   const kindLabel =
                     ev.kind === 'conflict'
                       ? m.profileEventConflict()
                       : m.profileEventMilestone();
+                  const tagline = stripTrailingYears(ev.tagline);
                   const evHandlers = {
-                    onMouseEnter: () => setHighlightedEventId(ev.id),
-                    onMouseLeave: () => setHighlightedEventId(null),
-                    onFocus: () => setHighlightedEventId(ev.id),
-                    onBlur: () => setHighlightedEventId(null),
+                    onMouseEnter: () => setHoveredEventId(ev.id),
+                    onMouseLeave: () => setHoveredEventId(null),
+                    onFocus: () => setHoveredEventId(ev.id),
+                    onBlur: () => setHoveredEventId(null),
                   };
 
-                  if (ev.connection) {
-                    const cardInner = (
-                      <>
-                        <div className={styles.connectedEventTop}>
-                          <span
-                            className={
-                              ev.isPoint ? styles.evPoint : styles.evBar
-                            }
-                            style={{ background: ev.color }}
-                          />
-                          <span className={styles.evName}>
-                            {ev.name}
-                            {ev.hasProfile && (
-                              <span
-                                className={styles.profilePip}
-                                aria-hidden="true"
-                              />
-                            )}
-                          </span>
-                          {ev.isSubConflict && (
-                            <span className={styles.connDir}>
-                              {m.profilePartOfBadge()}
-                            </span>
-                          )}
-                        </div>
-                        <p className={styles.connReason}>
-                          {ev.connection.reason}
-                        </p>
-                        <p className={styles.connectedEventMeta}>{kindLabel}</p>
-                      </>
-                    );
-
-                    return (
-                      <li
-                        key={ev.id}
-                        className={styles.eventItem}
-                        ref={(el) => {
-                          eventRefs.current[ev.id] = el;
-                        }}
-                      >
-                        {ev.hasProfile ? (
-                          <a
-                            className={`${styles.connectedEventCard} ${isEvHighlighted ? styles.eventHighlighted : ''}`}
-                            href={profilePageHref(ev.slug)}
-                            {...evHandlers}
-                          >
-                            {cardInner}
-                          </a>
-                        ) : (
-                          <button
-                            type="button"
-                            className={`${styles.connectedEventCard} ${isEvHighlighted ? styles.eventHighlighted : ''}`}
-                            onClick={() => openEventPeek(ev)}
-                            aria-expanded={peek?.id === ev.id}
-                            {...evHandlers}
-                          >
-                            {cardInner}
-                          </button>
-                        )}
-                        <span className={styles.itemTooltip} role="tooltip">
-                          <span className={styles.itemTooltipDate}>
-                            {ev.dateLabel}
-                          </span>
-                          {ev.ageLabel && (
-                            <span className={styles.itemTooltipSub}>
-                              {ev.ageLabel}
-                            </span>
-                          )}
-                        </span>
-                        {!ev.hasProfile && renderInlinePeek(ev.id)}
-                      </li>
-                    );
-                  }
-
+                  const isConnected = Boolean(ev.connection);
                   const rowInner = (
                     <>
-                      <span
-                        className={ev.isPoint ? styles.evPoint : styles.evBar}
-                        style={{ background: ev.color }}
-                      />
+                      <span className={styles.evDateCol}>
+                        <span
+                          className={
+                            isConnected ? styles.evDateConnected : styles.evDate
+                          }
+                        >
+                          {ev.dateLabel}
+                        </span>
+                        {ev.ageLabel && (
+                          <span className={styles.evAge}>{ev.ageLabel}</span>
+                        )}
+                      </span>
+                      <span className={styles.evMarkerCol} aria-hidden="true">
+                        <span
+                          className={ev.isPoint ? styles.evPoint : styles.evBar}
+                          style={{ background: ev.color }}
+                        />
+                      </span>
                       <span className={styles.evBody}>
                         <span className={styles.evName}>
                           {ev.name}
@@ -1009,52 +937,41 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                             </span>
                           )}
                         </span>
-                        <span className={styles.evMeta}>
-                          {kindLabel}
-                          {ev.isNearby ? ` · ${m.profileEventNearby()}` : ''}
-                        </span>
+                        {ev.connection ? (
+                          <span className={styles.evReason}>
+                            {ev.connection.reason}
+                          </span>
+                        ) : (
+                          <span className={styles.evMeta}>
+                            {tagline || kindLabel}
+                          </span>
+                        )}
                       </span>
                     </>
                   );
+
+                  const rowClass = `${isConnected ? styles.connectedEventRow : styles.eventRow} ${isEvHighlighted ? styles.eventHighlighted : ''}`;
 
                   return (
                     <li
                       key={ev.id}
                       className={styles.eventItem}
+                      data-event-highlighted={isEvHighlighted || undefined}
                       ref={(el) => {
                         eventRefs.current[ev.id] = el;
                       }}
                     >
-                      {ev.hasProfile ? (
-                        <a
-                          className={`${styles.eventRow} ${isEvHighlighted ? styles.eventHighlighted : ''}`}
-                          href={profilePageHref(ev.slug)}
-                          {...evHandlers}
-                        >
-                          {rowInner}
-                        </a>
-                      ) : (
-                        <button
-                          type="button"
-                          className={`${styles.eventRow} ${isEvHighlighted ? styles.eventHighlighted : ''}`}
-                          onClick={() => openEventPeek(ev)}
-                          aria-expanded={peek?.id === ev.id}
-                          {...evHandlers}
-                        >
-                          {rowInner}
-                        </button>
-                      )}
-                      <span className={styles.itemTooltip} role="tooltip">
-                        <span className={styles.itemTooltipDate}>
-                          {ev.dateLabel}
-                        </span>
-                        {ev.ageLabel && (
-                          <span className={styles.itemTooltipSub}>
-                            {ev.ageLabel}
-                          </span>
-                        )}
-                      </span>
-                      {!ev.hasProfile && renderInlinePeek(ev.id)}
+                      <a
+                        className={rowClass}
+                        href={
+                          ev.hasProfile
+                            ? profilePageHref(ev.slug)
+                            : timelineEntityHref(ev.slug)
+                        }
+                        {...evHandlers}
+                      >
+                        {rowInner}
+                      </a>
                     </li>
                   );
                 })}

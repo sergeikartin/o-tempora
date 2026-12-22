@@ -266,12 +266,8 @@ test('smoothly scrolls the World Events lane when hovering an event hidden below
   lane.scrollTo = scrollTo;
 
   // Hovering the lowest-ranked event in the World Events list (packed into the bottom row) scrolls it into view
-  const lowestEventBtn = screen
-    .getAllByRole('button', { name: /War 9/i })
-    .find((el) => el.tagName === 'BUTTON');
-  expect(lowestEventBtn).toBeTruthy();
-  if (!lowestEventBtn) return;
-  fireEvent.mouseEnter(lowestEventBtn);
+  const lowestEventLink = screen.getByRole('link', { name: /War 9/i });
+  fireEvent.mouseEnter(lowestEventLink);
 
   expect(scrollTo).toHaveBeenCalledTimes(1);
   expect(scrollTo).toHaveBeenCalledWith(
@@ -282,4 +278,24 @@ test('smoothly scrolls the World Events lane when hovering an event hidden below
   );
   const call = scrollTo.mock.calls[0]?.[0] as { top: number };
   expect(call.top).toBeGreaterThan(0);
+});
+
+test('World Events link directly to Profile Page or timeline and timeline clicks pin highlight', () => {
+  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+  const { container } = render(<ProfilePage env={env} profile={PROFILE} />);
+
+  // Unprofiled World Event links directly to /timeline/?e=<slug>
+  const italianWarsLink = screen.getByRole('link', { name: /Italian Wars/i });
+  expect(italianWarsLink.getAttribute('href')).toBe(
+    '/timeline/?e=italian-wars',
+  );
+
+  // Clicking the timeline mark keeps the matching row highlighted after mouse leave
+  const timelineMark = screen.getByRole('button', { name: /Italian Wars/i });
+  fireEvent.mouseEnter(timelineMark);
+  fireEvent.click(timelineMark);
+  fireEvent.mouseLeave(timelineMark);
+  expect(
+    container.querySelector('[data-event-highlighted="true"]'),
+  ).toBeTruthy();
 });
