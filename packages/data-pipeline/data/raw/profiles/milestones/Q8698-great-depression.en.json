@@ -1,0 +1,122 @@
+{
+  "overview": "Following the speculative boom of the Roaring Twenties and the fragile post-World War I return to the international gold standard, the Great Depression began in 1929 and gripped much of the world through the 1930s until World War II mobilization largely ended it between 1939 and 1941. Spreading from the United States after tighter Federal Reserve credit, the October 1929 Wall Street crash, and waves of banking panics, the slump raced across continents as protectionist tariffs rose and fixed gold-backed currencies transmitted deflation. Between 1929 and 1932, estimated global GDP fell 15 percent while international trade dropped by more than half, leaving up to a third of workers unemployed in some countries and cutting crop prices by up to 60 percent. Its fallout helped propel Adolf Hitler's Nazi Party to power in Germany, drove Franklin D. Roosevelt's New Deal and stricter financial regulation in the United States, and reshaped modern central banking and economic policy.",
+  "keyMoments": [
+    {
+      "date": "October 1929",
+      "title": "The Wall Street crash",
+      "text": "Years of margin buying, often with just 10 percent down, unraveled when the **Dow Jones Industrial Average** fell nearly 13 percent on **Black Monday**, October 28, and almost 12 percent the next day. Intervention by the Federal Reserve Bank of New York helped keep city banks open, yet shaken households and firms cut spending, deepening a slowdown begun that summer. Scholars still debate whether the drop caused or signaled the downturn, but the index fell 89 percent from its September 1929 peak by July 1932 and did not recover it until **November 1954**.",
+      "sourceUrl": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+    },
+    {
+      "date": "September 1931",
+      "title": "Britain leaves the gold standard",
+      "text": "Speculative attacks on the pound forced the United Kingdom to abandon fixed **gold convertibility**, freeing domestic monetary policy and prompting Scandinavian trading partners to follow. Expecting the dollar to break next, investors converted dollar assets into gold, and the **New York Federal Reserve** raised its rediscount rate sharply in October to halt the outflow. Defending the peg squeezed domestic credit instead: it contributed to **522 commercial bank closures** that October alone, while gold-bloc leader France did not hit bottom until 1935.",
+      "sourceUrl": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/default.htm"
+    },
+    {
+      "date": "March 1933",
+      "title": "The national bank holiday",
+      "text": "Thirty-six hours after taking office, **Franklin D. Roosevelt** suspended all banking transactions at 1:00 a.m. on March 6, following a panic that had left every Federal Reserve Bank locked two days earlier. Treasury officials even printed $10 million in emergency scrip before shelving it as \"stage money,\" backing reopened banks with asset-secured currency instead. Congress passed the **Emergency Banking Act** on March 9. By March 15, banks holding 90 percent of U.S. banking resources had reopened, though roughly **4,000 banks** stayed closed forever.",
+      "sourceUrl": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933"
+    },
+    {
+      "date": "1939–1941",
+      "title": "Wartime mobilization ends the slump",
+      "text": "When **World War II** erupted in 1939, conscription and munitions orders absorbed idle European labor. Still near 15 percent unemployment in 1940, the United States saw defense orders and the draft push joblessness below 10 percent in 1941; after entering the war that December, mobilization eventually drew over **10 million people** from the civilian workforce into uniform. Though some economists dispute war spending's role, most mark the conflict as the slump's end: government-financed capital spending rose from 5 percent of U.S. industrial capital investment in 1940 to **67 percent by 1943**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Depression"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "What began in 1929 as a proposed narrow hike on farm tariffs ballooned over 15 months of lobbying into sweeping protectionist duties across American industry—the **Smoot–Hawley Tariff**. A petition signed by **a thousand economists**, drafted by future senator Paul Douglas, begged President Herbert Hoover to veto the bill. He signed it on June 17, 1930 anyway; trading partners had already started retaliating, and in 1932 voters removed both sponsors, Reed Smoot and Willis Hawley, from office.",
+      "isLegend": false,
+      "sourceUrl": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_Smoot_Hawley_Tariff.htm"
+    },
+    {
+      "text": "Crushed by World War I debt, collapsing fish prices, deep deficits, and a riot that toppled its previous government, the **Dominion of Newfoundland** turned to Britain and Canada in 1933 for a royal commission. Accepting its recommendation, the elected House of Assembly **voted itself out of existence**, suspending responsible government. An unelected, Crown-appointed commission ran the dominion from February 1934 until March 1949, when it became Canada's tenth province following two 1948 referendums in which voters narrowly chose union.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Commission_of_Government"
+    },
+    {
+      "text": "In November 2002, honoring **Milton Friedman** on his 90th birthday in Chicago, Federal Reserve Governor Ben Bernanke delivered a remarkably blunt institutional confession. In 1963, Friedman and coauthor Anna Schwartz had traced the 1929–1933 collapse to central bank policy gone wrong. Closing his remarks with a slight disclaimer about his official status, Bernanke addressed both economists directly: \"Regarding the Great Depression. **You're right, we did it. We're very sorry. But thanks to you, we won't do it again.**\"",
+      "isLegend": false,
+      "sourceUrl": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/default.htm"
+    },
+    {
+      "text": "Before 1929, financial crises had traditionally been called panics, while the label Great Depression already belonged to an earlier slump—1873–1896 in Britain and 1873–1879 in the United States. Herbert Hoover helped popularize calling the new crisis a depression in 1930 and 1931, and British economist **Lionel Robbins** is most frequently credited with formalizing the capitalized title in his 1934 book of the same name. The older downturn was retroactively renamed the **Long Depression**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Depression"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8007",
+      "reason": "Elected in 1932, Roosevelt took office in March 1933, declared the national bank holiday, signed the Emergency Banking Act, and launched the New Deal."
+    },
+    {
+      "qid": "Q35236",
+      "reason": "As U.S. president during the crash, Hoover signed the Smoot–Hawley Tariff Act in June 1930 and saw homeless shantytowns dubbed Hoovervilles."
+    },
+    {
+      "qid": "Q186356",
+      "reason": "Roosevelt's federal relief and reform program created Social Security, the SEC, FDIC deposit insurance, and public-works agencies including the CCC and WPA."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Rearmament and wartime mobilization absorbed millions of jobless workers and ramped up industrial output, widely marking the slump's end between 1939 and 1941."
+    },
+    {
+      "qid": "Q352",
+      "reason": "His Nazi Party exploited severe economic collapse and nearly 30 percent German unemployment to gain power when Hitler became chancellor in January 1933."
+    },
+    {
+      "qid": "Q9317",
+      "reason": "His General Theory argued that governments should run deficits to offset weak private demand, shaping Western macroeconomic policy for decades."
+    },
+    {
+      "qid": "Q47426",
+      "reason": "With Anna J. Schwartz, he coauthored the 1963 monetary history blaming Federal Reserve passivity and tightening for deepening the 1929–1933 contraction."
+    },
+    {
+      "qid": "Q361",
+      "reason": "Its war debts, reparations, and fragile 1920s reconstruction of the gold standard left global finance rigid and vulnerable when the 1929 shock hit."
+    },
+    {
+      "qid": "Q726501",
+      "reason": "Severe drought and soil erosion across the Great Plains compounded falling crop prices and displaced hundreds of thousands of American farmers."
+    },
+    {
+      "qid": "Q39212",
+      "reason": "His 1939 Pulitzer Prize-winning novel The Grapes of Wrath depicted displaced sharecroppers and became one of the Depression's defining literary works."
+    }
+  ],
+  "meta": {
+    "qid": "Q8698",
+    "locale": "en",
+    "subjectDates": "1929–c. 1941",
+    "approvedAt": "2026-12-22T17:39:41.152Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "e31662440a171dad",
+    "approval": "checker",
+    "revised": true
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "overview": "Born from the merger of two financially troubled rival projects—the American Space Station Freedom and the Soviet Mir-2—the International Space Station became the first orbital outpost built and run through global partnership. Operated by five space agencies from the United States, Russia, Europe, Japan, and Canada representing 15 countries, it began assembly in 1998 with the launch of Russia's Zarya module and grew over dozens of Space Shuttle and Russian rocket flights into the largest spacecraft ever constructed. Since the arrival of Expedition 1 in November 2000, the station has maintained an unbroken human presence in low Earth orbit, hosting more than 290 astronauts, cosmonauts, and private visitors from 26 countries for microgravity research and spaceflight testing. Now slated to operate through 2030, it serves as both a working laboratory for future Moon and Mars missions and a bridge to commercial stations in Earth orbit.",
+  "keyMoments": [
+    {
+      "date": "September–November 1993",
+      "title": "Rival station plans merge",
+      "text": "Facing mounting costs for **Space Station Freedom** and severe post-Soviet budget shortages for **Mir-2**, Washington and Moscow agreed to combine forces. In September, U.S. Vice President **Al Gore** and Russian Prime Minister Viktor Chernomyrdin announced expanded cooperation, and a formal agreement on November 1 fused the two programs into the International Space Station. As a dress rehearsal, NASA would send Space Shuttles to dock with Russia's existing Mir station while American astronauts trained for long-duration stays aboard.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/International_Space_Station#Conception"
+    },
+    {
+      "date": "November–December 1998",
+      "title": "Construction begins in space",
+      "text": "On November 20, a Russian Proton rocket launched **Zarya**—built in Russia but financed by the United States—to supply early power, propulsion, and guidance. Two weeks later, Space Shuttle Endeavour carried the American **Unity** node aloft, and astronauts joined the two modules in orbit. Though the linkup united hardware from former Cold War rivals, both sections lacked **life-support systems**, leaving the fledgling station uncrewed for two years.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/International_Space_Station#Assembly"
+    },
+    {
+      "date": "November 2, 2000",
+      "title": "Permanent habitation begins",
+      "text": "After Russia's **Zvezda** service module added living quarters and life support, a Soyuz capsule docked to its aft port while passing over central Kazakhstan. Inside were NASA commander **William Shepherd** and Russian cosmonauts Yuri Gidzenko and Sergei Krikalev—the **Expedition 1** crew. When the hatch swung open just over an hour later, Gidzenko and Krikalev floated inside first at Shepherd's request, beginning an uninterrupted human presence in orbit that has lasted ever since.",
+      "sourceUrl": "https://www.nasa.gov/image-article/looking-back-international-space-station-start-of-expedition-1/"
+    },
+    {
+      "date": "February 2003",
+      "title": "A disaster halts assembly",
+      "text": "When Space Shuttle **Columbia** and its STS-107 crew were lost during reentry on February 1, NASA grounded its remaining orbiters, freezing major station construction for more than two years. During the hiatus, resident crews shrank to **two people**. Because both astronauts exited together on Russian-segment spacewalks, **no one remained inside** to monitor onboard systems—a risk underscored in February 2004 when a coolant-line kink overheated one cosmonaut's suit and cut the spacewalk short.",
+      "sourceUrl": "https://www.nasa.gov/reference/international-space-station/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When a solar array tore while unfurling in October 2007, managers turned to an improvised repair far from the hull. Spacewalking astronaut Scott Parazynski—a **physician** by training—was hoisted to the damaged wing on a foot restraint stacked atop the station's robotic arm and the Space Shuttle's inspection boom. From that makeshift perch, he fastened **five improvised \"cufflinks\"** across the rip, essentially suturing the panel so crews could finish extending it.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nasa.gov/reference/international-space-station/"
+    },
+    {
+      "text": "When NASA asked the public to help name the station's Node 3 module in 2009, comedian Stephen Colbert rallied viewers to hijack the write-in vote, piling up **more than 230,000 ballots** to beat the runner-up, Serenity, by 40,000. Keeping final naming authority, NASA instead chose Tranquility to honor Apollo 11's Moon landing site. As a consolation prize, astronaut Sunita Williams revealed on Colbert's show that the outpost's new running machine would be christened the Combined Operational Load Bearing External Resistance Treadmill—**COLBERT**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.collectspace.com/news/news-041409a-space-station-node-tranquility-treadmill-colbert.html"
+    },
+    {
+      "text": "To cut down on resupply flights from Earth, the station recycles **98% of its water**, a milestone NASA announced in June 2023—up from roughly 93 to 94%. Dehumidifiers catch crew sweat and breath, a distiller reclaims water from urine, and a brine processor pulls moisture from the leftover urine brine. After filtration, catalytic breakdown, and iodine treatment, NASA engineers say the drinking water ends up cleaner than Earth's municipal supplies, with just **two pounds lost** per hundred.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/"
+    },
+    {
+      "text": "Hurtling along at **five miles per second**, the station covers roughly the distance to the **Moon and back in about a day**. It circles Earth every 90 minutes or so, giving crews roughly 15 to 16 sunrises and sunsets every 24 hours while flying over more than 90 percent of the planet's population. Its sprawling solar arrays also catch enough sunlight that observers can often spot it crossing overhead at dawn or dusk—even from a big city.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8683",
+      "reason": "The station reshaped decades of superpower rivalry into mutual dependence, uniting hardware, rockets, and crews from former adversaries in orbit."
+    },
+    {
+      "qid": "Q5167679",
+      "reason": "The breakup left Russia's planned Mir-2 station short of funding, helping push Moscow and Washington to merge their competing station projects in 1993."
+    },
+    {
+      "qid": "Q9960",
+      "reason": "In 1984, Reagan directed NASA to build a permanently crewed space station—later named Freedom—that became the U.S. core of the international program."
+    },
+    {
+      "qid": "Q19673",
+      "reason": "In September 1993, Gore and Russian Prime Minister Viktor Chernomyrdin announced the space-cooperation deal that brought Russia into the future station partnership."
+    },
+    {
+      "qid": "Q1932",
+      "reason": "Earlier U.S.–Soviet competition produced the rockets, capsules, and 1975 Apollo–Soyuz docking that laid the technical and diplomatic groundwork for joint orbital stations."
+    },
+    {
+      "qid": "Q110999040",
+      "reason": "Russia's 2022 invasion strained the flagship partnership, raising doubts about Russian participation and prompting NASA to plan an independent U.S. deorbit spacecraft."
+    }
+  ],
+  "meta": {
+    "qid": "Q25271",
+    "locale": "en",
+    "subjectDates": "1998",
+    "approvedAt": "2026-12-22T17:37:55.452Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "e31662440a171dad",
+    "approval": "checker",
+    "revised": false
+  }
+}

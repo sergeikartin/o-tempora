@@ -1,0 +1,102 @@
+{
+  "overview": "Before 2007, mobile phones relied mostly on numeric keypads, tiny push-button keyboards like those on the BlackBerry and Palm Treo, or stylus-driven touchscreens with stripped-down browsers. Unveiled by Apple CEO Steve Jobs on January 9, 2007, and released in the United States on June 29, the first-generation iPhone replaced most front hardware buttons with a 3.5-inch, finger-operated multi-touch display combining a mobile phone, a widescreen iPod, and an internet device. Developed in secrecy since 2005, it brought full web page rendering via Safari, Visual Voicemail, HTML email, and Google Maps to a handheld, though at launch it lacked 3G data speeds and a way to install third-party apps. Despite early skepticism from rivals and sluggish European sales, the original iPhone—joined by the App Store in 2008—reshaped the industry around touchscreen smartphones and launched Apple's most successful product line.",
+  "keyMoments": [
+    {
+      "date": "2005",
+      "title": "Secret Project Purple 2 begins",
+      "text": "After envisioning a finger-driven touchscreen device without a stylus as early as 2000, Steve Jobs steered a group of Apple engineers in 2005 to turn the prototype into a mobile phone. Burned by the clumsy Motorola ROKR E1 collaboration, Apple broke carrier precedent by securing full in-house control over hardware and software from partner **Cingular Wireless**, later part of AT&T. Over a thirty-month span, the secretive collaboration spent an estimated **$150 million** building a handset unlike anything on the market.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+    },
+    {
+      "date": "January 9, 2007",
+      "title": "Macworld unveiling in San Francisco",
+      "text": "Stepping onstage before an expo crowd, Steve Jobs introduced an 11.6-millimeter-thick handset combining a mobile phone, an iPod, and internet access behind touchscreen controls instead of traditional buttons. Saying he had waited two and a half years for the moment, Jobs declared the software five years ahead of rivals he dismissed as \"baby software\" and said Apple had filed more than 200 patents. Investors reacted immediately: Apple shares jumped **more than 5 percent**, while BlackBerry maker **Research In Motion** fell just over 5 percent.",
+      "sourceUrl": "https://www.theguardian.com/technology/2007/jan/09/news.newmedia"
+    },
+    {
+      "date": "June 29, 2007",
+      "title": "Opening day across America",
+      "text": "Days before the June 29 debut, thousands of buyers waited outside Apple and AT&T stores, where the 4 GB model sold for $499 and the 8 GB version for $599 on a two-year contract. Many outlets reported stock shortages within an hour, and **270,000 units** sold during the first 30 hours. Seventy-four days after release, Apple hit its **one millionth** handset sold, before the phone had even launched in Europe.",
+      "sourceUrl": "https://www.engadget.com/2007-07-25-apple-sold-270-000-iphones-in-the-first-30-hours.html"
+    },
+    {
+      "date": "July 11, 2008",
+      "title": "Platform opens as first model ends",
+      "text": "After the 2007 announcement, market firm ABI Research argued the device was not a true smartphone at all, only a high-end feature phone, because users could not install outside software—a gap Apple moved to close with a **developer toolkit** in March 2008. Four months later, iPhone OS 2.0 launched as a free upgrade alongside the successor iPhone 3G, introducing the **App Store** and turning the handset into a third-party software platform. That same day, Apple discontinued the original model after **6,124,000 units** sold.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to former Apple engineer Andy Grignon, only 100 prototype units existed at the January 2007 unveiling, and they routinely dropped calls, froze, or crashed if tasks ran out of order. Engineers choreographed a strict sequence called **\"the golden path\"** and staged multiple backup phones for memory swaps. With Jobs's approval, they even hardcoded the display to **always show five signal bars** in case the radio rebooted—then passed around a flask of Scotch as the gamble worked.",
+      "isLegend": false,
+      "sourceUrl": "https://www.macrumors.com/2013/10/04/former-apple-engineer-gives-behind-the-scenes-look-at-the-original-iphone-introduction/"
+    },
+    {
+      "text": "The toughened glass on the iPhone descended from **Chemcor**, a 1960s material Corning strengthened in hot potassium salt and tested by bombarding it with frozen chickens. Despite its durability, Corning shelved it in 1971 after crash tests showed windshields made from it stayed intact at the expense of human skulls. The firm had barely begun reviving the idea in 2005 when Jobs called in February 2007 demanding 1.3-millimeter sheets in months; starting in May, one tank at a Kentucky factory produced enough by June to cover **seven football fields**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.wired.com/2012/09/ff-corning-gorilla-glass/"
+    },
+    {
+      "text": "When Apple unveiled the handset, it **did not even own the name in the United States**. Networking giant **Cisco** had held the U.S. iPhone trademark since buying Infogear Technology in 2000, and Apple's negotiations for permission stretched from 2001 until the night before the keynote. After Cisco sued over the announcement, Apple dismissed the action as \"silly,\" yet both firms settled in February 2007 on undisclosed terms allowing each to use the trademark.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/business/2007/feb/22/6"
+    },
+    {
+      "text": "The entry-level **4 GB model**—priced at $499, just $100 less than the 8 GB version—suffered from lagging sales, and Apple discontinued it just over two months after launch. That short run turned unopened survivors into a collector's \"Holy Grail.\" In July 2023, a factory-sealed, never-activated 4 GB handset consigned by a member of Apple's original engineering team drew 28 bids and sold for **$190,372.80**—nearly 400 times its original $499 price.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cbsnews.com/news/apple-iphone-2007-4-gb-sold-for-190000-dollars-at-auction-lcg/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q19837",
+      "reason": "As Apple's CEO, he spearheaded the secret Project Purple 2 effort from 2005, pushed Corning to supply strengthened glass, and unveiled the iPhone at Macworld on January 9, 2007."
+    },
+    {
+      "qid": "Q46904",
+      "reason": "The original iPhone used quad-band GSM cellular connectivity with GPRS and EDGE for mobile voice calls and data transfer."
+    },
+    {
+      "qid": "Q466",
+      "reason": "Running a mobile version of Apple's Safari browser, the iPhone brought full web page rendering to a pocket touchscreen phone."
+    },
+    {
+      "qid": "Q1264871",
+      "reason": "The 2007 iPhone transformed the handheld mobile phone category, shifting mainstream devices away from numeric keypads and push-button keyboards toward multi-touch glass screens."
+    },
+    {
+      "qid": "Q181162",
+      "reason": "As Microsoft's CEO in 2007, he famously dismissed the first iPhone as the world's most expensive phone and unsuited to business users because it lacked a physical keyboard."
+    }
+  ],
+  "meta": {
+    "qid": "Q621427",
+    "locale": "en",
+    "subjectDates": "2007",
+    "approvedAt": "2026-12-22T17:40:07.290Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "e31662440a171dad",
+    "approval": "checker",
+    "revised": true
+  }
+}
