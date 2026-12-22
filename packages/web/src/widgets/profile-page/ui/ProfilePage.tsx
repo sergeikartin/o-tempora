@@ -575,9 +575,6 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
             <h2 className={styles.sectionTitle}>
               {m.profileKeyMomentsHeading()}
             </h2>
-            <span className={styles.storyCount}>
-              {m.profileMomentsCount({ count: env.keyMoments.length })}
-            </span>
           </div>
           <ol className={styles.momentsGrid}>
             {env.keyMoments.map((km) => {
@@ -627,9 +624,6 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
             <h2 className={styles.sectionTitle}>
               {m.profileInterestingFactsHeading()}
             </h2>
-            <span className={styles.storyCount}>
-              {m.profileFactsCount({ count: profile.interestingFacts.length })}
-            </span>
           </div>
           <ul className={styles.factList}>
             {profile.interestingFacts.map((fact, i) => {

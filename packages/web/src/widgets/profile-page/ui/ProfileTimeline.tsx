@@ -205,7 +205,11 @@ export function ProfileTimeline({
   // Subject mark sits at row 0 (nearest the YearAxis); Key Moments pack into
   // rows 1..N above it so the subject's own lifespan/event span is always visible.
   const { subjectMark, momentMarks, topLaneHeight } = useMemo(() => {
-    const dated = env.keyMoments.filter((km) => km.startYear !== null);
+    const dated = env.keyMoments.filter((km) => {
+      if (km.startYear === null) return false;
+      const eYear = km.endYear ?? km.startYear;
+      return eYear >= domainStart && km.startYear <= domainEnd;
+    });
     const rows: Array<Array<{ start: number; end: number }>> = [];
     const draft: Array<{
       moment: ParsedKeyMoment;
@@ -341,6 +345,8 @@ export function ProfileTimeline({
     env.birthYear,
     env.isPoint,
     env.subject.name,
+    domainStart,
+    domainEnd,
     birthX,
     deathX,
     xScale,

@@ -168,11 +168,6 @@
   line-height: 1.2;
 }
 
-.storyCount {
-  font-size: 11px;
-  color: var(--color-text-secondary);
-}
-
 .momentsGrid {
   list-style: none;
   display: grid;

@@ -202,8 +202,6 @@
   "profileShowLess": "Show less",
   "profileNoEventsMatch": "No events match this filter.",
   "profileNoPeersMatch": "No peers match this scope. Try “Whole world” or “All peers”.",
-  "profileMomentsCount": "{count} moments",
-  "profileFactsCount": "{count} facts",
   "profileLoading": "Loading profile…",
   "profileNotFound": "Profile not found.",
   "profileBackToTimeline": "Explore the timeline →",

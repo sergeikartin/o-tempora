@@ -80,6 +80,18 @@ test('uses subject BCE lifespan when era marker is omitted', () => {
     parseKeyMomentYears('44', { startYear: -99, endYear: -43 }),
     { startYear: -43 },
   );
+  // Ascending unmarked ranges and far-pre-subject unmarked years on BCE subjects are CE
+  assert.deepEqual(
+    parseKeyMomentYears('1922–1923', { startYear: -1340, endYear: -1322 }),
+    { startYear: 1922, endYear: 1923 },
+  );
+  assert.deepEqual(parseKeyMomentYears('1488–1489', { startYear: -800 }), {
+    startYear: 1488,
+    endYear: 1489,
+  });
+  assert.deepEqual(parseKeyMomentYears('1644', { startYear: -700 }), {
+    startYear: 1644,
+  });
 });
 
 test('omits unparseable and century-only dates cleanly', () => {

@@ -22,6 +22,37 @@ function defaultIsBce(span?: SubjectSpan): boolean {
   return span.startYear <= 0 && (span.endYear ?? span.startYear) <= 0;
 }
 
+function inferBce(
+  year: number,
+  fallbackBce: boolean,
+  subjectSpan?: SubjectSpan,
+): boolean {
+  if (!fallbackBce) return false;
+  // An unmarked year that would land well before a BCE subject's own start
+  // (e.g. "1644" on Great Wall [-700] or "1922" on Tutankhamun [-1340])
+  // is a CE date rather than a pre-subject BCE date.
+  if (
+    subjectSpan &&
+    toAstronomicalYear(year, true) < subjectSpan.startYear - 50
+  ) {
+    return false;
+  }
+  return true;
+}
+
+function inferRangeBce(
+  y1: number,
+  y2: number,
+  fallbackBce: boolean,
+  subjectSpan?: SubjectSpan,
+): boolean {
+  if (!fallbackBce) return false;
+  // BCE ranges count downward (e.g. 1330–1329 BC); strictly ascending unmarked
+  // ranges (e.g. 1922–1923, 1488–1489) are CE.
+  if (y1 < y2) return false;
+  return inferBce(Math.max(y1, y2), fallbackBce, subjectSpan);
+}
+
 /**
  * Deterministically parses an English Key Moment `date` string into astronomical
  * years (ADR 0001: 1 BCE = 0, 44 BCE = -43, 1 CE = 1).
@@ -52,12 +83,21 @@ export function parseKeyMomentYears(
   const monthYearRange = monthYearRangeRe.exec(cleaned);
   if (monthYearRange) {
     const [, pre1, y1Str, post1, pre2, y2Str, post2] = monthYearRange;
+    const hasExplicit1 = Boolean(pre1 || post1);
+    const hasExplicit2 = Boolean(pre2 || post2);
     const isBce2 =
       post2 && /BC/i.test(post2)
         ? true
         : pre2 || (post2 && /(?:AD|CE)/i.test(post2))
           ? false
-          : fallbackBce;
+          : hasExplicit1 && !hasExplicit2
+            ? Boolean(post1 && /BC/i.test(post1))
+            : inferRangeBce(
+                Number(y1Str),
+                Number(y2Str),
+                fallbackBce,
+                subjectSpan,
+              );
     const isBce1 =
       post1 && /BC/i.test(post1)
         ? true
@@ -87,7 +127,7 @@ export function parseKeyMomentYears(
         ? true
         : pre || (post && /(?:AD|CE)/i.test(post))
           ? false
-          : fallbackBce;
+          : inferBce(Number(yStr), fallbackBce, subjectSpan);
     return { startYear: toAstronomicalYear(Number(yStr), isBce) };
   }
 
@@ -97,12 +137,21 @@ export function parseKeyMomentYears(
   const decadeRange = decadeRangeRe.exec(cleaned);
   if (decadeRange) {
     const [, pre1, d1Str, post1, pre2, d2Str, post2] = decadeRange;
+    const hasExplicit1 = Boolean(pre1 || post1);
+    const hasExplicit2 = Boolean(pre2 || post2);
     const isBce2 =
       post2 && /BC/i.test(post2)
         ? true
         : pre2 || (post2 && /(?:AD|CE)/i.test(post2))
           ? false
-          : fallbackBce;
+          : hasExplicit1 && !hasExplicit2
+            ? Boolean(post1 && /BC/i.test(post1))
+            : inferRangeBce(
+                Number(d1Str),
+                Number(d2Str),
+                fallbackBce,
+                subjectSpan,
+              );
     const isBce1 =
       post1 && /BC/i.test(post1)
         ? true
@@ -139,7 +188,7 @@ export function parseKeyMomentYears(
         ? true
         : pre || (post && /(?:AD|CE)/i.test(post))
           ? false
-          : fallbackBce;
+          : inferBce(Number(dStr), fallbackBce, subjectSpan);
     const d = Number(dStr);
     if (isBce) {
       return {
@@ -168,7 +217,12 @@ export function parseKeyMomentYears(
           ? false
           : hasExplicit1 && !hasExplicit2
             ? Boolean(post1 && /BC/i.test(post1))
-            : fallbackBce;
+            : inferRangeBce(
+                Number(y1Str),
+                Number(y2Str),
+                fallbackBce,
+                subjectSpan,
+              );
     const isBce1 =
       post1 && /BC/i.test(post1)
         ? true
@@ -192,7 +246,7 @@ export function parseKeyMomentYears(
         ? true
         : pre || (post && /(?:AD|CE)/i.test(post))
           ? false
-          : fallbackBce;
+          : inferBce(Number(yStr), fallbackBce, subjectSpan);
     return { startYear: toAstronomicalYear(Number(yStr), isBce) };
   }
 

@@ -202,8 +202,6 @@
   "profileShowLess": "Свернуть",
   "profileNoEventsMatch": "Нет событий по этому фильтру.",
   "profileNoPeersMatch": "Нет современников по этому фильтру. Попробуйте «Весь мир» или «Все современники».",
-  "profileMomentsCount": "Моментов: {count}",
-  "profileFactsCount": "Фактов: {count}",
   "profileLoading": "Загрузка профиля…",
   "profileNotFound": "Профиль не найден.",
   "profileBackToTimeline": "Перейти к шкале времени →",

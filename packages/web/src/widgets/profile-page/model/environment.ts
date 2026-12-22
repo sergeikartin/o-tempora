@@ -31,6 +31,7 @@ export type PeerScope = 'all' | 'profiled';
 export type EventFilterMode = 'relevant' | 'connected' | 'nearby' | 'all';
 
 const MIN_EVENT_WINDOW_YEARS = 30;
+const MAX_PERSON_MOMENT_OVERFLOW_YEARS = 15;
 
 export interface ParsedKeyMoment {
   index: number;
@@ -307,9 +308,18 @@ export function buildProfileEnvironment(
       const mStart = moment.startYear ?? null;
       const mEnd = moment.endYear ?? mStart;
       const isSpan = mStart !== null && mEnd !== null && mEnd > mStart;
+      const isDuringLife =
+        isPerson &&
+        mStart !== null &&
+        mEnd !== null &&
+        mStart <= endYear &&
+        mEnd >= startYear;
       const ageLabel =
-        isPerson && mStart !== null && mEnd !== null
-          ? formatAgeSpan(mStart - startYear, mEnd - startYear)
+        isDuringLife && mStart !== null && mEnd !== null
+          ? formatAgeSpan(
+              Math.max(startYear, mStart) - startYear,
+              Math.min(endYear, mEnd) - startYear,
+            )
           : null;
 
       return {
@@ -327,17 +337,26 @@ export function buildProfileEnvironment(
   );
 
   // Compute contextual timeline window.
-  // For People: lifespan (expanded if any moment lies slightly outside).
+  // For People: lifespan, expanded only for moments near the lifespan so
+  // far-posthumous legacy moments (e.g. a rediscovery centuries later) don't
+  // crush the person's actual life onto a tiny sliver of the axis.
   // For Conflicts & Milestones: span + dated moments, widened to at least
   // MIN_EVENT_WINDOW_YEARS centered on the event so point-in-time Milestones
   // and short Conflicts have a readable contextual timeline.
   let timelineStartYear = startYear;
   let timelineEndYear = endYear;
   for (const km of keyMoments) {
-    if (km.startYear !== null) {
+    if (
+      km.startYear !== null &&
+      (!isPerson ||
+        km.startYear >= startYear - MAX_PERSON_MOMENT_OVERFLOW_YEARS)
+    ) {
       timelineStartYear = Math.min(timelineStartYear, km.startYear);
     }
-    if (km.endYear !== null) {
+    if (
+      km.endYear !== null &&
+      (!isPerson || km.endYear <= endYear + MAX_PERSON_MOMENT_OVERFLOW_YEARS)
+    ) {
       timelineEndYear = Math.max(timelineEndYear, km.endYear);
     }
   }

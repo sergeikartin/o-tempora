@@ -343,3 +343,40 @@ test('buildProfileEnvironment surfaces nested sub-conflicts for Container Confli
   const fields = groupByField(env.contemporaries);
   expect(fields.some((g) => g.domain === 'arts')).toBe(true);
 });
+
+test('buildPersonEnvironment omits age labels for posthumous moments and ignores far-posthumous moments in timeline bounds', () => {
+  const profileWithPosthumous: Profile = {
+    ...PROFILE,
+    keyMoments: [
+      {
+        date: '1516',
+        title: 'Move to France',
+        text: 'Entered the service of Francis I.',
+        startYear: 1516,
+      },
+      {
+        date: '1526',
+        title: 'Early posthumous edition',
+        text: 'Published 7 years after death.',
+        startYear: 1526,
+      },
+      {
+        date: '1710',
+        title: 'Centuries-later rediscovery',
+        text: 'Rediscovered nearly 200 years after death.',
+        startYear: 1710,
+      },
+    ],
+  };
+
+  const env = buildPersonEnvironment(LEONARDO, profileWithPosthumous, DATASET);
+
+  // Near-lifespan posthumous moment (+7y) still fits in timeline, but far-posthumous (+191y) does not stretch it
+  expect(env.timelineStartYear).toBe(1452);
+  expect(env.timelineEndYear).toBe(1526);
+
+  // In-life moment has an age label; posthumous moments do not
+  expect(env.keyMoments[0]?.ageLabel).toBe('Age 64');
+  expect(env.keyMoments[1]?.ageLabel).toBeNull();
+  expect(env.keyMoments[2]?.ageLabel).toBeNull();
+});
