@@ -358,6 +358,26 @@ test('fetchSource caches clean markdown, indexes redirects, and rejects bot wall
   );
 });
 
+test('fetchSource fails fast on known bot-wall hosts without fetching', async (t) => {
+  const dir = await mkdtemp(path.join(tmpdir(), 'profiles-sources-block-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+
+  let called = false;
+  const mockFetch = (async () => {
+    called = true;
+    return new Response('ok', { status: 200 });
+  }) as unknown as typeof fetch;
+
+  await assert.rejects(
+    fetchSource('https://www.britannica.com/topic/Colosseum', {
+      sourcesDir: dir,
+      fetchImpl: mockFetch,
+    }),
+    /Blocked bot-wall host "britannica\.com"/,
+  );
+  assert.equal(called, false);
+});
+
 test('fetchSource preserves all entries under concurrent overlapping fetches', async (t) => {
   const dir = await mkdtemp(path.join(tmpdir(), 'profiles-sources-conc-'));
   t.after(() => rm(dir, { recursive: true, force: true }));

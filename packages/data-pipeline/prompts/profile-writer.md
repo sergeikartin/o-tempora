@@ -11,12 +11,12 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 ## Research & Sourcing Rules
 
 1. **Read cached sources with your native file reader** using the heading line numbers from `en.brief.json` or `fetch-source`.
-2. **Default to cached English Wikipedia when it clearly supports a passage:** Cached Wikipedia is the fast path for overview facts and standard **Key Moments** — don’t hunt separate external URLs for every card just to avoid citing Wikipedia. Fetch a focused non-Wikipedia source (museum, archive, university, Britannica, primary text) via `fetch-source` when it adds real value: especially for **Interesting Facts**, exact quotes, contested claims, or gaps in Wikipedia.
+2. **Use cached English Wikipedia as a starting point, and ground claims in authoritative sources:** Prefer primary, institutional, academic, museum, archive, government, or reputable news sources (e.g., `nobelprize.org`, `history.state.gov`, `theguardian.com`, `bbc.com`, `legal.un.org`) via `fetch-source` for **Interesting Facts**, exact quotes, specific statistics, statutory details, or contested claims. Cite cached Wikipedia when it clearly supports straightforward background facts and no stronger readable source is needed.
 3. **Cache every URL you cite** with:
    ```bash
    npm run profiles --workspace packages/data-pipeline -- fetch-source "<https-url>"
    ```
-   Every `sourceUrl` in your draft MUST be fetched through `fetch-source` so `validate` confirms it is readable and cached. If a site blocks fetches (403/bot-wall/PDF), pick another readable source.
+   Every `sourceUrl` in your draft MUST be fetched through `fetch-source` so `validate` confirms it is readable and cached. `fetch-source` requires outbound network access (run outside the sandbox if your shell blocks network); if a site blocks fetches (known bot-wall/403/PDF), pick another readable source.
 4. **Anti-myth discipline:** Do not rely on uncited lines or trivia blogs. For surprising anecdotes, exact quotes, or first/only/largest claims, verify whether historians dispute them. Paraphrase famous quotes unless exact wording is well documented. Label legends with `isLegend: true`.
 5. **Find Connections offline:** Look up candidate targets in our 4,611-entity dataset with:
    ```bash
@@ -66,6 +66,7 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 - **Keep source boundaries intact when tightening prose:** Never drop qualifiers (“likely”, “about”, “in part”, “one interpretation”), upgrade correlation into direct causation, or collapse separate timelines/features into one span (e.g., attributing a later feature’s count to an earlier launch year).
 - **Reconcile boundary dates with `en.brief.json` (`dates`):** Check every stated birth, death, or event year against `dates`. If historians differ from the dataset’s boundary year (e.g., `322 BC` vs `321 BC`), don’t silently contradict `dates` — either frame around the range/uncertainty or omit the clashing boundary year where unnecessary.
 - **Cross-check press stats against cached Wikipedia:** Before citing headline counts or launch timelines from a retrospective news piece, verify them against the cached Wikipedia article.
+- **Verify brittle Wikipedia specifics before keeping them:** Spot-check with `search_web` any statutory threshold, exact record date, unit conversion, or surprising coinage/origin taken from Wikipedia, and drop or replace anything primary sources contradict.
 
 ## Output Contracts (Zod-validated)
 

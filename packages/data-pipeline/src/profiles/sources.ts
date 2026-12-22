@@ -23,6 +23,20 @@ const INDEX_LOCK_STALE_MS = 30_000;
 const INDEX_LOCK_RETRY_MIN_MS = 10;
 const INDEX_LOCK_RETRY_MAX_MS = 40;
 
+const KNOWN_BOT_WALL_HOSTS = [
+  'britannica.com',
+  'worldhistory.org',
+  'smarthistory.org',
+  'metmuseum.org',
+];
+
+function findKnownBotWallHost(url: string): string | undefined {
+  const host = new URL(url).hostname.toLowerCase();
+  return KNOWN_BOT_WALL_HOSTS.find(
+    (blocked) => host === blocked || host.endsWith(`.${blocked}`),
+  );
+}
+
 const BOT_WALL_PATTERNS = [
   /just a moment\.\.\./i,
   /attention required!\s*\|\s*cloudflare/i,
@@ -464,6 +478,12 @@ export async function fetchSource(
 ): Promise<FetchedSourceSummary> {
   if (!isSafePublicHttpUrl(rawUrl)) {
     throw new Error(`Unsupported source URL: ${rawUrl}`);
+  }
+  const blockedHost = findKnownBotWallHost(rawUrl);
+  if (blockedHost) {
+    throw new Error(
+      `Blocked bot-wall host "${blockedHost}" for ${rawUrl}; pick another readable source`,
+    );
   }
   const requestedKey = canonicalSourceKey(rawUrl);
   const existing = !refresh
