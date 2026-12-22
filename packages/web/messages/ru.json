@@ -209,5 +209,9 @@
   "profileFactsCount": "Фактов: {count}",
   "profileLoading": "Загрузка профиля…",
   "profileNotFound": "Профиль не найден.",
-  "profileBackToTimeline": "Перейти к шкале времени →"
+  "profileBackToTimeline": "Перейти к шкале времени →",
+  "profilePeopleAliveHeading": "Люди той эпохи",
+  "profileSubConflictsHeading": "Часть этого конфликта",
+  "profilePartOfBadge": "часть конфликта",
+  "profileOngoing": "продолжается"
 }

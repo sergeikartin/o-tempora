@@ -171,13 +171,13 @@ export function ProfileTimeline({
   const totalWidth = useContainerWidth(containerRef);
   const [markTooltip, setMarkTooltip] = useState<TimelineTooltip | null>(null);
 
-  // Domain fitted to subject's lifespan with generous margins clearing the left laneCaption gutter.
+  // Domain fitted to subject's timeline window with generous margins clearing the left laneCaption gutter.
   const { xScale, domainStart, domainEnd, birthX, deathX } = useMemo(() => {
-    const span = Math.max(10, env.deathYear - env.birthYear);
-    const padLeft = Math.max(3, Math.round(span * 0.09));
-    const padRight = Math.max(3, Math.round(span * 0.08));
-    const dStart = env.birthYear - padLeft;
-    const dEnd = env.deathYear + padRight;
+    const span = Math.max(10, env.timelineEndYear - env.timelineStartYear);
+    const padLeft = Math.max(2, Math.round(span * 0.08));
+    const padRight = Math.max(2, Math.round(span * 0.08));
+    const dStart = env.timelineStartYear - padLeft;
+    const dEnd = env.timelineEndYear + padRight;
     const scale = d3
       .scaleLinear()
       .domain([dStart, dEnd])
@@ -189,7 +189,13 @@ export function ProfileTimeline({
       birthX: scale(env.birthYear),
       deathX: scale(env.deathYear),
     };
-  }, [env.birthYear, env.deathYear, totalWidth]);
+  }, [
+    env.timelineStartYear,
+    env.timelineEndYear,
+    env.birthYear,
+    env.deathYear,
+    totalWidth,
+  ]);
 
   // Pack Key Moments above the axis (row 0 nearest the axis, stacking upward).
   const { momentMarks, topLaneHeight } = useMemo(() => {
@@ -413,17 +419,19 @@ export function ProfileTimeline({
         <ZebraLayer xScale={xScale} />
       </div>
 
-      {/* Subtle vertical dashed hairlines marking birth & death bounds */}
+      {/* Subtle vertical dashed hairlines marking subject start/end bounds */}
       <div
         className={styles.lifeBound}
         style={{ left: birthX }}
         aria-hidden="true"
       />
-      <div
-        className={styles.lifeBound}
-        style={{ left: deathX }}
-        aria-hidden="true"
-      />
+      {!env.isPoint && (
+        <div
+          className={styles.lifeBound}
+          style={{ left: deathX }}
+          aria-hidden="true"
+        />
+      )}
 
       {/* 1. Top Lane: Key Moments + Hovered Connection projection */}
       <div className={styles.topLane}>
@@ -671,7 +679,9 @@ export function ProfileTimeline({
                   setMarkTooltip({
                     x: item.midX,
                     title: item.event.name,
-                    dates: `${item.event.dateLabel} · ${item.event.ageLabel}`,
+                    dates: item.event.ageLabel
+                      ? `${item.event.dateLabel} · ${item.event.ageLabel}`
+                      : item.event.dateLabel,
                     note: item.event.connection?.reason ?? item.event.tagline,
                   });
                 }}

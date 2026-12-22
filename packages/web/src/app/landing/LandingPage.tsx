@@ -4,9 +4,8 @@ import {
   GITHUB_REPO_URL,
   profilePageHref,
   SIBLING_LANDING_HREF,
-  TIMELINE_HREF,
 } from '../../shared/config';
-import { entityLinkHash, entityLinkSearch } from '../../shared/lib/entity';
+import { entityLinkHash } from '../../shared/lib/entity';
 import { trackEvent } from '../../shared/lib/track-event';
 import { m } from '../../shared/paraglide/messages.js';
 import { Logo } from '../../shared/ui';
@@ -170,12 +169,7 @@ export function LandingPage() {
           </p>
           <a
             className={styles.cta}
-            href={
-              active.marks.find((mark) => mark.slug === active.lead)?.kind ===
-              'person'
-                ? `${profilePageHref(active.lead)}${entityLinkHash(active.anchor)}`
-                : `${TIMELINE_HREF}${entityLinkSearch(active.lead)}${entityLinkHash(active.anchor)}`
-            }
+            href={`${profilePageHref(active.lead)}${entityLinkHash(active.anchor)}`}
             onPointerEnter={prefetchTimeline}
             onFocus={prefetchTimeline}
             onTouchStart={prefetchTimeline}

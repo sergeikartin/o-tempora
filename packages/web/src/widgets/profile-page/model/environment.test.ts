@@ -2,7 +2,9 @@ import type { MarkDataset, Person, Profile } from '@o-tempora/shared-types';
 import { expect, test } from 'vitest';
 import {
   buildPersonEnvironment,
+  buildProfileEnvironment,
   filterContemporaries,
+  groupByField,
   groupByGeneration,
   selectEventsByMode,
   stripTrailingYears,
@@ -267,4 +269,77 @@ test('stripTrailingYears removes parenthesized lifespan years from taglines', ()
   expect(stripTrailingYears('Ancient Greek philosopher')).toBe(
     'Ancient Greek philosopher',
   );
+});
+
+test('buildProfileEnvironment frames point-in-time Milestones with a 30-year contextual window and omits age labels', () => {
+  const gutenberg = DATASET.milestones[0];
+  expect(gutenberg).toBeDefined();
+  if (!gutenberg) return;
+  const msProfile: Profile = {
+    overview: 'First printed Bible.',
+    keyMoments: [
+      {
+        date: '1455',
+        title: 'First edition',
+        text: 'Printed in Mainz.',
+        startYear: 1455,
+      },
+    ],
+    interestingFacts: [],
+    connections: [],
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Gutenberg_Bible',
+  };
+
+  const env = buildProfileEnvironment(
+    { entityType: 'milestone', entity: gutenberg },
+    msProfile,
+    DATASET,
+  );
+  expect(env.subjectType).toBe('milestone');
+  expect(env.isPoint).toBe(true);
+  expect(env.timelineEndYear - env.timelineStartYear).toBeGreaterThanOrEqual(
+    30,
+  );
+  expect(env.keyMoments[0]?.ageLabel).toBeNull();
+  expect(
+    env.contemporaries.some((p) => p.person.slug === 'leonardo-da-vinci'),
+  ).toBe(true);
+  expect(env.contemporaries[0]?.overlapAgeLabel).toBeNull();
+  // Self is excluded from World Events
+  expect(env.events.some((e) => e.slug === 'gutenberg-bible')).toBe(false);
+});
+
+test('buildProfileEnvironment surfaces nested sub-conflicts for Container Conflicts and groups people by field', () => {
+  const italianWars = DATASET.conflicts[0];
+  expect(italianWars).toBeDefined();
+  if (!italianWars) return;
+  const conflictProfile: Profile = {
+    overview: 'Wars across Italy.',
+    keyMoments: [
+      {
+        date: '1494',
+        title: 'French invasion',
+        text: 'Charles VIII crossed the Alps.',
+        startYear: 1494,
+      },
+    ],
+    interestingFacts: [],
+    connections: [],
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Italian_Wars',
+  };
+
+  const env = buildProfileEnvironment(
+    { entityType: 'conflict', entity: italianWars },
+    conflictProfile,
+    DATASET,
+  );
+  expect(env.subjectType).toBe('conflict');
+  const sub = env.events.find((e) => e.slug === 'battle-of-marignano');
+  expect(sub?.isSubConflict).toBe(true);
+
+  const relevant = selectEventsByMode(env.events, 'relevant', 10);
+  expect(relevant.some((e) => e.slug === 'battle-of-marignano')).toBe(true);
+
+  const fields = groupByField(env.contemporaries);
+  expect(fields.some((g) => g.domain === 'arts')).toBe(true);
 });

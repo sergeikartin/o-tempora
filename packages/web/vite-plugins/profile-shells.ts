@@ -8,8 +8,10 @@ import {
 import { resolve } from 'node:path';
 import { BUILT_DATA_DIR } from '@o-tempora/data-pipeline/data-dir';
 import {
+  type ConflictEntry,
   isReservedRootSlug,
   type MarkDataset,
+  type Milestone,
   type Person,
 } from '@o-tempora/shared-types';
 import type { Plugin } from 'vite';
@@ -26,8 +28,8 @@ export interface ProfileShellEntry {
   slug: string;
   name: string;
   tagline: string;
-  birthYear: number;
-  deathYear?: number;
+  startYear: number;
+  endYear?: number;
 }
 
 function escapeHtmlAttr(value: string): string {
@@ -46,13 +48,15 @@ function formatShellYear(year: number, locale: 'en' | 'ru'): string {
   return String(year);
 }
 
-function formatShellLifespan(
+function formatShellDateSpan(
   entry: ProfileShellEntry,
   locale: 'en' | 'ru',
 ): string {
-  const start = formatShellYear(entry.birthYear, locale);
-  if (entry.deathYear === undefined) return start;
-  return `${start}–${formatShellYear(entry.deathYear, locale)}`;
+  const start = formatShellYear(entry.startYear, locale);
+  if (entry.endYear === undefined || entry.endYear === entry.startYear) {
+    return start;
+  }
+  return `${start}–${formatShellYear(entry.endYear, locale)}`;
 }
 
 export function parseProfilePath(
@@ -74,7 +78,26 @@ export function parseProfilePath(
   return { locale, slug };
 }
 
-export function loadProfiledPeople(
+function extractShellYears(entry: Person | ConflictEntry | Milestone): {
+  startYear: number;
+  endYear?: number;
+} {
+  if ('lifespan' in entry) {
+    return {
+      startYear: entry.lifespan.start.year,
+      endYear: entry.lifespan.end?.year,
+    };
+  }
+  if ('period' in entry) {
+    return {
+      startYear: entry.period.start.year,
+      endYear: entry.period.end?.year,
+    };
+  }
+  return { startYear: entry.at.year };
+}
+
+export function loadProfiledEntities(
   dataDir: string,
   locale: 'en' | 'ru',
 ): Map<string, ProfileShellEntry> {
@@ -84,14 +107,18 @@ export function loadProfiledPeople(
     const file = resolve(dataDir, `marks.${tier}${suffix}.json`);
     if (!existsSync(file)) continue;
     const dataset = JSON.parse(readFileSync(file, 'utf8')) as MarkDataset;
-    for (const person of dataset.people as Person[]) {
-      if (!person.hasProfile) continue;
-      result.set(person.slug, {
-        slug: person.slug,
-        name: person.name,
-        tagline: person.tagline,
-        birthYear: person.lifespan.start.year,
-        deathYear: person.lifespan.end?.year,
+    const allEntries: Array<Person | ConflictEntry | Milestone> = [
+      ...dataset.people,
+      ...dataset.conflicts,
+      ...dataset.milestones,
+    ];
+    for (const entry of allEntries) {
+      if (!entry.hasProfile) continue;
+      result.set(entry.slug, {
+        slug: entry.slug,
+        name: entry.name,
+        tagline: entry.tagline,
+        ...extractShellYears(entry),
       });
     }
   }
@@ -126,10 +153,10 @@ export function renderProfileShellHtml(
   hasRu: boolean,
 ): string {
   const title = `${entry.name} — O Tempora`;
-  const lifespan = formatShellLifespan(entry, locale);
+  const dateSpan = formatShellDateSpan(entry, locale);
   const description = entry.tagline
-    ? `${entry.name} (${lifespan}) — ${entry.tagline}.`
-    : `${entry.name} (${lifespan}) — O Tempora.`;
+    ? `${entry.name} (${dateSpan}) — ${entry.tagline}.`
+    : `${entry.name} (${dateSpan}) — O Tempora.`;
   const canonicalPath =
     locale === 'ru' ? `/ru/${entry.slug}/` : `/${entry.slug}/`;
   const canonicalUrl = `${SITE_ORIGIN}${canonicalPath}`;
@@ -277,12 +304,11 @@ export function profileShellsPlugin(): Plugin {
         );
         if (!existsSync(profileJson)) return next();
 
-        // Only match profiled People (Conflicts/Milestones stay on /timeline/?e=).
-        const profiledPeople = loadProfiledPeople(
+        const profiledEntities = loadProfiledEntities(
           BUILT_DATA_DIR,
           parsed.locale,
         );
-        if (!profiledPeople.has(parsed.slug)) return next();
+        if (!profiledEntities.has(parsed.slug)) return next();
 
         req.url = `/profile/index.html${url.search}`;
         return next();
@@ -293,19 +319,19 @@ export function profileShellsPlugin(): Plugin {
       const url = new URL(ctx.originalUrl, 'http://localhost');
       const parsed = parseProfilePath(url.pathname);
       if (!parsed) return html;
-      const enPeople = loadProfiledPeople(BUILT_DATA_DIR, 'en');
-      const ruPeople = loadProfiledPeople(BUILT_DATA_DIR, 'ru');
+      const enEntities = loadProfiledEntities(BUILT_DATA_DIR, 'en');
+      const ruEntities = loadProfiledEntities(BUILT_DATA_DIR, 'ru');
       const entry =
         parsed.locale === 'ru'
-          ? ruPeople.get(parsed.slug)
-          : enPeople.get(parsed.slug);
+          ? ruEntities.get(parsed.slug)
+          : enEntities.get(parsed.slug);
       if (!entry) return html;
       return renderProfileShellHtml(
         html,
         entry,
         parsed.locale,
-        enPeople.has(parsed.slug),
-        ruPeople.has(parsed.slug),
+        enEntities.has(parsed.slug),
+        ruEntities.has(parsed.slug),
       );
     },
     closeBundle() {
@@ -317,13 +343,13 @@ export function profileShellsPlugin(): Plugin {
         );
       }
 
-      const enPeople = loadProfiledPeople(BUILT_DATA_DIR, 'en');
-      const ruPeople = loadProfiledPeople(BUILT_DATA_DIR, 'ru');
-      assertNoReservedProfileSlugs(enPeople.keys(), ruPeople.keys());
+      const enEntities = loadProfiledEntities(BUILT_DATA_DIR, 'en');
+      const ruEntities = loadProfiledEntities(BUILT_DATA_DIR, 'ru');
+      assertNoReservedProfileSlugs(enEntities.keys(), ruEntities.keys());
 
       const templateHtml = readFileSync(templatePath, 'utf8');
 
-      for (const [slug, entry] of enPeople) {
+      for (const [slug, entry] of enEntities) {
         const dir = resolve(outDir, slug);
         mkdirSync(dir, { recursive: true });
         writeFileSync(
@@ -333,12 +359,12 @@ export function profileShellsPlugin(): Plugin {
             entry,
             'en',
             true,
-            ruPeople.has(slug),
+            ruEntities.has(slug),
           ),
         );
       }
 
-      for (const [slug, entry] of ruPeople) {
+      for (const [slug, entry] of ruEntities) {
         const dir = resolve(outDir, 'ru', slug);
         mkdirSync(dir, { recursive: true });
         writeFileSync(
@@ -347,7 +373,7 @@ export function profileShellsPlugin(): Plugin {
             templateHtml,
             entry,
             'ru',
-            enPeople.has(slug),
+            enEntities.has(slug),
             true,
           ),
         );
@@ -359,7 +385,7 @@ export function profileShellsPlugin(): Plugin {
       // Write sitemap.xml including all emitted Profile Pages.
       writeFileSync(
         resolve(outDir, 'sitemap.xml'),
-        buildSitemapXml([...enPeople.keys()], [...ruPeople.keys()]),
+        buildSitemapXml([...enEntities.keys()], [...ruEntities.keys()]),
       );
     },
   };

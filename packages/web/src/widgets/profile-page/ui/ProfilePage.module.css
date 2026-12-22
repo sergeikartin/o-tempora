@@ -686,6 +686,7 @@
   border-left: 3px solid var(--color-accent-selected);
   background: var(--color-bg-surface-raised);
   text-align: left;
+  text-decoration: none;
   cursor: pointer;
   color: inherit;
   transition:
@@ -722,6 +723,7 @@
   border-radius: var(--radius-sm);
   background: transparent;
   text-align: left;
+  text-decoration: none;
   cursor: pointer;
   color: inherit;
 }
@@ -761,6 +763,10 @@
 .evName {
   font-size: 13px;
   font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
 }
 
 .evMeta {

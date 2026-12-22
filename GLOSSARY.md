@@ -121,11 +121,11 @@ A documented historical connection shown on the **Landing Page** as a sentence a
 _Avoid_: starting point, example, demo, tour (curated narrated tours are out of scope), fun fact
 
 **Profile**:
-A piece about one Person, Conflict, ConflictEvent or Milestone, with an overview, **Key Moments**, **Interesting Facts** and **Connections** (plus precomputed incoming backlinks). For profiled People it is presented on a dedicated **Profile Page**; for Conflicts, Milestones, or direct `/timeline/?e=<slug>` visits it replaces the **Description** in the detail panel when available in the visitor’s **Locale**.
+A piece about one Person, Conflict, ConflictEvent or Milestone, with an overview, **Key Moments**, **Interesting Facts** and **Connections** (plus precomputed incoming backlinks). When available in the visitor’s **Locale**, it is presented on a dedicated **Profile Page** (and also shown in the detail panel on direct `/timeline/?e=<slug>` visits).
 _Avoid_: Description (a different field — Wikipedia's lead paragraph), bio, extract, summary, page
 
 **Profile Page**:
-The dedicated reading view for a profiled Person at `/<slug>/` (English) or `/ru/<slug>/` (Russian). It pairs a Masthead, a lifespan-fitted sticky timeline (`Moments` above the `YearAxis`, contemporary `World Events` below), **Key Moments**, **Interesting Facts**, a 5-band Generational Arc of contemporaries and **Connections**, and filtered World Events.
+The dedicated reading view for any profiled entity (Person, Conflict, ConflictEvent, or Milestone) at `/<slug>/` (English) or `/ru/<slug>/` (Russian). It pairs a Masthead, a sticky timeline (`Moments` above the `YearAxis`, contemporary `World Events` below), **Key Moments**, **Interesting Facts**, contemporaries and **Connections** (5-band Generational Arc for People; People Alive Then grouped by Occupation Domain for Conflicts/Milestones), and filtered World Events.
 _Avoid_: bio page, person drawer, detail view
 
 **Key Moment**:

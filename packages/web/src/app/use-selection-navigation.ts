@@ -121,7 +121,7 @@ export function useSelectionNavigation(base: LocaleDatasets) {
     } else {
       if (pending.via === 'search') {
         trackEvent('search_jump', { entityType: target.entityType });
-        if (target.entityType === 'person' && target.entity.hasProfile) {
+        if (target.entity.hasProfile) {
           cancelPending();
           navigateTo(profilePageHref(target.entity.slug));
           return;
@@ -148,7 +148,7 @@ export function useSelectionNavigation(base: LocaleDatasets) {
     (ref: SelectedEntityRef) => {
       const target = findEntity(datasets, ref);
       if (!target) return;
-      if (target.entityType === 'person' && target.entity.hasProfile) {
+      if (target.entity.hasProfile) {
         navigateTo(profilePageHref(target.entity.slug));
         return;
       }

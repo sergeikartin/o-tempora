@@ -209,5 +209,9 @@
   "profileFactsCount": "{count} facts",
   "profileLoading": "Loading profile…",
   "profileNotFound": "Profile not found.",
-  "profileBackToTimeline": "Explore the timeline →"
+  "profileBackToTimeline": "Explore the timeline →",
+  "profilePeopleAliveHeading": "People Alive Then",
+  "profileSubConflictsHeading": "Part of This Conflict",
+  "profilePartOfBadge": "part of conflict",
+  "profileOngoing": "ongoing"
 }

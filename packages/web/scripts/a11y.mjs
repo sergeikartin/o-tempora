@@ -42,8 +42,18 @@ const STATES = [
     open: (page) => page.waitForSelector('aside:not([inert]) h2'),
   },
   {
-    name: 'profile page',
+    name: 'profile page (person)',
     path: '/leonardo-da-vinci/',
+    open: (page) => page.waitForSelector('main h1'),
+  },
+  {
+    name: 'profile page (conflict)',
+    path: '/world-war-ii/',
+    open: (page) => page.waitForSelector('main h1'),
+  },
+  {
+    name: 'profile page (milestone)',
+    path: '/periodic-table/',
     open: (page) => page.waitForSelector('main h1'),
   },
 ];

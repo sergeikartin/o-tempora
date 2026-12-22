@@ -1,7 +1,10 @@
 import type { MarkDataset, Person, Profile } from '@o-tempora/shared-types';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
-import { buildPersonEnvironment } from '../model/environment';
+import {
+  buildPersonEnvironment,
+  buildProfileEnvironment,
+} from '../model/environment';
 import { ProfilePage } from './ProfilePage';
 
 afterEach(cleanup);
@@ -166,4 +169,58 @@ test('clicking an unprofiled peer or World Event toggles an inline peek with Ope
   expect(peek?.querySelector('a')?.getAttribute('href')).toBe(
     '/timeline/?e=andrea-del-verrocchio',
   );
+});
+
+test('renders Conflict Profile Page with People Alive Then grouped by Occupation Domain and part-of-conflict badge', () => {
+  const conflict = DATASET.conflicts[0];
+  expect(conflict).toBeDefined();
+  if (!conflict) return;
+  const datasetWithChild: MarkDataset = {
+    ...DATASET,
+    conflicts: [
+      ...DATASET.conflicts,
+      {
+        id: 'c-sub',
+        slug: 'battle-of-marignano',
+        name: 'Battle of Marignano',
+        fameScore: 76,
+        tagline: 'Battle in 1515',
+        category: 'war',
+        regionTags: ['southern-europe'],
+        parentId: 'c-it-wars',
+        at: { year: 1515 },
+      },
+    ],
+  };
+  const env = buildProfileEnvironment(
+    { entityType: 'conflict', entity: conflict },
+    {
+      overview: 'Wars across Italy.',
+      keyMoments: [],
+      interestingFacts: [],
+      connections: [],
+      wikipediaUrl: 'https://en.wikipedia.org/wiki/Italian_Wars',
+    },
+    datasetWithChild,
+  );
+  render(
+    <ProfilePage
+      env={env}
+      profile={{
+        overview: 'Wars across Italy.',
+        keyMoments: [],
+        interestingFacts: [],
+        connections: [],
+        wikipediaUrl: 'https://en.wikipedia.org/wiki/Italian_Wars',
+      }}
+    />,
+  );
+
+  expect(
+    screen.getByRole('heading', { level: 1, name: 'Italian Wars' }),
+  ).toBeTruthy();
+  expect(
+    screen.getByRole('heading', { level: 3, name: 'People Alive Then' }),
+  ).toBeTruthy();
+  expect(screen.getByText('part of conflict')).toBeTruthy();
 });

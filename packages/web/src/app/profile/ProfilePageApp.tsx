@@ -1,10 +1,11 @@
-import type { MarkDataset, Person, Profile } from '@o-tempora/shared-types';
+import type { MarkDataset, Profile } from '@o-tempora/shared-types';
 import { lazy, Suspense, use, useEffect, useMemo, useState } from 'react';
 import {
   type SearchResult,
   useTimelineSearch,
 } from '../../features/search-timeline-entities';
 import {
+  navigateTo,
   profilePageHref,
   switchLanguageProfileHref,
   TIMELINE_HREF,
@@ -20,8 +21,9 @@ import { m } from '../../shared/paraglide/messages.js';
 import { getLocale } from '../../shared/paraglide/runtime.js';
 import { ErrorBoundary } from '../../shared/ui';
 import {
-  buildPersonEnvironment,
+  buildProfileEnvironment,
   ProfilePage,
+  type ProfileSubjectEntity,
 } from '../../widgets/profile-page';
 import { TopBar } from '../../widgets/top-bar';
 import {
@@ -172,15 +174,20 @@ export function ProfilePageApp() {
     [coreDatasets, extendedDatasets],
   );
 
-  const subject: Person | undefined = useMemo(
-    () => datasets.people.find((p) => p.slug === slug),
-    [datasets.people, slug],
-  );
+  const subject: ProfileSubjectEntity | undefined = useMemo(() => {
+    const person = datasets.people.find((p) => p.slug === slug);
+    if (person) return { entityType: 'person', entity: person };
+    const conflict = datasets.conflicts.find((c) => c.slug === slug);
+    if (conflict) return { entityType: 'conflict', entity: conflict };
+    const milestone = datasets.milestones.find((ms) => ms.slug === slug);
+    if (milestone) return { entityType: 'milestone', entity: milestone };
+    return undefined;
+  }, [datasets, slug]);
 
   const env = useMemo(
     () =>
       subject && profile
-        ? buildPersonEnvironment(subject, profile, datasets)
+        ? buildProfileEnvironment(subject, profile, datasets)
         : null,
     [subject, profile, datasets],
   );
@@ -204,24 +211,18 @@ export function ProfilePageApp() {
 
   function handleSelectSearchResult(result: SearchResult) {
     setSearchQuery('');
-    if (result.entityType === 'person') {
-      const person = datasets.people.find((p) => p.id === result.id);
-      if (person?.hasProfile) {
-        window.location.assign(profilePageHref(person.slug));
-        return;
-      }
-    }
     const entity =
       result.entityType === 'person'
         ? datasets.people.find((p) => p.id === result.id)
         : result.entityType === 'conflict'
           ? datasets.conflicts.find((c) => c.id === result.id)
           : datasets.milestones.find((ms) => ms.id === result.id);
-    if (entity) {
-      window.location.assign(
-        `${TIMELINE_HREF}${entityLinkSearch(entity.slug)}`,
-      );
+    if (!entity) return;
+    if (entity.hasProfile) {
+      navigateTo(profilePageHref(entity.slug));
+      return;
     }
+    navigateTo(`${TIMELINE_HREF}${entityLinkSearch(entity.slug)}`);
   }
 
   const languageSwitchHref = useMemo(() => {

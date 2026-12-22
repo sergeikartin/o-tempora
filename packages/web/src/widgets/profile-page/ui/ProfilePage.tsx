@@ -18,10 +18,11 @@ import {
   type EventFilterMode,
   filterContemporaries,
   type GeoScope,
+  groupByField,
   groupByGeneration,
   type LifetimeEvent,
   type PeerScope,
-  type PersonEnvironment,
+  type ProfileEnvironment,
   selectEventsByMode,
   stripTrailingYears,
 } from '../model/environment';
@@ -43,7 +44,7 @@ interface PeekItem {
 }
 
 export interface ProfilePageProps {
-  env: PersonEnvironment;
+  env: ProfileEnvironment;
   profile: Profile;
   anchor?: ProfileAnchor;
 }
@@ -73,7 +74,9 @@ function connectionFromPeer(
     startYear: peer.birthYear,
     endYear: peer.deathYear,
     spanLabel: peer.spanLabel,
-    overlapLabel: `${peer.overlapAgeLabel} · ${m.profileOverlapYears({ years: peer.overlapYears })}`,
+    overlapLabel: peer.overlapAgeLabel
+      ? `${peer.overlapAgeLabel} · ${m.profileOverlapYears({ years: peer.overlapYears })}`
+      : undefined,
     relationToLife: 'during',
     reason: peer.connection?.reason ?? peer.person.tagline,
   };
@@ -140,6 +143,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
   );
 
   const genGroups = useMemo(() => groupByGeneration(peers), [peers]);
+  const fieldGroups = useMemo(() => groupByField(peers), [peers]);
 
   const relevantEvents = useMemo(
     () => selectEventsByMode(env.events, 'relevant', 10),
@@ -181,7 +185,9 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
         : {
             id: ev.id,
             name: ev.name,
-            dates: `${ev.dateLabel} · ${ev.ageLabel}`,
+            dates: ev.ageLabel
+              ? `${ev.dateLabel} · ${ev.ageLabel}`
+              : ev.dateLabel,
             tagline: ev.connection?.reason ?? ev.tagline,
             slug: ev.slug,
           },
@@ -190,7 +196,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
 
   function focusEvent(ev: LifetimeEvent) {
     setHighlightedEventId(ev.id);
-    openEventPeek(ev);
+    if (!ev.hasProfile) openEventPeek(ev);
     const el = eventRefs.current[ev.id];
     if (el) {
       const prefersReducedMotion = window.matchMedia?.(
@@ -211,7 +217,9 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
             id: peer.person.id,
             name: peer.person.name,
             dates: peer.spanLabel,
-            sublabel: `${peer.overlapAgeLabel} · ${m.profileOverlapYears({ years: peer.overlapYears })}`,
+            sublabel: peer.overlapAgeLabel
+              ? `${peer.overlapAgeLabel} · ${m.profileOverlapYears({ years: peer.overlapYears })}`
+              : undefined,
             tagline: stripTrailingYears(peer.person.tagline),
             slug: peer.person.slug,
           },
@@ -244,11 +252,15 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
   function renderPeerRow(peer: ContemporaryPerson) {
     const conn = peer.connection;
     const hoverPayload = connectionFromPeer(peer);
-    const overlapText = `${peer.overlapAgeLabel} · ${m.profileOverlapYears({ years: peer.overlapYears })}`;
+    const overlapText = peer.overlapAgeLabel
+      ? `${peer.overlapAgeLabel} · ${m.profileOverlapYears({ years: peer.overlapYears })}`
+      : null;
     const tooltipContent = (
       <span className={styles.itemTooltip} role="tooltip">
         <span className={styles.itemTooltipDate}>{peer.spanLabel}</span>
-        <span className={styles.itemTooltipSub}>{overlapText}</span>
+        {overlapText && (
+          <span className={styles.itemTooltipSub}>{overlapText}</span>
+        )}
       </span>
     );
 
@@ -491,7 +503,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                 className={styles.domainTag}
                 style={{ borderColor: env.color, color: env.color }}
               >
-                {DOMAIN_LABELS[env.subject.occupationDomain]}
+                {env.categoryLabel}
               </span>
               {env.subject.regionTags.length > 0 && (
                 <span className={styles.regions}>
@@ -522,14 +534,22 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
 
             <div className={styles.spanLine}>
               <span>{env.spanLabel}</span>
-              <span className={styles.sep} aria-hidden="true">
-                ·
-              </span>
-              <span>
-                {env.isLiving
-                  ? m.profileAgeYearsLiving({ years: env.lifespanYears })
-                  : m.profileAgeYears({ years: env.lifespanYears })}
-              </span>
+              {!env.isPoint && env.lifespanYears > 0 && (
+                <>
+                  <span className={styles.sep} aria-hidden="true">
+                    ·
+                  </span>
+                  <span>
+                    {env.subjectType === 'person'
+                      ? env.isLiving
+                        ? m.profileAgeYearsLiving({ years: env.lifespanYears })
+                        : m.profileAgeYears({ years: env.lifespanYears })
+                      : env.isLiving
+                        ? `${m.profileAgeYears({ years: env.lifespanYears })} (${m.profileOngoing()})`
+                        : m.profileAgeYears({ years: env.lifespanYears })}
+                  </span>
+                </>
+              )}
               {env.subject.tagline && (
                 <>
                   <span className={styles.sep} aria-hidden="true">
@@ -715,11 +735,13 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
         </div>
 
         <div className={styles.grid}>
-          {/* Left Column: Generations & Connections */}
+          {/* Left Column: Generations & Connections (Person) or People Alive Then (Conflict/Milestone) */}
           <section className={styles.colCard}>
             <div className={styles.colHead}>
               <h3 className={styles.sectionTitle}>
-                {m.profileGenerationsHeading()}
+                {env.subjectType === 'person'
+                  ? m.profileGenerationsHeading()
+                  : m.profilePeopleAliveHeading()}
               </h3>
             </div>
 
@@ -734,46 +756,93 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                   m.profileLivedBefore(),
                 )}
 
-                {genGroups.map((group) => {
-                  if (group.items.length === 0) return null;
-                  const isExpanded = Boolean(expandedGroups[group.bucket]);
-                  const visibleItems = isExpanded
-                    ? group.items
-                    : group.items.slice(0, PEER_COLLAPSE_LIMIT);
-                  const hiddenCount = group.items.length - visibleItems.length;
-                  const meta = genLabels[group.bucket];
+                {env.subjectType === 'person'
+                  ? genGroups.map((group) => {
+                      if (group.items.length === 0) return null;
+                      const isExpanded = Boolean(expandedGroups[group.bucket]);
+                      const visibleItems = isExpanded
+                        ? group.items
+                        : group.items.slice(0, PEER_COLLAPSE_LIMIT);
+                      const hiddenCount =
+                        group.items.length - visibleItems.length;
+                      const meta = genLabels[group.bucket];
 
-                  return (
-                    <div key={group.bucket} className={styles.genBand}>
-                      <div className={styles.genBandHead}>
-                        <h4 className={styles.genBandTitle}>{meta.title}</h4>
-                        <span className={styles.genBandSub}>{meta.sub}</span>
-                      </div>
-                      <ul className={styles.peerList}>
-                        {visibleItems.map((peer) => renderPeerRow(peer))}
-                      </ul>
-                      {hiddenCount > 0 && (
-                        <button
-                          type="button"
-                          className={styles.moreBtn}
-                          onClick={() => toggleGroup(group.bucket)}
-                        >
-                          {m.profileShowMore({ count: hiddenCount })}
-                        </button>
-                      )}
-                      {isExpanded &&
-                        group.items.length > PEER_COLLAPSE_LIMIT && (
-                          <button
-                            type="button"
-                            className={styles.moreBtn}
-                            onClick={() => toggleGroup(group.bucket)}
-                          >
-                            {m.profileShowLess()}
-                          </button>
-                        )}
-                    </div>
-                  );
-                })}
+                      return (
+                        <div key={group.bucket} className={styles.genBand}>
+                          <div className={styles.genBandHead}>
+                            <h4 className={styles.genBandTitle}>
+                              {meta.title}
+                            </h4>
+                            <span className={styles.genBandSub}>
+                              {meta.sub}
+                            </span>
+                          </div>
+                          <ul className={styles.peerList}>
+                            {visibleItems.map((peer) => renderPeerRow(peer))}
+                          </ul>
+                          {hiddenCount > 0 && (
+                            <button
+                              type="button"
+                              className={styles.moreBtn}
+                              onClick={() => toggleGroup(group.bucket)}
+                            >
+                              {m.profileShowMore({ count: hiddenCount })}
+                            </button>
+                          )}
+                          {isExpanded &&
+                            group.items.length > PEER_COLLAPSE_LIMIT && (
+                              <button
+                                type="button"
+                                className={styles.moreBtn}
+                                onClick={() => toggleGroup(group.bucket)}
+                              >
+                                {m.profileShowLess()}
+                              </button>
+                            )}
+                        </div>
+                      );
+                    })
+                  : fieldGroups.map((group) => {
+                      const groupKey = `field-${group.domain}`;
+                      const isExpanded = Boolean(expandedGroups[groupKey]);
+                      const visibleItems = isExpanded
+                        ? group.items
+                        : group.items.slice(0, PEER_COLLAPSE_LIMIT);
+                      const hiddenCount =
+                        group.items.length - visibleItems.length;
+
+                      return (
+                        <div key={group.domain} className={styles.genBand}>
+                          <div className={styles.genBandHead}>
+                            <h4 className={styles.genBandTitle}>
+                              {DOMAIN_LABELS[group.domain]}
+                            </h4>
+                          </div>
+                          <ul className={styles.peerList}>
+                            {visibleItems.map((peer) => renderPeerRow(peer))}
+                          </ul>
+                          {hiddenCount > 0 && (
+                            <button
+                              type="button"
+                              className={styles.moreBtn}
+                              onClick={() => toggleGroup(groupKey)}
+                            >
+                              {m.profileShowMore({ count: hiddenCount })}
+                            </button>
+                          )}
+                          {isExpanded &&
+                            group.items.length > PEER_COLLAPSE_LIMIT && (
+                              <button
+                                type="button"
+                                className={styles.moreBtn}
+                                onClick={() => toggleGroup(groupKey)}
+                              >
+                                {m.profileShowLess()}
+                              </button>
+                            )}
+                        </div>
+                      );
+                    })}
 
                 {renderNonContemporaryBand(
                   m.profileGenAfter(),
@@ -849,25 +918,16 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                     ev.kind === 'conflict'
                       ? m.profileEventConflict()
                       : m.profileEventMilestone();
+                  const evHandlers = {
+                    onMouseEnter: () => setHighlightedEventId(ev.id),
+                    onMouseLeave: () => setHighlightedEventId(null),
+                    onFocus: () => setHighlightedEventId(ev.id),
+                    onBlur: () => setHighlightedEventId(null),
+                  };
 
-                  return ev.connection ? (
-                    <li
-                      key={ev.id}
-                      className={styles.eventItem}
-                      ref={(el) => {
-                        eventRefs.current[ev.id] = el;
-                      }}
-                    >
-                      <button
-                        type="button"
-                        className={`${styles.connectedEventCard} ${isEvHighlighted ? styles.eventHighlighted : ''}`}
-                        onMouseEnter={() => setHighlightedEventId(ev.id)}
-                        onMouseLeave={() => setHighlightedEventId(null)}
-                        onFocus={() => setHighlightedEventId(ev.id)}
-                        onBlur={() => setHighlightedEventId(null)}
-                        onClick={() => openEventPeek(ev)}
-                        aria-expanded={peek?.id === ev.id}
-                      >
+                  if (ev.connection) {
+                    const cardInner = (
+                      <>
                         <div className={styles.connectedEventTop}>
                           <span
                             className={
@@ -875,27 +935,107 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                             }
                             style={{ background: ev.color }}
                           />
-                          <span className={styles.evName}>{ev.name}</span>
+                          <span className={styles.evName}>
+                            {ev.name}
+                            {ev.hasProfile && (
+                              <span
+                                className={styles.profilePip}
+                                aria-hidden="true"
+                              >
+                                ●
+                              </span>
+                            )}
+                          </span>
                           <span className={styles.connDir}>
                             {directionLabel(ev.connection.direction)}
                           </span>
+                          {ev.isSubConflict && (
+                            <span className={styles.connDir}>
+                              {m.profilePartOfBadge()}
+                            </span>
+                          )}
                         </div>
                         <p className={styles.connReason}>
                           {ev.connection.reason}
                         </p>
                         <p className={styles.connectedEventMeta}>{kindLabel}</p>
-                      </button>
-                      <span className={styles.itemTooltip} role="tooltip">
-                        <span className={styles.itemTooltipDate}>
-                          {ev.dateLabel}
+                      </>
+                    );
+
+                    return (
+                      <li
+                        key={ev.id}
+                        className={styles.eventItem}
+                        ref={(el) => {
+                          eventRefs.current[ev.id] = el;
+                        }}
+                      >
+                        {ev.hasProfile ? (
+                          <a
+                            className={`${styles.connectedEventCard} ${isEvHighlighted ? styles.eventHighlighted : ''}`}
+                            href={profilePageHref(ev.slug)}
+                            {...evHandlers}
+                          >
+                            {cardInner}
+                          </a>
+                        ) : (
+                          <button
+                            type="button"
+                            className={`${styles.connectedEventCard} ${isEvHighlighted ? styles.eventHighlighted : ''}`}
+                            onClick={() => openEventPeek(ev)}
+                            aria-expanded={peek?.id === ev.id}
+                            {...evHandlers}
+                          >
+                            {cardInner}
+                          </button>
+                        )}
+                        <span className={styles.itemTooltip} role="tooltip">
+                          <span className={styles.itemTooltipDate}>
+                            {ev.dateLabel}
+                          </span>
+                          {ev.ageLabel && (
+                            <span className={styles.itemTooltipSub}>
+                              {ev.ageLabel}
+                            </span>
+                          )}
                         </span>
-                        <span className={styles.itemTooltipSub}>
-                          {ev.ageLabel}
+                        {!ev.hasProfile && renderInlinePeek(ev.id)}
+                      </li>
+                    );
+                  }
+
+                  const rowInner = (
+                    <>
+                      <span
+                        className={ev.isPoint ? styles.evPoint : styles.evBar}
+                        style={{ background: ev.color }}
+                      />
+                      <span className={styles.evBody}>
+                        <span className={styles.evName}>
+                          {ev.name}
+                          {ev.hasProfile && (
+                            <span
+                              className={styles.profilePip}
+                              aria-hidden="true"
+                            >
+                              ●
+                            </span>
+                          )}
+                          {ev.isSubConflict && (
+                            <span className={styles.connDir}>
+                              {m.profilePartOfBadge()}
+                            </span>
+                          )}
+                        </span>
+                        <span className={styles.evMeta}>
+                          {kindLabel}
+                          {ev.isNearby ? ` · ${m.profileEventNearby()}` : ''}
                         </span>
                       </span>
-                      {renderInlinePeek(ev.id)}
-                    </li>
-                  ) : (
+                    </>
+                  );
+
+                  return (
                     <li
                       key={ev.id}
                       className={styles.eventItem}
@@ -903,37 +1043,36 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                         eventRefs.current[ev.id] = el;
                       }}
                     >
-                      <button
-                        type="button"
-                        className={`${styles.eventRow} ${isEvHighlighted ? styles.eventHighlighted : ''}`}
-                        onMouseEnter={() => setHighlightedEventId(ev.id)}
-                        onMouseLeave={() => setHighlightedEventId(null)}
-                        onFocus={() => setHighlightedEventId(ev.id)}
-                        onBlur={() => setHighlightedEventId(null)}
-                        onClick={() => openEventPeek(ev)}
-                        aria-expanded={peek?.id === ev.id}
-                      >
-                        <span
-                          className={ev.isPoint ? styles.evPoint : styles.evBar}
-                          style={{ background: ev.color }}
-                        />
-                        <span className={styles.evBody}>
-                          <span className={styles.evName}>{ev.name}</span>
-                          <span className={styles.evMeta}>
-                            {kindLabel}
-                            {ev.isNearby ? ` · ${m.profileEventNearby()}` : ''}
-                          </span>
-                        </span>
-                      </button>
+                      {ev.hasProfile ? (
+                        <a
+                          className={`${styles.eventRow} ${isEvHighlighted ? styles.eventHighlighted : ''}`}
+                          href={profilePageHref(ev.slug)}
+                          {...evHandlers}
+                        >
+                          {rowInner}
+                        </a>
+                      ) : (
+                        <button
+                          type="button"
+                          className={`${styles.eventRow} ${isEvHighlighted ? styles.eventHighlighted : ''}`}
+                          onClick={() => openEventPeek(ev)}
+                          aria-expanded={peek?.id === ev.id}
+                          {...evHandlers}
+                        >
+                          {rowInner}
+                        </button>
+                      )}
                       <span className={styles.itemTooltip} role="tooltip">
                         <span className={styles.itemTooltipDate}>
                           {ev.dateLabel}
                         </span>
-                        <span className={styles.itemTooltipSub}>
-                          {ev.ageLabel}
-                        </span>
+                        {ev.ageLabel && (
+                          <span className={styles.itemTooltipSub}>
+                            {ev.ageLabel}
+                          </span>
+                        )}
                       </span>
-                      {renderInlinePeek(ev.id)}
+                      {!ev.hasProfile && renderInlinePeek(ev.id)}
                     </li>
                   );
                 })}
