@@ -97,20 +97,20 @@
     "approvedAt": "2026-12-22T17:39:41.152Z",
     "roles": {
       "writer": {
-        "model": "gemini-4-neon",
-        "thinkingLevel": "high"
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
       },
       "checker": {
-        "model": "gemini-4-neon",
-        "thinkingLevel": "high"
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
       },
       "revisor": {
-        "model": "gemini-4-neon",
-        "thinkingLevel": "medium"
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
       },
       "rechecker": {
-        "model": "gemini-4-neon",
-        "thinkingLevel": "medium"
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
       }
     },
     "harness": "agy",

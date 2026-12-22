@@ -1650,3 +1650,177 @@ test('checkProfileFreshness and workspace.status flag RU structure-length mismat
   assert.equal(ruStatus.items[0]?.stage, 'stale');
   assert.match(ruStatus.items[0]?.reason ?? '', /structure length/);
 });
+
+test('htmlToCleanMarkdown extracts <main>/<article> and strips images on non-Wikipedia HTML', () => {
+  const articleBody =
+    'NASA announced the milestone after extensive orbital testing of the life support system. '.repeat(
+      5,
+    );
+  const withMain = `
+    <html><body>
+      <div class="mega-menu"><h2>Suggested Searches</h2><h3>Featured</h3><a href="/x"><img src="https://cdn.example/nav.jpg" alt="Nav"/></a></div>
+      <main>
+        <h1>Real Article Title</h1>
+        <p><a href="/share"><img src="https://cdn.example/hero.jpg" alt="Hero"/></a></p>
+        <p>${articleBody}</p>
+      </main>
+    </body></html>
+  `;
+  const mdMain = htmlToCleanMarkdown(withMain, 'https://www.nasa.gov/article');
+  assert.ok(!mdMain.includes('Suggested Searches'));
+  assert.ok(!mdMain.includes('cdn.example'));
+  assert.ok(!mdMain.includes('](/share)'));
+  assert.ok(mdMain.includes('# Real Article Title'));
+  assert.ok(mdMain.includes('extensive orbital testing'));
+
+  const withArticleOnly = `
+    <html><body>
+      <div class="chrome"><h2>Top Menu</h2></div>
+      <article><h1>Fallback Article</h1><p>${articleBody}</p></article>
+    </body></html>
+  `;
+  const mdArticle = htmlToCleanMarkdown(
+    withArticleOnly,
+    'https://example.org/story',
+  );
+  assert.ok(!mdArticle.includes('Top Menu'));
+  assert.ok(mdArticle.includes('# Fallback Article'));
+
+  const tinyMainFallback = `
+    <html><body>
+      <main><p>Too short</p></main>
+      <div class="body"><h1>Full Fallback</h1><p>${articleBody}</p></div>
+    </body></html>
+  `;
+  const mdFallback = htmlToCleanMarkdown(
+    tinyMainFallback,
+    'https://example.org/fallback',
+  );
+  assert.ok(mdFallback.includes('# Full Fallback'));
+});
+
+test('fetchSource blocks known bot-wall hosts after redirect and fetchSources surfaces new blockedHost', async (t) => {
+  const dir = await mkdtemp(path.join(tmpdir(), 'profiles-sources-redir-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+
+  const longBody = 'Readable body text for source verification. '.repeat(15);
+  const mockFetch = (async (input: string | URL | Request) => {
+    const url = String(input);
+    if (url.includes('redir-to-nytimes')) {
+      const resp = new Response('Forbidden', {
+        status: 403,
+        statusText: 'Forbidden',
+      });
+      Object.defineProperty(resp, 'url', {
+        value: 'https://www.nytimes.com/2013/10/06/magazine/iphone.html',
+      });
+      return resp;
+    }
+    if (url.includes('new-403')) {
+      const resp = new Response('Forbidden', {
+        status: 403,
+        statusText: 'Forbidden',
+      });
+      Object.defineProperty(resp, 'url', {
+        value: 'https://www.newpaywall.example/article',
+      });
+      return resp;
+    }
+    if (url.includes('new-challenge')) {
+      const resp = new Response(
+        `<html><head><title>Just a moment...</title></head><body><p>Verify you are human ${longBody}</p></body></html>`,
+        { status: 200, headers: { 'content-type': 'text/html' } },
+      );
+      Object.defineProperty(resp, 'url', {
+        value: 'https://challenge.example/page',
+      });
+      return resp;
+    }
+    return new Response('Not Found', { status: 404, statusText: 'Not Found' });
+  }) as unknown as typeof fetch;
+
+  const results = await fetchSources(
+    [
+      'https://vertexaisearch.cloud.google.com/grounding-api-redirect/redir-to-nytimes',
+      'https://vertexaisearch.cloud.google.com/grounding-api-redirect/new-403',
+      'https://challenge.example/new-challenge',
+      'https://example.org/missing-404',
+    ],
+    { sourcesDir: dir, fetchImpl: mockFetch },
+  );
+
+  // Known host after redirect: fails fast with known message and no new blockedHost
+  assert.equal(results[0]?.ok, false);
+  if (results[0] && !results[0].ok) {
+    assert.match(results[0].error, /Blocked bot-wall host "nytimes\.com"/);
+    assert.equal(results[0].blockedHost, undefined);
+  }
+  // Newly encountered HTTP 403: surfaces bare blockedHost
+  assert.equal(results[1]?.ok, false);
+  if (results[1] && !results[1].ok) {
+    assert.equal(results[1].blockedHost, 'newpaywall.example');
+  }
+  // Newly encountered bot challenge: surfaces bare blockedHost
+  assert.equal(results[2]?.ok, false);
+  if (results[2] && !results[2].ok) {
+    assert.equal(results[2].blockedHost, 'challenge.example');
+  }
+  // Ordinary 404: does not surface blockedHost
+  assert.equal(results[3]?.ok, false);
+  if (results[3] && !results[3].ok) {
+    assert.equal(results[3].blockedHost, undefined);
+  }
+});
+
+test('workspace.validateCommitted validates committed profiles and catches defects', async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), 'profiles-committed-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const rawProfilesDir = path.join(root, 'raw');
+  const workDir = path.join(root, '.work');
+
+  const enPath = path.join(
+    rawProfilesDir,
+    'people',
+    'Q937-albert-einstein.en.json',
+  );
+  await writeJsonFile(enPath, sampleStoredEn());
+
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir,
+    workDir,
+  });
+
+  const okRes = await workspace.validateCommitted([enPath]);
+  assert.equal(okRes.ok, true, okRes.issues.join('; '));
+  assert.equal(okRes.checked, 1);
+
+  // Introduce markup, bad connection, and stale subjectDates defects
+  const badPath = path.join(
+    rawProfilesDir,
+    'people',
+    'Q937-wrong-slug.en.json',
+  );
+  await writeJsonFile(
+    badPath,
+    sampleStoredEn({
+      overview: 'Bad *italic* markup.',
+      connections: [{ qid: 'Q999999', reason: 'Unknown target.' }],
+      meta: {
+        qid: 'Q937',
+        locale: 'en',
+        subjectDates: '1880–1955',
+        approvedAt: '2026-11-26T00:00:00.000Z',
+      },
+    }),
+  );
+
+  const badRes = await workspace.validateCommitted([badPath]);
+  assert.equal(badRes.ok, false);
+  assert.ok(badRes.issues.some((i) => i.includes('expected path')));
+  assert.ok(
+    badRes.issues.some((i) => i.includes('markup other than **bold**')),
+  );
+  assert.ok(badRes.issues.some((i) => i.includes('Q999999')));
+  assert.ok(badRes.issues.some((i) => i.includes('subjectDates')));
+});

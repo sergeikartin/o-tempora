@@ -32,6 +32,7 @@ Read on demand — only load what the current task needs.
 | [docs/adr/](docs/adr/) | Making a system-wide architectural call, or recording one — also check `packages/<package>/docs/adr/` for package-scoped decisions |
 | [Issue tracker](docs/agents/issue-tracker.md) and [triage labels](docs/agents/triage-labels.md) | Picking up, finishing, filing or triaging a ticket under `.scratch/` |
 | [packages/web/DESIGN.md](packages/web/DESIGN.md), [packages/web/PRODUCT.md](packages/web/PRODUCT.md) | Changing how the UI looks or lays out (DESIGN), or its audience and positioning (PRODUCT) |
+| [packages/data-pipeline/docs/profiles.md](packages/data-pipeline/docs/profiles.md) | Generating, verifying, or translating Profiles |
 | [GLOSSARY.md](GLOSSARY.md) | Before exploring the codebase, or naming a domain concept — see `docs/agents/domain.md` for how to consume it |
 
 ## Doc upkeep

@@ -32,6 +32,22 @@ const KNOWN_BOT_WALL_HOSTS = readFileSync(
   .map((line) => line.trim().toLowerCase())
   .filter((line) => line.length > 0 && !line.startsWith('#'));
 
+function bareDomain(url: string): string {
+  return new URL(url).hostname.toLowerCase().replace(/^www\./, '');
+}
+
+export class BotWallError extends Error {
+  readonly host: string;
+  readonly known: boolean;
+
+  constructor(host: string, known: boolean, message: string) {
+    super(message);
+    this.name = 'BotWallError';
+    this.host = host;
+    this.known = known;
+  }
+}
+
 function findKnownBotWallHost(url: string): string | undefined {
   const host = new URL(url).hostname.toLowerCase();
   return KNOWN_BOT_WALL_HOSTS.find(
@@ -61,6 +77,8 @@ const BASE_IGNORE_TAGS = [
   'iframe',
   'svg',
   'button',
+  'img',
+  'picture',
 ];
 
 const WIKIPEDIA_NOISE_CLASSES = new Set([
@@ -271,27 +289,79 @@ export function extractHtmlTitle(html: string): string {
     .trim();
 }
 
-export function htmlToCleanMarkdown(html: string, url?: string): string {
-  const isWiki = isWikipediaUrl(url);
-  // Strip noisy edit links / embedded scripts and styles before conversion.
-  let withoutNoise = html
-    .replace(/<span class="mw-editsection">[\s\S]*?<\/span>/gi, '')
-    .replace(/<style[\s\S]*?<\/style>/gi, '')
-    .replace(/<script[\s\S]*?<\/script>/gi, '');
-  if (isWiki) {
-    withoutNoise = withoutNoise
-      .replace(
-        /<sup[^>]*class="[^"]*\b(?:reference|noprint|Inline-Template)\b[^"]*"[^>]*>[\s\S]*?<\/sup>/gi,
-        '',
-      )
-      .replace(/<img\b[^>]*>/gi, '');
+function extractTagBlocks(html: string, tagName: 'main' | 'article'): string[] {
+  const blocks: string[] = [];
+  const tagRe = new RegExp(`<(\\/?)${tagName}(?=[\\s>/])[^>]*>`, 'gi');
+  let depth = 0;
+  let contentStart = -1;
+
+  for (const match of html.matchAll(tagRe)) {
+    const isClosing = match[1] === '/';
+    const idx = match.index ?? 0;
+    if (!isClosing) {
+      if (depth === 0) contentStart = idx + match[0].length;
+      depth += 1;
+    } else if (depth > 0) {
+      depth -= 1;
+      if (depth === 0 && contentStart !== -1) {
+        blocks.push(html.slice(contentStart, idx));
+        contentStart = -1;
+      }
+    }
   }
-  const converter = isWiki ? wikipediaMarkdownConverter : markdownConverter;
-  let markdown = converter
-    .translate(withoutNoise)
+  return blocks;
+}
+
+function convertAndCleanMarkdown(
+  html: string,
+  converter: NodeHtmlMarkdown,
+): string {
+  return converter
+    .translate(html)
+    .replace(/\[\s*\]\([^)]*\)/g, '')
     .replace(/\r\n/g, '\n')
     .replace(/\n{3,}/g, '\n\n')
     .trim();
+}
+
+export function htmlToCleanMarkdown(html: string, url?: string): string {
+  const isWiki = isWikipediaUrl(url);
+  // Strip noisy edit links, embedded scripts/styles, and images before conversion.
+  let withoutNoise = html
+    .replace(/<span class="mw-editsection">[\s\S]*?<\/span>/gi, '')
+    .replace(/<style[\s\S]*?<\/style>/gi, '')
+    .replace(/<script[\s\S]*?<\/script>/gi, '')
+    .replace(/<img\b[^>]*>/gi, '');
+  if (isWiki) {
+    withoutNoise = withoutNoise.replace(
+      /<sup[^>]*class="[^"]*\b(?:reference|noprint|Inline-Template)\b[^"]*"[^>]*>[\s\S]*?<\/sup>/gi,
+      '',
+    );
+  }
+  const converter = isWiki ? wikipediaMarkdownConverter : markdownConverter;
+  let markdown: string | undefined;
+
+  if (!isWiki) {
+    for (const tag of ['main', 'article'] as const) {
+      const blocks = extractTagBlocks(withoutNoise, tag);
+      let best: string | undefined;
+      for (const block of blocks) {
+        const candidate = convertAndCleanMarkdown(block, converter);
+        if (
+          candidate.length >= MIN_CONTENT_CHARS &&
+          (!best || candidate.length > best.length)
+        ) {
+          best = candidate;
+        }
+      }
+      if (best) {
+        markdown = best;
+        break;
+      }
+    }
+  }
+
+  markdown ??= convertAndCleanMarkdown(withoutNoise, converter);
 
   if (isWiki) {
     markdown = markdown.replace(/^\|[^\n]*$/gm, (line) =>
@@ -483,7 +553,9 @@ export async function fetchSource(
   }
   const blockedHost = findKnownBotWallHost(rawUrl);
   if (blockedHost) {
-    throw new Error(
+    throw new BotWallError(
+      blockedHost,
+      true,
       `Blocked bot-wall host "${blockedHost}" for ${rawUrl}; pick another readable source`,
     );
   }
@@ -519,7 +591,24 @@ export async function fetchSource(
     signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
   });
 
+  const finalKey = canonicalSourceKey(response.url || requestedKey);
+  const blockedFinalHost = findKnownBotWallHost(finalKey);
+  if (blockedFinalHost) {
+    throw new BotWallError(
+      blockedFinalHost,
+      true,
+      `Blocked bot-wall host "${blockedFinalHost}" for ${finalKey}; pick another readable source`,
+    );
+  }
+
   if (!response.ok) {
+    if (response.status === 403) {
+      throw new BotWallError(
+        bareDomain(finalKey),
+        false,
+        `Failed to fetch ${requestedKey}: HTTP ${response.status} ${response.statusText}`,
+      );
+    }
     throw new Error(
       `Failed to fetch ${requestedKey}: HTTP ${response.status} ${response.statusText}`,
     );
@@ -539,7 +628,6 @@ export async function fetchSource(
     );
   }
 
-  const finalKey = canonicalSourceKey(response.url || requestedKey);
   const rawBody = await response.text();
   const isHtml =
     !contentType.includes('text/plain') &&
@@ -548,7 +636,9 @@ export async function fetchSource(
   const body = isHtml ? htmlToCleanMarkdown(rawBody, finalKey) : rawBody.trim();
 
   if (isBotWall(title, body)) {
-    throw new Error(
+    throw new BotWallError(
+      bareDomain(finalKey),
+      false,
       `Blocked by bot challenge or access wall at ${finalKey} ("${title}")`,
     );
   }
@@ -604,7 +694,7 @@ export async function fetchSource(
 
 export type FetchSourceBatchItem =
   | ({ ok: true } & FetchedSourceSummary)
-  | { ok: false; requestedUrl: string; error: string };
+  | { ok: false; requestedUrl: string; error: string; blockedHost?: string };
 
 export async function fetchSources(
   rawUrls: string[],
@@ -618,6 +708,10 @@ export async function fetchSources(
     if (result.status === 'fulfilled') {
       return { ok: true, ...result.value };
     }
+    const blockedHost =
+      result.reason instanceof BotWallError && !result.reason.known
+        ? result.reason.host
+        : undefined;
     return {
       ok: false,
       requestedUrl,
@@ -625,6 +719,7 @@ export async function fetchSources(
         result.reason instanceof Error
           ? result.reason.message
           : String(result.reason),
+      ...(blockedHost ? { blockedHost } : {}),
     };
   });
 }

@@ -102,6 +102,7 @@ Commands:
   fetch-source <url...> [--refresh]
   find-entity <query...> [--limit=N]
   validate <qid> [--locale=en|ru] [--kind=draft|patch|check|recheck] [--file=<path>]
+  validate-committed [file...]
   apply-patch <qid> [--locale=en|ru] [--polish]
   promote <qid> [--locale=en|ru] [--harness=codex|claude|agy] [--<role>-model=<id>] [--<role>-thinking-level=<level>] [--force] [--human-approved]`;
 
@@ -227,6 +228,18 @@ async function main(argv: string[]): Promise<void> {
         subjects: () => loadSubjects(),
       });
       const result = await workspace.validate({ qid, locale, kind, filePath });
+      console.log(JSON.stringify(result, null, 2));
+      if (!result.ok) process.exitCode = 1;
+      return;
+    }
+
+    case 'validate-committed': {
+      const workspace = createProfileWorkspace({
+        subjects: () => loadSubjects({ readOnly: true }),
+      });
+      const result = await workspace.validateCommitted(
+        positional.length > 0 ? positional : undefined,
+      );
       console.log(JSON.stringify(result, null, 2));
       if (!result.ok) process.exitCode = 1;
       return;

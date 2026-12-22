@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { ProfileLane } from '@o-tempora/shared-types';
@@ -14,6 +15,7 @@ import {
   type ProfileRoleModel,
   type ProfileRoles,
   type StoredProfile,
+  StoredProfileSchema,
 } from './schemas.ts';
 import {
   fetchSource,
@@ -24,6 +26,7 @@ import {
 import {
   committedProfilePath,
   findCommittedProfile,
+  PACKAGE_DIR,
   PROMPTS_DIR,
   RAW_PROFILES_DIR,
   readCommittedProfiles,
@@ -35,6 +38,7 @@ import {
 } from './store.ts';
 import { formatDates, type ProfileSubject, SUBJECT_TYPE } from './subjects.ts';
 import {
+  assertProfileMarkup,
   checkProfileFreshness,
   validateCheck,
   validateDraft,
@@ -158,6 +162,12 @@ export interface PromoteResult {
   locale: ProfileLocale;
 }
 
+export interface ValidateCommittedResult {
+  ok: boolean;
+  checked: number;
+  issues: string[];
+}
+
 export interface ProfileWorkspaceConfig {
   subjects: readonly ProfileSubject[] | (() => readonly ProfileSubject[]);
   rawProfilesDir?: string;
@@ -171,6 +181,9 @@ export interface ProfileWorkspace {
   status(options: StatusOptions): Promise<StatusResult>;
   prepare(options: PrepareOptions): Promise<PreparedProfile[]>;
   validate(options: ValidateWorkOptions): Promise<ValidateWorkResult>;
+  validateCommitted(
+    filePaths?: readonly string[],
+  ): Promise<ValidateCommittedResult>;
   applyPatch(options: ApplyWorkPatchOptions): Promise<ApplyWorkPatchResult>;
   promote(options: PromoteOptions): Promise<PromoteResult>;
 }
@@ -1079,5 +1092,124 @@ export function createProfileWorkspace({
     return { filePath: targetPath, qid, locale };
   }
 
-  return { status, prepare, validate, applyPatch, promote };
+  function resolveCommittedFilePath(inputPath: string): string {
+    const fromCwd = path.resolve(inputPath);
+    if (existsSync(fromCwd)) return fromCwd;
+    const repoRoot = path.resolve(PACKAGE_DIR, '..', '..');
+    const fromRepo = path.resolve(repoRoot, inputPath);
+    if (existsSync(fromRepo)) return fromRepo;
+    return fromCwd;
+  }
+
+  async function validateCommitted(
+    filePaths?: readonly string[],
+  ): Promise<ValidateCommittedResult> {
+    const subjects = getSubjects();
+    const subjectByQid = new Map(subjects.map((s) => [s.qid, s]));
+    const issues: string[] = [];
+
+    let targets: string[];
+    if (filePaths && filePaths.length > 0) {
+      targets = filePaths.map(resolveCommittedFilePath);
+    } else {
+      const committed = await readCommittedProfiles(rawProfilesDir);
+      targets = committed.map((record) => record.filePath);
+    }
+
+    const enCache = new Map<string, StoredProfile | null>();
+    async function loadEnglishFor(
+      qid: string,
+    ): Promise<StoredProfile | undefined> {
+      if (enCache.has(qid)) return enCache.get(qid) ?? undefined;
+      const found = await findCommittedProfile(qid, 'en', rawProfilesDir);
+      enCache.set(qid, found?.profile ?? null);
+      return found?.profile;
+    }
+
+    for (const filePath of targets) {
+      const label = path.relative(rawProfilesDir, filePath).startsWith('..')
+        ? filePath
+        : path.relative(rawProfilesDir, filePath);
+
+      let raw: unknown;
+      try {
+        raw = JSON.parse(await readFile(filePath, 'utf8'));
+      } catch (error) {
+        issues.push(
+          `${label}: invalid JSON (${error instanceof Error ? error.message : String(error)})`,
+        );
+        continue;
+      }
+
+      const parsed = StoredProfileSchema.safeParse(raw);
+      if (!parsed.success) {
+        for (const issue of formatZodIssues(parsed.error)) {
+          issues.push(`${label}: ${issue}`);
+        }
+        continue;
+      }
+      const profile = parsed.data;
+      if (profile.meta.locale === 'en') {
+        enCache.set(profile.meta.qid, profile);
+      }
+
+      const subject = subjectByQid.get(profile.meta.qid);
+      if (!subject) {
+        issues.push(
+          `${label}: ${profile.meta.qid} is not an entity in the dataset`,
+        );
+        continue;
+      }
+
+      const expectedFileName = `${subject.qid}-${subject.slug}.${profile.meta.locale}.json`;
+      const actualFileName = path.basename(filePath);
+      const actualLane = path.basename(path.dirname(filePath));
+      if (actualFileName !== expectedFileName || actualLane !== subject.lane) {
+        issues.push(
+          `${label}: expected path ${subject.lane}/${expectedFileName}`,
+        );
+      }
+
+      try {
+        assertProfileMarkup(profile, label);
+      } catch (error) {
+        issues.push(error instanceof Error ? error.message : String(error));
+      }
+
+      const seenConnections = new Set<string>();
+      for (const [i, conn] of profile.connections.entries()) {
+        if (conn.qid === subject.qid) {
+          issues.push(
+            `${label}: connections.${i} cannot connect subject to itself (${conn.qid})`,
+          );
+        } else if (!subjectByQid.has(conn.qid)) {
+          issues.push(
+            `${label}: connections.${i} references unknown QID ${conn.qid}`,
+          );
+        } else if (seenConnections.has(conn.qid)) {
+          issues.push(
+            `${label}: connections.${i} duplicates connection ${conn.qid}`,
+          );
+        }
+        seenConnections.add(conn.qid);
+      }
+
+      const enProfile =
+        profile.meta.locale === 'ru'
+          ? await loadEnglishFor(subject.qid)
+          : undefined;
+      const freshness = checkProfileFreshness(
+        profile,
+        formatDates(subject.dateSpan),
+        enProfile,
+      );
+      if (!freshness.fresh) {
+        issues.push(`${label}: ${freshness.reason}`);
+      }
+    }
+
+    return { ok: issues.length === 0, checked: targets.length, issues };
+  }
+
+  return { status, prepare, validate, validateCommitted, applyPatch, promote };
 }

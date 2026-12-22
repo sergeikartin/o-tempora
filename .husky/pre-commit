@@ -8,3 +8,8 @@ fi
 if echo "$staged" | grep -q '^packages/data-pipeline/'; then
   npm run typecheck --workspace packages/data-pipeline
 fi
+staged_profiles=$(git diff --cached --name-only --diff-filter=ACMR -- 'packages/data-pipeline/data/raw/profiles/*.json' 'packages/data-pipeline/data/raw/profiles/*/*.json')
+if [ -n "$staged_profiles" ]; then
+  # shellcheck disable=SC2086
+  npm run profiles --workspace packages/data-pipeline -- validate-committed $staged_profiles
+fi
