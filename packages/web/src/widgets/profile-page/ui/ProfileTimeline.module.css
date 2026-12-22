@@ -58,6 +58,33 @@
   border-bottom-right-radius: var(--radius-lg);
 }
 
+.topLane,
+.bottomLane {
+  --fade-left: linear-gradient(#000, #000);
+  --fade-right: linear-gradient(#000, #000);
+}
+
+.topLane[data-has-more-left="true"],
+.bottomLane[data-has-more-left="true"] {
+  --fade-left: linear-gradient(
+    to right,
+    #000 var(--lane-caption-gutter),
+    transparent var(--lane-caption-gutter),
+    #000 calc(var(--lane-caption-gutter) + 40px)
+  );
+}
+
+.topLane[data-has-more-right="true"],
+.bottomLane[data-has-more-right="true"] {
+  --fade-right: linear-gradient(to left, transparent 0, #000 40px);
+}
+
+.topLane:is([data-has-more-left="true"], [data-has-more-right="true"]),
+.bottomLane:is([data-has-more-left="true"], [data-has-more-right="true"]) {
+  mask-image: var(--fade-left), var(--fade-right);
+  mask-composite: intersect;
+}
+
 .laneCaption {
   position: absolute;
   top: 0;
@@ -96,6 +123,34 @@
   max-width: 100%;
   position: relative;
   z-index: 1;
+}
+
+.subjectMark {
+  pointer-events: none;
+}
+
+.subjectHalo {
+  fill: none;
+  stroke: var(--color-selection-halo);
+  opacity: 0.7;
+}
+
+.subjectDotHalo {
+  fill: var(--color-selection-halo);
+  opacity: 0.7;
+}
+
+.subjectLine,
+.subjectDot {
+  opacity: 1;
+}
+
+.subjectLabel {
+  font-family: Archivo, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  fill: var(--color-text-primary);
+  user-select: none;
 }
 
 .momentsGroup {

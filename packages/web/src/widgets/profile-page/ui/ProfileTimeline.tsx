@@ -171,11 +171,12 @@ export function ProfileTimeline({
   const totalWidth = useContainerWidth(containerRef);
   const [markTooltip, setMarkTooltip] = useState<TimelineTooltip | null>(null);
 
-  // Domain fitted to subject's timeline window with generous margins clearing the left laneCaption gutter.
+  // Domain fitted to subject's timeline window with generous horizontal padding
+  // clearing the left laneCaption gutter and edge fades.
   const { xScale, domainStart, domainEnd, birthX, deathX } = useMemo(() => {
     const span = Math.max(10, env.timelineEndYear - env.timelineStartYear);
-    const padLeft = Math.max(2, Math.round(span * 0.08));
-    const padRight = Math.max(2, Math.round(span * 0.08));
+    const padLeft = Math.max(4, Math.round(span * 0.14));
+    const padRight = Math.max(4, Math.round(span * 0.12));
     const dStart = env.timelineStartYear - padLeft;
     const dEnd = env.timelineEndYear + padRight;
     const scale = d3
@@ -197,8 +198,9 @@ export function ProfileTimeline({
     totalWidth,
   ]);
 
-  // Pack Key Moments above the axis (row 0 nearest the axis, stacking upward).
-  const { momentMarks, topLaneHeight } = useMemo(() => {
+  // Subject mark sits at row 0 (nearest the YearAxis); Key Moments pack into
+  // rows 1..N above it so the subject's own lifespan/event span is always visible.
+  const { subjectMark, momentMarks, topLaneHeight } = useMemo(() => {
     const dated = env.keyMoments.filter((km) => km.startYear !== null);
     const rows: Array<Array<{ start: number; end: number }>> = [];
     const draft: Array<{
@@ -214,8 +216,8 @@ export function ProfileTimeline({
       midX: number;
     }> = [];
 
-    const rightEdge = totalWidth - 12;
-    const leftEdge = LANE_CAPTION_GUTTER_PX + 8;
+    const rightEdge = totalWidth - 14;
+    const leftEdge = LANE_CAPTION_GUTTER_PX + 10;
 
     for (const moment of dated) {
       const sYear = moment.startYear ?? env.birthYear;
@@ -256,7 +258,7 @@ export function ProfileTimeline({
         occEnd = x1 + MOMENT_POINT_RADIUS;
       }
 
-      const row = packIntervalIntoRows(rows, occStart, occEnd);
+      const row = packIntervalIntoRows(rows, occStart, occEnd) + 1;
       draft.push({
         moment,
         isPeriod,
@@ -271,7 +273,7 @@ export function ProfileTimeline({
       });
     }
 
-    const rowCount = Math.max(2, rows.length);
+    const rowCount = Math.max(2, rows.length + 1);
     const height = LANE_PADDING_Y * 2 + rowCount * TOP_ROW_PITCH;
     const positioned: MomentMarkLayout[] = draft.map((d) => {
       const labelY = LANE_PADDING_Y + (rowCount - 1 - d.row) * TOP_ROW_PITCH;
@@ -284,28 +286,103 @@ export function ProfileTimeline({
       return { ...d, labelY, lineY, dotY };
     });
 
-    return { momentMarks: positioned, topLaneHeight: height };
-  }, [env.keyMoments, env.birthYear, xScale, totalWidth]);
+    // Position the subject's own mark at row 0 (closest to the YearAxis).
+    const subjIsPeriod = !env.isPoint && deathX - birthX >= 6;
+    const subjX1 = Math.max(leftEdge, Math.min(rightEdge, birthX));
+    const subjX2 = subjIsPeriod
+      ? Math.max(subjX1 + 6, Math.min(rightEdge, deathX))
+      : subjX1;
+    const subjLabelW = estimateLabelWidthPx(env.subject.name) + 12;
+    let subjLabelX: number;
+    let subjLabelAnchor: 'start' | 'end';
+    if (subjIsPeriod) {
+      if (subjX1 + subjLabelW <= rightEdge) {
+        subjLabelX = subjX1;
+        subjLabelAnchor = 'start';
+      } else {
+        subjLabelX = subjX2;
+        subjLabelAnchor = 'end';
+      }
+    } else if (subjX1 + POINT_LABEL_OFFSET_PX + subjLabelW <= rightEdge) {
+      subjLabelX = subjX1 + POINT_LABEL_OFFSET_PX;
+      subjLabelAnchor = 'start';
+    } else {
+      subjLabelX = subjX1 - POINT_LABEL_OFFSET_PX;
+      subjLabelAnchor = 'end';
+    }
+    const subjLabelY = LANE_PADDING_Y + (rowCount - 1) * TOP_ROW_PITCH;
+    const subjLineY =
+      subjLabelY +
+      LABEL_TEXT_HEIGHT_PX +
+      PERSON_LABEL_GAP +
+      PERIOD_LINE_HEIGHT / 2;
+    const subjDotY = subjLabelY + LABEL_TEXT_HEIGHT_PX / 2;
+
+    return {
+      subjectMark: {
+        isPeriod: subjIsPeriod,
+        x1: subjX1,
+        x2: subjX2,
+        labelX: subjLabelX,
+        labelAnchor: subjLabelAnchor,
+        labelY: subjLabelY,
+        lineY: subjLineY,
+        dotY: subjDotY,
+      },
+      momentMarks: positioned,
+      topLaneHeight: height,
+    };
+  }, [
+    env.keyMoments,
+    env.birthYear,
+    env.isPoint,
+    env.subject.name,
+    birthX,
+    deathX,
+    xScale,
+    totalWidth,
+  ]);
 
   // Pack World Events below the axis (row 0 nearest the axis, stacking downward,
   // prioritizing higher relevanceScore so the most important events sit closest to the axis).
-  const { eventMarks, bottomLaneHeight } = useMemo(() => {
+  // Events extending past the left/right bounds bleed into the edge fade ("fog"),
+  // matching the main timeline's overflow treatment.
+  const {
+    eventMarks,
+    bottomLaneHeight,
+    eventsOverflowLeft,
+    eventsOverflowRight,
+  } = useMemo(() => {
     const prioritized = [...events].sort(
       (a, b) =>
         b.relevanceScore - a.relevanceScore || a.startYear - b.startYear,
     );
     const rows: Array<Array<{ start: number; end: number }>> = [];
     const positioned: EventMarkLayout[] = [];
+    let overflowLeft = false;
+    let overflowRight = false;
 
-    const rightEdge = totalWidth - 12;
-    const leftEdge = LANE_CAPTION_GUTTER_PX + 8;
+    const rightEdge = totalWidth - 14;
+    const leftEdge = LANE_CAPTION_GUTTER_PX + 10;
 
     for (const event of prioritized) {
       const rawX1 = xScale(event.startYear);
       const rawX2 = xScale(event.endYear);
       const isPeriod = !event.isPoint && rawX2 - rawX1 >= 6;
-      const x1 = Math.max(leftEdge, Math.min(rightEdge, rawX1));
-      const x2 = isPeriod ? Math.max(x1 + 6, Math.min(rightEdge, rawX2)) : x1;
+      const clipsLeft = isPeriod && rawX1 < leftEdge;
+      const clipsRight = isPeriod && rawX2 > rightEdge;
+      if (clipsLeft) overflowLeft = true;
+      if (clipsRight) overflowRight = true;
+
+      // Let overflowing period bars bleed past the edge into the lane fade mask.
+      const x1 = clipsLeft ? 0 : Math.max(leftEdge, Math.min(rightEdge, rawX1));
+      const x2 = isPeriod
+        ? clipsRight
+          ? totalWidth
+          : Math.max(x1 + 6, Math.min(rightEdge, rawX2))
+        : x1;
+      const visibleX1 = Math.max(leftEdge + (clipsLeft ? 10 : 0), x1);
+      const visibleX2 = Math.min(rightEdge, x2);
       const labelW = estimateLabelWidthPx(event.name) + 8;
 
       let labelX: number;
@@ -314,16 +391,16 @@ export function ProfileTimeline({
       let occEnd: number;
 
       if (isPeriod) {
-        if (x1 + labelW <= rightEdge) {
-          labelX = x1;
+        if (visibleX1 + labelW <= rightEdge) {
+          labelX = visibleX1;
           labelAnchor = 'start';
-          occStart = x1;
-          occEnd = Math.max(x2, x1 + labelW);
+          occStart = Math.max(leftEdge, x1);
+          occEnd = Math.max(visibleX2, visibleX1 + labelW);
         } else {
-          labelX = x2;
+          labelX = visibleX2;
           labelAnchor = 'end';
-          occStart = Math.min(x1, x2 - labelW);
-          occEnd = x2;
+          occStart = Math.min(Math.max(leftEdge, x1), visibleX2 - labelW);
+          occEnd = visibleX2;
         }
       } else if (x1 + POINT_LABEL_OFFSET_PX + labelW <= rightEdge) {
         labelX = x1 + POINT_LABEL_OFFSET_PX;
@@ -353,16 +430,22 @@ export function ProfileTimeline({
         labelY,
         hitX: Math.max(leftEdge, occStart - 4),
         hitWidth: Math.max(24, occEnd - occStart + 8),
-        midX: isPeriod ? (x1 + x2) / 2 : x1,
+        midX: isPeriod ? (visibleX1 + visibleX2) / 2 : x1,
       });
     }
 
     const rowCount = Math.max(1, rows.length);
     const height = LANE_PADDING_Y * 2 + rowCount * EVENT_ROW_PITCH;
-    return { eventMarks: positioned, bottomLaneHeight: height };
+    return {
+      eventMarks: positioned,
+      bottomLaneHeight: height,
+      eventsOverflowLeft: overflowLeft,
+      eventsOverflowRight: overflowRight,
+    };
   }, [events, xScale, totalWidth]);
 
-  // Projected PeopleLane-style bar for hovered contemporary connection.
+  // Projected PeopleLane-style bar for hovered contemporary connection,
+  // drawn directly above the subject mark so lifespans can be compared visually.
   const projectedConn = useMemo(() => {
     if (
       hoveredConnection?.relationToLife !== 'during' ||
@@ -371,16 +454,26 @@ export function ProfileTimeline({
       return null;
     }
     const leftEdge = LANE_CAPTION_GUTTER_PX + 10;
-    const rightEdge = totalWidth - 10;
+    const rightEdge = totalWidth - 14;
     const rawX1 = xScale(hoveredConnection.startYear);
     const rawX2 = xScale(
       hoveredConnection.endYear ?? hoveredConnection.startYear,
     );
     const extendsLeft = rawX1 < leftEdge;
     const extendsRight = rawX2 > rightEdge;
-    const x1 = Math.max(leftEdge, Math.min(rightEdge - 8, rawX1));
-    const x2 = Math.max(x1 + 8, Math.min(rightEdge, rawX2));
-    const lineY = topLaneHeight - LANE_PADDING_Y - PERIOD_LINE_HEIGHT / 2 - 2;
+    const x1 = extendsLeft
+      ? 0
+      : Math.max(leftEdge, Math.min(rightEdge - 8, rawX1));
+    const x2 = extendsRight
+      ? totalWidth
+      : Math.max(x1 + 8, Math.min(rightEdge, rawX2));
+    const lineY = Math.max(
+      LANE_PADDING_Y +
+        LABEL_TEXT_HEIGHT_PX +
+        PERSON_LABEL_GAP +
+        PERIOD_LINE_HEIGHT / 2,
+      subjectMark.lineY - TOP_ROW_PITCH,
+    );
     const labelY = lineY - PERIOD_LINE_HEIGHT / 2 - PERSON_LABEL_GAP - 14;
     const labelW = estimateLabelWidthPx(hoveredConnection.name) + 12;
     const labelX = Math.min(Math.max(x1, leftEdge + 12), rightEdge - labelW);
@@ -394,7 +487,7 @@ export function ProfileTimeline({
       extendsRight,
       conn: hoveredConnection,
     };
-  }, [hoveredConnection, xScale, totalWidth, topLaneHeight]);
+  }, [hoveredConnection, xScale, totalWidth, subjectMark.lineY]);
 
   const momentsDimClass = projectedConn
     ? styles.momentsDimmedHeavy
@@ -433,8 +526,12 @@ export function ProfileTimeline({
         />
       )}
 
-      {/* 1. Top Lane: Key Moments + Hovered Connection projection */}
-      <div className={styles.topLane}>
+      {/* 1. Top Lane: Subject span + Key Moments + Hovered Connection projection */}
+      <div
+        className={styles.topLane}
+        data-has-more-left={projectedConn?.extendsLeft ? 'true' : undefined}
+        data-has-more-right={projectedConn?.extendsRight ? 'true' : undefined}
+      >
         <div className={styles.laneCaption} aria-hidden="true">
           <span className={styles.laneCaptionText}>
             {m.profileTimelineMomentsLane()}
@@ -447,6 +544,67 @@ export function ProfileTimeline({
           className={styles.svg}
           aria-label={m.profileTimelineMomentsLane()}
         >
+          {/* Subject's own lifespan / event bar or dot anchored along row 0 */}
+          <g className={styles.subjectMark} data-subject-mark>
+            {subjectMark.isPeriod ? (
+              <>
+                <line
+                  className={styles.subjectHalo}
+                  x1={subjectMark.x1}
+                  x2={subjectMark.x2}
+                  y1={subjectMark.lineY}
+                  y2={subjectMark.lineY}
+                  strokeWidth={PERIOD_LINE_HEIGHT + 8}
+                  strokeLinecap="round"
+                />
+                <line
+                  className={styles.subjectLine}
+                  x1={subjectMark.x1}
+                  x2={subjectMark.x2}
+                  y1={subjectMark.lineY}
+                  y2={subjectMark.lineY}
+                  stroke={env.color}
+                  strokeWidth={PERIOD_LINE_HEIGHT + 1}
+                  strokeLinecap="round"
+                />
+                <text
+                  className={styles.subjectLabel}
+                  x={subjectMark.labelX}
+                  y={subjectMark.labelY}
+                  textAnchor={subjectMark.labelAnchor}
+                  dominantBaseline="hanging"
+                >
+                  {env.subject.name}
+                </text>
+              </>
+            ) : (
+              <>
+                <circle
+                  className={styles.subjectDotHalo}
+                  cx={subjectMark.x1}
+                  cy={subjectMark.dotY}
+                  r={POINT_RADIUS + 5}
+                />
+                <circle
+                  className={styles.subjectDot}
+                  cx={subjectMark.x1}
+                  cy={subjectMark.dotY}
+                  r={POINT_RADIUS + 1}
+                  fill={env.color}
+                />
+                <text
+                  className={styles.subjectLabel}
+                  x={subjectMark.labelX}
+                  y={subjectMark.dotY}
+                  textAnchor={subjectMark.labelAnchor}
+                  dominantBaseline="central"
+                >
+                  {env.subject.name}
+                </text>
+              </>
+            )}
+          </g>
+
           <g className={momentsDimClass}>
             {momentMarks.map((item) => {
               const isSelected = highlightedMomentIndex === item.moment.index;
@@ -644,7 +802,11 @@ export function ProfileTimeline({
       </div>
 
       {/* 3. Bottom Lane: World Events */}
-      <div className={styles.bottomLane}>
+      <div
+        className={styles.bottomLane}
+        data-has-more-left={eventsOverflowLeft ? 'true' : undefined}
+        data-has-more-right={eventsOverflowRight ? 'true' : undefined}
+      >
         <div className={styles.laneCaption} aria-hidden="true">
           <span className={styles.laneCaptionText}>
             {m.profileTimelineWorldEventsLane()}

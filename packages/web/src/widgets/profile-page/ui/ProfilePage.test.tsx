@@ -123,6 +123,9 @@ test('renders Masthead, ProfileTimeline, Story Band, and honors Profile Anchors'
       .getAttribute('href'),
   ).toBe('/timeline/?e=leonardo-da-vinci');
 
+  // Subject's own lifespan/event mark is rendered on the timeline
+  expect(container.querySelector('[data-subject-mark]')).toBeTruthy();
+
   // Profile anchor marks #fact-1
   const anchoredFact = container.querySelector('#fact-1');
   expect(anchoredFact?.getAttribute('data-anchored')).toBe('true');
