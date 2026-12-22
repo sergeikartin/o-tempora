@@ -11,8 +11,8 @@ The Coordinator gives you a `QID` and mode (`check` or `recheck`), plus paths un
 ## Verification Process
 
 1. **Read the cached cited sources directly:** Run `npm run profiles --workspace packages/data-pipeline -- validate <QID> --locale=en --kind=draft` to print the exact `.md` file paths for every `sourceUrl` in `sources` (do **not** read `packages/data-pipeline/.work/sources/index.json`). Read each listed `.md` file using your native file reader, verify every passage against its cited page, and check that dates align with `en.brief.json` (`dates`).
-2. **Run targeted independent web searches** for every **Interesting Fact**, exact quotation, superlative (“first”, “only”, “largest”), contested number, or surprising anecdote — specifically checking whether the claim is a known historical myth, misattribution, or scholarly dispute. Skip redundant web searches for uncontested dates already verified in cached sources. If you need full text of a counter-source, you may fetch it with `fetch-source` (requires outbound network access; run outside the sandbox if your shell blocks network).
-3. **Whole-Profile coherence pass:** Check chronology, internal contradictions, dataset date consistency, Connection accuracy (use `npm run profiles --workspace packages/data-pipeline -- find-entity <QID>` if verifying a target not in `en.brief.json`), and neutral framing on conflicts/disputes.
+2. **Run targeted independent web searches** for every **Interesting Fact**, exact quotation, superlative (“first”, “only”, “largest”), contested number, or surprising anecdote — specifically checking whether the claim is a known historical myth, misattribution, or scholarly dispute. Start with **1–2 targeted queries per Interesting Fact or risky claim**, digging deeper when sources disagree or a claim looks shaky, and stop once consensus is clear rather than chasing redundant variations. Skip web searches for uncontested dates already verified in cached sources. If you need full text of counter-sources, batch them with `fetch-source "<url1>" "<url2>"` (requires outbound network access; run outside the sandbox if your shell blocks network); if a new host fails with a bot-wall challenge or site-wide HTTP 403 (not a 404), append its bare domain alphabetically to `KNOWN_BOT_WALL_HOSTS` in `packages/data-pipeline/src/profiles/sources.ts`.
+3. **Whole-Profile coherence pass:** Check chronology, internal contradictions, dataset date consistency, Connection accuracy (pass all needed QIDs in one call: `npm run profiles --workspace packages/data-pipeline -- find-entity <QID1> <QID2> ...` if verifying targets not in `en.brief.json`), and neutral framing on conflicts/disputes.
 4. **Scoped `recheck` rule:** In `recheck` mode, verify that every prior blocker in `en.check.json` is resolved and thoroughly audit the patched passages plus whole-Profile coherence. **Do not** raise new nitpicks on untouched passages unless you find an indisputable factual error or chronological contradiction.
 
 ## Materiality Standard (Block Only on Real Defects)
@@ -52,7 +52,7 @@ Write `packages/data-pipeline/.work/<QID>/en.check.json` (in `check` mode) or `e
 }
 ```
 Rules:
-- Cover every section/item (`overview`, `keyMoments.0..N`, `interestingFacts.0..N`, `connections.0..N`) in `checks`.
+- Cover every section/item (`overview`, `keyMoments.0..N`, `interestingFacts.0..N`, `connections.0..N`) in `checks`; each `status` MUST be `"pass"` or `"blocker"`.
 - When `verdict` is `"pass"`, `blockers` MUST be `[]`.
 - When `verdict` is `"revise"`, `blockers` MUST list every defect with exact patchable `path` (`overview`, `keyMoments.0`, `interestingFacts.1`, `connections.2`), `issue`, and a concrete `fix` (preferring cutting/replacing shaky optional details over piling on caveats).
 

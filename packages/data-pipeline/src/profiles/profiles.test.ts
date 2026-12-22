@@ -28,6 +28,7 @@ import {
 import {
   extractMarkdownHeadings,
   fetchSource,
+  fetchSources,
   htmlToCleanMarkdown,
   readSourceIndex,
   resolveDraftSourcePaths,
@@ -376,6 +377,52 @@ test('fetchSource fails fast on known bot-wall hosts without fetching', async (t
     /Blocked bot-wall host "britannica\.com"/,
   );
   assert.equal(called, false);
+});
+
+test('fetchSources batches URLs and isolates per-URL failures without aborting', async (t) => {
+  const dir = await mkdtemp(path.join(tmpdir(), 'profiles-sources-batch-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+
+  const longBody = 'Batch fetched historical source content. '.repeat(20);
+  const mockFetch = (async (input: string | URL | Request) => {
+    const url = String(input);
+    if (url.includes('/forbidden')) {
+      return new Response('Forbidden', {
+        status: 403,
+        statusText: 'Forbidden',
+      });
+    }
+    return new Response(
+      `<html><head><title>Valid Source</title></head><body><h1>Valid</h1><p>${longBody}</p></body></html>`,
+      {
+        status: 200,
+        headers: { 'content-type': 'text/html; charset=utf-8' },
+      },
+    );
+  }) as unknown as typeof fetch;
+
+  const results = await fetchSources(
+    [
+      'https://example.org/valid',
+      'https://www.britannica.com/topic/Colosseum',
+      'https://example.org/forbidden',
+    ],
+    { sourcesDir: dir, fetchImpl: mockFetch },
+  );
+
+  assert.equal(results.length, 3);
+  assert.equal(results[0]?.ok, true);
+  if (results[0]?.ok) {
+    assert.equal(results[0].title, 'Valid Source');
+  }
+  assert.equal(results[1]?.ok, false);
+  if (results[1] && !results[1].ok) {
+    assert.match(results[1].error, /Blocked bot-wall host "britannica\.com"/);
+  }
+  assert.equal(results[2]?.ok, false);
+  if (results[2] && !results[2].ok) {
+    assert.match(results[2].error, /HTTP 403/);
+  }
 });
 
 test('fetchSource preserves all entries under concurrent overlapping fetches', async (t) => {
@@ -1471,6 +1518,40 @@ test('workspace.applyPatch handles revise, post-patch validation failure, and RU
   assert.deepEqual(okResult.patchedPaths, ['overview']);
   const updated = JSON.parse(await readFile(draftPath, 'utf8'));
   assert.equal(updated.overview, 'Revised **overview** for Albert Einstein.');
+
+  // When recheck.json exists with a different blocker path, applyPatch enforces recheck.json over check.json
+  await writeJsonFile(
+    workFile('Q937', 'en.recheck.json', workDir),
+    sampleCheck({
+      verdict: 'revise',
+      blockers: [
+        {
+          path: 'connections.0',
+          issue: 'Clarify connection.',
+          fix: 'Update connection reason.',
+        },
+      ],
+    }),
+  );
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
+    connections: {
+      '0': {
+        qid: 'Q9021',
+        reason: 'Updated connection reason for **Max Planck**.',
+      },
+    },
+  });
+  const recheckPatchResult = await workspace.applyPatch({
+    qid: 'Q937',
+    locale: 'en',
+  });
+  assert.equal(recheckPatchResult.ok, true);
+  assert.deepEqual(recheckPatchResult.patchedPaths, ['connections.0']);
+  const updatedFromRecheck = JSON.parse(await readFile(draftPath, 'utf8'));
+  assert.equal(
+    updatedFromRecheck.connections[0]?.reason,
+    'Updated connection reason for **Max Planck**.',
+  );
 
   // RU direct polish patch succeeds without ru.check.json
   const en = sampleStoredEn();

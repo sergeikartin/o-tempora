@@ -5,7 +5,7 @@ import {
   type ProfileLocale,
   ProfileLocaleSchema,
 } from './schemas.ts';
-import { fetchSource } from './sources.ts';
+import { fetchSource, fetchSources } from './sources.ts';
 import { SOURCES_DIR } from './store.ts';
 import { findEntities, loadSubjects } from './subjects.ts';
 import {
@@ -99,7 +99,7 @@ const HELP = `Usage: npm run profiles --workspace packages/data-pipeline -- <com
 Commands:
   status [--locale=en|ru] [--scope=legendary|mainstream|all] [--stage=...] [--qids=Q1,Q2] [--limit=N]
   prepare --qids=Q1,Q2 [--locale=en|ru] [--refresh]
-  fetch-source <url> [--refresh]
+  fetch-source <url...> [--refresh]
   find-entity <query...> [--limit=N]
   validate <qid> [--locale=en|ru] [--kind=draft|patch|check|recheck] [--file=<path>]
   apply-patch <qid> [--locale=en|ru] [--polish]
@@ -171,13 +171,28 @@ async function main(argv: string[]): Promise<void> {
     }
 
     case 'fetch-source': {
-      const url = positional[0] ?? flagString(flags, 'url');
-      if (!url) throw new Error('fetch-source requires a URL');
-      const summary = await fetchSource(url, {
+      const flagUrl = flagString(flags, 'url');
+      const urls =
+        positional.length > 0 ? positional : flagUrl ? [flagUrl] : [];
+      if (urls.length === 0) {
+        throw new Error('fetch-source requires at least one URL');
+      }
+      if (urls.length === 1 && urls[0] !== undefined) {
+        const summary = await fetchSource(urls[0], {
+          sourcesDir: SOURCES_DIR,
+          refresh: flags.refresh === true,
+        });
+        console.log(JSON.stringify(summary, null, 2));
+        return;
+      }
+      const results = await fetchSources(urls, {
         sourcesDir: SOURCES_DIR,
         refresh: flags.refresh === true,
       });
-      console.log(JSON.stringify(summary, null, 2));
+      console.log(JSON.stringify({ results }, null, 2));
+      if (results.every((item) => !item.ok)) {
+        process.exitCode = 1;
+      }
       return;
     }
 

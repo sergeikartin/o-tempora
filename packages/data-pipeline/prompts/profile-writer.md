@@ -11,12 +11,12 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 ## Research & Sourcing Rules
 
 1. **Read cached sources with your native file reader** using the heading line numbers from `en.brief.json` or `fetch-source`.
-2. **Use cached English Wikipedia as a starting point, and ground claims in authoritative sources:** Prefer primary, institutional, academic, museum, archive, government, or reputable news sources (e.g., `nobelprize.org`, `history.state.gov`, `theguardian.com`, `bbc.com`, `legal.un.org`) via `fetch-source` for **Interesting Facts**, exact quotes, specific statistics, statutory details, or contested claims. Cite cached Wikipedia when it clearly supports straightforward background facts and no stronger readable source is needed.
-3. **Cache every URL you cite** with:
+2. **Use cached English Wikipedia as a starting point, and ground claims in authoritative sources:** Prefer primary, institutional, academic, museum, archive, government, or reputable news sources (e.g., `nobelprize.org`, `history.state.gov`, `theguardian.com`, `bbc.com`, `legal.un.org`) via `fetch-source` for **Interesting Facts**, exact quotes, specific statistics, statutory details, or contested claims. Cite cached Wikipedia when it clearly supports straightforward background facts and no stronger readable source is needed. Stop searching once your Interesting Facts, quotes, statistics, and contested claims are solidly grounded rather than hunting for redundant URLs on routine background facts.
+3. **Cache every URL you cite in batches** with:
    ```bash
-   npm run profiles --workspace packages/data-pipeline -- fetch-source "<https-url>"
+   npm run profiles --workspace packages/data-pipeline -- fetch-source "<https-url-1>" "<https-url-2>"
    ```
-   Every `sourceUrl` in your draft MUST be fetched through `fetch-source` so `validate` confirms it is readable and cached. `fetch-source` requires outbound network access (run outside the sandbox if your shell blocks network); if a site blocks fetches (known bot-wall/403/PDF), pick another readable source.
+   Pass multiple candidate URLs in one `fetch-source` call so per-URL successes and failures return together without extra turns. Every `sourceUrl` in your draft MUST be cached through `fetch-source` so `validate` confirms it is readable. `fetch-source` requires outbound network access (run outside the sandbox if your shell blocks network). Skip hosts already listed in `KNOWN_BOT_WALL_HOSTS` in `packages/data-pipeline/src/profiles/sources.ts`; if a new host fails with a bot-wall challenge or site-wide HTTP 403 (not a single-page 404), append its bare domain alphabetically to `KNOWN_BOT_WALL_HOSTS` in `packages/data-pipeline/src/profiles/sources.ts` and pick another readable source.
 4. **Anti-myth discipline:** Do not rely on uncited lines or trivia blogs. For surprising anecdotes, exact quotes, or first/only/largest claims, verify whether historians dispute them. Paraphrase famous quotes unless exact wording is well documented. Label legends with `isLegend: true`.
 5. **Find Connections offline:** Look up candidate targets in our 4,611-entity dataset with:
    ```bash
@@ -97,7 +97,7 @@ npm run profiles --workspace packages/data-pipeline -- validate <QID> --locale=e
 Fix every reported issue until `validate` exits `0`.
 
 ### Mode: `revise` (1-round patch only)
-Read `en.draft.json` and `en.check.json`. Rewrite or drop **ONLY** the fields/indices listed in `en.check.json`’s `blockers[].path`. Prefer cutting or replacing a shaky optional detail or Interesting Fact over piling on caveats. If you cite any new URL, cache it via `fetch-source` first.
+Read `en.draft.json` and `en.check.json`. If you need to re-read any cached source cited in the draft, run `npm run profiles --workspace packages/data-pipeline -- validate <QID> --locale=en --kind=draft` to print the exact `sourceUrl` → `.md` paths in `sources`. Rewrite or drop **ONLY** the fields/indices listed in `en.check.json`’s `blockers[].path`. Prefer cutting or replacing a shaky optional detail or Interesting Fact over piling on caveats. If you cite any new URL, cache it via `fetch-source` first.
 
 Write `packages/data-pipeline/.work/<QID>/en.patch.json` containing **only** the flagged keys (`null` drops an array item), plus your exact `revisorModel` and `revisorThinkingLevel` (never a generic tier alias like `pro` or `opus`):
 ```json

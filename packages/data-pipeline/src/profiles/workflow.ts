@@ -700,16 +700,19 @@ export function createProfileWorkspace({
       throw new Error('--polish is only supported for --locale=ru');
     }
     const draftPath = workFile(qid, `${locale}.draft.json`, workDir);
+    const recheckPath = workFile(qid, `${locale}.recheck.json`, workDir);
     const checkPath = workFile(qid, `${locale}.check.json`, workDir);
     const patchPath = workFile(qid, `${locale}.patch.json`, workDir);
 
-    const [draftRaw, checkRaw, patchRaw] = await Promise.all([
+    const [draftRaw, recheckRaw, checkRaw, patchRaw] = await Promise.all([
       readJsonIfExists(draftPath),
+      polish ? Promise.resolve(undefined) : readJsonIfExists(recheckPath),
       polish ? Promise.resolve(undefined) : readJsonIfExists(checkPath),
       readJsonIfExists(patchPath),
     ]);
     if (draftRaw === undefined) throw new Error(`Missing draft: ${draftPath}`);
-    if (!polish && checkRaw === undefined) {
+    const verdictRaw = recheckRaw ?? checkRaw;
+    if (!polish && verdictRaw === undefined) {
       throw new Error(`Missing check: ${checkPath}`);
     }
     if (patchRaw === undefined) throw new Error(`Missing patch: ${patchPath}`);
@@ -739,7 +742,7 @@ export function createProfileWorkspace({
         { mode: 'polish' },
       ));
     } else {
-      const checkResult = validateCheck(checkRaw, { qid, locale });
+      const checkResult = validateCheck(verdictRaw, { qid, locale });
       if (!checkResult.ok || !checkResult.data) {
         throw new Error(
           `Invalid check verdict: ${checkResult.issues.join('; ')}`,

@@ -24,10 +24,16 @@ const INDEX_LOCK_RETRY_MIN_MS = 10;
 const INDEX_LOCK_RETRY_MAX_MS = 40;
 
 const KNOWN_BOT_WALL_HOSTS = [
+  'atlasobscura.com',
   'britannica.com',
-  'worldhistory.org',
-  'smarthistory.org',
+  'iaea.org',
   'metmuseum.org',
+  'nih.gov',
+  'science.org',
+  'smarthistory.org',
+  'smithsonianmag.com',
+  'whc.unesco.org',
+  'worldhistory.org',
 ];
 
 function findKnownBotWallHost(url: string): string | undefined {
@@ -598,6 +604,33 @@ export async function fetchSource(
     headings: extractMarkdownHeadings(document),
     cached: false,
   };
+}
+
+export type FetchSourceBatchItem =
+  | ({ ok: true } & FetchedSourceSummary)
+  | { ok: false; requestedUrl: string; error: string };
+
+export async function fetchSources(
+  rawUrls: string[],
+  options: FetchSourceOptions = {},
+): Promise<FetchSourceBatchItem[]> {
+  const settled = await Promise.allSettled(
+    rawUrls.map((url) => fetchSource(url, options)),
+  );
+  return settled.map((result, index) => {
+    const requestedUrl = rawUrls[index] ?? '';
+    if (result.status === 'fulfilled') {
+      return { ok: true, ...result.value };
+    }
+    return {
+      ok: false,
+      requestedUrl,
+      error:
+        result.reason instanceof Error
+          ? result.reason.message
+          : String(result.reason),
+    };
+  });
 }
 
 // Resolves a Wikidata QID's Russian Wikipedia URL via Wikidata's wbgetentities API.
