@@ -1,0 +1,106 @@
+{
+  "overview": "Building on centuries of colonial pass laws and land restrictions in South Africa, apartheid (Afrikaans for “separateness”) turned racial segregation into a sweeping legal order after Daniel François Malan’s Herenigde Nasionale Party—later the National Party—won power in 1948. Designed to preserve white minority rule, the system assigned residents legal racial categories (White, Black, Coloured, and Indian), segregated everyday public life and marriage under “petty apartheid,” and enforced “grand apartheid” through forced removals that displaced millions, aiming to confine Black South Africans to ten designated rural “homelands” (bantustans). It provoked decades of domestic unrest—including the 1960 Sharpeville massacre and the 1976 Soweto uprising—sustained resistance led by groups such as the African National Congress and Nelson Mandela, and international boycotts and sanctions, before negotiations under F. W. de Klerk dismantled the regime and ushered in South Africa’s first universal-suffrage election in April 1994. Formal segregation ended, yet its spatial and economic inequalities continue to define South African society.",
+  "keyMoments": [
+    {
+      "date": "1948",
+      "title": "Nationalists take power",
+      "text": "On 26 May 1948, **Daniel François Malan**’s Herenigde Nasionale Party, allied with the smaller Afrikaner Party, defeated incumbent Prime Minister **Jan Smuts**’s United Party in an election restricted almost exclusively to white voters—about 20 percent of the population. Winning 79 seats to their rivals’ 71, the coalition launched 46 years of nationalist rule. Yet the victory hinged on **rural vote weighting** written into the 1910 constitution: Smuts’s party actually won 49.2 percent of the ballots cast to the HNP’s 37.7 percent, and Smuts lost his own seat.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1948_South_African_general_election"
+    },
+    {
+      "date": "1950",
+      "title": "Racial lines fixed in law",
+      "text": "Following the 1949 ban on interracial marriage, Parliament enacted the twin pillars of grand apartheid in 1950: the **Population Registration Act** and the **Group Areas Act**. Together, they required every resident aged 16 and older to hold an identity card recording an assigned race (or, for Black Africans, a separate pass book under tightened pass laws) and partitioned cities into zones reserved for specific groups. The rules enabled **mass forced removals** that uprooted roughly 3.5 million people—overwhelmingly Black Africans, alongside hundreds of thousands of Coloured and Indian South Africans—between 1960 and 1983, while official review boards settling ambiguous cases sometimes assigned members of the same family to different races.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apartheid#Legislation"
+    },
+    {
+      "date": "1960",
+      "title": "Sharpeville pushes resistance underground",
+      "text": "On 21 March 1960, crowds mobilized by the Pan Africanist Congress defied mandatory pass books. In the township of Sharpeville, police opened fire, killing **69 people** and triggering a **state of emergency** with more than 18,000 arrests. Authorities banned both the African National Congress and the Pan Africanist Congress, driving many leaders into exile or hiding. With the main liberation parties outlawed, the ANC moved beyond peaceful protest, forming **Umkhonto we Sizwe** and launching its first sabotage attacks on 16 December 1961.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apartheid#Internal_resistance"
+    },
+    {
+      "date": "1990–1994",
+      "title": "Negotiating the end of minority rule",
+      "text": "On 2 February 1990, President **F. W. de Klerk** announced to Parliament that he would repeal discriminatory laws and lift the 30-year ban on leading anti-apartheid groups. Talks with **Nelson Mandela** and the ANC soon followed, charting a transition to majority rule—even as political violence surged, causing about 14,000 deaths between 1990 and 1994 according to the Truth and Reconciliation Commission. Yet on 27 April 1994, roughly **20 million South Africans** voted peacefully in the country’s first universal-suffrage election, ending 46 years of National Party rule.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apartheid#Final_years_of_apartheid"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Japan’s Yawata Iron & Steel offered in the early 1960s to buy 5 million tonnes of South African pig iron over ten years, Hendrik Verwoerd’s government decided subjecting Japanese delegations to apartheid restrictions would hurt a deal worth **more than $250 million**. Pretoria declared Japanese visitors **“honorary whites”**—opening even Johannesburg’s municipal pools to them—while leaving South Africa’s roughly 7,000 local Chinese residents legally non-white. One Cape Town businessman asked whether newly “white” Japanese guests could now even associate with local Chinese without breaking the Immorality Act.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honorary_whites"
+    },
+    {
+      "text": "While much of the world watched the **1969 Moon landing** live, South Africans got only 15-minute screenings of recorded footage because the country still lacked broadcast television. Fearing foreign films showing racial mixing and advertisements stoking discontent, hardline officials stalled TV for decades; Hendrik Verwoerd likened it to atomic bombs and poison gas, and cabinet minister Albert Hertzog vowed it would arrive **“over my dead body.”** Nationwide broadcasting finally started in January 1976, launching straight into colour under state control.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Television_in_South_Africa#Opposition_to_introduction"
+    },
+    {
+      "text": "Barred from South Africa’s all-white cricket team as a Cape Coloured player, **Basil D'Oliveira** moved to England in 1960 and earned a place on the English national side. After he scored 158 against Australia in August 1968 and was called up as an injury replacement for England’s South African tour, Prime Minister B. J. Vorster refused to let the squad enter. The tour’s **cancellation in September 1968** helped drive South Africa’s near-total isolation from official international cricket until 1991.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/D%27Oliveira_affair"
+    },
+    {
+      "text": "Originally naming a single country’s racial order, the **crime of apartheid** outlived the regime itself in international law. On 30 November 1973, the UN General Assembly adopted the **Apartheid Convention** by 91 votes to 4—with Portugal, South Africa, the United Kingdom, and the United States opposing—declaring systematic racial domination a crime against humanity. No leaders were prosecuted for the crime of apartheid during South Africa’s 1990s transition, which tasked a Truth and Reconciliation Commission with reconciliation and amnesty, yet the offense entered the 1998 Rome Statute with no geographic limit.",
+      "isLegend": false,
+      "sourceUrl": "https://legal.un.org/avl/ha/cspca/cspca.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8023",
+      "reason": "Led ANC resistance against apartheid, spent decades in prison after his 1962 arrest—including on Robben Island—before his 1990 release, and negotiated the peaceful transition to majority rule."
+    },
+    {
+      "qid": "Q957012",
+      "reason": "Held on 27 April 1994 under universal suffrage with roughly 20 million voters, it brought the ANC to power and formally ended apartheid rule."
+    },
+    {
+      "qid": "Q1065",
+      "reason": "Repeatedly condemned apartheid, backed sanctions and embargoes, and adopted the 1973 Apartheid Convention declaring the system a crime against humanity."
+    },
+    {
+      "qid": "Q212955",
+      "reason": "As ANC president from 1952, he led nonviolent civil disobedience against apartheid and became Africa’s first Nobel Peace Prize laureate for that struggle."
+    },
+    {
+      "qid": "Q215112",
+      "reason": "Its 1902 Treaty of Vereeniging deferred deciding Black voting rights until after white self-government, laying groundwork for the exclusionary franchise of the 1910 Union while fueling lasting Afrikaner grievances."
+    },
+    {
+      "qid": "Q19825",
+      "reason": "As Cape Colony prime minister, he pushed the 1894 Glen Grey Act restricting African land ownership, a direct precursor to apartheid’s territorial segregation."
+    }
+  ],
+  "meta": {
+    "qid": "Q11409",
+    "locale": "en",
+    "subjectDates": "1948",
+    "approvedAt": "2026-12-22T16:06:37.709Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "checker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "revisor": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "rechecker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

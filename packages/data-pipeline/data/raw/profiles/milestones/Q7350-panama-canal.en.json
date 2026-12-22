@@ -1,0 +1,114 @@
+{
+  "overview": "Before 1914, ships sailing between the Atlantic and Pacific oceans had to navigate the lengthy, hazardous route around the southernmost tip of South America, even after a French company led by Ferdinand de Lesseps went bankrupt trying to dig a sea-level channel across Panama in the 1880s. Backed by President Theodore Roosevelt, the United States took over the project in 1904, controlled yellow fever and malaria under William C. Gorgas, pivoted to a lock-and-lake design centered on Gatun Lake under chief engineers John Frank Stevens and George Washington Goethals, and opened the 82-kilometer waterway on 15 August 1914. By sparing vessels the voyage via the Drake Passage or the Strait of Magellan, the canal decisively reshaped global maritime trade and today handles over five percent of world commerce. After decades of U.S. administration of the surrounding Canal Zone, Panama assumed full control on 31 December 1999 under the 1977 Torrijos–Carter Treaties and opened a third, wider lane of locks in 2016 for larger vessels.",
+  "keyMoments": [
+    {
+      "date": "1881–1889",
+      "title": "Collapse of the French venture",
+      "text": "Fresh from completing the Suez Canal, entrepreneur **Ferdinand de Lesseps** dismissed engineering proposals for a lock-and-lake route and committed his company to a **channel cut at sea level** across Panama. Digging began in January 1881 with a workforce that reached about 40,000, roughly nine-tenths Afro-Caribbean laborers from the West Indies. Torrential Chagres River floods, landslides at Culebra, and yellow fever and malaria—whose mosquito transmission was then unknown—devastated the camps. By May 1889 the venture went bankrupt, leaving an estimated **22,000 workers dead** and 800,000 investors’ savings lost.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Panama_Canal"
+    },
+    {
+      "date": "1903",
+      "title": "Washington backs a breakaway republic",
+      "text": "After Colombia’s congress rejected a proposed canal treaty, deeming its financial terms unacceptable, President **Theodore Roosevelt** threw U.S. backing behind Panamanian separatists. American warships deployed to Panama City and Colón, and Panama declared independence on 3 November 1903. The new republic promptly named **Philippe Bunau-Varilla**, a French engineer from the failed earlier attempt, as its envoy. The resulting **Hay–Bunau-Varilla Treaty** granted Washington a 10-mile-wide Canal Zone for $10 million upfront plus $250,000 annually—guaranteeing Panama’s independence while sowing a lasting irritant in bilateral relations.",
+      "sourceUrl": "https://history.state.gov/milestones/1899-1913/panama-canal"
+    },
+    {
+      "date": "1914",
+      "title": "Ships finally cross the isthmus",
+      "text": "Appointed chief engineer in 1907, Army officer **George Washington Goethals** drove the lock-and-lake project to completion two years ahead of its 1916 target, at a U.S. cost of almost $500 million. In October 1913, President Woodrow Wilson telegraphed from the White House to detonate the Gamboa Dike and flood the Culebra Cut. On 15 August 1914, the cargo ship **SS Ancon** made the formal opening transit—built at the cost of roughly **5,600 workers’ lives** during the American phase, mostly West Indian laborers. Even with a nearly seven-month landslide closure in 1915–1916, Chilean ports suffered a severe drop in traffic.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Panama_Canal"
+    },
+    {
+      "date": "1977",
+      "title": "Washington agrees to step aside",
+      "text": "After decades of tension—including 1964 riots over flying Panama’s flag in the Canal Zone that briefly severed diplomatic ties—President **Jimmy Carter** and Panamanian leader **Omar Torrijos** signed two treaties on 7 September 1977. One guaranteed permanent neutrality and Washington’s right to defend it; the other ended the Canal Zone in 1979 and scheduled full transfer for **31 December 1999**. Facing fierce Senate opposition, both agreements cleared the two-thirds threshold by a vote of 68 to 32 in 1978. Despite later upheaval, including the 1989 U.S. invasion, Panama took control as scheduled.",
+      "sourceUrl": "https://history.state.gov/milestones/1977-1980/panama-canal"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Traveling from the Atlantic Ocean to the Pacific through the canal actually moves a ship **southeast, not west**. Because of the curving shape of the isthmus where the waterway cuts through, the Pacific entrance near the Bridge of the Americas lies roughly a third of a degree **east of the Atlantic end** at Colón. To avoid confusion, formal nautical communications simply label transits “southbound” and “northbound.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Panama_Canal#Layout"
+    },
+    {
+      "text": "Not every transit paid a freighter’s fee. In August 1928, American travel writer Richard Halliburton swam roughly 47 miles along the waterway over 10 days and 50 hours in the water—escorted by an **Army sharpshooter** in a rowboat to guard against alligators and other hazards. Charged according to his “tonnage” of 140 pounds (64 kg), Halliburton paid a toll of **just 36 cents**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Halliburton"
+    },
+    {
+      "text": "Original plans called for locks 28.5 meters (94 feet) wide, until a 1908 U.S. Navy request pushed engineers to compromise at **33.5 meters (110 feet)**. That single measurement set the **Panamax standard**, shaping global cargo-ship dimensions for a century. Tolerances inside those original locks ran razor-thin: when the battleship USS Missouri squeezed past in October 1945, its 32.97-meter beam left just 56 centimeters (22 inches) of total clearance.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Panama_Canal"
+    },
+    {
+      "text": "Huge gates and valves let **gravity alone** move water from rain-fed Gatun Lake—the world’s largest artificial lake when formed in 1913—to raise and lower ships across the continental divide. A single transit averages **200 million liters (52 million U.S. gallons)** of fresh water, though the 2016 locks reuse 60 percent of the water used per transit via side basins. Because the lake also serves as Panama City’s primary drinking-water source, droughts constrain shipping, cutting normal daily capacity of 36 vessels to 22 in late 2023.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Panama_Canal"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q33866",
+      "reason": "As U.S. president, he backed Panama’s 1903 separation from Colombia, secured the Canal Zone treaty, and championed the lock-and-lake project built from 1904 to 1914."
+    },
+    {
+      "qid": "Q899",
+      "reason": "Its 1869 success spurred Ferdinand de Lesseps to attempt a sea-level channel in Panama, and it remains a viable alternative for some cargo routes between Asia and the U.S. East Coast."
+    },
+    {
+      "qid": "Q23685",
+      "reason": "As U.S. president, he signed the 1977 Torrijos–Carter Treaties ending the Canal Zone in 1979 and setting the handover of the canal to Panama on 31 December 1999."
+    },
+    {
+      "qid": "Q43378",
+      "reason": "Colombia’s 1899–1902 civil war left it too weakened to suppress Panama’s 1903 U.S.-backed secession, and its peace treaty was signed aboard USS Wisconsin in Panama."
+    },
+    {
+      "qid": "Q49101",
+      "reason": "When Washington pressured Britain and France to halt their 1956 attempt to retake the Suez Canal, Panamanian demands for control of their own waterway intensified."
+    },
+    {
+      "qid": "Q19080",
+      "reason": "In 1513, the Spanish conquistador became the first European to cross the Isthmus of Panama, showing how narrow the land bridge between the Atlantic and Pacific was and sparking later interest in an interoceanic passage."
+    },
+    {
+      "qid": "Q32500",
+      "reason": "In 1534, the Holy Roman Emperor ordered the earliest recorded survey for a waterway across the Americas to ease voyages between Spain and Peru."
+    },
+    {
+      "qid": "Q17550",
+      "reason": "The 1848 gold rush spurred construction of the 1850–1855 railway across Panama, which was later enlarged and proved crucial for excavating the canal."
+    }
+  ],
+  "meta": {
+    "qid": "Q7350",
+    "locale": "en",
+    "subjectDates": "1914",
+    "approvedAt": "2026-12-22T15:48:15.794Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "checker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "revisor": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "rechecker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

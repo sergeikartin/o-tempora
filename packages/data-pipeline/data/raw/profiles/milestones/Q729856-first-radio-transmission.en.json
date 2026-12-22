@@ -1,0 +1,106 @@
+{
+  "overview": "Before radio, electric telegraph lines carried urgent messages across continents and oceans, yet cables were expensive and could not reach ships at sea. Building on Heinrich Hertz's proof of radio waves in the late 1880s, Italian inventor Guglielmo Marconi began experimenting in 1894 and brought a working wireless telegraph to Britain in 1896 to file the first radio patent and demonstrate it for government officials. Tapping a telegraph key switched a transmitter on and off to send Morse code dots and dashes through the air, which distant receivers captured for operators to decode into text. Known as wireless telegraphy, the method became the first practical form of radio communication—linking ships, armies, and nations through the first half of the 20th century before voice broadcasting and radioteletype replaced it in commercial use.",
+  "keyMoments": [
+    {
+      "date": "1896",
+      "title": "First radio patent",
+      "text": "After Italy's postal and telegraph ministry left his funding request unanswered, twenty-one-year-old Marconi traveled to London in early 1896 and won support from **William Preece**, chief electrical engineer of Britain's General Post Office. On June 2, Marconi applied for **British Patent No. 12,039**, the first patent for a radio communication system, and staged his first British government demonstration the following month. Its breakthrough lay less in discovering new physics than in turning laboratory gear—a grounded vertical antenna, a spark transmitter, and a refined detector—into a portable telegraph.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+    },
+    {
+      "date": "1901–1902",
+      "title": "Testing the Atlantic",
+      "text": "Many scientists expected radio waves to travel only along a line of sight, stopping near the visual horizon. On December 12, 1901, Marconi announced that a kite-lifted antenna in Newfoundland had caught three faint clicks—the Morse letter **S**—sent about 2,200 miles from Cornwall, though skeptics still dispute the unverified daytime claim. Two months later, better-documented trials aboard the **SS Philadelphia** proved medium-wave signals could reach **2,100 miles** by audio at night—triple their roughly 700-mile daytime reach—opening the way for regular transoceanic traffic.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guglielmo_Marconi#Transatlantic_transmissions"
+    },
+    {
+      "date": "1906",
+      "title": "The Berlin agreement",
+      "text": "Early maritime radio ran under competing national and corporate practices, with Marconi vessels transmitting CQD for emergencies from 1904. Signed on November 3, 1906, the first **International Radiotelegraph Convention** established one worldwide emergency call: an unbroken Morse sequence of three dots, three dashes, and three dots. When the rule took effect in July 1908, the rhythm—soon called **SOS**—was among the earliest used in an actual wreck aboard the liner **RMS Slavonia** in June 1909, turning rival radio systems into a shared lifeline.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SOS#History"
+    },
+    {
+      "date": "1912",
+      "title": "A turning point at sea",
+      "text": "After the **RMS Titanic** struck an iceberg on April 14, 1912, operators Jack Phillips and Harold Bride stayed in the ship's Marconi room until power nearly failed, summoning the **RMS Carpathia**. Phillips first tapped out CQD before Bride jokingly reminded him to try **SOS**, calling it the new code and adding it might be his last chance to send it. Bride survived on an overturned lifeboat while Phillips perished—a sacrifice that made the tragedy an enduring symbol of shipboard wireless.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Harold_Bride#The_sinking"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In March 1902, **Prince Heinrich of Prussia** tried to wire a thank-you note to President Theodore Roosevelt from the German liner SS Deutschland after visiting the United States. Marconi stations off Nantucket and later in Cornwall **refused the message**, obeying a company policy barring non-emergency contact with vessels using rival Slaby-d'Arco gear. The snub to the Kaiser's brother helped trigger the first international talks on wireless communication rules.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deutschland_incident_(1902)"
+    },
+    {
+      "text": "Contrary to popular belief, **SOS** did not stand for \"save our souls\" or \"save our ship\"—those phrases were backronyms invented later. In the original regulations, the emergency call was defined strictly as an unbroken Morse rhythm of three dots, three dashes, and three dots, with no letters mentioned at all. Stranger still, because early American coastal ships used American Morse code—where three dashes meant the numeral five—some operators there informally called the distress signal **S 5 S**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/SOS"
+    },
+    {
+      "text": "Before the 1920s, authorities dismissed wavelengths shorter than 200 meters as **useless for long distances** and steered amateur operators into them. Crowded by interference, hobbyists pushed even shorter anyway, making two-way transatlantic contacts in 1923 and a 90-minute New Zealand-to-England exchange in 1924. Once commercial networks adopted the same bands, shortwave carried **more than half** of all long-distance traffic by 1928, threatening the survival of ocean cable firms.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shortwave_radio"
+    },
+    {
+      "text": "After nearly a century of coastal Morse service from the tip of Brittany—tracing back to an earlier outpost on the nearby island of Ushant from 1901—France's Le Conquet radio (call sign FFU) closed its 500 kHz telegraph channel on January 31, 1997. Its parting transmission announced **\"this is our final cry on 500 kHz before eternal silence,\"** thanked operators for decades of cooperation, and ended with **\"silent key for ever\"** and \"adieu.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Le_Conquet_radio#Wireless_telegraphy"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q36488",
+      "reason": "Built on earlier wave research to file the first patent for a radio communication system in 1896, demonstrating maritime and transatlantic wireless telegraphy."
+    },
+    {
+      "qid": "Q41257",
+      "reason": "Experimentally proved the existence of electromagnetic radio waves in the late 1880s, uncovering the physical phenomenon wireless telegraphy harnessed."
+    },
+    {
+      "qid": "Q79897",
+      "reason": "Provided the dot-and-dash alphabet that wireless telegraph operators tapped out on keys for more than a century."
+    },
+    {
+      "qid": "Q6501061",
+      "reason": "Created the wired text networks whose high cable costs and inability to reach ships at sea spurred the race for wireless signaling."
+    },
+    {
+      "qid": "Q25173",
+      "reason": "Transmitted both CQD and SOS distress calls over Marconi equipment after hitting an iceberg in 1912, summoning the RMS Carpathia and cementing wireless safety at sea."
+    },
+    {
+      "qid": "Q57077",
+      "reason": "Developed closed tuned circuits and inductive antenna coupling to extend wireless range, sharing the 1909 Nobel Prize in Physics with Marconi."
+    },
+    {
+      "qid": "Q9095",
+      "reason": "Formulated the electromagnetic theory predicting radio waves by 1873, laying the mathematical groundwork Hertz later confirmed."
+    },
+    {
+      "qid": "Q361",
+      "reason": "Made long-distance radiotelegraphy strategically vital for nations threatened by cut submarine cables, while pushing governments to shut down private amateur stations."
+    }
+  ],
+  "meta": {
+    "qid": "Q729856",
+    "locale": "en",
+    "subjectDates": "1896",
+    "approvedAt": "2026-12-22T15:39:54.139Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "checker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": false
+  }
+}

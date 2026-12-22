@@ -1,0 +1,98 @@
+{
+  "overview": "For most of the 20th century, the race to build the world’s tallest skyscrapers centered on American steel office towers, with Taiwan’s Taipei 101 claiming the record in 2004. That same year, excavation began in Dubai for a far taller centerpiece backed by ruler Sheikh Mohammed bin Rashid Al Maktoum and developer Emaar Properties to diversify the emirate’s economy beyond oil toward tourism and services. Designed by Chicago firm Skidmore, Owings & Merrill with chief architect Adrian Smith and structural engineer Bill Baker, the 163-story, primarily reinforced-concrete tower climbed to 828 meters (829.8 meters including its antenna), surpassing Taipei 101 and every structure ever built before officially opening in January 2010—when it was unexpectedly renamed from Burj Dubai to honor Abu Dhabi’s ruler, Sheikh Khalifa bin Zayed Al Nahyan, following a debt bailout. By fusing homes, a hotel, and offices at unprecedented height, it anchored Downtown Dubai and cemented a global shift toward concrete mixed-use supertall towers in the Middle East and Asia.",
+  "keyMoments": [
+    {
+      "date": "2003",
+      "title": "A design to confuse the wind",
+      "text": "In March 2003, Dubai developer Emaar Properties invited five international firms to compete for a tower meant to become the world’s tallest, selecting Chicago’s **Skidmore, Owings & Merrill**. To keep such height steady against Gulf gusts, structural engineer Bill Baker paired a **Y-shaped floor plan** with three wings around a central core, stepping inward in an upward spiral to reduce its mass. Verified in Ontario wind tunnels, the shifting profile breaks up accumulating air forces—a strategy Baker called engineering the building to **“confuse the wind.”**",
+      "sourceUrl": "https://www.skyscraper.org/exhibitions/worlds-tallest-building-burj-dubai/"
+    },
+    {
+      "date": "March 2006",
+      "title": "Migrant worker unrest halts building",
+      "text": "With 36 stories completed, delayed end-of-shift buses bound for residential camps ignited a **riot by about 2,500 workers** across the site and surrounding housing developments. Protesters assaulted security officers, ransacked offices, and wrecked roughly two dozen cars and machines, causing an estimated £500,000 in damage and **halting construction**. The outburst exposed grievances over delayed wages, camp conditions, and **accusations of passport confiscation**—labourers said they earned £2.84 a day and skilled carpenters £4.34—as construction workers building a new terminal at Dubai International Airport struck in sympathy.",
+      "sourceUrl": "https://www.theguardian.com/world/2006/mar/23/brianwhitaker.mainsection"
+    },
+    {
+      "date": "January 2009",
+      "title": "Reaching history’s highest point",
+      "text": "During Persian Gulf summers hitting 50 °C, builders stirred ice into concrete and poured at night so it cured evenly; on 9 April 2008, a custom pump pushed it to a building record of **606 meters** at the 156th floor. Lighter steel completed the upper section, and on 17 January 2009 the tower topped out at **829.8 meters (2,722 feet)**. Along the way it eclipsed Taipei 101, Toronto’s CN Tower, and Poland’s Warsaw Radio Mast as the **tallest human-made structure ever built**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+    },
+    {
+      "date": "4 January 2010",
+      "title": "A surprise name on opening night",
+      "text": "With **10,000 fireworks** and 868 built-in strobe lights flashing across the tower, Dubai inaugurated it before global media and 6,000 expected guests. Amid the Great Recession, Dubai had turned to Abu Dhabi and the UAE federal government for tens of billions of dollars in debt loans. In a surprise move, the city’s ruler renamed **Burj Dubai** after UAE President **Khalifa bin Zayed Al Nahyan**—yet ten months later, rents had dropped 40 percent and 825 of its 900 apartments stood empty.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "At over half a mile tall, the tower literally stretches **Ramadan**. Because residents on upper floors can still see the sun after it has set at street level, Dubai clerics ruled in 2011 that those above the 80th floor must wait an extra **two minutes** to eat or drink, and those on the 150th floor and higher, three minutes. Scholars grounded the verdict in ancient Islamic legal precedents for people living on mountains.",
+      "isLegend": false,
+      "sourceUrl": "https://www.bbc.com/news/world-middle-east-14437334"
+    },
+    {
+      "text": "Nearly a third of the skyscraper’s 828-meter height—**29 percent**—is unoccupiable space above its highest usable floor. Tall-building arbiters call such empty heights **“vanity height”** because slender spires pad official rankings. Next to Dubai’s Burj Al Arab (39 percent), it looks restrained, though the Empire State Building loses just 1 percent of its stature; down at its top usable floor of about 584 meters, the tower sits closer to Saudi Arabia’s Makkah Royal Clock Tower at 559 meters.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/cities/2017/feb/03/skyscrapers-vanity-height-graphics-numbers"
+    },
+    {
+      "text": "Its crowning steel pinnacle was assembled **from the inside out**, echoing the trick used on New York’s Chrysler Building in 1929 on a vastly larger scale. More than twenty sections were welded together inside the main tower structure to form a hollow steel pipe weighing about **350 tons**. Crews then used three hydraulic strand jacks to hoist the finished mast upward into place over eight separate lift cycles.",
+      "isLegend": false,
+      "sourceUrl": "https://www.skyscraper.org/exhibitions/worlds-tallest-building-burj-dubai/"
+    },
+    {
+      "text": "Air conditioning the skyscraper in Dubai’s hot, humid climate helps keep the greenery at its feet alive. As outdoor air hits the building’s chilled-water cooling system, a **condensate collection** network drains the moisture and pumps it into the irrigation lines of the surrounding **11-hectare (27-acre) park**. Each year, that recovered water supplies roughly 57 million liters (15 million US gallons) to the grounds.",
+      "isLegend": false,
+      "sourceUrl": "https://www.swagroup.com/projects/burj-khalifa-uae/"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q57655",
+      "reason": "Ruler of Dubai who sought a landmark to diversify the emirate beyond oil and renamed the tower from Burj Dubai to Burj Khalifa at its January 2010 opening."
+    },
+    {
+      "qid": "Q896666",
+      "reason": "Triggered the Great Recession that hit Dubai’s debt-funded construction boom, prompting Abu Dhabi bailouts linked to the tower’s renaming and a 40 percent rent drop ten months after opening."
+    },
+    {
+      "qid": "Q157054",
+      "reason": "Designed the tower’s 160-room Armani Hotel—his first, operated by Emaar Hospitality Group across the concourse to level 8 and levels 38–39—alongside 144 private Armani Residences on levels 9–16."
+    },
+    {
+      "qid": "Q5604",
+      "reason": "Its tapering profile recalls his unbuilt vision for The Illinois, a mile-high skyscraper conceived for Chicago decades earlier."
+    }
+  ],
+  "meta": {
+    "qid": "Q12495",
+    "locale": "en",
+    "subjectDates": "2004",
+    "approvedAt": "2026-12-22T16:04:11.246Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "checker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "revisor": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "rechecker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

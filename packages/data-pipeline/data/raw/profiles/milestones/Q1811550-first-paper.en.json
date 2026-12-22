@@ -1,0 +1,106 @@
+{
+  "overview": "Before paper, writers in China used heavy bamboo and wooden slips or costly silk, while Mediterranean societies relied on fragile sheets laminated from the papyrus plant or prepared animal-skin parchment. During China’s Western Han dynasty, papermakers instead broke down plant fibers into smooth, flat sheets—true paper—with the oldest surviving fragment, likely part of a map from Fangmatan in Gansu province, dated to 179–141 BC. In AD 105, the Eastern Han court official Cai Lun formalized a cheaper recipe using tree bark, hemp waste, old rags, and fishing nets, helping paper become a practical everyday writing surface that displaced bamboo and silk. Over the following centuries, papermaking spread across East Asia, into the Islamic world by the 8th century, and to Europe by the 11th, replacing papyrus and parchment and enabling widespread books, bureaucracy, and printing.",
+  "keyMoments": [
+    {
+      "date": "179–141 BC",
+      "title": "A buried map in Gansu",
+      "text": "Early **Western Han** papermakers already worked with matted plant fibers before paper became a common writing medium. At **Fangmatan** in China’s Gansu province, an occupant of Tomb 5 was buried with what was likely a paper map depicting mountains, waterways, and roads laid on his chest. Water damage destroyed nearly all of it, yet archaeologists excavating the site in 1986 recovered a single **5.6 by 2.6 cm fragment**—the oldest surviving piece of paper yet found.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fangmatan"
+    },
+    {
+      "date": "AD 105",
+      "title": "Cai Lun’s imperial recipe",
+      "text": "Heavy bamboo slips and costly silk limited how easily Han officials could keep records. In **AD 105**, the palace eunuch **Cai Lun**—head of the imperial workshop—submitted a cheaper, refined pulp process to Emperor He using **tree bark**, hemp waste, old rags, and fishing nets. Workers boiled and beat the fibers, mixed them with water, and drained sheets on wooden sieves to dry. The resulting product spread so widely across China that it became known as the \"paper of Lord Cai.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cai_Lun"
+    },
+    {
+      "date": "8th century",
+      "title": "From East Asia to Baghdad",
+      "text": "After spreading to Vietnam, Korea, and Japan, papermaking took root in **Central Asia** and reached the **Abbasid Caliphate**—where parchment was scarce and papyrus grew primarily in Egypt. Craftsmen pulped hemp and flax rags and ropes, adopting **trip hammers** to beat fibers and polishing starched sheets until shiny. Paper was manufactured in Baghdad by 793; later, the city’s bazaar boasted a dedicated Paper Market lined with more than 100 paper and booksellers’ shops, turning the craft into a major urban industry.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_paper"
+    },
+    {
+      "date": "1282",
+      "title": "Water power in Aragon",
+      "text": "From Islamic Iberia—where papermaking was well established at Xàtiva by **1150**—the craft crossed into Christian Europe. In 1282, King **Peter III of Aragon** decreed the earliest clearly documented **water-powered paper mill** in Europe, exempting local Muslim papermakers from working there and protecting their right to keep beating pulp by hand—a concession reflecting apparent local resentment. As papermaking centers multiplied across Italy from the late 13th century, paper fell to one-sixth the price of parchment and continued dropping, preparing Europe for print.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_paper"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The word \"paper\" derives from Ancient Greek papyrus, yet papyrus is not true paper. Egyptian sheets laminated crosswise strips of plant pith that split along vertical seams when rolled repeatedly, whereas **true paper** breaks fibers down through maceration into sheets with **no natural weak direction**. That shared name has long led even scholars to confuse the two and question China’s invention of papermaking.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_paper"
+    },
+    {
+      "text": "Switching from bamboo scrolls to paper let readers **carry whole books by hand** instead of hauling them by cart. Personal collections boomed, and from the 4th century to around 1500, China’s largest library collections were roughly **three to four times larger** than Europe’s biggest—the Tang imperial library held some 5,000 to 6,000 titles in AD 721, centuries before mechanical printing helped European libraries catch up.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_paper"
+    },
+    {
+      "text": "Around **AD 589**, Chinese scholar-official Yan Zhitui wrote that he dared not use paper carrying quotations from the Confucian Five Classics or the names of sages for toilet purposes. That passing taboo is one of the earliest recorded references to **toilet paper**, showing plain sheets already served for hygiene in China. In AD 851, a visiting Arab traveler remarked on the custom, noting that the Chinese did not wash with water afterward but only wiped with paper.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_paper"
+    },
+    {
+      "text": "According to an 11th-century Persian historian, Chinese prisoners captured at the **Battle of Talas in AD 751** carried papermaking to Samarkand, launching its westward spread. Yet no contemporary Arab account mentions it, and a Chinese captive who returned home listed weavers, painters, goldsmiths, and silversmiths among the prisoners—but no papermakers. Archaeological finds indicate paper was already used in **Samarkand decades before 751**, making the famous prisoner story unlikely to be factual.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_paper"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q229235",
+      "reason": "Eastern Han court official who standardized a cheaper recipe of tree bark, hemp waste, old rags, and fishing nets in AD 105, helping paper replace bamboo and silk."
+    },
+    {
+      "qid": "Q1261053",
+      "reason": "Depended on plentiful, affordable paper sheets and expanded China’s lead in book production from the late Tang dynasty onward."
+    },
+    {
+      "qid": "Q494235",
+      "reason": "Produced on paper in AD 868, the world’s earliest known woodblock-printed book demonstrates how widely available the medium had become in China."
+    },
+    {
+      "qid": "Q953729",
+      "reason": "During the Song dynasty, the Chinese government used paper to issue the world’s earliest known printed money."
+    },
+    {
+      "qid": "Q492415",
+      "reason": "An 11th-century Persian account claimed Chinese prisoners from this AD 751 battle brought papermaking to Samarkand, though archaeology shows paper was already there decades earlier."
+    },
+    {
+      "qid": "Q158075",
+      "reason": "Printed in the 1450s—including copies on paper—this landmark book helped mechanical printing close Europe’s long gap with Chinese libraries."
+    }
+  ],
+  "meta": {
+    "qid": "Q1811550",
+    "locale": "en",
+    "subjectDates": "c. 141 BC",
+    "approvedAt": "2026-12-22T15:39:27.853Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "checker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "revisor": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "rechecker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}

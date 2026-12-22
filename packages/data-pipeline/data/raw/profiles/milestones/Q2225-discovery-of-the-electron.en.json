@@ -1,0 +1,122 @@
+{
+  "overview": "For most of the 19th century, scientists treated atoms as indivisible building blocks of matter, while glowing glass discharge tubes produced puzzling \"cathode rays\" that physicists debated as either waves or streams of charged gas molecules. In 1897 at Cambridge's Cavendish Laboratory, British physicist J. J. Thomson deflected the rays with magnetic and electric fields and measured their mass-to-charge ratio; combined with charge estimates over the next two years, the results pointed to negatively charged particles more than a thousand times lighter than a hydrogen atom. Calling them \"corpuscles,\" Thomson argued they were universal constituents inside every atom, a discovery tied to research on electrical conduction in gases that won him the 1906 Nobel Prize in Physics. Renamed electrons, they became the cornerstone of modern atomic theory, quantum mechanics, and the electronics powering cathode-ray displays, semiconductors, and computers.",
+  "keyMoments": [
+    {
+      "date": "1883",
+      "title": "Electrostatic deflection fails",
+      "text": "German physicist **Heinrich Hertz** tried to prove that cathode rays were electrically neutral by passing them between charged metal plates inside a glass tube. When the glowing beam refused to bend, he took the result as evidence against charged particles, reinforcing arguments that the rays behaved like waves. Fourteen years later, **J. J. Thomson** identified the flaw: Hertz had placed the plates inside a conductive region of the tube, creating a **screening effect** that shielded the beam from the applied field.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Electron"
+    },
+    {
+      "date": "1897",
+      "title": "Bending rays in a high vacuum",
+      "text": "At Cambridge's Cavendish Laboratory, **J. J. Thomson** pumped a glass discharge tube far emptier than earlier experimenters had and placed parallel aluminum plates along the beam. When the upper plate turned negative, the glowing spot on the far wall shifted down; reversing the battery moved it up. Balancing electric and magnetic forces yielded a **mass-to-charge ratio** over a thousand times lower than hydrogen's ion—measured around the same time by **Emil Wiechert** and Walter Kaufmann—yet Thomson proposed the particles were universal building blocks inside every atom.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._J._Thomson"
+    },
+    {
+      "date": "1909–1911",
+      "title": "Oil drops pin down the charge",
+      "text": "Earlier efforts by Thomson's team relied on clouds of electrified water mist, which vanished too fast for steady readings. American physicists **Robert Millikan** and **Harvey Fletcher** switched to oil droplets instead, balancing them in midair against gravity with an electric field. Their **oil-drop experiment**, carried out in 1909 and published in 1911, could measure the charge on as few as 1 to 150 ions—replacing a volatile mist with a precision gauge of electricity's basic unit.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Electron"
+    },
+    {
+      "date": "1913",
+      "title": "Discrete orbits unlock hydrogen's light",
+      "text": "Building on **Ernest Rutherford**'s picture of a dense, positively charged nucleus ringed by light electrons, Danish physicist **Niels Bohr** proposed that those electrons occupy **quantized energy states** set by angular momentum. An electron could shift between levels only by absorbing or emitting a photon of a matching frequency. That rule accurately reproduced hydrogen's spectral lines, yet failed to explain line intensities or the spectra of more complex atoms.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Electron"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Few families capture wave–particle duality quite like the Thomsons. **J. J. Thomson** won the 1906 Nobel Prize in Physics for work on electricity in gases that led to treating the electron as a particle. Thirty-one years later, his son **George Paget Thomson** shared the 1937 Nobel Prize with Clinton Davisson after diffracting electrons through thin metal films—effectively showing that the very same electron behaves as a wave.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Paget_Thomson"
+    },
+    {
+      "text": "Rubbing amber with fur to pick up tiny objects caught the attention of the ancient Greeks, and in 1600 English scientist William Gilbert drew on Latin \"ēlectrum\" (from Greek **\"ēlektron\"**) to coin Neo-Latin \"electrica\" for similar substances. Nearly three centuries later, Irish physicist George Johnstone Stoney blended \"electric\" and \"ion\" into \"electron\" in 1891 to name the fundamental unit of electricity. The resulting **-on suffix** later became the naming pattern for subatomic particles like the proton and neutron.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Electron"
+    },
+    {
+      "text": "Even after colleagues rallied behind Stoney's term—championed by George Francis FitzGerald, Joseph Larmor, and Hendrik Lorentz—the discoverer himself resisted it. Thomson insisted on **\"corpuscle\"** because other physicists were talking loosely about both \"negative\" and \"positive electrons,\" whereas he defined his particle as strictly negative. He kept calling them corpuscles in his 1906 Nobel Prize speech and only **relented by 1914**, adopting \"electron\" in print.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/J._J._Thomson"
+    },
+    {
+      "text": "Following his 1897 experiments, few physicists believed pieces smaller than atoms could exist. Years later, Thomson recalled a distinguished physicist who had attended his lecture at London's Royal Institution confessing he thought Thomson had been **\"pulling their legs\"**. That skepticism was only partly misplaced: while electrons really do sit inside every atom, Thomson's boldest claim—that they were the **only constituents of atoms**—turned out to be wrong.",
+      "isLegend": false,
+      "sourceUrl": "https://history.aip.org/exhibits/electron/jjelectr.htm"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q47285",
+      "reason": "Directed the 1897 Cavendish Laboratory experiments that bent cathode rays electrically and magnetically, identifying the electron as a subatomic constituent of all atoms."
+    },
+    {
+      "qid": "Q130975",
+      "reason": "With Harvey Fletcher, balanced charged oil droplets in an electric field beginning in 1909 to measure the electron's elementary charge with high precision."
+    },
+    {
+      "qid": "Q9123",
+      "reason": "Thomson's former student, whose nuclear model replaced Thomson's \"plum pudding\" atom and placed electrons outside a dense, positively charged core."
+    },
+    {
+      "qid": "Q41257",
+      "reason": "His 1883 failure to deflect cathode rays with charged plates—later traced to conductive gas screening the field—reinforced doubts that the rays were particles."
+    },
+    {
+      "qid": "Q134085",
+      "reason": "Showed in 1895 that cathode rays deposit negative electric charge, setting up Thomson's experiment proving the charge could not be separated from the rays."
+    },
+    {
+      "qid": "Q57063",
+      "reason": "Sent cathode rays through thin metal foils and gases, yielding evidence that if the rays were particles, they had to be far smaller than atoms."
+    },
+    {
+      "qid": "Q41269",
+      "reason": "Demonstrated in 1900 that radioactive beta rays carried the same mass-to-charge ratio as cathode rays, confirming electrons exist inside atoms."
+    },
+    {
+      "qid": "Q41688",
+      "reason": "Suggested in 1892 that electron mass might arise from electric charge and helped preserve Stoney's term \"electron\" against a 1906 proposal to rename it."
+    },
+    {
+      "qid": "Q133222",
+      "reason": "Independently confirmed the electron's wave nature in 1927 by reflecting electrons off a nickel crystal, sharing the 1937 Nobel Prize with George Paget Thomson."
+    },
+    {
+      "qid": "Q1515631",
+      "reason": "Demonstrated solid-state control of electrons in semiconductors in 1947, launching electronics that largely replaced vacuum tubes."
+    }
+  ],
+  "meta": {
+    "qid": "Q2225",
+    "locale": "en",
+    "subjectDates": "1897",
+    "approvedAt": "2026-12-22T15:43:00.666Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "checker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "revisor": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      },
+      "rechecker": {
+        "model": "gemini-4-helium",
+        "thinkingLevel": "xhigh"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "1c6f802370d9e753",
+    "approval": "checker",
+    "revised": true
+  }
+}
