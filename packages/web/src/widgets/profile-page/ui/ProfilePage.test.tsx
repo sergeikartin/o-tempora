@@ -1,13 +1,27 @@
 import type { MarkDataset, Person, Profile } from '@o-tempora/shared-types';
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+} from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
+import { trackEvent } from '../../../shared/lib/track-event';
 import {
   buildPersonEnvironment,
   buildProfileEnvironment,
 } from '../model/environment';
 import { ProfilePage } from './ProfilePage';
 
-afterEach(cleanup);
+vi.mock('../../../shared/lib/track-event', () => ({
+  trackEvent: vi.fn(),
+}));
+
+afterEach(() => {
+  cleanup();
+  vi.mocked(trackEvent).mockClear();
+});
 
 const LEONARDO: Person = {
   id: 'p-leo',
@@ -298,4 +312,141 @@ test('World Events link directly to Profile Page or timeline and timeline clicks
   expect(
     container.querySelector('[data-event-highlighted="true"]'),
   ).toBeTruthy();
+});
+
+test('marks ProfileTimeline as stuck only when scrolled past its sticky sentinel', () => {
+  let observerCallback: IntersectionObserverCallback | undefined;
+  const disconnect = vi.fn();
+  class MockIntersectionObserver implements IntersectionObserver {
+    readonly root = null;
+    readonly rootMargin = '';
+    readonly scrollMargin = '';
+    readonly thresholds = [0];
+    constructor(cb: IntersectionObserverCallback) {
+      observerCallback = cb;
+    }
+    observe = vi.fn();
+    unobserve = vi.fn();
+    disconnect = disconnect;
+    takeRecords = () => [];
+  }
+  const originalIO = globalThis.IntersectionObserver;
+  vi.stubGlobal('IntersectionObserver', MockIntersectionObserver);
+
+  try {
+    const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+    const { container, unmount } = render(
+      <ProfilePage env={env} profile={PROFILE} />,
+    );
+    const timeline = container.querySelector('[data-profile-timeline]');
+    expect(timeline?.getAttribute('data-stuck')).toBeNull();
+
+    const trigger = (isIntersecting: boolean, top: number) => {
+      act(() => {
+        observerCallback?.(
+          [
+            {
+              isIntersecting,
+              boundingClientRect: { top } as DOMRectReadOnly,
+            } as IntersectionObserverEntry,
+          ],
+          {} as IntersectionObserver,
+        );
+      });
+    };
+
+    // Sentinel below the viewport at initial load: not stuck
+    trigger(false, 600);
+    expect(timeline?.getAttribute('data-stuck')).toBeNull();
+
+    // Sentinel scrolled above the viewport: stuck
+    trigger(false, -1);
+    expect(timeline?.getAttribute('data-stuck')).toBe('true');
+
+    // Sentinel scrolled back into view: no longer stuck
+    trigger(true, 10);
+    expect(timeline?.getAttribute('data-stuck')).toBeNull();
+
+    unmount();
+    expect(disconnect).toHaveBeenCalledTimes(1);
+  } finally {
+    vi.stubGlobal('IntersectionObserver', originalIO);
+  }
+});
+
+test('tracks low-cardinality analytics events for Profile Page interactions', () => {
+  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+  const { container } = render(<ProfilePage env={env} profile={PROFILE} />);
+
+  // Masthead links
+  fireEvent.click(screen.getByRole('link', { name: /View on Timeline/i }));
+  expect(trackEvent).toHaveBeenLastCalledWith('profile_view_on_timeline', {
+    entityType: 'person',
+  });
+
+  fireEvent.click(screen.getByRole('link', { name: /Wikipedia/i }));
+  expect(trackEvent).toHaveBeenLastCalledWith('profile_external_link', {
+    kind: 'wikipedia',
+  });
+
+  // Timeline mark click (moment + event)
+  fireEvent.click(screen.getByRole('button', { name: /The Last Supper/i }));
+  expect(trackEvent).toHaveBeenLastCalledWith('profile_timeline_click', {
+    kind: 'moment',
+  });
+
+  fireEvent.click(screen.getByRole('button', { name: /Italian Wars/i }));
+  expect(trackEvent).toHaveBeenLastCalledWith('profile_timeline_click', {
+    kind: 'event',
+  });
+
+  // Scope & event filters (no-op clicks do not fire)
+  vi.mocked(trackEvent).mockClear();
+  fireEvent.click(screen.getByRole('button', { name: 'All peers' }));
+  expect(trackEvent).toHaveBeenLastCalledWith('profile_filter_change', {
+    filter: 'peers',
+    value: 'all',
+  });
+  vi.mocked(trackEvent).mockClear();
+  fireEvent.click(screen.getByRole('button', { name: 'All peers' }));
+  expect(trackEvent).not.toHaveBeenCalled();
+
+  fireEvent.click(screen.getByRole('tab', { name: /All \(/i }));
+  expect(trackEvent).toHaveBeenLastCalledWith('profile_filter_change', {
+    filter: 'events',
+    value: 'all',
+  });
+
+  // Peer peek open (closing does not fire) + inline peek link
+  const verrBtn = screen.getByRole('button', {
+    name: /Andrea del Verrocchio/i,
+  });
+  fireEvent.click(verrBtn);
+  expect(trackEvent).toHaveBeenLastCalledWith('profile_entity_click', {
+    section: 'peers',
+    target: 'peek',
+  });
+  const peekLink = container.querySelector('[data-inline-peek="p-verr"] a');
+  expect(peekLink).toBeTruthy();
+  if (peekLink) fireEvent.click(peekLink);
+  expect(trackEvent).toHaveBeenLastCalledWith('profile_entity_click', {
+    section: 'peers',
+    target: 'timeline',
+  });
+  vi.mocked(trackEvent).mockClear();
+  fireEvent.click(verrBtn);
+  expect(trackEvent).not.toHaveBeenCalled();
+
+  // Profiled peer link & World Event link
+  fireEvent.click(screen.getByRole('link', { name: /Michelangelo/i }));
+  expect(trackEvent).toHaveBeenLastCalledWith('profile_entity_click', {
+    section: 'peers',
+    target: 'profile',
+  });
+
+  fireEvent.click(screen.getByRole('link', { name: /Italian Wars/i }));
+  expect(trackEvent).toHaveBeenLastCalledWith('profile_entity_click', {
+    section: 'events',
+    target: 'timeline',
+  });
 });

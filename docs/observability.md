@@ -25,6 +25,11 @@ The HTML entries load Umami directly. The dev server strips the script to suppre
 | `selection_open_link` | | Entity Link resolves on arrival or through browser history |
 | `landing_curiosity_select` | `curiosity`, `method` (chip, stepper) | Visitor picks a Curiosity |
 | `landing_cta_click` | `curiosity` | Landing CTA click |
+| `profile_view_on_timeline` | `entityType` | Profile Page masthead "View on Timeline" click |
+| `profile_external_link` | `kind` (wikipedia, source) | Profile Page Wikipedia or source link click |
+| `profile_timeline_click` | `kind` (moment, event) | Profile Timeline Key Moment or World Event mark click |
+| `profile_filter_change` | `filter` (geo, peers, events), `value` | Profile Page World Around Them filter change |
+| `profile_entity_click` | `section` (peers, events), `target` (profile, timeline, peek) | Profile Page peer, World Event, or inline peek link click |
 
 `period` is the viewport center’s century bucket, such as “1800s” or “3rd century BCE.” `curiosity` is an ID from the fixed Curiosity list. `landing_curiosity_select` records a visitor’s chip or stepper action. Opening a Curiosity from the Landing Page hash emits no selection event.
 

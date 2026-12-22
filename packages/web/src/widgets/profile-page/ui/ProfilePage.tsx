@@ -10,6 +10,7 @@ import {
   entityLinkSearch,
   type ProfileAnchor,
 } from '../../../shared/lib/entity';
+import { trackEvent } from '../../../shared/lib/track-event';
 import { m } from '../../../shared/paraglide/messages.js';
 import { RichText } from '../../../shared/ui';
 import {
@@ -163,6 +164,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
     setExpandedGroups((prev) => ({ ...prev, [key]: !prev[key] }));
 
   function focusMoment(index: number) {
+    trackEvent('profile_timeline_click', { kind: 'moment' });
     setHighlightedMoment(index);
     const prefersReducedMotion = window.matchMedia?.(
       '(prefers-reduced-motion: reduce)',
@@ -174,6 +176,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
   }
 
   function focusEvent(ev: LifetimeEvent) {
+    trackEvent('profile_timeline_click', { kind: 'event' });
     setPinnedEventId(ev.id);
     const el = eventRefs.current[ev.id];
     if (el) {
@@ -188,6 +191,9 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
   }
 
   function togglePeerPeek(peer: ContemporaryPerson) {
+    if (peek?.id !== peer.person.id) {
+      trackEvent('profile_entity_click', { section: 'peers', target: 'peek' });
+    }
     setPeek((prev) =>
       prev?.id === peer.person.id
         ? null
@@ -220,6 +226,12 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
         <a
           className={styles.inlinePeekLink}
           href={timelineEntityHref(peek.slug)}
+          onClick={() =>
+            trackEvent('profile_entity_click', {
+              section: 'peers',
+              target: 'timeline',
+            })
+          }
         >
           {m.profileOpenOnTimeline()}
         </a>
@@ -274,6 +286,12 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
             <a
               className={styles.connectedPeerCard}
               href={profilePageHref(peer.person.slug)}
+              onClick={() =>
+                trackEvent('profile_entity_click', {
+                  section: 'peers',
+                  target: 'profile',
+                })
+              }
               {...commonHandlers}
             >
               {inner}
@@ -318,6 +336,12 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
           <a
             className={styles.peerBtn}
             href={profilePageHref(peer.person.slug)}
+            onClick={() =>
+              trackEvent('profile_entity_click', {
+                section: 'peers',
+                target: 'profile',
+              })
+            }
             {...commonHandlers}
           >
             {rowInner}
@@ -390,6 +414,12 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                   <a
                     className={styles.connectedPeerCard}
                     href={profilePageHref(c.slug)}
+                    onClick={() =>
+                      trackEvent('profile_entity_click', {
+                        section: 'peers',
+                        target: 'profile',
+                      })
+                    }
                     {...handlers}
                   >
                     {inner}
@@ -398,7 +428,13 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                   <button
                     type="button"
                     className={styles.connectedPeerCard}
-                    onClick={() =>
+                    onClick={() => {
+                      if (peek?.id !== c.slug) {
+                        trackEvent('profile_entity_click', {
+                          section: 'peers',
+                          target: 'peek',
+                        });
+                      }
                       setPeek((prev) =>
                         prev?.id === c.slug
                           ? null
@@ -410,8 +446,8 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                               tagline: stripTrailingYears(c.tagline),
                               slug: c.slug,
                             },
-                      )
-                    }
+                      );
+                    }}
                     aria-expanded={peek?.id === c.slug}
                     {...handlers}
                   >
@@ -471,6 +507,11 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                 <a
                   className={styles.timelineBtn}
                   href={timelineEntityHref(env.subject.slug)}
+                  onClick={() =>
+                    trackEvent('profile_view_on_timeline', {
+                      entityType: env.subjectType,
+                    })
+                  }
                 >
                   {m.profileViewOnTimeline()}
                 </a>
@@ -479,6 +520,9 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                   href={profile.wikipediaUrl}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() =>
+                    trackEvent('profile_external_link', { kind: 'wikipedia' })
+                  }
                 >
                   {m.profileWikipedia()}
                 </a>
@@ -585,6 +629,11 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                         href={km.sourceUrl}
                         target="_blank"
                         rel="noopener noreferrer"
+                        onClick={() =>
+                          trackEvent('profile_external_link', {
+                            kind: 'source',
+                          })
+                        }
                       >
                         {m.profileSourceLink()}
                       </a>
@@ -630,6 +679,9 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                       href={fact.sourceUrl}
                       target="_blank"
                       rel="noopener noreferrer"
+                      onClick={() =>
+                        trackEvent('profile_external_link', { kind: 'source' })
+                      }
                     >
                       {m.profileSourceLink()}
                     </a>
@@ -668,7 +720,15 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                   geoScope === 'nearby' ? styles.pillActive : styles.pill
                 }
                 aria-pressed={geoScope === 'nearby'}
-                onClick={() => setGeoScope('nearby')}
+                onClick={() => {
+                  if (geoScope !== 'nearby') {
+                    trackEvent('profile_filter_change', {
+                      filter: 'geo',
+                      value: 'nearby',
+                    });
+                  }
+                  setGeoScope('nearby');
+                }}
               >
                 {m.profileScopeNearby()}
               </button>
@@ -676,7 +736,15 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                 type="button"
                 className={geoScope === 'all' ? styles.pillActive : styles.pill}
                 aria-pressed={geoScope === 'all'}
-                onClick={() => setGeoScope('all')}
+                onClick={() => {
+                  if (geoScope !== 'all') {
+                    trackEvent('profile_filter_change', {
+                      filter: 'geo',
+                      value: 'all',
+                    });
+                  }
+                  setGeoScope('all');
+                }}
               >
                 {m.profileScopeWorld()}
               </button>
@@ -688,7 +756,15 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                   peerScope === 'profiled' ? styles.pillActive : styles.pill
                 }
                 aria-pressed={peerScope === 'profiled'}
-                onClick={() => setPeerScope('profiled')}
+                onClick={() => {
+                  if (peerScope !== 'profiled') {
+                    trackEvent('profile_filter_change', {
+                      filter: 'peers',
+                      value: 'profiled',
+                    });
+                  }
+                  setPeerScope('profiled');
+                }}
               >
                 {m.profileScopeProfiled()}
               </button>
@@ -698,7 +774,15 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                   peerScope === 'all' ? styles.pillActive : styles.pill
                 }
                 aria-pressed={peerScope === 'all'}
-                onClick={() => setPeerScope('all')}
+                onClick={() => {
+                  if (peerScope !== 'all') {
+                    trackEvent('profile_filter_change', {
+                      filter: 'peers',
+                      value: 'all',
+                    });
+                  }
+                  setPeerScope('all');
+                }}
               >
                 {m.profileScopeAllPeers()}
               </button>
@@ -874,6 +958,12 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                       : styles.evFilterBtn
                   }
                   onClick={() => {
+                    if (eventMode !== key) {
+                      trackEvent('profile_filter_change', {
+                        filter: 'events',
+                        value: key,
+                      });
+                    }
                     setEventMode(key);
                     setPinnedEventId(null);
                   }}
@@ -967,6 +1057,12 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                           ev.hasProfile
                             ? profilePageHref(ev.slug)
                             : timelineEntityHref(ev.slug)
+                        }
+                        onClick={() =>
+                          trackEvent('profile_entity_click', {
+                            section: 'events',
+                            target: ev.hasProfile ? 'profile' : 'timeline',
+                          })
                         }
                         {...evHandlers}
                       >

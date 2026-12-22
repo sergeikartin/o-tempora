@@ -1,17 +1,36 @@
+.stickySentinel {
+  height: 1px;
+  margin-top: 28px;
+  margin-bottom: -1px;
+  pointer-events: none;
+}
+
 .timelineCard {
   position: sticky;
   top: 0;
   z-index: 20;
-  margin-top: 28px;
   background-color: var(--color-bg-base);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-lg);
   overflow: visible;
+  transition: box-shadow var(--motion-duration-fast) var(--motion-easing);
+}
+
+.timelineCard[data-stuck="true"] {
+  box-shadow:
+    0 10px 24px -6px
+    color-mix(in srgb, var(--color-text-primary) 18%, transparent),
+    0 2px 6px -2px
+    color-mix(in srgb, var(--color-text-primary) 10%, transparent);
 }
 
 @media (max-width: 960px), (max-height: 680px) {
   .timelineCard {
     position: relative;
+  }
+
+  .timelineCard[data-stuck="true"] {
+    box-shadow: none;
   }
 }
 

@@ -218,6 +218,7 @@ export function ProfilePageApp() {
           ? datasets.conflicts.find((c) => c.id === result.id)
           : datasets.milestones.find((ms) => ms.id === result.id);
     if (!entity) return;
+    trackEvent('search_jump', { entityType: result.entityType });
     if (entity.hasProfile) {
       navigateTo(profilePageHref(entity.slug));
       return;
@@ -271,6 +272,7 @@ export function ProfilePageApp() {
             onOpenAbout={() => {
               setIsHelpOpen(false);
               setIsAboutOpen(true);
+              trackEvent('about_open');
             }}
           />
         )}
