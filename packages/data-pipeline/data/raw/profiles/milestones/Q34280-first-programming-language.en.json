@@ -1,0 +1,94 @@
+{
+  "overview": "Before the mid-1940s, programmable computers had to be instructed through machine-specific numeric codes, punched tape, or physical rewiring, as with ENIAC. Between 1942 and 1945, German civil engineer Konrad Zuse designed Plankalkül (Plan Calculus), the first high-level programming language created for a computer. Far beyond basic arithmetic, his notation constructed arrays and hierarchical records out of single yes-or-no bits while introducing assignment statements, conditionals, loops, and reusable subprograms. Cut off by World War II and never run on Zuse's own Z-series machines, the full specification remained unpublished until 1972 and uncompiled until 1975, yet it anticipated the core architecture of modern software decades ahead of its time.",
+  "keyMoments": [
+    {
+      "date": "1939",
+      "title": "Conception in a 1939 notebook",
+      "text": "After finishing his mechanical Z1 computer in 1938, German engineer **Konrad Zuse**—self-taught in computing—discovered that the diagram system he had invented for switching circuits already existed as **propositional calculus**. Because simple logic alone could not express even basic arithmetic, he began seeking a broader formal language capable of describing complete procedures. In May 1939, he recorded in his notebook a plan to build a **calculus of plans**, setting out to bridge mathematical logic and programmable machines.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
+    },
+    {
+      "date": "1942–1945",
+      "title": "Drafted during wartime collapse",
+      "text": "Between 1942 and 1945, Zuse expanded his notation into a complete language equipped with loops, conditionals, subroutines, and structured data built from single bits. As Allied bombing destroyed his earlier computers, he evacuated his surviving **Z4 machine** to the Alpine village of Hinterstein and finished an unpublished **1945 book manuscript**. While the American **ENIAC still required physical rewiring** for every new task, Nazi Germany's collapse prevented Zuse from submitting his work and kept it hidden for years.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
+    },
+    {
+      "date": "1948",
+      "title": "An overlooked public debut",
+      "text": "Barred by postwar Allied restrictions from building computers, Zuse introduced his system in a **1948 Archiv der Mathematik paper** and presented it at the annual meeting of German applied mathematicians. Although he also lectured on the language at the University of Munich that winter, the proposal attracted little notice. Swiss pioneer **Heinz Rutishauser**, who later helped create **ALGOL**, recognized it as the very first attempt at an algorithmic language—lamenting that it never received the attention it deserved.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
+    },
+    {
+      "date": "1972–2000",
+      "title": "Waking a Sleeping Beauty",
+      "text": "In 1957, Zuse had voiced hope that his neglected notation would eventually come to life after years of obscurity. That revival began when the language was **republished with commentary in 1972**, bringing his decades-old design back into view. Three years later, **Joachim Hohmann** built the **first compiler** for his 1975 dissertation, followed by independent implementations at the Free University of Berlin in 1998 and 2000 that ran Zuse's wartime language half a century after its creation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To prove his notation could move beyond arithmetic, Zuse **learned to play chess** specifically to translate the game's rules into formal logic. A chessboard packed complex data structures into a compact space, convincing him that a language able to express chess could handle general computing tasks. As early as 1938, while his machines were still mechanical, he predicted to friends that a computer would defeat the **world chess champion within 50 years**.",
+      "isLegend": false,
+      "sourceUrl": "https://history.computer.org/pioneers/zuse.html"
+    },
+    {
+      "text": "Unlike modern code read left to right on a single line, every instruction in Plankalkül spanned **multiple stacked rows** like a layered grid. Separate tiers tracked variable kinds, variable numbers, component indices, and data types, with vertical lines connecting index variables across rows. While nearly all of its concepts reappeared in later software, this **two-dimensional notation** remained an oddity—and implementers in the 1990s had to devise a linear version to transcribe it.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
+    },
+    {
+      "text": "Traditional mathematics had no symbol for updating a stored value, since writing Z + 1 = Z is a contradiction. Zuse solved this with an explicit **assignment operator**—a right-pointing arrow (⇒) he called the yields-sign—placing the expression on the left and the target variable on the right. At the **1958 Zurich ALGOL conference**, European delegates proposed adopting Zuse's symbol, but the American delegation insisted on := instead.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
+    },
+    {
+      "text": "In a 1946 report illustrating how future machines running Plankalkül could transcend number-crunching, Zuse imagined feeding a computer basic specifications for a **welded-steel arch bridge**, including its spans, length, and clearances. In return, the machine would calculate the statics, estimate weights and costs, and mechanically draft **complete construction blueprints**. Long before computer-aided design existed, he envisioned software taking an engineering project from rough parameters to finished drawings.",
+      "isLegend": false,
+      "sourceUrl": "https://www.math.berlin/mathematiker/konrad-zuse.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q362",
+      "reason": "Allied bombing destroyed Zuse's earlier computers and forced him into Alpine exile in Hinterstein, where he completed Plankalkül in 1945 while Germany's collapse and postwar restrictions delayed its publication and use."
+    },
+    {
+      "qid": "Q41585",
+      "reason": "Hilbert and Wilhelm Ackermann's textbook on mathematical logic helped guide Zuse from relay circuits to formal computing, and Plankalkül borrowed the German term Kalkül from Hilbert's formal-system tradition."
+    },
+    {
+      "qid": "Q169399",
+      "reason": "While Zuse was designing Plankalkül's high-level syntax in 1945, the contemporaneous American ENIAC had no compiler and still had to be reprogrammed for each task by physically changing wire connections."
+    },
+    {
+      "qid": "Q7251",
+      "reason": "Zuse later noted that Turing tackled the same bridge between mathematical logic and computation from the theoretical side in England while Zuse approached it through engineering in Germany."
+    },
+    {
+      "qid": "Q11641",
+      "reason": "While Zuse envisioned an automatic translator for Plankalkül only on paper in the 1940s, Hopper built the pioneering A-0 compiler in 1952 and helped turn high-level programming into practical software."
+    }
+  ],
+  "meta": {
+    "qid": "Q34280",
+    "locale": "en",
+    "subjectDates": "1942",
+    "approvedAt": "2026-12-22T16:41:07.183Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "d69d01683b2834bd",
+    "approval": "checker",
+    "revised": false
+  }
+}

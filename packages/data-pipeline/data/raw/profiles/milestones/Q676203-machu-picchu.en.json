@@ -1,0 +1,98 @@
+{
+  "overview": "As the Inca state expanded outward from Cusco across the Peruvian Andes in the 15th century, Emperor Pachacuti commissioned a stone retreat on a mountain saddle 2,430 meters above sea level overlooking the Urubamba River. Built around 1450—though radiocarbon dating suggests occupation began around 1420—Machu Picchu combined roughly 200 mortarless dry-stone buildings, ritual monuments such as the Temple of the Sun and the Intihuatana stone, and steep agricultural terraces for a seasonal royal court and its permanent staff. Abandoned around the 1530s during the Spanish conquest, the overgrown citadel remained largely unknown to the wider world until American historian Hiram Bingham III brought it to international attention in 1911. Designated a UNESCO World Heritage Site in 1983, it now stands as the most recognizable monument of Inca architecture and engineering, drawing over 1.5 million visitors a year.",
+  "keyMoments": [
+    {
+      "date": "c. 1420–1450",
+      "title": "Construction of a royal mountain retreat",
+      "text": "Inca emperor **Pachacuti** established a stone country palace on the eastern face of the Peruvian Andes after conquering the lower Urubamba Valley. Colonial Spanish accounts placed his rise in 1438 and the estate’s founding between 1440 and 1450. **Radiocarbon dating** of bones and teeth from 26 buried retainers, however, pushed active occupation back to about **AD 1420**—at least two decades earlier. Showing little wear from heavy construction labor, those skeletons indicate the palace was already hosting royal courts.",
+      "sourceUrl": "https://news.yale.edu/2021/08/04/machu-picchu-older-expected-study-reveals"
+    },
+    {
+      "date": "c. 1530s",
+      "title": "End of imperial occupation",
+      "text": "After Pachacuti’s death, his royal lineage maintained the estate for decades until the **Spanish conquest** shattered Inca rule. Around the 1530s, its estimated 750 residents—possibly thinned by **smallpox** spreading ahead of European forces—departed, leaving no contemporary written record. Late 16th-century Spanish documents still noted local indigenous talk of returning, yet **dense vegetation** steadily reclaimed the stone plazas and agricultural terraces. For more than three centuries, the ridge-top citadel remained virtually unknown outside the surrounding valleys.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu"
+    },
+    {
+      "date": "1911–1915",
+      "title": "International rediscovery and excavation",
+      "text": "Searching for the lost Neo-Inca capital, Yale historian **Hiram Bingham III** reached the ridge on 24 July 1911 behind local farmer Melchor Arteaga, who brought him to Quechua families farming terraces before one farmer’s 11-year-old son, Pablito, led him to the main ruins. Returning from 1912 to 1915 with **National Geographic** backing, his teams cleared, mapped, and excavated the granite complex, bringing it international fame. They also shipped thousands of vessels, metal objects, and human bones to Yale—collections returned to **Cusco** a century later.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu"
+    },
+    {
+      "date": "1983",
+      "title": "Global protection amid a visitor surge",
+      "text": "Two years after Peru designated 325.92 square kilometers around the citadel a **Historic Sanctuary**, UNESCO inscribed the ruins and surrounding Andean cloud forest as a mixed cultural and natural **World Heritage Site**. Global recognition helped fuel a steep travel boom, with annual visits quadrupling since 2000 to surpass **1.5 million** in 2025. To protect the fragile terraces and mountain wildlife from overcrowding and degradation, Peruvian authorities enforce a no-fly zone, regulated entry systems, and daily caps of 4,500 to 5,600 visitors.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The famous citadel has probably gone by the wrong mountain’s name for over a century. Comparing late 16th-century Spanish accounts, a 1904 atlas, and Hiram Bingham’s own field notes, researchers concluded that its builders likely called the town **Huayna Picchu**—or simply **Picchu**—after the rocky summit closest to the ruins. Even after locals gave him that name in 1911 and 1912, Bingham popularized the name of the higher nearby peak instead.",
+      "isLegend": false,
+      "sourceUrl": "https://today.uic.edu/study-reconsiders-name-of-perus-machu-picchu/"
+    },
+    {
+      "text": "Geological mapping suggests the citadel was placed deliberately atop an **X-shaped intersection of tectonic faults**. Those deep fractures pre-cracked the hard granite along natural planes of weakness, dramatically reducing the labor needed to carve blocks for mortarless walls too tight for a credit card. Buildings, terraces, and stairs follow the faults’ exact angles, while the natural fissures channeled mountain water to the ridge and aided **subsurface drainage**—work one geologist estimates took roughly two-thirds of the entire building effort.",
+      "isLegend": false,
+      "sourceUrl": "https://www.eurekalert.org/news-releases/463921"
+    },
+    {
+      "text": "Ancient DNA from 34 burials shows the estate’s permanent staff, known as **yanacona**, formed a surprisingly cosmopolitan community. Few came from the Inca heartland around Cusco or Lake Titicaca; instead, their ancestry spanned the Pacific coast, the Andean highlands, and **Amazonia**, with roughly a third showing significant Amazonian roots from at least two zones. Many carried mixed ancestries from distant regions and lay together in the same burial caves, reflecting lives intertwined after imperial resettlement.",
+      "isLegend": false,
+      "sourceUrl": "https://news.yale.edu/2023/07/26/dna-analysis-offers-new-insights-diverse-community-machu-picchu"
+    },
+    {
+      "text": "Reaching the **Temple of the Three Windows** in July 1911, Hiram Bingham spotted an awkward reminder that he was not first: a charcoal inscription left by Peruvian explorer **Agustín Lizárraga**, who had cleared undergrowth to the ruins in 1902. Bingham initially wrote in his pocket field journal that Lizárraga was the site’s discoverer and credited him in early talks and books. By the time he published Lost City of the Incas, however, Bingham had dropped Lizárraga and claimed the discovery himself.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q28573",
+      "reason": "Machu Picchu was built as a royal mountain estate for Emperor Pachacuti, whose conquests launched the rapid expansion of the Inca Empire across the Andes."
+    },
+    {
+      "qid": "Q636771",
+      "reason": "The collapse of imperial rule and European-introduced epidemics during the Spanish conquest triggered Machu Picchu’s abandonment around the 1530s."
+    },
+    {
+      "qid": "Q44741",
+      "reason": "Pizarro’s overthrow of the Inca state in the 1530s dismantled the imperial network that sustained royal retreats such as Machu Picchu."
+    },
+    {
+      "qid": "Q179577",
+      "reason": "The 1532 capture and 1533 execution of Atahualpa, the last emperor of the unified Inca Empire, shattered central imperial rule over royal estates such as Machu Picchu."
+    }
+  ],
+  "meta": {
+    "qid": "Q676203",
+    "locale": "en",
+    "subjectDates": "c. 1450",
+    "approvedAt": "2026-12-22T16:53:31.823Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "d69d01683b2834bd",
+    "approval": "checker",
+    "revised": true
+  }
+}

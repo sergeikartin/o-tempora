@@ -1,0 +1,110 @@
+{
+  "overview": "Expanding civilian nuclear power across the Soviet Union, engineers built four graphite-moderated RBMK reactors at the Chernobyl Nuclear Power Plant near Pripyat in Soviet Ukraine. On 26 April 1986, a late-night safety test combined operator mistakes with hidden reactor design flaws at Unit 4, triggering steam explosions, a core meltdown, and days of radioactive releases across Ukraine, Belarus, Russia, and much of Europe. After initially concealing the catastrophe until radiation alarms sounded in Sweden, Soviet authorities mobilized more than 500,000 recovery workers to contain the ruins, seal the reactor in a concrete sarcophagus, and permanently evacuate Pripyat and surrounding districts. The disaster killed 30 plant staff and first responders directly, was linked to thousands of childhood thyroid cancer cases alongside disputed estimates of long-term fatalities, stalled nuclear expansion worldwide, and eroded public trust in the Soviet state before its 1991 collapse.",
+  "keyMoments": [
+    {
+      "date": "26 April 1986",
+      "title": "Reactor 4 explodes during a late-night safety test",
+      "text": "Delayed by grid demand until the night shift, engineers ran a turbine coast-down experiment after Unit 4's output plunged to 30 megawatts—far below the planned 700—and was coaxed back to 200 with most control rods withdrawn. At 1:23 a.m., pressing the **AZ-5 emergency shutdown button** sent graphite-tipped rods into the core, displacing neutron-absorbing water and triggering a runaway power surge. Two explosions tore loose the **1,000-tonne cover plate**, killed **two plant workers**, and hurled incandescent fuel and graphite across neighboring roofs.",
+      "sourceUrl": "https://world-nuclear.org/information-library/appendices/chernobyl-accident-appendix-1-sequence-of-events"
+    },
+    {
+      "date": "27–28 April 1986",
+      "title": "Pripyat evacuates and Sweden breaks the silence",
+      "text": "For more than a day, Soviet officials stayed silent while nearby townspeople went about an ordinary weekend beside the smoking station. Roughly 36 hours after the blast, authorities bused out nearly 50,000 residents of **Pripyat**, assuring families they would return in three days; the city was never resettled. On 28 April, drifting fallout tripped alarms at Sweden's **Forsmark Nuclear Power Plant**, over 1,000 kilometers away. Pressed by Swedish diplomats, Soviet television finally aired a terse **20-second acknowledgment** that evening.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chernobyl_disaster"
+    },
+    {
+      "date": "May–November 1986",
+      "title": "Containment crews entomb the wrecked reactor",
+      "text": "After helicopter crews dropped some 5,000 tonnes of boron, lead, sand, clay, and dolomite to curb the initial plume, hundreds of thousands of Soviet recovery workers—known as **liquidators**—cleared debris and sealed off a 30-kilometer exclusion zone. Within seven months, builders working in intense radiation fields encased the shattered reactor in a makeshift steel-and-concrete shelter dubbed the **sarcophagus**. The emergency response carried a steep immediate toll: **28 firefighters and plant staff** died of acute radiation syndrome by late July.",
+      "sourceUrl": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident"
+    },
+    {
+      "date": "November 2016",
+      "title": "Giant steel arch covers the crumbling shelter",
+      "text": "Intended to last only 20 to 30 years, the decaying 1986 shelter threatened to collapse and expose roughly 200 tonnes of radioactive debris still inside. Backed by 45 donor countries, engineers built the 36,000-tonne **New Safe Confinement** away from the ruins and slid the 110-meter-tall arch over Unit 4 on rails. Designed to protect the site for **100 years** and enable remote dismantling, the world's largest movable land-based structure suffered a six-meter roof breach in a **February 2025 drone strike**, forcing renewed international repairs.",
+      "sourceUrl": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Far from going dark in 1986, the Chernobyl power station kept producing electricity for more than **fourteen years** after Unit 4 exploded. Severe energy shortages prompted Soviet and later Ukrainian authorities to restart its three undamaged reactors, with nearly 6,000 staff commuting daily from **Slavutych**, a replacement town built outside the exclusion zone after Pripyat was abandoned. Unit 2 closed following a 1991 turbine-hall fire, Unit 1 shut down in 1996, and Unit 3—directly beside the entombed ruins—ran until December 2000.",
+      "isLegend": false,
+      "sourceUrl": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident"
+    },
+    {
+      "text": "Banishing people from northern Ukraine's 2,800-square-kilometer exclusion zone accidentally created mainland Europe's **third-largest nature reserve**, joined across the border by a radiological reserve in Belarus. Once farming, logging, and hunting stopped, commercial pine plantations gave way to biodiverse forest, and camera traps began recording Eurasian lynx, brown bears, European bison, and black storks. Surveys even found **wolf numbers seven times higher** than in comparable reserves outside the zone, revealing how dramatically human absence reshapes wildlife despite lingering radiation.",
+      "isLegend": false,
+      "sourceUrl": "https://www.unep.org/en/news-and-stories/story/how-chernobyl-has-become-unexpected-haven-wildlife"
+    },
+    {
+      "text": "Even though Reactor 4 stood in Soviet Ukraine, the power plant lay just south of the Belarusian border, leaving neighboring Belarus to absorb a disproportionate share of the fallout. Contamination struck **23 percent of its territory**, affecting roughly a fifth of its agricultural land. At the peak of recovery spending in 1991, dealing with the catastrophe consumed **22 percent of Belarus's total national budget**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nationalgeographic.com/culture/article/chernobyl-disaster"
+    },
+    {
+      "text": "Former Soviet leader **Mikhail Gorbachev** later called Chernobyl \"**perhaps the real cause of the collapse of the Soviet Union**.\" The meltdown collided with his new policy of glasnost, or openness, as evacuees' accounts and fears over contaminated milk and food spread across the country—even while authorities quietly mixed radiation-tainted beef with clean meat for nationwide distribution. Rather than strengthening the system through frank debate, the outcry shattered ordinary citizens' faith in Soviet competence.",
+      "isLegend": false,
+      "sourceUrl": "https://slate.com/technology/2013/01/chernobyl-and-the-fall-of-the-soviet-union-gorbachevs-glasnost-allowed-the-nuclear-catastrophe-to-undermine-the-ussr.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q30487",
+      "reason": "Led the Soviet Union during the disaster, oversaw the delayed official response, and later called Chernobyl a turning point that helped undo the USSR."
+    },
+    {
+      "qid": "Q5167679",
+      "reason": "Chernobyl's enormous cleanup costs, official secrecy, and environmental outrage weakened Soviet legitimacy and fueled independence movements in Ukraine and Belarus."
+    },
+    {
+      "qid": "Q167634",
+      "reason": "The attempted cover-up exposed the dangers of state censorship and accelerated Gorbachev's accompanying glasnost policy of greater public openness."
+    },
+    {
+      "qid": "Q1739453",
+      "reason": "Its 1954 water-cooled, graphite-moderated reactor served as the Soviet technological precursor to the RBMK design used at Chernobyl."
+    },
+    {
+      "qid": "Q36204",
+      "reason": "Triggered the Fukushima Daiichi meltdown, the only other nuclear disaster rated at the maximum Level 7 on the International Nuclear Event Scale."
+    },
+    {
+      "qid": "Q274334",
+      "reason": "Recorded hundreds of testimonies from survivors, firefighters' families, and liquidators in her landmark 1997 oral history Voices from Chernobyl."
+    },
+    {
+      "qid": "Q110999040",
+      "reason": "Russian forces occupied the Chernobyl site in early 2022, and a February 2025 drone strike during the war breached the cladding of Reactor 4's New Safe Confinement."
+    }
+  ],
+  "meta": {
+    "qid": "Q486",
+    "locale": "en",
+    "subjectDates": "1986",
+    "approvedAt": "2026-12-22T16:42:20.423Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "d69d01683b2834bd",
+    "approval": "checker",
+    "revised": true
+  }
+}
