@@ -353,9 +353,7 @@
 
 /* 4. The World Around Them */
 .worldSection {
-  margin-top: 36px;
-  padding-top: 24px;
-  border-top: 1px solid var(--color-border-strong);
+  margin-top: 24px;
 }
 
 .worldHeader {

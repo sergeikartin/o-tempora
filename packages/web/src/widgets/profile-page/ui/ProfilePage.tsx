@@ -560,20 +560,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
         </div>
       </header>
 
-      {/* 2. Sticky Profile Timeline */}
-      <ProfileTimeline
-        env={env}
-        events={displayedEvents}
-        highlightedMomentIndex={highlightedMoment}
-        highlightedEventId={highlightedEventId}
-        hoveredConnection={hoveredConnection}
-        onHoverMoment={setHighlightedMoment}
-        onClickMoment={focusMoment}
-        onHoverEvent={setHighlightedEventId}
-        onClickEvent={focusEvent}
-      />
-
-      {/* 3. Story Band: Key Moments + Interesting Facts */}
+      {/* 2. Story Band: Key Moments + Interesting Facts */}
       <section className={styles.storyBand}>
         <div className={styles.momentsPanel}>
           <div className={styles.storyPanelHead}>
@@ -670,6 +657,19 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
           </ul>
         </aside>
       </section>
+
+      {/* 3. Sticky Profile Timeline */}
+      <ProfileTimeline
+        env={env}
+        events={displayedEvents}
+        highlightedMomentIndex={highlightedMoment}
+        highlightedEventId={highlightedEventId}
+        hoveredConnection={hoveredConnection}
+        onHoverMoment={setHighlightedMoment}
+        onClickMoment={focusMoment}
+        onHoverEvent={setHighlightedEventId}
+        onClickEvent={focusEvent}
+      />
 
       {/* 4. The World Around Them */}
       <section className={styles.worldSection}>
