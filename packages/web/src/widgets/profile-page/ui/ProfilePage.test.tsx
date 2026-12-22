@@ -1,0 +1,169 @@
+import type { MarkDataset, Person, Profile } from '@o-tempora/shared-types';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, expect, test } from 'vitest';
+import { buildPersonEnvironment } from '../model/environment';
+import { ProfilePage } from './ProfilePage';
+
+afterEach(cleanup);
+
+const LEONARDO: Person = {
+  id: 'p-leo',
+  slug: 'leonardo-da-vinci',
+  name: 'Leonardo da Vinci',
+  fameScore: 98,
+  tagline: 'Italian Renaissance polymath (1452–1519)',
+  occupationDomain: 'arts',
+  regionTags: ['southern-europe'],
+  lifespan: { start: { year: 1452 }, end: { year: 1519 } },
+  hasProfile: true,
+};
+
+const DATASET: MarkDataset = {
+  people: [
+    LEONARDO,
+    {
+      id: 'p-arch',
+      slug: 'archimedes',
+      name: 'Archimedes',
+      fameScore: 95,
+      tagline: 'Ancient Greek mathematician',
+      occupationDomain: 'science-technology',
+      regionTags: ['southern-europe'],
+      lifespan: { start: { year: -286 }, end: { year: -211 } },
+      hasProfile: true,
+    },
+    {
+      id: 'p-verr',
+      slug: 'andrea-del-verrocchio',
+      name: 'Andrea del Verrocchio',
+      fameScore: 84,
+      tagline: 'Italian sculptor',
+      occupationDomain: 'arts',
+      regionTags: ['southern-europe'],
+      lifespan: { start: { year: 1435 }, end: { year: 1488 } },
+    },
+    {
+      id: 'p-mich',
+      slug: 'michelangelo',
+      name: 'Michelangelo',
+      fameScore: 96,
+      tagline: 'Italian sculptor and painter',
+      occupationDomain: 'arts',
+      regionTags: ['southern-europe'],
+      lifespan: { start: { year: 1475 }, end: { year: 1564 } },
+      hasProfile: true,
+    },
+  ],
+  conflicts: [
+    {
+      id: 'c-it-wars',
+      slug: 'italian-wars',
+      name: 'Italian Wars',
+      fameScore: 88,
+      tagline: 'Series of conflicts in Italy',
+      category: 'war',
+      regionTags: ['southern-europe'],
+      period: { start: { year: 1494 }, end: { year: 1559 } },
+    },
+  ],
+  milestones: [],
+};
+
+const PROFILE: Profile = {
+  overview: 'Leonardo was a **Renaissance** polymath.',
+  keyMoments: [
+    {
+      date: 'c. 1494–1498',
+      title: 'The Last Supper',
+      text: 'Painted in **Milan**.',
+      startYear: 1494,
+      endYear: 1498,
+    },
+  ],
+  interestingFacts: [{ text: 'Wrote in mirror script.', isLegend: true }],
+  connections: [
+    {
+      slug: 'michelangelo',
+      name: 'Michelangelo',
+      lane: 'people',
+      reason: 'Rival in Florence.',
+    },
+    {
+      slug: 'archimedes',
+      name: 'Archimedes',
+      lane: 'people',
+      reason: 'Studied his treatises.',
+    },
+  ],
+  wikipediaUrl: 'https://en.wikipedia.org/wiki/Leonardo_da_Vinci',
+  image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo.jpg',
+  imageAttribution: 'Public domain',
+};
+
+test('renders Masthead, ProfileTimeline, Story Band, and honors Profile Anchors', () => {
+  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+  const { container } = render(
+    <ProfilePage
+      env={env}
+      profile={PROFILE}
+      anchor={{ kind: 'fact', index: 1 }}
+    />,
+  );
+
+  expect(
+    screen.getByRole('heading', { level: 1, name: 'Leonardo da Vinci' }),
+  ).toBeTruthy();
+  expect(container.querySelector('img[width="220"]')).toBeTruthy();
+  expect(
+    screen
+      .getByRole('link', { name: /View on Timeline/i })
+      .getAttribute('href'),
+  ).toBe('/timeline/?e=leonardo-da-vinci');
+
+  // Profile anchor marks #fact-1
+  const anchoredFact = container.querySelector('#fact-1');
+  expect(anchoredFact?.getAttribute('data-anchored')).toBe('true');
+
+  // Profiled peer links directly to /<slug>/
+  const michLink = screen.getByRole('link', { name: /Michelangelo/i });
+  expect(michLink.getAttribute('href')).toBe('/michelangelo/');
+});
+
+test('hovering a contemporary or non-contemporary connection projects onto ProfileTimeline', () => {
+  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+  const { container } = render(<ProfilePage env={env} profile={PROFILE} />);
+
+  const michLink = screen.getByRole('link', { name: /Michelangelo/i });
+  fireEvent.mouseEnter(michLink);
+  expect(
+    container.querySelector('[data-projected-connection="p-mich"]'),
+  ).toBeTruthy();
+  fireEvent.mouseLeave(michLink);
+  expect(
+    container.querySelector('[data-projected-connection="p-mich"]'),
+  ).toBeNull();
+
+  const archLink = screen.getByRole('link', { name: /Archimedes/i });
+  fireEvent.mouseEnter(archLink);
+  expect(
+    container.querySelector('[data-edge-connection="archimedes"]'),
+  ).toBeTruthy();
+});
+
+test('clicking an unprofiled peer or World Event toggles an inline peek with Open on Timeline link', () => {
+  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+  const { container } = render(<ProfilePage env={env} profile={PROFILE} />);
+
+  // Switch peer scope to "All peers" to reveal unprofiled Andrea del Verrocchio
+  fireEvent.click(screen.getByRole('button', { name: 'All peers' }));
+  const verrBtn = screen.getByRole('button', {
+    name: /Andrea del Verrocchio/i,
+  });
+  fireEvent.click(verrBtn);
+
+  const peek = container.querySelector('[data-inline-peek="p-verr"]');
+  expect(peek).toBeTruthy();
+  expect(peek?.querySelector('a')?.getAttribute('href')).toBe(
+    '/timeline/?e=andrea-del-verrocchio',
+  );
+});

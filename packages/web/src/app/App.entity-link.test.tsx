@@ -228,17 +228,10 @@ test('the landing link loads Mary Shelley and surfaces her Connection without ra
   });
 });
 
-test('Search finds Mary Shelley without a level badge and opens her without raising Detail Level', async () => {
-  vi.stubGlobal(
-    'fetch',
-    vi.fn((url: string) =>
-      Promise.resolve({
-        ok: url.endsWith('profiles/en/mary-shelley.json'),
-        json: async () => shelleyProfile,
-      }),
-    ),
-  );
+test('Search finds Mary Shelley without a level badge and navigates profiled People to their Profile Page', async () => {
   const { container, rtl } = await renderApp();
+  const routes = await import('../shared/config');
+  const navSpy = vi.spyOn(routes, 'navigateTo').mockImplementation(() => {});
   const view = rtl.within(container);
   const search = view.getByRole('combobox');
   rtl.fireEvent.change(search, { target: { value: 'Mary Shelley' } });
@@ -248,13 +241,9 @@ test('Search finds Mary Shelley without a level badge and opens her without rais
   rtl.fireEvent.keyDown(search, { key: 'ArrowDown' });
   rtl.fireEvent.keyDown(search, { key: 'Enter' });
 
-  await waitFor(() => expect(panelText(container)).toContain('Mary Shelley'));
+  await waitFor(() => expect(navSpy).toHaveBeenCalledWith('/mary-shelley/'));
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-  expect(panelText(container)).not.toContain('Hidden by filters');
-  expect(markOf(container, maryShelley.id)).toBeTruthy();
-  await waitFor(() =>
-    expect(markOf(container, yearWithoutASummer.id)).toBeTruthy(),
-  );
+  navSpy.mockRestore();
 });
 
 test('an unknown slug opens the timeline with no panel and drops the slug from the URL', async () => {

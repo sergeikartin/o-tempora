@@ -39,7 +39,7 @@ import {
   assignConflictsMilestonesRows,
   assignPersonRows,
 } from './row-assignment.ts';
-import { assignSlugs } from './slugs.ts';
+import { assertNoReservedSlugs, assignSlugs } from './slugs.ts';
 import {
   buildConflicts,
   buildDetailBuckets,
@@ -207,6 +207,7 @@ async function main(): Promise<void> {
   logReport('milestones.ru.json', milestonesRuBuilt.length, milestonesRuReport);
 
   const slugOf = assignSlugs([...peopleEn, ...conflictsEn, ...milestonesEn]);
+  assertNoReservedSlugs(slugOf);
   const people = withSlugs(peopleEn, slugOf);
   const peopleRu = withSlugs(peopleRuBuilt, slugOf);
   const conflicts = withSlugs(conflictsEn, slugOf);
@@ -244,6 +245,7 @@ async function main(): Promise<void> {
         ...entry,
         qid: source?.qid ?? entry.id,
         dates: source?.dateSpan ? formatDates(source.dateSpan) : '',
+        ...(source?.dateSpan ? { dateSpan: source.dateSpan } : {}),
         lane,
       };
     });

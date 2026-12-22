@@ -1,0 +1,66 @@
+.axis {
+  display: block;
+  transform-origin: 0 0;
+}
+
+.rulerRow {
+  display: flex;
+}
+
+.ruler {
+  position: relative;
+  flex-shrink: 0;
+  background-color: color-mix(in srgb, var(--color-bg-axis) 82%, transparent);
+  background-repeat: repeat-x, repeat-x;
+  background-position:
+    var(--century-tick-offset-px) top,
+    var(--decade-tick-offset-px) top;
+  background-size:
+    var(--century-tick-px) 100%,
+    var(--decade-tick-px) 55%;
+  background-image:
+    linear-gradient(
+      to right,
+      var(--color-border-emphasis) 0,
+      var(--color-border-emphasis) 2px,
+      transparent 2px
+    ),
+    linear-gradient(
+      to right,
+      var(--color-border-strong) 0,
+      var(--color-border-strong) 1.5px,
+      transparent 1.5px
+    );
+}
+
+.labelRow {
+  position: relative;
+}
+
+.label {
+  position: absolute;
+  top: 2px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-family: Archivo, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-size: 10px;
+  color: var(--color-text-secondary);
+}
+
+.centuryLabel {
+  top: 0;
+}
+
+.labelScale {
+  display: inline-block;
+}
+
+.centuryLabelScale {
+  font-weight: 700;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-surface-raised);
+  border: 1px solid var(--color-border-emphasis);
+  border-radius: var(--radius-sm);
+  padding: 1px 7px;
+}

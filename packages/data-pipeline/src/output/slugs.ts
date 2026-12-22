@@ -1,7 +1,25 @@
+import { isReservedRootSlug } from '@o-tempora/shared-types';
+
 interface Sluggable {
   id: string;
   name: string;
   fameScore: number;
+}
+
+export function assertNoReservedSlugs(
+  slugOf: ReadonlyMap<string, string>,
+): void {
+  const collisions: string[] = [];
+  for (const [id, slug] of slugOf) {
+    if (isReservedRootSlug(slug)) {
+      collisions.push(`${slug} (${id})`);
+    }
+  }
+  if (collisions.length > 0) {
+    throw new Error(
+      `Entity slug collides with reserved root path: ${collisions.join(', ')}`,
+    );
+  }
 }
 
 // Lowercase ASCII words joined by hyphens: diacritics folded away ("Brontë"

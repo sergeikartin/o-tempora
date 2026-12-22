@@ -1,11 +1,31 @@
 import * as d3 from 'd3';
 import {
+  AXIS_HEIGHT,
+  CENTURY_STEP_YEARS,
+  CENTURY_TICK_HEIGHT_PCT,
+  DECADE_STEP_YEARS,
+  DECADE_TICK_HEIGHT_PCT,
   DEFAULT_VIEWPORT_END_YEAR,
   DEFAULT_VIEWPORT_START_YEAR,
+  HIT_AREA_PADDING_PX,
+  LANE_CAPTION_GUTTER_PX,
   MILESTONE_CATEGORY_GROUP_COLORS,
+  MIN_DECADE_LABEL_SPACING_PX,
   PAN_MIN_YEAR,
+  PERIOD_LINE_HEIGHT,
+  phaseOffsetYears,
+  QUARTER_CENTURY_STEP_YEARS,
+  RULER_HEIGHT,
+  RULER_LABEL_ROW_HEIGHT,
+  SELECTED_LINE_HEIGHT_PX,
+  SELECTED_POINT_RADIUS_PX,
+  SELECTION_HALO_PX,
   ZOOM_MAX_YEARS,
   ZOOM_MIN_YEARS,
+  type ZoomAnimationHandle,
+  type ZoomAnimationTransform,
+  zoomAnimationCounterScaleCss,
+  zoomAnimationGroupTransformCss,
 } from '../../shared/config';
 import { today } from '../../shared/lib/date';
 import {
@@ -21,38 +41,34 @@ import {
 
 export {
   AVG_CHAR_WIDTH_PX,
+  AXIS_HEIGHT,
+  CENTURY_STEP_YEARS,
+  CENTURY_TICK_HEIGHT_PCT,
+  DECADE_STEP_YEARS,
+  DECADE_TICK_HEIGHT_PCT,
   estimateLabelWidthPx,
+  HIT_AREA_PADDING_PX,
+  LANE_CAPTION_GUTTER_PX,
+  MIN_DECADE_LABEL_SPACING_PX,
+  PERIOD_LINE_HEIGHT,
   POINT_LABEL_OFFSET_PX,
   POINT_RADIUS,
+  QUARTER_CENTURY_STEP_YEARS,
+  RULER_HEIGHT,
+  RULER_LABEL_ROW_HEIGHT,
+  SELECTED_LINE_HEIGHT_PX,
+  SELECTED_POINT_RADIUS_PX,
+  SELECTION_HALO_PX,
   wrapLabelLines,
   wrapMarkLabelLines,
+  type ZoomAnimationHandle,
+  type ZoomAnimationTransform,
+  zoomAnimationCounterScaleCss,
+  zoomAnimationGroupTransformCss,
 };
-
-// Width of the margin strip at each lane's left edge that carries its caption
-// (TimelineCanvas.module.css's .laneCaption); marks pass under it, and pinned
-// labels keep clear of it.
-export const LANE_CAPTION_GUTTER_PX = 18;
 
 export const ROW_GAP = 8;
 export const LANE_TOP_PADDING = 12;
-// Year Axis: a ruler bar whose ticks are two layered CSS repeating gradients
-// (decade/century), so cost stays flat however wide the scroll area is, plus a
-// label row of decade numbers windowed to the viewport plus a buffer
-// (VIEWPORT_BUFFER_RATIO).
-export const DECADE_STEP_YEARS = 10;
-export const QUARTER_CENTURY_STEP_YEARS = 25;
-export const CENTURY_STEP_YEARS = 100;
-export const RULER_HEIGHT = 20;
-export const RULER_LABEL_ROW_HEIGHT = 18;
-export const AXIS_HEIGHT = RULER_HEIGHT + RULER_LABEL_ROW_HEIGHT;
-// Tick height as a % of RULER_HEIGHT, hanging from the ruler's top (taller =
-// more prominent). Passed as CSS custom properties because the px spacing
-// depends on zoom (`--decade-tick-px`/`--century-tick-px`).
-export const DECADE_TICK_HEIGHT_PCT = 55;
-export const CENTURY_TICK_HEIGHT_PCT = 100;
-// Decade labels are skipped once a decade is too narrow to fit its text;
-// century labels still show, spaced 10x further apart.
-export const MIN_DECADE_LABEL_SPACING_PX = 40;
 // The Minimap's century-tick strip (Minimap.tsx): ticks render across the full
 // pannable range, but labels are thinned left to right, skipping any that
 // would overlap the previous shown label's estimated width. Century labels
@@ -60,24 +76,6 @@ export const MIN_DECADE_LABEL_SPACING_PX = 40;
 // the decade labels' isn't enough.
 export const MINIMAP_CENTURY_STRIP_HEIGHT_PX = 20;
 
-// A Period (Person lifespans, Conflict ranges) renders as a rounded-cap line;
-// a PointInTime (ConflictEvents, Milestones) as a dot. Both use SVG stroke so
-// `stroke-linecap: round` gives the caps.
-export const PERIOD_LINE_HEIGHT = 6;
-// Margin added on every side of a mark's bounds for its invisible hit-area
-// rect: the thin line/dot is a poor target, and the gap to its label would be
-// dead space.
-export const HIT_AREA_PADDING_PX = 4;
-// The selection/search-jump halo: a duplicate, wider <line> (see .lineHalo in
-// PeopleLane and ConflictsMilestonesLane) or <circle> underneath the real mark,
-// a translucent ink fill extending this many px past the grown mark.
-export const SELECTION_HALO_PX = 8;
-// A selected mark stays at its hover-grown size (a click is a hover that
-// stuck). These mirror the numbers hardcoded in PeopleLane/
-// ConflictsMilestonesLane's :hover CSS (CSS can't read
-// PERIOD_LINE_HEIGHT/POINT_RADIUS) and size the halo to the grown mark.
-export const SELECTED_LINE_HEIGHT_PX = 9;
-export const SELECTED_POINT_RADIUS_PX = 7;
 const LABEL_TEXT_HEIGHT_PX = 13;
 
 // Row layout of the merged Conflicts+Milestones lane, where any item can land
@@ -154,19 +152,7 @@ export const MIN_YEAR = PAN_MIN_YEAR;
 
 // The Year Axis's CSS tick gradients render as two adjacent regions split at
 // year 0, a BCE ruler tiling from its own x=0 (= MIN_YEAR) and a CE ruler from
-// x=0 (= year 0), each with an offset relative to its own origin. Round BCE
-// tick years (format-year.ts's isRoundTickYear/roundTickYearsInRange: year ≡ 1
-// mod stepYears, e.g. -9/-19 for "10 BCE"/"20 BCE") sit on a different phase
-// than CE ticks and the year-0 boundary tick (≡ 0 mod stepYears); see
-// docs/adr/0001-astronomical-year-numbering.md.
-function phaseOffsetYears(
-  stepYears: number,
-  anchorRemainder: number,
-  originYear: number,
-): number {
-  const raw = (anchorRemainder - originYear) % stepYears;
-  return ((raw % stepYears) + stepYears) % stepYears;
-}
+// x=0 (= year 0), each with an offset relative to its own origin.
 export const DECADE_TICK_PHASE_OFFSET_YEARS = phaseOffsetYears(
   DECADE_STEP_YEARS,
   0,
@@ -414,24 +400,6 @@ export function inertiaStep(
 // transform makes them track the interpolated value; real state commits once
 // at the end (TimelineCanvas.tsx).
 
-export interface ZoomAnimationTransform {
-  tx: number;
-  /** Horizontal-only scale (never applied to y — zoom never changes row layout). */
-  sx: number;
-}
-
-export interface ZoomAnimationHandle {
-  applyZoomTransform: (transform: ZoomAnimationTransform) => void;
-  /**
-   * Called once at gesture start: promotes the animated group to its own
-   * compositor layer before the first transform write, since a plain
-   * imperative `style.transform` gets no automatic promotion from the
-   * browser. The commit-time effect that resets `transform` to identity also
-   * cleans this up.
-   */
-  beginZoomAnimation?: () => void;
-}
-
 /** A lane's handle when its period labels pin to the viewport: the zoom hooks plus label pinning, driven from the scroll position. */
 export interface LabelPinningHandle extends ZoomAnimationHandle {
   pinLabelsToViewport: (scrollLeft: number) => void;
@@ -492,27 +460,9 @@ export function zoomedViewportYears(
   return [startYear, startYear + clientWidthPx / currentPixelsPerYear];
 }
 
-export function zoomAnimationGroupTransformCss({
-  tx,
-  sx,
-}: ZoomAnimationTransform): string {
-  return `translateX(${tx}px) scaleX(${sx})`;
-}
-
-// A label/dot's counter-scale: negates the group's x-only scale so glyphs and
-// circles don't stretch. A bare `scale(1/sx, 1)`: each label/dot's own CSS
-// transform-origin (transform-box: fill-box, as the hover-scale uses; see
-// PeopleLane's `.name`, ConflictsMilestonesLane's `.label`/`.dot`) pivots it at
-// its natural anchor. Computed fresh from sx each tick, so it is exact, unlike
-// a CSS custom-property reciprocal transition.
 export function zoomAnimationCounterScaleAttr(groupSx: number): string {
   const inverse = groupSx !== 0 ? 1 / groupSx : 1;
   return `scale(${inverse}, 1)`;
-}
-
-export function zoomAnimationCounterScaleCss(groupSx: number): string {
-  const inverse = groupSx !== 0 ? 1 / groupSx : 1;
-  return `scaleX(${inverse})`;
 }
 
 // Zoom animation target duration (300-400ms, longer than

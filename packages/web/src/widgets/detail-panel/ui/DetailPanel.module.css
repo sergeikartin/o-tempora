@@ -146,6 +146,27 @@
   color: var(--color-text-secondary);
 }
 
+.profilePageCta {
+  align-self: flex-start;
+  margin-top: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background: var(--color-accent-selected);
+  color: var(--color-bg-surface-raised);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.profilePageCta:hover {
+  opacity: 0.92;
+}
+
+.profilePageCta:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
 .description {
   font-size: 14px;
   line-height: 1.5;

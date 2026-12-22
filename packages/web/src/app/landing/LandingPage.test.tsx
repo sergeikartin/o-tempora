@@ -18,7 +18,7 @@ test('links the call-to-action to the open curiosity’s lead entity and the lan
     screen
       .getByRole('link', { name: 'See them on the timeline' })
       .getAttribute('href'),
-  ).toBe('/timeline/?e=mary-shelley#moment-2');
+  ).toBe('/mary-shelley/#moment-2');
   expect(
     screen.getByRole('link', { name: 'Русский' }).getAttribute('href'),
   ).toBe('/ru/');
@@ -102,15 +102,15 @@ test('stepping through curiosities wraps around both ends', () => {
   ).toBe('true');
 });
 
-test('leaves the marks as plain labels and the call-to-action the only way to the timeline', () => {
+test('leaves the marks as plain labels and the call-to-action the only way to the profile', () => {
   render(<LandingPage />);
   expect(
     screen.queryByRole('link', { name: 'Year Without a Summer' }),
   ).toBeNull();
-  const timelineLinks = screen
+  const ctaLinks = screen
     .getAllByRole('link')
-    .filter((link) => link.getAttribute('href')?.startsWith('/timeline/'));
-  expect(timelineLinks).toHaveLength(1);
+    .filter((link) => link.getAttribute('href')?.startsWith('/mary-shelley/'));
+  expect(ctaLinks).toHaveLength(1);
 });
 
 test('retargets the call-to-action when another curiosity is picked', () => {
@@ -122,7 +122,7 @@ test('retargets the call-to-action when another curiosity is picked', () => {
     screen
       .getByRole('link', { name: 'See them on the timeline' })
       .getAttribute('href'),
-  ).toBe('/timeline/?e=johannes-vermeer#fact-1');
+  ).toBe('/johannes-vermeer/#fact-1');
 });
 
 test('keeps the picked curiosity in the hash and carries it to the sibling landing', () => {

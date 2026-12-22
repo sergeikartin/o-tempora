@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { assignSlugs, slugify } from './slugs.ts';
+import { assertNoReservedSlugs, assignSlugs, slugify } from './slugs.ts';
 
 test('slugify folds diacritics and collapses separators', () => {
   assert.equal(slugify('Charlotte Brontë'), 'charlotte-bronte');
@@ -49,4 +49,33 @@ test("a suffixed slug never collides with another entity's own slug", () => {
     { id: 'Q3', name: 'Ann Q2', fameScore: 10 },
   ]);
   assert.equal(new Set(slugs.values()).size, 3);
+});
+
+test('assertNoReservedSlugs accepts valid slugs and rejects reserved root paths and 2-letter codes', () => {
+  assertNoReservedSlugs(
+    new Map([
+      ['Q1', 'isaac-newton'],
+      ['Q7', 'q7'],
+    ]),
+  );
+
+  for (const reserved of [
+    'timeline',
+    'assets',
+    'profiles',
+    'details',
+    'about',
+    'help',
+    'search',
+    'api',
+    '404',
+    'ru',
+    'en',
+    'fr',
+  ]) {
+    assert.throws(
+      () => assertNoReservedSlugs(new Map([['Q1', reserved]])),
+      /collides with reserved root path/,
+    );
+  }
 });

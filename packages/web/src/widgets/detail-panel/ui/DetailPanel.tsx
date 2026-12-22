@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { profilePageHref } from '../../../shared/config';
 import type { ProfileAnchor } from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
 import {
@@ -256,6 +257,15 @@ export function DetailPanel({
                   <p className={styles.dateLine}>{content.dateLine}</p>
                 )}
                 <p className={styles.tagline}>{content.tagline}</p>
+                {displayedEntity.entityType === 'person' &&
+                  displayedEntity.entity.hasProfile && (
+                    <a
+                      href={profilePageHref(displayedEntity.entity.slug)}
+                      className={styles.profilePageCta}
+                    >
+                      {m.profileOpenPage()}
+                    </a>
+                  )}
               </header>
               {displayedMember?.isHidden && (
                 <p className={styles.hiddenNote}>{m.hiddenByFiltersNote()}</p>

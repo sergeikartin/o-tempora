@@ -1,10 +1,10 @@
 import { useEffect, useRef } from 'react';
 import type { ProfileAnchor } from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
+import { RichText } from '../../../shared/ui';
 import {
   isSpanDate,
   type ProfileBody,
-  parseBoldRuns,
   type ResolvedConnection,
 } from '../lib/profile';
 import styles from './ProfileView.module.css';
@@ -17,19 +17,6 @@ interface ProfileViewProps {
   // in this Profile.
   anchor?: ProfileAnchor;
   onOpenConnection: (slug: string) => void;
-}
-
-function RichText({ text }: { text: string }) {
-  return parseBoldRuns(text).map((run, index) =>
-    run.isBold ? (
-      // The runs are positional and never reorder.
-      // biome-ignore lint/suspicious/noArrayIndexKey: static split of a string
-      <strong key={index}>{run.text}</strong>
-    ) : (
-      // biome-ignore lint/suspicious/noArrayIndexKey: static split of a string
-      <span key={index}>{run.text}</span>
-    ),
-  );
 }
 
 function SourceLink({ url }: { url?: string }) {

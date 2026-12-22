@@ -1,5 +1,6 @@
 import Beasties from 'beasties';
 import type { IndexHtmlTransformContext, Plugin } from 'vite';
+import { htmlEntry } from './html-entry.ts';
 
 type BundleOutput = NonNullable<IndexHtmlTransformContext['bundle']>[string];
 type Asset = Extract<BundleOutput, { type: 'asset' }>;
@@ -34,6 +35,7 @@ export function criticalCssPlugin(): Plugin {
       async handler(html, ctx) {
         const bundle = ctx.bundle;
         if (!bundle) return html;
+        if (htmlEntry(ctx.path).kind === 'profile') return html;
         const beasties = new Beasties({
           path: '/',
           publicPath: '/',

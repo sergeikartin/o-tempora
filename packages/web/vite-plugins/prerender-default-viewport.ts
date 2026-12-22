@@ -151,6 +151,7 @@ export function prerenderDefaultViewportPlugin(): Plugin {
       async handler(html, ctx: IndexHtmlTransformContext) {
         if (!ctx.bundle) return html;
         const { locale, kind } = htmlEntry(ctx.path);
+        if (kind === 'profile') return html;
         if (kind === 'landing') {
           const landingHtml = await renderLandingHtml(locale, resolvedConfig);
           return html.replace(

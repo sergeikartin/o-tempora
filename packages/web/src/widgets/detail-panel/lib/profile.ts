@@ -1,5 +1,7 @@
 import type { Profile } from '@o-tempora/shared-types';
 
+export { type BoldRun, parseBoldRuns } from '../../../shared/ui';
+
 // What the panel renders of a Profile; its Connections are resolved against the
 // loaded datasets into ResolvedConnection rows instead.
 export type ProfileBody = Omit<Profile, 'connections'>;
@@ -9,18 +11,6 @@ export interface ResolvedConnection {
   name: string;
   color: string;
   reason: string;
-}
-
-export type BoldRun = { text: string; isBold: boolean };
-
-// Splits `**bold**` markup into runs so the panel renders it as elements,
-// never as injected HTML. An unpaired `**` stays literal.
-export function parseBoldRuns(text: string): BoldRun[] {
-  const parts = text.split('**');
-  if (parts.length % 2 === 0) return [{ text, isBold: false }];
-  return parts
-    .map((part, index) => ({ text: part, isBold: index % 2 === 1 }))
-    .filter((run) => run.text !== '');
 }
 
 // A Key Moment dated as a span is drawn as a capsule, one dated to a moment

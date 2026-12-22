@@ -23,6 +23,7 @@ import {
   assertProfileMarkup,
   checkProfileFreshness,
 } from '../profiles/validate.ts';
+import { parseKeyMomentYears, type SubjectSpan } from './moment-years.ts';
 import { detailLevelOf } from './write-datasets.ts';
 
 export type RawProfileRecord = CommittedProfileRecord;
@@ -56,6 +57,7 @@ export interface ProfileTarget {
   lane: ProfileLane;
   fameScore: number;
   dates: string;
+  dateSpan?: SubjectSpan;
 }
 
 function resolveConnections(
@@ -148,14 +150,21 @@ export function shipProfiles(
     assertProfileMarkup(profile, fileName);
 
     const keyMoments = profile.keyMoments.map((moment, i) => {
-      const sourceUrl = authoritativeEn
-        ? authoritativeEn.keyMoments[i]?.sourceUrl
-        : moment.sourceUrl;
+      const enMoment = authoritativeEn?.keyMoments[i];
+      const sourceUrl = enMoment ? enMoment.sourceUrl : moment.sourceUrl;
+      const years = parseKeyMomentYears(
+        enMoment ? enMoment.date : moment.date,
+        subject.dateSpan,
+      );
       return {
         date: moment.date,
         title: moment.title,
         text: moment.text,
         ...(sourceUrl ? { sourceUrl } : {}),
+        ...(years.startYear !== undefined
+          ? { startYear: years.startYear }
+          : {}),
+        ...(years.endYear !== undefined ? { endYear: years.endYear } : {}),
       };
     });
 
@@ -180,6 +189,49 @@ export function shipProfiles(
         locale,
       ),
     });
+  }
+
+  // Invert resolved outgoing connections across shipped Profiles in this locale
+  // so each target Profile JSON embeds its incoming backlinks deterministically.
+  const targetBySlug = new Map(targets.map((target) => [target.slug, target]));
+  const incomingBySlug = new Map<
+    string,
+    { fameScore: number; connection: ProfileConnection }[]
+  >();
+  for (const [sourceSlug, body] of shipped) {
+    const source = targetBySlug.get(sourceSlug);
+    if (!source) continue;
+    const sourceName =
+      locale === 'ru' ? (source.nameRu ?? source.name) : source.name;
+    for (const connection of body.connections) {
+      if (connection.slug === sourceSlug) continue;
+      if (!shipped.has(connection.slug)) continue;
+      const list = incomingBySlug.get(connection.slug) ?? [];
+      list.push({
+        fameScore: source.fameScore,
+        connection: {
+          slug: source.slug,
+          reason: connection.reason,
+          name: sourceName,
+          lane: source.lane,
+        },
+      });
+      incomingBySlug.set(connection.slug, list);
+    }
+  }
+  for (const [targetSlug, entries] of incomingBySlug) {
+    entries.sort(
+      (a, b) =>
+        b.fameScore - a.fameScore ||
+        a.connection.slug.localeCompare(b.connection.slug),
+    );
+    const existing = shipped.get(targetSlug);
+    if (existing) {
+      shipped.set(targetSlug, {
+        ...existing,
+        backlinks: entries.map((entry) => entry.connection),
+      });
+    }
   }
 
   return shipped;
@@ -408,19 +460,20 @@ export async function verifyBuiltProfiles(
         throw new Error(`Unreadable Profile JSON: ${file}`, { cause: error });
       }
       const profile = asRecord(raw, file);
-      for (const entry of asArray(
-        profile.connections,
-        `${file}: connections`,
-      )) {
-        const connection = asRecord(entry, `${file}: Connection`);
-        const slug = asString(connection.slug, `${file}: Connection slug`);
-        const target = targets.get(slug);
-        if (!target)
-          throw new Error(`${file}: unknown Connection slug ${slug}`);
-        if (connection.lane !== target.lane)
-          throw new Error(
-            `${file}: Connection ${slug} must match lane ${target.lane}`,
-          );
+      for (const field of ['connections', 'backlinks'] as const) {
+        const rawList = profile[field];
+        if (field === 'backlinks' && rawList === undefined) continue;
+        for (const entry of asArray(rawList, `${file}: ${field}`)) {
+          const connection = asRecord(entry, `${file}: ${field}`);
+          const slug = asString(connection.slug, `${file}: ${field} slug`);
+          const target = targets.get(slug);
+          if (!target)
+            throw new Error(`${file}: unknown ${field} slug ${slug}`);
+          if (connection.lane !== target.lane)
+            throw new Error(
+              `${file}: ${field} ${slug} must match lane ${target.lane}`,
+            );
+        }
       }
     }
     await verifyDetailBuckets(outputDir, locale, targets);

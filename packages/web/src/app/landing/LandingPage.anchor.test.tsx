@@ -11,5 +11,5 @@ test('ends the call-to-action in the anchor fragment of a Curiosity that has one
     screen
       .getByRole('link', { name: 'See them on the timeline' })
       .getAttribute('href'),
-  ).toBe('/timeline/?e=michelangelo#fact-3');
+  ).toBe('/michelangelo/#fact-3');
 });

@@ -1,0 +1,315 @@
+.timelineCard {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  margin-top: 14px;
+  background-color: var(--color-bg-base);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 6px 18px
+    color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+  overflow: visible;
+}
+
+@media (max-width: 960px), (max-height: 680px) {
+  .timelineCard {
+    position: relative;
+  }
+}
+
+.zebraClip {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.lifeBound {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  border-left: 1px dashed
+    color-mix(in srgb, var(--color-text-primary) 16%, transparent);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.topLane {
+  position: relative;
+  border-top-left-radius: var(--radius-lg);
+  border-top-right-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.axisWrap {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.bottomLane {
+  position: relative;
+  max-height: 204px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-bottom-left-radius: var(--radius-lg);
+  border-bottom-right-radius: var(--radius-lg);
+}
+
+.laneCaption {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--lane-caption-gutter);
+  overflow: hidden;
+  background-color: var(--color-bg-base);
+  border-right: 1px solid var(--color-border-subtle);
+  pointer-events: none;
+  user-select: none;
+}
+
+.laneCaptionText {
+  max-height: 100%;
+  overflow: hidden;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--color-text-secondary);
+}
+
+.svg {
+  display: block;
+  max-width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.momentsGroup {
+  transition: opacity var(--motion-duration-fast) var(--motion-easing);
+}
+
+.momentsDimmedHeavy {
+  opacity: 0.16;
+  transition: opacity var(--motion-duration-fast) var(--motion-easing);
+}
+
+.momentsDimmedSoft {
+  opacity: 0.42;
+  transition: opacity var(--motion-duration-fast) var(--motion-easing);
+}
+
+.markGroup {
+  cursor: pointer;
+  outline: none;
+}
+
+.hitArea {
+  fill: transparent;
+  pointer-events: all;
+  cursor: pointer;
+}
+
+.line {
+  opacity: var(--mark-opacity-resting);
+  transition:
+    stroke-width var(--motion-duration-fast) var(--motion-easing),
+    opacity var(--motion-duration-fast) var(--motion-easing);
+}
+
+.dot {
+  opacity: var(--mark-opacity-resting);
+  transition:
+    r var(--motion-duration-fast) var(--motion-easing),
+    opacity var(--motion-duration-fast) var(--motion-easing);
+}
+
+.lineHalo {
+  fill: none;
+  stroke: var(--color-selection-halo);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--motion-duration-fast) var(--motion-easing);
+}
+
+.dotHalo {
+  fill: var(--color-selection-halo);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--motion-duration-fast) var(--motion-easing);
+}
+
+.label {
+  font-family: Archivo, sans-serif;
+  font-size: 11px;
+  fill: var(--color-text-primary);
+  user-select: none;
+  transform-box: fill-box;
+  transform-origin: left center;
+  transition: transform var(--motion-duration-fast) var(--motion-easing);
+}
+
+.rangeLabel {
+  transform-origin: left top;
+}
+
+.rangeLabelEnd {
+  transform-origin: right top;
+}
+
+.pointLabel {
+  transform-origin: left center;
+}
+
+.labelEnd {
+  transform-origin: right center;
+}
+
+.markGroup:hover .line,
+.markGroup:focus-visible .line,
+.markSelected .line {
+  stroke-width: 9px;
+  opacity: 1;
+}
+
+.markGroup:hover .dot,
+.markGroup:focus-visible .dot,
+.markSelected .dot {
+  r: 7px;
+  opacity: 1;
+}
+
+.markGroup:hover .lineHalo,
+.markGroup:focus-visible .lineHalo,
+.markSelected .lineHalo,
+.markGroup:hover .dotHalo,
+.markGroup:focus-visible .dotHalo,
+.markSelected .dotHalo {
+  opacity: 1;
+}
+
+.markGroup:hover .label,
+.markGroup:focus-visible .label,
+.markSelected .label {
+  transform: scale(1.12);
+}
+
+.connectionOverlay {
+  pointer-events: none;
+}
+
+.connHalo {
+  fill: none;
+  stroke: var(--color-selection-halo);
+}
+
+.connLine {
+  opacity: 1;
+}
+
+.connLabel {
+  font-family: Archivo, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  fill: var(--color-text-primary);
+  paint-order: stroke;
+  stroke: var(--color-bg-base);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.edgeArrow {
+  font-family: Archivo, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  fill: var(--color-text-secondary);
+}
+
+.edgeConnPill {
+  position: absolute;
+  bottom: 8px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  box-shadow: 0 2px 6px
+    color-mix(in srgb, var(--color-text-primary) 15%, transparent);
+  font-size: 11px;
+  color: var(--color-text-primary);
+  pointer-events: none;
+}
+
+.edgeConnLeft {
+  left: calc(var(--lane-caption-gutter) + 10px);
+}
+
+.edgeConnRight {
+  right: 10px;
+}
+
+.edgeConnDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+.edgeConnSpan {
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.tooltip {
+  position: absolute;
+  top: calc(100% + 6px);
+  transform: translateX(-50%);
+  max-width: 280px;
+  padding: 5px 9px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  box-shadow: 0 2px 6px
+    color-mix(in srgb, var(--color-text-primary) 15%, transparent);
+  font-family: Archivo, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  line-height: 1.38;
+  color: var(--color-text-primary);
+  pointer-events: none;
+  z-index: 30;
+}
+
+.tooltipTitle {
+  font-weight: 600;
+}
+
+.tooltipDate {
+  color: var(--color-accent-selected);
+  font-weight: 600;
+}
+
+.tooltipNote {
+  margin-top: 2px;
+  color: var(--color-text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

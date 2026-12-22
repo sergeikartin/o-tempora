@@ -2,7 +2,12 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useFameScoreFilters } from '../features/filter-by-fame-score';
 import type { SearchResult } from '../features/search-timeline-entities';
 import { useSelection } from '../features/select-timeline-entity';
-import { type DetailLevel, switchLanguageHref } from '../shared/config';
+import {
+  type DetailLevel,
+  navigateTo,
+  profilePageHref,
+  switchLanguageHref,
+} from '../shared/config';
 import {
   entitySpan,
   type SelectedEntityRef,
@@ -115,8 +120,13 @@ export function useSelectionNavigation(base: LocaleDatasets) {
       });
     } else {
       if (pending.via === 'search') {
-        replace(selection);
         trackEvent('search_jump', { entityType: target.entityType });
+        if (target.entityType === 'person' && target.entity.hasProfile) {
+          cancelPending();
+          navigateTo(profilePageHref(target.entity.slug));
+          return;
+        }
+        replace(selection);
       } else {
         follow(selection);
       }
@@ -137,7 +147,12 @@ export function useSelectionNavigation(base: LocaleDatasets) {
   const openMark = useCallback(
     (ref: SelectedEntityRef) => {
       const target = findEntity(datasets, ref);
-      if (target) replace({ ref, slug: target.entity.slug });
+      if (!target) return;
+      if (target.entityType === 'person' && target.entity.hasProfile) {
+        navigateTo(profilePageHref(target.entity.slug));
+        return;
+      }
+      replace({ ref, slug: target.entity.slug });
     },
     [datasets, replace],
   );

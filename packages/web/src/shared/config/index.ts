@@ -6,4 +6,5 @@ export * from './occupation-domain-colors';
 export * from './region';
 export * from './routes';
 export * from './switch-language';
+export * from './timeline-geometry';
 export * from './viewport';

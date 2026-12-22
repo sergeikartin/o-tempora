@@ -1,0 +1,1 @@
+export { ProfilePageApp } from './ProfilePageApp';

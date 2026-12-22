@@ -8,25 +8,22 @@ import {
   useRef,
 } from 'react';
 import {
-  formatYear,
-  isRoundTickYear,
-  roundTickYearsInRange,
-} from '../../shared/lib/date';
-import {
   AXIS_HEIGHT,
-  BCE_CENTURY_TICK_PHASE_OFFSET_YEARS,
-  BCE_DECADE_TICK_PHASE_OFFSET_YEARS,
   CENTURY_STEP_YEARS,
-  CENTURY_TICK_PHASE_OFFSET_YEARS,
   DECADE_STEP_YEARS,
-  DECADE_TICK_PHASE_OFFSET_YEARS,
   MIN_DECADE_LABEL_SPACING_PX,
+  phaseOffsetYears,
   RULER_HEIGHT,
   RULER_LABEL_ROW_HEIGHT,
   type ZoomAnimationHandle,
   zoomAnimationCounterScaleCss,
   zoomAnimationGroupTransformCss,
-} from './options';
+} from '../config';
+import {
+  formatYear,
+  isRoundTickYear,
+  roundTickYearsInRange,
+} from '../lib/date';
 import styles from './YearAxis.module.css';
 
 interface YearAxisProps {
@@ -41,11 +38,6 @@ interface DecadeLabel {
   isCentury: boolean;
 }
 
-// startYear/endYear arrive pre-buffered past the viewport edge and d3 scales
-// extrapolate, so near either end of the timeline the range can reach years
-// the scale wasn't built for (e.g. past today). Clamping to the scale's domain
-// keeps each label's x inside [0, totalWidth]; an unclamped label would grow
-// the scroll container's scrollWidth and let users scroll into blank space.
 function decadeLabelsInRange(
   startYear: number,
   endYear: number,
@@ -65,13 +57,13 @@ function decadeLabelsInRange(
 
 // The ruler's ticks are pure CSS: two layered repeating background gradients
 // on .ruler (decade/century, see YearAxis.module.css), sized and phased via
-// the custom properties below, not one DOM node per tick. Their cost is flat
-// however wide the timeline gets, so only the decade number labels are DOM
-// elements: a plain positioned list (no D3 join, since there is no enter/exit
-// choreography), windowed to visibleStartYear/visibleEndYear.
+// custom properties derived from xScale.domain()[0] so the axis works for both
+// the full-history timeline and any lifespan-fitted domain (BCE, CE, or
+// crossing year 0).
 export const YearAxis = forwardRef<ZoomAnimationHandle, YearAxisProps>(
   function YearAxis({ xScale, visibleStartYear, visibleEndYear }, ref) {
     const axisRef = useRef<HTMLDivElement>(null);
+    const [domainStart = 0] = xScale.domain();
     const totalWidth = xScale.range()[1] ?? 0;
     const pixelsPerYear = xScale(1) - xScale(0);
     const showDecadeLabels =
@@ -87,29 +79,25 @@ export const YearAxis = forwardRef<ZoomAnimationHandle, YearAxisProps>(
       '--century-tick-px': `${pixelsPerYear * CENTURY_STEP_YEARS}px`,
     };
 
-    // Round BCE ticks (format-year.ts) sit on a different phase than CE ticks and
-    // the year-0 boundary tick (options.ts's phaseOffsetYears), so the ruler is
-    // two adjacent, independently phased regions split at year 0.
     const boundaryX = Math.min(Math.max(xScale(0), 0), totalWidth);
+    const bceOriginYear = domainStart;
+    const ceOriginYear = Math.max(domainStart, 0);
+
     const bceRulerStyle = {
       height: RULER_HEIGHT,
       width: boundaryX,
       ...sharedTickSizeVars,
-      '--decade-tick-offset-px': `${pixelsPerYear * BCE_DECADE_TICK_PHASE_OFFSET_YEARS}px`,
-      '--century-tick-offset-px': `${pixelsPerYear * BCE_CENTURY_TICK_PHASE_OFFSET_YEARS}px`,
+      '--decade-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(DECADE_STEP_YEARS, 1, bceOriginYear)}px`,
+      '--century-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(CENTURY_STEP_YEARS, 1, bceOriginYear)}px`,
     } as CSSProperties;
     const ceRulerStyle = {
       height: RULER_HEIGHT,
       width: totalWidth - boundaryX,
       ...sharedTickSizeVars,
-      '--decade-tick-offset-px': `${pixelsPerYear * DECADE_TICK_PHASE_OFFSET_YEARS}px`,
-      '--century-tick-offset-px': `${pixelsPerYear * CENTURY_TICK_PHASE_OFFSET_YEARS}px`,
+      '--decade-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(DECADE_STEP_YEARS, 0, ceOriginYear)}px`,
+      '--century-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(CENTURY_STEP_YEARS, 0, ceOriginYear)}px`,
     } as CSSProperties;
 
-    // The zoom animation's rAF loop writes transforms straight to this root div
-    // and every .year-axis-label-scale span, bypassing React; reset them in the
-    // same effect that lands new label positions so the commit is atomic (see
-    // PeopleLane).
     // biome-ignore lint/correctness/useExhaustiveDependencies: xScale isn't read in the body — it's a trigger so this transform reset commits atomically with the new label positions above, on the same xScale change
     useLayoutEffect(() => {
       const axis = axisRef.current;
@@ -123,11 +111,6 @@ export const YearAxis = forwardRef<ZoomAnimationHandle, YearAxisProps>(
         });
     }, [xScale]);
 
-    // Called every frame by TimelineCanvas's single rAF driver (see options.ts's
-    // ZoomAnimationTransform). The whole axis gets the group transform; each label
-    // also gets a counter-scale on an inner span so its text doesn't stretch. The
-    // outer span (queried here) keeps its unanimated `left`/centering untouched, so
-    // nothing has to compose with it.
     useImperativeHandle(
       ref,
       () => ({

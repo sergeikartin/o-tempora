@@ -1,0 +1,285 @@
+import type { MarkDataset, Person, Profile } from '@o-tempora/shared-types';
+import { lazy, Suspense, use, useEffect, useMemo, useState } from 'react';
+import {
+  type SearchResult,
+  useTimelineSearch,
+} from '../../features/search-timeline-entities';
+import {
+  profilePageHref,
+  switchLanguageProfileHref,
+  TIMELINE_HREF,
+} from '../../shared/config';
+import {
+  entityLinkSearch,
+  type ProfileAnchor,
+  readEntityLinkAnchor,
+} from '../../shared/lib/entity';
+import { logError } from '../../shared/lib/log-error';
+import { trackEvent } from '../../shared/lib/track-event';
+import { m } from '../../shared/paraglide/messages.js';
+import { getLocale } from '../../shared/paraglide/runtime.js';
+import { ErrorBoundary } from '../../shared/ui';
+import {
+  buildPersonEnvironment,
+  ProfilePage,
+} from '../../widgets/profile-page';
+import { TopBar } from '../../widgets/top-bar';
+import {
+  extendedDatasetPromise,
+  type LocaleDatasets,
+  localeDatasetsPromise,
+  requestExtendedLoad,
+} from '../locale-datasets';
+import styles from './ProfilePageApp.module.css';
+
+const AboutPanel = lazy(() =>
+  import('../../widgets/about-panel').then((mod) => ({
+    default: mod.AboutPanel,
+  })),
+);
+const HelpPanel = lazy(() =>
+  import('../../widgets/help-panel').then((mod) => ({
+    default: mod.HelpPanel,
+  })),
+);
+
+function parseSlugFromLocation(): string {
+  return (
+    window.location.pathname
+      .replace(/^\/ru(?=\/|$)/, '')
+      .replace(/^\/+|\/+$/g, '') || ''
+  );
+}
+
+function hasSiblingLocaleProfileInHead(locale: 'en' | 'ru'): boolean {
+  const otherLocale = locale === 'ru' ? 'en' : 'ru';
+  return (
+    document.querySelector(
+      `link[rel="alternate"][hreflang="${otherLocale}"]`,
+    ) !== null
+  );
+}
+
+function mergeDatasets(
+  core: LocaleDatasets,
+  extended: LocaleDatasets | null,
+): MarkDataset {
+  if (!extended) return core;
+  return {
+    people: [...core.people, ...extended.people],
+    conflicts: [...core.conflicts, ...extended.conflicts],
+    milestones: [...core.milestones, ...extended.milestones],
+  };
+}
+
+export function ProfilePageApp() {
+  const coreDatasets = use(localeDatasetsPromise);
+  const locale = getLocale();
+  const slug = useMemo(() => parseSlugFromLocation(), []);
+
+  const [extendedDatasets, setExtendedDatasets] =
+    useState<LocaleDatasets | null>(null);
+  const [extendedStatus, setExtendedStatus] = useState<
+    'loading' | 'ready' | 'failed'
+  >('loading');
+  const [profile, setProfile] = useState<Profile | null>(null);
+  const [profileStatus, setProfileStatus] = useState<
+    'loading' | 'ready' | 'error'
+  >('loading');
+  const [anchor, setAnchor] = useState<ProfileAnchor | undefined>(
+    () => readEntityLinkAnchor(window.location.hash) ?? undefined,
+  );
+  const [searchQuery, setSearchQuery] = useState('');
+  const [isHelpOpen, setIsHelpOpen] = useState(false);
+  const [isAboutOpen, setIsAboutOpen] = useState(false);
+
+  // Load extended dataset right away so contemporaries, events, and Search cover all Detail Levels.
+  useEffect(() => {
+    let cancelled = false;
+    requestExtendedLoad();
+    extendedDatasetPromise.then(
+      (ext) => {
+        if (cancelled) return;
+        setExtendedDatasets(ext);
+        setExtendedStatus('ready');
+      },
+      () => {
+        if (!cancelled) setExtendedStatus('failed');
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  // Fetch the subject's static Profile JSON.
+  useEffect(() => {
+    if (!slug) {
+      setProfileStatus('error');
+      return;
+    }
+    let cancelled = false;
+    fetch(`/profiles/${locale}/${slug}.json`)
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json() as Promise<Profile>;
+      })
+      .then((data) => {
+        if (cancelled) return;
+        setProfile(data);
+        setProfileStatus('ready');
+      })
+      .catch((error: unknown) => {
+        logError(error, { slug, locale });
+        if (!cancelled) setProfileStatus('error');
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [slug, locale]);
+
+  // Honor hash changes for #moment-<n> / #fact-<n> Profile Anchors.
+  useEffect(() => {
+    const onHashChange = () => {
+      setAnchor(readEntityLinkAnchor(window.location.hash) ?? undefined);
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  // '?' opens Help modal just like on the Timeline.
+  useEffect(() => {
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key !== '?' || event.ctrlKey || event.metaKey || event.altKey)
+        return;
+      const target = event.target;
+      if (
+        target instanceof HTMLElement &&
+        (target.isContentEditable ||
+          ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName))
+      )
+        return;
+      if (document.querySelector('[aria-modal="true"]')) return;
+      setIsHelpOpen(true);
+      trackEvent('help_open', { via: 'key' });
+    }
+    document.addEventListener('keydown', handleKeyDown);
+    return () => document.removeEventListener('keydown', handleKeyDown);
+  }, []);
+
+  const datasets = useMemo(
+    () => mergeDatasets(coreDatasets, extendedDatasets),
+    [coreDatasets, extendedDatasets],
+  );
+
+  const subject: Person | undefined = useMemo(
+    () => datasets.people.find((p) => p.slug === slug),
+    [datasets.people, slug],
+  );
+
+  const env = useMemo(
+    () =>
+      subject && profile
+        ? buildPersonEnvironment(subject, profile, datasets)
+        : null,
+    [subject, profile, datasets],
+  );
+
+  const hasSearchQuery = searchQuery.trim().length > 0;
+  const searchStatus = !hasSearchQuery
+    ? undefined
+    : extendedStatus === 'ready'
+      ? 'ready'
+      : extendedStatus === 'failed'
+        ? 'unavailable'
+        : 'loading';
+
+  const searchResults = useTimelineSearch({
+    query: searchQuery,
+    index: extendedStatus === 'ready' ? datasets : null,
+    selectedDomains: [],
+    selectedRegions: [],
+    selectedConflictsMilestonesValues: [],
+  });
+
+  function handleSelectSearchResult(result: SearchResult) {
+    setSearchQuery('');
+    if (result.entityType === 'person') {
+      const person = datasets.people.find((p) => p.id === result.id);
+      if (person?.hasProfile) {
+        window.location.assign(profilePageHref(person.slug));
+        return;
+      }
+    }
+    const entity =
+      result.entityType === 'person'
+        ? datasets.people.find((p) => p.id === result.id)
+        : result.entityType === 'conflict'
+          ? datasets.conflicts.find((c) => c.id === result.id)
+          : datasets.milestones.find((ms) => ms.id === result.id);
+    if (entity) {
+      window.location.assign(
+        `${TIMELINE_HREF}${entityLinkSearch(entity.slug)}`,
+      );
+    }
+  }
+
+  const languageSwitchHref = useMemo(() => {
+    const hasSibling = hasSiblingLocaleProfileInHead(locale);
+    return switchLanguageProfileHref(slug, hasSibling);
+  }, [locale, slug]);
+
+  return (
+    <div className={styles.shell}>
+      <TopBar
+        searchQuery={searchQuery}
+        onSearchQueryChange={setSearchQuery}
+        searchResults={searchResults}
+        searchStatus={searchStatus}
+        onSelectSearchResult={handleSelectSearchResult}
+        onOpenHelp={() => {
+          setIsHelpOpen(true);
+          trackEvent('help_open', { via: 'button' });
+        }}
+        switchLanguageHref={languageSwitchHref}
+      />
+
+      <ErrorBoundary fallback={m.timelineErrorFallback()}>
+        {env && profile ? (
+          <ProfilePage env={env} profile={profile} anchor={anchor} />
+        ) : profileStatus === 'error' ||
+          (extendedStatus === 'ready' && !subject) ? (
+          <main className={styles.statusBox}>
+            <p className={styles.statusText}>{m.profileNotFound()}</p>
+            <a className={styles.statusLink} href={TIMELINE_HREF}>
+              {m.profileBackToTimeline()}
+            </a>
+          </main>
+        ) : (
+          <main className={styles.statusBox} aria-busy="true">
+            <p className={styles.statusText}>{m.profileLoading()}</p>
+          </main>
+        )}
+      </ErrorBoundary>
+
+      <Suspense fallback={null}>
+        {isHelpOpen && (
+          <HelpPanel
+            isOpen={isHelpOpen}
+            onClose={() => setIsHelpOpen(false)}
+            onOpenAbout={() => {
+              setIsHelpOpen(false);
+              setIsAboutOpen(true);
+            }}
+          />
+        )}
+        {isAboutOpen && (
+          <AboutPanel
+            isOpen={isAboutOpen}
+            onClose={() => setIsAboutOpen(false)}
+          />
+        )}
+      </Suspense>
+    </div>
+  );
+}

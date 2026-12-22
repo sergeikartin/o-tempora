@@ -44,6 +44,7 @@ import type {
   Person,
   Region,
 } from '../../shared/types';
+import { YearAxis, ZebraLayer } from '../../shared/ui';
 import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
 import { FocusRange } from './FocusRange';
 import { selectionFocusYears } from './focus-years';
@@ -56,11 +57,7 @@ import {
 } from './map-to-items';
 import {
   arrivalFitViewport,
-  BCE_CENTURY_TICK_PHASE_OFFSET_YEARS,
-  BCE_QUARTER_CENTURY_TICK_PHASE_OFFSET_YEARS,
   buildXScale,
-  CENTURY_STEP_YEARS,
-  CENTURY_TICK_PHASE_OFFSET_YEARS,
   clampPixelsPerYear,
   zoomIn as computeZoomIn,
   zoomOut as computeZoomOut,
@@ -74,8 +71,6 @@ import {
   MIN_YEAR,
   pinchCenterYear,
   pinchPixelsPerYear,
-  QUARTER_CENTURY_STEP_YEARS,
-  QUARTER_CENTURY_TICK_PHASE_OFFSET_YEARS,
   REFERENCE_PIXELS_PER_YEAR,
   releaseVelocityPxPerMs,
   VIEWPORT_BUFFER_RATIO,
@@ -91,7 +86,6 @@ import {
 import { PeopleLane } from './PeopleLane';
 import { Scrubber, type ScrubberHandle } from './Scrubber';
 import styles from './TimelineCanvas.module.css';
-import { YearAxis } from './YearAxis';
 
 // Below this much total pointer movement, a mouse-drag counts as a click
 // rather than a pan (see suppressNextClickRef).
@@ -428,29 +422,6 @@ export function TimelineCanvas({
     scrollLeft + effectiveViewportWidthPx + viewportBufferPx,
   );
 
-  // Full-height 25-year zebra striping (.zebraLayer in
-  // TimelineCanvas.module.css) with the same BCE/CE phase split as YearAxis's
-  // ruler, so it renders as two regions split at year 0. A second background
-  // layer draws the century seam at the same pixelsPerYear, aligned under each
-  // century tab. The layer also paints behind the ruler, so the seam runs
-  // unbroken from People through Conflicts & Milestones.
-  const zebraBoundaryX = Math.min(Math.max(scale(0), 0), totalWidth);
-  const zebraBandSizePx = `${pixelsPerYear * QUARTER_CENTURY_STEP_YEARS}px`;
-  const centurySeamSizePx = `${pixelsPerYear * CENTURY_STEP_YEARS}px`;
-  const bceZebraStyle = {
-    width: zebraBoundaryX,
-    '--zebra-band-px': zebraBandSizePx,
-    '--zebra-offset-px': `${pixelsPerYear * BCE_QUARTER_CENTURY_TICK_PHASE_OFFSET_YEARS}px`,
-    '--century-seam-px': centurySeamSizePx,
-    '--century-seam-offset-px': `${pixelsPerYear * BCE_CENTURY_TICK_PHASE_OFFSET_YEARS}px`,
-  } as CSSProperties;
-  const ceZebraStyle = {
-    width: totalWidth - zebraBoundaryX,
-    '--zebra-band-px': zebraBandSizePx,
-    '--zebra-offset-px': `${pixelsPerYear * QUARTER_CENTURY_TICK_PHASE_OFFSET_YEARS}px`,
-    '--century-seam-px': centurySeamSizePx,
-    '--century-seam-offset-px': `${pixelsPerYear * CENTURY_TICK_PHASE_OFFSET_YEARS}px`,
-  } as CSSProperties;
   const filters = useMemo<ActiveFilters>(
     () => ({
       fameScoreValues,
@@ -1403,14 +1374,7 @@ export function TimelineCanvas({
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
       >
-        <div
-          ref={zebraLayerRef}
-          className={styles.zebraLayer}
-          style={{ width: totalWidth }}
-        >
-          <div className={styles.zebraBand} style={bceZebraStyle} />
-          <div className={styles.zebraBand} style={ceZebraStyle} />
-        </div>
+        <ZebraLayer ref={zebraLayerRef} xScale={scale} />
         <section
           ref={peopleLaneRef}
           className={styles.peopleLane}

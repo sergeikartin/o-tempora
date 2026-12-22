@@ -105,6 +105,7 @@ test('committed English Profiles ship cleanly and drop meta fields', () => {
         title: 'The Principia',
         text: 'He published the **Principia**.',
         sourceUrl: 'https://en.wikipedia.org/wiki/Isaac_Newton#Principia',
+        startYear: 1687,
       },
     ],
     interestingFacts: [{ text: 'No apple hit him.', isLegend: true }],
@@ -179,11 +180,12 @@ test('Russian Profiles ship only when matching current English sourceHash and in
   assert.equal(warnings.length, 0);
   const profile = shipped.get('isaac-newton');
   assert.ok(profile);
-  // English owns sourceUrl and isLegend authoritatively
+  // English owns sourceUrl, isLegend, and parsed startYear/endYear authoritatively
   assert.equal(
     profile.keyMoments[0]?.sourceUrl,
     'https://en.wikipedia.org/wiki/Isaac_Newton#Principia',
   );
+  assert.equal(profile.keyMoments[0]?.startYear, 1687);
   assert.equal(profile.interestingFacts[0]?.isLegend, true);
   assert.equal(profile.connections[0]?.name, 'Готфрид Вильгельм Лейбниц');
 
@@ -391,6 +393,119 @@ test('writeProfiles clears old files and verifyBuiltProfiles enforces parity', a
   assert.deepEqual(await readdir(path.join(directory, 'profiles', 'en')), [
     'source.json',
   ]);
+});
+
+test('shipProfiles computes deterministic incoming backlinks in both locales', () => {
+  const newtonEn = storedProfile({
+    connections: [{ qid: 'Q9047', reason: 'Rival over calculus.' }],
+  });
+  const leibnizEn = storedProfile({
+    overview: 'Leibniz was a **German** polymath.',
+    keyMoments: [
+      { date: '1684', title: 'Calculus paper', text: 'Published calculus.' },
+    ],
+    connections: [{ qid: 'Q935', reason: 'Disputed priority.' }],
+    meta: {
+      qid: 'Q9047',
+      locale: 'en',
+      subjectDates: '1646–1716',
+      approvedAt: '2026-11-26T00:00:00.000Z',
+    },
+  });
+  const ww2En = storedProfile({
+    overview: 'Global war.',
+    keyMoments: [{ date: '1939–1945', title: 'War', text: 'Global war.' }],
+    connections: [{ qid: 'Q9047', reason: 'Computing lineage.' }],
+    meta: {
+      qid: 'Q362',
+      locale: 'en',
+      subjectDates: '1939–1945',
+      approvedAt: '2026-11-26T00:00:00.000Z',
+    },
+  });
+
+  const enShipped = shipProfiles(
+    [
+      rawRecord(newtonEn, 'people/Q935-isaac-newton.en.json'),
+      rawRecord(leibnizEn, 'people/Q9047-leibniz.en.json'),
+      rawRecord(ww2En, 'conflicts/Q362-ww2.en.json'),
+    ],
+    TARGETS,
+    'en',
+  );
+
+  // Leibniz receives incoming backlinks from WW2 (fame 97) and Newton (fame 95), sorted by fame desc
+  assert.deepEqual(enShipped.get('gottfried-wilhelm-leibniz')?.backlinks, [
+    {
+      slug: 'world-war-ii',
+      reason: 'Computing lineage.',
+      name: 'World War II',
+      lane: 'conflicts',
+    },
+    {
+      slug: 'isaac-newton',
+      reason: 'Rival over calculus.',
+      name: 'Isaac Newton',
+      lane: 'people',
+    },
+  ]);
+  // Mutual: Newton also receives Leibniz as backlink
+  assert.deepEqual(enShipped.get('isaac-newton')?.backlinks, [
+    {
+      slug: 'gottfried-wilhelm-leibniz',
+      reason: 'Disputed priority.',
+      name: 'Gottfried Wilhelm Leibniz',
+      lane: 'people',
+    },
+  ]);
+  // WW2 has no incoming backlinks -> omitted
+  assert.equal(enShipped.get('world-war-ii')?.backlinks, undefined);
+
+  // Russian locale localizes backlink names and uses Russian connection reasons
+  const newtonRu = storedProfile({
+    overview: 'Ньютон.',
+    keyMoments: [{ date: '1687 год', title: 'Начала', text: 'Текст.' }],
+    connections: [{ qid: 'Q9047', reason: 'Соперник по исчислению.' }],
+    meta: {
+      qid: 'Q935',
+      locale: 'ru',
+      subjectDates: '1643–1727',
+      approvedAt: '2026-11-26T00:00:00.000Z',
+      sourceHash: computeEnglishSourceHash(newtonEn),
+    },
+  });
+  const leibnizRu = storedProfile({
+    overview: 'Лейбниц.',
+    keyMoments: [{ date: '1684 год', title: 'Статья', text: 'Текст.' }],
+    connections: [{ qid: 'Q935', reason: 'Спор о приоритете.' }],
+    meta: {
+      qid: 'Q9047',
+      locale: 'ru',
+      subjectDates: '1646–1716',
+      approvedAt: '2026-11-26T00:00:00.000Z',
+      sourceHash: computeEnglishSourceHash(leibnizEn),
+    },
+  });
+  const ruShipped = shipProfiles(
+    [
+      rawRecord(newtonEn, 'people/Q935-isaac-newton.en.json'),
+      rawRecord(leibnizEn, 'people/Q9047-leibniz.en.json'),
+      rawRecord(newtonRu, 'people/Q935-isaac-newton.ru.json'),
+      rawRecord(leibnizRu, 'people/Q9047-leibniz.ru.json'),
+    ],
+    TARGETS,
+    'ru',
+  );
+  assert.deepEqual(ruShipped.get('gottfried-wilhelm-leibniz')?.backlinks, [
+    {
+      slug: 'isaac-newton',
+      reason: 'Соперник по исчислению.',
+      name: 'Исаак Ньютон',
+      lane: 'people',
+    },
+  ]);
+  // Russian moment inherits English parsed startYear even though Russian date text is "1687 год"
+  assert.equal(ruShipped.get('isaac-newton')?.keyMoments[0]?.startYear, 1687);
 });
 
 test('formatProfilesByDetailLevel counts shipped en/ru profiles and totals per level', () => {

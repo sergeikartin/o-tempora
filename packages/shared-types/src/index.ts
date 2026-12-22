@@ -164,6 +164,25 @@ export function meetsFameScoreFloor(
 
 export const DETAIL_BUCKET_COUNT = 16;
 
+// Root-level URL segments reserved for app routes, static assets, and 2-letter
+// locale prefixes. No entity slug may collide with these because Profile Pages
+// live at `/<slug>/` and `/<locale>/<slug>/`.
+export const RESERVED_ROOT_SLUGS: ReadonlySet<string> = new Set([
+  'timeline',
+  'assets',
+  'profiles',
+  'details',
+  'about',
+  'help',
+  'search',
+  'api',
+  '404',
+]);
+
+export function isReservedRootSlug(slug: string): boolean {
+  return RESERVED_ROOT_SLUGS.has(slug) || /^[a-z]{2}$/.test(slug);
+}
+
 // Deterministic FNV-1a bucket (`0`..`f`) shared by data-pipeline (writing
 // `details/<locale>/<bucket>.json`) and web (fetching on demand).
 export function detailBucketForSlug(slug: string): string {
@@ -217,6 +236,10 @@ export interface ProfileKeyMoment {
   title: string;
   text: string;
   sourceUrl?: string;
+  // Astronomical years (ADR 0001) parsed at build time from the English `date`
+  // so both locales share identical numeric coordinates on the Profile timeline.
+  startYear?: number;
+  endYear?: number;
 }
 
 export interface ProfileInterestingFact {
@@ -244,6 +267,8 @@ export interface Profile {
   keyMoments: readonly ProfileKeyMoment[];
   interestingFacts: readonly ProfileInterestingFact[];
   connections: readonly ProfileConnection[];
+  // Precomputed incoming connections from other shipped Profiles in this locale.
+  backlinks?: readonly ProfileConnection[];
   wikipediaUrl: string;
   image?: string;
   imageAttribution?: string;

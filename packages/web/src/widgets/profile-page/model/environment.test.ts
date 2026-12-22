@@ -1,0 +1,270 @@
+import type { MarkDataset, Person, Profile } from '@o-tempora/shared-types';
+import { expect, test } from 'vitest';
+import {
+  buildPersonEnvironment,
+  filterContemporaries,
+  groupByGeneration,
+  selectEventsByMode,
+  stripTrailingYears,
+} from './environment';
+
+const LEONARDO: Person = {
+  id: 'p-leo',
+  slug: 'leonardo-da-vinci',
+  name: 'Leonardo da Vinci',
+  fameScore: 98,
+  tagline: 'Italian Renaissance polymath (1452–1519)',
+  occupationDomain: 'arts',
+  regionTags: ['southern-europe'],
+  lifespan: { start: { year: 1452 }, end: { year: 1519 } },
+  hasProfile: true,
+};
+
+const DATASET: MarkDataset = {
+  people: [
+    LEONARDO,
+    {
+      id: 'p-arch',
+      slug: 'archimedes',
+      name: 'Archimedes',
+      fameScore: 95,
+      tagline: 'Ancient Greek mathematician',
+      occupationDomain: 'science-technology',
+      regionTags: ['southern-europe'],
+      lifespan: { start: { year: -286 }, end: { year: -211 } },
+      hasProfile: true,
+    },
+    {
+      id: 'p-verr',
+      slug: 'andrea-del-verrocchio',
+      name: 'Andrea del Verrocchio',
+      fameScore: 84,
+      tagline: 'Italian sculptor',
+      occupationDomain: 'arts',
+      regionTags: ['southern-europe'],
+      lifespan: { start: { year: 1435 }, end: { year: 1488 } },
+    },
+    {
+      id: 'p-mich',
+      slug: 'michelangelo',
+      name: 'Michelangelo',
+      fameScore: 96,
+      tagline: 'Italian sculptor and painter',
+      occupationDomain: 'arts',
+      regionTags: ['southern-europe'],
+      lifespan: { start: { year: 1475 }, end: { year: 1564 } },
+      hasProfile: true,
+    },
+    {
+      id: 'p-col',
+      slug: 'christopher-columbus',
+      name: 'Christopher Columbus',
+      fameScore: 94,
+      tagline: 'Italian explorer',
+      occupationDomain: 'exploration',
+      regionTags: ['southern-europe'],
+      lifespan: { start: { year: 1451 }, end: { year: 1506 } },
+      hasProfile: true,
+    },
+    {
+      id: 'p-distant',
+      slug: 'babur',
+      name: 'Babur',
+      fameScore: 86,
+      tagline: 'Founder of the Mughal Empire',
+      occupationDomain: 'institutions',
+      regionTags: ['central-asia'],
+      lifespan: { start: { year: 1483 }, end: { year: 1530 } },
+      hasProfile: true,
+    },
+    {
+      id: 'p-gal',
+      slug: 'galileo-galilei',
+      name: 'Galileo Galilei',
+      fameScore: 97,
+      tagline: 'Italian astronomer',
+      occupationDomain: 'science-technology',
+      regionTags: ['southern-europe'],
+      lifespan: { start: { year: 1564 }, end: { year: 1642 } },
+      hasProfile: true,
+    },
+  ],
+  conflicts: [
+    {
+      id: 'c-it-wars',
+      slug: 'italian-wars',
+      name: 'Italian Wars',
+      fameScore: 88,
+      tagline: 'Series of conflicts in Italy',
+      category: 'war',
+      regionTags: ['southern-europe'],
+      period: { start: { year: 1494 }, end: { year: 1559 } },
+    },
+    {
+      id: 'c-sub',
+      slug: 'battle-of-marignano',
+      name: 'Battle of Marignano',
+      fameScore: 76,
+      tagline: 'Battle of the Italian Wars',
+      category: 'war',
+      regionTags: ['southern-europe'],
+      parentId: 'c-it-wars',
+      at: { year: 1515 },
+    },
+  ],
+  milestones: [
+    {
+      id: 'm-print',
+      slug: 'gutenberg-bible',
+      name: 'Gutenberg Bible',
+      fameScore: 92,
+      tagline: 'First major book printed with movable type',
+      category: 'communication',
+      regionTags: ['western-europe'],
+      at: { year: 1455 },
+    },
+  ],
+};
+
+const PROFILE: Profile = {
+  overview: 'Leonardo was a **Renaissance** polymath.',
+  keyMoments: [
+    {
+      date: 'c. 1494–1498',
+      title: 'The Last Supper',
+      text: 'Painted in Milan.',
+      startYear: 1494,
+      endYear: 1498,
+    },
+    {
+      date: '1516',
+      title: 'Move to France',
+      text: 'Entered the service of Francis I.',
+      startYear: 1516,
+    },
+  ],
+  interestingFacts: [{ text: 'Wrote in mirror script.', isLegend: false }],
+  connections: [
+    {
+      slug: 'michelangelo',
+      name: 'Michelangelo',
+      lane: 'people',
+      reason: 'Rival in Florence.',
+    },
+    {
+      slug: 'archimedes',
+      name: 'Archimedes',
+      lane: 'people',
+      reason: 'Studied his treatises.',
+    },
+    {
+      slug: 'italian-wars',
+      name: 'Italian Wars',
+      lane: 'conflicts',
+      reason: 'Drove him out of Milan.',
+    },
+  ],
+  backlinks: [
+    {
+      slug: 'michelangelo',
+      name: 'Michelangelo',
+      lane: 'people',
+      reason: 'Competed for the same hall.',
+    },
+    {
+      slug: 'galileo-galilei',
+      name: 'Galileo Galilei',
+      lane: 'people',
+      reason: 'Continued empirical observation.',
+    },
+  ],
+  wikipediaUrl: 'https://en.wikipedia.org/wiki/Leonardo_da_Vinci',
+};
+
+test('buildPersonEnvironment uses build-time moment years and merges outgoing + incoming backlinks', () => {
+  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+
+  expect(env.keyMoments).toHaveLength(2);
+  expect(env.keyMoments[0]).toMatchObject({
+    startYear: 1494,
+    endYear: 1498,
+    isSpan: true,
+  });
+  expect(env.keyMoments[1]).toMatchObject({
+    startYear: 1516,
+    endYear: 1516,
+    isSpan: false,
+  });
+
+  // Before / After non-contemporary connections
+  expect(env.connections.peopleBefore.map((c) => c.slug)).toEqual([
+    'archimedes',
+  ]);
+  expect(env.connections.peopleAfter.map((c) => c.slug)).toEqual([
+    'galileo-galilei',
+  ]);
+
+  // Mutual connection on Michelangelo
+  const mich = env.contemporaries.find((c) => c.person.slug === 'michelangelo');
+  expect(mich?.connection?.direction).toBe('both');
+  expect(mich?.connection?.reason).toBe('Rival in Florence.');
+  expect(mich?.connection?.incomingReason).toBe('Competed for the same hall.');
+});
+
+test('filterContemporaries and groupByGeneration bucket peers and keep connections surfaced', () => {
+  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+
+  // Default: profiled + nearby excludes unprofiled Verrocchio and distant Babur
+  const filtered = filterContemporaries(
+    env.contemporaries,
+    'profiled',
+    'nearby',
+  );
+  expect(filtered.map((p) => p.person.slug).sort()).toEqual([
+    'christopher-columbus',
+    'michelangelo',
+  ]);
+
+  // All peers + whole world includes Verrocchio (elder) and Babur (rising)
+  const all = filterContemporaries(env.contemporaries, 'all', 'all');
+  const groups = groupByGeneration(all);
+  expect(groups.find((g) => g.bucket === 'elders')?.items[0]?.person.slug).toBe(
+    'andrea-del-verrocchio',
+  );
+  expect(groups.find((g) => g.bucket === 'peers')?.items[0]?.person.slug).toBe(
+    'christopher-columbus',
+  );
+  // Connected Michelangelo is pinned first in rising ahead of Babur
+  expect(
+    groups.find((g) => g.bucket === 'rising')?.items.map((p) => p.person.slug),
+  ).toEqual(['michelangelo', 'babur']);
+});
+
+test('selectEventsByMode collapses unconnected sub-conflicts when their Container is present', () => {
+  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+
+  const relevant = selectEventsByMode(env.events, 'relevant', 10);
+  expect(relevant.map((e) => e.slug)).toEqual([
+    'gutenberg-bible',
+    'italian-wars',
+  ]);
+
+  const connected = selectEventsByMode(env.events, 'connected');
+  expect(connected.map((e) => e.slug)).toEqual(['italian-wars']);
+
+  const all = selectEventsByMode(env.events, 'all');
+  expect(all.map((e) => e.slug)).toEqual([
+    'gutenberg-bible',
+    'italian-wars',
+    'battle-of-marignano',
+  ]);
+});
+
+test('stripTrailingYears removes parenthesized lifespan years from taglines', () => {
+  expect(stripTrailingYears('Italian Renaissance polymath (1452–1519)')).toBe(
+    'Italian Renaissance polymath',
+  );
+  expect(stripTrailingYears('Ancient Greek philosopher')).toBe(
+    'Ancient Greek philosopher',
+  );
+});

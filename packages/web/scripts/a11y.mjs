@@ -25,21 +25,26 @@ const LOCALE_PREFIXES = ['', '/ru'];
 const ENTITY_QUERY = '?e=albert-einstein';
 
 const STATES = [
-  { name: 'timeline', query: '' },
+  { name: 'timeline', path: '/timeline/' },
   {
     name: 'filters open',
-    query: '',
+    path: '/timeline/',
     open: (page) => page.click('button[aria-haspopup="dialog"]'),
   },
   {
     name: 'help open',
-    query: '',
+    path: '/timeline/',
     open: (page) => page.click('button[aria-keyshortcuts="?"]'),
   },
   {
     name: 'entity open',
-    query: ENTITY_QUERY,
+    path: `/timeline/${ENTITY_QUERY}`,
     open: (page) => page.waitForSelector('aside:not([inert]) h2'),
+  },
+  {
+    name: 'profile page',
+    path: '/leonardo-da-vinci/',
+    open: (page) => page.waitForSelector('main h1'),
   },
 ];
 
@@ -68,7 +73,7 @@ try {
       });
       for (const state of STATES) {
         const page = await context.newPage();
-        const url = `${origin.replace(/\/$/, '')}${prefix}/timeline/${state.query}`;
+        const url = `${origin.replace(/\/$/, '')}${prefix}${state.path}`;
         await page.goto(url, { waitUntil: 'networkidle' });
         await state.open?.(page);
         await page.waitForTimeout(400);

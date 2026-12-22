@@ -2,12 +2,12 @@ import { cleanup, render } from '@testing-library/react';
 import * as d3 from 'd3';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, expect, test } from 'vitest';
-import { PAN_MIN_YEAR } from '../../shared/config';
 import {
   AXIS_HEIGHT,
   MIN_DECADE_LABEL_SPACING_PX,
+  PAN_MIN_YEAR,
   RULER_HEIGHT,
-} from './options';
+} from '../config';
 import { YearAxis } from './YearAxis';
 
 afterEach(cleanup);
@@ -42,7 +42,6 @@ test('the ruler bar exposes tick spacing as CSS custom properties, derived from 
   );
 
   const ruler = container.querySelector('.year-axis-ruler') as HTMLElement;
-  // 10px/year here (10000px over a 1000-year domain).
   expect(ruler.style.getPropertyValue('--decade-tick-px')).toBe('100px');
   expect(ruler.style.getPropertyValue('--century-tick-px')).toBe('1000px');
 });
@@ -59,7 +58,7 @@ test('renders one label per decade within the visible range, none outside it', (
   const labels = Array.from(container.querySelectorAll('.year-axis-label')).map(
     (el) => el.textContent,
   );
-  expect(labels).toHaveLength(21); // 1750, 1760, ..., 1950
+  expect(labels).toHaveLength(21);
   expect(labels[0]).toBe(formatYearLike(1750));
   expect(labels.at(-1)).toBe(formatYearLike(1950));
 });
@@ -104,7 +103,6 @@ test('labels render BCE-suffixed years for BCE, plain years for CE, not signed i
 });
 
 test('decade labels are omitted (century labels still render) once zoomed out past the readable spacing threshold', () => {
-  // pixelsPerYear chosen so a decade spans less than MIN_DECADE_LABEL_SPACING_PX.
   const pixelsPerYear = (MIN_DECADE_LABEL_SPACING_PX - 1) / 10;
   const { container } = render(
     <YearAxis
@@ -138,9 +136,6 @@ test('labels stay visible at spacing above the threshold', () => {
 });
 
 test('BCE decade/century labels are round historical numbers, not round astronomical ones', () => {
-  // Astronomical multiples of 100/10 (-100, -200, -10, -20) would mislabel
-  // as "101 BCE"/"201 BCE"/"11 BCE"/"21 BCE" — the true round-historical
-  // ticks sit at -99/-199 (100/200 BCE) and -9/-19 (10/20 BCE) instead.
   const { container } = render(
     <YearAxis
       xScale={scaleFor(-1000, 1000, 20000)}
@@ -180,7 +175,6 @@ test('the "1 BCE" era-boundary label renders (at astronomical year 0) and is tre
   expect(labelFor('1 BCE')?.classList.contains('year-axis-label-century')).toBe(
     true,
   );
-  // No separate "1" (1 CE) tick — "1 BCE" is the sole, shared boundary tick.
   expect(labelFor('1')).toBeUndefined();
 });
 
@@ -207,14 +201,6 @@ test('a BCE century label (e.g. "100 BCE") gets the century-tier distinguishing 
 });
 
 test("labels never render past the scale's own domain, even when visibleEndYear is buffered past it", () => {
-  // TimelineCanvas buffers visibleEndYear past the viewport edge for smooth
-  // tick pop-in (VIEWPORT_BUFFER_RATIO) — d3 scales extrapolate past their
-  // domain by default, so near the timeline's real right edge that buffered
-  // year can legitimately exceed the domain's max (e.g. today's year). A
-  // label positioned past the domain max sits past the scrollable content's
-  // real width, and since nothing clips horizontal overflow here, it
-  // silently grows the ancestor scroll container's scrollWidth — letting a
-  // user scroll past "today" into blank space.
   const { container } = render(
     <YearAxis
       xScale={scaleFor(1000, 2026, 20000)}
@@ -248,15 +234,12 @@ test('a domain spanning the BCE/CE boundary renders two independently-phased rul
   expect(
     parseFloat(bceRuler.style.width) + parseFloat(ceRuler.style.width),
   ).toBeCloseTo(20000);
-  // The two halves use different tick phases (BCE ticks land on round
-  // historical numbers like "10 BCE", not round astronomical ones).
   expect(bceRuler.style.getPropertyValue('--decade-tick-offset-px')).not.toBe(
     ceRuler.style.getPropertyValue('--decade-tick-offset-px'),
   );
 });
 
-test("a BCE decade label sits exactly on the BCE ruler region's own tick grid (the bug from the reference screenshot)", () => {
-  // BCE labels and their CSS tick marks must land on the same historical-year phase.
+test("a BCE decade label sits exactly on the BCE ruler region's own tick grid", () => {
   const domainStart = PAN_MIN_YEAR - 1000;
   const { container } = render(
     <YearAxis
@@ -287,7 +270,6 @@ test("a BCE decade label sits exactly on the BCE ruler region's own tick grid (t
 });
 
 test("a CE decade label sits exactly on the CE ruler region's own tick grid", () => {
-  // Compute the CE phase relative to the CE ruler’s own origin at astronomical year 0.
   const xScale = scaleFor(-1000, 3000, 40000);
   const { container } = render(
     <YearAxis xScale={xScale} visibleStartYear={1750} visibleEndYear={1950} />,
@@ -316,6 +298,65 @@ test("a CE decade label sits exactly on the CE ruler region's own tick grid", ()
   expect(distanceFromNearestTick).toBeCloseTo(0, 5);
 });
 
+test('arbitrary CE lifespan domain aligns decade and century ticks to labels', () => {
+  // Leonardo da Vinci lifespan-fitted domain [1445, 1525] over 800px (10px/yr)
+  const { container } = render(
+    <YearAxis
+      xScale={scaleFor(1445, 1525, 800)}
+      visibleStartYear={1445}
+      visibleEndYear={1525}
+    />,
+  );
+
+  const bceRuler = container.querySelector(
+    '.year-axis-ruler-bce',
+  ) as HTMLElement;
+  const ceRuler = container.querySelector('.year-axis-ruler') as HTMLElement;
+  expect(parseFloat(bceRuler.style.width)).toBe(0);
+  expect(parseFloat(ceRuler.style.width)).toBe(800);
+
+  const label1500 = Array.from(
+    container.querySelectorAll('.year-axis-label'),
+  ).find((el) => el.textContent === '1500') as HTMLElement;
+  const centuryOffsetPx = parseFloat(
+    ceRuler.style.getPropertyValue('--century-tick-offset-px'),
+  );
+  const centurySpacingPx = parseFloat(
+    ceRuler.style.getPropertyValue('--century-tick-px'),
+  );
+  expect(parseFloat(label1500.style.left)).toBeCloseTo(550, 5);
+  expect(centuryOffsetPx).toBeCloseTo(550, 5);
+  expect(centurySpacingPx).toBeCloseTo(1000, 5);
+});
+
+test('arbitrary BCE lifespan domain aligns BCE ticks to historical labels', () => {
+  // Julius Caesar lifespan-fitted domain [-105, -35] over 700px (10px/yr)
+  const { container } = render(
+    <YearAxis
+      xScale={scaleFor(-105, -35, 700)}
+      visibleStartYear={-105}
+      visibleEndYear={-35}
+    />,
+  );
+
+  const bceRuler = container.querySelector(
+    '.year-axis-ruler-bce',
+  ) as HTMLElement;
+  const ceRuler = container.querySelector('.year-axis-ruler') as HTMLElement;
+  expect(parseFloat(bceRuler.style.width)).toBe(700);
+  expect(parseFloat(ceRuler.style.width)).toBe(0);
+
+  const label100Bce = Array.from(
+    container.querySelectorAll('.year-axis-label'),
+  ).find((el) => el.textContent === '100 BCE') as HTMLElement;
+  const centuryOffsetPx = parseFloat(
+    bceRuler.style.getPropertyValue('--century-tick-offset-px'),
+  );
+  // -99 (100 BCE) is 6 years right of -105 -> 60px
+  expect(parseFloat(label100Bce.style.left)).toBeCloseTo(60, 5);
+  expect(centuryOffsetPx).toBeCloseTo(60, 5);
+});
+
 test('the axis height fits the ruler bar plus the label row', () => {
   const { container } = render(
     <YearAxis
@@ -333,18 +374,6 @@ test('the axis height fits the ruler bar plus the label row', () => {
   ).toBe(`${RULER_HEIGHT}px`);
 });
 
-// vite-plugins/prerender-default-viewport.ts server-renders YearAxis
-// directly (ADR 0013 — it's already plain JSX, no D3/DOM ownership, so it
-// needs no shared shape descriptor or grafting step the way PeopleLane/
-// ConflictsMilestonesLane do). These compare renderToStaticMarkup's output
-// against the same live-rendered assertions above for the same props, so a
-// future change can't silently break the prerendered output without a test
-// catching it.
-// jsdom's own CSSStyleDeclaration serialization adds whitespace
-// (`width: 1px;`) and always keeps the unit on a zero length (`width: 0px;`)
-// where React's static markup omits both (`width:0`) — both are the exact
-// same CSS to a real browser, so normalize that away rather than compare
-// raw bytes.
 function normalizeInlineStyleSpacing(html: string): string {
   return html.replace(
     /style="([^"]*)"/g,

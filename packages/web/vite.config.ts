@@ -8,6 +8,7 @@ import { criticalFontPreloadPlugin } from './vite-plugins/critical-font-preload.
 import { eagerDetailModulePreloadPlugin } from './vite-plugins/eager-detail-modulepreload.ts';
 import { landingTimelinePrefetchPlugin } from './vite-plugins/landing-timeline-prefetch.ts';
 import { prerenderDefaultViewportPlugin } from './vite-plugins/prerender-default-viewport.ts';
+import { profileShellsPlugin } from './vite-plugins/profile-shells.ts';
 import { profilesStaticPlugin } from './vite-plugins/profiles-static.ts';
 
 // Locale is resolved at runtime from the URL, not forked at build time
@@ -85,6 +86,7 @@ export default defineConfig({
     prerenderDefaultViewportPlugin(),
     criticalCssPlugin(),
     profilesStaticPlugin(),
+    profileShellsPlugin(),
   ],
   build: {
     sourcemap: true,
@@ -94,6 +96,7 @@ export default defineConfig({
         landingRu: 'ru/index.html',
         timeline: 'timeline/index.html',
         timelineRu: 'ru/timeline/index.html',
+        profile: 'profile/index.html',
       },
     },
   },

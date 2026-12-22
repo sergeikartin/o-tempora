@@ -2,16 +2,17 @@
 
 <!-- How the two-language build ships as static output. Read when touching build/deploy config. -->
 
-One Vite build publishes four static pages to GitHub Pages at `otempora.info`. The URL determines the locale at runtime. [Locale and dataset loading](config-variables.md)
+One Vite build publishes the static landing pages, timeline pages, and per-person Profile Page HTML shells to GitHub Pages at `otempora.info`. The URL determines the locale at runtime. [Locale and dataset loading](config-variables.md)
 
 ## Build
 
-Run `npm run build` from the repo root. Vite writes four HTML entries and shared JS/CSS assets to `packages/web/dist/`.
+Run `npm run build` from the repo root. Vite writes the HTML entries, generated Profile Page shells, updated `sitemap.xml`, and shared JS/CSS assets to `packages/web/dist/`.
 
 - `eager-detail-modulepreload.ts` preloads each timeline’s first two dataset levels for its locale. `landing-timeline-prefetch.ts` writes a per-locale manifest for the timeline page, entry assets and eager datasets. The landing CTA triggers prefetch on hover, focus or touch.
-- `critical-font-preload.ts` preloads above-the-fold latin-subset fonts. The timeline uses Archivo 400/600/700 and Fraunces 600. The landing uses Archivo 400 and Fraunces 600. The build sets `font-display: block` for Fontsource faces.
+- `critical-font-preload.ts` preloads above-the-fold latin-subset fonts. The timeline and Profile Pages use Archivo 400/600/700 and Fraunces 600. The landing uses Archivo 400 and Fraunces 600. The build sets `font-display: block` for Fontsource faces.
 - `prerender-default-viewport.ts` renders landing and timeline markup into `#root` for each locale. The timeline uses the same opening range and fame floors as `App.tsx`. React hydrates the static markup and D3 adopts existing marks using the shared `mark-renderer.ts` descriptors. [Prerender decision](../packages/web/docs/adr/0013-prerender-default-viewport-for-lcp.md)
-- `critical-css.ts` runs after prerendering so Beasties sees the actual markup. It inlines critical CSS and font faces, defers the remaining stylesheet, and force-includes the wrapper rules needed for first layout measurement.
+- `critical-css.ts` runs after prerendering on landing and timeline entries so Beasties sees the actual markup. It inlines critical CSS and font faces, defers the remaining stylesheet, and force-includes the wrapper rules needed for first layout measurement.
+- `profile-shells.ts` validates that no profiled Person slug collides with `RESERVED_ROOT_SLUGS` or 2-letter locale codes, emits `dist/<slug>/index.html` and `dist/ru/<slug>/index.html` with per-person `<title>`, `<meta name="description">`, canonical, and paired `hreflang` tags, removes the intermediate `dist/profile/` template directory, and generates `dist/sitemap.xml` with all routes. [Profile shells decision](../packages/web/docs/adr/0025-static-profile-shells-and-shared-timeline-primitives.md)
 
 ## Profiles
 
@@ -27,10 +28,12 @@ English is served from the domain root; every other locale gets its own `/<local
 | `/ru/` | `ru/index.html` | Landing, Russian |
 | `/timeline/` | `timeline/index.html` | Timeline, English |
 | `/ru/timeline/` | `ru/timeline/index.html` | Timeline, Russian |
+| `/<slug>/` | `dist/<slug>/index.html` (`src/profile.tsx`) | Profile Page, English |
+| `/ru/<slug>/` | `dist/ru/<slug>/index.html` (`src/profile.tsx`) | Profile Page, Russian |
 
-Each route is canonical. `hreflang` pairs the same page kind across locales and points `x-default` to `/`. All four routes are in `public/sitemap.xml` and share `og-image.png`.
+Each route is canonical. `hreflang` pairs the same page kind across locales (`x-default` points to `/` on Landing/Timeline and to `/<slug>/` on Profile Pages). `dist/sitemap.xml` is generated at build time with all Landing, Timeline, and Profile Page routes.
 
-A Landing Page language switch preserves the chosen Curiosity hash. The timeline switch in the Top Bar carries `?e=<slug>` for the open entity. The Landing Page action can append `#moment-<n>` or `#fact-<n>` to the destination Entity Link. [Profile Anchors and Entity Links](../packages/web/docs/adr/0021-entity-links-can-open-a-profile-passage.md)
+A Landing Page language switch preserves the chosen Curiosity hash. The timeline switch in the Top Bar carries `?e=<slug>` for the open entity. On a Profile Page, the language switch navigates to the sibling locale’s Profile Page when available or falls back to that locale’s `/timeline/?e=<slug>`. The Landing Page action appends `#moment-<n>` or `#fact-<n>` to the destination Profile Page or Entity Link. [Profile Anchors and Entity Links](../packages/web/docs/adr/0021-entity-links-can-open-a-profile-passage.md)
 
 ## 404 page
 

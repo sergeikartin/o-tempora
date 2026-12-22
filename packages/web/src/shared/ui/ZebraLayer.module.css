@@ -1,0 +1,36 @@
+.zebraLayer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  display: flex;
+  pointer-events: none;
+  transform-origin: 0 0;
+}
+
+.zebraBand {
+  flex-shrink: 0;
+  height: 100%;
+  background-repeat: repeat-x, repeat-x;
+  background-position:
+    var(--century-seam-offset-px) top,
+    var(--zebra-offset-px) top;
+  background-size:
+    var(--century-seam-px) 100%,
+    calc(var(--zebra-band-px) * 2) 100%;
+  background-image:
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--color-border-emphasis) 45%, transparent) 0,
+      color-mix(in srgb, var(--color-border-emphasis) 45%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--color-bg-surface) 25%, transparent) 0,
+      color-mix(in srgb, var(--color-bg-surface) 25%, transparent)
+        var(--zebra-band-px),
+      transparent var(--zebra-band-px),
+      transparent calc(var(--zebra-band-px) * 2)
+    );
+}

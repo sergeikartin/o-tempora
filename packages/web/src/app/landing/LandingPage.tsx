@@ -2,6 +2,7 @@ import { type KeyboardEvent, useEffect, useRef, useState } from 'react';
 import {
   DATA_LICENSE_URL,
   GITHUB_REPO_URL,
+  profilePageHref,
   SIBLING_LANDING_HREF,
   TIMELINE_HREF,
 } from '../../shared/config';
@@ -169,7 +170,12 @@ export function LandingPage() {
           </p>
           <a
             className={styles.cta}
-            href={`${TIMELINE_HREF}${entityLinkSearch(active.lead)}${entityLinkHash(active.anchor)}`}
+            href={
+              active.marks.find((mark) => mark.slug === active.lead)?.kind ===
+              'person'
+                ? `${profilePageHref(active.lead)}${entityLinkHash(active.anchor)}`
+                : `${TIMELINE_HREF}${entityLinkSearch(active.lead)}${entityLinkHash(active.anchor)}`
+            }
             onPointerEnter={prefetchTimeline}
             onFocus={prefetchTimeline}
             onTouchStart={prefetchTimeline}

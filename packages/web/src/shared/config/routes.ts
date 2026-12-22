@@ -10,3 +10,14 @@ export const LANDING_HREF = isRussian ? '/ru/' : '/';
 export const TIMELINE_HREF = isRussian ? '/ru/timeline/' : '/timeline/';
 
 export const SIBLING_LANDING_HREF = isRussian ? '/' : '/ru/';
+
+export function profilePageHref(
+  slug: string,
+  locale: 'en' | 'ru' = isRussian ? 'ru' : 'en',
+): string {
+  return locale === 'ru' ? `/ru/${slug}/` : `/${slug}/`;
+}
+
+export function navigateTo(href: string): void {
+  window.location.assign(href);
+}

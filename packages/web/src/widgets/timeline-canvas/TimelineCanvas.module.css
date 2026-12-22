@@ -150,58 +150,6 @@
   display: none; /* Chrome/Safari/Edge counterpart to scrollbar-width above */
 }
 
-/* Alternating background bands ("zebra striping") every 25 years across the
-   full scroll height behind the lanes. A real totalWidth-wide child
-   (TimelineCanvas.tsx), not a background-attachment: local trick, because
-   round BCE tick positions (format-year.ts) sit on a different phase than CE
-   ticks, as in YearAxis's .rulerRow, and one repeating background can't tile
-   two phases. position: absolute removes it from the flex flow, and painted
-   first it sits behind the lanes, which have no background of their own. */
-.zebraLayer {
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: 100%;
-  display: flex;
-  pointer-events: none;
-  /* The zoom-button animation (TimelineCanvas.tsx) scales this layer's own
-     width from a JS rAF loop, not a CSS transition — origin 0 0 makes that
-     scale pivot from this element's own left edge (year MIN_YEAR), matching
-     the SVG lanes' identical `translate(tx) scale(sx)` group transform. */
-  transform-origin: 0 0;
-}
-
-/* Two layered background-images: a 1px century-boundary seam (drawn on top,
-   same repeating-tick recipe as YearAxis's own .ruler century layer) over
-   the existing 25-year zebra tint — the "Survey Lines" design's seam, tying
-   the ruler's century tab/tick to a line traceable through both lanes. */
-.zebraBand {
-  flex-shrink: 0;
-  height: 100%;
-  background-repeat: repeat-x, repeat-x;
-  background-position:
-    var(--century-seam-offset-px) top,
-    var(--zebra-offset-px) top;
-  background-size:
-    var(--century-seam-px) 100%,
-    calc(var(--zebra-band-px) * 2) 100%;
-  background-image:
-    linear-gradient(
-      to right,
-      color-mix(in srgb, var(--color-border-emphasis) 45%, transparent) 0,
-      color-mix(in srgb, var(--color-border-emphasis) 45%, transparent) 1px,
-      transparent 1px
-    ),
-    linear-gradient(
-      to right,
-      color-mix(in srgb, var(--color-bg-surface) 25%, transparent) 0,
-      color-mix(in srgb, var(--color-bg-surface) 25%, transparent)
-        var(--zebra-band-px),
-      transparent var(--zebra-band-px),
-      transparent calc(var(--zebra-band-px) * 2)
-    );
-}
-
 /* Active mouse-drag pan (TimelineCanvas.tsx's pointer handlers) — horizontal
    arrows cursor plus disabled text selection, since a fast drag would
    otherwise select lane labels as it passes over them. */
