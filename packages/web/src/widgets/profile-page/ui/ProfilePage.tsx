@@ -49,12 +49,6 @@ export interface ProfilePageProps {
   anchor?: ProfileAnchor;
 }
 
-function directionLabel(dir: 'outgoing' | 'incoming' | 'both'): string {
-  if (dir === 'incoming') return m.profileDirIncoming();
-  if (dir === 'both') return m.profileDirMutual();
-  return m.profileDirOutgoing();
-}
-
 function portraitSrc(url: string): string {
   return url.includes('?') ? `${url}&width=500` : `${url}?width=500`;
 }
@@ -284,9 +278,6 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                 </span>
               )}
             </span>
-            <span className={styles.connDir}>
-              {directionLabel(conn.direction)}
-            </span>
           </div>
           <p className={styles.connReason}>{conn.reason}</p>
           <p className={styles.connectedPeerMeta}>
@@ -404,9 +395,6 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                         ●
                       </span>
                     )}
-                  </span>
-                  <span className={styles.connDir}>
-                    {directionLabel(c.direction)}
                   </span>
                 </div>
                 <p className={styles.connReason}>{c.reason}</p>
@@ -945,9 +933,6 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                                 ●
                               </span>
                             )}
-                          </span>
-                          <span className={styles.connDir}>
-                            {directionLabel(ev.connection.direction)}
                           </span>
                           {ev.isSubConflict && (
                             <span className={styles.connDir}>

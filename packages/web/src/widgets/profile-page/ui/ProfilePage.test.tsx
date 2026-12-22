@@ -1,6 +1,6 @@
 import type { MarkDataset, Person, Profile } from '@o-tempora/shared-types';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-import { afterEach, expect, test } from 'vitest';
+import { afterEach, expect, test, vi } from 'vitest';
 import {
   buildPersonEnvironment,
   buildProfileEnvironment,
@@ -226,4 +226,60 @@ test('renders Conflict Profile Page with People Alive Then grouped by Occupation
     screen.getByRole('heading', { level: 3, name: 'People Alive Then' }),
   ).toBeTruthy();
   expect(screen.getByText('part of conflict')).toBeTruthy();
+});
+
+test('smoothly scrolls the World Events lane when hovering an event hidden below the lane fold', () => {
+  const crowdedDataset: MarkDataset = {
+    ...DATASET,
+    conflicts: Array.from({ length: 10 }, (_, i) => ({
+      id: `c-war-${i}`,
+      slug: `war-${i}`,
+      name: `War ${i}`,
+      fameScore: 95 - i,
+      tagline: `Conflict ${i}`,
+      category: 'war' as const,
+      regionTags: ['southern-europe' as const],
+      period: { start: { year: 1460 }, end: { year: 1510 } },
+    })),
+  };
+  const env = buildPersonEnvironment(LEONARDO, PROFILE, crowdedDataset);
+  const { container } = render(<ProfilePage env={env} profile={PROFILE} />);
+
+  const lane = container.querySelector('[data-profile-events-lane]');
+  expect(lane).toBeTruthy();
+  if (!lane) return;
+
+  Object.defineProperty(lane, 'clientHeight', {
+    value: 120,
+    configurable: true,
+  });
+  Object.defineProperty(lane, 'scrollHeight', {
+    value: 400,
+    configurable: true,
+  });
+  Object.defineProperty(lane, 'scrollTop', {
+    value: 0,
+    writable: true,
+    configurable: true,
+  });
+  const scrollTo = vi.fn();
+  lane.scrollTo = scrollTo;
+
+  // Hovering the lowest-ranked event in the World Events list (packed into the bottom row) scrolls it into view
+  const lowestEventBtn = screen
+    .getAllByRole('button', { name: /War 9/i })
+    .find((el) => el.tagName === 'BUTTON');
+  expect(lowestEventBtn).toBeTruthy();
+  if (!lowestEventBtn) return;
+  fireEvent.mouseEnter(lowestEventBtn);
+
+  expect(scrollTo).toHaveBeenCalledTimes(1);
+  expect(scrollTo).toHaveBeenCalledWith(
+    expect.objectContaining({
+      behavior: 'smooth',
+      top: expect.any(Number),
+    }),
+  );
+  const call = scrollTo.mock.calls[0]?.[0] as { top: number };
+  expect(call.top).toBeGreaterThan(0);
 });

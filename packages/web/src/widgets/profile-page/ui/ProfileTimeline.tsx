@@ -1,6 +1,7 @@
 import * as d3 from 'd3';
 import {
   type CSSProperties,
+  useEffect,
   useLayoutEffect,
   useMemo,
   useRef,
@@ -13,6 +14,7 @@ import {
   SELECTED_POINT_RADIUS_PX,
   SELECTION_HALO_PX,
 } from '../../../shared/config';
+import { prefersReducedMotion } from '../../../shared/lib/motion';
 import { m } from '../../../shared/paraglide/messages.js';
 import {
   estimateLabelWidthPx,
@@ -168,6 +170,8 @@ export function ProfileTimeline({
   onClickEvent,
 }: ProfileTimelineProps) {
   const containerRef = useRef<HTMLElement>(null);
+  const bottomLaneRef = useRef<HTMLDivElement>(null);
+  const hoveringBottomLaneRef = useRef(false);
   const totalWidth = useContainerWidth(containerRef);
   const [markTooltip, setMarkTooltip] = useState<TimelineTooltip | null>(null);
 
@@ -443,6 +447,32 @@ export function ProfileTimeline({
       eventsOverflowRight: overflowRight,
     };
   }, [events, xScale, totalWidth]);
+
+  // Smoothly scroll the World Events lane when an event is highlighted from
+  // the list below and its mark sits outside the lane's vertical scroll window.
+  useEffect(() => {
+    if (!highlightedEventId || hoveringBottomLaneRef.current) return;
+    const laneEl = bottomLaneRef.current;
+    if (!laneEl || laneEl.clientHeight <= 0) return;
+    const mark = eventMarks.find((m) => m.event.id === highlightedEventId);
+    if (!mark) return;
+
+    const rowTop = Math.max(0, mark.markerY - POINT_RADIUS - LANE_PADDING_Y);
+    const rowBottom = mark.markerY - POINT_RADIUS + EVENT_ROW_PITCH;
+    const viewTop = laneEl.scrollTop;
+    const viewBottom = viewTop + laneEl.clientHeight;
+    if (rowTop >= viewTop && rowBottom <= viewBottom) return;
+
+    const maxScroll = Math.max(0, laneEl.scrollHeight - laneEl.clientHeight);
+    const targetTop = Math.max(
+      0,
+      Math.min(maxScroll, (rowTop + rowBottom) / 2 - laneEl.clientHeight / 2),
+    );
+    laneEl.scrollTo?.({
+      top: targetTop,
+      behavior: prefersReducedMotion() ? 'instant' : 'smooth',
+    });
+  }, [highlightedEventId, eventMarks]);
 
   // Projected PeopleLane-style bar for hovered contemporary connection,
   // drawn directly above the subject mark so lifespans can be compared visually.
@@ -803,7 +833,9 @@ export function ProfileTimeline({
 
       {/* 3. Bottom Lane: World Events */}
       <div
+        ref={bottomLaneRef}
         className={styles.bottomLane}
+        data-profile-events-lane
         data-has-more-left={eventsOverflowLeft ? 'true' : undefined}
         data-has-more-right={eventsOverflowRight ? 'true' : undefined}
       >
@@ -837,6 +869,7 @@ export function ProfileTimeline({
                   }
                 }}
                 onMouseEnter={() => {
+                  hoveringBottomLaneRef.current = true;
                   onHoverEvent(item.event.id);
                   setMarkTooltip({
                     x: item.midX,
@@ -848,6 +881,7 @@ export function ProfileTimeline({
                   });
                 }}
                 onMouseLeave={() => {
+                  hoveringBottomLaneRef.current = false;
                   onHoverEvent(null);
                   setMarkTooltip(null);
                 }}
