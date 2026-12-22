@@ -108,6 +108,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
     {},
   );
   const [peek, setPeek] = useState<PeekItem | null>(null);
+  const [portraitFailed, setPortraitFailed] = useState(false);
 
   const momentRefs = useRef<Record<number, HTMLElement | null>>({});
   const factRefs = useRef<Record<number, HTMLElement | null>>({});
@@ -273,9 +274,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
             <span className={styles.peerName}>
               {peer.person.name}
               {peer.hasProfile && (
-                <span className={styles.profilePip} aria-hidden="true">
-                  ●
-                </span>
+                <span className={styles.profilePip} aria-hidden="true" />
               )}
             </span>
           </div>
@@ -320,9 +319,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
           <span className={styles.peerName}>
             {peer.person.name}
             {peer.hasProfile && (
-              <span className={styles.profilePip} aria-hidden="true">
-                ●
-              </span>
+              <span className={styles.profilePip} aria-hidden="true" />
             )}
           </span>
           <span className={styles.peerMeta}>
@@ -391,9 +388,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                   <span className={styles.peerName}>
                     {c.name}
                     {c.hasProfile && (
-                      <span className={styles.profilePip} aria-hidden="true">
-                        ●
-                      </span>
+                      <span className={styles.profilePip} aria-hidden="true" />
                     )}
                   </span>
                 </div>
@@ -469,7 +464,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
       {/* 1. Masthead */}
       <header className={styles.masthead}>
         <div className={styles.mastheadMain}>
-          {profile.image && (
+          {profile.image && !portraitFailed && (
             <figure className={styles.portraitWrap}>
               <img
                 className={styles.portrait}
@@ -477,6 +472,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                 alt={env.subject.name}
                 width={220}
                 height={270}
+                onError={() => setPortraitFailed(true)}
               />
               {profile.imageAttribution && (
                 <figcaption className={styles.attribution}>
@@ -486,20 +482,8 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
             </figure>
           )}
           <div className={styles.mastheadCopy}>
-            <div className={styles.eyebrowRow}>
-              <span
-                className={styles.domainTag}
-                style={{ borderColor: env.color, color: env.color }}
-              >
-                {env.categoryLabel}
-              </span>
-              {env.subject.regionTags.length > 0 && (
-                <span className={styles.regions}>
-                  {env.subject.regionTags
-                    .map((r) => REGION_LABELS[r])
-                    .join(' · ')}
-                </span>
-              )}
+            <div className={styles.titleRow}>
+              <h1 className={styles.title}>{env.subject.name}</h1>
               <div className={styles.mastheadLinks}>
                 <a
                   className={styles.timelineBtn}
@@ -518,10 +502,8 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
               </div>
             </div>
 
-            <h1 className={styles.title}>{env.subject.name}</h1>
-
             <div className={styles.spanLine}>
-              <span>{env.spanLabel}</span>
+              <span className={styles.spanDates}>{env.spanLabel}</span>
               {!env.isPoint && env.lifespanYears > 0 && (
                 <>
                   <span className={styles.sep} aria-hidden="true">
@@ -544,6 +526,29 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                     ·
                   </span>
                   <span>{stripTrailingYears(env.subject.tagline)}</span>
+                </>
+              )}
+            </div>
+
+            <div className={styles.metaRow}>
+              <span className={styles.domainMeta}>
+                <span
+                  className={styles.domainDot}
+                  style={{ background: env.color }}
+                  aria-hidden="true"
+                />
+                {env.categoryLabel}
+              </span>
+              {env.subject.regionTags.length > 0 && (
+                <>
+                  <span className={styles.sep} aria-hidden="true">
+                    ·
+                  </span>
+                  <span className={styles.regions}>
+                    {env.subject.regionTags
+                      .map((r) => REGION_LABELS[r])
+                      .join(' · ')}
+                  </span>
                 </>
               )}
             </div>
@@ -599,20 +604,22 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                       <span className={styles.momentAge}>{km.ageLabel}</span>
                     )}
                   </div>
-                  <h3 className={styles.momentTitle}>{km.title}</h3>
-                  <p className={styles.momentText}>
-                    <RichText text={km.text} />
-                  </p>
-                  {km.sourceUrl && (
-                    <a
-                      className={styles.sourceLink}
-                      href={km.sourceUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {m.profileSourceLink()}
-                    </a>
-                  )}
+                  <div className={styles.momentBody}>
+                    <h3 className={styles.momentTitle}>{km.title}</h3>
+                    <p className={styles.momentText}>
+                      <RichText text={km.text} />
+                    </p>
+                    {km.sourceUrl && (
+                      <a
+                        className={styles.sourceLink}
+                        href={km.sourceUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {m.profileSourceLink()}
+                      </a>
+                    )}
+                  </div>
                 </li>
               );
             })}
@@ -923,9 +930,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                               <span
                                 className={styles.profilePip}
                                 aria-hidden="true"
-                              >
-                                ●
-                              </span>
+                              />
                             )}
                           </span>
                           {ev.isSubConflict && (
@@ -996,9 +1001,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
                             <span
                               className={styles.profilePip}
                               aria-hidden="true"
-                            >
-                              ●
-                            </span>
+                            />
                           )}
                           {ev.isSubConflict && (
                             <span className={styles.connDir}>

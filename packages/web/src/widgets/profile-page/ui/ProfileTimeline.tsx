@@ -248,22 +248,32 @@ export function ProfileTimeline({
           labelAnchor = 'start';
           occStart = x1;
           occEnd = Math.max(x2, x1 + labelW);
-        } else {
+        } else if (x2 - labelW >= leftEdge) {
           labelX = x2;
           labelAnchor = 'end';
           occStart = Math.min(x1, x2 - labelW);
           occEnd = x2;
+        } else {
+          labelX = leftEdge;
+          labelAnchor = 'start';
+          occStart = leftEdge;
+          occEnd = Math.max(x2, leftEdge + labelW);
         }
       } else if (x1 + POINT_LABEL_OFFSET_PX + labelW <= rightEdge) {
         labelX = x1 + POINT_LABEL_OFFSET_PX;
         labelAnchor = 'start';
         occStart = x1 - MOMENT_POINT_RADIUS;
         occEnd = labelX + labelW;
-      } else {
+      } else if (x1 - POINT_LABEL_OFFSET_PX - labelW >= leftEdge) {
         labelX = x1 - POINT_LABEL_OFFSET_PX;
         labelAnchor = 'end';
         occStart = labelX - labelW;
         occEnd = x1 + MOMENT_POINT_RADIUS;
+      } else {
+        labelX = leftEdge;
+        labelAnchor = 'start';
+        occStart = leftEdge;
+        occEnd = Math.max(x1 + MOMENT_POINT_RADIUS, leftEdge + labelW);
       }
 
       const row = packIntervalIntoRows(rows, occStart, occEnd) + 1;
@@ -408,22 +418,32 @@ export function ProfileTimeline({
           labelAnchor = 'start';
           occStart = Math.max(leftEdge, x1);
           occEnd = Math.max(visibleX2, visibleX1 + labelW);
-        } else {
+        } else if (visibleX2 - labelW >= leftEdge) {
           labelX = visibleX2;
           labelAnchor = 'end';
           occStart = Math.min(Math.max(leftEdge, x1), visibleX2 - labelW);
           occEnd = visibleX2;
+        } else {
+          labelX = leftEdge;
+          labelAnchor = 'start';
+          occStart = leftEdge;
+          occEnd = Math.max(visibleX2, leftEdge + labelW);
         }
       } else if (x1 + POINT_LABEL_OFFSET_PX + labelW <= rightEdge) {
         labelX = x1 + POINT_LABEL_OFFSET_PX;
         labelAnchor = 'start';
         occStart = x1 - POINT_RADIUS;
         occEnd = labelX + labelW;
-      } else {
+      } else if (x1 - POINT_LABEL_OFFSET_PX - labelW >= leftEdge) {
         labelX = x1 - POINT_LABEL_OFFSET_PX;
         labelAnchor = 'end';
         occStart = labelX - labelW;
         occEnd = x1 + POINT_RADIUS;
+      } else {
+        labelX = leftEdge;
+        labelAnchor = 'start';
+        occStart = leftEdge;
+        occEnd = Math.max(x1 + POINT_RADIUS, leftEdge + labelW);
       }
 
       const row = packIntervalIntoRows(rows, occStart, occEnd);

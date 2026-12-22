@@ -2,12 +2,10 @@
   position: sticky;
   top: 0;
   z-index: 20;
-  margin-top: 14px;
+  margin-top: 20px;
   background-color: var(--color-bg-base);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-lg);
-  box-shadow: 0 6px 18px
-    color-mix(in srgb, var(--color-text-primary) 10%, transparent);
   overflow: visible;
 }
 
@@ -58,9 +56,11 @@
 
 .bottomLane {
   position: relative;
-  max-height: 204px;
+  max-height: 168px;
   overflow-y: auto;
   overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong) transparent;
 }
 
 .topLane,
