@@ -73,7 +73,7 @@ Two groups supply colors for the 22 Milestone categories. Both clear 3:1 against
 
 ## Motion
 
-Honors `prefers-reduced-motion: reduce` — all transitions using these tokens are gated by `@media (prefers-reduced-motion: no-preference)` (near-instant otherwise). See `docs/adr/0006-css-animation-scope-and-detail-panel-always-mounted.md` for what is/isn't animated.
+Honors `prefers-reduced-motion: reduce`: `src/app/global.css` collapses `--motion-duration-*` to `0.01ms`, CSS transitions gate on `@media (prefers-reduced-motion: no-preference)`, and JS animations read `prefers-reduced-motion: reduce`. See [CSS animation scope](adr/0006-css-animation-scope-and-detail-panel-always-mounted.md) for what is and isn't animated.
 
 | Token | Value | Usage |
 |---|---|---|
@@ -87,6 +87,6 @@ Honors `prefers-reduced-motion: reduce` — all transitions using these tokens a
 |---|---|---|
 | `radius-full` | `9999px` | Filter chips |
 | `radius-sm` | `6px` | Search result rows, tooltips |
-| `radius-md` | `8px` | Not currently consumed by `widgets/timeline-canvas` — Period lines (People, Conflicts) use `stroke-linecap: round` for their rounded caps instead of a corner radius |
+| `radius-md` | `8px` | Buttons, controls, cards (Period lines use `stroke-linecap: round` instead of a corner radius) |
 | `radius-lg` | `12px` | Panels |
-| `radius-xl` | `16px` | Reserved for future modal/overlay |
+| `radius-xl` | `16px` | Modals (`ModalPanel`) |

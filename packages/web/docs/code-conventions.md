@@ -2,29 +2,25 @@
 
 <!-- Frontend code patterns. Read before implementing features. -->
 
-## Code Standards
+## React (mini-FSD)
 
-- FSD layer and public-API boundaries are enforced by Steiger in CI — a violation fails the build, not a style suggestion.
-- Steiger excludes generated Paraglide files, including dotfiles, so boundary checks can run before or after localization generation.
+- FSD layer and public-API boundaries are enforced by Steiger in pre-commit and CI — violations fail the build.
+- Layers: `shared → features → widgets → app` (`entities`/`pages` omitted; entry points live under `app/`). Import only from lower layers.
+- Expose one public `index.ts` per slice and import slices only through it.
+- Keep D3 DOM manipulation client-only (build-time prerender plugins run without a D3 DOM).
 
-### React (mini-FSD)
+## Styling
 
-- Layers: `shared → features → widgets → app` (`entities`/`pages` deliberately omitted — single-domain, single-page app). A layer may only import from layers below it.
-- Each slice exposes one public `index.ts`; other code never reaches into a slice's internals.
-- Functional components only. D3's DOM manipulation is client-only — never assume it can server-render.
+- Use CSS Modules co-located with each component; `src/app/global.css` is the sole global stylesheet.
+- Consume colors, typography, motion, and radii via CSS custom properties from `src/app/global.css` ([Design tokens](design-tokens.md)) rather than hardcoded values.
+- Share each lane's palette (Occupation Domain, Milestone Category Group, Conflict Color) across its marks and matching filter pills from a single source of truth.
+- Query elements in JS and tests by role, text, or a dedicated `data-*` attribute (and use literal marker classes for D3 joins), treating CSS Module classes as styling-only.
 
-### Styling
+## Timeline Rendering (D3)
 
-- CSS Modules only; one base/reset file is the sole global stylesheet. Co-locate a component's `.module.css` with its component file.
-- No hardcoded hex — color/typography/radius come from tokens (`docs/design-tokens.md`) as CSS custom properties. Prefer to use CSS variables.
-- Each lane's palette (Occupation Domain, Milestone Category Group, Conflict Color) is the single source of truth for its marks and its matching filter pill — never per-surface copies.
-- Never use CSS Modules class names as JS/test hooks (query by role/text or a dedicated `data-*` attribute instead) — the same reason D3 joins in this widget key off literal marker classes, not CSS-Module classes.
+Read [Timeline rendering](timeline-rendering.md) before changing D3 joins, scrolling, zoom, or Selection navigation.
 
-### Timeline Rendering (D3)
+## Data and Storage
 
-Read [Timeline rendering](timeline-rendering.md) before changing D3 joins, scrolling, zoom or Selection navigation.
-
-### Data and Storage
-
-- Feature slices own filter, Selection and viewport state. Lift shared state to `app/` and pass it down as props. Keep filters and viewport state in memory.
-- Load Profiles from the static same-origin path for the active Locale only when the selected entity has `hasProfile`. Keep the Description available as the missing or failed Profile fallback.
+- Feature slices own filter, Selection, and viewport state. Lift shared state to `app/` and pass it down as props; keep filters and viewport state in memory.
+- Fetch `profiles/<locale>/<slug>.json` when `hasProfile` is set, and the Detail bucket `details/<locale>/<0..f>.json` otherwise. On fetch failure, render the Mark's Tagline, dates, and a retry action without caching the failure ([ADR 0024](adr/0024-static-runtime-details-and-retry-fallback.md)).
