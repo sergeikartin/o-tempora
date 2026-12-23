@@ -13,7 +13,3 @@ O Tempora helps visitors see whose lives overlapped and what else was happening.
 ## V1 boundaries
 
 Out of scope are accounts, editing, live external data, a map view, pairwise connection lines, dimming or ranking unselected marks, guided tours, rich media, side-by-side bilingual presentation and additional locales. The timeline URL shares the entity and optional Profile Anchor. Viewport, Detail Level and filters stay local to the visit.
-
-## Launch criteria
-
-Smooth pan and zoom with the default dataset, stable rows in crowded periods, responsive filters, accurate detail panels and correct BCE/CE labels. Cover the top 200 people and a comparable set of events. Both locales share that coverage through per-field English fallback for lane text.

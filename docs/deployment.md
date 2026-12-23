@@ -1,22 +1,20 @@
 # Deployment
 
-<!-- How the two-language build ships as static output. Read when touching build/deploy config. -->
-
-One Vite build publishes the static landing pages, timeline pages, and per-person Profile Page HTML shells to GitHub Pages at `otempora.info`. The URL determines the locale at runtime. [Locale and dataset loading](config-variables.md)
+One Vite build publishes the static landing pages, timeline pages, and per-entity Profile Page HTML shells to GitHub Pages at `otempora.info`. The URL determines the locale at runtime. [Locale and dataset loading](config-variables.md)
 
 ## Build
 
 Run `npm run build` from the repo root. Vite writes the HTML entries, generated Profile Page shells, updated `sitemap.xml`, and shared JS/CSS assets to `packages/web/dist/`.
 
-- `eager-detail-modulepreload.ts` preloads each timeline’s first two dataset levels for its locale. `landing-timeline-prefetch.ts` writes a per-locale manifest for the timeline page, entry assets and eager datasets. The landing CTA triggers prefetch on hover, focus or touch.
+- `eager-detail-modulepreload.ts` preloads each timeline’s `marks.core` chunk (Levels 1+2) for its locale. `landing-timeline-prefetch.ts` writes a per-locale manifest for the timeline page, entry assets and eager datasets. The landing CTA triggers prefetch on hover, focus or touch.
 - `critical-font-preload.ts` preloads above-the-fold latin-subset fonts. The timeline and Profile Pages use Archivo 400/600/700 and Fraunces 600. The landing uses Archivo 400 and Fraunces 600. The build sets `font-display: block` for Fontsource faces.
 - `prerender-default-viewport.ts` renders landing and timeline markup into `#root` for each locale. The timeline uses the same opening range and fame floors as `App.tsx`. React hydrates the static markup and D3 adopts existing marks using the shared `mark-renderer.ts` descriptors. [Prerender decision](../packages/web/docs/adr/0013-prerender-default-viewport-for-lcp.md)
 - `critical-css.ts` runs after prerendering on landing and timeline entries so Beasties sees the actual markup. It inlines critical CSS and font faces, defers the remaining stylesheet, and force-includes the wrapper rules needed for first layout measurement.
-- `profile-shells.ts` validates that no profiled Person slug collides with `RESERVED_ROOT_SLUGS` or 2-letter locale codes, emits `dist/<slug>/index.html` and `dist/ru/<slug>/index.html` with per-person `<title>`, `<meta name="description">`, canonical, and paired `hreflang` tags, removes the intermediate `dist/profile/` template directory, and generates `dist/sitemap.xml` with all routes. [Profile shells decision](../packages/web/docs/adr/0025-static-profile-shells-and-shared-timeline-primitives.md)
+- `profile-shells.ts` validates that no profiled entity slug collides with `RESERVED_ROOT_SLUGS` or 2-letter locale codes, emits `dist/<slug>/index.html` and `dist/ru/<slug>/index.html` with per-entity `<title>`, `<meta name="description">`, canonical, and paired `hreflang` tags, removes the intermediate `dist/profile/` template directory, and generates `dist/sitemap.xml` with all routes. [Profile shells decision](../packages/web/docs/adr/0025-static-profile-shells-and-shared-timeline-primitives.md)
 
 ## Profiles
 
-The detail panel fetches `/profiles/<locale>/<slug>.json` when an entity with `hasProfile` opens (and `/details/<locale>/<0..f>.json` otherwise). The dev server serves the files directly from `packages/data-pipeline/dist/data/` (built automatically by `predev`/`prebuild`). When Vite writes the production bundle, `vite-plugins/profiles-static.ts` copies `profiles/` and `details/` to `dist/`. GitHub Pages serves the files with `Cache-Control: max-age=600`, so a changed Profile can take up to ten minutes to reach a returning visitor.
+Profile Pages and the detail panel fetch `/profiles/<locale>/<slug>.json` for Profiled entities, and the detail panel fetches `/details/<locale>/<0..f>.json` otherwise. The dev server serves the files directly from `packages/data-pipeline/dist/data/` (built automatically by `predev`/`prebuild`). When Vite writes the production bundle, `vite-plugins/profiles-static.ts` copies `profiles/` and `details/` to `dist/`. GitHub Pages serves the files with `Cache-Control: max-age=600`, so a changed Profile can take up to ten minutes to reach a returning visitor.
 
 ## URL structure
 
@@ -45,26 +43,7 @@ Both Pages and Vite preview serve `dist/404.html` for unresolved paths. The sour
 
 ## Deploying
 
-`dev` is the working branch; PRs merge into `main`, and `.github/workflows/deploy.yml` builds and deploys to GitHub Pages automatically on every push to `main` (or via manual `workflow_dispatch`). It writes a `CNAME` file (`otempora.info`) into `packages/web/dist/` so the custom domain survives each deploy, then publishes that directory through `actions/upload-pages-artifact` + `actions/deploy-pages`.
-
-One-time manual setup (not repo config — done once in GitHub's UI and at the domain registrar):
-
-- Repo Settings → Pages → Source: "GitHub Actions".
-- Repo Settings → Pages → Custom domain: `otempora.info`; enable "Enforce HTTPS" once GitHub finishes issuing the certificate.
-- At the registrar for `otempora.info` (DNS is managed directly there), add apex `A` records pointing at GitHub Pages:
-  ```
-  185.199.108.153
-  185.199.109.153
-  185.199.110.153
-  185.199.111.153
-  ```
-  Optionally `AAAA` records for IPv6:
-  ```
-  2606:50c0:8000::153
-  2606:50c0:8001::153
-  2606:50c0:8002::153
-  2606:50c0:8003::153
-  ```
+`dev` is the working branch; PRs merge into `main`, and `.github/workflows/deploy.yml` builds and deploys to GitHub Pages automatically on every push to `main` (or via manual `workflow_dispatch`). It writes a `CNAME` file (`otempora.info`) into `packages/web/dist/` so the custom domain survives each deploy, then publishes that directory through `actions/upload-pages-artifact` + `actions/deploy-pages`. GitHub Pages is configured to deploy from GitHub Actions with custom domain `otempora.info` and HTTPS enforced.
 
 ## Verifying locally
 

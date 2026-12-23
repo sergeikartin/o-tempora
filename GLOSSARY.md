@@ -1,6 +1,6 @@
 # O Tempora
 
-An interactive timeline of world history — People, Conflicts, and Milestones lanes, hardcoded ahead of time.
+An interactive timeline of world history — People, Conflicts, and Milestones lanes, built as a static dataset.
 
 ## Language
 
@@ -101,7 +101,7 @@ A case-insensitive substring search of entity names and **Tagline**s across the 
 _Avoid_: filter (bare — Search narrows within the filters, it isn't one), lookup, autocomplete
 
 **Landing Page**:
-The introductory page at the root of each **Locale**. It shows one **Curiosity** at a time and offers a single action to open that Curiosity’s lead entity in the timeline.
+The introductory page at the root of each **Locale**. It shows one **Curiosity** at a time and offers a single action to open that Curiosity’s lead entity at its **Profile Page** or timeline **Entity Link**.
 _Avoid_: home page (ambiguous with the language switcher), splash, intro, onboarding
 
 **Slug**:
