@@ -1,0 +1,126 @@
+{
+  "overview": "The Hundred Years' War (1337–1453) was an intermittent series of conflicts between England and France triggered by disputes over the Duchy of Aquitaine and English king Edward III's claim to the French throne. Spanning 116 years across three major phases—the Edwardian, Caroline, and Lancastrian wars—it drew in allies across Western Europe and became tangled with a French civil war and the Black Death. English armies dominated early battles with longbowmen before a French revival under Charles VII and Joan of Arc drove England from nearly all continental holdings except Calais. The conflict accelerated the shift from feudal levies to professional standing armies and artillery, weakened chivalry, and forged stronger national identities in both kingdoms.",
+  "keyMoments": [
+    {
+      "date": "1346",
+      "title": "English longbowmen crush France at Crécy",
+      "text": "After landing in Normandy and raiding toward Flanders, **Edward III** turned to face a pursuing French army under **Philip VI**. Relying on **English longbowmen**, Edward shattered the French attack, which Philip had allowed to launch before his forces were properly organized. England soon followed up by capturing **Calais** in 1347, gaining a strategic foothold on the French coast it kept until 1558.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+    },
+    {
+      "date": "1415",
+      "title": "Henry V revives the war at Agincourt",
+      "text": "Seizing on the mental illness of French king Charles VI and civil war between Armagnacs and Burgundians, **Henry V** invaded France and captured Harfleur. Outmaneuvered and short on supplies while marching toward Calais, his smaller army won a near-total victory at **Agincourt** north of the Somme. Roughly 40 percent of the French nobility perished, clearing the way for Henry to ally with Burgundy and eventually secure the **Treaty of Troyes** in 1420.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+    },
+    {
+      "date": "1429",
+      "title": "Joan of Arc lifts the siege of Orléans",
+      "text": "With English forces besieging **Orléans** and food running low, the teenage visionary **Joan of Arc** convinced the French dauphin to send her to the city in April 1429. Entering on 29 April, she rallied French morale as defenders attacked English redoubts and forced the besiegers to withdraw. The breakthrough opened the Loire Valley and cleared the path for **Charles VII** to be crowned at Reims that July.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+    },
+    {
+      "date": "1453",
+      "title": "French artillery decides Castillon",
+      "text": "After retaking Normandy, Charles VII turned to Gascony, England's last major continental province. At **Castillon** near Bordeaux, master gunner **Jean Bureau** laid out a fortified camp packed with cannons that devastated an advancing English force when the French appeared to retreat. Both the English commander **John Talbot** and his son were killed in the first major battle won through extensive use of field artillery, effectively ending hostilities.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "On Easter **Black Monday** in 1360, a freak hailstorm struck **Edward III**'s camp outside Chartres, killing over 1,000 English soldiers. The sudden natural disaster devastated his invasion force and helped push him into peace negotiations, leading to the Treaty of Brétigny that May.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+    },
+    {
+      "text": "Captured at Poitiers in 1356, French king **John II** was released under the Treaty of Brétigny while his son **Louis of Anjou** stayed behind as a hostage in English-held Calais. When Louis escaped in July 1363, John felt honor-bound to return to captivity in England, where he died in London the following year.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+    },
+    {
+      "text": "Even though England lost virtually all of its French territory by 1453—and lost Calais in 1558—English and later British monarchs continued styling themselves **sovereigns of France** until **1801**. The claim was finally dropped under the Act of Union 1800 following the French Revolution, ahead of the Treaty of Amiens.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+    },
+    {
+      "text": "Despite its name, the conflict lasted **116 years** from 1337 to 1453—and contemporaries did not think of it as a single continuous war. The label **Hundred Years' War** was adopted by later historians to cover three separate phases broken up by long truces, internal unrest, and the Black Death.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q129247",
+      "reason": "King of England who triggered the war in 1337 by renewing his claim to the French throne and led early victories including Crécy."
+    },
+    {
+      "qid": "Q170586",
+      "reason": "First Valois King of France whose confiscation of English-held Gascony in 1337 precipitated the conflict."
+    },
+    {
+      "qid": "Q184854",
+      "reason": "Son of Edward III whose raids and victory at Poitiers in 1356 led to the capture of French king John II."
+    },
+    {
+      "qid": "Q27759",
+      "reason": "Decisive 1346 English longbow victory in the Edwardian phase that paved the way for the capture of Calais."
+    },
+    {
+      "qid": "Q42005",
+      "reason": "Catastrophic 14th-century pandemic that interrupted fighting and killed roughly a third or more of France's population."
+    },
+    {
+      "qid": "Q160349",
+      "reason": "King of France whose mental illness sparked the Armagnac–Burgundian civil war exploited by Henry V."
+    },
+    {
+      "qid": "Q188495",
+      "reason": "Overwhelming 1415 English victory under Henry V that killed roughly 40 percent of the French nobility."
+    },
+    {
+      "qid": "Q7226",
+      "reason": "French visionary and military leader who helped lift the Siege of Orléans in 1429 before being captured and executed in 1431."
+    },
+    {
+      "qid": "Q133372",
+      "reason": "Valois king crowned at Reims in 1429 who rebuilt a standing army and drove English forces from Normandy and Gascony."
+    },
+    {
+      "qid": "Q160337",
+      "reason": "Infant son of Henry V crowned king of both England and France whose reign saw the collapse of English rule in France."
+    },
+    {
+      "qid": "Q127751",
+      "reason": "English dynastic civil war fueled in part by noble discontent and financial strain following defeat in France."
+    }
+  ],
+  "meta": {
+    "qid": "Q12551",
+    "locale": "en",
+    "subjectDates": "1337–1453",
+    "approvedAt": "2026-12-23T04:24:49.390Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5e49d93ca11f425a",
+    "approval": "checker",
+    "revised": true
+  }
+}

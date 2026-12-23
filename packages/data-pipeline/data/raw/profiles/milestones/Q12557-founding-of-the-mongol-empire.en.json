@@ -1,0 +1,97 @@
+{
+  "overview": "Before 1206, the Mongolian Plateau was divided among rival nomadic tribes that fought each other and raided northern China. That year, a tribal assembly called a kurultai proclaimed Temüjin as Genghis Khan, ruler of the newly unified Great Mongol Nation. He reorganized steppe society into disciplined decimal military units, introduced the Yassa law code, and commissioned a written Mongolian script. The resulting Mongol Empire grew into the largest contiguous empire in history, linking East Asia to Eastern Europe under the Pax Mongolica before splitting into four successor khanates.",
+  "keyMoments": [
+    {
+      "date": "1187–1205",
+      "title": "Unifying the steppe tribes",
+      "text": "After being defeated by his former friend Jamukha in 1187, Temüjin rebuilt his following with support from the **Jin dynasty** and his father's ally Toghrul. Over the next decade, he eradicated the Tatars in 1202, defeated Toghrul after their alliance ruptured in 1203, and subjugated the Naimans. By 1205, Jamukha had been executed and Temüjin stood as the undisputed ruler of the Mongolian steppe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Background"
+    },
+    {
+      "date": "1206",
+      "title": "The kurultai proclaims Genghis Khan",
+      "text": "At a great **kurultai** assembly in 1206, the shaman Teb Tenggeri proclaimed Temüjin ruler of the **Great Mongol Nation**, awarding him the title Genghis Khan. To prevent old clan feuds from tearing the state apart, he reorganized the population into ninety-five units of a thousand men called minqad, subdivided into hundreds and tens. Loyalty replaced lineage, allowing commanders of low birth to outrank the khan's own relatives.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Early_organization"
+    },
+    {
+      "date": "1206–1227",
+      "title": "Institutions of a new empire",
+      "text": "Genghis Khan backed his military reforms with a legal code known as the **Yassa**, which outlawed the selling of women, theft, fighting among Mongols, and hunting during the breeding season. He appointed his stepbrother Shikhikhutug as supreme judge and ordered the captured Uyghur scribe **Tata-tonga** to adapt the Uyghur alphabet into the Mongolian script. He also decreed **religious freedom**, exempting both the poor and the clergy from taxation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Early_organization"
+    },
+    {
+      "date": "1227–1294",
+      "title": "Expansion and division into four khanates",
+      "text": "By the time Genghis Khan died in 1227, the empire stretched from the Pacific Ocean to the Caspian Sea, twice the size of the Roman Empire. His successors conquered China, Eastern Europe, and Persia, but wars over succession tore the unified state apart. By **Kublai Khan**'s death in 1294, it had fractured into four autonomous realms: the **Yuan dynasty**, the Golden Horde, the Chagatai Khanate, and the **Ilkhanate**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Division_of_the_empire"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The empire stayed connected through the **yam**, a guarded postal relay network with stations spaced roughly 40 kilometres apart. Carrying an official passport tablet called a paiza, riders changed mounts at each stop and regularly covered **200 kilometres per day**—faster than the Pony Express six centuries later. When a great khan died in Karakorum, news reached Mongol armies in Central Europe within four to six weeks.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Mail_system"
+    },
+    {
+      "text": "The Mongol capital of Karakorum attracted artisans from across Eurasia, including a Parisian goldsmith named **Guillaume Boucher**. During the reign of Möngke Khan, Boucher built a monumental **silver tree** equipped with cleverly designed pipes that dispensed different drinks to court guests, topped by a figure of a triumphant angel.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Administrative_reforms"
+    },
+    {
+      "text": "Beyond redrawing borders and trade routes, the empire may have left a lasting genetic mark. A 2003 study identified a Y-chromosome lineage carried by roughly **8% of men across the region of the former Mongol Empire in Asia**—about **1 in 200 men worldwide**—which the researchers proposed likely spread through Genghis Khan and his male relatives.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Destruction"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q720",
+      "reason": "United the nomadic tribes of Mongolia and was proclaimed Genghis Khan at the 1206 kurultai that founded the empire."
+    },
+    {
+      "qid": "Q7519",
+      "reason": "Third son and chosen heir of Genghis Khan who established the capital at Karakorum and expanded the empire across Eurasia."
+    },
+    {
+      "qid": "Q7523",
+      "reason": "Grandson of Genghis Khan who conquered all of China and founded the Yuan dynasty after the empire's civil war."
+    },
+    {
+      "qid": "Q175138",
+      "reason": "Commander of the western invasions who founded the Golden Horde after conquering Volga Bulgaria and the Russian principalities."
+    },
+    {
+      "qid": "Q36288",
+      "reason": "Revitalized under the Pax Mongolica, linking merchants and travelers from the Mediterranean basin to China."
+    }
+  ],
+  "meta": {
+    "qid": "Q12557",
+    "locale": "en",
+    "subjectDates": "1206",
+    "approvedAt": "2026-12-23T04:24:21.853Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5e49d93ca11f425a",
+    "approval": "checker",
+    "revised": true
+  }
+}

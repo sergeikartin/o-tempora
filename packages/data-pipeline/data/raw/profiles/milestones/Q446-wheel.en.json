@@ -1,0 +1,89 @@
+{
+  "overview": "For thousands of years after the rise of farming and pottery, heavy loads had to be dragged across the ground or rolled over loose tree logs. Around the mid-fourth millennium BC, communities in Europe and Mesopotamia paired solid wooden disks with axles and bearings, creating the wheel and axle—one of the six simple machines. Later innovations turned heavy cargo carts into fast spoked chariots, water wheels, gears, bicycles, and automobiles, reshaping transport, warfare, and machinery across nearly every settled society.",
+  "keyMoments": [
+    {
+      "date": "c. 3500 BC",
+      "title": "Earliest depictions of four-wheeled wagons",
+      "text": "The first clear images of wheeled transport appear near-simultaneously in two very different regions during the mid-fourth millennium BC. In southern Poland, a **Funnelbeaker ceramic vase** from Bronocice bears incised drawings of five four-wheeled carts complete with axles and draft shafts. Around the same time, clay tablets from the **Sumerian city of Uruk** in Mesopotamia depict wheeled wagons, showing that the technology was already transforming overland hauling from Central Europe to the Near East.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bronocice_pot"
+    },
+    {
+      "date": "c. 3340–3030 BC",
+      "title": "Oldest surviving wooden wheel and axle",
+      "text": "Discovered in a Slovenian peat bog in 2002, the **Ljubljana Marshes Wheel** is the oldest surviving wooden wheel yet found. Measuring 72 centimeters across and built from two **ash planks** held together by four cross braces, it turned on an oak axle wedged tightly so that wheel and axle rotated together. Preserved in waterlogged marshland for over five millennia, it shows that early Neolithic builders had already moved beyond crude tree-trunk slices to joined carpentry.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+    },
+    {
+      "date": "c. 2000 BC",
+      "title": "Spoked wheels transform mobility and warfare",
+      "text": "Early solid wooden wheels were sturdy enough for ox carts but far too heavy for speed. Around 2000 BC, the **Sintashta culture** of the Eurasian steppe buried horse-drawn vehicles with **wooden spoked wheels** at sites like Krivoye Lake, leaving distinct soil impressions of hubs, rims, and slender spokes. By cutting weight while keeping structural strength, spoked wheels made fast war chariots possible, soon spreading across the Caucasus, the Near East, and the Mediterranean.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sintashta_culture"
+    },
+    {
+      "date": "1870s",
+      "title": "Wire spokes and pneumatic tires arrive",
+      "text": "For nearly four thousand years, the wooden spoked wheel evolved little in its basic layout. That changed in the 1870s with the introduction of **tensioned wire spokes**, which replaced heavy wooden rods in compression with thin steel wires pulled taut to keep the rim stiff and light. Paired soon after with **pneumatic tires** filled with compressed air, the modern wheel sharply reduced rolling resistance and vibration, paving the way for practical bicycles and automobiles.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wheel"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Indigenous peoples in **Mesoamerica independently invented the wheel** long before European contact, crafting small ceramic animal figurines on axles as children's pull toys. Yet they never built wheelbarrows, carts, or potter's wheels—largely because the Americas lacked large domesticated draft animals like horses or oxen to pull heavy wheeled loads, leaving the llama of the Andes suited only for carrying packs.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wheel"
+    },
+    {
+      "text": "By shifting friction from the rough ground to a small **wooden axle bearing**, a four-wheeled cart cuts the work needed to move a heavy load dramatically. In a simple wooden example where the wheel is 20 times wider than its axle, the bearing slides only one-twentieth as far as the cart travels—requiring roughly **one-fortieth the energy** of dragging the same weight across dirt.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wheel"
+    },
+    {
+      "text": "The English word wheel shares an ancient linguistic ancestor across Eurasia. It descends from Proto-Indo-European kwékwlos, meaning 'to revolve,' the very same root that gave Greek **kúklos** (circle, and our cycle) and Sanskrit **chakra**—linking everyday transport vocabulary to symbols of time, rebirth, and cosmic cycles.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wheel"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q11761",
+      "reason": "The early wooden wheel appeared in the late Neolithic and helped propel the technological shift into the Bronze Age."
+    },
+    {
+      "qid": "Q36288",
+      "reason": "Wheeled carts and wagons moved heavy bulk goods across sections of the overland trade networks connecting East Asia and the Mediterranean."
+    },
+    {
+      "qid": "Q1255515",
+      "reason": "The bicycle drove the 19th-century transition from wooden compression spokes to lightweight tensioned wire wheels and pneumatic tires."
+    },
+    {
+      "qid": "Q375044",
+      "reason": "Flanged metal wheels on iron rails enabled early public railways to haul far heavier loads at higher speeds than road carts."
+    },
+    {
+      "qid": "Q326248",
+      "reason": "Karl Benz's first automobile combined the ancient wheel-and-axle principle with wire spokes and an internal combustion engine."
+    }
+  ],
+  "meta": {
+    "qid": "Q446",
+    "locale": "en",
+    "subjectDates": "c. 3501 BC",
+    "approvedAt": "2026-12-23T04:23:06.283Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5e49d93ca11f425a",
+    "approval": "checker",
+    "revised": false
+  }
+}

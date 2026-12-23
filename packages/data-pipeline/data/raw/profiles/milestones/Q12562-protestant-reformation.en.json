@@ -1,0 +1,101 @@
+{
+  "overview": "Before the 16th century, Western Christianity was unified under the authority of the pope and the Catholic Church, even as earlier critics like John Wycliffe and Jan Hus demanded reform. Beginning in 1517 with Martin Luther's challenge to indulgence sales, the Protestant Reformation fractured that unity into Lutheran, Reformed, Anglican, and radical Anabaptist movements, spreading rapidly through Gutenberg's printing press. In response, the Catholic Church launched the Counter-Reformation through the Council of Trent, clarifying doctrine and renewing clerical discipline. Over the next century, religious divisions fueled devastating European wars that ended with the Peace of Westphalia in 1648, reshaping both European politics and Christian life.",
+  "keyMoments": [
+    {
+      "date": "1517",
+      "title": "A challenge to indulgences",
+      "text": "To help finance the construction of St. Peter's Basilica in Rome, Pope Leo X authorized a campaign selling certificates of indulgence, aggressively promoted in Germany by the Dominican friar Johann Tetzel. On 31 October 1517, **Martin Luther**, a theology professor at Wittenberg, sent a letter of protest with his **Ninety-five Theses** to Archbishop Albert of Brandenburg. Though intended as an academic disputation on abuses, the Latin text was soon printed in Basel, Leipzig, and Nuremberg, turning a local clerical quarrel into a Europe-wide rupture.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Reformation"
+    },
+    {
+      "date": "1521",
+      "title": "Outlawed at the Diet of Worms",
+      "text": "After burning the papal bull threatening him with excommunication, Luther was summoned before **Emperor Charles V** at the Diet of Worms in April 1521 and refused to recant unless refuted by Scripture. The remaining assembly placed him under an imperial ban, exposing his followers to imprisonment and confiscation. His patron, **Frederick the Wise**, staged an abduction and hid Luther at Wartburg Castle, where in ten months he translated the New Testament into High German—a work that helped shape the modern German language.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Reformation"
+    },
+    {
+      "date": "1545–1563",
+      "title": "Catholic renewal at Trent",
+      "text": "Convoked by Pope Paul III to address the crisis, the **Council of Trent** met in three sessions between 1545 and 1563. The council reaffirmed apostolic tradition alongside Scripture and upheld the role of good works in salvation, rejecting core Lutheran doctrines. It also targeted abuses by mandating diocesan seminaries, annual visitations, and a revised catechism. Paired with new orders such as the **Jesuits**, the council forged a disciplined Counter-Reformation Catholicism that reclaimed lost ground in Central Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Reformation"
+    },
+    {
+      "date": "1618–1648",
+      "title": "Wars of religion and settlement",
+      "text": "Confessional rivalries culminated in the **Thirty Years' War**, pitting the Catholic Habsburgs and their allies against Protestant German princes backed at various times by Denmark, Sweden, and France; fighting devastated Germany, killing an estimated 25 to 40 percent of its population. The **Peace of Westphalia** in 1648 recognized the right of each prince to choose Catholicism, Lutheranism, or Calvinism for his state and guaranteed minority Christians limited rights to worship. Pope Innocent X condemned the treaty, but Catholic and Protestant sovereigns alike ignored him.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Reformation"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to later tradition, Luther marched up and nailed his Ninety-five Theses to the door of All Saints' Church in Wittenberg on 31 October 1517. The story comes from **Philip Melanchthon**, who first mentioned a church-door posting years later—yet Luther himself only wrote of sending the theses by letter to Archbishop Albert, and historians note that university statutes called for routine posting, possibly in mid-November or not at all.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ninety-five_Theses"
+    },
+    {
+      "text": "The word **Protestant** began as a legal objection rather than a theology. At the **Diet of Speyer** in 1529, when the Catholic majority rolled back an earlier compromise and banned further reform, six Lutheran princes and representatives of fourteen imperial cities submitted a formal written protestatio appealing to the emperor and a future council. Their dissent gave the entire movement its lasting name.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Diet_of_Speyer_(1529)"
+    },
+    {
+      "text": "The modern word **propaganda** traces back to the Catholic response to the Reformation. In 1622, Pope Gregory XV founded the Sacra Congregatio de Propaganda Fide—the **Sacred Congregation for the Propagation of the Faith**—to oversee global missions, print multilingual catechisms, and regulate Catholic affairs in non-Catholic lands. Its shortened name eventually passed into everyday English for organized efforts to spread doctrine or ideas.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Propaganda_Fide"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9554",
+      "reason": "German theology professor whose challenge to indulgences in 1517 sparked the Reformation and founded Lutheranism."
+    },
+    {
+      "qid": "Q157506",
+      "reason": "Luther's 1517 disputation on indulgences that ignited the break with Rome."
+    },
+    {
+      "qid": "Q37577",
+      "reason": "French reformer whose 1536 Institutes of the Christian Religion and Geneva ordinances shaped the Reformed tradition."
+    },
+    {
+      "qid": "Q123034",
+      "reason": "Swiss priest who led an independent Reformation movement in Zurich."
+    },
+    {
+      "qid": "Q38370",
+      "reason": "English king whose dispute over a marriage annulment led Parliament to sever ties with the papacy in 1534."
+    },
+    {
+      "qid": "Q172991",
+      "reason": "Catholic ecumenical council (1545–1563) that defined Counter-Reformation doctrine and reformed clerical discipline."
+    },
+    {
+      "qid": "Q2487",
+      "reason": "Devastating 1618–1648 conflict in Central Europe that marked the climax of the Reformation-era wars of religion."
+    },
+    {
+      "qid": "Q150995",
+      "reason": "1648 treaty that ended the Thirty Years' War and legally recognized Catholicism, Lutheranism, and Calvinism in the Holy Roman Empire."
+    }
+  ],
+  "meta": {
+    "qid": "Q12562",
+    "locale": "en",
+    "subjectDates": "1517–1648",
+    "approvedAt": "2026-12-23T04:13:48.130Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5e49d93ca11f425a",
+    "approval": "checker",
+    "revised": false
+  }
+}

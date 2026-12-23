@@ -1,0 +1,93 @@
+{
+  "overview": "Emerging without a single founding charter or papal bull, the University of Oxford has evidence of teaching as early as 1096, making it the oldest university in the English-speaking world and the second-oldest in continuous operation. It expanded rapidly after 1167, when King Henry II banned English subjects from studying at the University of Paris, and later developed a distinctive federation of self-governing colleges alongside central faculties. From medieval disputes that spurred the founding of Cambridge in 1209 to modern reforms opening its degrees to women and scientific research, Oxford became one of the most influential centers of scholarship, publishing, and public life in the world.",
+  "keyMoments": [
+    {
+      "date": "1096",
+      "title": "Early clerical teaching begins",
+      "text": "By the late eleventh century, scholars led by clerics such as **Theobald of Étampes** were lecturing in Oxford on theology and canon law. No surviving royal decree or papal bull records a formal founding, leaving historians with only scattered references to instruction already under way. Those modest church-based gatherings formed the nucleus of what would become the **oldest university in the English-speaking world**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Founding"
+    },
+    {
+      "date": "1167",
+      "title": "Paris ban accelerates growth",
+      "text": "Amid political and ecclesiastical tensions with France and the Church, **King Henry II** barred English subjects from studying at the University of Paris. Scholars returned across the Channel in large numbers and settled in Oxford, turning its small teaching community into a thriving academic hub. Within two decades, figures such as the historian **Gerald of Wales** were lecturing there, and in 1190 the first known foreign scholar, Emo of Friesland, arrived.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Founding"
+    },
+    {
+      "date": "1209",
+      "title": "Town-gown conflict births Cambridge",
+      "text": "Escalating friction between students and townspeople erupted into violence, prompting a group of Oxford academics to flee northeast for safety. Those departing masters settled in **Cambridge**, where they established a rival university that would eventually share Oxford's collegiate model and centuries-long **duopoly** over English higher education. Back in Oxford, the masters were formally recognized as a corporate **universitas** in 1231 and received a royal charter in 1248.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Founding"
+    },
+    {
+      "date": "7 October 1920",
+      "title": "Women gain full membership",
+      "text": "More than four decades after the first women's colleges opened in rooms above an Oxford baker's shop, the university admitted women as **full members** eligible to take degrees. Progress remained uneven: in 1927, university dons imposed a **quota** capping female students at one-quarter the number of men, a restriction not lifted until 1957. The formerly all-women colleges gained full collegiate status two years later, and Oriel became the last men's college to admit women in 1985.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Women's_education"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "For more than five centuries, Oxford students had to swear an oath of enmity against a single townsman, **Henry Symeonis**, who had been found guilty of murdering an Oxford student in the mid-13th century. The ancient grudge outlived the medieval university itself and was only removed during a major **review of statutes in 1827**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Students"
+    },
+    {
+      "text": "In the 1300s, the chronicler Ranulf Higden wrote that **Alfred the Great** had founded Oxford in the ninth century, giving the university an illustrious royal origin story. Although widely **believed until the 18th century**, the tale is now considered apocryphal, with no surviving documentary evidence linking Alfred to the school.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Founding"
+    },
+    {
+      "text": "In the 1650s, a circle of experimental scientists including **Christopher Wren**, **Robert Boyle**, and Robert Hooke met regularly at Wadham College under warden John Wilkins. Known as the Oxford Philosophical Club, the group formed the **nucleus of the Royal Society**, linking a single college courtyard to the birth of modern scientific institutions.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Renaissance_period"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q102140",
+      "reason": "Banned English subjects from studying at the University of Paris in 1167, spurring Oxford's rapid growth."
+    },
+    {
+      "qid": "Q131262",
+      "reason": "The only continuously operating university older than Oxford, representing the medieval European tradition it joined."
+    },
+    {
+      "qid": "Q80330",
+      "reason": "Turned the university into a Royalist stronghold while the surrounding town favoured Parliament."
+    },
+    {
+      "qid": "Q43393",
+      "reason": "Participated in Oxford's 1650s experimental science circle at Wadham College, a nucleus of the Royal Society."
+    },
+    {
+      "qid": "Q46830",
+      "reason": "Collaborated with Boyle and Wren in the Oxford Philosophical Club during the 1650s."
+    },
+    {
+      "qid": "Q83476",
+      "reason": "Credited in a medieval legend—now considered apocryphal—with founding the university in the ninth century."
+    }
+  ],
+  "meta": {
+    "qid": "Q34433",
+    "locale": "en",
+    "subjectDates": "1096",
+    "approvedAt": "2026-12-23T04:22:41.277Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5e49d93ca11f425a",
+    "approval": "checker",
+    "revised": false
+  }
+}

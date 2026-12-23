@@ -1,0 +1,105 @@
+{
+  "overview": "The Russian Revolution began in 1917 amid catastrophic defeats, inflation, and food shortages caused by World War I. Two successive uprisings—the February Revolution and the October Revolution—overthrew the centuries-old Romanov monarchy under Tsar Nicholas II and then toppled the short-lived Provisional Government, bringing Vladimir Lenin's Bolshevik Party to power. Russia exited World War I through the Treaty of Brest-Litovsk in March 1918, only to plunge into a multi-sided civil war pitting the Bolsheviks' Red Army against monarchist, nationalist, and anti-Bolshevik socialist forces. By 1922, the Bolsheviks had emerged victorious and unified much of the former empire into the Soviet Union, transforming 20th-century geopolitics.",
+  "keyMoments": [
+    {
+      "date": "March 1917",
+      "title": "Bread protests topple the tsar",
+      "text": "Strikes in Petrograd erupted into citywide upheaval when women workers rallied on **International Women's Day**, pulling over 50,000 workers off the job to demand bread and an end to war. When Tsar **Nicholas II** ordered the capital's garrison to suppress the crowds by force, troops mutinied and refused to fire. Cut off by revolutionaries while trying to return by train, Nicholas abdicated on 15 March, ending more than three centuries of Romanov rule and giving way to a **Provisional Government** alongside rival workers' councils called Soviets.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Russian_Revolution"
+    },
+    {
+      "date": "April–September 1917",
+      "title": "Dual power fractures as Bolsheviks surge",
+      "text": "For months, Russia lurched under **dual power**: the Provisional Government managed foreign and military affairs while the Petrograd Soviet held sway over workers and soldiers. Returning from Swiss exile in April, **Vladimir Lenin** demanded all power pass to the Soviets and called for peace, land, and bread—promises that resonated as wartime offensives failed. When General **Lavr Kornilov** sent troops toward Petrograd in August, Bolshevik-influenced rail and telegraph workers helped halt the advance, sending party membership soaring from roughly 24,000 in February to 200,000 by September.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Russian_Revolution"
+    },
+    {
+      "date": "November 1917",
+      "title": "Armed insurrection installs Bolshevik rule",
+      "text": "With the Bolsheviks now holding majorities in Petrograd and Moscow, Lenin pressed the party's Central Committee to overthrow Prime Minister Alexander Kerensky's government. The **Revolutionary Military Committee**, chaired by **Leon Trotsky**, organized the Petrograd uprising on 7 November (25 October on Russia's old Julian calendar), seizing key sites and the Winter Palace with remarkably few initial casualties. Rather than sharing power after winning only 25% of the vote in November's **Constituent Assembly** elections, the Bolsheviks dissolved the assembly in January 1918.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Russian_Revolution"
+    },
+    {
+      "date": "1918–1922",
+      "title": "World war exit gives way to civil war",
+      "text": "In March 1918, the Bolsheviks fulfilled their pledge to leave World War I by signing the **Treaty of Brest-Litovsk** with Germany, relocating the capital from Petrograd to Moscow under threat of German offensives. Almost immediately, Russia slid into the **Russian Civil War**, as Trotsky's Red Army fought loosely allied White forces backed by Britain, France, the United States, and Japan, alongside peasant armies and independence movements. By 1922, the defeated Whites had been driven back and the victorious Bolsheviks founded the **Soviet Union**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Russian_Revolution"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The **October Revolution** actually took place in **November** by the calendar used in most of Europe. In 1917, Russia still followed the Julian calendar, which lagged 13 days behind the Gregorian system. Lenin's government finally closed the gap in February 1918 by decreeing that the day after 31 January would immediately become 14 February, erasing nearly two weeks from the calendar.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Soviet_calendar"
+    },
+    {
+      "text": "Germany famously allowed Vladimir Lenin to cross its territory from Swiss exile in April 1917 aboard a **sealed train**, hoping the anti-war revolutionary would destabilize Russia and knock it out of World War I. The arrangement granted extraterritorial status so passengers legally never entered Germany—though the carriage was not literally welded shut, and the exiles even **disembarked to spend the night** in Frankfurt.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sealed_train"
+    },
+    {
+      "text": "The **hammer and sickle**—still the most recognizable symbol of communism—did not actually debut in 1917. Artist Yevgeny Kamzolkin designed it in spring 1918 for Moscow's May Day celebrations to represent unity between industrial workers and rural peasants, originally including a sword that Vladimir Lenin had removed because he disliked its militaristic connotations. Added to the Russian Soviet republic's coat of arms in July 1918, it became the **Soviet Union's state emblem** in July 1923 and was confirmed on the national flag in April 1924.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hammer_and_sickle"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1394",
+      "reason": "Led the Bolshevik Party, returned from exile in April 1917 to push for Soviet power, and headed the new revolutionary government."
+    },
+    {
+      "qid": "Q33391",
+      "reason": "Chaired the Petrograd Soviet's Military Revolutionary Committee that organized the October insurrection and built the Red Army."
+    },
+    {
+      "qid": "Q40787",
+      "reason": "Last emperor of Russia, whose wartime failures led to his abdication in March 1917 and his family's execution in July 1918."
+    },
+    {
+      "qid": "Q79911",
+      "reason": "Multi-sided war from 1917 to 1922 that followed the Bolshevik takeover and ended with the founding of the Soviet Union."
+    },
+    {
+      "qid": "Q361",
+      "reason": "Massive Russian defeats, inflation, and food shortages on the Eastern Front triggered the unrest that collapsed the monarchy in 1917."
+    },
+    {
+      "qid": "Q48211",
+      "reason": "Led the Provisional Government in 1917, continued Russia's war effort, and was overthrown by the Bolsheviks in the October Revolution."
+    },
+    {
+      "qid": "Q43989",
+      "reason": "Mystic whose influence over the imperial family fueled elite resentment and discredited the Romanov monarchy before 1917."
+    }
+  ],
+  "meta": {
+    "qid": "Q8729",
+    "locale": "en",
+    "subjectDates": "1917",
+    "approvedAt": "2026-12-23T04:24:26.983Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5e49d93ca11f425a",
+    "approval": "checker",
+    "revised": true
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "overview": "Smallpox was a devastating, highly contagious disease caused by the variola virus that killed an estimated 300 million people in the 20th century alone and historically proved fatal in about 30% of cases. Spread primarily through prolonged face-to-face contact, it shaped empires for millennia—from ancient Egypt, where mummies bear smallpox-like scars, to the European colonization of the Americas, where it decimated Indigenous populations. Edward Jenner introduced the world's first successful vaccine against it in 1796, laying the groundwork for modern immunization. Following an intensified global campaign launched by the World Health Organization in 1967, smallpox was officially declared eradicated in 1980, making it the only human disease ever wiped out.",
+  "keyMoments": [
+    {
+      "date": "1500s–1700s",
+      "title": "Global spread and early inoculation",
+      "text": "As European explorers and the transatlantic slave trade crossed the oceans in the 16th century, they carried smallpox to the Americas, triggering catastrophic epidemics among Indigenous populations with no prior immunity. Meanwhile, communities in China began practicing **variolation**—exposing healthy people to material from smallpox sores to induce a milder, protective infection—a method Europe adopted in the first half of the 18th century. Despite these early efforts, the disease still killed an estimated **400,000 Europeans each year** and caused a third of all blindness.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Smallpox"
+    },
+    {
+      "date": "1796",
+      "title": "Jenner tests cowpox vaccination",
+      "text": "English physician **Edward Jenner** investigated country lore that milkmaids who caught mild cowpox seemed immune to smallpox. He inoculated eight-year-old **James Phipps** with matter from a cowpox sore on milkmaid Sarah Nelmes, then repeatedly exposed the boy to the variola virus. When Phipps never fell ill, Jenner proved that cowpox conferred protection, publishing his findings in 1798 and launching the era of **vaccination**.",
+      "sourceUrl": "https://www.cdc.gov/smallpox/about/history.html"
+    },
+    {
+      "date": "1967",
+      "title": "Intensified global eradication campaign",
+      "text": "With smallpox still causing an estimated 15 million cases and two million deaths a year, the **World Health Organization** launched an intensified global eradication program. Armed with higher-quality freeze-dried vaccine, the **bifurcated needle**, and rapid house-to-house surveillance and containment, health workers systematically broke chains of transmission. By 1971 the disease was eliminated from South America, followed by **Asia** in 1975.",
+      "sourceUrl": "https://www.cdc.gov/smallpox/about/history.html"
+    },
+    {
+      "date": "1977–1980",
+      "title": "Last natural case and eradication",
+      "text": "In October 1977, hospital cook **Ali Maow Maalin** in Merca, Somalia, contracted variola minor after riding in a vehicle with two infected children, becoming the last person in history to catch smallpox naturally. Following rigorous international verification, the **33rd World Health Assembly** formally declared the world free of smallpox on May 8, 1980. Nearly two centuries after Jenner expressed hope for its annihilation, smallpox became the only **human infectious disease** ever eradicated.",
+      "sourceUrl": "https://www.cdc.gov/smallpox/about/history.html"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The word **vaccine** comes from vacca, the Latin word for cow, because Edward Jenner referred to cowpox as smallpox of the cow. Even the name **smallpox** began as a 16th-century English distinction to tell the disease apart from syphilis, which was then known as the great pox.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Smallpox"
+    },
+    {
+      "text": "Although smallpox no longer exists in nature, the **variola virus** is not completely gone. Following eradication, nations consolidated remaining laboratory samples into just two authorized repositories under World Health Organization supervision: the **CDC in Atlanta** and the **VECTOR Institute** in Koltsovo, Russia, fueling a decades-long debate over whether to destroy the final stocks.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cdc.gov/smallpox/about/history.html"
+    },
+    {
+      "text": "The last person to die of smallpox was infected not in a natural outbreak, but in a British medical school. In 1978, medical photographer **Janet Parker** worked one floor above a Birmingham microbiology lab researching the virus and died on September 11, after investigators concluded it likely reached her through the building's **air ducts** or a visit to the lab corridor.",
+      "isLegend": false,
+      "sourceUrl": "https://www.cdc.gov/smallpox/about/history.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q40852",
+      "reason": "English physician who demonstrated in 1796 that cowpox inoculation protected against smallpox, creating the world's first vaccine."
+    },
+    {
+      "qid": "Q529",
+      "reason": "French microbiologist who broadened Edward Jenner's cowpox-derived technique into laboratory methods for creating vaccines against other diseases."
+    },
+    {
+      "qid": "Q23",
+      "reason": "First U.S. president and one of many prominent historical figures who contracted and survived smallpox."
+    },
+    {
+      "qid": "Q42005",
+      "reason": "Earlier Eurasian pandemic that, like smallpox in the Americas, reshaped societies through catastrophic mortality."
+    }
+  ],
+  "meta": {
+    "qid": "Q12214",
+    "locale": "en",
+    "subjectDates": "10001 BC",
+    "approvedAt": "2026-12-23T04:23:17.330Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5e49d93ca11f425a",
+    "approval": "checker",
+    "revised": true
+  }
+}

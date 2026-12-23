@@ -1,0 +1,93 @@
+{
+  "overview": "Following the Neolithic and Chalcolithic periods, the Bronze Age was the era when societies across the Near East, Asia, and Europe began alloying copper with tin, arsenic, or other metals to make harder, more durable tools and weapons. Beginning in the Near East around 3300 BC, it saw the rise of the first cities, centralized monarchies, written law codes, and long-distance trade networks built to move scarce tin and copper. Cultures in Mesopotamia and Egypt also developed the earliest practical writing systems—cuneiform and hieroglyphs—marking the transition from prehistory to recorded history. By around 1200 BC, a wave of disruptions across the eastern Mediterranean ended the era there and cleared the way for the Iron Age.",
+  "keyMoments": [
+    {
+      "date": "c. 3300–3000 BC",
+      "title": "First cities and writing emerge",
+      "text": "The Near East entered the era first, led by **Sumer** in Mesopotamia and **Early Dynastic Egypt** after the unification of Upper and Lower Egypt. Copper and tin melted at temperatures within reach of existing pottery kilns, giving early metalworkers a practical edge long before iron smelting became viable. Alongside bronze, these societies built centralized governments, intensive year-round agriculture, and monumental architecture, while **cuneiform** and **hieroglyphs** turned administrative tallies into the world's earliest writing systems.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bronze_Age#Near_East"
+    },
+    {
+      "date": "c. 2300–1600 BC",
+      "title": "Metallurgy spreads across Eurasia",
+      "text": "Rather than arriving everywhere at once, bronze production spread along rivers and overland routes from the **Indus Valley Civilization** to Central Asia's Oxus civilization and Central Europe's Únětice culture. In China's Central Plains, large-scale casting emerged at Erlitou sites and matured into elaborate **ritual bronzes**—such as tripod vessels decorated with stylized animal faces and cast inscriptions. Because tin deposits were rare compared with copper, securing the alloy tied distant regions together, even in places where ordinary farmers still relied on stone tools.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bronze_Age#Asia"
+    },
+    {
+      "date": "c. 1550–1250 BC",
+      "title": "Mediterranean trade reaches its peak",
+      "text": "In the Late Bronze Age, powers such as **New Kingdom Egypt**, the **Hittite Empire**, and **Mycenaean Greece** were bound together by dense maritime exchange across the eastern Mediterranean. Tin and charcoal flowed to Cyprus to be alloyed with local copper and shipped abroad, alongside luxury goods traded between royal courts. When the cargo ship off **Uluburun** sank around 1320 BC, its hold still carried copper and tin ingots in the standard 10:1 bronze ratio, mixed with elephant tusks, glass ingots, and gold jewelry.",
+      "sourceUrl": "https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/"
+    },
+    {
+      "date": "c. 1200–1150 BC",
+      "title": "Eastern Mediterranean collapse",
+      "text": "Near the end of the 2nd millennium BC, a cascading crisis swept across the Aegean, Anatolia, and the Levant, bringing famine, drought, warfare, and disruptions to the long-distance tin trade. After 1180 BC, amid turmoil often linked to the sudden arrival of the **Sea Peoples**, the **Hittite Empire** disintegrated into independent city-states while Mycenaean centers collapsed. As the fragile trade networks that sustained bronze broke down, communities turned increasingly to iron, inaugurating the **Iron Age**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bronze_Age#Aegean_collapse"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The name **Bronze Age** was popularized in the early 19th century by Danish antiquarian **Christian Jürgensen Thomsen**, who organized Copenhagen's prehistoric collections by checking which objects were buried together in closed finds. He showed that stone, bronze, and iron each marked a distinct era in European prehistory. When critics asked why there was no \"glass age,\" Thomsen replied that glass beads turned up in all three periods, whereas glass bowls appeared only in the Iron Age.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Christian_J%C3%BCrgensen_Thomsen"
+    },
+    {
+      "text": "In 1982, a Turkish sponge diver off Kaş spotted what he called **\"metal biscuits with ears\"** on the seabed—an accidental discovery of the late-14th-century BC Uluburun shipwreck. The vessel carried bulk copper and tin ingots in a **10:1 ratio** to make bronze, along with ivory containers, gold jewelry, ostrich eggshells, and unworked elephant tusks. Personal gear on board suggested a Syro-Canaanite crew sailing with passengers from the Greek mainland.",
+      "isLegend": false,
+      "sourceUrl": "https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/"
+    },
+    {
+      "text": "Unearthed by unlicensed metal detectorists in Germany in 1999 and recovered in a 2002 police sting in Basel, the **Nebra sky disc** is a 30-centimeter bronze plate inlaid with gold symbols of the sun or full moon, a lunar crescent, and a cluster of seven stars widely interpreted as the Pleiades. Dating to c. 1800–1600 BC, it holds the **oldest concrete depiction of astronomical phenomena** known anywhere. Later chemical analyses found that its tin—and gold from its first phase—originated in Cornwall, southern England.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nebra_sky_disc"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q11764",
+      "reason": "Succeeded the Bronze Age across much of Eurasia as iron smelting replaced scarce tin-bronze alloys."
+    },
+    {
+      "qid": "Q1059758",
+      "reason": "Shattered the Late Bronze Age palace economies and trade networks across the eastern Mediterranean around 1200–1150 BC."
+    },
+    {
+      "qid": "Q401",
+      "reason": "Emerged in Bronze Age Mesopotamia as one of the world's earliest practical writing systems."
+    },
+    {
+      "qid": "Q180548",
+      "reason": "Established the farming villages and pottery kilns that preceded Bronze Age cities and metallurgy."
+    },
+    {
+      "qid": "Q203729",
+      "reason": "Clashed two major Late Bronze Age powers—Egypt and the Hittite Empire—in 1274 BC."
+    },
+    {
+      "qid": "Q1144693",
+      "reason": "Devastated the Aegean region around 1600 BC during the transition to the Late Bronze Age."
+    }
+  ],
+  "meta": {
+    "qid": "Q11761",
+    "locale": "en",
+    "subjectDates": "3300–1200 BC",
+    "approvedAt": "2026-12-23T04:13:55.924Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5e49d93ca11f425a",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "overview": "After World War II, Germany and its capital Berlin were divided into four Allied occupation zones, leaving West Berlin an island inside Soviet-controlled East Germany. By 1961, roughly 3.5 million East Germans—about 20 percent of the population—had fled westward through the city's open sector border. On 13 August 1961, the East German government under Walter Ulbricht, backed by Soviet leader Nikita Khrushchev, sealed the boundary and began building the Berlin Wall, a fortified concrete barrier encircling West Berlin until 1989. Severing families and claiming at least 136 to over 200 lives according to varying estimates, it became the Cold War's defining symbol of the Iron Curtain until its opening on 9 November 1989 paved the way for German reunification.",
+  "keyMoments": [
+    {
+      "date": "13 August 1961",
+      "title": "Border sealed overnight",
+      "text": "On Saturday evening, 12 August 1961, East German leader **Walter Ulbricht** signed the order to close the sector boundary during a government garden party at Döllnsee. By midnight, troops and police were tearing up border streets and stringing barbed wire across the 43 kilometers dividing East and West Berlin, a day remembered as **Barbed Wire Sunday**. Four days later, the first concrete blocks replaced the wire—barely two months after Ulbricht had publicly declared that no one intended to erect a wall.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
+    },
+    {
+      "date": "26 June 1963",
+      "title": "Solidarity from the West",
+      "text": "Twenty-two months after construction began, U.S. President **John F. Kennedy** stood on the steps of **Rathaus Schöneberg** to address a crowd of 450,000 West Berliners. Straying from his prepared script, he compared the city's status to ancient Roman citizenship and declared, \"Ich bin ein Berliner!\" Aimed as much at the Kremlin as at anxious locals, the speech became a defining Cold War pledge that the United States would not abandon West Berlin to East German occupation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
+    },
+    {
+      "date": "12 June 1987",
+      "title": "Challenge at the Brandenburg Gate",
+      "text": "Marking Berlin's 750th anniversary, U.S. President **Ronald Reagan** spoke directly beside the barrier at the **Brandenburg Gate**. Addressing Soviet leader **Mikhail Gorbachev**, he argued that genuine openness and peace required one unmistakable gesture: \"Mr. Gorbachev, tear down this Wall!\" At the time it sounded aspirational—East German leader Erich Honecker would later predict the structure might stand for 50 to 100 more years—yet within 30 months the border gates swung open.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
+    },
+    {
+      "date": "9 November 1989",
+      "title": "The wall opens by mistake",
+      "text": "After weeks of Peaceful Revolution protests and mass departures through Hungary and Czechoslovakia, East German spokesman **Günter Schabowski** was handed a note easing travel rules—without being told they were meant to start the next day. Pressed by a reporter at a live press conference, he improvised that the change took effect immediately, sending thousands straight to the checkpoints. Overwhelmed guards at **Bornholmer Straße** finally lifted the gate at 10:45 p.m., as East Berliners poured through to meet **West Berliners** waiting with flowers and champagne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When the barrier sliced through Berlin's S-Bahn and U-Bahn transit networks, three western subway lines continued to pass briefly underneath East Berlin. Trains rolled through sealed eastern stops known as **ghost stations** (Geisterbahnhöfe) without stopping, while both systems met only at **Friedrichstraße**, turned into a tightly guarded crossing point.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
+    },
+    {
+      "text": "The fourth-generation concrete barrier, built from 45,000 reinforced sections, was topped with a **smooth rounded pipe** to make it harder to grip and scale. Because it stood slightly inside East German territory, workers accessed its outer face to paint over western graffiti through **hidden two-key doors** that no single guard could unlock alone.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
+    },
+    {
+      "text": "Among the inventive escapes—which included **at least 70 tunnels**, 19 of them successful—was Thomas Krüger's flight in a light aircraft borrowed from an East German youth military training group. After he landed at **RAF Gatow** in West Berlin, British airmen dismantled the plane and shipped it back by road painted with cheeky slogans like \"Wish you were here\" and \"Come back soon.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8683",
+      "reason": "The barrier stood as the defining physical symbol of the Iron Curtain dividing the Eastern and Western blocs during the Cold War."
+    },
+    {
+      "qid": "Q69163529",
+      "reason": "Mass protests and a misstated travel announcement opened the crossings on 9 November 1989, accelerating the end of East Germany."
+    },
+    {
+      "qid": "Q2628",
+      "reason": "As East Germany's leader, Ulbricht signed the order to seal the border on 12 August 1961 after publicly denying any plan to build a wall."
+    },
+    {
+      "qid": "Q35314",
+      "reason": "The Soviet leader backed the border closure to halt East Germany's population drain while avoiding direct war over West Berlin."
+    },
+    {
+      "qid": "Q9696",
+      "reason": "Kennedy visited West Berlin in June 1963 to pledge American support in his famous Ich bin ein Berliner speech."
+    },
+    {
+      "qid": "Q9960",
+      "reason": "Standing at the Brandenburg Gate in 1987, Reagan publicly challenged Soviet leader Mikhail Gorbachev to tear down the barrier."
+    },
+    {
+      "qid": "Q30487",
+      "reason": "Gorbachev's refusal to intervene militarily in Eastern Europe weakened communist rule and made the barrier's opening possible."
+    },
+    {
+      "qid": "Q2607",
+      "reason": "East Germany's longtime leader presided over the barrier's final decade and predicted in January 1989 it could stand for another 50 to 100 years."
+    }
+  ],
+  "meta": {
+    "qid": "Q5086",
+    "locale": "en",
+    "subjectDates": "1961",
+    "approvedAt": "2026-12-23T04:13:53.016Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 4,
+    "promptHash": "5e49d93ca11f425a",
+    "approval": "checker",
+    "revised": false
+  }
+}
