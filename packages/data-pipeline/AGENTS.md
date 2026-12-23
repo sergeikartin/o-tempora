@@ -1,21 +1,19 @@
 # packages/data-pipeline
 
-The on-demand Node.js and TypeScript pipeline is the sole producer of built datasets. Its stages are Fetch → Score and Tag → Output. Commit raw snapshots under `data/raw/`; `build-data` generates the gitignored `dist/data/` artifact exported to `web` (`docs/adr/0012-pipeline-owns-built-dataset-artifact.md`).
+Offline Node.js/TypeScript pipeline: `Fetch → Score and Tag → Output`. Commits raw snapshots under `data/raw/` and builds the gitignored `dist/data/` artifact consumed by `web` ([ADR 0012](../../docs/adr/0012-pipeline-owns-built-dataset-artifact.md)).
 
 ## Commands
 
-Run from the repo root with `npm run <script> --workspace packages/data-pipeline`.
+Scripts live in `package.json`; run from the repo root with `npm run <script> --workspace packages/data-pipeline`. Not obvious from `package.json`:
 
-| Script | Purpose |
-|---|---|
-| `fetch` | Refresh raw data. Add `-- --lane=<people\|conflicts\|milestones>` or `-- --qids=Q1,Q2` to narrow the run. Combine the flags as needed. Run one fetch at a time to respect Wikipedia pacing. |
-| `build-data` | Build datasets, Detail buckets, and approved Profiles into gitignored `dist/data/`. |
-| `ensure-data` | Rebuild `dist/data/` only if missing or stale against `data/raw/`, `src/`, and `shared-types`. |
-| `test`, `typecheck`, `lint` | Run the Node tests, TypeScript or package-root Biome checks. Use `lint:fix` to apply fixes. The pre-commit hook checks staged files. |
+- `fetch` — accepts `-- --lane=<people|conflicts|milestones>` and/or `-- --qids=Q1,Q2`. Run one fetch at a time to respect Wikipedia rate limits.
+- `build-data` / `ensure-data` — builds datasets, Detail buckets, and approved Profiles into `dist/data/`; `ensure-data` skips when fresh against `data/raw/`, `src/`, and `shared-types`.
+- `profiles` — Profile authoring/translation CLI (`-- --help` lists subcommands); read [docs/profiles.md](docs/profiles.md) before running.
+- `lint` / `lint:fix` — runs package-root Biome config.
 
 ## Docs
 
-- Read the data flow before changing sources, curation, scoring, tags or output. [Data flow](docs/data-flow.md)
-- Read the Profile workflow for planning, writing, verification or translation. [Profiles](docs/profiles.md)
-- Read the package conventions before implementing pipeline changes. [Conventions](docs/code-conventions.md)
-- Read relevant decisions before changing pipeline architecture. [ADRs](docs/adr/)
+- [docs/data-flow.md](docs/data-flow.md) — changing sources, curation, scoring, tagging, or dataset/Profile output.
+- [docs/profiles.md](docs/profiles.md) — drafting, checking, or translating Profiles.
+- [docs/code-conventions.md](docs/code-conventions.md) — implementing pipeline code or adding dependencies.
+- [docs/adr/](docs/adr/) — changing pipeline architecture.

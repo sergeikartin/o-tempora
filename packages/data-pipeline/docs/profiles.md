@@ -1,57 +1,57 @@
 # Profiles Pipeline & Coordinator Playbook
 
-A **Profile** replaces the Wikipedia **Description** in the detail panel with an overview, **Key Moments**, up to four **Interesting Facts**, and **Connections**. English authoring and Russian translation are decoupled workflows sharing one lean CLI (`npm run profiles --workspace packages/data-pipeline -- <command>`), four Zod handoff schemas, and a gitignored workspace at `packages/data-pipeline/.work/`.
+A **Profile** replaces an entity’s Wikipedia **Description** with an overview, **Key Moments**, up to four **Interesting Facts**, and **Connections**. English authoring and Russian translation are decoupled workflows sharing one CLI (`npm run profiles --workspace packages/data-pipeline -- <command>`; pass `--help` for full syntax), four Zod handoff schemas, and gitignored workspace `packages/data-pipeline/.work/`.
 
-## Roles & Coordination
+## Roles & Model Pinning
 
-Your **main chat session acts as Coordinator** (default batch concurrency: **3 entities**), dispatching fresh worker subagents defined once under `prompts/` with thin shims across `.claude/agents/`, `.agents/agents/`, and `.codex/agents/`:
+Your **main chat session acts as Coordinator** (default batch size: **3 QIDs**), dispatching fresh worker subagents defined under `prompts/` (shimmed in `.claude/agents/`, `.agents/agents/`, and `.codex/agents/`):
 
-| Role | Tier | Prompt |
+| Role | Tier & Harness Models | Prompt |
 |---|---|---|
-| Coordinator (main chat) | Lightweight (`Gemini Helium (Low)` in AGY; `haiku` in Claude; `gpt-6.1-terra` low in Codex) — pure CLI orchestration, worker models are pinned | — (this playbook) |
-| `profile-writer` | Flagship (`Gemini Neon (High)` in AGY; `opus` in Claude; `gpt-6.2-sol` + `high` in Codex; use `Gemini Neon (Medium)` for AGY `revise`) | [profile-writer.md](../prompts/profile-writer.md) |
-| `profile-checker` | Flagship (`Gemini Neon (High)` in AGY; `opus` in Claude; `gpt-6.2-sol` + `high` in Codex; use `Gemini Neon (Medium)` for AGY `recheck`) | [profile-checker.md](../prompts/profile-checker.md) |
-| `profile-translator` | Mid-tier (`flash` / `sonnet` in AGY/Claude; `gpt-6.2-sol` + `medium` in Codex) | [profile-translator.md](../prompts/profile-translator.md) |
-| `profile-translation-checker` | Mid-tier (`flash` / `sonnet` in AGY/Claude; `gpt-6.2-sol` + `medium` in Codex) | [profile-translation-checker.md](../prompts/profile-translation-checker.md) |
+| Coordinator (main chat) | Lightweight (`Gemini Helium (Low)` / `haiku` / `gpt-6.1-terra` low) — CLI orchestration only | — (this playbook) |
+| `profile-writer` | Flagship (`Gemini Neon (High)`, `Medium` for `revise` / `opus` / `gpt-6.2-sol` high) | [profile-writer.md](../prompts/profile-writer.md) |
+| `profile-checker` | Flagship (`Gemini Neon (High)`, `Medium` for `recheck` / `opus` / `gpt-6.2-sol` high) | [profile-checker.md](../prompts/profile-checker.md) |
+| `profile-translator` | Mid-tier (`flash` / `sonnet` / `gpt-6.2-sol` medium) | [profile-translator.md](../prompts/profile-translator.md) |
+| `profile-translation-checker` | Mid-tier (`flash` / `sonnet` / `gpt-6.2-sol` medium) | [profile-translation-checker.md](../prompts/profile-translation-checker.md) |
 
-For the Codex writer and checker, `gpt-6.2-astra` with `medium` reasoning is another option; `gpt-6.2-sol` with `high` reasoning uses fewer tokens. In AGY, keep `model: inherit` in `.agents/agents/profile-writer.md` and `profile-checker.md` — a fixed frontmatter tier (`pro`, `flash`) overrides `invoke_subagent`’s `Model` argument (`pro` forces `gemini-helium-tiered-xhigh`), and `.agents/agents/*.md` edits only take effect in a new session.
+- **AGY pinning:** Keep `model: inherit` in `.agents/agents/profile-writer.md` and `profile-checker.md` — fixed frontmatter tiers (`pro`, `flash`) override `invoke_subagent`’s `Model` argument, and `.agents/agents/*.md` edits only apply in a new session. When pinning a model in the brief, include its exact provenance fields so the worker records them in `.work/<QID>/`: `Gemini Neon (High)` → `gemini-4-neon` + `high`; `Gemini Neon (Medium)` → `gemini-4-neon` + `medium` (for `writerModel`/`revisorModel`/`checkerModel` and `*ThinkingLevel`).
+- **Codex option:** `gpt-6.2-astra` (`medium`) works for writer/checker; `gpt-6.2-sol` (`high`) uses fewer tokens.
+- **Network commands:** `prepare` and `fetch-source` need outbound network access (run outside the sandbox in sandboxed harnesses).
 
-### English Workflow (Coordinator Steps)
-1. **Pick a batch:** Run `status --locale=en --stage=missing --limit=10` (or use QIDs chosen in chat).
-2. **Prepare sequentially:** Run `prepare --locale=en --qids=Q1,Q2,Q3` (requires outbound network — run outside the sandbox in sandboxed harnesses) so English Wikipedia articles are fetched politely into `.work/sources/` and `.work/<QID>/en.brief.json` is written before parallel Writers launch.
-3. **Draft in parallel (up to 3 QIDs):** Launch one fresh `profile-writer` subagent per QID (`mode: draft`; in AGY, pin `Model: "Gemini Neon (High)"` and include `writerModel: "gemini-4-neon"`, `writerThinkingLevel: "high"` in the brief). When the Coordinator pins a specific model ID and thinking level, include them in the brief so the subagent writes them into `en.draft.json`. Each Writer fetches/caches any extra cited pages via `fetch-source`, looks up Connections offline via `find-entity`, writes `.work/<QID>/en.draft.json`, and runs `validate <QID> --locale=en`.
-4. **Check in parallel:** For each validated draft, launch one fresh `profile-checker` subagent (`mode: check`; in AGY, pin `Model: "Gemini Neon (High)"` and include `checkerModel: "gemini-4-neon"`, `checkerThinkingLevel: "high"` in the brief). The Checker reads cached `sourceUrl` Markdown files directly, runs independent web searches on risky claims/Interesting Facts/myths, writes `.work/<QID>/en.check.json` (with its exact `checkerModel` and `checkerThinkingLevel`), and runs `validate <QID> --locale=en --kind=check`.
-5. **Handle verdicts (never interrupt mid-batch):**
-   - `pass` → run `promote <QID> --locale=en --harness=<codex|claude|agy>` (writes clean `data/raw/profiles/<lane>/<QID>-<slug>.en.json` using each role's model and thinking level recorded in `.work/<QID>/`; `--<role>-model` / `--<role>-thinking-level` flags are only needed as overrides if a subagent omitted them or wrote a generic alias like `pro`/`opus`).
-   - `revise` → dispatch **1 targeted revision** to `profile-writer` (`mode: revise`, in AGY pin `Model: "Gemini Neon (Medium)"` with `revisorModel: "gemini-4-neon"`, `revisorThinkingLevel: "medium"`; writes `en.patch.json` and runs `apply-patch <QID> --locale=en`), then **1 scoped re-check** to a fresh `profile-checker` (`mode: recheck`, in AGY pin `Model: "Gemini Neon (Medium)"` with `checkerModel: "gemini-4-neon"`, `checkerThinkingLevel: "medium"`; writes `en.recheck.json`). If `recheck` returns `pass`, run `promote <QID> --locale=en --harness=<codex|claude|agy>`; otherwise leave it in `.work/<QID>/` (automatically reported as `needs-review` by `status`).
-   - `escalate` → leave in `.work/<QID>/` as `needs-review` and continue the batch.
-6. **Batch summary:** Report promoted QIDs, any `needs-review` QIDs with their blockers, add any new `blockedHost` domains reported by workers alphabetically to `packages/data-pipeline/src/profiles/bot-wall-hosts.txt`, and remind the user to review the `git diff`.
+## English Workflow
 
-### Russian Workflow (Coordinator Steps)
-Run independently over current approved English Profiles:
-1. Run `status --locale=ru --stage=missing,stale --limit=10` (or explicit `--qids=...`).
-2. Run `prepare --locale=ru --qids=Q1,Q2,Q3` — writes `.work/<QID>/ru.brief.json` with the committed `.en.json`, `sourceHash`, dataset Russian names (`nameRu`, `connectionNamesRu`), and cached Russian Wikipedia Markdown (when available).
-3. Dispatch `profile-translator` (`mode: draft`) → `validate <QID> --locale=ru` → fresh `profile-translation-checker` (`mode: check`).
-4. Apply the verdict rule: for pure Russian phrasing/calque fixes (no factual defects), `profile-translation-checker` applies `ru.patch.json` directly via `apply-patch <QID> --locale=ru --polish` and writes a passing `ru.check.json` so `promote <QID> --locale=ru --harness=<codex|claude|agy>` succeeds without an extra round (`revised: true`, recording `meta.roles.polisher` defaulting to the checker). Otherwise: `pass` → `promote <QID> --locale=ru --harness=<codex|claude|agy>`; `revise` → max 1 patch (`apply-patch`, with `revisorModel`/`revisorThinkingLevel` in `ru.patch.json`) + 1 scoped `recheck` → `promote <QID> --locale=ru --harness=<codex|claude|agy>`; still blocked or `escalate` → `needs-review`. Pass `--<role>-model` / `--<role>-thinking-level` only as fallback overrides if a subagent omitted or misreported them.
+1. **Pick a batch:** Run `status --locale=en --stage=missing --limit=10` (or use QIDs given in chat).
+2. **Prepare sequentially:** Run `prepare --locale=en --qids=Q1,Q2,Q3` so Wikipedia articles are cached politely into `.work/sources/` and `.work/<QID>/en.brief.json` is written before parallel workers launch.
+3. **Draft in parallel (up to 3 QIDs):** Dispatch one fresh `profile-writer` (`mode: draft`) per QID until each produces a validated `.work/<QID>/en.draft.json`.
+4. **Check in parallel:** Dispatch one fresh `profile-checker` (`mode: check`) per validated draft until each produces a validated `.work/<QID>/en.check.json`.
+5. **Resolve every QID:** Run each QID through the **Verdict Loop** below before summarizing.
+6. **Batch summary (done when all three are reported):** List every promoted QID, list every `needs-review` QID with its blocker, append any newly worker-reported `blockedHost` domains alphabetically to `src/profiles/bot-wall-hosts.txt`, and prompt the user to review `git diff`.
 
-## CLI Commands
+## Russian Workflow
 
-Run from repo root: `npm run profiles --workspace packages/data-pipeline -- <command>`.
+Runs independently over committed approved English Profiles:
 
-| Command | Purpose |
-|---|---|
-| `status [--locale=en\|ru] [--scope=legendary\|mainstream\|all] [--stage=...] [--qids=...] [--limit=N]` | Reports each entity’s stage (`missing`, `approved`, `stale`, `needs-review`, or `awaiting-english` for `ru`). Unresolved `revise` and `escalate` verdicts are `needs-review`; a valid recheck takes precedence over the initial check. Default scope is `mainstream` sorted by Detail Level and Fame Score. |
-| `prepare --qids=Q1,Q2 [--locale=en\|ru] [--refresh]` | Sequentially fetches Wikipedia (EN or RU via Wikidata sitelink) into `.work/sources/` and writes `.work/<QID>/<locale>.brief.json`. Requires outbound network access (run outside the sandbox in sandboxed harnesses). |
-| `fetch-source <url...> [--refresh]` | Fetches one or more public HTTPS HTML/text pages (batching multiple URLs in parallel without aborting on individual failures), converts HTML → clean Markdown in `.work/sources/<hash>.md` (extracting `<main>`/`<article>` on non-Wikipedia pages, stripping images, Wikipedia navboxes, citation superscripts, internal `/wiki/` link URLs, and References/External links tails), indexes requested & post-redirect URLs, and prints `{ finalUrl, title, path, lineCount, headings }` (or `{ results: [...] }` with `blockedHost` on newly encountered 403/bot-wall failures). Requires outbound network access (run outside the sandbox in sandboxed harnesses); fails fast on known bot-walls (`src/profiles/bot-wall-hosts.txt`, checked pre- and post-redirect), 403/PDF/tiny pages. |
-| `find-entity <query...> [--limit=N]` | Offline lookup across all 4,611 dataset entities (`qid`, `slug`, `name`, `lane`, `dates`, `tagline`) for picking Connection QIDs. |
-| `validate <qid> [--locale=en\|ru] [--kind=draft\|patch\|check\|recheck] [--file=<path>]` | Validates Zod handoffs and deterministic invariants (bold-only markup, `subjectDates`, valid/unique/non-self Connection QIDs, cached `sourceUrl`s for `en`; `sourceHash`, exact alignment, bold, preserved digits/Roman numerals, Cyrillic for `ru`). |
-| `validate-committed [file...]` | Side-effect-free validation of committed `data/raw/profiles/<lane>/*.json` files (schema, path/lane match, bold-only markup, Connections, `subjectDates`, and RU `sourceHash`); invoked by `.husky/pre-commit` when profile files are staged. |
-| `apply-patch <qid> [--locale=en\|ru] [--polish]` | Validates `<locale>.patch.json`, merges verbatim, and re-runs `validate`. Default mode mechanically enforces `<locale>.recheck.json`’s `blockers[].path` when present, falling back to `<locale>.check.json`; `--polish` (`ru` only) lets `profile-translation-checker` apply pure language polish directly (rejecting `null` drops) before writing a passing `ru.check.json`. |
-| `promote <qid> [--locale=en\|ru] [--harness=codex\|claude\|agy] [--<role>-model=<id>] [--<role>-thinking-level=<level>] [--force] [--human-approved]` | Verifies `validate`, passing `check`/`recheck` (unless `--human-approved`), and required per-role `{ model, thinkingLevel }` provenance read from `.work/<QID>/` (`--<role>-model` / `--<role>-thinking-level` override `writer`, `translator`, `checker`, `revisor`, `polisher`, or `rechecker` when needed); refuses overwrite without `--force`; stamps `roles`, `promptVersion`, `promptHash`, `approval`, and `revised`; and writes `<QID>-<slug>.<locale>.json` to `data/raw/profiles/<lane>/`. |
+1. **Pick a batch:** Run `status --locale=ru --stage=missing,stale --limit=10` (or explicit `--qids=...`).
+2. **Prepare sequentially:** Run `prepare --locale=ru --qids=Q1,Q2,Q3` (writes `.work/<QID>/ru.brief.json` with `.en.json`, `sourceHash`, dataset Russian names, and cached RU Wikipedia when available).
+3. **Translate & check:** Dispatch `profile-translator` (`mode: draft`) → validated `ru.draft.json` → fresh `profile-translation-checker` (`mode: check`).
+   - **Polish fast path:** For pure Russian phrasing/calque fixes (no factual defects), `profile-translation-checker` applies `ru.patch.json` via `apply-patch <QID> --locale=ru --polish` and writes a passing `ru.check.json`, allowing direct `promote` (`revised: true`, `polisher` defaults to checker).
+4. **Resolve & summarize:** Run every QID through the **Verdict Loop**, then report promoted and `needs-review` QIDs and prompt for `git diff` review.
 
-## Storage & Publication
+## Verdict Loop
 
-- **Committed files are truth:** Only approved Profiles live under `data/raw/profiles/<lane>/<QID>-<slug>.<locale>.json` (no committed verification receipts). Both locales share `StoredProfileSchema`; `.ru.json` records `meta.sourceHash`. Advisory staleness metadata (`roles` with per-role `{ model, thinkingLevel }` for `writer`/`translator`, `checker`, and when executed `revisor`/`polisher`/`rechecker`, plus `harness`, `promptVersion`, `promptHash`, `approval`, `revised`) is recorded on `promote` for future refresh prioritization and never blocks `build-data`. Legacy flat `writerModel`/`checkerModel` fields remain accepted on older committed Profiles.
-- **Transient state:** Everything in-progress, cached sources, checker verdicts, and `needs-review` items live in gitignored `packages/data-pipeline/.work/`.
-- **Manual resolution:** After editing a `needs-review` draft in `.work/<QID>/<locale>.draft.json`, promote it with `promote <QID> --locale=<locale> --human-approved`.
-- **Publication:** `npm run build-data --workspace packages/data-pipeline` validates committed Profiles deterministically, takes `sourceUrl`/`isLegend` authoritatively from `.en.json`, warns and skips Profiles whose `meta.subjectDates` or Russian `meta.sourceHash` drifted (falling back to **Description**), writes `dist/data/profiles/<locale>/<slug>.json`, sets `hasProfile`, and verifies Connection parity. `packages/web` ensures `dist/data/` is fresh automatically on `dev`, `test`, and `build`.
+- `pass` → `promote <QID> --locale=<en|ru> --harness=<codex|claude|agy>`. Pass `--<role>-model` / `--<role>-thinking-level` only as fallback overrides if a worker omitted them or wrote a generic alias (`pro`, `opus`).
+- `revise` → dispatch **max 1 targeted patch** (`mode: revise`, applying via `apply-patch`), then **max 1 scoped `recheck`** to a fresh checker (`mode: recheck`). Promote if `recheck` passes; otherwise leave in `.work/<QID>/` (reported as `needs-review` by `status`).
+- `escalate` → leave in `.work/<QID>/` as `needs-review` and continue the batch.
+
+## CLI Gotchas & Storage
+
+Run `npm run profiles --workspace packages/data-pipeline -- --help` for full command flags. Non-obvious behavior:
+
+- `status`: defaults to `--scope=mainstream`, sorted by Detail Level and Fame Score. A valid `recheck` supersedes `check`; unresolved `revise`/`escalate` verdicts report as `needs-review`.
+- `fetch-source`: fetches multiple URLs in parallel without aborting on individual failures, caches clean Markdown in `.work/sources/<hash>.md`, and fails fast on `src/profiles/bot-wall-hosts.txt` (pre- and post-redirect), 403/PDF/tiny pages — reporting newly encountered 403/bot-wall domains as `blockedHost`.
+- `find-entity`: offline lookup across all dataset entities for picking Connection QIDs.
+- `apply-patch`: default mode mechanically enforces `recheck.json` (else `check.json`) `blockers[].path`; `--polish` (`ru` only) rejects `null` drops.
+- `validate-committed`: runs automatically via `.husky/pre-commit` when committed profile files are staged.
+- **Committed truth:** Approved Profiles live at `data/raw/profiles/<lane>/<QID>-<slug>.<locale>.json` (`StoredProfileSchema`; `.ru.json` records `meta.sourceHash`). `promote` refuses overwrites without `--force` and stamps advisory provenance (`roles`, `harness`, `promptVersion`, `promptHash`, `approval`, `revised`; legacy flat `writerModel`/`checkerModel` remain accepted).
+- **Manual resolution:** After hand-editing `.work/<QID>/<locale>.draft.json`, promote with `promote <QID> --locale=<locale> --human-approved`.
+- **Publication:** See [data-flow.md](data-flow.md) for how `build-data` validates committed Profiles, handles drifted `subjectDates`/`sourceHash`, and emits `dist/data/profiles/`.
