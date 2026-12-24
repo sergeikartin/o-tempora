@@ -37,6 +37,7 @@ import {
   writeJsonFile,
 } from './store.ts';
 import { formatDates, type ProfileSubject, SUBJECT_TYPE } from './subjects.ts';
+import { timeSpan } from './timing.ts';
 import {
   assertProfileMarkup,
   checkProfileFreshness,
@@ -574,7 +575,9 @@ export function createProfileWorkspace({
             }
           | undefined;
         try {
-          const ruUrl = await resolveRussianWikipediaUrl(qid, fetchImpl);
+          const ruUrl = await timeSpan('wikidata.ru-sitelink', { qid }, () =>
+            resolveRussianWikipediaUrl(qid, fetchImpl),
+          );
           if (ruUrl) {
             const wiki = await fetchSource(ruUrl, {
               sourcesDir,

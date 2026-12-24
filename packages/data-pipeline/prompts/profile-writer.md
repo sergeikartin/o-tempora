@@ -14,13 +14,13 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 2. **Use cached English Wikipedia as a starting point, and ground claims in authoritative sources:** Prefer primary, institutional, academic, museum, archive, government, or reputable news sources (e.g., `nobelprize.org`, `history.state.gov`, `theguardian.com`, `bbc.com`, `legal.un.org`) via `fetch-source` for **Interesting Facts**, exact quotes, specific statistics, statutory details, or contested claims. Cite cached Wikipedia when it clearly supports straightforward background facts and no stronger readable source is needed. Budget `search_web` to **1–2 parallel batches** (typically ≤10–12 queries total) to locate authoritative sources and spot-check brittle specifics, then batch-fetch candidate URLs in `fetch-source`. Stop searching once your Interesting Facts, quotes, statistics, and contested claims are solidly grounded rather than spending extra turns hunting for redundant URLs on routine background facts.
 3. **Cache every URL you cite in batches** with:
    ```bash
-   npm run profiles --workspace packages/data-pipeline -- fetch-source "<https-url-1>" "<https-url-2>"
+   npm run profiles --workspace packages/data-pipeline -- fetch-source --qid=<QID> "<https-url-1>" "<https-url-2>"
    ```
    Pass multiple candidate URLs in one `fetch-source` call so per-URL successes and failures return together without extra turns. Every `sourceUrl` in your draft MUST be cached through `fetch-source` so `validate` confirms it is readable. `fetch-source` requires outbound network access (run outside the sandbox if your shell blocks network). Skip hosts already listed in `packages/data-pipeline/src/profiles/bot-wall-hosts.txt`; if `fetch-source` reports a `blockedHost` (bot-wall challenge or site-wide HTTP 403), pick another readable source and include that host in your reply so the Coordinator can add it post-batch.
 4. **Anti-myth discipline:** Do not rely on uncited lines or trivia blogs. For surprising anecdotes, exact quotes, or first/only/largest claims, verify whether historians dispute them. Paraphrase famous quotes unless exact wording is well documented. Label legends with `isLegend: true`.
 5. **Find Connections offline:** Look up candidate targets in our 4,611-entity dataset with:
    ```bash
-   npm run profiles --workspace packages/data-pipeline -- find-entity "Query 1" "Query 2" ...
+   npm run profiles --workspace packages/data-pipeline -- find-entity --qid=<QID> "Query 1" "Query 2" ...
    ```
    Only include Connections whose `qid` exists in our dataset (never the subject itself, no duplicates).
 

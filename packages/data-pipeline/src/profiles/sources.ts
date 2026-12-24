@@ -13,6 +13,7 @@ import path from 'node:path';
 import { NodeHtmlMarkdown } from 'node-html-markdown';
 import { isSafePublicHttpUrl } from './schemas.ts';
 import { SOURCES_DIR } from './store.ts';
+import { timeSpan } from './timing.ts';
 
 const USER_AGENT =
   'O-Tempora-DataPipeline/2.0 (https://github.com/o-tempora; historical timeline)';
@@ -540,13 +541,25 @@ export interface FetchSourceOptions {
   fetchImpl?: typeof fetch;
 }
 
-export async function fetchSource(
+export function fetchSource(
+  rawUrl: string,
+  options: FetchSourceOptions = {},
+): Promise<FetchedSourceSummary> {
+  return timeSpan(
+    'fetch-source.url',
+    { url: rawUrl },
+    () => fetchSourceUntimed(rawUrl, options),
+    (summary) => ({ cached: summary.cached }),
+  );
+}
+
+async function fetchSourceUntimed(
   rawUrl: string,
   {
     sourcesDir = SOURCES_DIR,
     refresh = false,
     fetchImpl = fetch,
-  }: FetchSourceOptions = {},
+  }: FetchSourceOptions,
 ): Promise<FetchedSourceSummary> {
   if (!isSafePublicHttpUrl(rawUrl)) {
     throw new Error(`Unsupported source URL: ${rawUrl}`);

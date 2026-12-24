@@ -9,6 +9,16 @@ import { fetchSource, fetchSources } from './sources.ts';
 import { SOURCES_DIR } from './store.ts';
 import { findEntities, loadSubjects } from './subjects.ts';
 import {
+  AgentStageSchema,
+  appendTimingRecord,
+  enableTimings,
+  readTimings,
+  recordCommand,
+  summarizeTimings,
+  TIMINGS_PATH,
+  timeSpanSync,
+} from './timing.ts';
+import {
   createProfileWorkspace,
   type ProfileStage,
   type StatusScope,
@@ -63,6 +73,51 @@ function parseQidList(raw: string | undefined): string[] {
     .filter(Boolean);
 }
 
+function loadSubjectsTimed(options?: Parameters<typeof loadSubjects>[0]) {
+  return timeSpanSync('load-subjects', {}, () => loadSubjects(options));
+}
+
+const QID_POSITIONAL_COMMANDS = new Set([
+  'prepare',
+  'validate',
+  'apply-patch',
+  'promote',
+]);
+const LOCALE_COMMANDS = new Set([
+  'status',
+  'prepare',
+  'validate',
+  'apply-patch',
+  'promote',
+]);
+
+function commandQids(
+  command: string,
+  { positional, flags }: ParsedArgs,
+): string[] {
+  const qids = new Set([
+    ...parseQidList(flagString(flags, 'qids')),
+    ...parseQidList(flagString(flags, 'qid')),
+  ]);
+  if (QID_POSITIONAL_COMMANDS.has(command)) {
+    for (const item of positional) {
+      if (/^Q\d+$/.test(item)) qids.add(item);
+    }
+  }
+  return [...qids];
+}
+
+function commandLocale(
+  command: string,
+  { flags }: ParsedArgs,
+): ProfileLocale | undefined {
+  if (!LOCALE_COMMANDS.has(command)) return undefined;
+  const parsed = ProfileLocaleSchema.safeParse(
+    flagString(flags, 'locale') ?? 'en',
+  );
+  return parsed.success ? parsed.data : undefined;
+}
+
 function parseHarness(
   flags: Record<string, string | true>,
 ): ProfileHarness | undefined {
@@ -99,12 +154,15 @@ const HELP = `Usage: npm run profiles --workspace packages/data-pipeline -- <com
 Commands:
   status [--locale=en|ru] [--scope=legendary|mainstream|all] [--stage=...] [--qids=Q1,Q2] [--limit=N]
   prepare --qids=Q1,Q2 [--locale=en|ru] [--refresh]
-  fetch-source <url...> [--refresh]
-  find-entity <query...> [--limit=N]
+  fetch-source <url...> [--refresh] [--qid=Q1]
+  find-entity <query...> [--limit=N] [--qid=Q1]
   validate <qid> [--locale=en|ru] [--kind=draft|patch|check|recheck] [--file=<path>]
   validate-committed [file...]
   apply-patch <qid> [--locale=en|ru] [--polish]
-  promote <qid> [--locale=en|ru] [--harness=codex|claude|agy] [--<role>-model=<id>] [--<role>-thinking-level=<level>] [--force] [--human-approved]`;
+  promote <qid> [--locale=en|ru] [--harness=codex|claude|agy] [--<role>-model=<id>] [--<role>-thinking-level=<level>] [--force] [--human-approved]
+  timing start <draft|check|revise|recheck> --qids=Q1,Q2 [--locale=en|ru] [--model=<id>] [--thinking-level=<level>]
+  timing end <draft|check|revise|recheck> --qids=Q1 [--locale=en|ru] [--outcome=<pass|revise|escalate|failed>]
+  timing report [--qids=Q1,Q2] [--since=<ISO timestamp>]`;
 
 async function main(argv: string[]): Promise<void> {
   const [command, ...rest] = argv;
@@ -140,7 +198,7 @@ async function main(argv: string[]): Promise<void> {
         throw new Error(`Invalid --limit="${limitRaw}"`);
       }
       const workspace = createProfileWorkspace({
-        subjects: () => loadSubjects({ readOnly: true }),
+        subjects: () => loadSubjectsTimed({ readOnly: true }),
       });
       const result = await workspace.status({
         locale,
@@ -160,7 +218,7 @@ async function main(argv: string[]): Promise<void> {
         throw new Error('prepare requires --qids=Q1,Q2 or positional QIDs');
       }
       const workspace = createProfileWorkspace({
-        subjects: () => loadSubjects(),
+        subjects: () => loadSubjectsTimed(),
       });
       const result = await workspace.prepare({
         qids,
@@ -203,7 +261,7 @@ async function main(argv: string[]): Promise<void> {
       }
       const limitRaw = flagString(flags, 'limit');
       const limit = limitRaw !== undefined ? Number(limitRaw) : 5;
-      const subjects = loadSubjects();
+      const subjects = loadSubjectsTimed();
       const matches: Record<string, ReturnType<typeof findEntities>> = {};
       const noMatch: string[] = [];
       for (const query of positional) {
@@ -225,7 +283,7 @@ async function main(argv: string[]): Promise<void> {
       const kind = parseWorkArtifactKind(flags);
       const filePath = flagString(flags, 'file');
       const workspace = createProfileWorkspace({
-        subjects: () => loadSubjects(),
+        subjects: () => loadSubjectsTimed(),
       });
       const result = await workspace.validate({ qid, locale, kind, filePath });
       console.log(JSON.stringify(result, null, 2));
@@ -235,7 +293,7 @@ async function main(argv: string[]): Promise<void> {
 
     case 'validate-committed': {
       const workspace = createProfileWorkspace({
-        subjects: () => loadSubjects({ readOnly: true }),
+        subjects: () => loadSubjectsTimed({ readOnly: true }),
       });
       const result = await workspace.validateCommitted(
         positional.length > 0 ? positional : undefined,
@@ -250,7 +308,7 @@ async function main(argv: string[]): Promise<void> {
       if (!qid) throw new Error('apply-patch requires <qid>');
       const locale = parseLocale(flags);
       const workspace = createProfileWorkspace({
-        subjects: () => loadSubjects(),
+        subjects: () => loadSubjectsTimed(),
       });
       const result = await workspace.applyPatch({
         qid,
@@ -268,7 +326,7 @@ async function main(argv: string[]): Promise<void> {
       const locale = parseLocale(flags);
       const harness = parseHarness(flags);
       const workspace = createProfileWorkspace({
-        subjects: () => loadSubjects(),
+        subjects: () => loadSubjectsTimed(),
       });
       const result = await workspace.promote({
         qid,
@@ -293,6 +351,58 @@ async function main(argv: string[]): Promise<void> {
       return;
     }
 
+    case 'timing': {
+      const [action, stageRaw] = positional;
+      const qids = parseQidList(flagString(flags, 'qids'));
+      if (action === 'report') {
+        const { records, skippedLines } = await readTimings();
+        const report = summarizeTimings(
+          records,
+          {
+            qids: qids.length > 0 ? qids : undefined,
+            since: flagString(flags, 'since'),
+          },
+          skippedLines,
+        );
+        console.log(JSON.stringify({ file: TIMINGS_PATH, ...report }, null, 2));
+        return;
+      }
+      if (action !== 'start' && action !== 'end') {
+        throw new Error('timing requires start, end, or report');
+      }
+      const stage = AgentStageSchema.safeParse(stageRaw);
+      if (!stage.success) {
+        throw new Error(
+          `Invalid timing stage "${stageRaw ?? ''}" (expected draft|check|revise|recheck)`,
+        );
+      }
+      if (qids.length === 0) {
+        throw new Error(`timing ${action} requires --qids=Q1,Q2`);
+      }
+      const locale = parseLocale(flags);
+      const at = new Date().toISOString();
+      const model = flagString(flags, 'model');
+      const thinkingLevel = flagString(flags, 'thinking-level');
+      const outcome = flagString(flags, 'outcome');
+      for (const qid of qids) {
+        appendTimingRecord({
+          kind: 'agent',
+          phase: action,
+          stage: stage.data,
+          qid,
+          locale,
+          at,
+          ...(action === 'start' && model ? { model } : {}),
+          ...(action === 'start' && thinkingLevel ? { thinkingLevel } : {}),
+          ...(action === 'end' && outcome ? { outcome } : {}),
+        });
+      }
+      console.log(
+        JSON.stringify({ phase: action, stage: stage.data, locale, qids, at }),
+      );
+      return;
+    }
+
     default:
       throw new Error(
         `Unknown command "${command}". Run with --help for usage.`,
@@ -300,9 +410,37 @@ async function main(argv: string[]): Promise<void> {
   }
 }
 
-if (fileURLToPath(import.meta.url) === process.argv[1]) {
-  main(process.argv.slice(2)).catch((error: unknown) => {
-    console.error(error instanceof Error ? error.message : String(error));
+async function runCli(argv: string[]): Promise<void> {
+  const [command, ...rest] = argv;
+  const timed =
+    command !== undefined && command !== 'timing' && !command.startsWith('-');
+  const startedAt = new Date().toISOString();
+  const t0 = performance.now();
+  if (timed) enableTimings();
+  let error: unknown;
+  try {
+    await main(argv);
+  } catch (caught: unknown) {
+    error = caught;
+    console.error(caught instanceof Error ? caught.message : String(caught));
     process.exitCode = 1;
-  });
+  }
+  if (timed) {
+    const args = parseArgs(rest);
+    recordCommand({
+      name: command,
+      qids: commandQids(command, args),
+      locale: commandLocale(command, args),
+      startedAt,
+      t0,
+      error,
+      failed:
+        error !== undefined ||
+        (process.exitCode !== undefined && Number(process.exitCode) !== 0),
+    });
+  }
+}
+
+if (fileURLToPath(import.meta.url) === process.argv[1]) {
+  void runCli(process.argv.slice(2));
 }
