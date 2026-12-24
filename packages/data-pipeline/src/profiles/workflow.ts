@@ -712,9 +712,6 @@ export function createProfileWorkspace({
     locale,
     polish = false,
   }: ApplyWorkPatchOptions): Promise<ApplyWorkPatchResult> {
-    if (polish && locale !== 'ru') {
-      throw new Error('--polish is only supported for --locale=ru');
-    }
     const draftPath = workFile(qid, `${locale}.draft.json`, workDir);
     const recheckPath = workFile(qid, `${locale}.recheck.json`, workDir);
     const checkPath = workFile(qid, `${locale}.check.json`, workDir);
@@ -882,7 +879,7 @@ export function createProfileWorkspace({
       : undefined;
 
     let recheckData: CheckVerdict | undefined;
-    let ruDirectPolish = false;
+    let directPolish = false;
     if (!humanApproved) {
       let verdictFileName = checkFileName;
       let chosenRaw: unknown;
@@ -890,12 +887,11 @@ export function createProfileWorkspace({
         verdictFileName = recheckFileName;
         chosenRaw = recheckRaw;
       } else if (patchExists) {
-        // Russian supports direct language-polish patches (`apply-patch --locale=ru --polish`)
-        // followed by a passing `ru.check.json` from the translation checker. Any English patch
-        // or a Russian `revise` verdict still requires an independent `recheck.json`.
-        ruDirectPolish =
-          locale === 'ru' && initialCheckData?.verdict === 'pass';
-        if (ruDirectPolish) {
+        // A patch next to a passing `check.json` is a direct language polish applied by the
+        // checker (`apply-patch --polish`). A patch after a `revise` verdict still requires
+        // an independent `recheck.json`.
+        directPolish = initialCheckData?.verdict === 'pass';
+        if (directPolish) {
           verdictFileName = checkFileName;
           chosenRaw = checkRaw;
         } else {
@@ -982,7 +978,7 @@ export function createProfileWorkspace({
         fileHint: `checkerModel/checkerThinkingLevel in ${checkFileName}`,
       });
 
-      if (ruDirectPolish) {
+      if (directPolish) {
         const resolvedPolisherModel =
           firstNonEmpty(
             polisherModel,
@@ -1043,14 +1039,12 @@ export function createProfileWorkspace({
         revisorThinkingLevel,
       );
       if (explicitRevisor) roles.revisor = explicitRevisor;
-      if (locale === 'ru') {
-        const explicitPolisher = resolveOptionalRole(
-          'polisher',
-          polisherModel,
-          polisherThinkingLevel,
-        );
-        if (explicitPolisher) roles.polisher = explicitPolisher;
-      }
+      const explicitPolisher = resolveOptionalRole(
+        'polisher',
+        polisherModel,
+        polisherThinkingLevel,
+      );
+      if (explicitPolisher) roles.polisher = explicitPolisher;
       const explicitRechecker = resolveOptionalRole(
         'rechecker',
         recheckerModel,

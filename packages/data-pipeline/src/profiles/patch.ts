@@ -46,8 +46,9 @@ function isTargetAllowed(
 
 // Applies a field-only patch to a Profile draft:
 // - `revise` mode restricts edits strictly to paths flagged in `check.blockers`.
-// - `polish` mode (Russian language/calque polish) applies without a `revise`
-//   verdict and rejects `null` drops so array lengths stay aligned with English.
+// - `polish` mode (checker's language-only polish) applies without a `revise`
+//   verdict and rejects `null` drops so no checked item disappears (and Russian
+//   array lengths stay aligned with English).
 export function applyProfilePatch(
   draft: ProfileDraft,
   patch: ProfilePatch,

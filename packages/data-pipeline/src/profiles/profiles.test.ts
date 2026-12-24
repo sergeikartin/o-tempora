@@ -1172,7 +1172,7 @@ test('htmlToCleanMarkdown strips Wikipedia boilerplate, internal links, and refe
   assert.ok(otherMd.includes('## References'));
 });
 
-test('applyProfilePatch polish mode applies Russian polish without check verdict and forbids drops', () => {
+test('applyProfilePatch polish mode applies without check verdict and forbids drops', () => {
   const draft = sampleEnDraft();
   const patch = ProfilePatchSchema.parse({
     overview: 'Polished **overview**.',
@@ -1196,7 +1196,7 @@ test('applyProfilePatch polish mode applies Russian polish without check verdict
   );
 });
 
-test('promoteProfile allows Russian direct polish pass without recheck while enforcing English recheck', async (t) => {
+test('promoteProfile allows direct polish pass without recheck in both locales', async (t) => {
   const root = await mkdtemp(path.join(tmpdir(), 'profiles-ru-polish-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   const rawProfilesDir = path.join(root, 'raw');
@@ -1329,7 +1329,7 @@ test('promoteProfile allows Russian direct polish pass without recheck while enf
     rechecker: { model: 'ru-rechecker', thinkingLevel: 'high' },
   });
 
-  // English with patch + passing en.check.json (no en.recheck.json) MUST still be rejected
+  // English with patch + revise en.check.json (no en.recheck.json) MUST still be rejected
   const longPage = 'Einstein historical text paragraph. '.repeat(15);
   const mockFetch = (async () =>
     new Response(
@@ -1357,12 +1357,45 @@ test('promoteProfile allows Russian direct polish pass without recheck while enf
   });
   await writeJsonFile(
     workFile('Q937', 'en.check.json', workDir),
-    sampleCheck({ locale: 'en', verdict: 'pass' }),
+    sampleCheck({
+      locale: 'en',
+      verdict: 'revise',
+      blockers: [{ path: 'overview', issue: 'Wrong fact', fix: 'Fix fact' }],
+    }),
   );
   await assert.rejects(
     workspace.promote({ qid: 'Q937', locale: 'en', force: true }),
     /Missing checker verdict: en\.recheck\.json/,
   );
+
+  // English with polish patch + passing en.check.json promotes with polisher defaulting to checker
+  await writeJsonFile(
+    workFile('Q937', 'en.check.json', workDir),
+    sampleCheck({
+      locale: 'en',
+      verdict: 'pass',
+      checkerModel: 'en-checker',
+      checkerThinkingLevel: 'high',
+    }),
+  );
+  const promotedEn = await workspace.promote({
+    qid: 'Q937',
+    locale: 'en',
+    force: true,
+  });
+  const storedEn = StoredProfileSchema.parse(
+    JSON.parse(await readFile(promotedEn.filePath, 'utf8')),
+  );
+  assert.equal(storedEn.meta.revised, true);
+  assert.deepEqual(storedEn.meta.roles?.checker, {
+    model: 'en-checker',
+    thinkingLevel: 'high',
+  });
+  assert.deepEqual(storedEn.meta.roles?.polisher, {
+    model: 'en-checker',
+    thinkingLevel: 'high',
+  });
+  assert.equal(storedEn.meta.roles?.revisor, undefined);
 });
 
 test('workspace.validate covers patch, check, recheck, draft, and lazy subjects loading', async (t) => {
@@ -1449,7 +1482,7 @@ test('workspace.validate covers patch, check, recheck, draft, and lazy subjects 
   assert.equal(subjectsCalls, 1);
 });
 
-test('workspace.applyPatch handles revise, post-patch validation failure, and RU polish', async (t) => {
+test('workspace.applyPatch handles revise, post-patch validation failure, and polish', async (t) => {
   const root = await mkdtemp(path.join(tmpdir(), 'profiles-apply-patch-ws-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   const rawProfilesDir = path.join(root, 'raw');
@@ -1480,11 +1513,6 @@ test('workspace.applyPatch handles revise, post-patch validation failure, and RU
     sourcesDir,
     fetchImpl: mockFetch,
   });
-
-  await assert.rejects(
-    workspace.applyPatch({ qid: 'Q937', locale: 'en', polish: true }),
-    /--polish is only supported for --locale=ru/,
-  );
 
   const originalDraft = sampleEnDraft();
   const draftPath = workFile('Q937', 'en.draft.json', workDir);
@@ -1551,6 +1579,30 @@ test('workspace.applyPatch handles revise, post-patch validation failure, and RU
   assert.equal(
     updatedFromRecheck.connections[0]?.reason,
     'Updated connection reason for **Max Planck**.',
+  );
+
+  // EN direct polish patch ignores check/recheck blocker paths and forbids drops
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
+    overview: 'Polished **overview** for Albert Einstein.',
+  });
+  const enPolishResult = await workspace.applyPatch({
+    qid: 'Q937',
+    locale: 'en',
+    polish: true,
+  });
+  assert.equal(enPolishResult.ok, true);
+  assert.deepEqual(enPolishResult.patchedPaths, ['overview']);
+  const polishedEn = JSON.parse(await readFile(draftPath, 'utf8'));
+  assert.equal(
+    polishedEn.overview,
+    'Polished **overview** for Albert Einstein.',
+  );
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
+    interestingFacts: { '0': null },
+  });
+  await assert.rejects(
+    workspace.applyPatch({ qid: 'Q937', locale: 'en', polish: true }),
+    /cannot drop array item: interestingFacts\.0/,
   );
 
   // RU direct polish patch succeeds without ru.check.json

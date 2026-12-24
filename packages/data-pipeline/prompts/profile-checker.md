@@ -26,11 +26,28 @@ Block (`verdict: "revise"` or `"escalate"`) **only** on material factual defects
 - Partisan or non-neutral framing on a conflict or dispute
 
 **Do NOT block on:**
-- Style, rhythm, or phrasing preferences (put those in `suggestions` as non-blocking notes)
+- Style, rhythm, or phrasing preferences (polish them directly per [Language Polish](#language-polish-check-mode-only), or leave optional preferences in `suggestions`)
 - Demanding extra ancient variants or named modern scholars once a passage fairly attributes or qualifies a known disagreement
 - High-level synthesis that is accurate for a general-reader timeline
 
 Use `verdict: "escalate"` when a core/essential historical disagreement cannot be cleanly resolved in one patch and needs human editorial judgment.
+
+## Language Polish (`check` mode only)
+
+If the Profile has **no** material factual defects and the only issues are typos, grammar, awkward or unclear phrasing, or misleading bold placement, fix them directly instead of returning `verdict: "revise"` (no extra agent round):
+1. Write `packages/data-pipeline/.work/<QID>/en.patch.json` containing **only** the polished items, keeping every fact, date, number, name, attribution, hedge, `sourceUrl`, `isLegend`, and `connections[].qid` unchanged (never use `null`):
+   ```json
+   {
+     "overview": "Polished text...",
+     "keyMoments": { "1": { "date": "...", "title": "...", "text": "...", "sourceUrl": "..." } },
+     "interestingFacts": { "0": { "text": "...", "isLegend": false, "sourceUrl": "..." } },
+     "connections": { "0": { "qid": "Q9021", "reason": "..." } }
+   }
+   ```
+2. Run `npm run profiles --workspace packages/data-pipeline -- apply-patch <QID> --locale=en --polish` and fix any validation issue until exit `0`.
+3. Write `en.check.json` with `verdict: "pass"`, `blockers: []`, and note the polished paths in `checks[].note`.
+
+If there **is** a material defect, do **not** run `--polish` — return `verdict: "revise"` with every blocker (including language fixes on those passages) so the Writer patches and a fresh Checker rechecks.
 
 ## Output Contract (Zod-validated)
 

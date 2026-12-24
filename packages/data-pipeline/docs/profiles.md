@@ -24,6 +24,7 @@ Your **main chat session acts as Coordinator** (default batch size: **3 QIDs**),
 2. **Prepare sequentially:** Run `prepare --locale=en --qids=Q1,Q2,Q3` so Wikipedia articles are cached politely into `.work/sources/` and `.work/<QID>/en.brief.json` is written before parallel workers launch.
 3. **Draft in parallel (up to 3 QIDs):** Dispatch one fresh `profile-writer` (`mode: draft`) per QID until each produces a validated `.work/<QID>/en.draft.json`. Bracket every worker dispatch with [Timing marks](#timing).
 4. **Check in parallel:** Dispatch one fresh `profile-checker` (`mode: check`) per validated draft until each produces a validated `.work/<QID>/en.check.json`.
+   - **Polish fast path:** For pure English language fixes (typos, grammar, awkward phrasing, misleading bold; no factual defects), `profile-checker` applies `en.patch.json` via `apply-patch <QID> --locale=en --polish` and writes a passing `en.check.json`, allowing direct `promote` (`revised: true`, `polisher` defaults to checker).
 5. **Resolve every QID:** Run each QID through the **Verdict Loop** below before summarizing.
 6. **Batch summary (done when all three are reported):** List every promoted QID, list every `needs-review` QID with its blocker, append any newly worker-reported `blockedHost` domains alphabetically to `src/profiles/bot-wall-hosts.txt`, and prompt the user to review `git diff`.
 
@@ -61,7 +62,7 @@ Run `npm run profiles --workspace packages/data-pipeline -- --help` for full com
 - `status`: defaults to `--scope=mainstream`, sorted by Detail Level and Fame Score. A valid `recheck` supersedes `check`; unresolved `revise`/`escalate` verdicts report as `needs-review`.
 - `fetch-source`: fetches multiple URLs in parallel without aborting on individual failures, caches clean Markdown in `.work/sources/<hash>.md`, and fails fast on `src/profiles/bot-wall-hosts.txt` (pre- and post-redirect), 403/PDF/tiny pages — reporting newly encountered 403/bot-wall domains as `blockedHost`.
 - `find-entity`: offline lookup across all dataset entities for picking Connection QIDs.
-- `apply-patch`: default mode mechanically enforces `recheck.json` (else `check.json`) `blockers[].path`; `--polish` (`ru` only) rejects `null` drops.
+- `apply-patch`: default mode mechanically enforces `recheck.json` (else `check.json`) `blockers[].path`; `--polish` ignores verdicts and rejects `null` drops. `promote` treats a patch next to a passing `check.json` (no `recheck.json`) as a polish.
 - `validate-committed`: runs automatically via `.husky/pre-commit` when committed profile files are staged.
 - **Committed truth:** Approved Profiles live at `data/raw/profiles/<lane>/<QID>-<slug>.<locale>.json` (`StoredProfileSchema`; `.ru.json` records `meta.sourceHash`). `promote` refuses overwrites without `--force` and stamps advisory provenance (`roles`, `harness`, `promptVersion`, `promptHash`, `approval`, `revised`; legacy flat `writerModel`/`checkerModel` remain accepted).
 - **Manual resolution:** After hand-editing `.work/<QID>/<locale>.draft.json`, promote with `promote <QID> --locale=<locale> --human-approved`.

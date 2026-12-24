@@ -143,7 +143,7 @@ export const CheckVerdictSchema = z
   });
 export type CheckVerdict = z.infer<typeof CheckVerdictSchema>;
 
-export const CURRENT_PROMPT_VERSION = 4;
+export const CURRENT_PROMPT_VERSION = 5;
 
 export const ProfileHarnessSchema = z.enum(['codex', 'claude', 'agy']);
 export type ProfileHarness = z.infer<typeof ProfileHarnessSchema>;
@@ -207,13 +207,6 @@ export const StoredProfileSchema = ProfileContentSchema.extend({
           path: ['meta', 'roles', 'translator'],
           message:
             'English Profiles should use meta.roles.writer, not translator',
-        });
-      }
-      if (roles.polisher) {
-        ctx.addIssue({
-          code: 'custom',
-          path: ['meta', 'roles', 'polisher'],
-          message: 'English Profiles cannot record meta.roles.polisher',
         });
       }
     } else if (roles.writer) {
