@@ -26,8 +26,7 @@ export interface DropReport {
 }
 
 // The two languages a dataset file is built for. Row inclusion (sitelinks,
-// tagline presence, date resolution, parentId chains) is decided once from each
-// row's English fields regardless of `lang` (see buildConflicts); only the
+// tagline presence, date resolution) is decided once from each row's English fields regardless of `lang` (see buildConflicts); only the
 // per-field text (name/tagline/description) varies, falling back to English
 // where the Russian value didn't resolve. Both files therefore share the same
 // entity set.
@@ -208,32 +207,6 @@ export function buildPeople(
   return { people, report: { dropped: rows.length - people.length, reasons } };
 }
 
-// A curated row's `parentId` chain, validated up from `id` to its root: every
-// ancestor must exist among the rows that survived validation (built), every
-// ancestor beyond `id` must be a Conflict (a ConflictEvent can't have
-// children; see shared-types's parentId), and the chain (Container → level 2 →
-// level 3) is capped at 3 entries. Loop-safe without a cycle guard: a cycle
-// keeps incrementing depth and trips the cap within 4 iterations.
-function validateParentChain(
-  id: string,
-  built: ReadonlyMap<string, Unslugged<BuiltEntity<ConflictEntry>>>,
-): { ok: true } | { ok: false; reason: string } {
-  let currentId: string | undefined = id;
-  let depth = 0;
-
-  while (currentId !== undefined) {
-    const current = built.get(currentId);
-    if (!current) return { ok: false, reason: 'parentId not found' };
-    depth += 1;
-    if (depth > 3) return { ok: false, reason: 'nesting depth exceeded' };
-    if (currentId !== id && !('period' in current))
-      return { ok: false, reason: 'parentId is not a Conflict' };
-    currentId = current.parentId;
-  }
-
-  return { ok: true };
-}
-
 // Shape follows what enrichment resolved, not `category`: both a start and an
 // end date make a Conflict (a Period), one makes a ConflictEvent (a
 // PointInTime), neither drops the row as an enrichment failure (shared-types's
@@ -242,8 +215,8 @@ export function buildConflicts(
   rows: TaggedConflict[],
   lang: Lang = 'en',
 ): { entries: Unslugged<BuiltEntity<ConflictEntry>>[]; report: DropReport } {
+  const entries: Unslugged<BuiltEntity<ConflictEntry>>[] = [];
   const reasons: Record<string, number> = {};
-  const built = new Map<string, Unslugged<BuiltEntity<ConflictEntry>>>();
 
   for (const row of rows) {
     const validated = validateEventRow<ConflictCategory>(row, reasons);
@@ -268,7 +241,6 @@ export function buildConflicts(
       wikipediaUrl: validated.article,
       ...imageFields(row.id, row.image, row.imageAttribution),
       ...(description ? { description } : {}),
-      ...(row.parentId ? { parentId: row.parentId } : {}),
     };
 
     if (row.endYear !== undefined) {
@@ -283,23 +255,13 @@ export function buildConflicts(
           end: yearMonth(row.endYear, row.endMonth, row.endApproximateDate),
         },
       };
-      built.set(row.id, conflict);
+      entries.push(conflict);
     } else {
       const conflictEvent: Unslugged<BuiltEntity<ConflictEvent>> = {
         ...shared,
         at: yearMonth(validated.year, validated.month, row.approximateDate),
       };
-      built.set(row.id, conflictEvent);
-    }
-  }
-
-  const entries: Unslugged<BuiltEntity<ConflictEntry>>[] = [];
-  for (const [id, entry] of built) {
-    const result = validateParentChain(id, built);
-    if (result.ok) {
-      entries.push(entry);
-    } else {
-      record(reasons, result.reason);
+      entries.push(conflictEvent);
     }
   }
 

@@ -1034,11 +1034,6 @@ export function ProfilePage({
                               aria-hidden="true"
                             />
                           )}
-                          {ev.isSubConflict && (
-                            <span className={styles.connDir}>
-                              {m.profilePartOfBadge()}
-                            </span>
-                          )}
                         </span>
                         {ev.connection ? (
                           <span className={styles.evReason}>

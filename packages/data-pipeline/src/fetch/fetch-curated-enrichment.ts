@@ -41,9 +41,6 @@ export interface CuratedConflict {
   // For curator reference. Display names come from Wikidata.
   name: string;
   category: ConflictCategory;
-  // Another curated row's id; always a Conflict, capped at 3 levels. Validated
-  // at Output (write-datasets.ts's buildConflicts), not here.
-  parentId?: string;
 }
 
 interface CuratedConflictsFile {
@@ -107,7 +104,6 @@ interface EnrichedBase {
 
 export interface EnrichedConflict extends EnrichedBase {
   category: ConflictCategory;
-  parentId?: string;
 }
 
 export interface EnrichedMilestone extends EnrichedBase {
@@ -196,8 +192,7 @@ function isCuratedConflict(value: unknown): value is CuratedConflict {
     typeof candidate.id === 'string' &&
     typeof candidate.name === 'string' &&
     typeof candidate.category === 'string' &&
-    (CONFLICT_CATEGORIES as readonly string[]).includes(candidate.category) &&
-    (candidate.parentId === undefined || typeof candidate.parentId === 'string')
+    (CONFLICT_CATEGORIES as readonly string[]).includes(candidate.category)
   );
 }
 
@@ -274,8 +269,7 @@ function isEnrichedConflict(value: unknown): value is EnrichedConflict {
   return (
     isEnrichedBase(candidate) &&
     typeof candidate.category === 'string' &&
-    (CONFLICT_CATEGORIES as readonly string[]).includes(candidate.category) &&
-    (candidate.parentId === undefined || typeof candidate.parentId === 'string')
+    (CONFLICT_CATEGORIES as readonly string[]).includes(candidate.category)
   );
 }
 
@@ -404,7 +398,6 @@ const CONFLICTS_CONFIG: CuratedLaneConfig<CuratedConflict, EnrichedConflict> = {
       name: enrichment?.name,
       nameRu: enrichment?.nameRu,
       category: conflict.category,
-      parentId: conflict.parentId,
       sitelinks: enrichment?.sitelinks,
       wikipediaUrl: enrichment?.wikipediaUrl,
       articleUrls: enrichment?.articleUrls ?? {},

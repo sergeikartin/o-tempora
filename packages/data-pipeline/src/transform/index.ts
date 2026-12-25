@@ -85,7 +85,6 @@ export interface TaggedConflict {
   regionTags: Region[];
   image?: string;
   imageAttribution?: string;
-  parentId?: string;
 }
 
 export const RAW_DIR = path.join(
@@ -253,7 +252,6 @@ export function transformConflicts(rawDir = RAW_DIR): TaggedConflict[] {
       regionTags,
       image: conflict.image,
       imageAttribution: imageAttribution[conflict.id],
-      parentId: conflict.parentId,
     };
   });
 

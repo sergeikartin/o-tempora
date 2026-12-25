@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Hand-curated Conflicts ground truth. Identity, category, and parentId nesting are curator-authored here; description, dates, fameScore, image, wikipediaUrl, and regionTags are backfilled by a batched per-QID Wikidata enrichment pass (fetchConflictsEnrichment) — not part of this file. 78 QIDs corrected and 2 unresolvable entries (Baltic War of Liberation, Pig War/Serbia) dropped after cross-checking every entry against its Wikidata label — see .scratch/wars-curated-source/issues/06-live-pipeline-run-and-publish.md.",
+    "description": "Hand-curated Conflicts ground truth. Identity and category are curator-authored here; description, dates, fameScore, image, wikipediaUrl, and regionTags are backfilled by a batched per-QID Wikidata enrichment pass (fetchConflictsEnrichment) — not part of this file. 78 QIDs corrected and 2 unresolvable entries (Baltic War of Liberation, Pig War/Serbia) dropped after cross-checking every entry against its Wikidata label — see .scratch/wars-curated-source/issues/06-live-pipeline-run-and-publish.md.",
     "categories": [
       "war",
       "war-of-independence",
@@ -12,8 +12,7 @@
     "fields": {
       "id": "bare Wikidata QID, no URI/prefix",
       "name": "conflict label",
-      "category": "one of meta.categories",
-      "parentId": "optional — another curated row's id; that row must be a Conflict (resolves both a start and end date from enrichment), and the chain up to its root is capped at 3 levels"
+      "category": "one of meta.categories"
     },
     "count": 360
   },
@@ -66,8 +65,7 @@
     {
       "id": "Q40949",
       "name": "American Revolutionary War",
-      "category": "war-of-independence",
-      "parentId": "Q192769"
+      "category": "war-of-independence"
     },
     {
       "id": "Q33761",
@@ -127,8 +125,7 @@
     {
       "id": "Q134949",
       "name": "Winter War",
-      "category": "war",
-      "parentId": "Q362"
+      "category": "war"
     },
     {
       "id": "Q49100",
@@ -148,14 +145,12 @@
     {
       "id": "Q170314",
       "name": "Second Sino-Japanese War",
-      "category": "war",
-      "parentId": "Q362"
+      "category": "war"
     },
     {
       "id": "Q189266",
       "name": "Eastern Front",
-      "category": "war",
-      "parentId": "Q362"
+      "category": "war"
     },
     {
       "id": "Q11264",
@@ -215,14 +210,12 @@
     {
       "id": "Q179250",
       "name": "French invasion of Russia",
-      "category": "war",
-      "parentId": "Q78994"
+      "category": "war"
     },
     {
       "id": "Q150812",
       "name": "1939 Invasion of Poland",
-      "category": "military-operation",
-      "parentId": "Q362"
+      "category": "military-operation"
     },
     {
       "id": "Q177918",
@@ -482,8 +475,7 @@
     {
       "id": "Q1070342",
       "name": "King William’s War",
-      "category": "war",
-      "parentId": "Q152218"
+      "category": "war"
     },
     {
       "id": "Q150701",
@@ -503,8 +495,7 @@
     {
       "id": "Q869045",
       "name": "Queen Anne’s War",
-      "category": "war",
-      "parentId": "Q150701"
+      "category": "war"
     },
     {
       "id": "Q1520241",
@@ -519,8 +510,7 @@
     {
       "id": "Q54434",
       "name": "War of Jenkins’ Ear",
-      "category": "war",
-      "parentId": "Q32929"
+      "category": "war"
     },
     {
       "id": "Q32929",
@@ -530,20 +520,17 @@
     {
       "id": "Q517578",
       "name": "King George’s War",
-      "category": "war",
-      "parentId": "Q32929"
+      "category": "war"
     },
     {
       "id": "Q154697",
       "name": "French and Indian War",
-      "category": "war",
-      "parentId": "Q33143"
+      "category": "war"
     },
     {
       "id": "Q699849",
       "name": "Silesian Wars",
-      "category": "war",
-      "parentId": "Q33143"
+      "category": "war"
     },
     {
       "id": "Q2632175",
@@ -608,8 +595,7 @@
     {
       "id": "Q152499",
       "name": "Peninsular War",
-      "category": "war",
-      "parentId": "Q78994"
+      "category": "war"
     },
     {
       "id": "Q1186260",
@@ -754,8 +740,7 @@
     {
       "id": "Q190882",
       "name": "Phony War",
-      "category": "military-operation",
-      "parentId": "Q362"
+      "category": "military-operation"
     },
     {
       "id": "Q362",
@@ -1370,8 +1355,7 @@
     {
       "id": "Q418151",
       "name": "Second Opium War",
-      "category": "war",
-      "parentId": "Q220984"
+      "category": "war"
     },
     {
       "id": "Q1402078",
@@ -1741,8 +1725,7 @@
     {
       "id": "Q541369",
       "name": "Anglo-Soviet invasion of Iran",
-      "category": "war",
-      "parentId": "Q362"
+      "category": "war"
     },
     {
       "id": "Q745110",
@@ -1772,8 +1755,7 @@
     {
       "id": "Q220602",
       "name": "Soviet–Japanese War",
-      "category": "war",
-      "parentId": "Q362"
+      "category": "war"
     },
     {
       "id": "Q2092033",

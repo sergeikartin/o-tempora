@@ -215,7 +215,6 @@ test('renders Conflict Profile Page with People Alive Then grouped by Occupation
         tagline: 'Battle in 1515',
         category: 'war',
         regionTags: ['southern-europe'],
-        parentId: 'c-it-wars',
         at: { year: 1515 },
       },
     ],
@@ -240,7 +239,7 @@ test('renders Conflict Profile Page with People Alive Then grouped by Occupation
   expect(
     screen.getByRole('heading', { level: 3, name: 'People Alive Then' }),
   ).toBeTruthy();
-  expect(screen.getByText('part of conflict')).toBeTruthy();
+  expect(screen.getAllByText('Battle of Marignano').length).toBeGreaterThan(0);
 });
 
 test('smoothly scrolls the World Events lane when hovering an event hidden below the lane fold', () => {

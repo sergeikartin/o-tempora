@@ -78,8 +78,6 @@ export interface LifetimeEvent {
   name: string;
   tagline: string;
   kind: 'conflict' | 'milestone';
-  parentId?: string;
-  isSubConflict: boolean;
   milestoneGroup?: MilestoneCategoryGroup;
   fameScore: number;
   relevanceScore: number;
@@ -389,12 +387,9 @@ export function buildProfileEnvironment(
   for (const conflict of dataset.conflicts) {
     if (conflict.id === subject.id || conflict.slug === subject.slug) continue;
     const bounds = entitySpan(conflict, currentYear);
-    const isSubConflict =
-      subjectType === 'conflict' && conflict.parentId === subject.id;
     if (
-      !isSubConflict &&
-      (bounds.end.year < eventsWindowStart ||
-        bounds.start.year > eventsWindowEnd)
+      bounds.end.year < eventsWindowStart ||
+      bounds.start.year > eventsWindowEnd
     ) {
       continue;
     }
@@ -406,7 +401,6 @@ export function buildProfileEnvironment(
       conflict.fameScore +
       (isNearby ? 10 : 0) +
       domainAffinityBonus(subjectDomain, 'conflict') +
-      (isSubConflict ? 35 : 0) +
       (connection ? 50 : 0);
 
     events.push({
@@ -415,8 +409,6 @@ export function buildProfileEnvironment(
       name: conflict.name,
       tagline: conflict.tagline,
       kind: 'conflict',
-      parentId: conflict.parentId,
-      isSubConflict,
       fameScore: conflict.fameScore,
       relevanceScore,
       regionTags: conflict.regionTags,
@@ -465,7 +457,6 @@ export function buildProfileEnvironment(
       name: milestone.name,
       tagline: milestone.tagline,
       kind: 'milestone',
-      isSubConflict: false,
       milestoneGroup,
       fameScore: milestone.fameScore,
       relevanceScore,
@@ -612,26 +603,15 @@ export function selectEventsByMode(
       .sort((a, b) => a.startYear - b.startYear);
   }
 
-  // Collapse sub-conflicts whose parent Container is also in the list,
-  // unless directly connected or a direct child of the subject Container.
-  const presentIds = new Set(events.map((e) => e.id));
-  const topLevel = events.filter(
-    (e) =>
-      Boolean(e.connection) ||
-      e.isSubConflict ||
-      !e.parentId ||
-      !presentIds.has(e.parentId),
-  );
-
   if (mode === 'nearby') {
-    return topLevel
-      .filter((e) => Boolean(e.connection) || e.isSubConflict || e.isNearby)
+    return events
+      .filter((e) => Boolean(e.connection) || e.isNearby)
       .sort((a, b) => a.startYear - b.startYear);
   }
 
   // 'relevant': always include all direct connections + top remaining by relevanceScore.
-  const connected = topLevel.filter((e) => Boolean(e.connection));
-  const others = topLevel
+  const connected = events.filter((e) => Boolean(e.connection));
+  const others = events
     .filter((e) => !e.connection)
     .sort((a, b) => b.relevanceScore - a.relevanceScore);
   const fillCount = Math.max(0, curatedLimit - connected.length);

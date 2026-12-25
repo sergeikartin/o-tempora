@@ -289,15 +289,11 @@ export interface Conflict extends TimelineEntry {
   category: ConflictCategory;
   regionTags: Region[];
   period: Period;
-  // Parents must be Conflicts. Output checks that nesting stays within three levels.
-  parentId?: string;
 }
 
 export interface ConflictEvent extends TimelineEntry, PointInTime {
   category: ConflictCategory;
   regionTags: Region[];
-  // A ConflictEvent can never contain another entry.
-  parentId?: string;
 }
 
 export type ConflictEntry = Conflict | ConflictEvent;

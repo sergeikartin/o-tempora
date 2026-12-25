@@ -8,10 +8,6 @@ An interactive timeline of world history — People, Conflicts, and Milestones l
 A curator-assigned classification for an entry in the Conflicts lane, such as war, rebellion or coup d’état.
 _Avoid_: Category (bare — ambiguous with Milestone Category), occupation domain, tag, type (for this specific field)
 
-**Container**:
-A top-level Conflict that groups other entries in the Conflicts lane. The Napoleonic Wars, for example, contain the Peninsular War.
-_Avoid_: parent war, umbrella war/conflict (for this specific mechanism — use Container)
-
 **Tagline**:
 A short Wikidata description shown below an entity’s name, such as “American physicist”.
 _Avoid_: Description (a different field), subtitle, blurb

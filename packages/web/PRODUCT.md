@@ -25,7 +25,7 @@ See the [visitor flow and supported locales](../../docs/product-scope.md). The s
 ## Capabilities and Constraints
 
 - Out of scope are era bands, share cards, dark mode, “on this day,” embeds and PWA features. [V1 boundaries](../../docs/product-scope.md)
-- Public copy says “conflicts” and keeps internal terms such as Lane, Fame Score and Container out of labels. [Glossary](../../GLOSSARY.md)
+- Public copy says “conflicts” and keeps internal terms such as Lane and Fame Score out of labels. [Glossary](../../GLOSSARY.md)
 - Use astronomical year numbering internally and BCE/CE labels for visitors.
 
 ## Brand Commitments

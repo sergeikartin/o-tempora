@@ -249,7 +249,6 @@
       "name": "American Revolutionary War",
       "nameRu": "Война за независимость США",
       "category": "war-of-independence",
-      "parentId": "Q192769",
       "sitelinks": 115,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
       "articleUrls": {
@@ -550,7 +549,6 @@
       "name": "Winter War",
       "nameRu": "Советско-финляндская война (1939—1940)",
       "category": "war",
-      "parentId": "Q362",
       "sitelinks": 93,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Winter_War",
       "articleUrls": {
@@ -656,7 +654,6 @@
       "name": "Second Sino-Japanese War",
       "nameRu": "японо-китайская война",
       "category": "war",
-      "parentId": "Q362",
       "sitelinks": 90,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
       "articleUrls": {
@@ -682,7 +679,6 @@
       "name": "Eastern Front",
       "nameRu": "Великая Отечественная война",
       "category": "war",
-      "parentId": "Q362",
       "sitelinks": 90,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eastern_Front_(World_War_II)",
       "articleUrls": {
@@ -1000,7 +996,6 @@
       "name": "French invasion of Russia",
       "nameRu": "Отечественная война 1812 года",
       "category": "war",
-      "parentId": "Q78994",
       "sitelinks": 79,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/French_invasion_of_Russia",
       "articleUrls": {
@@ -1026,7 +1021,6 @@
       "name": "1939 Invasion of Poland",
       "nameRu": "вторжение в Польшу",
       "category": "military-operation",
-      "parentId": "Q362",
       "sitelinks": 79,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Invasion_of_Poland",
       "articleUrls": {
@@ -2314,7 +2308,6 @@
       "name": "King William's War",
       "nameRu": "Война короля Вильгельма",
       "category": "war",
-      "parentId": "Q152218",
       "sitelinks": 24,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_William%27s_War",
       "articleUrls": {
@@ -2411,7 +2404,6 @@
       "name": "Queen Anne's War",
       "nameRu": "Война королевы Анны",
       "category": "war",
-      "parentId": "Q150701",
       "sitelinks": 29,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen_Anne%27s_War",
       "articleUrls": {
@@ -2487,7 +2479,6 @@
       "name": "War of Jenkins' Ear",
       "nameRu": "Война из-за уха Дженкинса",
       "category": "war",
-      "parentId": "Q32929",
       "sitelinks": 39,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/War_of_Jenkins%27_Ear",
       "articleUrls": {
@@ -2538,7 +2529,6 @@
       "name": "King George's War",
       "nameRu": "Война короля Георга",
       "category": "war",
-      "parentId": "Q32929",
       "sitelinks": 24,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_George%27s_War",
       "articleUrls": {
@@ -2562,7 +2552,6 @@
       "name": "French and Indian War",
       "nameRu": "Война с французами и индейцами",
       "category": "war",
-      "parentId": "Q33143",
       "sitelinks": 56,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/French_and_Indian_War",
       "articleUrls": {
@@ -2590,7 +2579,6 @@
       "name": "Silesian Wars",
       "nameRu": "Силезские войны",
       "category": "war",
-      "parentId": "Q33143",
       "sitelinks": 38,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Silesian_Wars",
       "articleUrls": {
@@ -2888,7 +2876,6 @@
       "name": "Peninsular War",
       "nameRu": "Пиренейские войны",
       "category": "war",
-      "parentId": "Q78994",
       "sitelinks": 67,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Peninsular_War",
       "articleUrls": {
@@ -3589,7 +3576,6 @@
       "name": "Phoney War",
       "nameRu": "Странная война",
       "category": "military-operation",
-      "parentId": "Q362",
       "sitelinks": 59,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoney_War",
       "articleUrls": {
@@ -6624,7 +6610,6 @@
       "name": "Second Opium War",
       "nameRu": "Вторая Опиумная война",
       "category": "war",
-      "parentId": "Q220984",
       "sitelinks": 67,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Opium_War",
       "articleUrls": {
@@ -8521,7 +8506,6 @@
       "name": "Anglo-Soviet invasion of Iran",
       "nameRu": "Иранская операция",
       "category": "war",
-      "parentId": "Q362",
       "sitelinks": 44,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran",
       "articleUrls": {
@@ -8668,7 +8652,6 @@
       "name": "Soviet–Japanese War",
       "nameRu": "советско-японская война",
       "category": "war",
-      "parentId": "Q362",
       "sitelinks": 42,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_War",
       "articleUrls": {

@@ -114,7 +114,6 @@ const DATASET: MarkDataset = {
       tagline: 'Battle of the Italian Wars',
       category: 'war',
       regionTags: ['southern-europe'],
-      parentId: 'c-it-wars',
       at: { year: 1515 },
     },
   ],
@@ -247,13 +246,14 @@ test('filterContemporaries and groupByGeneration bucket peers and keep connectio
   ).toEqual(['michelangelo', 'babur']);
 });
 
-test('selectEventsByMode collapses unconnected sub-conflicts when their Container is present', () => {
+test('selectEventsByMode filters World Events by mode', () => {
   const env = buildProfileEnvironment(LEONARDO_ENTITY, PROFILE, DATASET);
 
   const relevant = selectEventsByMode(env.events, 'relevant', 10);
   expect(relevant.map((e) => e.slug)).toEqual([
     'gutenberg-bible',
     'italian-wars',
+    'battle-of-marignano',
   ]);
 
   const connected = selectEventsByMode(env.events, 'connected');
@@ -314,7 +314,7 @@ test('buildProfileEnvironment frames point-in-time Milestones with a 30-year con
   expect(env.events.some((e) => e.slug === 'gutenberg-bible')).toBe(false);
 });
 
-test('buildProfileEnvironment surfaces nested sub-conflicts for Container Conflicts and groups people by field', () => {
+test('buildProfileEnvironment includes overlapping conflicts for Conflict subjects and groups people by field', () => {
   const italianWars = DATASET.conflicts[0];
   expect(italianWars).toBeDefined();
   if (!italianWars) return;
@@ -339,8 +339,6 @@ test('buildProfileEnvironment surfaces nested sub-conflicts for Container Confli
     DATASET,
   );
   expect(env.subjectType).toBe('conflict');
-  const sub = env.events.find((e) => e.slug === 'battle-of-marignano');
-  expect(sub?.isSubConflict).toBe(true);
 
   const relevant = selectEventsByMode(env.events, 'relevant', 10);
   expect(relevant.some((e) => e.slug === 'battle-of-marignano')).toBe(true);
