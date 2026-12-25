@@ -192,8 +192,7 @@ function AppContent({
                 onEntityClick={navigation.openMark}
                 selectedEntity={navigation.selectedRef}
                 selectedSpan={selectedSpan}
-                searchJumpTarget={navigation.panTarget}
-                arrivalFit={navigation.arrivalFit}
+                panTarget={navigation.panTarget}
               />
             </ErrorBoundary>
           </main>

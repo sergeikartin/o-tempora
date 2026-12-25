@@ -16,7 +16,6 @@ import {
   REFERENCE_SCALE_PIXELS_PER_YEAR,
 } from '../../shared/types';
 import {
-  arrivalFitViewport,
   BCE_CENTURY_TICK_PHASE_OFFSET_YEARS,
   BCE_DECADE_TICK_PHASE_OFFSET_YEARS,
   buildXScale,
@@ -327,19 +326,6 @@ test('the zoom-button animation targets longer than --motion-duration-base (200m
   expect(durationMs).toBeGreaterThan(200);
   expect(durationMs).toBeGreaterThanOrEqual(300);
   expect(durationMs).toBeLessThanOrEqual(400);
-});
-
-test('arrivalFitViewport pads the union by 10% each side and centers on its midpoint', () => {
-  const fit = arrivalFitViewport({ startYear: 1900, endYear: 1950 }, 1000);
-  expect(fit.pixelsPerYear).toBeCloseTo(1000 / 60);
-  expect(fit.centerYear).toBe(1925);
-});
-
-test('arrivalFitViewport never shows fewer than the minimum or more than the maximum years', () => {
-  const point = arrivalFitViewport({ startYear: 1944, endYear: 1944 }, 1000);
-  expect(1000 / point.pixelsPerYear).toBe(ZOOM_MIN_YEARS);
-  const huge = arrivalFitViewport({ startYear: -500, endYear: 1900 }, 1000);
-  expect(1000 / huge.pixelsPerYear).toBe(ZOOM_MAX_YEARS);
 });
 
 test('zoomedViewportYears keeps the centre year at the viewport middle', () => {

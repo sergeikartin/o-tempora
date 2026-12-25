@@ -9,23 +9,16 @@ import {
   switchLanguageHref,
 } from '../shared/config';
 import {
-  entitySpan,
   findEntity,
   type SelectedEntityRef,
   type SelectionMember,
-  spanYears,
 } from '../shared/lib/entity';
 import { trackEvent } from '../shared/lib/track-event';
-import type { ArrivalFit } from '../widgets/timeline-canvas';
 import {
   type DatasetLoader,
   defaultDatasetLoader,
   useLocaleDatasets,
 } from './datasets';
-
-type ViewportMove =
-  | { kind: 'pan'; target: SelectedEntityRef }
-  | { kind: 'fit'; target: ArrivalFit };
 
 export function useSelectionNavigation(
   datasetLoader: DatasetLoader = defaultDatasetLoader,
@@ -51,7 +44,7 @@ export function useSelectionNavigation(
     requestSearch,
     cancelPending,
   } = useSelection();
-  const [move, setMove] = useState<ViewportMove | null>(null);
+  const [panTarget, setPanTarget] = useState<SelectedEntityRef | null>(null);
   const [searchOpenFailed, setSearchOpenFailed] = useState(false);
 
   const selectDetailLevel = useCallback(
@@ -94,27 +87,18 @@ export function useSelectionNavigation(
     };
     if (pending.via === 'link') {
       openLink(selection);
-      setMove({
-        kind: 'fit',
-        target: {
-          years: spanYears(entitySpan(target.entity)),
-          entity: selection.ref,
-        },
-      });
-    } else {
-      if (pending.via === 'search') {
-        trackEvent('search_jump', { entityType: target.entityType });
-        if (target.entity.hasProfile) {
-          cancelPending();
-          navigateTo(profilePageHref(target.entity.slug));
-          return;
-        }
-        replace(selection);
-      } else {
-        follow(selection);
+    } else if (pending.via === 'search') {
+      trackEvent('search_jump', { entityType: target.entityType });
+      if (target.entity.hasProfile) {
+        cancelPending();
+        navigateTo(profilePageHref(target.entity.slug));
+        return;
       }
-      setMove({ kind: 'pan', target: selection.ref });
+      replace(selection);
+    } else {
+      follow(selection);
     }
+    setPanTarget(selection.ref);
   }, [
     pending,
     findBySlug,
@@ -173,7 +157,6 @@ export function useSelectionNavigation(
     clearSearchOpenError: () => setSearchOpenFailed(false),
     openConnection: requestConnection,
     close: clear,
-    panTarget: move?.kind === 'pan' ? move.target : null,
-    arrivalFit: move?.kind === 'fit' ? move.target : null,
+    panTarget,
   };
 }

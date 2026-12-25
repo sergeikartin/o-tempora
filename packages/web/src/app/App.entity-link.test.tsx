@@ -10,7 +10,7 @@ import {
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import { createMemoryEntityContentStore } from '../shared/api';
 import * as routes from '../shared/config';
-import type { Person } from '../shared/types';
+import { type Person, REFERENCE_SCALE_PIXELS_PER_YEAR } from '../shared/types';
 import { App } from './App';
 import { createMemoryDatasetLoader, type LocaleDatasets } from './datasets';
 
@@ -181,7 +181,7 @@ test('a search requests extended marks, shows results without level badges, and 
   expect(markOf(container, 'level4')).toBeTruthy();
 });
 
-test('opens an entity already loaded in core without loading extended marks', async () => {
+test('opens an entity already loaded in core without loading extended marks and keeps default zoom', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-mainstream');
   const { container, requestExtended } = await renderApp();
 
@@ -190,6 +190,12 @@ test('opens an entity already loaded in core without loading extended marks', as
   );
   expect(requestExtended).not.toHaveBeenCalled();
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
+
+  const ruler = container.querySelector('.year-axis-ruler') as HTMLElement;
+  const decadeTickPx = parseFloat(
+    ruler.style.getPropertyValue('--decade-tick-px'),
+  );
+  expect(decadeTickPx).toBeCloseTo(10 * REFERENCE_SCALE_PIXELS_PER_YEAR);
 });
 
 test('loads extended marks for an off-level slug without raising Detail Level', async () => {

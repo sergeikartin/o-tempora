@@ -34,4 +34,4 @@ Read the package’s `AGENTS.md` before working there. Edit `AGENTS.md` as the s
 ## Doc upkeep
 
 - Update affected living docs in the same change as current behavior. Describe the current system and keep change history in ADRs and Git. Split docs by task when they outgrow a screen.
-- Record architecture decisions in root or package ADRs in the same change. When replacing one, append a new ADR with `supersedes`. Add `status: superseded` and `superseded-by` to the old ADR’s frontmatter and preserve its text.
+- Record architectural decisions (package boundaries, data/loading contracts, URL/routing schemes, or other hard-to-reverse structural trade-offs) in root or package ADRs in the same change; leave routine UX/behavior tweaks to living docs and Git. When replacing an ADR, append a new one with `supersedes`, add `status: superseded` and `superseded-by` to the old ADR’s frontmatter, and preserve its text.

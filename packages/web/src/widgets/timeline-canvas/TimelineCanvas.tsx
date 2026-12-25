@@ -46,7 +46,6 @@ import {
   mapPeople,
 } from './map-to-items';
 import {
-  arrivalFitViewport,
   buildXScale,
   clampPixelsPerYear,
   zoomIn as computeZoomIn,
@@ -118,17 +117,10 @@ interface TimelineCanvasProps {
   onFilteredCountsChange?: (counts: FilteredCounts) => void;
   selectedEntity?: SelectedEntityRef | null;
   selectedSpan?: YearSpan | null;
-  // Set only by a search pick (a canvas click is already in view). App.tsx
-  // passes a fresh object each time, so re-picking the same result re-jumps.
-  searchJumpTarget?: SelectedEntityRef | null;
-  // Set only when an Entity Link opens: fits the viewport to the Selection's
-  // span. App.tsx passes a fresh object each time.
-  arrivalFit?: ArrivalFit | null;
-}
-
-export interface ArrivalFit {
-  years: YearSpan;
-  entity: SelectedEntityRef;
+  // Set by Entity Links, Search picks, and Connections (a canvas click is
+  // already in view). App.tsx passes a fresh object each time, so re-picking
+  // the same result re-jumps.
+  panTarget?: SelectedEntityRef | null;
 }
 
 const NO_IDS: readonly string[] = [];
@@ -142,8 +134,7 @@ export function TimelineCanvas({
   onFilteredCountsChange,
   selectedEntity = null,
   selectedSpan = null,
-  searchJumpTarget,
-  arrivalFit,
+  panTarget,
 }: TimelineCanvasProps) {
   const isMobileViewport = useIsMobileViewport();
   // Defer the Minimap until idle so mobile hydration can switch from the desktop
@@ -868,57 +859,32 @@ export function TimelineCanvas({
       markTopWithinLane - laneEl.clientHeight / 2 + markRect.height / 2;
   }
 
-  // A search pick pans to center the entity (no zoom-to-fit), reusing the
-  // eased scroll above, on the midpoint of its start/end (the map* functions
-  // already resolve the "still alive"/zero-width cases as the lanes render
-  // them).
+  // Entity Links, Search picks, and Connections pan to center the entity at
+  // the current/default zoom (no zoom-to-fit), reusing the eased scroll above,
+  // on the midpoint of its start/end (the map* functions already resolve the
+  // "still alive"/zero-width cases as the lanes render them).
   //
-  // biome-ignore lint/correctness/useExhaustiveDependencies: only searchJumpTarget should retrigger a jump — handleTrackJump/scale/people/conflicts/milestones are unmemoized and change every render, so including them would refire this on every render once a jump target is set, fighting the user's next pan/zoom
+  // biome-ignore lint/correctness/useExhaustiveDependencies: only panTarget should retrigger a jump — handleTrackJump/scale/people/conflicts/milestones are unmemoized and change every render, so including them would refire this on every render once a jump target is set, fighting the user's next pan/zoom
   useEffect(() => {
-    if (!searchJumpTarget) return;
+    if (!panTarget) return;
     const container = scrollRef.current;
     if (!container) return;
     let centerYear: number | null = null;
-    if (searchJumpTarget.entityType === 'person') {
-      const item = mapPeople(people).find((p) => p.id === searchJumpTarget.id);
+    if (panTarget.entityType === 'person') {
+      const item = mapPeople(people).find((p) => p.id === panTarget.id);
       if (item) centerYear = (item.startYear + item.endYear) / 2;
-    } else if (searchJumpTarget.entityType === 'conflict') {
-      const item = mapConflicts(conflicts).find(
-        (c) => c.id === searchJumpTarget.id,
-      );
+    } else if (panTarget.entityType === 'conflict') {
+      const item = mapConflicts(conflicts).find((c) => c.id === panTarget.id);
       if (item) centerYear = (item.startYear + item.endYear) / 2;
     } else {
-      const item = mapMilestones(milestones).find(
-        (m) => m.id === searchJumpTarget.id,
-      );
+      const item = mapMilestones(milestones).find((m) => m.id === panTarget.id);
       if (item) centerYear = (item.startYear + item.endYear) / 2;
     }
     if (centerYear === null) return;
     handleTrackJump(scale(centerYear) - container.clientWidth / 2);
 
-    scrollMarkToLaneCenter(searchJumpTarget);
-  }, [searchJumpTarget]);
-
-  // An Entity Link fits the viewport to the entity's span against the canvas's
-  // visible width (already narrowed beside the desktop detail drawer). A zoom
-  // change commits through the pixelsPerYear layout effect, which re-centers on
-  // pendingCenterYearRef; an unchanged zoom just pans.
-  // biome-ignore lint/correctness/useExhaustiveDependencies: only arrivalFit should retrigger a fit — see searchJumpTarget's note above
-  useEffect(() => {
-    if (!arrivalFit) return;
-    const container = scrollRef.current;
-    if (!container) return;
-    const canvasWidthPx = container.clientWidth || FALLBACK_VIEWPORT_WIDTH_PX;
-    const fit = arrivalFitViewport(arrivalFit.years, canvasWidthPx);
-    if (fit.pixelsPerYear === pixelsPerYear) {
-      handleTrackJump(scale(fit.centerYear) - canvasWidthPx / 2);
-    } else {
-      cancelPanAnimation();
-      pendingCenterYearRef.current = fit.centerYear;
-      setPixelsPerYear(fit.pixelsPerYear);
-    }
-    scrollMarkToLaneCenter(arrivalFit.entity);
-  }, [arrivalFit]);
+    scrollMarkToLaneCenter(panTarget);
+  }, [panTarget]);
 
   // One delegated click listener for every mark in all three lanes, keyed off
   // the data-entity-id/data-entity-type attributes each lane sets; it composes
