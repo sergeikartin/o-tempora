@@ -1,0 +1,81 @@
+{
+  "overview": "The Art of War is an ancient Chinese military treatise of 13 chapters composed during the late Spring and Autumn period, roughly the 5th century BC, and traditionally attributed to the strategist Sun Tzu. Rather than celebrating battle, it treats war as a costly, destructive last resort and advises commanders to win quickly through careful planning, logistics, flexibility, and intelligence. Formalized in 1080 as the lead text of China's Seven Military Classics, it shaped East Asian military education for centuries. After reaching Europe in a 1772 French translation and a 1910 annotated English edition, it became one of the most widely studied works on strategy worldwide.",
+  "keyMoments": [
+    {
+      "date": "c. 500–430 BC",
+      "title": "Composition of the thirteen chapters",
+      "text": "Writing in the turbulent late Spring and Autumn period, the authors of the treatise organized warfare into 13 focused chapters covering planning, logistics, terrain, fire attacks, and **espionage**. The text framed war as a financial and political burden on the state, urging commanders to calculate odds before fighting and to keep campaigns brief and controlled. Although traditionally credited to **Sun Tzu**, scholars now generally date the earliest core of the work to between 500 and 430 BC.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Art_of_War"
+    },
+    {
+      "date": "1080",
+      "title": "Canonization in the Seven Military Classics",
+      "text": "In 1080, **Emperor Shenzong** of the Song dynasty selected seven ancient military treatises to form the **Seven Military Classics**, placing The Art of War at the head of the anthology. Imperial officers were required to study some or all of these works for promotion, mirroring the Confucian exams required of civil bureaucrats. From the Song dynasty onward, the treatise anchored official military education across China and was also translated into Tangut and later Manchu.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Seven_Military_Classics"
+    },
+    {
+      "date": "1772–1910",
+      "title": "First European translations",
+      "text": "For centuries, The Art of War circulated primarily within East Asia, until **Jean Joseph Marie Amiot**, a French Jesuit priest, produced the first European translation in 1772. More than a century later, in 1910, British scholar **Lionel Giles** published the first annotated English edition. Those translations opened the treatise to Western military academies, eventually earning it a place on reading lists at West Point, Sandhurst, and the U.S. Marine Corps.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Art_of_War"
+    },
+    {
+      "date": "1972",
+      "title": "Yinqueshan bamboo slip discovery",
+      "text": "On April 10, 1972, construction workers near Linyi in Shandong province accidentally broke into two Western Han tombs dated between 140/134 and 118 BC. Inside, archaeologists recovered **4,942 bamboo strips** containing early fragments of the treatise alongside 16 chapters of a separate work by **Sun Bin**, missing for at least 1,400 years. The find proved that two distinct military texts had circulated under the Sun name, settling centuries of confusion over authorship.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yinqueshan_Han_Slips"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to later tradition recorded in Sima Qian's Shiji, **Sun Wu** fled the state of Qi to Wu and proved his skill to King Helü by quickly training **court women** in military discipline. Modern historians treat the story cautiously, since the Zuo Zhuan chronicle never mentions Sun Tzu at all, but it remains the most famous origin tale attached to the treatise.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Art_of_War"
+    },
+    {
+      "text": "During Japan's Sengoku period, the warlord **Takeda Shingen** drew inspiration from the treatise for his famous battle standard, **\"Fūrinkazan\"**—meaning fast as the wind, silent as a forest, ferocious as fire, and immovable as a mountain. He was reputedly nearly invincible in battle without relying on guns, and the banner became one of the best-known emblems of samurai warfare.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Art_of_War"
+    },
+    {
+      "text": "Long after leaving the battlefield, the book found an unlikely home in sports locker rooms. During Brazil's victorious **2002 World Cup** campaign, coach **Luiz Felipe Scolari** slipped passages from The Art of War underneath his players' hotel doors at night. NFL coach Bill Belichick has likewise cited the ancient Chinese treatise among the works he admires.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Art_of_War"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9372",
+      "reason": "Early Chinese historian whose Records of the Grand Historian preserved the traditional account linking The Art of War to Sun Wu and King Helü of Wu."
+    },
+    {
+      "qid": "Q5816",
+      "reason": "Chinese Communist leader whose writings on guerrilla and protracted warfare drew on The Art of War, including its maxim about knowing the enemy and oneself."
+    },
+    {
+      "qid": "Q179910",
+      "reason": "Vietnamese general who studied The Art of War and applied its tactics during the Battle of Dien Bien Phu."
+    }
+  ],
+  "meta": {
+    "qid": "Q8251",
+    "locale": "en",
+    "subjectDates": "c. 500 BC",
+    "approvedAt": "2026-12-25T04:55:19.651Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

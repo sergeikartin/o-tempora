@@ -1,0 +1,89 @@
+{
+  "overview": "Before the mid-6th century BC, Persians were a regional people in southwestern Iran living under Median overlordship. Around 550 BC, Cyrus the Great led a revolt from Persis, defeated the Median king Astyages, and rapidly absorbed Lydia and the Neo-Babylonian Empire to create the Achaemenid Empire. Built around a satrapy system of local governors, a road and courier network, and a policy of tolerating local customs and religions, it grew into the largest empire of its time, stretching from the Balkans and Egypt to the Indus Valley. Conquered by Alexander the Great in 330 BC, its administrative blueprint shaped later empires across the Mediterranean and the Middle East.",
+  "keyMoments": [
+    {
+      "date": "553–550 BC",
+      "title": "Overthrow of the Median Empire",
+      "text": "Starting from the Persian heartland of Persis, Cyrus the Great launched a rebellion against the **Median Empire** in 553 BC. By 550 BC, his forces had defeated the Medes, captured King **Astyages**, and seized the Median capital of **Ecbatana**. Rather than ruling merely as a conqueror, Cyrus styled himself as Astyages' successor and absorbed the entire realm—along with its unfinished rivalries against Lydia and Babylon.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+    },
+    {
+      "date": "546 BC",
+      "title": "Conquest of the Lydian Kingdom",
+      "text": "King **Croesus** of Lydia moved into former Median territory in Asia Minor, hoping to exploit the upheaval in Ecbatana. Cyrus counterattacked, captured the capital of **Sardis**, and brought down the Lydian Kingdom in 546 BC. When a local official named Pactyes then sparked a revolt after Cyrus departed, Persian commanders—first Mazares and then Harpagus—spent about four years subduing the rebellious cities of the region.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+    },
+    {
+      "date": "539 BC",
+      "title": "Capture of Babylon",
+      "text": "In October 539 BC, Cyrus won a decisive battle at Opis, took Sippar without a fight, and captured **Babylon** itself, taking King **Nabonidus** prisoner. He portrayed the victory as restoring divine order after Nabonidus had favored the moon god Sin over Marduk. Under Cyrus, the **Babylonian captivity** of the Jews ended, allowing exiles to return to Judah and rebuild Jerusalem.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+    },
+    {
+      "date": "525–522 BC",
+      "title": "Egypt annexed and Darius takes power",
+      "text": "Cyrus's son Cambyses II added Phoenicia, Cyprus, and **Egypt** in 525 BC, defeating Pharaoh Psamtik III at Pelusium in the Nile Delta. After Cambyses died on his return from Egypt in 522 BC, a disputed succession briefly put a claimed brother—described by later rivals as a **magus impostor**—on the throne for seven months. **Darius I** overthrew him that same year and went on to reorganize the empire's taxes, coinage, and roads.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To link the western empire, **Darius I** reorganized the Royal Road, a 1,677-mile (2,699 km) highway from Susa to Sardis with 111 posting stations for fresh horses. Mounted couriers covered the route in **nine days**—a trip that took ninety days on foot. Herodotus's praise for them ('neither snow nor rain nor heat nor gloom of night stays these couriers') is inscribed on New York's James Farley Post Office and is often mistaken for the U.S. Postal Service's official motto.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Royal_Road"
+    },
+    {
+      "text": "After capturing Babylon in 539 BC, Cyrus had a barrel-shaped **clay cylinder** buried in the foundations of the city's main temple, claiming the god Marduk had chosen him to restore peace and return displaced peoples. Excavated in 1879, it was promoted in 1971 by Iran's Shah as the **'first charter of human rights.'** Most historians regard that label as anachronistic, noting the text follows traditional Mesopotamian royal propaganda.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+    },
+    {
+      "text": "The empire's most important surviving administrative archive—thousands of clay tablets recording grain, wine, and livestock rations around Persepolis—was saved by the disaster that ended the empire. When Alexander the Great burned Persepolis in **330 BC**, the collapse of the upper northern fortification wall sealed the **two storage rooms** beneath rubble, preserving the unbaked tablets until archaeologists uncovered them in 1933.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Persepolis_Fortification_Archive"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8423",
+      "reason": "Cyrus the Great founded the empire by overthrowing the Medes and conquering Lydia and Babylon."
+    },
+    {
+      "qid": "Q44387",
+      "reason": "Darius I seized the throne in 522 BC and consolidated the empire with satrapy taxation, coinage, and the Royal Road."
+    },
+    {
+      "qid": "Q182483",
+      "reason": "Cambyses II succeeded Cyrus and expanded the young empire into Phoenicia, Cyprus, and Egypt in 525 BC."
+    },
+    {
+      "qid": "Q76026",
+      "reason": "The Greco-Persian Wars (499–449 BC) pitted the expanded Achaemenid Empire against the Greek city-states and halted Persian westward expansion."
+    },
+    {
+      "qid": "Q8409",
+      "reason": "Alexander the Great conquered the entire Achaemenid Empire by 330 BC, ending the dynasty while preserving much of its administrative system."
+    }
+  ],
+  "meta": {
+    "qid": "Q389688",
+    "locale": "en",
+    "subjectDates": "551 BC",
+    "approvedAt": "2026-12-25T04:56:06.758Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

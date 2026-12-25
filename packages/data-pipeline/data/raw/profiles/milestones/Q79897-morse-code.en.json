@@ -1,0 +1,89 @@
+{
+  "overview": "Before electric telegraphy, long-distance messages relied on visual semaphores, couriers, or early needle telegraphs that were slow to read. Morse code solved that problem by encoding letters, numbers, and punctuation as standardized sequences of short and long signal pulses—dots and dashes—transmitted over wires by Samuel Morse and Alfred Vail in 1844. Refined in Europe by Friedrich Gerke and later adapted to radio, light, and sound, it powered global telegraph lines, maritime distress calls, and early aviation for more than a century and a half.",
+  "keyMoments": [
+    {
+      "date": "1844",
+      "title": "First public telegraph line",
+      "text": "Samuel Morse originally planned to transmit only numerals and look up each word in a codebook, but his partner **Alfred Vail** expanded the design in 1840 to cover letters and special characters. On May 24, 1844, the new system officially opened the **Baltimore–Washington telegraph line** with the biblical quotation **What hath God wrought**. Vail's alphabetic version became known as American Morse code and carried North American landline and railroad traffic for decades.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Morse_code"
+    },
+    {
+      "date": "1848–1865",
+      "title": "Standardized for international use",
+      "text": "American Morse relied on varying dash lengths and internal pauses within characters, which caused confusion on long or noisy lines. In 1848, **Friedrich Gerke** simplified the system into the Hamburg alphabet, leaving only two uniform elements—the dot and the dash—with consistent spacing. Germany and Austria adopted his revision in 1851, and it formed the basis for **International Morse code** in 1865, leaving only four letters unchanged from the original design.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Morse_code"
+    },
+    {
+      "date": "1890s–1910s",
+      "title": "Expansion into wireless radio",
+      "text": "Because early radio transmitters could not carry human voice reliably, **radiotelegraphy** quickly adopted Morse code as its primary language in the 1890s. Ships, airships, and eventually military aircraft used short and long tone pulses to communicate across oceans and battlefields. By the late 1920s, pilots were required to learn the code to identify **navigational beacons** broadcasting continuous two- or three-letter identifiers along flight routes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Morse_code"
+    },
+    {
+      "date": "1999",
+      "title": "End of commercial maritime service",
+      "text": "Satellite communications eventually overtook manual telegraphy, and in 1999 the **Global Maritime Distress and Safety System** replaced Morse code as the international standard for maritime distress. On July 12, 1999, the United States sent its final commercial Morse code transmission. Fittingly, the station signed off with Samuel Morse's original 1844 phrase, **What hath God wrought**, followed by the procedural signal SK for end of contact.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Morse_code"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To make telegraphy as fast as possible, Alfred Vail estimated English letter frequencies by counting the **movable type** in a local newspaper's print cases in Morristown, New Jersey. Letters that appeared most often received the shortest signals, which is why **E**—the most common letter in English—is a single dot.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Morse_code"
+    },
+    {
+      "text": "The famous distress signal **SOS** does not stand for \"Save Our Souls\" or \"Save Our Ship.\" When Germany adopted it in 1905 and an international conference standardized it in 1906, the regulations specified only an unbroken rhythm of **three dots, three dashes, three dots**—the catchphrases were invented later as backronyms to match the letters.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/SOS"
+    },
+    {
+      "text": "Samuel Morse's original receiver embossed indentations onto a moving **paper tape**, but early telegraph operators realized they could decode the armature's clicking noises directly by ear and write down messages faster without the tape. When radio added musical tones, operators began voicing dots as dit and dashes as dah, briefly nicknaming the code **iddy-umpty**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Morse_code"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q75698",
+      "reason": "American inventor and painter who co-developed the electromagnetic telegraph and gave Morse code its name."
+    },
+    {
+      "qid": "Q6501061",
+      "reason": "The wire-based communication system that Morse code was created to run over, debuting on the Baltimore–Washington line in 1844."
+    },
+    {
+      "qid": "Q729856",
+      "reason": "Extended Morse code beyond physical wires by using radio waves to carry dot-and-dash signals before voice radio was practical."
+    },
+    {
+      "qid": "Q36488",
+      "reason": "Radio pioneer whose early wireless telegraphy equipment relied on Morse code for long-distance and maritime communication."
+    },
+    {
+      "qid": "Q25173",
+      "reason": "During the 1912 sinking, its Marconi operators sent both CQD and the newer SOS Morse distress signals, cementing SOS as the global standard."
+    }
+  ],
+  "meta": {
+    "qid": "Q79897",
+    "locale": "en",
+    "subjectDates": "1844",
+    "approvedAt": "2026-12-25T04:55:06.001Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

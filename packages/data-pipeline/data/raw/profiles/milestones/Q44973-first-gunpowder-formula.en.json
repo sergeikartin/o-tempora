@@ -1,0 +1,77 @@
+{
+  "overview": "Compiled between 1040 and 1044 during China's Northern Song dynasty, the Wujing Zongyao (Complete Essentials for the Military Classics) is a state-sponsored military compendium commissioned by Emperor Renzong. While Daoist alchemists had discovered gunpowder in the 9th century and soldiers had already used it in fire arrows and fuses, this book preserved the earliest known written chemical formulas for gunpowder—mixtures of saltpeter, sulfur, and charcoal combined with oils, resins, and other additives. Written by a team led by Zeng Gongliang, Ding Du, and Yang Weide, the compendium also documented bombs, grenades, naval warships, an early thermoremanence compass, and a double-acting piston flamethrower. Its publication marked the shift of gunpowder from alchemical secrecy into codified state military knowledge, influencing Chinese and East Asian warfare for centuries.",
+  "keyMoments": [
+    {
+      "date": "1040–1044",
+      "title": "Compiled during wartime",
+      "text": "Concerned that government officials knew too little about the military classics—and facing war with the Tanguts of **Western Xia**—Emperor Renzong commissioned a compendium of all known military knowledge. A team led by chief editor **Zeng Gongliang**, astronomer Yang Weide, and scholar Ding Du worked for five years to assemble classical passages alongside contemporary technology. Because Zeng was a civil official rather than a general, historians note the book was likely aimed at other bureaucrats; **Emperor Renzong** himself wrote the preface when it appeared in 1044.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
+    },
+    {
+      "date": "1044",
+      "title": "Earliest written gunpowder formulas",
+      "text": "Before this text, gunpowder recipes remained unrecorded secrets, even though Chinese armies had already used **fire arrows** and fuses in the 10th century. The compendium revealed three exact chemical recipes by weight: a **fireball formula**, a caltrop fireball with hooks to latch onto wooden structures, and a poisonous smoke ball. Unlike modern black powder, these low-nitrate mixtures burned fiercely as **incendiaries and smoke weapons** rather than acting as high-velocity gun propellants.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
+    },
+    {
+      "date": "1044",
+      "title": "Fish compasses and brass flamethrowers",
+      "text": "Beyond chemical recipes, the manual documented cutting-edge hardware for land and sea. To help troops navigate on dark nights, it described the **south-pointing fish**, a thin leaf of iron heated red-hot, quenched with its tail pointing north to lock in magnetism, and floated in a bowl of water. It also preserved the oldest illustration of a **double-acting piston flamethrower**, a brass tank with a pump cylinder that shot a continuous blast of ignited petroleum from city ramparts.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
+    },
+    {
+      "date": "1126–1510",
+      "title": "Lost at Kaifeng, saved by woodblocks",
+      "text": "Because the government restricted access to keep military secrets out of enemy hands, only a few handwritten copies circulated outside the Imperial Library. When invading Jurchens sacked the Northern Song capital of **Kaifeng** in 1126, the original manuscript was lost. A surviving copy was reprinted in **1231** during the Southern Song dynasty, and its woodblocks were later re-carved directly from tracings for a **1510 Ming edition**—the oldest complete copy extant today.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Of the **347 military treatises** listed in the official History of Song (1345), the Wujing Zongyao is one of the very few to survive. Alongside Xu Dong's Tiger Seal Manual of 1004 and scattered fragments preserved in the later Yongle Dadian encyclopedia, almost everything else from Song military scholarship vanished.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
+    },
+    {
+      "text": "One of the three gunpowder recipes was essentially an early **chemical weapon**. The poisonous smoke ball formula mixed saltpeter, sulfur, and charcoal with **aconite, wolfsbane, croton oil, and arsenic** inside a hemp-and-paper shell, engineered to choke and incapacitate enemies with toxic fumes as well as fire.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
+    },
+    {
+      "text": "To measure artillery range before wasting valuable incendiary bombs, the manual recommended firing a **paper ball stuffed with bricks**. Filled with three to five pounds of powdered brick and coated in yellow wax and charcoal paste, this igniter ball served as a blazing test shot so gunners could adjust their aim before launching the real barrage.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7462",
+      "reason": "The Wujing Zongyao was compiled in 1044 during the Northern Song dynasty under Emperor Renzong's sponsorship."
+    },
+    {
+      "qid": "Q1261053",
+      "reason": "After the original manuscript was lost in 1126, the compendium survived through woodblock-printed editions produced in 1231 and re-carved in 1510."
+    }
+  ],
+  "meta": {
+    "qid": "Q44973",
+    "locale": "en",
+    "subjectDates": "1044",
+    "approvedAt": "2026-12-25T04:51:52.708Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

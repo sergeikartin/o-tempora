@@ -1,0 +1,89 @@
+{
+  "overview": "Before 1876, internal combustion engines were weak, inefficient novelties that burned fuel without compressing it first, leaving steam engines dominant across industry. In May 1876, German inventor Nicolaus Otto and his colleagues at Gasmotoren-Fabrik Deutz completed the first practical four-stroke internal combustion engine that compressed its fuel-air mixture before ignition. By burning illuminating gas progressively rather than in a destructive blast, the stationary horizontal engine ran more quietly and efficiently than any predecessor. Known today as the Otto engine, its four-stroke cycle became the foundational blueprint for petrol engines and the modern automobile.",
+  "keyMoments": [
+    {
+      "date": "1861–1862",
+      "title": "A failed first compression engine",
+      "text": "While working as a traveling grocery salesman, Nicolaus Otto encountered the double-acting gas engine built in Paris by Jean Joseph Etienne Lenoir, which produced just 2 horsepower at 4 percent efficiency. Testing a replica in 1861 revealed how strongly compression affected combustion. In 1862 he tried building an engine that compressed its fuel mixture beforehand, but **violent explosions** destroyed the machine after only a few minutes—a **dead end** many rival engineers also hit.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Otto_engine"
+    },
+    {
+      "date": "1867",
+      "title": "Gold medal in Paris",
+      "text": "After founding N.A. Otto & Cie with Eugen Langen in 1864, Otto turned to a vertical atmospheric engine that achieved **12 percent efficiency**. At the 1867 World's Fair in Paris, it easily outperformed Lenoir's design and won the **gold medal**, generating sales that bankrolled later research. Yet the commercial hit had sharp limits: by 1875 it still produced only 3 horsepower while requiring 3 to 4 meters of headroom.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Otto_engine"
+    },
+    {
+      "date": "1876",
+      "title": "Unveiling the four-stroke engine",
+      "text": "On 9 May 1876, after 14 years of development, Otto and his team at Deutz finished a horizontal, compressed-charge engine burning illuminating gas. By layering the fuel mixture into a **stratified charge**, it burned progressively instead of exploding, sparing the cylinder from damage. In the prior 15 years engine output had stalled at 3 horsepower; within a few years of the **Otto Silent Engine**, designs climbed as high as **1,000 horsepower**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Otto_engine"
+    },
+    {
+      "date": "1886",
+      "title": "Losing the German patent monopoly",
+      "text": "Otto's company held a patent meant to run until 1891, but in 1886 the German patent office **nullified it** after uncovering an earlier patent for a four-cycle engine filed by Frenchman **Alphonse Beau de Rochas**. Deutz failed to prove its stratified-charge induction differed enough from the French description to keep exclusivity. With the monopoly broken, more than **50 companies** were manufacturing Otto-design engines by 1889.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Otto_engine"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Its creator had **no interest in transportation** and built the machine strictly for stationary factory work. Factory manager Gottlieb Daimler disagreed, arguing the design should be shrunk to power vehicles. After Daimler and chief designer Wilhelm Maybach left Deutz in 1882, they created the compact, high-speed engine that drove the 1885 Daimler Reitwagen—the first internal-combustion motor vehicle.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Otto_engine"
+    },
+    {
+      "text": "Though the 1876 engine ran on illuminating gas and later descendants switched to petrol, the underlying four-stroke design could burn a remarkably wide range of light fuels. During World War II, Otto-cycle engines were adapted to run on **more than 62 different fuels**, including wood gas, coal gas, propane, hydrogen, and benzene.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Otto_engine"
+    },
+    {
+      "text": "Because the new engine was far quieter, more reliable, and more efficient than earlier gas engines, demand surged immediately: **more than 30,000 Otto-cycle engines** were built in the decade after its debut. Even though a rival French patent existed on paper, the cycle still bears Otto's name because he built the first version that actually worked.",
+      "isLegend": false,
+      "sourceUrl": "https://www.invent.org/inductees/nicolaus-august-otto"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q75782",
+      "reason": "Designed the 1876 compressed-charge four-stroke engine and gave his name to the Otto cycle."
+    },
+    {
+      "qid": "Q57098",
+      "reason": "Managed the Deutz factory under Otto before leaving in 1882 to adapt the four-stroke concept for transportation."
+    },
+    {
+      "qid": "Q326248",
+      "reason": "Applied the four-stroke internal combustion engine principle to a practical road vehicle a decade later in 1886."
+    },
+    {
+      "qid": "Q174174",
+      "reason": "Emerged as a later internal combustion design able to burn heavier fuels and oils than the Otto engine."
+    },
+    {
+      "qid": "Q3099902",
+      "reason": "Served as the dominant stationary industrial power source that the compact four-stroke engine began to replace."
+    }
+  ],
+  "meta": {
+    "qid": "Q3507866",
+    "locale": "en",
+    "subjectDates": "1876",
+    "approvedAt": "2026-12-25T04:52:11.219Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

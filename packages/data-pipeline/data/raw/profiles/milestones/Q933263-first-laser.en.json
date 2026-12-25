@@ -1,0 +1,71 @@
+{
+  "overview": "Building on Albert Einstein's 1917 theory of stimulated emission and the microwave-amplifying maser of the 1950s, physicists spent years racing to amplify visible light. On May 16, 1960, Theodore H. Maiman achieved that breakthrough at Hughes Research Laboratories in Malibu, California, using a synthetic pink ruby rod pumped by a xenon flashtube to emit pulses of deep red light at 694.3 nanometers. His compact device beat larger teams at IBM, Bell Labs, and Columbia University that had largely written off ruby as impractical. The demonstration launched the field of laser technology, quickly giving rise to gas and semiconductor lasers that transformed medicine, manufacturing, rangefinding, and holography.",
+  "keyMoments": [
+    {
+      "date": "1958",
+      "title": "The race for an optical maser",
+      "text": "Charles Townes and Arthur Schawlow published a landmark paper proposing an **optical maser** operating at infrared or visible wavelengths, igniting a race among major research groups including IBM, Bell Labs, and Columbia University. At a 1959 conference, Schawlow warned that pink ruby would require too much pumping energy to work. **Theodore Maiman**, who had studied ruby fluorescence for years, considered that judgment too pessimistic and quietly decided to test the crystal anyway.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ruby_laser#History"
+    },
+    {
+      "date": "May 16, 1960",
+      "title": "First coherent light from pink ruby",
+      "text": "Working at Hughes Research Laboratories in Malibu on a $50,000 budget, Maiman fired a **pink ruby rod** measuring just 1 cm by 1.5 cm inside a helical xenon flashtube. On May 16, 1960, the device emitted the first beam of **coherent visible light**—deep red radiation at 694.3 nanometers with rays aligned in phase. After Physical Review Letters rejected his report twice, Maiman published the breakthrough in Nature on **August 6, 1960**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Maiman#Career"
+    },
+    {
+      "date": "1961–1962",
+      "title": "From pulsed spikes to practical beams",
+      "text": "Early ruby lasers emitted a jagged series of spikes rather than a single clean flash or steady stream. In 1961, Robert W. Hellwarth introduced **Q-switching** to pack that energy into one intense pulse, turning ruby lasers into the standard for military rangefinders by 1964. A year later, Willard Boyle at Bell Labs end-pumped a tiny rod with a mercury arc lamp to produce a continuous train of pulses, enabling the first laser applications in **medicine** for scar and tattoo removal.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ruby_laser#History"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When U.S. Patent 3,353,115 for his \"Ruby Laser Systems\" was awarded in 1967, Hughes Aircraft Company paid Maiman **$300** as the inventor assigning his rights to the firm. That modest sum bought what became **Hughes's most profitable patent**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Maiman#Career"
+    },
+    {
+      "text": "Maiman solved his search for an intense pump light when a General Electric salesman showed him xenon flashtubes and boasted the largest could **ignite steel wool** held nearby. That sheer brightness told Maiman he could skip the complex, highly reflective elliptical cavity he had planned and simply slip his ruby rod inside a **helical lamp**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ruby_laser#History"
+    },
+    {
+      "text": "Maiman's original 1960 ruby laser is **still operational**. On May 15, 2010—the eve of its fiftieth anniversary—it was fired at a darkened-room symposium in Vancouver, flashing a brief **red spot** on a projector screen inside the white glare leaking from its xenon tube.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ruby_laser#History"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q937",
+      "reason": "In 1917, Einstein formulated the theory of stimulated emission that underpins how lasers amplify light."
+    },
+    {
+      "qid": "Q155786",
+      "reason": "Gabor invented holography, which later relied on ruby lasers' high-powered red pulses for large holographic portraits and industrial testing."
+    }
+  ],
+  "meta": {
+    "qid": "Q933263",
+    "locale": "en",
+    "subjectDates": "1960",
+    "approvedAt": "2026-12-25T04:52:00.092Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

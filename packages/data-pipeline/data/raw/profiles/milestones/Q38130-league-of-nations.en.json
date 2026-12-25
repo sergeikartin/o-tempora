@@ -1,0 +1,93 @@
+{
+  "overview": "Born out of the devastation of World War I, the League of Nations was the first worldwide intergovernmental organization dedicated to maintaining peace through collective security, disarmament, and diplomacy. Championed by U.S. President Woodrow Wilson and established in 1919 via Part I of the Treaty of Versailles, it opened in Geneva in January 1920 to mediate disputes and promote cooperation on global health, labor, and refugee relief. Lacking its own armed forces and weakened because the United States never joined, the League ultimately failed to halt Axis aggression leading to World War II. It was formally dissolved in 1946, handing its assets, archives, and several specialized agencies to its successor, the United Nations.",
+  "keyMoments": [
+    {
+      "date": "1919",
+      "title": "Covenant attached to Versailles",
+      "text": "At the Paris Peace Conference, delegates embedded the organization's charter directly into Part I of the **Treaty of Versailles**, signed on 28 June 1919. **Woodrow Wilson** insisted on linking the two documents, believing a standing international body would soften any flaws in the peace terms. The Covenant bound members to respect each other's territorial integrity and seek arbitration before war, taking effect on 10 January 1920 with headquarters in neutral Geneva.",
+      "sourceUrl": "https://history.state.gov/milestones/1914-1920/league"
+    },
+    {
+      "date": "1920",
+      "title": "United States stays out",
+      "text": "Despite Wilson's campaign for ratification, Senate Republicans led by **Henry Cabot Lodge** objected to collective security commitments that might pull the country into foreign wars without Congressional approval. On 19 March 1920, the Senate voted 49–35 on the treaty, falling short of the two-thirds majority required. Without the world's rising economic power, **Geneva** immediately lost decisive diplomatic leverage over future crises.",
+      "sourceUrl": "https://history.state.gov/milestones/1914-1920/league"
+    },
+    {
+      "date": "1933–1937",
+      "title": "Major powers walk out",
+      "text": "The 1930s exposed the League's inability to restrain its own permanent Council members. After it condemned the occupation of Manchuria, **Japan** withdrew in 1933, followed the same year by Nazi **Germany**. When **Italy** invaded Abyssinia in 1935 and the League refused to recognize the conquest, it withdrew in 1937, fatally weakening collective security before World War II.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/League_of_Nations"
+    },
+    {
+      "date": "1946",
+      "title": "Dissolution and UN handover",
+      "text": "Largely sidelined during World War II, the League held its final Assembly session in Geneva on 18 April 1946 with delegates from 34 nations. It transferred roughly $22 million in assets—including the **Palace of Nations** and its archives—to the new **United Nations**, alongside agencies such as the International Labour Organization. British delegate Robert Cecil closed the era with a blunt farewell: \"The League is dead. Long live the United Nations.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/League_of_Nations"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Woodrow Wilson won the **1919 Nobel Peace Prize** for founding the League, yet received the award a year later in 1920 after the committee initially reserved it. By the time he accepted the honor, the U.S. Senate had already blocked American membership, underscoring the stark divide between his global acclaim and domestic defeat.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nobelprize.org/prizes/peace/1919/wilson/facts/"
+    },
+    {
+      "text": "To aid people left stateless after World War I, polar explorer and refugee commissioner **Fridtjof Nansen** introduced the **Nansen passport** in 1922. This internationally recognized travel document enabled displaced refugees without national papers to cross borders legally and rebuild their lives, earning Nansen the Nobel Peace Prize that same year.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nobelprize.org/prizes/peace/1922/nansen/facts/"
+    },
+    {
+      "text": "The League's **unanimity rule** required every Council member to agree on major resolutions, effectively granting each state a veto. Designed to protect national sovereignty, the rule instead slowed or paralyzed action during crises, prompting the later United Nations Security Council to limit veto power to its five permanent members.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/League_of_Nations"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q34296",
+      "reason": "U.S. president who championed the League in his Fourteen Points and led its creation at the Paris Peace Conference, though the Senate blocked American membership."
+    },
+    {
+      "qid": "Q1065",
+      "reason": "Successor organization founded in 1945 that inherited the League's Palace of Nations, archives, and specialized agencies such as the International Labour Organization."
+    },
+    {
+      "qid": "Q8736",
+      "reason": "1919 peace treaty whose Part I contained the Covenant of the League of Nations, formally establishing the organization when it took effect in January 1920."
+    },
+    {
+      "qid": "Q361",
+      "reason": "Devastating global conflict that motivated the League's creation to prevent future wars through collective security and disarmament."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Global war whose outbreak in 1939 demonstrated the League's failure to stop Axis aggression and led to its replacement by the United Nations."
+    },
+    {
+      "qid": "Q72292",
+      "reason": "The League's first High Commissioner for Refugees, who repatriated hundreds of thousands of prisoners of war and created the Nansen passport for stateless people."
+    }
+  ],
+  "meta": {
+    "qid": "Q38130",
+    "locale": "en",
+    "subjectDates": "1919",
+    "approvedAt": "2026-12-25T04:53:33.034Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

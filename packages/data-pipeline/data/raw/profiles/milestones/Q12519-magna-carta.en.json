@@ -1,0 +1,102 @@
+{
+  "overview": "Magna Carta is a royal charter of rights sealed by King John of England at Runnymede on 15 June 1215 after costly military defeats in France and heavy taxation provoked a baronial rebellion. Drafted with Archbishop Stephen Langton to broker peace, it limited feudal payments to the Crown, protected church rights, promised swift justice and protection from illegal imprisonment, and created a council of 25 barons to enforce the agreement. Although Pope Innocent III annulled it within weeks and civil war broke out, the charter was revised and reissued under Henry III and entered England's statute law under Edward I in 1297. Later reinterpreted as an ancient guarantee of individual liberty, it became a lasting symbol of the rule of law and influenced documents including the United States Constitution.",
+  "keyMoments": [
+    {
+      "date": "June 1215",
+      "title": "Sealing the charter at Runnymede",
+      "text": "Following the defeat of his allies at the Battle of Bouvines in 1214, King John faced armed rebellion led by barons who seized London in May 1215. Archbishop **Stephen Langton** mediated talks on the neutral water-meadow of **Runnymede**, where John affixed his royal seal on 15 June to terms promising church freedom, limits on feudal taxation, and lawful judgment. The agreement also created a council of 25 barons empowered to seize royal castles if the king broke his word.",
+      "sourceUrl": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/"
+    },
+    {
+      "date": "August 1215",
+      "title": "Papal annulment and civil war",
+      "text": "Neither side honored the peace accord, and John—who had made himself a papal vassal in 1213—appealed to **Pope Innocent III** to undo the settlement. In late August, the pope declared the charter illegal, unjust, and void forever because John had been forced to accept it. Fighting quickly escalated into the **First Barons' War**, and the rebels offered the English throne to Prince Louis of France before John died in October 1216.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta#Great_Charter_of_1215"
+    },
+    {
+      "date": "1216–1217",
+      "title": "Reissue after John's death",
+      "text": "To win back rebel barons, the regency government of John's nine-year-old son, **Henry III**, reissued a stripped-down charter in 1216 that dropped the radical enforcement council of 25 barons. After loyalist victories ended the war with the **Treaty of Lambeth** in 1217, a revised version was issued alongside a separate **Charter of the Forest**. That pairing gave the larger document the Latin name Magna Carta—literally 'Great Charter'—to tell the two apart.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta#Great_Charter_of_1217"
+    },
+    {
+      "date": "1225–1297",
+      "title": "Tax bargains and statute law",
+      "text": "Short of money to defend his French lands in 1225, Henry III reissued Magna Carta of his 'spontaneous and free will' in exchange for a **£40,000 tax grant**, tying royal revenue directly to baronial consent. His son, **Edward I**, repeated the bargain in 1297 when armed nobles resisted new taxes. Edward's **Confirmatio Cartarum** formally entered the charter onto England's statute book, where monarchs continued to reaffirm it for centuries.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta#Great_Charter_of_1297"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Nobody actually **signed Magna Carta** in 1215. Medieval charters were authenticated with wax impressions rather than handwritten signatures, so royal clerks used a special press to attach King John's **Great Seal** in beeswax and resin—and the barons did not attach their own seals at all.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta#Physical_format"
+    },
+    {
+      "text": "The charter was not called **Magna Carta** when King John sealed it. Scribes coined the Latin name—meaning 'Great Charter'—only in **1217**, simply to distinguish the larger document on parchment from the shorter Charter of the Forest issued alongside it.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta#Great_Charter_of_1217"
+    },
+    {
+      "text": "Of at least 13 original 1215 copies issued by the royal chancery, only **four survive**—two at the British Library, one at Lincoln Castle, and one at Salisbury Cathedral. The sole copy that still keeps its Great Seal attached was badly damaged by a **1731 library fire** and then rendered largely illegible by a botched 1830s cleaning.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta#1215_exemplifications"
+    },
+    {
+      "text": "Almost all of Magna Carta has been repealed, leaving just **three clauses** in force in England and Wales via the 1297 statute. They protect the freedom of the Church of England, the ancient liberties of the City of London, and the right to **lawful judgment** and uncorrupted, undelayed justice.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta#Clauses_remaining_in_English_law"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q128076",
+      "reason": "As Pope and King John's feudal overlord, Innocent III annulled the 1215 charter in August of that year as illegal and void."
+    },
+    {
+      "qid": "Q160311",
+      "reason": "John's son and successor reissued Magna Carta in 1216, 1217, and 1225, turning a failed peace accord into a durable bargain between Crown and barons."
+    },
+    {
+      "qid": "Q57798",
+      "reason": "Edward I confirmed the 1225 charter in 1297, formally placing Magna Carta onto England's statute book."
+    },
+    {
+      "qid": "Q34428",
+      "reason": "Philip II's victory over King John's continental ambitions and allies in 1214 helped trigger the baronial rebellion that forced Magna Carta."
+    },
+    {
+      "qid": "Q165284",
+      "reason": "After the 1215 charter collapsed, rebel barons invited Prince Louis of France to claim the English throne during the First Barons' War."
+    },
+    {
+      "qid": "Q81506",
+      "reason": "Parliamentary opponents of Charles I invoked Magna Carta against the divine right of kings, culminating in the 1628 Petition of Right."
+    },
+    {
+      "qid": "Q11698",
+      "reason": "Early American colonists and framers drew on later constitutional readings of Magna Carta when drafting the United States Constitution."
+    }
+  ],
+  "meta": {
+    "qid": "Q12519",
+    "locale": "en",
+    "subjectDates": "1215",
+    "approvedAt": "2026-12-25T04:53:37.642Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

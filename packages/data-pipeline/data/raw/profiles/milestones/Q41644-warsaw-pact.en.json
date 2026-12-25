@@ -1,0 +1,113 @@
+{
+  "overview": "The Warsaw Pact, formally the Treaty of Friendship, Cooperation and Mutual Assistance, was a Cold War collective defense treaty signed in May 1955 between the Soviet Union and seven Eastern Bloc states: Albania, Bulgaria, Czechoslovakia, East Germany, Hungary, Poland, and Romania. Created after West Germany joined NATO, it served as the military counterpart to the Eastern Bloc's economic alliance, Comecon. Although nominally a mutual-defense pact among equals, it operated under Soviet command and never fought NATO directly in Europe; its only direct military interventions were against its own members, notably Hungary in 1956 and Czechoslovakia in 1968. As communist governments fell during the Revolutions of 1989, the alliance unraveled and formally dissolved in 1991, after which every non-Soviet former member eventually joined NATO.",
+  "keyMoments": [
+    {
+      "date": "14 May 1955",
+      "title": "Alliance formed in Warsaw",
+      "text": "Days after **West Germany** formally entered NATO, the Soviet Union and seven Eastern European states signed the **Treaty of Friendship, Cooperation and Mutual Assistance** at Warsaw's Presidential Palace. Moscow sought to counterbalance a rearmed West Germany and tighten its grip over neighboring communist capitals amid rising civil unrest. Though the text promised mutual non-interference and collective decisions, every senior military commander was simultaneously a high-ranking Soviet officer.",
+      "sourceUrl": "https://history.state.gov/milestones/1953-1960/warsaw-treaty"
+    },
+    {
+      "date": "November 1956",
+      "title": "First intervention against a member",
+      "text": "When Hungarian Prime Minister **Imre Nagy** announced Hungary's withdrawal from the alliance during the **Hungarian Revolution**, Soviet troops invaded and removed his government. The crackdown crushed the nationwide revolt and killed an estimated 2,500 Hungarian citizens. Afterward, Moscow signed bilateral 20-year treaties with Poland, East Germany, Romania, and Hungary to formalize the stationing of Soviet forces across Eastern Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Warsaw_Pact"
+    },
+    {
+      "date": "August 1968",
+      "title": "Joint invasion of Czechoslovakia",
+      "text": "The alliance's largest—and sole multinational—combat operation struck one of its own founding members when forces marched into **Czechoslovakia** to end reformist policies there. Every member state took part except **Romania** and **Albania**, with East Germany contributing only minimal support. Albania, which had withheld support since 1961 amid the Soviet–Albanian split, formally withdrew from the pact less than a month later.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Warsaw_Pact"
+    },
+    {
+      "date": "1991",
+      "title": "Military and political dissolution",
+      "text": "Following the **Revolutions of 1989** and East Germany's exit in September 1990 ahead of German reunification, the remaining six members met in Budapest on **25 February 1991** and declared the alliance disbanded. On **1 July 1991** in Prague, Czechoslovak President **Václav Havel** formally ended the 1955 treaty itself. The Soviet Union dissolved five months later, turning the alliance's Moscow headquarters into the seat of a new post-Soviet defense secretariat.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Warsaw_Pact"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A year before creating a rival bloc, the Soviet Union proposed **joining NATO itself** in 1954 as part of a broader push for a pan-European security treaty that would keep Germany neutral. Western powers swiftly rejected the idea; British General Hastings Ismay quipped that the bid was like **“an unrepentant burglar requesting to join the police force.”**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Warsaw_Pact"
+    },
+    {
+      "text": "In 2005, Poland declassified a 1979 Warsaw Pact nuclear war game called **Seven Days to the River Rhine**, designed as a counter-offensive after a hypothetical NATO first strike. The map showed red mushroom clouds over West German cities, Brussels, Denmark, and the Netherlands while sparing **France and Britain**—and estimated that NATO strikes would kill roughly two million Polish civilians.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/world/2005/nov/26/russia.poland"
+    },
+    {
+      "text": "Despite remaining a formal member for the pact's entire existence, **Romania** acted largely independently of Moscow. It secured the withdrawal of all Soviet troops in 1958 and all Soviet advisors—including intelligence officers—by December 1964, created **anti-KGB counterespionage units**, blocked Mongolia's 1963 bid to join, and refused to take part in the 1968 invasion of Czechoslovakia.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Warsaw_Pact"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7184",
+      "reason": "The Warsaw Pact was created in 1955 as a direct counterweight to NATO after West Germany joined the Western alliance."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "The pact was the primary military alliance of the Eastern Bloc throughout the Cold War, facing NATO without direct war in Europe."
+    },
+    {
+      "qid": "Q164348",
+      "reason": "After Hungary declared its withdrawal from the alliance in 1956, Soviet troops invaded and crushed the uprising."
+    },
+    {
+      "qid": "Q382861",
+      "reason": "The wave of anti-communist uprisings in 1989 toppled member regimes and triggered the pact's collapse within two years."
+    },
+    {
+      "qid": "Q35314",
+      "reason": "As Soviet leader after 1956, Khrushchev reshaped Warsaw Pact armies around nuclear doctrine and oversaw the suppression of Hungary."
+    },
+    {
+      "qid": "Q765165",
+      "reason": "His Brezhnev Doctrine asserted the alliance's right to intervene militarily whenever a member state moved away from Soviet-style socialism."
+    },
+    {
+      "qid": "Q30487",
+      "reason": "His perestroika and glasnost reforms opened space for independent politics in Eastern Europe, unraveling the pact's cohesion."
+    },
+    {
+      "qid": "Q36233",
+      "reason": "As president of Czechoslovakia, Havel formally terminated the 1955 Warsaw Treaty in Prague on 1 July 1991."
+    },
+    {
+      "qid": "Q80504",
+      "reason": "As Romania's leader, Ceaușescu kept the country formally inside the pact while preserving an independent military doctrine."
+    }
+  ],
+  "meta": {
+    "qid": "Q41644",
+    "locale": "en",
+    "subjectDates": "1955",
+    "approvedAt": "2026-12-25T04:54:07.079Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": true
+  }
+}
