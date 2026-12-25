@@ -1,4 +1,3 @@
-import type * as d3 from 'd3';
 import {
   type CSSProperties,
   forwardRef,
@@ -11,10 +10,11 @@ import {
   AXIS_HEIGHT,
   CENTURY_STEP_YEARS,
   DECADE_STEP_YEARS,
-  MIN_DECADE_LABEL_SPACING_PX,
   phaseOffsetYears,
   RULER_HEIGHT,
   RULER_LABEL_ROW_HEIGHT,
+  selectYearAxisLabelStep,
+  type TimelineLinearScale,
   type ZoomAnimationHandle,
   zoomAnimationCounterScaleCss,
   zoomAnimationGroupTransformCss,
@@ -26,33 +26,107 @@ import {
 } from '../lib/date';
 import styles from './YearAxis.module.css';
 
-interface YearAxisProps {
-  xScale: d3.ScaleLinear<number, number>;
-  visibleStartYear: number;
-  visibleEndYear: number;
+export interface YearAxisEdgeInsets {
+  left: number;
+  right: number;
 }
 
-interface DecadeLabel {
+interface YearAxisProps {
+  xScale: TimelineLinearScale;
+  visibleStartYear: number;
+  visibleEndYear: number;
+  /**
+   * Optional insets for fixed-width timeline cards (ProfileTimeline,
+   * CuriosityFigure). Clamps edge labels inward inside `[left, totalWidth - right]`
+   * and suppresses colliding lower-priority neighbors (century > unclamped > clamped).
+   */
+  edgeInsets?: YearAxisEdgeInsets;
+}
+
+interface AxisLabel {
   year: number;
+  text: string;
   x: number;
   isCentury: boolean;
 }
 
-function decadeLabelsInRange(
+const MIN_LABEL_GAP_PX = 6;
+
+function estimateAxisLabelWidthPx(text: string, isCentury: boolean): number {
+  return isCentury ? text.length * 6.5 + 16 : text.length * 6 + 4;
+}
+
+function labelsInRange(
   startYear: number,
   endYear: number,
-  xScale: d3.ScaleLinear<number, number>,
-): DecadeLabel[] {
+  xScale: TimelineLinearScale,
+  stepYears: number,
+  edgeInsets?: YearAxisEdgeInsets,
+): AxisLabel[] {
   const [domainStart, domainEnd] = xScale.domain();
+  const totalWidth = xScale.range()[1] ?? 0;
   const clampedStart = Math.max(startYear, domainStart ?? startYear);
   const clampedEnd = Math.min(endYear, domainEnd ?? endYear);
-  return roundTickYearsInRange(clampedStart, clampedEnd, DECADE_STEP_YEARS).map(
-    (year) => ({
+  const rawLabels = roundTickYearsInRange(
+    clampedStart,
+    clampedEnd,
+    stepYears,
+  ).map((year) => {
+    const isCentury = isRoundTickYear(year, CENTURY_STEP_YEARS);
+    const text = formatYear(year);
+    return {
       year,
+      text,
       x: xScale(year),
-      isCentury: isRoundTickYear(year, CENTURY_STEP_YEARS),
-    }),
-  );
+      isCentury,
+    };
+  });
+
+  if (!edgeInsets) return rawLabels;
+
+  interface PlacedLabel extends AxisLabel {
+    halfW: number;
+    priority: number;
+  }
+
+  const kept: PlacedLabel[] = [];
+  for (const label of rawLabels) {
+    const halfW = estimateAxisLabelWidthPx(label.text, label.isCentury) / 2;
+    const minX = edgeInsets.left + halfW;
+    const maxX = totalWidth - edgeInsets.right - halfW;
+    const clampedX =
+      minX <= maxX ? Math.min(maxX, Math.max(minX, label.x)) : totalWidth / 2;
+    const wasClamped = Math.abs(clampedX - label.x) > 0.5;
+    const candidate: PlacedLabel = {
+      ...label,
+      x: clampedX,
+      halfW,
+      priority: label.isCentury ? 2 : wasClamped ? 0 : 1,
+    };
+
+    let dominated = false;
+    while (kept.length > 0) {
+      const prev = kept[kept.length - 1];
+      if (!prev) break;
+      const overlaps =
+        candidate.x - candidate.halfW < prev.x + prev.halfW + MIN_LABEL_GAP_PX;
+      if (!overlaps) break;
+      if (candidate.priority > prev.priority) {
+        kept.pop();
+      } else {
+        dominated = true;
+        break;
+      }
+    }
+    if (!dominated) kept.push(candidate);
+  }
+
+  return kept.map(({ year, text, x, isCentury }) => ({
+    year,
+    text,
+    x,
+    isCentury,
+  }));
 }
 
 // The ruler's ticks are pure CSS: two layered repeating background gradients
@@ -61,17 +135,37 @@ function decadeLabelsInRange(
 // the full-history timeline and any lifespan-fitted domain (BCE, CE, or
 // crossing year 0).
 export const YearAxis = forwardRef<ZoomAnimationHandle, YearAxisProps>(
-  function YearAxis({ xScale, visibleStartYear, visibleEndYear }, ref) {
+  function YearAxis(
+    { xScale, visibleStartYear, visibleEndYear, edgeInsets },
+    ref,
+  ) {
     const axisRef = useRef<HTMLDivElement>(null);
     const [domainStart = 0] = xScale.domain();
     const totalWidth = xScale.range()[1] ?? 0;
     const pixelsPerYear = xScale(1) - xScale(0);
-    const showDecadeLabels =
-      pixelsPerYear * DECADE_STEP_YEARS >= MIN_DECADE_LABEL_SPACING_PX;
+    const labelStep = selectYearAxisLabelStep(pixelsPerYear);
+    const edgeLeft = edgeInsets?.left;
+    const edgeRight = edgeInsets?.right;
 
     const labels = useMemo(
-      () => decadeLabelsInRange(visibleStartYear, visibleEndYear, xScale),
-      [xScale, visibleStartYear, visibleEndYear],
+      () =>
+        labelsInRange(
+          visibleStartYear,
+          visibleEndYear,
+          xScale,
+          labelStep,
+          edgeLeft !== undefined && edgeRight !== undefined
+            ? { left: edgeLeft, right: edgeRight }
+            : undefined,
+        ),
+      [
+        xScale,
+        visibleStartYear,
+        visibleEndYear,
+        labelStep,
+        edgeLeft,
+        edgeRight,
+      ],
     );
 
     const sharedTickSizeVars = {
@@ -153,21 +247,19 @@ export const YearAxis = forwardRef<ZoomAnimationHandle, YearAxisProps>(
           className={styles.labelRow}
           style={{ height: RULER_LABEL_ROW_HEIGHT }}
         >
-          {labels.map((label) =>
-            label.isCentury || showDecadeLabels ? (
+          {labels.map((label) => (
+            <span
+              key={label.year}
+              className={`year-axis-label ${styles.label} ${label.isCentury ? `year-axis-label-century ${styles.centuryLabel}` : ''}`}
+              style={{ left: label.x }}
+            >
               <span
-                key={label.year}
-                className={`year-axis-label ${styles.label} ${label.isCentury ? `year-axis-label-century ${styles.centuryLabel}` : ''}`}
-                style={{ left: label.x }}
+                className={`year-axis-label-scale ${styles.labelScale} ${label.isCentury ? styles.centuryLabelScale : ''}`}
               >
-                <span
-                  className={`year-axis-label-scale ${styles.labelScale} ${label.isCentury ? styles.centuryLabelScale : ''}`}
-                >
-                  {formatYear(label.year)}
-                </span>
+                {label.text}
               </span>
-            ) : null,
-          )}
+            </span>
+          ))}
         </div>
       </div>
     );

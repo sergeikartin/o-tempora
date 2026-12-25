@@ -33,7 +33,6 @@ export interface Curiosity {
   lede: () => string;
   caption: () => string;
   window: readonly [number, number];
-  ticks: readonly number[];
   marks: readonly CuriosityMark[];
   lead: string;
   anchor: ProfileAnchor;
@@ -88,7 +87,6 @@ export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
     lede: m['landingCase.shelley-summer.lede'],
     caption: m['landingCase.shelley-summer.caption'],
     window: [1790, 1860],
-    ticks: [1800, 1820, 1840],
     lead: 'mary-shelley',
     anchor: { kind: 'moment', index: 2 },
     marks: [
@@ -113,7 +111,6 @@ export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
     lede: m['landingCase.vermeer-leeuwenhoek.lede'],
     caption: m['landingCase.vermeer-leeuwenhoek.caption'],
     window: [1620, 1735],
-    ticks: [1640, 1680, 1720],
     lead: 'johannes-vermeer',
     anchor: { kind: 'fact', index: 1 },
     marks: [
@@ -139,7 +136,6 @@ export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
     lede: m['landingCase.einstein-szilard.lede'],
     caption: m['landingCase.einstein-szilard.caption'],
     window: [1890, 1968],
-    ticks: [1900, 1930, 1960],
     lead: 'albert-einstein',
     anchor: { kind: 'fact', index: 1 },
     marks: [
@@ -171,7 +167,6 @@ export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
     lede: m['landingCase.leonardo-michelangelo.lede'],
     caption: m['landingCase.leonardo-michelangelo.caption'],
     window: [1440, 1575],
-    ticks: [1460, 1500, 1540],
     lead: 'michelangelo',
     anchor: { kind: 'fact', index: 3 },
     marks: [
@@ -197,7 +192,6 @@ export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
     lede: m['landingCase.tolstoy-gandhi.lede'],
     caption: m['landingCase.tolstoy-gandhi.caption'],
     window: [1820, 1960],
-    ticks: [1840, 1880, 1920],
     lead: 'leo-tolstoy',
     anchor: { kind: 'moment', index: 4 },
     marks: [
@@ -223,7 +217,6 @@ export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
     lede: m['landingCase.charlemagne-elephant.lede'],
     caption: m['landingCase.charlemagne-elephant.caption'],
     window: [740, 825],
-    ticks: [750, 780, 810],
     lead: 'charlemagne',
     anchor: { kind: 'fact', index: 1 },
     marks: [
@@ -249,7 +242,6 @@ export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
     lede: m['landingCase.curie-x-rays.lede'],
     caption: m['landingCase.curie-x-rays.caption'],
     window: [1860, 1942],
-    ticks: [1870, 1900, 1930],
     lead: 'marie-curie',
     anchor: { kind: 'fact', index: 1 },
     marks: [

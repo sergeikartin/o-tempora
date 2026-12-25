@@ -34,7 +34,7 @@ import { trackEvent } from '../../shared/lib/track-event';
 import { useIsMobileViewport } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
 import type { ConflictEntry, Milestone, Person } from '../../shared/types';
-import { YearAxis, ZebraLayer } from '../../shared/ui';
+import { LaneCaption, YearAxis, ZebraLayer } from '../../shared/ui';
 import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
 import { FocusRange } from './FocusRange';
 import { selectionFocusYears } from './focus-years';
@@ -1348,9 +1348,7 @@ export function TimelineCanvas({
           tabIndex={0}
           aria-label={m.peopleHeading()}
         >
-          <div className={styles.laneCaption} aria-hidden="true">
-            <span className={styles.laneCaptionText}>{m.peopleHeading()}</span>
-          </div>
+          <LaneCaption label={m.peopleHeading()} positioning="sticky" />
           <PeopleLane
             ref={peopleLaneAnimRef}
             people={filteredPeople}
@@ -1374,11 +1372,10 @@ export function TimelineCanvas({
           tabIndex={0}
           aria-label={m.conflictsMilestonesHeading()}
         >
-          <div className={styles.laneCaption} aria-hidden="true">
-            <span className={styles.laneCaptionText}>
-              {m.conflictsMilestonesHeading()}
-            </span>
-          </div>
+          <LaneCaption
+            label={m.conflictsMilestonesHeading()}
+            positioning="sticky"
+          />
           <ConflictsMilestonesLane
             ref={conflictsMilestonesLaneAnimRef}
             conflicts={filteredConflicts}

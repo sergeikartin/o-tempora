@@ -8,13 +8,19 @@ import {
   DEFAULT_VIEWPORT_END_YEAR,
   DEFAULT_VIEWPORT_START_YEAR,
   HIT_AREA_PADDING_PX,
+  LABEL_TEXT_HEIGHT_PX,
   LANE_CAPTION_GUTTER_PX,
+  LANE_PADDING_Y,
   MILESTONE_CATEGORY_GROUP_COLORS,
+  MILESTONES_MARKER_LABEL_GAP,
   MIN_DECADE_LABEL_SPACING_PX,
   PAN_MIN_YEAR,
   PERIOD_LINE_HEIGHT,
+  PERSON_LABEL_GAP,
+  PERSON_ROW_PITCH,
   phaseOffsetYears,
   QUARTER_CENTURY_STEP_YEARS,
+  ROW_GAP,
   RULER_HEIGHT,
   RULER_LABEL_ROW_HEIGHT,
   SELECTED_LINE_HEIGHT_PX,
@@ -73,8 +79,8 @@ export {
   zoomAnimationGroupTransformCss,
 };
 
-export const ROW_GAP = 8;
-export const LANE_TOP_PADDING = 12;
+export const LANE_TOP_PADDING = LANE_PADDING_Y;
+export { MILESTONES_MARKER_LABEL_GAP, PERSON_ROW_PITCH, ROW_GAP };
 // The Minimap's century-tick strip (Minimap.tsx): ticks render across the full
 // pannable range, but labels are thinned left to right, skipping any that
 // would overlap the previous shown label's estimated width. Century labels
@@ -82,12 +88,9 @@ export const LANE_TOP_PADDING = 12;
 // the decade labels' isn't enough.
 export const MINIMAP_CENTURY_STRIP_HEIGHT_PX = 20;
 
-const LABEL_TEXT_HEIGHT_PX = 13;
-
 // Row layout of the merged Conflicts+Milestones lane, where any item can land
 // in any row (see ConflictsMilestonesLane.tsx). A range's label sits just
 // below its line; every label is one line, so rows have a fixed pitch.
-export const MILESTONES_MARKER_LABEL_GAP = 4;
 export const MILESTONES_LABEL_LINE_HEIGHT_PX = LABEL_TEXT_HEIGHT_PX;
 
 export function pointLabelY(markerY: number, lineCount: number): number {
@@ -109,10 +112,6 @@ export function pointHitHeight(lineCount: number): number {
 // Above-line label layout, used by People: its Period bars stack into
 // vertical bands, so label tier and band are the same "row", and a person's
 // label sits just above their own line.
-const PERSON_LABEL_GAP = 2;
-export const PERSON_ROW_PITCH =
-  LABEL_TEXT_HEIGHT_PX + PERSON_LABEL_GAP + PERIOD_LINE_HEIGHT + ROW_GAP;
-
 // Row 0 is the most famous row, and People wants it at the bottom, next to
 // the shared Year Axis, so indices are inverted against rowCount: row 0 gets
 // the highest y, row (rowCount - 1) sits at LANE_TOP_PADDING.

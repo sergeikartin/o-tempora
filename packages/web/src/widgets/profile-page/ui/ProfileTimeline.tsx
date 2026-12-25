@@ -1,13 +1,12 @@
 import {
   type CSSProperties,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
 } from 'react';
 import {
-  APPROX_BAR_DOTS,
-  APPROX_POINT_DOTS,
   LANE_CAPTION_GUTTER_PX,
   PERIOD_LINE_HEIGHT,
   SELECTED_LINE_HEIGHT_PX,
@@ -18,7 +17,13 @@ import { scrollBehavior } from '../../../shared/lib/motion';
 import { useMeasuredWidthPx } from '../../../shared/lib/viewport';
 import { m } from '../../../shared/paraglide/messages.js';
 import { POINT_RADIUS } from '../../../shared/types';
-import { YearAxis, ZebraLayer } from '../../../shared/ui';
+import {
+  BarApproxDots,
+  LaneCaption,
+  PointApproxDots,
+  YearAxis,
+  ZebraLayer,
+} from '../../../shared/ui';
 import type { LifetimeEvent, ProfileEnvironment } from '../model/environment';
 import {
   EVENT_ROW_PITCH,
@@ -34,92 +39,10 @@ import styles from './ProfileTimeline.module.css';
 
 export type { HoveredTimelineConnection };
 
-function renderBarApproxDots(
-  x1: number,
-  x2: number,
-  y: number,
-  fill: string,
-  approxStart: boolean,
-  approxEnd: boolean,
-  className: string | undefined,
-  capRadius = PERIOD_LINE_HEIGHT / 2,
-) {
-  if (!approxStart && !approxEnd) return null;
-  return (
-    <g className={className}>
-      {approxStart && (
-        <g transform={`translate(${x1}, ${y})`}>
-          <g className={styles.approxScale}>
-            {APPROX_BAR_DOTS.map((dot) => (
-              <circle
-                key={`s-${dot.dx}`}
-                cx={-(capRadius + dot.dx)}
-                cy={0}
-                r={dot.r}
-                fill={fill}
-                opacity={dot.opacity}
-              />
-            ))}
-          </g>
-        </g>
-      )}
-      {approxEnd && (
-        <g transform={`translate(${x2}, ${y})`}>
-          <g className={styles.approxScale}>
-            {APPROX_BAR_DOTS.map((dot) => (
-              <circle
-                key={`e-${dot.dx}`}
-                cx={capRadius + dot.dx}
-                cy={0}
-                r={dot.r}
-                fill={fill}
-                opacity={dot.opacity}
-              />
-            ))}
-          </g>
-        </g>
-      )}
-    </g>
-  );
-}
-
-function renderPointApproxDots(
-  x: number,
-  y: number,
-  fill: string,
-  approximate: boolean,
-  className: string | undefined,
-) {
-  if (!approximate) return null;
-  return (
-    <g className={className}>
-      <g transform={`translate(${x}, ${y})`}>
-        <g className={styles.approxScale}>
-          {APPROX_POINT_DOTS.map((dot) => (
-            <circle
-              key={`l-${dot.dx}`}
-              cx={-dot.dx}
-              cy={0}
-              r={dot.r}
-              fill={fill}
-              opacity={dot.opacity}
-            />
-          ))}
-          {APPROX_POINT_DOTS.map((dot) => (
-            <circle
-              key={`r-${dot.dx}`}
-              cx={dot.dx}
-              cy={0}
-              r={dot.r}
-              fill={fill}
-              opacity={dot.opacity}
-            />
-          ))}
-        </g>
-      </g>
-    </g>
-  );
-}
+const AXIS_EDGE_INSETS = {
+  left: LANE_CAPTION_GUTTER_PX + 4,
+  right: 4,
+} as const;
 
 interface TimelineTooltip {
   x: number;
@@ -220,6 +143,32 @@ export function ProfileTimeline({
     [env, events, totalWidth],
   );
 
+  // Track vertical overflow on the World Events lane so the 40px bottom fade
+  // mask signals hidden rows below the fold, matching TimelineCanvas.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: bottomLaneHeight triggers a re-check when the rendered SVG height changes
+  useLayoutEffect(() => {
+    const laneEl = bottomLaneRef.current;
+    if (!laneEl) return;
+    const updateBottomFade = () => {
+      laneEl.dataset.hasMoreBelow = String(
+        laneEl.scrollTop + laneEl.clientHeight < laneEl.scrollHeight - 1,
+      );
+    };
+    updateBottomFade();
+    laneEl.addEventListener('scroll', updateBottomFade, { passive: true });
+    const observer =
+      typeof ResizeObserver === 'undefined'
+        ? null
+        : new ResizeObserver(updateBottomFade);
+    observer?.observe(laneEl);
+    const svg = laneEl.querySelector('svg');
+    if (svg) observer?.observe(svg);
+    return () => {
+      observer?.disconnect();
+      laneEl.removeEventListener('scroll', updateBottomFade);
+    };
+  }, [bottomLaneHeight]);
+
   // Smoothly scroll the World Events lane when an event is highlighted from
   // the list below and its mark sits outside the lane's vertical scroll window.
   useEffect(() => {
@@ -307,11 +256,7 @@ export function ProfileTimeline({
           data-has-more-left={projectedConn?.extendsLeft ? 'true' : undefined}
           data-has-more-right={projectedConn?.extendsRight ? 'true' : undefined}
         >
-          <div className={styles.laneCaption} aria-hidden="true">
-            <span className={styles.laneCaptionText}>
-              {m.profileTimelineMomentsLane()}
-            </span>
-          </div>
+          <LaneCaption label={m.profileTimelineMomentsLane()} />
 
           <svg
             width={totalWidth}
@@ -342,16 +287,17 @@ export function ProfileTimeline({
                     strokeWidth={PERIOD_LINE_HEIGHT + 1}
                     strokeLinecap="round"
                   />
-                  {renderBarApproxDots(
-                    subjectMark.x1,
-                    subjectMark.x2,
-                    subjectMark.lineY,
-                    env.color,
-                    subjectMark.approxStart,
-                    subjectMark.approxEnd,
-                    styles.subjectApproxDots,
-                    (PERIOD_LINE_HEIGHT + 1) / 2,
-                  )}
+                  <BarApproxDots
+                    x1={subjectMark.x1}
+                    x2={subjectMark.x2}
+                    y={subjectMark.lineY}
+                    fill={env.color}
+                    approxStart={subjectMark.approxStart}
+                    approxEnd={subjectMark.approxEnd}
+                    className={styles.subjectApproxDots}
+                    scaleClassName={styles.approxScale}
+                    capRadius={(PERIOD_LINE_HEIGHT + 1) / 2}
+                  />
                   <text
                     className={styles.subjectLabel}
                     x={subjectMark.labelX}
@@ -377,13 +323,14 @@ export function ProfileTimeline({
                     r={POINT_RADIUS + 1}
                     fill={env.color}
                   />
-                  {renderPointApproxDots(
-                    subjectMark.x1,
-                    subjectMark.dotY,
-                    env.color,
-                    subjectMark.approxStart,
-                    styles.subjectApproxDots,
-                  )}
+                  <PointApproxDots
+                    x={subjectMark.x1}
+                    y={subjectMark.dotY}
+                    fill={env.color}
+                    approximate={subjectMark.approxStart}
+                    className={styles.subjectApproxDots}
+                    scaleClassName={styles.approxScale}
+                  />
                   <text
                     className={styles.subjectLabel}
                     x={subjectMark.labelX}
@@ -408,6 +355,7 @@ export function ProfileTimeline({
                     tabIndex={0}
                     aria-label={`${item.moment.title} (${item.moment.date})`}
                     className={`${styles.markGroup} ${isSelected ? styles.markSelected : ''}`}
+                    data-mark-selected={isSelected ? 'true' : undefined}
                     onClick={() => onClickMoment(item.moment.index)}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
@@ -590,16 +538,13 @@ export function ProfileTimeline({
             xScale={xScale}
             visibleStartYear={domainStart}
             visibleEndYear={domainEnd}
+            edgeInsets={AXIS_EDGE_INSETS}
           />
         </div>
 
         {/* 3. Bottom Lane: World Events */}
         <div className={styles.bottomLaneWrap}>
-          <div className={styles.laneCaption} aria-hidden="true">
-            <span className={styles.laneCaptionText}>
-              {m.profileTimelineWorldEventsLane()}
-            </span>
-          </div>
+          <LaneCaption label={m.profileTimelineWorldEventsLane()} />
 
           <div
             ref={bottomLaneRef}
@@ -625,6 +570,7 @@ export function ProfileTimeline({
                     tabIndex={0}
                     aria-label={`${item.event.name} (${item.event.dateLabel})`}
                     className={`${styles.markGroup} ${isSelected ? styles.markSelected : ''}`}
+                    data-mark-selected={isSelected ? 'true' : undefined}
                     onClick={() => onClickEvent(item.event)}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
@@ -682,15 +628,16 @@ export function ProfileTimeline({
                           strokeWidth={PERIOD_LINE_HEIGHT}
                           strokeLinecap="round"
                         />
-                        {renderBarApproxDots(
-                          item.x1,
-                          item.x2,
-                          item.markerY,
-                          item.event.color,
-                          item.approxStart,
-                          item.approxEnd,
-                          styles.approxDots,
-                        )}
+                        <BarApproxDots
+                          x1={item.x1}
+                          x2={item.x2}
+                          y={item.markerY}
+                          fill={item.event.color}
+                          approxStart={item.approxStart}
+                          approxEnd={item.approxEnd}
+                          className={styles.approxDots}
+                          scaleClassName={styles.approxScale}
+                        />
                         <text
                           className={`${styles.label} ${styles.rangeLabel} ${item.labelAnchor === 'end' ? styles.rangeLabelEnd : ''}`}
                           x={item.labelX}
@@ -716,13 +663,14 @@ export function ProfileTimeline({
                           r={POINT_RADIUS}
                           fill={item.event.color}
                         />
-                        {renderPointApproxDots(
-                          item.x1,
-                          item.markerY,
-                          item.event.color,
-                          item.approxStart,
-                          styles.approxDots,
-                        )}
+                        <PointApproxDots
+                          x={item.x1}
+                          y={item.markerY}
+                          fill={item.event.color}
+                          approximate={item.approxStart}
+                          className={styles.approxDots}
+                          scaleClassName={styles.approxScale}
+                        />
                         <text
                           className={`${styles.label} ${styles.pointLabel} ${item.labelAnchor === 'end' ? styles.labelEnd : ''}`}
                           x={item.labelX}

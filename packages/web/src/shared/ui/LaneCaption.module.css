@@ -1,0 +1,48 @@
+/* A ledger margin strip at each lane's left edge carrying the lane's caption
+   read bottom to top. Shared across TimelineCanvas, ProfileTimeline, and
+   CuriosityFigure so gutter width, border, and 11px uppercase typography stay
+   identical. */
+.laneCaption {
+  left: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--lane-caption-gutter, 18px);
+  overflow: hidden;
+  background-color: var(--color-bg-base);
+  border-right: 1px solid var(--color-border-subtle);
+  pointer-events: none;
+  user-select: none;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: 100cqh;
+  margin-bottom: -100cqh;
+}
+
+.absolute {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 2;
+}
+
+.text {
+  max-height: 100%;
+  overflow: hidden;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: Archivo, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--color-text-secondary);
+}

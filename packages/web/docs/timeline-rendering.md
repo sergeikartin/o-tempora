@@ -11,7 +11,7 @@
 
 ## Axis and navigation
 
-- The Year Axis uses CSS background gradients for ticks and hides decade labels when spacing is too tight. The century tab, bold tick, lane seam and Minimap ticks share `--color-border-emphasis`. [Year Axis](adr/0012-year-axis-as-plain-css-ruler.md)
+- The Year Axis uses CSS background gradients for ticks and steps its label cadence automatically (`10 → 20 → 50 → 100` years) as spacing tightens so labels stay readable across both the pannable timeline and fixed-width cutouts (Profile Pages and Landing Page). Fixed-width cutouts pass `edgeInsets` to clamp near-edge labels inward while preferring century badges over colliding neighbors. The century tab, bold tick, lane seam and Minimap ticks share `--color-border-emphasis`. [Year Axis](adr/0012-year-axis-as-plain-css-ruler.md) · [Unified timeline primitives](adr/0026-unified-timeline-primitives-across-all-surfaces.md)
 - The Focus Range above the lanes shows the selected span or the visible span. The Top Bar is in normal flow. On desktop, opening the detail panel narrows the timeline canvas by the panel’s width so the Minimap, zoom controls, lane scrollbars, and Focus Range stay unobstructed.
 - Phones get a 24px Scrubber under the Focus Range in place of the desktop Minimap. Both use `centuryStripTicks`. A track tap eases to a year and dragging pans directly, clamped by the canvas. Reserve the slot on first paint and use the `ScrubberHandle` during animated zoom to update the thumb without rerendering marks. The thumb is at least 16px wide and its hit area extends upwards to 44px.
 

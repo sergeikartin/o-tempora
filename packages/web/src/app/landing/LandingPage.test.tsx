@@ -187,3 +187,23 @@ test('tracks the call-to-action with the open curiosity', () => {
     curiosity: 'shelley-summer',
   });
 });
+
+test('renders the curiosity figure with the shared YearAxis, SVG marks, and left overflow fade for clipped spans', () => {
+  const { container } = render(<LandingPage />);
+  expect(container.querySelector('.year-axis-ruler')).toBeTruthy();
+  expect(container.querySelector('.year-axis-label-century')?.textContent).toBe(
+    '1800',
+  );
+  expect(container.querySelectorAll('svg line').length).toBeGreaterThanOrEqual(
+    1,
+  );
+  expect(
+    container.querySelectorAll('svg circle').length,
+  ).toBeGreaterThanOrEqual(1);
+
+  // Einstein (born 1879) clips left of the [1890, 1968] window and activates the left overflow fade.
+  fireEvent.click(
+    screen.getByRole('button', { name: 'Einstein’s refrigerator' }),
+  );
+  expect(container.querySelector('[data-has-more-left="true"]')).toBeTruthy();
+});

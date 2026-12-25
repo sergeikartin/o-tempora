@@ -84,8 +84,13 @@
 
 .topLane,
 .bottomLane {
+  --fade-bottom: linear-gradient(#000, #000);
   --fade-left: linear-gradient(#000, #000);
   --fade-right: linear-gradient(#000, #000);
+}
+
+.bottomLane[data-has-more-below="true"] {
+  --fade-bottom: linear-gradient(to top, transparent 0, #000 40px);
 }
 
 .topLane[data-has-more-left="true"],
@@ -104,42 +109,13 @@
 }
 
 .topLane:is([data-has-more-left="true"], [data-has-more-right="true"]),
-.bottomLane:is([data-has-more-left="true"], [data-has-more-right="true"]) {
-  mask-image: var(--fade-left), var(--fade-right);
+.bottomLane:is(
+  [data-has-more-below="true"],
+  [data-has-more-left="true"],
+  [data-has-more-right="true"]
+) {
+  mask-image: var(--fade-bottom), var(--fade-left), var(--fade-right);
   mask-composite: intersect;
-}
-
-.laneCaption {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  z-index: 2;
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: var(--lane-caption-gutter);
-  overflow: hidden;
-  background-color: var(--color-bg-base);
-  border-right: 1px solid var(--color-border-subtle);
-  pointer-events: none;
-  user-select: none;
-}
-
-.laneCaptionText {
-  max-height: 100%;
-  overflow: hidden;
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
-  font-size: 9px;
-  font-weight: 600;
-  line-height: 1;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  color: var(--color-text-secondary);
 }
 
 .svg {
@@ -300,11 +276,9 @@
   transform: scale(1.15);
 }
 
-.markGroup:hover .lineHalo,
-.markGroup:focus-visible .lineHalo,
+/* Reserve the selection halo for cross-highlighted, pinned, or anchored marks
+   so direct mark hover matches TimelineCanvas (weight/radius + opacity + label scale). */
 .markSelected .lineHalo,
-.markGroup:hover .dotHalo,
-.markGroup:focus-visible .dotHalo,
 .markSelected .dotHalo {
   opacity: 1;
 }
@@ -312,7 +286,7 @@
 .markGroup:hover .label,
 .markGroup:focus-visible .label,
 .markSelected .label {
-  transform: scale(1.12);
+  transform: scale(1.15);
 }
 
 .connectionOverlay {

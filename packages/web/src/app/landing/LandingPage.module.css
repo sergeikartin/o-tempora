@@ -245,113 +245,97 @@
   grid-area: figure;
   align-self: start;
   min-width: 0;
-  padding: clamp(12px, 2vw, 24px);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-lg);
   background: var(--color-bg-surface);
+  overflow: hidden;
 }
 
 .chart {
   position: relative;
+  background-color: var(--color-bg-base);
 }
 
-.guides {
+.zebraClip {
   position: absolute;
   inset: 0;
+  overflow: hidden;
   pointer-events: none;
 }
 
-.guide {
-  position: absolute;
-  inset-block: 0;
-  border-left: 1px solid var(--color-border-subtle);
-}
-
-.row {
-  padding-block: 9px 12px;
-}
-
-.label {
+.lanesFade {
   position: relative;
-  display: inline-block;
-  margin-bottom: 8px;
-  padding-right: 6px;
-  background: var(--color-bg-surface);
-  font-size: 14px;
-  line-height: 1.3;
+  z-index: 1;
+  animation: curiosity-fade-in var(--motion-duration-base) var(--motion-easing);
 }
 
-.years {
-  color: var(--color-text-secondary);
-  font-size: 13px;
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-
-.track {
+.topLane,
+.bottomLane {
   position: relative;
+  overflow: hidden;
+  --fade-left: linear-gradient(#000, #000);
+  --fade-right: linear-gradient(#000, #000);
+}
+
+.topLane[data-has-more-left="true"],
+.bottomLane[data-has-more-left="true"] {
+  --fade-left: linear-gradient(
+    to right,
+    #000 var(--lane-caption-gutter),
+    transparent var(--lane-caption-gutter),
+    #000 calc(var(--lane-caption-gutter) + 40px)
+  );
+}
+
+.topLane[data-has-more-right="true"],
+.bottomLane[data-has-more-right="true"] {
+  --fade-right: linear-gradient(to left, transparent 0, #000 40px);
+}
+
+.topLane:is([data-has-more-left="true"], [data-has-more-right="true"]),
+.bottomLane:is([data-has-more-left="true"], [data-has-more-right="true"]) {
+  mask-image: var(--fade-left), var(--fade-right);
+  mask-composite: intersect;
+}
+
+.axisWrap {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.emptyLowerFloor {
+  height: 12px;
+}
+
+.svg {
   display: block;
-  height: 8px;
-}
-
-.dot,
-.bar {
-  position: absolute;
-  background: var(--mark);
-}
-
-.dot {
-  left: var(--start);
-  width: 10px;
-  height: 10px;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  border-radius: var(--radius-full);
-}
-
-.bar {
-  left: var(--start);
-  width: var(--span);
-  height: 100%;
-  border-radius: var(--radius-full);
-  transform-origin: left center;
-  animation: draw-bar 220ms var(--motion-easing);
-}
-
-.clipsStart {
-  border-top-left-radius: 0;
-  border-bottom-left-radius: 0;
-}
-
-.clipsEnd {
-  border-top-right-radius: 0;
-  border-bottom-right-radius: 0;
-}
-
-.axis {
+  max-width: 100%;
   position: relative;
-  height: 30px;
-  border-block: 1px solid var(--color-border-strong);
-  background: var(--color-bg-axis);
+  z-index: 1;
 }
 
-.tick {
-  position: absolute;
-  top: 0;
-  height: 100%;
-  padding-left: 4px;
-  border-left: 1px solid var(--color-border-strong);
-  color: var(--color-text-secondary);
-  font-size: 12px;
+.markLine,
+.markDot {
+  opacity: var(--mark-opacity-resting);
+}
+
+.markLabel {
+  font-family: Archivo, sans-serif;
+  font-size: 11px;
+  fill: var(--color-text-primary);
+  user-select: none;
+}
+
+.markDate {
+  fill: var(--color-text-secondary);
   font-variant-numeric: tabular-nums;
-  line-height: 28px;
-  white-space: nowrap;
 }
 
 .caption {
-  margin-top: 12px;
-  padding-top: 12px;
+  padding: clamp(12px, 1.8vw, 18px) clamp(14px, 2vw, 20px);
   border-top: 1px solid var(--color-border-subtle);
+  background: var(--color-bg-surface);
   color: var(--color-text-secondary);
   font-size: 15px;
   line-height: 1.55;
@@ -403,9 +387,9 @@
   outline-offset: 3px;
 }
 
-@keyframes draw-bar {
+@keyframes curiosity-fade-in {
   from {
-    transform: scaleX(0.8);
+    opacity: 0;
   }
 }
 
@@ -511,7 +495,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bar {
+  .lanesFade {
     animation: none;
   }
 }

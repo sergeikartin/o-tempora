@@ -111,12 +111,34 @@ export function ProfilePage({
   const [eventMode, setEventMode] = useState<EventFilterMode>('relevant');
   const [hoveredConnection, setHoveredConnection] =
     useState<HoveredTimelineConnection | null>(null);
-  const [highlightedMoment, setHighlightedMoment] = useState<number | null>(
+  // Split direct timeline hover from card/row cross-highlight & pinned/anchored
+  // selection: direct hover highlights the matching card below without adding a
+  // halo on the timeline mark, while hovering a card below or pinning/anchoring
+  // surfaces the selection halo on the timeline.
+  const [pinnedMomentIndex, setPinnedMomentIndex] = useState<number | null>(
     anchor?.kind === 'moment' ? anchor.index - 1 : null,
   );
-  const [hoveredEventId, setHoveredEventId] = useState<string | null>(null);
+  const [hoveredCardMomentIndex, setHoveredCardMomentIndex] = useState<
+    number | null
+  >(null);
+  const [hoveredTimelineMomentIndex, setHoveredTimelineMomentIndex] = useState<
+    number | null
+  >(null);
+  const activeMomentForCards =
+    hoveredTimelineMomentIndex ?? hoveredCardMomentIndex ?? pinnedMomentIndex;
+  const highlightedMomentForTimeline =
+    hoveredCardMomentIndex ?? pinnedMomentIndex;
+
+  const [hoveredListEventId, setHoveredListEventId] = useState<string | null>(
+    null,
+  );
+  const [hoveredTimelineEventId, setHoveredTimelineEventId] = useState<
+    string | null
+  >(null);
   const [pinnedEventId, setPinnedEventId] = useState<string | null>(null);
-  const activeEventId = hoveredEventId ?? pinnedEventId;
+  const activeEventForList =
+    hoveredTimelineEventId ?? hoveredListEventId ?? pinnedEventId;
+  const highlightedEventForTimeline = hoveredListEventId ?? pinnedEventId;
   const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>(
     {},
   );
@@ -135,7 +157,7 @@ export function ProfilePage({
         ? momentRefs.current[idx]
         : factRefs.current[idx];
     if (!target) return;
-    if (anchor.kind === 'moment') setHighlightedMoment(idx);
+    if (anchor.kind === 'moment') setPinnedMomentIndex(idx);
     scrollIntoViewRespectingMotion(target);
   }, [anchor]);
 
@@ -171,7 +193,7 @@ export function ProfilePage({
 
   function focusMoment(index: number) {
     trackEvent('profile_timeline_click', { kind: 'moment' });
-    setHighlightedMoment(index);
+    setPinnedMomentIndex(index);
     scrollIntoViewRespectingMotion(momentRefs.current[index]);
   }
 
@@ -590,7 +612,7 @@ export function ProfilePage({
             {env.keyMoments.map((km) => {
               const isAnchored =
                 anchor?.kind === 'moment' && anchor.index === km.index + 1;
-              const isActive = highlightedMoment === km.index || isAnchored;
+              const isActive = activeMomentForCards === km.index || isAnchored;
               return (
                 <li
                   key={km.index}
@@ -600,8 +622,8 @@ export function ProfilePage({
                   }}
                   className={`${styles.momentCard} ${isActive ? styles.momentCardActive : ''}`}
                   data-anchored={isAnchored || undefined}
-                  onMouseEnter={() => setHighlightedMoment(km.index)}
-                  onMouseLeave={() => setHighlightedMoment(null)}
+                  onMouseEnter={() => setHoveredCardMomentIndex(km.index)}
+                  onMouseLeave={() => setHoveredCardMomentIndex(null)}
                 >
                   <div className={styles.momentMeta}>
                     <span className={styles.momentDate}>{km.date}</span>
@@ -688,12 +710,12 @@ export function ProfilePage({
       <ProfileTimeline
         env={env}
         events={displayedEvents}
-        highlightedMomentIndex={highlightedMoment}
-        highlightedEventId={activeEventId}
+        highlightedMomentIndex={highlightedMomentForTimeline}
+        highlightedEventId={highlightedEventForTimeline}
         hoveredConnection={hoveredConnection}
-        onHoverMoment={setHighlightedMoment}
+        onHoverMoment={setHoveredTimelineMomentIndex}
         onClickMoment={focusMoment}
-        onHoverEvent={setHoveredEventId}
+        onHoverEvent={setHoveredTimelineEventId}
         onClickEvent={focusEvent}
       />
 
@@ -969,17 +991,17 @@ export function ProfilePage({
             ) : (
               <ol className={styles.eventLedger}>
                 {displayedEvents.map((ev) => {
-                  const isEvHighlighted = activeEventId === ev.id;
+                  const isEvHighlighted = activeEventForList === ev.id;
                   const kindLabel =
                     ev.kind === 'conflict'
                       ? m.profileEventConflict()
                       : m.profileEventMilestone();
                   const tagline = stripTrailingYears(ev.tagline);
                   const evHandlers = {
-                    onMouseEnter: () => setHoveredEventId(ev.id),
-                    onMouseLeave: () => setHoveredEventId(null),
-                    onFocus: () => setHoveredEventId(ev.id),
-                    onBlur: () => setHoveredEventId(null),
+                    onMouseEnter: () => setHoveredListEventId(ev.id),
+                    onMouseLeave: () => setHoveredListEventId(null),
+                    onFocus: () => setHoveredListEventId(ev.id),
+                    onBlur: () => setHoveredListEventId(null),
                   };
 
                   const isConnected = Boolean(ev.connection);

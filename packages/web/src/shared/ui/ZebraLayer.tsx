@@ -1,10 +1,9 @@
-import type * as d3 from 'd3';
 import { forwardRef } from 'react';
-import { computeZebraStyles } from '../config';
+import { computeZebraStyles, type TimelineLinearScale } from '../config';
 import styles from './ZebraLayer.module.css';
 
 interface ZebraLayerProps {
-  xScale: d3.ScaleLinear<number, number>;
+  xScale: TimelineLinearScale;
 }
 
 /**

@@ -4,6 +4,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, expect, test } from 'vitest';
 import {
   AXIS_HEIGHT,
+  createLinearScale,
   MIN_DECADE_LABEL_SPACING_PX,
   PAN_MIN_YEAR,
   RULER_HEIGHT,
@@ -102,21 +103,77 @@ test('labels render BCE-suffixed years for BCE, plain years for CE, not signed i
   expect(labels.some((text) => text?.endsWith('BCE'))).toBe(true);
 });
 
-test('decade labels are omitted (century labels still render) once zoomed out past the readable spacing threshold', () => {
-  const pixelsPerYear = (MIN_DECADE_LABEL_SPACING_PX - 1) / 10;
-  const { container } = render(
+test('label spacing steps adaptively (10y → 20y → 50y → 100y) as pixels-per-year shrinks', () => {
+  // 20-year step: 10y spacing < 40px, 20y spacing >= 40px (e.g. 2.5px/yr -> 25px/10y, 50px/20y)
+  const step20 = render(
     <YearAxis
-      xScale={scaleFor(1000, 3000, 2000 * pixelsPerYear)}
+      xScale={createLinearScale([1820, 1960], [0, 350])}
+      visibleStartYear={1820}
+      visibleEndYear={1960}
+    />,
+  );
+  const labels20 = Array.from(
+    step20.container.querySelectorAll('.year-axis-label'),
+  ).map((el) => el.textContent);
+  expect(labels20).toContain('1840');
+  expect(labels20).toContain('1900');
+  expect(labels20).not.toContain('1830');
+  cleanup();
+
+  // 50-year step: 20y spacing < 40px, 50y spacing >= 40px (e.g. 1.2px/yr -> 24px/20y, 60px/50y)
+  const step50 = render(
+    <YearAxis
+      xScale={scaleFor(1000, 3000, 2000 * 1.2)}
       visibleStartYear={1750}
       visibleEndYear={1950}
     />,
   );
+  const labels50 = Array.from(
+    step50.container.querySelectorAll('.year-axis-label'),
+  ).map((el) => el.textContent);
+  expect(labels50).toContain('1800');
+  expect(labels50).toContain('1850');
+  expect(labels50).not.toContain('1820');
+  cleanup();
 
-  const labels = Array.from(container.querySelectorAll('.year-axis-label')).map(
-    (el) => el.textContent,
+  // 100-year step (century-only): 50y spacing < 40px (e.g. 0.5px/yr -> 25px/50y)
+  const step100 = render(
+    <YearAxis
+      xScale={scaleFor(1000, 3000, 2000 * 0.5)}
+      visibleStartYear={1750}
+      visibleEndYear={1950}
+    />,
   );
-  expect(labels).toContain(formatYearLike(1800));
-  expect(labels).not.toContain(formatYearLike(1810));
+  const labels100 = Array.from(
+    step100.container.querySelectorAll('.year-axis-label'),
+  ).map((el) => el.textContent);
+  expect(labels100).toContain('1800');
+  expect(labels100).toContain('1900');
+  expect(labels100).not.toContain('1850');
+  expect(labels100).not.toContain('1810');
+});
+
+test('edgeInsets clamps edge labels inward and preserves century labels over colliding clamped neighbors', () => {
+  // [1790, 1860] over 560px (8px/yr): 1790 sits at x=0 (clamped inward near 1800 century badge),
+  // 1860 sits at x=560 (clamped inward cleanly clear of 1850).
+  const { container } = render(
+    <YearAxis
+      xScale={createLinearScale([1790, 1860], [0, 560])}
+      visibleStartYear={1790}
+      visibleEndYear={1860}
+      edgeInsets={{ left: 22, right: 4 }}
+    />,
+  );
+
+  const labelEls = Array.from(
+    container.querySelectorAll<HTMLElement>('.year-axis-label'),
+  );
+  const texts = labelEls.map((el) => el.textContent);
+  expect(texts).toContain('1800');
+  expect(texts).toContain('1860');
+  const label1860 = labelEls.find((el) => el.textContent === '1860');
+  expect(parseFloat(label1860?.style.left ?? '0')).toBeLessThan(560);
+  expect(parseFloat(label1860?.style.left ?? '0')).toBeGreaterThan(500);
 });
 
 test('labels stay visible at spacing above the threshold', () => {

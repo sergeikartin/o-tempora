@@ -1,15 +1,44 @@
-import type * as d3 from 'd3';
 import type { CSSProperties } from 'react';
+
+/**
+ * Minimal linear scale contract shared by YearAxis, ZebraLayer, and fixed-width
+ * timeline cutouts. Satisfied by both `d3.ScaleLinear<number, number>` and
+ * `createLinearScale` so Landing Page stays D3-free and SSR-safe.
+ */
+export interface TimelineLinearScale {
+  (year: number): number;
+  domain(): readonly number[];
+  range(): readonly number[];
+}
+
+export function createLinearScale(
+  domain: readonly [number, number],
+  range: readonly [number, number],
+): TimelineLinearScale {
+  const [d0, d1] = domain;
+  const [r0, r1] = range;
+  const span = d1 - d0;
+  const rangeSpan = r1 - r0;
+  return Object.assign(
+    (year: number) => (span === 0 ? r0 : r0 + ((year - d0) / span) * rangeSpan),
+    {
+      domain: () => [d0, d1] as readonly [number, number],
+      range: () => [r0, r1] as readonly [number, number],
+    },
+  );
+}
 
 // Width of the margin strip at each lane's left edge that carries its caption;
 // marks pass under it, and pinned labels keep clear of it.
 export const LANE_CAPTION_GUTTER_PX = 18;
 
 // Year Axis: a ruler bar whose ticks are two layered CSS repeating gradients
-// (decade/century), plus a label row of decade numbers.
+// (decade/century), plus a label row whose step adapts through the ladder
+// below so ticks stay legible across both pannable zoom and fixed cutouts.
 export const DECADE_STEP_YEARS = 10;
 export const QUARTER_CENTURY_STEP_YEARS = 25;
 export const CENTURY_STEP_YEARS = 100;
+export const LABEL_STEP_LADDER_YEARS = [10, 20, 50, 100] as const;
 export const RULER_HEIGHT = 20;
 export const RULER_LABEL_ROW_HEIGHT = 18;
 export const AXIS_HEIGHT = RULER_HEIGHT + RULER_LABEL_ROW_HEIGHT;
@@ -17,12 +46,28 @@ export const DECADE_TICK_HEIGHT_PCT = 55;
 export const CENTURY_TICK_HEIGHT_PCT = 100;
 export const MIN_DECADE_LABEL_SPACING_PX = 40;
 
-// Shared SVG Mark geometry constants across TimelineCanvas and ProfileTimeline.
+export function selectYearAxisLabelStep(pixelsPerYear: number): number {
+  for (const step of LABEL_STEP_LADDER_YEARS) {
+    if (pixelsPerYear * step >= MIN_DECADE_LABEL_SPACING_PX) return step;
+  }
+  return CENTURY_STEP_YEARS;
+}
+
+// Shared SVG Mark geometry and row-layout constants across TimelineCanvas,
+// ProfileTimeline, and CuriosityFigure.
 export const PERIOD_LINE_HEIGHT = 6;
 export const HIT_AREA_PADDING_PX = 4;
 export const SELECTION_HALO_PX = 8;
 export const SELECTED_LINE_HEIGHT_PX = 9;
 export const SELECTED_POINT_RADIUS_PX = 7;
+export const ROW_GAP = 8;
+export const LANE_PADDING_Y = 12;
+export const LABEL_TEXT_HEIGHT_PX = 13;
+export const PERSON_LABEL_GAP = 2;
+export const MILESTONES_MARKER_LABEL_GAP = 4;
+export const HOVER_LABEL_SCALE = 1.15;
+export const PERSON_ROW_PITCH =
+  LABEL_TEXT_HEIGHT_PX + PERSON_LABEL_GAP + PERIOD_LINE_HEIGHT + ROW_GAP;
 
 export interface ApproxDotSpec {
   readonly dx: number;
@@ -69,7 +114,7 @@ export interface ZebraLayerMetrics {
  * lifespan-fitted, BCE, CE, or crossing year 0).
  */
 export function computeZebraStyles(
-  xScale: d3.ScaleLinear<number, number>,
+  xScale: TimelineLinearScale,
 ): ZebraLayerMetrics {
   const [domainStart = 0] = xScale.domain();
   const totalWidth = xScale.range()[1] ?? 0;

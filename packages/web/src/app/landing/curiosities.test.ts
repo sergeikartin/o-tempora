@@ -80,9 +80,10 @@ test('each curiosity window holds the part of the story it tells', () => {
   for (const curiosity of CURIOSITIES) {
     const [from, to] = curiosity.window;
     expect(from).toBeLessThan(to);
-    for (const tick of curiosity.ticks) {
-      expect(tick).toBeGreaterThanOrEqual(from);
-      expect(tick).toBeLessThan(to);
+    for (const mark of curiosity.marks) {
+      const endYear = mark.end?.year ?? mark.start.year;
+      expect(endYear).toBeGreaterThanOrEqual(from);
+      expect(mark.start.year).toBeLessThanOrEqual(to);
     }
   }
 });

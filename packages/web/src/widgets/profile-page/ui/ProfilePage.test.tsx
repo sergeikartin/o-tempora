@@ -469,3 +469,70 @@ test('tracks low-cardinality analytics events for Profile Page interactions', ()
     target: 'timeline',
   });
 });
+
+test('direct timeline hover avoids selection halo while card hover and click apply it, and bottom lane reports vertical overflow', () => {
+  const { container } = render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={PROFILE}
+      dataset={DATASET}
+    />,
+  );
+
+  // Direct timeline hover highlights the event row below without setting data-mark-selected on the mark itself
+  const eventMark = screen.getByRole('button', { name: /Italian Wars/i });
+  fireEvent.mouseEnter(eventMark);
+  expect(eventMark.getAttribute('data-mark-selected')).toBeNull();
+  expect(
+    container.querySelector('[data-event-highlighted="true"]'),
+  ).toBeTruthy();
+  fireEvent.mouseLeave(eventMark);
+
+  // Hovering the matching World Event row below cross-highlights the timeline mark with data-mark-selected
+  const eventLink = screen.getByRole('link', { name: /Italian Wars/i });
+  fireEvent.mouseEnter(eventLink);
+  expect(eventMark.getAttribute('data-mark-selected')).toBe('true');
+  fireEvent.mouseLeave(eventLink);
+  expect(eventMark.getAttribute('data-mark-selected')).toBeNull();
+
+  // Direct hover on a Key Moment mark does not set data-mark-selected; hovering its card below does
+  const momentMark = screen.getByRole('button', { name: /The Last Supper/i });
+  fireEvent.mouseEnter(momentMark);
+  expect(momentMark.getAttribute('data-mark-selected')).toBeNull();
+  fireEvent.mouseLeave(momentMark);
+
+  const momentCard = container.querySelector('#moment-1');
+  expect(momentCard).toBeTruthy();
+  if (momentCard) {
+    fireEvent.mouseEnter(momentCard);
+    expect(momentMark.getAttribute('data-mark-selected')).toBe('true');
+    fireEvent.mouseLeave(momentCard);
+    expect(momentMark.getAttribute('data-mark-selected')).toBeNull();
+  }
+
+  // Bottom World Events lane exposes data-has-more-below when vertically scrollable
+  const eventsLane = container.querySelector<HTMLElement>(
+    '[data-profile-events-lane]',
+  );
+  expect(eventsLane).toBeTruthy();
+  if (eventsLane) {
+    Object.defineProperty(eventsLane, 'clientHeight', {
+      value: 100,
+      configurable: true,
+    });
+    Object.defineProperty(eventsLane, 'scrollHeight', {
+      value: 260,
+      configurable: true,
+    });
+    Object.defineProperty(eventsLane, 'scrollTop', {
+      value: 0,
+      writable: true,
+      configurable: true,
+    });
+    fireEvent.scroll(eventsLane);
+    expect(eventsLane.dataset.hasMoreBelow).toBe('true');
+    eventsLane.scrollTop = 160;
+    fireEvent.scroll(eventsLane);
+    expect(eventsLane.dataset.hasMoreBelow).toBe('false');
+  }
+});
