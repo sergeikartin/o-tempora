@@ -31,7 +31,7 @@ English is served from the domain root; every other locale gets its own `/<local
 
 Each route is canonical. `hreflang` pairs the same page kind across locales (`x-default` points to `/` on Landing/Timeline and to `/<slug>/` on Profile Pages). `dist/sitemap.xml` is generated at build time with all Landing, Timeline, and Profile Page routes.
 
-A Landing Page language switch preserves the chosen Curiosity hash. The timeline switch in the Top Bar carries `?e=<slug>` for the open entity. On a Profile Page, the language switch navigates to the sibling locale’s Profile Page when available or falls back to that locale’s `/timeline/?e=<slug>`. The Landing Page action appends `#moment-<n>` or `#fact-<n>` to the destination Profile Page URL. [Profile Anchors](../packages/web/docs/adr/0021-entity-links-can-open-a-profile-passage.md)
+A Landing Page language switch preserves the chosen Curiosity hash. The timeline switch in the Top Bar carries `?e=<slug>` for the open entity. On a Profile Page, the language switch navigates to the sibling locale’s Profile Page when available or falls back to that locale’s `/timeline/?e=<slug>`. The Landing Page action appends `#moment-<n>` or `#fact-<n>` to the destination Profile Page URL. [Dedicated Profile Page routes](adr/0013-dedicated-profile-page-routes.md)
 
 ## 404 page
 

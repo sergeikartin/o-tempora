@@ -7,7 +7,7 @@ related_targets: ["src/app/landing/LandingPage.module.css"]
 
 # Landing page (/ and /ru/)
 
-Mode: Persuade. A visitor arriving from a shared link can open the selected story’s passage on the timeline. Dates come from the published dataset and each historical connection is documented in the linked Profile.
+Mode: Persuade. A visitor arriving from a shared link can open the selected story’s passage on its Profile Page. Dates come from the published dataset and each historical connection is documented in the linked Profile.
 
 ## Direction contract
 

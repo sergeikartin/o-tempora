@@ -1,6 +1,7 @@
 ---
-status: accepted
+status: superseded
 supersedes: 0002-fame-tier-drives-zoom.md
+superseded-by: ../../../../docs/adr/0006-detail-level-merges-data-depth-and-payload-tier.md
 ---
 
 # Manual sidebar fame-score filters replace zoom-coupled Fame Tier

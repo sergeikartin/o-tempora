@@ -167,7 +167,7 @@ components:
 
 ## Colors
 
-Token values and palette order are listed in [Design tokens](docs/design-tokens.md).
+Token values and palette order are listed in [Design tokens](../docs/design-tokens.md).
 
 ### Primary
 - **Oxblood Seal** (#8a2a1a): The only accent. Active pill border, reached Detail Level pips, primary button fill, search-match emphasis, the minimap viewport rectangle and the scrubber thumb. 6.4:1 or better as text on parchment and ledger paper.
@@ -217,7 +217,7 @@ A full-viewport canvas read left to right, with the Focus Range as a 72px headin
 
 Spacing is a short ladder of 4, 6, 8, 10, 12, 16, 20 and 24px. Controls sit 8px from canvas corners, cards are inset 12px, and sections are separated by 24px. At 960px and below the Top Bar wraps to two rows (search, Filters and Help, then the language switch and Detail Level) and drops the wordmark, the Filters Panel and the detail panel become bottom sheets (80vh max) over a scrim, the Focus Range shrinks to 32px, and the minimap gives way to the scrubber. Zoom buttons are hidden on coarse pointers in favour of pinch.
 
-Background texture is a faint 25-year zebra wash with century seams in Control Border at 45%. There are no gradients and no imagery in chrome; entity photos appear only in the detail panel.
+Background texture is a faint 25-year zebra wash with century seams in Control Border at 45%. There are no gradients and no imagery in chrome; entity photos appear only in the detail panel and Profile Pages.
 
 ## Elevation & Depth
 
@@ -247,7 +247,7 @@ Round where the hand touches, gentle where it reads. Pills, inputs, close button
 
 ### Search
 - **Style:** Same pill language as filters (White Sheet, Control Border, fully round, 6px/10px padding). Placeholder in Faded Ink.
-- **Results:** White Sheet dropdown with Hairline border and 12px radius. Rows use a 6px radius and Ledger Paper on hover or when active. The 10px uppercase lane badge uses Faded Ink and matched text uses Oxblood at weight 700. Results from deeper levels name the required Detail Level below the match in 11px Faded Ink.
+- **Results:** White Sheet dropdown with Hairline border and 12px radius. Rows use a 6px radius and Ledger Paper on hover or when active. The 10px uppercase lane badge uses Faded Ink and matched text uses Oxblood at weight 700.
 
 ### Detail Level Switch
 - **Style:** One pill, 32px tall: a Faded Ink "Detail Level" prefix, the selected level's name in Ink at 600, four 10×4px pips (one per level reached, Oxblood; the rest Hairline) and a `▾` glyph. White Sheet fill, 1px Control Border, hover to Ledger Paper with a Faded Ink border. Open, it takes the active-pill treatment (Oxblood border plus inset ring, Ledger Paper fill) and the glyph flips.
@@ -262,10 +262,11 @@ Round where the hand touches, gentle where it reads. Pills, inputs, close button
 - **Text link:** Underlined Faded Ink at 12px, darkening to Ink on hover.
 
 ### Cards and Panels
-- **Profile sources:** Key Moments and Deep Facts with a source show an underlined Faded Ink "Source ↗" link below the passage, 12px type, darkening to Ink on hover with a Deep Oxblood focus ring. Links open in a new tab and have 44px touch targets on coarse pointers. Passages without a source omit the link.
+- **Profile sources:** Key Moments and Interesting Facts with a source show an underlined Faded Ink "Source ↗" link below the passage on Profile Pages, 11px type, darkening to Ink on hover with a Deep Oxblood focus ring. Links open in a new tab. Passages without a source omit the link.
 - **Corner style:** 12px; panel edges square against the viewport; mobile sheet 8px on its top corners.
 - **Background:** Ledger Paper with a 1px Hairline border. Floating cards carry the Card shadow.
-- **Detail panel:** 440px right drawer, 260px image slot (200px when a Profile is shown), 20px body padding, name in Fraunces and tagline italic in Faded Ink pinned to the top of the scroll over a Hairline rule that appears once content passes beneath, a 200ms slide. A Profile replaces the Description with its overview, then three sections under Eyebrow headings separated by a Hairline rule: Key Moments as a Hairline thread of lane-coloured marks (a dot for a moment, a round-capped line for a span) with the date, a 600 title and a paragraph whose `**bold**` runs are weight 600; Deep Facts as Parchment wells (12px radius, no border or shadow), a legend carrying a Strong Rule-outlined "Legend" tag; Connections as rows (lane swatch, name, one-sentence reason, `›`) that open the target, a target below the current Detail Level marked with the Detail Level switch's four pips in Faded Ink and "Appears at <level>". The Wikipedia button sits in a sticky footer under a Hairline rule. A Profile Anchor scrolls the matching passage into view and marks it in the panel.
+- **Detail panel:** 440px right drawer, 260px image slot, 20px body padding, sticky header (name in Fraunces, dates, italic tagline in Faded Ink, plus an oxblood pill "Open Profile Page →" action for profiled entities) over a Hairline rule that appears once content passes beneath, a 200ms slide. Shows the Profile overview (for direct `/timeline/?e=<slug>` visits to profiled entities) or Wikipedia Description, the Wikipedia button, and a dashed Parchment "Profile in progress" notice for unprofiled entities.
+- **Profile Page:** Dedicated reading view (`/<slug>/` and `/ru/<slug>/`) with a Masthead (portrait/image, name, dates, tagline, overview, "View on Timeline" and Wikipedia actions), a sticky timeline sharing the parchment surface, `ZebraLayer`, `YearAxis`, `LaneCaption`, and mark geometry, Ledger Paper cards for Key Moments and Interesting Facts (legends carry a filled Oxblood "Legend" pill badge; `#moment-<n>` / `#fact-<n>` Profile Anchors scroll to and highlight the matching passage), and a filterable World Around Them section for contemporaries, Connections, and World Events.
 
 ### Timeline Marks and Year Axis (signature)
 - **Marks:** Round-cap lines and dots at 0.8 opacity at rest, 1 on hover and selection. Lane labels 11px Ink, the label scaling 1.15 on hover.

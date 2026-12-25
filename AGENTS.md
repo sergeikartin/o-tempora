@@ -22,7 +22,7 @@ Read the package’s `AGENTS.md` before working there. Edit `AGENTS.md` as the s
 |---|---|
 | [docs/product-scope.md](docs/product-scope.md) | Making a scope or UX call |
 | [docs/troubleshooting.md](docs/troubleshooting.md) | Debugging wrong Conflict start years, dev hydration mismatches, or a blank built page |
-| [docs/config-variables.md](docs/config-variables.md) | Touching Locale routing, Detail Level dataset loading, or web debug controls |
+| [docs/config-variables.md](docs/config-variables.md) | Touching Locale routing or Detail Level dataset loading |
 | [docs/observability.md](docs/observability.md) | Adding or changing tracked errors or analytics events |
 | [docs/deployment.md](docs/deployment.md) | Touching build plugins, routes, CI, or GitHub Pages deploy |
 | [docs/adr/](docs/adr/) | Making a system-wide architectural call, or recording one (check `packages/<package>/docs/adr/` for package-scoped decisions) |

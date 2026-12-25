@@ -1,6 +1,7 @@
 ---
-status: accepted
+status: superseded
 supersedes: 0019-url-carries-one-entity-and-arrival-fits-it.md
+superseded-by: ../../../../docs/adr/0013-dedicated-profile-page-routes.md
 ---
 
 # Entity Links can open a Profile passage
