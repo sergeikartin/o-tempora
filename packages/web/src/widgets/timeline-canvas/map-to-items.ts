@@ -94,7 +94,9 @@ export function personPixelInterval(
   return { start: x1, end: Math.max(x2, x1 + labelWidth) };
 }
 
-export const PINNED_LABEL_INSET_PX = LANE_CAPTION_GUTTER_PX + 8;
+// Inset past the lane caption gutter and into the left fade mask so pinned
+// labels stay legible instead of starting faded at the gutter edge.
+export const PINNED_LABEL_INSET_PX = LANE_CAPTION_GUTTER_PX + 24;
 
 export interface PersonLayout {
   id: string;
