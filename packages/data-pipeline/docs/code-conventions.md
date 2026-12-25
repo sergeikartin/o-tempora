@@ -13,5 +13,6 @@ Shared cross-package conventions: [`.claude/rules/code-conventions.md`](../../..
 
 ## Layout
 
-- `src/fetch/` → `src/transform/` → `src/output/` follow the dataset stage order; `src/profile-model/` is the shared zero-downstream Profile contract leaf (Zod handoff schemas, `ProfileSubject`/`DateSpan`, committed-Profile storage and invariant validation); `src/profiles/` sits outside the core pipeline (Profile CLI, `.work/` workflow, and source cache), depending one-way on `src/output/` and `src/profile-model/`.
+- `src/fetch/` → `src/transform/` → `src/output/` follow the dataset stage order, with `src/output/` strictly terminal (no other module imports from it). `src/transform/` owns scoring, tagging, inclusion, Slug assignment, and canonical `ProfileSubject` assembly (`assemble.ts`).
+- `src/profile-model/` is the shared zero-downstream Profile contract leaf (Zod handoff schemas, `ProfileSubject`/`DateSpan`, committed-Profile storage and invariant validation). `src/profiles/` sits beside `src/output/` (Profile CLI, `.work/` workflow, and source cache), depending one-way on `src/transform/` and `src/profile-model/`.
 - `data/raw/` holds committed raw snapshots and approved Profiles; `.work/` holds gitignored transient Profile drafts, verdicts, and cached sources.

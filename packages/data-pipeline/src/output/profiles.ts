@@ -15,8 +15,8 @@ import {
   type ProfileSubject,
   validateCommittedProfile,
 } from '../profile-model/index.ts';
+import { detailLevelOf } from '../transform/build-entities.ts';
 import { parseKeyMomentYears } from './moment-years.ts';
-import { detailLevelOf } from './write-datasets.ts';
 
 function resolveConnections(
   qid: string,

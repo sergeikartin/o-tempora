@@ -13,7 +13,7 @@ import {
   computeEnglishSourceHash,
   type StoredProfile,
 } from '../profile-model/index.ts';
-import { loadSubjects } from './assemble.ts';
+import { loadSubjects } from '../transform/assemble.ts';
 import { buildDataset } from './index.ts';
 
 const PANTHEON_HEADER =

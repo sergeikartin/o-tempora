@@ -24,16 +24,6 @@ import {
   SUBJECTS_CACHE_PATH,
 } from '../profile-model/index.ts';
 import {
-  RAW_DIR,
-  type TaggedConflict,
-  type TaggedMilestone,
-  type TaggedPerson,
-  transformConflicts,
-  transformMilestones,
-  transformPeople,
-} from '../transform/index.ts';
-import { assertNoReservedSlugs, assignSlugs } from './slugs.ts';
-import {
   type BuiltEntity,
   buildConflicts,
   buildMilestones,
@@ -41,7 +31,17 @@ import {
   capitalizeInitial,
   type DropReport,
   detailLevelOf,
-} from './write-datasets.ts';
+} from './build-entities.ts';
+import {
+  RAW_DIR,
+  type TaggedConflict,
+  type TaggedMilestone,
+  type TaggedPerson,
+  transformConflicts,
+  transformMilestones,
+  transformPeople,
+} from './index.ts';
+import { assertNoReservedSlugs, assignSlugs } from './slugs.ts';
 
 interface ProfileSource {
   qid: string;

@@ -13,12 +13,13 @@ import {
   readCommittedProfiles,
   SUBJECTS_CACHE_PATH,
 } from '../profile-model/index.ts';
-import { RAW_DIR } from '../transform/index.ts';
 import {
   assembleEntities,
   statSubjectInputs,
   writeSubjectsCache,
-} from './assemble.ts';
+} from '../transform/assemble.ts';
+import type { DropReport } from '../transform/build-entities.ts';
+import { RAW_DIR } from '../transform/index.ts';
 import {
   computeInputsHash,
   isBuildFresh,
@@ -38,7 +39,6 @@ import {
 } from './row-assignment.ts';
 import {
   buildDetailBuckets,
-  type DropReport,
   splitCoreAndExtended,
   stripDetailFields,
 } from './write-datasets.ts';
