@@ -7,10 +7,10 @@
     "node": ">=26.0.0"
   },
   "scripts": {
-    "predev": "npm run paraglide:compile && npm run ensure-data",
-    "dev": "vite",
+    "predev": "npm run ensure-data",
+    "dev": "NODE_USE_ENV_PROXY=1 vite",
     "prebuild": "npm run paraglide:compile && npm run ensure-data",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && NODE_USE_ENV_PROXY=1 vite build",
     "preview": "vite preview",
     "pretypecheck": "npm run paraglide:compile",
     "typecheck": "tsc -b",
@@ -18,13 +18,13 @@
     "lint:fix": "biome check --write .",
     "lint:boundaries": "steiger ./src",
     "pretest": "npm run paraglide:compile && npm run ensure-data",
-    "test": "vitest run",
+    "test": "NODE_USE_ENV_PROXY=1 vitest run",
     "prea11y": "npm run build",
     "a11y": "node scripts/a11y.mjs",
     "preshot": "npm run build",
     "shot": "node scripts/shot.mjs",
     "ensure-data": "npm --prefix ../data-pipeline run ensure-data --silent",
-    "paraglide:compile": "paraglide-js compile --project ./project.inlang --outdir ./src/shared/paraglide --strategy url baseLocale --emit-ts-declarations"
+    "paraglide:compile": "NODE_USE_ENV_PROXY=1 paraglide-js compile --project ./project.inlang --outdir ./src/shared/paraglide --strategy url baseLocale --emit-ts-declarations"
   },
   "dependencies": {
     "@fontsource/archivo": "^5.3.0",

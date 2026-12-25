@@ -2,7 +2,7 @@
 
 ## Locale
 
-Paraglide uses `['url', 'baseLocale']` in `packages/web/vite.config.ts`. Paths under `/ru/` select Russian and other paths use English. One `project.inlang/` config generates gitignored `src/shared/paraglide/`. The web scripts compile Paraglide before dev, build, tests and typechecking so generated types exist before `tsc -b`.
+Paraglide uses `['url', 'baseLocale']` in `packages/web/vite.config.ts`. Paths under `/ru/` select Russian and other paths use English. One `project.inlang/` config generates gitignored `src/shared/paraglide/`. The web scripts compile Paraglide before build, tests and typechecking so generated types exist before `tsc -b` (`dev` compiles via the Vite plugin).
 
 ## Detail Level
 
