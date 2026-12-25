@@ -11,10 +11,10 @@ Your **main chat session acts as Coordinator** (default batch size: **3 QIDs**),
 | Coordinator (main chat) | Lightweight (`Gemini Helium (Low)` / `haiku` / `gpt-6.1-terra` low) — CLI orchestration only | — (this playbook) |
 | `profile-writer` | Flagship (`Gemini Neon (High)`, `Medium` for `revise` / `opus` / `gpt-6.2-sol` high) | [profile-writer.md](../prompts/profile-writer.md) |
 | `profile-checker` | Flagship (`Gemini Neon (High)`, `Medium` for `recheck` / `opus` / `gpt-6.2-sol` high) | [profile-checker.md](../prompts/profile-checker.md) |
-| `profile-translator` | Mid-tier (`flash` / `sonnet` / `gpt-6.2-sol` medium) | [profile-translator.md](../prompts/profile-translator.md) |
-| `profile-translation-checker` | Mid-tier (`flash` / `sonnet` / `gpt-6.2-sol` medium) | [profile-translation-checker.md](../prompts/profile-translation-checker.md) |
+| `profile-translator` | Mid-tier (`Gemini Helium (Medium)` / `sonnet` / `gpt-6.2-sol` medium) | [profile-translator.md](../prompts/profile-translator.md) |
+| `profile-translation-checker` | Mid-tier (`Gemini Helium (Medium)` / `sonnet` / `gpt-6.2-sol` medium) | [profile-translation-checker.md](../prompts/profile-translation-checker.md) |
 
-- **AGY pinning:** Keep `model: inherit` in `.agents/agents/profile-writer.md` and `profile-checker.md` — fixed frontmatter tiers (`pro`, `flash`) override `invoke_subagent`’s `Model` argument, and `.agents/agents/*.md` edits only apply in a new session. When pinning a model in the brief, include its exact provenance fields so the worker records them in `.work/<QID>/`: `Gemini Neon (High)` → `gemini-4-neon` + `high`; `Gemini Neon (Medium)` → `gemini-4-neon` + `medium` (for `writerModel`/`revisorModel`/`checkerModel` and `*ThinkingLevel`).
+- **AGY pinning:** Keep `model: inherit` in `.agents/agents/profile-writer.md`, `profile-checker.md`, `profile-translator.md`, and `profile-translation-checker.md` — fixed frontmatter tiers (`pro`, `flash`) override `invoke_subagent`’s `Model` argument, and `.agents/agents/*.md` edits only apply in a new session. When pinning a model in the brief, include its exact provenance fields so the worker records them in `.work/<QID>/`: `Gemini Neon (High)` → `gemini-4-neon` + `high`; `Gemini Neon (Medium)` → `gemini-4-neon` + `medium`; `Gemini Helium (Medium)` → `gemini-4-helium` + `medium` (for `writerModel`/`revisorModel`/`checkerModel`/`translatorModel` and `*ThinkingLevel`).
 - **Codex option:** `gpt-6.2-astra` (`medium`) works for writer/checker; `gpt-6.2-sol` (`high`) uses fewer tokens.
 - **Network commands:** `prepare` and `fetch-source` need outbound network access (run outside the sandbox in sandboxed harnesses).
 

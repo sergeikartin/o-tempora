@@ -1,7 +1,7 @@
 ---
 name: profile-translator
 description: Translates an approved English Profile into natural Russian in .work/<QID>/.
-model: flash
+model: inherit
 mainAgent: false
 subagent: true
 tools:
