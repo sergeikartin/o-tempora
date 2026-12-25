@@ -1,4 +1,4 @@
-import { lazy, Suspense, use, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { useOccupationDomainFilter } from '../features/filter-by-occupation-domain';
 import { useRegionFilter } from '../features/filter-by-region';
 import { useConflictsMilestonesFilter } from '../features/filter-conflicts-milestones';
@@ -16,7 +16,6 @@ import {
   visibleMilestones,
   visiblePeople,
 } from '../shared/lib/entity';
-import { trackEvent } from '../shared/lib/track-event';
 import { m } from '../shared/paraglide/messages.js';
 import { ErrorBoundary } from '../shared/ui';
 import {
@@ -26,21 +25,12 @@ import {
 import { TimelineCanvas } from '../widgets/timeline-canvas';
 import { TopBar } from '../widgets/top-bar';
 import styles from './App.module.css';
-import { type LocaleDatasets, localeDatasetsPromise } from './locale-datasets';
+import { AppChrome } from './AppChrome';
+import { type DatasetLoader, defaultDatasetLoader } from './datasets';
 import { useSelectionNavigation } from './use-selection-navigation';
 
-// Both paint nothing until opened; lazy-loading keeps their code out of the
-// bundle that must parse and execute before the initial timeline paint.
-const AboutPanel = lazy(() =>
-  import('../widgets/about-panel').then((mod) => ({
-    default: mod.AboutPanel,
-  })),
-);
-const HelpPanel = lazy(() =>
-  import('../widgets/help-panel').then((mod) => ({
-    default: mod.HelpPanel,
-  })),
-);
+// Paints nothing until an entity is opened; lazy-loading keeps its code out of
+// the bundle that must parse and execute before the initial timeline paint.
 const DetailPanel = lazy(() =>
   import('../widgets/detail-panel').then((mod) => ({
     default: mod.DetailPanel,
@@ -54,20 +44,16 @@ import detailPanelStyles from '../widgets/detail-panel/ui/DetailPanel.module.css
 void detailPanelStyles.panel;
 
 interface AppProps {
-  // Only the prerender supplies datasets directly. It cannot use runtime locale detection.
-  initialDatasets?: LocaleDatasets;
+  datasetLoader?: DatasetLoader;
   contentStore?: EntityContentStore;
 }
 
-export function App({ initialDatasets, contentStore }: AppProps = {}) {
+export function App({ datasetLoader, contentStore }: AppProps = {}) {
   return (
     <>
       <h1 className={styles.srOnly}>{m.siteTitle()}</h1>
       <Suspense fallback={<div className={styles.loading} />}>
-        <AppContent
-          initialDatasets={initialDatasets}
-          contentStore={contentStore}
-        />
+        <AppContent datasetLoader={datasetLoader} contentStore={contentStore} />
       </Suspense>
     </>
   );
@@ -85,11 +71,10 @@ function isEntityHidden(selection: TimelineEntity, filters: ActiveFilters) {
 }
 
 function AppContent({
-  initialDatasets,
+  datasetLoader = defaultDatasetLoader,
   contentStore = defaultEntityContentStore,
 }: AppProps) {
-  const coreDatasets = initialDatasets ?? use(localeDatasetsPromise);
-  const navigation = useSelectionNavigation(coreDatasets);
+  const navigation = useSelectionNavigation(datasetLoader);
   const {
     datasets,
     detailLevel,
@@ -126,27 +111,6 @@ function AppContent({
     selectedRegions,
     selectedConflictsMilestonesValues,
   });
-  const [isAboutOpen, setIsAboutOpen] = useState(false);
-  const [isHelpOpen, setIsHelpOpen] = useState(false);
-
-  useEffect(() => {
-    function handleKeyDown(event: KeyboardEvent) {
-      if (event.key !== '?' || event.ctrlKey || event.metaKey || event.altKey)
-        return;
-      const target = event.target;
-      if (
-        target instanceof HTMLElement &&
-        (target.isContentEditable ||
-          ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName))
-      )
-        return;
-      if (document.querySelector('[aria-modal="true"]')) return;
-      setIsHelpOpen(true);
-      trackEvent('help_open', { via: 'key' });
-    }
-    document.addEventListener('keydown', handleKeyDown);
-    return () => document.removeEventListener('keydown', handleKeyDown);
-  }, []);
 
   const { anchor, findBySlug } = navigation;
   const {
@@ -207,89 +171,75 @@ function AppContent({
   );
 
   return (
-    <div className={styles.layout}>
-      <TopBar
-        selectedLevelId={detailLevel.id}
-        onSelectDetailLevel={navigation.selectDetailLevel}
-        loadingLevelIds={navigation.loadingLevelIds}
-        searchQuery={searchQuery}
-        onSearchQueryChange={(query) => {
-          if (query.trim()) navigation.clearSearchOpenError();
-          setSearchQuery(query);
-        }}
-        searchStatus={searchStatus}
-        searchOpenStatus={
-          navigation.isOpeningSearchResult
-            ? 'opening'
-            : navigation.searchOpenFailed
-              ? 'open-failed'
-              : undefined
-        }
-        searchResults={searchResults}
-        onSelectSearchResult={navigation.openSearchResult}
-        selectedDomains={selectedDomains}
-        onToggleDomain={toggleDomain}
-        selectedRegions={selectedRegions}
-        onToggleRegion={toggleRegion}
-        selectedConflictsMilestonesValues={selectedConflictsMilestonesValues}
-        onToggleConflictsMilestonesValue={toggleConflictsMilestonesValue}
-        switchLanguageHref={navigation.siblingLocaleHref}
-        onOpenHelp={() => {
-          setIsHelpOpen(true);
-          trackEvent('help_open', { via: 'link' });
-        }}
-      />
-      <main className={styles.main}>
-        <ErrorBoundary
-          fallback={
-            <div className={styles.timelineError}>
-              {m.timelineErrorFallback()}
-            </div>
-          }
-        >
-          <TimelineCanvas
-            people={datasets.people}
-            conflicts={datasets.conflicts}
-            milestones={datasets.milestones}
-            fameScoreValues={fameScoreValues}
+    <AppChrome>
+      {(openHelp) => (
+        <div className={styles.layout}>
+          <TopBar
+            selectedLevelId={detailLevel.id}
+            onSelectDetailLevel={navigation.selectDetailLevel}
+            loadingLevelIds={navigation.loadingLevelIds}
+            searchQuery={searchQuery}
+            onSearchQueryChange={(query) => {
+              if (query.trim()) navigation.clearSearchOpenError();
+              setSearchQuery(query);
+            }}
+            searchStatus={searchStatus}
+            searchOpenStatus={
+              navigation.isOpeningSearchResult
+                ? 'opening'
+                : navigation.searchOpenFailed
+                  ? 'open-failed'
+                  : undefined
+            }
+            searchResults={searchResults}
+            onSelectSearchResult={navigation.openSearchResult}
             selectedDomains={selectedDomains}
+            onToggleDomain={toggleDomain}
             selectedRegions={selectedRegions}
+            onToggleRegion={toggleRegion}
             selectedConflictsMilestonesValues={
               selectedConflictsMilestonesValues
             }
-            surfacedSlugs={surfacedSlugs}
-            onEntityClick={navigation.openMark}
-            selectedEntity={navigation.selectedRef}
-            selectedSpan={selectedSpan}
-            searchJumpTarget={navigation.panTarget}
-            arrivalFit={navigation.arrivalFit}
+            onToggleConflictsMilestonesValue={toggleConflictsMilestonesValue}
+            switchLanguageHref={navigation.siblingLocaleHref}
+            onOpenHelp={openHelp}
           />
-        </ErrorBoundary>
-      </main>
-      <Suspense fallback={null}>
-        <DetailPanel
-          member={panelMember}
-          onOpenConnection={navigation.openConnection}
-          onClose={navigation.close}
-        />
-      </Suspense>
-      <Suspense fallback={null}>
-        <HelpPanel
-          isOpen={isHelpOpen}
-          onClose={() => setIsHelpOpen(false)}
-          onOpenAbout={() => {
-            setIsHelpOpen(false);
-            setIsAboutOpen(true);
-            trackEvent('about_open');
-          }}
-        />
-      </Suspense>
-      <Suspense fallback={null}>
-        <AboutPanel
-          isOpen={isAboutOpen}
-          onClose={() => setIsAboutOpen(false)}
-        />
-      </Suspense>
-    </div>
+          <main className={styles.main}>
+            <ErrorBoundary
+              fallback={
+                <div className={styles.timelineError}>
+                  {m.timelineErrorFallback()}
+                </div>
+              }
+            >
+              <TimelineCanvas
+                people={datasets.people}
+                conflicts={datasets.conflicts}
+                milestones={datasets.milestones}
+                fameScoreValues={fameScoreValues}
+                selectedDomains={selectedDomains}
+                selectedRegions={selectedRegions}
+                selectedConflictsMilestonesValues={
+                  selectedConflictsMilestonesValues
+                }
+                surfacedSlugs={surfacedSlugs}
+                onEntityClick={navigation.openMark}
+                selectedEntity={navigation.selectedRef}
+                selectedSpan={selectedSpan}
+                searchJumpTarget={navigation.panTarget}
+                arrivalFit={navigation.arrivalFit}
+              />
+            </ErrorBoundary>
+          </main>
+          <Suspense fallback={null}>
+            <DetailPanel
+              member={panelMember}
+              onOpenConnection={navigation.openConnection}
+              onClose={navigation.close}
+            />
+          </Suspense>
+        </div>
+      )}
+    </AppChrome>
   );
 }

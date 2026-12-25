@@ -66,7 +66,7 @@ async function withSsrServer<T>(
       path.resolve(resolvedConfig.root, 'src/shared/paraglide/runtime.js'),
     );
     // Must land before any module that reads getLocale() at import time
-    // (locale-datasets.ts's localeDatasetsPromise, config/routes.ts) evaluates.
+    // (config/routes.ts) evaluates.
     runtime.overwriteGetLocale(() => locale);
     return await render(server);
   } finally {
@@ -93,7 +93,7 @@ async function renderDefaultViewportHtml(
   return withSsrServer(locale, resolvedConfig, async (server) => {
     const [
       { App },
-      { localeDatasetsPromise },
+      { createViteDatasetLoader },
       { buildXScale, REFERENCE_PIXELS_PER_YEAR },
       { DEFAULT_VIEWPORT_START_YEAR },
     ] = await Promise.all([
@@ -101,7 +101,7 @@ async function renderDefaultViewportHtml(
         path.resolve(resolvedConfig.root, 'src/app/App.tsx'),
       ),
       server.ssrLoadModule(
-        path.resolve(resolvedConfig.root, 'src/app/locale-datasets.ts'),
+        path.resolve(resolvedConfig.root, 'src/app/datasets.ts'),
       ),
       server.ssrLoadModule(
         path.resolve(
@@ -113,12 +113,11 @@ async function renderDefaultViewportHtml(
         path.resolve(resolvedConfig.root, 'src/shared/config/viewport.ts'),
       ),
     ]);
-    const datasets = await localeDatasetsPromise;
+    const datasetLoader = createViteDatasetLoader({ locale });
+    await datasetLoader.loadCore();
     const { scale } = buildXScale(REFERENCE_PIXELS_PER_YEAR);
     return {
-      appHtml: await renderToHtml(
-        createElement(App, { initialDatasets: datasets }),
-      ),
+      appHtml: await renderToHtml(createElement(App, { datasetLoader })),
       scrollContainerTargetLeft: scale(DEFAULT_VIEWPORT_START_YEAR),
       defaultStartYear: DEFAULT_VIEWPORT_START_YEAR,
       pixelsPerYear: REFERENCE_PIXELS_PER_YEAR,

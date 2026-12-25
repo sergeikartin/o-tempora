@@ -1,7 +1,18 @@
-import { act, waitFor } from '@testing-library/react';
+import type { Profile } from '@o-tempora/shared-types';
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  waitFor,
+  within,
+} from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import { createMemoryEntityContentStore } from '../shared/api';
+import * as routes from '../shared/config';
 import type { Person } from '../shared/types';
-import type { LocaleDatasets } from './locale-datasets';
+import { App } from './App';
+import { createMemoryDatasetLoader, type LocaleDatasets } from './datasets';
 
 function person(
   id: string,
@@ -63,7 +74,7 @@ const yearWithoutASummer = {
   fameScore: 72,
   tagline: '1816 volcanic winter',
 };
-const shelleyProfile = {
+const shelleyProfile: Profile = {
   overview: 'Mary Shelley overview',
   keyMoments: [],
   interestingFacts: [],
@@ -83,33 +94,35 @@ const extended: LocaleDatasets = {
   milestones: [yearWithoutASummer],
 };
 
-// Fresh module graph per test: the real module's extended promise resolves
-// once and stays resolved, which would leak progressive-loading state between
-// tests.
-async function renderApp({ delayOnDemand = false } = {}) {
-  vi.resetModules();
-  const requestExtendedLoad = vi.fn();
+async function renderApp({
+  delayOnDemand = false,
+  profiles = {},
+}: {
+  delayOnDemand?: boolean;
+  profiles?: Record<string, Profile>;
+} = {}) {
   let resolveExtended: () => void = () => {};
-  vi.doMock('./locale-datasets', () => ({
-    localeDatasetsPromise: Promise.resolve(base),
-    extendedDatasetPromise: new Promise((resolve) => {
-      resolveExtended = () => resolve(extended);
-    }),
-    requestExtendedLoad: () => {
-      requestExtendedLoad();
-      if (!delayOnDemand) resolveExtended();
-    },
-  }));
-  const rtl = await import('@testing-library/react');
-  const { App } = await import('./App');
-  let view!: ReturnType<typeof rtl.render>;
+  const extendedEntry = delayOnDemand
+    ? new Promise<LocaleDatasets>((resolve) => {
+        resolveExtended = () => resolve(extended);
+      })
+    : extended;
+  const datasetLoader = createMemoryDatasetLoader({
+    core: base,
+    extended: extendedEntry,
+    waitForRequest: true,
+  });
+  const requestExtended = vi.spyOn(datasetLoader, 'requestExtended');
+  const contentStore = createMemoryEntityContentStore({ profiles });
+  let view!: ReturnType<typeof render>;
   await act(async () => {
-    view = rtl.render(<App />);
+    view = render(
+      <App datasetLoader={datasetLoader} contentStore={contentStore} />,
+    );
   });
   return {
     ...view,
-    rtl,
-    requestExtendedLoad,
+    requestExtended,
     resolveExtended,
   };
 }
@@ -135,20 +148,21 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  vi.doUnmock('./locale-datasets');
-  vi.unstubAllGlobals();
+  cleanup();
+  vi.restoreAllMocks();
 });
 
 test('a search requests extended marks, shows results without level badges, and opens without raising Detail Level', async () => {
-  const { container, rtl, requestExtendedLoad, resolveExtended } =
-    await renderApp({ delayOnDemand: true });
-  const view = rtl.within(container);
-  expect(requestExtendedLoad).not.toHaveBeenCalled();
+  const { container, requestExtended, resolveExtended } = await renderApp({
+    delayOnDemand: true,
+  });
+  const view = within(container);
+  expect(requestExtended).not.toHaveBeenCalled();
 
-  rtl.fireEvent.change(view.getByRole('combobox'), {
+  fireEvent.change(view.getByRole('combobox'), {
     target: { value: 'level4' },
   });
-  expect(requestExtendedLoad).toHaveBeenCalled();
+  expect(requestExtended).toHaveBeenCalled();
 
   await act(async () => resolveExtended());
   const option = await view.findByRole('option', { name: /level4/i });
@@ -156,8 +170,8 @@ test('a search requests extended marks, shows results without level badges, and 
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
 
   const search = view.getByRole('combobox');
-  rtl.fireEvent.keyDown(search, { key: 'ArrowDown' });
-  rtl.fireEvent.keyDown(search, { key: 'Enter' });
+  fireEvent.keyDown(search, { key: 'ArrowDown' });
+  fireEvent.keyDown(search, { key: 'Enter' });
 
   await waitFor(() =>
     expect(panelText(container)).toContain('tagline of level4'),
@@ -169,44 +183,37 @@ test('a search requests extended marks, shows results without level badges, and 
 
 test('opens an entity already loaded in core without loading extended marks', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-mainstream');
-  const { container, requestExtendedLoad } = await renderApp();
+  const { container, requestExtended } = await renderApp();
 
   await waitFor(() =>
     expect(panelText(container)).toContain('tagline of mainstream'),
   );
-  expect(requestExtendedLoad).not.toHaveBeenCalled();
+  expect(requestExtended).not.toHaveBeenCalled();
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
 });
 
 test('loads extended marks for an off-level slug without raising Detail Level', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-level4');
-  const { container, requestExtendedLoad } = await renderApp();
+  const { container, requestExtended } = await renderApp();
 
   await waitFor(() =>
     expect(panelText(container)).toContain('tagline of level4'),
   );
-  expect(requestExtendedLoad).toHaveBeenCalled();
+  expect(requestExtended).toHaveBeenCalled();
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
   expect(markOf(container, 'level4')).toBeTruthy();
 });
 
 test('the landing link loads Mary Shelley and surfaces her Connection without raising Detail Level', async () => {
-  vi.stubGlobal(
-    'fetch',
-    vi.fn((url: string) =>
-      Promise.resolve({
-        ok: url.endsWith('profiles/en/mary-shelley.json'),
-        json: async () => shelleyProfile,
-      }),
-    ),
-  );
   window.history.replaceState(null, '', '/timeline/?e=mary-shelley#moment-2');
-  const { container, rtl, requestExtendedLoad } = await renderApp();
+  const { container, requestExtended } = await renderApp({
+    profiles: { 'en/mary-shelley': shelleyProfile },
+  });
 
   await waitFor(() => expect(panelText(container)).toContain('Mary Shelley'));
 
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-  expect(requestExtendedLoad).toHaveBeenCalled();
+  expect(requestExtended).toHaveBeenCalled();
   expect(panelText(container)).not.toContain('Hidden by filters');
   expect(markOf(container, maryShelley.id)).toBeTruthy();
   await waitFor(() =>
@@ -214,7 +221,7 @@ test('the landing link loads Mary Shelley and surfaces her Connection without ra
   );
 
   await act(async () => {
-    rtl.fireEvent.click(
+    fireEvent.click(
       container.querySelector('button[aria-label="Close"]') as Element,
     );
   });
@@ -229,41 +236,39 @@ test('the landing link loads Mary Shelley and surfaces her Connection without ra
 });
 
 test('Search finds Mary Shelley without a level badge and navigates profiled People to their Profile Page', async () => {
-  const { container, rtl } = await renderApp();
-  const routes = await import('../shared/config');
+  const { container } = await renderApp();
   const navSpy = vi.spyOn(routes, 'navigateTo').mockImplementation(() => {});
-  const view = rtl.within(container);
+  const view = within(container);
   const search = view.getByRole('combobox');
-  rtl.fireEvent.change(search, { target: { value: 'Mary Shelley' } });
+  fireEvent.change(search, { target: { value: 'Mary Shelley' } });
   const option = await view.findByRole('option', { name: /Mary Shelley/i });
   expect(option.textContent).not.toContain('Appears at');
 
-  rtl.fireEvent.keyDown(search, { key: 'ArrowDown' });
-  rtl.fireEvent.keyDown(search, { key: 'Enter' });
+  fireEvent.keyDown(search, { key: 'ArrowDown' });
+  fireEvent.keyDown(search, { key: 'Enter' });
 
   await waitFor(() => expect(navSpy).toHaveBeenCalledWith('/mary-shelley/'));
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-  navSpy.mockRestore();
 });
 
 test('an unknown slug opens the timeline with no panel and drops the slug from the URL', async () => {
   window.history.replaceState(null, '', '/?e=no-such-slug');
-  const { container, requestExtendedLoad } = await renderApp();
+  const { container, requestExtended } = await renderApp();
 
   await waitFor(() => expect(window.location.search).toBe(''));
-  expect(requestExtendedLoad).toHaveBeenCalled();
+  expect(requestExtended).toHaveBeenCalled();
   expect(panelText(container)).not.toContain('tagline of');
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
 });
 
 test('selecting an entity pushes an entry, Back closes the panel and forward reopens it', async () => {
-  const { container, rtl } = await renderApp();
+  const { container } = await renderApp();
   const lengthBefore = window.history.length;
 
   const mark = container.querySelector('[data-entity-id="mainstream"]');
   expect(mark).toBeTruthy();
   await act(async () => {
-    rtl.fireEvent.click(mark as Element);
+    fireEvent.click(mark as Element);
   });
   await waitFor(() =>
     expect(panelText(container)).toContain('tagline of mainstream'),
@@ -289,14 +294,14 @@ test('selecting an entity pushes an entry, Back closes the panel and forward reo
 
 test('closing the panel replaces the entry instead of adding one', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-mainstream');
-  const { container, rtl } = await renderApp();
+  const { container } = await renderApp();
   await waitFor(() =>
     expect(panelText(container)).toContain('tagline of mainstream'),
   );
   const lengthBefore = window.history.length;
 
   await act(async () => {
-    rtl.fireEvent.click(
+    fireEvent.click(
       container.querySelector('button[aria-label="Close"]') as Element,
     );
   });
@@ -307,23 +312,23 @@ test('closing the panel replaces the entry instead of adding one', async () => {
 
 test('the language switch carries the open entity to the sibling locale', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-mainstream');
-  const { container, rtl } = await renderApp();
+  const { container } = await renderApp();
   await waitFor(() =>
     expect(panelText(container)).toContain('tagline of mainstream'),
   );
 
-  const link = rtl.within(container).getByRole('link', { name: 'Русский' });
-  rtl.fireEvent.pointerDown(link);
-  rtl.fireEvent.pointerUp(link);
+  const link = within(container).getByRole('link', { name: 'Русский' });
+  fireEvent.pointerDown(link);
+  fireEvent.pointerUp(link);
 
   expect(link.getAttribute('href')).toBe('/ru/timeline/?e=slug-of-mainstream');
   expect(window.location.search).toBe('?e=slug-of-mainstream');
 });
 
 test('the language switch has no entity when nothing is open', async () => {
-  const { container, rtl } = await renderApp();
+  const { container } = await renderApp();
 
-  const link = rtl.within(container).getByRole('link', { name: 'Русский' });
+  const link = within(container).getByRole('link', { name: 'Русский' });
   expect(link.getAttribute('href')).toBe('/ru/timeline/');
 });
 
@@ -364,14 +369,14 @@ test.each([[{}], [{ shiftKey: true }]])(
   'a click (%o) replaces the Selection without adding history',
   async (modifiers) => {
     window.history.replaceState(null, '', '/?e=slug-of-mainstream');
-    const { container, rtl } = await renderApp();
+    const { container } = await renderApp();
     await waitFor(() =>
       expect(panelText(container)).toContain('tagline of mainstream'),
     );
     const lengthBefore = window.history.length;
 
     await act(async () => {
-      rtl.fireEvent.click(markOf(container, 'third'), modifiers);
+      fireEvent.click(markOf(container, 'third'), modifiers);
     });
 
     await waitFor(() =>
@@ -385,22 +390,22 @@ test.each([[{}], [{ shiftKey: true }]])(
 
 test('lowering Detail Level keeps the active Selection surfaced until closed', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-modest');
-  const { container, rtl } = await renderApp();
+  const { container } = await renderApp();
   await waitFor(() =>
     expect(panelText(container)).toContain('tagline of modest'),
   );
   expect(panelText(container)).not.toContain('Hidden by filters');
 
   await act(async () => {
-    rtl.fireEvent.click(
+    fireEvent.click(
       container.querySelector(
         'fieldset[aria-label="Detail Level"] > button',
       ) as Element,
     );
   });
   await act(async () => {
-    rtl.fireEvent.click(
-      rtl.within(container).getByRole('button', { name: /^Legendary/ }),
+    fireEvent.click(
+      within(container).getByRole('button', { name: /^Legendary/ }),
     );
   });
 
@@ -409,7 +414,7 @@ test('lowering Detail Level keeps the active Selection surfaced until closed', a
   expect(markOf(container, 'modest')).toBeTruthy();
 
   await act(async () => {
-    rtl.fireEvent.click(
+    fireEvent.click(
       container.querySelector('button[aria-label="Close"]') as Element,
     );
   });

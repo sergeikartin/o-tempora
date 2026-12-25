@@ -5,7 +5,7 @@ import '@fontsource/archivo/700.css';
 import '@fontsource/fraunces/600.css';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { App } from './app';
-import { localeDatasetsPromise } from './app/locale-datasets';
+import { defaultDatasetLoader } from './app/datasets';
 import { initMonitoring } from './shared/lib/init-monitoring';
 import './app/global.css';
 
@@ -15,7 +15,7 @@ const rootElement = document.getElementById('root');
 if (!rootElement) throw new Error('index.html is missing #root');
 // The prerender has data already. Wait for the client data to avoid suspending
 // during hydration and mismatching that markup. An empty root needs a fresh render.
-localeDatasetsPromise.then(() => {
+defaultDatasetLoader.loadCore().then(() => {
   if (rootElement.hasChildNodes()) {
     hydrateRoot(rootElement, <App />);
   } else {

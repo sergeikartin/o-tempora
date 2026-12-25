@@ -17,21 +17,26 @@ import {
 } from '../shared/lib/entity';
 import { trackEvent } from '../shared/lib/track-event';
 import type { ArrivalFit } from '../widgets/timeline-canvas';
-import type { LocaleDatasets } from './locale-datasets';
-import { useDetailLevelDatasets } from './use-detail-level-datasets';
+import {
+  type DatasetLoader,
+  defaultDatasetLoader,
+  useLocaleDatasets,
+} from './datasets';
 
 type ViewportMove =
   | { kind: 'pan'; target: SelectedEntityRef }
   | { kind: 'fit'; target: ArrivalFit };
 
-export function useSelectionNavigation(base: LocaleDatasets) {
+export function useSelectionNavigation(
+  datasetLoader: DatasetLoader = defaultDatasetLoader,
+) {
   const {
     datasets,
     extendedStatus,
     loadingLevelIds,
     requestLevel,
     requestExtended,
-  } = useDetailLevelDatasets(base);
+  } = useLocaleDatasets(datasetLoader);
 
   const { values: fameScoreValues, level, setLevel } = useFameScoreFilters();
   const {

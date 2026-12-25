@@ -1,7 +1,17 @@
-import { act, waitFor } from '@testing-library/react';
+import type { Profile } from '@o-tempora/shared-types';
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  waitFor,
+  within,
+} from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import { createMemoryEntityContentStore } from '../shared/api';
 import type { Person } from '../shared/types';
-import type { LocaleDatasets } from './locale-datasets';
+import { App } from './App';
+import { createMemoryDatasetLoader, type LocaleDatasets } from './datasets';
 
 function person(
   id: string,
@@ -37,12 +47,13 @@ const connection = (id: string) => ({
   slug: `slug-of-${id}`,
   name: id,
   reason: `why ${id}`,
-  lane: 'people',
+  lane: 'people' as const,
 });
 
-const profiles: Record<string, unknown> = {
+const profiles: Record<string, Profile> = {
   'slug-of-origin': {
     overview: 'overview of origin',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Origin',
     keyMoments: [],
     interestingFacts: [],
     connections: [
@@ -53,12 +64,14 @@ const profiles: Record<string, unknown> = {
   },
   'slug-of-shown': {
     overview: 'overview of shown',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Shown',
     keyMoments: [],
     interestingFacts: [],
     connections: [connection('origin')],
   },
   'slug-of-deeper': {
     overview: 'overview of deeper',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Deeper',
     keyMoments: [],
     interestingFacts: [],
     connections: [],
@@ -66,36 +79,25 @@ const profiles: Record<string, unknown> = {
 };
 
 async function renderApp({ delayExtended = false } = {}) {
-  vi.resetModules();
-  vi.stubGlobal(
-    'fetch',
-    vi.fn((url: string) => {
-      const slug = url.replace(/^.*\//, '').replace('.json', '');
-      return Promise.resolve({
-        ok: slug in profiles,
-        json: () => Promise.resolve(profiles[slug]),
-      });
-    }),
-  );
   let resolveExtended = () => {};
-  const extendedDatasetPromise = delayExtended
+  const extendedEntry = delayExtended
     ? new Promise<LocaleDatasets>((resolve) => {
         resolveExtended = () => resolve(extended);
       })
-    : Promise.resolve(extended);
-  const requestExtendedLoad = vi.fn();
-  vi.doMock('./locale-datasets', () => ({
-    localeDatasetsPromise: Promise.resolve(base),
-    extendedDatasetPromise,
-    requestExtendedLoad,
-  }));
-  const rtl = await import('@testing-library/react');
-  const { App } = await import('./App');
-  let view!: ReturnType<typeof rtl.render>;
-  await act(async () => {
-    view = rtl.render(<App />);
+    : extended;
+  const datasetLoader = createMemoryDatasetLoader({
+    core: base,
+    extended: extendedEntry,
   });
-  return { ...view, rtl, requestExtendedLoad, resolveExtended };
+  const requestExtended = vi.spyOn(datasetLoader, 'requestExtended');
+  const contentStore = createMemoryEntityContentStore({ profiles });
+  let view!: ReturnType<typeof render>;
+  await act(async () => {
+    view = render(
+      <App datasetLoader={datasetLoader} contentStore={contentStore} />,
+    );
+  });
+  return { ...view, requestExtended, resolveExtended };
 }
 
 function panelText(container: HTMLElement) {
@@ -125,19 +127,19 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  vi.doUnmock('./locale-datasets');
-  vi.unstubAllGlobals();
+  cleanup();
+  vi.restoreAllMocks();
 });
 
 test('opening a Connection pushes a history entry and Back returns to the previous panel', async () => {
-  const { container, rtl } = await renderApp();
+  const { container } = await renderApp();
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of origin'),
   );
   const lengthBefore = window.history.length;
 
   await act(async () => {
-    rtl.fireEvent.click(connectionButton(container, 'shown'));
+    fireEvent.click(connectionButton(container, 'shown'));
   });
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of shown'),
@@ -156,20 +158,19 @@ test('opening a Connection pushes a history entry and Back returns to the previo
 });
 
 test('a Connection clicked before its dataset arrives opens when the target loads', async () => {
-  const { container, rtl, requestExtendedLoad, resolveExtended } =
-    await renderApp({
-      delayExtended: true,
-    });
+  const { container, requestExtended, resolveExtended } = await renderApp({
+    delayExtended: true,
+  });
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of origin'),
   );
   const lengthBefore = window.history.length;
-  requestExtendedLoad.mockClear();
+  requestExtended.mockClear();
 
   await act(async () => {
-    rtl.fireEvent.click(connectionButton(container, 'deeper'));
+    fireEvent.click(connectionButton(container, 'deeper'));
   });
-  expect(requestExtendedLoad).toHaveBeenCalled();
+  expect(requestExtended).toHaveBeenCalled();
   expect(window.location.search).toBe('?e=slug-of-origin');
   expect(window.history.length).toBe(lengthBefore);
 
@@ -188,7 +189,7 @@ test('a Connection clicked before its dataset arrives opens when the target load
 });
 
 test('a newer Connection supersedes one waiting on its dataset', async () => {
-  const { container, rtl, resolveExtended } = await renderApp({
+  const { container, resolveExtended } = await renderApp({
     delayExtended: true,
   });
   await waitFor(() =>
@@ -196,10 +197,10 @@ test('a newer Connection supersedes one waiting on its dataset', async () => {
   );
 
   await act(async () => {
-    rtl.fireEvent.click(connectionButton(container, 'deeper'));
+    fireEvent.click(connectionButton(container, 'deeper'));
   });
   await act(async () => {
-    rtl.fireEvent.click(connectionButton(container, 'shown'));
+    fireEvent.click(connectionButton(container, 'shown'));
   });
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of shown'),
@@ -211,7 +212,7 @@ test('a newer Connection supersedes one waiting on its dataset', async () => {
 });
 
 test('a Connection below the current Detail Level shows no level badge, surfaces on the timeline, and opens without raising Detail Level', async () => {
-  const { container, rtl } = await renderApp();
+  const { container } = await renderApp();
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of origin'),
   );
@@ -228,7 +229,7 @@ test('a Connection below the current Detail Level shows no level badge, surfaces
   );
 
   await act(async () => {
-    rtl.fireEvent.click(connectionButton(container, 'deeper'));
+    fireEvent.click(connectionButton(container, 'deeper'));
   });
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of deeper'),
@@ -238,7 +239,7 @@ test('a Connection below the current Detail Level shows no level badge, surfaces
   expect(container.querySelector('[data-entity-id="deeper"]')).toBeTruthy();
 
   await act(async () => {
-    rtl.fireEvent.click(
+    fireEvent.click(
       container.querySelector('button[aria-label="Close"]') as Element,
     );
   });
@@ -248,20 +249,18 @@ test('a Connection below the current Detail Level shows no level badge, surfaces
 });
 
 test('a Filter that hides a Connection target does not remove it from the list', async () => {
-  const { container, rtl } = await renderApp();
+  const { container } = await renderApp();
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of origin'),
   );
 
   await act(async () => {
-    rtl.fireEvent.click(
-      rtl.within(container).getByRole('button', { name: /^Filters/ }),
+    fireEvent.click(
+      within(container).getByRole('button', { name: /^Filters/ }),
     );
   });
   await act(async () => {
-    rtl.fireEvent.click(
-      rtl.within(container).getByLabelText('Filter by Sports'),
-    );
+    fireEvent.click(within(container).getByLabelText('Filter by Sports'));
   });
   await waitFor(() =>
     expect(container.querySelector('[data-entity-id="artist"]')).toBeNull(),

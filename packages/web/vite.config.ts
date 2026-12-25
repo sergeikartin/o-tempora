@@ -18,7 +18,7 @@ import { profilesStaticPlugin } from './vite-plugins/profiles-static.ts';
 // Rollup inputs, so one `vite build` emits the landing pages (`/`, `/ru/`,
 // loading `src/landing.tsx`) and timeline pages (`/timeline/`, `/ru/timeline/`,
 // loading `src/main.tsx`), sharing JS/CSS chunks (docs/deployment.md,
-// docs/adr/0007). `locale-datasets.ts` does the per-locale dynamic data
+// docs/adr/0007). `src/app/datasets.ts` does the per-locale dynamic data
 // imports that keep each timeline page load single-language.
 export default defineConfig({
   base: '/',

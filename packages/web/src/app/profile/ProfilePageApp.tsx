@@ -1,13 +1,5 @@
-import type { MarkDataset, Profile } from '@o-tempora/shared-types';
-import {
-  lazy,
-  Suspense,
-  use,
-  useCallback,
-  useEffect,
-  useMemo,
-  useState,
-} from 'react';
+import type { Profile } from '@o-tempora/shared-types';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   type SearchResult,
   useTimelineSearch,
@@ -38,24 +30,13 @@ import {
   ProfilePage,
 } from '../../widgets/profile-page';
 import { TopBar } from '../../widgets/top-bar';
+import { AppChrome } from '../AppChrome';
 import {
-  extendedDatasetPromise,
-  type LocaleDatasets,
-  localeDatasetsPromise,
-  requestExtendedLoad,
-} from '../locale-datasets';
+  type DatasetLoader,
+  defaultDatasetLoader,
+  useLocaleDatasets,
+} from '../datasets';
 import styles from './ProfilePageApp.module.css';
-
-const AboutPanel = lazy(() =>
-  import('../../widgets/about-panel').then((mod) => ({
-    default: mod.AboutPanel,
-  })),
-);
-const HelpPanel = lazy(() =>
-  import('../../widgets/help-panel').then((mod) => ({
-    default: mod.HelpPanel,
-  })),
-);
 
 function parseSlugFromLocation(): string {
   return (
@@ -74,34 +55,23 @@ function hasSiblingLocaleProfileInHead(locale: 'en' | 'ru'): boolean {
   );
 }
 
-function mergeDatasets(
-  core: LocaleDatasets,
-  extended: LocaleDatasets | null,
-): MarkDataset {
-  if (!extended) return core;
-  return {
-    people: [...core.people, ...extended.people],
-    conflicts: [...core.conflicts, ...extended.conflicts],
-    milestones: [...core.milestones, ...extended.milestones],
-  };
-}
-
 export interface ProfilePageAppProps {
+  datasetLoader?: DatasetLoader;
   contentStore?: EntityContentStore;
 }
 
 export function ProfilePageApp({
+  datasetLoader = defaultDatasetLoader,
   contentStore = defaultEntityContentStore,
 }: ProfilePageAppProps = {}) {
-  const coreDatasets = use(localeDatasetsPromise);
+  // Load extended dataset right away so contemporaries, events, and Search
+  // cover all Detail Levels.
+  const { datasets, extendedStatus } = useLocaleDatasets(datasetLoader, {
+    eagerExtended: true,
+  });
   const locale = getLocale();
   const slug = useMemo(() => parseSlugFromLocation(), []);
 
-  const [extendedDatasets, setExtendedDatasets] =
-    useState<LocaleDatasets | null>(null);
-  const [extendedStatus, setExtendedStatus] = useState<
-    'loading' | 'ready' | 'failed'
-  >('loading');
   const cachedProfile = slug
     ? contentStore.getCachedProfile(locale, slug)
     : undefined;
@@ -116,30 +86,9 @@ export function ProfilePageApp({
     () => readEntityLinkAnchor(window.location.hash) ?? undefined,
   );
   const [searchQuery, setSearchQuery] = useState('');
-  const [isHelpOpen, setIsHelpOpen] = useState(false);
-  const [isAboutOpen, setIsAboutOpen] = useState(false);
 
   const retryProfile = useCallback(() => {
     setProfileAttempt((n) => n + 1);
-  }, []);
-
-  // Load extended dataset right away so contemporaries, events, and Search cover all Detail Levels.
-  useEffect(() => {
-    let cancelled = false;
-    requestExtendedLoad();
-    extendedDatasetPromise.then(
-      (ext) => {
-        if (cancelled) return;
-        setExtendedDatasets(ext);
-        setExtendedStatus('ready');
-      },
-      () => {
-        if (!cancelled) setExtendedStatus('failed');
-      },
-    );
-    return () => {
-      cancelled = true;
-    };
   }, []);
 
   // Fetch the subject's static Profile JSON through the shared store.
@@ -195,31 +144,6 @@ export function ProfilePageApp({
     return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
-  // '?' opens Help modal just like on the Timeline.
-  useEffect(() => {
-    function handleKeyDown(event: KeyboardEvent) {
-      if (event.key !== '?' || event.ctrlKey || event.metaKey || event.altKey)
-        return;
-      const target = event.target;
-      if (
-        target instanceof HTMLElement &&
-        (target.isContentEditable ||
-          ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName))
-      )
-        return;
-      if (document.querySelector('[aria-modal="true"]')) return;
-      setIsHelpOpen(true);
-      trackEvent('help_open', { via: 'key' });
-    }
-    document.addEventListener('keydown', handleKeyDown);
-    return () => document.removeEventListener('keydown', handleKeyDown);
-  }, []);
-
-  const datasets = useMemo(
-    () => mergeDatasets(coreDatasets, extendedDatasets),
-    [coreDatasets, extendedDatasets],
-  );
-
   const subject = useMemo(
     () => (slug ? findEntity(datasets, { slug }) : null),
     [datasets, slug],
@@ -272,70 +196,51 @@ export function ProfilePageApp({
   }, [locale, slug]);
 
   return (
-    <div className={styles.shell}>
-      <TopBar
-        searchQuery={searchQuery}
-        onSearchQueryChange={setSearchQuery}
-        searchResults={searchResults}
-        searchStatus={searchStatus}
-        onSelectSearchResult={handleSelectSearchResult}
-        onOpenHelp={() => {
-          setIsHelpOpen(true);
-          trackEvent('help_open', { via: 'button' });
-        }}
-        switchLanguageHref={languageSwitchHref}
-      />
-
-      <ErrorBoundary fallback={m.timelineErrorFallback()}>
-        {env && profile ? (
-          <ProfilePage env={env} profile={profile} anchor={anchor} />
-        ) : !slug || (extendedStatus === 'ready' && !subject) ? (
-          <main className={styles.statusBox}>
-            <p className={styles.statusText}>{m.profileNotFound()}</p>
-            <a className={styles.statusLink} href={TIMELINE_HREF}>
-              {m.profileBackToTimeline()}
-            </a>
-          </main>
-        ) : profileFailed ? (
-          <main className={styles.statusBox}>
-            <p className={styles.statusText}>{m.detailsLoadFailed()}</p>
-            <button
-              type="button"
-              className={styles.retryButton}
-              onClick={retryProfile}
-            >
-              {m.detailsRetry()}
-            </button>
-            <a className={styles.statusLink} href={TIMELINE_HREF}>
-              {m.profileBackToTimeline()}
-            </a>
-          </main>
-        ) : (
-          <main className={styles.statusBox} aria-busy="true">
-            <p className={styles.statusText}>{m.profileLoading()}</p>
-          </main>
-        )}
-      </ErrorBoundary>
-
-      <Suspense fallback={null}>
-        {isHelpOpen && (
-          <HelpPanel
-            isOpen={isHelpOpen}
-            onClose={() => setIsHelpOpen(false)}
-            onOpenAbout={() => {
-              setIsHelpOpen(false);
-              setIsAboutOpen(true);
-              trackEvent('about_open');
-            }}
+    <AppChrome>
+      {(openHelp) => (
+        <div className={styles.shell}>
+          <TopBar
+            searchQuery={searchQuery}
+            onSearchQueryChange={setSearchQuery}
+            searchResults={searchResults}
+            searchStatus={searchStatus}
+            onSelectSearchResult={handleSelectSearchResult}
+            onOpenHelp={openHelp}
+            switchLanguageHref={languageSwitchHref}
           />
-        )}
-        {isAboutOpen && (
-          <AboutPanel
-            isOpen={isAboutOpen}
-            onClose={() => setIsAboutOpen(false)}
-          />
-        )}
-      </Suspense>
-    </div>
+
+          <ErrorBoundary fallback={m.timelineErrorFallback()}>
+            {env && profile ? (
+              <ProfilePage env={env} profile={profile} anchor={anchor} />
+            ) : !slug || (extendedStatus === 'ready' && !subject) ? (
+              <main className={styles.statusBox}>
+                <p className={styles.statusText}>{m.profileNotFound()}</p>
+                <a className={styles.statusLink} href={TIMELINE_HREF}>
+                  {m.profileBackToTimeline()}
+                </a>
+              </main>
+            ) : profileFailed ? (
+              <main className={styles.statusBox}>
+                <p className={styles.statusText}>{m.detailsLoadFailed()}</p>
+                <button
+                  type="button"
+                  className={styles.retryButton}
+                  onClick={retryProfile}
+                >
+                  {m.detailsRetry()}
+                </button>
+                <a className={styles.statusLink} href={TIMELINE_HREF}>
+                  {m.profileBackToTimeline()}
+                </a>
+              </main>
+            ) : (
+              <main className={styles.statusBox} aria-busy="true">
+                <p className={styles.statusText}>{m.profileLoading()}</p>
+              </main>
+            )}
+          </ErrorBoundary>
+        </div>
+      )}
+    </AppChrome>
   );
 }

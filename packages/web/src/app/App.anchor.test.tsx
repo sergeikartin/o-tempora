@@ -1,7 +1,16 @@
-import { act, waitFor } from '@testing-library/react';
+import type { Profile } from '@o-tempora/shared-types';
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  waitFor,
+} from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import { createMemoryEntityContentStore } from '../shared/api';
 import type { Person } from '../shared/types';
-import type { LocaleDatasets } from './locale-datasets';
+import { App } from './App';
+import { createMemoryDatasetLoader, type LocaleDatasets } from './datasets';
 
 function person(id: string, fameScore: number): Person {
   return {
@@ -23,9 +32,10 @@ const base: LocaleDatasets = {
   milestones: [],
 };
 
-const profiles: Record<string, unknown> = {
+const profiles: Record<string, Profile> = {
   'slug-of-origin': {
     overview: 'overview of origin',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Origin',
     keyMoments: [
       { date: '1801', title: 'first moment', text: 'a' },
       { date: '1802', title: 'second moment', text: 'b' },
@@ -40,12 +50,12 @@ const profiles: Record<string, unknown> = {
         name: 'other',
         reason: 'why other',
         lane: 'people',
-        detailLevel: 2,
       },
     ],
   },
   'slug-of-other': {
     overview: 'overview of other',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Other',
     keyMoments: [{ date: '1803', title: 'other moment', text: 'c' }],
     interestingFacts: [],
     connections: [],
@@ -55,29 +65,15 @@ const profiles: Record<string, unknown> = {
 const scrollIntoView = vi.fn();
 
 async function renderApp() {
-  vi.resetModules();
-  vi.stubGlobal(
-    'fetch',
-    vi.fn((url: string) => {
-      const slug = url.replace(/^.*\//, '').replace('.json', '');
-      return Promise.resolve({
-        ok: slug in profiles,
-        json: () => Promise.resolve(profiles[slug]),
-      });
-    }),
-  );
-  vi.doMock('./locale-datasets', () => ({
-    localeDatasetsPromise: Promise.resolve(base),
-    extendedDatasetPromise: Promise.resolve({ ...base, people: [] }),
-    requestExtendedLoad: () => {},
-  }));
-  const rtl = await import('@testing-library/react');
-  const { App } = await import('./App');
-  let view!: ReturnType<typeof rtl.render>;
+  const datasetLoader = createMemoryDatasetLoader({ core: base });
+  const contentStore = createMemoryEntityContentStore({ profiles });
+  let view!: ReturnType<typeof render>;
   await act(async () => {
-    view = rtl.render(<App />);
+    view = render(
+      <App datasetLoader={datasetLoader} contentStore={contentStore} />,
+    );
   });
-  return { ...view, rtl };
+  return view;
 }
 
 function panelText(container: HTMLElement) {
@@ -114,7 +110,7 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  vi.doUnmock('./locale-datasets');
+  cleanup();
   vi.unstubAllGlobals();
 });
 
@@ -164,14 +160,14 @@ test.each(['#fact-3', '#moment-0', '#quote-1', '#fact-'])(
 );
 
 test('opening another entity drops the fragment and the accent, and Back restores both', async () => {
-  const { container, rtl } = await openOrigin('#fact-2');
+  const { container } = await openOrigin('#fact-2');
   expect(window.location.hash).toBe('#fact-2');
 
   const connection = Array.from(
     container.querySelectorAll('aside:not([inert]) button'),
   ).find((button) => button.textContent?.includes('why other'));
   await act(async () => {
-    rtl.fireEvent.click(connection as Element);
+    fireEvent.click(connection as Element);
   });
   await waitFor(() =>
     expect(panelText(container)).toContain('overview of other'),
@@ -194,10 +190,10 @@ test('opening another entity drops the fragment and the accent, and Back restore
 });
 
 test('closing the panel drops the fragment', async () => {
-  const { container, rtl } = await openOrigin('#fact-2');
+  const { container } = await openOrigin('#fact-2');
 
   await act(async () => {
-    rtl.fireEvent.click(
+    fireEvent.click(
       container.querySelector('button[aria-label="Close"]') as Element,
     );
   });

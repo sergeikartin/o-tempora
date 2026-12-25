@@ -1,9 +1,18 @@
 import type { Profile } from '@o-tempora/shared-types';
-import { act, cleanup, waitFor } from '@testing-library/react';
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  waitFor,
+  within,
+} from '@testing-library/react';
+import { Suspense } from 'react';
 import { afterEach, expect, test, vi } from 'vitest';
 import { createMemoryEntityContentStore } from '../../shared/api';
 import type { Person } from '../../shared/types';
-import type { LocaleDatasets } from '../locale-datasets';
+import { createMemoryDatasetLoader, type LocaleDatasets } from '../datasets';
+import { ProfilePageApp } from './ProfilePageApp';
 
 const ada: Person = {
   id: 'p-ada',
@@ -17,14 +26,26 @@ const ada: Person = {
   hasProfile: true,
 };
 
+const shelley: Person = {
+  id: 'p-shelley',
+  slug: 'mary-shelley',
+  name: 'Mary Shelley',
+  lifespan: { start: { year: 1797 }, end: { year: 1851 } },
+  occupationDomain: 'arts',
+  regionTags: ['northern-europe'],
+  fameScore: 79.4,
+  tagline: 'Author of Frankenstein',
+  hasProfile: true,
+};
+
 const base: LocaleDatasets = {
   people: [ada],
   conflicts: [],
   milestones: [],
 };
 
-const empty: LocaleDatasets = {
-  people: [],
+const extended: LocaleDatasets = {
+  people: [shelley],
   conflicts: [],
   milestones: [],
 };
@@ -44,38 +65,44 @@ const adaProfile: Profile = {
   wikipediaUrl: 'https://en.wikipedia.org/wiki/Ada_Lovelace',
 };
 
+const shelleyProfile: Profile = {
+  overview: 'Wrote Frankenstein at eighteen.',
+  keyMoments: [],
+  interestingFacts: [],
+  connections: [],
+  wikipediaUrl: 'https://en.wikipedia.org/wiki/Mary_Shelley',
+};
+
 async function renderProfilePage(
   pathname: string,
   contentStore: ReturnType<typeof createMemoryEntityContentStore>,
+  datasetLoader = createMemoryDatasetLoader({
+    core: base,
+    extended,
+    waitForRequest: true,
+  }),
 ) {
   window.history.replaceState(null, '', pathname);
-  vi.resetModules();
-  vi.doMock('../locale-datasets', () => ({
-    localeDatasetsPromise: Promise.resolve(base),
-    extendedDatasetPromise: Promise.resolve(empty),
-    requestExtendedLoad: () => {},
-  }));
-  const rtl = await import('@testing-library/react');
-  const { Suspense } = await import('react');
-  const { ProfilePageApp } = await import('./ProfilePageApp');
-  let view!: ReturnType<typeof rtl.render>;
+  let view!: ReturnType<typeof render>;
   await act(async () => {
-    view = rtl.render(
+    view = render(
       <Suspense fallback={null}>
-        <ProfilePageApp contentStore={contentStore} />
+        <ProfilePageApp
+          datasetLoader={datasetLoader}
+          contentStore={contentStore}
+        />
       </Suspense>,
     );
   });
-  return { ...view, rtl };
+  return view;
 }
 
 afterEach(() => {
   cleanup();
-  vi.doUnmock('../locale-datasets');
   vi.restoreAllMocks();
 });
 
-test('loads the Profile through the injected EntityContentStore', async () => {
+test('loads the Profile through the injected EntityContentStore and DatasetLoader', async () => {
   const store = createMemoryEntityContentStore({
     profiles: { 'en/ada-lovelace': adaProfile },
   });
@@ -85,6 +112,18 @@ test('loads the Profile through the injected EntityContentStore', async () => {
     expect(container.textContent).toContain('First computer programmer.'),
   );
   expect(container.textContent).toContain('Ada Lovelace');
+});
+
+test('eagerly requests extended datasets so extended-tier subjects load', async () => {
+  const store = createMemoryEntityContentStore({
+    profiles: { 'en/mary-shelley': shelleyProfile },
+  });
+  const { container } = await renderProfilePage('/mary-shelley/', store);
+
+  await waitFor(() =>
+    expect(container.textContent).toContain('Wrote Frankenstein at eighteen.'),
+  );
+  expect(container.textContent).toContain('Mary Shelley');
 });
 
 test('shows a retry button when loading fails and recovers on retry', async () => {
@@ -97,14 +136,14 @@ test('shows a retry button when loading fails and recovers on retry', async () =
     profiles: { 'en/ada-lovelace': loader },
   });
 
-  const { container, rtl } = await renderProfilePage('/ada-lovelace/', store);
-  const view = rtl.within(container);
+  const { container } = await renderProfilePage('/ada-lovelace/', store);
+  const view = within(container);
 
   const retryButton = await view.findByRole('button', { name: 'Try again' });
   expect(container.textContent).toContain('Couldn’t load details.');
 
   await act(async () => {
-    rtl.fireEvent.click(retryButton);
+    fireEvent.click(retryButton);
   });
 
   await waitFor(() =>
@@ -116,11 +155,25 @@ test('shows a retry button when loading fails and recovers on retry', async () =
 test('shows Profile not found for an unknown slug without offering retry', async () => {
   vi.spyOn(console, 'error').mockImplementation(() => {});
   const store = createMemoryEntityContentStore();
-  const { container, rtl } = await renderProfilePage('/no-such-slug/', store);
-  const view = rtl.within(container);
+  const { container } = await renderProfilePage('/no-such-slug/', store);
+  const view = within(container);
 
   await waitFor(() =>
     expect(container.textContent).toContain('Profile not found.'),
   );
   expect(view.queryByRole('button', { name: 'Try again' })).toBeNull();
+});
+
+test('? keyboard shortcut opens the Help modal through shared AppChrome', async () => {
+  const store = createMemoryEntityContentStore({
+    profiles: { 'en/ada-lovelace': adaProfile },
+  });
+  const { container } = await renderProfilePage('/ada-lovelace/', store);
+  await waitFor(() =>
+    expect(container.textContent).toContain('First computer programmer.'),
+  );
+
+  fireEvent.keyDown(document, { key: '?' });
+  const dialog = await within(container).findByRole('dialog');
+  expect(dialog.textContent).toContain('About');
 });
