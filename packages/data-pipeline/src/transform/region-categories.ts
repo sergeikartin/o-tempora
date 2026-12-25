@@ -2,8 +2,8 @@ import type { Region } from '@o-tempora/shared-types';
 
 // Wikidata country/state Q-ID -> Region (the UN M49 22 sub-region scheme shared
 // with People's Pantheon-sourced tags; see un-region-categories.ts). Built by
-// hand against the country Q-IDs present in the data (see
-// list-unmapped-countries.ts). Historical polities map to the sub-region their
+// hand against the country Q-IDs present in the data. Historical polities map
+// to the sub-region their
 // territory corresponds to today, not a successor state's: the Byzantine Empire
 // is southern-europe (its Greek/Balkan core), not western-asia (modern Turkey).
 // Where a modern territory maps cleanly onto a Pantheon country name in

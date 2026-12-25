@@ -31,14 +31,8 @@ export function rankByFameScore<
     .sort((a, b) => b.fameScore - a.fameScore);
 }
 
-export const FAME_TIER_MIN_HPI = {
-  generalPublic: 90,
-  educated: 85,
-  specialist: 75,
-} as const;
+export const MIN_HPI = 75;
 
 export function scoreAndRankByHpi<T extends { hpi: number }>(rows: T[]): T[] {
-  return rows
-    .filter((row) => row.hpi >= FAME_TIER_MIN_HPI.specialist)
-    .sort((a, b) => b.hpi - a.hpi);
+  return rows.filter((row) => row.hpi >= MIN_HPI).sort((a, b) => b.hpi - a.hpi);
 }

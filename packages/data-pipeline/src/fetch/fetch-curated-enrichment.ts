@@ -112,23 +112,7 @@ export interface EnrichedMilestone extends EnrichedBase {
   fameArticleUrls?: Partial<Record<PageviewsLanguage, string>>;
 }
 
-interface EnrichmentFields {
-  name?: string;
-  nameRu?: string;
-  sitelinks?: number;
-  wikipediaUrl?: string;
-  articleUrls: Partial<Record<PageviewsLanguage, string>>;
-  countries: string[];
-  image?: string;
-  tagline?: string;
-  taglineRu?: string;
-  approximateDate?: true;
-  endApproximateDate?: true;
-  year?: number;
-  month?: number;
-  endYear?: number;
-  endMonth?: number;
-}
+type EnrichmentFields = Omit<EnrichedBase, 'id'>;
 
 type EnrichedDate = Pick<
   EnrichedBase,

@@ -178,7 +178,7 @@ function isInternalWikipediaHref(href: string): boolean {
 
 function createWikipediaMarkdownConverter(): NodeHtmlMarkdown {
   const converter = new NodeHtmlMarkdown({
-    ignore: [...BASE_IGNORE_TAGS, 'img'],
+    ignore: [...BASE_IGNORE_TAGS],
     maxConsecutiveNewlines: 2,
   });
 

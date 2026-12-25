@@ -40,26 +40,6 @@ function bcOrAd(year: number): { value: number; bc: boolean } {
   return year <= 0 ? { value: 1 - year, bc: true } : { value: year, bc: false };
 }
 
-export function subjectBrief({
-  qid,
-  lane,
-  slug,
-  name,
-  tagline,
-  dateSpan,
-  wikipediaUrl,
-}: ProfileSubject) {
-  return {
-    qid,
-    lane,
-    slug,
-    name,
-    ...(tagline ? { tagline } : {}),
-    dates: formatDates(dateSpan),
-    wikipediaUrl,
-  };
-}
-
 // "1969", "1789–1799", "551–479 BC", "44 BC–AD 14", "1950–present"; "c. "
 // leads an approximate date. A CE year below 1000 is written "AD 476" so it
 // is not read as a bare number.

@@ -891,8 +891,8 @@ test('prepare, promote, and status work end-to-end across EN and RU', async (t) 
     writer: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
     checker: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
   });
-  assert.equal(stored.meta.writerModel, undefined);
-  assert.equal(stored.meta.checkerModel, undefined);
+  assert.equal('writerModel' in storedRaw.meta, false);
+  assert.equal('checkerModel' in storedRaw.meta, false);
   assert.equal(stored.meta.harness, 'codex');
   assert.equal(stored.meta.promptVersion, CURRENT_PROMPT_VERSION);
   assert.equal(stored.meta.promptHash, await computeLocalePromptHash('en'));

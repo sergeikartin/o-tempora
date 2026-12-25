@@ -2,7 +2,6 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
   computeFameScore,
-  FAME_TIER_MIN_HPI,
   rankByFameScore,
   scoreAndRankByHpi,
 } from './score.ts';
@@ -102,26 +101,4 @@ test('scoreAndRankByHpi sorts remaining rows descending by hpi', () => {
     result.map((row) => row.hpi),
     [100, 95, 90],
   );
-});
-
-test('scoreAndRankByHpi tier nesting holds: specialist output is a strict superset of what generalPublic/educated would allow', () => {
-  const rows = [
-    { hpi: 75 },
-    { hpi: 84 },
-    { hpi: 85 },
-    { hpi: 89 },
-    { hpi: 90 },
-    { hpi: 100 },
-  ];
-  const specialist = scoreAndRankByHpi(rows);
-  const generalPublic = rows.filter(
-    (row) => row.hpi >= FAME_TIER_MIN_HPI.generalPublic,
-  );
-  const educated = rows.filter((row) => row.hpi >= FAME_TIER_MIN_HPI.educated);
-
-  assert.equal(generalPublic.length, 2);
-  assert.equal(educated.length, 4);
-  assert.equal(specialist.length, 6);
-  assert.ok(generalPublic.every((row) => educated.includes(row)));
-  assert.ok(educated.every((row) => specialist.includes(row)));
 });

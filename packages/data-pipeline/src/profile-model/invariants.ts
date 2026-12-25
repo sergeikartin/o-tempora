@@ -53,15 +53,6 @@ export function forEachProfileTextField(
   });
 }
 
-export function assertProfileMarkup(
-  content: ProfileMarkupContent,
-  prefix: string,
-): void {
-  forEachProfileTextField(content, (text, fieldPath) => {
-    assertBoldOnlyMarkup(text, `${prefix}: ${fieldPath}`);
-  });
-}
-
 export type ProfileFreshnessResult =
   | { fresh: true }
   | {

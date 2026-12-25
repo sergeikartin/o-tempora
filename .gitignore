@@ -4,9 +4,6 @@ dist/
 .env
 .env.local
 
-# Spartan AI config (contains API keys)
-.spartan/ai.env
-
 # impeccable-ignore-start
 # Ephemeral output, runtime state, and per-dev overrides.
 # The **/ prefix covers .impeccable at the repo root or in a nested workspace.

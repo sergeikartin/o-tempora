@@ -15,9 +15,10 @@ import {
   parsePantheonCsv,
 } from '../fetch/pantheon-row-shape.ts';
 import { validateSparqlResultShape } from '../fetch/validate-sparql-result.ts';
+import { extractWikidataQid } from '../fetch/wikimedia-client.ts';
 import { correctPersonDates } from './person-date-corrections.ts';
 import { rankByFameScore, scoreAndRankByHpi } from './score.ts';
-import { tagCuratedConflict, tagCuratedMilestone } from './tag-milestones.ts';
+import { regionTagsFor } from './tag-milestones.ts';
 import {
   type PantheonPersonTags,
   tagPantheonPerson,
@@ -101,8 +102,6 @@ function loadRaw(rawDir: string, fileName: string) {
   );
 }
 
-const ENTITY_URI_PATTERN = /\/entity\/(Q\d+)$/;
-
 interface PersonEnrichment {
   name?: string;
   nameRu?: string;
@@ -127,9 +126,8 @@ function loadPeopleEnrichmentMap(
   for (const row of raw.results.bindings) {
     const personUri = row.person?.value;
     if (!personUri) continue;
-    const match = ENTITY_URI_PATTERN.exec(personUri);
-    if (!match?.[1]) continue;
-    const id = match[1];
+    const id = extractWikidataQid(personUri);
+    if (!id) continue;
     const existing = map.get(id);
     map.set(id, {
       name: existing?.name ?? row.nameEn?.value,
@@ -227,10 +225,7 @@ export function transformConflicts(rawDir = RAW_DIR): TaggedConflict[] {
   );
 
   const tagged = conflicts.map((conflict) => {
-    const { category, regionTags } = tagCuratedConflict(
-      conflict.category,
-      conflict.countries,
-    );
+    const regionTags = regionTagsFor(conflict.countries);
     return {
       id: conflict.id,
       label: conflict.name ?? '',
@@ -248,7 +243,7 @@ export function transformConflicts(rawDir = RAW_DIR): TaggedConflict[] {
       endMonth: conflict.endMonth,
       sitelinks: conflict.sitelinks ?? 0,
       pageviews: pageviews[conflict.id] ?? 0,
-      category,
+      category: conflict.category,
       regionTags,
       image: conflict.image,
       imageAttribution: imageAttribution[conflict.id],
@@ -289,10 +284,7 @@ export function transformMilestones(rawDir = RAW_DIR): TaggedMilestone[] {
   );
 
   const tagged = milestones.map((milestone) => {
-    const { category, regionTags } = tagCuratedMilestone(
-      milestone.category,
-      milestone.countries,
-    );
+    const regionTags = regionTagsFor(milestone.countries);
     return {
       id: milestone.id,
       label: milestone.name ?? '',
@@ -310,7 +302,7 @@ export function transformMilestones(rawDir = RAW_DIR): TaggedMilestone[] {
       endApproximateDate: milestone.endApproximateDate,
       sitelinks: milestone.fameSitelinks ?? milestone.sitelinks ?? 0,
       pageviews: pageviews[milestone.id] ?? 0,
-      category,
+      category: milestone.category,
       regionTags,
       image: milestone.image,
       imageAttribution: imageAttribution[milestone.id],

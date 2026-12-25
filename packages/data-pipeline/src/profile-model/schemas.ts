@@ -174,11 +174,6 @@ export const ProfileMetaSchema = z.strictObject({
   approvedAt: z.string().trim().min(1),
   sourceHash: z.string().trim().min(1).optional(),
   roles: ProfileRolesSchema.optional(),
-  // Legacy flat fields kept optional so previously committed Profiles remain valid.
-  writerModel: z.string().trim().min(1).optional(),
-  writerThinkingLevel: z.string().trim().min(1).optional(),
-  checkerModel: z.string().trim().min(1).optional(),
-  checkerThinkingLevel: z.string().trim().min(1).optional(),
   harness: ProfileHarnessSchema.optional(),
   promptVersion: z.number().int().positive().optional(),
   promptHash: z.string().trim().min(1).optional(),

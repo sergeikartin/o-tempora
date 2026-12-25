@@ -223,17 +223,12 @@ export async function buildDataset({
     subjects,
   } = assembleEntities({ rawDir });
 
-  logReport(log, 'people.json', people.length, reports.people);
-  logReport(log, 'people.ru.json', peopleRu.length, reports.peopleRu);
-  logReport(log, 'conflicts.json', conflicts.length, reports.conflicts);
-  logReport(log, 'conflicts.ru.json', conflictsRu.length, reports.conflictsRu);
-  logReport(log, 'milestones.json', milestones.length, reports.milestones);
-  logReport(
-    log,
-    'milestones.ru.json',
-    milestonesRu.length,
-    reports.milestonesRu,
-  );
+  logReport(log, 'people (en)', people.length, reports.people);
+  logReport(log, 'people (ru)', peopleRu.length, reports.peopleRu);
+  logReport(log, 'conflicts (en)', conflicts.length, reports.conflicts);
+  logReport(log, 'conflicts (ru)', conflictsRu.length, reports.conflictsRu);
+  logReport(log, 'milestones (en)', milestones.length, reports.milestones);
+  logReport(log, 'milestones (ru)', milestonesRu.length, reports.milestonesRu);
 
   writeSubjectsCache(
     subjects,

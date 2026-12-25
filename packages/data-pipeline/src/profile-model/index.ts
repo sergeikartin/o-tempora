@@ -1,6 +1,5 @@
 export {
   assertBoldOnlyMarkup,
-  assertProfileMarkup,
   type CommittedProfileFindings,
   type CommittedProfileValidationInput,
   checkProfileConnections,
@@ -69,5 +68,4 @@ export {
   type ProfileSubject,
   type ProfileSubjectRu,
   SUBJECT_TYPE,
-  subjectBrief,
 } from './subject.ts';

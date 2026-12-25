@@ -2,7 +2,6 @@ import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
   DETAIL_BUCKET_COUNT,
-  DETAIL_LEVEL_FAME_SCORE_FLOORS,
   detailBucketForSlug,
   type EntityDetails,
   PROFILE_LANES,
@@ -15,7 +14,6 @@ import {
   type ProfileSubject,
   validateCommittedProfile,
 } from '../profile-model/index.ts';
-import { detailLevelOf } from '../transform/build-entities.ts';
 import { parseKeyMomentYears } from './moment-years.ts';
 
 function resolveConnections(
@@ -361,7 +359,7 @@ const DETAIL_LEVELS = [
 ] as const;
 
 export function formatProfilesByDetailLevel(
-  subjects: readonly Pick<ProfileSubject, 'slug' | 'lane' | 'fameScore'>[],
+  subjects: readonly Pick<ProfileSubject, 'slug' | 'detailLevel'>[],
   enSlugs: ReadonlySet<string> | ReadonlyMap<string, unknown>,
   ruSlugs: ReadonlySet<string> | ReadonlyMap<string, unknown>,
 ): string[] {
@@ -371,11 +369,7 @@ export function formatProfilesByDetailLevel(
   >(DETAIL_LEVELS.map(([level]) => [level, { total: 0, en: 0, ru: 0 }]));
 
   for (const subject of subjects) {
-    const level = detailLevelOf(
-      subject.fameScore,
-      DETAIL_LEVEL_FAME_SCORE_FLOORS[subject.lane],
-    );
-    const bucket = counts.get(level);
+    const bucket = counts.get(subject.detailLevel);
     if (!bucket) continue;
     bucket.total += 1;
     if (enSlugs.has(subject.slug)) bucket.en += 1;

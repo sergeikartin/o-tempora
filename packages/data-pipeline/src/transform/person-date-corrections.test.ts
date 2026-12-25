@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { subjectBrief } from '../profile-model/index.ts';
+import { formatDates } from '../profile-model/index.ts';
 import { loadSubjects } from './assemble.ts';
 import { buildPeople } from './build-entities.ts';
 import { transformPeople } from './index.ts';
@@ -26,7 +26,7 @@ test('Newton has consistent Gregorian dates in both locale datasets and Profile 
   assert.ok(subject);
   assert.equal(subject.dateSpan.startYear, 1643);
   assert.equal(subject.dateSpan.endYear, 1727);
-  assert.equal(subjectBrief(subject).dates, '1643–1727');
+  assert.equal(formatDates(subject.dateSpan), '1643–1727');
 
   // Pantheon's full date says 1981 for Titus; its year column correctly says 81.
   assert.equal(rows.find((row) => row.wdId === 'Q1421')?.deathyear, 81);
