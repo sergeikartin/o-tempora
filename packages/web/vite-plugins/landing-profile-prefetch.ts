@@ -8,10 +8,7 @@ type Chunk = Extract<BundleOutput, { type: 'chunk' }>;
 
 // An HTML entry's chunk has the HTML file itself as its facade module; Vite
 // drops that stub from the output, so only what it imports is prefetchable.
-const TIMELINE_ENTRY_HTML: Record<'en' | 'ru', RegExp> = {
-  en: /(?<![\\/]ru)[\\/]timeline[\\/]index\.html$/,
-  ru: /[\\/]ru[\\/]timeline[\\/]index\.html$/,
-};
+const PROFILE_ENTRY_HTML = /[\\/]profile[\\/]index\.html$/;
 
 function staticImportClosure(bundle: Bundle, entry: Chunk): Chunk[] {
   const seen = new Set<string>();
@@ -29,16 +26,15 @@ function staticImportClosure(bundle: Bundle, entry: Chunk): Chunk[] {
   return chunks;
 }
 
-// The landing pages ship no timeline code or data (docs/adr/0007), so the
-// timeline's entry chunk, its static imports, its stylesheets and this
-// locale's eagerly-loaded datasets are listed here as JSON instead; the
-// landing's own script (app/landing/prefetch-timeline.ts) turns them into
-// `<link rel="prefetch">` tags only once the visitor hovers, focuses or
-// touches the call-to-action. Anything the landing itself already loads is
-// left out.
-export function landingTimelinePrefetchPlugin(): Plugin {
+// The landing pages ship no profile-page code or data, and their CTA opens the
+// active Curiosity's Profile Page (`/<slug>/#...`). List the profile entry's
+// JS/CSS closure and this locale's eager `marks.core` dataset chunk as JSON;
+// `app/landing/prefetch-profile.ts` turns them (plus the active slug's HTML and
+// profile JSON) into `<link rel="prefetch">` tags once the visitor shows intent.
+// Anything the landing itself already loads is left out.
+export function landingProfilePrefetchPlugin(): Plugin {
   return {
-    name: 'o-tempora:landing-timeline-prefetch',
+    name: 'o-tempora:landing-profile-prefetch',
     apply: 'build',
     transformIndexHtml: {
       order: 'post',
@@ -50,13 +46,13 @@ export function landingTimelinePrefetchPlugin(): Plugin {
         const chunks = Object.values(bundle).filter(
           (output): output is Chunk => output.type === 'chunk',
         );
-        const timelineEntry = chunks.find(
+        const profileEntry = chunks.find(
           (chunk) =>
             chunk.isEntry &&
             chunk.facadeModuleId !== null &&
-            TIMELINE_ENTRY_HTML[locale].test(chunk.facadeModuleId),
+            PROFILE_ENTRY_HTML.test(chunk.facadeModuleId),
         );
-        if (!timelineEntry) return [];
+        if (!profileEntry) return [];
 
         const alreadyLoaded = new Set<string>();
         if (ctx.chunk) {
@@ -69,9 +65,7 @@ export function landingTimelinePrefetchPlugin(): Plugin {
         }
 
         const scripts = [
-          ...staticImportClosure(bundle, timelineEntry).filter(
-            (chunk) => chunk !== timelineEntry,
-          ),
+          ...staticImportClosure(bundle, profileEntry),
           ...chunks.filter((chunk) => eagerDetailChunkLocale(chunk) === locale),
         ];
         const styles = scripts.flatMap((chunk) => [
@@ -89,18 +83,15 @@ export function landingTimelinePrefetchPlugin(): Plugin {
             fileName,
           })),
         ];
-        const entries: { href: string; as?: string }[] = [
-          { href: locale === 'ru' ? '/ru/timeline/' : '/timeline/' },
-          ...assets
-            .filter(({ fileName }) => !alreadyLoaded.has(fileName))
-            .map(({ href, as }) => ({ href, as })),
-        ];
+        const entries: { href: string; as?: string }[] = assets
+          .filter(({ fileName }) => !alreadyLoaded.has(fileName))
+          .map(({ href, as }) => ({ href, as }));
 
         return [
           {
             tag: 'script',
             injectTo: 'head' as const,
-            attrs: { type: 'application/json', id: 'timeline-prefetch' },
+            attrs: { type: 'application/json', id: 'profile-prefetch' },
             children: JSON.stringify(entries),
           },
         ];

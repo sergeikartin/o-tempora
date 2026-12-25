@@ -6,7 +6,7 @@ import { defineConfig } from 'vitest/config';
 import { criticalCssPlugin } from './vite-plugins/critical-css.ts';
 import { criticalFontPreloadPlugin } from './vite-plugins/critical-font-preload.ts';
 import { eagerDetailModulePreloadPlugin } from './vite-plugins/eager-detail-modulepreload.ts';
-import { landingTimelinePrefetchPlugin } from './vite-plugins/landing-timeline-prefetch.ts';
+import { landingProfilePrefetchPlugin } from './vite-plugins/landing-profile-prefetch.ts';
 import { prerenderDefaultViewportPlugin } from './vite-plugins/prerender-default-viewport.ts';
 import { profileShellsPlugin } from './vite-plugins/profile-shells.ts';
 import { profilesStaticPlugin } from './vite-plugins/profiles-static.ts';
@@ -78,7 +78,7 @@ export default defineConfig({
     }),
     eagerDetailModulePreloadPlugin(),
     criticalFontPreloadPlugin(),
-    landingTimelinePrefetchPlugin(),
+    landingProfilePrefetchPlugin(),
     // Between font preload and critical CSS: the latter's Beasties pass
     // (critical-css.ts) needs the real, class-bearing default-viewport
     // markup already rendered into #root to decide what's critical, not the

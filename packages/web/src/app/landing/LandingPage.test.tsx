@@ -24,14 +24,13 @@ test('links the call-to-action to the open curiosity’s lead entity and the lan
   ).toBe('/ru/');
 });
 
-test('prefetches the timeline only once the call-to-action shows intent', () => {
+test('prefetches the Profile Page assets and active curiosity only once the call-to-action shows intent', () => {
   const manifest = document.createElement('script');
   manifest.type = 'application/json';
-  manifest.id = 'timeline-prefetch';
+  manifest.id = 'profile-prefetch';
   manifest.textContent = JSON.stringify([
-    { href: '/timeline/' },
-    { href: '/assets/main-abc.js', as: 'script' },
-    { href: '/assets/main-abc.css', as: 'style' },
+    { href: '/assets/profile-abc.js', as: 'script' },
+    { href: '/assets/profile-abc.css', as: 'style' },
   ]);
   document.head.append(manifest);
   render(<LandingPage />);
@@ -43,13 +42,31 @@ test('prefetches the timeline only once the call-to-action shows intent', () => 
     screen.getByRole('link', { name: 'See them on the timeline' }),
   );
 
-  const hrefs = [...document.head.querySelectorAll('link[rel="prefetch"]')].map(
-    (link) => link.getAttribute('href'),
+  const hrefs = () =>
+    [...document.head.querySelectorAll('link[rel="prefetch"]')].map((link) =>
+      link.getAttribute('href'),
+    );
+  expect(hrefs()).toEqual([
+    '/assets/profile-abc.js',
+    '/assets/profile-abc.css',
+    '/mary-shelley/',
+    '/profiles/en/mary-shelley.json',
+  ]);
+
+  // Switching to another curiosity prefetches its page + JSON without duplicating shared chunks.
+  fireEvent.click(
+    screen.getByRole('button', { name: 'Vermeer & Leeuwenhoek' }),
   );
-  expect(hrefs).toEqual([
-    '/timeline/',
-    '/assets/main-abc.js',
-    '/assets/main-abc.css',
+  fireEvent.focus(
+    screen.getByRole('link', { name: 'See them on the timeline' }),
+  );
+  expect(hrefs()).toEqual([
+    '/assets/profile-abc.js',
+    '/assets/profile-abc.css',
+    '/mary-shelley/',
+    '/profiles/en/mary-shelley.json',
+    '/johannes-vermeer/',
+    '/profiles/en/johannes-vermeer.json',
   ]);
 });
 

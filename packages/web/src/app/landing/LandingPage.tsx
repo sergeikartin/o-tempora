@@ -12,7 +12,7 @@ import { Logo } from '../../shared/ui';
 import { CuriosityFigure } from './CuriosityFigure';
 import { CURIOSITIES } from './curiosities';
 import styles from './LandingPage.module.css';
-import { prefetchTimeline } from './prefetch-timeline';
+import { prefetchProfile } from './prefetch-profile';
 
 function Chevron({ direction }: { direction: 'left' | 'right' }) {
   return (
@@ -170,9 +170,9 @@ export function LandingPage() {
           <a
             className={styles.cta}
             href={`${profilePageHref(active.lead)}${entityLinkHash(active.anchor)}`}
-            onPointerEnter={prefetchTimeline}
-            onFocus={prefetchTimeline}
-            onTouchStart={prefetchTimeline}
+            onPointerEnter={() => prefetchProfile(active.lead)}
+            onFocus={() => prefetchProfile(active.lead)}
+            onTouchStart={() => prefetchProfile(active.lead)}
             onClick={() =>
               trackEvent('landing_cta_click', { curiosity: active.id })
             }

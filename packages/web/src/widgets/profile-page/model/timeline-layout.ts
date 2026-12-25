@@ -1,5 +1,5 @@
-import * as d3 from 'd3';
 import {
+  createLinearScale,
   LABEL_TEXT_HEIGHT_PX,
   LANE_CAPTION_GUTTER_PX,
   LANE_PADDING_Y,
@@ -8,6 +8,7 @@ import {
   PERSON_LABEL_GAP,
   PERSON_ROW_PITCH,
   ROW_GAP,
+  type TimelineLinearScale,
 } from '../../../shared/config';
 import {
   HORIZONTAL_COLLISION_GAP_PX,
@@ -108,7 +109,7 @@ export interface EventMarkLayout {
 }
 
 export interface ProfileTimelineLayout {
-  xScale: d3.ScaleLinear<number, number>;
+  xScale: TimelineLinearScale;
   domainStart: number;
   domainEnd: number;
   birthX: number;
@@ -143,10 +144,7 @@ export function layoutProfileTimeline(
   const padRight = Math.max(4, Math.round(span * 0.12));
   const domainStart = env.timelineStartYear - padLeft;
   const domainEnd = env.timelineEndYear + padRight;
-  const xScale = d3
-    .scaleLinear()
-    .domain([domainStart, domainEnd])
-    .range([0, totalWidth]);
+  const xScale = createLinearScale([domainStart, domainEnd], [0, totalWidth]);
   const birthX = xScale(env.birthYear);
   const deathX = xScale(env.deathYear);
 
@@ -319,7 +317,7 @@ export function layoutProfileTimeline(
 // drawn directly above the subject mark so lifespans can be compared visually.
 export function layoutProjectedConnection(
   hoveredConnection: HoveredTimelineConnection | null,
-  xScale: d3.ScaleLinear<number, number>,
+  xScale: TimelineLinearScale,
   totalWidth: number,
   subjectLineY: number,
 ): ProjectedConnectionLayout | null {
