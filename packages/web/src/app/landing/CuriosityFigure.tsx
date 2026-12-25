@@ -9,11 +9,7 @@ import {
   PERSON_LABEL_GAP,
   ROW_GAP,
 } from '../../shared/config';
-import {
-  formatYearMonth,
-  formatYearRange,
-  yearMonthToFractionalYear,
-} from '../../shared/lib/date';
+import { yearMonthToFractionalYear } from '../../shared/lib/date';
 import {
   LEFT_EDGE_PADDING_PX,
   placeHorizontalMark,
@@ -39,11 +35,6 @@ const AXIS_EDGE_INSETS = {
   right: 4,
 } as const;
 
-interface LabelLine {
-  namePart?: string;
-  datePart?: string;
-}
-
 interface PlacedCuriosityMark {
   mark: CuriosityMark;
   isPoint: boolean;
@@ -51,22 +42,19 @@ interface PlacedCuriosityMark {
   x2: number;
   labelX: number;
   labelAnchor: 'start' | 'end';
-  lines: readonly LabelLine[];
+  lines: readonly string[];
   markerY: number;
   labelY: number;
 }
 
-function splitNameBalanced(
-  name: string,
-  trailingChars = 0,
-): [string, string] | null {
+function splitNameBalanced(name: string): [string, string] | null {
   const words = name.trim().split(/\s+/);
   if (words.length < 2) return null;
   let bestIndex = 1;
   let bestMax = Number.POSITIVE_INFINITY;
   for (let i = 1; i < words.length; i++) {
     const firstLen = words.slice(0, i).join(' ').length;
-    const secondLen = words.slice(i).join(' ').length + trailingChars;
+    const secondLen = words.slice(i).join(' ').length;
     const maxLen = Math.max(firstLen, secondLen);
     if (maxLen < bestMax) {
       bestMax = maxLen;
@@ -81,59 +69,23 @@ function splitNameBalanced(
 
 function layoutCuriosityLabel(
   name: string,
-  dateText: string,
   availableWidth: number,
-): { lines: readonly LabelLine[]; widthPx: number } {
-  const singleLineWidth = estimateLabelWidthPx(`${name} ${dateText}`) + 8;
-  if (singleLineWidth <= availableWidth) {
-    return {
-      lines: [{ namePart: name, datePart: dateText }],
-      widthPx: singleLineWidth,
-    };
-  }
+): { lines: readonly string[]; widthPx: number } {
   const nameWidth = estimateLabelWidthPx(name) + 8;
-  const dateWidth = estimateLabelWidthPx(dateText) + 8;
   if (nameWidth <= availableWidth) {
-    return {
-      lines: [{ namePart: name }, { datePart: dateText }],
-      widthPx: Math.max(nameWidth, dateWidth),
-    };
+    return { lines: [name], widthPx: nameWidth };
   }
-  // Prefer a 2-line split balancing line 1 against line 2 + inline date.
-  const splitWithDate = splitNameBalanced(name, dateText.length + 1);
-  if (splitWithDate) {
-    const [first, second] = splitWithDate;
-    const line1Width = estimateLabelWidthPx(first) + 8;
-    const line2Width = estimateLabelWidthPx(`${second} ${dateText}`) + 8;
-    const twoLineWidth = Math.max(line1Width, line2Width);
-    if (twoLineWidth <= availableWidth) {
-      return {
-        lines: [{ namePart: first }, { namePart: second, datePart: dateText }],
-        widthPx: twoLineWidth,
-      };
-    }
-  }
-  // If 2 lines with date still exceed availableWidth (narrow phone beside a
-  // centered point dot), wrap the name across 2 balanced lines and put the date
-  // on a 3rd line so the label stays anchored beside its dot without colliding.
-  const splitNameOnly = splitNameBalanced(name, 0);
-  if (splitNameOnly) {
-    const [first, second] = splitNameOnly;
+  const split = splitNameBalanced(name);
+  if (split) {
+    const [first, second] = split;
     const line1Width = estimateLabelWidthPx(first) + 8;
     const line2Width = estimateLabelWidthPx(second) + 8;
     return {
-      lines: [
-        { namePart: first },
-        { namePart: second },
-        { datePart: dateText },
-      ],
-      widthPx: Math.max(line1Width, line2Width, dateWidth),
+      lines: [first, second],
+      widthPx: Math.max(line1Width, line2Width),
     };
   }
-  return {
-    lines: [{ namePart: name }, { datePart: dateText }],
-    widthPx: Math.max(nameWidth, dateWidth),
-  };
+  return { lines: [name], widthPx: nameWidth };
 }
 
 function renderMarkText(
@@ -150,15 +102,11 @@ function renderMarkText(
     >
       {item.lines.map((line, index) => (
         <tspan
-          key={`${line.namePart ?? ''}|${line.datePart ?? ''}`}
+          key={line}
           x={item.labelX}
           dy={index === 0 ? 0 : LABEL_TEXT_HEIGHT_PX}
         >
-          {line.namePart}
-          {line.namePart && line.datePart ? ' ' : null}
-          {line.datePart ? (
-            <tspan className={styles.markDate}>{line.datePart}</tspan>
-          ) : null}
+          {line}
         </tspan>
       ))}
     </text>
@@ -198,10 +146,6 @@ export function CuriosityFigure({ curiosity }: { curiosity: Curiosity }) {
         ? yearMonthToFractionalYear(mark.end)
         : startYear;
       const isPoint = !mark.end || endYear === startYear;
-      const dateText =
-        mark.end && !isPoint
-          ? formatYearRange(mark.start.year, mark.end.year)
-          : formatYearMonth(mark.start);
       const rawX1 = scale(startYear);
       const rawX2 = scale(endYear);
       const anchorX = Math.max(leftEdge, Math.min(rightEdge, rawX1));
@@ -213,7 +157,6 @@ export function CuriosityFigure({ curiosity }: { curiosity: Curiosity }) {
         : Math.max(rightEdge - anchorX, laneSpanWidth);
       const { lines, widthPx } = layoutCuriosityLabel(
         mark.label(),
-        dateText,
         Math.max(100, sideSpace),
       );
       const placed = placeHorizontalMark({
@@ -294,10 +237,6 @@ export function CuriosityFigure({ curiosity }: { curiosity: Curiosity }) {
         ? yearMonthToFractionalYear(mark.end)
         : startYear;
       const isPoint = !mark.end || endYear === startYear;
-      const dateText =
-        mark.end && !isPoint
-          ? formatYearRange(mark.start.year, mark.end.year)
-          : formatYearMonth(mark.start);
       const rawX1 = scale(startYear);
       const rawX2 = scale(endYear);
       const anchorX = Math.max(leftEdge, Math.min(rightEdge, rawX1));
@@ -309,7 +248,6 @@ export function CuriosityFigure({ curiosity }: { curiosity: Curiosity }) {
         : Math.max(rightEdge - anchorX, laneSpanWidth);
       const { lines, widthPx } = layoutCuriosityLabel(
         mark.label(),
-        dateText,
         Math.max(100, sideSpace),
       );
       const placed = placeHorizontalMark({

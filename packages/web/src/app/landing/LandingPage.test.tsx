@@ -73,7 +73,8 @@ test('picking another curiosity swaps the sentence and redraws the marks', () =>
   fireEvent.click(
     screen.getByRole('button', { name: 'Vermeer & Leeuwenhoek' }),
   );
-  expect(screen.getByText('1632 – 1675')).toBeTruthy();
+  expect(screen.getByText('Johannes Vermeer')).toBeTruthy();
+  expect(screen.getByText('Antonie van Leeuwenhoek')).toBeTruthy();
   expect(
     screen
       .getByRole('button', { name: 'Vermeer & Leeuwenhoek' })

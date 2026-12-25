@@ -6,7 +6,7 @@ This doc is the source of truth for token values. `packages/web/DESIGN.md` mirro
 
 Visual style guide (Artifact, mirrors this doc): https://claude.ai/code/artifact/a7a65576-55d0-4602-b113-7b178bdb0a57
 
-Marks and filter swatches share a palette per lane across the main timeline, Profile Pages, and Landing Page cutouts. Color identifies People’s Occupation Domain and the Milestones group. Conflicts share one color. Labels stay Ink (`11px` Archivo), above People periods, below Conflict and Milestone periods, and to the right of points (with muted tabular inline years on the non-interactive Landing Page cutouts). [Component rules](../DESIGN.md)
+Marks and filter swatches share a palette per lane across the main timeline, Profile Pages, and Landing Page cutouts. Color identifies People’s Occupation Domain and the Milestones group. Conflicts share one color. Labels stay Ink (`11px` Archivo), above People periods, below Conflict and Milestone periods, and to the right of points. [Component rules](../DESIGN.md)
 
 ## Color Palette
 

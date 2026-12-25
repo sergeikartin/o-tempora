@@ -327,11 +327,6 @@
   user-select: none;
 }
 
-.markDate {
-  fill: var(--color-text-secondary);
-  font-variant-numeric: tabular-nums;
-}
-
 .caption {
   padding: clamp(12px, 1.8vw, 18px) clamp(14px, 2vw, 20px);
   border-top: 1px solid var(--color-border-subtle);
