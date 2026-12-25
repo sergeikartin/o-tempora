@@ -86,7 +86,7 @@ export interface TaggedConflict {
   parentId?: string;
 }
 
-const RAW_DIR = path.join(
+export const RAW_DIR = path.join(
   path.dirname(fileURLToPath(import.meta.url)),
   '..',
   '..',
@@ -94,9 +94,9 @@ const RAW_DIR = path.join(
   'raw',
 );
 
-function loadRaw(fileName: string) {
+function loadRaw(rawDir: string, fileName: string) {
   return validateSparqlResultShape(
-    JSON.parse(fs.readFileSync(path.join(RAW_DIR, fileName), 'utf8')),
+    JSON.parse(fs.readFileSync(path.join(rawDir, fileName), 'utf8')),
   );
 }
 
@@ -118,8 +118,10 @@ interface PersonEnrichment {
 // claims yields several binding rows, so the first value per person per field
 // wins (as in fetchMilestonesEnrichment's merge) instead of the last row
 // overwriting it.
-function loadPeopleEnrichmentMap(): Map<string, PersonEnrichment> {
-  const raw = loadRaw('people-taglines.raw.json');
+function loadPeopleEnrichmentMap(
+  rawDir: string,
+): Map<string, PersonEnrichment> {
+  const raw = loadRaw(rawDir, 'people-taglines.raw.json');
   const map = new Map<string, PersonEnrichment>();
   for (const row of raw.results.bindings) {
     const personUri = row.person?.value;
@@ -147,27 +149,30 @@ function loadPeopleEnrichmentMap(): Map<string, PersonEnrichment> {
 // extract become absent fields, never a dropped row (only a missing `tagline`
 // drops). Pageviews coerce to 0 at the call site, so score.ts's blend degrades
 // to a sitelinks-only score (docs/adr/0010).
-function loadRawRecord<T>(fileName: string): Record<string, T> {
+function loadRawRecord<T>(rawDir: string, fileName: string): Record<string, T> {
   return (
-    (JSON.parse(fs.readFileSync(path.join(RAW_DIR, fileName), 'utf8')) as
+    (JSON.parse(fs.readFileSync(path.join(rawDir, fileName), 'utf8')) as
       | Record<string, T>
       | undefined) ?? {}
   );
 }
 
-export function transformPeople(): TaggedPerson[] {
-  const csvPath = path.join(RAW_DIR, 'people-pantheon.raw.csv');
+export function transformPeople(rawDir = RAW_DIR): TaggedPerson[] {
+  const csvPath = path.join(rawDir, 'people-pantheon.raw.csv');
   const rows = parsePantheonCsv(fs.readFileSync(csvPath, 'utf8')).map(
     correctPersonDates,
   );
-  const enrichment = loadPeopleEnrichmentMap();
+  const enrichment = loadPeopleEnrichmentMap(rawDir);
   const imageAttribution = loadRawRecord<string>(
+    rawDir,
     'people-image-attribution.raw.json',
   );
   const wikipediaExtracts = loadRawRecord<string>(
+    rawDir,
     'people-wikipedia-extracts.raw.json',
   );
   const wikipediaExtractsRu = loadRawRecord<string>(
+    rawDir,
     'people-wikipedia-extracts.ru.raw.json',
   );
 
@@ -198,22 +203,25 @@ export function transformPeople(): TaggedPerson[] {
 // buildConflicts can tell "no date" (drop) from "one date" (ConflictEvent) from
 // "two dates" (Conflict). Milestones' year/endYear work the same way for
 // buildMilestones' point-vs-period split.
-export function transformConflicts(): TaggedConflict[] {
-  const enrichedPath = path.join(
-    RAW_DIR,
-    'conflicts-curated-enriched.raw.json',
-  );
+export function transformConflicts(rawDir = RAW_DIR): TaggedConflict[] {
+  const enrichedPath = path.join(rawDir, 'conflicts-curated-enriched.raw.json');
   const { conflicts } = validateEnrichedConflictsFile(
     JSON.parse(fs.readFileSync(enrichedPath, 'utf8')),
   );
   const imageAttribution = loadRawRecord<string>(
+    rawDir,
     'conflicts-image-attribution.raw.json',
   );
-  const pageviews = loadRawRecord<number>('conflicts-pageviews.raw.json');
+  const pageviews = loadRawRecord<number>(
+    rawDir,
+    'conflicts-pageviews.raw.json',
+  );
   const wikipediaExtracts = loadRawRecord<string>(
+    rawDir,
     'conflicts-wikipedia-extracts.raw.json',
   );
   const wikipediaExtractsRu = loadRawRecord<string>(
+    rawDir,
     'conflicts-wikipedia-extracts.ru.raw.json',
   );
 
@@ -255,22 +263,28 @@ export function transformConflicts(): TaggedConflict[] {
 // `sitelinks` is coerced to 0 so the row sorts last and buildMilestones drops
 // it explicitly. name is enrichment-sourced too: label falls back to `""`
 // (matching validateEventRow's `!row.label`) when no English label resolved.
-export function transformMilestones(): TaggedMilestone[] {
+export function transformMilestones(rawDir = RAW_DIR): TaggedMilestone[] {
   const enrichedPath = path.join(
-    RAW_DIR,
+    rawDir,
     'milestones-curated-enriched.raw.json',
   );
   const { milestones } = validateEnrichedMilestonesFile(
     JSON.parse(fs.readFileSync(enrichedPath, 'utf8')),
   );
   const imageAttribution = loadRawRecord<string>(
+    rawDir,
     'milestones-image-attribution.raw.json',
   );
-  const pageviews = loadRawRecord<number>('milestones-pageviews.raw.json');
+  const pageviews = loadRawRecord<number>(
+    rawDir,
+    'milestones-pageviews.raw.json',
+  );
   const wikipediaExtracts = loadRawRecord<string>(
+    rawDir,
     'milestones-wikipedia-extracts.raw.json',
   );
   const wikipediaExtractsRu = loadRawRecord<string>(
+    rawDir,
     'milestones-wikipedia-extracts.ru.raw.json',
   );
 

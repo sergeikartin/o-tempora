@@ -1,4 +1,8 @@
-import type { CheckVerdict, ProfileDraft, ProfilePatch } from './schemas.ts';
+import type {
+  CheckVerdict,
+  ProfileDraft,
+  ProfilePatch,
+} from '../profile-model/index.ts';
 
 // Normalizes a blocker path such as `keyMoments[0].text` or `interestingFacts.1.sourceUrl`
 // to its patchable slot (`overview`, `keyMoments.0`, `interestingFacts.1`, `connections.2`).

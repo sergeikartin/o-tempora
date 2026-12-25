@@ -8,74 +8,32 @@ import {
   PROFILE_LANES,
   type Profile,
   type ProfileConnection,
-  type ProfileLane,
 } from '@o-tempora/shared-types';
 import {
-  type ProfileLocale,
-  type StoredProfile,
-  StoredProfileSchema,
-} from '../profiles/schemas.ts';
-import {
   type CommittedProfileRecord,
-  readCommittedProfiles,
-} from '../profiles/store.ts';
-import {
-  assertProfileMarkup,
-  checkProfileFreshness,
-} from '../profiles/validate.ts';
-import { parseKeyMomentYears, type SubjectSpan } from './moment-years.ts';
+  type ProfileLocale,
+  type ProfileSubject,
+  validateCommittedProfile,
+} from '../profile-model/index.ts';
+import { parseKeyMomentYears } from './moment-years.ts';
 import { detailLevelOf } from './write-datasets.ts';
-
-export type RawProfileRecord = CommittedProfileRecord;
-
-export async function readRawProfiles(
-  dir: string,
-): Promise<RawProfileRecord[]> {
-  return readCommittedProfiles(dir);
-}
-
-export function parseRawProfile(
-  json: unknown,
-  fileName: string,
-): StoredProfile {
-  const parsed = StoredProfileSchema.safeParse(json);
-  if (!parsed.success) {
-    const details = parsed.error.issues
-      .map((issue) => `${issue.path.join('.')}: ${issue.message}`)
-      .join('; ');
-    throw new Error(`${fileName}: ${details}`);
-  }
-  return parsed.data;
-}
-
-export interface ProfileTarget {
-  // Wikidata QID. A Person's dataset `id` is Pantheon's, so it is not the join key.
-  qid: string;
-  slug: string;
-  name: string;
-  nameRu?: string;
-  lane: ProfileLane;
-  fameScore: number;
-  dates: string;
-  dateSpan?: SubjectSpan;
-}
 
 function resolveConnections(
   qid: string,
   connections: readonly { qid: string; reason: string }[],
-  targetByQid: ReadonlyMap<string, ProfileTarget>,
+  subjectByQid: ReadonlyMap<string, ProfileSubject>,
   locale: ProfileLocale,
 ): ProfileConnection[] {
   const resolved: ProfileConnection[] = [];
   const seen = new Set<string>();
   for (const { qid: targetQid, reason } of connections) {
-    const target = targetByQid.get(targetQid);
+    const target = subjectByQid.get(targetQid);
     if (!target || target.qid === qid || seen.has(target.qid)) continue;
     seen.add(target.qid);
     resolved.push({
       slug: target.slug,
       reason,
-      name: locale === 'ru' ? (target.nameRu ?? target.name) : target.name,
+      name: locale === 'ru' ? (target.ru?.name ?? target.name) : target.name,
       lane: target.lane,
     });
   }
@@ -88,17 +46,20 @@ export type ShippedProfileBody = Omit<
 >;
 
 // Committed files under `data/raw/profiles/` are the publication truth.
-// Output enforces deterministic invariants: dataset membership, bold-only
-// markup, and warn-and-skip freshness for `meta.subjectDates` and Russian
-// `meta.sourceHash`. English owns `sourceUrl` and `isLegend` authoritatively.
+// Output enforces deterministic invariants via `validateCommittedProfile`:
+// dataset membership, bold-only markup, and warn-and-skip freshness for
+// `meta.subjectDates` and Russian `meta.sourceHash`. English owns `sourceUrl`
+// and `isLegend` authoritatively.
 export function shipProfiles(
-  records: readonly RawProfileRecord[],
-  targets: readonly ProfileTarget[],
+  records: readonly CommittedProfileRecord[],
+  subjects: readonly ProfileSubject[],
   locale: ProfileLocale = 'en',
   { warn = console.warn }: { warn?: (message: string) => void } = {},
 ): Map<string, ShippedProfileBody> {
-  const targetByQid = new Map(targets.map((target) => [target.qid, target]));
-  const enByQid = new Map<string, RawProfileRecord>();
+  const subjectByQid = new Map(
+    subjects.map((subject) => [subject.qid, subject]),
+  );
+  const enByQid = new Map<string, CommittedProfileRecord>();
 
   for (const record of records) {
     if (record.profile.meta.locale !== 'en') continue;
@@ -116,38 +77,46 @@ export function shipProfiles(
     const { profile, fileName } = record;
     if (profile.meta.locale !== locale) continue;
 
-    const subject = targetByQid.get(profile.meta.qid);
-    if (!subject) {
+    const enRecord =
+      locale === 'ru' ? enByQid.get(profile.meta.qid) : undefined;
+    const findings = validateCommittedProfile({
+      profile,
+      label: fileName,
+      subjectByQid,
+      englishProfile: enRecord?.profile,
+    });
+
+    if (findings.membershipError || !findings.subject) {
       throw new Error(
-        `${fileName}: ${profile.meta.qid} is not an entity in the dataset`,
+        findings.membershipError ??
+          `${fileName}: ${profile.meta.qid} is not an entity in the dataset`,
       );
     }
+    const { subject } = findings;
     if (shipped.has(subject.slug)) {
       throw new Error(
         `${fileName}: a second ${locale} Profile for ${profile.meta.qid}`,
       );
     }
 
-    const enRecord =
-      locale === 'ru' ? enByQid.get(profile.meta.qid) : undefined;
-    const freshness = checkProfileFreshness(
-      profile,
-      subject.dates,
-      enRecord?.profile,
-    );
-    if (!freshness.fresh) {
+    if (!findings.freshness.fresh) {
       const label =
         locale === 'ru'
-          ? freshness.code === 'missing-or-stale-english'
+          ? findings.freshness.code === 'missing-or-stale-english'
             ? 'Russian'
             : 'stale Russian'
           : 'stale en';
-      warn(`Skipping ${label} Profile ${fileName}: ${freshness.reason}`);
+      warn(
+        `Skipping ${label} Profile ${fileName}: ${findings.freshness.reason}`,
+      );
       continue;
     }
-    const authoritativeEn = enRecord?.profile;
 
-    assertProfileMarkup(profile, fileName);
+    if (findings.markupErrors.length > 0) {
+      throw new Error(findings.markupErrors[0]);
+    }
+
+    const authoritativeEn = enRecord?.profile;
 
     const keyMoments = profile.keyMoments.map((moment, i) => {
       const enMoment = authoritativeEn?.keyMoments[i];
@@ -185,7 +154,7 @@ export function shipProfiles(
       connections: resolveConnections(
         profile.meta.qid,
         profile.connections,
-        targetByQid,
+        subjectByQid,
         locale,
       ),
     });
@@ -193,16 +162,18 @@ export function shipProfiles(
 
   // Invert resolved outgoing connections across shipped Profiles in this locale
   // so each target Profile JSON embeds its incoming backlinks deterministically.
-  const targetBySlug = new Map(targets.map((target) => [target.slug, target]));
+  const subjectBySlug = new Map(
+    subjects.map((subject) => [subject.slug, subject]),
+  );
   const incomingBySlug = new Map<
     string,
     { fameScore: number; connection: ProfileConnection }[]
   >();
   for (const [sourceSlug, body] of shipped) {
-    const source = targetBySlug.get(sourceSlug);
+    const source = subjectBySlug.get(sourceSlug);
     if (!source) continue;
     const sourceName =
-      locale === 'ru' ? (source.nameRu ?? source.name) : source.name;
+      locale === 'ru' ? (source.ru?.name ?? source.name) : source.name;
     for (const connection of body.connections) {
       if (connection.slug === sourceSlug) continue;
       if (!shipped.has(connection.slug)) continue;
@@ -390,7 +361,7 @@ const DETAIL_LEVELS = [
 ] as const;
 
 export function formatProfilesByDetailLevel(
-  targets: readonly Pick<ProfileTarget, 'slug' | 'lane' | 'fameScore'>[],
+  subjects: readonly Pick<ProfileSubject, 'slug' | 'lane' | 'fameScore'>[],
   enSlugs: ReadonlySet<string> | ReadonlyMap<string, unknown>,
   ruSlugs: ReadonlySet<string> | ReadonlyMap<string, unknown>,
 ): string[] {
@@ -399,16 +370,16 @@ export function formatProfilesByDetailLevel(
     { total: number; en: number; ru: number }
   >(DETAIL_LEVELS.map(([level]) => [level, { total: 0, en: 0, ru: 0 }]));
 
-  for (const target of targets) {
+  for (const subject of subjects) {
     const level = detailLevelOf(
-      target.fameScore,
-      DETAIL_LEVEL_FAME_SCORE_FLOORS[target.lane],
+      subject.fameScore,
+      DETAIL_LEVEL_FAME_SCORE_FLOORS[subject.lane],
     );
     const bucket = counts.get(level);
     if (!bucket) continue;
     bucket.total += 1;
-    if (enSlugs.has(target.slug)) bucket.en += 1;
-    if (ruSlugs.has(target.slug)) bucket.ru += 1;
+    if (enSlugs.has(subject.slug)) bucket.en += 1;
+    if (ruSlugs.has(subject.slug)) bucket.ru += 1;
   }
 
   return DETAIL_LEVELS.map(([level, name]) => {

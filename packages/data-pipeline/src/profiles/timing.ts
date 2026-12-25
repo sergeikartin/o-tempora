@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { performance } from 'node:perf_hooks';
 import { z } from 'zod';
-import { ProfileLocaleSchema } from './schemas.ts';
+import { ProfileLocaleSchema } from '../profile-model/index.ts';
 import { WORK_DIR } from './store.ts';
 
 export const TIMINGS_PATH =

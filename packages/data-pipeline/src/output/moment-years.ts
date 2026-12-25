@@ -1,10 +1,7 @@
+import type { DateSpan } from '../profile-model/index.ts';
+
 export interface KeyMomentYears {
   startYear?: number;
-  endYear?: number;
-}
-
-export interface SubjectSpan {
-  startYear: number;
   endYear?: number;
 }
 
@@ -17,7 +14,7 @@ function toAstronomicalYear(year: number, isBce: boolean): number {
   return isBce ? 1 - year : year;
 }
 
-function defaultIsBce(span?: SubjectSpan): boolean {
+function defaultIsBce(span?: DateSpan): boolean {
   if (!span) return false;
   return span.startYear <= 0 && (span.endYear ?? span.startYear) <= 0;
 }
@@ -25,7 +22,7 @@ function defaultIsBce(span?: SubjectSpan): boolean {
 function inferBce(
   year: number,
   fallbackBce: boolean,
-  subjectSpan?: SubjectSpan,
+  subjectSpan?: DateSpan,
 ): boolean {
   if (!fallbackBce) return false;
   // An unmarked year that would land well before a BCE subject's own start
@@ -44,7 +41,7 @@ function inferRangeBce(
   y1: number,
   y2: number,
   fallbackBce: boolean,
-  subjectSpan?: SubjectSpan,
+  subjectSpan?: DateSpan,
 ): boolean {
   if (!fallbackBce) return false;
   // BCE ranges count downward (e.g. 1330–1329 BC); strictly ascending unmarked
@@ -61,7 +58,7 @@ function inferRangeBce(
  */
 export function parseKeyMomentYears(
   rawDate: string,
-  subjectSpan?: SubjectSpan,
+  subjectSpan?: DateSpan,
 ): KeyMomentYears {
   const trimmed = rawDate.trim();
   if (!trimmed || CENTURY_RE.test(trimmed)) return {};

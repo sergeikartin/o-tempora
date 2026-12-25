@@ -1,13 +1,14 @@
 import { fileURLToPath } from 'node:url';
+import { loadSubjects } from '../output/assemble.ts';
 import {
   type ProfileHarness,
   ProfileHarnessSchema,
   type ProfileLocale,
   ProfileLocaleSchema,
-} from './schemas.ts';
+} from '../profile-model/index.ts';
 import { fetchSource, fetchSources } from './sources.ts';
 import { SOURCES_DIR } from './store.ts';
-import { findEntities, loadSubjects } from './subjects.ts';
+import { findEntities } from './subjects.ts';
 import {
   AgentStageSchema,
   appendTimingRecord,

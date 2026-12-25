@@ -2,49 +2,42 @@ import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { ProfileLane } from '@o-tempora/shared-types';
-import { applyProfilePatch } from './patch.ts';
 import {
   type CheckVerdict,
   CURRENT_PROMPT_VERSION,
+  checkProfileFreshness,
+  committedProfilePath,
   computeEnglishSourceHash,
   computePromptHash,
+  findCommittedProfile,
+  formatDates,
   formatZodIssues,
+  PACKAGE_DIR,
   ProfileDraftSchema,
   type ProfileHarness,
   type ProfileLocale,
   type ProfileRoleModel,
   type ProfileRoles,
+  type ProfileSubject,
+  RAW_PROFILES_DIR,
+  readCommittedProfiles,
+  readJsonIfExists,
   type StoredProfile,
   StoredProfileSchema,
-} from './schemas.ts';
+  SUBJECT_TYPE,
+  validateCommittedProfile,
+  writeJsonFile,
+} from '../profile-model/index.ts';
+import { applyProfilePatch } from './patch.ts';
 import {
   fetchSource,
   readSourceIndex,
   resolveDraftSourcePaths,
   resolveRussianWikipediaUrl,
 } from './sources.ts';
-import {
-  committedProfilePath,
-  findCommittedProfile,
-  PACKAGE_DIR,
-  PROMPTS_DIR,
-  RAW_PROFILES_DIR,
-  readCommittedProfiles,
-  readJsonIfExists,
-  SOURCES_DIR,
-  WORK_DIR,
-  workFile,
-  writeJsonFile,
-} from './store.ts';
-import { formatDates, type ProfileSubject, SUBJECT_TYPE } from './subjects.ts';
+import { PROMPTS_DIR, SOURCES_DIR, WORK_DIR, workFile } from './store.ts';
 import { timeSpan } from './timing.ts';
-import {
-  assertProfileMarkup,
-  checkProfileFreshness,
-  validateCheck,
-  validateDraft,
-  validatePatch,
-} from './validate.ts';
+import { validateCheck, validateDraft, validatePatch } from './validate.ts';
 
 export type ProfileStage =
   | 'missing'
@@ -1150,58 +1143,32 @@ export function createProfileWorkspace({
         enCache.set(profile.meta.qid, profile);
       }
 
-      const subject = subjectByQid.get(profile.meta.qid);
-      if (!subject) {
-        issues.push(
-          `${label}: ${profile.meta.qid} is not an entity in the dataset`,
-        );
+      const enProfile =
+        profile.meta.locale === 'ru'
+          ? await loadEnglishFor(profile.meta.qid)
+          : undefined;
+
+      const findings = validateCommittedProfile({
+        profile,
+        label,
+        subjectByQid,
+        englishProfile: enProfile,
+        filePath,
+      });
+
+      if (findings.membershipError) {
+        issues.push(findings.membershipError);
         continue;
       }
 
-      const expectedFileName = `${subject.qid}-${subject.slug}.${profile.meta.locale}.json`;
-      const actualFileName = path.basename(filePath);
-      const actualLane = path.basename(path.dirname(filePath));
-      if (actualFileName !== expectedFileName || actualLane !== subject.lane) {
-        issues.push(
-          `${label}: expected path ${subject.lane}/${expectedFileName}`,
-        );
-      }
-
-      try {
-        assertProfileMarkup(profile, label);
-      } catch (error) {
-        issues.push(error instanceof Error ? error.message : String(error));
-      }
-
-      const seenConnections = new Set<string>();
-      for (const [i, conn] of profile.connections.entries()) {
-        if (conn.qid === subject.qid) {
-          issues.push(
-            `${label}: connections.${i} cannot connect subject to itself (${conn.qid})`,
-          );
-        } else if (!subjectByQid.has(conn.qid)) {
-          issues.push(
-            `${label}: connections.${i} references unknown QID ${conn.qid}`,
-          );
-        } else if (seenConnections.has(conn.qid)) {
-          issues.push(
-            `${label}: connections.${i} duplicates connection ${conn.qid}`,
-          );
-        }
-        seenConnections.add(conn.qid);
-      }
-
-      const enProfile =
-        profile.meta.locale === 'ru'
-          ? await loadEnglishFor(subject.qid)
-          : undefined;
-      const freshness = checkProfileFreshness(
-        profile,
-        formatDates(subject.dateSpan),
-        enProfile,
+      issues.push(
+        ...findings.pathIssues,
+        ...findings.markupErrors,
+        ...findings.connectionIssues,
       );
-      if (!freshness.fresh) {
-        issues.push(`${label}: ${freshness.reason}`);
+
+      if (!findings.freshness.fresh) {
+        issues.push(`${label}: ${findings.freshness.reason}`);
       }
     }
 

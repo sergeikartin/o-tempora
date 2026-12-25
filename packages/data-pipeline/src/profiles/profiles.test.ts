@@ -13,18 +13,22 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
-import { applyProfilePatch } from './patch.ts';
 import {
   type CheckVerdict,
   CheckVerdictSchema,
   CURRENT_PROMPT_VERSION,
+  checkProfileFreshness,
   computeEnglishSourceHash,
   computePromptHash,
+  formatDates,
   type ProfileDraft,
   ProfilePatchSchema,
+  type ProfileSubject,
   type StoredProfile,
   StoredProfileSchema,
-} from './schemas.ts';
+  writeJsonFile,
+} from '../profile-model/index.ts';
+import { applyProfilePatch } from './patch.ts';
 import {
   extractMarkdownHeadings,
   fetchSource,
@@ -33,13 +37,9 @@ import {
   readSourceIndex,
   resolveDraftSourcePaths,
 } from './sources.ts';
-import { workFile, writeJsonFile } from './store.ts';
-import { findEntities, formatDates, type ProfileSubject } from './subjects.ts';
-import {
-  checkProfileFreshness,
-  validateCheck,
-  validateDraft,
-} from './validate.ts';
+import { workFile } from './store.ts';
+import { findEntities } from './subjects.ts';
+import { validateCheck, validateDraft } from './validate.ts';
 import { computeLocalePromptHash, createProfileWorkspace } from './workflow.ts';
 
 const EINSTEIN: ProfileSubject = {

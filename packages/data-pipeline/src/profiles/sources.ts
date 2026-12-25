@@ -11,7 +11,7 @@ import {
 } from 'node:fs/promises';
 import path from 'node:path';
 import { NodeHtmlMarkdown } from 'node-html-markdown';
-import { isSafePublicHttpUrl } from './schemas.ts';
+import { isSafePublicHttpUrl } from '../profile-model/index.ts';
 import { SOURCES_DIR } from './store.ts';
 import { timeSpan } from './timing.ts';
 

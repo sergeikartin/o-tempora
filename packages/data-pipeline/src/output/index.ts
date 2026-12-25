@@ -1,25 +1,24 @@
 import { mkdir, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import {
   DETAIL_LEVEL_FAME_SCORE_FLOORS,
   type DetailBucket,
   type MarkDataset,
-  type ProfileLane,
 } from '@o-tempora/shared-types';
 import { BUILT_DATA_DIR } from '../data-dir.ts';
-import { PACKAGE_DIR, RAW_PROFILES_DIR } from '../profiles/store.ts';
 import {
-  buildProfileSubjects,
-  formatDates,
-  indexProfileSources,
+  PACKAGE_DIR,
+  RAW_PROFILES_DIR,
+  readCommittedProfiles,
+  SUBJECTS_CACHE_PATH,
+} from '../profile-model/index.ts';
+import { RAW_DIR } from '../transform/index.ts';
+import {
+  assembleEntities,
   statSubjectInputs,
   writeSubjectsCache,
-} from '../profiles/subjects.ts';
-import {
-  transformConflicts,
-  transformMilestones,
-  transformPeople,
-} from '../transform/index.ts';
+} from './assemble.ts';
 import {
   computeInputsHash,
   isBuildFresh,
@@ -28,8 +27,6 @@ import {
 import {
   enrichProfilesWithDetails,
   formatProfilesByDetailLevel,
-  type ProfileTarget,
-  readRawProfiles,
   shipProfiles,
   verifyBuiltProfiles,
   withProfileFlags,
@@ -39,12 +36,8 @@ import {
   assignConflictsMilestonesRows,
   assignPersonRows,
 } from './row-assignment.ts';
-import { assertNoReservedSlugs, assignSlugs } from './slugs.ts';
 import {
-  buildConflicts,
   buildDetailBuckets,
-  buildMilestones,
-  buildPeople,
   type DropReport,
   splitCoreAndExtended,
   stripDetailFields,
@@ -52,24 +45,59 @@ import {
 
 // The pipeline owns its gitignored build output at dist/data/, exposed to
 // consumers via package.json exports.
-const DATA_DIR = BUILT_DATA_DIR;
-const STAMP_PATH = path.join(PACKAGE_DIR, 'dist', '.build-stamp.json');
-const FRESHNESS_INPUTS = [
+const DEFAULT_STAMP_PATH = path.join(PACKAGE_DIR, 'dist', '.build-stamp.json');
+const DEFAULT_FRESHNESS_INPUTS = [
   path.join(PACKAGE_DIR, 'data', 'raw'),
   path.join(PACKAGE_DIR, 'src'),
   path.join(PACKAGE_DIR, '..', 'shared-types', 'src', 'index.ts'),
 ] as const;
 
-function logReport(label: string, kept: number, report: DropReport): void {
-  console.log(`${label}: kept ${kept}, dropped ${report.dropped}`);
+export interface BuildDatasetOptions {
+  rawDir?: string;
+  rawProfilesDir?: string;
+  outputDir?: string;
+  stampPath?: string;
+  subjectsCachePath?: string;
+  freshnessInputs?: readonly string[];
+  freshnessBaseDir?: string;
+  ifStale?: boolean;
+  log?: (message: string) => void;
+  warn?: (message: string) => void;
+}
+
+export interface BuildDatasetResult {
+  skipped: boolean;
+  counts?: {
+    people: number;
+    conflicts: number;
+    milestones: number;
+    profilesEn: number;
+    profilesRu: number;
+  };
+}
+
+function logReport(
+  log: (message: string) => void,
+  label: string,
+  kept: number,
+  report: DropReport,
+): void {
+  log(`${label}: kept ${kept}, dropped ${report.dropped}`);
   for (const [reason, count] of Object.entries(report.reasons)) {
-    console.log(`    ${reason}: ${count}`);
+    log(`    ${reason}: ${count}`);
   }
 }
 
-async function writeDataset(fileName: string, data: unknown): Promise<void> {
-  await mkdir(DATA_DIR, { recursive: true });
-  await writeFile(path.join(DATA_DIR, fileName), JSON.stringify(data, null, 2));
+async function writeDataset(
+  outputDir: string,
+  fileName: string,
+  data: unknown,
+): Promise<void> {
+  await mkdir(outputDir, { recursive: true });
+  await writeFile(
+    path.join(outputDir, fileName),
+    JSON.stringify(data, null, 2),
+  );
 }
 
 async function cleanStaleTopLevelDatasets(dir: string): Promise<void> {
@@ -108,16 +136,6 @@ async function writeDetailBucketsDir(
   }
 }
 
-function withSlugs<T extends { id: string }>(
-  entries: T[],
-  slugOf: ReadonlyMap<string, string>,
-): (T & { slug: string })[] {
-  return entries.map((entry) => ({
-    ...entry,
-    slug: slugOf.get(entry.id) ?? entry.id,
-  }));
-}
-
 // Assign rows before splitting tiers so loading extended marks cannot move existing marks.
 function withRows<T extends { id: string }>(
   entries: T[],
@@ -127,8 +145,10 @@ function withRows<T extends { id: string }>(
 }
 
 async function writeMarkDatasets(
+  outputDir: string,
   suffix: '' | '.ru',
   datasets: MarkDataset,
+  log: (message: string) => void,
 ): Promise<void> {
   const people = splitCoreAndExtended(
     datasets.people,
@@ -152,120 +172,78 @@ async function writeMarkDatasets(
     conflicts: conflicts.extended,
     milestones: milestones.extended,
   };
-  await writeDataset(`marks.core${suffix}.json`, core);
-  await writeDataset(`marks.extended${suffix}.json`, extended);
-  console.log(
+  await writeDataset(outputDir, `marks.core${suffix}.json`, core);
+  await writeDataset(outputDir, `marks.extended${suffix}.json`, extended);
+  log(
     `  -> marks.core${suffix}.json: ${core.people.length}p/${core.conflicts.length}c/${core.milestones.length}m, ` +
       `marks.extended${suffix}.json: ${extended.people.length}p/${extended.conflicts.length}c/${extended.milestones.length}m`,
   );
 }
 
-async function main(): Promise<void> {
-  const ifStale = process.argv.includes('--if-stale');
+export async function buildDataset({
+  rawDir = RAW_DIR,
+  rawProfilesDir = RAW_PROFILES_DIR,
+  outputDir = BUILT_DATA_DIR,
+  stampPath = DEFAULT_STAMP_PATH,
+  subjectsCachePath = SUBJECTS_CACHE_PATH,
+  freshnessInputs,
+  freshnessBaseDir,
+  ifStale = false,
+  log = console.log,
+  warn = console.warn,
+}: BuildDatasetOptions = {}): Promise<BuildDatasetResult> {
+  const resolvedFreshnessInputs =
+    freshnessInputs ??
+    (rawDir === RAW_DIR && rawProfilesDir === RAW_PROFILES_DIR
+      ? DEFAULT_FRESHNESS_INPUTS
+      : [rawDir, rawProfilesDir]);
+  const resolvedFreshnessBaseDir =
+    freshnessBaseDir ??
+    (rawDir === RAW_DIR && rawProfilesDir === RAW_PROFILES_DIR
+      ? path.join(PACKAGE_DIR, '..')
+      : path.dirname(rawDir));
+
   const inputsHash = await computeInputsHash(
-    FRESHNESS_INPUTS,
-    path.join(PACKAGE_DIR, '..'),
+    resolvedFreshnessInputs,
+    resolvedFreshnessBaseDir,
   );
-  if (ifStale && (await isBuildFresh(DATA_DIR, STAMP_PATH, inputsHash))) {
-    return;
+  if (ifStale && (await isBuildFresh(outputDir, stampPath, inputsHash))) {
+    return { skipped: true };
   }
 
-  // Every lane is built in both languages first: slugs are unique across
-  // lanes, so they can only be assigned once all three are built. Both
-  // language builds resolve from the same rows and decide inclusion off
-  // English fields regardless of `lang` (write-datasets.ts's Lang doc
-  // comment), which is what keeps the two files' entity sets identical.
-  const subjectInputs = statSubjectInputs();
-  const peopleRows = transformPeople();
-  const { people: peopleEn, report: peopleReport } = buildPeople(
-    peopleRows,
-    'en',
-  );
-  logReport('people.json', peopleEn.length, peopleReport);
-  const { people: peopleRuBuilt, report: peopleRuReport } = buildPeople(
-    peopleRows,
-    'ru',
-  );
-  logReport('people.ru.json', peopleRuBuilt.length, peopleRuReport);
+  const subjectInputs = statSubjectInputs(rawDir);
+  const {
+    people,
+    peopleRu,
+    conflicts,
+    conflictsRu,
+    milestones,
+    milestonesRu,
+    reports,
+    subjects,
+  } = assembleEntities({ rawDir });
 
-  const conflictRows = transformConflicts();
-  const { entries: conflictsEn, report: conflictsReport } = buildConflicts(
-    conflictRows,
-    'en',
+  logReport(log, 'people.json', people.length, reports.people);
+  logReport(log, 'people.ru.json', peopleRu.length, reports.peopleRu);
+  logReport(log, 'conflicts.json', conflicts.length, reports.conflicts);
+  logReport(log, 'conflicts.ru.json', conflictsRu.length, reports.conflictsRu);
+  logReport(log, 'milestones.json', milestones.length, reports.milestones);
+  logReport(
+    log,
+    'milestones.ru.json',
+    milestonesRu.length,
+    reports.milestonesRu,
   );
-  logReport('conflicts.json', conflictsEn.length, conflictsReport);
-  const { entries: conflictsRuBuilt, report: conflictsRuReport } =
-    buildConflicts(conflictRows, 'ru');
-  logReport('conflicts.ru.json', conflictsRuBuilt.length, conflictsRuReport);
 
-  const milestoneRows = transformMilestones();
-  const { milestones: milestonesEn, report: milestonesReport } =
-    buildMilestones(milestoneRows, 'en');
-  logReport('milestones.json', milestonesEn.length, milestonesReport);
-  const { milestones: milestonesRuBuilt, report: milestonesRuReport } =
-    buildMilestones(milestoneRows, 'ru');
-  logReport('milestones.ru.json', milestonesRuBuilt.length, milestonesRuReport);
-
-  const slugOf = assignSlugs([...peopleEn, ...conflictsEn, ...milestonesEn]);
-  assertNoReservedSlugs(slugOf);
-  const people = withSlugs(peopleEn, slugOf);
-  const peopleRu = withSlugs(peopleRuBuilt, slugOf);
-  const conflicts = withSlugs(conflictsEn, slugOf);
-  const conflictsRu = withSlugs(conflictsRuBuilt, slugOf);
-  const milestones = withSlugs(milestonesEn, slugOf);
-  const milestonesRu = withSlugs(milestonesRuBuilt, slugOf);
-
-  // The English build supplies the same Connection targets to both Locales.
-  const profileSources = indexProfileSources(
-    peopleRows,
-    conflictRows,
-    milestoneRows,
-  );
   writeSubjectsCache(
-    buildProfileSubjects(profileSources, {
-      people: peopleEn,
-      conflicts: conflictsEn,
-      milestones: milestonesEn,
-    }),
-    {},
+    subjects,
+    { cachePath: subjectsCachePath, rawDir },
     subjectInputs,
   );
-  function profileTargetsFor(
-    lane: ProfileLane,
-    entries: readonly {
-      id: string;
-      slug: string;
-      name: string;
-      fameScore: number;
-    }[],
-  ): ProfileTarget[] {
-    return entries.map((entry) => {
-      const source = profileSources[lane].get(entry.id);
-      return {
-        ...entry,
-        qid: source?.qid ?? entry.id,
-        dates: source?.dateSpan ? formatDates(source.dateSpan) : '',
-        ...(source?.dateSpan ? { dateSpan: source.dateSpan } : {}),
-        lane,
-      };
-    });
-  }
-  const profileTargets = [
-    ...profileTargetsFor('people', people),
-    ...profileTargetsFor('conflicts', conflicts),
-    ...profileTargetsFor('milestones', milestones),
-  ];
-  const russianNames = new Map(
-    [...peopleRu, ...conflictsRu, ...milestonesRu].map((entry) => [
-      entry.slug,
-      entry.name,
-    ]),
-  );
-  for (const target of profileTargets)
-    target.nameRu = russianNames.get(target.slug);
-  const rawProfiles = await readRawProfiles(RAW_PROFILES_DIR);
-  const profiles = shipProfiles(rawProfiles, profileTargets);
-  const profilesRu = shipProfiles(rawProfiles, profileTargets, 'ru');
+
+  const committedProfiles = await readCommittedProfiles(rawProfilesDir);
+  const profiles = shipProfiles(committedProfiles, subjects, 'en', { warn });
+  const profilesRu = shipProfiles(committedProfiles, subjects, 'ru', { warn });
 
   const personRowOf = assignPersonRows(people, peopleRu);
   const peopleWithRows = withProfileFlags(
@@ -302,7 +280,7 @@ async function main(): Promise<void> {
     profilesRu,
   );
 
-  await cleanStaleTopLevelDatasets(DATA_DIR);
+  await cleanStaleTopLevelDatasets(outputDir);
 
   const allEn = [
     ...peopleWithRows,
@@ -317,44 +295,72 @@ async function main(): Promise<void> {
 
   const enrichedProfiles = enrichProfilesWithDetails(profiles, allEn);
   const enrichedProfilesRu = enrichProfilesWithDetails(profilesRu, allRu);
-  await writeProfiles(DATA_DIR, enrichedProfiles, enrichedProfilesRu);
-  console.log(
+  await writeProfiles(outputDir, enrichedProfiles, enrichedProfilesRu);
+  log(
     `profiles: shipped ${enrichedProfiles.size} en, ${enrichedProfilesRu.size} ru`,
   );
   for (const line of formatProfilesByDetailLevel(
-    profileTargets,
+    subjects,
     enrichedProfiles,
     enrichedProfilesRu,
   )) {
-    console.log(line);
+    log(line);
   }
 
   await writeDetailBucketsDir(
-    DATA_DIR,
+    outputDir,
     buildDetailBuckets(allEn),
     buildDetailBuckets(allRu),
   );
-  console.log('details: wrote 16 buckets per locale (en + ru)');
+  log('details: wrote 16 buckets per locale (en + ru)');
 
-  await writeMarkDatasets('', {
-    people: peopleWithRows.map(stripDetailFields),
-    conflicts: conflictsWithRows.map(stripDetailFields),
-    milestones: milestonesWithRows.map(stripDetailFields),
-  });
-  await writeMarkDatasets('.ru', {
-    people: peopleRuWithRows.map(stripDetailFields),
-    conflicts: conflictsRuWithRows.map(stripDetailFields),
-    milestones: milestonesRuWithRows.map(stripDetailFields),
-  });
-
-  await verifyBuiltProfiles(DATA_DIR);
-  await writeBuildStamp(STAMP_PATH, inputsHash);
-  console.log(
-    `Wrote core/extended Mark datasets, Detail buckets, and Profiles (en + ru) to ${DATA_DIR}`,
+  await writeMarkDatasets(
+    outputDir,
+    '',
+    {
+      people: peopleWithRows.map(stripDetailFields),
+      conflicts: conflictsWithRows.map(stripDetailFields),
+      milestones: milestonesWithRows.map(stripDetailFields),
+    },
+    log,
   );
+  await writeMarkDatasets(
+    outputDir,
+    '.ru',
+    {
+      people: peopleRuWithRows.map(stripDetailFields),
+      conflicts: conflictsRuWithRows.map(stripDetailFields),
+      milestones: milestonesRuWithRows.map(stripDetailFields),
+    },
+    log,
+  );
+
+  await verifyBuiltProfiles(outputDir);
+  await writeBuildStamp(stampPath, inputsHash);
+  log(
+    `Wrote core/extended Mark datasets, Detail buckets, and Profiles (en + ru) to ${outputDir}`,
+  );
+
+  return {
+    skipped: false,
+    counts: {
+      people: people.length,
+      conflicts: conflicts.length,
+      milestones: milestones.length,
+      profilesEn: enrichedProfiles.size,
+      profilesRu: enrichedProfilesRu.size,
+    },
+  };
 }
 
-main().catch((error: unknown) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+if (
+  process.argv[1] &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)
+) {
+  buildDataset({ ifStale: process.argv.includes('--if-stale') }).catch(
+    (error: unknown) => {
+      console.error(error);
+      process.exitCode = 1;
+    },
+  );
+}

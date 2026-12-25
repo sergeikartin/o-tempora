@@ -1,61 +1,67 @@
 import assert from 'node:assert/strict';
-import { mkdir, mkdtemp, readdir, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
 import {
+  assertBoldOnlyMarkup,
+  type CommittedProfileRecord,
   computeEnglishSourceHash,
+  type ProfileSubject,
   type StoredProfile,
-} from '../profiles/schemas.ts';
-import { assertBoldOnlyMarkup } from '../profiles/validate.ts';
+} from '../profile-model/index.ts';
 import {
   enrichProfilesWithDetails,
   formatProfilesByDetailLevel,
-  type ProfileTarget,
-  parseRawProfile,
-  type RawProfileRecord,
-  readRawProfiles,
   shipProfiles,
   verifyBuiltProfiles,
   withProfileFlags,
   writeProfiles,
 } from './profiles.ts';
 
-const TARGETS: ProfileTarget[] = [
+const SUBJECTS: ProfileSubject[] = [
   {
     qid: 'Q935',
     slug: 'isaac-newton',
     name: 'Isaac Newton',
-    nameRu: 'Исаак Ньютон',
+    ru: { name: 'Исаак Ньютон' },
     lane: 'people',
-    dates: '1643–1727',
+    dateSpan: { startYear: 1643, endYear: 1727 },
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Isaac_Newton',
     fameScore: 95,
+    detailLevel: 1,
   },
   {
     qid: 'Q9047',
     slug: 'gottfried-wilhelm-leibniz',
     name: 'Gottfried Wilhelm Leibniz',
-    nameRu: 'Готфрид Вильгельм Лейбниц',
+    ru: { name: 'Готфрид Вильгельм Лейбниц' },
     lane: 'people',
-    dates: '1646–1716',
+    dateSpan: { startYear: 1646, endYear: 1716 },
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz',
     fameScore: 85,
+    detailLevel: 3,
   },
   {
     qid: 'Q362',
     slug: 'world-war-ii',
     name: 'World War II',
-    nameRu: 'Вторая мировая война',
+    ru: { name: 'Вторая мировая война' },
     lane: 'conflicts',
-    dates: '1939–1945',
+    dateSpan: { startYear: 1939, endYear: 1945 },
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/World_War_II',
     fameScore: 97,
+    detailLevel: 1,
   },
   {
     qid: 'Q900',
     slug: 'obscure-treaty',
     name: 'Obscure Treaty',
     lane: 'conflicts',
-    dates: '1939–1945',
+    dateSpan: { startYear: 1939, endYear: 1945 },
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Obscure_Treaty',
     fameScore: 70,
+    detailLevel: 4,
   },
 ];
 
@@ -85,7 +91,7 @@ function storedProfile(overrides: Partial<StoredProfile> = {}): StoredProfile {
 function rawRecord(
   overrides: Partial<StoredProfile> = {},
   fileName = 'people/Q935-isaac-newton.en.json',
-): RawProfileRecord {
+): CommittedProfileRecord {
   return {
     filePath: `/tmp/${fileName}`,
     fileName,
@@ -95,7 +101,7 @@ function rawRecord(
 }
 
 test('committed English Profiles ship cleanly and drop meta fields', () => {
-  const [profile] = shipProfiles([rawRecord()], TARGETS).values();
+  const [profile] = shipProfiles([rawRecord()], SUBJECTS).values();
 
   assert.deepEqual(profile, {
     overview: 'Newton was an **English** mathematician.',
@@ -126,7 +132,7 @@ test('stale subjectDates warns and skips the Profile instead of failing', () => 
         },
       }),
     ],
-    TARGETS,
+    SUBJECTS,
     'en',
     { warn: (msg) => warnings.push(msg) },
   );
@@ -173,7 +179,7 @@ test('Russian Profiles ship only when matching current English sourceHash and in
       rawRecord(enWithConn),
       rawRecord(ruAligned, 'people/Q935-isaac-newton.ru.json'),
     ],
-    TARGETS,
+    SUBJECTS,
     'ru',
     { warn: (msg) => warnings.push(msg) },
   );
@@ -193,7 +199,7 @@ test('Russian Profiles ship only when matching current English sourceHash and in
   const staleWarnings: string[] = [];
   const stale = shipProfiles(
     [rawRecord(enWithConn), rawRecord(ru, 'people/Q935-isaac-newton.ru.json')],
-    TARGETS,
+    SUBJECTS,
     'ru',
     { warn: (msg) => staleWarnings.push(msg) },
   );
@@ -215,19 +221,19 @@ test('a Profile for an entity outside the dataset or duplicated throws', () => {
             },
           }),
         ],
-        TARGETS,
+        SUBJECTS,
       ),
     /Q404 is not an entity in the dataset/,
   );
 
   assert.throws(
-    () => shipProfiles([rawRecord(), rawRecord()], TARGETS),
+    () => shipProfiles([rawRecord(), rawRecord()], SUBJECTS),
     /second English Profile for Q935/,
   );
 });
 
 test('withProfileFlags sets hasProfile only on entities that have a Profile', () => {
-  const profiles = shipProfiles([rawRecord()], TARGETS);
+  const profiles = shipProfiles([rawRecord()], SUBJECTS);
 
   const flagged = withProfileFlags(
     [
@@ -257,7 +263,7 @@ test('Connections resolve to slug, name, lane and skip unknown/self/dupes', () =
         ],
       }),
     ],
-    TARGETS,
+    SUBJECTS,
   );
 
   assert.deepEqual(profiles.get('isaac-newton')?.connections, [
@@ -289,7 +295,7 @@ test('enrichProfilesWithDetails attaches wikipediaUrl and image metadata, omitti
         connections: [{ qid: 'Q9047', reason: 'Rival over calculus.' }],
       }),
     ],
-    TARGETS,
+    SUBJECTS,
   );
 
   const enriched = enrichProfilesWithDetails(profiles, [
@@ -317,35 +323,10 @@ test('enrichProfilesWithDetails attaches wikipediaUrl and image metadata, omitti
 test('bad markup in any reader-facing text field throws', () => {
   assert.throws(
     () =>
-      shipProfiles([rawRecord({ overview: 'An **unclosed run.' })], TARGETS),
+      shipProfiles([rawRecord({ overview: 'An **unclosed run.' })], SUBJECTS),
     /overview: unpaired "\*\*"/,
   );
   assertBoldOnlyMarkup('Plain, **bold** text.', 'x');
-});
-
-test('parseRawProfile and readRawProfiles validate StoredProfileSchema', async (t) => {
-  const root = await mkdtemp(path.join(tmpdir(), 'profiles-read-'));
-  t.after(() => rm(root, { recursive: true, force: true }));
-  await mkdir(path.join(root, 'people'), { recursive: true });
-  await writeFile(
-    path.join(root, 'people', 'Q935-isaac-newton.en.json'),
-    JSON.stringify(storedProfile()),
-  );
-  await writeFile(
-    path.join(root, 'people', 'notes.txt'),
-    'ignored non-profile file',
-  );
-
-  const records = await readRawProfiles(root);
-  assert.deepEqual(
-    records.map((r) => r.fileName),
-    ['people/Q935-isaac-newton.en.json'],
-  );
-
-  assert.throws(
-    () => parseRawProfile({ overview: 'missing fields' }, 'people/bad.en.json'),
-    /people\/bad\.en\.json:/,
-  );
 });
 
 test('writeProfiles clears old files and verifyBuiltProfiles enforces parity', async (t) => {
@@ -430,7 +411,7 @@ test('shipProfiles computes deterministic incoming backlinks in both locales', (
       rawRecord(leibnizEn, 'people/Q9047-leibniz.en.json'),
       rawRecord(ww2En, 'conflicts/Q362-ww2.en.json'),
     ],
-    TARGETS,
+    SUBJECTS,
     'en',
   );
 
@@ -493,7 +474,7 @@ test('shipProfiles computes deterministic incoming backlinks in both locales', (
       rawRecord(newtonRu, 'people/Q935-isaac-newton.ru.json'),
       rawRecord(leibnizRu, 'people/Q9047-leibniz.ru.json'),
     ],
-    TARGETS,
+    SUBJECTS,
     'ru',
   );
   assert.deepEqual(ruShipped.get('gottfried-wilhelm-leibniz')?.backlinks, [
@@ -510,7 +491,7 @@ test('shipProfiles computes deterministic incoming backlinks in both locales', (
 
 test('formatProfilesByDetailLevel counts shipped en/ru profiles and totals per level', () => {
   const lines = formatProfilesByDetailLevel(
-    TARGETS,
+    SUBJECTS,
     new Set(['isaac-newton', 'gottfried-wilhelm-leibniz', 'world-war-ii']),
     new Set(['isaac-newton', 'world-war-ii']),
   );

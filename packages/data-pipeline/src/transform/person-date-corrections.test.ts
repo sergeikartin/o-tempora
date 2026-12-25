@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { loadSubjects } from '../output/assemble.ts';
 import { buildPeople } from '../output/write-datasets.ts';
-import { loadSubjects, subjectBrief } from '../profiles/subjects.ts';
+import { subjectBrief } from '../profile-model/index.ts';
 import { transformPeople } from './index.ts';
 import { correctPersonDates } from './person-date-corrections.ts';
 

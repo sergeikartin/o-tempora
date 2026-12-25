@@ -34,7 +34,7 @@
     "ensure-data": "node src/output/index.ts --if-stale",
     "profiles": "NODE_USE_ENV_PROXY=1 node src/profiles/index.ts",
     "typecheck": "tsc --noEmit",
-    "test": "node --test 'src/transform/**/*.test.ts' 'src/output/**/*.test.ts' 'src/fetch/**/*.test.ts' 'src/profiles/**/*.test.ts'",
+    "test": "node --test 'src/profile-model/**/*.test.ts' 'src/transform/**/*.test.ts' 'src/output/**/*.test.ts' 'src/fetch/**/*.test.ts' 'src/profiles/**/*.test.ts'",
     "lint": "biome check .",
     "lint:fix": "biome check --write ."
   },
