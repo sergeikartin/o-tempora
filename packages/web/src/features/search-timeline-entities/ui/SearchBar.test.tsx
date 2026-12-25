@@ -11,18 +11,14 @@ const results: SearchResult[] = [
     slug: 'Q868',
     entityType: 'person',
     name: 'Aristotle',
-    tagline: 'Greek philosopher',
     fameScore: 90,
-    detailLevel: 'mainstream',
   },
   {
     id: 'Q8214',
     slug: 'Q8214',
     entityType: 'conflict',
     name: 'Korean War',
-    tagline: 'war on the Korean peninsula',
     fameScore: 85,
-    detailLevel: 'mainstream',
   },
 ];
 
@@ -55,10 +51,7 @@ test('renders one option per result, labeled with its Lane and no Detail Level b
     <SearchBar
       query="ar"
       onQueryChange={vi.fn()}
-      results={[
-        results[0] as SearchResult,
-        { ...(results[1] as SearchResult), detailLevel: 'deep-cut' },
-      ]}
+      results={results}
       onSelectResult={vi.fn()}
     />,
   );

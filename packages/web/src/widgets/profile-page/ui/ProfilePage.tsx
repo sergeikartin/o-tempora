@@ -65,18 +65,13 @@ function connectionFromPeer(
   peer: ContemporaryPerson,
 ): HoveredTimelineConnection {
   return {
-    kind: 'person',
     id: peer.person.id,
     name: peer.person.name,
     color: peer.color,
     startYear: peer.birthYear,
     endYear: peer.deathYear,
     spanLabel: peer.spanLabel,
-    overlapLabel: peer.overlapAgeLabel
-      ? `${peer.overlapAgeLabel} · ${m.profileOverlapYears({ years: peer.overlapYears })}`
-      : undefined,
     relationToLife: 'during',
-    reason: peer.connection?.reason ?? peer.person.tagline,
   };
 }
 
@@ -84,7 +79,6 @@ function connectionFromNonContemporary(
   c: ConnectedEntityItem,
 ): HoveredTimelineConnection {
   return {
-    kind: 'person',
     id: c.slug,
     name: c.name,
     color: c.color,
@@ -92,7 +86,6 @@ function connectionFromNonContemporary(
     endYear: c.endYear,
     spanLabel: c.spanLabel,
     relationToLife: c.relationToLife,
-    reason: c.reason,
   };
 }
 

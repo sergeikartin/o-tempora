@@ -1,10 +1,5 @@
 import * as d3 from 'd3';
 import {
-  AXIS_HEIGHT,
-  CENTURY_STEP_YEARS,
-  CENTURY_TICK_HEIGHT_PCT,
-  DECADE_STEP_YEARS,
-  DECADE_TICK_HEIGHT_PCT,
   DEFAULT_VIEWPORT_END_YEAR,
   DEFAULT_VIEWPORT_START_YEAR,
   HIT_AREA_PADDING_PX,
@@ -12,16 +7,11 @@ import {
   LANE_CAPTION_GUTTER_PX,
   LANE_PADDING_Y,
   MILESTONES_MARKER_LABEL_GAP,
-  MIN_DECADE_LABEL_SPACING_PX,
   PAN_MIN_YEAR,
   PERIOD_LINE_HEIGHT,
   PERSON_LABEL_GAP,
   PERSON_ROW_PITCH,
-  phaseOffsetYears,
-  QUARTER_CENTURY_STEP_YEARS,
   ROW_GAP,
-  RULER_HEIGHT,
-  RULER_LABEL_ROW_HEIGHT,
   SELECTED_LINE_HEIGHT_PX,
   SELECTED_POINT_RADIUS_PX,
   SELECTION_HALO_PX,
@@ -29,7 +19,6 @@ import {
   ZOOM_MIN_YEARS,
   type ZoomAnimationHandle,
   type ZoomAnimationTransform,
-  zoomAnimationCounterScaleCss,
   zoomAnimationGroupTransformCss,
 } from '../../shared/config';
 import { today } from '../../shared/lib/date';
@@ -37,11 +26,9 @@ import {
   APPROX_BAR_TAIL_PX,
   APPROX_POINT_LABEL_OFFSET_PX,
   APPROX_POINT_TAIL_PX,
-  AVG_CHAR_WIDTH_PX,
   estimateLabelWidthPx,
   POINT_LABEL_OFFSET_PX,
   POINT_RADIUS,
-  wrapLabelLines,
   wrapMarkLabelLines,
 } from '../../shared/types';
 
@@ -49,41 +36,23 @@ export {
   APPROX_BAR_TAIL_PX,
   APPROX_POINT_LABEL_OFFSET_PX,
   APPROX_POINT_TAIL_PX,
-  AVG_CHAR_WIDTH_PX,
-  AXIS_HEIGHT,
-  CENTURY_STEP_YEARS,
-  CENTURY_TICK_HEIGHT_PCT,
-  DECADE_STEP_YEARS,
-  DECADE_TICK_HEIGHT_PCT,
   estimateLabelWidthPx,
   HIT_AREA_PADDING_PX,
   LANE_CAPTION_GUTTER_PX,
-  MIN_DECADE_LABEL_SPACING_PX,
   PERIOD_LINE_HEIGHT,
   POINT_LABEL_OFFSET_PX,
   POINT_RADIUS,
-  QUARTER_CENTURY_STEP_YEARS,
-  RULER_HEIGHT,
-  RULER_LABEL_ROW_HEIGHT,
   SELECTED_LINE_HEIGHT_PX,
   SELECTED_POINT_RADIUS_PX,
   SELECTION_HALO_PX,
-  wrapLabelLines,
   wrapMarkLabelLines,
   type ZoomAnimationHandle,
   type ZoomAnimationTransform,
-  zoomAnimationCounterScaleCss,
   zoomAnimationGroupTransformCss,
 };
 
 export const LANE_TOP_PADDING = LANE_PADDING_Y;
 export { MILESTONES_MARKER_LABEL_GAP, PERSON_ROW_PITCH, ROW_GAP };
-// The Minimap's century-tick strip (Minimap.tsx): ticks render across the full
-// pannable range, but labels are thinned left to right, skipping any that
-// would overlap the previous shown label's estimated width. Century labels
-// vary in length ("1800s" vs. "8th century BCE"), so a flat spacing floor like
-// the decade labels' isn't enough.
-export const MINIMAP_CENTURY_STRIP_HEIGHT_PX = 20;
 
 // Row layout of the merged Conflicts+Milestones lane, where any item can land
 // in any row (see ConflictsMilestonesLane.tsx). A range's label sits just
@@ -132,40 +101,6 @@ export function personLaneHeight(rowCount: number): number {
 }
 
 export const MIN_YEAR = PAN_MIN_YEAR;
-
-// The Year Axis's CSS tick gradients render as two adjacent regions split at
-// year 0, a BCE ruler tiling from its own x=0 (= MIN_YEAR) and a CE ruler from
-// x=0 (= year 0), each with an offset relative to its own origin.
-export const DECADE_TICK_PHASE_OFFSET_YEARS = phaseOffsetYears(
-  DECADE_STEP_YEARS,
-  0,
-  0,
-);
-export const CENTURY_TICK_PHASE_OFFSET_YEARS = phaseOffsetYears(
-  CENTURY_STEP_YEARS,
-  0,
-  0,
-);
-export const BCE_DECADE_TICK_PHASE_OFFSET_YEARS = phaseOffsetYears(
-  DECADE_STEP_YEARS,
-  1,
-  MIN_YEAR,
-);
-export const BCE_CENTURY_TICK_PHASE_OFFSET_YEARS = phaseOffsetYears(
-  CENTURY_STEP_YEARS,
-  1,
-  MIN_YEAR,
-);
-export const QUARTER_CENTURY_TICK_PHASE_OFFSET_YEARS = phaseOffsetYears(
-  QUARTER_CENTURY_STEP_YEARS,
-  0,
-  0,
-);
-export const BCE_QUARTER_CENTURY_TICK_PHASE_OFFSET_YEARS = phaseOffsetYears(
-  QUARTER_CENTURY_STEP_YEARS,
-  1,
-  MIN_YEAR,
-);
 
 export function buildXScale(pixelsPerYear: number): {
   scale: d3.ScaleLinear<number, number>;

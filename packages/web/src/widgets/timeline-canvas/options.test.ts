@@ -1,11 +1,15 @@
 import { expect, test } from 'vitest';
 import {
+  CENTURY_STEP_YEARS,
   CONFLICT_COLOR,
+  DECADE_STEP_YEARS,
   DOMAIN_COLORS,
   MILESTONE_CATEGORY_GROUP_COLORS,
   PAN_MIN_YEAR,
+  phaseOffsetYears,
   ZOOM_MAX_YEARS,
   ZOOM_MIN_YEARS,
+  zoomAnimationCounterScaleCss,
 } from '../../shared/config';
 import { today } from '../../shared/lib/date';
 import {
@@ -14,14 +18,8 @@ import {
   REFERENCE_SCALE_PIXELS_PER_YEAR,
 } from '../../shared/types';
 import {
-  BCE_CENTURY_TICK_PHASE_OFFSET_YEARS,
-  BCE_DECADE_TICK_PHASE_OFFSET_YEARS,
   buildXScale,
-  CENTURY_STEP_YEARS,
-  CENTURY_TICK_PHASE_OFFSET_YEARS,
   clampPixelsPerYear,
-  DECADE_STEP_YEARS,
-  DECADE_TICK_PHASE_OFFSET_YEARS,
   defaultPixelsPerYear,
   inertiaStep,
   keyPanStepPx,
@@ -34,7 +32,6 @@ import {
   wheelZoomFactor,
   ZOOM_ANIMATION_DURATION_MULTIPLIER,
   zoomAnimationCounterScaleAttr,
-  zoomAnimationCounterScaleCss,
   zoomAnimationDurationMs,
   zoomAnimationGroupTransform,
   zoomAnimationGroupTransformAttr,
@@ -73,31 +70,25 @@ function trueMod(n: number, m: number): number {
   return ((n % m) + m) % m;
 }
 
-test("DECADE/CENTURY_TICK_PHASE_OFFSET_YEARS align the CE ruler's own local origin (year 0) + offset to a plain multiple of the step", () => {
-  // The CE ruler's local x=0 is astronomical year 0, not MIN_YEAR (YearAxis.tsx
-  // splits the ruler into two independently-tiled regions) — so this offset
-  // must land ticks on round numbers measured from year 0, not from MIN_YEAR.
-  expect(trueMod(0 + DECADE_TICK_PHASE_OFFSET_YEARS, DECADE_STEP_YEARS)).toBe(
-    0,
-  );
-  expect(trueMod(0 + CENTURY_TICK_PHASE_OFFSET_YEARS, CENTURY_STEP_YEARS)).toBe(
-    0,
-  );
+test("phaseOffsetYears aligns the CE ruler's own local origin (year 0) + offset to a plain multiple of the step", () => {
+  expect(
+    trueMod(0 + phaseOffsetYears(DECADE_STEP_YEARS, 0, 0), DECADE_STEP_YEARS),
+  ).toBe(0);
+  expect(
+    trueMod(0 + phaseOffsetYears(CENTURY_STEP_YEARS, 0, 0), CENTURY_STEP_YEARS),
+  ).toBe(0);
 });
 
-test('BCE_DECADE/CENTURY_TICK_PHASE_OFFSET_YEARS align MIN_YEAR + offset to the round-historical BCE phase (year ≡ 1 mod step)', () => {
-  // This is the phase format-year.ts's isRoundTickYear/roundTickYearsInRange
-  // put BCE ticks on (e.g. -9, -19 for "10 BCE"/"20 BCE") — distinct from
-  // the plain 0-phase CE grid above.
+test('phaseOffsetYears aligns MIN_YEAR + offset to the round-historical BCE phase (year ≡ 1 mod step)', () => {
   expect(
     trueMod(
-      PAN_MIN_YEAR + BCE_DECADE_TICK_PHASE_OFFSET_YEARS,
+      PAN_MIN_YEAR + phaseOffsetYears(DECADE_STEP_YEARS, 1, PAN_MIN_YEAR),
       DECADE_STEP_YEARS,
     ),
   ).toBe(1);
   expect(
     trueMod(
-      PAN_MIN_YEAR + BCE_CENTURY_TICK_PHASE_OFFSET_YEARS,
+      PAN_MIN_YEAR + phaseOffsetYears(CENTURY_STEP_YEARS, 1, PAN_MIN_YEAR),
       CENTURY_STEP_YEARS,
     ),
   ).toBe(1);

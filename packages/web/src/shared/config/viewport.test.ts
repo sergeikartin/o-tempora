@@ -1,16 +1,13 @@
+import { DETAIL_LEVEL_FAME_SCORE_FLOORS } from '@o-tempora/shared-types';
 import { expect, test } from 'vitest';
-import {
-  DEFAULT_DETAIL_LEVEL,
-  DETAIL_LEVELS,
-  FAME_SCORE_BOUNDS,
-} from './viewport';
+import { DEFAULT_DETAIL_LEVEL, DETAIL_LEVELS } from './viewport';
 
-test('mainstream level equals the existing FAME_SCORE_BOUNDS defaults — launch behavior is unchanged', () => {
+test('mainstream is the default Detail Level matching shared-types level 2 floors', () => {
   expect(DEFAULT_DETAIL_LEVEL.id).toBe('mainstream');
   expect(DEFAULT_DETAIL_LEVEL.values).toEqual({
-    people: FAME_SCORE_BOUNDS.people.default,
-    conflicts: FAME_SCORE_BOUNDS.conflicts.default,
-    milestones: FAME_SCORE_BOUNDS.milestones.default,
+    people: DETAIL_LEVEL_FAME_SCORE_FLOORS.people[1],
+    conflicts: DETAIL_LEVEL_FAME_SCORE_FLOORS.conflicts[1],
+    milestones: DETAIL_LEVEL_FAME_SCORE_FLOORS.milestones[1],
   });
 });
 

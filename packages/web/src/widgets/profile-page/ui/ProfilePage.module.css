@@ -582,15 +582,6 @@
   padding-left: 16px;
 }
 
-.connDir {
-  font-size: 10px;
-  font-weight: 600;
-  color: var(--color-accent-selected);
-  padding: 1px 6px;
-  border-radius: var(--radius-full);
-  background: color-mix(in srgb, var(--color-accent-selected) 8%, transparent);
-}
-
 .connReason {
   font-size: 13px;
   line-height: 1.5;

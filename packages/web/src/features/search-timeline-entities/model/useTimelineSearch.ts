@@ -1,10 +1,5 @@
-import { meetsFameScoreFloor } from '@o-tempora/shared-types';
 import { useMemo } from 'react';
-import {
-  DETAIL_LEVELS,
-  type DetailLevelId,
-  type FameScoreLane,
-} from '../../../shared/config';
+import { DETAIL_LEVELS } from '../../../shared/config';
 import {
   buildActiveFilters,
   EMPTY_FILTER_SELECTION,
@@ -25,9 +20,7 @@ export interface SearchResult {
   slug: string;
   entityType: EntityType;
   name: string;
-  tagline: string;
   fameScore: number;
-  detailLevel: DetailLevelId;
 }
 
 interface UseTimelineSearchArgs {
@@ -46,25 +39,16 @@ function matchLane(
   }[],
   query: string,
   entityType: EntityType,
-  lane: FameScoreLane,
 ): SearchResult[] {
   return entries
     .filter((entry) => matchesQuery(entry, query))
-    .map((entry) => {
-      const { id, slug, name, tagline, fameScore } = entry;
-      const level = DETAIL_LEVELS.find((candidate) =>
-        meetsFameScoreFloor(entry, lane, candidate.values[lane]),
-      );
-      return {
-        id,
-        slug,
-        name,
-        tagline,
-        fameScore,
-        entityType,
-        detailLevel: (level ?? DEEPEST_LEVEL).id,
-      };
-    });
+    .map(({ id, slug, name, fameScore }) => ({
+      id,
+      slug,
+      name,
+      fameScore,
+      entityType,
+    }));
 }
 
 function matchesQuery(
@@ -107,9 +91,9 @@ export function useTimelineSearch({
     if (!trimmed) return [];
 
     const matched: SearchResult[] = [
-      ...matchLane(filteredPeople, trimmed, 'person', 'people'),
-      ...matchLane(filteredConflicts, trimmed, 'conflict', 'conflicts'),
-      ...matchLane(filteredMilestones, trimmed, 'milestone', 'milestones'),
+      ...matchLane(filteredPeople, trimmed, 'person'),
+      ...matchLane(filteredConflicts, trimmed, 'conflict'),
+      ...matchLane(filteredMilestones, trimmed, 'milestone'),
     ];
 
     return matched

@@ -38,7 +38,7 @@ export const LANE_CAPTION_GUTTER_PX = 18;
 export const DECADE_STEP_YEARS = 10;
 export const QUARTER_CENTURY_STEP_YEARS = 25;
 export const CENTURY_STEP_YEARS = 100;
-export const LABEL_STEP_LADDER_YEARS = [10, 20, 50, 100] as const;
+const LABEL_STEP_LADDER_YEARS = [10, 20, 50, 100] as const;
 export const RULER_HEIGHT = 20;
 export const RULER_LABEL_ROW_HEIGHT = 18;
 export const AXIS_HEIGHT = RULER_HEIGHT + RULER_LABEL_ROW_HEIGHT;
@@ -65,11 +65,10 @@ export const LANE_PADDING_Y = 12;
 export const LABEL_TEXT_HEIGHT_PX = 13;
 export const PERSON_LABEL_GAP = 2;
 export const MILESTONES_MARKER_LABEL_GAP = 4;
-export const HOVER_LABEL_SCALE = 1.15;
 export const PERSON_ROW_PITCH =
   LABEL_TEXT_HEIGHT_PX + PERSON_LABEL_GAP + PERIOD_LINE_HEIGHT + ROW_GAP;
 
-export interface ApproxDotSpec {
+interface ApproxDotSpec {
   readonly dx: number;
   readonly r: number;
   readonly opacity: number;
@@ -102,7 +101,7 @@ export function phaseOffsetYears(
   return ((raw % stepYears) + stepYears) % stepYears;
 }
 
-export interface ZebraLayerMetrics {
+interface ZebraLayerMetrics {
   totalWidth: number;
   bceStyle: CSSProperties;
   ceStyle: CSSProperties;

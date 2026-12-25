@@ -208,11 +208,9 @@ test('buildProfileEnvironment uses build-time moment years and merges outgoing +
     'galileo-galilei',
   ]);
 
-  // Mutual connection on Michelangelo
+  // Mutual connection on Michelangelo prefers outgoing reason
   const mich = env.contemporaries.find((c) => c.person.slug === 'michelangelo');
-  expect(mich?.connection?.direction).toBe('both');
   expect(mich?.connection?.reason).toBe('Rival in Florence.');
-  expect(mich?.connection?.incomingReason).toBe('Competed for the same hall.');
 });
 
 test('filterContemporaries and groupByGeneration bucket peers and keep connections surfaced', () => {

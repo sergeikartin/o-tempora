@@ -5,6 +5,14 @@ import {
   MILESTONE_CATEGORY_GROUP_COLORS,
 } from '../../shared/config';
 import { today, yearMonthToFractionalYear } from '../../shared/lib/date';
+import type {
+  Conflict,
+  Milestone,
+  MilestoneCategoryGroup,
+  OccupationDomain,
+  Period,
+  Person,
+} from '../../shared/types';
 import {
   APPROX_BAR_TAIL_PX,
   APPROX_POINT_LABEL_OFFSET_PX,
@@ -21,23 +29,6 @@ import {
   ROW_GAP,
   wrapMarkLabelLines,
 } from './options';
-
-export {
-  filterByFameScore,
-  filterByMilestoneCategoryGroup,
-  filterByOccupationDomain,
-  filterByRegion,
-  filterConflictsByFilterValues,
-} from '../../shared/lib/entity';
-
-import type {
-  Conflict,
-  Milestone,
-  MilestoneCategoryGroup,
-  OccupationDomain,
-  Period,
-  Person,
-} from '../../shared/types';
 
 export interface PixelInterval {
   start: number;

@@ -1,13 +1,12 @@
 import type { MarkDataset, Person, Profile } from '@o-tempora/shared-types';
 import { expect, test } from 'vitest';
-import { LANE_CAPTION_GUTTER_PX } from '../../../shared/config';
+import { LANE_CAPTION_GUTTER_PX, LANE_PADDING_Y } from '../../../shared/config';
+import { placeHorizontalMark } from '../../../shared/lib/timeline';
 import { buildProfileEnvironment } from './environment';
 import {
   EVENT_ROW_PITCH,
-  LANE_PADDING_Y,
   layoutProfileTimeline,
   layoutProjectedConnection,
-  placeHorizontalMark,
   TOP_ROW_PITCH,
 } from './timeline-layout';
 
@@ -225,7 +224,6 @@ test('layoutProjectedConnection returns null for non-contemporary connections an
   expect(
     layoutProjectedConnection(
       {
-        kind: 'person',
         id: 'arch',
         name: 'Archimedes',
         color: '#000',
@@ -242,7 +240,6 @@ test('layoutProjectedConnection returns null for non-contemporary connections an
 
   const projected = layoutProjectedConnection(
     {
-      kind: 'person',
       id: 'mich',
       name: 'Michelangelo',
       color: '#c00',

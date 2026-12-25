@@ -9,7 +9,6 @@ import {
   useRef,
   useState,
 } from 'react';
-import type { FilteredCounts } from '../../features/filter-by-fame-score';
 import {
   ENTITY_TYPES,
   type SelectedEntityRef,
@@ -112,9 +111,6 @@ interface TimelineCanvasProps {
   milestones: Milestone[];
   filters: ActiveFilters;
   onEntityClick: (ref: SelectedEntityRef) => void;
-  // Reports post-filter entry counts per lane for the app shell; this widget
-  // stays the single owner of the filtering pipeline (docs/code-conventions.md).
-  onFilteredCountsChange?: (counts: FilteredCounts) => void;
   selectedEntity?: SelectedEntityRef | null;
   selectedSpan?: YearSpan | null;
   // Set by Entity Links, Search picks, and Connections (a canvas click is
@@ -131,7 +127,6 @@ export function TimelineCanvas({
   milestones,
   filters,
   onEntityClick,
-  onFilteredCountsChange,
   selectedEntity = null,
   selectedSpan = null,
   panTarget,
@@ -408,15 +403,6 @@ export function TimelineCanvas({
     [milestones, filters],
   );
 
-  const filteredCounts = useMemo<FilteredCounts>(
-    () => ({
-      people: filteredPeople.length,
-      conflicts: filteredConflicts.length,
-      milestones: filteredMilestones.length,
-    }),
-    [filteredPeople, filteredConflicts, filteredMilestones],
-  );
-
   // Stable per Selection so the memoized lanes only re-scan their marks when
   // the Selection actually changes.
   const selectedPersonIds = useMemo(
@@ -441,11 +427,6 @@ export function TimelineCanvas({
     () => computeRowAssignment(people, conflicts, milestones),
     [people, conflicts, milestones],
   );
-  // useLayoutEffect so new counts land in the Top Bar's DOM before paint, with
-  // no one-frame flash of the stale count.
-  useLayoutEffect(() => {
-    onFilteredCountsChange?.(filteredCounts);
-  }, [filteredCounts, onFilteredCountsChange]);
 
   // Fame-priority row packing puts the most important rows next to the shared
   // Year Axis: bottom of .peopleLane, top of .conflictsMilestonesLane. These

@@ -42,7 +42,6 @@ export function useSelectionNavigation(
     cancelPending,
   } = useSelection();
   const [panTarget, setPanTarget] = useState<SelectedEntityRef | null>(null);
-  const [searchOpenFailed, setSearchOpenFailed] = useState(false);
 
   const selectDetailLevel = useCallback(
     (nextLevel: DetailLevel) => {
@@ -66,11 +65,6 @@ export function useSelectionNavigation(
     if (!target) {
       if (extendedStatus === 'loading') {
         requestExtended();
-        return;
-      }
-      if (pending.via === 'search') {
-        cancelPending();
-        setSearchOpenFailed(true);
         return;
       }
       if (pending.via === 'link') clear();
@@ -119,9 +113,8 @@ export function useSelectionNavigation(
   );
 
   const openSearchResult = useCallback(
-    ({ slug, detailLevel }: SearchResult) => {
-      setSearchOpenFailed(false);
-      requestSearch(slug, detailLevel);
+    ({ slug }: SearchResult) => {
+      requestSearch(slug);
     },
     [requestSearch],
   );
@@ -145,9 +138,6 @@ export function useSelectionNavigation(
     ),
     openMark,
     openSearchResult,
-    isOpeningSearchResult: pending?.via === 'search',
-    searchOpenFailed,
-    clearSearchOpenError: () => setSearchOpenFailed(false),
     close: clear,
     panTarget,
   };

@@ -101,9 +101,7 @@ test('matches against tagline as well as name', () => {
 });
 
 test('finds deeper entries and excludes entries below Deep Cut', () => {
-  expect(
-    search('battle').map(({ id, detailLevel }) => ({ id, detailLevel })),
-  ).toEqual([{ id: battle.id, detailLevel: 'deep-cut' }]);
+  expect(search('battle').map((result) => result.id)).toEqual([battle.id]);
 });
 
 test('honors Region, Occupation and Conflicts & Milestones filters', () => {

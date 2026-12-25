@@ -2,29 +2,11 @@ import { expect, test } from 'vitest';
 import type { ConflictsMilestonesFilterValue } from '../../config';
 import type { MilestoneCategoryGroup, Region } from '../../types';
 import {
-  filterByFameScore,
   filterByMilestoneCategoryGroup,
   filterByOccupationDomain,
   filterByRegion,
   filterConflictsByFilterValues,
 } from './filters';
-
-test('filterByFameScore keeps only items whose fameScore clears the threshold', () => {
-  const items = [
-    { id: 'a', fameScore: 90 },
-    { id: 'b', fameScore: 89 },
-    { id: 'c', fameScore: 100 },
-  ];
-  expect(filterByFameScore(items, 90).map((item) => item.id)).toEqual([
-    'a',
-    'c',
-  ]);
-});
-
-test('filterByFameScore keeps a value exactly at the threshold', () => {
-  const items = [{ id: 'a', fameScore: 50 }];
-  expect(filterByFameScore(items, 50)).toHaveLength(1);
-});
 
 test('filterByOccupationDomain returns items unchanged when no domains are selected', () => {
   const items = [

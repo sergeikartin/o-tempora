@@ -9,7 +9,7 @@ interface SearchBarProps {
   query: string;
   onQueryChange: (query: string) => void;
   results: SearchResult[];
-  status?: 'loading' | 'ready' | 'unavailable' | 'opening' | 'open-failed';
+  status?: 'loading' | 'ready' | 'unavailable';
   onSelectResult: (result: SearchResult) => void;
 }
 
@@ -22,8 +22,6 @@ const ENTITY_TYPE_LABEL: Record<EntityType, () => string> = {
 const STATUS_MESSAGE = {
   loading: m.searchLoading,
   unavailable: m.searchUnavailable,
-  opening: m.searchOpening,
-  'open-failed': m.searchOpenFailed,
 };
 
 export function SearchBar({

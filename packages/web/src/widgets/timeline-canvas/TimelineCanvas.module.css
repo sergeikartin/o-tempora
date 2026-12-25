@@ -272,16 +272,3 @@
 .conflictsMilestonesLane {
   container-type: size;
 }
-
-/* Text for assistive technology only, in the reading order after the Viewport
-   Range heading. */
-.srOnly {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}

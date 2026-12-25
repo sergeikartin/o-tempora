@@ -157,18 +157,8 @@ function AppContent({
             onSelectDetailLevel={navigation.selectDetailLevel}
             loadingLevelIds={navigation.loadingLevelIds}
             searchQuery={searchQuery}
-            onSearchQueryChange={(query) => {
-              if (query.trim()) navigation.clearSearchOpenError();
-              setSearchQuery(query);
-            }}
+            onSearchQueryChange={setSearchQuery}
             searchStatus={searchStatus}
-            searchOpenStatus={
-              navigation.isOpeningSearchResult
-                ? 'opening'
-                : navigation.searchOpenFailed
-                  ? 'open-failed'
-                  : undefined
-            }
             searchResults={searchResults}
             onSelectSearchResult={navigation.openSearchResult}
             filters={timelineFilters}

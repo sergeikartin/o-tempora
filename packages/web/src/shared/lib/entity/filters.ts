@@ -6,13 +6,6 @@ import type {
   Region,
 } from '../../types';
 
-export function filterByFameScore<T extends { fameScore: number }>(
-  items: T[],
-  minFameScore: number,
-): T[] {
-  return items.filter((item) => item.fameScore >= minFameScore);
-}
-
 // People-only Occupation Domain filter. Multi-select OR: an item matches if
 // its domain is any selected one. An empty selection means unfiltered, not
 // "match nothing".

@@ -9,46 +9,16 @@ export const DEFAULT_VIEWPORT_END_YEAR = 1860;
 
 export const PAN_MIN_YEAR = -801;
 
-// The desktop detail drawer's width (DetailPanel.module.css's .panel); an
-// Entity Link's arrival fit leaves this much of the canvas out of its math.
+// The desktop detail drawer's width (DetailPanel.module.css's .panel), exposed
+// to TimelineCanvas as `--detail-drawer-width`.
 export const DETAIL_DRAWER_WIDTH_PX = 440;
 
 export const FAME_SCORE_LANES = ['people', 'conflicts', 'milestones'] as const;
 export type FameScoreLane = (typeof FAME_SCORE_LANES)[number];
 
-export interface FameScoreBounds {
-  min: number;
-  max: number;
-  default: number;
-}
-
-// People use Pantheon HPI (75-100); Conflicts and Milestones share one
-// 0-100 blended sitelinks/pageviews scale
-// (packages/data-pipeline/docs/adr/0010-blend-sitelinks-and-pageviews-for-wars-discoveries-fame-score.md).
-// `default` is DETAIL_LEVEL_FAME_SCORE_FLOORS' level 2 (Mainstream) entry.
-export const FAME_SCORE_BOUNDS: Record<FameScoreLane, FameScoreBounds> = {
-  people: {
-    min: 75,
-    max: 100,
-    default: DETAIL_LEVEL_FAME_SCORE_FLOORS.people[1],
-  },
-  conflicts: {
-    min: 1,
-    max: 100,
-    default: DETAIL_LEVEL_FAME_SCORE_FLOORS.conflicts[1],
-  },
-  milestones: {
-    min: 1,
-    max: 100,
-    default: DETAIL_LEVEL_FAME_SCORE_FLOORS.milestones[1],
-  },
-};
-
 // Detail Level: a 4-position preset that sets all three fame-score floors at
 // once and is also the pipeline's network-loading boundary (GLOSSARY.md's
 // Detail Level, docs/adr/0006-detail-level-merges-data-depth-and-payload-tier.md).
-// `mainstream` (level 2) equals FAME_SCORE_BOUNDS's per-lane defaults; each
-// later level has lower floors and more entries.
 export type DetailLevelId =
   | 'legendary'
   | 'mainstream'

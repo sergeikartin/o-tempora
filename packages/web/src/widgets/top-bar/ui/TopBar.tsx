@@ -24,7 +24,6 @@ interface TopBarProps {
   onSearchQueryChange: (query: string) => void;
   searchResults: SearchResult[];
   searchStatus?: 'loading' | 'ready' | 'unavailable';
-  searchOpenStatus?: 'opening' | 'open-failed';
   onSelectSearchResult: (result: SearchResult) => void;
   filters?: TimelineFilters;
   onOpenHelp: () => void;
@@ -39,7 +38,6 @@ export function TopBar({
   onSearchQueryChange,
   searchResults,
   searchStatus,
-  searchOpenStatus,
   onSelectSearchResult,
   filters,
   onOpenHelp,
@@ -59,7 +57,7 @@ export function TopBar({
           query={searchQuery}
           onQueryChange={onSearchQueryChange}
           results={searchResults}
-          status={searchQuery.trim() ? searchStatus : searchOpenStatus}
+          status={searchQuery.trim() ? searchStatus : undefined}
           onSelectResult={onSelectSearchResult}
         />
       </div>

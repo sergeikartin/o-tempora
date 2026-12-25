@@ -11,8 +11,6 @@ import {
   type TimelineLinearScale,
 } from '../../../shared/config';
 import {
-  HORIZONTAL_COLLISION_GAP_PX,
-  type HorizontalMarkInput,
   type HorizontalMarkPlacement,
   LEFT_EDGE_PADDING_PX,
   packIntervalIntoRows,
@@ -26,18 +24,6 @@ import type {
   ProfileEnvironment,
 } from './environment';
 
-export {
-  HORIZONTAL_COLLISION_GAP_PX,
-  type HorizontalMarkInput,
-  type HorizontalMarkPlacement,
-  LABEL_TEXT_HEIGHT_PX,
-  LANE_PADDING_Y,
-  MILESTONES_MARKER_LABEL_GAP,
-  PERSON_LABEL_GAP,
-  placeHorizontalMark,
-  ROW_GAP,
-};
-
 export const MOMENT_POINT_RADIUS = POINT_RADIUS;
 export const FALLBACK_WIDTH_PX = 1100;
 
@@ -50,16 +36,13 @@ export const EVENT_ROW_PITCH =
   POINT_RADIUS;
 
 export interface HoveredTimelineConnection {
-  kind: 'person';
   id: string;
   name: string;
   color: string;
   startYear: number | null;
   endYear: number | null;
   spanLabel: string;
-  overlapLabel?: string;
   relationToLife: 'before' | 'during' | 'after';
-  reason?: string;
 }
 
 export interface SubjectMarkLayout {

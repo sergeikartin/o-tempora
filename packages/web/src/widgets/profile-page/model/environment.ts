@@ -48,20 +48,14 @@ export interface ParsedKeyMoment {
 }
 
 export interface InlineConnectionMeta {
-  direction: 'outgoing' | 'incoming' | 'both';
   reason: string;
-  incomingReason?: string;
 }
 
 export interface ContemporaryPerson {
   person: Person;
   birthYear: number;
   deathYear: number;
-  isLiving: boolean;
-  overlapStart: number;
-  overlapEnd: number;
   overlapYears: number;
-  ageDiff: number;
   generation: GenerationBucket;
   isNearby: boolean;
   hasProfile: boolean;
@@ -77,10 +71,7 @@ export interface LifetimeEvent {
   name: string;
   tagline: string;
   kind: 'conflict' | 'milestone';
-  milestoneGroup?: MilestoneCategoryGroup;
-  fameScore: number;
   relevanceScore: number;
-  regionTags: Region[];
   startYear: number;
   endYear: number;
   startApproximate?: true;
@@ -99,9 +90,7 @@ export interface ConnectedEntityItem {
   name: string;
   tagline: string;
   lane: 'people' | 'conflicts' | 'milestones';
-  direction: 'outgoing' | 'incoming' | 'both';
   reason: string;
-  incomingReason?: string;
   color: string;
   hasProfile: boolean;
   occupationDomain?: OccupationDomain;
@@ -109,8 +98,6 @@ export interface ConnectedEntityItem {
   spanLabel: string;
   startYear: number | null;
   endYear: number | null;
-  isPoint: boolean;
-  ageLabel: string | null;
 }
 
 export interface ProfileEnvironment {
@@ -132,12 +119,8 @@ export interface ProfileEnvironment {
   contemporaries: ContemporaryPerson[];
   events: LifetimeEvent[];
   connections: {
-    before: ConnectedEntityItem[];
-    during: ConnectedEntityItem[];
-    after: ConnectedEntityItem[];
     peopleBefore: ConnectedEntityItem[];
     peopleAfter: ConnectedEntityItem[];
-    all: ConnectedEntityItem[];
   };
 }
 
@@ -241,31 +224,16 @@ export function buildProfileEnvironment(
   const milestoneBySlug = new Map<string, Milestone>();
   for (const ms of dataset.milestones) milestoneBySlug.set(ms.slug, ms);
 
-  // Merge outgoing connections and precomputed incoming backlinks.
+  // Merge outgoing connections and precomputed incoming backlinks (outgoing reason wins).
   const connMap = new Map<string, InlineConnectionMeta>();
   const connOrder: string[] = [];
-  const registerConnection = (
-    entry: ProfileConnection,
-    kind: 'outgoing' | 'incoming',
-  ) => {
-    if (entry.slug === subject.slug) return;
-    const existing = connMap.get(entry.slug);
-    if (!existing) {
-      connOrder.push(entry.slug);
-      connMap.set(entry.slug, {
-        direction: kind,
-        reason: entry.reason,
-      });
-    } else if (existing.direction !== kind && existing.direction !== 'both') {
-      connMap.set(entry.slug, {
-        direction: 'both',
-        reason: kind === 'outgoing' ? entry.reason : existing.reason,
-        incomingReason: kind === 'incoming' ? entry.reason : existing.reason,
-      });
-    }
+  const registerConnection = (entry: ProfileConnection) => {
+    if (entry.slug === subject.slug || connMap.has(entry.slug)) return;
+    connOrder.push(entry.slug);
+    connMap.set(entry.slug, { reason: entry.reason });
   };
-  for (const c of profile.connections) registerConnection(c, 'outgoing');
-  for (const b of profile.backlinks ?? []) registerConnection(b, 'incoming');
+  for (const c of profile.connections) registerConnection(c);
+  for (const b of profile.backlinks ?? []) registerConnection(b);
 
   // Key Moments using build-time structured astronomical years.
   const keyMoments: ParsedKeyMoment[] = profile.keyMoments.map(
@@ -344,7 +312,6 @@ export function buildProfileEnvironment(
     if (person.id === subject.id || person.slug === subject.slug) continue;
     const pSpan = entitySpan(person, currentYear);
     const pBirth = pSpan.start.year;
-    const pLiving = pSpan.isOngoing;
     const pDeath = pSpan.end.year;
     if (pDeath < startYear || pBirth > endYear) continue;
 
@@ -359,11 +326,7 @@ export function buildProfileEnvironment(
       person,
       birthYear: pBirth,
       deathYear: pDeath,
-      isLiving: pLiving,
-      overlapStart,
-      overlapEnd,
       overlapYears,
-      ageDiff,
       generation,
       isNearby: sharesRegion(subjectRegions, person.regionTags),
       hasProfile: Boolean(person.hasProfile),
@@ -406,9 +369,7 @@ export function buildProfileEnvironment(
       name: conflict.name,
       tagline: conflict.tagline,
       kind: 'conflict',
-      fameScore: conflict.fameScore,
       relevanceScore,
-      regionTags: conflict.regionTags,
       startYear: bounds.start.year,
       endYear: bounds.end.year,
       ...(bounds.start.approximate && { startApproximate: true as const }),
@@ -454,10 +415,7 @@ export function buildProfileEnvironment(
       name: milestone.name,
       tagline: milestone.tagline,
       kind: 'milestone',
-      milestoneGroup,
-      fameScore: milestone.fameScore,
       relevanceScore,
-      regionTags: milestone.regionTags,
       startYear: bounds.start.year,
       endYear: bounds.end.year,
       ...(bounds.start.approximate && { startApproximate: true as const }),
@@ -509,22 +467,12 @@ export function buildProfileEnvironment(
         ? 'conflicts'
         : 'milestones';
 
-    const ageLabel =
-      isPerson && relationToLife === 'during'
-        ? formatAgeSpan(
-            Math.max(startYear, bounds.start.year) - startYear,
-            Math.min(endYear, bounds.end.year) - startYear,
-          )
-        : null;
-
     allConnections.push({
       slug,
       name: entity.name,
       tagline: entity.tagline,
       lane,
-      direction: meta.direction,
       reason: meta.reason,
-      incomingReason: meta.incomingReason,
       color: entityColor(target),
       hasProfile: Boolean(entity.hasProfile),
       occupationDomain: person?.occupationDomain,
@@ -532,14 +480,8 @@ export function buildProfileEnvironment(
       spanLabel: formatEntitySpan(entity),
       startYear: bounds.start.year,
       endYear: bounds.end.year,
-      isPoint: bounds.isPoint,
-      ageLabel,
     });
   }
-
-  const before = allConnections.filter((c) => c.relationToLife === 'before');
-  const during = allConnections.filter((c) => c.relationToLife === 'during');
-  const after = allConnections.filter((c) => c.relationToLife === 'after');
 
   return {
     subjectType,
@@ -563,12 +505,12 @@ export function buildProfileEnvironment(
     contemporaries,
     events,
     connections: {
-      before,
-      during,
-      after,
-      peopleBefore: before.filter((c) => c.lane === 'people'),
-      peopleAfter: after.filter((c) => c.lane === 'people'),
-      all: allConnections,
+      peopleBefore: allConnections.filter(
+        (c) => c.relationToLife === 'before' && c.lane === 'people',
+      ),
+      peopleAfter: allConnections.filter(
+        (c) => c.relationToLife === 'after' && c.lane === 'people',
+      ),
     },
   };
 }

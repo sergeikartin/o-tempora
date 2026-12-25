@@ -8,6 +8,7 @@ import {
 } from 'react';
 import {
   LANE_CAPTION_GUTTER_PX,
+  LANE_PADDING_Y,
   PERIOD_LINE_HEIGHT,
   SELECTED_LINE_HEIGHT_PX,
   SELECTED_POINT_RADIUS_PX,
@@ -29,7 +30,6 @@ import {
   EVENT_ROW_PITCH,
   FALLBACK_WIDTH_PX,
   type HoveredTimelineConnection,
-  LANE_PADDING_Y,
   layoutProfileTimeline,
   layoutProjectedConnection,
   MOMENT_POINT_RADIUS,

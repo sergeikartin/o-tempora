@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { DetailLevelId } from '../../../shared/config';
 import {
   entityLinkSearch,
   readEntityLinkSlug,
@@ -14,9 +13,7 @@ export type {
 } from '../../../shared/lib/entity';
 export { ENTITY_TYPES } from '../../../shared/lib/entity';
 
-type PendingSelection =
-  | { via: 'link'; slug: string }
-  | { via: 'search'; slug: string; detailLevel: DetailLevelId };
+type PendingSelection = { via: 'link' | 'search'; slug: string };
 
 function currentLinkSlug(): string | null {
   return typeof window === 'undefined'
@@ -91,12 +88,9 @@ export function useSelection() {
     writeEntityLink(null, 'replace');
   }, []);
 
-  const requestSearch = useCallback(
-    (slug: string, detailLevel: DetailLevelId) => {
-      setPending({ via: 'search', slug, detailLevel });
-    },
-    [],
-  );
+  const requestSearch = useCallback((slug: string) => {
+    setPending({ via: 'search', slug });
+  }, []);
 
   const cancelPending = useCallback(() => setPending(null), []);
 

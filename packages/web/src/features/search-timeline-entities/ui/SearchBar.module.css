@@ -94,12 +94,6 @@
   white-space: nowrap;
 }
 
-.level {
-  display: block;
-  font-size: 11px;
-  color: var(--color-text-secondary);
-}
-
 .name strong {
   color: var(--color-accent-selected);
   font-weight: 700;
