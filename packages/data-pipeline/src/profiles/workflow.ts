@@ -13,9 +13,12 @@ import {
   formatDates,
   formatZodIssues,
   PACKAGE_DIR,
+  type ProfileDraft,
   ProfileDraftSchema,
   type ProfileHarness,
   type ProfileLocale,
+  type ProfilePatch,
+  ProfilePatchSchema,
   type ProfileRoleModel,
   type ProfileRoles,
   type ProfileSubject,
@@ -28,16 +31,24 @@ import {
   validateCommittedProfile,
   writeJsonFile,
 } from '../profile-model/index.ts';
-import { applyProfilePatch } from './patch.ts';
 import {
+  type FetchedSourceSummary,
+  type FetchSourceBatchItem,
   fetchSource,
+  fetchSources,
   readSourceIndex,
   resolveDraftSourcePaths,
   resolveRussianWikipediaUrl,
 } from './sources.ts';
 import { PROMPTS_DIR, SOURCES_DIR, WORK_DIR, workFile } from './store.ts';
 import { timeSpan } from './timing.ts';
-import { validateCheck, validateDraft, validatePatch } from './validate.ts';
+import {
+  type ValidationResult,
+  validateCheck,
+  validateDraft,
+} from './validate.ts';
+
+export type { FetchedSourceSummary, FetchSourceBatchItem };
 
 export type ProfileStage =
   | 'missing'
@@ -49,6 +60,26 @@ export type ProfileStage =
 export type StatusScope = 'legendary' | 'mainstream' | 'all';
 
 export type WorkArtifactKind = 'draft' | 'patch' | 'check' | 'recheck';
+
+export const PROFILE_ROLE_NAMES = [
+  'writer',
+  'translator',
+  'checker',
+  'revisor',
+  'polisher',
+  'rechecker',
+] as const;
+
+export type ProfileRoleName = (typeof PROFILE_ROLE_NAMES)[number];
+
+export interface ProfileRoleOverride {
+  model?: string;
+  thinkingLevel?: string;
+}
+
+export type ProfileRoleOverrides = Partial<
+  Record<ProfileRoleName, ProfileRoleOverride>
+>;
 
 export interface StatusEntry {
   qid: string;
@@ -89,6 +120,31 @@ export interface PreparedProfile {
   qid: string;
   briefPath: string;
   wikipediaPath?: string;
+}
+
+export interface FetchWorkspaceSourceOptions {
+  refresh?: boolean;
+  fetchImpl?: typeof fetch;
+}
+
+export interface EntityMatch {
+  qid: string;
+  slug: string;
+  name: string;
+  lane: ProfileLane;
+  dates: string;
+  detailLevel: 1 | 2 | 3 | 4;
+  tagline?: string;
+}
+
+export interface FindEntitiesOptions {
+  queries: readonly string[];
+  limit?: number;
+}
+
+export interface FindEntitiesResult {
+  matches: Record<string, EntityMatch[]>;
+  noMatch: string[];
 }
 
 export interface ValidateWorkOptions {
@@ -135,18 +191,7 @@ export interface PromoteOptions {
   locale: ProfileLocale;
   force?: boolean;
   humanApproved?: boolean;
-  writerModel?: string;
-  writerThinkingLevel?: string;
-  translatorModel?: string;
-  translatorThinkingLevel?: string;
-  checkerModel?: string;
-  checkerThinkingLevel?: string;
-  revisorModel?: string;
-  revisorThinkingLevel?: string;
-  polisherModel?: string;
-  polisherThinkingLevel?: string;
-  recheckerModel?: string;
-  recheckerThinkingLevel?: string;
+  roleOverrides?: ProfileRoleOverrides;
   harness?: ProfileHarness;
 }
 
@@ -174,6 +219,15 @@ export interface ProfileWorkspaceConfig {
 export interface ProfileWorkspace {
   status(options: StatusOptions): Promise<StatusResult>;
   prepare(options: PrepareOptions): Promise<PreparedProfile[]>;
+  fetchSource(
+    url: string,
+    options?: FetchWorkspaceSourceOptions,
+  ): Promise<FetchedSourceSummary>;
+  fetchSources(
+    urls: readonly string[],
+    options?: FetchWorkspaceSourceOptions,
+  ): Promise<FetchSourceBatchItem[]>;
+  findEntities(options: FindEntitiesOptions): FindEntitiesResult;
   validate(options: ValidateWorkOptions): Promise<ValidateWorkResult>;
   validateCommitted(
     filePaths?: readonly string[],
@@ -211,7 +265,12 @@ const GENERIC_MODEL_ALIASES = new Set([
   'gpt',
 ]);
 
-type ProfileRoleName = keyof ProfileRoles;
+const OPTIONAL_HUMAN_ROLES = [
+  'checker',
+  'revisor',
+  'polisher',
+  'rechecker',
+] as const;
 
 function firstNonEmpty(...values: (string | undefined)[]): string | undefined {
   for (const value of values) {
@@ -264,11 +323,10 @@ function resolveRequiredRole({
 
 function resolveOptionalRole(
   role: ProfileRoleName,
-  model?: string,
-  thinkingLevel?: string,
+  override?: ProfileRoleOverride,
 ): ProfileRoleModel | undefined {
-  const trimmedModel = model?.trim();
-  const trimmedThinking = thinkingLevel?.trim();
+  const trimmedModel = override?.model?.trim();
+  const trimmedThinking = override?.thinkingLevel?.trim();
   if (!trimmedModel && !trimmedThinking) return undefined;
   if (!trimmedModel) {
     throw new Error(
@@ -282,44 +340,6 @@ function resolveOptionalRole(
     );
   }
   return { model: trimmedModel, thinkingLevel: trimmedThinking };
-}
-
-async function readCheckState(
-  qid: string,
-  locale: ProfileLocale,
-  workDir: string,
-): Promise<{ hasDraft: boolean; needsReviewReason?: string }> {
-  const draft = await readJsonIfExists(
-    workFile(qid, `${locale}.draft.json`, workDir),
-  );
-  const recheckRaw = await readJsonIfExists(
-    workFile(qid, `${locale}.recheck.json`, workDir),
-  );
-  if (recheckRaw !== undefined) {
-    const parsed = validateCheck(recheckRaw, { qid, locale });
-    if (parsed.ok && parsed.data) {
-      if (parsed.data.verdict === 'pass') {
-        return { hasDraft: draft !== undefined };
-      }
-      const summary =
-        parsed.data.blockers[0]?.issue ??
-        `recheck verdict: ${parsed.data.verdict}`;
-      return { hasDraft: draft !== undefined, needsReviewReason: summary };
-    }
-  }
-  const checkRaw = await readJsonIfExists(
-    workFile(qid, `${locale}.check.json`, workDir),
-  );
-  if (checkRaw !== undefined) {
-    const parsed = validateCheck(checkRaw, { qid, locale });
-    if (parsed.ok && parsed.data && parsed.data.verdict !== 'pass') {
-      const summary =
-        parsed.data.blockers[0]?.issue ??
-        `check verdict: ${parsed.data.verdict}`;
-      return { hasDraft: draft !== undefined, needsReviewReason: summary };
-    }
-  }
-  return { hasDraft: draft !== undefined };
 }
 
 function workArtifactFileName(
@@ -336,6 +356,356 @@ function workArtifactFileName(
     case 'check':
       return `${locale}.check.json`;
   }
+}
+
+function parsePatch(raw: unknown): ValidationResult<ProfilePatch> {
+  const parsed = ProfilePatchSchema.safeParse(raw);
+  if (!parsed.success) {
+    return { ok: false, issues: formatZodIssues(parsed.error) };
+  }
+  return { ok: true, issues: [], data: parsed.data };
+}
+
+// Normalizes a blocker path such as `keyMoments[0].text` or `interestingFacts.1.sourceUrl`
+// to its patchable slot (`overview`, `keyMoments.0`, `interestingFacts.1`, `connections.2`).
+function normalizePatchTarget(rawPath: string): string | undefined {
+  const cleaned = rawPath
+    .trim()
+    .replace(/\[(\d+)\]/g, '.$1')
+    .replace(/^\.+/, '');
+  if (cleaned === 'overview' || cleaned.startsWith('overview.')) {
+    return 'overview';
+  }
+  const match =
+    /^(keyMoments|interestingFacts|connections)\.(\d+)(?:\.|$)/.exec(cleaned);
+  if (match?.[1] && match[2]) {
+    return `${match[1]}.${match[2]}`;
+  }
+  // Allow section-level blockers like "connections" to cover any index in that section.
+  if (
+    cleaned === 'keyMoments' ||
+    cleaned === 'interestingFacts' ||
+    cleaned === 'connections'
+  ) {
+    return cleaned;
+  }
+  return undefined;
+}
+
+function isTargetAllowed(
+  target: string,
+  allowedTargets: ReadonlySet<string>,
+): boolean {
+  if (allowedTargets.has(target)) return true;
+  const section = target.split('.')[0];
+  return section !== undefined && allowedTargets.has(section);
+}
+
+type ApplyProfilePatchOptions =
+  | { mode: 'revise'; check: CheckVerdict }
+  | { mode: 'polish' };
+
+// Applies a field-only patch to a Profile draft:
+// - `revise` mode restricts edits strictly to paths flagged in `check.blockers`.
+// - `polish` mode (checker's language-only polish) applies without a `revise`
+//   verdict and rejects `null` drops so no checked item disappears (and Russian
+//   array lengths stay aligned with English).
+function applyProfilePatch(
+  draft: ProfileDraft,
+  patch: ProfilePatch,
+  options: ApplyProfilePatchOptions,
+): { draft: ProfileDraft; patchedPaths: string[] } {
+  const isPolish = options.mode === 'polish';
+  let allowedTargets: Set<string> | undefined;
+
+  if (!isPolish) {
+    const { check } = options;
+    if (check.verdict !== 'revise' || check.blockers.length === 0) {
+      throw new Error(
+        `Cannot apply patch when check verdict is "${check.verdict}" with ${check.blockers.length} blockers`,
+      );
+    }
+    allowedTargets = new Set<string>();
+    for (const blocker of check.blockers) {
+      const normalized = normalizePatchTarget(blocker.path);
+      if (normalized) allowedTargets.add(normalized);
+    }
+  }
+
+  const touchedPaths: string[] = [];
+  const disallowed: string[] = [];
+
+  if (patch.overview !== undefined) {
+    touchedPaths.push('overview');
+    if (allowedTargets && !isTargetAllowed('overview', allowedTargets)) {
+      disallowed.push('overview');
+    }
+  }
+
+  const next: ProfileDraft = {
+    ...draft,
+    ...(patch.overview !== undefined ? { overview: patch.overview } : {}),
+    keyMoments: [...draft.keyMoments],
+    interestingFacts: [...draft.interestingFacts],
+    connections: [...draft.connections],
+  };
+
+  function applySection<T>(
+    section: 'keyMoments' | 'interestingFacts' | 'connections',
+    entries: Record<string, T | null> | undefined,
+    items: T[],
+  ): T[] {
+    if (!entries) return items;
+    const dropIndices = new Set<number>();
+    const updated = [...items];
+
+    for (const [key, value] of Object.entries(entries)) {
+      const index = Number(key);
+      const target = `${section}.${index}`;
+      touchedPaths.push(target);
+      if (allowedTargets && !isTargetAllowed(target, allowedTargets)) {
+        disallowed.push(target);
+        continue;
+      }
+      if (!Number.isInteger(index) || index < 0 || index >= updated.length) {
+        throw new Error(
+          `Patch index out of range: ${target} (draft has ${updated.length} items)`,
+        );
+      }
+      if (value === null) {
+        if (isPolish) {
+          throw new Error(`Polish patch cannot drop array item: ${target}`);
+        }
+        dropIndices.add(index);
+      } else {
+        updated[index] = value;
+      }
+    }
+
+    return dropIndices.size > 0
+      ? updated.filter((_, index) => !dropIndices.has(index))
+      : updated;
+  }
+
+  next.keyMoments = applySection(
+    'keyMoments',
+    patch.keyMoments,
+    next.keyMoments,
+  );
+  next.interestingFacts = applySection(
+    'interestingFacts',
+    patch.interestingFacts,
+    next.interestingFacts,
+  );
+  next.connections = applySection(
+    'connections',
+    patch.connections,
+    next.connections,
+  );
+
+  if (allowedTargets && disallowed.length > 0) {
+    throw new Error(
+      `Patch modifies unflagged path(s): ${disallowed.join(', ')}. Allowed blocker paths: ${[...allowedTargets].sort().join(', ')}`,
+    );
+  }
+
+  return { draft: next, patchedPaths: touchedPaths.sort() };
+}
+
+function normalizeSearch(value: string): string {
+  return value
+    .normalize('NFKD')
+    .replace(/\p{Diacritic}/gu, '')
+    .replace(/[_-]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+}
+
+function extractWikiTitle(query: string): string | undefined {
+  try {
+    const url = new URL(query);
+    if (
+      url.hostname.endsWith('wikipedia.org') &&
+      url.pathname.startsWith('/wiki/')
+    ) {
+      return decodeURIComponent(url.pathname.slice('/wiki/'.length));
+    }
+  } catch {}
+  return undefined;
+}
+
+function searchEntities(
+  subjects: readonly ProfileSubject[],
+  query: string,
+  limit = 5,
+): EntityMatch[] {
+  const trimmed = query.trim();
+  if (!trimmed) return [];
+  const wikiTitle = extractWikiTitle(trimmed);
+  const needle = normalizeSearch(wikiTitle ?? trimmed);
+  if (!needle) return [];
+
+  const scored: { subject: ProfileSubject; rank: number }[] = [];
+  for (const subject of subjects) {
+    const qidNorm = subject.qid.toLowerCase();
+    const nameNorm = normalizeSearch(subject.name);
+    const slugNorm = normalizeSearch(subject.slug);
+    const ruNorm = subject.ru?.name ? normalizeSearch(subject.ru.name) : '';
+    const wikiNorm = normalizeSearch(
+      extractWikiTitle(subject.wikipediaUrl) ?? '',
+    );
+    const taglineNorm = subject.tagline ? normalizeSearch(subject.tagline) : '';
+
+    let rank = 0;
+    if (
+      qidNorm === needle ||
+      nameNorm === needle ||
+      slugNorm === needle ||
+      wikiNorm === needle ||
+      ruNorm === needle
+    ) {
+      rank = 4;
+    } else if (
+      nameNorm.startsWith(needle) ||
+      slugNorm.startsWith(needle) ||
+      ruNorm.startsWith(needle)
+    ) {
+      rank = 3;
+    } else if (
+      nameNorm.includes(needle) ||
+      slugNorm.includes(needle) ||
+      wikiNorm.includes(needle) ||
+      ruNorm.includes(needle)
+    ) {
+      rank = 2;
+    } else if (taglineNorm.includes(needle)) {
+      rank = 1;
+    }
+
+    if (rank > 0) scored.push({ subject, rank });
+  }
+
+  scored.sort(
+    (a, b) => b.rank - a.rank || b.subject.fameScore - a.subject.fameScore,
+  );
+
+  return scored.slice(0, limit).map(({ subject }) => ({
+    qid: subject.qid,
+    slug: subject.slug,
+    name: subject.name,
+    lane: subject.lane,
+    dates: formatDates(subject.dateSpan),
+    detailLevel: subject.detailLevel,
+    ...(subject.tagline ? { tagline: subject.tagline } : {}),
+  }));
+}
+
+interface WorkState {
+  qid: string;
+  locale: ProfileLocale;
+  draftPath: string;
+  patchPath: string;
+  checkPath: string;
+  recheckPath: string;
+  patchFileName: string;
+  checkFileName: string;
+  recheckFileName: string;
+  draftRaw: unknown;
+  patchRaw: unknown;
+  checkRaw: unknown;
+  recheckRaw: unknown;
+  patch?: ValidationResult<ProfilePatch>;
+  check?: ValidationResult<CheckVerdict>;
+  recheck?: ValidationResult<CheckVerdict>;
+}
+
+function deriveWorkReviewState(work: WorkState): {
+  hasDraft: boolean;
+  needsReviewReason?: string;
+} {
+  const hasDraft = work.draftRaw !== undefined;
+  if (work.recheck?.ok && work.recheck.data) {
+    if (work.recheck.data.verdict === 'pass') return { hasDraft };
+    return {
+      hasDraft,
+      needsReviewReason:
+        work.recheck.data.blockers[0]?.issue ??
+        `recheck verdict: ${work.recheck.data.verdict}`,
+    };
+  }
+  if (work.check?.ok && work.check.data && work.check.data.verdict !== 'pass') {
+    return {
+      hasDraft,
+      needsReviewReason:
+        work.check.data.blockers[0]?.issue ??
+        `check verdict: ${work.check.data.verdict}`,
+    };
+  }
+  return { hasDraft };
+}
+
+function resolveRevisionVerdict(work: WorkState): CheckVerdict {
+  const latest = work.recheck ?? work.check;
+  if (!latest) {
+    throw new Error(`Missing check: ${work.checkPath}`);
+  }
+  if (!latest.ok || !latest.data) {
+    throw new Error(`Invalid check verdict: ${latest.issues.join('; ')}`);
+  }
+  return latest.data;
+}
+
+function resolvePromotionApproval(work: WorkState): {
+  directPolish: boolean;
+  recheckData?: CheckVerdict;
+} {
+  const patchExists = work.patchRaw !== undefined;
+  const initialCheckData = work.check?.ok ? work.check.data : undefined;
+
+  let verdictFileName: string;
+  let chosen: ValidationResult<CheckVerdict> | undefined;
+  let directPolish = false;
+
+  if (work.recheckRaw !== undefined) {
+    verdictFileName = work.recheckFileName;
+    chosen = work.recheck;
+  } else if (patchExists) {
+    // A patch next to a passing `check.json` is a direct language polish applied by the
+    // checker (`apply-patch --polish`). A patch after a `revise` verdict still requires
+    // an independent `recheck.json`.
+    directPolish = initialCheckData?.verdict === 'pass';
+    if (!directPolish) {
+      throw new Error(
+        `Missing checker verdict: ${work.recheckFileName} (or pass --human-approved after manual review)`,
+      );
+    }
+    verdictFileName = work.checkFileName;
+    chosen = work.check;
+  } else {
+    verdictFileName = work.checkFileName;
+    chosen = work.check;
+  }
+
+  if (!chosen) {
+    throw new Error(
+      `Missing checker verdict: ${verdictFileName} (or pass --human-approved after manual review)`,
+    );
+  }
+  if (!chosen.ok || !chosen.data) {
+    throw new Error(
+      `Invalid checker verdict (${verdictFileName}): ${chosen.issues.join('; ')}`,
+    );
+  }
+  if (chosen.data.verdict !== 'pass') {
+    throw new Error(
+      `Cannot promote ${work.qid} (${work.locale}): latest verdict is "${chosen.data.verdict}" (${chosen.data.blockers.length} blocker(s))`,
+    );
+  }
+  return {
+    directPolish,
+    ...(work.recheckRaw !== undefined ? { recheckData: chosen.data } : {}),
+  };
 }
 
 export function createProfileWorkspace({
@@ -364,6 +734,53 @@ export function createProfileWorkspace({
       );
     }
     return cachedByQid;
+  }
+
+  async function loadWorkState(
+    qid: string,
+    locale: ProfileLocale,
+  ): Promise<WorkState> {
+    const patchFileName = workArtifactFileName(locale, 'patch');
+    const checkFileName = workArtifactFileName(locale, 'check');
+    const recheckFileName = workArtifactFileName(locale, 'recheck');
+    const draftPath = workFile(
+      qid,
+      workArtifactFileName(locale, 'draft'),
+      workDir,
+    );
+    const patchPath = workFile(qid, patchFileName, workDir);
+    const checkPath = workFile(qid, checkFileName, workDir);
+    const recheckPath = workFile(qid, recheckFileName, workDir);
+
+    const [draftRaw, patchRaw, checkRaw, recheckRaw] = await Promise.all([
+      readJsonIfExists(draftPath),
+      readJsonIfExists(patchPath),
+      readJsonIfExists(checkPath),
+      readJsonIfExists(recheckPath),
+    ]);
+
+    return {
+      qid,
+      locale,
+      draftPath,
+      patchPath,
+      checkPath,
+      recheckPath,
+      patchFileName,
+      checkFileName,
+      recheckFileName,
+      draftRaw,
+      patchRaw,
+      checkRaw,
+      recheckRaw,
+      ...(patchRaw !== undefined ? { patch: parsePatch(patchRaw) } : {}),
+      ...(checkRaw !== undefined
+        ? { check: validateCheck(checkRaw, { qid, locale }) }
+        : {}),
+      ...(recheckRaw !== undefined
+        ? { recheck: validateCheck(recheckRaw, { qid, locale }) }
+        : {}),
+    };
   }
 
   async function status({
@@ -429,7 +846,9 @@ export function createProfileWorkspace({
             reason = enFreshness.reason;
           }
         } else {
-          const work = await readCheckState(subject.qid, 'en', workDir);
+          const work = deriveWorkReviewState(
+            await loadWorkState(subject.qid, 'en'),
+          );
           hasDraft = work.hasDraft;
           if (work.needsReviewReason) {
             stage = 'needs-review';
@@ -456,7 +875,9 @@ export function createProfileWorkspace({
               reason = ruFreshness.reason;
             }
           } else {
-            const work = await readCheckState(subject.qid, 'ru', workDir);
+            const work = deriveWorkReviewState(
+              await loadWorkState(subject.qid, 'ru'),
+            );
             hasDraft = work.hasDraft;
             if (work.needsReviewReason) {
               stage = 'needs-review';
@@ -628,6 +1049,44 @@ export function createProfileWorkspace({
     return prepared;
   }
 
+  function fetchWorkspaceSource(
+    url: string,
+    {
+      refresh = false,
+      fetchImpl = defaultFetchImpl,
+    }: FetchWorkspaceSourceOptions = {},
+  ): Promise<FetchedSourceSummary> {
+    return fetchSource(url, { sourcesDir, refresh, fetchImpl });
+  }
+
+  function fetchWorkspaceSources(
+    urls: readonly string[],
+    {
+      refresh = false,
+      fetchImpl = defaultFetchImpl,
+    }: FetchWorkspaceSourceOptions = {},
+  ): Promise<FetchSourceBatchItem[]> {
+    return fetchSources(urls, { sourcesDir, refresh, fetchImpl });
+  }
+
+  function findEntities({
+    queries,
+    limit = 5,
+  }: FindEntitiesOptions): FindEntitiesResult {
+    const subjects = getSubjects();
+    const matches: Record<string, EntityMatch[]> = {};
+    const noMatch: string[] = [];
+    for (const query of queries) {
+      const hits = searchEntities(subjects, query, limit);
+      if (hits.length > 0) {
+        matches[query] = hits;
+      } else {
+        noMatch.push(query);
+      }
+    }
+    return { matches, noMatch };
+  }
+
   async function validate({
     qid,
     locale,
@@ -647,7 +1106,7 @@ export function createProfileWorkspace({
     }
 
     if (kind === 'patch') {
-      const result = validatePatch(raw);
+      const result = parsePatch(raw);
       return { ok: result.ok, kind, filePath, issues: result.issues };
     }
 
@@ -705,61 +1164,39 @@ export function createProfileWorkspace({
     locale,
     polish = false,
   }: ApplyWorkPatchOptions): Promise<ApplyWorkPatchResult> {
-    const draftPath = workFile(qid, `${locale}.draft.json`, workDir);
-    const recheckPath = workFile(qid, `${locale}.recheck.json`, workDir);
-    const checkPath = workFile(qid, `${locale}.check.json`, workDir);
-    const patchPath = workFile(qid, `${locale}.patch.json`, workDir);
-
-    const [draftRaw, recheckRaw, checkRaw, patchRaw] = await Promise.all([
-      readJsonIfExists(draftPath),
-      polish ? Promise.resolve(undefined) : readJsonIfExists(recheckPath),
-      polish ? Promise.resolve(undefined) : readJsonIfExists(checkPath),
-      readJsonIfExists(patchPath),
-    ]);
-    if (draftRaw === undefined) throw new Error(`Missing draft: ${draftPath}`);
-    const verdictRaw = recheckRaw ?? checkRaw;
-    if (!polish && verdictRaw === undefined) {
-      throw new Error(`Missing check: ${checkPath}`);
+    const work = await loadWorkState(qid, locale);
+    if (work.draftRaw === undefined) {
+      throw new Error(`Missing draft: ${work.draftPath}`);
     }
-    if (patchRaw === undefined) throw new Error(`Missing patch: ${patchPath}`);
-
-    const patchResult = validatePatch(patchRaw);
-    if (!patchResult.ok || !patchResult.data) {
-      throw new Error(`Invalid patch: ${patchResult.issues.join('; ')}`);
+    const revisionVerdict = polish ? undefined : resolveRevisionVerdict(work);
+    if (work.patchRaw === undefined) {
+      throw new Error(`Missing patch: ${work.patchPath}`);
+    }
+    if (!work.patch?.ok || !work.patch.data) {
+      throw new Error(
+        `Invalid patch: ${work.patch?.issues.join('; ') ?? 'invalid patch'}`,
+      );
     }
 
     const byQid = getSubjectByQid();
     const subject = byQid.get(qid);
     if (!subject) throw new Error(`Unknown dataset QID: ${qid}`);
 
-    const initialDraft = ProfileDraftSchema.safeParse(draftRaw);
+    const initialDraft = ProfileDraftSchema.safeParse(work.draftRaw);
     if (!initialDraft.success) {
       throw new Error(
         `Invalid base draft: ${formatZodIssues(initialDraft.error).join('; ')}`,
       );
     }
 
-    let merged: ReturnType<typeof applyProfilePatch>['draft'];
-    let patchedPaths: string[];
-    if (polish) {
-      ({ draft: merged, patchedPaths } = applyProfilePatch(
-        initialDraft.data,
-        patchResult.data,
-        { mode: 'polish' },
-      ));
-    } else {
-      const checkResult = validateCheck(verdictRaw, { qid, locale });
-      if (!checkResult.ok || !checkResult.data) {
-        throw new Error(
-          `Invalid check verdict: ${checkResult.issues.join('; ')}`,
-        );
-      }
-      ({ draft: merged, patchedPaths } = applyProfilePatch(
-        initialDraft.data,
-        patchResult.data,
-        { mode: 'revise', check: checkResult.data },
-      ));
-    }
+    const { draft: merged, patchedPaths } = revisionVerdict
+      ? applyProfilePatch(initialDraft.data, work.patch.data, {
+          mode: 'revise',
+          check: revisionVerdict,
+        })
+      : applyProfilePatch(initialDraft.data, work.patch.data, {
+          mode: 'polish',
+        });
 
     const sourceIndex =
       locale === 'en' ? await readSourceIndex(sourcesDir) : undefined;
@@ -785,13 +1222,13 @@ export function createProfileWorkspace({
       };
     }
 
-    await writeJsonFile(draftPath, merged);
+    await writeJsonFile(work.draftPath, merged);
     return {
       ok: true,
       qid,
       locale,
       patchedPaths,
-      draftPath,
+      draftPath: work.draftPath,
     };
   }
 
@@ -800,18 +1237,7 @@ export function createProfileWorkspace({
     locale,
     force = false,
     humanApproved = false,
-    writerModel,
-    writerThinkingLevel,
-    translatorModel,
-    translatorThinkingLevel,
-    checkerModel: checkerModelOverride,
-    checkerThinkingLevel: checkerThinkingLevelOverride,
-    revisorModel,
-    revisorThinkingLevel,
-    polisherModel,
-    polisherThinkingLevel,
-    recheckerModel,
-    recheckerThinkingLevel,
+    roleOverrides,
     harness,
   }: PromoteOptions): Promise<PromoteResult> {
     const byQid = getSubjectByQid();
@@ -825,20 +1251,21 @@ export function createProfileWorkspace({
       );
     }
 
-    const englishProfile =
+    const [englishRecord, work] = await Promise.all([
       locale === 'ru'
-        ? (await findCommittedProfile(qid, 'en', rawProfilesDir))?.profile
-        : undefined;
+        ? findCommittedProfile(qid, 'en', rawProfilesDir)
+        : Promise.resolve(undefined),
+      loadWorkState(qid, locale),
+    ]);
+    const englishProfile = englishRecord?.profile;
 
-    const draftPath = workFile(qid, `${locale}.draft.json`, workDir);
-    const draftRaw = await readJsonIfExists(draftPath);
-    if (draftRaw === undefined) {
-      throw new Error(`Missing draft file: ${draftPath}`);
+    if (work.draftRaw === undefined) {
+      throw new Error(`Missing draft file: ${work.draftPath}`);
     }
 
     const sourceIndex =
       locale === 'en' ? await readSourceIndex(sourcesDir) : undefined;
-    const draftValidation = validateDraft(draftRaw, {
+    const draftValidation = validateDraft(work.draftRaw, {
       locale,
       subject,
       subjectByQid: byQid,
@@ -851,73 +1278,12 @@ export function createProfileWorkspace({
       );
     }
 
-    const patchFileName = `${locale}.patch.json`;
-    const checkFileName = `${locale}.check.json`;
-    const recheckFileName = `${locale}.recheck.json`;
-    const [patchRaw, checkRaw, recheckRaw] = await Promise.all([
-      readJsonIfExists(workFile(qid, patchFileName, workDir)),
-      readJsonIfExists(workFile(qid, checkFileName, workDir)),
-      readJsonIfExists(workFile(qid, recheckFileName, workDir)),
-    ]);
-
-    const patchExists = patchRaw !== undefined;
-    const patchData =
-      patchRaw !== undefined ? validatePatch(patchRaw).data : undefined;
-    const initialCheckValidation =
-      checkRaw !== undefined
-        ? validateCheck(checkRaw, { qid, locale })
-        : undefined;
-    const initialCheckData = initialCheckValidation?.ok
-      ? initialCheckValidation.data
-      : undefined;
-
-    let recheckData: CheckVerdict | undefined;
-    let directPolish = false;
-    if (!humanApproved) {
-      let verdictFileName = checkFileName;
-      let chosenRaw: unknown;
-      if (recheckRaw !== undefined) {
-        verdictFileName = recheckFileName;
-        chosenRaw = recheckRaw;
-      } else if (patchExists) {
-        // A patch next to a passing `check.json` is a direct language polish applied by the
-        // checker (`apply-patch --polish`). A patch after a `revise` verdict still requires
-        // an independent `recheck.json`.
-        directPolish = initialCheckData?.verdict === 'pass';
-        if (directPolish) {
-          verdictFileName = checkFileName;
-          chosenRaw = checkRaw;
-        } else {
-          throw new Error(
-            `Missing checker verdict: ${recheckFileName} (or pass --human-approved after manual review)`,
-          );
-        }
-      } else {
-        verdictFileName = checkFileName;
-        chosenRaw = checkRaw;
-      }
-
-      if (chosenRaw === undefined) {
-        throw new Error(
-          `Missing checker verdict: ${verdictFileName} (or pass --human-approved after manual review)`,
-        );
-      }
-      const checkValidation = validateCheck(chosenRaw, { qid, locale });
-      if (!checkValidation.ok || !checkValidation.data) {
-        throw new Error(
-          `Invalid checker verdict (${verdictFileName}): ${checkValidation.issues.join('; ')}`,
-        );
-      }
-      const verdict: CheckVerdict = checkValidation.data;
-      if (verdict.verdict !== 'pass') {
-        throw new Error(
-          `Cannot promote ${qid} (${locale}): latest verdict is "${verdict.verdict}" (${verdict.blockers.length} blocker(s))`,
-        );
-      }
-      if (recheckRaw !== undefined) {
-        recheckData = verdict;
-      }
-    }
+    const patchExists = work.patchRaw !== undefined;
+    const patchData = work.patch?.ok ? work.patch.data : undefined;
+    const initialCheckData = work.check?.ok ? work.check.data : undefined;
+    const { directPolish, recheckData } = humanApproved
+      ? { directPolish: false, recheckData: undefined }
+      : resolvePromotionApproval(work);
 
     const draft = draftValidation.data;
     const roles: ProfileRoles = {};
@@ -927,9 +1293,9 @@ export function createProfileWorkspace({
         role: 'writer',
         qid,
         locale,
-        model: firstNonEmpty(writerModel, draft.writerModel),
+        model: firstNonEmpty(roleOverrides?.writer?.model, draft.writerModel),
         thinkingLevel: firstNonEmpty(
-          writerThinkingLevel,
+          roleOverrides?.writer?.thinkingLevel,
           draft.writerThinkingLevel,
         ),
         fileHint: `writerModel/writerThinkingLevel in ${locale}.draft.json`,
@@ -940,14 +1306,14 @@ export function createProfileWorkspace({
         qid,
         locale,
         model: firstNonEmpty(
-          translatorModel,
-          writerModel,
+          roleOverrides?.translator?.model,
+          roleOverrides?.writer?.model,
           draft.translatorModel,
           draft.writerModel,
         ),
         thinkingLevel: firstNonEmpty(
-          translatorThinkingLevel,
-          writerThinkingLevel,
+          roleOverrides?.translator?.thinkingLevel,
+          roleOverrides?.writer?.thinkingLevel,
           draft.translatorThinkingLevel,
           draft.writerThinkingLevel,
         ),
@@ -961,29 +1327,29 @@ export function createProfileWorkspace({
         qid,
         locale,
         model: firstNonEmpty(
-          checkerModelOverride,
+          roleOverrides?.checker?.model,
           initialCheckData?.checkerModel,
         ),
         thinkingLevel: firstNonEmpty(
-          checkerThinkingLevelOverride,
+          roleOverrides?.checker?.thinkingLevel,
           initialCheckData?.checkerThinkingLevel,
         ),
-        fileHint: `checkerModel/checkerThinkingLevel in ${checkFileName}`,
+        fileHint: `checkerModel/checkerThinkingLevel in ${work.checkFileName}`,
       });
 
       if (directPolish) {
         const resolvedPolisherModel =
           firstNonEmpty(
-            polisherModel,
-            revisorModel,
+            roleOverrides?.polisher?.model,
+            roleOverrides?.revisor?.model,
             patchData?.revisorModel,
             roles.checker.model,
           ) ?? roles.checker.model;
         assertExactModelId(resolvedPolisherModel, 'polisherModel');
         const resolvedPolisherThinking =
           firstNonEmpty(
-            polisherThinkingLevel,
-            revisorThinkingLevel,
+            roleOverrides?.polisher?.thinkingLevel,
+            roleOverrides?.revisor?.thinkingLevel,
             patchData?.revisorThinkingLevel,
             roles.checker.thinkingLevel,
           ) ?? roles.checker.thinkingLevel;
@@ -997,53 +1363,39 @@ export function createProfileWorkspace({
             role: 'revisor',
             qid,
             locale,
-            model: firstNonEmpty(revisorModel, patchData?.revisorModel),
+            model: firstNonEmpty(
+              roleOverrides?.revisor?.model,
+              patchData?.revisorModel,
+            ),
             thinkingLevel: firstNonEmpty(
-              revisorThinkingLevel,
+              roleOverrides?.revisor?.thinkingLevel,
               patchData?.revisorThinkingLevel,
             ),
-            fileHint: `revisorModel/revisorThinkingLevel in ${patchFileName}`,
+            fileHint: `revisorModel/revisorThinkingLevel in ${work.patchFileName}`,
           });
         }
-        if (recheckRaw !== undefined) {
+        if (work.recheckRaw !== undefined) {
           roles.rechecker = resolveRequiredRole({
             role: 'rechecker',
             qid,
             locale,
-            model: firstNonEmpty(recheckerModel, recheckData?.checkerModel),
+            model: firstNonEmpty(
+              roleOverrides?.rechecker?.model,
+              recheckData?.checkerModel,
+            ),
             thinkingLevel: firstNonEmpty(
-              recheckerThinkingLevel,
+              roleOverrides?.rechecker?.thinkingLevel,
               recheckData?.checkerThinkingLevel,
             ),
-            fileHint: `checkerModel/checkerThinkingLevel in ${recheckFileName}`,
+            fileHint: `checkerModel/checkerThinkingLevel in ${work.recheckFileName}`,
           });
         }
       }
     } else {
-      const explicitChecker = resolveOptionalRole(
-        'checker',
-        checkerModelOverride,
-        checkerThinkingLevelOverride,
-      );
-      if (explicitChecker) roles.checker = explicitChecker;
-      const explicitRevisor = resolveOptionalRole(
-        'revisor',
-        revisorModel,
-        revisorThinkingLevel,
-      );
-      if (explicitRevisor) roles.revisor = explicitRevisor;
-      const explicitPolisher = resolveOptionalRole(
-        'polisher',
-        polisherModel,
-        polisherThinkingLevel,
-      );
-      if (explicitPolisher) roles.polisher = explicitPolisher;
-      const explicitRechecker = resolveOptionalRole(
-        'rechecker',
-        recheckerModel,
-        recheckerThinkingLevel,
-      );
-      if (explicitRechecker) roles.rechecker = explicitRechecker;
+      for (const role of OPTIONAL_HUMAN_ROLES) {
+        const resolved = resolveOptionalRole(role, roleOverrides?.[role]);
+        if (resolved) roles[role] = resolved;
+      }
     }
 
     const promptHash = await computeLocalePromptHash(locale, promptsDir);
@@ -1094,8 +1446,7 @@ export function createProfileWorkspace({
   async function validateCommitted(
     filePaths?: readonly string[],
   ): Promise<ValidateCommittedResult> {
-    const subjects = getSubjects();
-    const subjectByQid = new Map(subjects.map((s) => [s.qid, s]));
+    const subjectByQid = getSubjectByQid();
     const issues: string[] = [];
 
     let targets: string[];
@@ -1175,5 +1526,15 @@ export function createProfileWorkspace({
     return { ok: issues.length === 0, checked: targets.length, issues };
   }
 
-  return { status, prepare, validate, validateCommitted, applyPatch, promote };
+  return {
+    status,
+    prepare,
+    fetchSource: fetchWorkspaceSource,
+    fetchSources: fetchWorkspaceSources,
+    findEntities,
+    validate,
+    validateCommitted,
+    applyPatch,
+    promote,
+  };
 }

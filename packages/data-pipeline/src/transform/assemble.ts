@@ -1,12 +1,4 @@
-import { randomUUID } from 'node:crypto';
-import {
-  mkdirSync,
-  readFileSync,
-  renameSync,
-  rmSync,
-  statSync,
-  writeFileSync,
-} from 'node:fs';
+import { readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import {
   type ConflictEntry,
@@ -22,6 +14,7 @@ import {
   type ProfileSubjectRu,
   SUBJECT_TYPE,
   SUBJECTS_CACHE_PATH,
+  writeFileAtomicSync,
 } from '../profile-model/index.ts';
 import {
   type BuiltEntity,
@@ -306,20 +299,15 @@ export function writeSubjectsCache(
   }: SubjectsCacheOptions = {},
   inputsBeforeBuild?: InputStats,
 ): void {
-  const temporary = `${cachePath}.${randomUUID()}.tmp`;
   try {
     const inputs = statInputs();
     if (inputsBeforeBuild && !sameInputs(inputsBeforeBuild, inputs)) return;
-    mkdirSync(path.dirname(cachePath), { recursive: true });
-    writeFileSync(
-      temporary,
+    writeFileAtomicSync(
+      cachePath,
       JSON.stringify({ schema_version: CACHE_VERSION, inputs, subjects }),
     );
-    renameSync(temporary, cachePath);
   } catch {
-    try {
-      rmSync(temporary, { force: true });
-    } catch {}
+    // Cache writes are best-effort.
   }
 }
 

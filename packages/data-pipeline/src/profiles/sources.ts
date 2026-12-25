@@ -1,17 +1,12 @@
-import { createHash, randomUUID } from 'node:crypto';
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import {
-  mkdir,
-  open,
-  readFile,
-  rename,
-  rm,
-  stat,
-  writeFile,
-} from 'node:fs/promises';
+import { mkdir, open, readFile, rm, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { NodeHtmlMarkdown } from 'node-html-markdown';
-import { isSafePublicHttpUrl } from '../profile-model/index.ts';
+import {
+  isSafePublicHttpUrl,
+  writeFileAtomic,
+} from '../profile-model/index.ts';
 import { SOURCES_DIR } from './store.ts';
 import { timeSpan } from './timing.ts';
 
@@ -436,21 +431,6 @@ export async function readSourceIndex(
   return {};
 }
 
-async function writeFileAtomic(
-  filePath: string,
-  content: string,
-): Promise<void> {
-  await mkdir(path.dirname(filePath), { recursive: true });
-  const tempPath = `${filePath}.${process.pid}.${randomUUID()}.tmp`;
-  try {
-    await writeFile(tempPath, content, 'utf8');
-    await rename(tempPath, filePath);
-  } catch (error) {
-    await rm(tempPath, { force: true });
-    throw error;
-  }
-}
-
 async function withIndexLock<T>(
   sourcesDir: string,
   fn: () => Promise<T>,
@@ -710,7 +690,7 @@ export type FetchSourceBatchItem =
   | { ok: false; requestedUrl: string; error: string; blockedHost?: string };
 
 export async function fetchSources(
-  rawUrls: string[],
+  rawUrls: readonly string[],
   options: FetchSourceOptions = {},
 ): Promise<FetchSourceBatchItem[]> {
   const settled = await Promise.allSettled(

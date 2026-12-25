@@ -59,6 +59,8 @@ export {
   readJsonIfExists,
   SUBJECTS_CACHE_FILENAME,
   SUBJECTS_CACHE_PATH,
+  writeFileAtomic,
+  writeFileAtomicSync,
   writeJsonFile,
 } from './store.ts';
 export {

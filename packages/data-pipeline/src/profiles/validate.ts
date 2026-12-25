@@ -10,8 +10,6 @@ import {
   type ProfileDraft,
   ProfileDraftSchema,
   type ProfileLocale,
-  type ProfilePatch,
-  ProfilePatchSchema,
   type ProfileSubject,
   type StoredProfile,
 } from '../profile-model/index.ts';
@@ -289,14 +287,6 @@ export function validateDraft(
   return issues.length === 0
     ? { ok: true, issues: [], data: draft }
     : { ok: false, issues };
-}
-
-export function validatePatch(raw: unknown): ValidationResult<ProfilePatch> {
-  const parsed = ProfilePatchSchema.safeParse(raw);
-  if (!parsed.success) {
-    return { ok: false, issues: formatZodIssues(parsed.error) };
-  }
-  return { ok: true, issues: [], data: parsed.data };
 }
 
 export function validateCheck(

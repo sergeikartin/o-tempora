@@ -22,24 +22,18 @@ import {
   computePromptHash,
   formatDates,
   type ProfileDraft,
-  ProfilePatchSchema,
   type ProfileSubject,
   type StoredProfile,
   StoredProfileSchema,
   writeJsonFile,
 } from '../profile-model/index.ts';
-import { applyProfilePatch } from './patch.ts';
 import {
   extractMarkdownHeadings,
-  fetchSource,
-  fetchSources,
   htmlToCleanMarkdown,
   readSourceIndex,
   resolveDraftSourcePaths,
 } from './sources.ts';
 import { workFile } from './store.ts';
-import { findEntities } from './subjects.ts';
-import { validateCheck, validateDraft } from './validate.ts';
 import { computeLocalePromptHash, createProfileWorkspace } from './workflow.ts';
 
 const EINSTEIN: ProfileSubject = {
@@ -82,8 +76,6 @@ const SUBJECTS: ProfileSubject[] = [
     ru: { name: 'общая теория относительности' },
   },
 ];
-
-const SUBJECT_BY_QID = new Map(SUBJECTS.map((s) => [s.qid, s]));
 
 function sampleEnDraft(overrides: Partial<ProfileDraft> = {}): ProfileDraft {
   return {
@@ -200,15 +192,25 @@ test('computeEnglishSourceHash ignores sourceUrl edits but detects prose changes
   );
 });
 
-test('findEntities matches by name, Russian name, QID, and Wikipedia URL offline', () => {
-  assert.equal(findEntities(SUBJECTS, 'Planck')[0]?.qid, 'Q9021');
-  assert.equal(findEntities(SUBJECTS, 'Q11452')[0]?.slug, 'general-relativity');
-  assert.equal(findEntities(SUBJECTS, 'Альберт Эйнштейн')[0]?.qid, 'Q937');
+test('workspace.findEntities matches by name, Russian name, QID, and Wikipedia URL offline', () => {
+  const workspace = createProfileWorkspace({ subjects: SUBJECTS });
+  const { matches, noMatch } = workspace.findEntities({
+    queries: [
+      'Planck',
+      'Q11452',
+      'Альберт Эйнштейн',
+      'https://en.wikipedia.org/wiki/Max_Planck',
+      'Nonexistent Person',
+    ],
+  });
+  assert.equal(matches.Planck?.[0]?.qid, 'Q9021');
+  assert.equal(matches.Q11452?.[0]?.slug, 'general-relativity');
+  assert.equal(matches['Альберт Эйнштейн']?.[0]?.qid, 'Q937');
   assert.equal(
-    findEntities(SUBJECTS, 'https://en.wikipedia.org/wiki/Max_Planck')[0]?.qid,
+    matches['https://en.wikipedia.org/wiki/Max_Planck']?.[0]?.qid,
     'Q9021',
   );
-  assert.deepEqual(findEntities(SUBJECTS, 'Nonexistent Person'), []);
+  assert.deepEqual(noMatch, ['Nonexistent Person']);
 });
 
 test('formatDates handles BC/AD, approximate, and ongoing spans', () => {
@@ -325,18 +327,20 @@ test('fetchSource caches clean markdown, indexes redirects, and rejects bot wall
     return new Response('Not found', { status: 404 });
   }) as unknown as typeof fetch;
 
-  const first = await fetchSource('https://example.org/redirect', {
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
     sourcesDir: dir,
     fetchImpl: mockFetch,
   });
+
+  const first = await workspace.fetchSource('https://example.org/redirect');
   assert.equal(first.cached, false);
   assert.equal(first.title, 'Target');
   assert.ok(first.headings.some((h) => h.heading === 'Heading'));
 
-  const second = await fetchSource('https://example.org/redirect#Heading', {
-    sourcesDir: dir,
-    fetchImpl: mockFetch,
-  });
+  const second = await workspace.fetchSource(
+    'https://example.org/redirect#Heading',
+  );
   assert.equal(second.cached, true);
   assert.equal(second.path, first.path);
 
@@ -344,17 +348,11 @@ test('fetchSource caches clean markdown, indexes redirects, and rejects bot wall
   assert.ok(index['https://example.org/redirect']);
 
   await assert.rejects(
-    fetchSource('https://example.org/botwall', {
-      sourcesDir: dir,
-      fetchImpl: mockFetch,
-    }),
+    workspace.fetchSource('https://example.org/botwall'),
     /bot challenge/i,
   );
   await assert.rejects(
-    fetchSource('https://example.org/paper.pdf', {
-      sourcesDir: dir,
-      fetchImpl: mockFetch,
-    }),
+    workspace.fetchSource('https://example.org/paper.pdf'),
     /Unsupported content-type/i,
   );
 });
@@ -369,11 +367,14 @@ test('fetchSource fails fast on known bot-wall hosts without fetching', async (t
     return new Response('ok', { status: 200 });
   }) as unknown as typeof fetch;
 
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    sourcesDir: dir,
+    fetchImpl: mockFetch,
+  });
+
   await assert.rejects(
-    fetchSource('https://www.britannica.com/topic/Colosseum', {
-      sourcesDir: dir,
-      fetchImpl: mockFetch,
-    }),
+    workspace.fetchSource('https://www.britannica.com/topic/Colosseum'),
     /Blocked bot-wall host "britannica\.com"/,
   );
   assert.equal(called, false);
@@ -401,14 +402,17 @@ test('fetchSources batches URLs and isolates per-URL failures without aborting',
     );
   }) as unknown as typeof fetch;
 
-  const results = await fetchSources(
-    [
-      'https://example.org/valid',
-      'https://www.britannica.com/topic/Colosseum',
-      'https://example.org/forbidden',
-    ],
-    { sourcesDir: dir, fetchImpl: mockFetch },
-  );
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    sourcesDir: dir,
+    fetchImpl: mockFetch,
+  });
+
+  const results = await workspace.fetchSources([
+    'https://example.org/valid',
+    'https://www.britannica.com/topic/Colosseum',
+    'https://example.org/forbidden',
+  ]);
 
   assert.equal(results.length, 3);
   assert.equal(results[0]?.ok, true);
@@ -453,11 +457,13 @@ test('fetchSource preserves all entries under concurrent overlapping fetches', a
     );
   }) as unknown as typeof fetch;
 
-  await Promise.all(
-    urls.map(({ url }) =>
-      fetchSource(url, { sourcesDir: dir, fetchImpl: mockFetch }),
-    ),
-  );
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    sourcesDir: dir,
+    fetchImpl: mockFetch,
+  });
+
+  await Promise.all(urls.map(({ url }) => workspace.fetchSource(url)));
 
   const index = await readSourceIndex(dir);
   for (const { url } of urls) {
@@ -475,8 +481,8 @@ test('fetchSource preserves all entries across concurrent processes', async (t) 
   t.after(() => rm(dir, { recursive: true, force: true }));
 
   const execFileAsync = promisify(execFile);
-  const sourcesModuleUrl = pathToFileURL(
-    path.join(path.dirname(fileURLToPath(import.meta.url)), 'sources.ts'),
+  const workflowModuleUrl = pathToFileURL(
+    path.join(path.dirname(fileURLToPath(import.meta.url)), 'workflow.ts'),
   ).href;
 
   const urls = [
@@ -487,14 +493,15 @@ test('fetchSource preserves all entries across concurrent processes', async (t) 
   ];
 
   const script = `
-    import { fetchSource } from ${JSON.stringify(sourcesModuleUrl)};
+    import { createProfileWorkspace } from ${JSON.stringify(workflowModuleUrl)};
     const [url, dir] = process.argv.slice(1);
     const body = 'Cross-process historical source content. '.repeat(20);
     const mockFetch = async () => new Response(
       '<html><head><title>' + url + '</title></head><body><p>' + body + '</p></body></html>',
       { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } },
     );
-    await fetchSource(url, { sourcesDir: dir, fetchImpl: mockFetch });
+    const ws = createProfileWorkspace({ subjects: [], sourcesDir: dir, fetchImpl: mockFetch });
+    await ws.fetchSource(url);
   `;
 
   await Promise.all(
@@ -539,10 +546,13 @@ test('fetchSource recovers from a stale index lock file', async (t) => {
       },
     )) as unknown as typeof fetch;
 
-  await fetchSource('https://example.org/recovered', {
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
     sourcesDir: dir,
     fetchImpl: mockFetch,
   });
+
+  await workspace.fetchSource('https://example.org/recovered');
 
   const index = await readSourceIndex(dir);
   assert.ok(index['https://example.org/recovered']);
@@ -550,46 +560,41 @@ test('fetchSource recovers from a stale index lock file', async (t) => {
   assert.ok(!files.includes('index.json.lock'));
 });
 
-test('validateDraft checks English cached URLs, dates, markup, and Connections', () => {
-  const sourceIndex = {
-    'https://en.wikipedia.org/wiki/Albert_Einstein': {
-      hash: 'a',
-      file: 'a.md',
-      requestedUrl: 'https://en.wikipedia.org/wiki/Albert_Einstein',
-      finalUrl: 'https://en.wikipedia.org/wiki/Albert_Einstein',
-      title: 'Albert Einstein',
-      fetchedAt: '2026-11-26T00:00:00Z',
-      lineCount: 100,
-    },
-    'https://example.org/eclipse': {
-      hash: 'b',
-      file: 'b.md',
-      requestedUrl: 'https://example.org/eclipse',
-      finalUrl: 'https://example.org/eclipse',
-      title: 'Eclipse',
-      fetchedAt: '2026-11-26T00:00:00Z',
-      lineCount: 40,
-    },
-    'https://example.org/fridge': {
-      hash: 'c',
-      file: 'c.md',
-      requestedUrl: 'https://example.org/fridge',
-      finalUrl: 'https://example.org/fridge',
-      title: 'Fridge',
-      fetchedAt: '2026-11-26T00:00:00Z',
-      lineCount: 40,
-    },
-  };
+test('workspace.validate checks English cached URLs, dates, markup, and Connections', async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), 'profiles-validate-en-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const workDir = path.join(root, '.work');
+  const sourcesDir = path.join(workDir, 'sources');
+  const longBody = 'Einstein historical source content. '.repeat(20);
+  const mockFetch = (async () =>
+    new Response(
+      `<html><head><title>Source</title></head><body><p>${longBody}</p></body></html>`,
+      { status: 200, headers: { 'content-type': 'text/html' } },
+    )) as unknown as typeof fetch;
 
-  const valid = validateDraft(sampleEnDraft(), {
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir: path.join(root, 'raw'),
+    workDir,
+    sourcesDir,
+    fetchImpl: mockFetch,
+  });
+
+  await workspace.fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein');
+  await workspace.fetchSource('https://example.org/eclipse');
+  await workspace.fetchSource('https://example.org/fridge');
+
+  const draftPath = workFile('Q937', 'en.draft.json', workDir);
+  await writeJsonFile(draftPath, sampleEnDraft());
+  const valid = await workspace.validate({
+    qid: 'Q937',
     locale: 'en',
-    subject: EINSTEIN,
-    subjectByQid: SUBJECT_BY_QID,
-    sourceIndex,
+    kind: 'draft',
   });
   assert.equal(valid.ok, true);
 
-  const invalid = validateDraft(
+  await writeJsonFile(
+    draftPath,
     sampleEnDraft({
       overview: 'Unpaired **bold',
       keyMoments: [
@@ -605,13 +610,12 @@ test('validateDraft checks English cached URLs, dates, markup, and Connections',
         { qid: 'Q999999', reason: 'Missing.' },
       ],
     }),
-    {
-      locale: 'en',
-      subject: EINSTEIN,
-      subjectByQid: SUBJECT_BY_QID,
-      sourceIndex,
-    },
   );
+  const invalid = await workspace.validate({
+    qid: 'Q937',
+    locale: 'en',
+    kind: 'draft',
+  });
   assert.equal(invalid.ok, false);
   assert.ok(invalid.issues.some((i) => i.includes('unpaired "**"')));
   assert.ok(invalid.issues.some((i) => i.includes('reversed year range')));
@@ -622,101 +626,138 @@ test('validateDraft checks English cached URLs, dates, markup, and Connections',
   assert.ok(invalid.issues.some((i) => i.includes('Q999999')));
 });
 
-test('validateDraft checks Russian alignment, bold, Cyrillic, and Roman numerals', () => {
+test('workspace.validate checks Russian alignment, bold, Cyrillic, and Roman numerals', async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), 'profiles-validate-ru-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const rawProfilesDir = path.join(root, 'raw');
+  const workDir = path.join(root, '.work');
+
   const en = sampleStoredEn({
     overview: 'A **19th**-century pioneer.',
   });
   const sourceHash = computeEnglishSourceHash(en);
-
-  const ruOk = validateDraft(
-    {
-      qid: 'Q937',
-      subjectDates: '1879–1955',
-      sourceHash,
-      overview: 'Новатор **XIX** века.',
-      keyMoments: [
-        {
-          date: '1905',
-          title: 'Год чудес',
-          text: 'Он опубликовал **специальную теорию относительности** в Берне.',
-          sourceUrl: en.keyMoments[0]?.sourceUrl,
-        },
-        {
-          date: '1915–1919',
-          title: 'Затмение',
-          text: 'Общая теория прошла проверку во время **затмения 1919 года**.',
-          sourceUrl: en.keyMoments[1]?.sourceUrl,
-        },
-      ],
-      interestingFacts: [
-        {
-          text: 'В **1930** году он запатентовал холодильник с Лео Силардом.',
-          isLegend: false,
-          sourceUrl: en.interestingFacts[0]?.sourceUrl,
-        },
-      ],
-      connections: [
-        { qid: 'Q9021', reason: 'Планк убедил Эйнштейна переехать в Берлин.' },
-      ],
-    },
-    {
-      locale: 'ru',
-      subject: EINSTEIN,
-      subjectByQid: SUBJECT_BY_QID,
-      englishProfile: en,
-    },
+  await writeJsonFile(
+    path.join(rawProfilesDir, 'people', 'Q937-albert-einstein.en.json'),
+    en,
   );
+
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir,
+    workDir,
+  });
+
+  const ruDraftPath = workFile('Q937', 'ru.draft.json', workDir);
+  await writeJsonFile(ruDraftPath, {
+    qid: 'Q937',
+    subjectDates: '1879–1955',
+    sourceHash,
+    overview: 'Новатор **XIX** века.',
+    keyMoments: [
+      {
+        date: '1905',
+        title: 'Год чудес',
+        text: 'Он опубликовал **специальную теорию относительности** в Берне.',
+        sourceUrl: en.keyMoments[0]?.sourceUrl,
+      },
+      {
+        date: '1915–1919',
+        title: 'Затмение',
+        text: 'Общая теория прошла проверку во время **затмения 1919 года**.',
+        sourceUrl: en.keyMoments[1]?.sourceUrl,
+      },
+    ],
+    interestingFacts: [
+      {
+        text: 'В **1930** году он запатентовал холодильник с Лео Силардом.',
+        isLegend: false,
+        sourceUrl: en.interestingFacts[0]?.sourceUrl,
+      },
+    ],
+    connections: [
+      { qid: 'Q9021', reason: 'Планк убедил Эйнштейна переехать в Берлин.' },
+    ],
+  });
+  const ruOk = await workspace.validate({
+    qid: 'Q937',
+    locale: 'ru',
+    kind: 'draft',
+  });
   assert.equal(ruOk.ok, true, ruOk.issues.join('; '));
 
-  const ruBad = validateDraft(
-    {
-      qid: 'Q937',
-      subjectDates: '1879–1955',
-      sourceHash: 'wrong-hash',
-      overview: 'Still in English without bold.',
-      keyMoments: [],
-      interestingFacts: [],
-      connections: [],
-    },
-    {
-      locale: 'ru',
-      subject: EINSTEIN,
-      subjectByQid: SUBJECT_BY_QID,
-      englishProfile: en,
-    },
-  );
+  await writeJsonFile(ruDraftPath, {
+    qid: 'Q937',
+    subjectDates: '1879–1955',
+    sourceHash: 'wrong-hash',
+    overview: 'Still in English without bold.',
+    keyMoments: [],
+    interestingFacts: [],
+    connections: [],
+  });
+  const ruBad = await workspace.validate({
+    qid: 'Q937',
+    locale: 'ru',
+    kind: 'draft',
+  });
   assert.equal(ruBad.ok, false);
 });
 
-test('applyProfilePatch enforces blocker paths and preserves untouched passages verbatim', () => {
-  const draft = sampleEnDraft();
-  const check = sampleCheck({
-    verdict: 'revise',
-    blockers: [
-      {
-        path: 'interestingFacts.0.text',
-        issue: 'Check refrigerator claim.',
-        fix: 'Drop or clarify.',
-      },
-    ],
+test('workspace.applyPatch enforces blocker paths and preserves untouched passages verbatim', async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), 'profiles-patch-revise-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const workDir = path.join(root, '.work');
+  const sourcesDir = path.join(workDir, 'sources');
+  const longBody = 'Einstein historical source content. '.repeat(20);
+  const mockFetch = (async () =>
+    new Response(
+      `<html><head><title>Source</title></head><body><p>${longBody}</p></body></html>`,
+      { status: 200, headers: { 'content-type': 'text/html' } },
+    )) as unknown as typeof fetch;
+
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir: path.join(root, 'raw'),
+    workDir,
+    sourcesDir,
+    fetchImpl: mockFetch,
   });
 
-  const disallowedPatch = ProfilePatchSchema.parse({
+  await workspace.fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein');
+  await workspace.fetchSource('https://example.org/eclipse');
+  await workspace.fetchSource('https://example.org/fridge');
+
+  const draft = sampleEnDraft();
+  const draftPath = workFile('Q937', 'en.draft.json', workDir);
+  await writeJsonFile(draftPath, draft);
+  await writeJsonFile(
+    workFile('Q937', 'en.check.json', workDir),
+    sampleCheck({
+      verdict: 'revise',
+      blockers: [
+        {
+          path: 'interestingFacts.0.text',
+          issue: 'Check refrigerator claim.',
+          fix: 'Drop or clarify.',
+        },
+      ],
+    }),
+  );
+
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
     overview: 'Changed overview sneakily.',
   });
-  assert.throws(
-    () => applyProfilePatch(draft, disallowedPatch, { mode: 'revise', check }),
+  await assert.rejects(
+    workspace.applyPatch({ qid: 'Q937', locale: 'en' }),
     /unflagged path\(s\): overview/,
   );
 
-  const dropPatch = ProfilePatchSchema.parse({
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
     interestingFacts: { '0': null },
   });
-  const { draft: merged, patchedPaths } = applyProfilePatch(draft, dropPatch, {
-    mode: 'revise',
-    check,
-  });
-  assert.deepEqual(patchedPaths, ['interestingFacts.0']);
+  const result = await workspace.applyPatch({ qid: 'Q937', locale: 'en' });
+  assert.equal(result.ok, true);
+  assert.deepEqual(result.patchedPaths, ['interestingFacts.0']);
+  const merged = JSON.parse(await readFile(draftPath, 'utf8'));
   assert.equal(merged.overview, draft.overview);
   assert.deepEqual(merged.keyMoments, draft.keyMoments);
   assert.deepEqual(merged.interestingFacts, []);
@@ -800,14 +841,8 @@ test('prepare, promote, and status work end-to-end across EN and RU', async (t) 
   assert.ok(enPrepared[0]?.wikipediaPath);
 
   // Cache additional cited sources used by sampleEnDraft
-  await fetchSource('https://example.org/eclipse', {
-    sourcesDir,
-    fetchImpl: mockFetch,
-  });
-  await fetchSource('https://example.org/fridge', {
-    sourcesDir,
-    fetchImpl: mockFetch,
-  });
+  await workspace.fetchSource('https://example.org/eclipse');
+  await workspace.fetchSource('https://example.org/fridge');
 
   // 2. Write EN draft & escalated check -> status shows needs-review
   await writeJsonFile(
@@ -842,8 +877,10 @@ test('prepare, promote, and status work end-to-end across EN and RU', async (t) 
   const promoted = await workspace.promote({
     qid: 'Q937',
     locale: 'en',
-    writerModel: 'gpt-6.2-astra',
-    checkerModel: 'gpt-6.2-astra',
+    roleOverrides: {
+      writer: { model: 'gpt-6.2-astra' },
+      checker: { model: 'gpt-6.2-astra' },
+    },
     harness: 'codex',
   });
   const storedRaw = JSON.parse(await readFile(promoted.filePath, 'utf8'));
@@ -879,9 +916,9 @@ test('prepare, promote, and status work end-to-end across EN and RU', async (t) 
   assert.equal(ruBrief.connectionNamesRu.Q9021, 'Макс Планк');
   assert.equal(ruBrief.sourceHash, computeEnglishSourceHash(stored));
 
-  // 4. Validate check helper
+  // 4. Validate check through workspace
   assert.equal(
-    validateCheck(sampleCheck(), { qid: 'Q937', locale: 'en' }).ok,
+    (await workspace.validate({ qid: 'Q937', locale: 'en', kind: 'check' })).ok,
     true,
   );
 });
@@ -912,18 +949,17 @@ test('promoteProfile requires model provenance and records revised/human approva
       { status: 200, headers: { 'content-type': 'text/html' } },
     )) as unknown as typeof fetch;
 
-  await fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein', {
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir,
+    workDir,
     sourcesDir,
     fetchImpl: mockFetch,
   });
-  await fetchSource('https://example.org/eclipse', {
-    sourcesDir,
-    fetchImpl: mockFetch,
-  });
-  await fetchSource('https://example.org/fridge', {
-    sourcesDir,
-    fetchImpl: mockFetch,
-  });
+
+  await workspace.fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein');
+  await workspace.fetchSource('https://example.org/eclipse');
+  await workspace.fetchSource('https://example.org/fridge');
 
   const draftWithoutModel = sampleEnDraft();
   delete draftWithoutModel.writerModel;
@@ -940,13 +976,6 @@ test('promoteProfile requires model provenance and records revised/human approva
     checkWithoutModel,
   );
 
-  const workspace = createProfileWorkspace({
-    subjects: SUBJECTS,
-    rawProfilesDir,
-    workDir,
-    sourcesDir,
-  });
-
   await assert.rejects(
     workspace.promote({ qid: 'Q937', locale: 'en' }),
     /Missing writerModel/,
@@ -956,7 +985,7 @@ test('promoteProfile requires model provenance and records revised/human approva
     workspace.promote({
       qid: 'Q937',
       locale: 'en',
-      writerModel: 'gpt-6.2-astra',
+      roleOverrides: { writer: { model: 'gpt-6.2-astra' } },
     }),
     /Missing writerThinkingLevel/,
   );
@@ -965,8 +994,9 @@ test('promoteProfile requires model provenance and records revised/human approva
     workspace.promote({
       qid: 'Q937',
       locale: 'en',
-      writerModel: 'gpt-6.2-astra',
-      writerThinkingLevel: 'high',
+      roleOverrides: {
+        writer: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
+      },
     }),
     /Missing checkerModel/,
   );
@@ -975,9 +1005,10 @@ test('promoteProfile requires model provenance and records revised/human approva
     workspace.promote({
       qid: 'Q937',
       locale: 'en',
-      writerModel: 'gpt-6.2-astra',
-      writerThinkingLevel: 'high',
-      checkerModel: 'claude-opus-4-6',
+      roleOverrides: {
+        writer: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
+        checker: { model: 'claude-opus-4-6' },
+      },
     }),
     /Missing checkerThinkingLevel/,
   );
@@ -986,10 +1017,10 @@ test('promoteProfile requires model provenance and records revised/human approva
     workspace.promote({
       qid: 'Q937',
       locale: 'en',
-      writerModel: 'gpt-6.2-astra',
-      writerThinkingLevel: 'high',
-      checkerModel: 'pro',
-      checkerThinkingLevel: 'medium',
+      roleOverrides: {
+        writer: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
+        checker: { model: 'pro', thinkingLevel: 'medium' },
+      },
     }),
     /Invalid checkerModel "pro"/,
   );
@@ -1010,10 +1041,10 @@ test('promoteProfile requires model provenance and records revised/human approva
     workspace.promote({
       qid: 'Q937',
       locale: 'en',
-      writerModel: 'gpt-6.2-astra',
-      writerThinkingLevel: 'high',
-      checkerModel: 'claude-opus-4-6',
-      checkerThinkingLevel: 'medium',
+      roleOverrides: {
+        writer: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
+        checker: { model: 'claude-opus-4-6', thinkingLevel: 'medium' },
+      },
     }),
     /Missing revisorModel/,
   );
@@ -1022,12 +1053,11 @@ test('promoteProfile requires model provenance and records revised/human approva
     workspace.promote({
       qid: 'Q937',
       locale: 'en',
-      writerModel: 'gpt-6.2-astra',
-      writerThinkingLevel: 'high',
-      checkerModel: 'claude-opus-4-6',
-      checkerThinkingLevel: 'medium',
-      revisorModel: 'opus',
-      revisorThinkingLevel: 'high',
+      roleOverrides: {
+        writer: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
+        checker: { model: 'claude-opus-4-6', thinkingLevel: 'medium' },
+        revisor: { model: 'opus', thinkingLevel: 'high' },
+      },
     }),
     /Invalid revisorModel "opus"/,
   );
@@ -1035,14 +1065,12 @@ test('promoteProfile requires model provenance and records revised/human approva
   const promotedRevised = await workspace.promote({
     qid: 'Q937',
     locale: 'en',
-    writerModel: 'gpt-6.2-astra',
-    writerThinkingLevel: 'high',
-    checkerModel: 'claude-opus-4-6',
-    checkerThinkingLevel: 'medium',
-    revisorModel: 'gpt-6.2-sol',
-    revisorThinkingLevel: 'high',
-    recheckerModel: 'gemini-4-neon',
-    recheckerThinkingLevel: 'high',
+    roleOverrides: {
+      writer: { model: 'gpt-6.2-astra', thinkingLevel: 'high' },
+      checker: { model: 'claude-opus-4-6', thinkingLevel: 'medium' },
+      revisor: { model: 'gpt-6.2-sol', thinkingLevel: 'high' },
+      rechecker: { model: 'gemini-4-neon', thinkingLevel: 'high' },
+    },
     harness: 'claude',
   });
   const storedRevised = StoredProfileSchema.parse(
@@ -1101,7 +1129,7 @@ test('promoteProfile requires model provenance and records revised/human approva
     locale: 'en',
     force: true,
     humanApproved: true,
-    writerModel: 'gpt-6.2-astra',
+    roleOverrides: { writer: { model: 'gpt-6.2-astra' } },
   });
   const storedHuman = StoredProfileSchema.parse(
     JSON.parse(await readFile(promotedHuman.filePath, 'utf8')),
@@ -1172,26 +1200,55 @@ test('htmlToCleanMarkdown strips Wikipedia boilerplate, internal links, and refe
   assert.ok(otherMd.includes('## References'));
 });
 
-test('applyProfilePatch polish mode applies without check verdict and forbids drops', () => {
+test('workspace.applyPatch polish mode applies without check verdict and forbids drops', async (t) => {
+  const root = await mkdtemp(path.join(tmpdir(), 'profiles-patch-polish-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const workDir = path.join(root, '.work');
+  const sourcesDir = path.join(workDir, 'sources');
+  const longBody = 'Einstein historical source content. '.repeat(20);
+  const mockFetch = (async () =>
+    new Response(
+      `<html><head><title>Source</title></head><body><p>${longBody}</p></body></html>`,
+      { status: 200, headers: { 'content-type': 'text/html' } },
+    )) as unknown as typeof fetch;
+
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir: path.join(root, 'raw'),
+    workDir,
+    sourcesDir,
+    fetchImpl: mockFetch,
+  });
+
+  await workspace.fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein');
+  await workspace.fetchSource('https://example.org/eclipse');
+  await workspace.fetchSource('https://example.org/fridge');
+
   const draft = sampleEnDraft();
-  const patch = ProfilePatchSchema.parse({
+  const draftPath = workFile('Q937', 'en.draft.json', workDir);
+  await writeJsonFile(draftPath, draft);
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
     overview: 'Polished **overview**.',
     connections: { '0': { qid: 'Q9021', reason: 'Polished reason.' } },
   });
-  const { draft: merged, patchedPaths } = applyProfilePatch(draft, patch, {
-    mode: 'polish',
+  const result = await workspace.applyPatch({
+    qid: 'Q937',
+    locale: 'en',
+    polish: true,
   });
-  assert.deepEqual(patchedPaths, ['connections.0', 'overview']);
+  assert.equal(result.ok, true);
+  assert.deepEqual(result.patchedPaths, ['connections.0', 'overview']);
+  const merged = JSON.parse(await readFile(draftPath, 'utf8'));
   assert.equal(merged.overview, 'Polished **overview**.');
   assert.equal(merged.connections[0]?.reason, 'Polished reason.');
   assert.deepEqual(merged.keyMoments, draft.keyMoments);
   assert.deepEqual(merged.interestingFacts, draft.interestingFacts);
 
-  const dropPatch = ProfilePatchSchema.parse({
+  await writeJsonFile(workFile('Q937', 'en.patch.json', workDir), {
     interestingFacts: { '0': null },
   });
-  assert.throws(
-    () => applyProfilePatch(draft, dropPatch, { mode: 'polish' }),
+  await assert.rejects(
+    workspace.applyPatch({ qid: 'Q937', locale: 'en', polish: true }),
     /cannot drop array item: interestingFacts\.0/,
   );
 });
@@ -1336,16 +1393,13 @@ test('promoteProfile allows direct polish pass without recheck in both locales',
       `<html><head><title>Page</title></head><body><h1>Section</h1><p>${longPage}</p></body></html>`,
       { status: 200, headers: { 'content-type': 'text/html' } },
     )) as unknown as typeof fetch;
-  await fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein', {
-    sourcesDir,
+  await workspace.fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein', {
     fetchImpl: mockFetch,
   });
-  await fetchSource('https://example.org/eclipse', {
-    sourcesDir,
+  await workspace.fetchSource('https://example.org/eclipse', {
     fetchImpl: mockFetch,
   });
-  await fetchSource('https://example.org/fridge', {
-    sourcesDir,
+  await workspace.fetchSource('https://example.org/fridge', {
     fetchImpl: mockFetch,
   });
   await writeJsonFile(
@@ -1455,16 +1509,13 @@ test('workspace.validate covers patch, check, recheck, draft, and lazy subjects 
       `<html><head><title>Page</title></head><body><h1>Section</h1><p>${longPage}</p></body></html>`,
       { status: 200, headers: { 'content-type': 'text/html' } },
     )) as unknown as typeof fetch;
-  await fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein', {
-    sourcesDir,
+  await workspace.fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein', {
     fetchImpl: mockFetch,
   });
-  await fetchSource('https://example.org/eclipse', {
-    sourcesDir,
+  await workspace.fetchSource('https://example.org/eclipse', {
     fetchImpl: mockFetch,
   });
-  await fetchSource('https://example.org/fridge', {
-    sourcesDir,
+  await workspace.fetchSource('https://example.org/fridge', {
     fetchImpl: mockFetch,
   });
 
@@ -1488,31 +1539,23 @@ test('workspace.applyPatch handles revise, post-patch validation failure, and po
   const rawProfilesDir = path.join(root, 'raw');
   const workDir = path.join(root, '.work');
   const sourcesDir = path.join(workDir, 'sources');
-  const workspace = createProfileWorkspace({
-    subjects: SUBJECTS,
-    rawProfilesDir,
-    workDir,
-    sourcesDir,
-  });
-
   const longPage = 'Einstein biography details and sources. '.repeat(15);
   const mockFetch = (async () =>
     new Response(
       `<html><head><title>Page</title></head><body><h1>Section</h1><p>${longPage}</p></body></html>`,
       { status: 200, headers: { 'content-type': 'text/html' } },
     )) as unknown as typeof fetch;
-  await fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein', {
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    rawProfilesDir,
+    workDir,
     sourcesDir,
     fetchImpl: mockFetch,
   });
-  await fetchSource('https://example.org/eclipse', {
-    sourcesDir,
-    fetchImpl: mockFetch,
-  });
-  await fetchSource('https://example.org/fridge', {
-    sourcesDir,
-    fetchImpl: mockFetch,
-  });
+
+  await workspace.fetchSource('https://en.wikipedia.org/wiki/Albert_Einstein');
+  await workspace.fetchSource('https://example.org/eclipse');
+  await workspace.fetchSource('https://example.org/fridge');
 
   const originalDraft = sampleEnDraft();
   const draftPath = workFile('Q937', 'en.draft.json', workDir);
@@ -1791,15 +1834,18 @@ test('fetchSource blocks known bot-wall hosts after redirect and fetchSources su
     return new Response('Not Found', { status: 404, statusText: 'Not Found' });
   }) as unknown as typeof fetch;
 
-  const results = await fetchSources(
-    [
-      'https://vertexaisearch.cloud.google.com/grounding-api-redirect/redir-to-nytimes',
-      'https://vertexaisearch.cloud.google.com/grounding-api-redirect/new-403',
-      'https://challenge.example/new-challenge',
-      'https://example.org/missing-404',
-    ],
-    { sourcesDir: dir, fetchImpl: mockFetch },
-  );
+  const workspace = createProfileWorkspace({
+    subjects: SUBJECTS,
+    sourcesDir: dir,
+    fetchImpl: mockFetch,
+  });
+
+  const results = await workspace.fetchSources([
+    'https://vertexaisearch.cloud.google.com/grounding-api-redirect/redir-to-nytimes',
+    'https://vertexaisearch.cloud.google.com/grounding-api-redirect/new-403',
+    'https://challenge.example/new-challenge',
+    'https://example.org/missing-404',
+  ]);
 
   // Known host after redirect: fails fast with known message and no new blockedHost
   assert.equal(results[0]?.ok, false);
