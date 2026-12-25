@@ -4,7 +4,7 @@
 
 Use `logError()` for errors. It logs locally and sends errors to GlitchTip through `@sentry/react` when monitoring is enabled. `ErrorBoundary` catches timeline render crashes, and `validateEntries()` reports each dataset row rejected for a missing ID/name or non-finite year. Extended Mark tier load failures report `{ detailLevel: 'extended' }`.
 
-Set `VITE_GLITCHTIP_DSN` to enable reporting. The deploy workflow supplies the repo secret at build time. One DSN covers both locales. `main.tsx` initializes monitoring before rendering and samples every error. Umami handles Web Vitals.
+Set `VITE_GLITCHTIP_DSN` to enable reporting. The deploy workflow supplies the repo secret at build time. One DSN covers both locales. Each entry point (`main.tsx`, `landing.tsx`, `profile.tsx`) initializes monitoring before rendering and samples every error. Umami handles Web Vitals.
 
 ## Analytics
 
@@ -20,7 +20,7 @@ The HTML entries load Umami directly. The dev server strips the script to suppre
 | `filter_toggle` | `filter`, `value` | Toggle a filter value |
 | `help_open` | `via` (link, key) | Help button or `?` |
 | `about_open` | | About opens |
-| `entity_view` | `entityType` | Mark click, Search pick or Connection |
+| `entity_view` | `entityType` | Mark click or Search pick |
 | `search_jump` | `entityType` | Search pick |
 | `selection_open_link` | | Entity Link resolves on arrival or through browser history |
 | `landing_curiosity_select` | `curiosity`, `method` (chip, stepper) | Visitor picks a Curiosity |

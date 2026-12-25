@@ -14,12 +14,14 @@ import { profilesStaticPlugin } from './vite-plugins/profiles-static.ts';
 // Locale is resolved at runtime from the URL, not forked at build time
 // (web/docs/adr/0009): English is unprefixed at the domain root, Russian lives
 // at `/ru/*`. Paraglide's default url pattern resolves that and falls back to
-// the base locale for an unrecognized first path segment. Four HTML entries are
+// the base locale for an unrecognized first path segment. Five HTML entries are
 // Rollup inputs, so one `vite build` emits the landing pages (`/`, `/ru/`,
-// loading `src/landing.tsx`) and timeline pages (`/timeline/`, `/ru/timeline/`,
-// loading `src/main.tsx`), sharing JS/CSS chunks (docs/deployment.md,
-// docs/adr/0007). `src/app/datasets.ts` does the per-locale dynamic data
-// imports that keep each timeline page load single-language.
+// loading `src/landing.tsx`), timeline pages (`/timeline/`, `/ru/timeline/`,
+// loading `src/main.tsx`), and the Profile Page template (`profile/index.html`,
+// loading `src/profile.tsx`, fanned out into `/<slug>/` and `/ru/<slug>/` by
+// `profile-shells.ts`), sharing JS/CSS chunks (docs/deployment.md,
+// docs/adr/0007, docs/adr/0013). `src/app/datasets.ts` does the per-locale
+// dynamic data imports that keep each page load single-language.
 export default defineConfig({
   base: '/',
   // No SPA fallback: unknown paths must 404 like GitHub Pages does, not

@@ -93,35 +93,35 @@ The preset that controls baseline timeline density by applying a minimum **Fame 
 _Avoid_: Data Depth, Payload Tier, Fame Tier, Fame Level
 
 **Search**:
-A case-insensitive substring search of entity names and **Tagline**s across the three **Lane**s and all **Detail Level**s, within the active **Locale** and filters. Picking a result opens it as the **Selection** without changing **Detail Level**.
+A case-insensitive substring search of entity names and **Tagline**s across the three **Lane**s and all **Detail Level**s, within the active **Locale** and filters. Picking a profiled result opens its **Profile Page**; picking an unprofiled result opens it as the **Selection** without changing **Detail Level**.
 _Avoid_: filter (bare — Search narrows within the filters, it isn't one), lookup, autocomplete
 
 **Landing Page**:
-The introductory page at the root of each **Locale**. It shows one **Curiosity** at a time and offers a single action to open that Curiosity’s lead entity at its **Profile Page** or timeline **Entity Link**.
+The introductory page at the root of each **Locale**. It shows one **Curiosity** at a time and offers a single action to open that Curiosity’s lead entity at its **Profile Page** (with a **Profile Anchor**).
 _Avoid_: home page (ambiguous with the language switcher), splash, intro, onboarding
 
 **Slug**:
-The readable entity identifier in an **Entity Link**, such as `cnut-the-great`. It is unique across all three **Lane**s and shared across **Locale**s.
+The readable entity identifier in a **Profile Page** URL or timeline **Entity Link**, such as `cnut-the-great`. It is unique across all three **Lane**s and shared across **Locale**s.
 _Avoid_: permalink, handle, key (bare — ambiguous with `id`)
 
 **Entity Link**:
-A timeline URL that opens one entity as the **Selection** and fits the timeline to its span. It can also carry a **Profile Anchor**.
+A timeline URL (`/timeline/?e=<slug>`) that opens one entity as the **Selection** and centers the timeline on it at the default zoom.
 _Avoid_: deep link, permalink, share link, shareable state
 
 **Profile Anchor**:
-An optional passage reference on an **Entity Link** that takes the visitor to one **Key Moment** or **Interesting Fact** in the selected entity’s **Profile**.
-_Avoid_: Entity Link (the whole URL), Curiosity hash (a different landing-page state)
+An optional URL fragment (`#moment-<n>` or `#fact-<n>`) on a **Profile Page** URL that scrolls to and accents one **Key Moment** or **Interesting Fact**.
+_Avoid_: Entity Link (the timeline URL), Curiosity hash (a different landing-page state)
 
 **Curiosity**:
 A documented historical connection shown on the **Landing Page** as a sentence and dated marks. Its lead mark opens the **Profile** passage that tells the story.
 _Avoid_: starting point, example, demo, tour (curated narrated tours are out of scope), fun fact
 
 **Profile**:
-A piece about one Person, Conflict, ConflictEvent or Milestone, with an overview, **Key Moments**, **Interesting Facts** and **Connections** (plus precomputed incoming backlinks). When available in the visitor’s **Locale**, it is presented on a dedicated **Profile Page** (and also shown in the detail panel on direct `/timeline/?e=<slug>` visits).
+A piece about one Person, Conflict, or Milestone, with an overview, **Key Moments**, **Interesting Facts** and **Connections** (plus precomputed incoming backlinks). When available in the visitor’s **Locale**, it is presented on a dedicated **Profile Page** (direct `/timeline/?e=<slug>` visits show its compact overview, image, and a link to the **Profile Page** while surfacing its **Connections** on the timeline).
 _Avoid_: Description (a different field — Wikipedia's lead paragraph), bio, extract, summary, page
 
 **Profile Page**:
-The dedicated reading view for any profiled entity (Person, Conflict, ConflictEvent, or Milestone) at `/<slug>/` (English) or `/ru/<slug>/` (Russian). It pairs a Masthead, a sticky timeline (`Moments` above the `YearAxis`, contemporary `World Events` below), **Key Moments**, **Interesting Facts**, contemporaries and **Connections** (5-band Generational Arc for People; People Alive Then grouped by Occupation Domain for Conflicts/Milestones), and filtered World Events.
+The dedicated reading view for any profiled entity (Person, Conflict, or Milestone) at `/<slug>/` (English) or `/ru/<slug>/` (Russian). It pairs a Masthead, a sticky timeline (`Moments` above the `YearAxis`, contemporary `World Events` below), **Key Moments**, **Interesting Facts**, contemporaries and **Connections** (5-band Generational Arc for People; People Alive Then grouped by Occupation Domain for Conflicts/Milestones), and filtered World Events.
 _Avoid_: bio page, person drawer, detail view
 
 **Key Moment**:
@@ -133,7 +133,7 @@ A documented, fascinating, memorable detail (well-known or little-known) in a **
 _Avoid_: Deep Fact (previous name), fun fact, trivia (as a term for this section), Curiosity (a different thing — a Landing Page story)
 
 **Connection**:
-A reference from a **Profile** to another entity, with a one-sentence reason it matters. A **Selection**’s **Connections** surface on the timeline while its **Profile** is open, and following one opens the target without changing **Detail Level** and lets the visitor retrace the path with Back.
+A reference from a **Profile** to another entity, with a one-sentence reason it matters. Shown on **Profile Page**s (linking to the target’s **Profile Page** or timeline **Entity Link**), and surfaced on the timeline when a profiled entity is opened via `/timeline/?e=<slug>`.
 _Avoid_: link (bare — ambiguous with **Entity Link**), relation, related, reference
 
 **Help**:

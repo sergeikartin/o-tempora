@@ -6,11 +6,11 @@ One Vite build publishes the static landing pages, timeline pages, and per-entit
 
 Run `npm run build` from the repo root. Vite writes the HTML entries, generated Profile Page shells, updated `sitemap.xml`, and shared JS/CSS assets to `packages/web/dist/`.
 
-- `eager-detail-modulepreload.ts` preloads each timeline’s `marks.core` chunk (Levels 1+2) for its locale. `landing-timeline-prefetch.ts` writes a per-locale manifest for the timeline page, entry assets and eager datasets. The landing CTA triggers prefetch on hover, focus or touch.
+- `eager-detail-modulepreload.ts` preloads each timeline’s `marks.core` chunk (Levels 1+2) for its locale. `landing-profile-prefetch.ts` writes a per-locale manifest for the Profile Page entry assets and eager `marks.core` dataset; hovering, focusing, or touching the landing CTA prefetches those assets plus the active Curiosity’s Profile Page HTML and JSON.
 - `critical-font-preload.ts` preloads above-the-fold latin-subset fonts. The timeline and Profile Pages use Archivo 400/600/700 and Fraunces 600. The landing uses Archivo 400 and Fraunces 600. The build sets `font-display: block` for Fontsource faces.
 - `prerender-default-viewport.ts` renders landing and timeline markup into `#root` for each locale. The timeline uses the same opening range and fame floors as `App.tsx`. React hydrates the static markup and D3 adopts existing marks using the shared `mark-renderer.ts` descriptors. [Prerender decision](../packages/web/docs/adr/0013-prerender-default-viewport-for-lcp.md)
 - `critical-css.ts` runs after prerendering on landing and timeline entries so Beasties sees the actual markup. It inlines critical CSS and font faces, defers the remaining stylesheet, and force-includes the wrapper rules needed for first layout measurement.
-- `profile-shells.ts` validates that no profiled entity slug collides with `RESERVED_ROOT_SLUGS` or 2-letter locale codes, emits `dist/<slug>/index.html` and `dist/ru/<slug>/index.html` with per-entity `<title>`, `<meta name="description">`, canonical, and paired `hreflang` tags, removes the intermediate `dist/profile/` template directory, and generates `dist/sitemap.xml` with all routes. [Profile shells decision](../packages/web/docs/adr/0025-static-profile-shells-and-shared-timeline-primitives.md)
+- `profile-shells.ts` validates that no profiled entity slug collides with reserved root paths or 2-letter locale codes (`isReservedRootSlug`), emits `dist/<slug>/index.html` and `dist/ru/<slug>/index.html` with per-entity `<title>`, `<meta name="description">`, canonical, and paired `hreflang` tags, removes the intermediate `dist/profile/` template directory, and generates `dist/sitemap.xml` with all routes. [Profile shells decision](../packages/web/docs/adr/0025-static-profile-shells-and-shared-timeline-primitives.md)
 
 ## Profiles
 
@@ -31,7 +31,7 @@ English is served from the domain root; every other locale gets its own `/<local
 
 Each route is canonical. `hreflang` pairs the same page kind across locales (`x-default` points to `/` on Landing/Timeline and to `/<slug>/` on Profile Pages). `dist/sitemap.xml` is generated at build time with all Landing, Timeline, and Profile Page routes.
 
-A Landing Page language switch preserves the chosen Curiosity hash. The timeline switch in the Top Bar carries `?e=<slug>` for the open entity. On a Profile Page, the language switch navigates to the sibling locale’s Profile Page when available or falls back to that locale’s `/timeline/?e=<slug>`. The Landing Page action appends `#moment-<n>` or `#fact-<n>` to the destination Profile Page or Entity Link. [Profile Anchors and Entity Links](../packages/web/docs/adr/0021-entity-links-can-open-a-profile-passage.md)
+A Landing Page language switch preserves the chosen Curiosity hash. The timeline switch in the Top Bar carries `?e=<slug>` for the open entity. On a Profile Page, the language switch navigates to the sibling locale’s Profile Page when available or falls back to that locale’s `/timeline/?e=<slug>`. The Landing Page action appends `#moment-<n>` or `#fact-<n>` to the destination Profile Page URL. [Profile Anchors](../packages/web/docs/adr/0021-entity-links-can-open-a-profile-passage.md)
 
 ## 404 page
 

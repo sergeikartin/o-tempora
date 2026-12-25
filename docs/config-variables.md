@@ -13,8 +13,4 @@ Paraglide uses `['url', 'baseLocale']` in `packages/web/vite.config.ts`. Paths u
 - `useLocaleDatasets` merges loaded tiers for the session. The active Fame Score floor controls baseline timeline density, while the active Selection and its Profile Connections surface regardless of Detail Level. Deep Cut also includes curated People such as Mary Shelley. [Deep Cut exceptions](adr/0010-deep-cut-includes-curated-people.md)
 - Search runs directly over `marks.core` + `marks.extended` for the active Locale.
 
-## Web debug controls
-
-`hasFeatureFlag(name)` checks the URL query for a developer flag. The current UI uses none. Dev builds expose `window.__setFameScoreFloors({ people, conflicts, milestones })` in the browser console and accept any subset of lanes.
-
 See [Observability](observability.md) for `VITE_GLITCHTIP_DSN`.

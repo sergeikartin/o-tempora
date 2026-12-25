@@ -1,6 +1,6 @@
 # Spec: Profile Page
 
-Status: draft
+Status: done
 
 Terms follow [GLOSSARY.md](../../GLOSSARY.md): **Profile**, **Key Moment**, **Interesting Fact**, **Connection**, **Mark**, **Lane**, **Detail Level**, **Selection**, **Entity Link**, **Profile Anchor**, **Tagline**, **Description**, **Slug**, **Locale**, **Occupation Domain**, **Region**, **Fame Score**, **Container**, **Top Bar**.
 

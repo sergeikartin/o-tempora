@@ -16,7 +16,7 @@ version_gte() { [ "$(printf '%s\n%s\n' "$2" "$1" | sort -V | head -n1)" = "$2" ]
 log "System packages"
 sudo apt-get update
 sudo apt-get install -y git curl ca-certificates build-essential jq python3 ripgrep gh
-# Optional per release; the modern-CLI hook (.claude/hooks) points Claude at these.
+# Optional modern CLI helpers (not present in every Ubuntu release).
 for pkg in fd-find bat eza; do
   sudo apt-get install -y "$pkg" || echo "warning: $pkg is not in apt on this release; install it manually"
 done
@@ -56,8 +56,7 @@ npx playwright install --with-deps chromium
 
 log "Done"
 cat <<'MSG'
-Still manual: install Claude Code and log in (`claude`), then open /hooks once so
-the project's PreToolUse hook is picked up.
+Still manual: install Claude Code and log in (`claude`).
 Check the setup:
   npm run typecheck --workspace packages/web
   npm run test --workspace packages/web
