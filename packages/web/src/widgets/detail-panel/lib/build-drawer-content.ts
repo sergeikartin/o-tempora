@@ -1,24 +1,9 @@
 import {
-  CONFLICT_COLOR,
-  DOMAIN_COLORS,
-  type FameScoreLane,
-  MILESTONE_CATEGORY_GROUP_COLORS,
-} from '../../../shared/config';
-import {
   formatYearMonth,
   formatYearMonthRange,
 } from '../../../shared/lib/date';
-import {
-  type ConflictEntry,
-  MILESTONE_CATEGORY_TO_GROUP,
-  type Milestone,
-  type Person,
-} from '../../../shared/types';
-
-export type DetailPanelEntity =
-  | { entityType: 'person'; entity: Person }
-  | { entityType: 'conflict'; entity: ConflictEntry }
-  | { entityType: 'milestone'; entity: Milestone };
+import type { TimelineEntity } from '../../../shared/lib/entity';
+import type { ConflictEntry, Milestone, Person } from '../../../shared/types';
 
 export interface DrawerContent {
   name: string;
@@ -67,7 +52,7 @@ function milestoneContent(milestone: Milestone): DrawerContent {
   };
 }
 
-export function buildDrawerContent(selected: DetailPanelEntity): DrawerContent {
+export function buildDrawerContent(selected: TimelineEntity): DrawerContent {
   switch (selected.entityType) {
     case 'person':
       return personContent(selected.entity);
@@ -75,24 +60,5 @@ export function buildDrawerContent(selected: DetailPanelEntity): DrawerContent {
       return conflictEntryContent(selected.entity);
     case 'milestone':
       return milestoneContent(selected.entity);
-  }
-}
-
-export const LANE_FALLBACK_COLOR: Record<FameScoreLane, string> = {
-  people: 'var(--color-domain-public-figure)',
-  conflicts: 'var(--color-conflict)',
-  milestones: 'var(--color-text-secondary)',
-};
-
-export function laneColor(selected: DetailPanelEntity): string {
-  switch (selected.entityType) {
-    case 'person':
-      return DOMAIN_COLORS[selected.entity.occupationDomain];
-    case 'conflict':
-      return CONFLICT_COLOR;
-    case 'milestone':
-      return MILESTONE_CATEGORY_GROUP_COLORS[
-        MILESTONE_CATEGORY_TO_GROUP[selected.entity.category]
-      ];
   }
 }

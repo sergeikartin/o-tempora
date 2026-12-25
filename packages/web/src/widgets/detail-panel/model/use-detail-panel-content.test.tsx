@@ -1,24 +1,20 @@
-import { detailBucketForSlug, type Profile } from '@o-tempora/shared-types';
+import type { Profile } from '@o-tempora/shared-types';
 import { act, cleanup, renderHook, waitFor } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
-import type { Person } from '../../../shared/types';
+import { createMemoryEntityContentStore } from '../../../shared/api';
 import {
-  type DetailPanelEntity,
+  entityColor,
   LANE_FALLBACK_COLOR,
-  laneColor,
-} from '../lib/build-drawer-content';
-import {
-  clearDetailPanelCache,
-  useDetailPanelContent,
-} from './use-detail-panel-content';
+  type TimelineEntity,
+} from '../../../shared/lib/entity';
+import type { Person } from '../../../shared/types';
+import { useDetailPanelContent } from './use-detail-panel-content';
 
 afterEach(() => {
   cleanup();
-  clearDetailPanelCache();
-  vi.unstubAllGlobals();
 });
 
-function makePerson(overrides: Partial<Person> = {}): DetailPanelEntity {
+function makePerson(overrides: Partial<Person> = {}): TimelineEntity {
   return {
     entityType: 'person',
     entity: {
@@ -63,21 +59,25 @@ const sampleDetails = {
 
 const findNone = () => null;
 
-test('is undefined for null selection and never fetches', () => {
-  const fetchMock = vi.fn();
-  vi.stubGlobal('fetch', fetchMock);
-  const { result } = renderHook(() => useDetailPanelContent(null, findNone));
+test('is undefined for null selection and never loads from the store', () => {
+  const store = createMemoryEntityContentStore();
+  const loadProfile = vi.spyOn(store, 'loadProfile');
+  const loadDetails = vi.spyOn(store, 'loadDetails');
+
+  const { result } = renderHook(() =>
+    useDetailPanelContent(null, findNone, store),
+  );
   expect(result.current.content).toBeUndefined();
   expect(result.current.connectionSlugs).toEqual([]);
-  expect(fetchMock).not.toHaveBeenCalled();
+  expect(loadProfile).not.toHaveBeenCalled();
+  expect(loadDetails).not.toHaveBeenCalled();
 });
 
 test('loads a Profile, resolves Connection colors with fallback, exposes slugs, and caches synchronously', async () => {
-  const fetchMock = vi.fn().mockResolvedValue({
-    ok: true,
-    json: () => Promise.resolve(sampleProfile),
+  const loader = vi.fn(() => sampleProfile);
+  const store = createMemoryEntityContentStore({
+    profiles: { 'en/profiled-slug': loader },
   });
-  vi.stubGlobal('fetch', fetchMock);
 
   const selected = makePerson({ slug: 'profiled-slug', hasProfile: true });
   const knownTarget = makePerson({
@@ -89,7 +89,7 @@ test('loads a Profile, resolves Connection colors with fallback, exposes slugs, 
     slug === 'known-target' ? knownTarget : null;
 
   const { result } = renderHook(() =>
-    useDetailPanelContent(selected, findBySlug),
+    useDetailPanelContent(selected, findBySlug, store),
   );
   expect(result.current.content).toEqual({
     status: 'loading',
@@ -97,7 +97,6 @@ test('loads a Profile, resolves Connection colors with fallback, exposes slugs, 
   });
 
   await waitFor(() => expect(result.current.content?.status).toBe('profile'));
-  expect(fetchMock).toHaveBeenCalledWith('/profiles/en/profiled-slug.json');
   expect(result.current.connectionSlugs).toEqual([
     'known-target',
     'unloaded-conflict',
@@ -110,13 +109,13 @@ test('loads a Profile, resolves Connection colors with fallback, exposes slugs, 
       interestingFacts: [],
       wikipediaUrl: 'https://en.wikipedia.org/wiki/Sample',
     },
-    color: laneColor(selected),
+    color: entityColor(selected),
     connections: [
       {
         slug: 'known-target',
         name: 'Known Target',
         reason: 'Shared work.',
-        color: laneColor(knownTarget),
+        color: entityColor(knownTarget),
       },
       {
         slug: 'unloaded-conflict',
@@ -127,37 +126,24 @@ test('loads a Profile, resolves Connection colors with fallback, exposes slugs, 
     ],
   });
 
-  // Reopening hits the synchronous cache without refetching
-  const second = renderHook(() => useDetailPanelContent(selected, findBySlug));
+  // Reopening hits the synchronous cache without calling the loader again.
+  const second = renderHook(() =>
+    useDetailPanelContent(selected, findBySlug, store),
+  );
   expect(second.result.current.content?.status).toBe('profile');
-  expect(fetchMock).toHaveBeenCalledTimes(1);
+  expect(loader).toHaveBeenCalledTimes(1);
 });
 
-test('fetches the deterministic Detail bucket and caches it for other slugs in the same bucket', async () => {
-  const slugA = 'sample-slug-a';
-  const bucket = detailBucketForSlug(slugA);
-  // Find another slug hashing to the same bucket
-  let slugB = 'sample-slug-b';
-  for (let i = 0; i < 200; i += 1) {
-    const candidate = `same-bucket-${i}`;
-    if (detailBucketForSlug(candidate) === bucket) {
-      slugB = candidate;
-      break;
-    }
-  }
-  const detailsB = {
-    description: 'Second entity.',
-    wikipediaUrl: 'https://en.wikipedia.org/wiki/Second',
-  };
-
-  const fetchMock = vi.fn().mockResolvedValue({
-    ok: true,
-    json: () => Promise.resolve({ [slugA]: sampleDetails, [slugB]: detailsB }),
+test('loads EntityDetails for non-Profile entities and caches synchronously', async () => {
+  const loader = vi.fn(() => sampleDetails);
+  const store = createMemoryEntityContentStore({
+    details: { 'en/sample-slug-a': loader },
   });
-  vi.stubGlobal('fetch', fetchMock);
 
-  const entityA = makePerson({ slug: slugA });
-  const { result } = renderHook(() => useDetailPanelContent(entityA, findNone));
+  const entityA = makePerson({ slug: 'sample-slug-a' });
+  const { result } = renderHook(() =>
+    useDetailPanelContent(entityA, findNone, store),
+  );
   expect(result.current.content).toEqual({
     status: 'loading',
     kind: 'details',
@@ -168,31 +154,30 @@ test('fetches the deterministic Detail bucket and caches it for other slugs in t
       details: sampleDetails,
     }),
   );
-  expect(fetchMock).toHaveBeenCalledWith(`/details/en/${bucket}.json`);
-  expect(fetchMock).toHaveBeenCalledTimes(1);
+  expect(loader).toHaveBeenCalledTimes(1);
 
-  const entityB = makePerson({ id: 'Q2', slug: slugB });
-  const second = renderHook(() => useDetailPanelContent(entityB, findNone));
+  const second = renderHook(() =>
+    useDetailPanelContent(entityA, findNone, store),
+  );
   expect(second.result.current.content).toEqual({
     status: 'details',
-    details: detailsB,
+    details: sampleDetails,
   });
-  expect(fetchMock).toHaveBeenCalledTimes(1);
+  expect(loader).toHaveBeenCalledTimes(1);
 });
 
-test('fails on a non-OK response and refetches on retry()', async () => {
-  const fetchMock = vi
-    .fn()
-    .mockResolvedValueOnce({ ok: false, status: 500 })
-    .mockResolvedValueOnce({
-      ok: true,
-      json: () => Promise.resolve(sampleProfile),
-    });
-  vi.stubGlobal('fetch', fetchMock);
+test('fails on load rejection and refetches on retry()', async () => {
+  const loader = vi
+    .fn<() => Promise<Profile>>()
+    .mockRejectedValueOnce(new Error('500'))
+    .mockResolvedValueOnce(sampleProfile);
+  const store = createMemoryEntityContentStore({
+    profiles: { 'en/retry-slug': loader },
+  });
 
   const selected = makePerson({ slug: 'retry-slug', hasProfile: true });
   const { result } = renderHook(() =>
-    useDetailPanelContent(selected, findNone),
+    useDetailPanelContent(selected, findNone, store),
   );
   await waitFor(() =>
     expect(result.current.content).toEqual({ status: 'failed' }),
@@ -200,24 +185,21 @@ test('fails on a non-OK response and refetches on retry()', async () => {
 
   act(() => result.current.retry());
   await waitFor(() => expect(result.current.content?.status).toBe('profile'));
-  expect(fetchMock).toHaveBeenCalledTimes(2);
+  expect(loader).toHaveBeenCalledTimes(2);
 });
 
 test('ignores a stale response when selection changes mid-flight', async () => {
-  let resolveFirst!: (value: unknown) => void;
-  const firstPromise = new Promise((resolve) => {
+  let resolveFirst!: (value: Profile) => void;
+  const firstPromise = new Promise<Profile>((resolve) => {
     resolveFirst = resolve;
   });
 
-  const fetchMock = vi
-    .fn()
-    .mockReturnValueOnce(firstPromise)
-    .mockResolvedValueOnce({
-      ok: true,
-      json: () =>
-        Promise.resolve({ ...sampleProfile, overview: 'Second entity.' }),
-    });
-  vi.stubGlobal('fetch', fetchMock);
+  const store = createMemoryEntityContentStore({
+    profiles: {
+      'en/slow-first': firstPromise,
+      'en/fast-second': { ...sampleProfile, overview: 'Second entity.' },
+    },
+  });
 
   const first = makePerson({ id: 'Q1', slug: 'slow-first', hasProfile: true });
   const second = makePerson({
@@ -227,8 +209,8 @@ test('ignores a stale response when selection changes mid-flight', async () => {
   });
 
   const { result, rerender } = renderHook(
-    ({ entity }: { entity: DetailPanelEntity }) =>
-      useDetailPanelContent(entity, findNone),
+    ({ entity }: { entity: TimelineEntity }) =>
+      useDetailPanelContent(entity, findNone, store),
     { initialProps: { entity: first } },
   );
   expect(result.current.content).toEqual({
@@ -244,11 +226,7 @@ test('ignores a stale response when selection changes mid-flight', async () => {
 
   // Late resolution of the first request must not overwrite the second entity
   await act(async () => {
-    resolveFirst({
-      ok: true,
-      json: () =>
-        Promise.resolve({ ...sampleProfile, overview: 'Stale first.' }),
-    });
+    resolveFirst({ ...sampleProfile, overview: 'Stale first.' });
     await Promise.resolve();
   });
   if (result.current.content?.status === 'profile') {

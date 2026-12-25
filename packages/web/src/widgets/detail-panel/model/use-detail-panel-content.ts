@@ -1,17 +1,26 @@
-import {
-  type DetailBucket,
-  detailBucketForSlug,
-  type EntityDetails,
-  type Profile,
-} from '@o-tempora/shared-types';
+import type { EntityDetails, Profile } from '@o-tempora/shared-types';
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { getLocale } from '../../../shared/paraglide/runtime.js';
 import {
-  type DetailPanelEntity,
+  defaultEntityContentStore,
+  type EntityContentStore,
+} from '../../../shared/api';
+import {
+  entityColor,
   LANE_FALLBACK_COLOR,
-  laneColor,
-} from '../lib/build-drawer-content';
-import type { ProfileBody, ResolvedConnection } from '../lib/profile';
+  type TimelineEntity,
+} from '../../../shared/lib/entity';
+import { getLocale } from '../../../shared/paraglide/runtime.js';
+
+// What the panel renders of a Profile; its Connections are resolved against the
+// loaded datasets into ResolvedConnection rows instead.
+export type ProfileBody = Omit<Profile, 'connections'>;
+
+export interface ResolvedConnection {
+  slug: string;
+  name: string;
+  color: string;
+  reason: string;
+}
 
 export type DetailPanelContentState =
   | { status: 'loading'; kind: 'profile' | 'details' }
@@ -24,54 +33,6 @@ export type DetailPanelContentState =
     }
   | { status: 'details'; details: EntityDetails | null };
 
-// One request per URL per page load; failed requests are dropped so retrying or
-// reopening refetches. Resolved payloads stay cached synchronously so revisiting
-// a Profile or opening another entity in the same Detail bucket renders without
-// a loading flash.
-const requests = new Map<string, Promise<unknown>>();
-const resolved = new Map<string, unknown>();
-
-function loadCachedJson<T>(url: string): Promise<T> {
-  let request = requests.get(url) as Promise<T> | undefined;
-  if (!request) {
-    request = fetch(url)
-      .then((response) => {
-        if (!response.ok) throw new Error(`${url}: ${response.status}`);
-        return response.json() as Promise<T>;
-      })
-      .then((data) => {
-        resolved.set(url, data);
-        return data;
-      });
-    request.catch(() => requests.delete(url));
-    requests.set(url, request);
-  }
-  return request;
-}
-
-export function clearDetailPanelCache(): void {
-  requests.clear();
-  resolved.clear();
-}
-
-function resourceFor(
-  entity: DetailPanelEntity,
-  locale: string,
-): { kind: 'profile' | 'details'; url: string } {
-  const { slug, hasProfile } = entity.entity;
-  if (hasProfile) {
-    return {
-      kind: 'profile',
-      url: `${import.meta.env.BASE_URL}profiles/${locale}/${slug}.json`,
-    };
-  }
-  const bucket = detailBucketForSlug(slug);
-  return {
-    kind: 'details',
-    url: `${import.meta.env.BASE_URL}details/${locale}/${bucket}.json`,
-  };
-}
-
 type RawSettled =
   | { status: 'failed' }
   | { status: 'profile'; profile: Profile }
@@ -80,8 +41,9 @@ type RawSettled =
 const EMPTY_SLUGS: readonly string[] = [];
 
 export function useDetailPanelContent(
-  selectedEntity: DetailPanelEntity | null,
-  findBySlug: (slug: string) => DetailPanelEntity | null,
+  selectedEntity: TimelineEntity | null,
+  findBySlug: (slug: string) => TimelineEntity | null,
+  store: EntityContentStore = defaultEntityContentStore,
 ): {
   content: DetailPanelContentState | undefined;
   retry: () => void;
@@ -89,14 +51,27 @@ export function useDetailPanelContent(
 } {
   const locale = getLocale();
   const slug = selectedEntity?.entity.slug ?? null;
-  const resource = selectedEntity ? resourceFor(selectedEntity, locale) : null;
-  const kind = resource?.kind ?? null;
-  const url = resource?.url ?? null;
-  const key =
-    selectedEntity && kind
-      ? `${locale}/${kind}/${selectedEntity.entity.slug}`
-      : null;
-  const cachedPayload = url ? resolved.get(url) : undefined;
+  const kind = selectedEntity
+    ? selectedEntity.entity.hasProfile
+      ? 'profile'
+      : 'details'
+    : null;
+  const key = kind && slug ? `${locale}/${kind}/${slug}` : null;
+
+  const cachedProfile =
+    kind === 'profile' && slug
+      ? store.getCachedProfile(locale, slug)
+      : undefined;
+  const cachedDetails =
+    kind === 'details' && slug
+      ? store.getCachedDetails(locale, slug)
+      : undefined;
+  const hasCached =
+    kind === 'profile'
+      ? cachedProfile !== undefined
+      : kind === 'details'
+        ? cachedDetails !== undefined
+        : false;
 
   const [attempt, setAttempt] = useState(0);
   const [settled, setSettled] = useState<{
@@ -110,12 +85,11 @@ export function useDetailPanelContent(
   }, []);
 
   useEffect(() => {
-    if (!kind || !url || !key || !slug) return;
-    if (resolved.has(url)) return;
+    if (!kind || !key || !slug || hasCached) return;
     let isCurrent = true;
 
     if (kind === 'profile') {
-      loadCachedJson<Profile>(url).then(
+      store.loadProfile(locale, slug).then(
         (profile) => {
           if (isCurrent) {
             setSettled({ key, attempt, state: { status: 'profile', profile } });
@@ -128,14 +102,10 @@ export function useDetailPanelContent(
         },
       );
     } else {
-      loadCachedJson<DetailBucket>(url).then(
-        (bucket) => {
+      store.loadDetails(locale, slug).then(
+        (details) => {
           if (isCurrent) {
-            setSettled({
-              key,
-              attempt,
-              state: { status: 'details', details: bucket[slug] ?? null },
-            });
+            setSettled({ key, attempt, state: { status: 'details', details } });
           }
         },
         () => {
@@ -149,25 +119,24 @@ export function useDetailPanelContent(
     return () => {
       isCurrent = false;
     };
-  }, [attempt, key, kind, slug, url]);
+  }, [attempt, hasCached, key, kind, locale, slug, store]);
 
   const rawState:
     | RawSettled
     | { status: 'loading'; kind: 'profile' | 'details' }
     | undefined = useMemo(() => {
     if (!kind || !key || !slug) return undefined;
-    if (cachedPayload !== undefined) {
-      if (kind === 'profile') {
-        return { status: 'profile', profile: cachedPayload as Profile };
-      }
-      const bucket = cachedPayload as DetailBucket;
-      return { status: 'details', details: bucket[slug] ?? null };
+    if (kind === 'profile' && cachedProfile !== undefined) {
+      return { status: 'profile', profile: cachedProfile };
+    }
+    if (kind === 'details' && cachedDetails !== undefined) {
+      return { status: 'details', details: cachedDetails };
     }
     if (settled?.key === key && settled.attempt === attempt) {
       return settled.state;
     }
     return { status: 'loading', kind };
-  }, [attempt, cachedPayload, key, kind, settled, slug]);
+  }, [attempt, cachedDetails, cachedProfile, key, kind, settled, slug]);
 
   const content = useMemo<DetailPanelContentState | undefined>(() => {
     if (!rawState || !selectedEntity) return undefined;
@@ -180,14 +149,14 @@ export function useDetailPanelContent(
         name: connection.name,
         reason: connection.reason,
         color: target
-          ? laneColor(target)
+          ? entityColor(target)
           : LANE_FALLBACK_COLOR[connection.lane],
       };
     });
     return {
       status: 'profile',
       profile,
-      color: laneColor(selectedEntity),
+      color: entityColor(selectedEntity),
       connections,
     };
   }, [rawState, selectedEntity, findBySlug]);

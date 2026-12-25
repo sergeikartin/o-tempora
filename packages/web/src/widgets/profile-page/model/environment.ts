@@ -11,19 +11,17 @@ import {
   type Region,
 } from '@o-tempora/shared-types';
 import {
-  CONFLICT_COLOR,
-  DOMAIN_COLORS,
   DOMAIN_LABELS,
-  MILESTONE_CATEGORY_GROUP_COLORS,
   MILESTONE_CATEGORY_GROUP_LABELS,
 } from '../../../shared/config';
 import { formatYear, formatYearRange, today } from '../../../shared/lib/date';
+import {
+  entityColor,
+  entitySpan,
+  isKeyMomentSpan,
+  type TimelineEntity,
+} from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
-
-export type ProfileSubjectEntity =
-  | { entityType: 'person'; entity: Person }
-  | { entityType: 'conflict'; entity: ConflictEntry }
-  | { entityType: 'milestone'; entity: Milestone };
 
 export type GenerationBucket = 'elders' | 'peers' | 'rising';
 export type GeoScope = 'all' | 'nearby';
@@ -112,7 +110,7 @@ export interface ConnectedEntityItem {
 }
 
 export interface ProfileEnvironment {
-  subjectType: ProfileSubjectEntity['entityType'];
+  subjectType: TimelineEntity['entityType'];
   subject: Person | ConflictEntry | Milestone;
   categoryLabel: string;
   birthYear: number;
@@ -140,37 +138,6 @@ export interface ProfileEnvironment {
 /** @deprecated Use ProfileEnvironment */
 export type PersonEnvironment = ProfileEnvironment;
 
-function entityYearBounds(entity: Person | ConflictEntry | Milestone): {
-  start: number;
-  end: number;
-  isPoint: boolean;
-  isOngoing: boolean;
-} {
-  const currentYear = today();
-  if ('lifespan' in entity) {
-    return {
-      start: entity.lifespan.start.year,
-      end: entity.lifespan.end ? entity.lifespan.end.year : currentYear,
-      isPoint: false,
-      isOngoing: !entity.lifespan.end,
-    };
-  }
-  if ('period' in entity) {
-    return {
-      start: entity.period.start.year,
-      end: entity.period.end ? entity.period.end.year : currentYear,
-      isPoint: false,
-      isOngoing: !entity.period.end,
-    };
-  }
-  return {
-    start: entity.at.year,
-    end: entity.at.year,
-    isPoint: true,
-    isOngoing: false,
-  };
-}
-
 function formatAgeSpan(startAge: number, endAge: number): string {
   const s = Math.max(0, Math.round(startAge));
   const e = Math.max(0, Math.round(endAge));
@@ -180,17 +147,11 @@ function formatAgeSpan(startAge: number, endAge: number): string {
 }
 
 function formatEntitySpan(entity: Person | ConflictEntry | Milestone): string {
-  if ('lifespan' in entity) {
-    return entity.lifespan.end
-      ? formatYearRange(entity.lifespan.start.year, entity.lifespan.end.year)
-      : `${formatYear(entity.lifespan.start.year)}–`;
-  }
-  if ('period' in entity) {
-    return entity.period.end
-      ? formatYearRange(entity.period.start.year, entity.period.end.year)
-      : `${formatYear(entity.period.start.year)}–`;
-  }
-  return formatYear(entity.at.year);
+  const span = entitySpan(entity);
+  if (span.isPoint) return formatYear(span.start.year);
+  return span.isOngoing
+    ? `${formatYear(span.start.year)}–`
+    : formatYearRange(span.start.year, span.end.year);
 }
 
 function sharesRegion(
@@ -234,16 +195,16 @@ export function stripTrailingYears(tagline: string): string {
 }
 
 export function buildProfileEnvironment(
-  subjectRef: ProfileSubjectEntity,
+  subjectRef: TimelineEntity,
   profile: Profile,
   dataset: MarkDataset,
 ): ProfileEnvironment {
   const currentYear = today();
   const { entityType: subjectType, entity: subject } = subjectRef;
   const isPerson = subjectType === 'person';
-  const subjectBounds = entityYearBounds(subject);
-  const startYear = subjectBounds.start;
-  const endYear = subjectBounds.end;
+  const subjectBounds = entitySpan(subject, currentYear);
+  const startYear = subjectBounds.start.year;
+  const endYear = subjectBounds.end.year;
   const isPoint = subjectBounds.isPoint;
   const isLiving = subjectBounds.isOngoing;
   const lifespanYears = Math.max(0, endYear - startYear);
@@ -251,14 +212,7 @@ export function buildProfileEnvironment(
 
   const subjectDomain =
     subjectType === 'person' ? subjectRef.entity.occupationDomain : undefined;
-  const color =
-    subjectType === 'person'
-      ? DOMAIN_COLORS[subjectRef.entity.occupationDomain]
-      : subjectType === 'conflict'
-        ? CONFLICT_COLOR
-        : MILESTONE_CATEGORY_GROUP_COLORS[
-            MILESTONE_CATEGORY_TO_GROUP[subjectRef.entity.category]
-          ];
+  const color = entityColor(subjectRef);
   const categoryLabel =
     subjectType === 'person'
       ? DOMAIN_LABELS[subjectRef.entity.occupationDomain]
@@ -307,7 +261,7 @@ export function buildProfileEnvironment(
     (moment, index) => {
       const mStart = moment.startYear ?? null;
       const mEnd = moment.endYear ?? mStart;
-      const isSpan = mStart !== null && mEnd !== null && mEnd > mStart;
+      const isSpan = isKeyMomentSpan(moment);
       const isDuringLife =
         isPerson &&
         mStart !== null &&
@@ -377,9 +331,10 @@ export function buildProfileEnvironment(
   const contemporaries: ContemporaryPerson[] = [];
   for (const person of dataset.people) {
     if (person.id === subject.id || person.slug === subject.slug) continue;
-    const pBirth = person.lifespan.start.year;
-    const pLiving = !person.lifespan.end;
-    const pDeath = person.lifespan.end ? person.lifespan.end.year : currentYear;
+    const pSpan = entitySpan(person, currentYear);
+    const pBirth = pSpan.start.year;
+    const pLiving = pSpan.isOngoing;
+    const pDeath = pSpan.end.year;
     if (pDeath < startYear || pBirth > endYear) continue;
 
     const overlapStart = Math.max(startYear, pBirth);
@@ -401,7 +356,7 @@ export function buildProfileEnvironment(
       generation,
       isNearby: sharesRegion(subjectRegions, person.regionTags),
       hasProfile: Boolean(person.hasProfile),
-      color: DOMAIN_COLORS[person.occupationDomain],
+      color: entityColor({ entityType: 'person', entity: person }),
       spanLabel: formatEntitySpan(person),
       overlapAgeLabel: isPerson
         ? formatAgeSpan(overlapStart - startYear, overlapEnd - startYear)
@@ -417,17 +372,18 @@ export function buildProfileEnvironment(
   const events: LifetimeEvent[] = [];
   for (const conflict of dataset.conflicts) {
     if (conflict.id === subject.id || conflict.slug === subject.slug) continue;
-    const bounds = entityYearBounds(conflict);
+    const bounds = entitySpan(conflict, currentYear);
     const isSubConflict =
       subjectType === 'conflict' && conflict.parentId === subject.id;
     if (
       !isSubConflict &&
-      (bounds.end < eventsWindowStart || bounds.start > eventsWindowEnd)
+      (bounds.end.year < eventsWindowStart ||
+        bounds.start.year > eventsWindowEnd)
     ) {
       continue;
     }
-    const overlapStart = Math.max(startYear, bounds.start);
-    const overlapEnd = Math.min(endYear, bounds.end);
+    const overlapStart = Math.max(startYear, bounds.start.year);
+    const overlapEnd = Math.min(endYear, bounds.end.year);
     const isNearby = sharesRegion(subjectRegions, conflict.regionTags);
     const connection = connMap.get(conflict.slug);
     const relevanceScore =
@@ -448,8 +404,8 @@ export function buildProfileEnvironment(
       fameScore: conflict.fameScore,
       relevanceScore,
       regionTags: conflict.regionTags,
-      startYear: bounds.start,
-      endYear: bounds.end,
+      startYear: bounds.start.year,
+      endYear: bounds.end.year,
       isPoint: bounds.isPoint,
       ageLabel: isPerson
         ? formatAgeSpan(overlapStart - startYear, overlapEnd - startYear)
@@ -457,7 +413,7 @@ export function buildProfileEnvironment(
       dateLabel: formatEntitySpan(conflict),
       isNearby,
       hasProfile: Boolean(conflict.hasProfile),
-      color: CONFLICT_COLOR,
+      color: entityColor({ entityType: 'conflict', entity: conflict }),
       connection,
     });
   }
@@ -466,12 +422,15 @@ export function buildProfileEnvironment(
     if (milestone.id === subject.id || milestone.slug === subject.slug) {
       continue;
     }
-    const bounds = entityYearBounds(milestone);
-    if (bounds.end < eventsWindowStart || bounds.start > eventsWindowEnd) {
+    const bounds = entitySpan(milestone, currentYear);
+    if (
+      bounds.end.year < eventsWindowStart ||
+      bounds.start.year > eventsWindowEnd
+    ) {
       continue;
     }
-    const overlapStart = Math.max(startYear, bounds.start);
-    const overlapEnd = Math.min(endYear, bounds.end);
+    const overlapStart = Math.max(startYear, bounds.start.year);
+    const overlapEnd = Math.min(endYear, bounds.end.year);
     const isNearby = sharesRegion(subjectRegions, milestone.regionTags);
     const milestoneGroup = MILESTONE_CATEGORY_TO_GROUP[milestone.category];
     const connection = connMap.get(milestone.slug);
@@ -492,8 +451,8 @@ export function buildProfileEnvironment(
       fameScore: milestone.fameScore,
       relevanceScore,
       regionTags: milestone.regionTags,
-      startYear: bounds.start,
-      endYear: bounds.end,
+      startYear: bounds.start.year,
+      endYear: bounds.end.year,
       isPoint: bounds.isPoint,
       ageLabel: isPerson
         ? formatAgeSpan(overlapStart - startYear, overlapEnd - startYear)
@@ -501,7 +460,7 @@ export function buildProfileEnvironment(
       dateLabel: formatEntitySpan(milestone),
       isNearby,
       hasProfile: Boolean(milestone.hasProfile),
-      color: MILESTONE_CATEGORY_GROUP_COLORS[milestoneGroup],
+      color: entityColor({ entityType: 'milestone', entity: milestone }),
       connection,
     });
   }
@@ -516,14 +475,21 @@ export function buildProfileEnvironment(
     const person = personBySlug.get(slug);
     const conflict = conflictBySlug.get(slug);
     const milestone = milestoneBySlug.get(slug);
-    const entity = person ?? conflict ?? milestone;
-    if (!entity) continue;
+    const target: TimelineEntity | null = person
+      ? { entityType: 'person', entity: person }
+      : conflict
+        ? { entityType: 'conflict', entity: conflict }
+        : milestone
+          ? { entityType: 'milestone', entity: milestone }
+          : null;
+    if (!target) continue;
+    const entity = target.entity;
 
-    const bounds = entityYearBounds(entity);
+    const bounds = entitySpan(entity, currentYear);
     const relationToLife: 'before' | 'during' | 'after' =
-      bounds.end < startYear
+      bounds.end.year < startYear
         ? 'before'
-        : bounds.start > endYear
+        : bounds.start.year > endYear
           ? 'after'
           : 'during';
 
@@ -533,19 +499,11 @@ export function buildProfileEnvironment(
         ? 'conflicts'
         : 'milestones';
 
-    const entityColor = person
-      ? DOMAIN_COLORS[person.occupationDomain]
-      : conflict
-        ? CONFLICT_COLOR
-        : MILESTONE_CATEGORY_GROUP_COLORS[
-            MILESTONE_CATEGORY_TO_GROUP[(entity as Milestone).category]
-          ];
-
     const ageLabel =
       isPerson && relationToLife === 'during'
         ? formatAgeSpan(
-            Math.max(startYear, bounds.start) - startYear,
-            Math.min(endYear, bounds.end) - startYear,
+            Math.max(startYear, bounds.start.year) - startYear,
+            Math.min(endYear, bounds.end.year) - startYear,
           )
         : null;
 
@@ -557,13 +515,13 @@ export function buildProfileEnvironment(
       direction: meta.direction,
       reason: meta.reason,
       incomingReason: meta.incomingReason,
-      color: entityColor,
+      color: entityColor(target),
       hasProfile: Boolean(entity.hasProfile),
       occupationDomain: person?.occupationDomain,
       relationToLife,
       spanLabel: formatEntitySpan(entity),
-      startYear: bounds.start,
-      endYear: bounds.end,
+      startYear: bounds.start.year,
+      endYear: bounds.end.year,
       isPoint: bounds.isPoint,
       ageLabel,
     });

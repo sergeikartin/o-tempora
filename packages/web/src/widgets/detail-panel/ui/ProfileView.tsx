@@ -1,12 +1,14 @@
 import { useEffect, useRef } from 'react';
-import type { ProfileAnchor } from '../../../shared/lib/entity';
+import {
+  isKeyMomentSpan,
+  type ProfileAnchor,
+} from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
 import { RichText } from '../../../shared/ui';
-import {
-  isSpanDate,
-  type ProfileBody,
-  type ResolvedConnection,
-} from '../lib/profile';
+import type {
+  ProfileBody,
+  ResolvedConnection,
+} from '../model/use-detail-panel-content';
 import styles from './ProfileView.module.css';
 
 interface ProfileViewProps {
@@ -74,8 +76,9 @@ export function ProfileView({
               >
                 <span
                   className={
-                    isSpanDate(moment.date) ? styles.spanMark : styles.pointMark
+                    isKeyMomentSpan(moment) ? styles.spanMark : styles.pointMark
                   }
+                  data-mark-kind={isKeyMomentSpan(moment) ? 'span' : 'point'}
                   style={{ background: color }}
                   aria-hidden="true"
                 />

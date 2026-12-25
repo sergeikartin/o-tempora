@@ -1,9 +1,21 @@
 import type { MarkDataset, Profile } from '@o-tempora/shared-types';
-import { lazy, Suspense, use, useEffect, useMemo, useState } from 'react';
+import {
+  lazy,
+  Suspense,
+  use,
+  useCallback,
+  useEffect,
+  useMemo,
+  useState,
+} from 'react';
 import {
   type SearchResult,
   useTimelineSearch,
 } from '../../features/search-timeline-entities';
+import {
+  defaultEntityContentStore,
+  type EntityContentStore,
+} from '../../shared/api';
 import {
   navigateTo,
   profilePageHref,
@@ -12,6 +24,7 @@ import {
 } from '../../shared/config';
 import {
   entityLinkSearch,
+  findEntity,
   type ProfileAnchor,
   readEntityLinkAnchor,
 } from '../../shared/lib/entity';
@@ -23,7 +36,6 @@ import { ErrorBoundary } from '../../shared/ui';
 import {
   buildProfileEnvironment,
   ProfilePage,
-  type ProfileSubjectEntity,
 } from '../../widgets/profile-page';
 import { TopBar } from '../../widgets/top-bar';
 import {
@@ -74,7 +86,13 @@ function mergeDatasets(
   };
 }
 
-export function ProfilePageApp() {
+export interface ProfilePageAppProps {
+  contentStore?: EntityContentStore;
+}
+
+export function ProfilePageApp({
+  contentStore = defaultEntityContentStore,
+}: ProfilePageAppProps = {}) {
   const coreDatasets = use(localeDatasetsPromise);
   const locale = getLocale();
   const slug = useMemo(() => parseSlugFromLocation(), []);
@@ -84,16 +102,26 @@ export function ProfilePageApp() {
   const [extendedStatus, setExtendedStatus] = useState<
     'loading' | 'ready' | 'failed'
   >('loading');
-  const [profile, setProfile] = useState<Profile | null>(null);
-  const [profileStatus, setProfileStatus] = useState<
-    'loading' | 'ready' | 'error'
-  >('loading');
+  const cachedProfile = slug
+    ? contentStore.getCachedProfile(locale, slug)
+    : undefined;
+  const profileKey = slug ? `${locale}/${slug}` : null;
+  const [profileAttempt, setProfileAttempt] = useState(0);
+  const [profileResult, setProfileResult] = useState<
+    | { key: string; attempt: number; status: 'ready'; profile: Profile }
+    | { key: string; attempt: number; status: 'failed' }
+    | null
+  >(null);
   const [anchor, setAnchor] = useState<ProfileAnchor | undefined>(
     () => readEntityLinkAnchor(window.location.hash) ?? undefined,
   );
   const [searchQuery, setSearchQuery] = useState('');
   const [isHelpOpen, setIsHelpOpen] = useState(false);
   const [isAboutOpen, setIsAboutOpen] = useState(false);
+
+  const retryProfile = useCallback(() => {
+    setProfileAttempt((n) => n + 1);
+  }, []);
 
   // Load extended dataset right away so contemporaries, events, and Search cover all Detail Levels.
   useEffect(() => {
@@ -114,31 +142,49 @@ export function ProfilePageApp() {
     };
   }, []);
 
-  // Fetch the subject's static Profile JSON.
+  // Fetch the subject's static Profile JSON through the shared store.
   useEffect(() => {
-    if (!slug) {
-      setProfileStatus('error');
-      return;
-    }
+    if (!slug || !profileKey || cachedProfile !== undefined) return;
     let cancelled = false;
-    fetch(`/profiles/${locale}/${slug}.json`)
-      .then((res) => {
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.json() as Promise<Profile>;
-      })
+    contentStore
+      .loadProfile(locale, slug)
       .then((data) => {
         if (cancelled) return;
-        setProfile(data);
-        setProfileStatus('ready');
+        setProfileResult({
+          key: profileKey,
+          attempt: profileAttempt,
+          status: 'ready',
+          profile: data,
+        });
       })
       .catch((error: unknown) => {
         logError(error, { slug, locale });
-        if (!cancelled) setProfileStatus('error');
+        if (!cancelled) {
+          setProfileResult({
+            key: profileKey,
+            attempt: profileAttempt,
+            status: 'failed',
+          });
+        }
       });
     return () => {
       cancelled = true;
     };
-  }, [slug, locale]);
+  }, [cachedProfile, contentStore, locale, profileAttempt, profileKey, slug]);
+
+  const profile =
+    cachedProfile ??
+    (profileResult?.key === profileKey &&
+    profileResult.attempt === profileAttempt &&
+    profileResult.status === 'ready'
+      ? profileResult.profile
+      : null);
+
+  const profileFailed =
+    profile === null &&
+    profileResult?.key === profileKey &&
+    profileResult.attempt === profileAttempt &&
+    profileResult.status === 'failed';
 
   // Honor hash changes for #moment-<n> / #fact-<n> Profile Anchors.
   useEffect(() => {
@@ -174,15 +220,10 @@ export function ProfilePageApp() {
     [coreDatasets, extendedDatasets],
   );
 
-  const subject: ProfileSubjectEntity | undefined = useMemo(() => {
-    const person = datasets.people.find((p) => p.slug === slug);
-    if (person) return { entityType: 'person', entity: person };
-    const conflict = datasets.conflicts.find((c) => c.slug === slug);
-    if (conflict) return { entityType: 'conflict', entity: conflict };
-    const milestone = datasets.milestones.find((ms) => ms.slug === slug);
-    if (milestone) return { entityType: 'milestone', entity: milestone };
-    return undefined;
-  }, [datasets, slug]);
+  const subject = useMemo(
+    () => (slug ? findEntity(datasets, { slug }) : null),
+    [datasets, slug],
+  );
 
   const env = useMemo(
     () =>
@@ -211,13 +252,12 @@ export function ProfilePageApp() {
 
   function handleSelectSearchResult(result: SearchResult) {
     setSearchQuery('');
-    const entity =
-      result.entityType === 'person'
-        ? datasets.people.find((p) => p.id === result.id)
-        : result.entityType === 'conflict'
-          ? datasets.conflicts.find((c) => c.id === result.id)
-          : datasets.milestones.find((ms) => ms.id === result.id);
-    if (!entity) return;
+    const target = findEntity(datasets, {
+      id: result.id,
+      entityType: result.entityType,
+    });
+    if (!target) return;
+    const entity = target.entity;
     trackEvent('search_jump', { entityType: result.entityType });
     if (entity.hasProfile) {
       navigateTo(profilePageHref(entity.slug));
@@ -249,10 +289,23 @@ export function ProfilePageApp() {
       <ErrorBoundary fallback={m.timelineErrorFallback()}>
         {env && profile ? (
           <ProfilePage env={env} profile={profile} anchor={anchor} />
-        ) : profileStatus === 'error' ||
-          (extendedStatus === 'ready' && !subject) ? (
+        ) : !slug || (extendedStatus === 'ready' && !subject) ? (
           <main className={styles.statusBox}>
             <p className={styles.statusText}>{m.profileNotFound()}</p>
+            <a className={styles.statusLink} href={TIMELINE_HREF}>
+              {m.profileBackToTimeline()}
+            </a>
+          </main>
+        ) : profileFailed ? (
+          <main className={styles.statusBox}>
+            <p className={styles.statusText}>{m.detailsLoadFailed()}</p>
+            <button
+              type="button"
+              className={styles.retryButton}
+              onClick={retryProfile}
+            >
+              {m.detailsRetry()}
+            </button>
             <a className={styles.statusLink} href={TIMELINE_HREF}>
               {m.profileBackToTimeline()}
             </a>

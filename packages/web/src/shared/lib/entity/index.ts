@@ -1,4 +1,10 @@
 export {
+  entityColor,
+  findEntity,
+  LANE_FALLBACK_COLOR,
+  type TimelineEntity,
+} from './entity';
+export {
   entityLinkHash,
   entityLinkSearch,
   type ProfileAnchor,
@@ -23,6 +29,7 @@ export type { SelectionMember } from './selection';
 export {
   type EntitySpan,
   entitySpan,
+  isKeyMomentSpan,
   type SpannedEntity,
   spanYears,
   type YearSpan,

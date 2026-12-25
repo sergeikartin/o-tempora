@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
+import type { TimelineEntity } from '../../../shared/lib/entity';
 import type { EntityDetails, Person } from '../../../shared/types';
-import type { DetailPanelEntity } from '../lib/build-drawer-content';
 import type { DetailPanelContentState } from '../model/use-detail-panel-content';
 import { DetailPanel, type DetailPanelMember } from './DetailPanel';
 
@@ -19,7 +19,7 @@ const napoleonDetails: EntityDetails = {
 };
 
 function open(
-  entity: DetailPanelEntity,
+  entity: TimelineEntity,
   isHidden = false,
   content: DetailPanelContentState = {
     status: 'details',
@@ -464,4 +464,46 @@ test('shows a profile-in-progress notice for entities without a Profile, and hid
   expect(
     screen.queryByRole('heading', { name: 'Profile in progress' }),
   ).toBeNull();
+});
+
+test('a Profile renders Key Moment duration marks from structured startYear/endYear, not date regexes', () => {
+  const { container } = render(
+    <DetailPanel
+      {...withProfile({
+        status: 'profile',
+        color: 'currentColor',
+        profile: {
+          overview: 'Overview.',
+          keyMoments: [
+            {
+              // Contains a hyphenated day range in one year: point, not span.
+              date: '26–27 April 1989',
+              title: 'Single-year episode',
+              text: 'Text.',
+              startYear: 1989,
+            },
+            {
+              // Multi-year BCE span where text between numbers broke regex checks.
+              date: '490 BCE – 479 BCE',
+              title: 'Multi-year campaign',
+              text: 'Text.',
+              startYear: -489,
+              endYear: -478,
+            },
+          ],
+          interestingFacts: [],
+          wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
+        },
+        connections: [],
+      })}
+      onClose={() => {}}
+    />,
+  );
+
+  const items = Array.from(container.querySelectorAll('ol li'));
+  expect(items).toHaveLength(2);
+  expect(items[0]?.querySelector('[data-mark-kind="point"]')).toBeTruthy();
+  expect(items[0]?.querySelector('[data-mark-kind="span"]')).toBeNull();
+  expect(items[1]?.querySelector('[data-mark-kind="span"]')).toBeTruthy();
+  expect(items[1]?.querySelector('[data-mark-kind="point"]')).toBeNull();
 });

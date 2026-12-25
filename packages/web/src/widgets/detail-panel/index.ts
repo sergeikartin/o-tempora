@@ -1,4 +1,3 @@
-export type { DetailPanelEntity } from './lib/build-drawer-content';
 export {
   type DetailPanelContentState,
   useDetailPanelContent,

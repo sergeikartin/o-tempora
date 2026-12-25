@@ -23,4 +23,4 @@ Read [Timeline rendering](timeline-rendering.md) before changing D3 joins, scrol
 ## Data and Storage
 
 - Feature slices own filter, Selection, and viewport state. Lift shared state to `app/` and pass it down as props; keep filters and viewport state in memory.
-- Fetch `profiles/<locale>/<slug>.json` when `hasProfile` is set, and the Detail bucket `details/<locale>/<0..f>.json` otherwise. On fetch failure, render the Mark's Tagline, dates, and a retry action without caching the failure ([ADR 0024](adr/0024-static-runtime-details-and-retry-fallback.md)).
+- Fetch `profiles/<locale>/<slug>.json` when `hasProfile` is set, and the Detail bucket `details/<locale>/<0..f>.json` otherwise, through `shared/api`'s `EntityContentStore` (shared by the detail panel and Profile Pages). On fetch failure, render the fallback and a retry action without caching the failure ([ADR 0024](adr/0024-static-runtime-details-and-retry-fallback.md)).

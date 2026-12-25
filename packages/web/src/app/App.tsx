@@ -4,9 +4,14 @@ import { useRegionFilter } from '../features/filter-by-region';
 import { useConflictsMilestonesFilter } from '../features/filter-conflicts-milestones';
 import { useTimelineSearch } from '../features/search-timeline-entities';
 import {
+  defaultEntityContentStore,
+  type EntityContentStore,
+} from '../shared/api';
+import {
   type ActiveFilters,
   entitySpan,
   spanYears,
+  type TimelineEntity,
   visibleConflicts,
   visibleMilestones,
   visiblePeople,
@@ -15,7 +20,6 @@ import { trackEvent } from '../shared/lib/track-event';
 import { m } from '../shared/paraglide/messages.js';
 import { ErrorBoundary } from '../shared/ui';
 import {
-  type DetailPanelEntity,
   type DetailPanelMember,
   useDetailPanelContent,
 } from '../widgets/detail-panel';
@@ -52,20 +56,24 @@ void detailPanelStyles.panel;
 interface AppProps {
   // Only the prerender supplies datasets directly. It cannot use runtime locale detection.
   initialDatasets?: LocaleDatasets;
+  contentStore?: EntityContentStore;
 }
 
-export function App({ initialDatasets }: AppProps = {}) {
+export function App({ initialDatasets, contentStore }: AppProps = {}) {
   return (
     <>
       <h1 className={styles.srOnly}>{m.siteTitle()}</h1>
       <Suspense fallback={<div className={styles.loading} />}>
-        <AppContent initialDatasets={initialDatasets} />
+        <AppContent
+          initialDatasets={initialDatasets}
+          contentStore={contentStore}
+        />
       </Suspense>
     </>
   );
 }
 
-function isEntityHidden(selection: DetailPanelEntity, filters: ActiveFilters) {
+function isEntityHidden(selection: TimelineEntity, filters: ActiveFilters) {
   switch (selection.entityType) {
     case 'person':
       return visiblePeople([selection.entity], filters).length === 0;
@@ -76,7 +84,10 @@ function isEntityHidden(selection: DetailPanelEntity, filters: ActiveFilters) {
   }
 }
 
-function AppContent({ initialDatasets }: AppProps) {
+function AppContent({
+  initialDatasets,
+  contentStore = defaultEntityContentStore,
+}: AppProps) {
   const coreDatasets = initialDatasets ?? use(localeDatasetsPromise);
   const navigation = useSelectionNavigation(coreDatasets);
   const {
@@ -142,7 +153,7 @@ function AppContent({ initialDatasets }: AppProps) {
     content: detailContent,
     retry: retryDetail,
     connectionSlugs,
-  } = useDetailPanelContent(selectedEntity, findBySlug);
+  } = useDetailPanelContent(selectedEntity, findBySlug, contentStore);
 
   // On Save-Data/2G, `extended` does not idle-prefetch. If an open Profile has
   // Connections in `extended`, load it so their Marks surface on the timeline.

@@ -1,27 +1,32 @@
-import type { ConflictEntry, Milestone, Person, YearMonth } from '../../types';
+import type {
+  ConflictEntry,
+  Milestone,
+  Person,
+  ProfileKeyMoment,
+  YearMonth,
+} from '../../types';
 import { today, yearMonthToFractionalYear } from '../date';
 
-// What the selected entity occupies on the time axis, to the precision the
-// data has. A PointInTime has equal ends.
+// What the entity occupies on the time axis, to the precision the data has. A
+// PointInTime has equal ends; any Period without an end (a living person or an
+// ongoing conflict/milestone) runs through to the present.
 export interface EntitySpan {
   start: YearMonth;
   end: YearMonth;
   isPoint: boolean;
-  // A Period with no end that runs through to the present (a living person).
+  // A Period with no end that runs through to the present.
   isOngoing: boolean;
 }
 
 export type SpannedEntity = Person | ConflictEntry | Milestone;
 
-// Mirrors how the lanes place each shape (map-to-items.ts): a lifespan with no
-// end runs to the current year; any other Period without an end is as long as
-// its start.
 export function entitySpan(
   entity: SpannedEntity,
   currentYear = today(),
 ): EntitySpan {
-  if ('lifespan' in entity) {
-    const { start, end } = entity.lifespan;
+  if ('lifespan' in entity || 'period' in entity) {
+    const { start, end } =
+      'lifespan' in entity ? entity.lifespan : entity.period;
     return {
       start,
       end: end ?? { year: currentYear },
@@ -29,11 +34,19 @@ export function entitySpan(
       isOngoing: end === undefined,
     };
   }
-  if ('period' in entity) {
-    const { start, end } = entity.period;
-    return { start, end: end ?? start, isPoint: false, isOngoing: false };
-  }
   return { start: entity.at, end: entity.at, isPoint: true, isOngoing: false };
+}
+
+// A Key Moment spanning multiple astronomical years (parsed at build time) is
+// drawn as a capsule; a single-year or undated moment as a dot.
+export function isKeyMomentSpan(
+  moment: Pick<ProfileKeyMoment, 'startYear' | 'endYear'>,
+): boolean {
+  return (
+    moment.startYear !== undefined &&
+    moment.endYear !== undefined &&
+    moment.endYear > moment.startYear
+  );
 }
 
 export interface YearSpan {

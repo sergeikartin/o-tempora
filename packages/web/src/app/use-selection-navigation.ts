@@ -10,37 +10,15 @@ import {
 } from '../shared/config';
 import {
   entitySpan,
+  findEntity,
   type SelectedEntityRef,
   type SelectionMember,
   spanYears,
 } from '../shared/lib/entity';
 import { trackEvent } from '../shared/lib/track-event';
-import type { DetailPanelEntity } from '../widgets/detail-panel';
 import type { ArrivalFit } from '../widgets/timeline-canvas';
 import type { LocaleDatasets } from './locale-datasets';
 import { useDetailLevelDatasets } from './use-detail-level-datasets';
-
-function findEntity(
-  datasets: LocaleDatasets,
-  query: { slug: string } | SelectedEntityRef,
-): DetailPanelEntity | null {
-  const entityType = 'slug' in query ? undefined : query.entityType;
-  const matches = (entity: { id: string; slug: string }) =>
-    'slug' in query ? entity.slug === query.slug : entity.id === query.id;
-  if (!entityType || entityType === 'person') {
-    const entity = datasets.people.find(matches);
-    if (entity) return { entityType: 'person', entity };
-  }
-  if (!entityType || entityType === 'conflict') {
-    const entity = datasets.conflicts.find(matches);
-    if (entity) return { entityType: 'conflict', entity };
-  }
-  if (!entityType || entityType === 'milestone') {
-    const entity = datasets.milestones.find(matches);
-    if (entity) return { entityType: 'milestone', entity };
-  }
-  return null;
-}
 
 type ViewportMove =
   | { kind: 'pan'; target: SelectedEntityRef }

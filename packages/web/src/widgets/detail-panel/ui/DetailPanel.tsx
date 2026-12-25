@@ -1,17 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { profilePageHref } from '../../../shared/config';
-import type { ProfileAnchor } from '../../../shared/lib/entity';
+import type { ProfileAnchor, TimelineEntity } from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
-import {
-  buildDrawerContent,
-  type DetailPanelEntity,
-} from '../lib/build-drawer-content';
+import { buildDrawerContent } from '../lib/build-drawer-content';
 import type { DetailPanelContentState } from '../model/use-detail-panel-content';
 import styles from './DetailPanel.module.css';
 import { ProfileView } from './ProfileView';
 
 export interface DetailPanelMember {
-  entity: DetailPanelEntity;
+  entity: TimelineEntity;
   // Filtered out of the canvas by Detail Level or filters; it stays selected.
   isHidden: boolean;
   // Loaded lazily from static Profile JSON or Detail buckets.

@@ -13,6 +13,11 @@ export type {
   Period,
   Person,
   PointInTime,
+  Profile,
+  ProfileConnection,
+  ProfileInterestingFact,
+  ProfileKeyMoment,
+  ProfileLane,
   Region,
   YearMonth,
 } from '@o-tempora/shared-types';
