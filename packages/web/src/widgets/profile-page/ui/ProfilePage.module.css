@@ -76,6 +76,13 @@
   flex-shrink: 0;
 }
 
+.timelineActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
 .timelineBtn,
 .wikiLink {
   display: inline-flex;

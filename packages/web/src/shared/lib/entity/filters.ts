@@ -98,6 +98,7 @@ export function visiblePeople<
   T extends {
     fameScore: number;
     slug: string;
+    hasProfile?: true;
     occupationDomain: OccupationDomain;
     regionTags: Region[];
   },
@@ -117,14 +118,23 @@ export function visiblePeople<
 }
 
 export function visibleConflicts<
-  T extends { fameScore: number; slug: string; regionTags: Region[] },
+  T extends {
+    fameScore: number;
+    slug: string;
+    hasProfile?: true;
+    regionTags: Region[];
+  },
 >(conflicts: T[], filters: ActiveFilters): T[] {
   return filterConflictsByFilterValues(
     filterByRegion(
       conflicts.filter(
         (entry) =>
           filters.surfacedSlugs?.has(entry.slug) ||
-          entry.fameScore >= filters.fameScoreValues.conflicts,
+          meetsFameScoreFloor(
+            entry,
+            'conflicts',
+            filters.fameScoreValues.conflicts,
+          ),
       ),
       filters.selectedRegions,
       (entry) => entry.regionTags,
@@ -137,6 +147,7 @@ export function visibleMilestones<
   T extends {
     fameScore: number;
     slug: string;
+    hasProfile?: true;
     regionTags: Region[];
     categoryGroup: MilestoneCategoryGroup;
   },
@@ -146,7 +157,11 @@ export function visibleMilestones<
       milestones.filter(
         (milestone) =>
           filters.surfacedSlugs?.has(milestone.slug) ||
-          milestone.fameScore >= filters.fameScoreValues.milestones,
+          meetsFameScoreFloor(
+            milestone,
+            'milestones',
+            filters.fameScoreValues.milestones,
+          ),
       ),
       filters.selectedRegions,
       (milestone) => milestone.regionTags,

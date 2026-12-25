@@ -19,6 +19,12 @@
   border-bottom: 1px solid var(--color-border-strong);
 }
 
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
 .navLink {
   display: inline-flex;
   align-items: center;

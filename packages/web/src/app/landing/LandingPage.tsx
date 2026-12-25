@@ -4,6 +4,7 @@ import {
   GITHUB_REPO_URL,
   profilePageHref,
   SIBLING_LANDING_HREF,
+  TIMELINE_HREF,
 } from '../../shared/config';
 import { entityLinkHash } from '../../shared/lib/entity';
 import { trackEvent } from '../../shared/lib/track-event';
@@ -99,9 +100,14 @@ export function LandingPage() {
     <div className={styles.page}>
       <header className={styles.nav}>
         <Logo />
-        <a className={styles.navLink} href={`${SIBLING_LANDING_HREF}${hash}`}>
-          {m.switchLanguageLabel()}
-        </a>
+        <div className={styles.navActions}>
+          <a className={styles.navLink} href={TIMELINE_HREF}>
+            {m.timelineNavLabel()}
+          </a>
+          <a className={styles.navLink} href={`${SIBLING_LANDING_HREF}${hash}`}>
+            {m.switchLanguageLabel()}
+          </a>
+        </div>
       </header>
       <main className={styles.main}>
         <div className={styles.intro}>

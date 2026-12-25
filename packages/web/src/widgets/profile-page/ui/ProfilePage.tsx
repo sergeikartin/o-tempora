@@ -8,6 +8,7 @@ import {
 } from '../../../shared/config';
 import {
   entityLinkSearch,
+  eraRangeSearch,
   type ProfileAnchor,
   type TimelineEntity,
 } from '../../../shared/lib/entity';
@@ -59,6 +60,13 @@ function portraitSrc(url: string): string {
 
 function timelineEntityHref(slug: string): string {
   return `${TIMELINE_HREF}${entityLinkSearch(slug)}`;
+}
+
+function timelineEraHref(startYear: number, endYear: number): string {
+  return `${TIMELINE_HREF}${eraRangeSearch({
+    from: Math.floor(startYear),
+    to: Math.ceil(endYear),
+  })}`;
 }
 
 function connectionFromPeer(
@@ -511,17 +519,6 @@ export function ProfilePage({
               <h1 className={styles.title}>{env.subject.name}</h1>
               <div className={styles.mastheadLinks}>
                 <a
-                  className={styles.timelineBtn}
-                  href={timelineEntityHref(env.subject.slug)}
-                  onClick={() =>
-                    trackEvent('profile_view_on_timeline', {
-                      entityType: env.subjectType,
-                    })
-                  }
-                >
-                  {m.profileViewOnTimeline()}
-                </a>
-                <a
                   className={styles.wikiLink}
                   href={profile.wikipediaUrl}
                   target="_blank"
@@ -700,6 +697,19 @@ export function ProfilePage({
       </section>
 
       {/* 3. Sticky Profile Timeline */}
+      <div className={styles.timelineActions}>
+        <a
+          className={styles.timelineBtn}
+          href={timelineEraHref(env.birthYear, env.deathYear)}
+          onClick={() =>
+            trackEvent('profile_view_on_timeline', {
+              entityType: env.subjectType,
+            })
+          }
+        >
+          {m.profileViewOnTimeline()}
+        </a>
+      </div>
       <ProfileTimeline
         env={env}
         events={displayedEvents}

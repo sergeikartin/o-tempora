@@ -21,3 +21,7 @@ export function profilePageHref(
 export function navigateTo(href: string): void {
   window.location.assign(href);
 }
+
+export function replaceLocation(href: string): void {
+  window.location.replace(href);
+}

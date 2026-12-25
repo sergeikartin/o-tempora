@@ -33,6 +33,11 @@ function person(
 }
 
 const empty = { conflicts: [], milestones: [] };
+const maryShelley = {
+  ...person('shelley', 79.460514, 'Mary Shelley'),
+  slug: 'mary-shelley',
+  hasProfile: true as const,
+};
 const base: LocaleDatasets = {
   people: [
     person('mainstream', 95),
@@ -56,13 +61,9 @@ const base: LocaleDatasets = {
       start: { year: 1805 },
       end: { year: 1845 },
     }),
+    maryShelley,
   ],
   ...empty,
-};
-const maryShelley = {
-  ...person('shelley', 79.460514, 'Mary Shelley'),
-  slug: 'mary-shelley',
-  hasProfile: true as const,
 };
 const yearWithoutASummer = {
   id: 'ywas',
@@ -74,22 +75,8 @@ const yearWithoutASummer = {
   fameScore: 72,
   tagline: '1816 volcanic winter',
 };
-const shelleyProfile: Profile = {
-  overview: 'Mary Shelley overview',
-  keyMoments: [],
-  interestingFacts: [],
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Mary_Shelley',
-  connections: [
-    {
-      slug: 'year-without-a-summer',
-      name: 'Year Without a Summer',
-      reason: '1816 volcanic winter',
-      lane: 'milestones' as const,
-    },
-  ],
-};
 const extended: LocaleDatasets = {
-  people: [person('level3', 86), person('level4', 81), maryShelley],
+  people: [person('level3', 86), person('level4', 81)],
   conflicts: [],
   milestones: [yearWithoutASummer],
 };
@@ -152,7 +139,7 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-test('a search requests extended marks, shows results without level badges, and opens without raising Detail Level', async () => {
+test('a search requests extended marks, shows results without level badges, and switches to the minimum Detail Level needed', async () => {
   const { container, requestExtended, resolveExtended } = await renderApp({
     delayOnDemand: true,
   });
@@ -160,12 +147,12 @@ test('a search requests extended marks, shows results without level badges, and 
   expect(requestExtended).not.toHaveBeenCalled();
 
   fireEvent.change(view.getByRole('combobox'), {
-    target: { value: 'level4' },
+    target: { value: 'level3' },
   });
   expect(requestExtended).toHaveBeenCalled();
 
   await act(async () => resolveExtended());
-  const option = await view.findByRole('option', { name: /level4/i });
+  const option = await view.findByRole('option', { name: /level3/i });
   expect(option.textContent).not.toContain('Appears at');
   expect(isLevelSelected(container, 'Mainstream')).toBe(true);
 
@@ -174,11 +161,19 @@ test('a search requests extended marks, shows results without level badges, and 
   fireEvent.keyDown(search, { key: 'Enter' });
 
   await waitFor(() =>
-    expect(panelText(container)).toContain('tagline of level4'),
+    expect(panelText(container)).toContain('tagline of level3'),
   );
-  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-  expect(window.location.search).toBe('?e=slug-of-level4');
-  expect(markOf(container, 'level4')).toBeTruthy();
+  expect(isLevelSelected(container, 'Specialized')).toBe(true);
+  expect(window.location.search).toBe('?e=slug-of-level3');
+  expect(markOf(container, 'level3')).toBeTruthy();
+
+  // Closing the DetailPanel keeps the mark visible on the timeline.
+  await act(async () => {
+    fireEvent.click(
+      container.querySelector('button[aria-label="Close"]') as Element,
+    );
+  });
+  expect(markOf(container, 'level3')).toBeTruthy();
 });
 
 test('opens an entity already loaded in core without loading extended marks and keeps default zoom', async () => {
@@ -198,7 +193,7 @@ test('opens an entity already loaded in core without loading extended marks and 
   expect(decadeTickPx).toBeCloseTo(10 * REFERENCE_SCALE_PIXELS_PER_YEAR);
 });
 
-test('loads extended marks for an off-level slug without raising Detail Level', async () => {
+test('loads extended marks for a Deep Cut slug, switches Detail Level to Deep Cut, and keeps the mark visible on close', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-level4');
   const { container, requestExtended } = await renderApp();
 
@@ -206,39 +201,83 @@ test('loads extended marks for an off-level slug without raising Detail Level', 
     expect(panelText(container)).toContain('tagline of level4'),
   );
   expect(requestExtended).toHaveBeenCalled();
-  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
+  expect(isLevelSelected(container, 'Deep Cut')).toBe(true);
   expect(markOf(container, 'level4')).toBeTruthy();
-});
-
-test('a direct timeline link loads Mary Shelley and surfaces her Connection without raising Detail Level', async () => {
-  window.history.replaceState(null, '', '/timeline/?e=mary-shelley');
-  const { container, requestExtended } = await renderApp({
-    profiles: { 'en/mary-shelley': shelleyProfile },
-  });
-
-  await waitFor(() => expect(panelText(container)).toContain('Mary Shelley'));
-
-  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
-  expect(requestExtended).toHaveBeenCalled();
-  expect(panelText(container)).not.toContain('Hidden by filters');
-  expect(markOf(container, maryShelley.id)).toBeTruthy();
-  await waitFor(() =>
-    expect(markOf(container, yearWithoutASummer.id)).toBeTruthy(),
-  );
 
   await act(async () => {
     fireEvent.click(
       container.querySelector('button[aria-label="Close"]') as Element,
     );
   });
-  await waitFor(() => {
+  expect(markOf(container, 'level4')).toBeTruthy();
+});
+
+test('a direct timeline link to a profiled entity redirects to its Profile Page without opening DetailPanel', async () => {
+  window.history.replaceState(null, '', '/timeline/?e=mary-shelley');
+  const replaceSpy = vi
+    .spyOn(routes, 'replaceLocation')
+    .mockImplementation(() => {});
+  const { container, requestExtended } = await renderApp();
+
+  await waitFor(() =>
+    expect(replaceSpy).toHaveBeenCalledWith('/mary-shelley/'),
+  );
+  expect(requestExtended).not.toHaveBeenCalled();
+  expect(panelText(container)).toBe('');
+});
+
+test('profiled entities below Mainstream fame appear at Mainstream but stay hidden at Legendary', async () => {
+  const { container } = await renderApp();
+  expect(isLevelSelected(container, 'Mainstream')).toBe(true);
+  expect(markOf(container, maryShelley.id)).toBeTruthy();
+
+  await act(async () => {
+    fireEvent.click(
+      container.querySelector(
+        'fieldset[aria-label="Detail Level"] > button',
+      ) as Element,
+    );
+  });
+  await act(async () => {
+    fireEvent.click(
+      within(container).getByRole('button', { name: /^Legendary/ }),
+    );
+  });
+  await waitFor(() =>
     expect(
       container.querySelector(`[data-entity-id="${maryShelley.id}"]`),
-    ).toBeNull();
-    expect(
-      container.querySelector(`[data-entity-id="${yearWithoutASummer.id}"]`),
-    ).toBeNull();
+    ).toBeNull(),
+  );
+});
+
+test('an era-jump URL (?from=<start>&to=<end>) centers the interval at default zoom without opening DetailPanel and clears params on zoom or pan', async () => {
+  window.history.replaceState(null, '', '/timeline/?from=1797&to=1851');
+  const { container } = await renderApp();
+
+  await waitFor(() => {
+    const link = within(container).getByRole('link', { name: 'Русский' });
+    expect(link.getAttribute('href')).toBe('/ru/timeline/?from=1797&to=1851');
   });
+  expect(panelText(container)).toBe('');
+  expect(window.location.search).toBe('?from=1797&to=1851');
+
+  // Keeps the default zoom (120-year span) while centering on the interval's midpoint.
+  const ruler = container.querySelector('.year-axis-ruler') as HTMLElement;
+  const decadeTickPx = parseFloat(
+    ruler.style.getPropertyValue('--decade-tick-px'),
+  );
+  expect(decadeTickPx).toBeCloseTo(10 * REFERENCE_SCALE_PIXELS_PER_YEAR);
+
+  // Zooming counts as user interaction and clears `?from=&to=` so the URL never goes stale.
+  await act(async () => {
+    fireEvent.click(within(container).getByRole('button', { name: 'Zoom in' }));
+  });
+  await waitFor(() => expect(window.location.search).toBe(''));
+  expect(
+    within(container)
+      .getByRole('link', { name: 'Русский' })
+      .getAttribute('href'),
+  ).toBe('/ru/timeline/');
 });
 
 test('Search finds Mary Shelley without a level badge and navigates profiled People to their Profile Page', async () => {
@@ -394,7 +433,7 @@ test.each([[{}], [{ shiftKey: true }]])(
   },
 );
 
-test('lowering Detail Level keeps the active Selection surfaced until closed', async () => {
+test('lowering Detail Level below an open unprofiled Selection marks it hidden by filters', async () => {
   window.history.replaceState(null, '', '/?e=slug-of-modest');
   const { container } = await renderApp();
   await waitFor(() =>
@@ -416,14 +455,7 @@ test('lowering Detail Level keeps the active Selection surfaced until closed', a
   });
 
   expect(panelText(container)).toContain('tagline of modest');
-  expect(panelText(container)).not.toContain('Hidden by filters');
-  expect(markOf(container, 'modest')).toBeTruthy();
-
-  await act(async () => {
-    fireEvent.click(
-      container.querySelector('button[aria-label="Close"]') as Element,
-    );
-  });
+  expect(panelText(container)).toContain('Hidden by filters');
   await waitFor(() =>
     expect(container.querySelector('[data-entity-id="modest"]')).toBeNull(),
   );

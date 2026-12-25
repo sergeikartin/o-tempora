@@ -20,6 +20,7 @@ import {
 import { centuryBoundaryForYear } from '../../shared/lib/date';
 import {
   type ActiveFilters,
+  type EraRange,
   visibleConflicts,
   visibleMilestones,
   visiblePeople,
@@ -113,10 +114,16 @@ interface TimelineCanvasProps {
   onEntityClick: (ref: SelectedEntityRef) => void;
   selectedEntity?: SelectedEntityRef | null;
   selectedSpan?: YearSpan | null;
-  // Set by Entity Links, Search picks, and Connections (a canvas click is
-  // already in view). App.tsx passes a fresh object each time, so re-picking
-  // the same result re-jumps.
+  // Set by Entity Links and Search picks (a canvas click is already in view).
+  // App.tsx passes a fresh object each time, so re-picking the same result
+  // re-jumps.
   panTarget?: SelectedEntityRef | null;
+  // Set by `?from=<start>&to=<end>` era jumps from Profile Pages: centers the
+  // interval at default zoom without opening a Selection.
+  panRange?: EraRange | null;
+  // Fires on user-initiated pan or zoom so callers can clear transient URL
+  // arrival parameters like `?from=&to=`.
+  onViewportInteract?: () => void;
 }
 
 const NO_IDS: readonly string[] = [];
@@ -130,6 +137,8 @@ export function TimelineCanvas({
   selectedEntity = null,
   selectedSpan = null,
   panTarget,
+  panRange,
+  onViewportInteract,
 }: TimelineCanvasProps) {
   const isMobileViewport = useIsMobileViewport();
   // Defer the Minimap until idle so mobile hydration can switch from the desktop
@@ -318,6 +327,11 @@ export function TimelineCanvas({
   );
   // Skip pan analytics for programmatic positioning and zoom re-centering.
   const skipNextPanTrackRef = useRef(false);
+  // Last scrollLeft written by a non-user arrival (mount or `?y=` jump) so its
+  // resulting browser scroll event does not trigger `onViewportInteract`.
+  const lastProgrammaticScrollLeftRef = useRef<number | null>(null);
+  const onViewportInteractRef = useRef(onViewportInteract);
+  onViewportInteractRef.current = onViewportInteract;
   const panTrackTimeoutRef = useRef<number | null>(null);
   useEffect(() => {
     const container = scrollRef.current;
@@ -327,6 +341,15 @@ export function TimelineCanvas({
       if (skipNextPanTrackRef.current) {
         skipNextPanTrackRef.current = false;
         return;
+      }
+      if (
+        lastProgrammaticScrollLeftRef.current === null ||
+        Math.abs(
+          container.scrollLeft - lastProgrammaticScrollLeftRef.current,
+        ) >= 1
+      ) {
+        lastProgrammaticScrollLeftRef.current = null;
+        onViewportInteractRef.current?.();
       }
       if (panTrackTimeoutRef.current !== null) {
         window.clearTimeout(panTrackTimeoutRef.current);
@@ -550,6 +573,7 @@ export function TimelineCanvas({
       0,
       Math.min(targetScrollLeft, totalWidthRef.current - clientWidthPx),
     );
+    lastProgrammaticScrollLeftRef.current = nextScrollLeft;
     syncScrollLeft(nextScrollLeft);
     setScrollLeft(nextScrollLeft);
     if (!hasMarkedInitialRenderRef.current) {
@@ -647,6 +671,7 @@ export function TimelineCanvas({
     pendingCenterYearRef.current = start.centerYear;
     setPixelsPerYear(finalPixelsPerYear);
     if (finalPixelsPerYear !== start.startPixelsPerYear) {
+      onViewportInteractRef.current?.();
       trackEvent('zoom', {
         method: 'pinch',
         direction: finalPixelsPerYear > start.startPixelsPerYear ? 'in' : 'out',
@@ -690,7 +715,11 @@ export function TimelineCanvas({
     const container = scrollRef.current;
     if (!drag || !container) return;
     const totalOffset = event.clientX - drag.pointerX;
-    if (Math.abs(totalOffset) > DRAG_CLICK_SUPPRESSION_PX) drag.moved = true;
+    if (Math.abs(totalOffset) > DRAG_CLICK_SUPPRESSION_PX) {
+      drag.moved = true;
+      lastProgrammaticScrollLeftRef.current = null;
+      onViewportInteractRef.current?.();
+    }
     dragSamplesRef.current.push({ timeMs: event.timeStamp, x: event.clientX });
     syncScrollLeft(drag.scrollLeft - totalOffset);
   }
@@ -755,6 +784,8 @@ export function TimelineCanvas({
   }
 
   function handleScrollLeftChange(newScrollLeft: number) {
+    lastProgrammaticScrollLeftRef.current = null;
+    onViewportInteractRef.current?.();
     cancelPanAnimation();
     syncScrollLeft(newScrollLeft);
   }
@@ -765,6 +796,8 @@ export function TimelineCanvas({
   function handleTrackJump(targetScrollLeft: number) {
     const container = scrollRef.current;
     if (!container) return;
+    lastProgrammaticScrollLeftRef.current = null;
+    onViewportInteractRef.current?.();
     cancelPanAnimation();
     panAnimationTargetRef.current = targetScrollLeft;
     const startScrollLeft = container.scrollLeft;
@@ -867,6 +900,27 @@ export function TimelineCanvas({
     scrollMarkToLaneCenter(panTarget);
   }, [panTarget]);
 
+  // Era-jump arrival (`?from=<start>&to=<end>`): keep default zoom and center
+  // horizontally on the interval's midpoint without triggering user-interaction
+  // callbacks.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: only panRange should retrigger an era jump
+  useEffect(() => {
+    if (!panRange) return;
+    const container = scrollRef.current;
+    if (!container) return;
+    const width = container.clientWidth || FALLBACK_VIEWPORT_WIDTH_PX;
+    const centerYear = (panRange.from + panRange.to) / 2;
+    const maxScrollLeft = Math.max(totalWidthRef.current - width, 0);
+    const target = Math.min(
+      Math.max(scale(centerYear) - width / 2, 0),
+      maxScrollLeft,
+    );
+    skipNextPanTrackRef.current = true;
+    lastProgrammaticScrollLeftRef.current = target;
+    syncScrollLeft(target);
+    setScrollLeft(target);
+  }, [panRange]);
+
   // One delegated click listener for every mark in all three lanes, keyed off
   // the data-entity-id/data-entity-type attributes each lane sets; it composes
   // with the drag-to-pan handlers on this container.
@@ -950,6 +1004,8 @@ export function TimelineCanvas({
     // retargeting clicks.
     const scrollLeftStart = container.scrollLeft;
     const centerYear = scale.invert(scrollLeftStart + clientWidthPx / 2);
+    lastProgrammaticScrollLeftRef.current = null;
+    onViewportInteractRef.current?.();
     // Zoom re-centers on the starting year (pendingCenterYearRef commit), so
     // this pre-zoom center is the right bucket for the whole gesture.
     trackEvent('zoom', {
@@ -1082,6 +1138,8 @@ export function TimelineCanvas({
     );
     if (!gesture) {
       if (currentPixelsPerYear === pixelsPerYearRef.current) return;
+      lastProgrammaticScrollLeftRef.current = null;
+      onViewportInteractRef.current?.();
       cancelPanAnimation();
       beginZoomAnimation();
       const anchorOffsetPx =
@@ -1160,8 +1218,10 @@ export function TimelineCanvas({
 
   function panBy(deltaPx: number) {
     const container = scrollRef.current;
-    if (container)
-      syncScrollLeft(clampedScrollLeft(container.scrollLeft + deltaPx));
+    if (!container) return;
+    lastProgrammaticScrollLeftRef.current = null;
+    onViewportInteractRef.current?.();
+    syncScrollLeft(clampedScrollLeft(container.scrollLeft + deltaPx));
   }
 
   // ←/→ pan by a tenth of the viewport (half with Shift), eased like a track

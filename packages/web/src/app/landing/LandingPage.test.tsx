@@ -12,13 +12,16 @@ afterEach(() => {
   window.history.replaceState(null, '', '/');
 });
 
-test('links the call-to-action to the open curiosity’s lead entity and the language switch to the sibling landing', () => {
+test('links the call-to-action to the open curiosity’s lead entity, Timeline to /timeline/, and the language switch to the sibling landing', () => {
   render(<LandingPage />);
   expect(
     screen
       .getByRole('link', { name: 'See them on the timeline' })
       .getAttribute('href'),
   ).toBe('/mary-shelley/#moment-2');
+  expect(
+    screen.getByRole('link', { name: 'Timeline' }).getAttribute('href'),
+  ).toBe('/timeline/');
   expect(
     screen.getByRole('link', { name: 'Русский' }).getAttribute('href'),
   ).toBe('/ru/');

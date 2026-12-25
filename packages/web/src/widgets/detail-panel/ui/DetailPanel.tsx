@@ -1,8 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { profilePageHref } from '../../../shared/config';
 import type { TimelineEntity } from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
-import { RichText } from '../../../shared/ui';
 import { buildDrawerContent } from '../lib/build-drawer-content';
 import type { DetailPanelContentState } from '../model/use-detail-panel-content';
 import styles from './DetailPanel.module.css';
@@ -163,11 +161,7 @@ export function DetailPanel({ member, onClose }: DetailPanelProps) {
 
   const content = displayedEntity ? buildDrawerContent(displayedEntity) : null;
   const media =
-    contentState?.status === 'profile'
-      ? contentState.profile
-      : contentState?.status === 'details'
-        ? contentState.details
-        : null;
+    contentState?.status === 'details' ? contentState.details : null;
   const showImage =
     Boolean(media?.image) && displayedEntity?.entity.id !== failedEntityId;
   const panelClassName = [styles.panel, isOpen && styles.open]
@@ -244,34 +238,9 @@ export function DetailPanel({ member, onClose }: DetailPanelProps) {
                   <p className={styles.dateLine}>{content.dateLine}</p>
                 )}
                 <p className={styles.tagline}>{content.tagline}</p>
-                {displayedEntity.entity.hasProfile && (
-                  <a
-                    href={profilePageHref(displayedEntity.entity.slug)}
-                    className={styles.profilePageCta}
-                  >
-                    {m.profileOpenPage()}
-                  </a>
-                )}
               </header>
               {displayedMember?.isHidden && (
                 <p className={styles.hiddenNote}>{m.hiddenByFiltersNote()}</p>
-              )}
-              {contentState?.status === 'profile' && (
-                <>
-                  <p className={styles.description}>
-                    <RichText text={contentState.profile.overview} />
-                  </p>
-                  {contentState.profile.wikipediaUrl && (
-                    <a
-                      href={contentState.profile.wikipediaUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className={styles.wikipediaButton}
-                    >
-                      {m.readOnWikipedia()}
-                    </a>
-                  )}
-                </>
               )}
               {contentState?.status === 'loading' && (
                 <div className={styles.detailsPlaceholder} aria-busy="true" />

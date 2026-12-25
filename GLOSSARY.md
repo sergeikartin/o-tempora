@@ -37,7 +37,7 @@ One entity’s visual representation on the timeline. A rounded line represents 
 _Avoid_: Lifespan (that is `Person.lifespan`'s field name, not the rendered shape), marker, item (too generic)
 
 **Selection**:
-The single entity whose detail panel is open. It identifies the entity in an **Entity Link**, supplies the years for the **Focus Range**, and temporarily surfaces its own **Mark** and its **Profile** **Connections**' **Marks** on the timeline regardless of **Detail Level**.
+The single unprofiled entity whose detail panel is open on the timeline. It identifies the entity in an **Entity Link** and supplies the years for the **Focus Range**.
 _Avoid_: comparison, multi-select, pinned entities, set of entities
 
 **Fame Score**:
@@ -57,7 +57,7 @@ The phone-width navigation strip with century ticks and a thumb showing the **Vi
 _Avoid_: mini-minimap, timeline bar, slider
 
 **Top Bar**:
-The strip above the timeline that holds **Search**, the **Detail Level** switch, buttons for the **Filters Panel** and **Help**, and the language switch.
+The strip above the timeline and **Profile Page**s that holds **Search**, the **Detail Level** switch and **Filters Panel** button (on the timeline), **Help**, and the language switch.
 _Avoid_: header, toolbar, navbar, sidebar
 
 **Filters Panel**:
@@ -89,15 +89,15 @@ The rule that fills a missing Russian name, **Tagline** or **Description** with 
 _Avoid_: translation fallback, default language, English fallback (as the primary term — the mechanism is per-field and general)
 
 **Detail Level**:
-The preset that controls baseline timeline density by applying a minimum **Fame Score** per **Lane**. The four levels are Legendary, Mainstream, Specialized and Deep Cut; the active **Selection** and its **Profile** **Connections** still appear regardless of **Detail Level**.
+The preset that controls baseline timeline density by applying a minimum **Fame Score** per **Lane**. The four levels are Legendary, Mainstream, Specialized and Deep Cut. All entities with a shipped **Profile** appear from Mainstream downward while Legendary stays strictly fame-gated; opening an unprofiled entity below the active **Detail Level** raises **Detail Level** to the minimum preset that includes it.
 _Avoid_: Data Depth, Payload Tier, Fame Tier, Fame Level
 
 **Search**:
-A case-insensitive substring search of entity names and **Tagline**s across the three **Lane**s and all **Detail Level**s, within the active **Locale** and filters. Picking a profiled result opens its **Profile Page**; picking an unprofiled result opens it as the **Selection** without changing **Detail Level**.
+A case-insensitive substring search of entity names and **Tagline**s across the three **Lane**s and all **Detail Level**s, within the active **Locale** and filters. Picking a profiled result opens its **Profile Page**; picking an unprofiled result opens it as the **Selection** and raises **Detail Level** if needed so its **Mark** stays visible.
 _Avoid_: filter (bare — Search narrows within the filters, it isn't one), lookup, autocomplete
 
 **Landing Page**:
-The introductory page at the root of each **Locale**. It shows one **Curiosity** at a time and offers a single action to open that Curiosity’s lead entity at its **Profile Page** (with a **Profile Anchor**).
+The introductory page at the root of each **Locale**. It shows one **Curiosity** at a time, offers a primary action to open that Curiosity’s lead entity at its **Profile Page** (with a **Profile Anchor**), and links to the full timeline in the top header.
 _Avoid_: home page (ambiguous with the language switcher), splash, intro, onboarding
 
 **Slug**:
@@ -105,7 +105,7 @@ The readable entity identifier in a **Profile Page** URL or timeline **Entity Li
 _Avoid_: permalink, handle, key (bare — ambiguous with `id`)
 
 **Entity Link**:
-A timeline URL (`/timeline/?e=<slug>`) that opens one entity as the **Selection** and centers the timeline on it at the default zoom.
+A timeline URL (`/timeline/?e=<slug>`) that opens an unprofiled entity as the **Selection** and centers the timeline on it at the default zoom. When `<slug>` has a **Profile** in the active **Locale**, it redirects to the **Profile Page** (`/<slug>/` or `/ru/<slug>/`).
 _Avoid_: deep link, permalink, share link, shareable state
 
 **Profile Anchor**:
@@ -117,7 +117,7 @@ A documented historical connection shown on the **Landing Page** as a sentence a
 _Avoid_: starting point, example, demo, tour (curated narrated tours are out of scope), fun fact
 
 **Profile**:
-A piece about one Person, Conflict, or Milestone, with an overview, **Key Moments**, **Interesting Facts** and **Connections** (plus precomputed incoming backlinks). When available in the visitor’s **Locale**, it is presented on a dedicated **Profile Page** (direct `/timeline/?e=<slug>` visits show its compact overview, image, and a link to the **Profile Page** while surfacing its **Connections** on the timeline).
+A piece about one Person, Conflict, or Milestone, with an overview, **Key Moments**, **Interesting Facts** and **Connections** (plus precomputed incoming backlinks). When available in the visitor’s **Locale**, it is presented on a dedicated **Profile Page**.
 _Avoid_: Description (a different field — Wikipedia's lead paragraph), bio, extract, summary, page
 
 **Profile Page**:
@@ -133,7 +133,7 @@ A documented, fascinating, memorable detail (well-known or little-known) in a **
 _Avoid_: Deep Fact (previous name), fun fact, trivia (as a term for this section), Curiosity (a different thing — a Landing Page story)
 
 **Connection**:
-A reference from a **Profile** to another entity, with a one-sentence reason it matters. Shown on **Profile Page**s (linking to the target’s **Profile Page** or timeline **Entity Link**), and surfaced on the timeline when a profiled entity is opened via `/timeline/?e=<slug>`.
+A reference from a **Profile** to another entity, with a one-sentence reason it matters. Shown on **Profile Page**s (linking to the target’s **Profile Page** or timeline **Entity Link**).
 _Avoid_: link (bare — ambiguous with **Entity Link**), relation, related, reference
 
 **Help**:

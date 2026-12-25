@@ -1,6 +1,6 @@
 .stickySentinel {
   height: 1px;
-  margin-top: 28px;
+  margin-top: 0;
   margin-bottom: -1px;
   pointer-events: none;
 }

@@ -278,76 +278,7 @@ test('a hidden single member is noted under its tagline', () => {
   expect(screen.getByText('Hidden by filters')).toBeTruthy();
 });
 
-const withProfile = (
-  content: DetailPanelContentState,
-  onRetry?: () => void,
-) => ({
-  member: {
-    entity: {
-      entityType: 'person' as const,
-      entity: { ...napoleon, hasProfile: true as const },
-    },
-    isHidden: false,
-    content,
-    onRetry,
-  },
-});
-
-test('a loading profiled entity pins name and tagline over a placeholder', () => {
-  const { container } = render(
-    <DetailPanel {...withProfile({ status: 'loading' })} onClose={() => {}} />,
-  );
-
-  expect(screen.getByText('Napoleon')).toBeTruthy();
-  expect(
-    screen.getByText('French military commander and emperor'),
-  ).toBeTruthy();
-  expect(container.querySelector('[aria-busy="true"]')).toBeTruthy();
-});
-
-test('a loaded profiled entity renders compact overview (**bold**), Profile Page CTA, and Wikipedia link', () => {
-  const { container } = render(
-    <DetailPanel
-      {...withProfile({
-        status: 'profile',
-        profile: {
-          overview: 'Rose from **artillery officer** to emperor.',
-          wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
-        },
-      })}
-      onClose={() => {}}
-    />,
-  );
-
-  expect(container.querySelector('strong')?.textContent).toBe(
-    'artillery officer',
-  );
-  expect(container.querySelector('[aria-busy]')).toBeNull();
-  expect(
-    screen
-      .getByRole('link', { name: /Open Profile Page/i })
-      .getAttribute('href'),
-  ).toBe('/69880/');
-  expect(screen.getAllByRole('link', { name: /Wikipedia/ })).toHaveLength(1);
-});
-
-test('a failed Profile shows Tagline and a retry button', () => {
-  const onRetry = vi.fn();
-  render(
-    <DetailPanel
-      {...withProfile({ status: 'failed' }, onRetry)}
-      onClose={() => {}}
-    />,
-  );
-
-  expect(
-    screen.getByText('French military commander and emperor'),
-  ).toBeTruthy();
-  fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
-  expect(onRetry).toHaveBeenCalledTimes(1);
-});
-
-test('a loading non-Profile shows header and placeholder; a failed one offers retry', () => {
+test('a loading entity shows header and placeholder; a failed one offers retry', () => {
   const onRetry = vi.fn();
   const { container, rerender } = render(
     <DetailPanel
@@ -378,8 +309,8 @@ test('a loading non-Profile shows header and placeholder; a failed one offers re
   expect(onRetry).toHaveBeenCalledTimes(1);
 });
 
-test('shows a profile-in-progress notice for entities without a Profile, and hides it when a Profile summary is shown', () => {
-  const { rerender } = render(
+test('shows a profile-in-progress notice for unprofiled entities', () => {
+  render(
     <DetailPanel
       {...open({ entityType: 'person', entity: napoleon })}
       onClose={() => {}}
@@ -394,21 +325,4 @@ test('shows a profile-in-progress notice for entities without a Profile, and hid
       'Key moments, interesting facts, and connections for this entry are still being written.',
     ),
   ).toBeTruthy();
-
-  rerender(
-    <DetailPanel
-      {...withProfile({
-        status: 'profile',
-        profile: {
-          overview: 'Overview.',
-          wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
-        },
-      })}
-      onClose={() => {}}
-    />,
-  );
-
-  expect(
-    screen.queryByRole('heading', { name: 'Profile in progress' }),
-  ).toBeNull();
 });

@@ -7,9 +7,10 @@ import {
 } from './write-datasets.ts';
 
 test('splitCoreAndExtended partitions entries into core and extended tiers preserving order', () => {
-  const entries = [
+  const entries: { fameScore: number; hasProfile?: true }[] = [
     { fameScore: 50 },
     { fameScore: 95 },
+    { fameScore: 79, hasProfile: true },
     { fameScore: 88 },
     { fameScore: 87 },
     { fameScore: 99 },
@@ -19,6 +20,7 @@ test('splitCoreAndExtended partitions entries into core and extended tiers prese
 
   assert.deepEqual(core, [
     { fameScore: 95 },
+    { fameScore: 79, hasProfile: true },
     { fameScore: 88 },
     { fameScore: 99 },
   ]);

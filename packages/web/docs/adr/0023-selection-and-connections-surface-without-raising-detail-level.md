@@ -1,5 +1,6 @@
 ---
-status: accepted
+status: superseded
+superseded-by: 0027-unprofiled-entity-opens-raise-detail-level.md
 supersedes: 0022-search-index-spans-detail-levels.md
 ---
 

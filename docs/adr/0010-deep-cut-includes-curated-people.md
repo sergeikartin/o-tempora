@@ -1,5 +1,6 @@
 ---
-status: accepted
+status: superseded
+superseded-by: 0014-profile-first-era-jumps-and-mainstream-profile-inclusion.md
 ---
 
 # Deep Cut includes curated People

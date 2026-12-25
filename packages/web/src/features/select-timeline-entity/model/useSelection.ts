@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   entityLinkSearch,
+  eraRangeSearch,
   readEntityLinkSlug,
   type SelectionMember,
 } from '../../../shared/lib/entity';
@@ -23,7 +24,8 @@ function currentLinkSlug(): string | null {
 
 function writeEntityLink(slug: string | null, mode: 'push' | 'replace') {
   const { pathname, search } = window.location;
-  const url = pathname + entityLinkSearch(slug, search);
+  const cleanedSearch = slug ? eraRangeSearch(null, search) : search;
+  const url = pathname + entityLinkSearch(slug, cleanedSearch);
   if (url === pathname + search + window.location.hash) return;
   if (mode === 'push') window.history.pushState(null, '', url);
   else window.history.replaceState(window.history.state, '', url);

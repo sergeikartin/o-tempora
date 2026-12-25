@@ -1,10 +1,13 @@
 export { entityColor, findEntity, type TimelineEntity } from './entity';
 export {
+  type EraRange,
   entityLinkHash,
   entityLinkSearch,
+  eraRangeSearch,
   type ProfileAnchor,
   readEntityLinkAnchor,
   readEntityLinkSlug,
+  readEraRange,
 } from './entity-link';
 export {
   type ActiveFilters,

@@ -57,16 +57,16 @@ export interface MarkTierSplit<T> {
 }
 
 // Splits a built lane array into the 2 Mark tiers: `core` (Levels 1+2,
-// fameScore >= coreFloor) and `extended` (Levels 3+4, everything below).
-// Preserves `entries`' order within each tier.
-export function splitCoreAndExtended<T extends { fameScore: number }>(
-  entries: T[],
-  coreFloor: number,
-): MarkTierSplit<T> {
+// fameScore >= coreFloor or shipped Profile) and `extended` (Levels 3+4,
+// everything below). Preserves `entries`' order within each tier.
+export function splitCoreAndExtended<
+  T extends { fameScore: number; hasProfile?: true },
+>(entries: T[], coreFloor: number): MarkTierSplit<T> {
   const core: T[] = [];
   const extended: T[] = [];
   for (const entry of entries) {
-    if (entry.fameScore >= coreFloor) core.push(entry);
+    if (entry.fameScore >= coreFloor || entry.hasProfile === true)
+      core.push(entry);
     else extended.push(entry);
   }
   return { core, extended };

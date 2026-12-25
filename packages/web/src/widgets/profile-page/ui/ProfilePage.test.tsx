@@ -133,9 +133,9 @@ test('renders Masthead, ProfileTimeline, Story Band, and honors Profile Anchors'
   expect(container.querySelector('img[width="220"]')).toBeTruthy();
   expect(
     screen
-      .getByRole('link', { name: /View on Timeline/i })
+      .getByRole('link', { name: /See era on Timeline/i })
       .getAttribute('href'),
-  ).toBe('/timeline/?e=leonardo-da-vinci');
+  ).toBe('/timeline/?from=1452&to=1519');
 
   // Subject's own lifespan/event mark is rendered on the timeline
   expect(container.querySelector('[data-subject-mark]')).toBeTruthy();
@@ -394,7 +394,7 @@ test('tracks low-cardinality analytics events for Profile Page interactions', ()
   );
 
   // Masthead links
-  fireEvent.click(screen.getByRole('link', { name: /View on Timeline/i }));
+  fireEvent.click(screen.getByRole('link', { name: /See era on Timeline/i }));
   expect(trackEvent).toHaveBeenLastCalledWith('profile_view_on_timeline', {
     entityType: 'person',
   });

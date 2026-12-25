@@ -80,6 +80,7 @@ function AppContent({
     fameScoreValues,
     requestExtended,
     selectedEntity,
+    surfacedSlugs,
   } = navigation;
   const timelineFilters = useTimelineFilters();
   const [searchQuery, setSearchQuery] = useState('');
@@ -103,29 +104,10 @@ function AppContent({
     filters: timelineFilters.selection,
   });
 
-  const { findBySlug } = navigation;
-  const {
-    content: detailContent,
-    retry: retryDetail,
-    connectionSlugs,
-  } = useDetailPanelContent(selectedEntity, contentStore);
-
-  // On Save-Data/2G, `extended` does not idle-prefetch. If an open Profile has
-  // Connections in `extended`, load it so their Marks surface on the timeline.
-  useEffect(() => {
-    if (connectionSlugs.some((slug) => !findBySlug(slug))) {
-      requestExtended();
-    }
-  }, [connectionSlugs, findBySlug, requestExtended]);
-
-  const surfacedSlugs = useMemo(() => {
-    if (!selectedEntity) return undefined;
-    const slugs = new Set<string>([selectedEntity.entity.slug]);
-    for (const slug of connectionSlugs) {
-      slugs.add(slug);
-    }
-    return slugs;
-  }, [selectedEntity, connectionSlugs]);
+  const { content: detailContent, retry: retryDetail } = useDetailPanelContent(
+    selectedEntity,
+    contentStore,
+  );
 
   const activeFilters = useMemo(
     () => timelineFilters.toActiveFilters(fameScoreValues, surfacedSlugs),
@@ -182,6 +164,8 @@ function AppContent({
                 selectedEntity={navigation.selectedRef}
                 selectedSpan={selectedSpan}
                 panTarget={navigation.panTarget}
+                panRange={navigation.panRange}
+                onViewportInteract={navigation.onViewportInteract}
               />
             </ErrorBoundary>
           </main>

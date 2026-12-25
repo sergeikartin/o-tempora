@@ -1,4 +1,4 @@
-import type { Profile } from '@o-tempora/shared-types';
+import type { EntityDetails } from '@o-tempora/shared-types';
 import { act, cleanup, renderHook, waitFor } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import { createMemoryEntityContentStore } from '../../../shared/api';
@@ -27,72 +27,18 @@ function makePerson(overrides: Partial<Person> = {}): TimelineEntity {
   };
 }
 
-const sampleProfile: Profile = {
-  overview: 'Overview.',
-  keyMoments: [],
-  interestingFacts: [],
-  connections: [
-    {
-      slug: 'known-target',
-      name: 'Known Target',
-      lane: 'people',
-      reason: 'Shared work.',
-    },
-    {
-      slug: 'unloaded-conflict',
-      name: 'Unloaded Conflict',
-      lane: 'conflicts',
-      reason: 'Contemporaneous war.',
-    },
-  ],
-  wikipediaUrl: 'https://en.wikipedia.org/wiki/Sample',
-};
-
-const sampleDetails = {
+const sampleDetails: EntityDetails = {
   description: 'A lead paragraph.',
   wikipediaUrl: 'https://en.wikipedia.org/wiki/Sample',
 };
 
 test('is undefined for null selection and never loads from the store', () => {
   const store = createMemoryEntityContentStore();
-  const loadProfile = vi.spyOn(store, 'loadProfile');
   const loadDetails = vi.spyOn(store, 'loadDetails');
 
   const { result } = renderHook(() => useDetailPanelContent(null, store));
   expect(result.current.content).toBeUndefined();
-  expect(result.current.connectionSlugs).toEqual([]);
-  expect(loadProfile).not.toHaveBeenCalled();
   expect(loadDetails).not.toHaveBeenCalled();
-});
-
-test('loads a Profile summary, exposes connection slugs, and caches synchronously', async () => {
-  const loader = vi.fn(() => sampleProfile);
-  const store = createMemoryEntityContentStore({
-    profiles: { 'en/profiled-slug': loader },
-  });
-
-  const selected = makePerson({ slug: 'profiled-slug', hasProfile: true });
-
-  const { result } = renderHook(() => useDetailPanelContent(selected, store));
-  expect(result.current.content).toEqual({ status: 'loading' });
-
-  await waitFor(() => expect(result.current.content?.status).toBe('profile'));
-  expect(result.current.connectionSlugs).toEqual([
-    'known-target',
-    'unloaded-conflict',
-  ]);
-  expect(result.current.content).toEqual({
-    status: 'profile',
-    profile: {
-      overview: 'Overview.',
-      wikipediaUrl: 'https://en.wikipedia.org/wiki/Sample',
-    },
-  });
-
-  // Reopening hits the synchronous cache without calling the loader again.
-  const second = renderHook(() => useDetailPanelContent(selected, store));
-  expect(second.result.current.content?.status).toBe('profile');
-  expect(loader).toHaveBeenCalledTimes(1);
 });
 
 test('loads EntityDetails for non-Profile entities and caches synchronously', async () => {
@@ -122,43 +68,44 @@ test('loads EntityDetails for non-Profile entities and caches synchronously', as
 
 test('fails on load rejection and refetches on retry()', async () => {
   const loader = vi
-    .fn<() => Promise<Profile>>()
+    .fn<() => Promise<EntityDetails | null>>()
     .mockRejectedValueOnce(new Error('500'))
-    .mockResolvedValueOnce(sampleProfile);
+    .mockResolvedValueOnce(sampleDetails);
   const store = createMemoryEntityContentStore({
-    profiles: { 'en/retry-slug': loader },
+    details: { 'en/retry-slug': loader },
   });
 
-  const selected = makePerson({ slug: 'retry-slug', hasProfile: true });
+  const selected = makePerson({ slug: 'retry-slug' });
   const { result } = renderHook(() => useDetailPanelContent(selected, store));
   await waitFor(() =>
     expect(result.current.content).toEqual({ status: 'failed' }),
   );
 
   act(() => result.current.retry());
-  await waitFor(() => expect(result.current.content?.status).toBe('profile'));
+  await waitFor(() =>
+    expect(result.current.content).toEqual({
+      status: 'details',
+      details: sampleDetails,
+    }),
+  );
   expect(loader).toHaveBeenCalledTimes(2);
 });
 
 test('ignores a stale response when selection changes mid-flight', async () => {
-  let resolveFirst!: (value: Profile) => void;
-  const firstPromise = new Promise<Profile>((resolve) => {
+  let resolveFirst!: (value: EntityDetails | null) => void;
+  const firstPromise = new Promise<EntityDetails | null>((resolve) => {
     resolveFirst = resolve;
   });
 
   const store = createMemoryEntityContentStore({
-    profiles: {
+    details: {
       'en/slow-first': firstPromise,
-      'en/fast-second': { ...sampleProfile, overview: 'Second entity.' },
+      'en/fast-second': { ...sampleDetails, description: 'Second entity.' },
     },
   });
 
-  const first = makePerson({ id: 'Q1', slug: 'slow-first', hasProfile: true });
-  const second = makePerson({
-    id: 'Q2',
-    slug: 'fast-second',
-    hasProfile: true,
-  });
+  const first = makePerson({ id: 'Q1', slug: 'slow-first' });
+  const second = makePerson({ id: 'Q2', slug: 'fast-second' });
 
   const { result, rerender } = renderHook(
     ({ entity }: { entity: TimelineEntity }) =>
@@ -168,17 +115,17 @@ test('ignores a stale response when selection changes mid-flight', async () => {
   expect(result.current.content).toEqual({ status: 'loading' });
 
   rerender({ entity: second });
-  await waitFor(() => expect(result.current.content?.status).toBe('profile'));
-  if (result.current.content?.status === 'profile') {
-    expect(result.current.content.profile.overview).toBe('Second entity.');
+  await waitFor(() => expect(result.current.content?.status).toBe('details'));
+  if (result.current.content?.status === 'details') {
+    expect(result.current.content.details?.description).toBe('Second entity.');
   }
 
   // Late resolution of the first request must not overwrite the second entity
   await act(async () => {
-    resolveFirst({ ...sampleProfile, overview: 'Stale first.' });
+    resolveFirst({ ...sampleDetails, description: 'Stale first.' });
     await Promise.resolve();
   });
-  if (result.current.content?.status === 'profile') {
-    expect(result.current.content.profile.overview).toBe('Second entity.');
+  if (result.current.content?.status === 'details') {
+    expect(result.current.content.details?.description).toBe('Second entity.');
   }
 });

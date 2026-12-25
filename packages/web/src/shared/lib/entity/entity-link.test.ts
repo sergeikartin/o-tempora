@@ -2,8 +2,10 @@ import { expect, test } from 'vitest';
 import {
   entityLinkHash,
   entityLinkSearch,
+  eraRangeSearch,
   readEntityLinkAnchor,
   readEntityLinkSlug,
+  readEraRange,
 } from './entity-link';
 
 test('reads the entity slug from the query string', () => {
@@ -61,4 +63,39 @@ test.each([
 test('writes a Profile Anchor fragment, or nothing without one', () => {
   expect(entityLinkHash({ kind: 'fact', index: 3 })).toBe('#fact-3');
   expect(entityLinkHash(undefined)).toBe('');
+});
+
+test('reads an astronomical integer era range from ?from=&to= and normalizes order', () => {
+  expect(readEraRange('?from=1797&to=1851')).toEqual({ from: 1797, to: 1851 });
+  expect(readEraRange('?from=-100&to=-44')).toEqual({ from: -100, to: -44 });
+  expect(readEraRange('?from=1851&to=1797')).toEqual({ from: 1797, to: 1851 });
+  expect(readEraRange('?from=1816&to=1816')).toEqual({ from: 1816, to: 1816 });
+  expect(readEraRange('?x=1&from=1452&to=1519')).toEqual({
+    from: 1452,
+    to: 1519,
+  });
+});
+
+test.each([
+  '',
+  '?from=1824',
+  '?to=1824',
+  '?from=&to=1824',
+  '?from=abc&to=1824',
+  '?from=1824.5&to=1850',
+  '?x=1',
+])('reads no era range from %j', (search) => {
+  expect(readEraRange(search)).toBeNull();
+});
+
+test('sets and removes the ?from=&to= era-range params while preserving other params', () => {
+  expect(eraRangeSearch({ from: 1797, to: 1851 })).toBe('?from=1797&to=1851');
+  expect(eraRangeSearch({ from: -44, to: -100 }, '?from=100&to=200')).toBe(
+    '?from=-100&to=-44',
+  );
+  expect(eraRangeSearch({ from: 1452.2, to: 1519.6 }, '?x=1')).toBe(
+    '?x=1&from=1452&to=1520',
+  );
+  expect(eraRangeSearch(null, '?from=1797&to=1851')).toBe('');
+  expect(eraRangeSearch(null, '?x=1&from=1797&to=1851')).toBe('?x=1');
 });
