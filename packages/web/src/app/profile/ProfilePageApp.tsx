@@ -25,10 +25,7 @@ import { trackEvent } from '../../shared/lib/track-event';
 import { m } from '../../shared/paraglide/messages.js';
 import { getLocale } from '../../shared/paraglide/runtime.js';
 import { ErrorBoundary } from '../../shared/ui';
-import {
-  buildProfileEnvironment,
-  ProfilePage,
-} from '../../widgets/profile-page';
+import { ProfilePage } from '../../widgets/profile-page';
 import { TopBar } from '../../widgets/top-bar';
 import { AppChrome } from '../AppChrome';
 import {
@@ -149,14 +146,6 @@ export function ProfilePageApp({
     [datasets, slug],
   );
 
-  const env = useMemo(
-    () =>
-      subject && profile
-        ? buildProfileEnvironment(subject, profile, datasets)
-        : null,
-    [subject, profile, datasets],
-  );
-
   const hasSearchQuery = searchQuery.trim().length > 0;
   const searchStatus = !hasSearchQuery
     ? undefined
@@ -210,8 +199,13 @@ export function ProfilePageApp({
           />
 
           <ErrorBoundary fallback={m.timelineErrorFallback()}>
-            {env && profile ? (
-              <ProfilePage env={env} profile={profile} anchor={anchor} />
+            {subject && profile ? (
+              <ProfilePage
+                subject={subject}
+                profile={profile}
+                dataset={datasets}
+                anchor={anchor}
+              />
             ) : !slug || (extendedStatus === 'ready' && !subject) ? (
               <main className={styles.statusBox}>
                 <p className={styles.statusText}>{m.profileNotFound()}</p>

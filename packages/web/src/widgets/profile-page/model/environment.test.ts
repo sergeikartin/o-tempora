@@ -1,7 +1,6 @@
 import type { MarkDataset, Person, Profile } from '@o-tempora/shared-types';
 import { expect, test } from 'vitest';
 import {
-  buildPersonEnvironment,
   buildProfileEnvironment,
   filterContemporaries,
   groupByField,
@@ -10,17 +9,22 @@ import {
   stripTrailingYears,
 } from './environment';
 
-const LEONARDO: Person = {
-  id: 'p-leo',
-  slug: 'leonardo-da-vinci',
-  name: 'Leonardo da Vinci',
-  fameScore: 98,
-  tagline: 'Italian Renaissance polymath (1452–1519)',
-  occupationDomain: 'arts',
-  regionTags: ['southern-europe'],
-  lifespan: { start: { year: 1452 }, end: { year: 1519 } },
-  hasProfile: true,
+const LEONARDO_ENTITY = {
+  entityType: 'person' as const,
+  entity: {
+    id: 'p-leo',
+    slug: 'leonardo-da-vinci',
+    name: 'Leonardo da Vinci',
+    fameScore: 98,
+    tagline: 'Italian Renaissance polymath (1452–1519)',
+    occupationDomain: 'arts' as const,
+    regionTags: ['southern-europe' as const],
+    lifespan: { start: { year: 1452 }, end: { year: 1519 } },
+    hasProfile: true,
+  } satisfies Person,
 };
+
+const LEONARDO: Person = LEONARDO_ENTITY.entity;
 
 const DATASET: MarkDataset = {
   people: [
@@ -183,8 +187,8 @@ const PROFILE: Profile = {
   wikipediaUrl: 'https://en.wikipedia.org/wiki/Leonardo_da_Vinci',
 };
 
-test('buildPersonEnvironment uses build-time moment years and merges outgoing + incoming backlinks', () => {
-  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+test('buildProfileEnvironment uses build-time moment years and merges outgoing + incoming backlinks', () => {
+  const env = buildProfileEnvironment(LEONARDO_ENTITY, PROFILE, DATASET);
 
   expect(env.keyMoments).toHaveLength(2);
   expect(env.keyMoments[0]).toMatchObject({
@@ -214,7 +218,7 @@ test('buildPersonEnvironment uses build-time moment years and merges outgoing + 
 });
 
 test('filterContemporaries and groupByGeneration bucket peers and keep connections surfaced', () => {
-  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+  const env = buildProfileEnvironment(LEONARDO_ENTITY, PROFILE, DATASET);
 
   // Default: profiled + nearby excludes unprofiled Verrocchio and distant Babur
   const filtered = filterContemporaries(
@@ -243,7 +247,7 @@ test('filterContemporaries and groupByGeneration bucket peers and keep connectio
 });
 
 test('selectEventsByMode collapses unconnected sub-conflicts when their Container is present', () => {
-  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
+  const env = buildProfileEnvironment(LEONARDO_ENTITY, PROFILE, DATASET);
 
   const relevant = selectEventsByMode(env.events, 'relevant', 10);
   expect(relevant.map((e) => e.slug)).toEqual([
@@ -344,7 +348,7 @@ test('buildProfileEnvironment surfaces nested sub-conflicts for Container Confli
   expect(fields.some((g) => g.domain === 'arts')).toBe(true);
 });
 
-test('buildPersonEnvironment omits age labels for posthumous moments and ignores far-posthumous moments in timeline bounds', () => {
+test('buildProfileEnvironment omits age labels for posthumous moments and ignores far-posthumous moments in timeline bounds', () => {
   const profileWithPosthumous: Profile = {
     ...PROFILE,
     keyMoments: [
@@ -369,7 +373,11 @@ test('buildPersonEnvironment omits age labels for posthumous moments and ignores
     ],
   };
 
-  const env = buildPersonEnvironment(LEONARDO, profileWithPosthumous, DATASET);
+  const env = buildProfileEnvironment(
+    LEONARDO_ENTITY,
+    profileWithPosthumous,
+    DATASET,
+  );
 
   // Near-lifespan posthumous moment (+7y) still fits in timeline, but far-posthumous (+191y) does not stretch it
   expect(env.timelineStartYear).toBe(1452);

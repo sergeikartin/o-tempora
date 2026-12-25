@@ -1,4 +1,4 @@
-import type { Profile } from '@o-tempora/shared-types';
+import type { MarkDataset, Profile } from '@o-tempora/shared-types';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   DOMAIN_LABELS,
@@ -9,11 +9,14 @@ import {
 import {
   entityLinkSearch,
   type ProfileAnchor,
+  type TimelineEntity,
 } from '../../../shared/lib/entity';
+import { scrollIntoViewRespectingMotion } from '../../../shared/lib/motion';
 import { trackEvent } from '../../../shared/lib/track-event';
 import { m } from '../../../shared/paraglide/messages.js';
 import { RichText } from '../../../shared/ui';
 import {
+  buildProfileEnvironment,
   type ConnectedEntityItem,
   type ContemporaryPerson,
   type EventFilterMode,
@@ -23,7 +26,6 @@ import {
   groupByGeneration,
   type LifetimeEvent,
   type PeerScope,
-  type ProfileEnvironment,
   selectEventsByMode,
   stripTrailingYears,
 } from '../model/environment';
@@ -45,8 +47,9 @@ interface PeekItem {
 }
 
 export interface ProfilePageProps {
-  env: ProfileEnvironment;
+  subject: TimelineEntity;
   profile: Profile;
+  dataset: MarkDataset;
   anchor?: ProfileAnchor;
 }
 
@@ -93,7 +96,16 @@ function connectionFromNonContemporary(
   };
 }
 
-export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
+export function ProfilePage({
+  subject,
+  profile,
+  dataset,
+  anchor,
+}: ProfilePageProps) {
+  const env = useMemo(
+    () => buildProfileEnvironment(subject, profile, dataset),
+    [subject, profile, dataset],
+  );
   const [geoScope, setGeoScope] = useState<GeoScope>('nearby');
   const [peerScope, setPeerScope] = useState<PeerScope>('profiled');
   const [eventMode, setEventMode] = useState<EventFilterMode>('relevant');
@@ -124,13 +136,7 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
         : factRefs.current[idx];
     if (!target) return;
     if (anchor.kind === 'moment') setHighlightedMoment(idx);
-    const prefersReducedMotion = window.matchMedia?.(
-      '(prefers-reduced-motion: reduce)',
-    ).matches;
-    target.scrollIntoView?.({
-      block: 'center',
-      behavior: prefersReducedMotion ? 'instant' : 'smooth',
-    });
+    scrollIntoViewRespectingMotion(target);
   }, [anchor]);
 
   const peers = useMemo(
@@ -166,28 +172,13 @@ export function ProfilePage({ env, profile, anchor }: ProfilePageProps) {
   function focusMoment(index: number) {
     trackEvent('profile_timeline_click', { kind: 'moment' });
     setHighlightedMoment(index);
-    const prefersReducedMotion = window.matchMedia?.(
-      '(prefers-reduced-motion: reduce)',
-    ).matches;
-    momentRefs.current[index]?.scrollIntoView?.({
-      behavior: prefersReducedMotion ? 'instant' : 'smooth',
-      block: 'center',
-    });
+    scrollIntoViewRespectingMotion(momentRefs.current[index]);
   }
 
   function focusEvent(ev: LifetimeEvent) {
     trackEvent('profile_timeline_click', { kind: 'event' });
     setPinnedEventId(ev.id);
-    const el = eventRefs.current[ev.id];
-    if (el) {
-      const prefersReducedMotion = window.matchMedia?.(
-        '(prefers-reduced-motion: reduce)',
-      ).matches;
-      el.scrollIntoView?.({
-        behavior: prefersReducedMotion ? 'instant' : 'smooth',
-        block: 'center',
-      });
-    }
+    scrollIntoViewRespectingMotion(eventRefs.current[ev.id]);
   }
 
   function togglePeerPeek(peer: ContemporaryPerson) {

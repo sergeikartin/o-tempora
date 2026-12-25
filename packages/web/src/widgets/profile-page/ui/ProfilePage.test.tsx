@@ -8,10 +8,6 @@ import {
 } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import { trackEvent } from '../../../shared/lib/track-event';
-import {
-  buildPersonEnvironment,
-  buildProfileEnvironment,
-} from '../model/environment';
 import { ProfilePage } from './ProfilePage';
 
 vi.mock('../../../shared/lib/track-event', () => ({
@@ -117,12 +113,17 @@ const PROFILE: Profile = {
   imageAttribution: 'Public domain',
 };
 
+const LEONARDO_SUBJECT = {
+  entityType: 'person' as const,
+  entity: LEONARDO,
+};
+
 test('renders Masthead, ProfileTimeline, Story Band, and honors Profile Anchors', () => {
-  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
   const { container } = render(
     <ProfilePage
-      env={env}
+      subject={LEONARDO_SUBJECT}
       profile={PROFILE}
+      dataset={DATASET}
       anchor={{ kind: 'fact', index: 1 }}
     />,
   );
@@ -150,8 +151,13 @@ test('renders Masthead, ProfileTimeline, Story Band, and honors Profile Anchors'
 });
 
 test('hovering a contemporary or non-contemporary connection projects onto ProfileTimeline', () => {
-  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
-  const { container } = render(<ProfilePage env={env} profile={PROFILE} />);
+  const { container } = render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={PROFILE}
+      dataset={DATASET}
+    />,
+  );
 
   const michLink = screen.getByRole('link', { name: /Michelangelo/i });
   fireEvent.mouseEnter(michLink);
@@ -171,8 +177,13 @@ test('hovering a contemporary or non-contemporary connection projects onto Profi
 });
 
 test('clicking an unprofiled peer or World Event toggles an inline peek with Open on Timeline link', () => {
-  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
-  const { container } = render(<ProfilePage env={env} profile={PROFILE} />);
+  const { container } = render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={PROFILE}
+      dataset={DATASET}
+    />,
+  );
 
   // Switch peer scope to "All peers" to reveal unprofiled Andrea del Verrocchio
   fireEvent.click(screen.getByRole('button', { name: 'All peers' }));
@@ -209,20 +220,9 @@ test('renders Conflict Profile Page with People Alive Then grouped by Occupation
       },
     ],
   };
-  const env = buildProfileEnvironment(
-    { entityType: 'conflict', entity: conflict },
-    {
-      overview: 'Wars across Italy.',
-      keyMoments: [],
-      interestingFacts: [],
-      connections: [],
-      wikipediaUrl: 'https://en.wikipedia.org/wiki/Italian_Wars',
-    },
-    datasetWithChild,
-  );
   render(
     <ProfilePage
-      env={env}
+      subject={{ entityType: 'conflict', entity: conflict }}
       profile={{
         overview: 'Wars across Italy.',
         keyMoments: [],
@@ -230,6 +230,7 @@ test('renders Conflict Profile Page with People Alive Then grouped by Occupation
         connections: [],
         wikipediaUrl: 'https://en.wikipedia.org/wiki/Italian_Wars',
       }}
+      dataset={datasetWithChild}
     />,
   );
 
@@ -256,8 +257,13 @@ test('smoothly scrolls the World Events lane when hovering an event hidden below
       period: { start: { year: 1460 }, end: { year: 1510 } },
     })),
   };
-  const env = buildPersonEnvironment(LEONARDO, PROFILE, crowdedDataset);
-  const { container } = render(<ProfilePage env={env} profile={PROFILE} />);
+  const { container } = render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={PROFILE}
+      dataset={crowdedDataset}
+    />,
+  );
 
   const lane = container.querySelector('[data-profile-events-lane]');
   expect(lane).toBeTruthy();
@@ -295,8 +301,13 @@ test('smoothly scrolls the World Events lane when hovering an event hidden below
 });
 
 test('World Events link directly to Profile Page or timeline and timeline clicks pin highlight', () => {
-  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
-  const { container } = render(<ProfilePage env={env} profile={PROFILE} />);
+  const { container } = render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={PROFILE}
+      dataset={DATASET}
+    />,
+  );
 
   // Unprofiled World Event links directly to /timeline/?e=<slug>
   const italianWarsLink = screen.getByRole('link', { name: /Italian Wars/i });
@@ -334,9 +345,12 @@ test('marks ProfileTimeline as stuck only when scrolled past its sticky sentinel
   vi.stubGlobal('IntersectionObserver', MockIntersectionObserver);
 
   try {
-    const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
     const { container, unmount } = render(
-      <ProfilePage env={env} profile={PROFILE} />,
+      <ProfilePage
+        subject={LEONARDO_SUBJECT}
+        profile={PROFILE}
+        dataset={DATASET}
+      />,
     );
     const timeline = container.querySelector('[data-profile-timeline]');
     expect(timeline?.getAttribute('data-stuck')).toBeNull();
@@ -375,8 +389,13 @@ test('marks ProfileTimeline as stuck only when scrolled past its sticky sentinel
 });
 
 test('tracks low-cardinality analytics events for Profile Page interactions', () => {
-  const env = buildPersonEnvironment(LEONARDO, PROFILE, DATASET);
-  const { container } = render(<ProfilePage env={env} profile={PROFILE} />);
+  const { container } = render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={PROFILE}
+      dataset={DATASET}
+    />,
+  );
 
   // Masthead links
   fireEvent.click(screen.getByRole('link', { name: /View on Timeline/i }));

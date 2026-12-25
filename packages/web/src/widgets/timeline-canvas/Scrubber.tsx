@@ -5,11 +5,11 @@ import {
   useMemo,
   useRef,
 } from 'react';
+import { useMeasuredWidthPx } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
 import { centuryStripTicks } from './minimap';
 import { buildXScale, REFERENCE_PIXELS_PER_YEAR } from './options';
 import styles from './Scrubber.module.css';
-import { useMeasuredWidthPx } from './useMeasuredWidthPx';
 
 // Mirrors --scrubber-thumb-min-width in Scrubber.module.css: the visible floor
 // for a thumb whose span is a sliver of the whole range.

@@ -135,9 +135,6 @@ export interface ProfileEnvironment {
   };
 }
 
-/** @deprecated Use ProfileEnvironment */
-export type PersonEnvironment = ProfileEnvironment;
-
 function formatAgeSpan(startAge: number, endAge: number): string {
   const s = Math.max(0, Math.round(startAge));
   const e = Math.max(0, Math.round(endAge));
@@ -556,18 +553,6 @@ export function buildProfileEnvironment(
       all: allConnections,
     },
   };
-}
-
-export function buildPersonEnvironment(
-  subject: Person,
-  profile: Profile,
-  dataset: MarkDataset,
-): ProfileEnvironment {
-  return buildProfileEnvironment(
-    { entityType: 'person', entity: subject },
-    profile,
-    dataset,
-  );
 }
 
 export function filterContemporaries(

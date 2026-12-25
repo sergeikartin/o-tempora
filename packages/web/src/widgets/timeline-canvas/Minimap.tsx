@@ -6,6 +6,7 @@ import {
   useState,
 } from 'react';
 import { formatYear } from '../../shared/lib/date';
+import { useMeasuredWidthPx } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
 import type { ConflictEntry, Milestone, Person } from '../../shared/types';
 import styles from './Minimap.module.css';
@@ -18,7 +19,6 @@ import {
   FALLBACK_VIEWPORT_WIDTH_PX,
   REFERENCE_PIXELS_PER_YEAR,
 } from './options';
-import { useMeasuredWidthPx } from './useMeasuredWidthPx';
 
 // Enforced via CSS min-width on .viewportRect; the drag math needs the same
 // floor to convert a pointer move into a scrollLeft delta.

@@ -3,6 +3,7 @@ import {
   isKeyMomentSpan,
   type ProfileAnchor,
 } from '../../../shared/lib/entity';
+import { scrollIntoViewRespectingMotion } from '../../../shared/lib/motion';
 import { m } from '../../../shared/paraglide/messages.js';
 import { RichText } from '../../../shared/ui';
 import type {
@@ -48,13 +49,7 @@ export function ProfileView({
 
   useEffect(() => {
     if (!anchor) return;
-    const prefersReducedMotion = window.matchMedia?.(
-      '(prefers-reduced-motion: reduce)',
-    ).matches;
-    anchoredRef.current?.scrollIntoView?.({
-      block: 'center',
-      behavior: prefersReducedMotion ? 'instant' : 'smooth',
-    });
+    scrollIntoViewRespectingMotion(anchoredRef.current);
   }, [anchor]);
 
   return (

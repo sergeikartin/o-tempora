@@ -25,6 +25,20 @@ export function prefersReducedMotion(): boolean {
   );
 }
 
+export function scrollBehavior(): ScrollBehavior {
+  return prefersReducedMotion() ? 'instant' : 'smooth';
+}
+
+export function scrollIntoViewRespectingMotion(
+  element: Element | null | undefined,
+  options: Omit<ScrollIntoViewOptions, 'behavior'> = { block: 'center' },
+): void {
+  element?.scrollIntoView?.({
+    ...options,
+    behavior: scrollBehavior(),
+  });
+}
+
 export function motionDurationMs(token: string): number {
   if (
     typeof window !== 'undefined' &&
