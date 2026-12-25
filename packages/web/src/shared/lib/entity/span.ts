@@ -34,7 +34,13 @@ export function entitySpan(
       isOngoing: end === undefined,
     };
   }
-  return { start: entity.at, end: entity.at, isPoint: true, isOngoing: false };
+  const at =
+    'approximateDate' in entity &&
+    entity.approximateDate &&
+    !entity.at.approximate
+      ? { ...entity.at, approximate: true as const }
+      : entity.at;
+  return { start: at, end: at, isPoint: true, isOngoing: false };
 }
 
 // A Key Moment spanning multiple astronomical years (parsed at build time) is

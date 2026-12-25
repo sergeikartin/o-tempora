@@ -6,6 +6,8 @@ import {
   useState,
 } from 'react';
 import {
+  APPROX_BAR_DOTS,
+  APPROX_POINT_DOTS,
   LANE_CAPTION_GUTTER_PX,
   PERIOD_LINE_HEIGHT,
   SELECTED_LINE_HEIGHT_PX,
@@ -31,6 +33,93 @@ import {
 import styles from './ProfileTimeline.module.css';
 
 export type { HoveredTimelineConnection };
+
+function renderBarApproxDots(
+  x1: number,
+  x2: number,
+  y: number,
+  fill: string,
+  approxStart: boolean,
+  approxEnd: boolean,
+  className: string | undefined,
+  capRadius = PERIOD_LINE_HEIGHT / 2,
+) {
+  if (!approxStart && !approxEnd) return null;
+  return (
+    <g className={className}>
+      {approxStart && (
+        <g transform={`translate(${x1}, ${y})`}>
+          <g className={styles.approxScale}>
+            {APPROX_BAR_DOTS.map((dot) => (
+              <circle
+                key={`s-${dot.dx}`}
+                cx={-(capRadius + dot.dx)}
+                cy={0}
+                r={dot.r}
+                fill={fill}
+                opacity={dot.opacity}
+              />
+            ))}
+          </g>
+        </g>
+      )}
+      {approxEnd && (
+        <g transform={`translate(${x2}, ${y})`}>
+          <g className={styles.approxScale}>
+            {APPROX_BAR_DOTS.map((dot) => (
+              <circle
+                key={`e-${dot.dx}`}
+                cx={capRadius + dot.dx}
+                cy={0}
+                r={dot.r}
+                fill={fill}
+                opacity={dot.opacity}
+              />
+            ))}
+          </g>
+        </g>
+      )}
+    </g>
+  );
+}
+
+function renderPointApproxDots(
+  x: number,
+  y: number,
+  fill: string,
+  approximate: boolean,
+  className: string | undefined,
+) {
+  if (!approximate) return null;
+  return (
+    <g className={className}>
+      <g transform={`translate(${x}, ${y})`}>
+        <g className={styles.approxScale}>
+          {APPROX_POINT_DOTS.map((dot) => (
+            <circle
+              key={`l-${dot.dx}`}
+              cx={-dot.dx}
+              cy={0}
+              r={dot.r}
+              fill={fill}
+              opacity={dot.opacity}
+            />
+          ))}
+          {APPROX_POINT_DOTS.map((dot) => (
+            <circle
+              key={`r-${dot.dx}`}
+              cx={dot.dx}
+              cy={0}
+              r={dot.r}
+              fill={fill}
+              opacity={dot.opacity}
+            />
+          ))}
+        </g>
+      </g>
+    </g>
+  );
+}
 
 interface TimelineTooltip {
   x: number;
@@ -253,6 +342,16 @@ export function ProfileTimeline({
                     strokeWidth={PERIOD_LINE_HEIGHT + 1}
                     strokeLinecap="round"
                   />
+                  {renderBarApproxDots(
+                    subjectMark.x1,
+                    subjectMark.x2,
+                    subjectMark.lineY,
+                    env.color,
+                    subjectMark.approxStart,
+                    subjectMark.approxEnd,
+                    styles.subjectApproxDots,
+                    (PERIOD_LINE_HEIGHT + 1) / 2,
+                  )}
                   <text
                     className={styles.subjectLabel}
                     x={subjectMark.labelX}
@@ -278,6 +377,13 @@ export function ProfileTimeline({
                     r={POINT_RADIUS + 1}
                     fill={env.color}
                   />
+                  {renderPointApproxDots(
+                    subjectMark.x1,
+                    subjectMark.dotY,
+                    env.color,
+                    subjectMark.approxStart,
+                    styles.subjectApproxDots,
+                  )}
                   <text
                     className={styles.subjectLabel}
                     x={subjectMark.labelX}
@@ -576,6 +682,15 @@ export function ProfileTimeline({
                           strokeWidth={PERIOD_LINE_HEIGHT}
                           strokeLinecap="round"
                         />
+                        {renderBarApproxDots(
+                          item.x1,
+                          item.x2,
+                          item.markerY,
+                          item.event.color,
+                          item.approxStart,
+                          item.approxEnd,
+                          styles.approxDots,
+                        )}
                         <text
                           className={`${styles.label} ${styles.rangeLabel} ${item.labelAnchor === 'end' ? styles.rangeLabelEnd : ''}`}
                           x={item.labelX}
@@ -601,6 +716,13 @@ export function ProfileTimeline({
                           r={POINT_RADIUS}
                           fill={item.event.color}
                         />
+                        {renderPointApproxDots(
+                          item.x1,
+                          item.markerY,
+                          item.event.color,
+                          item.approxStart,
+                          styles.approxDots,
+                        )}
                         <text
                           className={`${styles.label} ${styles.pointLabel} ${item.labelAnchor === 'end' ? styles.labelEnd : ''}`}
                           x={item.labelX}

@@ -1,4 +1,7 @@
 import {
+  APPROX_BAR_TAIL_PX,
+  APPROX_POINT_LABEL_OFFSET_PX,
+  APPROX_POINT_TAIL_PX,
   type ConflictEntry,
   estimateLabelWidthPx,
   type Milestone,
@@ -95,10 +98,12 @@ function personInterval(person: Person, altNames: AltNames): RowInterval {
   const x1 = startYear * REFERENCE_PIXELS_PER_YEAR;
   const x2 = endYear * REFERENCE_PIXELS_PER_YEAR;
   const labelWidth = widestNamePx(person.name, altNames.get(person.id));
+  const startTail = person.lifespan.start.approximate ? APPROX_BAR_TAIL_PX : 0;
+  const endTail = person.lifespan.end?.approximate ? APPROX_BAR_TAIL_PX : 0;
   return {
     id: person.id,
-    startYear: x1,
-    endYear: Math.max(x2, x1 + labelWidth),
+    startYear: x1 - startTail,
+    endYear: Math.max(x2 + endTail, x1 + labelWidth),
     fameScore: person.fameScore,
   };
 }
@@ -125,21 +130,33 @@ function rangeInterval(
   altName: string | undefined,
   startYear: number,
   endYear: number,
+  startApproximate?: true,
+  endApproximate?: true,
 ): { start: number; end: number } {
   const x1 = startYear * REFERENCE_PIXELS_PER_YEAR;
   const x2 = endYear * REFERENCE_PIXELS_PER_YEAR;
-  return { start: x1, end: Math.max(x2, x1 + labelWidthPx(name, altName)) };
+  const startTail = startApproximate ? APPROX_BAR_TAIL_PX : 0;
+  const endTail = endApproximate ? APPROX_BAR_TAIL_PX : 0;
+  return {
+    start: x1 - startTail,
+    end: Math.max(x2 + endTail, x1 + labelWidthPx(name, altName)),
+  };
 }
 
 function pointInterval(
   name: string,
   altName: string | undefined,
   startYear: number,
+  approximate?: true,
 ): { start: number; end: number } {
   const x = startYear * REFERENCE_PIXELS_PER_YEAR;
+  const leftExtent = approximate ? APPROX_POINT_TAIL_PX : POINT_RADIUS;
+  const labelOffset = approximate
+    ? APPROX_POINT_LABEL_OFFSET_PX
+    : POINT_LABEL_OFFSET_PX;
   return {
-    start: x - POINT_RADIUS,
-    end: x + POINT_LABEL_OFFSET_PX + labelWidthPx(name, altName),
+    start: x - leftExtent,
+    end: x + labelOffset + labelWidthPx(name, altName),
   };
 }
 
@@ -155,7 +172,15 @@ function eventInterval(
   const altName = altNames.get(entry.id);
 
   if (!isPeriod) {
-    const { start, end } = pointInterval(entry.name, altName, startYear);
+    const approximate =
+      entry.at.approximate ??
+      ('approximateDate' in entry ? entry.approximateDate : undefined);
+    const { start, end } = pointInterval(
+      entry.name,
+      altName,
+      startYear,
+      approximate,
+    );
     return {
       id: entry.id,
       startYear: start,
@@ -168,7 +193,14 @@ function eventInterval(
     ? yearMonthToFractionalYear(period.end)
     : startYear;
   const endYear = ensureMinimumRangeWidthYears(startYear, rawEndYear);
-  const { start, end } = rangeInterval(entry.name, altName, startYear, endYear);
+  const { start, end } = rangeInterval(
+    entry.name,
+    altName,
+    startYear,
+    endYear,
+    period.start.approximate,
+    period.end?.approximate,
+  );
   return {
     id: entry.id,
     startYear: start,

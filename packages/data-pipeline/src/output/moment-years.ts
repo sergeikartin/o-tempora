@@ -65,10 +65,10 @@ export function parseKeyMomentYears(
 
   const fallbackBce = defaultIsBce(subjectSpan);
 
-  // Strip leading qualifiers ("c. ", "ca. ", "By ", "After ", "From ", "Late ", "Early ", "Mid-")
+  // Strip leading qualifiers ("c. ", "ca. ", "~", "By ", "After ", "From ", "Late ", "Early ", "Mid-")
   const cleaned = trimmed
     .replace(/^(?:from\s+|by\s+|after\s+|before\s+|around\s+|circa\s+)/i, '')
-    .replace(/^(?:c\.|ca\.)\s*/i, '')
+    .replace(/^(?:c\.|ca\.|~)\s*/i, '')
     .replace(/^(?:early|mid|late)[\s-]+/i, '')
     .trim();
 
@@ -201,7 +201,7 @@ export function parseKeyMomentYears(
 
   // 5. Year range or "or" pair: e.g. "1508–1512", "214–212 BC", "AD 182–190", "AD 30 or 33", "c. 1503–1506"
   const yearRangeRe =
-    /^(?:(AD|CE)\s+)?(\d{1,4})\s*(BCE?|CE|AD)?\s*(?:[–-]|\bor\b)\s*(?:(?:c\.|ca\.)\s*)?(?:(AD|CE)\s+)?(\d{1,4})\s*(BCE?|CE|AD)?$/i;
+    /^(?:(AD|CE)\s+)?(\d{1,4})\s*(BCE?|CE|AD)?\s*(?:[–-]|\bor\b)\s*(?:(?:c\.|ca\.|~)\s*)?(?:(AD|CE)\s+)?(\d{1,4})\s*(BCE?|CE|AD)?$/i;
   const yearRange = yearRangeRe.exec(cleaned);
   if (yearRange) {
     const [, pre1, y1Str, post1, pre2, y2Str, post2] = yearRange;

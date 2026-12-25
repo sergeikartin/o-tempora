@@ -4,6 +4,9 @@ import {
   PERIOD_LINE_HEIGHT,
 } from '../../../shared/config';
 import {
+  APPROX_BAR_TAIL_PX,
+  APPROX_POINT_LABEL_OFFSET_PX,
+  APPROX_POINT_TAIL_PX,
   estimateLabelWidthPx,
   POINT_LABEL_OFFSET_PX,
   POINT_RADIUS,
@@ -60,6 +63,8 @@ export interface HorizontalMarkInput {
   rightEdge: number;
   totalWidth: number;
   allowOverflowBleed?: boolean;
+  startApproximate?: true;
+  endApproximate?: true;
 }
 
 export interface HorizontalMarkPlacement {
@@ -81,6 +86,8 @@ export interface SubjectMarkLayout {
   isPeriod: boolean;
   x1: number;
   x2: number;
+  approxStart: boolean;
+  approxEnd: boolean;
   labelX: number;
   labelAnchor: 'start' | 'end';
   labelY: number;
@@ -109,6 +116,8 @@ export interface EventMarkLayout {
   isPeriod: boolean;
   x1: number;
   x2: number;
+  approxStart: boolean;
+  approxEnd: boolean;
   labelX: number;
   labelAnchor: 'start' | 'end';
   row: number;
@@ -180,6 +189,8 @@ export function placeHorizontalMark({
   rightEdge,
   totalWidth,
   allowOverflowBleed = false,
+  startApproximate,
+  endApproximate,
 }: HorizontalMarkInput): HorizontalMarkPlacement {
   const isPeriod = allowPeriod && rawX2 - rawX1 >= MIN_PERIOD_BAR_PX;
   const clipsLeft = allowOverflowBleed && isPeriod && rawX1 < leftEdge;
@@ -198,6 +209,13 @@ export function placeHorizontalMark({
   const visibleX1 = clipsLeft ? leftEdge + OVERFLOW_LABEL_INSET_PX : x1;
   const visibleX2 = clipsRight ? rightEdge : Math.min(rightEdge, x2);
 
+  const barStartTail = startApproximate && !clipsLeft ? APPROX_BAR_TAIL_PX : 0;
+  const barEndTail = endApproximate && !clipsRight ? APPROX_BAR_TAIL_PX : 0;
+  const pointExtent = startApproximate ? APPROX_POINT_TAIL_PX : pointRadius;
+  const pointLabelOffset = startApproximate
+    ? APPROX_POINT_LABEL_OFFSET_PX
+    : POINT_LABEL_OFFSET_PX;
+
   let labelX: number;
   let labelAnchor: 'start' | 'end';
   let occStart: number;
@@ -207,34 +225,37 @@ export function placeHorizontalMark({
     if (visibleX1 + labelWidth <= rightEdge) {
       labelX = visibleX1;
       labelAnchor = 'start';
-      occStart = Math.max(leftEdge, x1);
-      occEnd = Math.max(visibleX2, visibleX1 + labelWidth);
+      occStart = Math.max(leftEdge, x1 - barStartTail);
+      occEnd = Math.max(visibleX2 + barEndTail, visibleX1 + labelWidth);
     } else if (visibleX2 - labelWidth >= leftEdge) {
       labelX = visibleX2;
       labelAnchor = 'end';
-      occStart = Math.min(Math.max(leftEdge, x1), visibleX2 - labelWidth);
-      occEnd = visibleX2;
+      occStart = Math.min(
+        Math.max(leftEdge, x1 - barStartTail),
+        visibleX2 - labelWidth,
+      );
+      occEnd = visibleX2 + barEndTail;
     } else {
       labelX = leftEdge;
       labelAnchor = 'start';
       occStart = leftEdge;
-      occEnd = Math.max(visibleX2, leftEdge + labelWidth);
+      occEnd = Math.max(visibleX2 + barEndTail, leftEdge + labelWidth);
     }
-  } else if (x1 + POINT_LABEL_OFFSET_PX + labelWidth <= rightEdge) {
-    labelX = x1 + POINT_LABEL_OFFSET_PX;
+  } else if (x1 + pointLabelOffset + labelWidth <= rightEdge) {
+    labelX = x1 + pointLabelOffset;
     labelAnchor = 'start';
-    occStart = x1 - pointRadius;
+    occStart = x1 - pointExtent;
     occEnd = labelX + labelWidth;
-  } else if (x1 - POINT_LABEL_OFFSET_PX - labelWidth >= leftEdge) {
-    labelX = x1 - POINT_LABEL_OFFSET_PX;
+  } else if (x1 - pointLabelOffset - labelWidth >= leftEdge) {
+    labelX = x1 - pointLabelOffset;
     labelAnchor = 'end';
     occStart = labelX - labelWidth;
-    occEnd = x1 + pointRadius;
+    occEnd = x1 + pointExtent;
   } else {
     labelX = leftEdge;
     labelAnchor = 'start';
     occStart = leftEdge;
-    occEnd = Math.max(x1 + pointRadius, leftEdge + labelWidth);
+    occEnd = Math.max(x1 + pointExtent, leftEdge + labelWidth);
   }
 
   return {
@@ -343,12 +364,16 @@ export function layoutProfileTimeline(
     leftEdge,
     rightEdge,
     totalWidth,
+    startApproximate: env.startApproximate,
+    endApproximate: env.endApproximate,
   });
   const subjLabelY = LANE_PADDING_Y + (topRowCount - 1) * TOP_ROW_PITCH;
   const subjectMark: SubjectMarkLayout = {
     isPeriod: subjectPlaced.isPeriod,
     x1: subjectPlaced.x1,
     x2: subjectPlaced.x2,
+    approxStart: Boolean(env.startApproximate),
+    approxEnd: Boolean(env.endApproximate),
     labelX: subjectPlaced.labelX,
     labelAnchor: subjectPlaced.labelAnchor,
     labelY: subjLabelY,
@@ -383,6 +408,8 @@ export function layoutProfileTimeline(
       rightEdge,
       totalWidth,
       allowOverflowBleed: true,
+      startApproximate: event.startApproximate,
+      endApproximate: event.endApproximate,
     });
     if (placed.clipsLeft) eventsOverflowLeft = true;
     if (placed.clipsRight) eventsOverflowRight = true;
@@ -396,6 +423,8 @@ export function layoutProfileTimeline(
       isPeriod: placed.isPeriod,
       x1: placed.x1,
       x2: placed.x2,
+      approxStart: Boolean(event.startApproximate) && !placed.clipsLeft,
+      approxEnd: Boolean(event.endApproximate) && !placed.clipsRight,
       labelX: placed.labelX,
       labelAnchor: placed.labelAnchor,
       row,

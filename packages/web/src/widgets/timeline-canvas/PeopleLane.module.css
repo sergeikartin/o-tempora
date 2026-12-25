@@ -42,9 +42,30 @@
     opacity var(--motion-duration-fast) var(--motion-easing);
 }
 
+.approxDots {
+  opacity: var(--mark-opacity-resting);
+  pointer-events: none;
+  transition: opacity var(--motion-duration-fast) var(--motion-easing);
+}
+
+.approxDots :global(.d3-approx-scale) {
+  transform-box: view-box;
+  transform-origin: 0 0;
+  transition: transform var(--motion-duration-fast) var(--motion-easing);
+}
+
 :global(.d3-person):hover .line {
   stroke-width: 9px;
   opacity: 1;
+}
+
+:global(.d3-person):hover .approxDots {
+  opacity: 1;
+}
+
+:global(.d3-person):hover .approxDots :global(.d3-approx-scale),
+.approxDots.searchHighlight :global(.d3-approx-scale) {
+  transform: scale(1.15);
 }
 
 :global(.d3-person):hover .name {

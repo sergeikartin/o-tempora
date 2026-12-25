@@ -216,6 +216,23 @@
     opacity var(--motion-duration-fast) var(--motion-easing);
 }
 
+.approxDots {
+  opacity: var(--mark-opacity-resting);
+  pointer-events: none;
+  transition: opacity var(--motion-duration-fast) var(--motion-easing);
+}
+
+.approxScale {
+  transform-box: view-box;
+  transform-origin: 0 0;
+  transition: transform var(--motion-duration-fast) var(--motion-easing);
+}
+
+.subjectApproxDots {
+  opacity: 1;
+  pointer-events: none;
+}
+
 .lineHalo {
   fill: none;
   stroke: var(--color-selection-halo);
@@ -269,6 +286,18 @@
 .markSelected .dot {
   r: 7px;
   opacity: 1;
+}
+
+.markGroup:hover .approxDots,
+.markGroup:focus-visible .approxDots,
+.markSelected .approxDots {
+  opacity: 1;
+}
+
+.markGroup:hover .approxScale,
+.markGroup:focus-visible .approxScale,
+.markSelected .approxScale {
+  transform: scale(1.15);
 }
 
 .markGroup:hover .lineHalo,

@@ -58,6 +58,20 @@ export function formatYearMonthShort(yearMonth: YearMonth): string {
 }
 
 /**
+ * Normalizes editorial approximate-date prefixes in Key Moment date strings
+ * ("c. ", "ca. ", "circa ", "ок. ", "около ") to the site-wide "~" prefix so
+ * Key Moments match the timeline and header date labels.
+ */
+export function formatKeyMomentDate(date: string): string {
+  return date
+    .replace(
+      /(^|[\s–—-])(?:около)\s+(\d{1,4})\s+года(?=$|[\s.,;)])/giu,
+      '$1~$2 г.',
+    )
+    .replace(/(^|[\s–—-])(?:c\.|ca\.|circa|ок\.|около)\s+/giu, '$1~');
+}
+
+/**
  * A span's ends to the precision the source has: "Feb – Apr 1955" when both
  * ends share a year and carry months, "Feb 1955 – Apr 1956" otherwise, a single
  * date when the ends coincide.

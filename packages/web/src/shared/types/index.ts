@@ -22,6 +22,9 @@ export type {
   YearMonth,
 } from '@o-tempora/shared-types';
 export {
+  APPROX_BAR_TAIL_PX,
+  APPROX_POINT_LABEL_OFFSET_PX,
+  APPROX_POINT_TAIL_PX,
   AVG_CHAR_WIDTH_PX,
   CONFLICT_CATEGORIES,
   detailBucketForSlug,

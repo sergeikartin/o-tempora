@@ -192,6 +192,7 @@ test('buildProfileEnvironment uses build-time moment years and merges outgoing +
 
   expect(env.keyMoments).toHaveLength(2);
   expect(env.keyMoments[0]).toMatchObject({
+    date: '~1494–1498',
     startYear: 1494,
     endYear: 1498,
     isSpan: true,

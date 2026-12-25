@@ -85,12 +85,12 @@ test('Milestone: dateLine is at.year only (year precision)', () => {
   expect(content.dateLine).toBe('1440');
 });
 
-test('Milestone: approximate date is prefixed with "ca."', () => {
+test('Milestone: approximate date is prefixed with "~"', () => {
   const content = buildDrawerContent({
     entityType: 'milestone',
     entity: { ...printingPress, at: { year: -138 }, approximateDate: true },
   });
-  expect(content.dateLine).toBe('ca. 139 BCE');
+  expect(content.dateLine).toBe('~139 BCE');
 });
 
 const blackDeath: Milestone = {
@@ -120,5 +120,5 @@ test('shows a qualifier only on the estimated end of a conflict', () => {
       period: { start: { year: 1950 }, end: { year: 1953, approximate: true } },
     },
   });
-  expect(content.dateLine).toBe('1950 – ca. 1953');
+  expect(content.dateLine).toBe('1950 – ~1953');
 });

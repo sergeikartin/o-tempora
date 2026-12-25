@@ -33,6 +33,7 @@ const fakeStyles = {
   hitArea: 'hitArea-css',
   lineHalo: 'lineHalo-css',
   line: 'line-css',
+  approxDots: 'approxDots-css',
   name: 'name-css',
   dotHalo: 'dotHalo-css',
   dot: 'dot-css',
@@ -309,10 +310,58 @@ describe('syncSelectionHighlight', () => {
 });
 
 test('zoomCounterScaleSelector combines all counter-scaled selectors for the given descriptors', () => {
-  expect(zoomCounterScaleSelector([PERSON_MARK])).toBe('.d3-name-zoom');
-  expect(zoomCounterScaleSelector([RANGE_MARK, POINT_MARK])).toBe(
-    '.d3-range-name-zoom, .d3-point-name-zoom, .d3-dot, .d3-dot-halo',
+  expect(zoomCounterScaleSelector([PERSON_MARK])).toBe(
+    '.d3-name-zoom, .d3-approx-zoom',
   );
+  expect(zoomCounterScaleSelector([RANGE_MARK, POINT_MARK])).toBe(
+    '.d3-range-name-zoom, .d3-approx-zoom, .d3-point-name-zoom, .d3-dot, .d3-dot-halo',
+  );
+});
+
+describe('approximate date outward tapering dots', () => {
+  test('renders 3 outward dots on approximate period edges and matches prerender HTML', () => {
+    const buddha: Person = {
+      ...aristotle,
+      id: 'Q9441',
+      slug: 'gautama-buddha',
+      name: 'Gautama Buddha',
+      lifespan: {
+        start: { year: -562, approximate: true },
+        end: { year: -482, approximate: true },
+      },
+    };
+    const { scale } = buildXScale(2);
+    const { personRowFor } = computeRowAssignment([buddha], [], []);
+    const layout = buildPersonLayout([buddha], scale, personRowFor);
+
+    const templated = parseFragment(
+      renderMarksHtml(PERSON_MARK, layout, peopleStyles),
+    ).querySelector('.d3-person');
+    const { container } = render(
+      <PeopleLane
+        people={[buddha]}
+        xScale={scale}
+        personRowFor={personRowFor}
+      />,
+    );
+    const live = container.querySelector('.d3-person');
+
+    expect(markShape(templated as Element)).toEqual(markShape(live as Element));
+    expect(live?.querySelectorAll('.d3-approx-tail')).toHaveLength(2);
+    expect(live?.querySelectorAll('.d3-approx-dots circle')).toHaveLength(6);
+  });
+
+  test('renders symmetrical 3-dot tails on approximate point marks and shifts the label right', () => {
+    const approxPoint: PointLayout = { ...samplePoint, approximate: true };
+    const svg = mountSvg('points');
+    syncMarkJoin(svg, POINT_MARK, [approxPoint], fakeStyles);
+
+    expect(svg.querySelectorAll('.d3-approx-tail')).toHaveLength(1);
+    expect(svg.querySelectorAll('.d3-approx-dots circle')).toHaveLength(6);
+    expect(Number(svg.querySelector('.d3-point-name')?.getAttribute('x'))).toBe(
+      approxPoint.x + 28,
+    );
+  });
 });
 
 describe('renderMarksHtml structural equivalence with live lane joins', () => {

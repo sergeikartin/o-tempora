@@ -29,6 +29,9 @@ import {
 } from '../../shared/config';
 import { today } from '../../shared/lib/date';
 import {
+  APPROX_BAR_TAIL_PX,
+  APPROX_POINT_LABEL_OFFSET_PX,
+  APPROX_POINT_TAIL_PX,
   AVG_CHAR_WIDTH_PX,
   estimateLabelWidthPx,
   MILESTONE_CATEGORY_TO_GROUP,
@@ -40,6 +43,9 @@ import {
 } from '../../shared/types';
 
 export {
+  APPROX_BAR_TAIL_PX,
+  APPROX_POINT_LABEL_OFFSET_PX,
+  APPROX_POINT_TAIL_PX,
   AVG_CHAR_WIDTH_PX,
   AXIS_HEIGHT,
   CENTURY_STEP_YEARS,

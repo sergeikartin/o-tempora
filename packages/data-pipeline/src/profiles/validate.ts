@@ -65,7 +65,7 @@ function checkDateLabel(label: string, where: string, issues: string[]): void {
     issues.push(`${where}: historical year zero is invalid ("${label}")`);
   }
   const rangeMatch =
-    /^\s*(?:c\.\s*)?(?:AD\s+)?(\d{1,4})\s*[–-]\s*(?:c\.\s*)?(?:AD\s+)?(\d{1,4})(?:\s*(BC|BCE|AD|CE))?\s*$/i.exec(
+    /^\s*(?:(?:c\.|~)\s*)?(?:AD\s+)?(\d{1,4})\s*[–-]\s*(?:(?:c\.|~)\s*)?(?:AD\s+)?(\d{1,4})(?:\s*(BC|BCE|AD|CE))?\s*$/i.exec(
       label,
     );
   if (rangeMatch?.[1] && rangeMatch[2]) {

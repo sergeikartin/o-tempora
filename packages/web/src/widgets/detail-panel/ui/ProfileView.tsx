@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { formatKeyMomentDate } from '../../../shared/lib/date';
 import {
   isKeyMomentSpan,
   type ProfileAnchor,
@@ -77,7 +78,9 @@ export function ProfileView({
                   style={{ background: color }}
                   aria-hidden="true"
                 />
-                <p className={styles.momentDate}>{moment.date}</p>
+                <p className={styles.momentDate}>
+                  {formatKeyMomentDate(moment.date)}
+                </p>
                 <h4 className={styles.momentTitle}>{moment.title}</h4>
                 <p className={styles.momentText}>
                   <RichText text={moment.text} />

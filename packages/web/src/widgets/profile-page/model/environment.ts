@@ -14,7 +14,12 @@ import {
   DOMAIN_LABELS,
   MILESTONE_CATEGORY_GROUP_LABELS,
 } from '../../../shared/config';
-import { formatYear, formatYearRange, today } from '../../../shared/lib/date';
+import {
+  formatKeyMomentDate,
+  formatYearMonth,
+  formatYearRange,
+  today,
+} from '../../../shared/lib/date';
 import {
   entityColor,
   entitySpan,
@@ -81,6 +86,8 @@ export interface LifetimeEvent {
   regionTags: Region[];
   startYear: number;
   endYear: number;
+  startApproximate?: true;
+  endApproximate?: true;
   isPoint: boolean;
   ageLabel: string | null;
   dateLabel: string;
@@ -115,6 +122,8 @@ export interface ProfileEnvironment {
   categoryLabel: string;
   birthYear: number;
   deathYear: number;
+  startApproximate?: true;
+  endApproximate?: true;
   timelineStartYear: number;
   timelineEndYear: number;
   lifespanYears: number;
@@ -145,10 +154,20 @@ function formatAgeSpan(startAge: number, endAge: number): string {
 
 function formatEntitySpan(entity: Person | ConflictEntry | Milestone): string {
   const span = entitySpan(entity);
-  if (span.isPoint) return formatYear(span.start.year);
+  if (span.isPoint) {
+    return formatYearMonth({
+      year: span.start.year,
+      approximate: span.start.approximate,
+    });
+  }
   return span.isOngoing
-    ? `${formatYear(span.start.year)}–`
-    : formatYearRange(span.start.year, span.end.year);
+    ? `${formatYearMonth({ year: span.start.year, approximate: span.start.approximate })}–`
+    : formatYearRange(
+        span.start.year,
+        span.end.year,
+        span.start.approximate,
+        span.end.approximate,
+      );
 }
 
 function sharesRegion(
@@ -275,7 +294,7 @@ export function buildProfileEnvironment(
 
       return {
         index,
-        date: moment.date,
+        date: formatKeyMomentDate(moment.date),
         title: moment.title,
         text: moment.text,
         sourceUrl: moment.sourceUrl,
@@ -403,6 +422,9 @@ export function buildProfileEnvironment(
       regionTags: conflict.regionTags,
       startYear: bounds.start.year,
       endYear: bounds.end.year,
+      ...(bounds.start.approximate && { startApproximate: true as const }),
+      ...(!bounds.isPoint &&
+        bounds.end.approximate && { endApproximate: true as const }),
       isPoint: bounds.isPoint,
       ageLabel: isPerson
         ? formatAgeSpan(overlapStart - startYear, overlapEnd - startYear)
@@ -450,6 +472,9 @@ export function buildProfileEnvironment(
       regionTags: milestone.regionTags,
       startYear: bounds.start.year,
       endYear: bounds.end.year,
+      ...(bounds.start.approximate && { startApproximate: true as const }),
+      ...(!bounds.isPoint &&
+        bounds.end.approximate && { endApproximate: true as const }),
       isPoint: bounds.isPoint,
       ageLabel: isPerson
         ? formatAgeSpan(overlapStart - startYear, overlapEnd - startYear)
@@ -539,6 +564,11 @@ export function buildProfileEnvironment(
     lifespanYears,
     isPoint,
     isLiving,
+    ...(subjectBounds.start.approximate && {
+      startApproximate: true as const,
+    }),
+    ...(!isPoint &&
+      subjectBounds.end.approximate && { endApproximate: true as const }),
     spanLabel: formatEntitySpan(subject),
     color,
     keyMoments,

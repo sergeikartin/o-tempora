@@ -1,7 +1,10 @@
 import * as d3 from 'd3';
+import { APPROX_BAR_DOTS, APPROX_POINT_DOTS } from '../../shared/config';
 import { motionDurationMs } from '../../shared/lib/motion';
 import type { PersonLayout, PointLayout, RangeLayout } from './map-to-items';
 import {
+  APPROX_BAR_TAIL_PX,
+  APPROX_POINT_LABEL_OFFSET_PX,
   HIT_AREA_PADDING_PX,
   MILESTONES_LABEL_LINE_HEIGHT_PX,
   PERIOD_LINE_HEIGHT,
@@ -51,6 +54,85 @@ type LabelContent =
       readonly x: number;
     };
 
+interface ApproxDot {
+  readonly cx: number;
+  readonly r: number;
+  readonly opacity: number;
+}
+
+interface ApproxTailSpec {
+  readonly anchorX: number;
+  readonly anchorY: number;
+  readonly fill: string;
+  readonly dots: readonly ApproxDot[];
+}
+
+function buildBarApproxTails(
+  d: {
+    x1: number;
+    x2: number;
+    fill: string;
+    startApproximate?: true;
+    endApproximate?: true;
+  },
+  y: number,
+): ApproxTailSpec[] {
+  const capR = PERIOD_LINE_HEIGHT / 2;
+  const tails: ApproxTailSpec[] = [];
+  if (d.startApproximate) {
+    tails.push({
+      anchorX: d.x1,
+      anchorY: y,
+      fill: d.fill,
+      dots: APPROX_BAR_DOTS.map((dot) => ({
+        cx: -(capR + dot.dx),
+        r: dot.r,
+        opacity: dot.opacity,
+      })),
+    });
+  }
+  if (d.endApproximate) {
+    tails.push({
+      anchorX: d.x2,
+      anchorY: y,
+      fill: d.fill,
+      dots: APPROX_BAR_DOTS.map((dot) => ({
+        cx: capR + dot.dx,
+        r: dot.r,
+        opacity: dot.opacity,
+      })),
+    });
+  }
+  return tails;
+}
+
+function buildPointApproxTails(d: PointLayout): ApproxTailSpec[] {
+  if (!d.approximate) return [];
+  return [
+    {
+      anchorX: d.x,
+      anchorY: d.markerY,
+      fill: d.fill,
+      dots: [
+        ...APPROX_POINT_DOTS.map((dot) => ({
+          cx: -dot.dx,
+          r: dot.r,
+          opacity: dot.opacity,
+        })),
+        ...APPROX_POINT_DOTS.map((dot) => ({
+          cx: dot.dx,
+          r: dot.r,
+          opacity: dot.opacity,
+        })),
+      ],
+    },
+  ];
+}
+
+const APPROX_DOTS_MARKER_CLASS = 'd3-approx-dots';
+const APPROX_ZOOM_CLASS = 'd3-approx-zoom';
+const APPROX_SCALE_CLASS = 'd3-approx-scale';
+
 /**
  * Complete rendering specification for one Mark shape (person line, range line,
  * or point dot). Shared by prerender HTML generation, live D3 joins, selection
@@ -69,6 +151,7 @@ export interface MarkDescriptor<Datum extends { id: string }> {
   readonly hitAttrs: (d: Datum) => Attrs;
   readonly haloAttrs: (d: Datum) => Attrs;
   readonly markAttrs: (d: Datum) => Attrs;
+  readonly approxTails: (d: Datum) => readonly ApproxTailSpec[];
   readonly labelAttrs: (d: Datum) => Attrs;
   readonly labelContent: (d: Datum) => LabelContent;
 }
@@ -129,16 +212,19 @@ export const PERSON_MARK: MarkDescriptor<PersonLayout> = {
   centerYAttr: 'y1',
   centerY: (d) => d.lineY,
   haloGeometryAttrs: ['x1', 'x2', 'y1', 'y2'],
-  zoomCounterScaleSelectors: ['.d3-name-zoom'],
-  hitAttrs: (d) => ({
-    x: d.x1 - HIT_AREA_PADDING_PX,
-    width: d.hitX2 - d.x1 + HIT_AREA_PADDING_PX * 2,
-    y: d.labelY - HIT_AREA_PADDING_PX,
-    height:
-      d.lineY + PERIOD_LINE_HEIGHT / 2 - d.labelY + HIT_AREA_PADDING_PX * 2,
-    'data-entity-id': d.id,
-    'data-entity-type': 'person',
-  }),
+  zoomCounterScaleSelectors: ['.d3-name-zoom', `.${APPROX_ZOOM_CLASS}`],
+  hitAttrs: (d) => {
+    const startX = d.x1 - (d.startApproximate ? APPROX_BAR_TAIL_PX : 0);
+    return {
+      x: startX - HIT_AREA_PADDING_PX,
+      width: d.hitX2 - startX + HIT_AREA_PADDING_PX * 2,
+      y: d.labelY - HIT_AREA_PADDING_PX,
+      height:
+        d.lineY + PERIOD_LINE_HEIGHT / 2 - d.labelY + HIT_AREA_PADDING_PX * 2,
+      'data-entity-id': d.id,
+      'data-entity-type': 'person',
+    };
+  },
   haloAttrs: (d) => ({
     x1: d.x1,
     x2: d.x2,
@@ -155,6 +241,7 @@ export const PERSON_MARK: MarkDescriptor<PersonLayout> = {
     'data-entity-id': d.id,
     'data-entity-type': 'person',
   }),
+  approxTails: (d) => buildBarApproxTails(d, d.lineY),
   labelAttrs: (d) => ({
     x: d.x1,
     y: d.labelY,
@@ -182,7 +269,7 @@ export const RANGE_MARK: MarkDescriptor<RangeLayout> = {
   centerYAttr: 'y1',
   centerY: (d) => d.markerY,
   haloGeometryAttrs: ['x1', 'x2', 'y1', 'y2'],
-  zoomCounterScaleSelectors: ['.d3-range-name-zoom'],
+  zoomCounterScaleSelectors: ['.d3-range-name-zoom', `.${APPROX_ZOOM_CLASS}`],
   groupAttrs: (d) => ({ 'data-row': d.row }),
   hitAttrs: (d) => ({
     x: d.hitX1 - HIT_AREA_PADDING_PX,
@@ -212,6 +299,7 @@ export const RANGE_MARK: MarkDescriptor<RangeLayout> = {
     'data-entity-id': d.id,
     'data-entity-type': d.kind,
   }),
+  approxTails: (d) => buildBarApproxTails(d, d.markerY),
   labelAttrs: (d) => ({
     x: d.x1,
     y: d.labelY,
@@ -249,7 +337,12 @@ export const POINT_MARK: MarkDescriptor<PointLayout> = {
   centerYAttr: 'cy',
   centerY: (d) => d.markerY,
   haloGeometryAttrs: ['cx', 'cy'],
-  zoomCounterScaleSelectors: ['.d3-point-name-zoom', '.d3-dot', '.d3-dot-halo'],
+  zoomCounterScaleSelectors: [
+    '.d3-point-name-zoom',
+    '.d3-dot',
+    '.d3-dot-halo',
+    `.${APPROX_ZOOM_CLASS}`,
+  ],
   groupAttrs: (d) => ({ 'data-row': d.row }),
   hitAttrs: (d) => ({
     x: d.hitX1 - HIT_AREA_PADDING_PX,
@@ -271,8 +364,11 @@ export const POINT_MARK: MarkDescriptor<PointLayout> = {
     'data-entity-id': d.id,
     'data-entity-type': d.kind,
   }),
+  approxTails: buildPointApproxTails,
   labelAttrs: (d) => ({
-    x: d.x + POINT_LABEL_OFFSET_PX,
+    x:
+      d.x +
+      (d.approximate ? APPROX_POINT_LABEL_OFFSET_PX : POINT_LABEL_OFFSET_PX),
     y: pointLabelY(d.markerY, d.lines.length),
     'data-entity-id': d.id,
     'data-entity-type': d.kind,
@@ -280,7 +376,9 @@ export const POINT_MARK: MarkDescriptor<PointLayout> = {
   labelContent: (d) => ({
     kind: 'tspans',
     lines: d.lines,
-    x: d.x + POINT_LABEL_OFFSET_PX,
+    x:
+      d.x +
+      (d.approximate ? APPROX_POINT_LABEL_OFFSET_PX : POINT_LABEL_OFFSET_PX),
   }),
 };
 
@@ -340,6 +438,33 @@ function renderLabelInnerHtml(content: LabelContent): string {
     .join('');
 }
 
+function approxDotsClassAttr(styles: StyleMap): string {
+  const styleClass = styles.approxDots;
+  return styleClass
+    ? `${APPROX_DOTS_MARKER_CLASS} ${styleClass}`
+    : APPROX_DOTS_MARKER_CLASS;
+}
+
+function renderApproxTailsHtml(
+  id: string,
+  tails: readonly ApproxTailSpec[],
+  styles: StyleMap,
+): string {
+  if (tails.length === 0) return '';
+  const inner = tails
+    .map((tail) => {
+      const circles = tail.dots
+        .map(
+          (dot) =>
+            `<circle cx="${dot.cx}" cy="0" r="${dot.r}" fill="${escapeHtml(tail.fill)}" opacity="${dot.opacity}"></circle>`,
+        )
+        .join('');
+      return `<g class="d3-approx-tail" transform="translate(${tail.anchorX}, ${tail.anchorY})"><g class="${APPROX_ZOOM_CLASS}"><g class="${APPROX_SCALE_CLASS}">${circles}</g></g></g>`;
+    })
+    .join('');
+  return `<g class="${approxDotsClassAttr(styles)}" data-entity-id="${escapeHtml(id)}">${inner}</g>`;
+}
+
 /**
  * Renders the initial prerender/hydration SVG markup for a list of marks from
  * `descriptor`. Omits invisible halo children on first paint to avoid their
@@ -360,6 +485,7 @@ export function renderMarksHtml<Datum extends { id: string }>(
       const children =
         renderPartHtml(hit, styles, descriptor.hitAttrs(item)) +
         renderPartHtml(mark, styles, descriptor.markAttrs(item)) +
+        renderApproxTailsHtml(item.id, descriptor.approxTails(item), styles) +
         renderPartHtml(
           label,
           styles,
@@ -500,6 +626,55 @@ export function syncMarkJoin<Datum extends { id: string }>(
   applyPartAttrs(groups, halo.markerClass, descriptor.haloAttrs);
   applyPartAttrs(groups, mark.markerClass, descriptor.markAttrs);
 
+  const labelContainerSelector = label.wrapperClass
+    ? `.${label.wrapperClass}`
+    : `.${label.markerClass}`;
+  groups.each(function (d) {
+    const tails = descriptor.approxTails(d);
+    const existing = this.querySelector<SVGGElement>(
+      `.${APPROX_DOTS_MARKER_CLASS}`,
+    );
+    if (tails.length === 0) {
+      existing?.remove();
+      return;
+    }
+    const container =
+      existing ??
+      (() => {
+        const el = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+        el.setAttribute('class', approxDotsClassAttr(styles));
+        const before = this.querySelector(labelContainerSelector);
+        this.insertBefore(el, before);
+        return el;
+      })();
+    container.setAttribute('data-entity-id', d.id);
+    d3.select(container)
+      .selectAll<SVGGElement, ApproxTailSpec>('g.d3-approx-tail')
+      .data(tails)
+      .join((enter) => {
+        const tailG = enter.append('g').attr('class', 'd3-approx-tail');
+        tailG
+          .append('g')
+          .attr('class', APPROX_ZOOM_CLASS)
+          .append('g')
+          .attr('class', APPROX_SCALE_CLASS);
+        return tailG;
+      })
+      .attr('transform', (t) => `translate(${t.anchorX}, ${t.anchorY})`)
+      .select<SVGGElement>(`g.${APPROX_SCALE_CLASS}`)
+      .each(function (t) {
+        d3.select(this)
+          .selectAll<SVGCircleElement, ApproxDot>('circle')
+          .data(t.dots)
+          .join('circle')
+          .attr('cx', (dot) => dot.cx)
+          .attr('cy', 0)
+          .attr('r', (dot) => dot.r)
+          .attr('fill', t.fill)
+          .attr('opacity', (dot) => dot.opacity);
+      });
+  });
+
   groups.select<SVGTextElement>(`.${label.markerClass}`).each(function (d) {
     setAttributes(this, descriptor.labelAttrs(d));
     const content = descriptor.labelContent(d);
@@ -588,12 +763,13 @@ export function syncSelectionHighlight(
     }
   }
 
-  const markSelector = descriptors
-    .flatMap(({ parts }) => [
+  const markSelector = [
+    ...descriptors.flatMap(({ parts }) => [
       `.${parts.halo.markerClass}[data-entity-id]`,
       `.${parts.mark.markerClass}[data-entity-id]`,
-    ])
-    .join(', ');
+    ]),
+    `.${APPROX_DOTS_MARKER_CLASS}[data-entity-id]`,
+  ].join(', ');
   const labelSelector = descriptors
     .map(({ parts }) => `.${parts.label.markerClass}[data-entity-id]`)
     .join(', ');
@@ -623,5 +799,7 @@ export function syncSelectionHighlight(
 export function zoomCounterScaleSelector(
   descriptors: readonly AnyMarkDescriptor[],
 ): string {
-  return descriptors.flatMap((d) => d.zoomCounterScaleSelectors).join(', ');
+  return Array.from(
+    new Set(descriptors.flatMap((d) => d.zoomCounterScaleSelectors)),
+  ).join(', ');
 }

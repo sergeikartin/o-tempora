@@ -24,6 +24,27 @@ export const SELECTION_HALO_PX = 8;
 export const SELECTED_LINE_HEIGHT_PX = 9;
 export const SELECTED_POINT_RADIUS_PX = 7;
 
+export interface ApproxDotSpec {
+  readonly dx: number;
+  readonly r: number;
+  readonly opacity: number;
+}
+
+// "Clear 3-Dot" outward tapering calibration for approximate endpoints.
+// Period dot dx is measured outward from the bar's cap edge (PERIOD_LINE_HEIGHT / 2).
+export const APPROX_BAR_DOTS: readonly ApproxDotSpec[] = [
+  { dx: 5.8, r: 2.6, opacity: 0.9 },
+  { dx: 12.6, r: 2.1, opacity: 0.68 },
+  { dx: 18.4, r: 1.6, opacity: 0.46 },
+];
+
+// Symmetrical horizontal tapering dots for approximate single-year point marks.
+export const APPROX_POINT_DOTS: readonly ApproxDotSpec[] = [
+  { dx: 9.0, r: 2.3, opacity: 0.9 },
+  { dx: 14.8, r: 1.85, opacity: 0.68 },
+  { dx: 19.8, r: 1.45, opacity: 0.46 },
+];
+
 // Round BCE tick years (format-year.ts: year ≡ 1 mod stepYears, e.g. -9/-19 for
 // "10 BCE"/"20 BCE") sit on a different phase than CE ticks and the year-0
 // boundary tick (≡ 0 mod stepYears); see docs/adr/0001-astronomical-year-numbering.md.

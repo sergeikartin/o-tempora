@@ -315,7 +315,7 @@ interface MilestonePoint extends TimelineEntry, PointInTime {
   category: MilestoneCategory;
   regionTags: Region[];
   // The date is a scholarly estimate rather than a recorded one; the UI
-  // prefixes it with "ca.".
+  // prefixes it with "~".
   approximateDate?: true;
 }
 
@@ -334,6 +334,12 @@ export const POINT_RADIUS = 5;
 // A point mark's label starts this far right of its dot's center — clear of
 // the selection ring web draws around a selected dot.
 export const POINT_LABEL_OFFSET_PX = 13;
+// Outward reach of the 3 tapering approximate-date dots from a bar's cap edge
+// (dx 18.4 + r 1.6 = 20px) and from an approximate point dot's center
+// (dx 19.8 + r 1.45 ≈ 21.25px), plus the cleared label offset for approximate points.
+export const APPROX_BAR_TAIL_PX = 20;
+export const APPROX_POINT_TAIL_PX = 22;
+export const APPROX_POINT_LABEL_OFFSET_PX = 28;
 export const MARK_LABEL_WRAP_WIDTH_PX = 140;
 export const MARK_LABEL_MAX_LINES = 2;
 

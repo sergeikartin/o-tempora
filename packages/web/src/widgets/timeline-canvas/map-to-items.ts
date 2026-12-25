@@ -2,6 +2,9 @@ import type * as d3 from 'd3';
 import { CONFLICT_COLOR, DOMAIN_COLORS } from '../../shared/config';
 import { today, yearMonthToFractionalYear } from '../../shared/lib/date';
 import {
+  APPROX_BAR_TAIL_PX,
+  APPROX_POINT_LABEL_OFFSET_PX,
+  APPROX_POINT_TAIL_PX,
   estimateLabelWidthPx,
   LANE_CAPTION_GUTTER_PX,
   LANE_TOP_PADDING,
@@ -54,6 +57,8 @@ export interface PersonItem {
   name: string;
   startYear: number;
   endYear: number;
+  startApproximate?: true;
+  endApproximate?: true;
   occupationDomain: OccupationDomain;
   fameScore: number;
 }
@@ -73,6 +78,12 @@ export function mapPeople(people: Person[]): PersonItem[] {
       name: person.name,
       startYear: personStartYear,
       endYear: ensureMinimumRangeWidthYears(personStartYear, personEndYear),
+      ...(person.lifespan.start.approximate && {
+        startApproximate: true as const,
+      }),
+      ...(person.lifespan.end?.approximate && {
+        endApproximate: true as const,
+      }),
       occupationDomain: person.occupationDomain,
       fameScore: person.fameScore,
     };
@@ -91,7 +102,12 @@ export function personPixelInterval(
   const x1 = xScale(item.startYear);
   const x2 = xScale(item.endYear);
   const labelWidth = estimateLabelWidthPx(item.name);
-  return { start: x1, end: Math.max(x2, x1 + labelWidth) };
+  const startTail = item.startApproximate ? APPROX_BAR_TAIL_PX : 0;
+  const endTail = item.endApproximate ? APPROX_BAR_TAIL_PX : 0;
+  return {
+    start: x1 - startTail,
+    end: Math.max(x2 + endTail, x1 + labelWidth),
+  };
 }
 
 // Inset past the lane caption gutter and into the left fade mask so pinned
@@ -103,6 +119,8 @@ export interface PersonLayout {
   name: string;
   x1: number;
   x2: number;
+  startApproximate?: true;
+  endApproximate?: true;
   hitX2: number;
   labelWidthPx: number;
   // Where the next bar in this row starts (Infinity for the last): the room a
@@ -127,12 +145,15 @@ export function buildPersonLayout(
     const x1 = xScale(item.startYear);
     const x2 = Math.max(xScale(item.endYear), x1 + 2);
     const labelWidthPx = estimateLabelWidthPx(item.name);
+    const endTail = item.endApproximate ? APPROX_BAR_TAIL_PX : 0;
     return {
       id: item.id,
       name: item.name,
       x1,
       x2,
-      hitX2: Math.max(x2, x1 + labelWidthPx),
+      ...(item.startApproximate && { startApproximate: true as const }),
+      ...(item.endApproximate && { endApproximate: true as const }),
+      hitX2: Math.max(x2 + endTail, x1 + labelWidthPx),
       labelWidthPx,
       labelRoomX2: Number.POSITIVE_INFINITY,
       labelY: personLabelYForRow(row, rowCount),
@@ -175,6 +196,8 @@ export interface ConflictItem {
   name: string;
   startYear: number;
   endYear: number;
+  startApproximate?: true;
+  endApproximate?: true;
   isPoint: boolean;
   category: ConflictCategory;
   fameScore: number;
@@ -198,6 +221,9 @@ export function mapConflicts(conflicts: ConflictEntry[]): ConflictItem[] {
             startYear,
             period.end ? yearMonthToFractionalYear(period.end) : startYear,
           ),
+      ...(period.start.approximate && { startApproximate: true as const }),
+      ...(!isPoint &&
+        period.end?.approximate && { endApproximate: true as const }),
       isPoint,
       category: entry.category,
       fameScore: entry.fameScore,
@@ -206,7 +232,13 @@ export function mapConflicts(conflicts: ConflictEntry[]): ConflictItem[] {
 }
 
 function rangePixelInterval(
-  item: { name: string; startYear: number; endYear: number },
+  item: {
+    name: string;
+    startYear: number;
+    endYear: number;
+    startApproximate?: true;
+    endApproximate?: true;
+  },
   xScale: d3.ScaleLinear<number, number>,
 ): PixelInterval {
   const x1 = xScale(item.startYear);
@@ -214,16 +246,29 @@ function rangePixelInterval(
   const labelWidth = Math.max(
     ...wrapMarkLabelLines(item.name).map(estimateLabelWidthPx),
   );
-  return { start: x1, end: Math.max(x2, x1 + labelWidth) };
+  const startTail = item.startApproximate ? APPROX_BAR_TAIL_PX : 0;
+  const endTail = item.endApproximate ? APPROX_BAR_TAIL_PX : 0;
+  return {
+    start: x1 - startTail,
+    end: Math.max(x2 + endTail, x1 + labelWidth),
+  };
 }
 
-function pointPixelInterval(name: string, x: number): PixelInterval {
+function pointPixelInterval(
+  name: string,
+  x: number,
+  approximate?: true,
+): PixelInterval {
   const labelWidth = Math.max(
     ...wrapMarkLabelLines(name).map(estimateLabelWidthPx),
   );
+  const leftExtent = approximate ? APPROX_POINT_TAIL_PX : POINT_RADIUS;
+  const labelOffset = approximate
+    ? APPROX_POINT_LABEL_OFFSET_PX
+    : POINT_LABEL_OFFSET_PX;
   return {
-    start: x - POINT_RADIUS,
-    end: x + POINT_LABEL_OFFSET_PX + labelWidth,
+    start: x - leftExtent,
+    end: x + labelOffset + labelWidth,
   };
 }
 
@@ -234,7 +279,11 @@ export function conflictPixelInterval(
   xScale: d3.ScaleLinear<number, number>,
 ): PixelInterval {
   if (item.isPoint) {
-    return pointPixelInterval(item.name, xScale(item.startYear));
+    return pointPixelInterval(
+      item.name,
+      xScale(item.startYear),
+      item.startApproximate,
+    );
   }
   return rangePixelInterval(item, xScale);
 }
@@ -244,6 +293,8 @@ export interface MilestoneItem {
   name: string;
   startYear: number;
   endYear: number;
+  startApproximate?: true;
+  endApproximate?: true;
   isPoint: boolean;
   category: MilestoneCategory;
   fameScore: number;
@@ -257,6 +308,9 @@ export function mapMilestones(milestones: Milestone[]): MilestoneItem[] {
       : { start: milestone.at, end: undefined };
     const isPoint = !isPeriodShaped;
     const startYear = yearMonthToFractionalYear(period.start);
+    const startApproximate = isPoint
+      ? (milestone.at.approximate ?? milestone.approximateDate)
+      : period.start.approximate;
     return {
       id: milestone.id,
       name: milestone.name,
@@ -267,6 +321,9 @@ export function mapMilestones(milestones: Milestone[]): MilestoneItem[] {
             startYear,
             period.end ? yearMonthToFractionalYear(period.end) : startYear,
           ),
+      ...(startApproximate && { startApproximate: true as const }),
+      ...(!isPoint &&
+        period.end?.approximate && { endApproximate: true as const }),
       isPoint,
       category: milestone.category,
       fameScore: milestone.fameScore,
@@ -281,7 +338,11 @@ export function milestonePixelInterval(
   xScale: d3.ScaleLinear<number, number>,
 ): PixelInterval {
   if (!item.isPoint) return rangePixelInterval(item, xScale);
-  return pointPixelInterval(item.name, xScale(item.startYear));
+  return pointPixelInterval(
+    item.name,
+    xScale(item.startYear),
+    item.startApproximate,
+  );
 }
 
 export interface RangeLayout {
@@ -290,6 +351,8 @@ export interface RangeLayout {
   lines: string[];
   x1: number;
   x2: number;
+  startApproximate?: true;
+  endApproximate?: true;
   hitX1: number;
   hitX2: number;
   labelWidthPx: number;
@@ -307,6 +370,7 @@ export interface PointLayout {
   id: string;
   lines: string[];
   x: number;
+  approximate?: true;
   hitX1: number;
   hitX2: number;
   row: number;
@@ -374,6 +438,8 @@ export function buildRangeAndPointLayout(
         lines: wrapMarkLabelLines(item.name),
         x1: xScale(item.startYear),
         x2: xScale(item.endYear),
+        ...(item.startApproximate && { startApproximate: true as const }),
+        ...(item.endApproximate && { endApproximate: true as const }),
         hitX1,
         hitX2,
         labelWidthPx: rangeLabelWidthPx(item.name),
@@ -396,6 +462,8 @@ export function buildRangeAndPointLayout(
         lines: wrapMarkLabelLines(item.name),
         x1: xScale(item.startYear),
         x2: xScale(item.endYear),
+        ...(item.startApproximate && { startApproximate: true as const }),
+        ...(item.endApproximate && { endApproximate: true as const }),
         hitX1,
         hitX2,
         labelWidthPx: rangeLabelWidthPx(item.name),
@@ -418,6 +486,7 @@ export function buildRangeAndPointLayout(
         id: item.id,
         lines: wrapMarkLabelLines(item.name),
         x: xScale(item.startYear),
+        ...(item.startApproximate && { approximate: true as const }),
         hitX1,
         hitX2,
         row,
@@ -435,6 +504,7 @@ export function buildRangeAndPointLayout(
         id: item.id,
         lines: wrapMarkLabelLines(item.name),
         x: xScale(item.startYear),
+        ...(item.startApproximate && { approximate: true as const }),
         hitX1,
         hitX2,
         row,

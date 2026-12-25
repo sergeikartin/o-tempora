@@ -1,6 +1,7 @@
 import { expect, test } from 'vitest';
 import {
   centuryBoundariesInRange,
+  formatKeyMomentDate,
   formatYear,
   formatYearMonth,
   formatYearMonthRange,
@@ -194,6 +195,24 @@ test('formatYearMonthRange collapses equal ends to one date and year-only ends t
 });
 
 test('formats circa independently on the two sides of a BCE range', () => {
-  expect(formatYearRange(-99, -49, undefined, true)).toBe('100 – ca. 50 BCE');
-  expect(formatYearMonth({ year: 0, approximate: true })).toBe('ca. 1 BCE');
+  expect(formatYearRange(-99, -49, undefined, true)).toBe('100 – ~50 BCE');
+  expect(formatYearMonth({ year: 0, approximate: true })).toBe('~1 BCE');
+});
+
+test('formatKeyMomentDate normalizes English and Russian circa prefixes to ~', () => {
+  expect(formatKeyMomentDate('c. 1420–1450')).toBe('~1420–1450');
+  expect(formatKeyMomentDate('c. 1530s')).toBe('~1530s');
+  expect(formatKeyMomentDate('From c. AD 60')).toBe('From ~AD 60');
+  expect(formatKeyMomentDate('1494–c. 1498')).toBe('1494–~1498');
+  expect(formatKeyMomentDate('ca. 1450')).toBe('~1450');
+  expect(formatKeyMomentDate('circa 3000 BC')).toBe('~3000 BC');
+  expect(formatKeyMomentDate('ок. 400 г. до н. э.')).toBe('~400 г. до н. э.');
+  expect(formatKeyMomentDate('Ок. 1320–1321')).toBe('~1320–1321');
+  expect(formatKeyMomentDate('1494–ок. 1498')).toBe('1494–~1498');
+  expect(formatKeyMomentDate('Около 1653 года')).toBe('~1653 г.');
+  expect(formatKeyMomentDate('Около 700 года до н. э.')).toBe(
+    '~700 г. до н. э.',
+  );
+  expect(formatKeyMomentDate('Dec. 1945')).toBe('Dec. 1945');
+  expect(formatKeyMomentDate('~1450')).toBe('~1450');
 });

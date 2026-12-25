@@ -3,6 +3,7 @@ export {
   type CenturyBoundary,
   centuryBoundariesInRange,
   centuryBoundaryForYear,
+  formatKeyMomentDate,
   formatYear,
   formatYearMonth,
   formatYearMonthRange,
