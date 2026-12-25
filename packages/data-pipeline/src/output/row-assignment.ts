@@ -3,8 +3,10 @@ import {
   APPROX_POINT_LABEL_OFFSET_PX,
   APPROX_POINT_TAIL_PX,
   type Conflict,
+  DETAIL_LEVEL_FAME_SCORE_FLOORS,
   estimateLabelWidthPx,
   type Milestone,
+  meetsFameScoreFloor,
   type Period,
   type Person,
   POINT_LABEL_OFFSET_PX,
@@ -31,6 +33,21 @@ interface RowInterval {
   startYear: number;
   endYear: number;
   fameScore: number;
+  detailLevel?: number;
+}
+
+function detailLevelIndex(
+  entry: { fameScore: number; hasProfile?: true },
+  lane: keyof typeof DETAIL_LEVEL_FAME_SCORE_FLOORS,
+): number {
+  const floors = DETAIL_LEVEL_FAME_SCORE_FLOORS[lane];
+  for (let i = 0; i < floors.length; i++) {
+    const floor = floors[i];
+    if (floor !== undefined && meetsFameScoreFloor(entry, lane, floor)) {
+      return i;
+    }
+  }
+  return floors.length;
 }
 
 // Despite the field names, callers pass pixel positions at the Reference Scale
@@ -42,10 +59,12 @@ export function assignRows(
   const rowIntervals: RowInterval[][] = [];
   const rowOfId = new Map<string, number>();
 
-  // Sort by rounded Fame Score first so removing a whole lower tier cannot
-  // change higher-tier rows. Filtering inside one rounded tier has no such guarantee.
+  // Sort by Detail Level first (so lower-Detail-Level entries can never push
+  // Mainstream/Legendary entries—including low-fame profiled entries—onto
+  // distant rows), then by rounded Fame Score within each level.
   const sorted = [...items].sort(
     (a, b) =>
+      (a.detailLevel ?? 0) - (b.detailLevel ?? 0) ||
       Math.round(b.fameScore) - Math.round(a.fameScore) ||
       a.startYear - b.startYear ||
       a.id.localeCompare(b.id),
@@ -70,8 +89,9 @@ export function assignRows(
   return rowOfId;
 }
 
-// Reserve the widest label across languages so both locales can share rows.
-type AltNames = ReadonlyMap<string, string>;
+// Reserve the widest label and shared profile priority across languages so both
+// locales can share rows.
+type AltEntries = ReadonlyMap<string, { name: string; hasProfile?: true }>;
 
 function widestNamePx(name: string, altName: string | undefined): number {
   return Math.max(
@@ -80,13 +100,27 @@ function widestNamePx(name: string, altName: string | undefined): number {
   );
 }
 
-function altNamesById(
-  entries: readonly { id: string; name: string }[],
-): AltNames {
-  return new Map(entries.map((entry) => [entry.id, entry.name]));
+function altEntriesById(
+  entries: readonly { id: string; name: string; hasProfile?: true }[],
+): AltEntries {
+  return new Map(
+    entries.map((entry) => [
+      entry.id,
+      { name: entry.name, hasProfile: entry.hasProfile },
+    ]),
+  );
 }
 
-function personInterval(person: Person, altNames: AltNames): RowInterval {
+function effectiveHasProfile(
+  entry: { id: string; hasProfile?: true },
+  altEntries: AltEntries,
+): true | undefined {
+  return entry.hasProfile || altEntries.get(entry.id)?.hasProfile
+    ? true
+    : undefined;
+}
+
+function personInterval(person: Person, altEntries: AltEntries): RowInterval {
   const startYear = yearMonthToFractionalYear(person.lifespan.start);
   // Missing lifespan.end means still alive: draw through to today, not a
   // zero-width bar at birth. The build-time "today" is fine since Row Depth only
@@ -97,7 +131,7 @@ function personInterval(person: Person, altNames: AltNames): RowInterval {
   const endYear = ensureMinimumRangeWidthYears(startYear, rawEndYear);
   const x1 = startYear * REFERENCE_PIXELS_PER_YEAR;
   const x2 = endYear * REFERENCE_PIXELS_PER_YEAR;
-  const labelWidth = widestNamePx(person.name, altNames.get(person.id));
+  const labelWidth = widestNamePx(person.name, altEntries.get(person.id)?.name);
   const startTail = person.lifespan.start.approximate ? APPROX_BAR_TAIL_PX : 0;
   const endTail = person.lifespan.end?.approximate ? APPROX_BAR_TAIL_PX : 0;
   return {
@@ -105,6 +139,13 @@ function personInterval(person: Person, altNames: AltNames): RowInterval {
     startYear: x1 - startTail,
     endYear: Math.max(x2 + endTail, x1 + labelWidth),
     fameScore: person.fameScore,
+    detailLevel: detailLevelIndex(
+      {
+        fameScore: person.fameScore,
+        hasProfile: effectiveHasProfile(person, altEntries),
+      },
+      'people',
+    ),
   };
 }
 
@@ -112,9 +153,9 @@ export function assignPersonRows(
   people: Person[],
   localizedPeople: Person[] = [],
 ): Map<string, number> {
-  const altNames = altNamesById(localizedPeople);
+  const altEntries = altEntriesById(localizedPeople);
   return assignRows(
-    people.map((person) => personInterval(person, altNames)),
+    people.map((person) => personInterval(person, altEntries)),
     MIN_ROW_GAP_PX,
   );
 }
@@ -162,14 +203,22 @@ function pointInterval(
 
 function eventInterval(
   entry: Conflict | Milestone,
-  altNames: AltNames,
+  lane: 'conflicts' | 'milestones',
+  altEntries: AltEntries,
 ): RowInterval {
   const isPeriod = 'period' in entry;
   const period: Period = isPeriod
     ? entry.period
     : { start: entry.at, end: undefined };
   const startYear = yearMonthToFractionalYear(period.start);
-  const altName = altNames.get(entry.id);
+  const altName = altEntries.get(entry.id)?.name;
+  const detailLevel = detailLevelIndex(
+    {
+      fameScore: entry.fameScore,
+      hasProfile: effectiveHasProfile(entry, altEntries),
+    },
+    lane,
+  );
 
   if (!isPeriod) {
     const { start, end } = pointInterval(
@@ -183,6 +232,7 @@ function eventInterval(
       startYear: start,
       endYear: end,
       fameScore: entry.fameScore,
+      detailLevel,
     };
   }
 
@@ -203,6 +253,7 @@ function eventInterval(
     startYear: start,
     endYear: end,
     fameScore: entry.fameScore,
+    detailLevel,
   };
 }
 
@@ -215,14 +266,19 @@ export function assignConflictsMilestonesRows(
   localizedConflicts: Conflict[] = [],
   localizedMilestones: Milestone[] = [],
 ): Map<string, number> {
-  const altNames = altNamesById([
+  const altEntries = altEntriesById([
     ...localizedConflicts,
     ...localizedMilestones,
   ]);
   return assignRows(
-    [...conflicts, ...milestones].map((entry) =>
-      eventInterval(entry, altNames),
-    ),
+    [
+      ...conflicts.map((entry) =>
+        eventInterval(entry, 'conflicts', altEntries),
+      ),
+      ...milestones.map((entry) =>
+        eventInterval(entry, 'milestones', altEntries),
+      ),
+    ],
     MIN_ROW_GAP_PX,
   );
 }

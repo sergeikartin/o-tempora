@@ -240,40 +240,28 @@ export async function buildDataset({
   const profiles = shipProfiles(committedProfiles, subjects, 'en', { warn });
   const profilesRu = shipProfiles(committedProfiles, subjects, 'ru', { warn });
 
-  const personRowOf = assignPersonRows(people, peopleRu);
-  const peopleWithRows = withProfileFlags(
-    withRows(people, personRowOf),
-    profiles,
-  );
-  const peopleRuWithRows = withProfileFlags(
-    withRows(peopleRu, personRowOf),
-    profilesRu,
-  );
+  const peopleFlagged = withProfileFlags(people, profiles);
+  const peopleRuFlagged = withProfileFlags(peopleRu, profilesRu);
+  const personRowOf = assignPersonRows(peopleFlagged, peopleRuFlagged);
+  const peopleWithRows = withRows(peopleFlagged, personRowOf);
+  const peopleRuWithRows = withRows(peopleRuFlagged, personRowOf);
 
   // Conflicts and Milestones share the same row space. Reserve room for the widest
   // label across locales so row identities can stay shared.
+  const conflictsFlagged = withProfileFlags(conflicts, profiles);
+  const conflictsRuFlagged = withProfileFlags(conflictsRu, profilesRu);
+  const milestonesFlagged = withProfileFlags(milestones, profiles);
+  const milestonesRuFlagged = withProfileFlags(milestonesRu, profilesRu);
   const eventsRowOf = assignConflictsMilestonesRows(
-    conflicts,
-    milestones,
-    conflictsRu,
-    milestonesRu,
+    conflictsFlagged,
+    milestonesFlagged,
+    conflictsRuFlagged,
+    milestonesRuFlagged,
   );
-  const conflictsWithRows = withProfileFlags(
-    withRows(conflicts, eventsRowOf),
-    profiles,
-  );
-  const conflictsRuWithRows = withProfileFlags(
-    withRows(conflictsRu, eventsRowOf),
-    profilesRu,
-  );
-  const milestonesWithRows = withProfileFlags(
-    withRows(milestones, eventsRowOf),
-    profiles,
-  );
-  const milestonesRuWithRows = withProfileFlags(
-    withRows(milestonesRu, eventsRowOf),
-    profilesRu,
-  );
+  const conflictsWithRows = withRows(conflictsFlagged, eventsRowOf);
+  const conflictsRuWithRows = withRows(conflictsRuFlagged, eventsRowOf);
+  const milestonesWithRows = withRows(milestonesFlagged, eventsRowOf);
+  const milestonesRuWithRows = withRows(milestonesRuFlagged, eventsRowOf);
 
   await cleanStaleTopLevelDatasets(outputDir);
 

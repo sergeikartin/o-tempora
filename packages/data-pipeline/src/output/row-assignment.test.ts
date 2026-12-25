@@ -279,3 +279,81 @@ test('assignConflictsMilestonesRows packs against the widest label across langua
     1,
   );
 });
+
+test('assignPersonRows packs a low-fame profiled person in Mainstream ahead of overlapping Specialized/Deep-Cut people', () => {
+  const lifespan = { start: { year: 1797 }, end: { year: 1851 } };
+  const legendary = person({ id: 'Q-leg', fameScore: 93, lifespan });
+  const mainstream = person({ id: 'Q-main', fameScore: 89, lifespan });
+  const profiledLowFame = person({
+    id: 'Q-shelley',
+    fameScore: 79.46,
+    hasProfile: true,
+    lifespan,
+  });
+  const specialized = person({ id: 'Q-spec', fameScore: 86, lifespan });
+  const deepCut = person({ id: 'Q-deep', fameScore: 81, lifespan });
+
+  const rows = assignPersonRows([
+    deepCut,
+    specialized,
+    profiledLowFame,
+    mainstream,
+    legendary,
+  ]);
+  assert.equal(rows.get('Q-leg'), 0);
+  assert.equal(rows.get('Q-main'), 1);
+  assert.equal(rows.get('Q-shelley'), 2);
+  assert.equal(rows.get('Q-spec'), 3);
+  assert.equal(rows.get('Q-deep'), 4);
+});
+
+test('assignPersonRows respects hasProfile from the localized array so en and ru share row priorities', () => {
+  const lifespan = { start: { year: 1632 }, end: { year: 1723 } };
+  const specialized = person({ id: 'Q-spec', fameScore: 86, lifespan });
+  const profiledOnlyInRu = person({
+    id: 'Q-leeuwenhoek',
+    fameScore: 82.46,
+    lifespan,
+  });
+  const ruVersion = { ...profiledOnlyInRu, hasProfile: true as const };
+
+  const rows = assignPersonRows(
+    [specialized, profiledOnlyInRu],
+    [specialized, ruVersion],
+  );
+  assert.equal(rows.get('Q-leeuwenhoek'), 0);
+  assert.equal(rows.get('Q-spec'), 1);
+});
+
+test('assignConflictsMilestonesRows packs a low-fame profiled milestone ahead of overlapping Specialized events', () => {
+  const legendary = conflict({
+    id: 'Q-leg',
+    fameScore: 90,
+    period: { start: { year: 1810 }, end: { year: 1820 } },
+  });
+  const mainstream = milestone({
+    id: 'Q-main',
+    fameScore: 84,
+    at: { year: 1816 },
+  });
+  const profiledLowFame = milestone({
+    id: 'Q-yws',
+    fameScore: 72,
+    hasProfile: true,
+    at: { year: 1816 },
+  });
+  const specialized = milestone({
+    id: 'Q-spec',
+    fameScore: 80,
+    at: { year: 1816 },
+  });
+
+  const rows = assignConflictsMilestonesRows(
+    [legendary],
+    [specialized, profiledLowFame, mainstream],
+  );
+  assert.equal(rows.get('Q-leg'), 0);
+  assert.equal(rows.get('Q-main'), 1);
+  assert.equal(rows.get('Q-yws'), 2);
+  assert.equal(rows.get('Q-spec'), 3);
+});
