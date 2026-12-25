@@ -1,15 +1,14 @@
 import { act, cleanup, render } from '@testing-library/react';
 import { createRef } from 'react';
 import { afterEach, expect, test } from 'vitest';
-import { CONFLICT_COLOR } from '../../shared/config';
-import type { Conflict, ConflictEvent, Milestone } from '../../shared/types';
+import {
+  CONFLICT_COLOR,
+  MILESTONE_CATEGORY_GROUP_COLORS,
+} from '../../shared/config';
+import type { Conflict, Milestone } from '../../shared/types';
 import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
 import { computeRowAssignment } from './map-to-items';
-import {
-  buildXScale,
-  type LabelPinningHandle,
-  MILESTONE_CATEGORY_COLORS,
-} from './options';
+import { buildXScale, type LabelPinningHandle } from './options';
 
 afterEach(cleanup);
 
@@ -18,18 +17,16 @@ const koreanWar: Conflict = {
   slug: 'Q8214',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
-  category: 'war',
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
 };
 
-const battleOfMegiddo: ConflictEvent = {
+const battleOfMegiddo: Conflict = {
   id: 'Q217799',
   slug: 'Q217799',
   name: 'Battle of Megiddo',
   at: { year: -1457 },
-  category: 'war',
   regionTags: ['western-asia'],
   fameScore: 120,
   tagline: 'ancient battle',
@@ -40,7 +37,7 @@ const football: Milestone = {
   slug: 'Q2736',
   name: 'association football',
   at: { year: 1863 },
-  category: 'everyday-technology',
+  categoryGroup: 'science-innovation',
   regionTags: [],
   fameScore: 296,
   tagline: 'sport that is practiced between two teams of eleven players',
@@ -51,7 +48,7 @@ const blackDeath: Milestone = {
   slug: 'Q42005',
   name: 'Black Death',
   period: { start: { year: 1346 }, end: { year: 1353 } },
-  category: 'medicine-health',
+  categoryGroup: 'science-innovation',
   regionTags: ['western-europe'],
   fameScore: 84,
   tagline: '1346-1353 pandemic in Eurasia and North Africa',
@@ -62,7 +59,7 @@ const brazil: Milestone = {
   slug: 'Q155',
   name: 'Brazil',
   at: { year: 1500 },
-  category: 'expedition',
+  categoryGroup: 'social-culture',
   regionTags: ['northern-america'],
   fameScore: 386,
   tagline: 'country in South America',
@@ -157,7 +154,7 @@ test("a period-shaped Milestone's range line keeps its own category color and da
 
   const line = container.querySelector('.d3-line');
   expect(line?.getAttribute('stroke')).toBe(
-    MILESTONE_CATEGORY_COLORS[blackDeath.category],
+    MILESTONE_CATEGORY_GROUP_COLORS[blackDeath.categoryGroup],
   );
   expect(line?.getAttribute('data-entity-id')).toBe('Q42005');
   expect(line?.getAttribute('data-entity-type')).toBe('milestone');
@@ -265,7 +262,7 @@ test('a Milestone marker keeps its own category color, distinct from CONFLICT_CO
 
   const dot = container.querySelector('.d3-dot');
   expect(dot?.getAttribute('fill')).toBe(
-    MILESTONE_CATEGORY_COLORS[football.category],
+    MILESTONE_CATEGORY_GROUP_COLORS[football.categoryGroup],
   );
   expect(dot?.getAttribute('fill')).not.toBe(CONFLICT_COLOR);
 });

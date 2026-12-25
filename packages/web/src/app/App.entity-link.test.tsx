@@ -69,7 +69,7 @@ const yearWithoutASummer = {
   slug: 'year-without-a-summer',
   name: 'Year Without a Summer',
   at: { year: 1816 },
-  category: 'environment-geology' as const,
+  categoryGroup: 'social-culture' as const,
   regionTags: [],
   fameScore: 72,
   tagline: '1816 volcanic winter',

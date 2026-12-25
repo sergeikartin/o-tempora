@@ -6,7 +6,6 @@ import {
 } from '../../../shared/lib/entity';
 import type {
   Conflict,
-  ConflictEvent,
   MarkDataset,
   Milestone,
   Person,
@@ -29,18 +28,16 @@ const conflict: Conflict = {
   slug: 'Q8214',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
-  category: 'war',
   regionTags: ['eastern-asia'],
   fameScore: 85,
   tagline: 'war on the Korean peninsula',
 };
 
-const battle: ConflictEvent = {
+const battle: Conflict = {
   id: 'Q217799',
   slug: 'Q217799',
   name: 'Battle of Megiddo',
   at: { year: -1457 },
-  category: 'war',
   regionTags: ['western-asia'],
   fameScore: 65,
   tagline: 'ancient battle',
@@ -51,7 +48,7 @@ const milestone: Milestone = {
   slug: 'Q11042',
   name: 'Printing press',
   at: { year: 1440 },
-  category: 'communication',
+  categoryGroup: 'science-innovation',
   regionTags: ['western-europe'],
   fameScore: 95,
   tagline: 'device for applying pressure to transfer ink onto paper',

@@ -11,7 +11,6 @@ import {
   LABEL_TEXT_HEIGHT_PX,
   LANE_CAPTION_GUTTER_PX,
   LANE_PADDING_Y,
-  MILESTONE_CATEGORY_GROUP_COLORS,
   MILESTONES_MARKER_LABEL_GAP,
   MIN_DECADE_LABEL_SPACING_PX,
   PAN_MIN_YEAR,
@@ -40,8 +39,6 @@ import {
   APPROX_POINT_TAIL_PX,
   AVG_CHAR_WIDTH_PX,
   estimateLabelWidthPx,
-  MILESTONE_CATEGORY_TO_GROUP,
-  type MilestoneCategory,
   POINT_LABEL_OFFSET_PX,
   POINT_RADIUS,
   wrapLabelLines,
@@ -133,25 +130,6 @@ export function personLaneHeight(rowCount: number): number {
   if (rowCount === 0) return LANE_TOP_PADDING * 2;
   return LANE_TOP_PADDING + rowCount * PERSON_ROW_PITCH;
 }
-
-// Milestones' palette. MilestoneCategory keeps its 22 values for filtering
-// and labels (disjoint from ConflictCategory), but color folds them into 2
-// groups plus the flat Conflict color: 22 hues would be under 10° apart, below
-// CVD-safe spacing. Each group is a darker step of the People-domain hue it
-// echoes (Science & Innovation: Science & Technology; Society & Culture:
-// Public Figures); see docs/design-tokens.md. MILESTONE_CATEGORY_GROUP_COLORS
-// lives in shared/config because features/ can't import from widgets/.
-//
-// Derived from MILESTONE_CATEGORY_TO_GROUP (packages/shared-types) so the
-// timeline's color and the Filters Panel can't drift apart: one hex per
-// MilestoneCategory, 2 distinct hexes.
-export const MILESTONE_CATEGORY_COLORS: Record<MilestoneCategory, string> =
-  Object.fromEntries(
-    Object.entries(MILESTONE_CATEGORY_TO_GROUP).map(([category, group]) => [
-      category,
-      MILESTONE_CATEGORY_GROUP_COLORS[group],
-    ]),
-  ) as Record<MilestoneCategory, string>;
 
 export const MIN_YEAR = PAN_MIN_YEAR;
 

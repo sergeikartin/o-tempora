@@ -1,7 +1,7 @@
 import { readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import {
-  type ConflictEntry,
+  type Conflict,
   DETAIL_LEVEL_FAME_SCORE_FLOORS,
   type Milestone,
   type Person,
@@ -127,8 +127,8 @@ function withSlugs<T extends { id: string }>(
 export interface AssembledEntities {
   people: BuiltEntity<Person>[];
   peopleRu: BuiltEntity<Person>[];
-  conflicts: BuiltEntity<ConflictEntry>[];
-  conflictsRu: BuiltEntity<ConflictEntry>[];
+  conflicts: BuiltEntity<Conflict>[];
+  conflictsRu: BuiltEntity<Conflict>[];
   milestones: BuiltEntity<Milestone>[];
   milestonesRu: BuiltEntity<Milestone>[];
   reports: {

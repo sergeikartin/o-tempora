@@ -1,14 +1,15 @@
 import type {
   Conflict,
-  ConflictCategory,
-  ConflictEntry,
-  ConflictEvent,
   EntityDetails,
   Milestone,
-  MilestoneCategory,
   Person,
   YearMonth,
 } from '@o-tempora/shared-types';
+import {
+  type ConflictCategory,
+  MILESTONE_CATEGORY_TO_GROUP,
+  type MilestoneCategory,
+} from '../curated-categories.ts';
 import { imageFields } from './image-fields.ts';
 import type { TaggedConflict, TaggedMilestone, TaggedPerson } from './index.ts';
 
@@ -208,14 +209,13 @@ export function buildPeople(
 }
 
 // Shape follows what enrichment resolved, not `category`: both a start and an
-// end date make a Conflict (a Period), one makes a ConflictEvent (a
-// PointInTime), neither drops the row as an enrichment failure (shared-types's
-// Conflict/ConflictEvent).
+// end date make a period-shaped Conflict, one makes a point-shaped Conflict,
+// neither drops the row as an enrichment failure.
 export function buildConflicts(
   rows: TaggedConflict[],
   lang: Lang = 'en',
-): { entries: Unslugged<BuiltEntity<ConflictEntry>>[]; report: DropReport } {
-  const entries: Unslugged<BuiltEntity<ConflictEntry>>[] = [];
+): { entries: Unslugged<BuiltEntity<Conflict>>[]; report: DropReport } {
+  const entries: Unslugged<BuiltEntity<Conflict>>[] = [];
   const reasons: Record<string, number> = {};
 
   for (const row of rows) {
@@ -234,7 +234,6 @@ export function buildConflicts(
     const shared = {
       id: row.id,
       name: resolveField(validated.name, row.labelRu, lang),
-      category: validated.category,
       regionTags: row.regionTags,
       fameScore: row.fameScore,
       tagline: resolveField(validated.tagline, row.taglineRu, lang),
@@ -244,7 +243,7 @@ export function buildConflicts(
     };
 
     if (row.endYear !== undefined) {
-      const conflict: Unslugged<BuiltEntity<Conflict>> = {
+      entries.push({
         ...shared,
         period: {
           start: yearMonth(
@@ -254,14 +253,12 @@ export function buildConflicts(
           ),
           end: yearMonth(row.endYear, row.endMonth, row.endApproximateDate),
         },
-      };
-      entries.push(conflict);
+      });
     } else {
-      const conflictEvent: Unslugged<BuiltEntity<ConflictEvent>> = {
+      entries.push({
         ...shared,
         at: yearMonth(validated.year, validated.month, row.approximateDate),
-      };
-      entries.push(conflictEvent);
+      });
     }
   }
 
@@ -301,7 +298,7 @@ export function buildMilestones(
     const shared = {
       id: row.id,
       name: resolveField(validated.name, row.labelRu, lang),
-      category: validated.category,
+      categoryGroup: MILESTONE_CATEGORY_TO_GROUP[validated.category],
       regionTags: row.regionTags,
       fameScore: row.fameScore,
       tagline: resolveField(validated.tagline, row.taglineRu, lang),

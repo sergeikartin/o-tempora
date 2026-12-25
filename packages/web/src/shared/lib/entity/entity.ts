@@ -3,18 +3,12 @@ import {
   DOMAIN_COLORS,
   MILESTONE_CATEGORY_GROUP_COLORS,
 } from '../../config';
-import {
-  type ConflictEntry,
-  type MarkDataset,
-  MILESTONE_CATEGORY_TO_GROUP,
-  type Milestone,
-  type Person,
-} from '../../types';
+import type { Conflict, MarkDataset, Milestone, Person } from '../../types';
 import type { SelectedEntityRef } from './ref';
 
 export type TimelineEntity =
   | { entityType: 'person'; entity: Person }
-  | { entityType: 'conflict'; entity: ConflictEntry }
+  | { entityType: 'conflict'; entity: Conflict }
   | { entityType: 'milestone'; entity: Milestone };
 
 export function findEntity(
@@ -46,8 +40,6 @@ export function entityColor(target: TimelineEntity): string {
     case 'conflict':
       return CONFLICT_COLOR;
     case 'milestone':
-      return MILESTONE_CATEGORY_GROUP_COLORS[
-        MILESTONE_CATEGORY_TO_GROUP[target.entity.category]
-      ];
+      return MILESTONE_CATEGORY_GROUP_COLORS[target.entity.categoryGroup];
   }
 }

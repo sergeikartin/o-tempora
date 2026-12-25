@@ -1,6 +1,6 @@
 import { cleanup, render } from '@testing-library/react';
 import { afterEach, describe, expect, test } from 'vitest';
-import type { Conflict, ConflictEvent, Person } from '../../shared/types';
+import type { Conflict, Person } from '../../shared/types';
 import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
 import cmStyles from './ConflictsMilestonesLane.module.css';
 import {
@@ -58,18 +58,16 @@ const koreanWar: Conflict = {
   slug: 'Q8214',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
-  category: 'war',
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
 };
 
-const battleOfMegiddo: ConflictEvent = {
+const battleOfMegiddo: Conflict = {
   id: 'Q217799',
   slug: 'Q217799',
   name: 'Battle of Megiddo',
   at: { year: -1457 },
-  category: 'war',
   regionTags: ['western-asia'],
   fameScore: 120,
   tagline: 'ancient battle',

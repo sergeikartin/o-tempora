@@ -441,14 +441,14 @@ test('buildMilestones uses the Russian name/tagline when lang is ru and a Russia
   );
 });
 
-test('buildMilestones passes through category, regionTags, and at.year', () => {
+test('buildMilestones folds curated category into categoryGroup and preserves regionTags and at.year', () => {
   const { milestones } = buildMilestones([taggedMilestone()]);
 
   assert.deepEqual(milestones[0], {
     id: 'Q5',
     name: 'Penicillin',
     at: { year: 1928 },
-    category: 'medicine-health',
+    categoryGroup: 'science-innovation',
     regionTags: ['western-europe'],
     fameScore: 52,
     tagline: '1928 discovery of the antibiotic',

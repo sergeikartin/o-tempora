@@ -1,11 +1,6 @@
 import { expect, test } from 'vitest';
 import { today } from '../../shared/lib/date';
-import type {
-  Conflict,
-  ConflictEvent,
-  Milestone,
-  Person,
-} from '../../shared/types';
+import type { Conflict, Milestone, Person } from '../../shared/types';
 import {
   buildPersonLayout,
   compactRows,
@@ -69,7 +64,6 @@ const conflictWithEndYear: Conflict = {
   slug: 'Q8214',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
-  category: 'war',
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
@@ -82,12 +76,11 @@ const conflictZeroWidth: Conflict = {
   period: { start: { year: 1967 }, end: { year: 1967 } },
 };
 
-const battle: ConflictEvent = {
+const battle: Conflict = {
   id: 'Q217799',
   slug: 'Q217799',
   name: 'Battle of Megiddo',
   at: { year: -1457 },
-  category: 'war',
   regionTags: ['northern-america'],
   fameScore: 250,
   tagline: 'ancient battle',
@@ -98,7 +91,6 @@ test('mapConflicts maps a Conflict to a range item (isPoint: false)', () => {
   expect(item?.isPoint).toBe(false);
   expect(item?.startYear).toBe(1950);
   expect(item?.endYear).toBe(1953);
-  expect(item?.category).toBe('war');
   expect(item?.fameScore).toBe(350);
 });
 
@@ -129,14 +121,14 @@ test('mapConflicts offsets startYear/endYear within their year when period dates
   expect(item?.endYear).toBeCloseTo(1953 + 6 / 12);
 });
 
-const battleWithMonth: ConflictEvent = {
+const battleWithMonth: Conflict = {
   ...battle,
   id: 'Q9001',
   name: 'Battle with known month',
   at: { year: 1457, month: 4 },
 };
 
-test('mapConflicts offsets a ConflictEvent point within its year when at carries a month', () => {
+test('mapConflicts offsets a point Conflict within its year when at carries a month', () => {
   const [item] = mapConflicts([battleWithMonth]);
   expect(item?.startYear).toBeCloseTo(1457 + 3 / 12);
   expect(item?.endYear).toBe(item?.startYear);
@@ -147,7 +139,7 @@ const milestone: Milestone = {
   slug: 'Q11042',
   name: 'Printing press',
   at: { year: 1440 },
-  category: 'communication',
+  categoryGroup: 'science-innovation',
   regionTags: ['western-europe'],
   fameScore: 386,
   tagline: 'device for applying pressure to transfer ink onto paper',
@@ -158,7 +150,7 @@ test('mapMilestones maps a milestone to a point item at its at.year', () => {
   expect(item?.id).toBe(milestone.id);
   expect(item?.name).toBe('Printing press');
   expect(item?.startYear).toBe(1440);
-  expect(item?.category).toBe('communication');
+  expect(item?.categoryGroup).toBe('science-innovation');
   expect(item?.fameScore).toBe(386);
 });
 
@@ -179,7 +171,7 @@ const blackDeath: Milestone = {
   slug: 'Q42005',
   name: 'Black Death',
   period: { start: { year: 1346 }, end: { year: 1353 } },
-  category: 'medicine-health',
+  categoryGroup: 'science-innovation',
   regionTags: ['western-europe'],
   fameScore: 84,
   tagline: '1346-1353 pandemic in Eurasia and North Africa',

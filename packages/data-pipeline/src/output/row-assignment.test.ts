@@ -1,11 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import type {
-  Conflict,
-  ConflictEvent,
-  Milestone,
-  Person,
-} from '@o-tempora/shared-types';
+import type { Conflict, Milestone, Person } from '@o-tempora/shared-types';
 import {
   assignConflictsMilestonesRows,
   assignPersonRows,
@@ -32,12 +27,11 @@ function conflict(overrides: Partial<Conflict> = {}): Conflict {
     slug: 'Q8214',
     name: 'Korean War',
     period: { start: { year: 1950 }, end: { year: 1953 } },
-    category: 'war',
     regionTags: [],
     fameScore: 80,
     tagline: 'war on the Korean peninsula',
     ...overrides,
-  };
+  } as Conflict;
 }
 
 function milestone(overrides: Partial<Milestone> = {}): Milestone {
@@ -46,12 +40,12 @@ function milestone(overrides: Partial<Milestone> = {}): Milestone {
     slug: 'Q11042',
     name: 'Printing press',
     at: { year: 1440 },
-    category: 'communication',
+    categoryGroup: 'science-innovation',
     regionTags: [],
     fameScore: 80,
     tagline: 'device for applying pressure to transfer ink onto paper',
     ...overrides,
-  };
+  } as Milestone;
 }
 
 test('assignRows places two non-overlapping intervals in the same row', () => {
@@ -242,13 +236,12 @@ test('assignConflictsMilestonesRows packs a non-overlapping Conflict and Milesto
   assert.equal(rows.get(conflict().id), rows.get(milestone().id));
 });
 
-test('assignConflictsMilestonesRows gives an overlapping, more-famous ConflictEvent priority over a Milestone', () => {
-  const battle: ConflictEvent = {
+test('assignConflictsMilestonesRows gives an overlapping, more-famous point Conflict priority over a Milestone', () => {
+  const battle: Conflict = {
     id: 'Q-battle',
     slug: 'Q-battle',
     name: 'Battle',
     at: { year: 1440 },
-    category: 'war',
     regionTags: [],
     fameScore: 95,
     tagline: 'a battle',

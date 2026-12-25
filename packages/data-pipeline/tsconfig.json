@@ -16,11 +16,13 @@
     "types": ["node"]
   },
   "include": [
+    "src/curated-categories.ts",
     "src/data-dir.ts",
     "src/data-marks.d.ts",
     "src/fetch/**/*.ts",
     "src/transform/**/*.ts",
     "src/output/**/*.ts",
+    "src/profile-model/**/*.ts",
     "src/profiles/**/*.ts"
   ]
 }

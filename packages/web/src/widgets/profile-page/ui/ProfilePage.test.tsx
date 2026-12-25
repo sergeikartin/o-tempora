@@ -74,7 +74,6 @@ const DATASET: MarkDataset = {
       name: 'Italian Wars',
       fameScore: 88,
       tagline: 'Series of conflicts in Italy',
-      category: 'war',
       regionTags: ['southern-europe'],
       period: { start: { year: 1494 }, end: { year: 1559 } },
     },
@@ -199,7 +198,7 @@ test('clicking an unprofiled peer or World Event toggles an inline peek with Ope
   );
 });
 
-test('renders Conflict Profile Page with People Alive Then grouped by Occupation Domain and part-of-conflict badge', () => {
+test('renders Conflict Profile Page with People Alive Then grouped by Occupation Domain', () => {
   const conflict = DATASET.conflicts[0];
   expect(conflict).toBeDefined();
   if (!conflict) return;
@@ -213,7 +212,6 @@ test('renders Conflict Profile Page with People Alive Then grouped by Occupation
         name: 'Battle of Marignano',
         fameScore: 76,
         tagline: 'Battle in 1515',
-        category: 'war',
         regionTags: ['southern-europe'],
         at: { year: 1515 },
       },
@@ -251,7 +249,6 @@ test('smoothly scrolls the World Events lane when hovering an event hidden below
       name: `War ${i}`,
       fameScore: 95 - i,
       tagline: `Conflict ${i}`,
-      category: 'war' as const,
       regionTags: ['southern-europe' as const],
       period: { start: { year: 1460 }, end: { year: 1510 } },
     })),

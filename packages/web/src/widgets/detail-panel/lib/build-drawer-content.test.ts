@@ -1,10 +1,5 @@
 import { expect, test } from 'vitest';
-import type {
-  Conflict,
-  ConflictEvent,
-  Milestone,
-  Person,
-} from '../../../shared/types';
+import type { Conflict, Milestone, Person } from '../../../shared/types';
 import { buildDrawerContent } from './build-drawer-content';
 
 const napoleon: Person = {
@@ -23,18 +18,16 @@ const koreanWar: Conflict = {
   slug: 'Q8214',
   name: 'Korean War',
   period: { start: { year: 1950, month: 6 }, end: { year: 1953, month: 7 } },
-  category: 'war',
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
 };
 
-const battle: ConflictEvent = {
+const battle: Conflict = {
   id: 'Q46341',
   slug: 'Q46341',
   name: 'Battle of Gettysburg',
   at: { year: 1863, month: 7 },
-  category: 'war',
   regionTags: ['northern-america'],
   fameScore: 250,
   tagline: 'major battle of the American Civil War',
@@ -45,7 +38,7 @@ const printingPress: Milestone = {
   slug: 'Q11042',
   name: 'Printing press',
   at: { year: 1440 },
-  category: 'communication',
+  categoryGroup: 'science-innovation',
   regionTags: ['western-europe'],
   fameScore: 386,
   tagline: 'device for applying pressure to transfer ink onto paper',
@@ -88,7 +81,7 @@ test('Milestone: dateLine is at.year only (year precision)', () => {
 test('Milestone: approximate date is prefixed with "~"', () => {
   const content = buildDrawerContent({
     entityType: 'milestone',
-    entity: { ...printingPress, at: { year: -138 }, approximateDate: true },
+    entity: { ...printingPress, at: { year: -138, approximate: true } },
   });
   expect(content.dateLine).toBe('~139 BCE');
 });
@@ -98,7 +91,7 @@ const blackDeath: Milestone = {
   slug: 'Q42005',
   name: 'Black Death',
   period: { start: { year: 1346 }, end: { year: 1353 } },
-  category: 'medicine-health',
+  categoryGroup: 'science-innovation',
   regionTags: ['western-europe'],
   fameScore: 84,
   tagline: '1346-1353 pandemic in Eurasia and North Africa',

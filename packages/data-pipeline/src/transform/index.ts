@@ -1,11 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import type { Region } from '@o-tempora/shared-types';
 import type {
   ConflictCategory,
   MilestoneCategory,
-  Region,
-} from '@o-tempora/shared-types';
+} from '../curated-categories.ts';
 import {
   validateEnrichedConflictsFile,
   validateEnrichedMilestonesFile,

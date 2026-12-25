@@ -3,7 +3,7 @@ import {
   formatYearMonthRange,
 } from '../../../shared/lib/date';
 import type { TimelineEntity } from '../../../shared/lib/entity';
-import type { ConflictEntry, Milestone, Person } from '../../../shared/types';
+import type { Conflict, Milestone, Person } from '../../../shared/types';
 
 export interface DrawerContent {
   name: string;
@@ -20,9 +20,7 @@ function personContent(person: Person): DrawerContent {
   };
 }
 
-function approximateDateLine(
-  entry: ConflictEntry | Milestone,
-): string | undefined {
+function approximateDateLine(entry: Conflict | Milestone): string | undefined {
   if ('at' in entry)
     return entry.at.approximate ? formatYearMonth(entry.at) : undefined;
   const { start, end } = entry.period;
@@ -30,7 +28,7 @@ function approximateDateLine(
   return end ? formatYearMonthRange(start, end) : formatYearMonth(start);
 }
 
-function conflictEntryContent(entry: ConflictEntry): DrawerContent {
+function conflictContent(entry: Conflict): DrawerContent {
   return {
     name: entry.name,
     dateLine: approximateDateLine(entry),
@@ -44,10 +42,7 @@ function milestoneContent(milestone: Milestone): DrawerContent {
     dateLine:
       'period' in milestone
         ? approximateDateLine(milestone)
-        : formatYearMonth({
-            ...milestone.at,
-            approximate: milestone.at.approximate ?? milestone.approximateDate,
-          }),
+        : formatYearMonth(milestone.at),
     tagline: milestone.tagline,
   };
 }
@@ -57,7 +52,7 @@ export function buildDrawerContent(selected: TimelineEntity): DrawerContent {
     case 'person':
       return personContent(selected.entity);
     case 'conflict':
-      return conflictEntryContent(selected.entity);
+      return conflictContent(selected.entity);
     case 'milestone':
       return milestoneContent(selected.entity);
   }

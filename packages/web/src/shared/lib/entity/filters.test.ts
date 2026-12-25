@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import type { ConflictsMilestonesFilterValue } from '../../config';
-import type { MilestoneCategory, Region } from '../../types';
+import type { MilestoneCategoryGroup, Region } from '../../types';
 import {
   filterByFameScore,
   filterByMilestoneCategoryGroup,
@@ -111,20 +111,20 @@ test('filterByRegion excludes an item with no region tags once a filter is activ
 // values), applied differently per lane.
 interface MilestoneGroupFixture {
   id: string;
-  category: MilestoneCategory;
+  categoryGroup: MilestoneCategoryGroup;
 }
 
 test('filterByMilestoneCategoryGroup returns items unchanged when no values are selected', () => {
   const items: MilestoneGroupFixture[] = [
-    { id: 'a', category: 'science-theory' },
+    { id: 'a', categoryGroup: 'science-innovation' },
   ];
   expect(filterByMilestoneCategoryGroup(items, [])).toEqual(items);
 });
 
 test('filterByMilestoneCategoryGroup excludes items from a non-selected group', () => {
   const items: MilestoneGroupFixture[] = [
-    { id: 'a', category: 'science-theory' }, // science-innovation
-    { id: 'b', category: 'commerce-finance' }, // social-culture
+    { id: 'a', categoryGroup: 'science-innovation' },
+    { id: 'b', categoryGroup: 'social-culture' },
   ];
   expect(
     filterByMilestoneCategoryGroup(items, ['science-innovation']).map(
@@ -135,9 +135,9 @@ test('filterByMilestoneCategoryGroup excludes items from a non-selected group', 
 
 test('filterByMilestoneCategoryGroup unions multiple selected groups (OR)', () => {
   const items: MilestoneGroupFixture[] = [
-    { id: 'a', category: 'science-theory' }, // science-innovation
-    { id: 'b', category: 'commerce-finance' }, // social-culture
-    { id: 'c', category: 'law-jurisprudence' }, // social-culture
+    { id: 'a', categoryGroup: 'science-innovation' },
+    { id: 'b', categoryGroup: 'social-culture' },
+    { id: 'c', categoryGroup: 'social-culture' },
   ];
   expect(
     filterByMilestoneCategoryGroup(items, [
@@ -149,7 +149,7 @@ test('filterByMilestoneCategoryGroup unions multiple selected groups (OR)', () =
 
 test("filterByMilestoneCategoryGroup ignores a selected 'conflicts' sentinel — never matches a MilestoneCategoryGroup", () => {
   const items: MilestoneGroupFixture[] = [
-    { id: 'a', category: 'science-theory' },
+    { id: 'a', categoryGroup: 'science-innovation' },
   ];
   const selectedValues: ConflictsMilestonesFilterValue[] = ['conflicts'];
   expect(filterByMilestoneCategoryGroup(items, selectedValues)).toEqual([]);

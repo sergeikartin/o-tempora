@@ -1,14 +1,13 @@
-import {
-  type ConflictEntry,
-  type MarkDataset,
-  MILESTONE_CATEGORY_TO_GROUP,
-  type Milestone,
-  type MilestoneCategoryGroup,
-  type OccupationDomain,
-  type Person,
-  type Profile,
-  type ProfileConnection,
-  type Region,
+import type {
+  Conflict,
+  MarkDataset,
+  Milestone,
+  MilestoneCategoryGroup,
+  OccupationDomain,
+  Person,
+  Profile,
+  ProfileConnection,
+  Region,
 } from '@o-tempora/shared-types';
 import {
   DOMAIN_LABELS,
@@ -116,7 +115,7 @@ export interface ConnectedEntityItem {
 
 export interface ProfileEnvironment {
   subjectType: TimelineEntity['entityType'];
-  subject: Person | ConflictEntry | Milestone;
+  subject: Person | Conflict | Milestone;
   categoryLabel: string;
   birthYear: number;
   deathYear: number;
@@ -150,7 +149,7 @@ function formatAgeSpan(startAge: number, endAge: number): string {
     : m.profileAgeRange({ start: s, end: e });
 }
 
-function formatEntitySpan(entity: Person | ConflictEntry | Milestone): string {
+function formatEntitySpan(entity: Person | Conflict | Milestone): string {
   const span = entitySpan(entity);
   if (span.isPoint) {
     return formatYearMonth({
@@ -232,14 +231,12 @@ export function buildProfileEnvironment(
       ? DOMAIN_LABELS[subjectRef.entity.occupationDomain]
       : subjectType === 'conflict'
         ? m.profileEventConflict()
-        : MILESTONE_CATEGORY_GROUP_LABELS[
-            MILESTONE_CATEGORY_TO_GROUP[subjectRef.entity.category]
-          ];
+        : MILESTONE_CATEGORY_GROUP_LABELS[subjectRef.entity.categoryGroup];
 
   // Index all entities by slug for connection/backlink lookup.
   const personBySlug = new Map<string, Person>();
   for (const p of dataset.people) personBySlug.set(p.slug, p);
-  const conflictBySlug = new Map<string, ConflictEntry>();
+  const conflictBySlug = new Map<string, Conflict>();
   for (const c of dataset.conflicts) conflictBySlug.set(c.slug, c);
   const milestoneBySlug = new Map<string, Milestone>();
   for (const ms of dataset.milestones) milestoneBySlug.set(ms.slug, ms);
@@ -443,7 +440,7 @@ export function buildProfileEnvironment(
     const overlapStart = Math.max(startYear, bounds.start.year);
     const overlapEnd = Math.min(endYear, bounds.end.year);
     const isNearby = sharesRegion(subjectRegions, milestone.regionTags);
-    const milestoneGroup = MILESTONE_CATEGORY_TO_GROUP[milestone.category];
+    const milestoneGroup = milestone.categoryGroup;
     const connection = connMap.get(milestone.slug);
     const relevanceScore =
       milestone.fameScore +

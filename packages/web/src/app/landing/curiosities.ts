@@ -5,11 +5,7 @@ import {
 } from '../../shared/config';
 import type { ProfileAnchor } from '../../shared/lib/entity';
 import { m } from '../../shared/paraglide/messages.js';
-import {
-  MILESTONE_CATEGORY_TO_GROUP,
-  type MilestoneCategory,
-  type YearMonth,
-} from '../../shared/types';
+import type { MilestoneCategoryGroup, YearMonth } from '../../shared/types';
 
 // Each Curiosity is a documented connection drawn the way the timeline draws it.
 // Dates mirror the published dataset to the month (curiosities.test.ts
@@ -69,7 +65,7 @@ const conflict = (
 
 const milestone = (
   slug: string,
-  category: MilestoneCategory,
+  categoryGroup: MilestoneCategoryGroup,
   label: () => string,
   start: YearMonth,
 ): CuriosityMark => ({
@@ -77,7 +73,7 @@ const milestone = (
   kind: 'milestone',
   label,
   start,
-  color: MILESTONE_CATEGORY_GROUP_COLORS[MILESTONE_CATEGORY_TO_GROUP[category]],
+  color: MILESTONE_CATEGORY_GROUP_COLORS[categoryGroup],
 });
 
 export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
@@ -99,7 +95,7 @@ export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
       ),
       milestone(
         'year-without-a-summer',
-        'environment-geology',
+        'social-culture',
         m['landingMark.year-without-a-summer'],
         { year: 1816 },
       ),
@@ -155,7 +151,7 @@ export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
       ),
       milestone(
         'first-household-refrigerator',
-        'energy-industry',
+        'science-innovation',
         m['landingMark.first-household-refrigerator'],
         { year: 1913 },
       ),
@@ -254,7 +250,7 @@ export const CURIOSITIES: readonly [Curiosity, ...Curiosity[]] = [
       ),
       milestone(
         'discovery-of-x-rays',
-        'science-theory',
+        'science-innovation',
         m['landingMark.discovery-of-x-rays'],
         { year: 1895, month: 11 },
       ),

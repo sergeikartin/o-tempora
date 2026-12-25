@@ -2,7 +2,7 @@ import {
   APPROX_BAR_TAIL_PX,
   APPROX_POINT_LABEL_OFFSET_PX,
   APPROX_POINT_TAIL_PX,
-  type ConflictEntry,
+  type Conflict,
   estimateLabelWidthPx,
   type Milestone,
   type Period,
@@ -161,7 +161,7 @@ function pointInterval(
 }
 
 function eventInterval(
-  entry: ConflictEntry | Milestone,
+  entry: Conflict | Milestone,
   altNames: AltNames,
 ): RowInterval {
   const isPeriod = 'period' in entry;
@@ -172,14 +172,11 @@ function eventInterval(
   const altName = altNames.get(entry.id);
 
   if (!isPeriod) {
-    const approximate =
-      entry.at.approximate ??
-      ('approximateDate' in entry ? entry.approximateDate : undefined);
     const { start, end } = pointInterval(
       entry.name,
       altName,
       startYear,
-      approximate,
+      entry.at.approximate,
     );
     return {
       id: entry.id,
@@ -213,9 +210,9 @@ function eventInterval(
 // ConflictsMilestonesLane renders both in one row space, so their permanent
 // rows are assigned together, not per lane.
 export function assignConflictsMilestonesRows(
-  conflicts: ConflictEntry[],
+  conflicts: Conflict[],
   milestones: Milestone[],
-  localizedConflicts: ConflictEntry[] = [],
+  localizedConflicts: Conflict[] = [],
   localizedMilestones: Milestone[] = [],
 ): Map<string, number> {
   const altNames = altNamesById([

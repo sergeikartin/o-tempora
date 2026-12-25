@@ -8,7 +8,7 @@ import {
 import { formatYear } from '../../shared/lib/date';
 import { useMeasuredWidthPx } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
-import type { ConflictEntry, Milestone, Person } from '../../shared/types';
+import type { Conflict, Milestone, Person } from '../../shared/types';
 import styles from './Minimap.module.css';
 import {
   centuryStripTicks,
@@ -34,7 +34,7 @@ interface MinimapProps {
   // fame-score change, so it reflects the visible entity set
   // (web/docs/adr/0004).
   people: Person[];
-  conflicts: ConflictEntry[];
+  conflicts: Conflict[];
   milestones: Milestone[];
   // Resolves an id set to its rows, with the same resolvers PeopleLane and
   // ConflictsMilestonesLane use (map-to-items.ts's computeRowAssignment), called

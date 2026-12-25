@@ -6,7 +6,7 @@ import {
   type ConflictCategory,
   MILESTONE_CATEGORIES,
   type MilestoneCategory,
-} from '@o-tempora/shared-types';
+} from '../curated-categories.ts';
 import { parseIsoYear, parseMonthIfKnown } from '../transform/wikidata-date.ts';
 import { type Lane, parseLaneFlag } from './lane.ts';
 import {

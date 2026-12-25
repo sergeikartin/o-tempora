@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import type { ConflictEntry, Person } from '../../types';
+import type { Conflict, Person } from '../../types';
 import { entitySpan, isKeyMomentSpan } from './span';
 
 test('entitySpan runs a living person to the current year', () => {
@@ -17,7 +17,7 @@ test('entitySpan runs a living person to the current year', () => {
 test('entitySpan runs an ongoing Period (absent end) to the current year', () => {
   const ongoing = {
     period: { start: { year: 2014, month: 2 } },
-  } as unknown as ConflictEntry;
+  } as unknown as Conflict;
   expect(entitySpan(ongoing, 2026)).toEqual({
     start: { year: 2014, month: 2 },
     end: { year: 2026 },

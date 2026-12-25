@@ -1,45 +1,3 @@
-// Battles, sieges and treaties can be nested Conflict entries without becoming Conflict Categories.
-export const CONFLICT_CATEGORIES = [
-  'war',
-  'military-operation',
-  'revolution',
-  'rebellion',
-  'coup-d-etat',
-  'war-of-independence',
-] as const;
-
-export type ConflictCategory = (typeof CONFLICT_CATEGORIES)[number];
-
-// Milestones lane's taxonomy, taken verbatim from the hand-curated source's
-// `meta.categories` (data-pipeline/data/raw/milestones-curated.raw.json).
-// Disjoint from ConflictCategory, even where names might coincide.
-export const MILESTONE_CATEGORIES = [
-  'science-theory',
-  'medicine-health',
-  'public-health',
-  'communication',
-  'media-culture',
-  'transportation',
-  'infrastructure',
-  'landmarks',
-  'everyday-technology',
-  'food-agriculture',
-  'expedition',
-  'energy-industry',
-  'society-administration',
-  'culture-arts',
-  'religion-mythology',
-  'environment-geology',
-  'commerce-finance',
-  'social-movements',
-  'sports-entertainment',
-  'philosophy-education',
-  'law-jurisprudence',
-  'archaeology-anthropology',
-] as const;
-
-export type MilestoneCategory = (typeof MILESTONE_CATEGORIES)[number];
-
 // These groups drive the Milestones palette and the Filters Panel. See docs/adr/0002-milestone-category-group-conflicts-blanket-toggle.md.
 export const MILESTONE_CATEGORY_GROUPS = [
   'science-innovation',
@@ -47,35 +5,6 @@ export const MILESTONE_CATEGORY_GROUPS = [
 ] as const;
 
 export type MilestoneCategoryGroup = (typeof MILESTONE_CATEGORY_GROUPS)[number];
-
-export const MILESTONE_CATEGORY_TO_GROUP: Record<
-  MilestoneCategory,
-  MilestoneCategoryGroup
-> = {
-  'science-theory': 'science-innovation',
-  'medicine-health': 'science-innovation',
-  communication: 'science-innovation',
-  transportation: 'science-innovation',
-  'everyday-technology': 'science-innovation',
-  'food-agriculture': 'science-innovation',
-  'energy-industry': 'science-innovation',
-
-  'public-health': 'social-culture',
-  'media-culture': 'social-culture',
-  landmarks: 'social-culture',
-  infrastructure: 'social-culture',
-  expedition: 'social-culture',
-  'society-administration': 'social-culture',
-  'culture-arts': 'social-culture',
-  'religion-mythology': 'social-culture',
-  'environment-geology': 'social-culture',
-  'commerce-finance': 'social-culture',
-  'social-movements': 'social-culture',
-  'sports-entertainment': 'social-culture',
-  'philosophy-education': 'social-culture',
-  'law-jurisprudence': 'social-culture',
-  'archaeology-anthropology': 'social-culture',
-};
 
 // UN M49 subregions. Map historical polities to present-day territory, and tag
 // People by the present-day location of their birth and death.
@@ -134,7 +63,7 @@ export interface Period {
   end?: YearMonth;
 }
 
-export interface PointInTime {
+interface PointInTime {
   at: YearMonth;
 }
 
@@ -167,7 +96,7 @@ export const DETAIL_BUCKET_COUNT = 16;
 // Root-level URL segments reserved for app routes, static assets, and 2-letter
 // locale prefixes. No entity slug may collide with these because Profile Pages
 // live at `/<slug>/` and `/<locale>/<slug>/`.
-export const RESERVED_ROOT_SLUGS: ReadonlySet<string> = new Set([
+const RESERVED_ROOT_SLUGS: ReadonlySet<string> = new Set([
   'timeline',
   'assets',
   'profiles',
@@ -194,7 +123,7 @@ export function detailBucketForSlug(slug: string): string {
   return ((hash >>> 0) % DETAIL_BUCKET_COUNT).toString(16);
 }
 
-export interface TimelineEntry {
+interface TimelineEntry {
   id: string;
   // Derived from the English name at build time. Entity Links need one globally
   // unique slug across all lanes and locales.
@@ -226,7 +155,7 @@ export type DetailBucket = Record<string, EntityDetails>;
 
 export interface MarkDataset {
   people: Person[];
-  conflicts: ConflictEntry[];
+  conflicts: Conflict[];
   milestones: Milestone[];
 }
 
@@ -242,7 +171,7 @@ export interface ProfileKeyMoment {
   endYear?: number;
 }
 
-export interface ProfileInterestingFact {
+interface ProfileInterestingFact {
   text: string;
   isLegend: boolean;
   sourceUrl?: string;
@@ -284,35 +213,29 @@ export interface Person extends TimelineEntry {
   lifespan: Period;
 }
 
-// Any Conflict Category can produce a period or a point. The date claims determine the shape.
-export interface Conflict extends TimelineEntry {
-  category: ConflictCategory;
+// Date claims determine whether a Conflict occupies a period or a point.
+interface ConflictPeriod extends TimelineEntry {
   regionTags: Region[];
   period: Period;
 }
 
-export interface ConflictEvent extends TimelineEntry, PointInTime {
-  category: ConflictCategory;
+interface ConflictPoint extends TimelineEntry, PointInTime {
   regionTags: Region[];
 }
 
-export type ConflictEntry = Conflict | ConflictEvent;
+export type Conflict = ConflictPeriod | ConflictPoint;
 
-// A Milestone’s category is curator-assigned. Its date claims determine whether
-// it occupies a period or a point.
+// Date claims determine whether a Milestone occupies a period or a point.
+// Curated leaf categories fold into `categoryGroup` at dataset build time.
 interface MilestonePeriod extends TimelineEntry {
-  category: MilestoneCategory;
+  categoryGroup: MilestoneCategoryGroup;
   regionTags: Region[];
-  approximateDate?: true;
   period: Period;
 }
 
 interface MilestonePoint extends TimelineEntry, PointInTime {
-  category: MilestoneCategory;
+  categoryGroup: MilestoneCategoryGroup;
   regionTags: Region[];
-  // The date is a scholarly estimate rather than a recorded one; the UI
-  // prefixes it with "~".
-  approximateDate?: true;
 }
 
 export type Milestone = MilestonePeriod | MilestonePoint;
@@ -336,8 +259,8 @@ export const POINT_LABEL_OFFSET_PX = 13;
 export const APPROX_BAR_TAIL_PX = 20;
 export const APPROX_POINT_TAIL_PX = 22;
 export const APPROX_POINT_LABEL_OFFSET_PX = 28;
-export const MARK_LABEL_WRAP_WIDTH_PX = 140;
-export const MARK_LABEL_MAX_LINES = 2;
+const MARK_LABEL_WRAP_WIDTH_PX = 140;
+const MARK_LABEL_MAX_LINES = 2;
 
 // The pipeline’s row packing and the Minimap share this scale so the curve
 // reflects the assigned rows. It matches the default view at the fallback width.

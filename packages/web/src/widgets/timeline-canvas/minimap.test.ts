@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest';
 import { PAN_MIN_YEAR } from '../../shared/config';
 import { centuryBoundariesInRange, today } from '../../shared/lib/date';
-import type { ConflictEntry, Milestone, Person } from '../../shared/types';
+import type { Conflict, Milestone, Person } from '../../shared/types';
 import { computeRowAssignment } from './map-to-items';
 import {
   centuryTicksInRange,
@@ -17,7 +17,7 @@ const REFERENCE_PIXELS_PER_YEAR = 8;
 // the entire, unfiltered set every time.
 function profileFor(
   people: Person[],
-  conflicts: ConflictEntry[],
+  conflicts: Conflict[],
   milestones: Milestone[],
 ) {
   const { personRowFor, eventsRowFor } = computeRowAssignment(
@@ -102,23 +102,22 @@ test('computeDensityProfile raises People depth to 2 where two lifespans overlap
 });
 
 test("computeDensityProfile's eventsDepth reflects the merged Conflicts+Milestones row packing, not two independent series", () => {
-  const conflict = {
+  const conflict: Conflict = {
     id: 'c1',
     slug: 'c1',
     name: 'War',
     period: { start: { year: 1500 }, end: { year: 1510 } },
-    category: 'war' as const,
     regionTags: [],
     fameScore: 90,
     tagline: '',
     row: 0,
   };
-  const milestone = {
+  const milestone: Milestone = {
     id: 'm1',
     slug: 'm1',
     name: 'Invention',
     at: { year: 1503 },
-    category: 'science-theory' as const,
+    categoryGroup: 'science-innovation',
     regionTags: [],
     fameScore: 90,
     tagline: '',

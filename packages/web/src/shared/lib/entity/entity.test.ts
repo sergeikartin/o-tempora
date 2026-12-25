@@ -4,12 +4,7 @@ import {
   DOMAIN_COLORS,
   MILESTONE_CATEGORY_GROUP_COLORS,
 } from '../../config';
-import type {
-  ConflictEntry,
-  MarkDataset,
-  Milestone,
-  Person,
-} from '../../types';
+import type { Conflict, MarkDataset, Milestone, Person } from '../../types';
 import { entityColor, findEntity, type TimelineEntity } from './entity';
 
 const person: Person = {
@@ -23,12 +18,11 @@ const person: Person = {
   tagline: 'English mathematician',
 };
 
-const conflict: ConflictEntry = {
+const conflict: Conflict = {
   id: 'c1',
   slug: 'korean-war',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
-  category: 'war',
   regionTags: ['eastern-asia'],
   fameScore: 90,
   tagline: 'War on the Korean peninsula',
@@ -39,7 +33,7 @@ const milestone: Milestone = {
   slug: 'printing-press',
   name: 'Printing press',
   at: { year: 1440 },
-  category: 'communication',
+  categoryGroup: 'science-innovation',
   regionTags: ['western-europe'],
   fameScore: 98,
   tagline: 'Movable type printing',

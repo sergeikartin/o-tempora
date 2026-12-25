@@ -1,8 +1,8 @@
+import type { Region } from '@o-tempora/shared-types';
 import type {
   ConflictCategory,
   MilestoneCategory,
-  Region,
-} from '@o-tempora/shared-types';
+} from '../curated-categories.ts';
 import { REGION_CATEGORIES } from './region-categories.ts';
 
 export interface MilestoneTags {

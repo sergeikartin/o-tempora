@@ -4,7 +4,7 @@ import {
   buildActiveFilters,
   EMPTY_FILTER_SELECTION,
 } from '../../shared/lib/entity';
-import type { ConflictEntry, Milestone, Person } from '../../shared/types';
+import type { Conflict, Milestone, Person } from '../../shared/types';
 import * as mapToItems from './map-to-items';
 import { zoomIn } from './options';
 import { TimelineCanvas } from './TimelineCanvas';
@@ -32,13 +32,12 @@ const aristotle: Person = {
 
 const fixturePeople: Person[] = [aristotle];
 
-const fixtureConflicts: ConflictEntry[] = [
+const fixtureConflicts: Conflict[] = [
   {
     id: 'Q8663',
     slug: 'Q8663',
     name: 'Korean War',
     period: { start: { year: 1950 }, end: { year: 1953 } },
-    category: 'war',
     regionTags: ['eastern-asia'],
     fameScore: 143,
     tagline: 'war between North and South Korea, 1950–1953',
@@ -51,7 +50,7 @@ const fixtureMilestones: Milestone[] = [
     slug: 'Q2736',
     name: 'association football',
     at: { year: 1863 },
-    category: 'everyday-technology',
+    categoryGroup: 'science-innovation',
     regionTags: [],
     fameScore: 296,
     tagline: 'sport that is practiced between two teams of eleven players',

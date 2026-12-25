@@ -9,9 +9,7 @@ import {
 } from '../../shared/config';
 import { today } from '../../shared/lib/date';
 import {
-  MILESTONE_CATEGORIES,
   MILESTONE_CATEGORY_GROUPS,
-  MILESTONE_CATEGORY_TO_GROUP,
   OCCUPATION_DOMAINS,
   REFERENCE_SCALE_PIXELS_PER_YEAR,
 } from '../../shared/types';
@@ -27,7 +25,6 @@ import {
   defaultPixelsPerYear,
   inertiaStep,
   keyPanStepPx,
-  MILESTONE_CATEGORY_COLORS,
   pinchCenterYear,
   pinchPixelsPerYear,
   pixelsPerYearBounds,
@@ -171,45 +168,14 @@ test('DOMAIN_COLORS has one entry per OccupationDomain, no duplicate hex values'
   expect(new Set(values).size).toBe(values.length);
 });
 
-test('CONFLICT_COLOR is a single flat color, distinct from every MILESTONE_CATEGORY_COLORS hue', () => {
-  const milestoneValues = MILESTONE_CATEGORIES.map(
-    (category) => MILESTONE_CATEGORY_COLORS[category],
+test('CONFLICT_COLOR is a single flat color, distinct from both MILESTONE_CATEGORY_GROUP_COLORS hues', () => {
+  const milestoneValues = MILESTONE_CATEGORY_GROUPS.map(
+    (group) => MILESTONE_CATEGORY_GROUP_COLORS[group],
   );
   expect(CONFLICT_COLOR).toBeTruthy();
+  expect(milestoneValues).toHaveLength(2);
+  expect(new Set(milestoneValues).size).toBe(2);
   expect(milestoneValues).not.toContain(CONFLICT_COLOR);
-});
-
-test('MILESTONE_CATEGORY_COLORS has one entry per MilestoneCategory, folded into exactly 2 group hexes', () => {
-  const values = MILESTONE_CATEGORIES.map(
-    (category) => MILESTONE_CATEGORY_COLORS[category],
-  );
-  expect(values).toHaveLength(MILESTONE_CATEGORIES.length);
-  expect(values.every(Boolean)).toBe(true);
-  // "Ledger & Ink" folds the 21-category taxonomy into 2 legible color
-  // groups (Science & Innovation / Society & Culture) — duplicate hex
-  // across categories is the intended design, not an accident, so this
-  // asserts the fold lands on exactly 2 distinct hexes rather than the old
-  // one-hue-per-category invariant.
-  expect(new Set(values).size).toBe(2);
-});
-
-test('MILESTONE_CATEGORY_COLORS is derived from MILESTONE_CATEGORY_TO_GROUP + MILESTONE_CATEGORY_GROUP_COLORS', () => {
-  for (const category of MILESTONE_CATEGORIES) {
-    const group = MILESTONE_CATEGORY_TO_GROUP[category];
-    expect(MILESTONE_CATEGORY_COLORS[category]).toBe(
-      MILESTONE_CATEGORY_GROUP_COLORS[group],
-    );
-  }
-});
-
-test('MILESTONE_CATEGORY_TO_GROUP covers every MilestoneCategory, resolving to exactly one of the 2 groups', () => {
-  for (const category of MILESTONE_CATEGORIES) {
-    expect(MILESTONE_CATEGORY_GROUPS).toContain(
-      MILESTONE_CATEGORY_TO_GROUP[category],
-    );
-  }
-  const coveredCategories = new Set(Object.keys(MILESTONE_CATEGORY_TO_GROUP));
-  expect(coveredCategories.size).toBe(MILESTONE_CATEGORIES.length);
 });
 
 test('zoomAnimationGroupTransform: sx is the ratio of current to start pixelsPerYear', () => {

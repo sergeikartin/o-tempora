@@ -2,12 +2,7 @@ import { use, useCallback, useEffect, useMemo, useState } from 'react';
 import type { DetailLevelId } from '../shared/config';
 import { logError } from '../shared/lib/log-error';
 import { getLocale } from '../shared/paraglide/runtime.js';
-import type {
-  ConflictEntry,
-  MarkDataset,
-  Milestone,
-  Person,
-} from '../shared/types';
+import type { Conflict, MarkDataset, Milestone, Person } from '../shared/types';
 
 export type LocaleDatasets = MarkDataset;
 export type ExtendedDatasetStatus = 'loading' | 'ready' | 'failed';
@@ -27,13 +22,13 @@ export interface DatasetLoader {
 // A tripwire for schema drift between the pipeline's output and the frontend:
 // a missing id or non-finite year would otherwise crash deep inside D3
 // rendering with no clear cause.
-function primaryYear(entry: Person | ConflictEntry | Milestone): unknown {
+function primaryYear(entry: Person | Conflict | Milestone): unknown {
   if ('lifespan' in entry) return entry.lifespan.start.year;
   if ('period' in entry) return entry.period.start.year;
   return entry.at.year;
 }
 
-export function validateEntries<T extends Person | ConflictEntry | Milestone>(
+export function validateEntries<T extends Person | Conflict | Milestone>(
   entries: T[],
   entityType: string,
 ): T[] {

@@ -8,7 +8,7 @@ import {
 import { resolve } from 'node:path';
 import { BUILT_DATA_DIR } from '@o-tempora/data-pipeline/data-dir';
 import {
-  type ConflictEntry,
+  type Conflict,
   isReservedRootSlug,
   type MarkDataset,
   type Milestone,
@@ -78,7 +78,7 @@ export function parseProfilePath(
   return { locale, slug };
 }
 
-function extractShellYears(entry: Person | ConflictEntry | Milestone): {
+function extractShellYears(entry: Person | Conflict | Milestone): {
   startYear: number;
   endYear?: number;
 } {
@@ -107,7 +107,7 @@ export function loadProfiledEntities(
     const file = resolve(dataDir, `marks.${tier}${suffix}.json`);
     if (!existsSync(file)) continue;
     const dataset = JSON.parse(readFileSync(file, 'utf8')) as MarkDataset;
-    const allEntries: Array<Person | ConflictEntry | Milestone> = [
+    const allEntries: Array<Person | Conflict | Milestone> = [
       ...dataset.people,
       ...dataset.conflicts,
       ...dataset.milestones,

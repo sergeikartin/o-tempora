@@ -33,7 +33,7 @@ import {
 import { trackEvent } from '../../shared/lib/track-event';
 import { useIsMobileViewport } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
-import type { ConflictEntry, Milestone, Person } from '../../shared/types';
+import type { Conflict, Milestone, Person } from '../../shared/types';
 import { LaneCaption, YearAxis, ZebraLayer } from '../../shared/ui';
 import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
 import { FocusRange } from './FocusRange';
@@ -108,7 +108,7 @@ function periodBucket(year: number): string {
 
 interface TimelineCanvasProps {
   people: Person[];
-  conflicts: ConflictEntry[];
+  conflicts: Conflict[];
   milestones: Milestone[];
   filters: ActiveFilters;
   onEntityClick: (ref: SelectedEntityRef) => void;

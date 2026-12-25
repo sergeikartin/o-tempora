@@ -1,5 +1,5 @@
 import type {
-  ConflictEntry,
+  Conflict,
   Milestone,
   Person,
   ProfileKeyMoment,
@@ -18,7 +18,7 @@ export interface EntitySpan {
   isOngoing: boolean;
 }
 
-export type SpannedEntity = Person | ConflictEntry | Milestone;
+export type SpannedEntity = Person | Conflict | Milestone;
 
 export function entitySpan(
   entity: SpannedEntity,
@@ -34,13 +34,7 @@ export function entitySpan(
       isOngoing: end === undefined,
     };
   }
-  const at =
-    'approximateDate' in entity &&
-    entity.approximateDate &&
-    !entity.at.approximate
-      ? { ...entity.at, approximate: true as const }
-      : entity.at;
-  return { start: at, end: at, isPoint: true, isOngoing: false };
+  return { start: entity.at, end: entity.at, isPoint: true, isOngoing: false };
 }
 
 // A Key Moment spanning multiple astronomical years (parsed at build time) is

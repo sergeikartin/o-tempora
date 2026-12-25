@@ -1,7 +1,10 @@
 import { meetsFameScoreFloor } from '@o-tempora/shared-types';
 import type { ConflictsMilestonesFilterValue } from '../../config';
-import type { MilestoneCategory, OccupationDomain, Region } from '../../types';
-import { MILESTONE_CATEGORY_TO_GROUP } from '../../types';
+import type {
+  MilestoneCategoryGroup,
+  OccupationDomain,
+  Region,
+} from '../../types';
 
 export function filterByFameScore<T extends { fameScore: number }>(
   items: T[],
@@ -38,16 +41,13 @@ export function filterByRegion<T>(
   );
 }
 
-// Milestones-only: filters at the group level (MILESTONE_CATEGORY_TO_GROUP),
-// not the leaf categories. 'conflicts' never equals a group, so it has no
-// effect here.
+// Milestones-only: filters at the group level. 'conflicts' never equals a
+// group, so it has no effect here.
 export function filterByMilestoneCategoryGroup<
-  T extends { category: MilestoneCategory },
+  T extends { categoryGroup: MilestoneCategoryGroup },
 >(items: T[], selectedValues: ConflictsMilestonesFilterValue[]): T[] {
   if (selectedValues.length === 0) return items;
-  return items.filter((item) =>
-    selectedValues.includes(MILESTONE_CATEGORY_TO_GROUP[item.category]),
-  );
+  return items.filter((item) => selectedValues.includes(item.categoryGroup));
 }
 
 // Conflicts-only: Conflicts have no grouping of their own
@@ -145,7 +145,7 @@ export function visibleMilestones<
     fameScore: number;
     slug: string;
     regionTags: Region[];
-    category: MilestoneCategory;
+    categoryGroup: MilestoneCategoryGroup;
   },
 >(milestones: T[], filters: ActiveFilters): T[] {
   return filterByMilestoneCategoryGroup(

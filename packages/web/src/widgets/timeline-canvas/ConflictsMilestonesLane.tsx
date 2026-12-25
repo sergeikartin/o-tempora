@@ -9,7 +9,7 @@ import {
   useState,
 } from 'react';
 import { m } from '../../shared/paraglide/messages.js';
-import type { ConflictEntry, Milestone } from '../../shared/types';
+import type { Conflict, Milestone } from '../../shared/types';
 import styles from './ConflictsMilestonesLane.module.css';
 import {
   buildRangeAndPointLayout,
@@ -32,7 +32,7 @@ import {
 import { usePinnedLabels } from './use-pinned-labels';
 
 interface ConflictsMilestonesLaneProps {
-  conflicts: ConflictEntry[];
+  conflicts: Conflict[];
   milestones: Milestone[];
   xScale: d3.ScaleLinear<number, number>;
   // Resolves visible ids to their permanent row, computed once against the full

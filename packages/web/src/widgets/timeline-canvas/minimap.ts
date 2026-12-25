@@ -3,7 +3,7 @@ import {
   centuryBoundariesInRange,
   formatYear,
 } from '../../shared/lib/date';
-import type { ConflictEntry, Milestone, Person } from '../../shared/types';
+import type { Conflict, Milestone, Person } from '../../shared/types';
 import {
   conflictPixelInterval,
   mapConflicts,
@@ -71,7 +71,7 @@ function bucketDepths(
  */
 export function computeDensityProfile(
   people: Person[],
-  conflicts: ConflictEntry[],
+  conflicts: Conflict[],
   milestones: Milestone[],
   referencePixelsPerYear: number,
   personRowFor: (ids: string[]) => Map<string, number>,

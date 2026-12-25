@@ -1,5 +1,9 @@
 import type * as d3 from 'd3';
-import { CONFLICT_COLOR, DOMAIN_COLORS } from '../../shared/config';
+import {
+  CONFLICT_COLOR,
+  DOMAIN_COLORS,
+  MILESTONE_CATEGORY_GROUP_COLORS,
+} from '../../shared/config';
 import { today, yearMonthToFractionalYear } from '../../shared/lib/date';
 import {
   APPROX_BAR_TAIL_PX,
@@ -8,7 +12,6 @@ import {
   estimateLabelWidthPx,
   LANE_CAPTION_GUTTER_PX,
   LANE_TOP_PADDING,
-  MILESTONE_CATEGORY_COLORS,
   MILESTONES_LABEL_LINE_HEIGHT_PX,
   MILESTONES_MARKER_LABEL_GAP,
   POINT_LABEL_OFFSET_PX,
@@ -28,10 +31,9 @@ export {
 } from '../../shared/lib/entity';
 
 import type {
-  ConflictCategory,
-  ConflictEntry,
+  Conflict,
   Milestone,
-  MilestoneCategory,
+  MilestoneCategoryGroup,
   OccupationDomain,
   Period,
   Person,
@@ -199,11 +201,10 @@ export interface ConflictItem {
   startApproximate?: true;
   endApproximate?: true;
   isPoint: boolean;
-  category: ConflictCategory;
   fameScore: number;
 }
 
-export function mapConflicts(conflicts: ConflictEntry[]): ConflictItem[] {
+export function mapConflicts(conflicts: Conflict[]): ConflictItem[] {
   return conflicts.map((entry) => {
     const isConflict = 'period' in entry;
     const period: Period = isConflict
@@ -225,7 +226,6 @@ export function mapConflicts(conflicts: ConflictEntry[]): ConflictItem[] {
       ...(!isPoint &&
         period.end?.approximate && { endApproximate: true as const }),
       isPoint,
-      category: entry.category,
       fameScore: entry.fameScore,
     };
   });
@@ -296,7 +296,7 @@ export interface MilestoneItem {
   startApproximate?: true;
   endApproximate?: true;
   isPoint: boolean;
-  category: MilestoneCategory;
+  categoryGroup: MilestoneCategoryGroup;
   fameScore: number;
 }
 
@@ -308,9 +308,6 @@ export function mapMilestones(milestones: Milestone[]): MilestoneItem[] {
       : { start: milestone.at, end: undefined };
     const isPoint = !isPeriodShaped;
     const startYear = yearMonthToFractionalYear(period.start);
-    const startApproximate = isPoint
-      ? (milestone.at.approximate ?? milestone.approximateDate)
-      : period.start.approximate;
     return {
       id: milestone.id,
       name: milestone.name,
@@ -321,11 +318,11 @@ export function mapMilestones(milestones: Milestone[]): MilestoneItem[] {
             startYear,
             period.end ? yearMonthToFractionalYear(period.end) : startYear,
           ),
-      ...(startApproximate && { startApproximate: true as const }),
+      ...(period.start.approximate && { startApproximate: true as const }),
       ...(!isPoint &&
         period.end?.approximate && { endApproximate: true as const }),
       isPoint,
-      category: milestone.category,
+      categoryGroup: milestone.categoryGroup,
       fameScore: milestone.fameScore,
     };
   });
@@ -386,7 +383,7 @@ export interface RangeAndPointLayout {
 }
 
 export function buildRangeAndPointLayout(
-  conflicts: ConflictEntry[],
+  conflicts: Conflict[],
   milestones: Milestone[],
   xScale: d3.ScaleLinear<number, number>,
   eventsRowFor: (ids: string[]) => Map<string, number>,
@@ -471,7 +468,7 @@ export function buildRangeAndPointLayout(
         row,
         markerY: markerYs[row] ?? fallbackMarkerY,
         labelY: labelStarts[row] ?? fallbackLabelY,
-        fill: MILESTONE_CATEGORY_COLORS[item.category],
+        fill: MILESTONE_CATEGORY_GROUP_COLORS[item.categoryGroup],
         kind: 'milestone' as const,
       };
     });
@@ -509,7 +506,7 @@ export function buildRangeAndPointLayout(
         hitX2,
         row,
         markerY: markerYs[row] ?? fallbackMarkerY,
-        fill: MILESTONE_CATEGORY_COLORS[item.category],
+        fill: MILESTONE_CATEGORY_GROUP_COLORS[item.categoryGroup],
         kind: 'milestone' as const,
       };
     });
@@ -573,7 +570,7 @@ export interface RowAssignment {
 // row can't shift.
 export function computeRowAssignment(
   people: Person[],
-  conflicts: ConflictEntry[],
+  conflicts: Conflict[],
   milestones: Milestone[],
 ): RowAssignment {
   const staticPersonRowOf = new Map(
