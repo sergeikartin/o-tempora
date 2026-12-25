@@ -1,12 +1,45 @@
 import { cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
+import type { TimelineFilters } from '../../../features/filter-timeline';
 import { CONFLICTS_MILESTONES_FILTER_VALUES } from '../../../shared/config';
+import {
+  buildActiveFilters,
+  EMPTY_FILTER_SELECTION,
+  type TimelineFilterSelection,
+} from '../../../shared/lib/entity';
 import { OCCUPATION_DOMAINS, REGIONS } from '../../../shared/types';
 import { TopBar } from './TopBar';
 
 afterEach(cleanup);
 
 type TopBarProps = Parameters<typeof TopBar>[0];
+
+function makeFilters(
+  overrides: {
+    selection?: Partial<TimelineFilterSelection>;
+    toggleDomain?: TimelineFilters['toggleDomain'];
+    toggleRegion?: TimelineFilters['toggleRegion'];
+    toggleConflictsMilestonesValue?: TimelineFilters['toggleConflictsMilestonesValue'];
+  } = {},
+): TimelineFilters {
+  const selection: TimelineFilterSelection = {
+    ...EMPTY_FILTER_SELECTION,
+    ...overrides.selection,
+  };
+  return {
+    selection,
+    activeCount:
+      selection.selectedDomains.length +
+      selection.selectedRegions.length +
+      selection.selectedConflictsMilestonesValues.length,
+    toggleDomain: overrides.toggleDomain ?? vi.fn(),
+    toggleRegion: overrides.toggleRegion ?? vi.fn(),
+    toggleConflictsMilestonesValue:
+      overrides.toggleConflictsMilestonesValue ?? vi.fn(),
+    toActiveFilters: (fameScoreValues, surfacedSlugs) =>
+      buildActiveFilters(fameScoreValues, selection, surfacedSlugs),
+  };
+}
 
 function renderTopBar(overrides: Partial<TopBarProps> = {}) {
   return render(
@@ -18,12 +51,7 @@ function renderTopBar(overrides: Partial<TopBarProps> = {}) {
       onSearchQueryChange={vi.fn()}
       searchResults={[]}
       onSelectSearchResult={vi.fn()}
-      selectedDomains={[]}
-      onToggleDomain={vi.fn()}
-      selectedRegions={[]}
-      onToggleRegion={vi.fn()}
-      selectedConflictsMilestonesValues={[]}
-      onToggleConflictsMilestonesValue={vi.fn()}
+      filters={makeFilters()}
       onOpenHelp={vi.fn()}
       switchLanguageHref="/ru/timeline/"
       {...overrides}
@@ -48,6 +76,12 @@ test('Search, Detail Level, Filters, Help and the language link are reachable wi
   expect(getByRole('link', { name: 'Русский' }).getAttribute('href')).toBe(
     '/ru/timeline/',
   );
+});
+
+test('omitting filters hides the Filters button', () => {
+  const { queryByRole } = renderTopBar({ filters: undefined });
+
+  expect(queryByRole('button', { name: /^Filters/ })).toBeNull();
 });
 
 test('the Help button calls onOpenHelp', () => {
@@ -78,9 +112,13 @@ test('the Filters button shows the number of active filters across all three gro
   cleanup();
 
   const { getByRole } = renderTopBar({
-    selectedDomains: ['arts', 'sports'],
-    selectedRegions: ['western-asia'],
-    selectedConflictsMilestonesValues: ['conflicts'],
+    filters: makeFilters({
+      selection: {
+        selectedDomains: ['arts', 'sports'],
+        selectedRegions: ['western-asia'],
+        selectedConflictsMilestonesValues: ['conflicts'],
+      },
+    }),
   });
 
   const button = getByRole('button', { name: 'Filters, 4 active' });
@@ -128,13 +166,15 @@ test('the panel renders Conflicts & Milestones with one pill per filter value, n
 });
 
 test('pills in the panel call their toggle handlers', () => {
-  const onToggleDomain = vi.fn();
-  const onToggleRegion = vi.fn();
-  const onToggleConflictsMilestonesValue = vi.fn();
+  const toggleDomain = vi.fn();
+  const toggleRegion = vi.fn();
+  const toggleConflictsMilestonesValue = vi.fn();
   const view = renderTopBar({
-    onToggleDomain,
-    onToggleRegion,
-    onToggleConflictsMilestonesValue,
+    filters: makeFilters({
+      toggleDomain,
+      toggleRegion,
+      toggleConflictsMilestonesValue,
+    }),
   });
   openFilters(view);
 
@@ -143,13 +183,13 @@ test('pills in the panel call their toggle handlers', () => {
   fireEvent.click(view.getByLabelText('Filter by Society & Culture'));
   fireEvent.click(view.getByLabelText('Filter by Conflicts'));
 
-  expect(onToggleDomain).toHaveBeenCalledWith('arts');
-  expect(onToggleRegion).toHaveBeenCalledWith('western-asia');
-  expect(onToggleConflictsMilestonesValue).toHaveBeenNthCalledWith(
+  expect(toggleDomain).toHaveBeenCalledWith('arts');
+  expect(toggleRegion).toHaveBeenCalledWith('western-asia');
+  expect(toggleConflictsMilestonesValue).toHaveBeenNthCalledWith(
     1,
     'social-culture',
   );
-  expect(onToggleConflictsMilestonesValue).toHaveBeenNthCalledWith(
+  expect(toggleConflictsMilestonesValue).toHaveBeenNthCalledWith(
     2,
     'conflicts',
   );

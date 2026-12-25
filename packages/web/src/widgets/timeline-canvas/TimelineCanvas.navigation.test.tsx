@@ -1,5 +1,6 @@
 import { act, cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
+import { buildActiveFilters } from '../../shared/lib/entity';
 import type { Person } from '../../shared/types';
 import {
   buildXScale,
@@ -34,10 +35,11 @@ function renderCanvas(startScrollLeft = 2000) {
       people={[aristotle]}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={{ people: 90, conflicts: 100, milestones: 200 }}
-      selectedDomains={[]}
-      selectedRegions={[]}
-      selectedConflictsMilestonesValues={[]}
+      filters={buildActiveFilters({
+        people: 90,
+        conflicts: 100,
+        milestones: 200,
+      })}
       onEntityClick={() => {}}
     />,
   );

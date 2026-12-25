@@ -1,5 +1,6 @@
 import { act, cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, beforeAll, expect, test } from 'vitest';
+import { buildActiveFilters } from '../../shared/lib/entity';
 import type { Person } from '../../shared/types';
 import { TimelineCanvas } from './TimelineCanvas';
 
@@ -44,7 +45,11 @@ const aristotle: Person = {
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
 };
 
-const defaultFameScoreValues = { people: 90, conflicts: 100, milestones: 200 };
+const defaultFilters = buildActiveFilters({
+  people: 90,
+  conflicts: 100,
+  milestones: 200,
+});
 
 function personLineWidth(container: HTMLElement): number {
   const [peopleSvg] = Array.from(container.querySelectorAll('svg')) as [
@@ -60,10 +65,7 @@ test('with prefers-reduced-motion: reduce, a zoom-button click resolves to the t
       people={[aristotle]}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={[]}
-      selectedRegions={[]}
-      selectedConflictsMilestonesValues={[]}
+      filters={defaultFilters}
       onEntityClick={() => {}}
     />,
   );
@@ -85,10 +87,7 @@ test('with prefers-reduced-motion: reduce, a released mouse drag stops where it 
       people={[aristotle]}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={[]}
-      selectedRegions={[]}
-      selectedConflictsMilestonesValues={[]}
+      filters={defaultFilters}
       onEntityClick={() => {}}
     />,
   );

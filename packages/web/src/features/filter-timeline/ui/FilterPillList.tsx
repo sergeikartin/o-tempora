@@ -1,4 +1,4 @@
-import { m } from '../paraglide/messages.js';
+import { m } from '../../../shared/paraglide/messages.js';
 import styles from './FilterPillList.module.css';
 
 interface FilterPillListProps<T extends string> {
@@ -13,10 +13,6 @@ interface FilterPillListProps<T extends string> {
   layout?: 'stack' | 'wrap';
 }
 
-// One shared multi-select pill list — every session-only Filters Panel filter
-// (Region, Occupation Domain, Conflicts & Milestones) renders the same
-// toggle-chip shape; only the value set, labels, optional swatch color, and
-// layout differ per taxonomy.
 export function FilterPillList<T extends string>({
   values,
   selected,

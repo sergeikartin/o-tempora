@@ -1,5 +1,6 @@
 import { cleanup, render } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
+import { buildActiveFilters } from '../../shared/lib/entity';
 import type { Person } from '../../shared/types';
 import { TimelineCanvas } from './TimelineCanvas';
 
@@ -38,7 +39,11 @@ const aristotle: Person = {
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
 };
 
-const defaultFameScoreValues = { people: 90, conflicts: 100, milestones: 200 };
+const defaultFilters = buildActiveFilters({
+  people: 90,
+  conflicts: 100,
+  milestones: 200,
+});
 
 test('below the mobile breakpoint, Minimap does not render', () => {
   mobileMatches = true;
@@ -48,10 +53,7 @@ test('below the mobile breakpoint, Minimap does not render', () => {
       people={[aristotle]}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={[]}
-      selectedRegions={[]}
-      selectedConflictsMilestonesValues={[]}
+      filters={defaultFilters}
       onEntityClick={() => {}}
     />,
   );
@@ -68,10 +70,7 @@ test('above the mobile breakpoint, Minimap renders', async () => {
       people={[aristotle]}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={[]}
-      selectedRegions={[]}
-      selectedConflictsMilestonesValues={[]}
+      filters={defaultFilters}
       onEntityClick={() => {}}
     />,
   );
@@ -87,10 +86,7 @@ test('above the mobile breakpoint, the Scrubber does not render', () => {
       people={[aristotle]}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={[]}
-      selectedRegions={[]}
-      selectedConflictsMilestonesValues={[]}
+      filters={defaultFilters}
       onEntityClick={() => {}}
     />,
   );

@@ -1,22 +1,20 @@
 import { meetsFameScoreFloor } from '@o-tempora/shared-types';
 import { useMemo } from 'react';
 import {
-  type ConflictsMilestonesFilterValue,
   DETAIL_LEVELS,
   type DetailLevelId,
   type FameScoreLane,
 } from '../../../shared/config';
 import {
+  buildActiveFilters,
+  EMPTY_FILTER_SELECTION,
   type EntityType,
+  type TimelineFilterSelection,
   visibleConflicts,
   visibleMilestones,
   visiblePeople,
 } from '../../../shared/lib/entity';
-import type {
-  MarkDataset,
-  OccupationDomain,
-  Region,
-} from '../../../shared/types';
+import type { MarkDataset } from '../../../shared/types';
 
 const MAX_RESULTS = 8;
 const DEEPEST_LEVEL = DETAIL_LEVELS[3];
@@ -35,9 +33,7 @@ export interface SearchResult {
 interface UseTimelineSearchArgs {
   query: string;
   index: MarkDataset | null;
-  selectedDomains: OccupationDomain[];
-  selectedRegions: Region[];
-  selectedConflictsMilestonesValues: ConflictsMilestonesFilterValue[];
+  filters?: TimelineFilterSelection;
 }
 
 function matchLane(
@@ -85,32 +81,25 @@ function matchesQuery(
 export function useTimelineSearch({
   query,
   index,
-  selectedDomains,
-  selectedRegions,
-  selectedConflictsMilestonesValues,
+  filters: selection = EMPTY_FILTER_SELECTION,
 }: UseTimelineSearchArgs) {
   const { people, conflicts, milestones } = index ?? EMPTY_INDEX;
 
-  const filters = useMemo(
-    () => ({
-      fameScoreValues: DEEPEST_LEVEL.values,
-      selectedDomains,
-      selectedRegions,
-      selectedConflictsMilestonesValues,
-    }),
-    [selectedDomains, selectedRegions, selectedConflictsMilestonesValues],
+  const activeFilters = useMemo(
+    () => buildActiveFilters(DEEPEST_LEVEL.values, selection),
+    [selection],
   );
   const filteredPeople = useMemo(
-    () => visiblePeople(people, filters),
-    [people, filters],
+    () => visiblePeople(people, activeFilters),
+    [people, activeFilters],
   );
   const filteredConflicts = useMemo(
-    () => visibleConflicts(conflicts, filters),
-    [conflicts, filters],
+    () => visibleConflicts(conflicts, activeFilters),
+    [conflicts, activeFilters],
   );
   const filteredMilestones = useMemo(
-    () => visibleMilestones(milestones, filters),
-    [milestones, filters],
+    () => visibleMilestones(milestones, activeFilters),
+    [milestones, activeFilters],
   );
 
   return useMemo<SearchResult[]>(() => {

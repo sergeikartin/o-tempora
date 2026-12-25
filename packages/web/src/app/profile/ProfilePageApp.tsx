@@ -158,9 +158,6 @@ export function ProfilePageApp({
   const searchResults = useTimelineSearch({
     query: searchQuery,
     index: extendedStatus === 'ready' ? datasets : null,
-    selectedDomains: [],
-    selectedRegions: [],
-    selectedConflictsMilestonesValues: [],
   });
 
   function handleSelectSearchResult(result: SearchResult) {

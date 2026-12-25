@@ -1,18 +1,17 @@
 import { useCallback, useState } from 'react';
 import { DetailLevelSwitch } from '../../../features/filter-by-fame-score';
+import type { TimelineFilters } from '../../../features/filter-timeline';
 import {
   SearchBar,
   type SearchResult,
 } from '../../../features/search-timeline-entities';
 import {
-  type ConflictsMilestonesFilterValue,
   type DetailLevel,
   type DetailLevelId,
   LANDING_HREF,
 } from '../../../shared/config';
 import { m } from '../../../shared/paraglide/messages.js';
 import { getLocale } from '../../../shared/paraglide/runtime.js';
-import type { OccupationDomain, Region } from '../../../shared/types';
 import { Logo } from '../../../shared/ui';
 import { FiltersPanel } from './FiltersPanel';
 import styles from './TopBar.module.css';
@@ -27,14 +26,7 @@ interface TopBarProps {
   searchStatus?: 'loading' | 'ready' | 'unavailable';
   searchOpenStatus?: 'opening' | 'open-failed';
   onSelectSearchResult: (result: SearchResult) => void;
-  selectedDomains?: OccupationDomain[];
-  onToggleDomain?: (domain: OccupationDomain) => void;
-  selectedRegions?: Region[];
-  onToggleRegion?: (region: Region) => void;
-  selectedConflictsMilestonesValues?: ConflictsMilestonesFilterValue[];
-  onToggleConflictsMilestonesValue?: (
-    value: ConflictsMilestonesFilterValue,
-  ) => void;
+  filters?: TimelineFilters;
   onOpenHelp: () => void;
   switchLanguageHref: string;
 }
@@ -49,25 +41,13 @@ export function TopBar({
   searchStatus,
   searchOpenStatus,
   onSelectSearchResult,
-  selectedDomains = [],
-  onToggleDomain,
-  selectedRegions = [],
-  onToggleRegion,
-  selectedConflictsMilestonesValues = [],
-  onToggleConflictsMilestonesValue,
+  filters,
   onOpenHelp,
   switchLanguageHref,
 }: TopBarProps) {
   const [isFiltersOpen, setIsFiltersOpen] = useState(false);
   const closeFilters = useCallback(() => setIsFiltersOpen(false), []);
   const showDetailLevel = Boolean(selectedLevelId && onSelectDetailLevel);
-  const showFilters = Boolean(
-    onToggleDomain && onToggleRegion && onToggleConflictsMilestonesValue,
-  );
-  const activeFilterCount =
-    selectedDomains.length +
-    selectedRegions.length +
-    selectedConflictsMilestonesValues.length;
 
   return (
     <header className={styles.topBar}>
@@ -92,47 +72,32 @@ export function TopBar({
           />
         </div>
       )}
-      {showFilters &&
-        onToggleDomain &&
-        onToggleRegion &&
-        onToggleConflictsMilestonesValue && (
-          <div className={styles.filtersAnchor}>
-            <button
-              type="button"
-              className={styles.button}
-              aria-haspopup="dialog"
-              aria-expanded={isFiltersOpen}
-              aria-label={
-                activeFilterCount > 0
-                  ? m.filtersActiveAriaLabel({ count: activeFilterCount })
-                  : undefined
-              }
-              onClick={() => setIsFiltersOpen((open) => !open)}
-            >
-              {m.filtersLabel()}
-              {activeFilterCount > 0 && (
-                <span className={styles.badge} aria-hidden="true">
-                  {activeFilterCount}
-                </span>
-              )}
-            </button>
-            {isFiltersOpen && (
-              <FiltersPanel
-                onClose={closeFilters}
-                selectedDomains={selectedDomains}
-                onToggleDomain={onToggleDomain}
-                selectedRegions={selectedRegions}
-                onToggleRegion={onToggleRegion}
-                selectedConflictsMilestonesValues={
-                  selectedConflictsMilestonesValues
-                }
-                onToggleConflictsMilestonesValue={
-                  onToggleConflictsMilestonesValue
-                }
-              />
+      {filters && (
+        <div className={styles.filtersAnchor}>
+          <button
+            type="button"
+            className={styles.button}
+            aria-haspopup="dialog"
+            aria-expanded={isFiltersOpen}
+            aria-label={
+              filters.activeCount > 0
+                ? m.filtersActiveAriaLabel({ count: filters.activeCount })
+                : undefined
+            }
+            onClick={() => setIsFiltersOpen((open) => !open)}
+          >
+            {m.filtersLabel()}
+            {filters.activeCount > 0 && (
+              <span className={styles.badge} aria-hidden="true">
+                {filters.activeCount}
+              </span>
             )}
-          </div>
-        )}
+          </button>
+          {isFiltersOpen && (
+            <FiltersPanel onClose={closeFilters} filters={filters} />
+          )}
+        </div>
+      )}
       <button
         type="button"
         className={`${styles.button} ${styles.helpButton}`}

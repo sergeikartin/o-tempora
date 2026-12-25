@@ -1,13 +1,10 @@
 import { act, cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
-import type { ConflictsMilestonesFilterValue } from '../../shared/config';
-import type {
-  ConflictEntry,
-  Milestone,
-  OccupationDomain,
-  Person,
-  Region,
-} from '../../shared/types';
+import {
+  buildActiveFilters,
+  EMPTY_FILTER_SELECTION,
+} from '../../shared/lib/entity';
+import type { ConflictEntry, Milestone, Person } from '../../shared/types';
 import * as mapToItems from './map-to-items';
 import { zoomIn } from './options';
 import { TimelineCanvas } from './TimelineCanvas';
@@ -62,10 +59,7 @@ const fixtureMilestones: Milestone[] = [
 ];
 
 const defaultFameScoreValues = { people: 90, conflicts: 100, milestones: 200 };
-const defaultSelectedDomains: OccupationDomain[] = [];
-const defaultSelectedRegions: Region[] = [];
-const defaultSelectedConflictsMilestonesValues: ConflictsMilestonesFilterValue[] =
-  [];
+const defaultFilters = buildActiveFilters(defaultFameScoreValues);
 const noopEntityClick = () => {};
 
 test('renders both lanes, each populated from its own dataset', () => {
@@ -74,12 +68,7 @@ test('renders both lanes, each populated from its own dataset', () => {
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -106,12 +95,7 @@ test('computes Row Depth once and threads the same resolvers to every consumer',
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -133,12 +117,7 @@ test('the two lane sections and every year axis share the same rendered width', 
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -168,12 +147,7 @@ test('the full-height 25-year zebra striping is split into a BCE and a CE region
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -201,12 +175,7 @@ test('renders a single year axis, between People and Conflicts+Milestones', () =
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -220,12 +189,7 @@ test('mouse-dragging the scroll container pans it; releasing stops the pan', () 
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -265,12 +229,7 @@ test('dragging the Minimap viewport rect scrolls the container, proportional to 
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -344,12 +303,7 @@ test('a mousedown on the scroll container content still pans it — the custom s
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -381,12 +335,7 @@ test('clicking the Minimap track outside the viewport rect jumps the viewport to
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -443,12 +392,7 @@ test('releasing a drag suppresses the click event that follows it', () => {
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={onEntityClick}
     />,
   );
@@ -483,12 +427,7 @@ test('a click preceded only by sub-threshold pointer jitter still registers', ()
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={onEntityClick}
     />,
   );
@@ -523,12 +462,7 @@ test('touch pointers do not trigger drag-to-pan — native swipe-to-scroll alrea
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -559,12 +493,7 @@ test('a single touch pointer does not start a pinch — zoom only engages once a
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -596,12 +525,7 @@ test('a mouse pointer never starts a pinch, even alongside a stray touch pointer
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -637,12 +561,7 @@ test('a two-finger touch pinch scales pixelsPerYear by the live distance ratio, 
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -691,12 +610,7 @@ test('a two-finger touch pinch pinching inward (fingers moving closer) zooms out
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -768,12 +682,7 @@ test('the zoom-in button animates rendered lines wider, landing exactly on the t
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -798,12 +707,7 @@ test('a second zoom-in click fired while the first animation is still in flight 
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -830,12 +734,7 @@ test('a zoom animation moves People, Conflicts+Milestones marks, and the Year Ax
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -864,12 +763,7 @@ test("Minimap's viewport rect reflects the new range once a zoom animation settl
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -899,12 +793,7 @@ test('zooming does not change which entities are rendered — density is gated b
       people={[lowFamePerson]}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -931,12 +820,7 @@ test('a person below fameScoreValues.people is excluded; raising it reveals them
       people={[lowFamePerson]}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -947,12 +831,7 @@ test('a person below fameScoreValues.people is excluded; raising it reveals them
       people={[lowFamePerson]}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={{ ...defaultFameScoreValues, people: 75 }}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={buildActiveFilters({ ...defaultFameScoreValues, people: 75 })}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -965,12 +844,10 @@ test('a person outside an active Occupation Domain filter is excluded; clearing 
       people={fixturePeople}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={['science-technology']}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={buildActiveFilters(defaultFameScoreValues, {
+        ...EMPTY_FILTER_SELECTION,
+        selectedDomains: ['science-technology'],
+      })}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -981,12 +858,7 @@ test('a person outside an active Occupation Domain filter is excluded; clearing 
       people={fixturePeople}
       conflicts={[]}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -999,12 +871,10 @@ test('an item outside an active Region filter is excluded; clearing the filter r
       people={[]}
       conflicts={fixtureConflicts}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={['northern-africa']}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={buildActiveFilters(defaultFameScoreValues, {
+        ...EMPTY_FILTER_SELECTION,
+        selectedRegions: ['northern-africa'],
+      })}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -1015,12 +885,10 @@ test('an item outside an active Region filter is excluded; clearing the filter r
       people={[]}
       conflicts={fixtureConflicts}
       milestones={[]}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={['eastern-asia']}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={buildActiveFilters(defaultFameScoreValues, {
+        ...EMPTY_FILTER_SELECTION,
+        selectedRegions: ['eastern-asia'],
+      })}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -1033,12 +901,10 @@ test('an item with no region tags is excluded once a Region filter is active', (
       people={[]}
       conflicts={[]}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={['western-europe']}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={buildActiveFilters(defaultFameScoreValues, {
+        ...EMPTY_FILTER_SELECTION,
+        selectedRegions: ['western-europe'],
+      })}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -1051,12 +917,7 @@ test('the People lane defaults its vertical scroll to the bottom (axis-adjacent 
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -1077,12 +938,7 @@ test('the People lane defaults its vertical scroll to the bottom (axis-adjacent 
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={{ ...defaultFameScoreValues, people: 80 }}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={buildActiveFilters({ ...defaultFameScoreValues, people: 80 })}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -1096,12 +952,7 @@ test('the Conflicts+Milestones lane defaults its vertical scroll to the top (axi
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -1118,12 +969,7 @@ test('the Conflicts+Milestones lane defaults its vertical scroll to the top (axi
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={{ ...defaultFameScoreValues, conflicts: 90 }}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={buildActiveFilters({ ...defaultFameScoreValues, conflicts: 90 })}
       onEntityClick={noopEntityClick}
     />,
   );
@@ -1138,12 +984,7 @@ test('clicking a mark reports its entity id/type via onEntityClick, resolved thr
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={onEntityClick}
     />,
   );
@@ -1164,12 +1005,7 @@ test('clicking empty canvas space (no data-entity-id ancestor) does not call onE
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={onEntityClick}
     />,
   );
@@ -1189,12 +1025,7 @@ test('a mark with an unrecognized data-entity-type is ignored rather than report
       people={fixturePeople}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
-      fameScoreValues={defaultFameScoreValues}
-      selectedDomains={defaultSelectedDomains}
-      selectedRegions={defaultSelectedRegions}
-      selectedConflictsMilestonesValues={
-        defaultSelectedConflictsMilestonesValues
-      }
+      filters={defaultFilters}
       onEntityClick={onEntityClick}
     />,
   );
@@ -1210,10 +1041,7 @@ const baseCanvasProps: React.ComponentProps<typeof TimelineCanvas> = {
   people: fixturePeople,
   conflicts: fixtureConflicts,
   milestones: fixtureMilestones,
-  fameScoreValues: defaultFameScoreValues,
-  selectedDomains: defaultSelectedDomains,
-  selectedRegions: defaultSelectedRegions,
-  selectedConflictsMilestonesValues: defaultSelectedConflictsMilestonesValues,
+  filters: defaultFilters,
   onEntityClick: () => {},
 };
 

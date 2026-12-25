@@ -9,16 +9,12 @@ import {
   useRef,
   useState,
 } from 'react';
-import type {
-  FameScoreValues,
-  FilteredCounts,
-} from '../../features/filter-by-fame-score';
+import type { FilteredCounts } from '../../features/filter-by-fame-score';
 import {
   ENTITY_TYPES,
   type SelectedEntityRef,
 } from '../../features/select-timeline-entity';
 import {
-  type ConflictsMilestonesFilterValue,
   DEFAULT_VIEWPORT_START_YEAR,
   DETAIL_DRAWER_WIDTH_PX,
 } from '../../shared/config';
@@ -37,13 +33,7 @@ import {
 import { trackEvent } from '../../shared/lib/track-event';
 import { useIsMobileViewport } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
-import type {
-  ConflictEntry,
-  Milestone,
-  OccupationDomain,
-  Person,
-  Region,
-} from '../../shared/types';
+import type { ConflictEntry, Milestone, Person } from '../../shared/types';
 import { YearAxis, ZebraLayer } from '../../shared/ui';
 import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
 import { FocusRange } from './FocusRange';
@@ -121,11 +111,7 @@ interface TimelineCanvasProps {
   people: Person[];
   conflicts: ConflictEntry[];
   milestones: Milestone[];
-  fameScoreValues: FameScoreValues;
-  selectedDomains: OccupationDomain[];
-  selectedRegions: Region[];
-  selectedConflictsMilestonesValues: ConflictsMilestonesFilterValue[];
-  surfacedSlugs?: ReadonlySet<string>;
+  filters: ActiveFilters;
   onEntityClick: (ref: SelectedEntityRef) => void;
   // Reports post-filter entry counts per lane for the app shell; this widget
   // stays the single owner of the filtering pipeline (docs/code-conventions.md).
@@ -151,11 +137,7 @@ export function TimelineCanvas({
   people,
   conflicts,
   milestones,
-  fameScoreValues,
-  selectedDomains,
-  selectedRegions,
-  selectedConflictsMilestonesValues,
-  surfacedSlugs,
+  filters,
   onEntityClick,
   onFilteredCountsChange,
   selectedEntity = null,
@@ -422,22 +404,6 @@ export function TimelineCanvas({
     scrollLeft + effectiveViewportWidthPx + viewportBufferPx,
   );
 
-  const filters = useMemo<ActiveFilters>(
-    () => ({
-      fameScoreValues,
-      selectedDomains,
-      selectedRegions,
-      selectedConflictsMilestonesValues,
-      surfacedSlugs,
-    }),
-    [
-      fameScoreValues,
-      selectedDomains,
-      selectedRegions,
-      selectedConflictsMilestonesValues,
-      surfacedSlugs,
-    ],
-  );
   const filteredPeople = useMemo(
     () => visiblePeople(people, filters),
     [people, filters],

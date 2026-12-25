@@ -74,20 +74,6 @@
   padding: 4px 16px 16px;
 }
 
-.section {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.heading {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--color-text-secondary);
-}
-
 @media (max-width: 960px) {
   .backdrop {
     background: rgba(0, 0, 0, 0.4);

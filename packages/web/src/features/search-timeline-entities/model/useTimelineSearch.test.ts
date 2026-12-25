@@ -1,5 +1,9 @@
 import { renderHook } from '@testing-library/react';
 import { expect, test } from 'vitest';
+import {
+  EMPTY_FILTER_SELECTION,
+  type TimelineFilterSelection,
+} from '../../../shared/lib/entity';
 import type {
   Conflict,
   ConflictEvent,
@@ -65,16 +69,18 @@ const index: MarkDataset = {
 
 function search(
   query: string,
-  overrides: Partial<Parameters<typeof useTimelineSearch>[0]> = {},
+  overrides: {
+    index?: MarkDataset | null;
+    filters?: Partial<TimelineFilterSelection>;
+  } = {},
 ) {
   return renderHook(() =>
     useTimelineSearch({
       query,
-      index,
-      selectedDomains: [],
-      selectedRegions: [],
-      selectedConflictsMilestonesValues: [],
-      ...overrides,
+      index: overrides.index !== undefined ? overrides.index : index,
+      filters: overrides.filters
+        ? { ...EMPTY_FILTER_SELECTION, ...overrides.filters }
+        : undefined,
     }),
   ).result.current;
 }
@@ -104,17 +110,21 @@ test('finds deeper entries and excludes entries below Deep Cut', () => {
 });
 
 test('honors Region, Occupation and Conflicts & Milestones filters', () => {
-  expect(search('aristotle', { selectedRegions: ['western-europe'] })).toEqual(
-    [],
-  );
-  expect(search('aristotle', { selectedDomains: ['arts'] })).toEqual([]);
+  expect(
+    search('aristotle', { filters: { selectedRegions: ['western-europe'] } }),
+  ).toEqual([]);
+  expect(
+    search('aristotle', { filters: { selectedDomains: ['arts'] } }),
+  ).toEqual([]);
   expect(
     search('battle', {
-      selectedConflictsMilestonesValues: ['science-innovation'],
+      filters: { selectedConflictsMilestonesValues: ['science-innovation'] },
     }),
   ).toEqual([]);
   expect(
-    search('printing', { selectedConflictsMilestonesValues: ['conflicts'] }),
+    search('printing', {
+      filters: { selectedConflictsMilestonesValues: ['conflicts'] },
+    }),
   ).toEqual([]);
 });
 

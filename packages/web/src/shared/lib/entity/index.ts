@@ -14,11 +14,14 @@ export {
 } from './entity-link';
 export {
   type ActiveFilters,
+  buildActiveFilters,
+  EMPTY_FILTER_SELECTION,
   filterByFameScore,
   filterByMilestoneCategoryGroup,
   filterByOccupationDomain,
   filterByRegion,
   filterConflictsByFilterValues,
+  type TimelineFilterSelection,
   visibleConflicts,
   visibleMilestones,
   visiblePeople,

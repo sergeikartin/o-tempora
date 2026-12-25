@@ -1,34 +1,18 @@
 import { useRef } from 'react';
-import { OccupationDomainFilters } from '../../../features/filter-by-occupation-domain';
-import { RegionFilters } from '../../../features/filter-by-region';
-import { ConflictsMilestonesFilters } from '../../../features/filter-conflicts-milestones';
-import type { ConflictsMilestonesFilterValue } from '../../../shared/config';
+import {
+  TimelineFilterSections,
+  type TimelineFilters,
+} from '../../../features/filter-timeline';
 import { useModalFocus } from '../../../shared/lib/useModalFocus';
 import { m } from '../../../shared/paraglide/messages.js';
-import type { OccupationDomain, Region } from '../../../shared/types';
 import styles from './FiltersPanel.module.css';
 
 interface FiltersPanelProps {
   onClose: () => void;
-  selectedDomains: OccupationDomain[];
-  onToggleDomain: (domain: OccupationDomain) => void;
-  selectedRegions: Region[];
-  onToggleRegion: (region: Region) => void;
-  selectedConflictsMilestonesValues: ConflictsMilestonesFilterValue[];
-  onToggleConflictsMilestonesValue: (
-    value: ConflictsMilestonesFilterValue,
-  ) => void;
+  filters: TimelineFilters;
 }
 
-export function FiltersPanel({
-  onClose,
-  selectedDomains,
-  onToggleDomain,
-  selectedRegions,
-  onToggleRegion,
-  selectedConflictsMilestonesValues,
-  onToggleConflictsMilestonesValue,
-}: FiltersPanelProps) {
+export function FiltersPanel({ onClose, filters }: FiltersPanelProps) {
   const panelRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   useModalFocus({
@@ -67,27 +51,7 @@ export function FiltersPanel({
           </button>
         </div>
         <div className={styles.body}>
-          <section className={styles.section}>
-            <h3 className={styles.heading}>{m.occupationHeading()}</h3>
-            <OccupationDomainFilters
-              selectedDomains={selectedDomains}
-              onToggleDomain={onToggleDomain}
-            />
-          </section>
-          <section className={styles.section}>
-            <h3 className={styles.heading}>{m.conflictsMilestonesHeading()}</h3>
-            <ConflictsMilestonesFilters
-              selectedValues={selectedConflictsMilestonesValues}
-              onToggleValue={onToggleConflictsMilestonesValue}
-            />
-          </section>
-          <section className={styles.section}>
-            <h3 className={styles.heading}>{m.regionHeading()}</h3>
-            <RegionFilters
-              selectedRegions={selectedRegions}
-              onToggleRegion={onToggleRegion}
-            />
-          </section>
+          <TimelineFilterSections filters={filters} />
         </div>
       </div>
     </>

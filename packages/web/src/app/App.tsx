@@ -1,7 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
-import { useOccupationDomainFilter } from '../features/filter-by-occupation-domain';
-import { useRegionFilter } from '../features/filter-by-region';
-import { useConflictsMilestonesFilter } from '../features/filter-conflicts-milestones';
+import { useTimelineFilters } from '../features/filter-timeline';
 import { useTimelineSearch } from '../features/search-timeline-entities';
 import {
   defaultEntityContentStore,
@@ -83,12 +81,7 @@ function AppContent({
     requestExtended,
     selectedEntity,
   } = navigation;
-  const { selectedDomains, toggleDomain } = useOccupationDomainFilter();
-  const { selectedRegions, toggleRegion } = useRegionFilter();
-  const {
-    selectedValues: selectedConflictsMilestonesValues,
-    toggleValue: toggleConflictsMilestonesValue,
-  } = useConflictsMilestonesFilter();
+  const timelineFilters = useTimelineFilters();
   const [searchQuery, setSearchQuery] = useState('');
   const hasSearchQuery = searchQuery.trim().length > 0;
 
@@ -107,9 +100,7 @@ function AppContent({
   const searchResults = useTimelineSearch({
     query: searchQuery,
     index: extendedStatus === 'ready' ? datasets : null,
-    selectedDomains,
-    selectedRegions,
-    selectedConflictsMilestonesValues,
+    filters: timelineFilters.selection,
   });
 
   const { anchor, findBySlug } = navigation;
@@ -136,33 +127,21 @@ function AppContent({
     return slugs;
   }, [selectedEntity, connectionSlugs]);
 
-  const filters = useMemo<ActiveFilters>(
-    () => ({
-      fameScoreValues,
-      selectedDomains,
-      selectedRegions,
-      selectedConflictsMilestonesValues,
-      surfacedSlugs,
-    }),
-    [
-      fameScoreValues,
-      selectedDomains,
-      selectedRegions,
-      selectedConflictsMilestonesValues,
-      surfacedSlugs,
-    ],
+  const activeFilters = useMemo(
+    () => timelineFilters.toActiveFilters(fameScoreValues, surfacedSlugs),
+    [timelineFilters, fameScoreValues, surfacedSlugs],
   );
 
   const panelMember = useMemo<DetailPanelMember | null>(() => {
     if (!selectedEntity) return null;
     return {
       entity: selectedEntity,
-      isHidden: isEntityHidden(selectedEntity, filters),
+      isHidden: isEntityHidden(selectedEntity, activeFilters),
       content: detailContent,
       onRetry: retryDetail,
       anchor: anchor ?? undefined,
     };
-  }, [selectedEntity, detailContent, retryDetail, anchor, filters]);
+  }, [selectedEntity, detailContent, retryDetail, anchor, activeFilters]);
 
   const selectedSpan = useMemo(
     () =>
@@ -193,14 +172,7 @@ function AppContent({
             }
             searchResults={searchResults}
             onSelectSearchResult={navigation.openSearchResult}
-            selectedDomains={selectedDomains}
-            onToggleDomain={toggleDomain}
-            selectedRegions={selectedRegions}
-            onToggleRegion={toggleRegion}
-            selectedConflictsMilestonesValues={
-              selectedConflictsMilestonesValues
-            }
-            onToggleConflictsMilestonesValue={toggleConflictsMilestonesValue}
+            filters={timelineFilters}
             switchLanguageHref={navigation.siblingLocaleHref}
             onOpenHelp={openHelp}
           />
@@ -216,13 +188,7 @@ function AppContent({
                 people={datasets.people}
                 conflicts={datasets.conflicts}
                 milestones={datasets.milestones}
-                fameScoreValues={fameScoreValues}
-                selectedDomains={selectedDomains}
-                selectedRegions={selectedRegions}
-                selectedConflictsMilestonesValues={
-                  selectedConflictsMilestonesValues
-                }
-                surfacedSlugs={surfacedSlugs}
+                filters={activeFilters}
                 onEntityClick={navigation.openMark}
                 selectedEntity={navigation.selectedRef}
                 selectedSpan={selectedSpan}

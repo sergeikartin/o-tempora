@@ -62,17 +62,43 @@ export function filterConflictsByFilterValues<T>(
   return selectedValues.includes('conflicts') ? items : [];
 }
 
-// Every filter that narrows what the lanes draw, as one value. The lane
-// pipelines below serve the canvas and Selection at the current Detail Level.
-// Search uses them with Deep Cut's floors and the other filters as selected.
-export interface ActiveFilters {
-  fameScoreValues: { people: number; conflicts: number; milestones: number };
+// Multi-select filter choices shared between the Filters Panel, Search, and
+// ActiveFilters assembly. Empty arrays mean unfiltered.
+export interface TimelineFilterSelection {
   selectedDomains: OccupationDomain[];
   selectedRegions: Region[];
   selectedConflictsMilestonesValues: ConflictsMilestonesFilterValue[];
+}
+
+export const EMPTY_FILTER_SELECTION: TimelineFilterSelection = {
+  selectedDomains: [],
+  selectedRegions: [],
+  selectedConflictsMilestonesValues: [],
+};
+
+// Every filter that narrows what the lanes draw, as one value. The lane
+// pipelines below serve the canvas and Selection at the current Detail Level.
+// Search uses them with Deep Cut's floors and the other filters as selected.
+export interface ActiveFilters extends TimelineFilterSelection {
+  fameScoreValues: { people: number; conflicts: number; milestones: number };
   // Active Selection and its Profile Connections; bypasses the Detail Level
   // Fame Score floor while still obeying explicit filters.
   surfacedSlugs?: ReadonlySet<string>;
+}
+
+export function buildActiveFilters(
+  fameScoreValues: ActiveFilters['fameScoreValues'],
+  selection: TimelineFilterSelection = EMPTY_FILTER_SELECTION,
+  surfacedSlugs?: ReadonlySet<string>,
+): ActiveFilters {
+  return {
+    fameScoreValues,
+    selectedDomains: selection.selectedDomains,
+    selectedRegions: selection.selectedRegions,
+    selectedConflictsMilestonesValues:
+      selection.selectedConflictsMilestonesValues,
+    surfacedSlugs,
+  };
 }
 
 export function visiblePeople<
