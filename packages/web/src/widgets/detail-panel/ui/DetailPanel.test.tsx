@@ -9,7 +9,6 @@ afterEach(cleanup);
 
 const closed = {
   member: null as DetailPanelMember | null,
-  onOpenConnection: () => {},
 };
 
 const napoleonDetails: EntityDetails = {
@@ -27,7 +26,7 @@ function open(
   },
   onRetry?: () => void,
 ) {
-  return { ...closed, member: { entity, isHidden, content, onRetry } };
+  return { member: { entity, isHidden, content, onRetry } };
 }
 
 const napoleon: Person = {
@@ -250,10 +249,6 @@ test('dragging outside the panel (e.g. panning the timeline) does not call onClo
   expect(onClose).not.toHaveBeenCalled();
 });
 
-// The mobile sheet only covers 80vh (DetailPanel.module.css), leaving a
-// strip of the timeline's own tappable marks exposed above it — this
-// backdrop covers that strip so a dismiss tap can't land on a mark
-// underneath and open a different entity instead of closing this one.
 test('clicking the mobile backdrop calls onClose', () => {
   const onClose = vi.fn();
   render(
@@ -287,11 +282,10 @@ const withProfile = (
   content: DetailPanelContentState,
   onRetry?: () => void,
 ) => ({
-  ...closed,
   member: {
     entity: {
       entityType: 'person' as const,
-      entity: napoleon,
+      entity: { ...napoleon, hasProfile: true as const },
     },
     isHidden: false,
     content,
@@ -299,12 +293,9 @@ const withProfile = (
   },
 });
 
-test('a loading Profile pins name and tagline over a placeholder', () => {
+test('a loading profiled entity pins name and tagline over a placeholder', () => {
   const { container } = render(
-    <DetailPanel
-      {...withProfile({ status: 'loading', kind: 'profile' })}
-      onClose={() => {}}
-    />,
+    <DetailPanel {...withProfile({ status: 'loading' })} onClose={() => {}} />,
   );
 
   expect(screen.getByText('Napoleon')).toBeTruthy();
@@ -314,19 +305,15 @@ test('a loading Profile pins name and tagline over a placeholder', () => {
   expect(container.querySelector('[aria-busy="true"]')).toBeTruthy();
 });
 
-test('a loaded Profile renders **bold** as elements and its Wikipedia link', () => {
+test('a loaded profiled entity renders compact overview (**bold**), Profile Page CTA, and Wikipedia link', () => {
   const { container } = render(
     <DetailPanel
       {...withProfile({
         status: 'profile',
         profile: {
           overview: 'Rose from **artillery officer** to emperor.',
-          keyMoments: [],
-          interestingFacts: [],
           wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
         },
-        color: 'red',
-        connections: [],
       })}
       onClose={() => {}}
     />,
@@ -336,6 +323,11 @@ test('a loaded Profile renders **bold** as elements and its Wikipedia link', () 
     'artillery officer',
   );
   expect(container.querySelector('[aria-busy]')).toBeNull();
+  expect(
+    screen
+      .getByRole('link', { name: /Open Profile Page/i })
+      .getAttribute('href'),
+  ).toBe('/69880/');
   expect(screen.getAllByRole('link', { name: /Wikipedia/ })).toHaveLength(1);
 });
 
@@ -362,7 +354,7 @@ test('a loading non-Profile shows header and placeholder; a failed one offers re
       {...open(
         { entityType: 'person', entity: napoleon },
         false,
-        { status: 'loading', kind: 'details' },
+        { status: 'loading' },
         onRetry,
       )}
       onClose={() => {}}
@@ -386,48 +378,7 @@ test('a loading non-Profile shows header and placeholder; a failed one offers re
   expect(onRetry).toHaveBeenCalledTimes(1);
 });
 
-test('a Profile links each sourced passage and leaves unsourced facts readable', () => {
-  const momentSource = 'https://en.wikipedia.org/wiki/Napoleon#Emperor';
-  const factSource = 'https://en.wikipedia.org/wiki/Napoleon#Legacy';
-  render(
-    <DetailPanel
-      {...withProfile({
-        status: 'profile',
-        color: 'currentColor',
-        profile: {
-          overview: 'Overview.',
-          keyMoments: [
-            {
-              date: '1804',
-              title: 'Emperor',
-              text: 'Moment.',
-              sourceUrl: momentSource,
-            },
-          ],
-          interestingFacts: [
-            { text: 'Sourced fact.', isLegend: false, sourceUrl: factSource },
-            { text: 'Unsourced fact.', isLegend: false },
-          ],
-          wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
-        },
-        connections: [],
-      })}
-      onClose={() => {}}
-    />,
-  );
-  const links = screen.getAllByRole('link', { name: 'Source ↗' });
-  expect(links.map((link) => link.getAttribute('href'))).toEqual([
-    momentSource,
-    factSource,
-  ]);
-  for (const link of links) {
-    expect(link.getAttribute('target')).toBe('_blank');
-    expect(link.getAttribute('rel')).toBe('noopener noreferrer');
-  }
-  expect(screen.getByText('Unsourced fact.')).toBeTruthy();
-});
-
-test('shows a profile-in-progress notice for entities without a Profile, and hides it when a Profile is shown', () => {
+test('shows a profile-in-progress notice for entities without a Profile, and hides it when a Profile summary is shown', () => {
   const { rerender } = render(
     <DetailPanel
       {...open({ entityType: 'person', entity: napoleon })}
@@ -448,14 +399,10 @@ test('shows a profile-in-progress notice for entities without a Profile, and hid
     <DetailPanel
       {...withProfile({
         status: 'profile',
-        color: 'currentColor',
         profile: {
           overview: 'Overview.',
-          keyMoments: [],
-          interestingFacts: [],
           wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
         },
-        connections: [],
       })}
       onClose={() => {}}
     />,
@@ -464,46 +411,4 @@ test('shows a profile-in-progress notice for entities without a Profile, and hid
   expect(
     screen.queryByRole('heading', { name: 'Profile in progress' }),
   ).toBeNull();
-});
-
-test('a Profile renders Key Moment duration marks from structured startYear/endYear, not date regexes', () => {
-  const { container } = render(
-    <DetailPanel
-      {...withProfile({
-        status: 'profile',
-        color: 'currentColor',
-        profile: {
-          overview: 'Overview.',
-          keyMoments: [
-            {
-              // Contains a hyphenated day range in one year: point, not span.
-              date: '26–27 April 1989',
-              title: 'Single-year episode',
-              text: 'Text.',
-              startYear: 1989,
-            },
-            {
-              // Multi-year BCE span where text between numbers broke regex checks.
-              date: '490 BCE – 479 BCE',
-              title: 'Multi-year campaign',
-              text: 'Text.',
-              startYear: -489,
-              endYear: -478,
-            },
-          ],
-          interestingFacts: [],
-          wikipediaUrl: 'https://en.wikipedia.org/wiki/Napoleon',
-        },
-        connections: [],
-      })}
-      onClose={() => {}}
-    />,
-  );
-
-  const items = Array.from(container.querySelectorAll('ol li'));
-  expect(items).toHaveLength(2);
-  expect(items[0]?.querySelector('[data-mark-kind="point"]')).toBeTruthy();
-  expect(items[0]?.querySelector('[data-mark-kind="span"]')).toBeNull();
-  expect(items[1]?.querySelector('[data-mark-kind="span"]')).toBeTruthy();
-  expect(items[1]?.querySelector('[data-mark-kind="point"]')).toBeNull();
 });

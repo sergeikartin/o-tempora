@@ -4,33 +4,20 @@ import {
   defaultEntityContentStore,
   type EntityContentStore,
 } from '../../../shared/api';
-import {
-  entityColor,
-  LANE_FALLBACK_COLOR,
-  type TimelineEntity,
-} from '../../../shared/lib/entity';
+import type { TimelineEntity } from '../../../shared/lib/entity';
 import { getLocale } from '../../../shared/paraglide/runtime.js';
 
-// What the panel renders of a Profile; its Connections are resolved against the
-// loaded datasets into ResolvedConnection rows instead.
-export type ProfileBody = Omit<Profile, 'connections'>;
-
-export interface ResolvedConnection {
-  slug: string;
-  name: string;
-  color: string;
-  reason: string;
-}
+// Summary fields the compact DetailPanel shows when a profiled entity is
+// opened directly on `/timeline/?e=<slug>` (full Profile lives at `/<slug>/`).
+export type ProfileSummary = Pick<
+  Profile,
+  'overview' | 'wikipediaUrl' | 'image' | 'imageAttribution'
+>;
 
 export type DetailPanelContentState =
-  | { status: 'loading'; kind: 'profile' | 'details' }
+  | { status: 'loading' }
   | { status: 'failed' }
-  | {
-      status: 'profile';
-      profile: ProfileBody;
-      color: string;
-      connections: readonly ResolvedConnection[];
-    }
+  | { status: 'profile'; profile: ProfileSummary }
   | { status: 'details'; details: EntityDetails | null };
 
 type RawSettled =
@@ -42,7 +29,6 @@ const EMPTY_SLUGS: readonly string[] = [];
 
 export function useDetailPanelContent(
   selectedEntity: TimelineEntity | null,
-  findBySlug: (slug: string) => TimelineEntity | null,
   store: EntityContentStore = defaultEntityContentStore,
 ): {
   content: DetailPanelContentState | undefined;
@@ -121,45 +107,36 @@ export function useDetailPanelContent(
     };
   }, [attempt, hasCached, key, kind, locale, slug, store]);
 
-  const rawState:
-    | RawSettled
-    | { status: 'loading'; kind: 'profile' | 'details' }
-    | undefined = useMemo(() => {
-    if (!kind || !key || !slug) return undefined;
-    if (kind === 'profile' && cachedProfile !== undefined) {
-      return { status: 'profile', profile: cachedProfile };
-    }
-    if (kind === 'details' && cachedDetails !== undefined) {
-      return { status: 'details', details: cachedDetails };
-    }
-    if (settled?.key === key && settled.attempt === attempt) {
-      return settled.state;
-    }
-    return { status: 'loading', kind };
-  }, [attempt, cachedDetails, cachedProfile, key, kind, settled, slug]);
+  const rawState: RawSettled | { status: 'loading' } | undefined =
+    useMemo(() => {
+      if (!kind || !key || !slug) return undefined;
+      if (kind === 'profile' && cachedProfile !== undefined) {
+        return { status: 'profile', profile: cachedProfile };
+      }
+      if (kind === 'details' && cachedDetails !== undefined) {
+        return { status: 'details', details: cachedDetails };
+      }
+      if (settled?.key === key && settled.attempt === attempt) {
+        return settled.state;
+      }
+      return { status: 'loading' };
+    }, [attempt, cachedDetails, cachedProfile, key, kind, settled, slug]);
 
   const content = useMemo<DetailPanelContentState | undefined>(() => {
     if (!rawState || !selectedEntity) return undefined;
     if (rawState.status !== 'profile') return rawState;
-    const { connections: shipped, ...profile } = rawState.profile;
-    const connections: ResolvedConnection[] = shipped.map((connection) => {
-      const target = findBySlug(connection.slug);
-      return {
-        slug: connection.slug,
-        name: connection.name,
-        reason: connection.reason,
-        color: target
-          ? entityColor(target)
-          : LANE_FALLBACK_COLOR[connection.lane],
-      };
-    });
+    const { overview, wikipediaUrl, image, imageAttribution } =
+      rawState.profile;
     return {
       status: 'profile',
-      profile,
-      color: entityColor(selectedEntity),
-      connections,
+      profile: {
+        overview,
+        wikipediaUrl,
+        ...(image ? { image } : {}),
+        ...(imageAttribution ? { imageAttribution } : {}),
+      },
     };
-  }, [rawState, selectedEntity, findBySlug]);
+  }, [rawState, selectedEntity]);
 
   const connectionSlugs = useMemo<readonly string[]>(() => {
     if (rawState?.status !== 'profile') return EMPTY_SLUGS;

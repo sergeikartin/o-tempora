@@ -2,11 +2,7 @@ import type { Profile } from '@o-tempora/shared-types';
 import { act, cleanup, renderHook, waitFor } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import { createMemoryEntityContentStore } from '../../../shared/api';
-import {
-  entityColor,
-  LANE_FALLBACK_COLOR,
-  type TimelineEntity,
-} from '../../../shared/lib/entity';
+import type { TimelineEntity } from '../../../shared/lib/entity';
 import type { Person } from '../../../shared/types';
 import { useDetailPanelContent } from './use-detail-panel-content';
 
@@ -57,44 +53,28 @@ const sampleDetails = {
   wikipediaUrl: 'https://en.wikipedia.org/wiki/Sample',
 };
 
-const findNone = () => null;
-
 test('is undefined for null selection and never loads from the store', () => {
   const store = createMemoryEntityContentStore();
   const loadProfile = vi.spyOn(store, 'loadProfile');
   const loadDetails = vi.spyOn(store, 'loadDetails');
 
-  const { result } = renderHook(() =>
-    useDetailPanelContent(null, findNone, store),
-  );
+  const { result } = renderHook(() => useDetailPanelContent(null, store));
   expect(result.current.content).toBeUndefined();
   expect(result.current.connectionSlugs).toEqual([]);
   expect(loadProfile).not.toHaveBeenCalled();
   expect(loadDetails).not.toHaveBeenCalled();
 });
 
-test('loads a Profile, resolves Connection colors with fallback, exposes slugs, and caches synchronously', async () => {
+test('loads a Profile summary, exposes connection slugs, and caches synchronously', async () => {
   const loader = vi.fn(() => sampleProfile);
   const store = createMemoryEntityContentStore({
     profiles: { 'en/profiled-slug': loader },
   });
 
   const selected = makePerson({ slug: 'profiled-slug', hasProfile: true });
-  const knownTarget = makePerson({
-    id: 'Q2',
-    slug: 'known-target',
-    occupationDomain: 'arts',
-  });
-  const findBySlug = (slug: string) =>
-    slug === 'known-target' ? knownTarget : null;
 
-  const { result } = renderHook(() =>
-    useDetailPanelContent(selected, findBySlug, store),
-  );
-  expect(result.current.content).toEqual({
-    status: 'loading',
-    kind: 'profile',
-  });
+  const { result } = renderHook(() => useDetailPanelContent(selected, store));
+  expect(result.current.content).toEqual({ status: 'loading' });
 
   await waitFor(() => expect(result.current.content?.status).toBe('profile'));
   expect(result.current.connectionSlugs).toEqual([
@@ -105,31 +85,12 @@ test('loads a Profile, resolves Connection colors with fallback, exposes slugs, 
     status: 'profile',
     profile: {
       overview: 'Overview.',
-      keyMoments: [],
-      interestingFacts: [],
       wikipediaUrl: 'https://en.wikipedia.org/wiki/Sample',
     },
-    color: entityColor(selected),
-    connections: [
-      {
-        slug: 'known-target',
-        name: 'Known Target',
-        reason: 'Shared work.',
-        color: entityColor(knownTarget),
-      },
-      {
-        slug: 'unloaded-conflict',
-        name: 'Unloaded Conflict',
-        reason: 'Contemporaneous war.',
-        color: LANE_FALLBACK_COLOR.conflicts,
-      },
-    ],
   });
 
   // Reopening hits the synchronous cache without calling the loader again.
-  const second = renderHook(() =>
-    useDetailPanelContent(selected, findBySlug, store),
-  );
+  const second = renderHook(() => useDetailPanelContent(selected, store));
   expect(second.result.current.content?.status).toBe('profile');
   expect(loader).toHaveBeenCalledTimes(1);
 });
@@ -141,13 +102,8 @@ test('loads EntityDetails for non-Profile entities and caches synchronously', as
   });
 
   const entityA = makePerson({ slug: 'sample-slug-a' });
-  const { result } = renderHook(() =>
-    useDetailPanelContent(entityA, findNone, store),
-  );
-  expect(result.current.content).toEqual({
-    status: 'loading',
-    kind: 'details',
-  });
+  const { result } = renderHook(() => useDetailPanelContent(entityA, store));
+  expect(result.current.content).toEqual({ status: 'loading' });
   await waitFor(() =>
     expect(result.current.content).toEqual({
       status: 'details',
@@ -156,9 +112,7 @@ test('loads EntityDetails for non-Profile entities and caches synchronously', as
   );
   expect(loader).toHaveBeenCalledTimes(1);
 
-  const second = renderHook(() =>
-    useDetailPanelContent(entityA, findNone, store),
-  );
+  const second = renderHook(() => useDetailPanelContent(entityA, store));
   expect(second.result.current.content).toEqual({
     status: 'details',
     details: sampleDetails,
@@ -176,9 +130,7 @@ test('fails on load rejection and refetches on retry()', async () => {
   });
 
   const selected = makePerson({ slug: 'retry-slug', hasProfile: true });
-  const { result } = renderHook(() =>
-    useDetailPanelContent(selected, findNone, store),
-  );
+  const { result } = renderHook(() => useDetailPanelContent(selected, store));
   await waitFor(() =>
     expect(result.current.content).toEqual({ status: 'failed' }),
   );
@@ -210,13 +162,10 @@ test('ignores a stale response when selection changes mid-flight', async () => {
 
   const { result, rerender } = renderHook(
     ({ entity }: { entity: TimelineEntity }) =>
-      useDetailPanelContent(entity, findNone, store),
+      useDetailPanelContent(entity, store),
     { initialProps: { entity: first } },
   );
-  expect(result.current.content).toEqual({
-    status: 'loading',
-    kind: 'profile',
-  });
+  expect(result.current.content).toEqual({ status: 'loading' });
 
   rerender({ entity: second });
   await waitFor(() => expect(result.current.content?.status).toBe('profile'));

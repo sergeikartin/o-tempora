@@ -210,8 +210,8 @@ test('loads extended marks for an off-level slug without raising Detail Level', 
   expect(markOf(container, 'level4')).toBeTruthy();
 });
 
-test('the landing link loads Mary Shelley and surfaces her Connection without raising Detail Level', async () => {
-  window.history.replaceState(null, '', '/timeline/?e=mary-shelley#moment-2');
+test('a direct timeline link loads Mary Shelley and surfaces her Connection without raising Detail Level', async () => {
+  window.history.replaceState(null, '', '/timeline/?e=mary-shelley');
   const { container, requestExtended } = await renderApp({
     profiles: { 'en/mary-shelley': shelleyProfile },
   });

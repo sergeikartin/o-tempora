@@ -103,12 +103,12 @@ function AppContent({
     filters: timelineFilters.selection,
   });
 
-  const { anchor, findBySlug } = navigation;
+  const { findBySlug } = navigation;
   const {
     content: detailContent,
     retry: retryDetail,
     connectionSlugs,
-  } = useDetailPanelContent(selectedEntity, findBySlug, contentStore);
+  } = useDetailPanelContent(selectedEntity, contentStore);
 
   // On Save-Data/2G, `extended` does not idle-prefetch. If an open Profile has
   // Connections in `extended`, load it so their Marks surface on the timeline.
@@ -139,9 +139,8 @@ function AppContent({
       isHidden: isEntityHidden(selectedEntity, activeFilters),
       content: detailContent,
       onRetry: retryDetail,
-      anchor: anchor ?? undefined,
     };
-  }, [selectedEntity, detailContent, retryDetail, anchor, activeFilters]);
+  }, [selectedEntity, detailContent, retryDetail, activeFilters]);
 
   const selectedSpan = useMemo(
     () =>
@@ -197,11 +196,7 @@ function AppContent({
             </ErrorBoundary>
           </main>
           <Suspense fallback={null}>
-            <DetailPanel
-              member={panelMember}
-              onOpenConnection={navigation.openConnection}
-              onClose={navigation.close}
-            />
+            <DetailPanel member={panelMember} onClose={navigation.close} />
           </Suspense>
         </div>
       )}

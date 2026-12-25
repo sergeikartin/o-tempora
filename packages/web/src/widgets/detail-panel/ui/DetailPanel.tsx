@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { profilePageHref } from '../../../shared/config';
-import type { ProfileAnchor, TimelineEntity } from '../../../shared/lib/entity';
+import type { TimelineEntity } from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
+import { RichText } from '../../../shared/ui';
 import { buildDrawerContent } from '../lib/build-drawer-content';
 import type { DetailPanelContentState } from '../model/use-detail-panel-content';
 import styles from './DetailPanel.module.css';
-import { ProfileView } from './ProfileView';
 
 export interface DetailPanelMember {
   entity: TimelineEntity;
@@ -15,14 +15,10 @@ export interface DetailPanelMember {
   content?: DetailPanelContentState;
   // Retries the active Profile or Detail bucket fetch after a network failure.
   onRetry?: () => void;
-  // The Key Moment or Interesting Fact a Landing Page link named; the Profile scrolls
-  // to it and accents it.
-  anchor?: ProfileAnchor;
 }
 
 interface DetailPanelProps {
   member: DetailPanelMember | null;
-  onOpenConnection: (slug: string) => void;
   onClose: () => void;
 }
 
@@ -40,11 +36,7 @@ const OUTSIDE_PRESS_DRAG_THRESHOLD_PX = 4;
 // the clicked mark's position, so panning/zooming underneath needs no special
 // handling. One global instance: App.tsx swaps `selected` in place rather than
 // mounting a panel per entity.
-export function DetailPanel({
-  member,
-  onOpenConnection,
-  onClose,
-}: DetailPanelProps) {
+export function DetailPanel({ member, onClose }: DetailPanelProps) {
   const panelRef = useRef<HTMLElement>(null);
   const backdropRef = useRef<HTMLButtonElement>(null);
   const headerRef = useRef<HTMLElement>(null);
@@ -99,8 +91,7 @@ export function DetailPanel({
     setImageLoaded({ entityId: selectedEntityId, loaded: false });
   }
 
-  // A Connection swaps the entity inside an already-scrolled panel; the new
-  // one starts at its top.
+  // Reset scroll when swapping the open entity in place.
   useEffect(() => {
     if (selectedEntityId) panelRef.current?.scrollTo?.({ top: 0 });
   }, [selectedEntityId]);
@@ -177,7 +168,6 @@ export function DetailPanel({
       : contentState?.status === 'details'
         ? contentState.details
         : null;
-  const isProfile = contentState?.status === 'profile';
   const showImage =
     Boolean(media?.image) && displayedEntity?.entity.id !== failedEntityId;
   const panelClassName = [styles.panel, isOpen && styles.open]
@@ -216,7 +206,7 @@ export function DetailPanel({
             </button>
             {showImage && media?.image && (
               <div
-                className={`${styles.imageSlot} ${isProfile ? styles.imageSlotProfile : ''} ${imageLoaded.loaded ? '' : styles.imageSlotLoading}`}
+                className={`${styles.imageSlot} ${imageLoaded.loaded ? '' : styles.imageSlotLoading}`}
               >
                 {/* biome-ignore lint/a11y/noNoninteractiveElementInteractions: onLoad/onError are resource-loading callbacks, not user-interaction handlers */}
                 <img
@@ -267,23 +257,24 @@ export function DetailPanel({
                 <p className={styles.hiddenNote}>{m.hiddenByFiltersNote()}</p>
               )}
               {contentState?.status === 'profile' && (
-                <ProfileView
-                  profile={contentState.profile}
-                  color={contentState.color}
-                  connections={contentState.connections}
-                  anchor={displayedMember?.anchor}
-                  onOpenConnection={onOpenConnection}
-                />
+                <>
+                  <p className={styles.description}>
+                    <RichText text={contentState.profile.overview} />
+                  </p>
+                  {contentState.profile.wikipediaUrl && (
+                    <a
+                      href={contentState.profile.wikipediaUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={styles.wikipediaButton}
+                    >
+                      {m.readOnWikipedia()}
+                    </a>
+                  )}
+                </>
               )}
               {contentState?.status === 'loading' && (
-                <div
-                  className={
-                    contentState.kind === 'profile'
-                      ? styles.profilePlaceholder
-                      : styles.detailsPlaceholder
-                  }
-                  aria-busy="true"
-                />
+                <div className={styles.detailsPlaceholder} aria-busy="true" />
               )}
               {contentState?.status === 'failed' && (
                 <div className={styles.loadError}>
@@ -327,19 +318,6 @@ export function DetailPanel({
                 </>
               )}
             </div>
-            {contentState?.status === 'profile' &&
-              contentState.profile.wikipediaUrl && (
-                <div className={styles.footer}>
-                  <a
-                    href={contentState.profile.wikipediaUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className={styles.footerButton}
-                  >
-                    {m.readOnWikipedia()}
-                  </a>
-                </div>
-              )}
           </>
         )}
       </aside>

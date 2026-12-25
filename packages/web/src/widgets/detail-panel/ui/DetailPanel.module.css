@@ -52,15 +52,6 @@
   background: var(--color-bg-base);
 }
 
-/* A Profile's text is the content, so its photo gives up height for it. */
-.imageSlotProfile {
-  height: 200px;
-}
-
-.imageSlotProfile .image:not(.imageContain) {
-  object-position: center 25%;
-}
-
 @media (prefers-reduced-motion: no-preference) {
   .imageSlotLoading {
     animation: image-slot-pulse 1.4s ease-in-out infinite alternate;
@@ -219,14 +210,6 @@
   color: var(--color-accent-selected);
 }
 
-/* A Profile is long, so the one primary action stays in reach at the foot of
-   the scroll rather than at its end. */
-/* Holds the Profile's place so the footer and the pinned header stay put while
-   it loads. */
-.profilePlaceholder {
-  min-height: 50vh;
-}
-
 .detailsPlaceholder {
   min-height: 120px;
 }
@@ -252,30 +235,6 @@
 }
 
 .retryButton:focus-visible {
-  outline: 2px solid var(--color-focus-ring);
-  outline-offset: 2px;
-}
-
-.footer {
-  position: sticky;
-  bottom: 0;
-  padding: 12px 20px;
-  border-top: 1px solid var(--color-border-subtle);
-  background: var(--color-bg-surface);
-}
-
-.footerButton {
-  display: block;
-  padding: 8px 14px;
-  border-radius: var(--radius-md);
-  background: var(--color-accent-selected);
-  color: var(--color-bg-surface-raised);
-  font-size: 13px;
-  text-align: center;
-  text-decoration: none;
-}
-
-.footerButton:focus-visible {
   outline: 2px solid var(--color-focus-ring);
   outline-offset: 2px;
 }

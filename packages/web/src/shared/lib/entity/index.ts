@@ -1,9 +1,4 @@
-export {
-  entityColor,
-  findEntity,
-  LANE_FALLBACK_COLOR,
-  type TimelineEntity,
-} from './entity';
+export { entityColor, findEntity, type TimelineEntity } from './entity';
 export {
   entityLinkHash,
   entityLinkSearch,

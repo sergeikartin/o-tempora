@@ -34,13 +34,10 @@ export function useSelectionNavigation(
   const { values: fameScoreValues, level, setLevel } = useFameScoreFilters();
   const {
     member,
-    anchor,
     pending,
     replace,
-    follow,
     openLink,
     clear,
-    requestConnection,
     requestSearch,
     cancelPending,
   } = useSelection();
@@ -87,7 +84,7 @@ export function useSelectionNavigation(
     };
     if (pending.via === 'link') {
       openLink(selection);
-    } else if (pending.via === 'search') {
+    } else {
       trackEvent('search_jump', { entityType: target.entityType });
       if (target.entity.hasProfile) {
         cancelPending();
@@ -95,8 +92,6 @@ export function useSelectionNavigation(
         return;
       }
       replace(selection);
-    } else {
-      follow(selection);
     }
     setPanTarget(selection.ref);
   }, [
@@ -105,7 +100,6 @@ export function useSelectionNavigation(
     extendedStatus,
     requestExtended,
     openLink,
-    follow,
     replace,
     clear,
     cancelPending,
@@ -145,7 +139,6 @@ export function useSelectionNavigation(
     },
     selectedEntity,
     selectedRef: member?.ref ?? null,
-    anchor,
     findBySlug,
     siblingLocaleHref: switchLanguageHref(
       (pending?.via === 'link' ? pending.slug : member?.slug) ?? null,
@@ -155,7 +148,6 @@ export function useSelectionNavigation(
     isOpeningSearchResult: pending?.via === 'search',
     searchOpenFailed,
     clearSearchOpenError: () => setSearchOpenFailed(false),
-    openConnection: requestConnection,
     close: clear,
     panTarget,
   };

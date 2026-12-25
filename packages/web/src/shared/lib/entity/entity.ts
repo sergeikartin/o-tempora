@@ -1,7 +1,6 @@
 import {
   CONFLICT_COLOR,
   DOMAIN_COLORS,
-  type FameScoreLane,
   MILESTONE_CATEGORY_GROUP_COLORS,
 } from '../../config';
 import {
@@ -39,12 +38,6 @@ export function findEntity(
   }
   return null;
 }
-
-export const LANE_FALLBACK_COLOR: Record<FameScoreLane, string> = {
-  people: 'var(--color-domain-public-figure)',
-  conflicts: 'var(--color-conflict)',
-  milestones: 'var(--color-text-secondary)',
-};
 
 export function entityColor(target: TimelineEntity): string {
   switch (target.entityType) {
