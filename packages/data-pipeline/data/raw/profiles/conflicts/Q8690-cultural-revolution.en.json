@@ -1,0 +1,89 @@
+{
+  "overview": "The Cultural Revolution was a ten-year sociopolitical upheaval in the People's Republic of China, launched by Communist Party chairman Mao Zedong in 1966 to purge what he called capitalist and traditional elements from society and government. Calling on students to 'Bombard the Headquarters', Mao mobilized millions of youth into Red Guard factions who attacked party officials, educators, and cultural heritage, plunging the country into factional clashes and political purges. Estimates of the death toll range from roughly 1 to 2 million, while tens of millions were persecuted, schools and universities closed for years, and urban youth were sent to the countryside. The movement ended only after Mao's death and the arrest of the radical Gang of Four in 1976, clearing the way for Deng Xiaoping's reforms and the party's 1981 declaration that it had caused the heaviest losses since 1949.",
+  "keyMoments": [
+    {
+      "date": "1966",
+      "title": "Red August and the Four Olds",
+      "text": "After Mao's May 1966 notification warned that revisionists had infiltrated the party, students turned against school administrators and formed **Red Guards**. On 18 August, over a million youths packed Tiananmen Square to see Mao don a Red Guard armband, while a central directive days later barred police from intervening in their activities. During Beijing's **Red August**, 1,772 people were murdered and mobs tore through temples, libraries, and tombs to erase the **Four Olds**—old ideas, culture, customs, and habits.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"
+    },
+    {
+      "date": "1967",
+      "title": "Factional power seizures",
+      "text": "In January 1967, worker-led rebels in Shanghai overthrew the municipal government in the **January Storm**, inspiring similar takeovers in 24 more provinces within three weeks. New **revolutionary committees** replaced party branches and courts, but rival factions—each claiming to defend Mao—turned on one another with seized military weapons. By year's end, armed clashes had spread to major cities and national industrial output had **fallen by 14 percent**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"
+    },
+    {
+      "date": "1968–1971",
+      "title": "Restoring order and Lin Biao's fall",
+      "text": "Exhausted by campus warfare, Mao sent workers to disarm students at Tsinghua University in July 1968 and launched the **Down to the Countryside Movement**, relocating over 10 million urban youths to rural areas over the next decade. Defense Minister **Lin Biao** was written into the 1969 party constitution as Mao's successor, raising the military's political weight. Two years later, Lin died in a **plane crash in Mongolia** while allegedly fleeing after a failed coup plot, shattering public belief in the movement's rhetoric.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"
+    },
+    {
+      "date": "1976",
+      "title": "Mao's death and the Gang of Four",
+      "text": "Premier Zhou Enlai's death in January 1976 ignited mass mourning in Tiananmen Square that turned into a protest against Mao's radical allies, the **Gang of Four**. When Mao died on 9 September, the country closed in grief, leaving the radicals—led by his widow, Jiang Qing—isolated from party elders and the military. On 6 October, an elite security unit arrested the Gang in a **bloodless coup**, bringing the decade of upheaval to a close.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Pakistan's foreign minister gifted Mao a box of mangoes in August 1968, the chairman sent the unfamiliar fruit to workers sent to calm rival Red Guards at Tsinghua University. The gesture sparked **mango fever**, a months-long loyalty campaign in which wax replicas toured the country as sacred relics—drawing roughly half a million spectators in Chengdu alone and inspiring millions of badges and posters.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"
+    },
+    {
+      "text": "By December 1967, roughly 350 million copies of Quotations from Chairman Mao Tse-tung had been printed, making the **Little Red Book** ubiquitous in daily life. To help citizens absorb its slogans, composer Li Jiefu even turned Mao's sayings into **quotation songs** blared over public loudspeakers—until Jiang Qing condemned the genre at the 1969 Party Congress.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"
+    },
+    {
+      "text": "While official outlets demanded upbeat images of revolutionary fervor, Heilongjiang Daily photographer **Li Zhensheng** secretly kept a visual record of the movement's darker side. At great personal risk, he amassed nearly **100,000 negatives**—including scenes of public struggle sessions and executions—and hid them under the parquet floorboards of his Harbin home for decades.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q5816",
+      "reason": "As Chinese Communist Party chairman, Mao Zedong launched the Cultural Revolution in 1966 and sustained its mass campaigns until his death in 1976."
+    },
+    {
+      "qid": "Q17410",
+      "reason": "As premier, Zhou Enlai worked to restrain chaos and protect economic production; his 1976 death sparked the Tiananmen protests against the Gang of Four."
+    },
+    {
+      "qid": "Q16977",
+      "reason": "Purged twice during the upheaval, Deng Xiaoping returned to power afterward to repudiate the movement and launch China's economic reforms."
+    },
+    {
+      "qid": "Q16988",
+      "reason": "Once Mao's designated heir, state president Liu Shaoqi was targeted as the leader of the 'bourgeois headquarters' and died in detention in 1969."
+    },
+    {
+      "qid": "Q1205521",
+      "reason": "Launched in 1978, the reform and opening-up program reversed Cultural Revolution policies and dismantled its ideological legacy."
+    }
+  ],
+  "meta": {
+    "qid": "Q8690",
+    "locale": "en",
+    "subjectDates": "1966–1976",
+    "approvedAt": "2026-12-25T04:38:09.280Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

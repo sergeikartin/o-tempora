@@ -1,0 +1,97 @@
+{
+  "overview": "Special relativity is the physical theory of space and time proposed by Albert Einstein in his 1905 paper \"On the Electrodynamics of Moving Bodies.\" Before it, Newtonian mechanics treated space and time as absolute and universal, a picture that clashed with James Clerk Maxwell's equations for electromagnetism. Einstein resolved the conflict with just two postulates: the laws of physics are identical in all non-accelerating frames of reference, and the speed of light in vacuum is the same for every observer. The theory replaced universal time with observer-dependent time, predicted time dilation, length contraction, and mass–energy equivalence, and became the foundation for general relativity.",
+  "keyMoments": [
+    {
+      "date": "1887",
+      "title": "Aether tests fall short",
+      "text": "In 1864, **James Clerk Maxwell**'s theory of electromagnetism predicted a constant speed of light in vacuum, contradicting Galilean relativity. Physicists assumed the theory held only in a fixed medium called the **aether** and tried to detect Earth's motion through it. The **Michelson–Morley experiment** of 1887 found no such drift, only reinforcing that the speed of light remained constant regardless of Earth's motion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Special_relativity#History"
+    },
+    {
+      "date": "26 September 1905",
+      "title": "Two postulates rewrite motion",
+      "text": "Building on ideas from Hendrik Lorentz and Henri Poincaré, **Albert Einstein** published \"On the Electrodynamics of Moving Bodies\" and applied the **Lorentz transformations** to classical mechanics. Instead of adjusting the aether hypothesis, he took the principle of relativity and the **constant speed of light** as starting rules for all laws of physics. Moving clocks tick slower and moving lengths contract, replacing absolute time with time measured locally by each observer.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Special_relativity#History"
+    },
+    {
+      "date": "27 September 1905",
+      "title": "Mass and energy linked",
+      "text": "In a follow-up paper, \"Does the Inertia of a Body Depend upon its Energy-Content?\", Einstein imagined a body emitting two equal **light pulses** in opposite directions and analyzed the loss from stationary and moving frames. He concluded that shedding energy L reduces a body's mass by L/c², implying that **mass measures energy-content**. He even remarked that substances like **radium salts**, whose energy varied sharply, might put the prediction to the test.",
+      "sourceUrl": "https://www.fourmilab.ch/etexts/einstein/E_mc2/www/"
+    },
+    {
+      "date": "1907",
+      "title": "Space and time fused",
+      "text": "Two years after Einstein's papers, mathematician **Hermann Minkowski** reframed the theory as a single flat geometry known as **spacetime**. In this view, observers in relative motion disagree on space and time separately, yet always agree on the **spacetime interval** between two events. That geometric picture completed the mathematical form of special relativity and set the stage for Einstein's curved-spacetime theory of gravity a decade later.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Special_relativity#History"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Einstein did not write **E = mc²** in his famous 1905 mass–energy paper. He used the letter L for energy and V for the speed of light, stating in prose that radiating energy L diminishes a body's mass by **L/c²**—with the 1923 English translation replacing V with c and later conventions rewriting L as E.",
+      "isLegend": false,
+      "sourceUrl": "https://www.fourmilab.ch/etexts/einstein/E_mc2/www/"
+    },
+    {
+      "text": "Special relativity never earned Einstein a Nobel Prize. His **1921 Nobel Prize in Physics**, awarded a year later in 1922, honored his services to theoretical physics and specifically his discovery of the law of the **photoelectric effect**—another breakthrough from his 1905 work at the Bern patent office.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/"
+    },
+    {
+      "text": "Einstein did not originally call his 1905 theory \"special relativity.\" He introduced the name **special theory of relativity** only in 1915–1916, to mark that it was restricted to uniform motion and flat spacetime—unlike his new **general theory of relativity**, which brought gravity into the picture.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Special_relativity#History"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q937",
+      "reason": "Formulated the theory in his 1905 paper \"On the Electrodynamics of Moving Bodies.\""
+    },
+    {
+      "qid": "Q11452",
+      "reason": "Einstein's 1915–1916 extension of relativity that incorporated gravity and curved spacetime."
+    },
+    {
+      "qid": "Q9095",
+      "reason": "His 1864 equations of electromagnetism predicted a constant speed of light that clashed with Galilean relativity."
+    },
+    {
+      "qid": "Q41688",
+      "reason": "Developed the Lorentz transformations and aether-theory adjustments that Einstein applied to classical mechanics."
+    },
+    {
+      "qid": "Q81082",
+      "reason": "Proposed fixes to aether theory that pointed directly toward the results of special relativity."
+    },
+    {
+      "qid": "Q307",
+      "reason": "First formulated the principle of relativity in 1632 using observations aboard a moving ship."
+    },
+    {
+      "qid": "Q935",
+      "reason": "Built classical mechanics on absolute space and universal time, which special relativity replaced at high speeds."
+    }
+  ],
+  "meta": {
+    "qid": "Q11455",
+    "locale": "en",
+    "subjectDates": "1905",
+    "approvedAt": "2026-12-25T04:47:54.883Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

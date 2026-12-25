@@ -1,0 +1,93 @@
+{
+  "overview": "Notre-Dame de Paris is a medieval Catholic cathedral on the Île de la Cité in central Paris, begun in 1163 under Bishop Maurice de Sully to replace an earlier Romanesque church that had outgrown the city. Built largely over the next century in the emerging French Gothic style, it pioneered wide-scale use of rib vaults and flying buttresses to support soaring walls pierced by luminous rose windows. Over the centuries it witnessed royal coronations, Revolutionary desecration, Napoleon’s imperial crowning, a 19th-century restoration sparked by Victor Hugo’s novel, and a devastating 2019 fire that destroyed its roof and spire. After a five-year reconstruction, Notre-Dame reopened in December 2024 as one of the world’s most recognizable monuments and a symbol of both Paris and France.",
+  "keyMoments": [
+    {
+      "date": "1163",
+      "title": "Cornerstone laid for a new Gothic cathedral",
+      "text": "Between March and April 1163, workers laid the cornerstone of Notre-Dame on the site of the demolished Cathedral of Saint Étienne, in the presence of **King Louis VII** and **Pope Alexander III**. Driven by **Bishop Maurice de Sully**, construction replaced the cramped Romanesque church with a soaring design built in four major phases through the mid-13th century. Early masters harnessed **flying buttresses** and thinner stone walls to lift the vaults higher and admit light through vast stained-glass windows.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#Construction"
+    },
+    {
+      "date": "1804",
+      "title": "Imperial coronation inside the restored church",
+      "text": "After years as a Revolutionary Temple of Reason and a food warehouse, Notre-Dame was returned to Catholic use under the **Concordat of 1801**. On 2 December 1804, **Napoleon Bonaparte** transformed the battered medieval interior with Neoclassical decorations and whitewashed stonework for his coronation as **Emperor of the French**. By staging the ceremony beneath Gothic vaults instead of in a traditional royal abbey, he linked his new empire directly to the heart of Paris.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#French_Revolution_and_Napoleon"
+    },
+    {
+      "date": "1844–1864",
+      "title": "Restoration saves the decaying landmark",
+      "text": "By the 1830s, Notre-Dame was so dilapidated that city officials considered demolishing it, until **Victor Hugo** rallied public opinion with his 1831 novel Notre-Dame de Paris. In 1844, **King Louis Philippe I** commissioned architects Jean-Baptiste Lassus and **Eugène Viollet-le-Duc** to restore the building. Working from drawings and engravings over two decades, Viollet-le-Duc replaced missing stonework, populated the upper gallery with mythical chimeras, and raised a taller, ornate oak-and-lead flèche to replace the one removed in 1786.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#19th-century_restoration"
+    },
+    {
+      "date": "2019–2024",
+      "title": "Fire destroys the roof and sparks rebuilding",
+      "text": "On 15 April 2019, a fire broke out in the attic and destroyed Notre-Dame’s centuries-old oak roof framing and Viollet-le-Duc’s **750-tonne flèche**, which collapsed as roughly 500 firefighters battled the blaze. Quick work inside the north tower saved the bells, main stone façade, and medieval rose windows from collapse. Following a massive stabilization and reconstruction effort using a thousand mature French oaks, the cathedral **reopened on 7 December 2024** with a ceremony attended by 1,500 dignitaries.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#2019_fire"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "During the French Revolution, rioters pulled down and **beheaded 28 west-façade statues** of biblical kings of Judah, mistaking them for monarchs of France. Many of the lost stone heads remained hidden until a **1977 excavation** uncovered them nearby; they are now preserved and displayed at the Musée de Cluny.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#French_Revolution_and_Napoleon"
+    },
+    {
+      "text": "Viollet-le-Duc placed copper statues of the Twelve Apostles around his reconstructed flèche, all facing outward toward Paris—except **Saint Thomas**, the patron saint of architects. That statue turned inward to admire the spire and bore **Viollet-le-Duc’s own facial features**. Because the roof statues had been lifted off for restoration just days before the April 2019 fire, all of them escaped destruction.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#Towers_and_the_fl%C3%A8che"
+    },
+    {
+      "text": "Post-fire excavations in March 2023 uncovered thousands of **heavy iron staples** hidden inside Notre-Dame’s stonework, some dating back to the early 1160s. Archaeologists concluded the cathedral is the **first known Gothic church** to use iron massively as a structural material to bind stones together from the outset.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#Research"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q517",
+      "reason": "Restored Catholic worship at Notre-Dame under the Concordat of 1801 and crowned himself Emperor there on 2 December 1804."
+    },
+    {
+      "qid": "Q6534",
+      "reason": "Seized the cathedral, rededicated it as a Temple of Reason and of the Supreme Being, and destroyed much of its façade statuary."
+    },
+    {
+      "qid": "Q346",
+      "reason": "Deposited the Crown of Thorns and True Cross relics at Notre-Dame and donated its south transept rose window."
+    },
+    {
+      "qid": "Q134259",
+      "reason": "Attended the laying of Notre-Dame’s cornerstone in 1163 alongside Pope Alexander III."
+    },
+    {
+      "qid": "Q160337",
+      "reason": "Crowned king of France inside Notre-Dame at age ten in December 1431, while Reims remained under French control."
+    },
+    {
+      "qid": "Q2042",
+      "reason": "Attended the August 1944 Mass celebrating the Liberation of Paris at Notre-Dame, and his 1970 Requiem Mass was held there."
+    }
+  ],
+  "meta": {
+    "qid": "Q2981",
+    "locale": "en",
+    "subjectDates": "1163",
+    "approvedAt": "2026-12-25T04:30:32.601Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

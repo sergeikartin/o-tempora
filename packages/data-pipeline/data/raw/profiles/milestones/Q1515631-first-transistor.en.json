@@ -1,0 +1,67 @@
+{
+  "overview": "Before 1947, electronic amplification and switching depended on bulky, unreliable vacuum tubes and electromechanical switches. In December 1947, physicists John Bardeen and Walter Brattain at Bell Laboratories—working in a solid-state research group led by William Shockley—built the point-contact transistor, the first working solid-state electronic transistor. Using two closely spaced gold contacts pressed against a slab of germanium, it amplified electrical signals without a vacuum tube. Although sturdier junction and silicon planar transistors later replaced it, the breakthrough launched solid-state electronics and earned Bardeen, Brattain, and Shockley the 1956 Nobel Prize in Physics.",
+  "keyMoments": [
+    {
+      "date": "1945–1946",
+      "title": "Surface states stall the first design",
+      "text": "After returning to Bell Labs in early 1945, **William Shockley** organized a solid-state physics group to seek semiconductor replacements for vacuum tubes and electromechanical switches in the telephone network. In April 1945 he conceived a field-effect amplifier using wartime germanium and silicon technology, but the device failed to work. A year later, theoretical physicist **John Bardeen** proposed that electrons trapped on the semiconductor surface were blocking electric fields from penetrating inside, prompting him and **Walter Brattain** to investigate those surface states.",
+      "sourceUrl": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "date": "December 16, 1947",
+      "title": "Two gold contacts amplify current",
+      "text": "Their surface research culminated in the first working semiconductor amplifier when **Bardeen** and **Brattain** built a makeshift device on a small block of high-purity **germanium**. Brattain attached a strip of gold foil over the tip of a plastic triangle and carefully sliced through the foil at the point to create two electrically isolated contacts pressed against the crystal by a spring. A small signal on one contact modulated the current flowing through the other, achieving **amplification up to 100 times**.",
+      "sourceUrl": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "date": "December 23, 1947",
+      "title": "Lab demonstration and public debut",
+      "text": "One week after the breakthrough, the inventors demonstrated their amplifier to Bell Labs officials, a moment Shockley called \"a magnificent Christmas present.\" Electrical engineer **John Pierce** later coined the name **\"transistor,\"** and Bell Labs publicly unveiled the device at a New York press conference on June 30, 1948, with a spokesman saying it might have \"far-reaching significance in electronics and electrical communication.\" Despite its fragile mechanical design, thousands were soon produced inside a metal cartridge as the Bell Labs **Type A** transistor.",
+      "sourceUrl": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Long before Bell Labs achieved a working amplifier, **Julius E. Lilienfeld** filed a **1926 patent** depicting a three-electrode structure similar to a modern field-effect transistor. Semiconductor amplifiers remained impractical for decades until surface physics and purer materials made working devices possible.",
+      "isLegend": false,
+      "sourceUrl": "https://www.computerhistory.org/revolution/digital-logic/12/279"
+    },
+    {
+      "text": "To boost current gain in commercial units, makers fired a brief high-current pulse from a capacitor into the collector contact—a process called **\"electrical forming.\"** The method worked empirically, yet it caused a **significant failure rate** that forced factories to discard many sealed transistors, and no clear theory was ever developed to explain it.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Point-contact_transistor#Forming"
+    },
+    {
+      "text": "Unlike most later semiconductor components, a point-contact transistor was simple enough for **an amateur to build at home** using a germanium point-contact diode—even a burnt-out one. If the fragile device was damaged, its contacts could even be **re-formed several times**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Point-contact_transistor#Forming"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q169399",
+      "reason": "Built just a year earlier in 1946, the first general-purpose electronic computer exemplified the vacuum-tube era that the point-contact transistor eventually displaced."
+    }
+  ],
+  "meta": {
+    "qid": "Q1515631",
+    "locale": "en",
+    "subjectDates": "1947",
+    "approvedAt": "2026-12-25T04:26:57.077Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

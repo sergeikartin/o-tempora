@@ -1,0 +1,97 @@
+{
+  "overview": "Signed on June 28, 1919, and taking effect in January 1920, the Treaty of Versailles was the primary peace settlement that formally ended the state of war between Germany and most of the Allied Powers after World War I. Drafted over six months at the Paris Peace Conference—chiefly by France, Britain, the United States, and Italy—without German participation, it forced Germany to cede territory and colonies, drastically shrink its military, accept liability for war damages under Article 231, and pay heavy reparations. It also created the League of Nations, though the United States never ratified the treaty or joined the organization. By leaving Germany resentful without permanently eliminating its power, the settlement became a defining grievance of interwar politics and a major factor in the rise of the Nazi Party and the outbreak of World War II.",
+  "keyMoments": [
+    {
+      "date": "January–June 1919",
+      "title": "Allied negotiations in Paris",
+      "text": "Representatives of 27 nations gathered in Paris in January 1919, though defeated Germany and Bolshevik Russia were excluded from the talks. Major decisions fell to the **Big Four**—Georges Clemenceau of France, David Lloyd George of Britain, Woodrow Wilson of the United States, and Vittorio Emanuele Orlando of Italy—who met in 145 closed sessions. Clemenceau pressed for harsh limits to safeguard France, Wilson championed a **League of Nations**, and Lloyd George sought a balance that would keep Germany economically viable. The result was a fragile compromise that satisfied none of the victors fully.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+    },
+    {
+      "date": "May–June 1919",
+      "title": "The German ultimatum and signing",
+      "text": "When the draft terms were presented on May 7, German leaders of every party condemned them as a dictated peace, and Chancellor Philipp Scheidemann resigned rather than sign. After the Allies threatened to invade across the Rhine within 24 hours, Germany's new government under **Gustav Bauer** capitulated once military leaders confirmed the army could not resume fighting. Foreign Minister Hermann Müller and Colonial Minister Johannes Bell signed the document on **June 28, 1919**. China became the only Allied nation present to refuse its signature, protesting the transfer of German concessions in Shandong to Japan.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+    },
+    {
+      "date": "1919–1920",
+      "title": "United States Senate rejection",
+      "text": "Although **Woodrow Wilson** had made the League of Nations the centerpiece of the peace, he had excluded prominent Republicans from the Paris delegation despite losing control of the Senate in 1918. Senators led by **Henry Cabot Lodge** objected to Article 10, arguing it could pull the United States into war without congressional approval. After Wilson rejected Lodge's reservations and suffered a debilitating stroke, the treaty fell **seven votes short** of ratification in March 1920. Washington signed a separate peace with Germany in 1921 and never joined the League.",
+      "sourceUrl": "https://history.state.gov/milestones/1914-1920/paris-peace"
+    },
+    {
+      "date": "1921–1936",
+      "title": "Reparations crisis and unraveling",
+      "text": "In 1921, an Allied commission set Germany's total reparations obligation at **132 billion gold marks**, though only part of that sum was expected to be paid immediately. After Germany defaulted on coal and timber deliveries, French and Belgian troops occupied the industrial Ruhr in 1923, triggering passive resistance and **crippling hyperinflation**. The Dawes and Young plans eased payments during the late 1920s, but the Great Depression shattered the system and Hitler halted reparations in 1933. By March 1936, German troops had openly re-entered the **demilitarized Rhineland**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The signing ceremony was staged in the **Hall of Mirrors** at Versailles for deliberate historical payback: the German Empire had been proclaimed in that very room in 1871 after defeating France in the Franco-Prussian War. French Prime Minister Georges Clemenceau chose it to dismantle German power where it had been born, and the date—June 28, 1919—fell **five years to the day** after the assassination of Archduke Franz Ferdinand triggered World War I.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+    },
+    {
+      "text": "Buried among the treaty's border changes and disarmament terms, **Article 246** required Germany to hand over the skull of **Chief Mkwawa**, a Hehe ruler in German East Africa who had resisted colonial rule until his death in 1898 and whose head was sent to Germany. Berlin initially claimed the skull could not be traced, and it was not returned until 1954, after Tanganyika's British governor searched a museum collection in Bremen.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mkwawa"
+    },
+    {
+      "text": "Germany did not finish paying off its World War I financial obligations until **October 3, 2010**—more than nine decades after the signing, and on the 20th anniversary of German reunification. That final payment of roughly **70 million euros** settled the remaining interest on interwar loans taken out to cover reparations, which had been suspended under a 1953 agreement until Germany was reunited.",
+      "isLegend": false,
+      "sourceUrl": "https://www.bbc.com/news/world-europe-11442892"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q361",
+      "reason": "The treaty formally ended the state of war between Germany and most of the Allied Powers after World War I."
+    },
+    {
+      "qid": "Q38130",
+      "reason": "Part I of the treaty contained the Covenant establishing the League of Nations to arbitrate international disputes."
+    },
+    {
+      "qid": "Q34296",
+      "reason": "U.S. President Woodrow Wilson led the American delegation in Paris and championed the League of Nations, though the Senate refused to ratify the treaty."
+    },
+    {
+      "qid": "Q171730",
+      "reason": "French Prime Minister Georges Clemenceau pushed for strict territorial, military, and financial limits on Germany and chose the Hall of Mirrors for the signing."
+    },
+    {
+      "qid": "Q9317",
+      "reason": "British Treasury representative John Maynard Keynes resigned from the conference and famously condemned the settlement as a destructive \"Carthaginian peace\"."
+    },
+    {
+      "qid": "Q352",
+      "reason": "Adolf Hitler exploited German resentment over the treaty's reparations and Article 231 to build Nazi support and later dismantled its military and territorial clauses."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Unresolved grievances and the failure to enforce Versailles contributed directly to the outbreak of World War II twenty years later."
+    }
+  ],
+  "meta": {
+    "qid": "Q8736",
+    "locale": "en",
+    "subjectDates": "1920",
+    "approvedAt": "2026-12-25T04:29:00.719Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

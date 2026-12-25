@@ -1,0 +1,101 @@
+{
+  "overview": "The Iraq War began in March 2003 when a United States–led coalition invaded Iraq and toppled the Ba'athist government of Saddam Hussein. The invasion was justified largely by claims that Iraq held weapons of mass destruction and aided al-Qaeda, claims later undercut when no stockpiles were found and the 9/11 Commission reported no credible evidence of a link. The regime's collapse left a power vacuum that fueled a prolonged insurgency and a sectarian civil war between Iraq's Shia majority and Sunni minority, prompting a 2007 US troop surge. US combat troops withdrew in December 2011 after an estimated 150,000 to over a million deaths, including more than 100,000 civilians, leaving behind deep instability that later helped enable the rise of the Islamic State.",
+  "keyMoments": [
+    {
+      "date": "20 March – 15 April 2003",
+      "title": "Invasion and fall of Baghdad",
+      "text": "On 20 March 2003, forces from the United States, the United Kingdom, Australia, and Poland launched a ground and air assault backed by Kurdish Peshmerga fighters in the north. Coalition troops moved rapidly toward **Baghdad**, which fell on 9 April and ended Saddam Hussein's 24-year rule, followed six days later by the capture of his hometown, **Tikrit**. Amid the celebratory crowds and sudden collapse of authority, widespread looting erupted—including **250,000 short tons of ordnance** that later helped arm the insurgency.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iraq_War"
+    },
+    {
+      "date": "May 2003",
+      "title": "De-Ba'athification and disbanding the army",
+      "text": "Days after arriving in Iraq, Coalition Provisional Authority head **Paul Bremer** issued two sweeping decrees that reshaped the occupation. Order 1 purged **85,000 to 100,000 Ba'ath Party members** from government jobs—including 40,000 schoolteachers—while Order 2 dissolved the **Iraqi Army**, leaving hundreds of thousands of armed soldiers unemployed. In the week before the army was disbanded, no coalition troops died in hostile action; the week after, five American soldiers were killed as former troops turned toward resistance.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iraq_War"
+    },
+    {
+      "date": "2007",
+      "title": "Troop surge and sectarian peak",
+      "text": "To stem escalating sectarian bloodshed, Washington deployed more than 20,000 additional troops in **2007**, bringing total US forces in Iraq to roughly 170,000, and paired military pressure with the **Anbar Awakening**, a US-backed alliance of Sunni tribes fighting al-Qaeda. Violence began receding from its 2006 highs later that year, though analysts debated how much credit belonged to the surge versus covert operations. Even as troop deaths declined, Iraq endured the war's deadliest single attack on 14 August, when coordinated suicide bombings killed nearly **800 Yazidi civilians** in Kahtaniya.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iraq_War"
+    },
+    {
+      "date": "4 December 2008 – 18 December 2011",
+      "title": "Withdrawal agreement and final exit",
+      "text": "On 4 December 2008, Iraq approved the **US–Iraq Status of Forces Agreement**, setting a binding deadline of 31 December 2011 for all American forces to depart. Under President **Barack Obama**, the last combat brigades exited in August 2010 and the remaining troops crossed into Kuwait on **18 December 2011**, ending the formal US military mission. The next day, Iraqi authorities issued an arrest warrant for Sunni Vice President Tariq al-Hashimi, underscoring how fragile the country's sectarian peace remained.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iraq_War"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "More than a month before the invasion began, opponents mounted what social movement researchers called **the largest protest event in human history** on 15 February 2003. Demonstrators rallied in over 600 cities worldwide, with an estimated six to ten million people marching over that weekend. Rome alone drew about **three million protesters**, earning a listing in the 2004 Guinness Book of World Records as the largest anti-war rally ever recorded.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/15_February_2003_anti-war_protests"
+    },
+    {
+      "text": "On 1 May 2003, George W. Bush flew to the aircraft carrier USS Abraham Lincoln in a Navy jet—even though the ship sat just 30 miles off San Diego, well within helicopter range—to declare major combat operations over beneath a **White House–produced \"Mission Accomplished\" banner**. Defense Secretary Donald Rumsfeld had cut that phrase from the speech draft as too conclusive, yet **nobody removed the sign**. Only 104 Americans had died by that day, compared with thousands more before US combat operations halted in 2011.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mission_Accomplished_speech"
+    },
+    {
+      "text": "During its first year running Iraq's oil revenues and seized assets through the Development Fund for Iraq, the Coalition Provisional Authority skipped double-entry bookkeeping and kept a single-entry transaction list for what auditors called **$20 billion of petty cash**. Before conducting its first cash reconciliation eleven months in, the authority had already handed out **$6 billion in $100 bills**. Auditors later reported that $8.8 billion of the $23 billion disbursed could not be accounted for.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Development_Fund_for_Iraq"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1316",
+      "reason": "Saddam Hussein's Ba'athist regime was overthrown by the 2003 invasion; he was captured that December and executed in 2006."
+    },
+    {
+      "qid": "Q207",
+      "reason": "George W. Bush launched the invasion, ordered the 2007 troop surge, and signed the 2008 agreement to withdraw US forces."
+    },
+    {
+      "qid": "Q10806",
+      "reason": "The September 11 attacks triggered the US war on terror, which the Bush administration used to frame its case against Iraq."
+    },
+    {
+      "qid": "Q76",
+      "reason": "Barack Obama inherited the 2008 withdrawal timetable and oversaw the final departure of US combat troops in December 2011."
+    },
+    {
+      "qid": "Q37643",
+      "reason": "The 1990–1991 Gulf War produced the UN disarmament resolutions that later served as a central legal pretext for the 2003 invasion."
+    },
+    {
+      "qid": "Q185729",
+      "reason": "The Bush administration waged the Iraq War as a major front of the broader post-9/11 War on Terrorism."
+    }
+  ],
+  "meta": {
+    "qid": "Q545449",
+    "locale": "en",
+    "subjectDates": "2003–2011",
+    "approvedAt": "2026-12-25T04:40:13.160Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "overview": "By the early 1520s, northern India's Delhi Sultanate was fracturing under Sultan Ibrahim Lodi, opening a path for Babur, a Timurid prince ruling Kabul after losing his ancestral lands in Central Asia. On 21 April 1526, Babur defeated Ibrahim Lodi at the First Battle of Panipat using field artillery, matchlock muskets, and disciplined cavalry, then seized Delhi and Agra. That victory founded the Mughal Empire, which Babur's descendants—especially Akbar—consolidated across much of the Indian subcontinent. Though formally dissolved in 1857, the dynasty left an enduring legacy in administration, Persianate culture, and architecture from Agra Fort to the Taj Mahal.",
+  "keyMoments": [
+    {
+      "date": "1524–1525",
+      "title": "Crossing into Punjab",
+      "text": "Internal rebellions inside the Delhi Sultanate drew Babur south from Kabul when Punjab's governor, **Daulat Khan Lodi**, and Ibrahim Lodi's uncle invited him to intervene. An initial 1524 raid ended with Babur burning Lahore and withdrawing, but by late 1525 he crossed the Indus again. When Daulat Khan switched sides, his army melted away before Babur's approach, making Babur master of **Punjab** within three weeks.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Babur"
+    },
+    {
+      "date": "21 April 1526",
+      "title": "Victory at Panipat",
+      "text": "North of Delhi, Babur's roughly **12,000 troops** faced Ibrahim Lodi's far larger army of 50,000 to 70,000 soldiers—some accounts estimate 100,000—and about 1,000 war elephants. Borrowing an Ottoman tactic, Babur lashed **700 baggage wagons** into a defensive front for his 15 to 20 cannons and matchlock-men, while horse archers encircled the enemy flanks. Panicked by cannon fire, the elephants broke ranks; **Ibrahim Lodi** was killed alongside an estimated 20,000 of his men, opening Delhi and Agra to Babur.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+    },
+    {
+      "date": "16 March 1527",
+      "title": "Defeat of Rana Sanga at Khanwa",
+      "text": "Capturing Delhi did not secure northern India, because the Rajput ruler **Rana Sanga of Mewar** rallied a coalition of Rajputs and former Lodi loyalists to drive Babur out. Meeting them near Agra at Khanwa, Babur again shielded his field guns behind linked carts, with Ottoman gunner **Mustafa Rumi** directing the culverin fire. Aided by the defection of Hindu chief Silhadi's 6,000 troops, Babur shattered the Rajput cavalry charges and broke the strongest remaining threat to his new throne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Babur"
+    },
+    {
+      "date": "May 1529",
+      "title": "Consolidation at the Ghaghra",
+      "text": "To secure the eastern Gangetic plain, Babur marched down the Ganges against an alliance of Afghan Lodi loyalists under **Sultan Mahmud Lodi** and the **Sultanate of Bengal** under Nusrat Shah. In his final major campaign, Babur combined field artillery with coordinated cavalry maneuvers to defeat the coalition along the Ghaghra River. Nusrat Shah promptly sued for peace and Mahmud Lodi's influence collapsed, ending organized Afghan resistance to Mughal rule during Babur's lifetime.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Babur"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The emperors did not originally call their realm the Mughal Empire. Members of the dynasty referred to it as **Gurkani**—meaning \"son-in-law,\" honoring their ancestor Timur's marriage to a Chinggisid princess—while administrative records most often used **Hindustan**. \"Mughal\" is simply the Indo-Persian form of \"Mongol,\" adopted in India to set the new rulers apart from the Afghan elite of the Delhi Sultanate.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mughal_Empire"
+    },
+    {
+      "text": "Babur chronicled the empire's founding in the **Baburnama**, an unusually candid memoir written in his native Chagatai Turkic. Beyond battles and statecraft, it ranges across astronomy, geography, poetry, wine parties, and sharp observations of India's plants and animals. In 1589, his grandson Akbar received a finished Persian translation and quickly commissioned **lavishly illustrated copies** that shaped Mughal miniature painting.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Baburnama"
+    },
+    {
+      "text": "On the eve of the Battle of Khanwa, with his troops shaken by an astrologer's prophecy of defeat, Babur turned the crisis into theater. He publicly **renounced wine** for good and ordered his gold and silver drinking vessels **smashed and given to the poor**—a gesture his secretary's decree likened to breaking idols. After winning the battle, Babur assumed the title of ghazi.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Babur"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q797848",
+      "reason": "Founded the empire in 1526 after defeating Ibrahim Lodi and conquering Delhi and Agra."
+    },
+    {
+      "qid": "Q605321",
+      "reason": "Decisive 1526 battle in which Babur's gunpowder artillery toppled the Delhi Sultanate."
+    },
+    {
+      "qid": "Q8597",
+      "reason": "Babur's grandson who expanded the empire across most of northern India and institutionalized its administration."
+    },
+    {
+      "qid": "Q8462",
+      "reason": "Babur's paternal ancestor, whose Central Asian empire inspired both the conquest and the dynasty's Gurkani name."
+    },
+    {
+      "qid": "Q83672",
+      "reason": "Fifth Mughal emperor whose reign marked the peak of Mughal architecture, exemplified by the Taj Mahal."
+    }
+  ],
+  "meta": {
+    "qid": "Q33296",
+    "locale": "en",
+    "subjectDates": "1526",
+    "approvedAt": "2026-12-25T04:36:37.099Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

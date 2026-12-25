@@ -1,0 +1,89 @@
+{
+  "overview": "General relativity is Albert Einstein's geometric theory of gravity, published in May 1916 after nearly a decade of work following his 1905 theory of special relativity. Rather than treating gravity as an invisible force pulling objects across space, as Isaac Newton had proposed, it describes gravity as the curvature of four-dimensional spacetime caused by mass and energy. The theory explained anomalies such as Mercury's shifting orbit and predicted phenomena far beyond classical physics, including black holes, gravitational lensing, gravitational time dilation, and gravitational waves. More than a century later, general relativity remains the accepted foundation of modern astrophysics and cosmology, though reconciling it with quantum mechanics remains an unsolved problem.",
+  "keyMoments": [
+    {
+      "date": "1907–1915",
+      "title": "From free fall to field equations",
+      "text": "Starting with a 1907 thought experiment about an observer falling freely, Einstein spent eight years trying to unite gravity with special relativity. Working alongside mathematician **Marcel Grossmann**, he adopted curved non-Euclidean **Riemannian geometry** to describe how matter shapes space and time. In November 1915, he presented his field equations to the **Prussian Academy of Sciences**, showing almost immediately that they explained Mercury's anomalous orbital shift without adding any arbitrary adjustments.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/General_relativity"
+    },
+    {
+      "date": "1916",
+      "title": "First exact solution and black holes",
+      "text": "Because Einstein's nonlinear equations were notoriously hard to solve, he initially relied on approximations. Within months, German astrophysicist **Karl Schwarzschild** derived the first exact solution describing spacetime around a spherical, non-rotating mass, which later became known as the **Schwarzschild metric**. His equations also revealed a critical boundary radius—where a collapsing star would trap even light—though Schwarzschild himself assumed it was merely a mathematical curiosity rather than a real object.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Schwarzschild"
+    },
+    {
+      "date": "1919",
+      "title": "Starlight bends during a solar eclipse",
+      "text": "To test Einstein's prediction that the Sun's mass would deflect passing starlight, British astronomer **Arthur Eddington** led an expedition to the island of Príncipe during the total solar eclipse of May 29, 1919, while a second team observed from Sobral in Brazil. Despite morning storms and interfering clouds, Eddington captured photographic plates showing stars shifted near the eclipsed Sun. When the **Royal Society** and Royal Astronomical Society announced the results in November, Einstein became an international celebrity overnight.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eddington_experiment"
+    },
+    {
+      "date": "2015–2017",
+      "title": "Direct detection of gravitational waves",
+      "text": "A century after Einstein predicted that accelerating masses send ripples through spacetime at the speed of light, the twin detectors of **LIGO** directly observed gravitational waves from two merging black holes on September 14, 2015. The signal was so faint that it altered distances by a tiny fraction of an atomic width, confirming a core consequence of the theory that had previously been inferred only indirectly. In 2017, **Rainer Weiss**, Barry Barish, and Kip Thorne received the Nobel Prize in Physics for making the detection possible.",
+      "sourceUrl": "https://www.nobelprize.org/prizes/physics/2017/summary/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Karl Schwarzschild derived the first exact solution to Einstein's field equations while serving as a German artillery lieutenant on the **Russian front** during World War I. Alongside calculating ballistic trajectories, he contracted **pemphigus**, a rare and painful autoimmune skin disease, yet still managed to write two landmark papers on relativity and one on quantum theory before dying in May 1916 at age 42.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Schwarzschild"
+    },
+    {
+      "text": "Everyday satellite navigation depends on general relativity to stay accurate. Atomic clocks aboard GPS satellites run about **45.8 microseconds per day faster** because Earth's gravity is weaker at orbital altitude, while their high speed slows them by about 7.2 microseconds, leaving a net gain of **38.6 microseconds daily**. Without tuning the clocks slightly slower before launch to compensate, positioning errors of roughly 11.4 kilometers would accumulate each day.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"
+    },
+    {
+      "text": "After the 1919 eclipse expeditions confirmed that starlight bends near the Sun, Arthur Eddington celebrated at a **Royal Astronomical Society** dinner by reciting a playful parody of Omar Khayyam's Rubaiyat. Ending with the line \"**Light rays, when near the Sun, do not go straight**,\" the verse captured the astonishment of a scientific community overturning two centuries of Newtonian physics.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eddington_experiment"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q937",
+      "reason": "Formulated general relativity between 1907 and 1915 and published the full theory in 1916."
+    },
+    {
+      "qid": "Q11455",
+      "reason": "Einstein's 1905 theory of special relativity, which general relativity extends to include gravity and curved spacetime."
+    },
+    {
+      "qid": "Q935",
+      "reason": "His law of universal gravitation served as the standard theory of gravity for over two centuries until general relativity refined it as a weak-field limit."
+    },
+    {
+      "qid": "Q190035",
+      "reason": "Spacetime ripples predicted by general relativity in 1916 and directly detected by LIGO in 2015."
+    },
+    {
+      "qid": "Q17714",
+      "reason": "Extended general relativity's mathematical framework through major theoretical work on black holes, singularities, and cosmology."
+    }
+  ],
+  "meta": {
+    "qid": "Q11452",
+    "locale": "en",
+    "subjectDates": "1916",
+    "approvedAt": "2026-12-25T04:40:46.790Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

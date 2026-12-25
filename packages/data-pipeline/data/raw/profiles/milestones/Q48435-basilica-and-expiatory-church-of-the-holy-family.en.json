@@ -1,0 +1,81 @@
+{
+  "overview": "The Basilica and Expiatory Church of the Holy Family, known as the Sagrada Família, is a Roman Catholic basilica in Barcelona whose construction began in 1882 and has spanned more than 140 years. Originally designed as a standard Gothic revival church by Francisco de Paula del Villar, the project was radically transformed after Antoni Gaudí took over in 1883, fusing Gothic structure with curvilinear Art Nouveau forms inspired by nature. Funded by private donations and later visitor ticket sales rather than government or official church sources, the church survived the Spanish Civil War and decades of slow progress before computer-aided design and pre-assembled stone panels accelerated work in the 21st century. Consecrated by Pope Benedict XVI in 2010 and crowned by the 172.5-metre Tower of Jesus Christ in February 2026, it stands as the tallest church in the world.",
+  "keyMoments": [
+    {
+      "date": "1882–1883",
+      "title": "From neo-Gothic draft to Gaudí's vision",
+      "text": "Inspired by bookseller José María Bocabella to build an expiatory temple funded by donations, Bishop Urquinaona laid the cornerstone on 19 March 1882 to a conventional neo-Gothic design by **Francisco de Paula del Villar**. After technical disputes over material costs led Villar to resign the following year, **Antoni Gaudí** took over in 1883 and scrapped the standard plan. From 1914 he worked exclusively on the temple, though when he died in 1926 only **one bell tower**—dedicated to Saint Barnabas—stood complete.",
+      "sourceUrl": "https://sagradafamilia.org/en/history-of-the-temple"
+    },
+    {
+      "date": "1936",
+      "title": "Fire and war shatter the workshop",
+      "text": "During the **Spanish Civil War** in July 1936, anarchists from the Iberian Anarchist Federation set fire to the crypt and broke into the church's workshop. The attack burned Gaudí's plans and photographs and smashed his **plaster models**, leaving future builders without much of the original blueprint. When **Francesc de Paula Quintana** took over site management in 1939, construction could continue only by piecing together salvaged fragments alongside published plans and photographs.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+    },
+    {
+      "date": "2010",
+      "title": "Consecrated as a working basilica",
+      "text": "After the main nave was covered and an organ installed in mid-2010, the still-unfinished building could finally host regular liturgies. On 7 November 2010, **Pope Benedict XVI** consecrated the church and designated it a **minor basilica** in front of a congregation of **6,500 people** inside. Another 50,000 followed the Mass outside, where more than 100 bishops and 300 priests distributed Holy Communion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+    },
+    {
+      "date": "2026",
+      "title": "Crowned as the world's tallest church",
+      "text": "On 20 February 2026, workers placed the upper arm of the giant cross atop the central **Tower of Jesus Christ**, completing its exterior at **172.5 metres**. The milestone secured its lead over Ulm Minster, which it had already passed the previous October, making the Sagrada Família the **tallest church in the world**. On 10 June 2026, coinciding with the centenary of Gaudí's death, Pope Leo XIV blessed and inaugurated the newly illuminated tower.",
+      "sourceUrl": "https://sagradafamilia.org/en/history-of-the-temple"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Despite drawing millions of visitors a year and receiving UNESCO World Heritage status for its Nativity façade and crypt in 2005, the basilica rose for **136 years without a building permit**. In October 2018, its trustees finally agreed to pay Barcelona city authorities **€36 million**—most of it earmarked to improve access between the church and the Metro—and the city issued the permit on 7 June 2019.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+    },
+    {
+      "text": "Gaudí capped the central Tower of Jesus Christ at 172.5 metres so it would stand shorter than Barcelona's nearby **Montjuïc hill**, believing his man-made creation should not surpass God's natural work. Ironically, the original stone quarried from Montjuïc grew increasingly fragile at deeper levels, forcing builders in 2018 to begin importing replacement stone from the **Withnell Quarry** in England.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+    },
+    {
+      "text": "The austere Passion Façade hides a **4×4 magic square** adapted from Albrecht Dürer's 1514 print Melencolia I. Rotated and with one number in each row and column lowered by one, its rows and columns add up to **33**—rather than the usual 34—matching the traditional age of Jesus at his crucifixion.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q25328",
+      "reason": "Antoni Gaudí took over the project in 1883, reshaped it with his nature-inspired Gothic and Art Nouveau style, and devoted the rest of his life to it until his death in 1926."
+    },
+    {
+      "qid": "Q10859",
+      "reason": "During the Spanish Civil War in 1936, anarchists set fire to the crypt and vandalized the workshop, destroying many of Gaudí's original plans, photographs, and plaster models."
+    },
+    {
+      "qid": "Q2494",
+      "reason": "Pope Benedict XVI consecrated the church and proclaimed it a minor basilica on 7 November 2010 before tens of thousands of worshippers inside and outside the building."
+    }
+  ],
+  "meta": {
+    "qid": "Q48435",
+    "locale": "en",
+    "subjectDates": "1882",
+    "approvedAt": "2026-12-25T04:42:21.003Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "overview": "In July 1776, delegates of the thirteen American colonies met in Philadelphia and formally severed political ties with Great Britain, more than a year after fighting began in the American Revolutionary War. Drafted chiefly by Thomas Jefferson on behalf of a five-man committee and edited by the Second Continental Congress, the Declaration of Independence combined a philosophical claim to natural rights—life, liberty, and the pursuit of happiness—with twenty-seven grievances against King George III. Beyond justifying colonial rebellion, its opening assertion that all men are created equal became a lasting touchstone for later movements from abolitionism and women's suffrage to civil rights, and helped establish the model for national independence declarations worldwide.",
+  "keyMoments": [
+    {
+      "date": "June 7–11, 1776",
+      "title": "Lee introduces independence and a committee forms",
+      "text": "Acting on instructions from Virginia, **Richard Henry Lee** proposed to the Second Continental Congress on June 7 that the colonies dissolve all allegiance to the British Crown. Because several delegations lacked authority to vote for separation, Congress postponed debate for three weeks so they could seek new instructions. Anticipating approval, it appointed a **Committee of Five**—John Adams, Benjamin Franklin, Thomas Jefferson, Robert R. Livingston, and Roger Sherman—on June 11 to draft a statement explaining the break.",
+      "sourceUrl": "https://www.archives.gov/founding-docs/declaration-history"
+    },
+    {
+      "date": "July 2, 1776",
+      "title": "Congress votes to sever ties with Britain",
+      "text": "After reconvening on July 1, twelve colonies voted on July 2 to adopt the **Lee Resolution**, formally declaring the United Colonies free and independent states while New York abstained pending new instructions. That vote was the actual legal act of separation from Great Britain. In a letter written the next day, **John Adams** predicted that July 2—not July 4—would be celebrated by future generations with parades, bells, and bonfires as America's great anniversary festival.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+    },
+    {
+      "date": "July 4, 1776",
+      "title": "Final text adopted and rushed to press",
+      "text": "Over two days of debate, Congress edited **Thomas Jefferson**'s draft, cutting roughly a fourth of the text—including a passage blaming King George III for forcing slavery on the colonies—before approving the final wording on July 4. That evening, Philadelphia printer **John Dunlap** worked through the night to produce broadsides carrying only the names of Congress President John Hancock and Secretary Charles Thomson. By morning, dispatch riders were carrying copies to colonial assemblies and Continental Army commanders.",
+      "sourceUrl": "https://www.archives.gov/founding-docs/declaration-history"
+    },
+    {
+      "date": "August 2, 1776",
+      "title": "Delegates sign the engrossed parchment",
+      "text": "After New York endorsed independence on July 9, Congress ordered the text hand-lettered on parchment with the heading \"unanimous.\" Clerk **Timothy Matlack** engrossed the sheet, and on August 2 delegates began signing beneath **John Hancock**'s large, centered signature, ordered geographically from New Hampshire to Georgia. Ultimately **56 delegates** signed, though several absentees added their names later and a few who voted for adoption never signed.",
+      "sourceUrl": "https://www.archives.gov/founding-docs/declaration-history"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to later legend, **John Hancock** declared at the signing that Congress must now \"all hang together,\" and **Benjamin Franklin** replied that they would otherwise \"all hang separately.\" The famous witticism did not appear in print until an 1837 London humor magazine, more than sixty years after the event. Still, the joke captured a grim reality: signing the document was treason against the British Crown, punishable by death.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+    },
+    {
+      "text": "Weeks after the **Pearl Harbor attack** in December 1941, the parchment Declaration was packed with the Constitution into a 150-pound lead-sealed bronze box and moved out of Washington by guarded Pullman train. It spent nearly three years inside the bullion depository at **Fort Knox**, Kentucky, where Harvard conservators even traveled in secret to remove discolored Scotch tape and mend a detached corner. It returned to the Library of Congress in October 1944.",
+      "isLegend": false,
+      "sourceUrl": "https://www.archives.gov/founding-docs/declaration-history"
+    },
+    {
+      "text": "The famous parchment copy is barely legible today largely because of **decades of mistreatment** after 1776. During the Revolutionary War it was repeatedly rolled and unrolled as Congress moved between cities, and from 1841 to 1876 it hung on the wall of the **Patent Office** opposite a bright window. By 1873 the Commissioner of Patents admitted many signatures were already illegible, which is why most modern reproductions rely on William J. Stone's 1823 copperplate engraving instead.",
+      "isLegend": false,
+      "sourceUrl": "https://www.archives.gov/founding-docs/declaration-history"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q11812",
+      "reason": "Principal author of the Declaration, drafting the original text on behalf of the Committee of Five in June 1776."
+    },
+    {
+      "qid": "Q40949",
+      "reason": "Ongoing war between Great Britain and the Thirteen Colonies that pushed the Continental Congress to formally declare independence in 1776."
+    },
+    {
+      "qid": "Q127318",
+      "reason": "British monarch whose policies and refusal of colonial petitions are the subject of the Declaration's twenty-seven grievances."
+    },
+    {
+      "qid": "Q11806",
+      "reason": "Leading advocate for independence who seconded the Lee Resolution and helped steer the drafting committee to choose Jefferson."
+    },
+    {
+      "qid": "Q34969",
+      "reason": "Member of the Committee of Five who edited Jefferson's draft and signed the engrossed parchment."
+    },
+    {
+      "qid": "Q9353",
+      "reason": "Enlightenment philosopher whose ideas on natural rights and the consent of the governed shaped the Declaration's preamble."
+    },
+    {
+      "qid": "Q11698",
+      "reason": "Founding frame of government adopted in 1787 that established the federal nation whose independence the Declaration announced."
+    },
+    {
+      "qid": "Q169759",
+      "reason": "1789 French Revolution manifesto drafted by Lafayette with Jefferson's input, drawing directly on American revolutionary ideals."
+    }
+  ],
+  "meta": {
+    "qid": "Q127912",
+    "locale": "en",
+    "subjectDates": "1776",
+    "approvedAt": "2026-12-25T04:41:02.461Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

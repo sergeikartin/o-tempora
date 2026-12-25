@@ -1,0 +1,85 @@
+{
+  "overview": "Angkor Wat is the largest religious complex in the world, originally built in the early 12th century as a Hindu temple dedicated to Vishnu in Yaśodharapura, the capital of the Khmer Empire (founded in AD 802). Commissioned by King Suryavarman II between 1113 and 1150 as his state temple and likely his mausoleum, it spans 162.6 hectares in modern Siem Reap, Cambodia, combining concentric galleries with a temple-mountain representing Mount Meru. From the late 13th century onward it was gradually converted into a Theravada Buddhist monastery and remained in continuous religious use even after the empire fell, helping preserve it through centuries of neglect. Today its distinctive five-towered silhouette appears on Cambodia’s national flag and serves as the country’s defining cultural symbol.",
+  "keyMoments": [
+    {
+      "date": "1113–1150",
+      "title": "State temple built for Vishnu",
+      "text": "Angkor Wat was commissioned by King **Suryavarman II** on the suggestion of his adviser Divākarapaṇḍita, with construction beginning in 1122 and ending upon the king’s death in 1150. Built from five to ten million sandstone blocks quarried from **Mount Kulen** roughly 40 kilometers northeast, the monument united Khmer temple-mountain design with concentric galleries around a central quincunx of towers. Work halted abruptly when Suryavarman II died, leaving parts of the extensive bas-relief galleries unfinished.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat#Construction"
+    },
+    {
+      "date": "Late 12th–13th century",
+      "title": "Conversion into a Buddhist monastery",
+      "text": "After **Chams** sacked Angkor in 1178, King **Jayavarman VII** restored the empire, moved the capital north to Angkor Thom, and promoted Buddhism as the state faith. Angkor Wat was gradually adapted from a Hindu shrine to a Theravada Buddhist center, with standing Buddha images replacing many older sculptures and new walls enclosing the central shrine. Unlike most Angkorian monuments that were abandoned after the empire fell to the **Ayutthaya Empire** in 1431, the temple remained an active monastery and pilgrim destination into the modern era.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat#Buddhist_temple"
+    },
+    {
+      "date": "1860–1864",
+      "title": "Popularized in the West by Henri Mouhot",
+      "text": "Although Portuguese visitors such as **António da Madalena** had described the ruins in 1586, Angkor Wat remained largely unknown in Europe until French naturalist **Henri Mouhot** reached the site in 1860 with missionary Charles-Émile Bouillevaux. Mouhot’s posthumous 1864 travel account praised the temple as grander than anything left by Greece or Rome, capturing Western imagination. That artistic legacy partly spurred France to establish a protectorate over **Cambodia** in 1863 and later press Siam to return Siem Reap and neighboring provinces.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat#European_rediscovery"
+    },
+    {
+      "date": "1992–2004",
+      "title": "World Heritage listing and international rescue",
+      "text": "Decades of civil war under the **Khmer Rouge**, neglect, and widespread sculpture looting halted conservation work that French archaeologists had begun in 1908. Following an appeal by King **Norodom Sihanouk**, the Angkor archaeological area was inscribed as a **UNESCO World Heritage Site** in 1992 and simultaneously placed on the List of World Heritage in Danger. An international coordinating committee established in 1993 united teams from France, Japan, India, Germany, and the United States to stabilize the ruins, allowing Angkor to be removed from the danger list in 2004.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat#Restoration_and_conservation_challenges"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Unlike nearly all Khmer temples, which open toward the morning sun in the east, Angkor Wat **faces west**. Because its bas-reliefs also progress counter-clockwise—the reverse of normal ritual order, matching Brahminic funeral rites—scholars such as George Coedès and Maurice Glaize have argued that Suryavarman II intended it as a funerary temple, though other researchers point to its dedication to Vishnu, who is associated with the west.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat#Site_and_plan"
+    },
+    {
+      "text": "Carved along the eastern outer gallery is one of the temple’s most celebrated bas-reliefs, the **Churning of the Sea of Milk**, depicting 92 asuras and 88 devas pulling the giant serpent Vasuki under Vishnu’s direction. One researcher counted 91 asuras instead of 92 and argued the asymmetrical teams encode the days between the winter solstice, spring equinox, and summer solstice—a cosmological interpretation that has drawn both interest and academic skepticism.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat#Decoration"
+    },
+    {
+      "text": "During the 17th century, **Japanese Buddhist pilgrims** settled beside Khmer locals at Angkor Wat, leaving behind fourteen inscriptions in the Angkor area and recording celebrations such as the 1632 Khmer New Year. Surviving maps and writings show that some pilgrims identified the sprawling Khmer monument as **Jetavana**, the famous monastic garden in ancient India associated with the Buddha, turning the former Hindu shrine into a mythic stop on a broader Asian pilgrimage network.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat#Myths"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q24945556",
+      "reason": "The Ayutthaya capture of the Khmer capital in 1431 ended the empire’s rule, though Angkor Wat remained inhabited as a Buddhist monastery."
+    },
+    {
+      "qid": "Q160318",
+      "reason": "The Cambodian monarch’s international appeal helped trigger Angkor’s 1992 UNESCO World Heritage listing and global safeguarding effort."
+    },
+    {
+      "qid": "Q9441",
+      "reason": "From the late 13th century onward, Angkor Wat was transformed into a Theravada Buddhist monastery centered on worship of the Buddha."
+    },
+    {
+      "qid": "Q2885072",
+      "reason": "During Khmer Rouge rule, conservation at Angkor Wat was abandoned, camping forces burned remaining wood, and fighting left bullet holes in the bas-reliefs."
+    }
+  ],
+  "meta": {
+    "qid": "Q43473",
+    "locale": "en",
+    "subjectDates": "AD 802",
+    "approvedAt": "2026-12-25T04:30:24.220Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

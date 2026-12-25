@@ -1,0 +1,90 @@
+{
+  "overview": "The Divine Comedy is a three-part Italian narrative poem written in exile by the Florentine poet Dante Alighieri between about 1308 and 1321, finished shortly before his death. Divided into Inferno, Purgatorio, and Paradiso, it follows Dante's imagined journey through Hell, Purgatory, and Heaven over Easter week in 1300, guided by the Roman poet Virgil, his idealized beloved Beatrice, and Saint Bernard of Clairvaux. Rather than using scholarly Latin, Dante composed the epic in the Tuscan vernacular, helping establish it as the basis of modern standard Italian while weaving medieval Christian theology, classical poetry, and Florentine politics together. It became the foundational masterpiece of Italian literature and one of the most influential works in Western culture.",
+  "keyMoments": [
+    {
+      "date": "c. 1308",
+      "title": "Composing the poem in exile",
+      "text": "After **Pope Boniface VIII**'s allies drove Dante's White Guelph faction from Florence in 1302, the exiled poet began his epic of the afterlife. Breaking with medieval convention, he wrote of human salvation not in learned Latin but in everyday Tuscan verse using interlocking **terza rima** stanzas. That political banishment left its mark across the poem, filling Hell and Purgatory with biting prophecies of exile and the eternal damnation of his Florentine rivals.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
+    },
+    {
+      "date": "c. 1320–1321",
+      "title": "Completing the three-part epic",
+      "text": "Dante finished his 14,233-line poem shortly before his death, capping **Paradiso** with a mystical ascent through the nine celestial spheres of Heaven. Led by **Beatrice** and finally **Saint Bernard of Clairvaux**, the pilgrim moves from the moral lessons of cardinal and theological virtues to the Empyrean beyond space and time. The poem closes as Dante's own will aligns with the divine love that moves the sun and the other stars.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
+    },
+    {
+      "date": "1472",
+      "title": "First printed edition in Foligno",
+      "text": "On 11 April 1472, printers **Johann Numeister** and **Evangelista Angelini da Trevi** issued the first printed edition of the poem in Foligno, Italy, under its original title, La Comedia. Only **300 copies** were produced, turning a work that had circulated for a century and a half purely in manuscript into a printed classic. Just fourteen copies of that first run are known to survive today.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
+    },
+    {
+      "date": "1555",
+      "title": "Earning the title Divine Comedy",
+      "text": "Nearly two centuries after **Giovanni Boccaccio** first praised the poem as divine in his 1350s biography of Dante, the epithet finally reached the title page. In 1555, Venetian humanist **Lodovico Dolce** edited a new edition published by Gabriele Giolito de' Ferrari that printed the title as **La Divina Comedia**. That phrasing stuck, giving the poem the name by which it is known worldwide today.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "All three sections of the poem end with the exact same word: **stelle**, Italian for \"stars.\" That symmetry reflects Dante's obsession with the **number three**: three canticles of 33 cantos each (plus an opening canto to reach 100), written in three-line stanzas of eleven syllables totaling 33 syllables per tercet.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
+    },
+    {
+      "text": "Dante did not call his poem \"divine\"—he titled it simply **Comedìa** (\"Comedy\"). In medieval literary theory, a comedy was not necessarily funny; it was a story written in everyday language that moved toward a **happy ending**, in contrast to the elevated Latin and grim outcomes of tragedy.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
+    },
+    {
+      "text": "Despite the poem's towering status, **no original manuscript** written in Dante's own handwriting survives. Scholars reconstructed the text entirely from later handwritten copies—about **800 manuscripts** from the 14th and 15th centuries alone.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
+    },
+    {
+      "text": "In the second canto of Paradiso, Dante slips a **three-mirror optics experiment** straight into Heaven. Beatrice instructs the pilgrim to place two mirrors side by side, a third farther back between them, and a light behind his head to prove that the distant reflection looks smaller yet matches the others in **brightness**—an early nod to experimental observation.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1067",
+      "reason": "Florentine poet who wrote the poem during his lifelong exile from Florence."
+    },
+    {
+      "qid": "Q1398",
+      "reason": "Roman poet whose Aeneid served as Dante's model and who appears as the pilgrim's guide through Hell and most of Purgatory."
+    },
+    {
+      "qid": "Q9438",
+      "reason": "Medieval theologian whose Summa Theologica shaped the poem's philosophy and who appears as a character in Paradiso."
+    },
+    {
+      "qid": "Q1402",
+      "reason": "Early biographer who first applied the epithet \"divine\" to Dante's poem in the 1350s."
+    }
+  ],
+  "meta": {
+    "qid": "Q40185",
+    "locale": "en",
+    "subjectDates": "c. 1320",
+    "approvedAt": "2026-12-25T04:34:53.764Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

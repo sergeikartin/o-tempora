@@ -1,0 +1,105 @@
+{
+  "overview": "Fought from summer 1942 to February 1943 on the Eastern Front of World War II, the Battle of Stalingrad pitted Nazi Germany and its Axis allies against the Soviet Union for control of an industrial city and transport hub on the Volga River. Hitler expanded his 1942 southern offensive to seize the city—named after Joseph Stalin—while German forces pushed into ruins flattened by Luftwaffe bombing, sparking brutal close-quarters fighting. In November 1942, the Red Army's Operation Uranus smashed through Axis flanks held by Romanian troops and encircled the German Sixth Army, whose commander Friedrich Paulus capitulated in early 1943 after airlifts and relief attempts failed. With total casualties estimated at well over one million killed, wounded, or captured across both sides, the battle destroyed a German field army, ended Germany's 1942 summer offensive, and passed the strategic initiative on the Eastern Front to the Soviet Union.",
+  "keyMoments": [
+    {
+      "date": "August 1942",
+      "title": "Aerial bombardment flattens the city",
+      "text": "On 23 August 1942, the German Sixth Army reached the outskirts of Stalingrad as **Luftflotte 4** dropped roughly 1,000 tons of bombs on the city. It was the heaviest single aerial bombardment on the Eastern Front to that point, obliterating at least **90 percent of the housing stock**. Many civilians remained trapped in the city, and tens of thousands are estimated to have been killed or wounded—though exact figures remain debated—leaving a wasteland of rubble that later favored the defenders.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#Initial_attack"
+    },
+    {
+      "date": "September–October 1942",
+      "title": "Close-quarters war inside the factories",
+      "text": "In mid-September, German assaults drove the Soviet 62nd Army back into narrow strips along the west bank of the Volga, igniting room-by-room fighting that Germans called **Rattenkrieg**, or \"rat war.\" To blunt German air and artillery superiority, commander **Vasily Chuikov** ordered troops to \"hug\" enemy lines closely inside the **Red October**, Barrikady, and Stalingrad Tractor factories. By mid-November, German forces held roughly 90 percent of the ruined city, yet Soviet ferries kept supplying the defenders across the river under relentless fire.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#Fighting_in_the_industrial_district"
+    },
+    {
+      "date": "November 1942",
+      "title": "Operation Uranus traps the Sixth Army",
+      "text": "On 19 November 1942, Soviet planners led by **Georgy Zhukov** and **Aleksandr Vasilevsky** launched **Operation Uranus**, a two-pronged counteroffensive targeting weakly equipped Romanian armies guarding the German Sixth Army's flanks. The pincers broke through across the steppes and met on 23 November at Kalach, sealing the ring around roughly 330,000 Axis personnel. Hitler forbade a breakout and relied on a Luftwaffe airlift that delivered far below the required 750 tons a day, leaving the trapped troops to starve in brutal winter cold.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#Operation_Uranus"
+    },
+    {
+      "date": "January–February 1943",
+      "title": "Encircled German forces capitulate",
+      "text": "After relief efforts collapsed, the Red Army opened **Operation Koltso** on 10 January 1943 with nearly 7,000 guns, launchers, and mortars, splitting the starving pocket into smaller cauldrons. On 30 January, Hitler promoted commander **Friedrich Paulus** to field marshal, noting no German or Prussian field marshal had ever surrendered—a veiled call to fight to the death or commit suicide. Instead, Paulus surrendered his southern pocket on 31 January, and the final northern pocket capitulated on 2 February, leaving around **91,000 prisoners** in Soviet hands.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#Soviet_victory"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "During the street fighting, a Soviet platoon under Sergeant **Yakov Pavlov** fortified a four-story apartment building 300 meters from the Volga, ringing it with minefields and breaching basement walls for movement. With ten civilians sheltering in the cellar, the small unit held out for roughly two months without relief or major reinforcement. The ruined building was marked **Festung (\"fortress\")** on German maps, and General Chuikov later claimed its defenders inflicted more losses on the enemy than Germany suffered capturing Paris.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#September_city_battles"
+    },
+    {
+      "text": "Amid the ruins, rats, mice, and lice thrived alongside both armies, spreading dysentery, typhus, and wound infections. In one bizarre twist of the battle's atrocious conditions, **mice chewed through electrical wiring** inside German tanks, contributing to their inability to counterattack in time. The pests compounded brutal temperatures that plunged as low as **−40 °C** in late November, leaving both sides battling frostbite, gangrene, and starvation alongside enemy fire.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#Medical_and_food_conditions"
+    },
+    {
+      "text": "To grind down German morale in the ruins, Soviet forces broadcast continuous psychological warfare over **loudspeakers across the city**. Between the monotonous ticking of a clock and a mournful melody dubbed the \"Tango of Death,\" a voice repeatedly announced: **\"Every seven seconds a German soldier dies in Russia. Stalingrad... mass grave.\"** The broadcasts were aimed at exhausted troops already trapped in close-quarters combat with dwindling sleep, food, and ammunition.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#Tactics_and_battle_conditions"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q362",
+      "reason": "Stalingrad was the decisive turning point of the European theater of World War II, shifting the strategic initiative to the Soviet Union."
+    },
+    {
+      "qid": "Q189266",
+      "reason": "Fought on the Volga River, the battle ended Germany's 1942 summer offensive and shattered the myth of Wehrmacht invincibility on the Eastern Front."
+    },
+    {
+      "qid": "Q352",
+      "reason": "Hitler expanded Germany's 1942 offensive to capture Stalin's namesake city and repeatedly forbade the encircled Sixth Army from breaking out."
+    },
+    {
+      "qid": "Q855",
+      "reason": "Stalin ordered the city bearing his name held at all costs, committing vast Red Army reserves and approving the encirclement counteroffensive."
+    },
+    {
+      "qid": "Q57160",
+      "reason": "Commander of the German Sixth Army, Paulus became the first German field marshal ever captured when he surrendered on 31 January 1943."
+    },
+    {
+      "qid": "Q124617",
+      "reason": "As deputy commander-in-chief, Zhukov helped plan Operation Uranus, the double envelopment that trapped the Sixth Army."
+    },
+    {
+      "qid": "Q57135",
+      "reason": "Tasked with leading Army Group Don, Manstein mounted the failed Operation Winter Storm relief attempt in December 1942."
+    },
+    {
+      "qid": "Q83055",
+      "reason": "The failure of Germany's 1941 invasion forced the fuel-starved Wehrmacht into the 1942 southern campaign that led directly to Stalingrad."
+    },
+    {
+      "qid": "Q130861",
+      "reason": "Following the disaster at Stalingrad, Germany launched the 1943 Kursk offensive in a failed attempt to regain the initiative on the Eastern Front."
+    }
+  ],
+  "meta": {
+    "qid": "Q38789",
+    "locale": "en",
+    "subjectDates": "1942–1943",
+    "approvedAt": "2026-12-25T04:39:19.749Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

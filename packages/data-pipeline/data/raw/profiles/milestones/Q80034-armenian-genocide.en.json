@@ -1,0 +1,89 @@
+{
+  "overview": "The Armenian Genocide was the systematic destruction of the Armenian people and identity in the Ottoman Empire during and after World War I, carried out by the ruling Committee of Union and Progress. Following crushing defeats in the 1912–1913 Balkan Wars, Ottoman leaders embraced radical Turkish nationalism and grew convinced that Armenians—a Christian minority rooted in Anatolia for more than two millennia—threatened the empire's survival. Beginning in April 1915, authorities arrested Armenian leaders, executed disarmed soldiers in labor battalions, and drove an estimated 800,000 to 1.2 million civilians on death marches toward the Syrian desert, while confiscating property and forcibly Islamizing roughly 100,000 to 200,000 women and children. Around one million Armenians died (scholarly estimates range from roughly 600,000 to 1.5 million), violence against survivors continued through the Turkish War of Independence until 1923, and the catastrophe reshaped modern international law even as Turkey continues to reject the genocide label.",
+  "keyMoments": [
+    {
+      "date": "24 April 1915",
+      "title": "Roundup of Constantinople's Armenian leaders",
+      "text": "On the night of 23–24 April 1915, Interior Minister **Talaat Pasha** ordered the arrest of hundreds of Armenian intellectuals, activists, and community leaders in Constantinople and across the empire, intended to eliminate anyone capable of organizing resistance. Most of those detained were later murdered. The same day, authorities banned all Armenian political organizations and ordered previously relocated Armenians in Cilicia to be marched to the Syrian desert, where survival was far less likely; **24 April** is now commemorated worldwide as Armenian Genocide Remembrance Day.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Armenian_genocide"
+    },
+    {
+      "date": "May–October 1915",
+      "title": "Empire-wide deportations and death marches",
+      "text": "In May 1915, Ottoman authorities ordered the removal of Armenians from the eastern provinces and passed the **Temporary Law of Deportation** to lend legal cover to expulsions that soon expanded across nearly the entire empire, far beyond the war zones. Able-bodied men were commonly separated from convoys and executed, while women and children were forced to march across mountainous terrain without food or water toward desert concentration camps in **Syria and Upper Mesopotamia**. Hundreds of thousands died en route from massacres, starvation, dehydration, exposure, and disease.",
+      "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview"
+    },
+    {
+      "date": "1916",
+      "title": "Second wave of massacres in the desert",
+      "text": "Despite the harsh conditions, roughly 500,000 deportees remained alive in Syria and Mesopotamia at the start of 1916. Fearing that survivors might eventually return home after the war, Talaat Pasha ordered a **second wave of massacres** in February 1916 alongside fresh deportations from Anatolia. Between March and October, more than **200,000 Armenians** were killed in remote areas near Deir ez-Zor and the Khabur valley, leaving only about 200,000 deportees alive by the end of the year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Armenian_genocide"
+    },
+    {
+      "date": "1919–1923",
+      "title": "Abortive trials and the Treaty of Lausanne",
+      "text": "After World War I, an Ottoman military tribunal ruled that the mass murder was organized by top Committee of Union and Progress leaders and sentenced 18 perpetrators—including **Talaat, Enver, and Djemal**—to death, though most had fled and only three were executed. During the Turkish War of Independence, nationalist forces blocked survivors from returning and killed thousands more. The **1923 Treaty of Lausanne** established the Republic of Turkey's borders and granted immunity to the war criminals, ending international efforts to prosecute them.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Armenian_genocide"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The word genocide itself traces directly to these events. In the 1920s, Polish-Jewish law student **Raphael Lemkin** was outraged to learn about the Ottoman destruction of the Armenians and the lack of international law to punish it. He later coined the term in his 1944 book Axis Rule in Occupied Europe—combining the Greek genos (race or tribe) with the Latin cide (killing)—and successfully championed the **1948 UN Genocide Convention**.",
+      "isLegend": false,
+      "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/coining-a-word-and-championing-a-cause-the-story-of-raphael-lemkin"
+    },
+    {
+      "text": "During the Holocaust, Franz Werfel's 1933 novel **The Forty Days of Musa Dagh**—a fictionalized account of successful Armenian self-defense against Ottoman forces—was secretly passed from hand to hand among Jews imprisoned in ghettos. Readers saw in the Armenian resistance an inspiring analogy to their own plight and a call to fight back.",
+      "isLegend": false,
+      "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview"
+    },
+    {
+      "text": "U.S. Ambassador Henry Morgenthau Sr.'s warnings about the atrocities helped spark an unprecedented American relief drive that raised over **$110 million** for Armenian refugees and orphans. Decades later, his son **Henry Morgenthau Jr.** drew on those memories as U.S. Treasury Secretary to push for the War Refugee Board, which rescued as many as 200,000 Jews from Nazi Europe.",
+      "isLegend": false,
+      "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q361",
+      "reason": "The outbreak of World War I provided the wartime pretext and cover for Ottoman authorities to launch the mass deportations and killings."
+    },
+    {
+      "qid": "Q153899",
+      "reason": "As Ottoman Minister of War, Enver Pasha blamed Armenians for the catastrophic 1914–1915 defeat at Sarikamish and was later sentenced to death in absentia for his role in the genocide."
+    },
+    {
+      "qid": "Q165725",
+      "reason": "The 1912–1913 Balkan Wars stripped the Ottoman Empire of nearly all its European territory, fueling the radical Turkish nationalism and paranoia that preceded 1915."
+    },
+    {
+      "qid": "Q4298662",
+      "reason": "The 1908 revolution brought the Committee of Union and Progress to power, the ruling party that later orchestrated the genocide."
+    },
+    {
+      "qid": "Q5152",
+      "reason": "Mustafa Kemal Atatürk led the Turkish nationalist movement whose victory in the War of Independence ended survivor returns and culminated in the 1923 Treaty of Lausanne."
+    }
+  ],
+  "meta": {
+    "qid": "Q80034",
+    "locale": "en",
+    "subjectDates": "1915–1923",
+    "approvedAt": "2026-12-25T04:38:10.074Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

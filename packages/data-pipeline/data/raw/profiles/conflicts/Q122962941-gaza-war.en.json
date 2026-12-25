@@ -1,0 +1,93 @@
+{
+  "overview": "The Gaza war began on 7 October 2023, when the Palestinian militant group Hamas launched a surprise cross-border attack from the Gaza Strip into southern Israel, killing 1,195 Israelis and foreign nationals and taking 251 hostages. Israel responded with an extensive bombing campaign, a tightened blockade, and a full-scale ground invasion aimed at dismantling Hamas, displacing nearly all of Gaza's 2.3 million residents and causing tens of thousands of Palestinian deaths, estimated at over 74,000 by reported counts and higher in several independent studies. Fighting spilled across the region, drawing in Hezbollah in Lebanon, the Houthis in Yemen, and direct clashes involving Iran and the United States. Three ceasefires were negotiated between 2023 and 2025, culminating in a US-backed peace plan and partial Israeli withdrawal in October 2025, though intermittent strikes, disputes over disarmament, and severe humanitarian devastation persisted.",
+  "keyMoments": [
+    {
+      "date": "7 October 2023",
+      "title": "Hamas launches cross-border attack",
+      "text": "During the Jewish holiday of Simchat Torah, Hamas fired between 3,000 and 5,000 rockets from Gaza into Israel while roughly 3,000 militants breached the border fence by land, sea, and air. Attackers struck military posts, kibbutzim, and an outdoor music festival near Re'im, where at least 325 people were killed. In total, **1,195 Israelis and foreign nationals** died and **251 hostages** were carried into Gaza, making it the deadliest single day in Israel's history and prompting an immediate declaration of war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gaza_war#October_7_attacks"
+    },
+    {
+      "date": "27 October – 1 December 2023",
+      "title": "Ground invasion and first truce",
+      "text": "After nearly three weeks of heavy airstrikes and a tightened siege, Israel deployed more than 100,000 soldiers into northern Gaza on 27 October 2023, fighting urban battles around hospitals and refugee camps. On 24 November, a **Qatari-brokered truce** paused active fighting for seven days, allowing Hamas to release dozens of hostages in exchange for Palestinians held in Israeli prisons. The **first ceasefire** collapsed on 1 December, with both sides blaming the other for failing to extend it.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gaza_war#Initial_invasion_and_first_ceasefire_(October%E2%80%93November_2023)"
+    },
+    {
+      "date": "May – October 2024",
+      "title": "Rafah offensive and death of Sinwar",
+      "text": "In May 2024, Israeli troops pushed into the southern city of Rafah and seized the Gaza side of the **Rafah Crossing** to Egypt, forcing an estimated 600,000 Palestinians to flee within days. Fighting also intensified around Khan Yunis and northern Gaza, while aid deliveries fell sharply amid security breakdowns and restrictions. On 16 October, Israeli ground forces killed Hamas leader **Yahya Sinwar** during a shootout in Tal as-Sultan, a major turning point that prompted renewed calls from Washington to end the war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gaza_war#Continued_operations_throughout_Gaza_(October%E2%80%93December_2024)"
+    },
+    {
+      "date": "October 2025",
+      "title": "Third ceasefire and peace plan",
+      "text": "After a second ceasefire in early 2025 broke down in March and Israel launched a renewed offensive toward Gaza City, US President Donald Trump introduced a **20-point peace plan** in late September 2025. Both Israel and Hamas agreed to its first phase, and a **third ceasefire** took effect on 10 October alongside a partial Israeli withdrawal to the contested Yellow Line. The deal freed the remaining 20 living Israeli hostages in exchange for nearly 2,000 Palestinian detainees and prisoners, though sporadic airstrikes and disputes over disarmament continued.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gaza_war#Third_ceasefire_(September_2025_%E2%80%93_present)"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The conflict carries starkly different names across languages and capitals. Hamas dubbed its assault **Operation Al-Aqsa Flood**, while Israel fought under the official name **Iron Swords** before shifting to \"War of Redemption\" in October 2025. Within Israel, it is also widely called the \"Simchat Torah war\" or \"October 7 war,\" and Israel formally declared a state of war for the first time since the 1973 Yom Kippur War.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gaza_war#Names"
+    },
+    {
+      "text": "In December 2023, South Africa brought a landmark case against Israel at the **International Court of Justice**, alleging violations of the 1948 Genocide Convention. In January 2024, the court ordered Israel to take all measures within its power to prevent genocidal acts and allow basic humanitarian aid into Gaza. Israel denied the allegations of genocide, while the case drew backing from several countries alongside separate UN and human rights reports.",
+      "isLegend": false,
+      "sourceUrl": "https://www.icj-cij.org/case/192"
+    },
+    {
+      "text": "The speed and concentration of destruction drew comparisons to major 20th-century wars. In the first three months alone, Israel dropped **29,000 munitions** on Gaza—nearly eight times the 3,678 munitions dropped by the United States in Iraq between 2004 and 2010. The International Federation of Journalists also noted that as many journalists were killed in the conflict's **first two months** as during the two decades of the Vietnam War.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gaza_war#Scale_of_destruction"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q43723",
+      "reason": "As Prime Minister of Israel, he declared war after the 7 October attacks, oversaw the military campaign in Gaza, and later faced an ICC arrest warrant for alleged war crimes."
+    },
+    {
+      "qid": "Q22686",
+      "reason": "As US President, he proposed the 20-point peace plan that produced the October 2025 ceasefire and chaired the supervisory Board of Peace."
+    },
+    {
+      "qid": "Q6279",
+      "reason": "As US President during the war's opening year, he provided major military and diplomatic backing to Israel while pressing for humanitarian aid and ceasefire talks."
+    },
+    {
+      "qid": "Q49100",
+      "reason": "Israel's formal state-of-war declaration after 7 October was its first since the 1973 Yom Kippur War, whose surprise attack during a Jewish holiday drew frequent comparisons."
+    },
+    {
+      "qid": "Q49077",
+      "reason": "The 1967 Six-Day War led to Israel's occupation of the Gaza Strip and the West Bank, forming the unresolved territorial backdrop of the conflict."
+    },
+    {
+      "qid": "Q49092",
+      "reason": "The 1948 Arab–Israeli War established Israel and displaced over 700,000 Palestinians, shaping the refugee population concentrated in the Gaza Strip."
+    }
+  ],
+  "meta": {
+    "qid": "Q122962941",
+    "locale": "en",
+    "subjectDates": "2023",
+    "approvedAt": "2026-12-25T04:38:02.990Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

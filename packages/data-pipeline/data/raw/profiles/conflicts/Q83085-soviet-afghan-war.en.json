@@ -1,0 +1,97 @@
+{
+  "overview": "The Soviet–Afghan War began in December 1979 when the Soviet Union sent troops into Afghanistan to shore up a faltering Marxist government against a spreading Islamist rebellion. For nine years, Soviet forces and the Afghan army held major cities and highways while Afghan mujahideen guerrillas—backed by Pakistan, the United States, Saudi Arabia, China, and the United Kingdom—fought from the rugged mountains. The war devastated Afghanistan, killing an estimated one to three million Afghans and displacing millions more, while draining Soviet finances, morale, and international standing. Mikhail Gorbachev withdrew the last Soviet forces in February 1989, leaving a shattered country that descended into civil war and a weakened superpower that dissolved less than three years later.",
+  "keyMoments": [
+    {
+      "date": "December 1979",
+      "title": "Invasion and palace coup",
+      "text": "On 25 December 1979, the **Soviet 40th Army** crossed into Afghanistan after months of turmoil inside the ruling People's Democratic Party of Afghanistan. Two days later, Soviet special forces disguised in Afghan uniforms launched **Operation Storm-333**, seizing key buildings in Kabul and storming the **Tajbeg Palace**. Afghan leader Hafizullah Amin was killed in the assault, and Moscow installed rival faction leader Babrak Karmal as head of government, declaring it was fulfilling a 1978 friendship treaty.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+    },
+    {
+      "date": "1980–1985",
+      "title": "Guerrilla stalemate in the mountains",
+      "text": "Moscow expected to stabilize the country and withdraw within a year, but its presence united fractured Afghan groups against foreign occupation. Soviet forces controlled the cities and main roads while the **mujahideen** operated across roughly 80 percent of the mountainous countryside, supplied through **Pakistan** with billions of dollars in covert aid. By the mid-1980s, Soviet troop strength peaked at around 115,000, yet nine major offensives into the **Panjshir Valley** failed to break the insurgency.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+    },
+    {
+      "date": "April 1988",
+      "title": "The Geneva Accords",
+      "text": "After years of United Nations–brokered talks, Afghanistan and Pakistan signed the **Geneva Accords** on 14 April 1988, with the United States and the Soviet Union acting as guarantors. The agreements committed both neighbors to non-interference, outlined plans for the voluntary return of refugees, and set a fixed **nine-month timetable** for a full Soviet pullout. Because the **mujahideen** were excluded from the negotiations and rejected the terms, the settlement ended Soviet occupation without ending Afghanistan's war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Geneva_Accords_(1988)"
+    },
+    {
+      "date": "February 1989",
+      "title": "Final Soviet withdrawal",
+      "text": "The pullout proceeded in two stages, starting in May 1988 and temporarily pausing in November amid attacks on retreating columns. On 15 February 1989, the last Soviet military column crossed the border back into the **Uzbek SSR**, ending the nine-year intervention. Officially, Moscow recorded **14,453 military deaths**, though later Russian General Staff reports placed 40th Army fatalities above 26,000. Left fighting alone, **Mohammad Najibullah's** government survived until the Soviet Union collapsed and stopped sending aid in 1992.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The invasion reshaped international sports as well as diplomacy. In protest, U.S. President Jimmy Carter imposed grain embargoes, suspended high-technology exports, and led a **66-nation boycott** of the **1980 Summer Olympics** in Moscow—helping trigger a retaliatory Eastern Bloc boycott of the 1984 Los Angeles Games four years later.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+    },
+    {
+      "text": "Almost immediately after Soviet tanks rolled in, Afghan carpet-makers began weaving tanks, helicopters, AK-style rifles, and Stinger missiles into traditional designs. Known as **war rugs**, the genre continued to evolve through later conflicts—recording the events of 9/11 and, from around 2015, **drones**—though some scholars note brokers often commission the motifs for outside buyers.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/War_rug"
+    },
+    {
+      "text": "Historians still debate the **\"Stinger effect\"**—the claim that U.S.-supplied, shoulder-fired Stinger missiles introduced in September 1986 turned the war by stripping the Soviets of low-level air superiority. Many Western analysts credit the weapon with downing hundreds of aircraft, while Russian analysts and **Mikhail Gorbachev** himself have dismissed its role, pointing out that the Kremlin had already begun moving toward withdrawal a year earlier.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8683",
+      "reason": "The invasion ended Cold War détente and turned Afghanistan into one of the conflict's largest proxy wars between the superpowers."
+    },
+    {
+      "qid": "Q30487",
+      "reason": "As Soviet leader from 1985, Gorbachev reversed course, backed the 1988 Geneva Accords, and completed the military withdrawal in 1989."
+    },
+    {
+      "qid": "Q765165",
+      "reason": "The Soviet intervention began under Brezhnev in December 1979 to preserve a socialist government on the USSR's southern border."
+    },
+    {
+      "qid": "Q23685",
+      "reason": "Carter responded to the invasion with economic sanctions, the 1980 Moscow Olympics boycott, and expanded covert aid to Afghan insurgents."
+    },
+    {
+      "qid": "Q9960",
+      "reason": "Reagan's administration dramatically expanded Operation Cyclone, funding the mujahideen and approving the shipment of Stinger missiles in 1986."
+    },
+    {
+      "qid": "Q5167679",
+      "reason": "Scholars frequently cite the war's military, economic, and political toll as a contributing factor in the Soviet Union's breakup in 1991."
+    },
+    {
+      "qid": "Q1317",
+      "reason": "He was among the foreign volunteers who rallied to the anti-Soviet war, later using networks rooted in Afghanistan to build al-Qaeda."
+    }
+  ],
+  "meta": {
+    "qid": "Q83085",
+    "locale": "en",
+    "subjectDates": "1979–1989",
+    "approvedAt": "2026-12-25T04:46:33.915Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

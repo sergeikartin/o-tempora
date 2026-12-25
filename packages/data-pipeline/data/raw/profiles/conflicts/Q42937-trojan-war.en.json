@@ -1,0 +1,89 @@
+{
+  "overview": "The Trojan War is the central legendary conflict of Greek mythology, traditionally placed in the late thirteenth or early twelfth century BC. In the story, a coalition of Achaean (Greek) kings led by Agamemnon sailed across the Aegean Sea to besiege the fortified city of Troy after the Trojan prince Paris took Helen from her husband, King Menelaus of Sparta. After ten years of fighting and the deaths of heroes such as Achilles and Hector, the Achaeans captured and burned the city using the ruse of the wooden Trojan Horse. Although scholars debate whether a single war took place, excavations at Hisarlık in northwestern Turkey and Hittite diplomatic records suggest the legend may draw on Late Bronze Age conflicts around the city of Troy.",
+  "keyMoments": [
+    {
+      "date": "Legendary prelude",
+      "title": "Abduction of Helen and gathering at Aulis",
+      "text": "According to Greek tradition, the war began when **Paris**, a prince of Troy, carried off **Helen**, queen of Sparta, after awarding the golden apple of discord to Aphrodite in exchange for her love. Her husband Menelaus summoned the other Greek suitors who had sworn to defend her marriage, and his brother **Agamemnon** of Mycenae took command of a fleet of more than a thousand ships at Aulis. Unable to sail because of adverse winds sent by Artemis, Agamemnon was told he had to sacrifice his daughter Iphigenia to appease the goddess.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
+    },
+    {
+      "date": "Tenth year of siege",
+      "title": "Wrath of Achilles and death of Hector",
+      "text": "Homer's Iliad focuses on a brief crisis late in the siege, when Agamemnon seized Briseis from **Achilles**, prompting the Achaeans' finest warrior to withdraw from battle. With Achilles absent, Trojan forces pushed back to the Greek ships and **Hector** killed Achilles' close companion **Patroclus**, who had entered the fighting wearing Achilles' armor. Grief-stricken, Achilles reconciled with Agamemnon, killed Hector outside Troy's walls, and dragged his body behind a chariot before returning it to King Priam for burial.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
+    },
+    {
+      "date": "c. 1180 BC (legend)",
+      "title": "Trojan Horse and sack of the city",
+      "text": "After the deaths of Achilles and Paris, **Odysseus** devised the war's decisive stratagem: a giant hollow wooden horse left as a supposed offering to Athena while the Greek fleet hid behind the island of Tenedos. Ignoring warnings from Cassandra and **Laocoön**, the Trojans dragged the horse inside their walls and celebrated what they thought was victory. At night, hidden Greek soldiers emerged, opened the gates to the returning fleet, and killed or enslaved much of the population before burning the city to the ground.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
+    },
+    {
+      "date": "1868–1988",
+      "title": "Rediscovery of Hisarlık",
+      "text": "By the mid-nineteenth century, many European scholars viewed both Troy and the war as pure fiction. That changed in 1868, when **Frank Calvert** persuaded German businessman **Heinrich Schliemann** that the ancient city lay beneath the mound of **Hisarlık** in northwestern Turkey. Subsequent excavations uncovered multiple superimposed cities, including Troy VIIa, which burned violently around 1180 BC and has been regarded since the 1988 excavation campaign as the most likely candidate for Homeric Troy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Despite being the war's most famous image, the **Trojan Horse does not appear in the Iliad** at all. Homer's epic ends with Hector's funeral before the city falls, leaving the ruse to brief mentions in the Odyssey and later lost poems. The detailed story that made the wooden horse iconic comes from the Roman poet **Virgil**, writing centuries later in the Aeneid, where the Trojan survivor Aeneas recounts the deception firsthand.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
+    },
+    {
+      "text": "Hittite diplomatic archives from the Late Bronze Age mention a northwestern Anatolian city called **Wilusa**—widely identified with Greek **Ilios**, or Troy—and a western kingdom called **Ahhiyawa**, often linked to the Achaeans. The Tawagalawa letter, dated around 1250 BC, tells the king of Ahhiyawa that the two powers had previously gone to war over Wilusa before reaching an agreement. Another treaty around 1280 BC names Wilusa's ruler Alaksandu, echoing Paris's alternate name, Alexander.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
+    },
+    {
+      "text": "**Julius Caesar** and the early Roman emperors claimed direct descent from the war's losing side. According to Roman tradition, the Trojan prince **Aeneas** escaped the burning city with his son Ascanius, also known as Iulus, and resettled survivors in Italy. Caesar's family traced its name, Julius, to Iulus, turning the fall of Troy into a cornerstone of Roman political propaganda.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q6691",
+      "reason": "Homer is the reputed author of the Iliad and the Odyssey, the primary literary sources for the Trojan War."
+    },
+    {
+      "qid": "Q8275",
+      "reason": "The Iliad narrates a decisive stretch of the tenth year of the siege, centered on Achilles' wrath and Hector's death."
+    },
+    {
+      "qid": "Q1398",
+      "reason": "Virgil's Aeneid gives the most famous account of the Trojan Horse and follows Trojan survivors fleeing the burning city to Italy."
+    },
+    {
+      "qid": "Q57106",
+      "reason": "Heinrich Schliemann popularized excavations at Hisarlık, persuading modern audiences that Troy had a real geographical location."
+    },
+    {
+      "qid": "Q8409",
+      "reason": "Through his mother's Epirote royal line, Alexander the Great claimed descent from Achilles' son Neoptolemus."
+    }
+  ],
+  "meta": {
+    "qid": "Q42937",
+    "locale": "en",
+    "subjectDates": "1258–1180 BC",
+    "approvedAt": "2026-12-25T04:46:23.837Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "overview": "Stonehenge is a prehistoric megalithic monument on Salisbury Plain in Wiltshire, England, built in stages between about 3000 BC and 1600 BC. It began as a circular chalk bank and ditch used as a cremation cemetery, before Neolithic builders raised the iconic ring of towering sarsen stones topped with horizontal lintels and an inner setting of smaller bluestones around 2500 BC. Aligned with the sunrise of the summer solstice and the sunset of the winter solstice, it sits at the heart of a dense ritual landscape of earthworks and burial mounds. Constructed by communities who left no written records, its precise purpose remains debated, yet its engineering and endurance have made it one of the world's most recognizable prehistoric landmarks.",
+  "keyMoments": [
+    {
+      "date": "c. 3000 BC",
+      "title": "The first earthwork cemetery",
+      "text": "Around 3000 BC, builders dug a circular ditch and piled up chalk banks enclosing an area roughly 100 meters wide, with two entrances. Just inside the bank, they created a ring of 56 pits known as the **Aubrey Holes**, which later archaeologists debated as sockets for either timber posts or early stones. People buried cremated human remains inside and around these pits and in the ditch. With perhaps **150 individuals** originally interred there, the site became the largest late Neolithic cemetery in the British Isles.",
+      "sourceUrl": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/"
+    },
+    {
+      "date": "c. 2500 BC",
+      "title": "Raising the sarsen circle",
+      "text": "Workers hauled 30 massive sandstone blocks called **sarsens** roughly 15 miles from West Woods in Wiltshire to erect the famous outer circle and five central **trilithons**—pairs of uprights capped by a single lintel. Rather than simply stacking the rocks, builders shaped them using **woodworking-style joints**, carving mortise-and-tenon fittings and curved tongue-and-groove lintels to lock the ring together. Some uprights weigh around 25 tons, and the tallest trilithon rose more than 24 feet high. Their inward-facing surfaces were smoothed more finely than their backs, showing careful attention to how the circle looked from within.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge"
+    },
+    {
+      "date": "c. 2500–2200 BC",
+      "title": "Bluestones from distant Wales",
+      "text": "Alongside the local sarsens, builders incorporated smaller **bluestones**—including igneous dolerite—brought roughly 150 miles from the **Preseli Hills** in southwestern Wales. Over the following centuries, these stones were rearranged multiple times into a double arc, then a circle and oval, and finally a horseshoe mirroring the central trilithons. Archaeological evidence of ancient quarrying at **Craig Rhos-y-felin** confirmed the rocks were moved by human effort rather than glaciers. Whether hauled to unite distant communities or to relocate a venerated Welsh circle, their journey remains one of Neolithic Britain's most ambitious feats.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge"
+    },
+    {
+      "date": "1918",
+      "title": "A private auction saves a landmark",
+      "text": "After centuries in private hands, Stonehenge went up for auction in 1915, and local barrister **Cecil Chubb** bought it on a whim for £6,600 because he thought a local resident should own it. Three years later, he gifted the monument and 30 acres of surrounding downland to the **British nation**. Chubb attached practical conditions: admission fees would go to the Red Cross, serving soldiers would pay a reduced rate, and local villagers would enter free. Beginning in 1927, public fundraising and the **National Trust** gradually bought back surrounding farmland, eventually clearing away a First World War airfield from the skyline.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to 12th-century chronicler Geoffrey of Monmouth, the wizard **Merlin** built Stonehenge by using his magic to transport a circle of healing stones called the Giant's Ring from Ireland to Salisbury Plain. The tale claimed giants had originally carried the stones from Africa, and that King Aurelius Ambrosius ordered them moved as a memorial to slain British nobles. Though pure fiction, the legend circulated widely for centuries and painted the site as a monument of supernatural engineering.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge"
+    },
+    {
+      "text": "The exact origin of Stonehenge's giant sarsens remained a mystery until 2018, when a worker returned a **cylindrical core sample** he had kept as a souvenir after a 1958 restoration drill. Geologists analyzed the returned core and matched its chemical signature directly to boulders in **West Woods**, about 15 miles north of the monument. Out of 52 surviving sarsens tested, 50 shared that same chemical fingerprint, revealing they were drawn from one main source.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge"
+    },
+    {
+      "text": "Researchers from the Royal College of Art discovered that many of Stonehenge's igneous bluestones have **unusual acoustic properties**, producing a loud, metallic clang when struck. Similar \"ringing rocks\" are common in the Preseli Hills of Wales, where one local village is literally named Maenclochog—Welsh for **bell stones**—and used them as church bells until the 18th century. Some archaeologists think these musical qualities may explain why prehistoric builders hauled them so far, perhaps believing the stones held mystical or healing powers.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q180548",
+      "reason": "Stonehenge's earliest earthwork phase and cremation cemetery emerged during the late Neolithic period, as farming communities across Britain began building large ceremonial monuments."
+    },
+    {
+      "qid": "Q11761",
+      "reason": "The monument was rearranged and remained in use into the early Bronze Age, when hundreds of burial mounds and carved axe-heads were added around the stones."
+    },
+    {
+      "qid": "Q37200",
+      "reason": "Built around 2560 BC, the Great Pyramid of Giza rose at roughly the same time as Stonehenge's massive sarsen circle on Salisbury Plain."
+    }
+  ],
+  "meta": {
+    "qid": "Q39671",
+    "locale": "en",
+    "subjectDates": "c. 3001 BC",
+    "approvedAt": "2026-12-25T04:29:10.628Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

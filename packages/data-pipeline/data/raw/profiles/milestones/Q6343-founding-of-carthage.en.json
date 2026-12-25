@@ -1,0 +1,83 @@
+{
+  "overview": "Phoenician settlers from Tyre established Carthage on a sheltered peninsula in modern-day Tunisia around 814 BC according to ancient tradition, naming it Qart-Hadasht (\"New City\"). Built near the Strait of Sicily along major east–west maritime routes, the colony grew far beyond typical Phoenician trading posts, drawing on fertile farmland, safe harbors, and thriving commerce. By the mid-6th century BC it had become an independent maritime power dominating much of the western Mediterranean, until Rome destroyed the city in 146 BC at the end of the Third Punic War.",
+  "keyMoments": [
+    {
+      "date": "c. 814 BC",
+      "title": "Tyrian settlers choose the peninsula",
+      "text": "Settlers from **Tyre** established the colony on a hilly, triangular peninsula overlooking the Gulf of Tunis, connected to the mainland by a narrow strip of land that made it easy to defend. The site sat beside the **Strait of Sicily**, a vital bottleneck between eastern and western Mediterranean sea lanes, with the Lake of Tunis behind it offering fish and sheltered anchorage. Unlike most Phoenician outposts of fewer than 1,000 people, Carthage linked two major trade networks—from southern Spain to Tyre and from North Africa to Sicily, Italy, and Greece.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ancient_Carthage"
+    },
+    {
+      "date": "7th century BC",
+      "title": "Growth into a distinct Punic city",
+      "text": "Archaeological excavations show that by the seventh century BC the **first urban nucleus** covered roughly 10 hectares of low-lying coast, surrounded by extensive cemeteries containing evocative grave goods such as clay masks. Residents had already begun **purple dye production**, leaving behind crushed murex shells used to make prized Phoenician purple cloth. As its mother city Tyre weakened under Babylonian sieges, Carthage expanded rapidly, drawing on fertile inland farms and developing a distinct **Punic culture** blending Phoenician customs with local African influences.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carthage"
+    },
+    {
+      "date": "c. 550–509 BC",
+      "title": "Independence and western Mediterranean power",
+      "text": "Around the middle of the sixth century BC, Carthage emerged as an **independent maritime state** while Tyre fell under Persian domination. Under leaders such as **Mago I**, it reorganized its military, enlisted Libyan, Iberian, Sardinian, and Corsican mercenaries, and brought nearby Phoenician colonies under direct Carthaginian control. By **509 BC**, Carthage signed its first treaty with Rome demarcating commercial zones—the earliest textual proof of its control over Sicily and Sardinia and its standing as at least Rome's equal.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ancient_Carthage"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to later Greco-Roman tradition preserved by Justin and Virgil, the Tyrian princess **Dido** (Elissa) fled her brother Pygmalion after he murdered her husband and asked a local chieftain for only as much land as an oxhide could cover. She cut the hide into thin strips, laid them end to end, and encircled the entire hill of **Byrsa** to found the citadel.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ancient_Carthage"
+    },
+    {
+      "text": "The name Carthage comes from the Punic phrase **Qart-Hadasht**, meaning **\"New City\"**—implying a \"new Tyre\" across the sea. Latin speakers rendered it as Carthago and coined the adjective punicus (\"Phoenician\"), which gave English the name of the Punic Wars fought centuries later.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carthage"
+    },
+    {
+      "text": "In the founding legend, Tyrian settlers digging Carthage's first foundations unearthed the head of an ox, which they read as an omen of wealth paired with endless labor and servitude. Moving to a new spot, they dug up a **horse's head**—a Phoenician symbol of courage and conquest—and built their city there, making the horse **Carthage's emblem**.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ancient_Carthage"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q905162",
+      "reason": "Legendary Tyrian princess and queen traditionally credited with leading the settlers who founded Carthage."
+    },
+    {
+      "qid": "Q124988",
+      "reason": "Century-long series of three wars against Rome that ended with Carthage's destruction in 146 BC."
+    },
+    {
+      "qid": "Q6334",
+      "reason": "Final conflict in which Roman forces under Scipio Aemilianus razed the city and enslaved about 50,000 survivors."
+    },
+    {
+      "qid": "Q36456",
+      "reason": "Carthage's most famous general, who led Carthaginian forces into Italy during the Second Punic War."
+    },
+    {
+      "qid": "Q26752",
+      "reason": "Writing system brought across the Mediterranean by Phoenician colonists, from which Punic evolved."
+    }
+  ],
+  "meta": {
+    "qid": "Q6343",
+    "locale": "en",
+    "subjectDates": "c. 815 BC",
+    "approvedAt": "2026-12-25T04:43:57.516Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

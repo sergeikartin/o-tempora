@@ -1,0 +1,89 @@
+{
+  "overview": "After the American Revolutionary War, the young United States struggled under the Articles of Confederation, which left the national Congress unable to tax, regulate commerce, or enforce its own laws. In the summer of 1787, delegates from twelve states met in Philadelphia to draft a stronger replacement, creating a federal government divided into legislative, executive, and judicial branches. Signed on September 17, 1787, ratified by the required nine states in 1788, and put into operation on March 4, 1789, the Constitution became the supreme law of the land. Amended twenty-seven times since—including the ten-amendment Bill of Rights—it remains the oldest written national constitution still in force.",
+  "keyMoments": [
+    {
+      "date": "May–July 1787",
+      "title": "Secret debates and hard compromises",
+      "text": "Delegates assembled in Philadelphia's State House in May 1787, shuttered the windows, and swore secrecy so they could speak freely. Though sent to revise the Articles of Confederation, they soon began designing an entirely new government. Fierce disputes between large and small states yielded a bicameral Congress: population-based seats in the House and equal representation in the Senate. On slavery, delegates agreed to count **three-fifths of enslaved people** for representation and protected the **Atlantic slave trade until 1808**, leaving a deep contradiction baked into the Union.",
+      "sourceUrl": "https://www.archives.gov/founding-docs/constitution/how-did-it-happen"
+    },
+    {
+      "date": "September 17, 1787",
+      "title": "Signing the final parchment",
+      "text": "After months of heated debate, a Committee of Style led primarily by **Gouverneur Morris** condensed twenty-three draft articles into seven in less than four days. At the convention's final session, Benjamin Franklin urged unity despite imperfections, warning that America's enemies expected the states to fracture. Thirty-eight delegates signed the parchment—plus one proxy signature for an absent Delaware member, making thirty-nine—while **George Mason, Elbridge Gerry, and Edmund Randolph** refused to endorse a document they deemed dangerously incomplete.",
+      "sourceUrl": "https://www.archives.gov/founding-docs/more-perfect-union"
+    },
+    {
+      "date": "1787–1788",
+      "title": "Ratification across the states",
+      "text": "Anticipating resistance from state legislatures, the framers bypassed them and called for **special ratifying conventions** requiring approval from nine of the thirteen states. **Federalists** pushed for the new charter—including through the eighty-five essays of The Federalist Papers—while **Anti-Federalists** warned it created an overly powerful central government lacking a bill of rights. The contest was narrow in key states like Massachusetts, Virginia, and New York, where Federalists won over doubters by promising future amendments; New Hampshire cast the decisive ninth vote in June 1788.",
+      "sourceUrl": "https://www.archives.gov/founding-docs/more-perfect-union"
+    },
+    {
+      "date": "December 15, 1791",
+      "title": "Adding the Bill of Rights",
+      "text": "To honor promises made during ratification and quiet Anti-Federalist fears, **James Madison** spearheaded a slate of amendments in the first federal Congress. Though initially skeptical that a bill of rights was necessary, Madison guided seventeen proposals through the House, which the Senate trimmed to twelve. President George Washington sent them to the states in October 1789, and by December 1791 three-fourths had ratified ten amendments enshrining freedoms of speech, religion, and due process—the **Bill of Rights**.",
+      "sourceUrl": "https://www.archives.gov/founding-docs/more-perfect-union"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In September 1787, when Pennsylvania's legislature lacked a quorum to call a state ratifying convention, a Philadelphia mob forced the issue. Rioters dragged **two Anti-Federalist lawmakers** from their lodgings through the streets to the State House and kept them inside so the vote could proceed, underscoring just how fiercely Americans divided over the new charter.",
+      "isLegend": false,
+      "sourceUrl": "https://www.archives.gov/founding-docs/more-perfect-union"
+    },
+    {
+      "text": "The original parchment Constitution has traveled in wildly different ways to reach its current home in the National Archives. In 1921, Librarian of Congress Herbert Putnam hauled it and the Declaration of Independence across Washington in a **Model-T Ford truck**, and during World War II both documents were evacuated to Fort Knox. When they finally moved to the Archives in December 1952, they rode on mattresses inside an armored Marine Corps carrier escorted by ceremonial troops, **two tanks**, and submachine-gun-armed servicemen.",
+      "isLegend": false,
+      "sourceUrl": "https://www.archives.gov/founding-docs/more-perfect-union"
+    },
+    {
+      "text": "The Constitution's most recent addition, the **Twenty-seventh Amendment** restricting congressional pay raises from taking effect until after an election, was originally proposed in 1789 alongside the Bill of Rights. Unlike its ten companions, it stalled and sat unratified before the states for **202 years and 225 days** before finally achieving approval in 1992.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constitution_of_the_United_States"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q11813",
+      "reason": "Key architect at the Constitutional Convention who co-authored The Federalist Papers and steered the Bill of Rights through the First Congress."
+    },
+    {
+      "qid": "Q23",
+      "reason": "Presided over the Philadelphia convention and became the first president under the new constitutional framework in 1789."
+    },
+    {
+      "qid": "Q34969",
+      "reason": "Elder statesman whose closing appeal urged dissenting delegates to sign the Constitution for the sake of national unity."
+    },
+    {
+      "qid": "Q127912",
+      "reason": "The 1776 Declaration of Independence established the nation whose governance the Constitution later codified."
+    },
+    {
+      "qid": "Q40949",
+      "reason": "The American Revolutionary War won independence and exposed the weaknesses of the wartime Articles of Confederation."
+    }
+  ],
+  "meta": {
+    "qid": "Q11698",
+    "locale": "en",
+    "subjectDates": "1787",
+    "approvedAt": "2026-12-25T04:40:53.999Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

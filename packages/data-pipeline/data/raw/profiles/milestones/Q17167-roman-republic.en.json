@@ -1,0 +1,101 @@
+{
+  "overview": "After overthrowing Rome's last king in the late 6th century BC (traditionally dated to 509 BC), the Roman Republic governed for nearly five centuries as an elective oligarchy led by annually elected magistrates and a powerful Senate. Through near-continuous warfare, it expanded from a single city-state in central Italy to dominate the entire Mediterranean world, defeating Carthage in the Punic Wars and absorbing the Greek kingdoms of the East. Domestic tensions between patricians and plebeians were resolved through political compromise in the early Republic, yet later wealth inequality, mass slavery, and the rise of semi-autonomous generals fueled brutal civil wars. The Republic finally collapsed after Julius Caesar's dictatorship and the subsequent wars among his successors, ending in 27 BC when Octavian received the title Augustus and founded the Roman Empire.",
+  "keyMoments": [
+    {
+      "date": "494–287 BC",
+      "title": "Plebeians win political equality",
+      "text": "Early Rome was dominated by about 50 closed patrician families who monopolized high office and priesthoods, leaving common citizens little direct say. In 494 BC, indebted plebeians staged the first **secessio plebis**, withdrawing their labor and military service until the Senate created the office of **tribune of the plebs**, armed with sacrosanctity and veto power. Over two centuries, legislative breakthroughs opened the consulship and major priesthoods to plebeians, culminating in the **lex Hortensia** of 287 BC, which made plebiscites binding on all citizens without prior Senate approval.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#Rise_of_the_plebeian_nobility"
+    },
+    {
+      "date": "264–146 BC",
+      "title": "Defeat of Carthage and Mediterranean dominance",
+      "text": "Rome's rivalry with **Carthage** erupted into three devastating Punic Wars that reshaped the ancient Mediterranean. After turning naval warfare into infantry battles to win the first war, Rome endured catastrophic losses against Hannibal—including the annihilation of tens of thousands of soldiers at Cannae—before **Scipio Africanus** defeated him at Zama in 202 BC. In 146 BC, Rome utterly destroyed both Carthage and the Greek city of **Corinth**, cementing its status as the region's unrivaled superpower.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#Punic_Wars_and_expansion_in_the_Mediterranean"
+    },
+    {
+      "date": "88–81 BC",
+      "title": "Sulla marches on Rome",
+      "text": "When rival politicians stripped **Lucius Cornelius Sulla** of his eastern military command, he shattered centuries of republican taboo by leading his loyal army directly into the city of Rome. After returning from war against Mithridates VI, Sulla won a brutal civil war and introduced **proscriptions**, posting public lists of political enemies who could be legally killed for their property. Appointed dictator in 82 BC, he overhauled the constitution to strengthen the Senate before resigning and retiring—leaving behind a lethal precedent that generals could seize the state by force.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#First_civil_wars"
+    },
+    {
+      "date": "49–27 BC",
+      "title": "Civil wars end the Republic",
+      "text": "Defying a Senate order to surrender his armies, **Julius Caesar** crossed the Rubicon in 49 BC, sparking a civil war against Pompey that ended with Caesar appointed dictator for life. His assassination by senators on the Ides of March in 44 BC failed to restore the old order; instead, it triggered another round of civil wars among his heirs. After defeating Mark Antony and Cleopatra at the **Battle of Actium** in 31 BC, Octavian consolidated supreme power and received the title **Augustus** in 27 BC, marking the dawn of the Roman Empire.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#End_of_the_Republic"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The modern word **censorship** traces directly to the Roman Republic's censor, a senior magistrate who counted citizens, assessed wealth, and supervised public morality. Unlike other officials, a censor's decisions could not be vetoed by colleagues or magistrates—only a succeeding censor could overturn them. Their power to purge senators from the Senate for misconduct gave the office an enduring association with strict oversight.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#Magistrates"
+    },
+    {
+      "text": "Facing Carthaginian naval dominance in the First Punic War, the largely land-bound Romans copied a captured enemy warship and built a fleet of 100 quinqueremes in just two months. To neutralize Carthaginian sailing skill, they invented the **corvus**, a heavy grappling bridge that locked ships together so Roman legionaries could board and fight as if on land. It delivered decisive early victories, though its weight made ships dangerously unstable in storms—leading Rome to abandon it after catastrophic shipwrecks drowned tens of thousands.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#First_Punic_War_(264%E2%80%93241_BC)"
+    },
+    {
+      "text": "According to later Roman tradition, the Republic was born out of a personal tragedy rather than a constitutional debate. After the last king's son allegedly assaulted a noblewoman named **Lucretia**, Lucius Junius Brutus led an aristocratic revolt in 509 BC that expelled the monarchy and replaced it with two annually elected consuls. Modern historians generally view the tale as a quasi-mythological account of a coup within the royal circle, yet it remained a foundational moral fable for generations of Romans.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#Founding"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q124988",
+      "reason": "The three Punic Wars against Carthage propelled Rome from a regional Italian power to dominance over the Mediterranean."
+    },
+    {
+      "qid": "Q1048",
+      "reason": "Caesar's crossing of the Rubicon and appointment as dictator for life fatally weakened republican institutions."
+    },
+    {
+      "qid": "Q1405",
+      "reason": "Octavian's victory at Actium and receipt of the title Augustus in 27 BC ended the Republic and launched imperial rule."
+    },
+    {
+      "qid": "Q2277",
+      "reason": "The Roman Empire directly succeeded the Republic when Augustus consolidated supreme political and military authority."
+    },
+    {
+      "qid": "Q125414",
+      "reason": "Pompey's eastern conquests expanded Rome's reach before his civil war against Caesar tore the Republic apart."
+    },
+    {
+      "qid": "Q1541",
+      "reason": "Cicero's oratory, legal defenses, and political writings defined late republican culture and the defense of senatorial norms."
+    },
+    {
+      "qid": "Q36456",
+      "reason": "Hannibal's invasion of Italy during the Second Punic War inflicted Rome's worst battlefield defeats and tested its survival."
+    },
+    {
+      "qid": "Q483783",
+      "reason": "Sulla's march on Rome and dictatorship established the deadly precedent of generals seizing power through civil war."
+    }
+  ],
+  "meta": {
+    "qid": "Q17167",
+    "locale": "en",
+    "subjectDates": "510 BC",
+    "approvedAt": "2026-12-25T04:45:08.593Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

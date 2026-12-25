@@ -1,0 +1,97 @@
+{
+  "overview": "In early 1848, Karl Marx and Friedrich Engels published The Communist Manifesto in London, commissioned by the Communist League to replace its earlier catechism-style statements of principles. Framed between its opening line about a spectre haunting Europe and its closing call for workers of the world to unite, the short German pamphlet argued that history is driven by class struggle between the ruling bourgeoisie and the industrial proletariat. Though initially ignored after the defeat of the 1848 revolutions, it later became one of the world's most influential political texts, adopted by mass socialist parties, required reading in the Soviet Union, and estimated to have sold around 500 million copies.",
+  "keyMoments": [
+    {
+      "date": "February 1848",
+      "title": "Rushed publication in London",
+      "text": "After returning to Brussels in late 1847, Marx procrastinated for weeks on the League's commission, lecturing and organizing instead of writing. Only after the **Central Committee** sent an ultimatum in late January 1848 demanding the manuscript by **1 February** did he rush to finish it. The **23-page German pamphlet** appeared anonymously in London late that month in a dark-green cover, printed by the Communist Workers' Educational Association just days before Belgian police expelled Marx from Brussels.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+    },
+    {
+      "date": "November 1850",
+      "title": "First English translation",
+      "text": "Following the defeat of the 1848 revolutions, the pamphlet faded into obscurity, with even Marx struggling to find copies. In November 1850, Chartist editor **George Julian Harney** serialized the first English edition in The Red Republican, translated by **Helen Macfarlane**. Her version opened with the vivid phrase that a \"frightful hobgoblin\" stalked Europe rather than a spectre, and Harney's introduction revealed the previously **anonymous authors' identities** to the public for the first time.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+    },
+    {
+      "date": "1872",
+      "title": "Court record sparks German revival",
+      "text": "After two decades out of print in most of Europe, the pamphlet's fortunes reversed during the **treason trial** of Social Democratic Workers' Party of Germany leaders. Prosecutors read the full text into the court record, making it legal to publish in Germany for the first time. Marx and Engels rushed out a **new German edition** that shortened the title to **The Communist Manifesto**, while adding a preface admitting that its 1848 short-term demands had become dated.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+    },
+    {
+      "date": "1917",
+      "title": "October Revolution propels global reach",
+      "text": "When **Vladimir Lenin** and the Bolsheviks seized power in October 1917, the newly formed Soviet state made the pamphlet a foundational, **required text** for party members worldwide. Backed by state resources, cheap multilingual editions flooded bookstores and universities, including hundreds of thousands of English copies printed by British and American communist parties in 1932. By its **1948 centenary**, the once-obscure pamphlet had crossed into mainstream publishing as a global political classic.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Because Marx rushed the final draft under a tight deadline, **only one handwritten page** of the original manuscript is known to survive. That solitary sheet is preserved in Amsterdam at the International Institute of Social History and was added to UNESCO's **Memory of the World Register** in 2013 alongside Marx's annotated personal copy of Capital, Volume I.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+    },
+    {
+      "text": "One of the pamphlet's most mocked lines praises cities for rescuing people from the **\"idiocy of rural life.\"** Historian Eric Hobsbawm noted that the original German phrase, Idiotismus des Landlebens, echoed the ancient Greek **idiotes**—a private person isolated from wider civic affairs—meaning narrow horizons and isolation rather than stupidity.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+    },
+    {
+      "text": "Before the pamphlet took its famous narrative shape, Engels wrote two earlier drafts in **question-and-answer format**, modeled on a religious catechism. In November 1847 he urged Marx to drop the catechism style and write a **manifesto** instead, arguing that the document needed to contain a certain amount of history.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9061",
+      "reason": "Principal draftsman who penned the final text in Brussels under a Communist League deadline in early 1848."
+    },
+    {
+      "qid": "Q34787",
+      "reason": "Co-author whose earlier catechism drafts, especially Principles of Communism, provided the substance Marx reworked into a manifesto."
+    },
+    {
+      "qid": "Q3588",
+      "reason": "Published on the eve of these Europe-wide upheavals, whose defeat drove the pamphlet into obscurity for two decades."
+    },
+    {
+      "qid": "Q8729",
+      "reason": "The 1917 Bolshevik takeover turned the pamphlet into required reading backed by Soviet state publishing worldwide."
+    },
+    {
+      "qid": "Q1394",
+      "reason": "Led the Bolsheviks to power and praised the Manifesto in 1914 as outlining a new, consistent materialist worldview."
+    },
+    {
+      "qid": "Q133132",
+      "reason": "Marx's defense of this 1871 uprising raised his prominence among socialists and helped spark the Manifesto's revival."
+    },
+    {
+      "qid": "Q9235",
+      "reason": "Marx and Engels combined his dialectical method with philosophical materialism to analyze history through modes of production."
+    }
+  ],
+  "meta": {
+    "qid": "Q40591",
+    "locale": "en",
+    "subjectDates": "1848",
+    "approvedAt": "2026-12-25T04:42:37.027Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

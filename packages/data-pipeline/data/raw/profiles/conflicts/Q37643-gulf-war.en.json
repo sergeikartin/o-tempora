@@ -1,0 +1,94 @@
+{
+  "overview": "The Gulf War was fought between Iraq and a 42-country coalition led by the United States after Iraqi forces invaded and annexed Kuwait on August 2, 1990, amid disputes over war debts, borders, and oil prices. Backed by United Nations Security Council resolutions, the coalition spent months building up forces in Saudi Arabia under Operation Desert Shield before launching a five-week air and naval bombardment under Operation Desert Storm. A rapid ground offensive in late February 1991 expelled Iraqi troops from Kuwait in 100 hours, ending active hostilities with a ceasefire. Saddam Hussein remained in power, but the war left Iraq under strict sanctions, no-fly zones, and weapons inspections while setting the stage for the 2003 Iraq War.",
+  "keyMoments": [
+    {
+      "date": "August 2, 1990",
+      "title": "Invasion and annexation of Kuwait",
+      "text": "Deeply in debt after the Iran–Iraq War and accusing Kuwait of overproducing oil and slant-drilling into its Rumaila field, Iraq sent roughly 100,000 troops across the border. Within hours, Republican Guard units overran Kuwait City while Kuwait's **al-Sabah royal family** fled to Saudi Arabia. Iraq soon declared Kuwait its **nineteenth province**, prompting unanimous UN Security Council condemnation and an economic embargo days later.",
+      "sourceUrl": "https://history.state.gov/milestones/1989-1992/gulf-war"
+    },
+    {
+      "date": "January 1991",
+      "title": "Coalition air campaign opens",
+      "text": "After Iraq ignored a UN deadline to withdraw by January 15, 1991, coalition aircraft and warships launched **Operation Desert Storm** against targets in Iraq and occupied Kuwait. Over 42 days, allied forces flew more than 100,000 sorties and dropped 88,500 tonnes of bombs, crippling Iraq's air defenses, communications, and power grid. Live television broadcasts and **cockpit-camera footage** beamed the bombardment straight into homes worldwide, earning the conflict the nickname \"Video Game War.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_War"
+    },
+    {
+      "date": "January–February 1991",
+      "title": "Scud strikes test the coalition",
+      "text": "Hoping to provoke Israeli retaliation that might fracture Arab support for the coalition, Iraq fired **88 Scud missiles** at Israel, Saudi Arabia, Bahrain, and Qatar. Under intense diplomatic pressure from President George H. W. Bush, Israeli prime minister **Yitzhak Shamir** withheld a military response while allied Patriot batteries deployed to defend Israeli cities. The restraint kept Egypt, Syria, and Saudi Arabia inside the alliance, neutralizing Baghdad's bid to widen the war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_War"
+    },
+    {
+      "date": "February 24–28, 1991",
+      "title": "The 100-hour ground offensive",
+      "text": "While Marines pushed directly toward Kuwait City, US and British armored corps executed a sweeping **\"left hook\"** through the southern Iraqi desert to trap elite Republican Guard divisions. Coalition tanks overwhelmed dug-in Iraqi armor in battles including 73 Easting and Medina Ridge, while fleeing convoys were bombed along the **Highway of Death**. A ceasefire halted the fighting after 100 hours, restoring Kuwait's independence while leaving Saddam Hussein in Baghdad.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_War"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "On February 25, 1991, an Iraqi Scud missile struck a US Army barracks in **Dhahran**, killing 28 soldiers in the war's deadliest single attack on coalition forces. Investigators later found that a tiny floating-point rounding error in the defending **Patriot missile** battery's computer clock had compounded over 100 consecutive hours of operation, shifting its tracking window just far enough to miss the incoming missile entirely.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_War"
+    },
+    {
+      "text": "Before the war, a young woman testifying before US lawmakers claimed she had watched Iraqi soldiers pull premature babies out of **Kuwaiti hospital incubators** and leave them to die. The story was echoed by President Bush, referenced in the narrow Senate vote authorizing force, and initially repeated by Amnesty International. A year later it was exposed as a fabrication arranged by a PR firm paid **$11 million** by Kuwait's government; the witness was the Kuwaiti ambassador's daughter and had not been in Kuwait during the invasion.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_War"
+    },
+    {
+      "text": "Analysts later called the conflict the **\"first space war\"** because coalition forces relied heavily on satellites for reconnaissance, communications, and navigation across the featureless desert. With military GPS receivers in short supply, many troops carried store-bought commercial units—prompting the United States to temporarily switch off GPS **\"selective availability\"** so civilian devices could guide soldiers with military-grade precision.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_War"
+    },
+    {
+      "text": "As Iraqi troops retreated from Kuwait in February 1991, they set fire to roughly **700 oil wells**, creating a scorched-earth haze that burned an estimated six million barrels a day until the last blaze was extinguished ten months later. Earlier in the conflict, Iraq also dumped roughly **400 million gallons** of crude oil into the Persian Gulf—the largest offshore oil spill in history at that time.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_War"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1316",
+      "reason": "As president of Iraq, Saddam Hussein ordered the 1990 invasion of Kuwait and remained in power after the 1991 ceasefire."
+    },
+    {
+      "qid": "Q23505",
+      "reason": "US President George H. W. Bush assembled the 42-country coalition and authorized Operations Desert Shield and Desert Storm."
+    },
+    {
+      "qid": "Q82664",
+      "reason": "Massive debts from the eight-year Iran–Iraq War helped drive Iraq's disputes with Kuwait and its 1990 invasion."
+    },
+    {
+      "qid": "Q545449",
+      "reason": "Unresolved tensions from the Gulf War's aftermath, sanctions, and weapons inspections led directly to the 2003 Iraq War."
+    },
+    {
+      "qid": "Q7416",
+      "reason": "British Prime Minister Margaret Thatcher rallied early Western resolve against the invasion, famously urging Bush not to waver."
+    }
+  ],
+  "meta": {
+    "qid": "Q37643",
+    "locale": "en",
+    "subjectDates": "1990–1991",
+    "approvedAt": "2026-12-25T04:25:52.899Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

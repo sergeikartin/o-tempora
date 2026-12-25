@@ -1,0 +1,83 @@
+{
+  "overview": "Before AD 330, the Roman Empire had ruled for centuries from Rome, a city far from the Danube and Euphrates frontiers and the empire's wealthiest eastern provinces. After reuniting the empire under his sole rule in AD 324, Constantine the Great rebuilt the ancient Greek colony of Byzantium on the Bosporus strait into a fortified new capital, originally designated Nova Roma (\"New Rome\") and ceremonially consecrated on 11 May 330. Positioned between Europe and Asia and between the Mediterranean and Black seas, Constantinople soon eclipsed Rome as the political and economic center of the empire. It remained the capital of the Eastern Roman (Byzantine) Empire for more than a millennium until the Ottoman conquest in 1453, and then served as the Ottoman capital until 1922.",
+  "keyMoments": [
+    {
+      "date": "AD 324",
+      "title": "Choosing the site of Byzantium",
+      "text": "Following his restoration of imperial unity, Constantine the Great turned away from Rome, which lay too far from the empire's armies and vulnerable Danube and Euphrates frontiers. He selected the ancient Greek trading city of **Byzantium**, founded around 657 BC on a peninsula between the Golden Horn and the Sea of Marmara. Its commanding position along the **Bosporus strait** offered easy defense, direct sea routes between the Mediterranean and Black seas, and proximity to the rich provinces of **Roman Asia**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+      "date": "AD 324–330",
+      "title": "Building a rival to Rome",
+      "text": "Over six years, builders hastily stripped columns, marbles, doors, and tiles from temples across the empire to transform Byzantium into an imperial metropolis divided into **14 regions**, mirroring old Rome. Constantine laid out the **Augustaion** square, a senate house, the Great Palace, and a vast **Hippodrome** seating over 80,000 spectators for chariot races. Running out from the center, the colonnaded Mese avenue linked new forums past the Milion monument, from which road distances across the Roman Empire were measured.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+      "date": "11 May 330",
+      "title": "Consecrating the new capital",
+      "text": "On 11 May 330, **Constantine** ceremonially dedicated the expanded city, officially naming it **Nova Roma** (\"New Rome\") before it became widely known as Constantinople. At its heart stood the towering porphyry **Column of Constantine**, topped by a bronze statue of the emperor wearing a seven-point radiate crown. Two years later, to draw new residents, Constantine began Rome-style free food distributions—reportedly 80,000 daily rations handed out from 117 points around the city.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantinople"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to the 5th-century church historian **Philostorgius**, Constantine marked out the future walls on foot while carrying a **spear**, tracing a perimeter so vast that his startled attendants asked how far he intended to go. The emperor supposedly replied, \"Until he who goes before me comes to a stop,\" implying that an unseen heavenly guide was laying out the sacred limits of New Rome.",
+      "isLegend": true,
+      "sourceUrl": "https://www.tertullian.org/fathers/philostorgius.htm"
+    },
+    {
+      "text": "The city's modern Turkish name, **Istanbul**, grew out of everyday medieval Greek speech rather than an Ottoman invention. Byzantines commonly called Constantinople simply \"i Polis\" (the City), and the spoken phrase **eis tin Polin** (\"in the City\") evolved into variants attested in Armenian and Arabic from the 10th century onward before being adopted by the Ottoman Turks.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+      "text": "Built to commemorate the dedication, the **Column of Constantine** rose nearly 50 meters high from stacked Egyptian porphyry drums topped with a bronze statue of the emperor holding a spear and orb. Long after a gale toppled the statue in 1106, Ottoman repairs around 1515 added **iron reinforcing hoops** around the damaged shaft, giving the landmark its Turkish name Çemberlitaş—literally \"hooped stone.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Column_of_Constantine"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8413",
+      "reason": "Founded Constantinople on the site of Byzantium and ceremonially dedicated it as his new imperial capital on 11 May 330."
+    },
+    {
+      "qid": "Q184549",
+      "reason": "Defeated by Constantine in AD 324, ending the civil war that allowed Constantine to unite the empire and build a new eastern capital."
+    },
+    {
+      "qid": "Q160077",
+      "reason": "Ended more than eleven centuries of the city's role as the capital of the Eastern Roman and Byzantine empires in 1453."
+    },
+    {
+      "qid": "Q608613",
+      "reason": "Left Constantinople as the sole surviving imperial capital of the Roman Empire after the Western Empire collapsed in the 5th century."
+    },
+    {
+      "qid": "Q160353",
+      "reason": "Built the triple-wall Theodosian fortifications in 413–414 and founded the University of Constantinople in 425, cementing the city's defenses and prestige."
+    }
+  ],
+  "meta": {
+    "qid": "Q16869",
+    "locale": "en",
+    "subjectDates": "AD 330",
+    "approvedAt": "2026-12-25T04:35:21.764Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

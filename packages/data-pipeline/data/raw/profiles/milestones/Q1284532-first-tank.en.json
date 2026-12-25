@@ -1,0 +1,88 @@
+{
+  "overview": "By 1915, trench warfare on the Western Front had deadlocked into barbed wire, deep mud, and devastating machine-gun fire. Britain developed the Mark I—the world's first tracked, armoured fighting vehicle to enter combat—to cross wide trenches, flatten wire, and shield infantry advancing across no man's land. First deployed on 15 September 1916 during the Battle of the Somme, the slow, rhomboidal vehicle was mechanically fragile and brutal to crew, yet it proved that armoured landships could crack fortified lines and helped reshape modern land warfare.",
+  "keyMoments": [
+    {
+      "date": "Dec 1915 – Feb 1916",
+      "title": "Mother proves the design",
+      "text": "Following trials of the experimental Little Willie, Lieutenant Walter Wilson and William Tritton redesigned the vehicle with **rhomboidal tracks** wrapped around the hull to climb tall trench parapets without tipping over. The prototype, nicknamed **Mother**, navigated a simulated battlefield of craters, trenches, and barbed wire before cabinet ministers and senior officers on 2 February 1916. Although War Secretary Lord Kitchener remained skeptical, **David Lloyd George** pushed production under the Ministry of Munitions, and the first order for tanks was placed ten days later.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mark_I_(tank)#Development"
+    },
+    {
+      "date": "15 Sep 1916",
+      "title": "Combat debut on the Somme",
+      "text": "Entering action at the **Battle of Flers-Courcelette**, Mark I tanks rolled across no man's land to crush barbed wire and drive through ruined houses housing German machine guns. Many broke down or bogged down in shell craters, turning immobilized hulls into easy targets for artillery. Still, nearly a third reached their objectives and rattled enemy defenders, prompting British commander **Douglas Haig** to request **a thousand more**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mark_I_(tank)#Combat_history"
+    },
+    {
+      "date": "Nov 1917",
+      "title": "Massed assault at Cambrai",
+      "text": "After early piecemeal deployments produced mixed results, Britain committed hundreds of improved **Mark IV tanks**—armoured thickly enough to resist German K bullets—in a single combined attack at the **Battle of Cambrai**. Working closely alongside advancing infantry and a creeping artillery barrage, the massed force overran German lines in the initial assault. Even though Germany later captured and reused dozens of abandoned hulls, the battle offered a decisive glimpse of **modern armoured warfare**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mark_I_(tank)#Combat_history"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Because the Mark I hull was undivided, crews shared a cramped steel box with a roaring engine and leaking exhaust. Temperatures could soar to **50 °C (122 °F)** amid carbon monoxide, fuel vapours, and cordite fumes, leaving men collapsing as they staggered into fresh air. It took four crew members just to steer at walking pace, and the driver signalled gear changes by banging the engine block with a heavy spanner.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mark_I_(tank)#Description"
+    },
+    {
+      "text": "Early radio experiments failed inside the deafening, vibrating hull, so British heavy tanks carried **two carrier pigeons** as standard equipment. Released through a small exit hatch in the side sponsons, the birds flew battle updates back to command posts alongside flags, semaphore, and lamps.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mark_I_(tank)#Description"
+    },
+    {
+      "text": "A shortage of 6-pounder cannons forced Britain to arm half of the first 150 Mark I tanks with machine guns only. Ernest Swinton coined **\"Male\"** for the cannon-armed version and **\"Female\"** for the machine-gun variant—labels that stuck across later British heavy tanks throughout the war.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mark_I_(tank)#Variants"
+    },
+    {
+      "text": "When first sent to the front, tanks wore a four-colour camouflage scheme designed by artist Solomon Joseph Solomon, only for mud to erase the pattern almost immediately. Even more unexpectedly, crews wore **leather-and-chainmail masks**—medieval-looking protection against hot lead \"bullet splash\" and metal splinters knocked off the inside of the thin armour.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mark_I_(tank)#Description"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q361",
+      "reason": "The Mark I was built during World War I to break the stalemate of trench warfare on the Western Front."
+    },
+    {
+      "qid": "Q132568",
+      "reason": "It entered combat for the first time on 15 September 1916 during the Battle of Flers-Courcelette, part of the Somme Offensive."
+    },
+    {
+      "qid": "Q8016",
+      "reason": "David Lloyd George later credited Winston Churchill more than anyone else for championing early tank development."
+    },
+    {
+      "qid": "Q216129",
+      "reason": "As Secretary of State for War, Lord Kitchener attended the February 1916 demonstration of the prototype Mother and remained skeptical of the weapon."
+    },
+    {
+      "qid": "Q272975",
+      "reason": "The tank was designed specifically to survive enemy machine-gun fire while crossing no man's land."
+    }
+  ],
+  "meta": {
+    "qid": "Q1284532",
+    "locale": "en",
+    "subjectDates": "1916",
+    "approvedAt": "2026-12-25T04:31:40.007Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

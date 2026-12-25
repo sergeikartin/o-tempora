@@ -1,0 +1,85 @@
+{
+  "overview": "Brexit was the withdrawal of the United Kingdom from the European Union, ending 47 years of membership that began when Britain joined the EU's precursor, the European Communities, in 1973. Following a 2016 referendum in which voters chose to leave by 51.9% to 48.1%, successive governments under Theresa May and Boris Johnson spent nearly four years negotiating departure terms amid deep political division and two snap general elections. The UK formally left the EU at 11 p.m. GMT on 31 January 2020, becoming the only member state ever to withdraw. An eleven-month transition period followed before the EU–UK Trade and Cooperation Agreement took provisional effect on 1 January 2021.",
+  "keyMoments": [
+    {
+      "date": "23 June 2016",
+      "title": "The referendum vote to leave",
+      "text": "Fulfilling a campaign promise made under pressure from Eurosceptic Conservatives and the rising UK Independence Party, Prime Minister **David Cameron** held an in-or-out referendum on EU membership. Voters backed **Leave** by 51.89% to 48.11%, exposing sharp geographic divides: most of England and Wales voted to exit, while London, Scotland, Northern Ireland, and Gibraltar voted to remain. Cameron resigned the following month, setting off four years of constitutional and political upheaval.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"
+    },
+    {
+      "date": "29 March 2017",
+      "title": "Article 50 is triggered",
+      "text": "After the UK Supreme Court ruled that Parliament had to authorize formal notification, Prime Minister **Theresa May** invoked **Article 50** of the Treaty on European Union, starting a two-year countdown to departure. Hoping to strengthen her negotiating hand, May called a snap general election in June 2017, but the Conservatives lost their Commons majority and had to rely on Northern Ireland's Democratic Unionist Party. That narrow arithmetic made passing any withdrawal deal extraordinarily difficult.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"
+    },
+    {
+      "date": "15 January 2019",
+      "title": "Historic Commons defeat",
+      "text": "When May brought her negotiated withdrawal agreement to the House of Commons, MPs rejected it by **432 votes to 202**—the largest defeat ever suffered by a sitting British government. Eurosceptic Conservatives objected to the **Irish backstop** and financial settlement, while opposition parties wanted a closer union or a second referendum. Parliament rejected the deal twice more, forcing three Article 50 extensions and eventually prompting May's resignation in July 2019.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"
+    },
+    {
+      "date": "31 January 2020",
+      "title": "Formal departure from the EU",
+      "text": "After **Boris Johnson** negotiated a revised deal with new Northern Ireland arrangements and won an 80-seat Conservative majority in December 2019, both the UK and European parliaments ratified the agreement. At **11 p.m. GMT**, a countdown clock lit up 10 Downing Street as Britain officially left the EU, ending Union citizenship for British nationals. Trade and travel remained largely unchanged during an eleven-month transition until a permanent trade pact was signed in late December.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The word **Brexit**—a portmanteau of \"British exit\"—was coined in a Euractiv blog post on 15 May 2012 by **Peter Wilding**, then director of European policy at BSkyB. Four years later, during the referendum campaign, usage of the term had surged by 3,400% in a single year, and Collins English Dictionary named it its 2016 Word of the Year.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"
+    },
+    {
+      "text": "When the European Parliament voted **621 to 49** on 29 January 2020 to give its consent to the withdrawal agreement, the chamber broke with dry diplomatic routine. Immediately after the result appeared, members of the European Parliament **joined hands and sang Auld Lang Syne** to bid farewell to their departing British colleagues.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"
+    },
+    {
+      "text": "Long before the 2016 Leave vote, Britain held its **first-ever national referendum** on 5 June 1975 over whether to remain in the European Communities. On that occasion, **67.2% of voters**—and all but two British counties and regions—chose to stay, with all major political parties and mainstream newspapers backing continued membership.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q11146",
+      "reason": "The 1992 treaty created the European Union; its ratification in Britain without a referendum split the Conservative Party and fueled decades of Euroscepticism."
+    },
+    {
+      "qid": "Q7416",
+      "reason": "As Prime Minister, she backed the Single European Act in 1985 but later warned against a \"European super-state\" in her 1988 Bruges speech, inspiring future Brexit campaigners."
+    },
+    {
+      "qid": "Q2042",
+      "reason": "The French president vetoed the UK's first two applications to join the European Communities in 1963 and 1967, delaying British entry until 1973."
+    },
+    {
+      "qid": "Q4916",
+      "reason": "The UK stayed outside the European single currency, reflecting a pattern of opt-outs and sovereignty concerns that deepened during the eurozone debt crisis."
+    }
+  ],
+  "meta": {
+    "qid": "Q7888194",
+    "locale": "en",
+    "subjectDates": "2020",
+    "approvedAt": "2026-12-25T04:42:02.288Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "overview": "Before penicillin, a minor cut, childbirth, or routine surgery could prove fatal because medicine lacked an effective drug to clear most bacterial infections. In 1928 at St Mary's Hospital in London, Scottish physician Alexander Fleming observed a contaminating Penicillium mould killing Staphylococcus bacteria on a culture plate and named the antibacterial substance penicillin, though he could not purify it for clinical use. Starting in 1939, Howard Florey, Ernst Chain, and an interdisciplinary team at Oxford isolated and purified the compound, proved its effectiveness in animals and humans, and spurred industrial production in the United States and Britain. Mass-produced during World War II and made widely available afterward, penicillin ushered in the age of antibiotics and transformed modern medicine.",
+  "keyMoments": [
+    {
+      "date": "1928",
+      "title": "A contaminated culture plate",
+      "text": "Returning from summer holiday on 3 September 1928, **Alexander Fleming** and his former student Daniel Merlin Pryce examined a culture plate of Staphylococcus aureus left on a bench at St Mary's Hospital in London. A blue-green Penicillium mould had contaminated the dish, leaving a clear ring where bacteria could not grow. Fleming isolated the mould, showed it could kill several pathogens including **Streptococcus** and diphtheria, and named its broth filtrate penicillin the following March, though his 1929 paper drew little attention and contained chemical errors that stalled purification.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_penicillin"
+    },
+    {
+      "date": "1940",
+      "title": "Oxford proves it works in mice",
+      "text": "After reviving Fleming's largely forgotten paper in 1939, **Howard Florey**, **Ernst Chain**, and colleagues at Oxford spent months overcoming penicillin's chemical instability to extract a small, purified supply. On 25 May 1940, Florey injected eight mice with a deadly strain of **Streptococcus** and treated four of them with penicillin. By the next morning all four untreated mice were dead while the treated group survived, prompting Florey to describe the result as a miracle.",
+      "sourceUrl": "https://www.sciencemuseum.org.uk/objects-and-stories/how-was-penicillin-developed"
+    },
+    {
+      "date": "1941–1944",
+      "title": "Scaling up in wartime America",
+      "text": "With British factories strained by World War II, **Howard Florey** and **Norman Heatley** flew to the United States in June 1941 carrying mould spores smeared inside their coat pockets so the sample would not be lost. At the USDA laboratory in Peoria, researchers added **corn steep liquor** to the growth medium, boosting yields tenfold, and developed deep-tank fermentation alongside **Pfizer** and other firms. In March 1944, Pfizer opened the first full-scale deep-submergence plant, turning a scarce lab curiosity into a mass-produced Allied wartime drug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_penicillin"
+    },
+    {
+      "date": "1945",
+      "title": "Nobel Prize and global availability",
+      "text": "On 25 October 1945, **Alexander Fleming**, **Ernst Chain**, and **Howard Florey** were jointly awarded the **Nobel Prize in Physiology or Medicine** for the discovery of penicillin and its curative effect in various infectious diseases, sharing the prize equally three ways. That same year, **Dorothy Hodgkin** confirmed penicillin's chemical structure through X-ray crystallography, enabling semisynthetic derivatives such as ampicillin and amoxicillin. As wartime restrictions eased, penicillin reached civilian hospitals worldwide and opened the modern antibiotic era.",
+      "sourceUrl": "https://www.nobelprize.org/prizes/medicine/1945/summary/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Because the human body excretes roughly **80 percent** of a penicillin dose unchanged in urine, Oxford's cash-strapped team salvaged every drop it could from early patients. **Ethel Florey**, who supervised clinical trials, became known for going on the \"P-Patrol,\" cycling to patients' bedsides to collect urine so the lab could extract and reuse the scarce antibiotic.",
+      "isLegend": false,
+      "sourceUrl": "https://www.sciencemuseum.org.uk/objects-and-stories/how-was-penicillin-developed"
+    },
+    {
+      "text": "Researchers scouring the globe for a higher-yielding mould collected samples from cities as far afield as Chongqing, Bombay, and Cape Town, yet the winning strain came from a **cantaloupe** bought at a fruit market in Peoria, Illinois, in 1943. Designated **NRRL 1951**, the strain thrived in deep industrial fermentation tanks and, after X-ray and ultraviolet mutation, became the foundation for mass-produced penicillin.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_penicillin"
+    },
+    {
+      "text": "Even as the world celebrated a wonder drug, **Alexander Fleming** warned in his 1945 Nobel lecture that careless use could undo its power. He cautioned that if anyone could buy penicillin freely, an \"ignorant man may easily underdose himself and by exposing his microbes to non-lethal quantities of the drug make them **resistant**.\" Britain passed prescription-only antibiotic legislation in 1947, followed by the United States in 1951.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_penicillin"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q37064",
+      "reason": "Scottish physician who discovered penicillin's antibacterial effect in 1928 and shared the 1945 Nobel Prize in Physiology or Medicine."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Global conflict that drove the urgent Anglo-American effort to mass-produce penicillin for wounded soldiers."
+    },
+    {
+      "qid": "Q7487",
+      "reason": "British chemist who determined penicillin's chemical structure using X-ray crystallography in 1945, enabling semisynthetic derivatives."
+    },
+    {
+      "qid": "Q57089",
+      "reason": "German physician whose earlier pioneering work in antimicrobial chemotherapy preceded penicillin's discovery."
+    }
+  ],
+  "meta": {
+    "qid": "Q3042914",
+    "locale": "en",
+    "subjectDates": "1928",
+    "approvedAt": "2026-12-25T04:48:02.028Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

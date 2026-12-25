@@ -1,0 +1,80 @@
+{
+  "overview": "After nearly a century under the Mongol-led Yuan dynasty, China fractured in the mid-14th century amid Yellow River floods, overtaxation, and widespread peasant revolts. Rising through the Red Turban Rebellion, the former peasant and Buddhist monk Zhu Yuanzhang eliminated rival rebel leaders across the south and proclaimed the Ming dynasty in Nanjing in 1368, taking the reign name Hongwu. Later that year his armies captured the Yuan capital of Dadu (modern Beijing), driving the last Yuan emperor north. The founding restored Han Chinese imperial rule for nearly three centuries, until 1644, and established bureaucratic and military institutions that shaped late imperial China.",
+  "keyMoments": [
+    {
+      "date": "1351–1356",
+      "title": "From peasant uprising to Nanjing",
+      "text": "When Yellow River flooding and heavy taxation pushed peasants into open revolt in 1351, the **Red Turbans**—affiliated with the Buddhist White Lotus secret society—became a major anti-Yuan force. **Zhu Yuanzhang** joined their ranks in 1352 and quickly built a reputation as a capable commander after marrying the foster daughter of a rebel leader. In 1356 his forces captured **Nanjing**, turning the strategically placed Yangtze city into the political and military base from which he would later launch his bid for the throne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ming_dynasty"
+    },
+    {
+      "date": "1363",
+      "title": "Decisive clash on Lake Poyang",
+      "text": "With Yuan authority collapsing, rebel leaders turned on one another for control of China. On **Lake Poyang**, Zhu Yuanzhang's outnumbered fleet confronted the massive tower ships of his archrival **Chen Youliang**, leader of the Han faction. When shifting winds favored his side, Zhu unleashed **fire ships** and gunpowder weapons that destroyed much of the opposing fleet; Chen was killed by an arrow during a breakout attempt on 4 October, leaving Zhu in uncontested control of the fertile Yangtze valley.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Lake_Poyang"
+    },
+    {
+      "date": "1368",
+      "title": "Proclamation of the Great Ming",
+      "text": "After eliminating his remaining southern rival, Zhu Yuanzhang proclaimed himself the **Hongwu Emperor** on 23 January 1368 and renamed his state the **Great Ming**. While his southern armies swept through Fujian, Guangdong, and Guangxi, a northern expedition of 250,000 troops under generals **Xu Da** and Chang Yuchun marched on the Yuan capital of Dadu. The city fell in early September, forcing the last Yuan emperor, Toghon Temür, to flee north to Shangdu; the victors renamed the captured capital Beiping, meaning 'Pacified North'.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hongwu_Emperor"
+    },
+    {
+      "date": "1380",
+      "title": "Consolidating power in the throne",
+      "text": "To secure the new dynasty against court intrigue, the Hongwu Emperor executed Chancellor **Hu Weiyong** in 1380 on suspicion of plotting a coup. He then abolished the **Chancellery** altogether, assuming direct executive control as both head of state and chief minister—a precedent followed for most of the Ming era. Deeply wary of officials and subjects alike, he also created the **Embroidered Uniform Guard**, a palace secret police whose purges eventually claimed tens of thousands of lives.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ming_dynasty"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Few dynastic founders started lower than the Hongwu Emperor. Born **Zhu Chongba** to a poor peasant family, he lost both parents and a brother to an epidemic in 1344 and survived the next three years as a **wandering novice monk** begging for alms across Anhui and Henan. Returning to his monastery in 1348, he finally learned to read and write—skills that helped him navigate the scholar-officials he would later rule.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hongwu_Emperor"
+    },
+    {
+      "text": "One Ming account of the 1363 Battle of Lake Poyang describes a terrifying shipboard weapon called the **\"No Alternative\"**: a circular reed mat seven feet long, wrapped in red paper and silk, stuffed with gunpowder, bullets, and smaller explosives. Hung from a pole on the foremast, its fuse was lit as an enemy hull drew close so the **flaming bundle** would drop onto the rival deck and ignite everything in reach.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Lake_Poyang"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9957",
+      "reason": "Founded the Ming dynasty in 1368 as its first emperor after rising from peasant origins to defeat rival rebels and the Yuan court."
+    },
+    {
+      "qid": "Q112524",
+      "reason": "Provided the anti-Yuan insurgency from which Zhu Yuanzhang emerged as the dominant commander."
+    },
+    {
+      "qid": "Q7523",
+      "reason": "Founded the Mongol-led Yuan dynasty in China, whose collapse in 1368 cleared the way for the Ming restoration of Han rule."
+    },
+    {
+      "qid": "Q9965",
+      "reason": "Son of the Hongwu Emperor who seized the throne in 1402, moved the primary capital to Beijing, and built the Forbidden City."
+    }
+  ],
+  "meta": {
+    "qid": "Q9903",
+    "locale": "en",
+    "subjectDates": "1368",
+    "approvedAt": "2026-12-25T04:36:28.697Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

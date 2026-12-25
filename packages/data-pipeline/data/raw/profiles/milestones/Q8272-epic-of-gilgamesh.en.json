@@ -1,0 +1,93 @@
+{
+  "overview": "The Epic of Gilgamesh is an ancient Mesopotamian poem that stands as the world's oldest surviving work of narrative literature. Drawing on independent Sumerian tales about Gilgamesh, king of Uruk, scribes gradually combined them into a unified Akkadian epic, culminating in the 12-tablet Standard Babylonian edition compiled by Sîn-lēqi-unninni between the 13th and 10th centuries BC. The story follows the tyrannical king and his wild companion Enkidu through monsters and tragedy until Enkidu's death drives Gilgamesh on a futile quest for immortality, where he hears the flood survivor Utnapishtim's tale of a great deluge. Lost for more than two millennia after Mesopotamia fell, the epic was pieced back together from excavated clay tablets in the 19th century and reshaped modern understanding of early myth and literature.",
+  "keyMoments": [
+    {
+      "date": "c. 2100 BC",
+      "title": "Independent Sumerian poems",
+      "text": "Five standalone stories composed in Sumerian celebrate Gilgamesh, king of Uruk, circulating separately rather than as a single connected narrative. Episodes featuring the **Cedar Forest**, the **Bull of Heaven**, and Enkidu's descent to the Netherworld laid the groundwork for the later epic. Unlike his celebrated role as Gilgamesh's equal in later versions, Enkidu appears in these early poems as his **servant**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Sumerian_poems"
+    },
+    {
+      "date": "c. 18th century BC",
+      "title": "The Old Babylonian synthesis",
+      "text": "Mesopotamian scribes fused the scattered Sumerian tales into a unified Akkadian narrative titled after its opening line, \"Surpassing All Other Kings.\" Only a handful of damaged clay tablets survive today, each named after the museum or archaeological site where it came to light. Even in this fragmentary form, the poem shifts from heroic adventure toward the **grief of losing Enkidu** and a **desperate search for eternal life**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Old_Babylonian_versions"
+    },
+    {
+      "date": "c. 1300–1000 BC",
+      "title": "The Standard Babylonian edition",
+      "text": "The Babylonian scholar **Sîn-lēqi-unninni** reworked the older epic into a 12-tablet Akkadian edition opening with \"He who saw the deep.\" He brought mortality and wisdom to the center of the poem, repeating Tablet I's opening lines at the end of Tablet XI so the story comes **full circle**. A later **Tablet XII** appended an Akkadian translation of an older Sumerian Netherworld poem, even though it leaves Enkidu mysteriously alive.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Standard_Babylonian_version"
+    },
+    {
+      "date": "1872",
+      "title": "Rediscovery in Nineveh's ruins",
+      "text": "Sorting through roughly 15,000 cuneiform fragments excavated from King **Ashurbanipal's** royal library in Nineveh, scholar **George Smith** deciphered Tablet XI's account of a catastrophic flood. When he read his translation before London's Society of Biblical Archaeology, the parallels to the biblical story of Noah sparked an immediate sensation. More than two millennia after it vanished from memory, the ancient epic re-entered **world literature**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Discovery"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When the clay tablets were first read in the 19th century, scholars could not yet accurately pronounce the cuneiform logographs of the hero's name. For years, modern readers knew the protagonist of the epic not as Gilgamesh, but as **\"Izdubar.\"** Early translations even linked him to the biblical Nimrod before philologists finally decoded the correct reading of his name.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Discovery"
+    },
+    {
+      "text": "In Tablet XI, the flood survivor **Utnapishtim** builds a pitch-sealed boat, shelters his family and animals, and releases a dove, a swallow, and a raven to search for dry land. The broader flood narrative closely parallels the **Book of Genesis** (though Genesis omits the swallow and sends the raven before the dove), leading many scholars to conclude that both drew from a shared Mesopotamian flood tradition.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Relationship_to_the_Bible"
+    },
+    {
+      "text": "A 3,500-year-old clay fragment known as the **Gilgamesh Dream Tablet** was smuggled into the United States in the early 2000s with a forged letter falsely claiming it came from a 1981 auction. Bought by Hobby Lobby in 2014 for display at the Museum of the Bible in Washington, D.C., it was **seized by US officials** in 2019 and returned to Iraq in 2021.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Discovery"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q401",
+      "reason": "The epic was composed and preserved in cuneiform on clay tablets across more than two millennia of Mesopotamian history."
+    },
+    {
+      "qid": "Q171191",
+      "reason": "The 7th-century BC Assyrian king collected the best-preserved copies of the Standard Babylonian version in his royal library at Nineveh."
+    },
+    {
+      "qid": "Q856544",
+      "reason": "Excavations at the ruined library in the 1850s uncovered roughly 15,000 cuneiform fragments, including the Standard Babylonian epic."
+    },
+    {
+      "qid": "Q8275",
+      "reason": "Scholars link the epic's themes of grief, heroic friendship, and mortality to the later Homeric tradition embodied by the Iliad."
+    }
+  ],
+  "meta": {
+    "qid": "Q8272",
+    "locale": "en",
+    "subjectDates": "2101 BC",
+    "approvedAt": "2026-12-25T04:27:40.224Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": true
+  }
+}

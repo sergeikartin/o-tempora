@@ -1,0 +1,89 @@
+{
+  "overview": "The Syrian Civil War began in March 2011 when pro-democracy protests inspired by the Arab Spring met lethal crackdowns by Bashar al-Assad's Ba'athist government, escalating into a multi-sided civil and proxy war. Domestic opposition groups, Kurdish-led forces in the northeast, and the Islamic State fought alongside competing foreign powers, with Iran, Russia, and Hezbollah backing Assad while Turkey, the United States, and Gulf states supported rival factions. Nearly 14 years of fighting killed an estimated half a million or more people, displaced over half of Syria's pre-war population, and devastated its cities and economy. The war culminated in December 2024 when a rapid opposition offensive forced Assad to flee to Moscow, ending over 60 years of Ba'athist rule.",
+  "keyMoments": [
+    {
+      "date": "March 2011",
+      "title": "Protests escalate into armed conflict",
+      "text": "Inspired by the wider **Arab Spring**, large-scale demonstrations broke out across Syria demanding reforms and an end to **Bashar al-Assad's** rule. Security forces responded with lethal crackdowns and mass detentions, triggering military defections and the formation of armed opposition groups such as the **Free Syrian Army**. What began as a civilian uprising in poorer regions including Daraa and Homs widened by 2012 into a full-scale nationwide civil war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"
+    },
+    {
+      "date": "August 2013",
+      "title": "Ghouta chemical attack shocks the world",
+      "text": "On 21 August 2013, rockets carrying the nerve agent **sarin** struck opposition-held suburbs of Damascus, killing hundreds of civilians in the deadliest use of chemical weapons since the Iran–Iraq War. United Nations inspectors later confirmed the large-scale use of sarin, intensifying international pressure on Damascus. The crisis pushed Syria to join the **Chemical Weapons Convention**, leading to a joint UN–OPCW mission to dismantle its declared chemical stockpile.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"
+    },
+    {
+      "date": "September 2015",
+      "title": "Russia intervenes to back Assad",
+      "text": "After years of battlefield setbacks for government forces, **Russia** launched airstrikes and ground operations in support of Assad's military, joining earlier intervention by Iran and **Hezbollah**. Russian airpower sharply shifted momentum in the war, enabling pro-government forces to recapture Syria's largest pre-war city in the four-year **Battle of Aleppo** in 2016. The intervention helped cement a military stalemate that persisted until late 2024.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"
+    },
+    {
+      "date": "November–December 2024",
+      "title": "Assad regime collapses in a lightning offensive",
+      "text": "In late November 2024, an opposition coalition led by **Hay'at Tahrir al-Sham** launched a surprise offensive in northwestern Syria, capturing Aleppo in three days as the Syrian Army crumbled. Advancing rapidly south through Hama and Homs while southern rebels rose up in Daraa and near the capital, insurgents entered Damascus on 7–8 December. **Bashar al-Assad** fled to Moscow for asylum, bringing over 60 years of Ba'athist rule to a sudden end.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A Syrian military police photographer codenamed **Caesar** smuggled out a vast archive of digital photographs showing the bodies of roughly **11,000 detainees** who died in government custody between 2011 and 2013. Documenting signs of torture, starvation, and abuse inside Damascus military hospitals, the images became landmark war-crimes evidence and lent their name to the U.S. **Caesar Act** sanctions.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"
+    },
+    {
+      "text": "Beyond its human toll, the conflict damaged five of Syria's six **UNESCO World Heritage Sites**. During its control of the desert oasis of **Palmyra** in 2015, the Islamic State deliberately destroyed ancient monuments including the **Temples of Bel and Baalshamin**, while looting and shelling damaged hundreds of other archaeological sites across the country.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"
+    },
+    {
+      "text": "As international sanctions and wartime collapse hollowed out the formal economy, Syria became the chief manufacturing hub for **Captagon**, an illegal amphetamine. Pills produced inside the country were trafficked across Jordan, the Gulf states, and Europe, turning the drug trade into a major wartime revenue source.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q44329",
+      "reason": "President of Syria whose crackdown on the 2011 uprising sparked the war and whose flight to Moscow in December 2024 ended it."
+    },
+    {
+      "qid": "Q33761",
+      "reason": "The regional wave of protests and revolutions that triggered Syria's March 2011 uprising."
+    },
+    {
+      "qid": "Q7747",
+      "reason": "Ordered Russia's September 2015 military intervention to support Assad and later granted him asylum in Moscow."
+    },
+    {
+      "qid": "Q39259",
+      "reason": "Directed Turkey's backing of opposition militias and cross-border military operations in northern Syria against Kurdish-led forces."
+    },
+    {
+      "qid": "Q76",
+      "reason": "U.S. president during the war's early phase, the 2013 Ghouta chemical crisis, and the 2014 coalition campaign against the Islamic State."
+    }
+  ],
+  "meta": {
+    "qid": "Q178810",
+    "locale": "en",
+    "subjectDates": "2011–2024",
+    "approvedAt": "2026-12-25T04:25:48.897Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

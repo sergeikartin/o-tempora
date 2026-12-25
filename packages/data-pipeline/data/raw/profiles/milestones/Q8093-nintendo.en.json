@@ -1,0 +1,82 @@
+{
+  "overview": "Nintendo is a Japanese multinational video game and consumer electronics company headquartered in Kyoto. Founded by craftsman Fusajiro Yamauchi in 1889 to make handmade hanafuda playing cards, it diversified into toys and electronics in the 1960s and 1970s before turning to arcade and home video games. With hits like Donkey Kong, the Nintendo Entertainment System, the Game Boy, the Wii, and the Nintendo Switch, the company helped revive the video game industry in the 1980s and shaped modern gaming. Its franchises—including Mario, The Legend of Zelda, and Pokémon—have turned Nintendo into one of Japan's most valuable companies and a global cultural force.",
+  "keyMoments": [
+    {
+      "date": "1889",
+      "title": "From flower cards to a Kyoto business",
+      "text": "On 23 September 1889, craftsman **Fusajiro Yamauchi** founded Nintendo Koppai in Kyoto to produce handmade **hanafuda** playing cards. After Japan banned most gambling in 1882 but tolerated hanafuda, the cards grew popular in **yakuza-run gaming parlors**, a market other card makers avoided. Yamauchi persisted and soon became Japan's primary producer, eventually launching a cheaper Tengu line to boost repeat sales after his durable handmade decks lasted too long.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nintendo"
+    },
+    {
+      "date": "1981",
+      "title": "Donkey Kong launches an unlikely mascot",
+      "text": "After its arcade game Radar Scope flopped overseas and triggered a financial crisis, Nintendo put designer **Shigeru Miyamoto** in charge of its next project. The result, **Donkey Kong**, became one of the first platform games to let the player character jump and proved a major hit in both Japan and North America. Its hero, originally called **Jumpman**, would soon be renamed Mario and become the company's most recognizable mascot.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nintendo"
+    },
+    {
+      "date": "1983–1985",
+      "title": "Reviving the home console market",
+      "text": "Nintendo launched the **Family Computer** (Famicom) in Japan in July 1983 and redesigned it for North America in 1985 as the **Nintendo Entertainment System** (NES) after the 1983 video game crash had shrunk U.S. industry revenues from over $3 billion to $100 million. To restore trust, it styled the console like a VCR and added a lockout chip with an Official Seal of Quality. Backed by Super Mario Bros. and The Legend of Zelda, the Famicom and NES sold roughly **62 million units** worldwide.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nintendo"
+    },
+    {
+      "date": "2017",
+      "title": "Uniting home and handheld play",
+      "text": "Following the commercial disappointment of the Wii U, Nintendo released the **Nintendo Switch** in March 2017 as a hybrid console equally suited to television and portable play. Its detachable **Joy-Con** controllers packed motion sensors into each half and supported wireless multiplayer for up to eight systems. Broad third-party and indie support helped drive the console past **156 million units** shipped worldwide by mid-2026, surpassing the Wii as Nintendo's best-selling home system.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nintendo"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The company's name is widely assumed to mean **\"leave luck to heaven\"**—a poetic fit for a former card maker—yet that translation lacks historical validation. Another theory renders it as \"the temple of free hanafuda,\" and even descendants of founder Fusajiro Yamauchi do not know the **true intended meaning** of the name.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nintendo"
+    },
+    {
+      "text": "Nintendo's iconic plumber started out in Donkey Kong as Jumpman before getting a far more grounded name. He was renamed **Mario** after **Mario Segale**, the landlord of Nintendo's offices in Tukwila, Washington.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nintendo"
+    },
+    {
+      "text": "In the late 1980s, Nintendo partnered with Sony to build a CD-ROM adapter for its upcoming Super Famicom console. When Nintendo president Hiroshi Yamauchi pivoted to Philips instead, Sony kept developing its own hardware independently—giving birth to the **PlayStation**, which became Nintendo's fiercest **console rival**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nintendo"
+    },
+    {
+      "text": "Video games were not Nintendo's only major American venture in the 1990s. In 1992, the company acquired a majority stake in the **Seattle Mariners** Major League Baseball team, holding onto most of its shares for more than two decades before **selling them in 2016**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nintendo"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8704",
+      "reason": "In 1959, Nintendo partnered with Walt Disney Productions to print Disney characters on playing cards, opening the company to the children's market."
+    },
+    {
+      "qid": "Q782919",
+      "reason": "Following early computer games like Spacewar! (1962), Nintendo helped turn video games into a mass-market home industry in the 1980s."
+    }
+  ],
+  "meta": {
+    "qid": "Q8093",
+    "locale": "en",
+    "subjectDates": "1889",
+    "approvedAt": "2026-12-25T04:31:47.482Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

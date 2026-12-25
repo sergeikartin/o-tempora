@@ -1,0 +1,101 @@
+{
+  "overview": "The Spanish Civil War was fought from 1936 to 1939 after a partial military coup failed to quickly overthrow Spain's left-leaning Popular Front government. It pitted the loyalist Republicans—a coalition of socialists, anarchists, communists, and regionalists backed mainly by the Soviet Union and Mexico—against the rebellious Nationalists, an alliance of monarchists, conservatives, traditionalists, and fascists led by General Francisco Franco and heavily armed by Fascist Italy and Nazi Germany. The fighting drew tens of thousands of foreign volunteers, including the International Brigades, and was marked by devastating urban bombings and widespread atrocities on both sides. Nationalist forces conquered Madrid and declared victory on 1 April 1939, establishing Franco's authoritarian dictatorship until his death in 1975.",
+  "keyMoments": [
+    {
+      "date": "July 1936",
+      "title": "A partial coup divides Spain",
+      "text": "General Emilio Mola planned a swift takeover against the Second Spanish Republic, with rebellions erupting in Spanish Morocco on 17 July and on the mainland the following day. However, the **Republicans** retained control of Madrid, Barcelona, and Valencia after arming civilian workers' militias, leaving the country split in half. With the help of German transport planes, **Francisco Franco** airlifted the hardened Army of Africa from Morocco to Seville, turning an abortive putsch into a protracted war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_Civil_War#Beginning_of_the_coup"
+    },
+    {
+      "date": "November 1936",
+      "title": "Defenders halt the Nationalist advance on Madrid",
+      "text": "After relieving Toledo, Franco's columns reached the outskirts of the capital, prompting the Republican government to relocate to Valencia on 6 November. In fierce street-to-street fighting between 8 and 23 November, loyalist forces bolstered by the Fifth Regiment and the newly arrived **International Brigades** repulsed the assault. Unable to break in, Franco turned to aerial bombardment and encirclement, beginning a **three-year siege** that defined the war's central front.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_Civil_War#1936"
+    },
+    {
+      "date": "26 April 1937",
+      "title": "The bombing of Guernica",
+      "text": "During the northern campaign against Basque territory, Nazi Germany's **Condor Legion** unleashed an aerial raid on the historic Basque town of Guernica, killing an estimated 200 to 300 civilians. The attack reduced much of the town to rubble and became the most controversial episode of foreign intervention in the conflict. International outrage over the destruction soon inspired **Pablo Picasso** to paint his towering antiwar mural Guernica.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_Civil_War#1937"
+    },
+    {
+      "date": "1 April 1939",
+      "title": "Madrid falls and Franco declares victory",
+      "text": "Following the collapse of Catalonia in early 1939, internal fighting broke out in Madrid after **Colonel Segismundo Casado** launched a coup to seek peace terms with the Nationalists. Franco rejected anything short of unconditional surrender, and his troops entered the capital on 28 March. On 1 April, he proclaimed the war over by radio; **hundreds of thousands** of Republicans fled to France in La Retirada, while tens of thousands who remained were imprisoned or executed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_Civil_War#1939"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The political term **\"fifth column\"** entered English and Spanish during the autumn of 1936 as Nationalist forces marched on Madrid. Popular legend credited General Emilio Mola with boasting that he had four columns outside the city and a fifth waiting inside to sabotage its defenses—though historians have never found an original recording or transcript proving he actually uttered the phrase before Republican newspapers popularized it.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fifth_column#Origin"
+    },
+    {
+      "text": "In May 1937, the aging steamship **SS Habana** carried around 4,000 Basque children—known as los niños vascos—from the Spanish port of Santurtzi to Southampton to escape the northern offensive. While most of the evacuated children returned to Spain after the war, about 250 were still in Britain when World War II ended in 1945, and some remained there permanently.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_Civil_War#Evacuation_of_children"
+    },
+    {
+      "text": "British writer **George Orwell** volunteered with the anti-Stalinist POUM militia and witnessed the May Days infighting in Barcelona in 1937, when Soviet-aligned communists violently purged rival leftist factions. That experience shaped his later anti-totalitarian classics, including Animal Farm and Nineteen Eighty-Four, alongside his wartime memoir Homage to Catalonia.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_Civil_War#Republicans"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q29179",
+      "reason": "General who emerged as supreme leader of the Nationalist forces and ruled Spain as dictator after winning the war in 1939."
+    },
+    {
+      "qid": "Q352",
+      "reason": "Supplied the Nationalists with the Condor Legion, airlifting Franco's Army of Africa and carrying out the bombing of Guernica."
+    },
+    {
+      "qid": "Q23559",
+      "reason": "Sent roughly 50,000 Italian troops, warships, and aircraft to back the Nationalists and bomb Republican cities."
+    },
+    {
+      "qid": "Q855",
+      "reason": "Covertly armed the Republicans with tanks, aircraft, and advisers while expanding Soviet influence inside the loyalist camp."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Global conflict that erupted five months after Franco's victory, for which Spain served as a political and military proving ground."
+    },
+    {
+      "qid": "Q3335",
+      "reason": "Fought for the Republican POUM militia and chronicled the war and its leftist infighting in Homage to Catalonia."
+    },
+    {
+      "qid": "Q41408",
+      "reason": "Renowned Spanish poet and dramatist executed by Nationalist forces in August 1936 during the opening weeks of the war."
+    },
+    {
+      "qid": "Q23434",
+      "reason": "Reported on the conflict and co-produced the 1937 documentary The Spanish Earth to rally international aid for the Republic."
+    }
+  ],
+  "meta": {
+    "qid": "Q10859",
+    "locale": "en",
+    "subjectDates": "1936–1939",
+    "approvedAt": "2026-12-25T04:21:50.766Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

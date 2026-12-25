@@ -1,0 +1,93 @@
+{
+  "overview": "In May 1967, rising border clashes and a false Soviet intelligence report prompted Egyptian President Gamal Abdel Nasser to mass troops in the Sinai Peninsula, expel United Nations peacekeepers, and close the Straits of Tiran to Israeli shipping. Between 5 and 10 June 1967, Israel fought Egypt, Jordan, and Syria—backed by a wider Arab coalition—opening with a surprise air strike that destroyed most of Egypt's air force on the ground. Within six days, Israel captured the Sinai Peninsula and Gaza Strip from Egypt, the West Bank and East Jerusalem from Jordan, and the Golan Heights from Syria. The war displaced hundreds of thousands of Palestinians and Syrians, led to UN Security Council Resolution 242's land-for-peace framework, and reshaped Middle Eastern politics for decades.",
+  "keyMoments": [
+    {
+      "date": "May 1967",
+      "title": "Closure of the Straits of Tiran",
+      "text": "On 13 May 1967, Soviet officials falsely warned Egypt and Syria that Israel was massing troops on the Syrian border. **Gamal Abdel Nasser** moved Egyptian forces into the Sinai Peninsula, demanded the withdrawal of **United Nations Emergency Force** peacekeepers, and announced the closure of the **Straits of Tiran** to Israeli shipping on 22 May. With U.S. President Lyndon B. Johnson unable to rally an international flotilla to reopen the waterway, Jordan joined Egypt's defense pact and Israel prepared to strike.",
+      "sourceUrl": "https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967"
+    },
+    {
+      "date": "5 June 1967",
+      "title": "Surprise air strike destroys Egyptian air force",
+      "text": "At 7:45 a.m., nearly 200 Israeli jets launched **Operation Focus**, flying low over the Mediterranean and Red Sea to slip beneath radar coverage. Using specialized runway-cratering bombs developed with France, they trapped Egyptian planes on the ground and destroyed over 300 aircraft in a single day, securing total air supremacy. Although a **Jordanian radar station at Ajloun** spotted the incoming wave and signaled the code word for war, Egyptian command failures stopped the warning from reaching the airfields.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Six-Day_War"
+    },
+    {
+      "date": "5–8 June 1967",
+      "title": "Capture of the Sinai and Jerusalem's Old City",
+      "text": "Simultaneous ground offensives broke through Egyptian defenses in the Gaza Strip and the Sinai, turning into a rout once **Field Marshal Abdel Hakim Amer** ordered a general retreat without a structured withdrawal plan. Israeli divisions bypassed fleeing columns to block the western mountain passes and reached the Suez Canal. On the eastern front, Jordan entered the war on 5 June, and by 7 June Israeli paratroopers captured the **Old City of Jerusalem** and seized the **West Bank**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Six-Day_War"
+    },
+    {
+      "date": "9–10 June 1967",
+      "title": "Assault on the Golan Heights",
+      "text": "After initially resisting an uphill attack for fear of heavy losses and Soviet intervention, Defense Minister **Moshe Dayan** ordered an offensive into Syria's fortified plateau on 9 June. Israeli brigades fought through mines and bunkers at close quarters to breach the first defensive line by nightfall. The following day, Syrian units withdrew after **Damascus Radio** prematurely broadcast the fall of Quneitra, leaving Israel in control of the **Golan Heights** when a ceasefire took effect.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Six-Day_War"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "After the fighting ended, Israeli Chief of Staff **Yitzhak Rabin** was given the honor of naming the conflict. Several grandiose titles were proposed, including the **War of Daring**, the War of Salvation, and the War of the Sons of Light. Rabin rejected them all and picked the least ostentatious option—the Six-Day War—evoking the biblical six days of creation.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Six-Day_War"
+    },
+    {
+      "text": "Before Israel struck first, U.S. President Lyndon B. Johnson tried to defuse the blockade with a plan called **Operation Red Sea Regatta**. The idea was to assemble a coalition of maritime nations to send a **probing force** through the Straits of Tiran if Egypt refused free passage. Within a week, the administration failed to win either domestic or foreign backing, and diplomatic options collapsed.",
+      "isLegend": false,
+      "sourceUrl": "https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967"
+    },
+    {
+      "text": "On 8 June 1967, Israeli jets and torpedo boats attacked the **USS Liberty**, a U.S. Navy electronic intelligence ship sailing in international waters off Arish, killing 34 American sailors and wounding 171. Israel apologized, stating it had **misidentified the vessel** as an Egyptian ship, and paid compensation. While the United States officially closed the matter in 1987, some U.S. officials and survivors have rejected the accidental-attack conclusion.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Six-Day_War"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q39524",
+      "reason": "President of Egypt whose Sinai mobilization, expulsion of UN peacekeepers, and closure of the Straits of Tiran precipitated the conflict."
+    },
+    {
+      "qid": "Q188783",
+      "reason": "Israeli Defense Minister who oversaw the war's conduct and ordered both the entry into Jerusalem's Old City and the assault on the Golan Heights."
+    },
+    {
+      "qid": "Q34060",
+      "reason": "Israeli Chief of Staff who directed the military campaign and later chose the name 'Six-Day War.'"
+    },
+    {
+      "qid": "Q146906",
+      "reason": "King of Jordan who signed a defense pact with Egypt in May 1967 and committed his army to the war, losing the West Bank and East Jerusalem."
+    },
+    {
+      "qid": "Q49101",
+      "reason": "The 1956 conflict whose aftermath stationed UN peacekeepers in the Sinai, creating the fragile status quo that collapsed in May 1967."
+    },
+    {
+      "qid": "Q49100",
+      "reason": "The 1973 war launched by Egypt and Syria to reclaim territories captured by Israel during the Six-Day War."
+    }
+  ],
+  "meta": {
+    "qid": "Q49077",
+    "locale": "en",
+    "subjectDates": "1967",
+    "approvedAt": "2026-12-25T04:39:42.012Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

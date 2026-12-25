@@ -1,0 +1,85 @@
+{
+  "overview": "In AD 618, the Sui dynasty collapsed amid widespread turmoil, and the governor Li Yuan proclaimed the founding of the Tang dynasty. Taking the throne as Emperor Gaozu from the capital of Chang'an, he and his sons consolidated power across China over the following years. The Tang dynasty ruled until 907—briefly interrupted by Empress Wu Zetian's Zhou dynasty from 690 to 705—and expanded China's borders beyond those of the earlier Han dynasty. Historians generally regard the era as a high point of Chinese civilization, marked by cosmopolitan culture, standardized civil-service examinations, and lasting influence across East Asia.",
+  "keyMoments": [
+    {
+      "date": "AD 617",
+      "title": "Rebellion at Taiyuan and capture of Chang'an",
+      "text": "As the Sui dynasty unraveled, **Li Yuan**, governor of Taiyuan and Duke of Tang, rose in open rebellion alongside his sons and his daughter **Princess Pingyang**, who raised and commanded her own troops. By winter, his forces had occupied the capital of Chang'an. Rather than seizing the throne immediately, Li Yuan relegated Emperor Yang of Sui to the status of retired emperor and governed as regent for the child-emperor **Yang You**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
+    },
+    {
+      "date": "June 18, AD 618",
+      "title": "Proclamation of the new dynasty",
+      "text": "Word reached Chang'an that Emperor Yang of Sui had been murdered by General **Yuwen Huaji**. With the last viable Sui ruler gone, Li Yuan dropped the pretense of regency and declared himself **Emperor Gaozu**, inaugurating the Tang dynasty. The move transferred formal legitimacy from the collapsing Sui house to the **Li family**, though rival factions still contested much of China.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
+    },
+    {
+      "date": "May 28, AD 621",
+      "title": "Victory at the Battle of Hulao",
+      "text": "Securing the new empire required defeating rival warlords, and Gaozu's son **Li Shimin** proved to be the dynasty's sharpest battlefield commander. Having led troops since age 18, he confronted a numerically superior force under **Dou Jiande** near Luoyang. Using effective cavalry charges, Li Shimin broke the opposing army and cleared a major obstacle to Tang reunification.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
+    },
+    {
+      "date": "July 2, AD 626",
+      "title": "The Xuanwu Gate Incident",
+      "text": "Fearing assassination by his rivals at court, Li Shimin ambushed and killed his brothers—the crown prince **Li Jiancheng** and **Li Yuanji**—in a sudden palace coup. Shortly afterward, Emperor Gaozu abdicated in favor of his surviving son, who took the throne as **Emperor Taizong**. Although the bloodshed broke with Confucian ideals of filial piety, Taizong proved a capable ruler who stabilized the young empire.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The founder of the Tang dynasty was actually a **first cousin** of the Sui emperor he replaced. Both Li Yuan and Emperor Yang of Sui were born to sisters from the powerful **Dugu family**, part of the northwestern military aristocracy that bridged both dynasties.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
+    },
+    {
+      "text": "Women played a direct military role in the dynasty's rise: **Princess Pingyang**, daughter of Emperor Gaozu, raised and commanded her own army during the 617 rebellion against the Sui. Her military initiative helped clear the way for the family's capture of Chang'an before her death in 623.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
+    },
+    {
+      "text": "To bolster his bid for power, Li Yuan claimed paternal descent from **Laozi**, the traditional founder of Taoism, whose personal name was Li Dan or Li Er. Official Tang records reinforced this prestigious **Longxi Li** pedigree, though modern historians continue to debate whether parts of the genealogy were fabricated.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9700",
+      "reason": "Founded the Tang dynasty in AD 618 as Li Yuan and ruled as its first emperor until abdicating in 626."
+    },
+    {
+      "qid": "Q9701",
+      "reason": "Won decisive battles such as Hulao for his father before seizing the throne in 626 to consolidate the early Tang state."
+    },
+    {
+      "qid": "Q9738",
+      "reason": "Interrupted the Tang line from 690 to 705 by proclaiming the Wu Zhou dynasty as China's only empress regnant."
+    },
+    {
+      "qid": "Q253774",
+      "reason": "Devastated the empire between 755 and 763, ending the Tang dynasty's golden age and weakening central authority."
+    }
+  ],
+  "meta": {
+    "qid": "Q9683",
+    "locale": "en",
+    "subjectDates": "AD 618",
+    "approvedAt": "2026-12-25T04:44:55.741Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

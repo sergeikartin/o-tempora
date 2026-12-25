@@ -1,0 +1,79 @@
+{
+  "overview": "Before mechanical calculation, tax offices and merchants relied entirely on slow, error-prone hand arithmetic. In 1642, eighteen-year-old Blaise Pascal began building the Pascaline in Rouen, France, to ease the heavy tax calculations performed by his father, Étienne Pascal, creating the first operational mechanical calculator with a reliable cascading carry mechanism. Built around spoked input dials and shrunken turret-clock lantern gears, it added and subtracted directly—handling multiplication and division through repeated cycles—in versions tailored for accounting, surveying, and science. Although only about twenty machines were produced, the Pascaline pioneered automated arithmetic and inspired later inventors from Gottfried Leibniz to Thomas de Colmar.",
+  "keyMoments": [
+    {
+      "date": "1642–1645",
+      "title": "Prototypes and public debut",
+      "text": "Starting at age 18 in 1642, **Blaise Pascal** worked through **50 prototypes** to turn a fragile spring-driven idea into a sturdy desktop instrument. By shrinking heavy **lantern gears** borrowed from turret clocks, he engineered a drive robust enough to withstand an operator's hand without binding. In 1645, he unveiled the finished machine to the public and dedicated it to French chancellor **Pierre Séguier**, pairing its debut with an appeal to keep untrained craftsmen from copying it badly.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pascaline#History"
+    },
+    {
+      "date": "1649",
+      "title": "Royal monopoly granted",
+      "text": "To protect his design from flawed imitations, Pascal won a **royal privilege** from King **Louis XIV** in 1649—an early precursor to the modern patent. The decree gave him exclusive legal authority to design, manufacture, and sell calculating machines across France. Yet that protection carried a quiet cost: by barring independent artisans from experimenting with the mechanism, it helped keep the Pascaline from spreading beyond a small circle of buyers.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pascaline#Intellectual_property"
+    },
+    {
+      "date": "1654",
+      "title": "Production comes to a halt",
+      "text": "Over roughly a decade, Pascal sold around **twenty machines** tailored for accounting, surveying, and science, yet high manufacturing costs and mechanical complexity kept sales limited. Strained relations with guild-bound craftsmen, whom he expected to execute instructions without understanding the underlying theory, further slowed production. By 1654, commercial work stopped altogether as Pascal turned his energy to religion and philosophy, producing the **Lettres provinciales** and the **Pensées**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pascaline#History"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Pascal boasted that a machine with 10,000 wheels would work just as smoothly as one with two, because his **gravity-powered sautoir** made every digit independent. As a dial rotated from 4 to 9, pins lifted a weighted lever that dropped free when the digit rolled over to 0, leaping to nudge the next wheel like an acrobat between trapezes. Resetting the machine to zero triggered a **domino effect** across every dial, testing the entire carry mechanism before each calculation.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pascaline#Carry_mechanism"
+    },
+    {
+      "text": "Because the Pascaline's gears could turn in only one direction, the machine **could not spin backward** to subtract. Instead, the operator slid a horizontal display bar to hide the accumulator and uncover each wheel's **9's complement** window, then entered the complement of the first number and dialed the second as a normal addition. A mechanism built strictly to add could still deliver exact differences with no extra reversing gears.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pascaline#Subtraction"
+    },
+    {
+      "text": "Of roughly twenty finished Pascalines, only **nine survive** today, most of them accounting models preserved in European museums. The single known surveying machine—built with non-decimal wheels for French units of toises, pieds, pouces, and lignes—nearly vanished into obscurity until it was bought in a **French antique shop in 1942**, mistaken for a broken music box.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pascaline#Production"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1290",
+      "reason": "Invented the Pascaline in 1642 at age 18 to reduce his father's tax-accounting workload in Rouen."
+    },
+    {
+      "qid": "Q7742",
+      "reason": "Granted Pascal the 1649 royal privilege securing exclusive rights to manufacture and sell calculating machines in France."
+    },
+    {
+      "qid": "Q9047",
+      "reason": "Designed the Stepped Reckoner after attempting to add an automatic multiplication mechanism to Pascal's machine."
+    },
+    {
+      "qid": "Q447",
+      "reason": "Featured the Pascaline in 1751, making it the first calculator described in an encyclopedia."
+    }
+  ],
+  "meta": {
+    "qid": "Q873501",
+    "locale": "en",
+    "subjectDates": "1642",
+    "approvedAt": "2026-12-25T04:43:40.719Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

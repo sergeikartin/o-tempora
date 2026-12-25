@@ -1,0 +1,93 @@
+{
+  "overview": "On 6 and 9 August 1945, during the final days of World War II, the United States detonated two atomic bombs over the Japanese cities of Hiroshima and Nagasaki, marking the first and only uses of nuclear weapons in armed conflict. Developed by the Allied Manhattan Project amid plans for a costly invasion of the Japanese mainland, the strikes followed conventional firebombing raids that had already devastated dozens of Japanese cities. Within two to four months, the blasts, fires, and radiation killed an estimated 150,000 to 246,000 people—most of them civilians—while the Soviet Union simultaneously declared war on Japan and invaded Manchuria. Japan announced its surrender on 15 August 1945, ending World War II and ushering in the nuclear age and the Cold War arms race.",
+  "keyMoments": [
+    {
+      "date": "26 July 1945",
+      "title": "Potsdam ultimatum and target orders",
+      "text": "Following the successful Trinity nuclear test on 16 July, Allied leaders demanded Japan's unconditional surrender or \"prompt and utter destruction\" without mentioning the atomic bomb. The day before, General Thomas T. Handy had authorized atomic strikes on Hiroshima, Kokura, Niigata, or Nagasaki—cities largely spared from firebombing so blast damage could be measured. After Japan's government ignored the ultimatum, U.S. crews readied two Manhattan Project weapons: the uranium bomb **Little Boy** and the plutonium implosion bomb **Fat Man**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+    },
+    {
+      "date": "6 August 1945",
+      "title": "Destruction of Hiroshima",
+      "text": "At 08:15 local time, the B-29 bomber **Enola Gay**, piloted by Colonel Paul Tibbets, dropped **Little Boy** over Hiroshima, a major port, industrial center, and military headquarters. Armed in flight to avoid a catastrophic takeoff crash, the weapon detonated about 580 meters above the city, missing the Aioi Bridge by roughly 240 meters and exploding over Shima Surgical Clinic. The blast and firestorm destroyed about 69 percent of Hiroshima's buildings, killed an estimated **90,000 to 166,000 people** by year's end, and incapacitated over 90 percent of its doctors and nurses.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+    },
+    {
+      "date": "9 August 1945",
+      "title": "Diversion to Nagasaki",
+      "text": "Three days later, **Bockscar**, piloted by Major Charles Sweeney, carried **Fat Man** toward its primary target of Kokura, but clouds and drifting smoke from a firebombing raid on nearby Yahata obscured the city across three runs. Short on fuel because of a failed reserve pump, the crew diverted to secondary target Nagasaki, where a break in the clouds allowed a visual drop at 11:01 local time. Surrounding hills confined the blast to the Urakami Valley, where an estimated **60,000 to 80,000 people** died by the end of 1945.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+    },
+    {
+      "date": "15 August 1945",
+      "title": "Japan's surrender",
+      "text": "On the night of 9–10 August, after Japan's war council deadlocked following the second bombing and the Soviet invasion of Manchuria, Emperor **Hirohito** broke the impasse and agreed to accept Allied terms preserving the imperial institution. On 14 August he recorded a surrender broadcast, aired the next day despite an attempted military coup, citing \"a new and most cruel bomb.\" Further atomic attacks were halted after Truman barred releasing a third bomb without his express authority, and Japan signed the **instrument of surrender** on 2 September 1945.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Kyoto, Japan's ancient capital, was originally recommended by the Manhattan Project's Target Committee as a prime atomic bomb site because of its size and significance. Secretary of War **Henry L. Stimson**, who had visited the city decades earlier, repeatedly insisted on removing it despite objections from project director Leslie Groves. President Truman backed Stimson, and on 25 July 1945 **Nagasaki** was added to the target list in Kyoto's place.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+    },
+    {
+      "text": "About 165 people are thought to have lived through both blasts, known in Japan as **nijū hibakusha** (\"double explosion-affected people\"). In March 2009, the Japanese government formally recognized engineer **Tsutomu Yamaguchi** as the first official double survivor: he was badly burned 3 kilometers from ground zero in Hiroshima on a business trip on 6 August, returned home to Nagasaki the next day, and endured the second bombing on 9 August.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+    },
+    {
+      "text": "Clouds over the intended downtown aiming point forced **Fat Man** to be dropped nearly 3 kilometers (1.9 miles) northwest of the planned hypocenter in Nagasaki's Urakami Valley. By a stark coincidence, the bomb exploded almost directly over the factory that had manufactured the torpedoes used in Japan's 1941 attack on **Pearl Harbor**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q362",
+      "reason": "The bombings occurred in the final days of World War II and preceded Japan's surrender ending the global conflict."
+    },
+    {
+      "qid": "Q11613",
+      "reason": "As U.S. president in 1945, Truman oversaw the use of atomic weapons against Japan and later barred releasing a third bomb without his express authority."
+    },
+    {
+      "qid": "Q132537",
+      "reason": "He directed the Los Alamos Laboratory where Little Boy and Fat Man were designed and led the scientific panel advising on their use."
+    },
+    {
+      "qid": "Q34479",
+      "reason": "Japan's emperor broke the deadlocked war council on 10 August 1945 and broadcast the surrender announcement citing the atomic bomb."
+    },
+    {
+      "qid": "Q220602",
+      "reason": "Launched on 9 August 1945 between the two bombings, the Soviet invasion of Manchuria ended Japan's hopes of Soviet mediation and pushed Tokyo toward surrender."
+    },
+    {
+      "qid": "Q207342",
+      "reason": "The Trinity test in New Mexico on 16 July 1945 proved the plutonium implosion design used weeks later in the Fat Man bomb over Nagasaki."
+    }
+  ],
+  "meta": {
+    "qid": "Q488",
+    "locale": "en",
+    "subjectDates": "1945",
+    "approvedAt": "2026-12-25T04:25:52.106Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

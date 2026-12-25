@@ -1,0 +1,93 @@
+{
+  "overview": "Before 45 BC, Rome relied on a 355-day calendar that required priests to insert extra months by hand, a power politicians routinely abused to extend allies' terms or cut short rivals'. In 46 BC, Julius Caesar proposed a solar calendar of 365 days with a leap day added every fourth year, and it took effect on 1 January 45 BC. Caesar's system governed the Roman Empire and most of the Western world for more than 1,600 years until Pope Gregory XIII replaced it with the Gregorian calendar in 1582. Its ordinary month lengths remain in use worldwide today, and several Eastern Orthodox churches and other communities still observe religious dates by it.",
+  "keyMoments": [
+    {
+      "date": "46 BC",
+      "title": "The 445-day transition year",
+      "text": "To bring the drifted Roman calendar back into line with the seasons, **Julius Caesar** added 67 extra days to 46 BC using two extraordinary intercalary months placed between November and December. Combined with a regular intercalary month already inserted in February, the year stretched to **445 days**—compensating for intercalations missed during Caesar's pontificate. Contemporaries and later historians alike called it the **last year of confusion**, clearing the way for 1 January 45 BC to open in step with the sun.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_calendar#Realignment_of_the_year"
+    },
+    {
+      "date": "45 BC",
+      "title": "The new calendar takes effect",
+      "text": "Guided by the Alexandrian astronomer **Sosigenes**, Caesar abolished the old intercalary month and added ten days to the 355-day Roman year to create a 365-day cycle. The extra days went to January, Sextilis, and December (two each), and to April, June, September, and November (one each), locking in the **ordinary month lengths** still used today. A single leap day—inserted every fourth year as a doubled day before March—kept the calendar anchored to an average **365.25-day year** without human intervention.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_calendar#Months"
+    },
+    {
+      "date": "8 BC–AD 8",
+      "title": "Augustus fixes the leap-year error",
+      "text": "Soon after Caesar's reform took effect, Roman priests misunderstood the rule and inserted a leap day **every three years** instead of every four. According to Macrobius, over 36 years they added twelve leap days instead of nine. When the mistake was recognized, **Augustus** ordered twelve years to pass without any leap day—omitting the ones due in 5 BC, 1 BC, and AD 4—so that the intended four-year rhythm finally resumed in **AD 8**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_calendar#Leap_year_error"
+    },
+    {
+      "date": "1582",
+      "title": "Replacement by the Gregorian calendar",
+      "text": "Because the Julian average year of 365.25 days is slightly longer than the actual solar year of roughly 365.2422 days, the calendar gradually drifted by **one day every 128 years**. By 1582, 21 March—the baseline date for calculating Easter—had slipped ten days away from the March equinox where it stood at the Council of Nicaea in AD 325. **Pope Gregory XIII** promulgated a revised calendar that trimmed occasional leap years and **omitted ten days** from October 1582 in Catholic countries that adopted it immediately.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_calendar#Transition_history"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Russia did not switch from the Julian to the Gregorian calendar until 1918, creating one of history's most confusing event names. The **October Revolution** of 1917 began on **25 October** under Russia's Old Style Julian calendar—which was already **7 November** in the Gregorian calendar used across much of the rest of the world.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_calendar#Transition_history"
+    },
+    {
+      "text": "Caesar's reform did not change any month names; Romans later renamed Quintilis as **July** in 44 BC and Sextilis as **August** in 8 BC. Several later emperors tried to leave the same mark, and **Commodus** went so far as to rename all twelve months after his own adopted names—yet none of those post-Augustan changes outlived the emperors who decreed them.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_calendar#Roman"
+    },
+    {
+      "text": "The Julian calendar has not entirely vanished from modern life. Beyond **Eastern Orthodox churches** that still celebrate Christmas on 25 December Julian (7 January Gregorian until 2100) and the **Berbers of the Maghreb**, a small community on the remote island of **Foula** in Shetland, Scotland, continues to observe traditional festivities according to the old calendar.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_calendar#Modern_usage"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1048",
+      "reason": "Proposed the Julian reform in 46 BC and enacted the new solar calendar on 1 January 45 BC."
+    },
+    {
+      "qid": "Q12138",
+      "reason": "Replaced the Julian calendar starting in 1582 to correct its drift of about one day every 128 years."
+    },
+    {
+      "qid": "Q1405",
+      "reason": "Corrected the priests' three-year leap-day error by suspending leap years for twelve years and had Sextilis renamed August in 8 BC."
+    },
+    {
+      "qid": "Q83029",
+      "reason": "Promulgated the Gregorian calendar reform in 1582, omitting ten days from October to realign the equinox."
+    },
+    {
+      "qid": "Q42976",
+      "reason": "Began on 25 October 1917 under Russia's Julian calendar, corresponding to 7 November on the Gregorian calendar."
+    },
+    {
+      "qid": "Q133331",
+      "reason": "Anchored the baseline date of 21 March for the equinox in AD 325, whose ten-day drift by 1582 motivated the Gregorian reform."
+    }
+  ],
+  "meta": {
+    "qid": "Q11184",
+    "locale": "en",
+    "subjectDates": "45 BC",
+    "approvedAt": "2026-12-25T04:43:44.023Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

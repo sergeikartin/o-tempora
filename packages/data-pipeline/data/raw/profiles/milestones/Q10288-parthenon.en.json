@@ -1,0 +1,89 @@
+{
+  "overview": "After Persian invaders destroyed an earlier temple on the Athenian Acropolis in 480 BC, Athens rebuilt on an ambitious scale with the Parthenon, a marble temple dedicated to the goddess Athena. Begun in 447 BC under the statesman Pericles and substantially completed by 432 BC, it was designed by the architects Ictinos and Callicrates under the artistic supervision of the sculptor Phidias, and it doubled as the treasury of the Delian League. Over the next two millennia it served as a Christian church and an Ottoman mosque before a 1687 Venetian bombardment ignited gunpowder stored inside and tore open its center. Its surviving ruins and sculptures remain among the most recognizable monuments of classical Greek art and the center of a long-running dispute over the Parthenon Marbles.",
+  "keyMoments": [
+    {
+      "date": "447–432 BC",
+      "title": "Rebuilding on the Acropolis",
+      "text": "With **Pericles** championing a grand building program for Athens, architects Ictinos and Callicrates began the present marble temple in 447 BC over the foundations of the Persian-destroyed Older Parthenon. Under **Phidias**, sculptors, quarrymen, and craftsmen from across Greece raised an unusually wide eight-column Doric facade and housed a colossal gold-and-ivory statue of **Athena Parthenos**. Completed by 438 BC with decorative work continuing until about 432 BC, it functioned both as a civic monument and as the Delian League's treasury.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Present_building"
+    },
+    {
+      "date": "Late 6th–15th centuries AD",
+      "title": "A church and then a mosque",
+      "text": "Following the closing of pagan temples in the Eastern Roman Empire, the Parthenon was converted into a **Christian church** dedicated to the Virgin Mary, with its entrance shifted to the west and an apse built at the east end. It became a major pilgrimage site and later a Latin Catholic church during the Frankish occupation. After the **Ottoman conquest** of Athens in the mid-15th century, the building was turned into a mosque, complete with a **minaret** raised on the medieval southwest tower.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Christian_church"
+    },
+    {
+      "date": "26 September 1687",
+      "title": "Explosion during the Venetian siege",
+      "text": "For over two thousand years the temple's outer shell had remained largely intact, until Venetian forces under **Francesco Morosini** besieged the Ottoman-held Acropolis during the Morean War. A mortar shell struck the Parthenon, which the garrison was using as a **gunpowder magazine** and shelter. The blast blew out the roof and central walls, toppled fourteen side columns, and killed about **three hundred people**, reducing the monument to a ruin.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Partial_destruction"
+    },
+    {
+      "date": "1801–1812",
+      "title": "Removal of the sculptures",
+      "text": "Working with permission from Ottoman officials whose legal authority is still disputed, agents of **Thomas Bruce, 7th Earl of Elgin**, removed about half of the surviving Parthenon sculptures and shipped them to Britain. Now housed largely in the **British Museum**, the pieces became known as the Elgin or Parthenon Marbles. Since 1983, the Greek government has formally sought their return to reunite them with the fragments in the **Acropolis Museum**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Dispute_over_the_marbles"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The giant statue of Athena Parthenos inside the temple was also a financial safety net. According to Thucydides, during the Peloponnesian War Pericles reminded Athenians that it held **forty talents of pure gold**, all of it removable as an emergency **war reserve** so long as the metal was restored afterward.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Function"
+    },
+    {
+      "text": "The Parthenon looks strictly rectilinear, yet its platform bows upward by **10.3 cm over 70 m**, its columns subtly swell and lean inward, and the corner columns are spaced closer together. Generations of architects called these **optical refinements** meant to correct visual illusions, though some modern mathematicians argue the curves are too slight to be seen under ordinary viewing conditions.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Optical_refinements"
+    },
+    {
+      "text": "Every statue from the west pediment was carved with a **fully completed back**, even though those rear surfaces faced the solid marble gable and would have been impossible for visitors to see from below. The detail suggests the sculptors prioritized **anatomical completeness** over saving labor on hidden stone.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#West_pediment"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q80398",
+      "reason": "Athenian statesman who initiated the mid-5th-century BC Acropolis building program that produced the Parthenon."
+    },
+    {
+      "qid": "Q177302",
+      "reason": "Master sculptor who supervised the Parthenon's artistic program and created the colossal gold-and-ivory statue of Athena Parthenos inside it."
+    },
+    {
+      "qid": "Q76026",
+      "reason": "Conflict in which Persian forces destroyed the Older Parthenon in 480 BC, prompting the thanksgiving temple built decades later."
+    },
+    {
+      "qid": "Q31900",
+      "reason": "Athenian victory after which the original Older Parthenon was begun on the southern Acropolis around 490–488 BC."
+    },
+    {
+      "qid": "Q182062",
+      "reason": "Conflict during which the Acropolis was besieged twice, leaving the Parthenon further scarred by artillery fire."
+    }
+  ],
+  "meta": {
+    "qid": "Q10288",
+    "locale": "en",
+    "subjectDates": "501 BC",
+    "approvedAt": "2026-12-25T04:30:17.353Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "overview": "Fought from 6 to 25 October 1973, the Yom Kippur War began when Egypt and Syria launched a coordinated surprise attack on Israel to retake the Sinai Peninsula and the Golan Heights, territories captured in the 1967 Six-Day War. Across nearly three weeks of intense armor and air battles—backed by massive Soviet and U.S. resupply airlifts—Arab forces stunned Israel early on before Israeli counteroffensives crossed the Suez Canal and pushed into Syria. Two UN-brokered ceasefires finally halted the fighting after heavy losses on both sides. The war shattered assumptions of Israeli military invincibility, triggered the 1973 oil embargo, and paved the way for the 1978 Camp David Accords and Egypt's historic peace treaty with Israel.",
+  "keyMoments": [
+    {
+      "date": "6 October 1973",
+      "title": "Surprise offensive on two fronts",
+      "text": "On the Jewish holy day of Yom Kippur—which coincided with the Muslim month of Ramadan—Egyptian and Syrian forces struck simultaneously across the **Suez Canal** and the **Golan Heights**. In the Sinai, Egypt launched Operation Badr with more than 200 aircraft and a 2,000-gun artillery barrage while 32,000 infantry crossed the canal in waves to overwhelm the fortified Bar Lev Line. Shielded by Soviet-supplied surface-to-air missiles, Arab forces seized the initiative and inflicted heavy early losses on Israeli tanks and aircraft.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+    },
+    {
+      "date": "7–9 October 1973",
+      "title": "Syrian advance halted in the Golan",
+      "text": "Outnumbered heavily in armor, two Israeli brigades fought desperately to hold the **Purple Line** as Syrian divisions pushed deep into the southern Golan Heights. In the northern sector, the **7th Armored Brigade** beat back repeated assaults at the Quneitra Gap—later called the Valley of Tears—where roughly two dozen surviving tanks held off the final Syrian push. By 9 October, the Syrian offensive had stalled after losing some 260 tanks in the gap alone, allowing Israel to shift its focus southward.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+    },
+    {
+      "date": "15–23 October 1973",
+      "title": "Israeli crossing of the Suez Canal",
+      "text": "After defeating a major Egyptian armored thrust on 14 October, Israeli forces exploited a gap between Egypt's Second and Third Armies near **Deversoir**. Paratroopers crossed the canal in rubber dinghies under cover of darkness, followed by armored divisions led by **Ariel Sharon** and Avraham Adan that attacked Egyptian missile sites from behind. Although Egyptian defenders stopped the drive toward Ismailia, Israeli units pushed south to cut the last road to Suez City and encircle the Egyptian **Third Army**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+    },
+    {
+      "date": "22–25 October 1973",
+      "title": "Ceasefires end the fighting",
+      "text": "With U.S.–Soviet tensions escalating, the UN Security Council adopted **Resolution 338** on 22 October, calling for an immediate ceasefire. That truce collapsed within hours amid renewed fighting and disputes over who fired first, allowing Israel to complete its encirclement of the Third Army before **Resolution 340** finally halted major combat on 25 October. Disengagement talks soon followed, marking the first direct public discussions between Arab and Israeli officials since 1948.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To breach Israel's towering 18-metre sand walls along the Suez Canal, Egyptian engineers abandoned slow bulldozers and explosives in favor of an idea proposed by a junior officer: **high-pressure water cannons**. Imported from Britain and East Germany, the pumps sucked water straight from the canal and washed away the packed sand ramparts in hours.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+    },
+    {
+      "text": "In retaliation for U.S. military aid to Israel, Arab OPEC members imposed an **oil embargo** that quadrupled global oil prices and sent drivers waiting in long lines for gas. The shock permanently reshaped American energy policy, prompting the **Strategic Petroleum Reserve**, a national 55-mile-per-hour highway speed limit, and new fuel economy standards.",
+      "isLegend": false,
+      "sourceUrl": "https://history.state.gov/milestones/1969-1976/oil-embargo"
+    },
+    {
+      "text": "The term **\"shuttle diplomacy\"** was coined by journalists following U.S. Secretary of State Henry Kissinger as he took short flights back and forth between Middle Eastern capitals after the war. Those frenetic trips produced the 1974 and 1975 **disengagement agreements** separating Israeli, Egyptian, and Syrian forces—and helped persuade Arab oil producers to lift the embargo.",
+      "isLegend": false,
+      "sourceUrl": "https://history.state.gov/milestones/1969-1976/shuttle-diplomacy"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q42013",
+      "reason": "As President of Egypt, he launched the 1973 attack to break the diplomatic deadlock and later negotiated peace with Israel."
+    },
+    {
+      "qid": "Q42992",
+      "reason": "As Prime Minister of Israel, she decided against a pre-emptive strike on 6 October and resigned in April 1974 amid post-war backlash."
+    },
+    {
+      "qid": "Q49077",
+      "reason": "Israel's capture of the Sinai Peninsula and Golan Heights in 1967 set the direct territorial stage for the 1973 war."
+    },
+    {
+      "qid": "Q66107",
+      "reason": "As U.S. Secretary of State, he helped broker the UN ceasefires and led the post-war shuttle diplomacy that separated the armies."
+    },
+    {
+      "qid": "Q188783",
+      "reason": "As Israel's Defense Minister, he managed the initial shock of the two-front invasion and left office alongside Golda Meir in 1974."
+    },
+    {
+      "qid": "Q60206",
+      "reason": "He commanded the 143rd Armored Division that spearheaded Israel's counteroffensive across the Suez Canal at Deversoir."
+    },
+    {
+      "qid": "Q9588",
+      "reason": "As U.S. President, he authorized the emergency resupply airlift to Israel that triggered the 1973 Arab oil embargo."
+    }
+  ],
+  "meta": {
+    "qid": "Q49100",
+    "locale": "en",
+    "subjectDates": "1973",
+    "approvedAt": "2026-12-25T04:47:48.365Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

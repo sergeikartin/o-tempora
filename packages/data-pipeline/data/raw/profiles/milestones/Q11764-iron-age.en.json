@@ -1,0 +1,85 @@
+{
+  "overview": "The Iron Age is the final stage of the archaeological three-age system, following the Stone Age and Bronze Age, when societies replaced bronze with smelted iron and carbon steel for everyday tools and weapons. Large-scale production began around 1200 BC in the ancient Near East and Mediterranean alongside the Late Bronze Age collapse, which disrupted the long-distance tin trade needed to make bronze. Although iron ore required far higher furnace temperatures to smelt than copper or tin, it was abundant locally and eventually yielded harder, lighter, and cheaper implements. The period ended at different times around the world—with the rise of the Achaemenid Empire in the Near East, Roman conquest in much of Europe, and the Viking Age in Scandinavia.",
+  "keyMoments": [
+    {
+      "date": "c. 1200 BC",
+      "title": "Trade collapse pushes smiths toward iron",
+      "text": "Around 1200 BC, widespread upheavals in the eastern Mediterranean disrupted the **tin trade** required to cast bronze, forcing metalworkers to seek another metal. Recycling old bronze and experimenting with locally abundant iron ore, smiths gradually mastered **carbon steel**—adding small amounts of carbon and hot-working the metal in specialized furnaces. Because iron had to be smelted above 1,250 °C, far hotter than bronze's copper and tin, the shift took sustained trial and error before steel permanently superseded cast bronze.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Age"
+    },
+    {
+      "date": "c. 1000–550 BC",
+      "title": "Near Eastern armies and towns adopt iron",
+      "text": "By the start of the first millennium BC, smelted iron weapons had rapidly replaced bronze across West Asia and the Mediterranean, backed by dedicated **bloomery smelting** sites such as Tell Hammeh in Jordan around 930 BC. Earlier historians credited a supposed Hittite monopoly for keeping iron secret, but archaeological finds show bronze-age Anatolia had relatively few iron weapons. In the ancient Near East, the era traditionally ends with the rise of the **Achaemenid Empire** around 550 BC, as written historical accounts become common.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Age"
+    },
+    {
+      "date": "c. 800–1 BC",
+      "title": "New toolkits reshape Iron Age Europe",
+      "text": "Ironworking spread north and west across Europe from around the late eleventh century BC, eventually anchoring Central Europe's **Hallstatt** and **La Tène** cultures. Smiths hammered swords, spears, scythes, saws, and reaping-hooks into shape rather than casting them, while decorating weapons and ornaments with elaborate curvilinear motifs. In much of Central and Western Europe, the prehistoric period ended abruptly in the first century BC with **Roman conquests**, though iron itself remained the dominant metal for centuries afterward.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Age"
+    },
+    {
+      "date": "c. 1000 BC–AD 400",
+      "title": "Iron expands across sub-Saharan Africa",
+      "text": "Unlike Eurasia, most of sub-Saharan Africa had no universal Bronze Age and transitioned **directly from stone to iron**, with some archaeologists placing the earliest independent smelting in West and Central Africa before 2000 BC. Bloomery furnaces were operating in Nigeria's **Nok culture** by about 550 BC, and possibly centuries earlier. Over the following millennium, iron and copper working spread south and east alongside the **Bantu expansion**, reaching southern Africa around AD 400.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Age"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Long before humans learned to smelt terrestrial iron ore, ancient Egyptians worked **iron from meteorites**. The oldest known examples are nine small beads hammered and annealed at Gerzeh around 3200 BC, and a blade buried with Tutankhamun around 1323 BC contains **11% nickel and 0.6% cobalt**—matching iron meteorites rather than smelted ore.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun%27s_meteoric_iron_dagger"
+    },
+    {
+      "text": "The name 'Iron Age' entered modern archaeology through Copenhagen's **National Museum** in the 1820s and 1830s, when curator Christian Jürgensen Thomsen sorted its prehistoric collection by **what objects were buried together**. Finding that stone, bronze, and iron tools occupied distinct layers rather than mixing randomly, he turned an old poetic idea into a practical timeline.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Three-age_system"
+    },
+    {
+      "text": "Despite its sweeping name, the Iron Age is not a universal chapter of human history. **China** already had written records centuries before iron smelting appeared there, and **pre-Columbian Americas** never developed an iron economy at all—working copper and silver instead until European contact introduced iron.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Age"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q11761",
+      "reason": "The preceding archaeological era whose cast copper-and-tin tools and weapons were superseded by smelted iron and steel."
+    },
+    {
+      "qid": "Q1059758",
+      "reason": "The twelfth-century BC eastern Mediterranean upheaval whose disrupted tin trade coincided with the widespread turn to ironworking."
+    },
+    {
+      "qid": "Q2277",
+      "reason": "Roman expansion during the first century BC marks the traditional end of the Iron Age across much of Central and Western Europe."
+    },
+    {
+      "qid": "Q12154",
+      "reason": "The Egyptian pharaoh was buried with a prized dagger forged from meteoric iron centuries before iron smelting took hold in Egypt."
+    }
+  ],
+  "meta": {
+    "qid": "Q11764",
+    "locale": "en",
+    "subjectDates": "1200 BC",
+    "approvedAt": "2026-12-25T04:29:04.362Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

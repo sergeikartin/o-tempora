@@ -1,0 +1,89 @@
+{
+  "overview": "Built during Egypt's Fourth Dynasty as the tomb of Pharaoh Khufu around 2600–2560 BC, the Great Pyramid of Giza is the largest Egyptian pyramid and the oldest—and only largely intact—of the Seven Wonders of the Ancient World. Rising originally to 146.6 meters (481 feet) from roughly 2.3 million stone blocks weighing about 6 million tonnes, it was faced with smooth white limestone and surrounded by mortuary temples, smaller pyramids for queens, and buried solar boats. For more than 3,700 years it stood as the world's tallest human-made structure. Although its interior was looted in antiquity and most of its outer casing was stripped away in the Middle Ages, it remains one of the most ambitious engineering achievements of the ancient world.",
+  "keyMoments": [
+    {
+      "date": "c. 2560 BC",
+      "title": "Completion and casing of Khufu's tomb",
+      "text": "Constructed over roughly two decades by thousands of conscripted laborers rather than enslaved crews as later Greek writers claimed, the monument combined local limestone core blocks with white limestone ferried from Tura and granite beams weighing up to 80 tonnes shipped more than 900 km from Aswan. Its four base sides are aligned within a tenth of a degree of the cardinal directions, and its **original white limestone casing** fitted together with joints averaging just 0.5 millimeters wide. Inside, an uninscribed **King's Chamber** housed Khufu's granite sarcophagus beneath five stacked relieving chambers designed to bear the weight above.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+    },
+    {
+      "date": "c. AD 820–832",
+      "title": "Opening of the Robbers' Tunnel",
+      "text": "For centuries after antiquity, the pyramid's original north entrance was hidden or forgotten. According to medieval tradition, **Abbasid Caliph al-Ma'mun** ordered workers to batter a tunnel directly into the masonry around AD 820–832, breaking through to the Ascending Passage after a dislodged stone revealed the route behind the granite plugs. Many modern scholars argue his expedition actually cleared and enlarged an older breach carved by **ancient tomb robbers**. That forced corridor, still called the **Robbers' Tunnel**, remains the entrance used by visitors today.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza#Robbers'_Tunnel"
+    },
+    {
+      "date": "AD 1356",
+      "title": "Stripping of the outer limestone",
+      "text": "Earthquakes in northern Egypt loosened the monument's smooth exterior, leaving piles of fallen masonry around its base. In 1356, Bahri Sultan **An-Nasir Nasir-ad-Din al-Hasan** is said to have carted away many of the fine **white Tura limestone casing stones** to construct buildings in nearby Cairo. What remained exposed—and what visitors see today—are the rougher stepped **backing stones** of the underlying core, reducing the pyramid's height from 146.6 meters to 138.5 meters.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza#Casing"
+    },
+    {
+      "date": "1837",
+      "title": "Rediscovery of Khufu's name inside",
+      "text": "When British explorer **Howard Vyse** blasted upward from the lowest relieving chamber in 1837, he broke into four sealed compartments above the King's Chamber that had been inaccessible since construction. Painted in red ochre on the rough stone walls were **work-gang graffiti** naming Pharaoh Khufu—including a crew called \"The white crown of Khnum-Khufu is powerful.\" Those marks provided direct physical proof attributing the monument to the Fourth Dynasty king, confirming that Herodotus's \"Cheops\" and Manetho's \"Souphis\" were the same ruler.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza#Relieving_chambers"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The **Diary of Merer**, excavated in 2013 at the Red Sea harbor of Wadi al-Jarf, is the oldest known papyrus with text and gives a day-by-day log of pyramid logistics during Khufu's 27th regnal year. Inspector Merer records hauling white limestone blocks by boat from Tura to Giza—referred to by its original name, **Akhet-Khufu** (\"Horizon of Khufu\")—roughly every ten days. Even Khufu's half-brother Ankhhaf appears in the log as the official overseeing the harbor where the stones arrived.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Diary_of_Merer"
+    },
+    {
+      "text": "In 1954, archaeologists opened a sealed limestone pit south of the pyramid and found 1,224 neatly stacked cedar-wood planks lashed together with no nails. It took chief restorer Ahmed Youssef Moustafa 14 years to reassemble the **Khufu ship**, a 43.4-meter (142-foot) ritual **solar barque** widely considered the world's oldest intact ship. Relocated to the Grand Egyptian Museum in August 2021, it was built to ferry the king's spirit in the afterlife—or perhaps used in his funeral—and is still intact enough to sail if placed on water.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khufu_ship"
+    },
+    {
+      "text": "During late antiquity and the Middle Ages, many Christian pilgrims and writers misidentified the pyramids as **\"Joseph's granaries\"**, believing they had been built to store grain during the biblical famine in Genesis. In the 6th century, Stephanos of Byzantium even linked the word \"pyramid\" to the Greek pyros (wheat). It was not until 1435 that Italian humanist **Cyriacus of Ancona** compared what he saw at Giza with Herodotus and refuted the granary theory, confirming the monument was a royal tomb.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza#Late_antiquity_and_the_Middle_Ages"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q161904",
+      "reason": "Fourth Dynasty pharaoh who commissioned the Great Pyramid as his royal tomb and whose name appears in work-gang graffiti inside its relieving chambers."
+    },
+    {
+      "qid": "Q189371",
+      "reason": "Khufu's father and predecessor, whose earlier pyramid projects established the Fourth Dynasty building traditions culminating at Giza."
+    },
+    {
+      "qid": "Q192418",
+      "reason": "Earlier Step Pyramid built around 2671 BC that pioneered monumental stone pyramid construction in Egypt before the Great Pyramid."
+    },
+    {
+      "qid": "Q26825",
+      "reason": "Fifth-century BC Greek historian who wrote the earliest surviving major account of the Great Pyramid, attributing it to \"Cheops\" and popularizing the claim of forced slave labor."
+    },
+    {
+      "qid": "Q61056",
+      "reason": "Abbasid caliph traditionally credited with tunneling into the pyramid's north face in the 9th century to create what is now the Robbers' Tunnel."
+    }
+  ],
+  "meta": {
+    "qid": "Q37200",
+    "locale": "en",
+    "subjectDates": "c. 2560 BC",
+    "approvedAt": "2026-12-25T04:27:23.863Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

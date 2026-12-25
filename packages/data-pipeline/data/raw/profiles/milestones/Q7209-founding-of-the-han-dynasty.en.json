@@ -1,0 +1,79 @@
+{
+  "overview": "Following the collapse of China's short-lived Qin dynasty (221–206 BC), rebel leader Liu Bang defeated his chief rival Xiang Yu in the Chu–Han Contention, winning the decisive Battle of Gaixia in December 203 BC and taking the throne as Emperor Gaozu in early 202 BC. Ruling from the new capital of Chang'an, the Han dynasty endured for over four centuries across the Western Han (202 BC–9 AD) and Eastern Han (25–220 AD) periods, interrupted only briefly by Wang Mang's Xin dynasty. Blending Qin centralized administration with Confucian state sponsorship, it became a golden age of economic growth, technological invention, and expansion that opened the Silk Road. Its lasting imprint is still carried in the self-designation of modern China's majority ethnic group as the Han people, along with Han language and Han characters.",
+  "keyMoments": [
+    {
+      "date": "206 BC",
+      "title": "Rival kingdoms after Qin collapse",
+      "text": "Four years after the death of **Qin Shi Huang**, the Qin dynasty collapsed into rebellion and fractured into Eighteen Kingdoms. Two former rebel leaders, **Xiang Yu** of Chu and **Liu Bang** of Han, emerged as the main rivals for hegemony over China. Xiang Yu assigned Liu Bang the small, remote fief of Hanzhong on the Han River, setting off the four-year Chu–Han Contention.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Han_dynasty"
+    },
+    {
+      "date": "December 203 BC",
+      "title": "Decisive victory at Gaixia",
+      "text": "After unifying northern China, Han General-in-Chief **Han Xin** coordinated a multi-pronged winter invasion of Chu and trapped **Xiang Yu** at Gaixia. Outnumbered, Xiang Yu's veterans were pinned by a double envelopment and surrounded in their camp, where Han infantry sang traditional Chu songs to induce homesickness and desertions. Xiang Yu fled with 800 cavalry and committed suicide after a last stand by the Wu River.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Gaixia"
+    },
+    {
+      "date": "February 202 BC",
+      "title": "Enthronement of Emperor Gaozu",
+      "text": "With major resistance crushed, Liu Bang ascended the throne as **Emperor Gaozu** and established his new capital at **Chang'an**. To secure his rule, he kept thirteen centrally controlled commanderies in the west while dividing the eastern two-thirds among ten semi-autonomous kingdoms led by his commanders. By 196 BC, suspicious of non-relatives' loyalty, the court had replaced all but one of those kings with members of the **Liu family**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Han_dynasty"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Rather than using his family surname, Liu Bang named the dynasty after **Hanzhong**, the small fief on the Han River he had been granted by Xiang Yu. The Chinese character Han was also an ancient name for the **Milky Way**, poetically called the \"Sky River.\" That modest regional title ultimately gave its name to China's majority ethnic group, spoken language, and writing system.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Han_dynasty"
+    },
+    {
+      "text": "According to later folklore, the Chinese chess game **xiangqi** was invented during the Chu–Han peace talks—variously credited to Xiang Yu, Liu Bang, or Han Xin—so future battles could be settled on a board instead of with lives. The game's dividing line is indeed marked **\"Chu River\"** on one side and \"Han Border\" on the other. There is no historical evidence from that era, however; the earliest written rules appeared centuries later in the Tang dynasty.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Gaixia"
+    },
+    {
+      "text": "When Xiang Yu killed himself at the Wu River, Han cavalrymen who had been promised rewards tore his body apart fighting to claim responsibility for his death. Five soldiers eventually pieced together his head and limbs to identify him and split the bounty: **1,000 catties of gold** and a **fief of 10,000 households**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Gaixia"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7210",
+      "reason": "Founded the Han dynasty as Liu Bang after defeating Xiang Yu at Gaixia and assuming the imperial throne in 202 BC."
+    },
+    {
+      "qid": "Q7183",
+      "reason": "China's first imperial dynasty, whose collapse in 206 BC triggered the civil war that led to the Han founding."
+    },
+    {
+      "qid": "Q7225",
+      "reason": "Seventh Han emperor who made Confucianism state orthodoxy, expanded the empire, and reformed its economy."
+    },
+    {
+      "qid": "Q36288",
+      "reason": "Trans-Eurasian trade network opened during Western Han diplomatic and military expansion under Emperor Wu."
+    }
+  ],
+  "meta": {
+    "qid": "Q7209",
+    "locale": "en",
+    "subjectDates": "203 BC",
+    "approvedAt": "2026-12-25T04:45:15.547Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "overview": "Fought between 1775 and 1783, the American Revolutionary War pitted Great Britain and its Loyalist allies against the Thirteen Colonies' Continental Army, commanded by George Washington, over colonial taxation, self-government, and ultimately independence. What began as a colonial rebellion in North America expanded after 1778 into a wider conflict involving France, Spain, and the Dutch Republic, fought across the Atlantic seaboard, the western frontier, the Caribbean, and European waters. Following years of shifting campaigns and a decisive Franco-American victory at Yorktown in 1781, Britain formally recognized the sovereignty and independence of the United States in the 1783 Treaty of Paris. The new republic emerged with territory stretching west to the Mississippi River, inspiring later revolutions in France, Haiti, and Latin America even as it left slavery unresolved.",
+  "keyMoments": [
+    {
+      "date": "April 1775",
+      "title": "First clashes at Lexington and Concord",
+      "text": "British troops marched out of Boston to seize Patriot militia ordnance stored at Concord and arrest rebel leaders John Hancock and Samuel Adams. Warned beforehand by dispatch riders, local militias met the column in a brief skirmish at Lexington—later called the shot heard round the world—before running battles pushed the British back to Boston with around 300 casualties. Militia forces then besieged the city, turning years of political resistance into open war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+    },
+    {
+      "date": "October 1777",
+      "title": "Burgoyne surrenders at Saratoga",
+      "text": "British planners hoped to isolate New England by marching **John Burgoyne** south from Canada along the Hudson Valley to meet forces from New York. Instead, retreating American troops under Horatio Gates blocked roads and stripped the countryside, leaving Burgoyne isolated, outnumbered, and short of supplies. After costly setbacks at Freeman's Farm and Bemis Heights, around **6,222 British and German soldiers** capitulated on October 17, giving France the proof of American viability that led to a formal **Treaty of Alliance** in February 1778.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+    },
+    {
+      "date": "October 1781",
+      "title": "Franco-American trap closes at Yorktown",
+      "text": "Moving north into Virginia, British General **Charles Cornwallis** fortified Yorktown expecting evacuation by the Royal Navy. Instead, French Admiral de Grasse defeated a British relief fleet's attempt to break through at the **Battle of the Chesapeake**, trapping Cornwallis by sea while George Washington and Rochambeau closed in by land. After days of heavy bombardment and dwindling supplies, Cornwallis negotiated surrender on October 17, effectively ending major fighting in North America and breaking British political will to continue the war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+    },
+    {
+      "date": "September 1783",
+      "title": "Treaty of Paris seals independence",
+      "text": "Signed on September 3, 1783, by British representative **David Hartley** and American negotiators **John Adams, Benjamin Franklin, and John Jay**, the definitive treaty ended the conflict. Great Britain formally recognized the United States as an independent nation and agreed to generous boundaries stretching west to the Mississippi River, paving the way for westward expansion. The peace brought the young republic into international diplomacy alongside Europe's established powers, while separate treaties settled Britain's wars with France and Spain.",
+      "sourceUrl": "https://www.archives.gov/milestone-documents/treaty-of-paris"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Benjamin West's famous portrait of the **Treaty of Paris negotiators** shows American commissioners John Jay, John Adams, Benjamin Franklin, and Henry Laurens alongside secretary William Temple Franklin—while the other half of the canvas sits blank. The painting was never finished because the **British commissioners refused to pose**, leaving an unintended symbol of the bitter split between Britain and its former colonies.",
+      "isLegend": false,
+      "sourceUrl": "https://history.state.gov/milestones/1776-1783/treaty"
+    },
+    {
+      "text": "As in most 18th-century wars, **disease claimed far more lives than gunfire**. A widely cited estimate puts Patriot military deaths at about 25,324, with roughly **6,824 killed in combat and 18,500 lost to disease** or other causes—many aboard British prison ships in New York Harbor. In early 1777, during winter quarters at Morristown, George Washington took the drastic step of ordering his troops inoculated against smallpox.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+    },
+    {
+      "text": "To avoid expanding its own army, Britain hired roughly **30,000 German soldiers**—popularly called **Hessians** after Hesse-Kassel—to help suppress the rebellion. Outraged by the use of foreign troops against people considered British subjects, colonists cited them as a grievance in the Declaration of Independence, and Congress printed handbills promising **land and citizenship** to any German soldier willing to desert.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q23",
+      "reason": "Commander-in-chief of the Continental Army who kept the American force intact across eight years of war and forced the British surrender at Yorktown."
+    },
+    {
+      "qid": "Q127318",
+      "reason": "British monarch who declared the colonies in rebellion in 1775 and refused to abandon the war until the political fallout from Yorktown forced peace."
+    },
+    {
+      "qid": "Q127912",
+      "reason": "Adopted on July 4, 1776, formally transforming a dispute over British taxation and governance into a war for sovereign independence."
+    },
+    {
+      "qid": "Q34969",
+      "reason": "Served as the key American diplomat in Paris, securing the 1778 French alliance and helping negotiate the 1783 Treaty of Paris."
+    },
+    {
+      "qid": "Q7732",
+      "reason": "King of France whose secret aid and 1778 military alliance provided the money, troops, and naval power decisive at Yorktown."
+    },
+    {
+      "qid": "Q186652",
+      "reason": "French aristocrat who volunteered as a Continental Army major general and led allied forces in the Virginia campaign preceding Yorktown."
+    },
+    {
+      "qid": "Q459447",
+      "reason": "The decisive 1781 Franco-American siege in Virginia that forced Lord Cornwallis to surrender and ended major fighting in North America."
+    },
+    {
+      "qid": "Q33143",
+      "reason": "Britain's 1756–1763 victory over France left massive war debts that triggered the colonial taxes and frontier disputes behind the rebellion."
+    },
+    {
+      "qid": "Q6534",
+      "reason": "The American war's example of overthrowing monarchy and colonial rule—and its heavy financial cost to France—helped inspire the French Revolution six years later."
+    }
+  ],
+  "meta": {
+    "qid": "Q40949",
+    "locale": "en",
+    "subjectDates": "1775–1783",
+    "approvedAt": "2026-12-25T04:21:55.006Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

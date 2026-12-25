@@ -1,0 +1,85 @@
+{
+  "overview": "Around 1438, the small highland Kingdom of Cusco in southern Peru transformed into the Inca Empire (Tawantinsuyu, or 'Realm of the Four Parts') under its ninth ruler, Pachacuti. After repelling a Chanka invasion that sent his father Viracocha Inca fleeing, Pachacuti rebuilt Cusco as an imperial capital, divided the expanding state into four provincial quarters, and launched campaigns of diplomacy and conquest across the Andes. Over the next century, his successors extended Inca rule from modern-day Colombia to Chile, governing roughly 10 million people without the wheel, iron, draft horses, or a traditional writing system. Conquered by Spanish forces in the 1530s—with the last holdout falling in 1572—the empire left a lasting mark through the Quechua language, monumental stonework, and Andean road networks.",
+  "keyMoments": [
+    {
+      "date": "c. 1438",
+      "title": "Defense of Cusco against the Chankas",
+      "text": "When the rival Chankas marched on the small Cusco confederation, the reigning ruler Viracocha Inca and his designated heir Inca Urco abandoned the city for a nearby fort. **Cusi Yupanqui** stayed behind with loyal generals, rallying the defense and repelling the **Chanka assault** before winning a decisive victory at **Yahuar Pampa**. Afterward, a bitter dispute erupted when Viracocha tried to reserve the traditional victory ritual—stepping on the captured Chanka leaders—for Urco, triggering a brief civil war that left Cusi Yupanqui in control.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pachacuti"
+    },
+    {
+      "date": "c. 1438",
+      "title": "Reorganization into Tawantinsuyu",
+      "text": "Crowned Sapa Inca, Cusi Yupanqui took the regnal name **Pachacuti**—meaning 'Earth Shaker' or 'the turn of the world'—and transformed Cusco from a regional town into an imperial capital. He divided the realm into four provincial quarters (**suyus**)—Chinchaysuyu, Antisuyu, Kuntisuyu, and Qullasuyu—whose corners met at Cusco, with nobles and migrants living in sectors matching their home provinces. Using the wealth and prestige of victory, he also rebuilt the city's great sun temple, **Qurikancha**, cementing imperial authority over the valley.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Inca_Empire"
+    },
+    {
+      "date": "c. 1450",
+      "title": "Diplomacy, labor, and imperial roads",
+      "text": "To expand beyond the Cusco valley without constant warfare, Pachacuti dispatched spies to assess neighboring chiefdoms and invited their leaders to **lavish feasts and gift exchanges** that gradually turned alliance into submission. Through this system of obligatory reciprocity, the state mobilized massive workforces to construct irrigation terraces, storehouses, and the **Qhapaq Ñan** road network linking distant highlands. During these same campaigns along the Urubamba valley, Pachacuti founded the royal estate of **Machu Picchu**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pachacuti"
+    },
+    {
+      "date": "1463–1493",
+      "title": "Expansion to its Andean height",
+      "text": "After his favorite son Amaru Yupanqui showed little aptitude for warfare, Pachacuti replaced him as co-ruler with **Túpac Inca Yupanqui**, who launched major northern campaigns in 1463. Túpac Inca defeated the **Kingdom of Chimor**, the empire's only serious coastal rival, and extended Inca rule into modern-day Ecuador and Chile. His son **Huayna Capac** later added territory in Ecuador, bringing the empire across thousands of kilometers of mountains, deserts, and coast.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Inca_Empire"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "At its peak, a small nobility of roughly 15,000 to 40,000 Incas governed about **10 million subjects** without the wheel, iron or steel, horses, or a traditional writing system. Rather than using money or markets, the state functioned largely on reciprocity and **labor obligations**, tracking tribute, harvests, and censuses with knotted colored strings called quipus.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Inca_Empire"
+    },
+    {
+      "text": "According to colonial-era accounts, not a single village in the empire was exempt from paying tribute. When impoverished communities claimed they had nothing left to offer, Inca officials reportedly ordered every inhabitant to turn in a **quill full of live lice** every four months—a measure meant less for its practical value than to accustom subjects to the discipline of paying taxes.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Inca_Empire"
+    },
+    {
+      "text": "According to later tradition, the Chanka assault on Cusco was repelled so fiercely that **the very stones on the battlefield rose up** to fight alongside Pachacuti against the invaders. Modern historians note that accounts of the Chanka war blend historical memory with myth, framing the empire's founding as a divinely favored turning point in Andean history.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pachacuti"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q676203",
+      "reason": "Royal estate and citadel founded in the Urubamba valley during Pachacuti’s reign as the empire consolidated."
+    },
+    {
+      "qid": "Q636771",
+      "reason": "Spanish campaign begun in 1532 that overthrew the empire Pachacuti founded, ending the last Neo-Inca stronghold in 1572."
+    },
+    {
+      "qid": "Q179577",
+      "reason": "Last Sapa Inca of the unified empire, captured by Spanish conquistadors at Cajamarca in 1532 and executed in 1533."
+    },
+    {
+      "qid": "Q44741",
+      "reason": "Spanish conquistador who led 168 men into the Andes in 1532, seizing Atahualpa and triggering the empire’s collapse."
+    }
+  ],
+  "meta": {
+    "qid": "Q28573",
+    "locale": "en",
+    "subjectDates": "c. 1438",
+    "approvedAt": "2026-12-25T04:36:49.396Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

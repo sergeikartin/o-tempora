@@ -1,0 +1,89 @@
+{
+  "overview": "Hangul is the native alphabetic writing system of the Korean language, created in 1443 under King Sejong the Great of Joseon and formally published in 1446 as Hunminjeongeum. Before its invention, Koreans wrote in Hanja (Chinese characters), a complex script poorly matched to Korean that kept literacy largely confined to the elite. Although dismissed by many scholars for centuries, Hangul gained national prominence in the late 19th century and is now the predominant script in both North and South Korea, where it is also widely praised by linguists for its intentional, easy-to-learn design.",
+  "keyMoments": [
+    {
+      "date": "1443–1446",
+      "title": "Creation and royal promulgation",
+      "text": "Around late 1443 to early 1444, **King Sejong the Great** introduced a new 28-letter script to his court so that ordinary people could express themselves without mastering Chinese characters. After developing literary applications, the court formally published the system in 1446 through the **Hunminjeongeum** and its companion commentary, the **Hunminjeongeum Haerye**. Conservative elites quickly protested, arguing that a native script broke with Confucian deference to Chinese civilization and threatened their own status as Hanja-literate gatekeepers.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Origin"
+    },
+    {
+      "date": "1504",
+      "title": "Royal crackdown on the script",
+      "text": "After learning that anonymous criticisms of his rule had been written in Hangul, **King Yeonsangun** persecuted users of the script during the **Second Literati Purge of 1504**. Despite royal hostility and exclusion from traditional Confucian curricula, Hangul survived largely outside elite male scholarship. Women frequently taught it inside the home, and **Buddhist adopters** and the Bureau of Interpreters helped keep it alive until popular novels and poetry began flourishing in the 17th century.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Spread"
+    },
+    {
+      "date": "1894–1896",
+      "title": "Official recognition and modern press",
+      "text": "As Korea's isolation ended in the late 19th century, reformers recast Hangul as a symbol of national identity. On 21 November 1894, the **Joseon government** decreed pure Hangul the preferred script for administrative documents, though mixed script remained allowed. Two years later, **The Independent** (Tongnip sinmun) launched as one of Korea's earliest independent modern newspapers, breaking from elite convention by publishing in pure Hangul.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Enlightenment_and_Korean_Empire_periods"
+    },
+    {
+      "date": "1933–1945",
+      "title": "Unified spelling and mass literacy",
+      "text": "During Japanese colonial rule, the **Korean Language Society** published its landmark **Unified Hangul Orthography** in 1933, which became the foundation for modern spelling in both Koreas. Colonial authorities later repressed the movement, arresting and torturing society members starting in 1942. After **liberation in 1945**, both North and South Korea launched major literacy campaigns, and within a decade a significant majority of Koreans in both countries could read at least Hangul.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Colonial_period"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Unlike alphabets whose letter shapes evolved over millennia, Hangul's five basic consonants were **modeled on the human speech organs** during pronunciation: ㄱ depicts the tongue root blocking the palate, ㄴ the tongue touching it, ㅁ the mouth, ㅅ an incisor, and ㅇ the throat. Adding extra strokes turns a basic letter into a harsher sound, such as ㄱ (/k/) becoming ㅋ (/kʰ/).",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Design"
+    },
+    {
+      "text": "Modern Hangul groups 24 basic letters (expanded to 51 with combinations) into **square syllable blocks** rather than writing them in a straight line. While the current letter set can mathematically generate **11,172 distinct syllable blocks**—all precomposed in Unicode—scholars estimate that only around 2,000 of those syllables are actually used in everyday Korean.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Syllable_blocks"
+    },
+    {
+      "text": "Hangul's phonetic simplicity has led linguists to adapt it for **unwritten languages outside Korea**. In the late 2000s, local schools in Baubau, Indonesia, began teaching Hangul to write the **Cia-Cia language** through a partnership with South Korea's Hunminjeongeum Society, and in 2015–2023 a separate initiative introduced a Hangul-based alphabet for Chitembo speakers in eastern Democratic Republic of Congo.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Cia-Cia_language"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q37682",
+      "reason": "As fourth king of Joseon, Sejong the Great oversaw Hangul's creation in 1443 and its official promulgation in 1446."
+    },
+    {
+      "qid": "Q257425",
+      "reason": "During Gojong's reign, the 1894 decree made Hangul preferred for administrative documents and the Korean Empire approved its first official orthography in 1905."
+    },
+    {
+      "qid": "Q8663",
+      "reason": "The division of Korea surrounding the Korean War solidified separate names—Hangeul in the South and Chosŏn'gŭl in the North—and diverging spelling standards."
+    },
+    {
+      "qid": "Q7476695",
+      "reason": "Before Hangul's invention, Korean relied on Chinese characters (Hanja), whose long history descends from Oracle bone script."
+    }
+  ],
+  "meta": {
+    "qid": "Q8222",
+    "locale": "en",
+    "subjectDates": "1443",
+    "approvedAt": "2026-12-25T04:31:57.691Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "polisher": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": true
+  }
+}

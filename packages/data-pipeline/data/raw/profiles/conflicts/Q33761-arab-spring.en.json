@@ -1,0 +1,89 @@
+{
+  "overview": "The Arab Spring was a wave of pro-democracy protests, uprisings, and armed rebellions that swept across much of the Arab world between late 2010 and 2012, triggered by frustration over authoritarian rule, corruption, unemployment, and economic hardship. Starting in Tunisia, demonstrations spread rapidly to Egypt, Libya, Yemen, Syria, Bahrain, and beyond, toppling longtime rulers Zine El Abidine Ben Ali, Hosni Mubarak, Muammar Gaddafi, and Ali Abdullah Saleh. While many regimes answered protests with violent crackdowns or concessions, the initial wave faded by mid- to late 2012, giving way in several countries to prolonged conflict and instability sometimes called the Arab Winter. Only Tunisia achieved a sustained democratic transition in the immediate aftermath, while civil wars erupted in Syria, Libya, and Yemen and unrest later resurfaced across the region.",
+  "keyMoments": [
+    {
+      "date": "December 2010 – January 2011",
+      "title": "A street vendor sparks revolt in Tunisia",
+      "text": "On 17 December 2010, **Mohamed Bouazizi** set himself on fire in Sidi Bouzid after municipal inspectors confiscated his roadside fruit cart, dying of his injuries on 4 January 2011. His act united unemployed youths, labor unions, lawyers, and activists in the largest wave of unrest Tunisia had seen in three decades. On 14 January 2011, President **Zine El Abidine Ben Ali** fled into exile in Saudi Arabia, ending 23 years in power and inspiring protests across the region.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arab_Spring"
+    },
+    {
+      "date": "January – February 2011",
+      "title": "Eighteen days topple Egypt's president",
+      "text": "Inspired by Tunisia, mass demonstrations broke out across Egypt on 25 January 2011, centering on Cairo's **Tahrir Square**. Authorities responded by cutting off nationwide internet access on 28 January to disrupt protesters' use of social media, yet crowds continued to swell. After 18 days of sustained protests, **Hosni Mubarak** resigned on 11 February 2011, ending nearly 30 years as president and handing power to the military.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arab_Spring"
+    },
+    {
+      "date": "February – October 2011",
+      "title": "Libya slides into war and intervention",
+      "text": "Protests that began in Libya on 15 February 2011 quickly turned into an armed rebellion centered in Benghazi. On 17 March, the UN Security Council passed **Resolution 1973**, authorizing a no-fly zone and military action to protect civilians; two days later, France, the United States, and the United Kingdom began airstrikes against pro-government forces. Rebels captured Tripoli in August and seized Sirte on 20 October 2011, killing **Muammar Gaddafi** and ending 42 years of rule.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arab_Spring"
+    },
+    {
+      "date": "2011–2012",
+      "title": "Yemen's exit and spreading civil war",
+      "text": "After months of protests and an assassination attempt that wounded him in June 2011, Yemeni President **Ali Abdullah Saleh** signed a Gulf Cooperation Council power-transfer deal in November in exchange for immunity from prosecution, formally stepping down on 27 February 2012. Elsewhere, the movement met stiffer resistance: Gulf troops helped crush Bahrain's uprising in March 2011, and Syria's demonstrations escalated into a full-scale **civil war** by June 2012. By late 2012, the initial wave of revolts had largely given way to repression and regional conflict.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arab_Spring"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Yemeni journalist **Tawakkol Karman** became the first Arab woman to win the **Nobel Peace Prize**, sharing the 2011 award with Ellen Johnson Sirleaf and Leymah Gbowee. Before the uprising, she had founded Women Journalists without Chains and been imprisoned for her activism; during 2011, she emerged as a leading voice in protests against Ali Abdullah Saleh and was praised for urging reconciliation between Sunni and Shia Muslims.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nobelprize.org/prizes/peace/2011/karman/facts/"
+    },
+    {
+      "text": "The name itself came from outside the region: political scientist **Marc Lynch** noted he may have unintentionally coined it in a 6 January 2011 Foreign Policy article, echoing Europe's 1848 \"Spring of Nations\" and the 1968 **Prague Spring**, in which Czech student Jan Palach also set himself on fire. Many participants instead used Arabic words such as thawra (revolution), intifada (uprising), or karama (dignity) to describe their own movements.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arab_Spring"
+    },
+    {
+      "text": "After Bahraini security forces cleared demonstrators from Manama's **Pearl Roundabout** in March 2011, the government went a step further and **tore down the monument** itself on 18 March. Built as the symbolic centerpiece of the capital, the roundabout had become the main rallying point for tens of thousands of protesters—and erasing it physically signaled the state's determination to crush future gatherings there.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arab_Spring"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q34105",
+      "reason": "As president of Egypt for nearly 30 years, he was forced to resign on 11 February 2011 after 18 days of mass protests in Tahrir Square and other cities."
+    },
+    {
+      "qid": "Q19878",
+      "reason": "Libya's longtime leader was overthrown and killed in October 2011 after an armed rebellion backed by a UN-mandated international military intervention."
+    },
+    {
+      "qid": "Q178810",
+      "reason": "Protests that began in Syria in early 2011 escalated by June 2012 into this devastating conflict, which drew in regional powers and lasted until 2024."
+    },
+    {
+      "qid": "Q44329",
+      "reason": "Syria's president responded to 2011 pro-democracy demonstrations with military force, remaining in power through the resulting civil war until his regime fell in December 2024."
+    },
+    {
+      "qid": "Q204487",
+      "reason": "His flight to Saudi Arabia on 14 January 2011 after Tunisia's revolution made him the first Arab leader toppled by the uprisings."
+    }
+  ],
+  "meta": {
+    "qid": "Q33761",
+    "locale": "en",
+    "subjectDates": "2010–2012",
+    "approvedAt": "2026-12-25T04:46:40.625Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}

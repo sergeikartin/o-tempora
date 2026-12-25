@@ -1,0 +1,101 @@
+{
+  "overview": "The Silk Road was an interconnected network of overland and maritime trade routes linking China, Central Asia, South Asia, West Asia, East Africa, and the Mediterranean from the second century BC until the mid-15th century. Originating during the Han dynasty's westward expansion, the routes operated mainly through relays of local middlemen rather than single end-to-end journeys. Beyond prized Chinese silk, caravans and ships moved spices, porcelain, paper, gunpowder, horses, glassware, and enslaved people while carrying religions such as Buddhism, Christianity, and Islam—and, eventually, plague. Its decline after the fragmentation of the Mongol Empire and rising Ottoman control over overland paths pushed European powers to seek sea alternatives, ushering in the Age of Discovery.",
+  "keyMoments": [
+    {
+      "date": "c. 138–130 BC",
+      "title": "Han missions open the west",
+      "text": "Seeking an alliance against the nomadic **Xiongnu**, Emperor Wu of Han dispatched imperial envoy **Zhang Qian** into Central Asia, where he visited regions including the Fergana Valley and Bactria. His reports on wealthy urban kingdoms and powerful horses prompted China to expand across the Hexi Corridor and Tarim Basin, extending defensive walls and sending up to ten embassies a year westward. These diplomatic and military campaigns linked China directly to Central Asian networks reaching Parthia and the Mediterranean.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Initiation_in_China_(130_BCE)"
+    },
+    {
+      "date": "30 BC – 3rd century AD",
+      "title": "Roman appetite fuels relay trade",
+      "text": "Following Rome's conquest of Egypt in 30 BC, east–west commerce surged across both the overland routes and the Indian Ocean. Chinese silk flowed westward through **Parthian** intermediaries to satisfy demand in Rome, Egypt, and Greece, while **glassware**, wine, horses, and gold moved east. Despite Senate edicts condemning silk as immoral and a drain on Roman gold, the trade kept growing—bringing Indian art such as the Pompeii Lakshmi all the way to southern Italy before the Western Roman Empire collapsed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Roman_Empire_(30_BCE_%E2%80%93_3rd_century_CE)"
+    },
+    {
+      "date": "AD 639–751",
+      "title": "Tang dynasty sparks a golden age",
+      "text": "After defeating the Göktürks, the **Tang dynasty** conquered the Western Regions in 639 and reopened direct land connections across Central Asia. A second Pax Sinica followed, allowing **Persian and Sogdian merchants** to thrive in cosmopolitan cities like Chang'an while Chinese ships pushed deeper into the Persian Gulf and Red Sea. That imperial reach lasted until the Abbasid victory at the **Battle of Talas** in 751 and the devastating An Lushan Rebellion weakened Tang control over the western corridors.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Tang_dynasty_(7th_century)"
+    },
+    {
+      "date": "13th–14th centuries",
+      "title": "Mongol unity revives overland travel",
+      "text": "Conquests by the **Mongol Empire** from roughly 1207 to 1360 brought unprecedented political stability across Eurasia, re-establishing overland movement through Karakorum and Khanbaliq. This ease of travel allowed European envoys and merchants—most famously **Marco Polo**—as well as diplomats like Rabban Bar Sauma to cross the continent directly. The same unified trade corridors, studies indicate, likely helped carry the **Black Death** from Central Asia toward the Black Sea and Western Europe in the late 1340s.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Mongol_Empire_(13th%E2%80%9314th_centuries)"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The name **Silk Road** is a modern invention: German geographer Ferdinand von Richthofen popularized the term Seidenstraße in 1877, centuries after the overland network faded. Neither Marco Polo nor medieval writers ever called it a silk road, and historians note the southern branches had already carried **jade** into China as early as 5000 BC.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Name_and_contested_significance"
+    },
+    {
+      "text": "Roman elites prized Chinese silk so fiercely that they misunderstood its origin: writers such as Virgil and Seneca believed **silk grew on trees**, though Pliny the Elder correctly attributed it to the silk moth. The **Roman Senate** issued repeated edicts banning silk garments on both moral and economic grounds, to little effect.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Roman_Empire_(30_BCE_%E2%80%93_3rd_century_CE)"
+    },
+    {
+      "text": "According to the sixth-century historian Procopius, two Nestorian Christian monks traveled to China under Emperor Justinian I and smuggled **silkworm eggs** back to Constantinople, launching Mediterranean silk production and breaking East Asia's monopoly. Even afterward, Chinese silk remained far finer than Western weaves, echoed by Byzantine coins of Justin II later unearthed in a Sui dynasty tomb in Shaanxi.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Byzantine_Empire_(6th%E2%80%9314th_centuries)"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7225",
+      "reason": "Sent Zhang Qian westward and expanded Han control into Central Asia, initiating the overland network."
+    },
+    {
+      "qid": "Q6101",
+      "reason": "Traveled the Mongol-era overland routes to China and popularized accounts of East Asia in Europe."
+    },
+    {
+      "qid": "Q7523",
+      "reason": "Ruled the Yuan dynasty at Khanbaliq, anchoring the eastern end of the Mongol-unified trade routes."
+    },
+    {
+      "qid": "Q41866",
+      "reason": "Oversaw the arrival of smuggled silkworm eggs in Constantinople, starting a Byzantine silk industry."
+    },
+    {
+      "qid": "Q42005",
+      "reason": "Devastating plague pandemic that likely spread westward along Mongol-era trade routes in the late 1340s."
+    },
+    {
+      "qid": "Q12560",
+      "reason": "Rose in the western corridor after 1453, competing for overland control and prompting European sea voyages."
+    }
+  ],
+  "meta": {
+    "qid": "Q36288",
+    "locale": "en",
+    "subjectDates": "c. 138 BC",
+    "approvedAt": "2026-12-25T04:35:54.949Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": true
+  }
+}

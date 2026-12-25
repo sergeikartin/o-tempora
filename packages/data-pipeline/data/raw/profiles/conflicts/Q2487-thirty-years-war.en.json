@@ -1,0 +1,97 @@
+{
+  "overview": "Fought primarily across Central Europe from 1618 to 1648, the Thirty Years' War began as a religious and constitutional revolt by Protestant Bohemian nobles against the Catholic Habsburg Emperor Ferdinand II. Over three decades it expanded into a continental struggle as Spain, the Dutch Republic, Denmark, Sweden, and France intervened, turning German lands into the main battleground of a wider Habsburg rivalry. Unpaid mercenary armies living off the land, paired with famine and epidemic disease, killed an estimated 4.5 to 8 million soldiers and civilians—mostly civilians—making it one of the most destructive conflicts in European history. It ended with the 1648 Peace of Westphalia, which curtailed imperial authority, recognized Calvinism alongside Catholicism and Lutheranism, confirmed Dutch independence, and elevated France and Sweden as major European powers.",
+  "keyMoments": [
+    {
+      "date": "1618–1620",
+      "title": "The Bohemian Revolt",
+      "text": "In May 1618, Protestant nobles in Prague threw two Catholic imperial regents and their secretary out of a castle window, defying Habsburg rule over Bohemia. The rebels deposed Ferdinand II and offered the crown to the Calvinist Frederick V of the Palatinate, threatening the empire's Catholic electoral majority. In November 1620, Imperial and **Catholic League** armies crushed Frederick's forces at the **Battle of White Mountain**. Ferdinand then transferred Frederick's lands and electoral vote to Bavaria, widening a local uprising into an imperial war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thirty_Years%27_War"
+    },
+    {
+      "date": "May 1631",
+      "title": "The sack of Magdeburg",
+      "text": "After months of siege, **Count Tilly**'s Imperial-Catholic League army stormed the defiant Protestant city of Magdeburg on 20 May 1631. Fires ignited during the assault spread rapidly in high winds, destroying **1,700 of the city's 1,900 buildings** while unpaid soldiers looted and killed civilians. Of roughly 25,000 inhabitants, only about 5,000 survived, many by sheltering in the cathedral. The atrocity shocked Europe and pushed hesitant Protestant rulers such as Saxony and Brandenburg toward alliance with Sweden.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sack_of_Magdeburg"
+    },
+    {
+      "date": "1630–1632",
+      "title": "Swedish intervention and Lützen",
+      "text": "Backed by French subsidies from Cardinal Richelieu, **Gustavus Adolphus** landed in Pomerania in June 1630 with nearly 18,000 Swedish troops. Using shallower infantry lines and light, mobile artillery, he smashed Tilly's traditional army at **Breitenfeld** in September 1631 and pushed deep into southern Germany. At **Lützen** in November 1632, Swedish forces drove Albrecht von Wallenstein from the field, though the Swedish king was killed in the fighting. Sweden stayed in the war under Chancellor Axel Oxenstierna, prolonging the conflict for sixteen more years.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thirty_Years%27_War"
+    },
+    {
+      "date": "1648",
+      "title": "Peace of Westphalia",
+      "text": "Exhausted by decades of devastation, delegates gathered in Münster and Osnabrück signed three separate treaties between January and October 1648. The **Peace of Westphalia** confirmed **Dutch independence** from Spain, gave France key lands along its eastern frontier, and awarded Sweden territories in northern Germany plus a seat in the Imperial Diet. Within the empire, it recognized **Calvinism** alongside Catholicism and Lutheranism and curbed the emperor's power over German princes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thirty_Years%27_War"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "All three men thrown from a Prague Castle window—a roughly 21-metre drop—during the **1618 Defenestration of Prague** survived. Catholics credited angels or the Virgin Mary, while later Protestant pamphleteers claimed a dung heap broke their fall, a story unknown to contemporaries. The secretary, Philip Fabricius, was subsequently ennobled by the emperor as **Baron von Hohenfall**—literally “Baron of Highfall.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague"
+    },
+    {
+      "text": "In July 1648, with peace talks nearly finished, Swedish troops seized Prague's castle district mainly to collect loot before the war ended. Among their prizes was the **Codex Gigas**, a 74.8-kilogram medieval manuscript nicknamed the Devil's Bible for its full-page portrait of Satan. Shipped to Stockholm as war booty, it remains in **Sweden's Royal Library**—after surviving a 1697 palace fire by being thrown out a window.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Codex_Gigas"
+    },
+    {
+      "text": "The 1631 destruction of Magdeburg was so notorious that the German verb **Magdeburgisieren** (“to magdeburgize”) entered common speech for decades as shorthand for total ruin, pillage, and massacre. A census the following year counted just **449 inhabitants** left in a city of roughly 25,000 before the siege, and much of Magdeburg remained rubble until at least 1720.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sack_of_Magdeburg"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q150995",
+      "reason": "The 1648 treaty settlement that ended the Thirty Years' War and reshaped European politics and religion."
+    },
+    {
+      "qid": "Q150599",
+      "reason": "Catholic Habsburg emperor whose contested rule over Bohemia triggered the war and whose 1629 Edict of Restitution deepened it."
+    },
+    {
+      "qid": "Q52938",
+      "reason": "Swedish king whose 1630 intervention reversed Habsburg momentum and transformed early modern battlefield tactics before his death at Lützen."
+    },
+    {
+      "qid": "Q26702",
+      "reason": "French chief minister who financed Sweden's campaign and brought Catholic France directly into the war to break Habsburg power."
+    },
+    {
+      "qid": "Q153545",
+      "reason": "Imperial generalissimo who raised vast mercenary armies for Ferdinand II before being assassinated on the emperor's orders in 1634."
+    },
+    {
+      "qid": "Q4373",
+      "reason": "The November 1620 defeat that ended the Bohemian Revolt and pushed the war into the Palatinate and beyond."
+    },
+    {
+      "qid": "Q164432",
+      "reason": "The concurrent Dutch war for independence from Spain, whose overlapping alliances helped internationalize the Thirty Years' War."
+    }
+  ],
+  "meta": {
+    "qid": "Q2487",
+    "locale": "en",
+    "subjectDates": "1618–1648",
+    "approvedAt": "2026-12-25T04:21:41.176Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 5,
+    "promptHash": "b452702146018413",
+    "approval": "checker",
+    "revised": false
+  }
+}
