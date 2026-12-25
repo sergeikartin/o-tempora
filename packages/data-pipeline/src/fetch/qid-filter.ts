@@ -1,4 +1,14 @@
 import fsPromises from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export const DEFAULT_RAW_DIR = path.join(
+  path.dirname(fileURLToPath(import.meta.url)),
+  '..',
+  '..',
+  'data',
+  'raw',
+);
 
 // A set of Wikidata QIDs a run is scoped to; undefined means "every entity".
 export type QidFilter = ReadonlySet<string> | undefined;

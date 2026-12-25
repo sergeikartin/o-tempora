@@ -1,6 +1,8 @@
 import fs from 'node:fs';
-import { validateEnrichedConflictsFile } from '../fetch/fetch-conflicts-enrichment.ts';
-import { validateEnrichedMilestonesFile } from '../fetch/fetch-milestones-enrichment.ts';
+import {
+  validateEnrichedConflictsFile,
+  validateEnrichedMilestonesFile,
+} from '../fetch/fetch-curated-enrichment.ts';
 import { REGION_CATEGORIES } from './region-categories.ts';
 
 // Dumps any country Q-ID a Conflicts/Milestones entry carries (across both

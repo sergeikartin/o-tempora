@@ -6,8 +6,10 @@ import type {
   MilestoneCategory,
   Region,
 } from '@o-tempora/shared-types';
-import { validateEnrichedConflictsFile } from '../fetch/fetch-conflicts-enrichment.ts';
-import { validateEnrichedMilestonesFile } from '../fetch/fetch-milestones-enrichment.ts';
+import {
+  validateEnrichedConflictsFile,
+  validateEnrichedMilestonesFile,
+} from '../fetch/fetch-curated-enrichment.ts';
 import {
   type PantheonPersonRow,
   parsePantheonCsv,
@@ -193,7 +195,7 @@ export function transformPeople(rawDir = RAW_DIR): TaggedPerson[] {
   return scoreAndRankByHpi(tagged);
 }
 
-// From the hand-curated, enriched conflicts list (fetch-conflicts-enrichment.ts
+// From the hand-curated, enriched conflicts list (fetch-curated-enrichment.ts
 // output), already one row per conflict, so no groupRows step (as for
 // People/Milestones). A missing enriched `sitelinks` means enrichment couldn't
 // resolve the QID; it is coerced to 0 so the row sorts last and
@@ -258,7 +260,7 @@ export function transformConflicts(rawDir = RAW_DIR): TaggedConflict[] {
   return rankByFameScore(tagged);
 }
 
-// From the hand-curated, enriched milestones list (fetch-milestones-enrichment.ts
+// From the hand-curated, enriched milestones list (fetch-curated-enrichment.ts
 // output), one row per milestone, so no groupRows step. A missing enriched
 // `sitelinks` is coerced to 0 so the row sorts last and buildMilestones drops
 // it explicitly. name is enrichment-sourced too: label falls back to `""`

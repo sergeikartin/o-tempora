@@ -1,56 +1,138 @@
-import fsPromises from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { batchedCommonsImageAttributionFetch } from './batched-commons-image-attribution-fetch.ts';
-import { validateEnrichedConflictsFile } from './fetch-conflicts-enrichment.ts';
-import { validateEnrichedMilestonesFile } from './fetch-milestones-enrichment.ts';
+import {
+  validateEnrichedConflictsFile,
+  validateEnrichedMilestonesFile,
+} from './fetch-curated-enrichment.ts';
 import { LANES, type Lane } from './lane.ts';
-import { filterByQids, type QidFilter, writeRecordFile } from './qid-filter.ts';
+import {
+  DEFAULT_RAW_DIR,
+  filterByQids,
+  type QidFilter,
+  writeRecordFile,
+} from './qid-filter.ts';
 import { validateSparqlResultShape } from './validate-sparql-result.ts';
+import {
+  type CommonsImageInfo,
+  createWikimediaClient,
+  extractWikidataQid,
+  type FetchStageOptions,
+  type WikimediaClient,
+} from './wikimedia-client.ts';
 
-const RAW_DIR = path.join(
-  path.dirname(fileURLToPath(import.meta.url)),
-  '..',
-  '..',
-  'data',
-  'raw',
-);
-
-const ENTITY_URI_PATTERN = /\/entity\/(Q\d+)$/;
-
-function extractQid(uri: string): string | undefined {
-  return ENTITY_URI_PATTERN.exec(uri)?.[1];
-}
+// MediaWiki caps title batches at 50 for unauthenticated callers.
+const BATCH_SIZE = 50;
+const BATCH_DELAY_MS = 500;
 
 interface ImageEntry {
   id: string;
   imageUri: string;
 }
 
-async function loadPeopleImageEntries(): Promise<ImageEntry[]> {
+// Wikidata supplies a Special:FilePath URI. Commons imageinfo expects the
+// decoded filename with a File: prefix.
+export function extractCommonsFileTitle(imageUri: string): string | undefined {
+  let pathname: string;
+  try {
+    pathname = new URL(imageUri).pathname;
+  } catch {
+    return undefined;
+  }
+  const fileName = decodeURIComponent(pathname.split('/').pop() ?? '');
+  return fileName ? `File:${fileName}` : undefined;
+}
+
+function stripHtml(value: string): string {
+  return value.replace(/<[^>]*>/g, '').trim();
+}
+
+// Commons supplies these credits as HTML fragments. Strip tags for plain-text
+// display.
+export function buildAttributionDisplayString(
+  info: CommonsImageInfo,
+): string | undefined {
+  const meta = info.extmetadata;
+  if (meta?.AttributionRequired?.value !== 'true') return undefined;
+  const credit = meta.Artist?.value ?? meta.Credit?.value;
+  if (!credit) return undefined;
+  const plainCredit = stripHtml(credit);
+  return plainCredit ? `${plainCredit}, via Wikimedia Commons` : undefined;
+}
+
+// Key credits by entity ID because multiple entities can share one Commons
+// file. Missing credits can also mean Commons metadata was unavailable.
+async function fetchCommonsAttributions(
+  entries: readonly ImageEntry[],
+  client: WikimediaClient,
+): Promise<Map<string, string>> {
+  const titleToIds = new Map<string, string[]>();
+  for (const entry of entries) {
+    const title = extractCommonsFileTitle(entry.imageUri);
+    if (!title) continue;
+    const ids = titleToIds.get(title);
+    if (ids) ids.push(entry.id);
+    else titleToIds.set(title, [entry.id]);
+  }
+  const titles = [...titleToIds.keys()];
+
+  const attributionById = new Map<string, string>();
+
+  for (let i = 0; i < titles.length; i += BATCH_SIZE) {
+    const batch = titles.slice(i, i + BATCH_SIZE);
+    const batchNumber = Math.floor(i / BATCH_SIZE) + 1;
+    try {
+      const response = await client.fetchCommonsImageInfo(batch);
+      const pages = response.query?.pages ?? [];
+      let resolved = 0;
+      for (const page of pages) {
+        if (!page.title || page.missing) continue;
+        const info = page.imageinfo?.[0];
+        if (!info) continue;
+        const display = buildAttributionDisplayString(info);
+        if (!display) continue;
+        for (const id of titleToIds.get(page.title) ?? []) {
+          attributionById.set(id, display);
+          resolved += 1;
+        }
+      }
+      console.log(
+        `    batch ${batchNumber}: +${resolved} attributions (total ${attributionById.size})`,
+      );
+    } catch (error) {
+      console.warn(
+        `    batch ${batchNumber}: failed (${(error as Error).message}); skipping.`,
+      );
+    }
+    if (i + BATCH_SIZE < titles.length) await client.sleep(BATCH_DELAY_MS);
+  }
+
+  return attributionById;
+}
+
+async function loadPeopleImageEntries(rawDir: string): Promise<ImageEntry[]> {
   const taglinesRaw = validateSparqlResultShape(
     JSON.parse(
-      await fsPromises.readFile(
-        path.join(RAW_DIR, 'people-taglines.raw.json'),
-        'utf8',
-      ),
+      await readFile(path.join(rawDir, 'people-taglines.raw.json'), 'utf8'),
     ),
   );
   return taglinesRaw.results.bindings
     .map((row) => {
       const personUri = row.person?.value;
       const imageUri = row.image?.value;
-      const id = personUri ? extractQid(personUri) : undefined;
+      const id = personUri ? extractWikidataQid(personUri) : undefined;
       return id && imageUri ? { id, imageUri } : undefined;
     })
     .filter((entry): entry is ImageEntry => entry !== undefined);
 }
 
-async function loadConflictsImageEntries(): Promise<ImageEntry[]> {
+async function loadConflictsImageEntries(
+  rawDir: string,
+): Promise<ImageEntry[]> {
   const enrichedConflicts = validateEnrichedConflictsFile(
     JSON.parse(
-      await fsPromises.readFile(
-        path.join(RAW_DIR, 'conflicts-curated-enriched.raw.json'),
+      await readFile(
+        path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
         'utf8',
       ),
     ),
@@ -62,11 +144,13 @@ async function loadConflictsImageEntries(): Promise<ImageEntry[]> {
     .map((conflict) => ({ id: conflict.id, imageUri: conflict.image }));
 }
 
-async function loadMilestonesImageEntries(): Promise<ImageEntry[]> {
+async function loadMilestonesImageEntries(
+  rawDir: string,
+): Promise<ImageEntry[]> {
   const enrichedMilestones = validateEnrichedMilestonesFile(
     JSON.parse(
-      await fsPromises.readFile(
-        path.join(RAW_DIR, 'milestones-curated-enriched.raw.json'),
+      await readFile(
+        path.join(rawDir, 'milestones-curated-enriched.raw.json'),
         'utf8',
       ),
     ),
@@ -78,7 +162,10 @@ async function loadMilestonesImageEntries(): Promise<ImageEntry[]> {
     .map((milestone) => ({ id: milestone.id, imageUri: milestone.image }));
 }
 
-const LOAD_IMAGE_ENTRIES: Record<Lane, () => Promise<ImageEntry[]>> = {
+const LOAD_IMAGE_ENTRIES: Record<
+  Lane,
+  (rawDir: string) => Promise<ImageEntry[]>
+> = {
   people: loadPeopleImageEntries,
   conflicts: loadConflictsImageEntries,
   milestones: loadMilestonesImageEntries,
@@ -87,17 +174,21 @@ const LOAD_IMAGE_ENTRIES: Record<Lane, () => Promise<ImageEntry[]>> = {
 export async function fetchImageAttribution(
   lane?: Lane,
   qids?: QidFilter,
+  options: FetchStageOptions = {},
 ): Promise<void> {
+  const rawDir = options.rawDir ?? DEFAULT_RAW_DIR;
+  const client = options.client ?? createWikimediaClient();
   const lanes = lane ? [lane] : LANES;
+
   await Promise.all(
     lanes.map(async (l) => {
-      const entries = filterByQids(await LOAD_IMAGE_ENTRIES[l](), qids);
+      const entries = filterByQids(await LOAD_IMAGE_ENTRIES[l](rawDir), qids);
       if (qids && entries.length === 0) return;
       console.log(
         `Fetching Commons attribution for ${entries.length} ${l} images...`,
       );
-      const attribution = await batchedCommonsImageAttributionFetch(entries);
-      const outputPath = path.join(RAW_DIR, `${l}-image-attribution.raw.json`);
+      const attribution = await fetchCommonsAttributions(entries, client);
+      const outputPath = path.join(rawDir, `${l}-image-attribution.raw.json`);
       await writeRecordFile(outputPath, attribution, qids);
       console.log(
         `Wrote ${attribution.size} ${l} attributions to ${outputPath}`,

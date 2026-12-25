@@ -309,7 +309,7 @@ export function buildConflicts(
   };
 }
 
-// sitelinks<=0 means fetch-milestones-enrichment.ts couldn't resolve this QID
+// sitelinks<=0 means fetch-curated-enrichment.ts couldn't resolve this QID
 // (transformMilestones's `?? 0`), so the row is dropped rather than treated as
 // a zero-sitelink item.
 //

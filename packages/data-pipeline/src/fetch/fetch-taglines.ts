@@ -1,24 +1,27 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { batchedSparqlFetch } from './batched-sparql-fetch.ts';
 import { parsePantheonCsv } from './pantheon-row-shape.ts';
-import type { QidFilter } from './qid-filter.ts';
+import { DEFAULT_RAW_DIR, type QidFilter } from './qid-filter.ts';
 import { MIN_HPI } from './queries/min-hpi.ts';
 import { buildTaglinesQuery } from './queries/taglines.ts';
 import { validateSparqlResultShape } from './validate-sparql-result.ts';
+import {
+  createWikimediaClient,
+  extractWikidataQid,
+  type FetchStageOptions,
+} from './wikimedia-client.ts';
 
-const RAW_DIR = path.join(
-  path.dirname(fileURLToPath(import.meta.url)),
-  '..',
-  '..',
-  'data',
-  'raw',
-);
+// Skip Wikidata requests for Pantheon rows that cannot clear the published HPI
+// floor.
+export async function fetchTaglines(
+  qids?: QidFilter,
+  options: FetchStageOptions = {},
+): Promise<void> {
+  const rawDir = options.rawDir ?? DEFAULT_RAW_DIR;
+  const client = options.client ?? createWikimediaClient();
 
-// Skip Wikidata requests for Pantheon rows that cannot clear the published HPI floor.
-export async function fetchTaglines(qids?: QidFilter): Promise<void> {
-  const csvPath = path.join(RAW_DIR, 'people-pantheon.raw.csv');
+  const csvPath = path.join(rawDir, 'people-pantheon.raw.csv');
   const rows = parsePantheonCsv(await readFile(csvPath, 'utf8'));
   const personIds = [
     ...new Set(
@@ -34,10 +37,14 @@ export async function fetchTaglines(qids?: QidFilter): Promise<void> {
 
   if (qids && personIds.length === 0) return;
 
-  const fetched = await batchedSparqlFetch(personIds, buildTaglinesQuery);
+  const fetched = await client.runBatchedSparqlQuery(
+    personIds,
+    buildTaglinesQuery,
+  );
 
-  const outputPath = path.join(RAW_DIR, 'people-taglines.raw.json');
-  // Scoped runs replace only the selected people's bindings in the existing file.
+  const outputPath = path.join(rawDir, 'people-taglines.raw.json');
+  // Scoped runs replace only the selected people's bindings in the existing
+  // file.
   const output = qids
     ? {
         ...fetched,
@@ -45,9 +52,12 @@ export async function fetchTaglines(qids?: QidFilter): Promise<void> {
           bindings: [
             ...validateSparqlResultShape(
               JSON.parse(await readFile(outputPath, 'utf8')),
-            ).results.bindings.filter(
-              (row) => !qids.has(row.person?.value.split('/').pop() ?? ''),
-            ),
+            ).results.bindings.filter((row) => {
+              const id = row.person?.value
+                ? extractWikidataQid(row.person.value)
+                : undefined;
+              return !id || !qids.has(id);
+            }),
             ...fetched.results.bindings,
           ],
         },
