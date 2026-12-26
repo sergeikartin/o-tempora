@@ -1,11 +1,10 @@
 import { type CSSProperties, useMemo } from 'react';
 import {
   AXIS_HEIGHT,
-  CENTURY_STEP_YEARS,
-  DECADE_STEP_YEARS,
   phaseOffsetYears,
   RULER_HEIGHT,
   RULER_LABEL_ROW_HEIGHT,
+  selectTimelineGridCadence,
   selectYearAxisLabelStep,
   type TimelineLinearScale,
 } from '../config';
@@ -51,6 +50,7 @@ function labelsInRange(
   endYear: number,
   xScale: TimelineLinearScale,
   stepYears: number,
+  majorSeamYears: number,
   edgeInsets?: YearAxisEdgeInsets,
 ): AxisLabel[] {
   const [domainStart, domainEnd] = xScale.domain();
@@ -62,7 +62,7 @@ function labelsInRange(
     clampedEnd,
     stepYears,
   ).map((year) => {
-    const isCentury = isRoundTickYear(year, CENTURY_STEP_YEARS);
+    const isCentury = isRoundTickYear(year, majorSeamYears);
     const text = formatYear(year);
     return {
       year,
@@ -133,6 +133,8 @@ export function YearAxis({
   const [domainStart = 0] = xScale.domain();
   const totalWidth = xScale.range()[1] ?? 0;
   const pixelsPerYear = xScale(1) - xScale(0);
+  const { minorTickYears, majorSeamYears } =
+    selectTimelineGridCadence(pixelsPerYear);
   const labelStep = selectYearAxisLabelStep(pixelsPerYear);
   const edgeLeft = edgeInsets?.left;
   const edgeRight = edgeInsets?.right;
@@ -144,16 +146,27 @@ export function YearAxis({
         visibleEndYear,
         xScale,
         labelStep,
+        majorSeamYears,
         edgeLeft !== undefined && edgeRight !== undefined
           ? { left: edgeLeft, right: edgeRight }
           : undefined,
       ),
-    [xScale, visibleStartYear, visibleEndYear, labelStep, edgeLeft, edgeRight],
+    [
+      xScale,
+      visibleStartYear,
+      visibleEndYear,
+      labelStep,
+      majorSeamYears,
+      edgeLeft,
+      edgeRight,
+    ],
   );
 
+  // CSS custom properties carry the active minor/major tick cadence
+  // (10y/100y at Reference Scale, stepping up on multi-century cutouts).
   const sharedTickSizeVars = {
-    '--decade-tick-px': `${pixelsPerYear * DECADE_STEP_YEARS}px`,
-    '--century-tick-px': `${pixelsPerYear * CENTURY_STEP_YEARS}px`,
+    '--decade-tick-px': `${pixelsPerYear * minorTickYears}px`,
+    '--century-tick-px': `${pixelsPerYear * majorSeamYears}px`,
   };
 
   const boundaryX = Math.min(Math.max(xScale(0), 0), totalWidth);
@@ -164,15 +177,15 @@ export function YearAxis({
     height: RULER_HEIGHT,
     width: boundaryX,
     ...sharedTickSizeVars,
-    '--decade-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(DECADE_STEP_YEARS, 1, bceOriginYear)}px`,
-    '--century-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(CENTURY_STEP_YEARS, 1, bceOriginYear)}px`,
+    '--decade-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(minorTickYears, 1, bceOriginYear)}px`,
+    '--century-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(majorSeamYears, 1, bceOriginYear)}px`,
   } as CSSProperties;
   const ceRulerStyle = {
     height: RULER_HEIGHT,
     width: totalWidth - boundaryX,
     ...sharedTickSizeVars,
-    '--decade-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(DECADE_STEP_YEARS, 0, ceOriginYear)}px`,
-    '--century-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(CENTURY_STEP_YEARS, 0, ceOriginYear)}px`,
+    '--decade-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(minorTickYears, 0, ceOriginYear)}px`,
+    '--century-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(majorSeamYears, 0, ceOriginYear)}px`,
   } as CSSProperties;
 
   return (

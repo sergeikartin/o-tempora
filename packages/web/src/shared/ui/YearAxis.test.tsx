@@ -153,6 +153,47 @@ test('label spacing steps adaptively (10y → 20y → 50y → 100y) as pixels-pe
   expect(labels100).not.toContain('1810');
 });
 
+test('wide multi-millennium scales step ruler ticks, labels, and major pill badges beyond 100 years', () => {
+  // ~3000y domain over 1100px (~0.367 px/yr, like /mahabharata/ desktop):
+  // cadence = 100y minor / 250y zebra / 1000y major; labels every 200y
+  const { container } = render(
+    <YearAxis
+      xScale={createLinearScale([-750, 2250], [0, 1100])}
+      visibleStartYear={-750}
+      visibleEndYear={2250}
+    />,
+  );
+
+  const ceRuler = container.querySelector('.year-axis-ruler') as HTMLElement;
+  const pxPerYear = 1100 / 3000;
+  expect(
+    parseFloat(ceRuler.style.getPropertyValue('--decade-tick-px')),
+  ).toBeCloseTo(100 * pxPerYear, 3);
+  expect(
+    parseFloat(ceRuler.style.getPropertyValue('--century-tick-px')),
+  ).toBeCloseTo(1000 * pxPerYear, 3);
+
+  const labelEls = Array.from(container.querySelectorAll('.year-axis-label'));
+  const texts = labelEls.map((el) => el.textContent);
+  expect(texts).toContain('1 BCE');
+  expect(texts).toContain('200');
+  expect(texts).toContain('1000');
+  expect(texts).toContain('2000');
+  expect(texts).not.toContain('100');
+
+  const labelFor = (text: string) =>
+    labelEls.find((el) => el.textContent === text);
+  expect(labelFor('1 BCE')?.classList.contains('year-axis-label-century')).toBe(
+    true,
+  );
+  expect(labelFor('1000')?.classList.contains('year-axis-label-century')).toBe(
+    true,
+  );
+  expect(labelFor('200')?.classList.contains('year-axis-label-century')).toBe(
+    false,
+  );
+});
+
 test('edgeInsets clamps edge labels inward and preserves century labels over colliding clamped neighbors', () => {
   // [1790, 1860] over 560px (8px/yr): 1790 sits at x=0 (clamped inward near 1800 century badge),
   // 1860 sits at x=560 (clamped inward cleanly clear of 1850).

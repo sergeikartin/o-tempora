@@ -238,7 +238,7 @@ export function ProfileTimeline({
         data-profile-timeline
         data-stuck={isStuck ? 'true' : undefined}
       >
-        {/* Clipped background layer for shared 25-year zebra striping + 1px century seams */}
+        {/* Clipped background layer for adaptive zebra striping + 1px major seams */}
         <div className={styles.zebraClip} aria-hidden="true">
           <ZebraLayer xScale={xScale} />
         </div>

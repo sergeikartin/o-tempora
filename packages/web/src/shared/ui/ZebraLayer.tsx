@@ -6,7 +6,8 @@ interface ZebraLayerProps {
 }
 
 /**
- * Full-height 25-year zebra striping and 1px century-boundary seam layer,
+ * Full-height alternating zebra striping and 1px major-seam layer (25y/100y at
+ * Reference Scale, stepping to coarser historical intervals on wide cutouts),
  * split into independently-phased BCE and CE bands at astronomical year 0.
  */
 export function ZebraLayer({ xScale }: ZebraLayerProps) {
