@@ -1,27 +1,26 @@
-/* Display heading in its own strip above the lanes. The zoom controls
-   (TimelineCanvas.module.css) are absolutely positioned over this strip's
-   top-right corner, so its height clears them. */
+/* Century overview heading in its own strip above the lanes. */
 .focusRange {
   flex: 0 0 auto;
   display: flex;
   align-items: center;
-  height: 72px;
-  padding-inline: 16px;
+  min-height: 60px;
+  padding: 6px 16px;
   background-color: var(--color-bg-base);
   font-family: Fraunces, serif;
   font-weight: 600;
-  font-size: 56px;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
+  font-size: clamp(26px, 3.2vw, 44px);
+  line-height: 1.08;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   color: var(--color-text-primary);
   user-select: none;
 }
 
 @media (max-width: 960px) {
   .focusRange {
-    height: 48px;
-    padding-inline: 12px;
-    font-size: 32px;
+    min-height: 44px;
+    padding: 4px 12px;
+    font-size: clamp(18px, 5vw, 28px);
   }
 }

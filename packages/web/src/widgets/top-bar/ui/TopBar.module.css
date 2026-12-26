@@ -1,19 +1,19 @@
-/* One row on desktop; at the mobile breakpoint Search, Filters and Help share
-   the first row and the language link and Detail Level share the second. Layout is CSS
-   only so the prerendered markup is right before hydration knows the width.
-   No transform/filter here: the Filters Panel's mobile sheet is position:
-   fixed inside this element. */
+/* One row on desktop/tablet; on narrow mobile (<= 640px) Logo + actions sit on
+   row 1 and Search spans full width on row 2 so nothing crowds at 360px and
+   Logo always remains reachable. No transform/filter here: FiltersPanel's
+   mobile sheet uses position: fixed. */
 .topBar {
   position: relative;
   z-index: 30;
   flex: 0 0 auto;
   display: flex;
   align-items: center;
-  gap: 16px;
-  height: var(--top-bar-height);
-  padding-inline: 16px;
+  gap: 12px 16px;
+  min-height: var(--top-bar-height);
+  padding: 6px 16px;
   background: var(--color-bg-surface);
   border-bottom: 1px solid var(--color-border-subtle);
+  box-sizing: border-box;
 }
 
 .logo {
@@ -27,10 +27,12 @@
   max-width: 360px;
 }
 
-.detailLevel {
-  flex: 0 0 280px;
-  min-width: 0;
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   margin-inline-start: auto;
+  flex-shrink: 0;
 }
 
 .filtersAnchor {
@@ -49,6 +51,7 @@
   background: var(--color-bg-surface-raised);
   color: var(--color-text-primary);
   font-size: 12px;
+  white-space: nowrap;
   cursor: pointer;
   transition:
     border-color var(--motion-duration-fast) var(--motion-easing),
@@ -94,12 +97,6 @@
   font-weight: 600;
 }
 
-/* On pages without Detail Level / Filters (e.g. Profile Page), push Help and
-   the language link to the trailing edge of the Top Bar. */
-.search + .helpButton {
-  margin-inline-start: auto;
-}
-
 .languageLink {
   flex: none;
   text-decoration: none;
@@ -115,39 +112,29 @@
   }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 640px) {
   .topBar {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr) auto auto;
-    align-content: center;
-    height: auto;
-    min-height: var(--top-bar-height);
-    gap: 8px 12px;
-    padding-block: 6px;
-    padding-inline: 12px;
+    flex-wrap: wrap;
+    padding: 8px 12px;
+    gap: 8px;
   }
 
   .logo {
-    display: none;
+    order: 1;
+  }
+
+  .actions {
+    order: 2;
+    gap: 6px;
   }
 
   .search {
-    grid-column: 1 / 3;
+    order: 3;
+    flex: 1 0 100%;
     max-width: none;
   }
 
-  .languageLink {
-    grid-column: 1;
-    grid-row: 2;
-  }
-
-  .detailLevel {
-    grid-column: 2 / -1;
-    grid-row: 2;
-    margin-inline-start: 0;
-  }
-
-  .search + .helpButton {
-    margin-inline-start: 0;
+  .button {
+    padding-inline: 10px;
   }
 }

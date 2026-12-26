@@ -15,6 +15,7 @@ const CRITICAL_FONT_PATTERN_BY_KIND: Record<EntryKind, RegExp> = {
   timeline: CRITICAL_TIMELINE_FONT_PATTERN,
   landing: CRITICAL_LANDING_FONT_PATTERN,
   profile: CRITICAL_TIMELINE_FONT_PATTERN,
+  entry: CRITICAL_TIMELINE_FONT_PATTERN,
 };
 
 export function criticalFontPreloadPlugin(): Plugin {

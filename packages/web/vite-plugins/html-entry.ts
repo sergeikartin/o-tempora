@@ -1,5 +1,5 @@
 export type EntryLocale = 'en' | 'ru';
-export type EntryKind = 'landing' | 'timeline' | 'profile';
+export type EntryKind = 'landing' | 'timeline' | 'profile' | 'entry';
 
 export function htmlEntry(path: string): {
   locale: EntryLocale;
@@ -11,6 +11,8 @@ export function htmlEntry(path: string): {
       ? 'timeline'
       : path.includes('/profile/')
         ? 'profile'
-        : 'landing',
+        : path.includes('/entry/')
+          ? 'entry'
+          : 'landing',
   };
 }

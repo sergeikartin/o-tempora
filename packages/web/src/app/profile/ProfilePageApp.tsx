@@ -1,4 +1,4 @@
-import type { Profile } from '@o-tempora/shared-types';
+import type { EntityDetails, Profile } from '@o-tempora/shared-types';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   type SearchResult,
@@ -9,25 +9,29 @@ import {
   type EntityContentStore,
 } from '../../shared/api';
 import {
+  entityPageHref,
+  isEntryPathname,
+  LANDING_HREF,
   navigateTo,
   profilePageHref,
+  replaceLocation,
+  switchLanguageEntryHref,
   switchLanguageProfileHref,
   TIMELINE_HREF,
 } from '../../shared/config';
 import {
-  entityLinkSearch,
   findEntity,
   type ProfileAnchor,
   readEntityLinkAnchor,
+  readEntrySlug,
 } from '../../shared/lib/entity';
 import { logError } from '../../shared/lib/log-error';
 import { trackEvent } from '../../shared/lib/track-event';
 import { m } from '../../shared/paraglide/messages.js';
 import { getLocale } from '../../shared/paraglide/runtime.js';
-import { ErrorBoundary } from '../../shared/ui';
+import { ErrorBoundary, SiteFooter } from '../../shared/ui';
 import { ProfilePage } from '../../widgets/profile-page';
 import { TopBar } from '../../widgets/top-bar';
-import { AppChrome } from '../AppChrome';
 import {
   type DatasetLoader,
   defaultDatasetLoader,
@@ -61,36 +65,67 @@ export function ProfilePageApp({
   datasetLoader = defaultDatasetLoader,
   contentStore = defaultEntityContentStore,
 }: ProfilePageAppProps = {}) {
-  // Load extended dataset right away so contemporaries, events, and Search
-  // cover all Detail Levels.
+  // Load extended dataset right away so contemporaries, events, Overview
+  // subjects, and Search cover the full dataset.
   const { datasets, extendedStatus } = useLocaleDatasets(datasetLoader, {
     eagerExtended: true,
   });
   const locale = getLocale();
-  const slug = useMemo(() => parseSlugFromLocation(), []);
+  const isEntryRoute = useMemo(
+    () => isEntryPathname(window.location.pathname),
+    [],
+  );
+  const slug = useMemo(
+    () =>
+      isEntryRoute
+        ? (readEntrySlug(window.location.search) ?? '')
+        : parseSlugFromLocation(),
+    [isEntryRoute],
+  );
 
-  const cachedProfile = slug
-    ? contentStore.getCachedProfile(locale, slug)
-    : undefined;
-  const profileKey = slug ? `${locale}/${slug}` : null;
+  const subject = useMemo(
+    () => (slug ? findEntity(datasets, { slug }) : null),
+    [datasets, slug],
+  );
+
+  // Redirect `/entry/?s=<slug>` to `/<slug>/` (or `/ru/<slug>/`) when a
+  // curated Profile exists in the active locale.
+  const shouldRedirectToProfile = Boolean(
+    isEntryRoute && subject?.entity.hasProfile,
+  );
+  useEffect(() => {
+    if (!shouldRedirectToProfile || !subject) return;
+    replaceLocation(profilePageHref(subject.entity.slug));
+  }, [shouldRedirectToProfile, subject]);
+
+  // Update document.title dynamically on Overview Pages (curated Profile Pages
+  // already have their entity title baked into the build-time HTML shell).
+  useEffect(() => {
+    if (!isEntryRoute || !subject || subject.entity.hasProfile) return;
+    document.title = `${subject.entity.name} — O Tempora`;
+  }, [isEntryRoute, subject]);
+
+  // Curated Profile fetch (only on `/<slug>/` routes).
+  const cachedProfile =
+    !isEntryRoute && slug
+      ? contentStore.getCachedProfile(locale, slug)
+      : undefined;
+  const profileKey = !isEntryRoute && slug ? `${locale}/${slug}` : null;
   const [profileAttempt, setProfileAttempt] = useState(0);
   const [profileResult, setProfileResult] = useState<
     | { key: string; attempt: number; status: 'ready'; profile: Profile }
     | { key: string; attempt: number; status: 'failed' }
     | null
   >(null);
-  const [anchor, setAnchor] = useState<ProfileAnchor | undefined>(
-    () => readEntityLinkAnchor(window.location.hash) ?? undefined,
-  );
-  const [searchQuery, setSearchQuery] = useState('');
 
   const retryProfile = useCallback(() => {
     setProfileAttempt((n) => n + 1);
   }, []);
 
-  // Fetch the subject's static Profile JSON through the shared store.
   useEffect(() => {
-    if (!slug || !profileKey || cachedProfile !== undefined) return;
+    if (isEntryRoute || !slug || !profileKey || cachedProfile !== undefined) {
+      return;
+    }
     let cancelled = false;
     contentStore
       .loadProfile(locale, slug)
@@ -116,7 +151,15 @@ export function ProfilePageApp({
     return () => {
       cancelled = true;
     };
-  }, [cachedProfile, contentStore, locale, profileAttempt, profileKey, slug]);
+  }, [
+    cachedProfile,
+    contentStore,
+    isEntryRoute,
+    locale,
+    profileAttempt,
+    profileKey,
+    slug,
+  ]);
 
   const profile =
     cachedProfile ??
@@ -127,24 +170,112 @@ export function ProfilePageApp({
       : null);
 
   const profileFailed =
+    !isEntryRoute &&
     profile === null &&
     profileResult?.key === profileKey &&
     profileResult.attempt === profileAttempt &&
     profileResult.status === 'failed';
 
+  // Overview Detail-bucket fetch (only on `/entry/?s=<slug>` for unprofiled entities).
+  const shouldLoadDetails = Boolean(
+    isEntryRoute && subject && !subject.entity.hasProfile,
+  );
+  const cachedDetails =
+    shouldLoadDetails && slug
+      ? contentStore.getCachedDetails(locale, slug)
+      : undefined;
+  const detailsKey = shouldLoadDetails && slug ? `${locale}/${slug}` : null;
+  const [detailsAttempt, setDetailsAttempt] = useState(0);
+  const [detailsResult, setDetailsResult] = useState<
+    | {
+        key: string;
+        attempt: number;
+        status: 'ready';
+        details: EntityDetails | null;
+      }
+    | { key: string; attempt: number; status: 'failed' }
+    | null
+  >(null);
+
+  const retryDetails = useCallback(() => {
+    setDetailsAttempt((n) => n + 1);
+  }, []);
+
+  useEffect(() => {
+    if (
+      !shouldLoadDetails ||
+      !slug ||
+      !detailsKey ||
+      cachedDetails !== undefined
+    ) {
+      return;
+    }
+    let cancelled = false;
+    contentStore
+      .loadDetails(locale, slug)
+      .then((data) => {
+        if (cancelled) return;
+        setDetailsResult({
+          key: detailsKey,
+          attempt: detailsAttempt,
+          status: 'ready',
+          details: data,
+        });
+      })
+      .catch((error: unknown) => {
+        logError(error, { slug, locale });
+        if (!cancelled) {
+          setDetailsResult({
+            key: detailsKey,
+            attempt: detailsAttempt,
+            status: 'failed',
+          });
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [
+    cachedDetails,
+    contentStore,
+    detailsAttempt,
+    detailsKey,
+    locale,
+    shouldLoadDetails,
+    slug,
+  ]);
+
+  const overviewDetails =
+    cachedDetails !== undefined
+      ? cachedDetails
+      : detailsResult?.key === detailsKey &&
+          detailsResult.attempt === detailsAttempt &&
+          detailsResult.status === 'ready'
+        ? detailsResult.details
+        : null;
+
+  const overviewStatus: 'loading' | 'ready' | 'failed' =
+    cachedDetails !== undefined
+      ? 'ready'
+      : detailsResult?.key === detailsKey &&
+          detailsResult.attempt === detailsAttempt
+        ? detailsResult.status
+        : 'loading';
+
+  const [anchor, setAnchor] = useState<ProfileAnchor | undefined>(
+    () => readEntityLinkAnchor(window.location.hash) ?? undefined,
+  );
+  const [searchQuery, setSearchQuery] = useState('');
+
   // Honor hash changes for #moment-<n> / #fact-<n> Profile Anchors.
   useEffect(() => {
+    if (isEntryRoute) return;
     const onHashChange = () => {
       setAnchor(readEntityLinkAnchor(window.location.hash) ?? undefined);
     };
     window.addEventListener('hashchange', onHashChange);
     return () => window.removeEventListener('hashchange', onHashChange);
-  }, []);
-
-  const subject = useMemo(
-    () => (slug ? findEntity(datasets, { slug }) : null),
-    [datasets, slug],
-  );
+  }, [isEntryRoute]);
 
   const hasSearchQuery = searchQuery.trim().length > 0;
   const searchStatus = !hasSearchQuery
@@ -162,76 +293,119 @@ export function ProfilePageApp({
 
   function handleSelectSearchResult(result: SearchResult) {
     setSearchQuery('');
-    const target = findEntity(datasets, {
-      id: result.id,
-      entityType: result.entityType,
-    });
-    if (!target) return;
-    const entity = target.entity;
     trackEvent('search_jump', { entityType: result.entityType });
-    if (entity.hasProfile) {
-      navigateTo(profilePageHref(entity.slug));
-      return;
-    }
-    navigateTo(`${TIMELINE_HREF}${entityLinkSearch(entity.slug)}`);
+    navigateTo(entityPageHref(result));
   }
 
   const languageSwitchHref = useMemo(() => {
+    if (isEntryRoute) {
+      return switchLanguageEntryHref(slug);
+    }
     const hasSibling = hasSiblingLocaleProfileInHead(locale);
     return switchLanguageProfileHref(slug, hasSibling);
-  }, [locale, slug]);
+  }, [isEntryRoute, locale, slug]);
 
   return (
-    <AppChrome>
-      {(openHelp) => (
-        <div className={styles.shell}>
-          <TopBar
-            searchQuery={searchQuery}
-            onSearchQueryChange={setSearchQuery}
-            searchResults={searchResults}
-            searchStatus={searchStatus}
-            onSelectSearchResult={handleSelectSearchResult}
-            onOpenHelp={openHelp}
-            switchLanguageHref={languageSwitchHref}
-          />
+    <div className={styles.shell}>
+      <TopBar
+        searchQuery={searchQuery}
+        onSearchQueryChange={setSearchQuery}
+        searchResults={searchResults}
+        searchStatus={searchStatus}
+        onSelectSearchResult={handleSelectSearchResult}
+        switchLanguageHref={languageSwitchHref}
+      />
 
-          <ErrorBoundary fallback={m.timelineErrorFallback()}>
-            {subject && profile ? (
-              <ProfilePage
-                subject={subject}
-                profile={profile}
-                dataset={datasets}
-                anchor={anchor}
-              />
-            ) : !slug || (extendedStatus === 'ready' && !subject) ? (
-              <main className={styles.statusBox}>
-                <p className={styles.statusText}>{m.profileNotFound()}</p>
-                <a className={styles.statusLink} href={TIMELINE_HREF}>
-                  {m.profileBackToTimeline()}
-                </a>
+      <div className={styles.content}>
+        <ErrorBoundary fallback={m.timelineErrorFallback()}>
+          {isEntryRoute ? (
+            shouldRedirectToProfile ? (
+              <main className={styles.statusBox} aria-busy="true">
+                <p className={styles.statusText}>{m.profileLoading()}</p>
               </main>
-            ) : profileFailed ? (
+            ) : !slug ? (
               <main className={styles.statusBox}>
-                <p className={styles.statusText}>{m.detailsLoadFailed()}</p>
-                <button
-                  type="button"
-                  className={styles.retryButton}
-                  onClick={retryProfile}
-                >
-                  {m.detailsRetry()}
-                </button>
-                <a className={styles.statusLink} href={TIMELINE_HREF}>
-                  {m.profileBackToTimeline()}
-                </a>
+                <p className={styles.statusText}>{m.entryMissingSlug()}</p>
+                <div className={styles.statusLinks}>
+                  <a className={styles.statusLink} href={LANDING_HREF}>
+                    {m.backToHome()}
+                  </a>
+                  <a className={styles.statusLink} href={TIMELINE_HREF}>
+                    {m.profileBackToTimeline()}
+                  </a>
+                </div>
+              </main>
+            ) : subject ? (
+              <ProfilePage
+                key={subject.entity.slug}
+                subject={subject}
+                overview={{
+                  details: overviewDetails,
+                  status: overviewStatus,
+                  onRetry: retryDetails,
+                }}
+                dataset={datasets}
+              />
+            ) : extendedStatus === 'ready' ? (
+              <main className={styles.statusBox}>
+                <p className={styles.statusText}>{m.entryNotFound()}</p>
+                <div className={styles.statusLinks}>
+                  <a className={styles.statusLink} href={LANDING_HREF}>
+                    {m.backToHome()}
+                  </a>
+                  <a className={styles.statusLink} href={TIMELINE_HREF}>
+                    {m.profileBackToTimeline()}
+                  </a>
+                </div>
               </main>
             ) : (
               <main className={styles.statusBox} aria-busy="true">
                 <p className={styles.statusText}>{m.profileLoading()}</p>
               </main>
-            )}
-          </ErrorBoundary>
-        </div>
-      )}
-    </AppChrome>
+            )
+          ) : subject && profile ? (
+            <ProfilePage
+              key={subject.entity.slug}
+              subject={subject}
+              profile={profile}
+              dataset={datasets}
+              anchor={anchor}
+            />
+          ) : !slug || (extendedStatus === 'ready' && !subject) ? (
+            <main className={styles.statusBox}>
+              <p className={styles.statusText}>{m.profileNotFound()}</p>
+              <div className={styles.statusLinks}>
+                <a className={styles.statusLink} href={LANDING_HREF}>
+                  {m.backToHome()}
+                </a>
+                <a className={styles.statusLink} href={TIMELINE_HREF}>
+                  {m.profileBackToTimeline()}
+                </a>
+              </div>
+            </main>
+          ) : profileFailed ? (
+            <main className={styles.statusBox}>
+              <p className={styles.statusText}>{m.detailsLoadFailed()}</p>
+              <button
+                type="button"
+                className={styles.retryButton}
+                onClick={retryProfile}
+              >
+                {m.detailsRetry()}
+              </button>
+              <a className={styles.statusLink} href={TIMELINE_HREF}>
+                {m.profileBackToTimeline()}
+              </a>
+            </main>
+          ) : (
+            <main className={styles.statusBox} aria-busy="true">
+              <p className={styles.statusText}>{m.profileLoading()}</p>
+            </main>
+          )}
+        </ErrorBoundary>
+      </div>
+
+      <SiteFooter />
+    </div>
   );
 }

@@ -1,7 +1,8 @@
-// Runs axe-core against the built timeline (`vite preview`, which mirrors
-// GitHub Pages) at the launch viewports in both locales, in each UI state that
-// adds chrome. Exits non-zero on any violation not listed in
-// a11y-baseline.json, so "axe clean" is a pass/fail result.
+// Runs axe-core against the built site (`vite preview`, which mirrors GitHub
+// Pages) at the launch viewports in both locales, covering Landing, Global
+// Timeline states, Profile Pages, and Overview Pages. Exits non-zero on any
+// violation not listed in a11y-baseline.json, so "axe clean" is a pass/fail
+// result.
 //
 // Usage: npm run a11y --workspace packages/web   (builds first)
 // Needs a Playwright Chromium: `npx playwright install chromium`.
@@ -25,6 +26,7 @@ const LOCALE_PREFIXES = ['', '/ru'];
 const ENTITY_QUERY = '?e=albert-einstein';
 
 const STATES = [
+  { name: 'landing', path: '/' },
   { name: 'timeline', path: '/timeline/' },
   {
     name: 'filters open',
@@ -32,14 +34,14 @@ const STATES = [
     open: (page) => page.click('button[aria-haspopup="dialog"]'),
   },
   {
-    name: 'help open',
+    name: 'help & about open',
     path: '/timeline/',
     open: (page) => page.click('button[aria-keyshortcuts="?"]'),
   },
   {
-    name: 'entity open',
+    name: 'era lens open',
     path: `/timeline/${ENTITY_QUERY}`,
-    open: (page) => page.waitForSelector('aside:not([inert]) h2'),
+    open: (page) => page.waitForSelector('[data-era-banner]'),
   },
   {
     name: 'profile page (person)',
@@ -54,6 +56,11 @@ const STATES = [
   {
     name: 'profile page (milestone)',
     path: '/periodic-table/',
+    open: (page) => page.waitForSelector('main h1'),
+  },
+  {
+    name: 'overview page',
+    path: '/entry/?s=charles-babbage',
     open: (page) => page.waitForSelector('main h1'),
   },
 ];

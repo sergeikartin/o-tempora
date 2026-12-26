@@ -1,21 +1,26 @@
 import { cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
+import { overwriteGetLocale } from '../../../shared/paraglide/runtime.js';
 import type { SearchResult } from '../model/useTimelineSearch';
 import { SearchBar } from './SearchBar';
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  overwriteGetLocale(() => 'en');
+});
 
 const results: SearchResult[] = [
   {
     id: 'Q868',
-    slug: 'Q868',
+    slug: 'aristotle',
     entityType: 'person',
     name: 'Aristotle',
     fameScore: 90,
+    hasProfile: true,
   },
   {
     id: 'Q8214',
-    slug: 'Q8214',
+    slug: 'korean-war',
     entityType: 'conflict',
     name: 'Korean War',
     fameScore: 85,
@@ -46,7 +51,7 @@ test('shows a "no matches" row when the query has no results', () => {
   expect(getByText('No matches')).toBeTruthy();
 });
 
-test('renders one option per result, labeled with its Lane and no Detail Level badge', () => {
+test('renders a subtle Profile badge only on curated Profile results (EN & RU)', () => {
   const { getAllByRole } = render(
     <SearchBar
       query="ar"
@@ -57,7 +62,39 @@ test('renders one option per result, labeled with its Lane and no Detail Level b
   );
   const options = getAllByRole('option');
   expect(options).toHaveLength(2);
-  expect(options[1]?.textContent).not.toContain('Appears at');
+  expect(options[0]?.textContent).toContain('Profile');
+  expect(options[1]?.textContent).not.toContain('Profile');
+
+  cleanup();
+  overwriteGetLocale(() => 'ru');
+  const ru = render(
+    <SearchBar
+      query="ar"
+      onQueryChange={vi.fn()}
+      results={results}
+      onSelectResult={vi.fn()}
+    />,
+  );
+  const ruOptions = ru.getAllByRole('option');
+  expect(ruOptions[0]?.textContent).toContain('Профиль');
+  expect(ruOptions[1]?.textContent).not.toContain('Профиль');
+});
+
+test('calls onFocus when the input is focused so callers can lazily load extended data', () => {
+  const onFocus = vi.fn();
+  const { getByRole } = render(
+    <SearchBar
+      query=""
+      onQueryChange={vi.fn()}
+      results={[]}
+      onSelectResult={vi.fn()}
+      onFocus={onFocus}
+      variant="prominent"
+    />,
+  );
+
+  fireEvent.focus(getByRole('combobox'));
+  expect(onFocus).toHaveBeenCalledTimes(1);
 });
 
 test('clicking a result calls onSelectResult and clears the query', () => {

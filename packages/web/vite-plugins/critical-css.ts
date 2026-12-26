@@ -35,7 +35,8 @@ export function criticalCssPlugin(): Plugin {
       async handler(html, ctx) {
         const bundle = ctx.bundle;
         if (!bundle) return html;
-        if (htmlEntry(ctx.path).kind === 'profile') return html;
+        const { kind } = htmlEntry(ctx.path);
+        if (kind === 'profile' || kind === 'entry') return html;
         const beasties = new Beasties({
           path: '/',
           publicPath: '/',

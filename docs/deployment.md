@@ -1,37 +1,43 @@
 # Deployment
 
-One Vite build publishes the static landing pages, timeline pages, and per-entity Profile Page HTML shells to GitHub Pages at `otempora.info`. The URL determines the locale at runtime. [Locale and dataset loading](config-variables.md)
+One Vite build publishes the static landing pages, timeline pages, Overview Page shells, and per-entity Profile Page HTML shells to GitHub Pages at `otempora.info`. The URL determines the locale at runtime. [Locale and dataset loading](config-variables.md)
 
 ## Build
 
 Run `npm run build` from the repo root. Vite writes the HTML entries, generated Profile Page shells, updated `sitemap.xml`, and shared JS/CSS assets to `packages/web/dist/`.
 
-- `eager-detail-modulepreload.ts` preloads each timeline’s `marks.core` chunk (Levels 1+2) for its locale. `landing-profile-prefetch.ts` writes a per-locale manifest for the Profile Page entry assets and eager `marks.core` dataset; hovering, focusing, or touching the landing CTA prefetches those assets plus the active Curiosity’s Profile Page HTML and JSON.
-- `critical-font-preload.ts` preloads above-the-fold latin-subset fonts. The timeline and Profile Pages use Archivo 400/600/700 and Fraunces 600. The landing uses Archivo 400 and Fraunces 600. The build sets `font-display: block` for Fontsource faces.
-- `prerender-default-viewport.ts` renders landing and timeline markup into `#root` for each locale. The timeline uses the same opening range and fame floors as `App.tsx`. React hydrates the static markup and D3 adopts existing marks using the shared `mark-renderer.ts` descriptors. [Prerender decision](../packages/web/docs/adr/0013-prerender-default-viewport-for-lcp.md)
+- `eager-detail-modulepreload.ts` preloads each timeline’s `marks.core` chunk for its locale. `landing-profile-prefetch.ts` writes a per-locale manifest for the Profile Page entry assets and eager `marks.core` dataset; hovering, focusing, or touching the landing CTA or a Featured Profile card prefetches those assets plus the target Profile Page HTML and JSON.
+- `critical-font-preload.ts` preloads above-the-fold latin-subset fonts. The timeline, Profile Pages, and Overview Pages use Archivo 400/600/700 and Fraunces 600. The landing uses Archivo 400 and Fraunces 600. The build sets `font-display: block` for Fontsource faces.
+- `prerender-default-viewport.ts` renders landing and timeline markup into `#root` for each locale. The timeline prerenders the default opening window (~1740–1860) and localized century overview heading, and its inline pre-hydration script aligns scroll offsets and the century heading to the real viewport width. React hydrates the static markup and D3 adopts existing marks using the shared `mark-renderer.ts` descriptors. [Prerender decision](../packages/web/docs/adr/0013-prerender-default-viewport-for-lcp.md)
 - `critical-css.ts` runs after prerendering on landing and timeline entries so Beasties sees the actual markup. It inlines critical CSS and font faces, defers the remaining stylesheet, and force-includes the wrapper rules needed for first layout measurement.
-- `profile-shells.ts` validates that no profiled entity slug collides with reserved root paths or 2-letter locale codes (`isReservedRootSlug`), emits `dist/<slug>/index.html` and `dist/ru/<slug>/index.html` with per-entity `<title>`, `<meta name="description">`, canonical, and paired `hreflang` tags, removes the intermediate `dist/profile/` template directory, and generates `dist/sitemap.xml` with all routes. [Profile shells decision](../packages/web/docs/adr/0025-static-profile-shells-and-shared-timeline-primitives.md)
+- `profile-shells.ts` validates that no profiled entity slug collides with reserved root paths (`isReservedRootSlug`, including `'entry'`) or 2-letter locale codes, emits `dist/<slug>/index.html` and `dist/ru/<slug>/index.html` with per-entity `<title>`, `<meta name="description">`, canonical, and paired `hreflang` tags, removes the intermediate `dist/profile/` template directory, and generates `dist/sitemap.xml` with all Landing, Timeline, and Profile Page routes (excluding `/entry/` and `/ru/entry/`). [Profile shells decision](../packages/web/docs/adr/0025-static-profile-shells-and-shared-timeline-primitives.md)
 
-## Profiles
+## Profiles and Details
 
-Profile Pages and the detail panel fetch `/profiles/<locale>/<slug>.json` for Profiled entities, and the detail panel fetches `/details/<locale>/<0..f>.json` otherwise. The dev server serves the files directly from `packages/data-pipeline/dist/data/` (built automatically by `predev`/`prebuild`). When Vite writes the production bundle, `vite-plugins/profiles-static.ts` copies `profiles/` and `details/` to `dist/`. GitHub Pages serves the files with `Cache-Control: max-age=600`, so a changed Profile can take up to ten minutes to reach a returning visitor.
+Profile Pages fetch `/profiles/<locale>/<slug>.json` for curated entities, and Overview Pages (`/entry/?s=<slug>`) fetch `/details/<locale>/<0..f>.json` for unprofiled entities. The dev server serves the files directly from `packages/data-pipeline/dist/data/` (built automatically by `predev`/`prebuild`). When Vite writes the production bundle, `vite-plugins/profiles-static.ts` copies `profiles/` and `details/` to `dist/`. GitHub Pages serves the files with `Cache-Control: max-age=600`, so a changed Profile can take up to ten minutes to reach a returning visitor.
 
 ## URL structure
 
 English is served from the domain root; every other locale gets its own `/<locale>/` subpath — Russian at `/ru/` today, and the same pattern for any locale added later. There is no `/en/` path and no root redirect.
 
-| URL | Entry | Page |
-|---|---|---|
-| `/` | `index.html` | Landing, English |
-| `/ru/` | `ru/index.html` | Landing, Russian |
-| `/timeline/` | `timeline/index.html` | Timeline, English |
-| `/ru/timeline/` | `ru/timeline/index.html` | Timeline, Russian |
-| `/<slug>/` | `dist/<slug>/index.html` (`src/profile.tsx`) | Profile Page, English |
-| `/ru/<slug>/` | `dist/ru/<slug>/index.html` (`src/profile.tsx`) | Profile Page, Russian |
+| URL | Entry | Indexed | Page |
+|---|---|---|---|
+| `/` | `index.html` | Yes | Landing, English |
+| `/ru/` | `ru/index.html` | Yes | Landing, Russian |
+| `/timeline/` | `timeline/index.html` | Yes | Global Timeline, English (optional `?e=<slug>` era lens) |
+| `/ru/timeline/` | `ru/timeline/index.html` | Yes | Global Timeline, Russian (optional `?e=<slug>` era lens) |
+| `/<slug>/` | `dist/<slug>/index.html` (`src/profile.tsx`) | Yes | Curated Profile Page, English |
+| `/ru/<slug>/` | `dist/ru/<slug>/index.html` (`src/profile.tsx`) | Yes | Curated Profile Page, Russian |
+| `/entry/?s=<slug>` | `entry/index.html` (`src/profile.tsx`) | `noindex` | Auto-generated Overview Page, English |
+| `/ru/entry/?s=<slug>` | `ru/entry/index.html` (`src/profile.tsx`) | `noindex` | Auto-generated Overview Page, Russian |
 
-Each route is canonical. `hreflang` pairs the same page kind across locales (`x-default` points to `/` on Landing/Timeline and to `/<slug>/` on Profile Pages). `dist/sitemap.xml` is generated at build time with all Landing, Timeline, and Profile Page routes.
+Canonical routes carry paired `hreflang` links (`x-default` points to `/` on Landing/Timeline and to `/<slug>/` on Profile Pages). `dist/sitemap.xml` includes Landing, Timeline, and curated Profile Pages, and excludes `/entry/` and `/ru/entry/`.
 
-A Landing Page language switch preserves the chosen Curiosity hash. The timeline switch in the Top Bar carries `?e=<slug>` for the open entity. On a Profile Page, the language switch navigates to the sibling locale’s Profile Page when available or falls back to that locale’s `/timeline/?e=<slug>`. The Landing Page action appends `#moment-<n>` or `#fact-<n>` to the destination Profile Page URL. [Dedicated Profile Page routes](adr/0013-dedicated-profile-page-routes.md)
+Language switching rules:
+- Landing Page: preserves the chosen Curiosity `#<id>` hash (`/` ↔ `/ru/`).
+- Global Timeline: preserves `?e=<slug>` when an era highlight is active (`/timeline/` ↔ `/ru/timeline/`).
+- Profile Page: switches to the sibling locale’s `/<slug>/` (or `/ru/<slug>/`) when a curated Profile exists there, or falls back to that locale’s Overview Page (`/ru/entry/?s=<slug>` or `/entry/?s=<slug>`).
+- Overview Page: switches to the sibling locale’s `/ru/entry/?s=<slug>` (or `/entry/?s=<slug>`), which automatically redirects via `location.replace` to the curated Profile Page if one exists in that locale.
 
 ## 404 page
 
@@ -50,9 +56,9 @@ Both Pages and Vite preview serve `dist/404.html` for unresolved paths. The sour
 After building, run `npm run preview --workspace packages/web -- --port 4173` in a terminal. Use another terminal to check the routes with the local proxy bypassed.
 
 ```sh
-for path in / /ru/ /timeline/ /ru/timeline/ /anything-else; do
+for path in / /ru/ /timeline/ /ru/timeline/ /entry/ /ru/entry/ /leonardo-da-vinci/ /ru/leonardo-da-vinci/ /anything-else; do
   curl --noproxy '*' -s -o /dev/null -w "$path %{http_code}\n" "http://127.0.0.1:4173$path"
 done
 ```
 
-Expect four `200` responses followed by `404`. In a browser, check the landing CTA, each locale switch and the branded 404 page. Stop preview with Ctrl+C in its terminal.
+Expect eight `200` responses followed by `404`. Stop preview with Ctrl+C in its terminal.

@@ -1,8 +1,7 @@
 import { cleanup, fireEvent, render } from '@testing-library/react';
-import { createRef } from 'react';
 import { afterEach, expect, test, vi } from 'vitest';
 import { buildXScale, REFERENCE_PIXELS_PER_YEAR } from './options';
-import { Scrubber, type ScrubberHandle } from './Scrubber';
+import { Scrubber } from './Scrubber';
 
 afterEach(cleanup);
 
@@ -90,16 +89,6 @@ test('moves after the drag ends are ignored', () => {
   fireEvent.pointerMove(thumb, { pointerType: 'touch', clientX: 120 });
 
   expect(onCenterYearChange).not.toHaveBeenCalled();
-});
-
-test('setViewport moves the thumb without a re-render', () => {
-  const ref = createRef<ScrubberHandle>();
-  const { thumb } = renderScrubber({ ref });
-  const before = thumb.style.left;
-
-  ref.current?.setViewport(1000, 1100);
-
-  expect(thumb.style.left).not.toBe(before);
 });
 
 test('the thumb never shrinks below its visible floor', () => {

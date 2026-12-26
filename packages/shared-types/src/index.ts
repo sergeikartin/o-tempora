@@ -94,6 +94,7 @@ export const DETAIL_BUCKET_COUNT = 16;
 // live at `/<slug>/` and `/<locale>/<slug>/`.
 const RESERVED_ROOT_SLUGS: ReadonlySet<string> = new Set([
   'timeline',
+  'entry',
   'assets',
   'profiles',
   'details',

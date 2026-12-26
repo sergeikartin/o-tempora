@@ -1,7 +1,8 @@
 ---
-status: accepted
+status: superseded
 date: 2026-12-26
 supersedes: 0023-selection-and-connections-surface-without-raising-detail-level.md
+superseded-by: ../../../docs/adr/0015-overview-pages-profiles-only-timeline-and-era-lens.md
 ---
 
 # Unprofiled off-level opens raise Detail Level to the minimum required tier

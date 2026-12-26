@@ -1,13 +1,11 @@
 export { entityColor, findEntity, type TimelineEntity } from './entity';
 export {
-  type EraRange,
   entityLinkHash,
   entityLinkSearch,
-  eraRangeSearch,
   type ProfileAnchor,
   readEntityLinkAnchor,
   readEntityLinkSlug,
-  readEraRange,
+  readEntrySlug,
 } from './entity-link';
 export {
   type ActiveFilters,
@@ -20,7 +18,6 @@ export {
 } from './filters';
 export type { EntityType, SelectedEntityRef } from './ref';
 export { ENTITY_TYPES } from './ref';
-export type { SelectionMember } from './selection';
 export {
   entitySpan,
   isKeyMomentSpan,

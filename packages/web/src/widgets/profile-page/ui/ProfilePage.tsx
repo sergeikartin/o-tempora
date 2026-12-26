@@ -1,14 +1,17 @@
-import type { MarkDataset, Profile } from '@o-tempora/shared-types';
+import type {
+  EntityDetails,
+  MarkDataset,
+  Profile,
+} from '@o-tempora/shared-types';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   DOMAIN_LABELS,
-  profilePageHref,
+  entityPageHref,
   REGION_LABELS,
   TIMELINE_HREF,
 } from '../../../shared/config';
 import {
   entityLinkSearch,
-  eraRangeSearch,
   type ProfileAnchor,
   type TimelineEntity,
 } from '../../../shared/lib/entity';
@@ -38,18 +41,24 @@ import {
 
 const PEER_COLLAPSE_LIMIT = 8;
 
-interface PeekItem {
-  id: string;
-  name: string;
-  dates: string;
-  sublabel?: string;
-  tagline: string;
-  slug: string;
+const EMPTY_PROFILE: Profile = {
+  overview: '',
+  keyMoments: [],
+  interestingFacts: [],
+  connections: [],
+  wikipediaUrl: '',
+};
+
+export interface OverviewContent {
+  details: EntityDetails | null;
+  status: 'loading' | 'ready' | 'failed';
+  onRetry: () => void;
 }
 
 export interface ProfilePageProps {
   subject: TimelineEntity;
-  profile: Profile;
+  profile?: Profile;
+  overview?: OverviewContent;
   dataset: MarkDataset;
   anchor?: ProfileAnchor;
 }
@@ -60,13 +69,6 @@ function portraitSrc(url: string): string {
 
 function timelineEntityHref(slug: string): string {
   return `${TIMELINE_HREF}${entityLinkSearch(slug)}`;
-}
-
-function timelineEraHref(startYear: number, endYear: number): string {
-  return `${TIMELINE_HREF}${eraRangeSearch({
-    from: Math.floor(startYear),
-    to: Math.ceil(endYear),
-  })}`;
 }
 
 function connectionFromPeer(
@@ -100,12 +102,14 @@ function connectionFromNonContemporary(
 export function ProfilePage({
   subject,
   profile,
+  overview,
   dataset,
   anchor,
 }: ProfilePageProps) {
+  const effectiveProfile = profile ?? EMPTY_PROFILE;
   const env = useMemo(
-    () => buildProfileEnvironment(subject, profile, dataset),
-    [subject, profile, dataset],
+    () => buildProfileEnvironment(subject, effectiveProfile, dataset),
+    [subject, effectiveProfile, dataset],
   );
   const [geoScope, setGeoScope] = useState<GeoScope>('nearby');
   const [peerScope, setPeerScope] = useState<PeerScope>('profiled');
@@ -143,7 +147,6 @@ export function ProfilePage({
   const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>(
     {},
   );
-  const [peek, setPeek] = useState<PeekItem | null>(null);
   const [portraitFailed, setPortraitFailed] = useState(false);
 
   const momentRefs = useRef<Record<number, HTMLElement | null>>({});
@@ -204,55 +207,6 @@ export function ProfilePage({
     scrollIntoViewRespectingMotion(eventRefs.current[ev.id]);
   }
 
-  function togglePeerPeek(peer: ContemporaryPerson) {
-    if (peek?.id !== peer.person.id) {
-      trackEvent('profile_entity_click', { section: 'peers', target: 'peek' });
-    }
-    setPeek((prev) =>
-      prev?.id === peer.person.id
-        ? null
-        : {
-            id: peer.person.id,
-            name: peer.person.name,
-            dates: peer.spanLabel,
-            sublabel: peer.overlapAgeLabel
-              ? `${peer.overlapAgeLabel} · ${m.profileOverlapYears({ years: peer.overlapYears })}`
-              : undefined,
-            tagline: stripTrailingYears(peer.person.tagline),
-            slug: peer.person.slug,
-          },
-    );
-  }
-
-  function renderInlinePeek(itemId: string) {
-    if (!peek || peek.id !== itemId) return null;
-    return (
-      <div className={styles.inlinePeek} data-inline-peek={itemId}>
-        <div className={styles.inlinePeekHead}>
-          <span className={styles.inlinePeekDates}>{peek.dates}</span>
-          {peek.sublabel && (
-            <span className={styles.inlinePeekSub}>{peek.sublabel}</span>
-          )}
-        </div>
-        {peek.tagline && (
-          <p className={styles.inlinePeekTagline}>{peek.tagline}</p>
-        )}
-        <a
-          className={styles.inlinePeekLink}
-          href={timelineEntityHref(peek.slug)}
-          onClick={() =>
-            trackEvent('profile_entity_click', {
-              section: 'peers',
-              target: 'timeline',
-            })
-          }
-        >
-          {m.profileOpenOnTimeline()}
-        </a>
-      </div>
-    );
-  }
-
   function renderPeerRow(peer: ContemporaryPerson) {
     const conn = peer.connection;
     const hoverPayload = connectionFromPeer(peer);
@@ -296,33 +250,20 @@ export function ProfilePage({
 
       return (
         <li key={peer.person.id} className={styles.peerItem}>
-          {peer.hasProfile ? (
-            <a
-              className={styles.connectedPeerCard}
-              href={profilePageHref(peer.person.slug)}
-              onClick={() =>
-                trackEvent('profile_entity_click', {
-                  section: 'peers',
-                  target: 'profile',
-                })
-              }
-              {...commonHandlers}
-            >
-              {inner}
-            </a>
-          ) : (
-            <button
-              type="button"
-              className={styles.connectedPeerCard}
-              onClick={() => togglePeerPeek(peer)}
-              aria-expanded={peek?.id === peer.person.id}
-              {...commonHandlers}
-            >
-              {inner}
-            </button>
-          )}
+          <a
+            className={styles.connectedPeerCard}
+            href={entityPageHref(peer.person)}
+            onClick={() =>
+              trackEvent('profile_entity_click', {
+                section: 'peers',
+                target: peer.hasProfile ? 'profile' : 'overview',
+              })
+            }
+            {...commonHandlers}
+          >
+            {inner}
+          </a>
           {tooltipContent}
-          {!peer.hasProfile && renderInlinePeek(peer.person.id)}
         </li>
       );
     }
@@ -331,7 +272,11 @@ export function ProfilePage({
       <>
         <span className={styles.dot} style={{ background: peer.color }} />
         <span className={styles.peerText}>
-          <span className={styles.peerName}>
+          <span
+            className={
+              peer.hasProfile ? styles.peerName : styles.peerNameOverview
+            }
+          >
             {peer.person.name}
             {peer.hasProfile && (
               <span className={styles.profilePip} aria-hidden="true" />
@@ -346,33 +291,20 @@ export function ProfilePage({
 
     return (
       <li key={peer.person.id} className={styles.peerItem}>
-        {peer.hasProfile ? (
-          <a
-            className={styles.peerBtn}
-            href={profilePageHref(peer.person.slug)}
-            onClick={() =>
-              trackEvent('profile_entity_click', {
-                section: 'peers',
-                target: 'profile',
-              })
-            }
-            {...commonHandlers}
-          >
-            {rowInner}
-          </a>
-        ) : (
-          <button
-            type="button"
-            className={styles.peerBtn}
-            onClick={() => togglePeerPeek(peer)}
-            aria-expanded={peek?.id === peer.person.id}
-            {...commonHandlers}
-          >
-            {rowInner}
-          </button>
-        )}
+        <a
+          className={styles.peerBtn}
+          href={entityPageHref(peer.person)}
+          onClick={() =>
+            trackEvent('profile_entity_click', {
+              section: 'peers',
+              target: peer.hasProfile ? 'profile' : 'overview',
+            })
+          }
+          {...commonHandlers}
+        >
+          {rowInner}
+        </a>
         {tooltipContent}
-        {!peer.hasProfile && renderInlinePeek(peer.person.id)}
       </li>
     );
   }
@@ -424,55 +356,26 @@ export function ProfilePage({
 
             return (
               <li key={c.slug} className={styles.peerItem}>
-                {c.hasProfile ? (
-                  <a
-                    className={styles.connectedPeerCard}
-                    href={profilePageHref(c.slug)}
-                    onClick={() =>
-                      trackEvent('profile_entity_click', {
-                        section: 'peers',
-                        target: 'profile',
-                      })
-                    }
-                    {...handlers}
-                  >
-                    {inner}
-                  </a>
-                ) : (
-                  <button
-                    type="button"
-                    className={styles.connectedPeerCard}
-                    onClick={() => {
-                      if (peek?.id !== c.slug) {
-                        trackEvent('profile_entity_click', {
-                          section: 'peers',
-                          target: 'peek',
-                        });
-                      }
-                      setPeek((prev) =>
-                        prev?.id === c.slug
-                          ? null
-                          : {
-                              id: c.slug,
-                              name: c.name,
-                              dates: c.spanLabel,
-                              sublabel: temporalLabel,
-                              tagline: stripTrailingYears(c.tagline),
-                              slug: c.slug,
-                            },
-                      );
-                    }}
-                    aria-expanded={peek?.id === c.slug}
-                    {...handlers}
-                  >
-                    {inner}
-                  </button>
-                )}
+                <a
+                  className={styles.connectedPeerCard}
+                  href={entityPageHref({
+                    slug: c.slug,
+                    hasProfile: c.hasProfile ? true : undefined,
+                  })}
+                  onClick={() =>
+                    trackEvent('profile_entity_click', {
+                      section: 'peers',
+                      target: c.hasProfile ? 'profile' : 'overview',
+                    })
+                  }
+                  {...handlers}
+                >
+                  {inner}
+                </a>
                 <span className={styles.itemTooltip} role="tooltip">
                   <span className={styles.itemTooltipDate}>{c.spanLabel}</span>
                   <span className={styles.itemTooltipSub}>{temporalLabel}</span>
                 </span>
-                {!c.hasProfile && renderInlinePeek(c.slug)}
               </li>
             );
           })}
@@ -492,24 +395,28 @@ export function ProfilePage({
     env.connections.peopleAfter.length > 0 ||
     peers.length > 0;
 
+  const image = profile?.image ?? overview?.details?.image;
+  const imageAttribution =
+    profile?.imageAttribution ?? overview?.details?.imageAttribution;
+
   return (
     <main className={styles.page}>
       {/* 1. Masthead */}
       <header className={styles.masthead}>
         <div className={styles.mastheadMain}>
-          {profile.image && !portraitFailed && (
+          {image && !portraitFailed && (
             <figure className={styles.portraitWrap}>
               <img
                 className={styles.portrait}
-                src={portraitSrc(profile.image)}
+                src={portraitSrc(image)}
                 alt={env.subject.name}
                 width={220}
                 height={270}
                 onError={() => setPortraitFailed(true)}
               />
-              {profile.imageAttribution && (
+              {imageAttribution && (
                 <figcaption className={styles.attribution}>
-                  {profile.imageAttribution}
+                  {imageAttribution}
                 </figcaption>
               )}
             </figure>
@@ -517,19 +424,21 @@ export function ProfilePage({
           <div className={styles.mastheadCopy}>
             <div className={styles.titleRow}>
               <h1 className={styles.title}>{env.subject.name}</h1>
-              <div className={styles.mastheadLinks}>
-                <a
-                  className={styles.wikiLink}
-                  href={profile.wikipediaUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() =>
-                    trackEvent('profile_external_link', { kind: 'wikipedia' })
-                  }
-                >
-                  {m.profileWikipedia()}
-                </a>
-              </div>
+              {profile && (
+                <div className={styles.mastheadLinks}>
+                  <a
+                    className={styles.wikiLink}
+                    href={profile.wikipediaUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() =>
+                      trackEvent('profile_external_link', { kind: 'wikipedia' })
+                    }
+                  >
+                    {m.profileWikipedia()}
+                  </a>
+                </div>
+              )}
             </div>
 
             <div className={styles.spanLine}>
@@ -583,53 +492,147 @@ export function ProfilePage({
               )}
             </div>
 
-            <p className={styles.overview}>
-              <RichText text={profile.overview} />
-            </p>
+            {profile ? (
+              <p className={styles.overview}>
+                <RichText text={profile.overview} />
+              </p>
+            ) : overview ? (
+              <div className={styles.overviewBlock}>
+                {overview.status === 'failed' ? (
+                  <div className={styles.overviewError}>
+                    <p className={styles.overviewErrorText}>
+                      {m.detailsLoadFailed()}
+                    </p>
+                    <button
+                      type="button"
+                      className={styles.retryBtn}
+                      onClick={overview.onRetry}
+                    >
+                      {m.detailsRetry()}
+                    </button>
+                  </div>
+                ) : (
+                  <>
+                    {overview.details?.description && (
+                      <p className={styles.overview}>
+                        {overview.details.description}
+                      </p>
+                    )}
+                    {overview.details?.wikipediaUrl && (
+                      <a
+                        className={styles.overviewWikiLink}
+                        href={overview.details.wikipediaUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() =>
+                          trackEvent('profile_external_link', {
+                            kind: 'wikipedia',
+                          })
+                        }
+                      >
+                        {m.overviewReadOnWikipedia()}
+                      </a>
+                    )}
+                  </>
+                )}
+              </div>
+            ) : null}
           </div>
         </div>
       </header>
 
-      {/* 2. Story Band: Key Moments + Interesting Facts */}
-      <section className={styles.storyBand}>
-        <div className={styles.momentsPanel}>
-          <div className={styles.storyPanelHead}>
-            <h2 className={styles.sectionTitle}>
-              {m.profileKeyMomentsHeading()}
-            </h2>
+      {/* 2. Story Band: Key Moments + Interesting Facts (curated Profiles only) */}
+      {profile && (
+        <section className={styles.storyBand}>
+          <div className={styles.momentsPanel}>
+            <div className={styles.storyPanelHead}>
+              <h2 className={styles.sectionTitle}>
+                {m.profileKeyMomentsHeading()}
+              </h2>
+            </div>
+            <ol className={styles.momentsGrid}>
+              {env.keyMoments.map((km) => {
+                const isAnchored =
+                  anchor?.kind === 'moment' && anchor.index === km.index + 1;
+                const isActive =
+                  activeMomentForCards === km.index || isAnchored;
+                return (
+                  <li
+                    key={km.index}
+                    id={`moment-${km.index + 1}`}
+                    ref={(el) => {
+                      momentRefs.current[km.index] = el;
+                    }}
+                    className={`${styles.momentCard} ${isActive ? styles.momentCardActive : ''}`}
+                    data-anchored={isAnchored || undefined}
+                    onMouseEnter={() => setHoveredCardMomentIndex(km.index)}
+                    onMouseLeave={() => setHoveredCardMomentIndex(null)}
+                  >
+                    <div className={styles.momentMeta}>
+                      <span className={styles.momentDate}>{km.date}</span>
+                      {km.ageLabel && (
+                        <span className={styles.momentAge}>{km.ageLabel}</span>
+                      )}
+                    </div>
+                    <div className={styles.momentBody}>
+                      <h3 className={styles.momentTitle}>{km.title}</h3>
+                      <p className={styles.momentText}>
+                        <RichText text={km.text} />
+                      </p>
+                      {km.sourceUrl && (
+                        <a
+                          className={styles.sourceLink}
+                          href={km.sourceUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() =>
+                            trackEvent('profile_external_link', {
+                              kind: 'source',
+                            })
+                          }
+                        >
+                          {m.profileSourceLink()}
+                        </a>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
           </div>
-          <ol className={styles.momentsGrid}>
-            {env.keyMoments.map((km) => {
-              const isAnchored =
-                anchor?.kind === 'moment' && anchor.index === km.index + 1;
-              const isActive = activeMomentForCards === km.index || isAnchored;
-              return (
-                <li
-                  key={km.index}
-                  id={`moment-${km.index + 1}`}
-                  ref={(el) => {
-                    momentRefs.current[km.index] = el;
-                  }}
-                  className={`${styles.momentCard} ${isActive ? styles.momentCardActive : ''}`}
-                  data-anchored={isAnchored || undefined}
-                  onMouseEnter={() => setHoveredCardMomentIndex(km.index)}
-                  onMouseLeave={() => setHoveredCardMomentIndex(null)}
-                >
-                  <div className={styles.momentMeta}>
-                    <span className={styles.momentDate}>{km.date}</span>
-                    {km.ageLabel && (
-                      <span className={styles.momentAge}>{km.ageLabel}</span>
+
+          <aside className={styles.factsPanel}>
+            <div className={styles.storyPanelHead}>
+              <h2 className={styles.sectionTitle}>
+                {m.profileInterestingFactsHeading()}
+              </h2>
+            </div>
+            <ul className={styles.factList}>
+              {profile.interestingFacts.map((fact, i) => {
+                const isAnchored =
+                  anchor?.kind === 'fact' && anchor.index === i + 1;
+                return (
+                  <li
+                    key={fact.text}
+                    id={`fact-${i + 1}`}
+                    ref={(el) => {
+                      factRefs.current[i] = el;
+                    }}
+                    className={`${styles.factItem} ${isAnchored ? styles.factItemAnchored : ''}`}
+                    data-anchored={isAnchored || undefined}
+                  >
+                    {fact.isLegend && (
+                      <span className={styles.legendBadge}>
+                        {m.profileLegendBadge()}
+                      </span>
                     )}
-                  </div>
-                  <div className={styles.momentBody}>
-                    <h3 className={styles.momentTitle}>{km.title}</h3>
-                    <p className={styles.momentText}>
-                      <RichText text={km.text} />
+                    <p className={styles.factText}>
+                      <RichText text={fact.text} />
                     </p>
-                    {km.sourceUrl && (
+                    {fact.sourceUrl && (
                       <a
                         className={styles.sourceLink}
-                        href={km.sourceUrl}
+                        href={fact.sourceUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={() =>
@@ -641,66 +644,19 @@ export function ProfilePage({
                         {m.profileSourceLink()}
                       </a>
                     )}
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
-        </div>
-
-        <aside className={styles.factsPanel}>
-          <div className={styles.storyPanelHead}>
-            <h2 className={styles.sectionTitle}>
-              {m.profileInterestingFactsHeading()}
-            </h2>
-          </div>
-          <ul className={styles.factList}>
-            {profile.interestingFacts.map((fact, i) => {
-              const isAnchored =
-                anchor?.kind === 'fact' && anchor.index === i + 1;
-              return (
-                <li
-                  key={fact.text}
-                  id={`fact-${i + 1}`}
-                  ref={(el) => {
-                    factRefs.current[i] = el;
-                  }}
-                  className={`${styles.factItem} ${isAnchored ? styles.factItemAnchored : ''}`}
-                  data-anchored={isAnchored || undefined}
-                >
-                  {fact.isLegend && (
-                    <span className={styles.legendBadge}>
-                      {m.profileLegendBadge()}
-                    </span>
-                  )}
-                  <p className={styles.factText}>
-                    <RichText text={fact.text} />
-                  </p>
-                  {fact.sourceUrl && (
-                    <a
-                      className={styles.sourceLink}
-                      href={fact.sourceUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={() =>
-                        trackEvent('profile_external_link', { kind: 'source' })
-                      }
-                    >
-                      {m.profileSourceLink()}
-                    </a>
-                  )}
-                </li>
-              );
-            })}
-          </ul>
-        </aside>
-      </section>
+                  </li>
+                );
+              })}
+            </ul>
+          </aside>
+        </section>
+      )}
 
       {/* 3. Sticky Profile Timeline */}
       <div className={styles.timelineActions}>
         <a
           className={styles.timelineBtn}
-          href={timelineEraHref(env.birthYear, env.deathYear)}
+          href={timelineEntityHref(env.subject.slug)}
           onClick={() =>
             trackEvent('profile_view_on_timeline', {
               entityType: env.subjectType,
@@ -1029,7 +985,13 @@ export function ProfilePage({
                         />
                       </span>
                       <span className={styles.evBody}>
-                        <span className={styles.evName}>
+                        <span
+                          className={
+                            ev.hasProfile
+                              ? styles.evName
+                              : styles.evNameOverview
+                          }
+                        >
                           {ev.name}
                           {ev.hasProfile && (
                             <span
@@ -1064,15 +1026,14 @@ export function ProfilePage({
                     >
                       <a
                         className={rowClass}
-                        href={
-                          ev.hasProfile
-                            ? profilePageHref(ev.slug)
-                            : timelineEntityHref(ev.slug)
-                        }
+                        href={entityPageHref({
+                          slug: ev.slug,
+                          hasProfile: ev.hasProfile ? true : undefined,
+                        })}
                         onClick={() =>
                           trackEvent('profile_entity_click', {
                             section: 'events',
-                            target: ev.hasProfile ? 'profile' : 'timeline',
+                            target: ev.hasProfile ? 'profile' : 'overview',
                           })
                         }
                         {...evHandlers}

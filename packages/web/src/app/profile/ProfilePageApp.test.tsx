@@ -1,4 +1,4 @@
-import type { Profile } from '@o-tempora/shared-types';
+import type { EntityDetails, Profile } from '@o-tempora/shared-types';
 import {
   act,
   cleanup,
@@ -10,6 +10,8 @@ import {
 import { Suspense } from 'react';
 import { afterEach, expect, test, vi } from 'vitest';
 import { createMemoryEntityContentStore } from '../../shared/api';
+import * as routes from '../../shared/config';
+import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
 import type { Person } from '../../shared/types';
 import { createMemoryDatasetLoader, type LocaleDatasets } from '../datasets';
 import { ProfilePageApp } from './ProfilePageApp';
@@ -38,6 +40,17 @@ const shelley: Person = {
   hasProfile: true,
 };
 
+const babbage: Person = {
+  id: 'p-babbage',
+  slug: 'charles-babbage',
+  name: 'Charles Babbage',
+  lifespan: { start: { year: 1791 }, end: { year: 1871 } },
+  occupationDomain: 'science-technology',
+  regionTags: ['northern-europe'],
+  fameScore: 84,
+  tagline: 'English polymath and inventor',
+};
+
 const base: LocaleDatasets = {
   people: [ada],
   conflicts: [],
@@ -45,7 +58,7 @@ const base: LocaleDatasets = {
 };
 
 const extended: LocaleDatasets = {
-  people: [shelley],
+  people: [shelley, babbage],
   conflicts: [],
   milestones: [],
 };
@@ -73,8 +86,13 @@ const shelleyProfile: Profile = {
   wikipediaUrl: 'https://en.wikipedia.org/wiki/Mary_Shelley',
 };
 
+const babbageDetails: EntityDetails = {
+  description: 'Charles Babbage originated the concept of a digital computer.',
+  wikipediaUrl: 'https://en.wikipedia.org/wiki/Charles_Babbage',
+};
+
 async function renderProfilePage(
-  pathname: string,
+  url: string,
   contentStore: ReturnType<typeof createMemoryEntityContentStore>,
   datasetLoader = createMemoryDatasetLoader({
     core: base,
@@ -82,7 +100,7 @@ async function renderProfilePage(
     waitForRequest: true,
   }),
 ) {
-  window.history.replaceState(null, '', pathname);
+  window.history.replaceState(null, '', url);
   let view!: ReturnType<typeof render>;
   await act(async () => {
     view = render(
@@ -99,19 +117,28 @@ async function renderProfilePage(
 
 afterEach(() => {
   cleanup();
+  overwriteGetLocale(() => 'en');
+  document.title = 'O Tempora';
   vi.restoreAllMocks();
 });
 
-test('loads the Profile through the injected EntityContentStore and DatasetLoader', async () => {
+test('loads the Profile through the injected EntityContentStore and DatasetLoader with footer and no Help button', async () => {
   const store = createMemoryEntityContentStore({
     profiles: { 'en/ada-lovelace': adaProfile },
   });
   const { container } = await renderProfilePage('/ada-lovelace/', store);
+  const view = within(container);
 
   await waitFor(() =>
     expect(container.textContent).toContain('First computer programmer.'),
   );
   expect(container.textContent).toContain('Ada Lovelace');
+  expect(view.queryByRole('button', { name: 'Help' })).toBeNull();
+  expect(view.getByRole('contentinfo').textContent).toContain('Pantheon 2.0');
+
+  // Pressing ? does not open a Help dialog on Profile Pages
+  fireEvent.keyDown(document, { key: '?' });
+  expect(view.queryByRole('dialog')).toBeNull();
 });
 
 test('eagerly requests extended datasets so extended-tier subjects load', async () => {
@@ -164,16 +191,111 @@ test('shows Profile not found for an unknown slug without offering retry', async
   expect(view.queryByRole('button', { name: 'Try again' })).toBeNull();
 });
 
-test('? keyboard shortcut opens the Help modal through shared AppChrome', async () => {
-  const store = createMemoryEntityContentStore({
-    profiles: { 'en/ada-lovelace': adaProfile },
-  });
-  const { container } = await renderProfilePage('/ada-lovelace/', store);
-  await waitFor(() =>
-    expect(container.textContent).toContain('First computer programmer.'),
-  );
+test('/entry/?s=<profiled-slug> redirects via replaceLocation to /<slug>/', async () => {
+  const replaceSpy = vi
+    .spyOn(routes, 'replaceLocation')
+    .mockImplementation(() => {});
+  const store = createMemoryEntityContentStore();
 
-  fireEvent.keyDown(document, { key: '?' });
-  const dialog = await within(container).findByRole('dialog');
-  expect(dialog.textContent).toContain('About');
+  await renderProfilePage('/entry/?s=ada-lovelace', store);
+
+  await waitFor(() =>
+    expect(replaceSpy).toHaveBeenCalledWith('/ada-lovelace/'),
+  );
+});
+
+test('/entry/?s=<unprofiled-slug> renders Overview Page, updates document.title, and recovers from detail error', async () => {
+  vi.spyOn(console, 'error').mockImplementation(() => {});
+  const loader = vi
+    .fn<() => Promise<EntityDetails | null>>()
+    .mockRejectedValueOnce(new Error('500'))
+    .mockResolvedValueOnce(babbageDetails);
+  const store = createMemoryEntityContentStore({
+    details: { 'en/charles-babbage': loader },
+  });
+
+  const { container } = await renderProfilePage(
+    '/entry/?s=charles-babbage',
+    store,
+  );
+  const view = within(container);
+
+  await waitFor(() =>
+    expect(document.title).toBe('Charles Babbage — O Tempora'),
+  );
+  expect(
+    view.getByRole('heading', { level: 1, name: 'Charles Babbage' }),
+  ).toBeTruthy();
+  expect(container.querySelector('[data-profile-timeline]')).toBeTruthy();
+  expect(view.getByRole('contentinfo').textContent).toContain('Pantheon 2.0');
+
+  const retryButton = await view.findByRole('button', { name: 'Try again' });
+  await act(async () => {
+    fireEvent.click(retryButton);
+  });
+
+  await waitFor(() =>
+    expect(container.textContent).toContain(
+      'Charles Babbage originated the concept of a digital computer.',
+    ),
+  );
+  expect(
+    view
+      .getByRole('link', { name: 'Read on Wikipedia ↗' })
+      .getAttribute('href'),
+  ).toBe('https://en.wikipedia.org/wiki/Charles_Babbage');
+  expect(container.textContent).not.toMatch(/from Wikipedia/i);
+});
+
+test('/entry/ with missing or unknown slug shows fallback links to Landing and Timeline', async () => {
+  const store = createMemoryEntityContentStore();
+  const { container } = await renderProfilePage('/entry/', store);
+  const view = within(container);
+
+  expect(container.textContent).toContain(
+    'Search for a person, conflict, or milestone to explore.',
+  );
+  expect(
+    view.getByRole('link', { name: 'Back to home' }).getAttribute('href'),
+  ).toBe('/');
+  expect(
+    view
+      .getByRole('link', { name: 'Explore the timeline →' })
+      .getAttribute('href'),
+  ).toBe('/timeline/');
+
+  cleanup();
+  const unknown = await renderProfilePage('/entry/?s=no-such-entity', store);
+  await waitFor(() =>
+    expect(unknown.container.textContent).toContain('Entry not found.'),
+  );
+});
+
+test('renders Overview Page in Russian locale with Russian footer and Wikipedia link', async () => {
+  overwriteGetLocale(() => 'ru');
+  const store = createMemoryEntityContentStore({
+    details: {
+      'ru/charles-babbage': {
+        description: 'Английский математик и изобретатель.',
+        wikipediaUrl: 'https://ru.wikipedia.org/wiki/Бэббидж,_Чарльз',
+      },
+    },
+  });
+
+  const { container } = await renderProfilePage(
+    '/ru/entry/?s=charles-babbage',
+    store,
+  );
+  const view = within(container);
+
+  await waitFor(() =>
+    expect(container.textContent).toContain(
+      'Английский математик и изобретатель.',
+    ),
+  );
+  expect(view.getByRole('link', { name: 'Читать в Википедии ↗' })).toBeTruthy();
+  expect(view.getByRole('contentinfo').textContent).toContain('Pantheon 2.0');
+  expect(
+    container.querySelector('[data-switch-language]')?.getAttribute('href'),
+  ).toBe('/entry/?s=charles-babbage');
 });

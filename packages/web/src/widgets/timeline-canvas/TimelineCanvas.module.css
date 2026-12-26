@@ -7,27 +7,104 @@
   min-height: 0;
 }
 
-/* On desktop the detail panel occupies the right --detail-drawer-width of the
-   viewport, so the canvas narrows to sit beside it — keeping the Minimap, zoom
-   controls, lane scrollbars, and right edge fades unobstructed. Below the
-   mobile breakpoint the panel becomes a bottom sheet, so the full width stays
-   available. */
-.wrapperDrawerOpen {
-  margin-right: var(--detail-drawer-width);
+.headerStrip {
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
+  background-color: var(--color-bg-base);
+}
+
+.eraBanner {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-inline: 16px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid
+    color-mix(
+      in srgb,
+      var(--color-accent-selected) 36%,
+      var(--color-border-strong)
+    );
+  background: color-mix(
+    in srgb,
+    var(--color-accent-selected) 8%,
+    var(--color-bg-surface)
+  );
+  color: var(--color-text-primary);
+  font-size: 12.5px;
+  line-height: 1.3;
+  max-width: calc(100% - 24px);
+  box-sizing: border-box;
+}
+
+.eraBannerLabel {
+  font-weight: 600;
+}
+
+.eraBannerLink {
+  color: var(--color-accent-selected);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+
+.eraBannerLink:hover {
+  color: var(--color-focus-ring);
+}
+
+.eraBannerClear {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 2px 9px;
+  border: 1px solid var(--color-border-control);
+  border-radius: var(--radius-full);
+  background: var(--color-bg-surface-raised);
+  color: var(--color-text-primary);
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    border-color var(--motion-duration-fast) var(--motion-easing),
+    background-color var(--motion-duration-fast) var(--motion-easing);
+}
+
+.eraBannerClear:hover {
+  border-color: var(--color-text-secondary);
+  background: var(--color-bg-surface);
+}
+
+.eraBannerLink:focus-visible,
+.eraBannerClear:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
 }
 
 @media (max-width: 960px) {
-  .wrapperDrawerOpen {
-    margin-right: 0;
+  .eraBanner {
+    margin: 0 12px 6px;
+    border-radius: var(--radius-md);
+    font-size: 12px;
   }
 }
 
-/* Reserves the Minimap's footprint (Minimap.module.css's .wrapper: 20px
-   centuryStrip + 56px track + 1px border each side + 12px bottom inset) while
-   its mount is idle-deferred (TimelineCanvas.tsx); otherwise .scrollContainer
-   (flex: 1 1 auto) jumps up by 90px when Minimap mounts, shifting layout.
-   Mirrors .wrapper's surface/border/shadow so the card reads as present
-   meanwhile. */
+@media (pointer: coarse) {
+  .eraBannerClear {
+    min-height: 36px;
+    padding-inline: 12px;
+  }
+}
+
+/* Reserves the Minimap's footprint while its mount is idle-deferred. */
 .minimapPlaceholder {
   flex: 0 0 auto;
   height: 78px;
@@ -39,22 +116,13 @@
     color-mix(in srgb, var(--color-text-primary) 12%, transparent);
 }
 
-/* TimelineCanvas.tsx only stops rendering this placeholder once
-   useIsMobileViewport's real (non-SSR) snapshot lands, a render pass after
-   first paint (viewport.ts's getServerSnapshot always assumes desktop) — on
-   an actual mobile device that's a visible 78px box appearing then
-   vanishing. A plain media query at the same breakpoint (viewport.ts's
-   MOBILE_BREAKPOINT_PX) hides it from the very first paint instead, since
-   CSS evaluates against the real viewport with no JS/hydration lag. */
 @media (max-width: 960px) {
   .minimapPlaceholder {
     display: none;
   }
 }
 
-/* Holds the Scrubber's 24px from first paint on phones (it mounts after
-   hydration, which assumes desktop); gone above the mobile breakpoint, where
-   the Minimap takes over. */
+/* Holds the Scrubber's 24px from first paint on phones. */
 .scrubberSlot {
   display: none;
 }
@@ -67,68 +135,6 @@
   }
 }
 
-.zoomControls {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  z-index: 1;
-  display: flex;
-  flex-direction: column;
-  border: 1px solid var(--color-border-control);
-  border-radius: var(--radius-md);
-  overflow: hidden;
-}
-
-/* Touch input gets pinch-to-zoom instead (the pointer-tracking handlers on
-   .scrollContainer below) — a visually-interactive button that silently
-   does nothing on touch would read as broken, so it's hidden rather than
-   left present-but-inert. Capability-gated (pointer: coarse), not the
-   width-based mobile breakpoint: a wide touch tablet still gets pinch
-   instead of buttons even though it keeps the desktop layout otherwise. */
-@media (pointer: coarse) {
-  .zoomControls {
-    display: none;
-  }
-}
-
-.zoomControls button {
-  width: 28px;
-  height: 28px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: none;
-  border-bottom: 1px solid var(--color-border-control);
-  background: var(--color-bg-surface-raised);
-  color: var(--color-text-primary);
-  font-size: 16px;
-  line-height: 1;
-  cursor: pointer;
-  transition: background-color var(--motion-duration-fast) var(--motion-easing);
-}
-
-.zoomControls button:last-child {
-  border-bottom: none;
-}
-
-.zoomControls button:hover {
-  background: var(--color-bg-surface);
-}
-
-.zoomControls button:focus-visible {
-  outline: 2px solid var(--color-focus-ring);
-  outline-offset: -2px;
-}
-
-/* The container's scroll position is the time-axis sync (web/docs/adr/0001):
-   no rangechange listener or reentrancy guard. overflow-x: scroll (not auto)
-   keeps scrolling enabled whether or not zoom overflows; each lane pins
-   overflow-x: hidden so none grows its own scrollbar. The native scrollbar is
-   hidden (scrollbar-width/::-webkit-scrollbar below) because it isn't a DOM
-   node: a mousedown on its thumb can't be told from one on the content (and
-   whether a browser reserves space for it varies, e.g. Firefox overlay
-   scrollbars), so the drag-to-pan handlers swallowed scrollbar drags. Minimap.tsx
-   is the pan/jump control instead (web/docs/adr/0004). */
 .scrollContainer {
   position: relative;
   flex: 1 1 auto;
@@ -136,44 +142,55 @@
   display: flex;
   flex-direction: column;
   overflow-x: scroll;
-  scrollbar-width: none; /* Firefox */
+  scrollbar-width: none;
   background-color: var(--color-bg-base);
-  /* Keeps native single-finger horizontal swipe scrolling while stopping the
-     browser from taking a two-finger gesture as page pinch-zoom, so the pinch
-     handlers above get both touches. Scoped to this element: elsewhere (drawer,
-     bottom sheet) native pinch-zoom stays available as an accessibility
-     fallback for low-vision users. */
-  touch-action: pan-x;
 }
 
 .scrollContainer::-webkit-scrollbar {
-  display: none; /* Chrome/Safari/Edge counterpart to scrollbar-width above */
+  display: none;
 }
 
-/* Active mouse-drag pan (TimelineCanvas.tsx's pointer handlers) — horizontal
-   arrows cursor plus disabled text selection, since a fast drag would
-   otherwise select lane labels as it passes over them. */
 .dragging {
   cursor: ew-resize;
   user-select: none;
 }
 
-/* 4:2 height ratio between People and the combined Conflicts / Milestones
-   region: People takes two-thirds, Conflicts+Milestones share the remaining
-   third as one scroll region (below). min-height: 0 lets People shrink below
-   its content so its own overflow-y handles row overflow.
+/* Era-highlighting lens overlay: spans full height across People, YearAxis,
+   and Conflicts+Milestones, moving horizontally in lockstep with the timeline. */
+.eraOverlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 0;
+}
 
-   This lane does not get the inline totalWidth style .yearAxis gets: it stays
-   as wide as .scrollContainer's viewport, with its totalWidth-wide content
-   panned by TimelineCanvas.tsx mirroring scrollRef's scrollLeft onto this
-   element. position: sticky; left: 0 is what keeps it on screen: otherwise it
-   would sit at local x:[0, viewportWidth] in .scrollContainer's totalWidth-wide
-   content box and scroll out of view on a right pan. Pinned, its own vertical
-   scrollbar at its right edge is always on screen too. overflow-x: hidden keeps
-   the pan scrollRef-driven (no independent drag/wheel) and stops a second
-   horizontal scrollbar: per the CSS overflow spec, overflow-x: visible with a
-   non-visible overflow-y computes to auto, so the lane's vertical overflow
-   would otherwise show a redundant one. */
+.eraBand {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: color-mix(in srgb, var(--color-accent-selected) 8%, transparent);
+}
+
+.eraBound {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  border-left: 1.5px dashed
+    color-mix(in srgb, var(--color-accent-selected) 48%, transparent);
+}
+
+.eraPointLine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  transform: translateX(-1px);
+  background: color-mix(in srgb, var(--color-accent-selected) 56%, transparent);
+}
+
 .peopleLane {
   flex: 4 1 0;
   min-height: 0;
@@ -183,12 +200,6 @@
   left: 0;
 }
 
-/* Edge fades signal that more of the lane lies beyond an edge. A mask is
-   painted against the element's own box, not its scrolled content, so each
-   fade stays pinned to its edge while the lane scrolls beneath it. Each edge
-   contributes one gradient (opaque until its data attribute is set by
-   TimelineCanvas.tsx's scroll listeners), and the layers intersect. The left
-   fade starts past the lane caption's strip, which stays solid. */
 .peopleLane,
 .conflictsMilestonesLane {
   --fade-top: linear-gradient(#000, #000);
@@ -235,17 +246,10 @@
   mask-composite: intersect;
 }
 
-/* The one Year Axis, between People and Conflicts+Milestones, which row order
-   is measured against (see ConflictsMilestonesLane.tsx and options.ts's
-   personLabelYForRow). It is a plain flex sibling outside the lanes'
-   overflow-y boxes, so a lane scrolling internally never carries it out of
-   view and it needs no position: sticky. Not part of the 4:2 lane ratio. It
-   keeps the inline totalWidth style (TimelineCanvas.tsx), wider than
-   .scrollContainer, which is what creates the shared horizontal scrollbar
-   (the lanes don't carry that width). Not sticky against the horizontal pan,
-   by design: its ticks pan with the visible year range. */
 .yearAxis {
   flex: 0 0 auto;
+  position: relative;
+  z-index: 1;
 }
 
 .conflictsMilestonesLane {
@@ -257,17 +261,12 @@
   left: 0;
 }
 
-/* The lanes are the keyboard-focusable scroll regions (arrow keys scroll the
-   focused lane's rows). Inset so the ring isn't clipped by the lane's own
-   overflow. */
 .peopleLane:focus-visible,
 .conflictsMilestonesLane:focus-visible {
   outline: 2px solid var(--color-focus-ring);
   outline-offset: -2px;
 }
 
-/* Each lane is a size container so the shared sticky LaneCaption can span the
-   lane's own visible height (100cqh) whatever the 4:2 flex split resolves to. */
 .peopleLane,
 .conflictsMilestonesLane {
   container-type: size;

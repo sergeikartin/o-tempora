@@ -1,7 +1,8 @@
 ---
-status: accepted
+status: superseded
 date: 2026-12-26
 supersedes: 0010-deep-cut-includes-curated-people.md
+superseded-by: 0015-overview-pages-profiles-only-timeline-and-era-lens.md
 ---
 
 # Profile-first navigation, era-jump timeline links, and Mainstream Profile inclusion

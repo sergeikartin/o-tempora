@@ -2,10 +2,15 @@ import { expect, test } from 'vitest';
 import type { ConflictsMilestonesFilterValue } from '../../config';
 import type { MilestoneCategoryGroup, Region } from '../../types';
 import {
+  buildActiveFilters,
+  EMPTY_FILTER_SELECTION,
   filterByMilestoneCategoryGroup,
   filterByOccupationDomain,
   filterByRegion,
   filterConflictsByFilterValues,
+  visibleConflicts,
+  visibleMilestones,
+  visiblePeople,
 } from './filters';
 
 test('filterByOccupationDomain returns items unchanged when no domains are selected', () => {
@@ -154,4 +159,81 @@ test("filterConflictsByFilterValues excludes items when a non-empty selection om
     'science-innovation',
   ];
   expect(filterConflictsByFilterValues(items, selectedValues)).toEqual([]);
+});
+
+test('visible* keeps curated Profiles only and always pins pinnedSlug even when unprofiled or filtered out', () => {
+  const people = [
+    {
+      slug: 'leo',
+      hasProfile: true as const,
+      occupationDomain: 'arts' as const,
+      regionTags: ['southern-europe' as Region],
+    },
+    {
+      slug: 'babbage',
+      occupationDomain: 'science-technology' as const,
+      regionTags: ['northern-europe' as Region],
+    },
+  ];
+  const conflicts = [
+    {
+      slug: 'ww1',
+      hasProfile: true as const,
+      regionTags: ['western-europe' as Region],
+    },
+    {
+      slug: 'minor-war',
+      regionTags: ['eastern-asia' as Region],
+    },
+  ];
+  const milestones = [
+    {
+      slug: 'printing',
+      hasProfile: true as const,
+      categoryGroup: 'science-innovation' as const,
+      regionTags: ['western-europe' as Region],
+    },
+    {
+      slug: 'unprofiled-ms',
+      categoryGroup: 'social-culture' as const,
+      regionTags: ['southern-asia' as Region],
+    },
+  ];
+
+  expect(
+    visiblePeople(people, buildActiveFilters()).map((p) => p.slug),
+  ).toEqual(['leo']);
+  expect(
+    visibleConflicts(conflicts, buildActiveFilters()).map((c) => c.slug),
+  ).toEqual(['ww1']);
+  expect(
+    visibleMilestones(milestones, buildActiveFilters()).map((m) => m.slug),
+  ).toEqual(['printing']);
+
+  // pinnedSlug surfaces an unprofiled entity even when active filters exclude it
+  const pinnedFilters = buildActiveFilters(
+    {
+      ...EMPTY_FILTER_SELECTION,
+      selectedDomains: ['arts'],
+      selectedRegions: ['southern-europe'],
+      selectedConflictsMilestonesValues: ['conflicts'],
+    },
+    'babbage',
+  );
+  expect(visiblePeople(people, pinnedFilters).map((p) => p.slug)).toEqual([
+    'leo',
+    'babbage',
+  ]);
+
+  // pinnedSlug also surfaces a filtered-out unprofiled milestone
+  const pinnedMsFilters = buildActiveFilters(
+    {
+      ...EMPTY_FILTER_SELECTION,
+      selectedConflictsMilestonesValues: ['conflicts'],
+    },
+    'unprofiled-ms',
+  );
+  expect(
+    visibleMilestones(milestones, pinnedMsFilters).map((m) => m.slug),
+  ).toEqual(['unprofiled-ms']);
 });

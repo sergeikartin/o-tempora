@@ -99,6 +99,8 @@ export default defineConfig({
         timeline: 'timeline/index.html',
         timelineRu: 'ru/timeline/index.html',
         profile: 'profile/index.html',
+        entry: 'entry/index.html',
+        entryRu: 'ru/entry/index.html',
       },
     },
   },

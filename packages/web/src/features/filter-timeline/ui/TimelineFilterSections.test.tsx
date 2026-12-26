@@ -113,20 +113,17 @@ test('toggling pills across all three groups updates selection, activeCount, ari
   });
 });
 
-test('toActiveFilters combines the current selection with fameScoreValues and optional surfacedSlugs', () => {
+test('toActiveFilters combines the current selection with an optional pinnedSlug', () => {
   const { getByLabelText, getFilters } = renderFilterSections();
-  const fameScoreValues = { people: 90, conflicts: 85, milestones: 80 };
-  const surfacedSlugs = new Set(['aristotle']);
 
   fireEvent.click(getByLabelText('Filter by Arts'));
   fireEvent.click(getByLabelText('Filter by Eastern Asia'));
   fireEvent.click(getByLabelText('Filter by Science & Innovation'));
 
-  expect(getFilters().toActiveFilters(fameScoreValues, surfacedSlugs)).toEqual({
-    fameScoreValues,
+  expect(getFilters().toActiveFilters('aristotle')).toEqual({
     selectedDomains: ['arts'],
     selectedRegions: ['eastern-asia'],
     selectedConflictsMilestonesValues: ['science-innovation'],
-    surfacedSlugs,
+    pinnedSlug: 'aristotle',
   });
 });

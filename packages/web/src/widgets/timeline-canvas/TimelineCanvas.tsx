@@ -10,21 +10,17 @@ import {
   useState,
 } from 'react';
 import {
-  ENTITY_TYPES,
-  type SelectedEntityRef,
-} from '../../features/select-timeline-entity';
-import {
   DEFAULT_VIEWPORT_START_YEAR,
-  DETAIL_DRAWER_WIDTH_PX,
+  entityPageHref,
 } from '../../shared/config';
 import { centuryBoundaryForYear } from '../../shared/lib/date';
 import {
   type ActiveFilters,
-  type EraRange,
+  ENTITY_TYPES,
+  type SelectedEntityRef,
   visibleConflicts,
   visibleMilestones,
   visiblePeople,
-  type YearSpan,
 } from '../../shared/lib/entity';
 import {
   motionDurationMs,
@@ -37,19 +33,10 @@ import type { Conflict, Milestone, Person } from '../../shared/types';
 import { LaneCaption, YearAxis, ZebraLayer } from '../../shared/ui';
 import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
 import { FocusRange } from './FocusRange';
-import { selectionFocusYears } from './focus-years';
 import { Minimap } from './Minimap';
-import {
-  computeRowAssignment,
-  mapConflicts,
-  mapMilestones,
-  mapPeople,
-} from './map-to-items';
+import { computeRowAssignment } from './map-to-items';
 import {
   buildXScale,
-  clampPixelsPerYear,
-  zoomIn as computeZoomIn,
-  zoomOut as computeZoomOut,
   type DragSample,
   FALLBACK_VIEWPORT_WIDTH_PX,
   INERTIA_MIN_SPEED_PX_PER_MS,
@@ -57,23 +44,13 @@ import {
   keyPanStepPx,
   LANE_CAPTION_GUTTER_PX,
   type LabelPinningHandle,
-  MIN_YEAR,
-  pinchCenterYear,
-  pinchPixelsPerYear,
   REFERENCE_PIXELS_PER_YEAR,
   releaseVelocityPxPerMs,
   VIEWPORT_BUFFER_RATIO,
   wheelDeltaPx,
-  wheelZoomFactor,
-  type ZoomAnimationHandle,
-  type ZoomAnimationTransform,
-  zoomAnimationDurationMs,
-  zoomAnimationGroupTransform,
-  zoomAnimationGroupTransformCss,
-  zoomedViewportYears,
 } from './options';
 import { PeopleLane } from './PeopleLane';
-import { Scrubber, type ScrubberHandle } from './Scrubber';
+import { Scrubber } from './Scrubber';
 import styles from './TimelineCanvas.module.css';
 
 // Below this much total pointer movement, a mouse-drag counts as a click
@@ -85,14 +62,9 @@ const DRAG_CLICK_SUPPRESSION_PX = 4;
 // per gesture (docs/observability.md).
 const PAN_TRACK_DEBOUNCE_MS = 500;
 
-// A wheel zoom is a stream of events with no end marker; it settles, and
-// commits pixelsPerYear once, this long after the last one.
-const WHEEL_ZOOM_SETTLE_MS = 150;
-
-// Keyboard shortcuts defer to anything that uses these keys itself: text
-// fields, selects and the Detail Level radio group.
+// Keyboard shortcuts defer to text fields and form controls.
 const KEY_OWNING_CONTROL =
-  'input, textarea, select, fieldset, [contenteditable], [role="radiogroup"], [role="radio"]';
+  'input, textarea, select, fieldset, [contenteditable]';
 
 function isKeyOwningTarget(target: EventTarget | null): boolean {
   return (
@@ -100,10 +72,20 @@ function isKeyOwningTarget(target: EventTarget | null): boolean {
   );
 }
 
-// Buckets a viewport-center year into its century (e.g. "1800s", "3rd
-// century BCE") so zoom/pan event data stays low-cardinality.
+// Buckets a viewport-center year into its century so pan event data stays low-cardinality.
 function periodBucket(year: number): string {
   return centuryBoundaryForYear(Math.round(year)).label;
+}
+
+export interface EraHighlight {
+  ref: SelectedEntityRef;
+  slug: string;
+  name: string;
+  startYear: number;
+  endYear: number;
+  isPoint: boolean;
+  dateLabel: string;
+  hasProfile: boolean;
 }
 
 interface TimelineCanvasProps {
@@ -112,18 +94,8 @@ interface TimelineCanvasProps {
   milestones: Milestone[];
   filters: ActiveFilters;
   onEntityClick: (ref: SelectedEntityRef) => void;
-  selectedEntity?: SelectedEntityRef | null;
-  selectedSpan?: YearSpan | null;
-  // Set by Entity Links and Search picks (a canvas click is already in view).
-  // App.tsx passes a fresh object each time, so re-picking the same result
-  // re-jumps.
-  panTarget?: SelectedEntityRef | null;
-  // Set by `?from=<start>&to=<end>` era jumps from Profile Pages: centers the
-  // interval at default zoom without opening a Selection.
-  panRange?: EraRange | null;
-  // Fires on user-initiated pan or zoom so callers can clear transient URL
-  // arrival parameters like `?from=&to=`.
-  onViewportInteract?: () => void;
+  eraHighlight?: EraHighlight | null;
+  onClearEra?: () => void;
 }
 
 const NO_IDS: readonly string[] = [];
@@ -134,11 +106,8 @@ export function TimelineCanvas({
   milestones,
   filters,
   onEntityClick,
-  selectedEntity = null,
-  selectedSpan = null,
-  panTarget,
-  panRange,
-  onViewportInteract,
+  eraHighlight = null,
+  onClearEra,
 }: TimelineCanvasProps) {
   const isMobileViewport = useIsMobileViewport();
   // Defer the Minimap until idle so mobile hydration can switch from the desktop
@@ -151,41 +120,15 @@ export function TimelineCanvas({
     const handle = schedule(() => setIsMinimapIdle(true));
     return () => cancel(handle);
   }, []);
+
   const scrollRef = useRef<HTMLDivElement>(null);
-  // People and Conflicts+Milestones are `position: sticky; left: 0` so each
-  // lane's vertical scrollbar stays docked to the viewport's right edge. A
-  // sticky element doesn't scroll with scrollRef, so the scroll handler mirrors
-  // scrollRef's scrollLeft onto these refs (scrollLeft works on overflow-x:
-  // hidden elements; scrollRef alone owns the horizontal gesture).
   const peopleLaneRef = useRef<HTMLElement>(null);
   const peopleLaneJumpIdRef = useRef<string | null>(null);
   const conflictsMilestonesLaneRef = useRef<HTMLElement>(null);
-  // Per-tick targets for the zoom animation's single rAF driver (zoom()): one
-  // group transform per lane/axis, not per-mark recompute (options.ts's
-  // ZoomAnimationTransform). zebraLayerRef is rendered here, so a plain ref.
-  const peopleLaneAnimRef = useRef<LabelPinningHandle>(null);
-  const conflictsMilestonesLaneAnimRef = useRef<LabelPinningHandle>(null);
-  const yearAxisMiddleAnimRef = useRef<ZoomAnimationHandle>(null);
-  const zebraLayerRef = useRef<HTMLDivElement>(null);
-  const scrubberRef = useRef<ScrubberHandle>(null);
-  // In-flight zoom animation state: the rAF handle, the pixelsPerYear being
-  // retargeted from (null when idle), and the last requested target, so a rapid
-  // double-click chains full zoom steps instead of stepping from mid-flight.
-  const zoomAnimationFrameRef = useRef<number | null>(null);
-  const zoomAnimationCurrentPixelsPerYearRef = useRef<number | null>(null);
-  const zoomAnimationTargetPixelsPerYearRef = useRef<number | null>(null);
-  useEffect(
-    () => () => {
-      if (zoomAnimationFrameRef.current !== null)
-        cancelAnimationFrame(zoomAnimationFrameRef.current);
-    },
-    [],
-  );
-  // rAF handle for a Minimap track click-to-jump's eased scroll; separate from
-  // zoomAnimationFrameRef because each needs its own cancel-on-interrupt.
+  const peopleLanePinRef = useRef<LabelPinningHandle>(null);
+  const conflictsMilestonesLanePinRef = useRef<LabelPinningHandle>(null);
+
   const panAnimationFrameRef = useRef<number | null>(null);
-  // Where the eased jump in flight is heading, so a repeated arrow key chains
-  // from the target instead of from wherever the animation is.
   const panAnimationTargetRef = useRef<number | null>(null);
   useEffect(
     () => () => {
@@ -201,9 +144,8 @@ export function TimelineCanvas({
     }
     panAnimationTargetRef.current = null;
   }, []);
-  // Drag-to-pan state: mouse-only, since touch already gets native swipe
-  // scrolling. The start position is a ref (read every pointermove, no render);
-  // isDragging is state only to toggle the pan cursor.
+
+  // Mouse drag-to-pan state (touch gets native horizontal swipe scrolling).
   const [isDragging, setIsDragging] = useState(false);
   const dragStartRef = useRef<{
     pointerX: number;
@@ -211,72 +153,23 @@ export function TimelineCanvas({
     moved: boolean;
   } | null>(null);
   const dragSamplesRef = useRef<DragSample[]>([]);
-  // Pinch-to-zoom pointer tracking, engaged once two non-mouse pointers are
-  // down on .scrollContainer (see handlePointerDown). Keyed by pointerId so
-  // either finger can lift first. pinchStartRef is the gesture's fixed
-  // reference frame, like zoom()'s domReferencePixelsPerYear/centerYear/
-  // scrollLeftStart; null when no pinch is in progress.
-  const pinchPointersRef = useRef<Map<number, { x: number; y: number }>>(
-    new Map(),
-  );
-  const pinchStartRef = useRef<{
-    distancePx: number;
-    startPixelsPerYear: number;
-    centerYear: number;
-    scrollLeftStart: number;
-    clientWidthPx: number;
-  } | null>(null);
-  // Live pixelsPerYear of the in-flight pinch (rendered through
-  // applyZoomAnimationTick); committed to state once at gesture end.
-  const pinchCurrentPixelsPerYearRef = useRef<number | null>(null);
-  // Set by endDrag after a real drag, cleared by the delegated click listener:
-  // the mouseup still fires a click that would otherwise open whatever mark is
-  // under the pointer.
   const suppressNextClickRef = useRef(false);
-  // Use the same density as the prerender so the marks match during hydration.
-  const [pixelsPerYear, setPixelsPerYear] = useState(REFERENCE_PIXELS_PER_YEAR);
-  // Set by a zoom to the viewport-center year, so the commit effect can
-  // re-center on it instead of snapping to the timeline's left edge.
-  const pendingCenterYearRef = useRef<number | null>(null);
-  // Where that year lands in the viewport on commit: the cursor's offset after a
-  // wheel zoom, null (the viewport centre) for every other zoom.
-  const pendingAnchorOffsetPxRef = useRef<number | null>(null);
-  const pixelsPerYearRef = useRef(pixelsPerYear);
-  pixelsPerYearRef.current = pixelsPerYear;
-  // In-flight wheel zoom: the frame it started from (marks stay drawn at
-  // startPixelsPerYear) and the year pinned under the cursor.
-  const wheelZoomRef = useRef<{
-    startPixelsPerYear: number;
-    currentPixelsPerYear: number;
-    anchorYear: number;
-    anchorOffsetPx: number;
-    scrollLeftStart: number;
-    clientWidthPx: number;
-    settleTimeout: number;
-  } | null>(null);
 
+  // Fixed ~1-century desktop scale (no zoom).
   const { scale, totalWidth } = useMemo(
-    () => buildXScale(pixelsPerYear),
-    [pixelsPerYear],
+    () => buildXScale(REFERENCE_PIXELS_PER_YEAR),
+    [],
   );
-  const hasSelection = selectedEntity !== null;
   const totalWidthRef = useRef(totalWidth);
   totalWidthRef.current = totalWidth;
-  // Read in the pan debounce's setTimeout callback, which fires after the
-  // render that scheduled it and would otherwise close over a stale scale.
   const scaleRef = useRef(scale);
   scaleRef.current = scale;
 
-  // State, not a scrollRef read during render (which React disallows); set on
-  // mount measurement and each zoom.
   const [viewportWidthPx, setViewportWidthPx] = useState(0);
-
-  // Drives the Year Axis's viewport-windowed ticks; follows live scroll,
-  // unlike viewportWidthPx. Seeded with the default start year's offset so the
-  // first render's Viewport Range shows the default window.
   const [scrollLeft, setScrollLeft] = useState(() =>
     Math.max(0, scale(DEFAULT_VIEWPORT_START_YEAR)),
   );
+
   const updateHorizontalFades = useCallback((currentScrollLeft: number) => {
     const container = scrollRef.current;
     if (!container) return;
@@ -295,43 +188,31 @@ export function TimelineCanvas({
         lane.dataset.hasMoreRight = hasMoreRight;
     }
   }, []);
-  // Mirrors scrollRef's scrollLeft onto the sticky lanes. The throttled scroll
-  // listener alone lags a frame, which flashes on discrete programmatic jumps
-  // (zoom re-centering, mount positioning, Minimap jumps), so every direct
-  // scrollLeft write calls this to mirror in the same synchronous step.
+
   const mirrorLaneScrollLeft = useCallback(
     (newScrollLeft: number) => {
       updateHorizontalFades(newScrollLeft);
       if (peopleLaneRef.current)
         peopleLaneRef.current.scrollLeft = newScrollLeft;
-      peopleLaneAnimRef.current?.pinLabelsToViewport(newScrollLeft);
-      conflictsMilestonesLaneAnimRef.current?.pinLabelsToViewport(
-        newScrollLeft,
-      );
+      peopleLanePinRef.current?.pinLabelsToViewport(newScrollLeft);
+      conflictsMilestonesLanePinRef.current?.pinLabelsToViewport(newScrollLeft);
       if (conflictsMilestonesLaneRef.current)
         conflictsMilestonesLaneRef.current.scrollLeft = newScrollLeft;
     },
     [updateHorizontalFades],
   );
-  // Stable identity (refs only), so effects can depend on it.
+
   const syncScrollLeft = useCallback(
     (newScrollLeft: number) => {
       const container = scrollRef.current;
       if (!container) return;
       container.scrollLeft = newScrollLeft;
-      // The browser clamps the write to the pan bounds, but a drag past an edge
-      // asks for an out-of-range value; the lanes mirror what actually applied.
       mirrorLaneScrollLeft(container.scrollLeft);
     },
     [mirrorLaneScrollLeft],
   );
-  // Skip pan analytics for programmatic positioning and zoom re-centering.
+
   const skipNextPanTrackRef = useRef(false);
-  // Last scrollLeft written by a non-user arrival (mount or `?y=` jump) so its
-  // resulting browser scroll event does not trigger `onViewportInteract`.
-  const lastProgrammaticScrollLeftRef = useRef<number | null>(null);
-  const onViewportInteractRef = useRef(onViewportInteract);
-  onViewportInteractRef.current = onViewportInteract;
   const panTrackTimeoutRef = useRef<number | null>(null);
   useEffect(() => {
     const container = scrollRef.current;
@@ -341,15 +222,6 @@ export function TimelineCanvas({
       if (skipNextPanTrackRef.current) {
         skipNextPanTrackRef.current = false;
         return;
-      }
-      if (
-        lastProgrammaticScrollLeftRef.current === null ||
-        Math.abs(
-          container.scrollLeft - lastProgrammaticScrollLeftRef.current,
-        ) >= 1
-      ) {
-        lastProgrammaticScrollLeftRef.current = null;
-        onViewportInteractRef.current?.();
       }
       if (panTrackTimeoutRef.current !== null) {
         window.clearTimeout(panTrackTimeoutRef.current);
@@ -377,10 +249,7 @@ export function TimelineCanvas({
       }
     };
   }, [mirrorLaneScrollLeft]);
-  // Keep viewportWidthPx, mirrored lane scroll, and horizontal edge fades in
-  // sync when the scroll container resizes (window resize or desktop drawer
-  // opening/closing) or when totalWidth changes (zoom).
-  // biome-ignore lint/correctness/useExhaustiveDependencies: totalWidth isn't read in the body — it's a trigger to re-derive the right fade when the scroll range changes
+
   useLayoutEffect(() => {
     const container = scrollRef.current;
     if (!container) return;
@@ -397,17 +266,16 @@ export function TimelineCanvas({
     });
     observer.observe(container);
     return () => observer.disconnect();
-  }, [totalWidth, updateHorizontalFades, mirrorLaneScrollLeft]);
+  }, [updateHorizontalFades, mirrorLaneScrollLeft]);
+
   const effectiveViewportWidthPx =
     viewportWidthPx || FALLBACK_VIEWPORT_WIDTH_PX;
   const viewportBufferPx = effectiveViewportWidthPx * VIEWPORT_BUFFER_RATIO;
   const viewportStartYear = scale.invert(scrollLeft);
-  // The heading never reads past the present, even over the trailing slack.
   const viewportEndYear = Math.min(
     scale.invert(scrollLeft + effectiveViewportWidthPx),
     scale.domain()[1] ?? Number.POSITIVE_INFINITY,
   );
-  const focusYears = selectionFocusYears(selectedSpan);
   const visibleStartYear = scale.invert(scrollLeft - viewportBufferPx);
   const visibleEndYear = scale.invert(
     scrollLeft + effectiveViewportWidthPx + viewportBufferPx,
@@ -426,51 +294,45 @@ export function TimelineCanvas({
     [milestones, filters],
   );
 
-  // Stable per Selection so the memoized lanes only re-scan their marks when
-  // the Selection actually changes.
-  const selectedPersonIds = useMemo(
+  const highlightedPersonIds = useMemo(
     () =>
-      selectedEntity?.entityType === 'person' ? [selectedEntity.id] : NO_IDS,
-    [selectedEntity],
-  );
-  const selectedEventIds = useMemo(
-    () =>
-      selectedEntity && selectedEntity.entityType !== 'person'
-        ? [selectedEntity.id]
+      eraHighlight?.ref.entityType === 'person'
+        ? [eraHighlight.ref.id]
         : NO_IDS,
-    [selectedEntity],
+    [eraHighlight],
+  );
+  const highlightedEventIds = useMemo(
+    () =>
+      eraHighlight && eraHighlight.ref.entityType !== 'person'
+        ? [eraHighlight.ref.id]
+        : NO_IDS,
+    [eraHighlight],
   );
 
-  // Each item's row, computed once against the full unfiltered datasets (stable
-  // references for the session) and shared by PeopleLane,
-  // ConflictsMilestonesLane and Minimap so they can't disagree. See
-  // map-to-items.ts's computeRowAssignment for why it can't come from the
-  // filtered sets.
   const { personRowFor, eventsRowFor } = useMemo(
     () => computeRowAssignment(people, conflicts, milestones),
     [people, conflicts, milestones],
   );
 
-  // Fame-priority row packing puts the most important rows next to the shared
-  // Year Axis: bottom of .peopleLane, top of .conflictsMilestonesLane. These
-  // effects scroll each lane to its axis-adjacent edge whenever the visible set
-  // changes. The Conflicts+Milestones edge is scrollTop 0 and only needs a
-  // reset; People's is the bottom and needs scrollHeight (known post-layout,
-  // hence useLayoutEffect for both).
-  //
-  // PeopleLane's svg height grows through a D3 transition, so scrollHeight right
-  // after commit can be the pre-transition value and leave a gap at the bottom
-  // once it settles. A ResizeObserver on the svg (.peopleLane has a fixed flex
-  // height and never resizes) re-pins on every layout change through the
-  // transition. Unavailable in jsdom; the instant pin covers that case.
-  // biome-ignore lint/correctness/useExhaustiveDependencies: filteredPeople isn't read in the body — it's a trigger to re-pin scroll whenever the visible item set changes
+  const scrollMarkToLaneCenter = useCallback((ref: SelectedEntityRef) => {
+    const laneEl =
+      ref.entityType === 'person'
+        ? peopleLaneRef.current
+        : conflictsMilestonesLaneRef.current;
+    const mark = laneEl?.querySelector(`[data-entity-id="${ref.id}"]`);
+    if (!laneEl || !mark) return;
+    if (ref.entityType === 'person') peopleLaneJumpIdRef.current = ref.id;
+    const laneRect = laneEl.getBoundingClientRect();
+    const markRect = mark.getBoundingClientRect();
+    const markTopWithinLane = markRect.top - laneRect.top + laneEl.scrollTop;
+    laneEl.scrollTop =
+      markTopWithinLane - laneEl.clientHeight / 2 + markRect.height / 2;
+  }, []);
+
+  // biome-ignore lint/correctness/useExhaustiveDependencies: filteredPeople triggers re-pinning scroll whenever the visible item set changes
   useLayoutEffect(() => {
     const el = peopleLaneRef.current;
     if (!el) return;
-    peopleLaneJumpIdRef.current = null;
-    // Drives .peopleLane's top fade (TimelineCanvas.module.css): rows above the
-    // scroll position are clipped, signalling more above. Set on the element
-    // directly because it changes on every scroll tick.
     const updateScrollAffordance = () => {
       el.dataset.hasMoreAbove = String(el.scrollTop > 1);
     };
@@ -478,7 +340,15 @@ export function TimelineCanvas({
       el.scrollTop = el.scrollHeight;
       updateScrollAffordance();
     };
-    pinToBottom();
+    if (peopleLaneJumpIdRef.current) {
+      scrollMarkToLaneCenter({
+        entityType: 'person',
+        id: peopleLaneJumpIdRef.current,
+      });
+      updateScrollAffordance();
+    } else {
+      pinToBottom();
+    }
     el.addEventListener('scroll', updateScrollAffordance, { passive: true });
     if (typeof ResizeObserver === 'undefined') {
       return () => el.removeEventListener('scroll', updateScrollAffordance);
@@ -487,8 +357,6 @@ export function TimelineCanvas({
     if (!svg) {
       return () => el.removeEventListener('scroll', updateScrollAffordance);
     }
-    // Follow the jump target while the SVG height animates. Width-only changes
-    // leave the lane's vertical scroll position alone.
     let frame = 0;
     let previousHeight: number | undefined;
     const observer = new ResizeObserver(([entry]) => {
@@ -509,15 +377,13 @@ export function TimelineCanvas({
       if (frame) cancelAnimationFrame(frame);
       el.removeEventListener('scroll', updateScrollAffordance);
     };
-  }, [filteredPeople]);
-  // biome-ignore lint/correctness/useExhaustiveDependencies: filteredConflicts/filteredMilestones aren't read in the body — they're a trigger to reset scroll whenever the visible item set changes
+  }, [filteredPeople, scrollMarkToLaneCenter]);
+
+  // biome-ignore lint/correctness/useExhaustiveDependencies: filteredConflicts/filteredMilestones trigger resetting scroll whenever the visible item set changes
   useLayoutEffect(() => {
     const el = conflictsMilestonesLaneRef.current;
     if (!el) return;
     el.scrollTop = 0;
-    // Drives .conflictsMilestonesLane's bottom fade (TimelineCanvas.module.css):
-    // rows below the visible area. Its svg height follows the visible set, so
-    // the observer catches a filter change that the scroll listener can't.
     const updateScrollAffordance = () => {
       el.dataset.hasMoreBelow = String(
         el.scrollTop + el.clientHeight < el.scrollHeight - 1,
@@ -538,42 +404,19 @@ export function TimelineCanvas({
     };
   }, [filteredConflicts, filteredMilestones]);
 
-  // 'timeline-initial-render' performance mark: when the real (not
-  // fallback-width) geometry commits. Chrome's LCP heuristic can't see SVG
-  // content, so this is the closest signal for "timeline rendered".
+  // Initial mount positioning (~1740–1860).
   const hasMarkedInitialRenderRef = useRef(false);
-  // One effect for mount and every zoom/pinch completion. pixelsPerYear is a
-  // fixed constant, so mount needs no second pass for a real value.
-  // pendingCenterYearRef tells them apart (null at mount, set by zoom/pinch):
-  // measure clientWidth once, then write viewportWidthPx, scrollLeft and the
-  // mirrored lanes with no DOM read afterward.
   useLayoutEffect(() => {
     const container = scrollRef.current;
     if (!container) return;
-    // The zoom animation's rAF loop writes transforms straight to zebraLayerRef,
-    // bypassing React; reset it here with the real scrollLeft so the commit is
-    // atomic (see PeopleLane's identical reset of its g.people).
-    if (zebraLayerRef.current) {
-      zebraLayerRef.current.style.transform = '';
-      zebraLayerRef.current.style.willChange = '';
-    }
     const clientWidthPx = container.clientWidth;
     setViewportWidthPx(clientWidthPx);
     skipNextPanTrackRef.current = true;
-    const centerYear = pendingCenterYearRef.current;
-    const anchorOffsetPx =
-      pendingAnchorOffsetPxRef.current ?? clientWidthPx / 2;
-    pendingCenterYearRef.current = null;
-    pendingAnchorOffsetPxRef.current = null;
-    const targetScrollLeft =
-      centerYear !== null
-        ? scale(centerYear) - anchorOffsetPx
-        : scale(DEFAULT_VIEWPORT_START_YEAR);
+    const targetScrollLeft = scale(DEFAULT_VIEWPORT_START_YEAR);
     const nextScrollLeft = Math.max(
       0,
       Math.min(targetScrollLeft, totalWidthRef.current - clientWidthPx),
     );
-    lastProgrammaticScrollLeftRef.current = nextScrollLeft;
     syncScrollLeft(nextScrollLeft);
     setScrollLeft(nextScrollLeft);
     if (!hasMarkedInitialRenderRef.current) {
@@ -582,110 +425,38 @@ export function TimelineCanvas({
     }
   }, [scale, syncScrollLeft]);
 
-  // Second pointerdown: capture the gesture's fixed reference frame, as zoom()
-  // does for button zoom, anchored at the pinch midpoint.
-  function handlePinchPointerDown(event: ReactPointerEvent<HTMLDivElement>) {
-    const container = scrollRef.current;
-    if (!container) return;
-    pinchPointersRef.current.set(event.pointerId, {
-      x: event.clientX,
-      y: event.clientY,
-    });
-    if (pinchPointersRef.current.size !== 2) return;
-    cancelPanAnimation();
-    beginZoomAnimation();
-    const [pointA, pointB] = Array.from(pinchPointersRef.current.values());
-    if (!pointA || !pointB) return;
-    const distancePx = Math.hypot(pointA.x - pointB.x, pointA.y - pointB.y);
-    const midpointClientX = (pointA.x + pointB.x) / 2;
-    const rect = container.getBoundingClientRect();
-    const scrollLeftStart = container.scrollLeft;
-    const clientWidthPx = container.clientWidth;
-    pinchStartRef.current = {
-      distancePx,
-      startPixelsPerYear: pixelsPerYear,
-      centerYear: pinchCenterYear(
-        scale,
-        scrollLeftStart,
-        midpointClientX - rect.left,
-      ),
-      scrollLeftStart,
-      clientWidthPx,
-    };
-  }
-
-  // Feeds the live two-point distance into applyZoomAnimationTick, the same
-  // cheap group-transform path as button zoom, so marks scale without a
-  // per-mark re-render.
-  function handlePinchPointerMove(event: ReactPointerEvent<HTMLDivElement>) {
-    if (!pinchPointersRef.current.has(event.pointerId)) return;
-    pinchPointersRef.current.set(event.pointerId, {
-      x: event.clientX,
-      y: event.clientY,
-    });
-    const start = pinchStartRef.current;
-    if (!start || pinchPointersRef.current.size !== 2) return;
-    const [pointA, pointB] = Array.from(pinchPointersRef.current.values());
-    if (!pointA || !pointB) return;
-    const currentDistancePx = Math.hypot(
-      pointA.x - pointB.x,
-      pointA.y - pointB.y,
-    );
-    const currentPixelsPerYear = pinchPixelsPerYear(
-      start.startPixelsPerYear,
-      start.distancePx,
-      currentDistancePx,
-      start.clientWidthPx,
-    );
-    pinchCurrentPixelsPerYearRef.current = currentPixelsPerYear;
-    scrubberRef.current?.setViewport(
-      ...zoomedViewportYears(
-        start.centerYear,
-        currentPixelsPerYear,
-        start.clientWidthPx,
-      ),
-    );
-    applyZoomAnimationTick(
-      zoomAnimationGroupTransform({
-        startPixelsPerYear: start.startPixelsPerYear,
-        currentPixelsPerYear,
-        minYear: MIN_YEAR,
-        centerYear: start.centerYear,
-        scrollLeftStart: start.scrollLeftStart,
-        clientWidthPx: start.clientWidthPx,
-      }),
-    );
-  }
-
-  // The second-to-last pointerup/pointercancel ends the gesture and commits
-  // once, like button zoom's tick() at t === 1. The live distance ratio commits
-  // directly, clamped by clampPixelsPerYear.
-  function endPinch(event: ReactPointerEvent<HTMLDivElement>) {
-    pinchPointersRef.current.delete(event.pointerId);
-    const start = pinchStartRef.current;
-    if (!start || pinchPointersRef.current.size >= 2) return;
-    pinchStartRef.current = null;
-    const finalPixelsPerYear =
-      pinchCurrentPixelsPerYearRef.current ?? start.startPixelsPerYear;
-    pinchCurrentPixelsPerYearRef.current = null;
-    pendingCenterYearRef.current = start.centerYear;
-    setPixelsPerYear(finalPixelsPerYear);
-    if (finalPixelsPerYear !== start.startPixelsPerYear) {
-      onViewportInteractRef.current?.();
-      trackEvent('zoom', {
-        method: 'pinch',
-        direction: finalPixelsPerYear > start.startPixelsPerYear ? 'in' : 'out',
-        period: periodBucket(start.centerYear),
-      });
-    }
-  }
-
-  function handlePointerDown(event: ReactPointerEvent<HTMLDivElement>) {
-    if (event.pointerType !== 'mouse') {
-      handlePinchPointerDown(event);
+  // Era-lens framing (`/timeline/?e=<slug>`): center horizontally on the
+  // subject's midpoint at the fixed scale, and center vertically if in People.
+  const centeredEraSlugRef = useRef<string | null>(null);
+  useEffect(() => {
+    if (!eraHighlight) {
+      centeredEraSlugRef.current = null;
+      peopleLaneJumpIdRef.current = null;
       return;
     }
-    if (event.button !== 0) return;
+    if (centeredEraSlugRef.current === eraHighlight.slug) return;
+    centeredEraSlugRef.current = eraHighlight.slug;
+
+    const container = scrollRef.current;
+    if (!container) return;
+    const width = container.clientWidth || FALLBACK_VIEWPORT_WIDTH_PX;
+    const centerYear = (eraHighlight.startYear + eraHighlight.endYear) / 2;
+    const maxScrollLeft = Math.max(totalWidthRef.current - width, 0);
+    const target = Math.min(
+      Math.max(scale(centerYear) - width / 2, 0),
+      maxScrollLeft,
+    );
+    skipNextPanTrackRef.current = true;
+    syncScrollLeft(target);
+    setScrollLeft(target);
+
+    if (eraHighlight.ref.entityType === 'person') {
+      scrollMarkToLaneCenter(eraHighlight.ref);
+    }
+  }, [eraHighlight, scale, syncScrollLeft, scrollMarkToLaneCenter]);
+
+  function handlePointerDown(event: ReactPointerEvent<HTMLDivElement>) {
+    if (event.pointerType !== 'mouse' || event.button !== 0) return;
     const container = scrollRef.current;
     if (!container) return;
     cancelPanAnimation();
@@ -695,40 +466,29 @@ export function TimelineCanvas({
       moved: false,
     };
     dragSamplesRef.current = [{ timeMs: event.timeStamp, x: event.clientX }];
-    // Best-effort: keeps the drag alive if the pointer leaves the container.
-    // jsdom lacks it and browsers can throw NotFoundError for an inactive
-    // pointerId; the drag itself uses dragStartRef, so failures are swallowed.
     try {
       container.setPointerCapture?.(event.pointerId);
     } catch {
-      // no-op — see comment above
+      // no-op — jsdom lacks pointer capture
     }
     setIsDragging(true);
   }
 
   function handlePointerMove(event: ReactPointerEvent<HTMLDivElement>) {
-    if (event.pointerType !== 'mouse') {
-      handlePinchPointerMove(event);
-      return;
-    }
+    if (event.pointerType !== 'mouse') return;
     const drag = dragStartRef.current;
     const container = scrollRef.current;
     if (!drag || !container) return;
     const totalOffset = event.clientX - drag.pointerX;
     if (Math.abs(totalOffset) > DRAG_CLICK_SUPPRESSION_PX) {
       drag.moved = true;
-      lastProgrammaticScrollLeftRef.current = null;
-      onViewportInteractRef.current?.();
     }
     dragSamplesRef.current.push({ timeMs: event.timeStamp, x: event.clientX });
     syncScrollLeft(drag.scrollLeft - totalOffset);
   }
 
   function endDrag(event: ReactPointerEvent<HTMLDivElement>) {
-    if (event.pointerType !== 'mouse') {
-      endPinch(event);
-      return;
-    }
+    if (event.pointerType !== 'mouse') return;
     const drag = dragStartRef.current;
     if (!drag) return;
     dragStartRef.current = null;
@@ -736,7 +496,7 @@ export function TimelineCanvas({
     try {
       scrollRef.current?.releasePointerCapture?.(event.pointerId);
     } catch {
-      // no-op — see handlePointerDown's comment
+      // no-op
     }
     setIsDragging(false);
     if (drag.moved && event.type === 'pointerup') {
@@ -747,9 +507,6 @@ export function TimelineCanvas({
     dragSamplesRef.current = [];
   }
 
-  // Keeps a released drag coasting, decaying to a stop or to the pan bounds,
-  // whichever comes first. Skipped under prefers-reduced-motion. The scroll
-  // velocity is in px/ms, positive toward later years.
   function startInertia(initialVelocityPxPerMs: number) {
     const container = scrollRef.current;
     if (!container || prefersReducedMotion()) return;
@@ -784,20 +541,13 @@ export function TimelineCanvas({
   }
 
   function handleScrollLeftChange(newScrollLeft: number) {
-    lastProgrammaticScrollLeftRef.current = null;
-    onViewportInteractRef.current?.();
     cancelPanAnimation();
     syncScrollLeft(newScrollLeft);
   }
 
-  // Minimap's track click-to-jump is one discrete target with no pointer to
-  // track, so it eases toward it (rAF + d3 interpolation, like zoom but for
-  // scrollLeft) instead of snapping.
   function handleTrackJump(targetScrollLeft: number) {
     const container = scrollRef.current;
     if (!container) return;
-    lastProgrammaticScrollLeftRef.current = null;
-    onViewportInteractRef.current?.();
     cancelPanAnimation();
     panAnimationTargetRef.current = targetScrollLeft;
     const startScrollLeft = container.scrollLeft;
@@ -853,77 +603,7 @@ export function TimelineCanvas({
     if (target !== null) handleTrackJump(target);
   }
 
-  // Each lane also scrolls vertically on its own, so a mark away from the
-  // fame-priority default position can land outside the viewport. Rather than
-  // duplicate each lane's row layout math, find the rendered mark by the
-  // data-entity-id attribute the click listener reads and scroll it to the
-  // lane's vertical center from its real geometry.
-  function scrollMarkToLaneCenter(ref: SelectedEntityRef) {
-    const laneEl =
-      ref.entityType === 'person'
-        ? peopleLaneRef.current
-        : conflictsMilestonesLaneRef.current;
-    const mark = laneEl?.querySelector(`[data-entity-id="${ref.id}"]`);
-    if (!laneEl || !mark) return;
-    if (ref.entityType === 'person') peopleLaneJumpIdRef.current = ref.id;
-    const laneRect = laneEl.getBoundingClientRect();
-    const markRect = mark.getBoundingClientRect();
-    const markTopWithinLane = markRect.top - laneRect.top + laneEl.scrollTop;
-    laneEl.scrollTop =
-      markTopWithinLane - laneEl.clientHeight / 2 + markRect.height / 2;
-  }
-
-  // Entity Links, Search picks, and Connections pan to center the entity at
-  // the current/default zoom (no zoom-to-fit), reusing the eased scroll above,
-  // on the midpoint of its start/end (the map* functions already resolve the
-  // "still alive"/zero-width cases as the lanes render them).
-  //
-  // biome-ignore lint/correctness/useExhaustiveDependencies: only panTarget should retrigger a jump — handleTrackJump/scale/people/conflicts/milestones are unmemoized and change every render, so including them would refire this on every render once a jump target is set, fighting the user's next pan/zoom
-  useEffect(() => {
-    if (!panTarget) return;
-    const container = scrollRef.current;
-    if (!container) return;
-    let centerYear: number | null = null;
-    if (panTarget.entityType === 'person') {
-      const item = mapPeople(people).find((p) => p.id === panTarget.id);
-      if (item) centerYear = (item.startYear + item.endYear) / 2;
-    } else if (panTarget.entityType === 'conflict') {
-      const item = mapConflicts(conflicts).find((c) => c.id === panTarget.id);
-      if (item) centerYear = (item.startYear + item.endYear) / 2;
-    } else {
-      const item = mapMilestones(milestones).find((m) => m.id === panTarget.id);
-      if (item) centerYear = (item.startYear + item.endYear) / 2;
-    }
-    if (centerYear === null) return;
-    handleTrackJump(scale(centerYear) - container.clientWidth / 2);
-
-    scrollMarkToLaneCenter(panTarget);
-  }, [panTarget]);
-
-  // Era-jump arrival (`?from=<start>&to=<end>`): keep default zoom and center
-  // horizontally on the interval's midpoint without triggering user-interaction
-  // callbacks.
-  // biome-ignore lint/correctness/useExhaustiveDependencies: only panRange should retrigger an era jump
-  useEffect(() => {
-    if (!panRange) return;
-    const container = scrollRef.current;
-    if (!container) return;
-    const width = container.clientWidth || FALLBACK_VIEWPORT_WIDTH_PX;
-    const centerYear = (panRange.from + panRange.to) / 2;
-    const maxScrollLeft = Math.max(totalWidthRef.current - width, 0);
-    const target = Math.min(
-      Math.max(scale(centerYear) - width / 2, 0),
-      maxScrollLeft,
-    );
-    skipNextPanTrackRef.current = true;
-    lastProgrammaticScrollLeftRef.current = target;
-    syncScrollLeft(target);
-    setScrollLeft(target);
-  }, [panRange]);
-
-  // One delegated click listener for every mark in all three lanes, keyed off
-  // the data-entity-id/data-entity-type attributes each lane sets; it composes
-  // with the drag-to-pan handlers on this container.
+  // Delegated click listener across all three lanes.
   useEffect(() => {
     const container = scrollRef.current;
     if (!container) return;
@@ -933,8 +613,6 @@ export function TimelineCanvas({
         suppressNextClickRef.current = false;
         return;
       }
-      // Pointer capture retargets the click to the scroll container. Hit-test the
-      // release coordinates to recover the underlying mark.
       const hit =
         document.elementFromPoint?.(event.clientX, event.clientY) ??
         event.target;
@@ -943,9 +621,6 @@ export function TimelineCanvas({
       if (!mark) return;
       const id = mark.getAttribute('data-entity-id');
       const entityTypeAttr = mark.getAttribute('data-entity-type');
-      // Validated against the EntityType union rather than cast, so a stray
-      // data-entity-id element fails closed instead of being treated as a milestone
-      // (App.tsx's lookup fallthrough).
       const entityType = ENTITY_TYPES.find(
         (candidate) => candidate === entityTypeAttr,
       );
@@ -956,256 +631,6 @@ export function TimelineCanvas({
     container.addEventListener('click', handleClick);
     return () => container.removeEventListener('click', handleClick);
   }, [onEntityClick]);
-
-  // Called once at the start of a button-zoom or pinch gesture: promotes every
-  // animated surface to its own compositor layer before the first transform
-  // write (see ZoomAnimationHandle). Idempotent, so a mid-gesture retarget can
-  // call it again.
-  function beginZoomAnimation() {
-    peopleLaneAnimRef.current?.beginZoomAnimation?.();
-    conflictsMilestonesLaneAnimRef.current?.beginZoomAnimation?.();
-    yearAxisMiddleAnimRef.current?.beginZoomAnimation?.();
-    if (zebraLayerRef.current) {
-      zebraLayerRef.current.style.willChange = 'transform';
-    }
-  }
-
-  // Writes one tick's ZoomAnimationTransform to every animated surface. The
-  // single rAF driver in zoom() calls it every frame, so no surface can lag or
-  // desync when interrupted.
-  function applyZoomAnimationTick(transform: ZoomAnimationTransform) {
-    peopleLaneAnimRef.current?.applyZoomTransform(transform);
-    conflictsMilestonesLaneAnimRef.current?.applyZoomTransform(transform);
-    yearAxisMiddleAnimRef.current?.applyZoomTransform(transform);
-    if (zebraLayerRef.current) {
-      zebraLayerRef.current.style.transform =
-        zoomAnimationGroupTransformCss(transform);
-    }
-  }
-
-  // Transform the drawn marks during zoom. Recomputing their layout each frame
-  // exceeds the frame budget.
-  function zoom(
-    step: (currentPixelsPerYear: number, viewportWidthPx: number) => number,
-    direction: 'in' | 'out',
-    method: 'button' | 'key' = 'button',
-  ) {
-    const container = scrollRef.current;
-    if (!container) {
-      setPixelsPerYear((current) => step(current, 0));
-      return;
-    }
-    cancelPanAnimation();
-    abandonWheelZoom();
-    beginZoomAnimation();
-    const clientWidthPx = container.clientWidth;
-    // Read once before any frame: real scrollLeft is held fixed for the whole
-    // gesture (folded into the transform's tx), so this stays valid across
-    // retargeting clicks.
-    const scrollLeftStart = container.scrollLeft;
-    const centerYear = scale.invert(scrollLeftStart + clientWidthPx / 2);
-    lastProgrammaticScrollLeftRef.current = null;
-    onViewportInteractRef.current?.();
-    // Zoom re-centers on the starting year (pendingCenterYearRef commit), so
-    // this pre-zoom center is the right bucket for the whole gesture.
-    trackEvent('zoom', {
-      method,
-      direction,
-      period: periodBucket(centerYear),
-    });
-    // The DOM stays drawn at the last committed pixelsPerYear mid-gesture, so
-    // it is the fixed reference for every tick's transform.
-    const domReferencePixelsPerYear = pixelsPerYear;
-    // A click retargets from wherever the animation is (or committed state when
-    // idle). The target chains off the last requested target, so a rapid
-    // double-click compounds two full zoom steps.
-    const interpolateFromPixelsPerYear =
-      zoomAnimationCurrentPixelsPerYearRef.current ?? domReferencePixelsPerYear;
-    const targetPixelsPerYear = step(
-      zoomAnimationTargetPixelsPerYearRef.current ?? domReferencePixelsPerYear,
-      clientWidthPx,
-    );
-    zoomAnimationTargetPixelsPerYearRef.current = targetPixelsPerYear;
-
-    setViewportWidthPx(clientWidthPx);
-
-    if (zoomAnimationFrameRef.current !== null) {
-      cancelAnimationFrame(zoomAnimationFrameRef.current);
-      zoomAnimationFrameRef.current = null;
-    }
-
-    // Scales the --motion-duration-base token, so the animation collapses to
-    // near-zero under prefers-reduced-motion like all other motion.
-    const durationMs = zoomAnimationDurationMs(
-      motionDurationMs('--motion-duration-base'),
-    );
-    const interpolatePixelsPerYear = d3.interpolateNumber(
-      interpolateFromPixelsPerYear,
-      targetPixelsPerYear,
-    );
-    let startTimeMs: number | null = null;
-
-    function tick(nowMs: number) {
-      if (startTimeMs === null) startTimeMs = nowMs;
-      const elapsedMs = nowMs - startTimeMs;
-      const t = durationMs <= 0 ? 1 : Math.min(1, elapsedMs / durationMs);
-      const currentPixelsPerYear = interpolatePixelsPerYear(
-        d3.easeCubicInOut(t),
-      );
-      zoomAnimationCurrentPixelsPerYearRef.current = currentPixelsPerYear;
-      scrubberRef.current?.setViewport(
-        ...zoomedViewportYears(centerYear, currentPixelsPerYear, clientWidthPx),
-      );
-      applyZoomAnimationTick(
-        zoomAnimationGroupTransform({
-          startPixelsPerYear: domReferencePixelsPerYear,
-          currentPixelsPerYear,
-          minYear: MIN_YEAR,
-          centerYear,
-          scrollLeftStart,
-          clientWidthPx,
-        }),
-      );
-
-      if (t < 1) {
-        zoomAnimationFrameRef.current = requestAnimationFrame(tick);
-        return;
-      }
-
-      zoomAnimationFrameRef.current = null;
-      zoomAnimationCurrentPixelsPerYearRef.current = null;
-      zoomAnimationTargetPixelsPerYearRef.current = null;
-      // The commit: real state changes once here, deferred to the
-      // pixelsPerYear-keyed useLayoutEffect, which sets scrollLeft once the new
-      // xScale lands. Each lane/axis resets its transform in that same commit, so
-      // this needn't reset the tick writes.
-      pendingCenterYearRef.current = centerYear;
-      setPixelsPerYear(targetPixelsPerYear);
-    }
-
-    zoomAnimationFrameRef.current = requestAnimationFrame(tick);
-  }
-
-  function abandonWheelZoom() {
-    const gesture = wheelZoomRef.current;
-    if (!gesture) return;
-    window.clearTimeout(gesture.settleTimeout);
-    wheelZoomRef.current = null;
-  }
-
-  // The wheel-zoom gesture ended: commit pixelsPerYear once, anchored so the
-  // year under the cursor stays under it (pending refs → the commit layout
-  // effect). A zoom that ended where it began only has the transform to undo.
-  function settleWheelZoom() {
-    const gesture = wheelZoomRef.current;
-    wheelZoomRef.current = null;
-    if (!gesture) return;
-    if (gesture.currentPixelsPerYear === gesture.startPixelsPerYear) {
-      applyZoomAnimationTick({ tx: 0, sx: 1 });
-      return;
-    }
-    pendingCenterYearRef.current = gesture.anchorYear;
-    pendingAnchorOffsetPxRef.current = gesture.anchorOffsetPx;
-    setPixelsPerYear(gesture.currentPixelsPerYear);
-    trackEvent('zoom', {
-      method: 'wheel',
-      direction:
-        gesture.currentPixelsPerYear > gesture.startPixelsPerYear
-          ? 'in'
-          : 'out',
-      period: periodBucket(gesture.anchorYear),
-    });
-  }
-
-  // Ctrl/Cmd+wheel and trackpad pinch (which browsers report as ctrl+wheel).
-  // Same transform path as button zoom and touch pinch: marks stay drawn at the
-  // starting pixelsPerYear while one group transform tracks the live value.
-  function handleWheelZoom(event: WheelEvent, container: HTMLDivElement) {
-    if (
-      zoomAnimationFrameRef.current !== null ||
-      pinchStartRef.current ||
-      dragStartRef.current
-    )
-      return;
-    const clientWidthPx = container.clientWidth;
-    const factor = wheelZoomFactor(
-      wheelDeltaPx(event.deltaY, event.deltaMode, clientWidthPx),
-    );
-    let gesture = wheelZoomRef.current;
-    const currentPixelsPerYear = clampPixelsPerYear(
-      (gesture?.currentPixelsPerYear ?? pixelsPerYearRef.current) * factor,
-      clientWidthPx,
-    );
-    if (!gesture) {
-      if (currentPixelsPerYear === pixelsPerYearRef.current) return;
-      lastProgrammaticScrollLeftRef.current = null;
-      onViewportInteractRef.current?.();
-      cancelPanAnimation();
-      beginZoomAnimation();
-      const anchorOffsetPx =
-        event.clientX - container.getBoundingClientRect().left;
-      const scrollLeftStart = container.scrollLeft;
-      gesture = {
-        startPixelsPerYear: pixelsPerYearRef.current,
-        currentPixelsPerYear,
-        anchorYear: scaleRef.current.invert(scrollLeftStart + anchorOffsetPx),
-        anchorOffsetPx,
-        scrollLeftStart,
-        clientWidthPx,
-        settleTimeout: 0,
-      };
-      wheelZoomRef.current = gesture;
-    }
-    gesture.currentPixelsPerYear = currentPixelsPerYear;
-    window.clearTimeout(gesture.settleTimeout);
-    gesture.settleTimeout = window.setTimeout(
-      settleWheelZoom,
-      WHEEL_ZOOM_SETTLE_MS,
-    );
-    scrubberRef.current?.setViewport(
-      ...zoomedViewportYears(
-        gesture.anchorYear,
-        currentPixelsPerYear,
-        clientWidthPx,
-        gesture.anchorOffsetPx,
-      ),
-    );
-    applyZoomAnimationTick(
-      zoomAnimationGroupTransform({
-        startPixelsPerYear: gesture.startPixelsPerYear,
-        currentPixelsPerYear,
-        minYear: MIN_YEAR,
-        centerYear: gesture.anchorYear,
-        scrollLeftStart: gesture.scrollLeftStart,
-        clientWidthPx,
-        anchorOffsetPx: gesture.anchorOffsetPx,
-      }),
-    );
-  }
-
-  // Wheel input over the timeline. Ctrl/Cmd zooms under the cursor (and keeps
-  // the browser from zooming the page). Shift+wheel pans. A plain wheel is left
-  // alone so the lane under the cursor scrolls its rows, and so is a native
-  // horizontal wheel/trackpad swipe, which already scrolls this container with
-  // the platform's own momentum.
-  function handleWheel(event: WheelEvent) {
-    const container = scrollRef.current;
-    if (!container) return;
-    if (event.ctrlKey || event.metaKey) {
-      event.preventDefault();
-      handleWheelZoom(event, container);
-      return;
-    }
-    if (!event.shiftKey) return;
-    event.preventDefault();
-    if (wheelZoomRef.current) return;
-    const delta =
-      Math.abs(event.deltaX) > Math.abs(event.deltaY)
-        ? event.deltaX
-        : event.deltaY;
-    cancelPanAnimation();
-    panBy(wheelDeltaPx(delta, event.deltaMode, container.clientWidth));
-  }
 
   function clampedScrollLeft(target: number): number {
     const container = scrollRef.current;
@@ -1219,14 +644,24 @@ export function TimelineCanvas({
   function panBy(deltaPx: number) {
     const container = scrollRef.current;
     if (!container) return;
-    lastProgrammaticScrollLeftRef.current = null;
-    onViewportInteractRef.current?.();
     syncScrollLeft(clampedScrollLeft(container.scrollLeft + deltaPx));
   }
 
-  // ←/→ pan by a tenth of the viewport (half with Shift), eased like a track
-  // jump; a held key moves directly so the repeats don't restart the easing.
-  // +/-/= zoom about the viewport centre, as the buttons do.
+  // Shift+wheel pans horizontally; plain wheel scrolls lane rows vertically.
+  function handleWheel(event: WheelEvent) {
+    const container = scrollRef.current;
+    if (!container) return;
+    if (!event.shiftKey || event.ctrlKey || event.metaKey) return;
+    event.preventDefault();
+    const delta =
+      Math.abs(event.deltaX) > Math.abs(event.deltaY)
+        ? event.deltaX
+        : event.deltaY;
+    cancelPanAnimation();
+    panBy(wheelDeltaPx(delta, event.deltaMode, container.clientWidth));
+  }
+
+  // ←/→ pan by a tenth of the viewport (half with Shift).
   function handleKeyDown(event: KeyboardEvent) {
     const container = scrollRef.current;
     if (!container || event.defaultPrevented) return;
@@ -1247,18 +682,9 @@ export function TimelineCanvas({
       } else {
         handleTrackJump(target);
       }
-    } else if (event.key === '+' || event.key === '=') {
-      event.preventDefault();
-      zoom(computeZoomIn, 'in', 'key');
-    } else if (event.key === '-' || event.key === '_') {
-      event.preventDefault();
-      zoom(computeZoomOut, 'out', 'key');
     }
   }
 
-  // Stable listeners that call the latest handlers, which close over this
-  // render's state. wheel must be a native non-passive listener: React's
-  // onWheel is passive, so it could not prevent the page zoom.
   const navigationHandlersRef = useRef({
     wheel: handleWheel,
     keyDown: handleKeyDown,
@@ -1279,39 +705,66 @@ export function TimelineCanvas({
     return () => {
       container.removeEventListener('wheel', onWheel);
       document.removeEventListener('keydown', onKeyDown);
-      const gesture = wheelZoomRef.current;
-      if (gesture) window.clearTimeout(gesture.settleTimeout);
     };
   }, []);
 
+  const eraStartX = eraHighlight ? scale(eraHighlight.startYear) : 0;
+  const eraEndX = eraHighlight ? scale(eraHighlight.endYear) : 0;
+
   return (
     <div
-      className={
-        hasSelection
-          ? `${styles.wrapper} ${styles.wrapperDrawerOpen}`
-          : styles.wrapper
-      }
-      data-drawer-open={hasSelection ? 'true' : undefined}
+      className={styles.wrapper}
       style={
         {
           '--lane-caption-gutter': `${LANE_CAPTION_GUTTER_PX}px`,
-          '--detail-drawer-width': `${DETAIL_DRAWER_WIDTH_PX}px`,
         } as CSSProperties
       }
     >
-      <FocusRange
-        startApproximate={focusYears?.startApproximate}
-        endApproximate={focusYears?.endApproximate}
-        startYear={focusYears?.startYear ?? viewportStartYear}
-        endYear={focusYears?.endYear ?? viewportEndYear}
-      />
+      <div className={styles.headerStrip}>
+        <FocusRange startYear={viewportStartYear} endYear={viewportEndYear} />
+        {eraHighlight && (
+          <aside
+            className={styles.eraBanner}
+            aria-label={m.eraBannerAriaLabel()}
+            data-era-banner
+          >
+            <span className={styles.eraBannerLabel}>
+              {eraHighlight.isPoint
+                ? m.eraBannerPoint({
+                    name: eraHighlight.name,
+                    date: eraHighlight.dateLabel,
+                  })
+                : m.eraBannerPeriod({ name: eraHighlight.name })}
+            </span>
+            <a
+              className={styles.eraBannerLink}
+              href={entityPageHref({
+                slug: eraHighlight.slug,
+                hasProfile: eraHighlight.hasProfile ? true : undefined,
+              })}
+            >
+              {eraHighlight.hasProfile
+                ? m.eraBannerBackProfile()
+                : m.eraBannerBackOverview()}
+            </a>
+            {onClearEra && (
+              <button
+                type="button"
+                className={styles.eraBannerClear}
+                onClick={onClearEra}
+              >
+                {m.eraBannerClear()}
+              </button>
+            )}
+          </aside>
+        )}
+      </div>
+
       {/* The slot is in the prerender too and hidden by CSS above the mobile
-          breakpoint, so the Scrubber's mount (after hydration, which assumes
-          desktop) doesn't shift the layout. */}
+          breakpoint, so the Scrubber's mount doesn't shift the layout. */}
       <div className={styles.scrubberSlot}>
         {isMobileViewport && (
           <Scrubber
-            ref={scrubberRef}
             viewportStartYear={viewportStartYear}
             viewportEndYear={viewportEndYear}
             onCenterYearChange={handleScrubberCenterYearChange}
@@ -1319,22 +772,7 @@ export function TimelineCanvas({
           />
         )}
       </div>
-      <div className={styles.zoomControls}>
-        <button
-          type="button"
-          onClick={() => zoom(computeZoomIn, 'in')}
-          aria-label={m.zoomInAriaLabel()}
-        >
-          +
-        </button>
-        <button
-          type="button"
-          onClick={() => zoom(computeZoomOut, 'out')}
-          aria-label={m.zoomOutAriaLabel()}
-        >
-          −
-        </button>
-      </div>
+
       <div
         ref={scrollRef}
         className={
@@ -1347,7 +785,43 @@ export function TimelineCanvas({
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
       >
-        <ZebraLayer ref={zebraLayerRef} xScale={scale} />
+        <ZebraLayer xScale={scale} />
+        {eraHighlight && (
+          <div
+            className={styles.eraOverlay}
+            style={{ width: totalWidth }}
+            aria-hidden="true"
+          >
+            {eraHighlight.isPoint ? (
+              <div
+                className={styles.eraPointLine}
+                data-era-highlight="point"
+                style={{ left: eraStartX }}
+              />
+            ) : (
+              <>
+                <div
+                  className={styles.eraBand}
+                  data-era-highlight="band"
+                  style={{
+                    left: eraStartX,
+                    width: Math.max(2, eraEndX - eraStartX),
+                  }}
+                />
+                <div
+                  className={styles.eraBound}
+                  data-era-bound="start"
+                  style={{ left: eraStartX }}
+                />
+                <div
+                  className={styles.eraBound}
+                  data-era-bound="end"
+                  style={{ left: eraEndX }}
+                />
+              </>
+            )}
+          </div>
+        )}
         <section
           ref={peopleLaneRef}
           className={styles.peopleLane}
@@ -1357,16 +831,15 @@ export function TimelineCanvas({
         >
           <LaneCaption label={m.peopleHeading()} positioning="sticky" />
           <PeopleLane
-            ref={peopleLaneAnimRef}
+            ref={peopleLanePinRef}
             people={filteredPeople}
             xScale={scale}
             personRowFor={personRowFor}
-            selectedIds={selectedPersonIds}
+            selectedIds={highlightedPersonIds}
           />
         </section>
         <div className={styles.yearAxis} style={{ width: totalWidth }}>
           <YearAxis
-            ref={yearAxisMiddleAnimRef}
             xScale={scale}
             visibleStartYear={visibleStartYear}
             visibleEndYear={visibleEndYear}
@@ -1384,12 +857,12 @@ export function TimelineCanvas({
             positioning="sticky"
           />
           <ConflictsMilestonesLane
-            ref={conflictsMilestonesLaneAnimRef}
+            ref={conflictsMilestonesLanePinRef}
             conflicts={filteredConflicts}
             milestones={filteredMilestones}
             xScale={scale}
             eventsRowFor={eventsRowFor}
-            selectedIds={selectedEventIds}
+            selectedIds={highlightedEventIds}
           />
         </section>
       </div>

@@ -1,5 +1,4 @@
 import { use, useCallback, useEffect, useMemo, useState } from 'react';
-import type { DetailLevelId } from '../shared/config';
 import { logError } from '../shared/lib/log-error';
 import { getLocale } from '../shared/paraglide/runtime.js';
 import type { Conflict, MarkDataset, Milestone, Person } from '../shared/types';
@@ -302,23 +301,18 @@ export function createMemoryDatasetLoader(
 
 export const defaultDatasetLoader = createViteDatasetLoader();
 
-const EXTENDED_LEVEL_IDS: DetailLevelId[] = ['specialized', 'deep-cut'];
-
 export interface UseLocaleDatasetsOptions {
-  // Load the extended tier immediately on mount (used by Profile Pages).
+  // Load the extended tier immediately on mount (used by Profile & Overview Pages).
   eagerExtended?: boolean;
 }
 
 export interface LocaleDatasetsResult {
   datasets: LocaleDatasets;
   extendedStatus: ExtendedDatasetStatus;
-  loadingLevelIds: DetailLevelId[];
-  requestLevel: (levelId: DetailLevelId) => void;
   requestExtended: () => void;
 }
 
 // Chunk membership controls delivery (`core` eager, `extended` idle/on-demand).
-// The Fame Score filter alone controls visibility.
 export function useLocaleDatasets(
   loader: DatasetLoader = defaultDatasetLoader,
   options: UseLocaleDatasetsOptions = {},
@@ -350,15 +344,6 @@ export function useLocaleDatasets(
     loader.requestExtended();
   }, [loader]);
 
-  const requestLevel = useCallback(
-    (levelId: DetailLevelId) => {
-      if (levelId === 'specialized' || levelId === 'deep-cut') {
-        loader.requestExtended();
-      }
-    },
-    [loader],
-  );
-
   const extended =
     extendedState?.loader === loader ? extendedState.value : null;
 
@@ -370,14 +355,9 @@ export function useLocaleDatasets(
   const extendedStatus: ExtendedDatasetStatus =
     extended === null ? 'loading' : extended === 'failed' ? 'failed' : 'ready';
 
-  const loadingLevelIds: DetailLevelId[] =
-    extended === null ? EXTENDED_LEVEL_IDS : [];
-
   return {
     datasets,
     extendedStatus,
-    loadingLevelIds,
-    requestLevel,
     requestExtended,
   };
 }

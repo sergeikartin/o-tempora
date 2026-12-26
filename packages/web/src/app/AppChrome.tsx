@@ -8,13 +8,8 @@ import {
 } from 'react';
 import { trackEvent } from '../shared/lib/track-event';
 
-// Both paint nothing until opened; lazy-loading keeps their code out of the
+// Paints nothing until opened; lazy-loading keeps its code out of the
 // bundle that must parse and execute before the initial paint.
-const AboutPanel = lazy(() =>
-  import('../widgets/about-panel').then((mod) => ({
-    default: mod.AboutPanel,
-  })),
-);
 const HelpPanel = lazy(() =>
   import('../widgets/help-panel').then((mod) => ({
     default: mod.HelpPanel,
@@ -25,11 +20,9 @@ export interface AppChromeProps {
   children: (openHelp: () => void) => ReactNode;
 }
 
-// Shared Help/About modal state and '?' keyboard shortcut across the Timeline
-// and Profile Page entry points.
+// Combined Help & About modal state and '?' keyboard shortcut on the Global Timeline.
 export function AppChrome({ children }: AppChromeProps) {
   const [isHelpOpen, setIsHelpOpen] = useState(false);
-  const [isAboutOpen, setIsAboutOpen] = useState(false);
 
   const openHelp = useCallback(() => {
     setIsHelpOpen(true);
@@ -60,21 +53,7 @@ export function AppChrome({ children }: AppChromeProps) {
       {children(openHelp)}
       <Suspense fallback={null}>
         {isHelpOpen && (
-          <HelpPanel
-            isOpen={isHelpOpen}
-            onClose={() => setIsHelpOpen(false)}
-            onOpenAbout={() => {
-              setIsHelpOpen(false);
-              setIsAboutOpen(true);
-              trackEvent('about_open');
-            }}
-          />
-        )}
-        {isAboutOpen && (
-          <AboutPanel
-            isOpen={isAboutOpen}
-            onClose={() => setIsAboutOpen(false)}
-          />
+          <HelpPanel isOpen={isHelpOpen} onClose={() => setIsHelpOpen(false)} />
         )}
       </Suspense>
     </>

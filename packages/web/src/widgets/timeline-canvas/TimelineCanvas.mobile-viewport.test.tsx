@@ -6,11 +6,6 @@ import { TimelineCanvas } from './TimelineCanvas';
 
 afterEach(cleanup);
 
-// A separate file (not tests inside TimelineCanvas.test.tsx) so mocking
-// window.matchMedia here — needed to force useIsMobileViewport() true —
-// can't leak into that file's many tests, which all rely on the default
-// (unmocked, desktop) path. Mirrors TimelineCanvas.reduced-motion.test.tsx's
-// same isolation rationale for its own matchMedia mock.
 let mobileMatches = false;
 
 function mockMatchMedia() {
@@ -30,22 +25,19 @@ function mockMatchMedia() {
 
 const aristotle: Person = {
   id: 'Q868',
-  slug: 'Q868',
+  slug: 'aristotle',
   name: 'Aristotle',
   lifespan: { start: { year: -383 }, end: { year: -321 } },
   occupationDomain: 'humanities',
   regionTags: [],
-  fameScore: 317,
+  fameScore: 95,
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
+  hasProfile: true,
 };
 
-const defaultFilters = buildActiveFilters({
-  people: 90,
-  conflicts: 100,
-  milestones: 200,
-});
+const defaultFilters = buildActiveFilters();
 
-test('below the mobile breakpoint, Minimap does not render', () => {
+test('below the mobile breakpoint, Minimap does not render and Scrubber renders', () => {
   mobileMatches = true;
   mockMatchMedia();
   const { queryByTestId } = render(
@@ -62,10 +54,10 @@ test('below the mobile breakpoint, Minimap does not render', () => {
   expect(queryByTestId('scrubber-track')).not.toBeNull();
 });
 
-test('above the mobile breakpoint, Minimap renders', async () => {
+test('above the mobile breakpoint, Minimap renders and Scrubber does not', async () => {
   mobileMatches = false;
   mockMatchMedia();
-  const { findByTestId } = render(
+  const { findByTestId, queryByTestId } = render(
     <TimelineCanvas
       people={[aristotle]}
       conflicts={[]}
@@ -76,20 +68,5 @@ test('above the mobile breakpoint, Minimap renders', async () => {
   );
 
   expect(await findByTestId('minimap-track')).not.toBeNull();
-});
-
-test('above the mobile breakpoint, the Scrubber does not render', () => {
-  mobileMatches = false;
-  mockMatchMedia();
-  const { queryByTestId } = render(
-    <TimelineCanvas
-      people={[aristotle]}
-      conflicts={[]}
-      milestones={[]}
-      filters={defaultFilters}
-      onEntityClick={() => {}}
-    />,
-  );
-
   expect(queryByTestId('scrubber-track')).toBeNull();
 });

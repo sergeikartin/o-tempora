@@ -17,6 +17,14 @@
     background-color var(--motion-duration-fast) var(--motion-easing);
 }
 
+.inputProminent {
+  min-height: 46px;
+  padding: 10px 16px;
+  font-size: 15px;
+  border-radius: var(--radius-md);
+  border-color: var(--color-border-strong);
+}
+
 .input::placeholder {
   color: var(--color-text-secondary);
 }
@@ -36,7 +44,7 @@
   top: calc(100% + 4px);
   left: 0;
   right: 0;
-  z-index: 2;
+  z-index: 30;
   margin: 0;
   padding: 4px;
   max-height: 320px;
@@ -55,7 +63,7 @@
 
 .result {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 8px;
   width: 100%;
   padding: 6px 10px;
@@ -67,6 +75,11 @@
   color: var(--color-text-primary);
   text-align: left;
   cursor: pointer;
+}
+
+.prominent .result {
+  padding: 9px 12px;
+  font-size: 14px;
 }
 
 .result:hover,
@@ -97,4 +110,19 @@
 .name strong {
   color: var(--color-accent-selected);
   font-weight: 700;
+}
+
+.profileBadge {
+  flex: 0 0 auto;
+  padding: 2px 6px;
+  border-radius: var(--radius-full);
+  background: color-mix(
+    in srgb,
+    var(--color-accent-selected) 12%,
+    var(--color-bg-surface)
+  );
+  color: var(--color-accent-selected);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }

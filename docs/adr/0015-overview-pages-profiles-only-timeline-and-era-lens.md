@@ -1,5 +1,5 @@
 ---
-status: proposed
+status: accepted
 date: 2026-12-26
 supersedes: 0014-profile-first-era-jumps-and-mainstream-profile-inclusion.md
 ---

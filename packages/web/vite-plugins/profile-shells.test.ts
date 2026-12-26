@@ -25,6 +25,8 @@ test('parseProfilePath matches English and Russian profile slugs and excludes re
     '/ru/',
     '/timeline/',
     '/ru/timeline/',
+    '/entry/',
+    '/ru/entry/',
     '/assets/',
     '/profiles/',
     '/details/',
@@ -50,6 +52,9 @@ test('assertNoReservedProfileSlugs rejects reserved paths and 2-letter locale co
     assertNoReservedProfileSlugs(['leonardo-da-vinci'], ['isaac-newton']),
   ).not.toThrow();
   expect(() => assertNoReservedProfileSlugs(['timeline'], [])).toThrow(
+    /collides with reserved root path/,
+  );
+  expect(() => assertNoReservedProfileSlugs(['entry'], [])).toThrow(
     /collides with reserved root path/,
   );
   expect(() => assertNoReservedProfileSlugs([], ['ru'])).toThrow(
@@ -129,4 +134,5 @@ test('buildSitemapXml includes base routes and paired profile URLs', () => {
   );
   expect(xml).toContain('<loc>https://otempora.info/en-only/</loc>');
   expect(xml).not.toContain('<loc>https://otempora.info/ru/en-only/</loc>');
+  expect(xml).not.toContain('/entry/');
 });

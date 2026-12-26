@@ -17,10 +17,12 @@ import { type EntryLocale, htmlEntry } from './html-entry.ts';
 // the same window. Derive the heading from the browser’s real width because
 // the prerender only has a fallback width. The default span stays in CE.
 function pinScrollScript(
+  locale: EntryLocale,
   scrollContainerTargetLeft: number,
   defaultStartYear: number,
   pixelsPerYear: number,
 ): string {
+  const isRu = locale === 'ru';
   return `<script>(function(){
 var pl=document.querySelector('[class*="peopleLane"]');
 var cm=document.querySelector('[class*="conflictsMilestonesLane"]');
@@ -36,7 +38,16 @@ if(sc)sc.scrollLeft=target;
 if(vr&&sc){
 var startYear=${defaultStartYear}+(target-${scrollContainerTargetLeft})/${pixelsPerYear};
 var endYear=startYear+sc.clientWidth/${pixelsPerYear};
-vr.textContent=Math.round(startYear)+' \\u2013 '+Math.round(endYear);
+var inset=Math.min(10,(endYear-startYear)*0.1);
+var c=function(y){var r=Math.round(y);return r<=0?{n:Math.ceil((1-r)/100),b:1}:{n:Math.floor((r-1)/100)+1,b:0};};
+var s=c(startYear+inset),e=c(endYear-inset);
+var fmt=${
+    isRu
+      ? `function(n){var a=[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']],o='';for(var i=0;i<a.length;i++){while(n>=a[i][0]){o+=a[i][1];n-=a[i][0];}}return o;}`
+      : `function(n){var r=n%100;if(r>=11&&r<=13)return n+'th';return n+(n%10===1?'st':n%10===2?'nd':n%10===3?'rd':'th');}`
+  };
+var sn=fmt(s.n),en=fmt(e.n);
+vr.textContent=s.b===e.b&&s.n===e.n?(s.b?sn+${isRu ? `' \\u0432\\u0435\\u043a \\u0434\\u043e \\u043d. \\u044d.'` : `' century BCE'`}:sn+${isRu ? `' \\u0432\\u0435\\u043a'` : `' century'`}):s.b===e.b?(s.b?sn+' \\u2013 '+en+${isRu ? `' \\u0432\\u0435\\u043a\\u0430 \\u0434\\u043e \\u043d. \\u044d.'` : `' century BCE'`}:sn+' \\u2013 '+en+${isRu ? `' \\u0432\\u0435\\u043a\\u0430'` : `' century'`}):sn+${isRu ? `' \\u0432\\u0435\\u043a \\u0434\\u043e \\u043d. \\u044d. \\u2013 '` : `' century BCE \\u2013 '`}+en+${isRu ? `' \\u0432\\u0435\\u043a \\u043d. \\u044d.'` : `' century CE'`};
 }
 })()</script>`;
 }
@@ -150,7 +161,7 @@ export function prerenderDefaultViewportPlugin(): Plugin {
       async handler(html, ctx: IndexHtmlTransformContext) {
         if (!ctx.bundle) return html;
         const { locale, kind } = htmlEntry(ctx.path);
-        if (kind === 'profile') return html;
+        if (kind === 'profile' || kind === 'entry') return html;
         if (kind === 'landing') {
           const landingHtml = await renderLandingHtml(locale, resolvedConfig);
           return html.replace(
@@ -166,7 +177,7 @@ export function prerenderDefaultViewportPlugin(): Plugin {
         } = await renderDefaultViewportHtml(locale, resolvedConfig);
         return html.replace(
           '<div id="root"></div>',
-          `<div id="root">${appHtml}</div>${pinScrollScript(scrollContainerTargetLeft, defaultStartYear, pixelsPerYear)}`,
+          `<div id="root">${appHtml}</div>${pinScrollScript(locale, scrollContainerTargetLeft, defaultStartYear, pixelsPerYear)}`,
         );
       },
     },

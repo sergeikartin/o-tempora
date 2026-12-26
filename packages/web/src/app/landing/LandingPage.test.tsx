@@ -1,6 +1,17 @@
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
+import * as routes from '../../shared/config';
 import { trackEvent } from '../../shared/lib/track-event';
+import type { Person } from '../../shared/types';
+import { createMemoryDatasetLoader } from '../datasets';
+import { FEATURED_PROFILES } from './featured-profiles';
 import { LandingPage } from './LandingPage';
 
 vi.mock('../../shared/lib/track-event');
@@ -8,23 +19,99 @@ vi.mock('../../shared/lib/track-event');
 afterEach(() => {
   cleanup();
   vi.clearAllMocks();
+  vi.restoreAllMocks();
   document.head.innerHTML = '';
   window.history.replaceState(null, '', '/');
 });
 
-test('links the call-to-action to the open curiosity’s lead entity, Timeline to /timeline/, and the language switch to the sibling landing', () => {
+test('header keeps only Logo and language switch (no Timeline header link), while body has CTA and Timeline callout', () => {
   render(<LandingPage />);
+  const header = screen.getByRole('banner');
+  const headerLinks = within(header).getAllByRole('link');
+  expect(headerLinks).toHaveLength(1);
+  expect(headerLinks[0]?.textContent).toBe('Русский');
+  expect(headerLinks[0]?.getAttribute('href')).toBe('/ru/');
+
   expect(
     screen
       .getByRole('link', { name: 'See them on the timeline' })
       .getAttribute('href'),
   ).toBe('/mary-shelley/#moment-2');
   expect(
-    screen.getByRole('link', { name: 'Timeline' }).getAttribute('href'),
+    screen
+      .getByRole('link', { name: 'Explore the Timeline' })
+      .getAttribute('href'),
   ).toBe('/timeline/');
-  expect(
-    screen.getByRole('link', { name: 'Русский' }).getAttribute('href'),
-  ).toBe('/ru/');
+});
+
+test('global Search on Landing lazily loads datasets on focus/type and routes profiled & unprofiled results', async () => {
+  const navSpy = vi.spyOn(routes, 'navigateTo').mockImplementation(() => {});
+  const ada: Person = {
+    id: 'p-ada',
+    slug: 'ada-lovelace',
+    name: 'Ada Lovelace',
+    lifespan: { start: { year: 1815 }, end: { year: 1852 } },
+    occupationDomain: 'science-technology',
+    regionTags: ['northern-europe'],
+    fameScore: 95,
+    tagline: 'English mathematician',
+    hasProfile: true,
+  };
+  const babbage: Person = {
+    id: 'p-babbage',
+    slug: 'charles-babbage',
+    name: 'Charles Babbage',
+    lifespan: { start: { year: 1791 }, end: { year: 1871 } },
+    occupationDomain: 'science-technology',
+    regionTags: ['northern-europe'],
+    fameScore: 84,
+    tagline: 'English polymath and inventor',
+  };
+  const loader = createMemoryDatasetLoader({
+    core: { people: [ada], conflicts: [], milestones: [] },
+    extended: { people: [babbage], conflicts: [], milestones: [] },
+    waitForRequest: true,
+  });
+  const loadCoreSpy = vi.spyOn(loader, 'loadCore');
+
+  render(<LandingPage datasetLoader={loader} />);
+  expect(loadCoreSpy).not.toHaveBeenCalled();
+
+  const search = screen.getByRole('combobox');
+  fireEvent.focus(search);
+  expect(loadCoreSpy).toHaveBeenCalledTimes(1);
+
+  fireEvent.change(search, { target: { value: 'Babbage' } });
+  const option = await screen.findByRole('option', {
+    name: /Charles Babbage/i,
+  });
+  fireEvent.click(option.querySelector('button') as HTMLElement);
+  expect(navSpy).toHaveBeenCalledWith('/entry/?s=charles-babbage');
+
+  fireEvent.change(search, { target: { value: 'Ada' } });
+  const adaOption = await screen.findByRole('option', {
+    name: /Ada Lovelace/i,
+  });
+  expect(adaOption.textContent).toContain('Profile');
+  fireEvent.click(adaOption.querySelector('button') as HTMLElement);
+  await waitFor(() => expect(navSpy).toHaveBeenCalledWith('/ada-lovelace/'));
+});
+
+test('renders hand-curated Featured Profiles grid linking directly to Profile Pages with prefetch on intent', () => {
+  render(<LandingPage />);
+  for (const item of FEATURED_PROFILES) {
+    const link = screen.getByRole('link', {
+      name: new RegExp(item.name(), 'i'),
+    });
+    expect(link.getAttribute('href')).toBe(`/${item.slug}/`);
+  }
+
+  fireEvent.focus(screen.getByRole('link', { name: /Cleopatra/i }));
+  const hrefs = [...document.head.querySelectorAll('link[rel="prefetch"]')].map(
+    (link) => link.getAttribute('href'),
+  );
+  expect(hrefs).toContain('/cleopatra/');
+  expect(hrefs).toContain('/profiles/en/cleopatra.json');
 });
 
 test('prefetches the Profile Page assets and active curiosity only once the call-to-action shows intent', () => {
@@ -56,7 +143,6 @@ test('prefetches the Profile Page assets and active curiosity only once the call
     '/profiles/en/mary-shelley.json',
   ]);
 
-  // Switching to another curiosity prefetches its page + JSON without duplicating shared chunks.
   fireEvent.click(
     screen.getByRole('button', { name: 'Vermeer & Leeuwenhoek' }),
   );
@@ -123,7 +209,7 @@ test('stepping through curiosities wraps around both ends', () => {
   ).toBe('true');
 });
 
-test('leaves the marks as plain labels and the call-to-action the only way to the profile', () => {
+test('leaves the marks as plain labels and the call-to-action the only way to the curiosity lead profile', () => {
   render(<LandingPage />);
   expect(
     screen.queryByRole('link', { name: 'Year Without a Summer' }),
@@ -222,7 +308,6 @@ test('renders the curiosity figure with the shared YearAxis, SVG marks, and left
     container.querySelectorAll('svg circle').length,
   ).toBeGreaterThanOrEqual(1);
 
-  // Einstein (born 1879) clips left of the [1890, 1968] window and activates the left overflow fade.
   fireEvent.click(
     screen.getByRole('button', { name: 'Einstein’s refrigerator' }),
   );

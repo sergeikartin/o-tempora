@@ -61,6 +61,7 @@ test('assertNoReservedSlugs accepts valid slugs and rejects reserved root paths 
 
   for (const reserved of [
     'timeline',
+    'entry',
     'assets',
     'profiles',
     'details',

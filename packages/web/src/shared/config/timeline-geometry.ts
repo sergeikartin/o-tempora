@@ -143,26 +143,3 @@ export function computeZebraStyles(
 
   return { totalWidth, bceStyle, ceStyle };
 }
-
-export interface ZoomAnimationTransform {
-  tx: number;
-  /** Horizontal-only scale (never applied to y — zoom never changes row layout). */
-  sx: number;
-}
-
-export interface ZoomAnimationHandle {
-  applyZoomTransform: (transform: ZoomAnimationTransform) => void;
-  beginZoomAnimation?: () => void;
-}
-
-export function zoomAnimationGroupTransformCss({
-  tx,
-  sx,
-}: ZoomAnimationTransform): string {
-  return `translateX(${tx}px) scaleX(${sx})`;
-}
-
-export function zoomAnimationCounterScaleCss(groupSx: number): string {
-  const inverse = groupSx !== 0 ? 1 / groupSx : 1;
-  return `scaleX(${inverse})`;
-}

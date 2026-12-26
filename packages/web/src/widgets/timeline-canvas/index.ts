@@ -1,1 +1,1 @@
-export { TimelineCanvas } from './TimelineCanvas';
+export { type EraHighlight, TimelineCanvas } from './TimelineCanvas';

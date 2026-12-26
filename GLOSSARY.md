@@ -13,7 +13,7 @@ A short Wikidata description shown below an entity’s name, such as “American
 _Avoid_: Description (a different field), subtitle, blurb
 
 **Description**:
-The Wikipedia lead paragraph shown in the detail panel when an entity has no **Profile** in the visitor’s **Locale**.
+The Wikipedia lead paragraph shown on an **Overview Page** when an entity has no **Profile** in the visitor’s **Locale**.
 _Avoid_: Summary, extract, blurb (bare — ambiguous with Tagline)
 
 **Milestone Category**:
@@ -36,12 +36,8 @@ _Avoid_: geography filter, area filter, macro-region/sub-region
 One entity’s visual representation on the timeline. A rounded line represents a period and a dot represents a point in time.
 _Avoid_: Lifespan (that is `Person.lifespan`'s field name, not the rendered shape), marker, item (too generic)
 
-**Selection**:
-The single unprofiled entity whose detail panel is open on the timeline. It identifies the entity in an **Entity Link** and supplies the years for the **Focus Range**.
-_Avoid_: comparison, multi-select, pinned entities, set of entities
-
 **Fame Score**:
-A numeric measure that determines which entities each **Detail Level** includes and places higher-scoring marks nearer the Year Axis. People use Pantheon HPI, and Conflicts and Milestones share a score based on Wikidata sitelinks and Wikimedia pageviews.
+A numeric measure that determines pipeline tiering (`marks.core` vs `marks.extended`), Search ranking tie-breaks, and places higher-scoring marks nearer the Year Axis. People use Pantheon HPI, and Conflicts and Milestones share a score based on Wikidata sitelinks and Wikimedia pageviews.
 _Avoid_: Importance score, significance score, popularity score
 
 **Lane**:
@@ -57,7 +53,7 @@ The phone-width navigation strip with century ticks and a thumb showing the **Vi
 _Avoid_: mini-minimap, timeline bar, slider
 
 **Top Bar**:
-The strip above the timeline and **Profile Page**s that holds **Search**, the **Detail Level** switch and **Filters Panel** button (on the timeline), **Help**, and the language switch.
+The strip above the Global Timeline, **Profile Page**s, and **Overview Page**s. On the Global Timeline it holds `Logo`, **Search**, the **Filters Panel** button, **Help**, and the language switch. On **Profile Page**s and **Overview Page**s it holds `Logo`, **Search**, and the language switch.
 _Avoid_: header, toolbar, navbar, sidebar
 
 **Filters Panel**:
@@ -69,16 +65,16 @@ The number of rows needed at a given time to fit the marks without overlap, meas
 _Avoid_: lane height (the pixel consequence), row count, stack depth
 
 **Reference Scale**:
-The fixed horizontal scale used to assign rows and calculate **Row Depth** for the **Minimap**.
-_Avoid_: default zoom (the opening viewport itself), base scale
+The fixed horizontal scale (~1 century per desktop viewport) used by the Global Timeline, the **Minimap**, and the pipeline’s offline row assignment.
+_Avoid_: default zoom, base scale
 
 **Viewport Range**:
 The span of years visible between the left and right edges of the timeline.
 _Avoid_: current year, center year, hero year
 
 **Focus Range**:
-The years named in the heading above the timeline. It shows the **Selection**’s span when an entity is open and the **Viewport Range** otherwise.
-_Avoid_: Viewport Range (that is the visible span, which the heading no longer always shows), selection span, hero year, title
+The localized century or century-span overview heading above the Global Timeline derived from the **Viewport Range** (e.g. `18th – 19th century`, `XVIII – XIX века`).
+_Avoid_: Viewport Range (the numeric year window behind it), selection span, hero year, title
 
 **Locale**:
 The language of the current page and its dataset, English or Russian, determined by the page URL.
@@ -89,23 +85,23 @@ The rule that fills a missing Russian name, **Tagline** or **Description** with 
 _Avoid_: translation fallback, default language, English fallback (as the primary term — the mechanism is per-field and general)
 
 **Detail Level**:
-The preset that controls baseline timeline density by applying a minimum **Fame Score** per **Lane**. The four levels are Legendary, Mainstream, Specialized and Deep Cut. All entities with a shipped **Profile** appear from Mainstream downward while Legendary stays strictly fame-gated; opening an unprofiled entity below the active **Detail Level** raises **Detail Level** to the minimum preset that includes it.
+The pipeline’s four-tier fame-score thresholds (`Legendary`, `Mainstream`, `Specialized`, `Deep Cut`) used to split `marks.core` (Legendary + Mainstream + all profiled entities) from `marks.extended` (~4,280 unprofiled entities). Retired as a live Timeline UI control in favor of a Profiles-only Global Timeline ([ADR 0015](docs/adr/0015-overview-pages-profiles-only-timeline-and-era-lens.md)).
 _Avoid_: Data Depth, Payload Tier, Fame Tier, Fame Level
 
 **Search**:
-A case-insensitive substring search of entity names and **Tagline**s across the three **Lane**s and all **Detail Level**s, within the active **Locale** and filters. Picking a profiled result opens its **Profile Page**; picking an unprofiled result opens it as the **Selection** and raises **Detail Level** if needed so its **Mark** stays visible.
-_Avoid_: filter (bare — Search narrows within the filters, it isn't one), lookup, autocomplete
+A global case-insensitive substring search of entity names and **Tagline**s across all ~4,600 entities (`marks.core` + `marks.extended`) and all three **Lane**s in the active **Locale**, independent of active Timeline filters. Curated **Profile**s rank ahead of unprofiled entries of comparable match quality and carry a subtle Profile badge; selecting a result navigates directly to its **Profile Page** (`/<slug>/`) or **Overview Page** (`/entry/?s=<slug>`).
+_Avoid_: filter, lookup, autocomplete
 
 **Landing Page**:
-The introductory page at the root of each **Locale**. It shows one **Curiosity** at a time, offers a primary action to open that Curiosity’s lead entity at its **Profile Page** (with a **Profile Anchor**), and links to the full timeline in the top header.
+The introductory page at the root of each **Locale** (`/`, `/ru/`). Its header holds `Logo` and the language switch. It opens with switchable **Curiosity** cards linking to lead **Profile Page** passages, followed by global **Search**, a curated Featured Profiles grid, and a dedicated “Explore the Timeline” callout.
 _Avoid_: home page (ambiguous with the language switcher), splash, intro, onboarding
 
 **Slug**:
-The readable entity identifier in a **Profile Page** URL or timeline **Entity Link**, such as `cnut-the-great`. It is unique across all three **Lane**s and shared across **Locale**s.
+The readable entity identifier in a **Profile Page** URL, **Overview Page** query (`?s=<slug>`), or timeline **Entity Link** (`?e=<slug>`), such as `cnut-the-great`. It is unique across all three **Lane**s and shared across **Locale**s.
 _Avoid_: permalink, handle, key (bare — ambiguous with `id`)
 
 **Entity Link**:
-A timeline URL (`/timeline/?e=<slug>`) that opens an unprofiled entity as the **Selection** and centers the timeline on it at the default zoom. When `<slug>` has a **Profile** in the active **Locale**, it redirects to the **Profile Page** (`/<slug>/` or `/ru/<slug>/`).
+A timeline URL (`/timeline/?e=<slug>` or `/ru/timeline/?e=<slug>`) that activates the era-highlighting lens for any entity (profiled or unprofiled): centering the timeline on `<slug>`, drawing a shaded vertical band with two dashed boundary lines across all lanes for periods (or a crisp vertical line for single-year Milestones), pinning `<slug>`’s mark visible, and showing a dismissible era banner with a link back to the entity’s page.
 _Avoid_: deep link, permalink, share link, shareable state
 
 **Profile Anchor**:
@@ -117,12 +113,16 @@ A documented historical connection shown on the **Landing Page** as a sentence a
 _Avoid_: starting point, example, demo, tour (curated narrated tours are out of scope), fun fact
 
 **Profile**:
-A piece about one Person, Conflict, or Milestone, with an overview, **Key Moments**, **Interesting Facts** and **Connections** (plus precomputed incoming backlinks). When available in the visitor’s **Locale**, it is presented on a dedicated **Profile Page**.
+A curated editorial piece about one Person, Conflict, or Milestone, with an overview, **Key Moments**, **Interesting Facts** and **Connections** (plus precomputed incoming backlinks). Presented on a dedicated **Profile Page**.
 _Avoid_: Description (a different field — Wikipedia's lead paragraph), bio, extract, summary, page
 
 **Profile Page**:
-The dedicated reading view for any profiled entity (Person, Conflict, or Milestone) at `/<slug>/` (English) or `/ru/<slug>/` (Russian). It pairs a Masthead, a sticky timeline (`Moments` above the `YearAxis`, contemporary `World Events` below), **Key Moments**, **Interesting Facts**, contemporaries and **Connections** (5-band Generational Arc for People; People Alive Then grouped by Occupation Domain for Conflicts/Milestones), and filtered World Events.
+The dedicated canonical reading view for any curated entity (Person, Conflict, or Milestone) at `/<slug>/` (English) or `/ru/<slug>/` (Russian). It pairs a Masthead, **Key Moments**, **Interesting Facts**, a sticky contextual timeline (`ProfileTimeline`), contemporaries and **Connections** (5-band Generational Arc for People; People Alive Then grouped by Occupation Domain for Conflicts/Milestones), filtered World Events, and a compact attribution footer.
 _Avoid_: bio page, person drawer, detail view
+
+**Overview Page**:
+The auto-generated `noindex` contextual page for any unprofiled entity at `/entry/?s=<slug>` (English) or `/ru/entry/?s=<slug>` (Russian). Reuses the **Profile Page** layout (Masthead, sticky `ProfileTimeline` without Key Moments, Wikipedia lead **Description** + “Read on Wikipedia ↗”, full Contemporaries and World Events, and attribution footer). Redirects to `/<slug>/` when a curated **Profile** exists in the active **Locale**.
+_Avoid_: detail panel, sidebar drawer, stub page
 
 **Key Moment**:
 A dated episode in a **Profile**, presented with a short title and paragraph.
@@ -133,13 +133,13 @@ A documented, fascinating, memorable detail (well-known or little-known) in a **
 _Avoid_: Deep Fact (previous name), fun fact, trivia (as a term for this section), Curiosity (a different thing — a Landing Page story)
 
 **Connection**:
-A reference from a **Profile** to another entity, with a one-sentence reason it matters. Shown on **Profile Page**s (linking to the target’s **Profile Page** or timeline **Entity Link**).
+A reference from a **Profile** to another entity, with a one-sentence reason it matters. Shown on **Profile Page**s, linking directly to the target’s **Profile Page** (`/<slug>/`) or **Overview Page** (`/entry/?s=<slug>`).
 _Avoid_: link (bare — ambiguous with **Entity Link**), relation, related, reference
 
 **Help**:
-The panel visitors open to learn how to read and navigate the timeline or to reach the About and language links.
+The combined **Help & About** modal on the Global Timeline (opened from the Top Bar `?` button or the `?` shortcut) that explains how to read and navigate the timeline alongside About & data/code license attribution.
 _Avoid_: tutorial, onboarding, tour, coach marks, FAQ
 
 **Empty Lane**:
-A **Lane** with no visible **Mark**s in the **Viewport Range**. Its empty state explains whether filters or the current **Detail Level** limit what is shown.
+A **Lane** with no visible **Mark**s in the **Viewport Range**. Its empty state explains whether active filters limit what is shown.
 _Avoid_: no results (that is **Search**'s own empty state), blank lane

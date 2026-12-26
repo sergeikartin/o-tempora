@@ -1,11 +1,4 @@
-import {
-  type CSSProperties,
-  forwardRef,
-  useImperativeHandle,
-  useLayoutEffect,
-  useMemo,
-  useRef,
-} from 'react';
+import { type CSSProperties, useMemo } from 'react';
 import {
   AXIS_HEIGHT,
   CENTURY_STEP_YEARS,
@@ -15,9 +8,6 @@ import {
   RULER_LABEL_ROW_HEIGHT,
   selectYearAxisLabelStep,
   type TimelineLinearScale,
-  type ZoomAnimationHandle,
-  zoomAnimationCounterScaleCss,
-  zoomAnimationGroupTransformCss,
 } from '../config';
 import {
   formatYear,
@@ -134,134 +124,90 @@ function labelsInRange(
 // custom properties derived from xScale.domain()[0] so the axis works for both
 // the full-history timeline and any lifespan-fitted domain (BCE, CE, or
 // crossing year 0).
-export const YearAxis = forwardRef<ZoomAnimationHandle, YearAxisProps>(
-  function YearAxis(
-    { xScale, visibleStartYear, visibleEndYear, edgeInsets },
-    ref,
-  ) {
-    const axisRef = useRef<HTMLDivElement>(null);
-    const [domainStart = 0] = xScale.domain();
-    const totalWidth = xScale.range()[1] ?? 0;
-    const pixelsPerYear = xScale(1) - xScale(0);
-    const labelStep = selectYearAxisLabelStep(pixelsPerYear);
-    const edgeLeft = edgeInsets?.left;
-    const edgeRight = edgeInsets?.right;
+export function YearAxis({
+  xScale,
+  visibleStartYear,
+  visibleEndYear,
+  edgeInsets,
+}: YearAxisProps) {
+  const [domainStart = 0] = xScale.domain();
+  const totalWidth = xScale.range()[1] ?? 0;
+  const pixelsPerYear = xScale(1) - xScale(0);
+  const labelStep = selectYearAxisLabelStep(pixelsPerYear);
+  const edgeLeft = edgeInsets?.left;
+  const edgeRight = edgeInsets?.right;
 
-    const labels = useMemo(
-      () =>
-        labelsInRange(
-          visibleStartYear,
-          visibleEndYear,
-          xScale,
-          labelStep,
-          edgeLeft !== undefined && edgeRight !== undefined
-            ? { left: edgeLeft, right: edgeRight }
-            : undefined,
-        ),
-      [
-        xScale,
+  const labels = useMemo(
+    () =>
+      labelsInRange(
         visibleStartYear,
         visibleEndYear,
+        xScale,
         labelStep,
-        edgeLeft,
-        edgeRight,
-      ],
-    );
+        edgeLeft !== undefined && edgeRight !== undefined
+          ? { left: edgeLeft, right: edgeRight }
+          : undefined,
+      ),
+    [xScale, visibleStartYear, visibleEndYear, labelStep, edgeLeft, edgeRight],
+  );
 
-    const sharedTickSizeVars = {
-      '--decade-tick-px': `${pixelsPerYear * DECADE_STEP_YEARS}px`,
-      '--century-tick-px': `${pixelsPerYear * CENTURY_STEP_YEARS}px`,
-    };
+  const sharedTickSizeVars = {
+    '--decade-tick-px': `${pixelsPerYear * DECADE_STEP_YEARS}px`,
+    '--century-tick-px': `${pixelsPerYear * CENTURY_STEP_YEARS}px`,
+  };
 
-    const boundaryX = Math.min(Math.max(xScale(0), 0), totalWidth);
-    const bceOriginYear = domainStart;
-    const ceOriginYear = Math.max(domainStart, 0);
+  const boundaryX = Math.min(Math.max(xScale(0), 0), totalWidth);
+  const bceOriginYear = domainStart;
+  const ceOriginYear = Math.max(domainStart, 0);
 
-    const bceRulerStyle = {
-      height: RULER_HEIGHT,
-      width: boundaryX,
-      ...sharedTickSizeVars,
-      '--decade-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(DECADE_STEP_YEARS, 1, bceOriginYear)}px`,
-      '--century-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(CENTURY_STEP_YEARS, 1, bceOriginYear)}px`,
-    } as CSSProperties;
-    const ceRulerStyle = {
-      height: RULER_HEIGHT,
-      width: totalWidth - boundaryX,
-      ...sharedTickSizeVars,
-      '--decade-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(DECADE_STEP_YEARS, 0, ceOriginYear)}px`,
-      '--century-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(CENTURY_STEP_YEARS, 0, ceOriginYear)}px`,
-    } as CSSProperties;
+  const bceRulerStyle = {
+    height: RULER_HEIGHT,
+    width: boundaryX,
+    ...sharedTickSizeVars,
+    '--decade-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(DECADE_STEP_YEARS, 1, bceOriginYear)}px`,
+    '--century-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(CENTURY_STEP_YEARS, 1, bceOriginYear)}px`,
+  } as CSSProperties;
+  const ceRulerStyle = {
+    height: RULER_HEIGHT,
+    width: totalWidth - boundaryX,
+    ...sharedTickSizeVars,
+    '--decade-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(DECADE_STEP_YEARS, 0, ceOriginYear)}px`,
+    '--century-tick-offset-px': `${pixelsPerYear * phaseOffsetYears(CENTURY_STEP_YEARS, 0, ceOriginYear)}px`,
+  } as CSSProperties;
 
-    // biome-ignore lint/correctness/useExhaustiveDependencies: xScale isn't read in the body — it's a trigger so this transform reset commits atomically with the new label positions above, on the same xScale change
-    useLayoutEffect(() => {
-      const axis = axisRef.current;
-      if (!axis) return;
-      axis.style.transform = '';
-      axis.style.willChange = '';
-      axis
-        .querySelectorAll<HTMLElement>('.year-axis-label-scale')
-        .forEach((el) => {
-          el.style.transform = '';
-        });
-    }, [xScale]);
-
-    useImperativeHandle(
-      ref,
-      () => ({
-        beginZoomAnimation() {
-          const axis = axisRef.current;
-          if (!axis) return;
-          axis.style.willChange = 'transform';
-        },
-        applyZoomTransform(transform) {
-          const axis = axisRef.current;
-          if (!axis) return;
-          axis.style.transform = zoomAnimationGroupTransformCss(transform);
-          axis
-            .querySelectorAll<HTMLElement>('.year-axis-label-scale')
-            .forEach((el) => {
-              el.style.transform = zoomAnimationCounterScaleCss(transform.sx);
-            });
-        },
-      }),
-      [],
-    );
-
-    return (
-      <div
-        ref={axisRef}
-        className={styles.axis}
-        style={{ width: totalWidth, height: AXIS_HEIGHT }}
-      >
-        <div className={styles.rulerRow} style={{ width: totalWidth }}>
-          <div
-            className={`year-axis-ruler-bce ${styles.ruler}`}
-            style={bceRulerStyle}
-          />
-          <div
-            className={`year-axis-ruler ${styles.ruler}`}
-            style={ceRulerStyle}
-          />
-        </div>
+  return (
+    <div
+      className={styles.axis}
+      style={{ width: totalWidth, height: AXIS_HEIGHT }}
+    >
+      <div className={styles.rulerRow} style={{ width: totalWidth }}>
         <div
-          className={styles.labelRow}
-          style={{ height: RULER_LABEL_ROW_HEIGHT }}
-        >
-          {labels.map((label) => (
-            <span
-              key={label.year}
-              className={`year-axis-label ${styles.label} ${label.isCentury ? `year-axis-label-century ${styles.centuryLabel}` : ''}`}
-              style={{ left: label.x }}
-            >
-              <span
-                className={`year-axis-label-scale ${styles.labelScale} ${label.isCentury ? styles.centuryLabelScale : ''}`}
-              >
-                {label.text}
-              </span>
-            </span>
-          ))}
-        </div>
+          className={`year-axis-ruler-bce ${styles.ruler}`}
+          style={bceRulerStyle}
+        />
+        <div
+          className={`year-axis-ruler ${styles.ruler}`}
+          style={ceRulerStyle}
+        />
       </div>
-    );
-  },
-);
+      <div
+        className={styles.labelRow}
+        style={{ height: RULER_LABEL_ROW_HEIGHT }}
+      >
+        {labels.map((label) => (
+          <span
+            key={label.year}
+            className={`year-axis-label ${styles.label} ${label.isCentury ? `year-axis-label-century ${styles.centuryLabel}` : ''}`}
+            style={{ left: label.x }}
+          >
+            <span
+              className={`year-axis-label-scale ${styles.labelScale} ${label.isCentury ? styles.centuryLabelScale : ''}`}
+            >
+              {label.text}
+            </span>
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}

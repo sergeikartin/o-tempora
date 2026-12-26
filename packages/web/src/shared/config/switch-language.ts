@@ -1,30 +1,34 @@
-import { type EraRange, entityLinkSearch, eraRangeSearch } from '../lib/entity';
+import { entityLinkSearch } from '../lib/entity';
 import { getLocale } from '../paraglide/runtime.js';
-import { profilePageHref } from './routes';
+import { entryPageHref, profilePageHref } from './routes';
 
-const isRussian = getLocale() === 'ru';
+function siblingLocale(): 'en' | 'ru' {
+  return getLocale() === 'ru' ? 'en' : 'ru';
+}
 
-// Root-relative paths allow a switch from either locale’s subpath.
-const SIBLING_TIMELINE_HREF = isRussian ? '/timeline/' : '/ru/timeline/';
-
-export function switchLanguageHref(
-  entitySlug: string | null,
-  eraRange: EraRange | null = null,
-): string {
-  if (entitySlug) return SIBLING_TIMELINE_HREF + entityLinkSearch(entitySlug);
-  if (eraRange !== null)
-    return SIBLING_TIMELINE_HREF + eraRangeSearch(eraRange);
-  return SIBLING_TIMELINE_HREF;
+// On the Global Timeline, preserve `?e=<slug>` across language switches.
+export function switchLanguageHref(entitySlug: string | null): string {
+  const base = siblingLocale() === 'ru' ? '/ru/timeline/' : '/timeline/';
+  if (entitySlug) return base + entityLinkSearch(entitySlug);
+  return base;
 }
 
 // On a Profile Page, switch directly to the sibling locale's Profile Page when
-// available, or fall back to that locale's timeline framed on the entity.
+// available, or fall back to that locale's Overview Page for the same entity.
 export function switchLanguageProfileHref(
   slug: string,
   hasSiblingProfile: boolean,
 ): string {
+  const targetLocale = siblingLocale();
   if (hasSiblingProfile) {
-    return profilePageHref(slug, isRussian ? 'en' : 'ru');
+    return profilePageHref(slug, targetLocale);
   }
-  return switchLanguageHref(slug);
+  return entryPageHref(slug, targetLocale);
+}
+
+// On an Overview Page (`/entry/?s=<slug>`), switch to the sibling locale's
+// Overview Page; if the target locale has a curated Profile for `<slug>`, that
+// route auto-redirects to `/<slug>/` or `/ru/<slug>/`.
+export function switchLanguageEntryHref(slug: string): string {
+  return entryPageHref(slug, siblingLocale());
 }

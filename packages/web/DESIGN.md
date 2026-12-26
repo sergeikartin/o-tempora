@@ -29,10 +29,9 @@ colors:
 typography:
   focus-range:
     fontFamily: "Fraunces, serif"
-    fontSize: "56px"
+    fontSize: "clamp(26px, 3.2vw, 44px)"
     fontWeight: 600
-    lineHeight: 1
-    fontFeature: "tnum"
+    lineHeight: 1.08
   panel-heading:
     fontFamily: "Fraunces, serif"
     fontSize: "20px"
@@ -119,40 +118,16 @@ components:
     typography: "{typography.control}"
     rounded: "{rounded.full}"
     padding: "6px 10px"
-  switch-trigger:
-    backgroundColor: "{colors.white-sheet}"
-    textColor: "{colors.ink}"
-    typography: "{typography.control}"
-    rounded: "{rounded.full}"
-    padding: "0 12px"
-  switch-pip-reached:
-    backgroundColor: "{colors.oxblood}"
-  button-primary:
-    backgroundColor: "{colors.oxblood}"
-    textColor: "{colors.white-sheet}"
-    typography: "{typography.body-sm}"
-    rounded: "{rounded.md}"
-    padding: "8px 14px"
-  icon-button:
-    backgroundColor: "{colors.white-sheet}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.md}"
-    size: "28px"
-  close-button:
-    backgroundColor: "{colors.parchment}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.full}"
-    size: "28px"
   card:
     backgroundColor: "{colors.ledger-paper}"
     textColor: "{colors.ink}"
     rounded: "{rounded.lg}"
     padding: "12px"
-  detail-panel:
+  era-banner:
     backgroundColor: "{colors.ledger-paper}"
     textColor: "{colors.ink}"
-    width: "440px"
-    padding: "20px"
+    rounded: "{rounded.full}"
+    padding: "6px 12px"
   year-axis:
     backgroundColor: "{colors.axis-bar}"
     textColor: "{colors.faded-ink}"
@@ -171,7 +146,6 @@ Elevation:
 - Card: 0 4px 16px rgba(36, 26, 16, 0.12)
 - Tooltip: 0 2px 6px rgba(36, 26, 16, 0.15)
 - Dropdown: 0 4px 12px rgba(0, 0, 0, 0.15)
-- Drawer: 8px 0 32px rgba(0, 0, 0, 0.15)
 - Popover: 0 8px 24px rgba(36, 26, 16, 0.18)
 - Modal: 0 8px 32px rgba(0, 0, 0, 0.25)
 Map: docs/design-tokens.md

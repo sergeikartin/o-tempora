@@ -1,15 +1,44 @@
+.section {
+  margin-top: 14px;
+}
+
+.aboutSection {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.sectionHeading {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-bottom: 10px;
+}
+
+.subHeading {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
 .list {
-  margin-top: 16px;
+  margin-top: 0;
 }
 
 .entry + .entry {
-  margin-top: 12px;
+  margin-top: 10px;
 }
 
 .term {
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--color-text-secondary);
   margin-bottom: 2px;
@@ -17,33 +46,49 @@
 
 .description {
   margin: 0;
-  font-size: 14px;
+  font-size: 13.5px;
   line-height: 1.5;
 }
 
-.footer {
-  margin-top: 20px;
-  padding-top: 12px;
-  border-top: 1px solid var(--color-border-subtle);
+.aboutLead {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
 }
 
-.footerLink {
-  border: none;
-  background: none;
-  padding: 0;
+.body {
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.citation {
   font-size: 12px;
-  font-family: inherit;
+  line-height: 1.5;
+  font-style: italic;
+  color: var(--color-text-secondary);
+  border-left: 2px solid var(--color-border-strong);
+  padding-left: 10px;
+  margin-bottom: 8px;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  font-size: 13px;
   color: var(--color-text-secondary);
   text-decoration: underline;
-  cursor: pointer;
+  text-underline-offset: 3px;
   transition: color var(--motion-duration-fast) var(--motion-easing);
 }
 
-.footerLink:hover {
+.link:hover {
   color: var(--color-text-primary);
 }
 
-.footerLink:focus-visible {
+.link:focus-visible {
   outline: 2px solid var(--color-focus-ring);
   outline-offset: 2px;
 }

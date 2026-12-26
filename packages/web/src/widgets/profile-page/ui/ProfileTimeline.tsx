@@ -212,6 +212,13 @@ export function ProfileTimeline({
       ? styles.momentsDimmedSoft
       : styles.momentsGroup;
 
+  const topLaneLabel =
+    momentMarks.length > 0
+      ? m.profileTimelineMomentsLane()
+      : env.subjectType === 'person'
+        ? m.peopleHeading()
+        : env.categoryLabel;
+
   return (
     <>
       <div
@@ -256,13 +263,13 @@ export function ProfileTimeline({
           data-has-more-left={projectedConn?.extendsLeft ? 'true' : undefined}
           data-has-more-right={projectedConn?.extendsRight ? 'true' : undefined}
         >
-          <LaneCaption label={m.profileTimelineMomentsLane()} />
+          <LaneCaption label={topLaneLabel} />
 
           <svg
             width={totalWidth}
             height={topLaneHeight}
             className={styles.svg}
-            aria-label={m.profileTimelineMomentsLane()}
+            aria-label={topLaneLabel}
           >
             {/* Subject's own lifespan / event bar or dot anchored along row 0 */}
             <g className={styles.subjectMark} data-subject-mark>

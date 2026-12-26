@@ -2,13 +2,7 @@ import { act, cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
 import { buildActiveFilters } from '../../shared/lib/entity';
 import type { Person } from '../../shared/types';
-import {
-  buildXScale,
-  clampPixelsPerYear,
-  MIN_YEAR,
-  REFERENCE_PIXELS_PER_YEAR,
-  wheelZoomFactor,
-} from './options';
+import { buildXScale, REFERENCE_PIXELS_PER_YEAR } from './options';
 import { TimelineCanvas } from './TimelineCanvas';
 
 afterEach(() => {
@@ -18,13 +12,14 @@ afterEach(() => {
 
 const aristotle: Person = {
   id: 'Q868',
-  slug: 'Q868',
+  slug: 'aristotle',
   name: 'Aristotle',
   lifespan: { start: { year: -383 }, end: { year: -321 } },
   occupationDomain: 'humanities',
   regionTags: [],
-  fameScore: 317,
+  fameScore: 95,
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
+  hasProfile: true,
 };
 
 const VIEWPORT_WIDTH_PX = 1000;
@@ -35,11 +30,7 @@ function renderCanvas(startScrollLeft = 2000) {
       people={[aristotle]}
       conflicts={[]}
       milestones={[]}
-      filters={buildActiveFilters({
-        people: 90,
-        conflicts: 100,
-        milestones: 200,
-      })}
+      filters={buildActiveFilters()}
       onEntityClick={() => {}}
     />,
   );
@@ -71,79 +62,33 @@ async function wait(ms: number) {
   });
 }
 
-test('ctrl+wheel zooms in once the wheel settles, keeping the year under the cursor fixed', async () => {
+test('ctrl+wheel and +/- keyboard keys do not zoom the fixed-scale timeline', async () => {
   const { container, scrollContainer } = renderCanvas();
   const initialWidth = personLineWidth(container);
-  const cursorX = 300;
-  const anchorYear = buildXScale(REFERENCE_PIXELS_PER_YEAR).scale.invert(
-    scrollContainer.scrollLeft + cursorX,
-  );
 
-  fireEvent.wheel(scrollContainer, {
+  const ctrlWheel = new WheelEvent('wheel', {
     ctrlKey: true,
     deltaY: -20,
-    clientX: cursorX,
+    cancelable: true,
+    bubbles: true,
   });
-  fireEvent.wheel(scrollContainer, {
-    ctrlKey: true,
-    deltaY: -20,
-    clientX: cursorX,
-  });
-  // Mid-gesture the marks are not re-rendered.
+  scrollContainer.dispatchEvent(ctrlWheel);
+  expect(ctrlWheel.defaultPrevented).toBe(false);
+
+  fireEvent.keyDown(document.body, { key: '+' });
+  fireEvent.keyDown(document.body, { key: '=' });
+  fireEvent.keyDown(document.body, { key: '-' });
+  await wait(100);
+
   expect(personLineWidth(container)).toBe(initialWidth);
-  await wait(300);
-
-  const expectedPixelsPerYear = clampPixelsPerYear(
-    REFERENCE_PIXELS_PER_YEAR * wheelZoomFactor(-20) ** 2,
-    VIEWPORT_WIDTH_PX,
-  );
-  expect(personLineWidth(container)).toBeCloseTo(
-    initialWidth * (expectedPixelsPerYear / REFERENCE_PIXELS_PER_YEAR),
-  );
-  const yearUnderCursor = buildXScale(expectedPixelsPerYear).scale.invert(
-    scrollContainer.scrollLeft + cursorX,
-  );
-  expect(yearUnderCursor).toBeCloseTo(anchorYear, 3);
-  expect(MIN_YEAR).toBeLessThan(anchorYear);
 });
 
-test('ctrl+wheel prevents the browser page zoom; a plain wheel does not', () => {
-  const { scrollContainer } = renderCanvas();
-  const zoomEvent = new WheelEvent('wheel', {
-    ctrlKey: true,
-    deltaY: -5,
-    cancelable: true,
-    bubbles: true,
-  });
-  scrollContainer.dispatchEvent(zoomEvent);
-  const plainEvent = new WheelEvent('wheel', {
-    deltaY: 50,
-    cancelable: true,
-    bubbles: true,
-  });
-  scrollContainer.dispatchEvent(plainEvent);
-  expect(zoomEvent.defaultPrevented).toBe(true);
-  expect(plainEvent.defaultPrevented).toBe(false);
-});
-
-test('shift+wheel pans, clamped to the start of the timeline', () => {
+test('shift+wheel pans horizontally, clamped to the start of the timeline', () => {
   const { scrollContainer } = renderCanvas(100);
   fireEvent.wheel(scrollContainer, { shiftKey: true, deltaY: 60 });
   expect(scrollContainer.scrollLeft).toBe(160);
   fireEvent.wheel(scrollContainer, { shiftKey: true, deltaY: -500 });
   expect(scrollContainer.scrollLeft).toBe(0);
-});
-
-test('a wheel zoom already at the zoom limit changes nothing', async () => {
-  const { container, scrollContainer } = renderCanvas();
-  for (let i = 0; i < 12; i += 1) {
-    fireEvent.wheel(scrollContainer, { ctrlKey: true, deltaY: 20 });
-  }
-  await wait(300);
-  const zoomedOutWidth = personLineWidth(container);
-  fireEvent.wheel(scrollContainer, { ctrlKey: true, deltaY: 20 });
-  await wait(300);
-  expect(personLineWidth(container)).toBe(zoomedOutWidth);
 });
 
 test('arrow keys pan a tenth of the viewport, half with Shift', () => {
@@ -154,52 +99,28 @@ test('arrow keys pan a tenth of the viewport, half with Shift', () => {
   expect(scrollContainer.scrollLeft).toBe(1600);
 });
 
-test('+ and = zoom in and - zooms out', async () => {
-  const { container } = renderCanvas();
-  const initialWidth = personLineWidth(container);
-  fireEvent.keyDown(document.body, { key: '+' });
-  await wait(100);
-  const zoomedIn = personLineWidth(container);
-  expect(zoomedIn).toBeGreaterThan(initialWidth);
-  fireEvent.keyDown(document.body, { key: '=' });
-  await wait(100);
-  expect(personLineWidth(container)).toBeGreaterThan(zoomedIn);
-  fireEvent.keyDown(document.body, { key: '-' });
-  await wait(100);
-  fireEvent.keyDown(document.body, { key: '-' });
-  await wait(100);
-  expect(personLineWidth(container)).toBeLessThan(zoomedIn);
-});
-
-test('the keys are ignored in a text field, in a radio group fieldset and under an open modal', async () => {
-  const { container, scrollContainer } = renderCanvas(2000);
-  const initialWidth = personLineWidth(container);
+test('arrow keys are ignored in text fields, fieldsets, and under an open modal', () => {
+  const { scrollContainer } = renderCanvas(2000);
   const input = document.body.appendChild(document.createElement('input'));
   const fieldset = document.body.appendChild(
     document.createElement('fieldset'),
   );
-  const radioButton = fieldset.appendChild(document.createElement('button'));
+  const button = fieldset.appendChild(document.createElement('button'));
 
   fireEvent.keyDown(input, { key: 'ArrowRight' });
-  fireEvent.keyDown(input, { key: '-' });
-  fireEvent.keyDown(radioButton, { key: 'ArrowRight' });
-  fireEvent.keyDown(radioButton, { key: '+' });
+  fireEvent.keyDown(button, { key: 'ArrowRight' });
 
   const modal = document.body.appendChild(document.createElement('div'));
   modal.setAttribute('aria-modal', 'true');
   fireEvent.keyDown(document.body, { key: 'ArrowRight' });
-  fireEvent.keyDown(document.body, { key: '+' });
-  await wait(100);
 
   expect(scrollContainer.scrollLeft).toBe(2000);
-  expect(personLineWidth(container)).toBe(initialWidth);
 });
 
 test('keys with Ctrl, Cmd or Alt held are left to the browser', () => {
   const { scrollContainer } = renderCanvas(2000);
   fireEvent.keyDown(document.body, { key: 'ArrowRight', ctrlKey: true });
   fireEvent.keyDown(document.body, { key: 'ArrowRight', metaKey: true });
-  fireEvent.keyDown(document.body, { key: '=', ctrlKey: true });
   expect(scrollContainer.scrollLeft).toBe(2000);
 });
 

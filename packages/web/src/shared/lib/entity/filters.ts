@@ -1,4 +1,3 @@
-import { meetsFameScoreFloor } from '@o-tempora/shared-types';
 import type { ConflictsMilestonesFilterValue } from '../../config';
 import type {
   MilestoneCategoryGroup,
@@ -55,7 +54,7 @@ export function filterConflictsByFilterValues<T>(
   return selectedValues.includes('conflicts') ? items : [];
 }
 
-// Multi-select filter choices shared between the Filters Panel, Search, and
+// Multi-select filter choices shared between the Filters Panel and
 // ActiveFilters assembly. Empty arrays mean unfiltered.
 export interface TimelineFilterSelection {
   selectedDomains: OccupationDomain[];
@@ -69,103 +68,97 @@ export const EMPTY_FILTER_SELECTION: TimelineFilterSelection = {
   selectedConflictsMilestonesValues: [],
 };
 
-// Every filter that narrows what the lanes draw, as one value. The lane
-// pipelines below serve the canvas and Selection at the current Detail Level.
-// Search uses them with Deep Cut's floors and the other filters as selected.
+// Every filter that narrows what the Global Timeline lanes draw: curated
+// Profiles only (`hasProfile === true`), narrowed by active Occupation,
+// Region, and Conflicts & Milestones selections, plus at most one `pinnedSlug`
+// from `/timeline/?e=<slug>` which stays visible even if unprofiled or
+// excluded by active filters.
 export interface ActiveFilters extends TimelineFilterSelection {
-  fameScoreValues: { people: number; conflicts: number; milestones: number };
-  // Active Selection and its Profile Connections; bypasses the Detail Level
-  // Fame Score floor while still obeying explicit filters.
-  surfacedSlugs?: ReadonlySet<string>;
+  pinnedSlug?: string | null;
 }
 
 export function buildActiveFilters(
-  fameScoreValues: ActiveFilters['fameScoreValues'],
   selection: TimelineFilterSelection = EMPTY_FILTER_SELECTION,
-  surfacedSlugs?: ReadonlySet<string>,
+  pinnedSlug?: string | null,
 ): ActiveFilters {
   return {
-    fameScoreValues,
     selectedDomains: selection.selectedDomains,
     selectedRegions: selection.selectedRegions,
     selectedConflictsMilestonesValues:
       selection.selectedConflictsMilestonesValues,
-    surfacedSlugs,
+    ...(pinnedSlug ? { pinnedSlug } : {}),
   };
 }
 
 export function visiblePeople<
   T extends {
-    fameScore: number;
     slug: string;
     hasProfile?: true;
     occupationDomain: OccupationDomain;
     regionTags: Region[];
   },
 >(people: T[], filters: ActiveFilters): T[] {
-  return filterByRegion(
+  const profiled = filterByRegion(
     filterByOccupationDomain(
-      people.filter(
-        (person) =>
-          filters.surfacedSlugs?.has(person.slug) ||
-          meetsFameScoreFloor(person, 'people', filters.fameScoreValues.people),
-      ),
+      people.filter((person) => person.hasProfile === true),
       filters.selectedDomains,
     ),
     filters.selectedRegions,
     (person) => person.regionTags,
   );
+  if (!filters.pinnedSlug) return profiled;
+  if (profiled.some((person) => person.slug === filters.pinnedSlug)) {
+    return profiled;
+  }
+  const pinned = people.find((person) => person.slug === filters.pinnedSlug);
+  return pinned ? [...profiled, pinned] : profiled;
 }
 
 export function visibleConflicts<
   T extends {
-    fameScore: number;
     slug: string;
     hasProfile?: true;
     regionTags: Region[];
   },
 >(conflicts: T[], filters: ActiveFilters): T[] {
-  return filterConflictsByFilterValues(
+  const profiled = filterConflictsByFilterValues(
     filterByRegion(
-      conflicts.filter(
-        (entry) =>
-          filters.surfacedSlugs?.has(entry.slug) ||
-          meetsFameScoreFloor(
-            entry,
-            'conflicts',
-            filters.fameScoreValues.conflicts,
-          ),
-      ),
+      conflicts.filter((entry) => entry.hasProfile === true),
       filters.selectedRegions,
       (entry) => entry.regionTags,
     ),
     filters.selectedConflictsMilestonesValues,
   );
+  if (!filters.pinnedSlug) return profiled;
+  if (profiled.some((entry) => entry.slug === filters.pinnedSlug)) {
+    return profiled;
+  }
+  const pinned = conflicts.find((entry) => entry.slug === filters.pinnedSlug);
+  return pinned ? [...profiled, pinned] : profiled;
 }
 
 export function visibleMilestones<
   T extends {
-    fameScore: number;
     slug: string;
     hasProfile?: true;
     regionTags: Region[];
     categoryGroup: MilestoneCategoryGroup;
   },
 >(milestones: T[], filters: ActiveFilters): T[] {
-  return filterByMilestoneCategoryGroup(
+  const profiled = filterByMilestoneCategoryGroup(
     filterByRegion(
-      milestones.filter(
-        (milestone) =>
-          filters.surfacedSlugs?.has(milestone.slug) ||
-          meetsFameScoreFloor(
-            milestone,
-            'milestones',
-            filters.fameScoreValues.milestones,
-          ),
-      ),
+      milestones.filter((milestone) => milestone.hasProfile === true),
       filters.selectedRegions,
       (milestone) => milestone.regionTags,
     ),
     filters.selectedConflictsMilestonesValues,
   );
+  if (!filters.pinnedSlug) return profiled;
+  if (profiled.some((milestone) => milestone.slug === filters.pinnedSlug)) {
+    return profiled;
+  }
+  const pinned = milestones.find(
+    (milestone) => milestone.slug === filters.pinnedSlug,
+  );
+  return pinned ? [...profiled, pinned] : profiled;
 }

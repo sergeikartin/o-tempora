@@ -5,6 +5,12 @@
   background-color: var(--color-bg-base);
 }
 
+.content {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
 .statusBox {
   flex: 1 1 auto;
   display: flex;
@@ -14,6 +20,13 @@
   gap: 12px;
   padding: 48px 24px;
   text-align: center;
+}
+
+.statusLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
 }
 
 .statusText {

@@ -135,7 +135,7 @@ test('renders Masthead, ProfileTimeline, Story Band, and honors Profile Anchors'
     screen
       .getByRole('link', { name: /See era on Timeline/i })
       .getAttribute('href'),
-  ).toBe('/timeline/?from=1452&to=1519');
+  ).toBe('/timeline/?e=leonardo-da-vinci');
 
   // Subject's own lifespan/event mark is rendered on the timeline
   expect(container.querySelector('[data-subject-mark]')).toBeTruthy();
@@ -175,7 +175,7 @@ test('hovering a contemporary or non-contemporary connection projects onto Profi
   ).toBeTruthy();
 });
 
-test('clicking an unprofiled peer or World Event toggles an inline peek with Open on Timeline link', () => {
+test('unprofiled peers and World Events link directly to /entry/?s=<slug> without inline peeks', () => {
   const { container } = render(
     <ProfilePage
       subject={LEONARDO_SUBJECT}
@@ -186,16 +186,106 @@ test('clicking an unprofiled peer or World Event toggles an inline peek with Ope
 
   // Switch peer scope to "All peers" to reveal unprofiled Andrea del Verrocchio
   fireEvent.click(screen.getByRole('button', { name: 'All peers' }));
-  const verrBtn = screen.getByRole('button', {
+  const verrLink = screen.getByRole('link', {
     name: /Andrea del Verrocchio/i,
   });
-  fireEvent.click(verrBtn);
+  expect(verrLink.getAttribute('href')).toBe('/entry/?s=andrea-del-verrocchio');
+  expect(container.querySelector('[data-inline-peek]')).toBeNull();
+});
 
-  const peek = container.querySelector('[data-inline-peek="p-verr"]');
-  expect(peek).toBeTruthy();
-  expect(peek?.querySelector('a')?.getAttribute('href')).toBe(
-    '/timeline/?e=andrea-del-verrocchio',
+test('Overview mode renders Person, Conflict, and Milestone without Story Band or "from Wikipedia" label', () => {
+  const onRetry = vi.fn();
+  const verrocchio = DATASET.people[2];
+  if (!verrocchio) throw new Error('missing fixture');
+  const { container, rerender } = render(
+    <ProfilePage
+      subject={{ entityType: 'person', entity: verrocchio }}
+      overview={{
+        details: {
+          description: 'Florentine painter and sculptor who trained Leonardo.',
+          wikipediaUrl: 'https://en.wikipedia.org/wiki/Andrea_del_Verrocchio',
+        },
+        status: 'ready',
+        onRetry,
+      }}
+      dataset={DATASET}
+    />,
   );
+
+  expect(
+    screen.getByRole('heading', { level: 1, name: 'Andrea del Verrocchio' }),
+  ).toBeTruthy();
+  expect(container.textContent).toContain(
+    'Florentine painter and sculptor who trained Leonardo.',
+  );
+  expect(container.textContent).not.toMatch(/from Wikipedia/i);
+  expect(
+    screen
+      .getByRole('link', { name: 'Read on Wikipedia ↗' })
+      .getAttribute('href'),
+  ).toBe('https://en.wikipedia.org/wiki/Andrea_del_Verrocchio');
+  expect(
+    screen
+      .getByRole('link', { name: /See era on Timeline/i })
+      .getAttribute('href'),
+  ).toBe('/timeline/?e=andrea-del-verrocchio');
+  expect(container.querySelector('[data-profile-timeline]')).toBeTruthy();
+  expect(screen.queryByRole('heading', { name: 'Key moments' })).toBeNull();
+
+  // Conflict overview
+  const conflict = DATASET.conflicts[0];
+  if (!conflict) throw new Error('missing conflict');
+  rerender(
+    <ProfilePage
+      subject={{ entityType: 'conflict', entity: conflict }}
+      overview={{
+        details: {
+          description: 'A series of Renaissance conflicts.',
+          wikipediaUrl: 'https://en.wikipedia.org/wiki/Italian_Wars',
+        },
+        status: 'ready',
+        onRetry,
+      }}
+      dataset={DATASET}
+    />,
+  );
+  expect(
+    screen.getByRole('heading', { level: 1, name: 'Italian Wars' }),
+  ).toBeTruthy();
+  expect(
+    screen.getByRole('heading', { level: 3, name: 'People Alive Then' }),
+  ).toBeTruthy();
+
+  // Milestone overview with failed detail fetch keeps Masthead + Timeline and offers retry
+  rerender(
+    <ProfilePage
+      subject={{
+        entityType: 'milestone',
+        entity: {
+          id: 'm-print',
+          slug: 'printing-press',
+          name: 'Printing press',
+          fameScore: 86,
+          tagline: 'Movable type in Mainz',
+          categoryGroup: 'science-innovation',
+          regionTags: ['western-europe'],
+          at: { year: 1455 },
+        },
+      }}
+      overview={{
+        details: null,
+        status: 'failed',
+        onRetry,
+      }}
+      dataset={DATASET}
+    />,
+  );
+  expect(
+    screen.getByRole('heading', { level: 1, name: 'Printing press' }),
+  ).toBeTruthy();
+  expect(container.querySelector('[data-profile-timeline]')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
+  expect(onRetry).toHaveBeenCalledTimes(1);
 });
 
 test('renders Conflict Profile Page with People Alive Then grouped by Occupation Domain', () => {
@@ -305,11 +395,9 @@ test('World Events link directly to Profile Page or timeline and timeline clicks
     />,
   );
 
-  // Unprofiled World Event links directly to /timeline/?e=<slug>
+  // Unprofiled World Event links directly to /entry/?s=<slug>
   const italianWarsLink = screen.getByRole('link', { name: /Italian Wars/i });
-  expect(italianWarsLink.getAttribute('href')).toBe(
-    '/timeline/?e=italian-wars',
-  );
+  expect(italianWarsLink.getAttribute('href')).toBe('/entry/?s=italian-wars');
 
   // Clicking the timeline mark keeps the matching row highlighted after mouse leave
   const timelineMark = screen.getByRole('button', { name: /Italian Wars/i });
@@ -385,7 +473,7 @@ test('marks ProfileTimeline as stuck only when scrolled past its sticky sentinel
 });
 
 test('tracks low-cardinality analytics events for Profile Page interactions', () => {
-  const { container } = render(
+  render(
     <ProfilePage
       subject={LEONARDO_SUBJECT}
       profile={PROFILE}
@@ -432,25 +520,15 @@ test('tracks low-cardinality analytics events for Profile Page interactions', ()
     value: 'all',
   });
 
-  // Peer peek open (closing does not fire) + inline peek link
-  const verrBtn = screen.getByRole('button', {
+  // Unprofiled peer link navigates directly to Overview Page
+  const verrLink = screen.getByRole('link', {
     name: /Andrea del Verrocchio/i,
   });
-  fireEvent.click(verrBtn);
+  fireEvent.click(verrLink);
   expect(trackEvent).toHaveBeenLastCalledWith('profile_entity_click', {
     section: 'peers',
-    target: 'peek',
+    target: 'overview',
   });
-  const peekLink = container.querySelector('[data-inline-peek="p-verr"] a');
-  expect(peekLink).toBeTruthy();
-  if (peekLink) fireEvent.click(peekLink);
-  expect(trackEvent).toHaveBeenLastCalledWith('profile_entity_click', {
-    section: 'peers',
-    target: 'timeline',
-  });
-  vi.mocked(trackEvent).mockClear();
-  fireEvent.click(verrBtn);
-  expect(trackEvent).not.toHaveBeenCalled();
 
   // Profiled peer link & World Event link
   fireEvent.click(screen.getByRole('link', { name: /Michelangelo/i }));
@@ -462,7 +540,7 @@ test('tracks low-cardinality analytics events for Profile Page interactions', ()
   fireEvent.click(screen.getByRole('link', { name: /Italian Wars/i }));
   expect(trackEvent).toHaveBeenLastCalledWith('profile_entity_click', {
     section: 'events',
-    target: 'timeline',
+    target: 'overview',
   });
 });
 

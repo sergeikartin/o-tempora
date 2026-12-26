@@ -1,10 +1,4 @@
-import {
-  type PointerEvent as ReactPointerEvent,
-  type Ref,
-  useImperativeHandle,
-  useMemo,
-  useRef,
-} from 'react';
+import { type PointerEvent as ReactPointerEvent, useMemo, useRef } from 'react';
 import { useMeasuredWidthPx } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
 import { centuryStripTicks } from './minimap';
@@ -15,15 +9,7 @@ import styles from './Scrubber.module.css';
 // for a thumb whose span is a sliver of the whole range.
 const THUMB_MIN_WIDTH_PX = 16;
 
-export interface ScrubberHandle {
-  // Moves the thumb straight in the DOM: the live source during a pinch or
-  // zoom animation, where nothing commits to React state until the gesture
-  // settles.
-  setViewport: (startYear: number, endYear: number) => void;
-}
-
 interface ScrubberProps {
-  ref?: Ref<ScrubberHandle>;
   viewportStartYear: number;
   viewportEndYear: number;
   onCenterYearChange: (centerYear: number) => void;
@@ -46,17 +32,15 @@ function thumbGeometry(
 }
 
 // The phone-width stand-in for the Minimap: century ticks over the full
-// pannable range with a thumb for the Viewport Range, position only. A tap on
-// the track jumps there; dragging the thumb pans.
+// pannable range with a thumb for the visible viewport. A tap on the track
+// jumps there; dragging the thumb pans.
 export function Scrubber({
-  ref,
   viewportStartYear,
   viewportEndYear,
   onCenterYearChange,
   onCenterYearJump,
 }: ScrubberProps) {
   const trackRef = useRef<HTMLDivElement>(null);
-  const thumbRef = useRef<HTMLDivElement>(null);
   const viewportRef = useRef({
     startYear: viewportStartYear,
     endYear: viewportEndYear,
@@ -79,26 +63,6 @@ export function Scrubber({
   const centuryTicks = useMemo(
     () => centuryStripTicks(trackWidthPx),
     [trackWidthPx],
-  );
-
-  useImperativeHandle(
-    ref,
-    () => ({
-      setViewport(startYear, endYear) {
-        viewportRef.current = { startYear, endYear };
-        const thumb = thumbRef.current;
-        if (!thumb) return;
-        const { left, width } = thumbGeometry(
-          startYear,
-          endYear,
-          domainMinYear,
-          domainYears,
-        );
-        thumb.style.left = left;
-        thumb.style.width = width;
-      },
-    }),
-    [domainMinYear, domainYears],
   );
 
   function yearAtPointer(clientX: number): number | null {
@@ -150,8 +114,6 @@ export function Scrubber({
       ref={trackRef}
       className={styles.track}
       data-testid="scrubber-track"
-      // role="img": a bare div's generic role can't take an accessible name, and
-      // like the Minimap the interaction is touch/mouse only.
       role="img"
       aria-label={m.scrubberAriaLabel()}
       onPointerDown={handleTrackPointerDown}
@@ -170,7 +132,6 @@ export function Scrubber({
         ))}
       </div>
       <div
-        ref={thumbRef}
         className={styles.thumb}
         data-testid="scrubber-thumb"
         style={thumbGeometry(

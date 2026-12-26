@@ -34,10 +34,7 @@ export interface TimelineFilters {
   toggleConflictsMilestonesValue: (
     value: ConflictsMilestonesFilterValue,
   ) => void;
-  toActiveFilters: (
-    fameScoreValues: ActiveFilters['fameScoreValues'],
-    surfacedSlugs?: ReadonlySet<string>,
-  ) => ActiveFilters;
+  toActiveFilters: (pinnedSlug?: string | null) => ActiveFilters;
 }
 
 export function useTimelineFilters(): TimelineFilters {
@@ -65,11 +62,8 @@ export function useTimelineFilters(): TimelineFilters {
     selectedConflictsMilestonesValues.length;
 
   const toActiveFilters = useCallback(
-    (
-      fameScoreValues: ActiveFilters['fameScoreValues'],
-      surfacedSlugs?: ReadonlySet<string>,
-    ): ActiveFilters =>
-      buildActiveFilters(fameScoreValues, selection, surfacedSlugs),
+    (pinnedSlug?: string | null): ActiveFilters =>
+      buildActiveFilters(selection, pinnedSlug),
     [selection],
   );
 

@@ -36,17 +36,13 @@ function makeFilters(
     toggleRegion: overrides.toggleRegion ?? vi.fn(),
     toggleConflictsMilestonesValue:
       overrides.toggleConflictsMilestonesValue ?? vi.fn(),
-    toActiveFilters: (fameScoreValues, surfacedSlugs) =>
-      buildActiveFilters(fameScoreValues, selection, surfacedSlugs),
+    toActiveFilters: (pinnedSlug) => buildActiveFilters(selection, pinnedSlug),
   };
 }
 
 function renderTopBar(overrides: Partial<TopBarProps> = {}) {
   return render(
     <TopBar
-      selectedLevelId="mainstream"
-      onSelectDetailLevel={vi.fn()}
-      loadingLevelIds={[]}
       searchQuery=""
       onSearchQueryChange={vi.fn()}
       searchResults={[]}
@@ -64,13 +60,13 @@ function openFilters(view: ReturnType<typeof renderTopBar>) {
   return view.getByRole('dialog', { name: 'Filters' });
 }
 
-test('Search, Detail Level, Filters, Help and the language link are reachable with nothing open', () => {
-  const { getByRole } = renderTopBar({ selectedLevelId: 'deep-cut' });
+test('Search, Filters, Help and the language link are reachable with no Detail Level control', () => {
+  const { getByRole, queryByRole } = renderTopBar();
 
-  expect(getByRole('combobox', { name: 'Search timeline' })).toBeTruthy();
-  expect(getByRole('button', { name: /^Detail Level/ }).textContent).toContain(
-    'Deep Cut',
-  );
+  expect(
+    getByRole('combobox', { name: 'Search people, conflicts, milestones' }),
+  ).toBeTruthy();
+  expect(queryByRole('button', { name: /^Detail Level/ })).toBeNull();
   expect(getByRole('button', { name: 'Filters' })).toBeTruthy();
   expect(getByRole('button', { name: 'Help' })).toBeTruthy();
   expect(getByRole('link', { name: 'Русский' }).getAttribute('href')).toBe(
@@ -78,10 +74,14 @@ test('Search, Detail Level, Filters, Help and the language link are reachable wi
   );
 });
 
-test('omitting filters hides the Filters button', () => {
-  const { queryByRole } = renderTopBar({ filters: undefined });
+test('omitting filters or onOpenHelp hides those buttons', () => {
+  const { queryByRole } = renderTopBar({
+    filters: undefined,
+    onOpenHelp: undefined,
+  });
 
   expect(queryByRole('button', { name: /^Filters/ })).toBeNull();
+  expect(queryByRole('button', { name: 'Help' })).toBeNull();
 });
 
 test('the Help button calls onOpenHelp', () => {

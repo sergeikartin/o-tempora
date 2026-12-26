@@ -5,12 +5,14 @@ import { splitOnMatch } from '../lib/highlight-match';
 import type { SearchResult } from '../model/useTimelineSearch';
 import styles from './SearchBar.module.css';
 
-interface SearchBarProps {
+export interface SearchBarProps {
   query: string;
   onQueryChange: (query: string) => void;
   results: SearchResult[];
   status?: 'loading' | 'ready' | 'unavailable';
   onSelectResult: (result: SearchResult) => void;
+  onFocus?: () => void;
+  variant?: 'compact' | 'prominent';
 }
 
 const ENTITY_TYPE_LABEL: Record<EntityType, () => string> = {
@@ -30,6 +32,8 @@ export function SearchBar({
   results,
   status = 'ready',
   onSelectResult,
+  onFocus,
+  variant = 'compact',
 }: SearchBarProps) {
   const [activeIndex, setActiveIndex] = useState(-1);
   const listId = useId();
@@ -73,12 +77,25 @@ export function SearchBar({
     }
   }
 
+  const isProminent = variant === 'prominent';
+
   return (
-    <div className={styles.container}>
+    <div
+      className={
+        isProminent
+          ? `${styles.container} ${styles.prominent}`
+          : styles.container
+      }
+    >
       <input
         type="text"
-        className={styles.input}
+        className={
+          isProminent
+            ? `${styles.input} ${styles.inputProminent}`
+            : styles.input
+        }
         value={query}
+        onFocus={onFocus}
         onChange={(event) => {
           onQueryChange(event.target.value);
           setActiveIndex(-1);
@@ -148,6 +165,11 @@ export function SearchBar({
                           )}
                         </span>
                       </span>
+                      {result.hasProfile && (
+                        <span className={styles.profileBadge}>
+                          {m.searchProfileBadge()}
+                        </span>
+                      )}
                     </button>
                   </div>
                 );

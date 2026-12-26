@@ -70,7 +70,7 @@ test('mergeDatasets concatenates tiers and returns base when extra is null', () 
   ]);
 });
 
-test('useLocaleDatasets starts with core, shows specialized/deep-cut loading, then merges extended', async () => {
+test('useLocaleDatasets starts with core, reports loading, then merges extended', async () => {
   let resolveExtended!: (data: LocaleDatasets) => void;
   const loader = createMemoryDatasetLoader({
     core: base,
@@ -83,7 +83,6 @@ test('useLocaleDatasets starts with core, shows specialized/deep-cut loading, th
 
   expect(result.current.datasets.people.map((p) => p.id)).toEqual(['p1']);
   expect(result.current.extendedStatus).toBe('loading');
-  expect(result.current.loadingLevelIds).toEqual(['specialized', 'deep-cut']);
 
   await act(async () => {
     resolveExtended(extendedData);
@@ -97,28 +96,6 @@ test('useLocaleDatasets starts with core, shows specialized/deep-cut loading, th
     ]);
   });
   expect(result.current.extendedStatus).toBe('ready');
-  expect(result.current.loadingLevelIds).toEqual([]);
-});
-
-test('requestLevel triggers extended load for specialized/deep-cut, and is a no-op for legendary/mainstream', () => {
-  const loader = createMemoryDatasetLoader({
-    core: base,
-    extended: extendedData,
-    waitForRequest: true,
-  });
-  const spy = vi.spyOn(loader, 'requestExtended');
-
-  const { result } = renderHook(() => useLocaleDatasets(loader));
-
-  act(() => result.current.requestLevel('specialized'));
-  expect(spy).toHaveBeenCalledTimes(1);
-
-  act(() => result.current.requestLevel('deep-cut'));
-  expect(spy).toHaveBeenCalledTimes(2);
-
-  act(() => result.current.requestLevel('mainstream'));
-  act(() => result.current.requestLevel('legendary'));
-  expect(spy).toHaveBeenCalledTimes(2);
 });
 
 test('useLocaleDatasets with eagerExtended requests extended on mount and reports failures', async () => {
@@ -137,7 +114,6 @@ test('useLocaleDatasets with eagerExtended requests extended on mount and report
   await waitFor(() => {
     expect(result.current.extendedStatus).toBe('failed');
   });
-  expect(result.current.loadingLevelIds).toEqual([]);
   expect(result.current.datasets.people.map((p) => p.id)).toEqual(['p1']);
 });
 

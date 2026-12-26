@@ -1,6 +1,8 @@
-import { expect, test } from 'vitest';
+import { afterEach, expect, test } from 'vitest';
+import { overwriteGetLocale } from '../../paraglide/runtime.js';
 import {
   centuryBoundariesInRange,
+  formatCenturyRange,
   formatKeyMomentDate,
   formatYear,
   formatYearMonth,
@@ -215,4 +217,25 @@ test('formatKeyMomentDate normalizes English and Russian circa prefixes to ~', (
   );
   expect(formatKeyMomentDate('Dec. 1945')).toBe('Dec. 1945');
   expect(formatKeyMomentDate('~1450')).toBe('~1450');
+});
+
+afterEach(() => {
+  overwriteGetLocale(() => 'en');
+});
+
+test('formatCenturyRange formats single centuries, same-era spans, and cross-era spans in EN & RU', () => {
+  expect(formatCenturyRange(1710, 1790)).toBe('18th century');
+  expect(formatCenturyRange(1740, 1860)).toBe('18th – 19th century');
+  expect(formatCenturyRange(-490, -410)).toBe('5th century BCE');
+  expect(formatCenturyRange(-490, -350)).toBe('5th – 4th century BCE');
+  expect(formatCenturyRange(-60, 60)).toBe('1st century BCE – 1st century CE');
+  // Inset avoids flickering on a tiny sliver of an adjacent century
+  expect(formatCenturyRange(1798, 1902)).toBe('19th century');
+
+  overwriteGetLocale(() => 'ru');
+  expect(formatCenturyRange(1710, 1790)).toBe('XVIII век');
+  expect(formatCenturyRange(1740, 1860)).toBe('XVIII – XIX века');
+  expect(formatCenturyRange(-490, -410)).toBe('V век до н. э.');
+  expect(formatCenturyRange(-490, -350)).toBe('V – IV века до н. э.');
+  expect(formatCenturyRange(-60, 60)).toBe('I век до н. э. – I век н. э.');
 });

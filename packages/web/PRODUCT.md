@@ -12,11 +12,11 @@ Curious, history-minded visitors arriving cold from a shared link (HN, Reddit, s
 
 ## Product Purpose
 
-O Tempora (otempora.info) is an interactive timeline of world history, roughly 800 BCE to the present. Three lanes (People, Conflicts, Milestones) share one time axis, so the overlap of lives and events is visible at a glance. Profiles give visitors a way to learn about an entity and follow Connections to related entities. Success is a cold visitor understanding the timeline within seconds and exploring without instruction.
+O Tempora (otempora.info) pairs curated **Profile Pages** (and auto-generated **Overview Pages** for ~4,300 additional figures and events) with a panoramic, fixed-scale **Global Timeline** spanning roughly 800 BCE to the present. Profiles & Overview Pages answer *“what was happening when this person or event was alive?”*; the Global Timeline answers *“what was happening in this era in general?”*. Success is a cold visitor understanding the timeline within seconds and exploring without instruction.
 
 ## Positioning
 
-People, conflicts and milestones on one shared, pannable axis, with density controlled by a fame-gated Detail Level (Legendary, Mainstream, Specialized, Deep Cut) backed by real scores (Pantheon HPI for People; blended Wikidata sitelinks and Wikimedia pageviews for Conflicts and Milestones). The site serves static datasets and loads published Profiles on demand. Visitors can browse without an account.
+People, conflicts and milestones on one shared, pannable ~1-century-per-screen axis displaying curated Profiles, paired with dedicated Profile Pages (`/<slug>/`), auto-generated Overview Pages (`/entry/?s=<slug>`), global Search across all ~4,600 entities backed by real Pantheon 2.0 / Wikidata / Wikipedia data, and an era-highlighting lens (`/timeline/?e=<slug>`). The site serves static datasets and loads published Profiles and Detail buckets on demand. Visitors can browse without an account.
 
 ## Operating Context
 
@@ -24,7 +24,7 @@ See the [visitor flow and supported locales](../../docs/product-scope.md). The s
 
 ## Capabilities and Constraints
 
-- Out of scope are era bands, share cards, dark mode, “on this day,” embeds and PWA features. [V1 boundaries](../../docs/product-scope.md)
+- Out of scope are accounts, editing, live external data, share cards, dark mode, “on this day,” embeds and PWA features. [V1 boundaries](../../docs/product-scope.md)
 - Public copy says “conflicts” and keeps internal terms such as Lane and Fame Score out of labels. [Glossary](../../GLOSSARY.md)
 - Use astronomical year numbering internally and BCE/CE labels for visitors.
 
@@ -34,7 +34,7 @@ Keep the O Tempora name and the Ledger & Ink parchment identity. [Design tokens]
 
 ## Evidence on Hand
 
-- Real datasets from Pantheon 2.0, Wikidata and Wikipedia (CC BY-SA 4.0, attributed in the About panel).
+- Real datasets from Pantheon 2.0, Wikidata and Wikipedia (CC BY-SA 4.0, attributed in the site footer and the Timeline Help & About modal).
 - No testimonials, user numbers, press or usage metrics exist; do not fabricate any.
 
 ## Product Principles
@@ -47,4 +47,4 @@ Keep the O Tempora name and the Ledger & Ink parchment identity. [Design tokens]
 
 ## Accessibility & Inclusion
 
-Launch bar: axe with no serious or moderate violations across 1440×900, 768×1024 and 390×844 touch in both locales; usable touch-target sizes on phone; keyboard operable (`?` opens Help, Escape closes). Russian string lengths must be checked wherever copy is added.
+Launch bar: axe with no serious or moderate violations across 1440×900, 768×1024 and 390×844 touch in both locales; usable touch-target sizes on phone; keyboard operable (`?` opens Help & About on the Timeline, Escape closes). Russian string lengths must be checked wherever copy is added.

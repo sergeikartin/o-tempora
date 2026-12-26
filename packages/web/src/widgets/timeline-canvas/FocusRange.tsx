@@ -1,21 +1,12 @@
-import { formatYearMonth, formatYearRange } from '../../shared/lib/date';
+import { formatCenturyRange } from '../../shared/lib/date';
 import styles from './FocusRange.module.css';
 
 interface FocusRangeProps {
-  startApproximate?: true;
-  endApproximate?: true;
   startYear: number;
   endYear: number;
 }
 
-export function FocusRange({
-  startYear,
-  endYear,
-  startApproximate,
-  endApproximate,
-}: FocusRangeProps) {
-  const start = Math.round(startYear);
-  const end = Math.round(endYear);
+export function FocusRange({ startYear, endYear }: FocusRangeProps) {
   return (
     // The build-time prerender's inline script rewrites this text from the
     // visitor's real clientWidth before first paint (vite-plugins/
@@ -26,9 +17,7 @@ export function FocusRange({
       aria-hidden="true"
       suppressHydrationWarning
     >
-      {start === end && startApproximate === endApproximate
-        ? formatYearMonth({ year: start, approximate: startApproximate })
-        : formatYearRange(start, end, startApproximate, endApproximate)}
+      {formatCenturyRange(startYear, endYear)}
     </div>
   );
 }

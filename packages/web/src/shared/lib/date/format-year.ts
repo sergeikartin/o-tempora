@@ -114,6 +114,83 @@ function ordinal(n: number): string {
   }
 }
 
+const ROMAN_NUMERALS: ReadonlyArray<[number, string]> = [
+  [1000, 'M'],
+  [900, 'CM'],
+  [500, 'D'],
+  [400, 'CD'],
+  [100, 'C'],
+  [90, 'XC'],
+  [50, 'L'],
+  [40, 'XL'],
+  [10, 'X'],
+  [9, 'IX'],
+  [5, 'V'],
+  [4, 'IV'],
+  [1, 'I'],
+];
+
+function toRoman(n: number): string {
+  let rem = Math.max(1, Math.floor(n));
+  let out = '';
+  for (const [value, symbol] of ROMAN_NUMERALS) {
+    while (rem >= value) {
+      out += symbol;
+      rem -= value;
+    }
+  }
+  return out;
+}
+
+export interface CenturyDescriptor {
+  number: number;
+  era: 'bce' | 'ce';
+}
+
+export function centuryForYear(year: number): CenturyDescriptor {
+  const rounded = Math.round(year);
+  if (rounded <= 0) {
+    const bceYear = 1 - rounded;
+    return { number: Math.ceil(bceYear / 100), era: 'bce' };
+  }
+  return { number: Math.floor((rounded - 1) / 100) + 1, era: 'ce' };
+}
+
+function formatCenturyNumber(n: number): string {
+  return getLocale() === 'ru' ? toRoman(n) : ordinal(n);
+}
+
+/**
+ * Formats a visible year window as a localized century or century-span
+ * overview heading (e.g. "18th century", "18th – 19th century",
+ * "5th century BCE", "1st century BCE – 1st century CE", and Russian
+ * equivalents with Roman numerals). Insets slightly inside the viewport edges
+ * so a sliver of an adjacent century doesn't flicker the heading.
+ */
+export function formatCenturyRange(startYear: number, endYear: number): string {
+  const low = Math.min(startYear, endYear);
+  const high = Math.max(startYear, endYear);
+  const inset = Math.min(10, (high - low) * 0.1);
+  const start = centuryForYear(low + inset);
+  const end = centuryForYear(high - inset);
+
+  const startStr = formatCenturyNumber(start.number);
+  const endStr = formatCenturyNumber(end.number);
+
+  if (start.era === end.era && start.number === end.number) {
+    return start.era === 'bce'
+      ? m.centurySingleBce({ century: startStr })
+      : m.centurySingleCe({ century: startStr });
+  }
+  if (start.era === 'bce' && end.era === 'bce') {
+    return m.centurySpanBce({ start: startStr, end: endStr });
+  }
+  if (start.era === 'ce' && end.era === 'ce') {
+    return m.centurySpanCe({ start: startStr, end: endStr });
+  }
+  return m.centurySpanCrossEra({ start: startStr, end: endStr });
+}
+
 export interface CenturyBoundary {
   startYear: number;
   endYear: number;

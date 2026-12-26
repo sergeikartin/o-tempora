@@ -4,13 +4,14 @@
 
 Paraglide uses `['url', 'baseLocale']` in `packages/web/vite.config.ts`. Paths under `/ru/` select Russian and other paths use English. One `project.inlang/` config generates gitignored `src/shared/paraglide/`. The web scripts compile Paraglide before build, tests and typechecking so generated types exist before `tsc -b` (`dev` compiles via the Vite plugin).
 
-## Detail Level
+## Dataset Chunks & Detail Buckets
 
-`DETAIL_LEVEL_FAME_SCORE_FLOORS` in `packages/shared-types` drives both the pipeline's two-tier Mark split (at Mainstream) and the frontend Detail Level filter. [Two-tier Mark/Detail split](adr/0011-vertical-mark-detail-split-and-two-tier-chunks.md)
+`DETAIL_LEVEL_FAME_SCORE_FLOORS` in `packages/shared-types` defines the data-pipeline's two-tier Mark split (`marks.core` at index 1 = Mainstream plus all profiled entities; `marks.extended` for the remaining ~4,280 unprofiled entities). [Two-tier Mark/Detail split](adr/0011-vertical-mark-detail-split-and-two-tier-chunks.md) · [Overview Pages & Profiles-only Timeline](adr/0015-overview-pages-profiles-only-timeline-and-era-lens.md)
 
-- `packages/web/src/app/datasets.ts` loads `marks.core(.ru).json` (Levels 1+2 plus all profiled entities) eagerly at entry startup before first paint through an injectable `DatasetLoader` (`createViteDatasetLoader` in production, `createMemoryDatasetLoader` in tests). It idle-prefetches `marks.extended(.ru).json` (Levels 3+4 unprofiled entities) on normal connections; on Save-Data or `slow-2g`/`2g`, `marks.extended` loads on demand when switching Detail Level, typing in Search, mounting a Profile Page, or opening an off-level Entity Link.
-- Non-Profile detail fields (`description`, `wikipediaUrl`, `image`, `imageAttribution`) load lazily from 16 FNV-1a slug-hashed buckets (`details/<locale>/<0..f>.json`) and cache per bucket. Profiled entities (`hasProfile: true`) carry their own media and Wikipedia fields inside `profiles/<locale>/<slug>.json`.
-- `useLocaleDatasets` merges loaded tiers for the session. Any entity with `hasProfile: true` satisfies `meetsFameScoreFloor` from Mainstream downward while Legendary stays strictly fame-gated; opening an unprofiled entity below the active Detail Level raises Detail Level to the minimum tier that includes it. [Mainstream Profile inclusion](adr/0014-profile-first-era-jumps-and-mainstream-profile-inclusion.md) · [Auto-raising Detail Level](../packages/web/docs/adr/0027-unprofiled-entity-opens-raise-detail-level.md)
-- Search runs directly over `marks.core` + `marks.extended` for the active Locale.
+- `packages/web/src/app/datasets.ts` loads `marks.core(.ru).json` eagerly at Timeline and Profile/Overview entry startup through an injectable `DatasetLoader` (`createViteDatasetLoader` in production, `createMemoryDatasetLoader` in tests). On the Landing Page, datasets stay unloaded until the visitor focuses or types in Search.
+- `marks.extended(.ru).json` idle-prefetches on normal connections (after `marks.core`), or loads on demand when focusing/typing in Search, mounting a Profile or Overview Page, or arriving at `/timeline/?e=<unprofiled-slug>`.
+- Non-Profile detail fields (`description`, `wikipediaUrl`, `image`, `imageAttribution`) load lazily from 16 FNV-1a slug-hashed buckets (`details/<locale>/<0..f>.json`) and cache per bucket on Overview Pages. Profiled entities (`hasProfile: true`) carry their own media and Wikipedia fields inside `profiles/<locale>/<slug>.json`.
+- The Global Timeline renders curated Profiles (`hasProfile === true`) plus at most one pinned entity from `/timeline/?e=<slug>`, filtered by Occupation, Region, and Conflicts & Milestones.
+- Global Search runs directly over `marks.core` + `marks.extended` for the active Locale, ignoring active Timeline filters.
 
 See [Observability](observability.md) for `VITE_GLITCHTIP_DSN`.
