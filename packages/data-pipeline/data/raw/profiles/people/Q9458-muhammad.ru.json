@@ -96,9 +96,9 @@
   "meta": {
     "qid": "Q9458",
     "locale": "ru",
-    "subjectDates": "570–632 CE",
+    "subjectDates": "570–632",
     "approvedAt": "2026-11-26T12:23:15.361Z",
-    "sourceHash": "17178372eb960c7c",
+    "sourceHash": "b26e644c63f3a5fa",
     "promptVersion": 2
   }
 }

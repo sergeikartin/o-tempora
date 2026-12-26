@@ -57,7 +57,7 @@
   ],
   "interestingFacts": [
     {
-      "text": "The amphitheatre is believed to take its name from a **30-meter bronze statue** of Nero, later altered into the sun god Sol, that Emperor Hadrian moved beside it around 128 CE, reportedly using 24 elephants. Centuries later, an epigram attributed to the **Venerable Bede** warned that when the \"coliseus\" fell, Rome and the world would fall too. Poets like Byron applied that prophecy to the Colosseum, though the original verse meant the vanished statue.",
+      "text": "The amphitheatre is believed to take its name from a **30-meter bronze statue** of Nero, later altered into the sun god Sol, that Emperor Hadrian moved beside it around 128, reportedly using 24 elephants. Centuries later, an epigram attributed to the **Venerable Bede** warned that when the \"coliseus\" fell, Rome and the world would fall too. Poets like Byron applied that prophecy to the Colosseum, though the original verse meant the vanished statue.",
       "isLegend": false,
       "sourceUrl": "https://en.wikipedia.org/wiki/Colossus_of_Nero"
     },
@@ -104,11 +104,11 @@
     },
     {
       "qid": "Q1427",
-      "reason": "Relocated the Colossus of Nero beside the Colosseum around 128 CE to make room for the Temple of Venus and Roma."
+      "reason": "Relocated the Colossus of Nero beside the Colosseum around 128 to make room for the Temple of Venus and Roma."
     },
     {
       "qid": "Q159798",
-      "reason": "Banned gladiatorial combat in 399 and 404 CE, decades before the last recorded arena bouts around 435 CE."
+      "reason": "Banned gladiatorial combat in 399 and 404, decades before the last recorded arena bouts around 435."
     },
     {
       "qid": "Q126711",

@@ -1,8 +1,8 @@
 {
-  "overview": "Aisha bint Abi Bakr was the third and youngest wife of Muhammad and the daughter of Abu Bakr, his close companion and the first Rashidun caliph. Living in 7th-century Arabia, she remained a prominent public figure for more than four decades after Muhammad's death in 632 CE, credited with transmitting over 2,200 hadiths—reports of his sayings and actions—alongside legal opinions on ritual, inheritance, and daily life. During the First Fitna civil war in 656 CE, she helped rally forces against the fourth caliph, Ali, at the Battle of the Camel near Basra—a rare political and military role for a woman of her time. Revered in Sunni Islam as a foundational scholar and teacher but viewed critically in Shia Islam for opposing Ali, Aisha remains a central figure in debates over early Islamic authority and women's leadership.",
+  "overview": "Aisha bint Abi Bakr was the third and youngest wife of Muhammad and the daughter of Abu Bakr, his close companion and the first Rashidun caliph. Living in 7th-century Arabia, she remained a prominent public figure for more than four decades after Muhammad's death in 632, credited with transmitting over 2,200 hadiths—reports of his sayings and actions—alongside legal opinions on ritual, inheritance, and daily life. During the First Fitna civil war in 656, she helped rally forces against the fourth caliph, Ali, at the Battle of the Camel near Basra—a rare political and military role for a woman of her time. Revered in Sunni Islam as a foundational scholar and teacher but viewed critically in Shia Islam for opposing Ali, Aisha remains a central figure in debates over early Islamic authority and women's leadership.",
   "keyMoments": [
     {
-      "date": "623 CE",
+      "date": "623",
       "at": {
         "year": 623
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Aisha"
     },
     {
-      "date": "627 CE",
+      "date": "627",
       "at": {
         "year": 627
       },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Aisha"
     },
     {
-      "date": "632 CE",
+      "date": "632",
       "at": {
         "year": 632
       },
@@ -29,7 +29,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Aisha"
     },
     {
-      "date": "December 656 CE",
+      "date": "December 656",
       "at": {
         "year": 656,
         "month": 12
@@ -64,7 +64,7 @@
   "connections": [
     {
       "qid": "Q9458",
-      "reason": "Her husband, whose marriage to her was consummated in 623 CE and who died in her arms in 632 CE; he is the source of over 2,200 hadiths she is credited with transmitting."
+      "reason": "Her husband, whose marriage to her was consummated in 623 and who died in her arms in 632; he is the source of over 2,200 hadiths she is credited with transmitting."
     },
     {
       "qid": "Q334923",
@@ -72,11 +72,11 @@
     },
     {
       "qid": "Q39619",
-      "reason": "The fourth caliph she opposed at the Battle of the Camel in 656 CE; victorious, he pardoned her and sent her home under escort."
+      "reason": "The fourth caliph she opposed at the Battle of the Camel in 656; victorious, he pardoned her and sent her home under escort."
     },
     {
       "qid": "Q1133574",
-      "reason": "The 656 CE civil war clash outside Basra—named after the camel carrying her armored palanquin—whose defeat ended her active political career."
+      "reason": "The 656 civil war clash outside Basra—named after the camel carrying her armored palanquin—whose defeat ended her active political career."
     },
     {
       "qid": "Q37731",
@@ -98,7 +98,7 @@
   "meta": {
     "qid": "Q4730963",
     "locale": "en",
-    "subjectDates": "605–678 CE",
+    "subjectDates": "605–678",
     "approvedAt": "2026-12-21T14:31:19.123Z",
     "roles": {
       "writer": {

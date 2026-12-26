@@ -1,5 +1,5 @@
 {
-  "overview": "The Mahabharata is one of ancient India's two major Sanskrit epics, alongside the Ramayana, and is traditionally attributed to the sage Vyasa. Built over centuries from oral tales before reaching its classic form by the early Gupta period (c. 400 CE), it traces a dynastic struggle for the throne of Hastinapura between rival princely cousins, the Pandavas and the Kauravas, culminating in the Kurukshetra War. Over time it grew past 100,000 couplets—roughly ten times the length of the Iliad and Odyssey combined—absorbing embedded tales, debates on ethics and governance, and the Bhagavad Gita, Krishna's dialogue with Prince Arjuna on duty (dharma). Sometimes called the \"fifth Veda,\" it has shaped religion, literature, performing arts, and politics from India to Southeast Asia.",
+  "overview": "The Mahabharata is one of ancient India's two major Sanskrit epics, alongside the Ramayana, and is traditionally attributed to the sage Vyasa. Built over centuries from oral tales before reaching its classic form by the early Gupta period (c. 400), it traces a dynastic struggle for the throne of Hastinapura between rival princely cousins, the Pandavas and the Kauravas, culminating in the Kurukshetra War. Over time it grew past 100,000 couplets—roughly ten times the length of the Iliad and Odyssey combined—absorbing embedded tales, debates on ethics and governance, and the Bhagavad Gita, Krishna's dialogue with Prince Arjuna on duty (dharma). Sometimes called the \"fifth Veda,\" it has shaped religion, literature, performing arts, and politics from India to Southeast Asia.",
   "keyMoments": [
     {
       "date": "c. 400 BCE",
@@ -12,13 +12,13 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Mahabharata"
     },
     {
-      "date": "c. 400 CE",
+      "date": "c. 400",
       "at": {
         "year": 400,
         "approximate": true
       },
       "title": "Consolidation under the Guptas",
-      "text": "Centuries of expansion and redaction settled the epic into **18 books (parvas)** shaped around formal numerical patterns. Philosophical discourses—including the **Bhagavad Gita** on the eve of battle and discussions of just war (dharmayuddha) barring poisoned arrows and attacks on people in distress—now stood alongside the dynastic feud. A **copper-plate inscription** issued by Maharaja Sharvanatha at Khoh in 533–534 CE confirms the work's vast dimensions, describing it as a collection of 100,000 verses.",
+      "text": "Centuries of expansion and redaction settled the epic into **18 books (parvas)** shaped around formal numerical patterns. Philosophical discourses—including the **Bhagavad Gita** on the eve of battle and discussions of just war (dharmayuddha) barring poisoned arrows and attacks on people in distress—now stood alongside the dynastic feud. A **copper-plate inscription** issued by Maharaja Sharvanatha at Khoh in 533–534 confirms the work's vast dimensions, describing it as a collection of 100,000 verses.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mahabharata"
     },
     {
@@ -105,7 +105,7 @@
   "meta": {
     "qid": "Q8276",
     "locale": "en",
-    "subjectDates": "c. 400 CE",
+    "subjectDates": "c. 400",
     "approvedAt": "2026-12-22T17:19:56.055Z",
     "roles": {
       "writer": {

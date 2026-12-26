@@ -69,7 +69,7 @@
     "locale": "ru",
     "subjectDates": "6 BCE–70 CE",
     "approvedAt": "2026-12-20T04:08:19.331Z",
-    "sourceHash": "f0775577c0473985",
+    "sourceHash": "70021067713b1df7",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

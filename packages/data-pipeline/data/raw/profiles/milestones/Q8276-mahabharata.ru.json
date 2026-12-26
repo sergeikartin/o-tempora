@@ -81,9 +81,9 @@
   "meta": {
     "qid": "Q8276",
     "locale": "ru",
-    "subjectDates": "c. 400 CE",
+    "subjectDates": "c. 400",
     "approvedAt": "2026-12-25T05:01:37.761Z",
-    "sourceHash": "edd8a5590cb47324",
+    "sourceHash": "36fcf10aed8ea7f6",
     "roles": {
       "translator": {
         "model": "gemini-flash",

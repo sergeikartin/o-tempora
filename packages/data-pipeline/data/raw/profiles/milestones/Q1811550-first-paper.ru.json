@@ -79,7 +79,7 @@
     "locale": "ru",
     "subjectDates": "c. 141 BCE",
     "approvedAt": "2026-12-23T04:37:17.664Z",
-    "sourceHash": "278527066aa100e6",
+    "sourceHash": "661c189bcba7a0d3",
     "roles": {
       "translator": {
         "model": "gemini-flash",

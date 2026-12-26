@@ -101,9 +101,9 @@
   "meta": {
     "qid": "Q334923",
     "locale": "ru",
-    "subjectDates": "573–634 CE",
+    "subjectDates": "573–634",
     "approvedAt": "2026-12-20T04:08:36.196Z",
-    "sourceHash": "87576dc8c0663bd4",
+    "sourceHash": "55aa38b76dafb027",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

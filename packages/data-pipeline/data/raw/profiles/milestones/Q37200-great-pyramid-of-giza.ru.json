@@ -70,7 +70,7 @@
     "locale": "ru",
     "subjectDates": "c. 2560 BCE",
     "approvedAt": "2026-12-25T05:15:02.231Z",
-    "sourceHash": "d4016d8d83d2ec37",
+    "sourceHash": "19a66136e1e8a214",
     "roles": {
       "translator": {
         "model": "gemini-flash",

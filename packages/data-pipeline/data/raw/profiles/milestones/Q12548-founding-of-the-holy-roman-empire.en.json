@@ -1,8 +1,8 @@
 {
-  "overview": "Charlemagne had revived the Roman imperial title in Western Europe in 800 CE, but his realm broke apart and the title eventually fell vacant. In 962, Pope John XII crowned Otto I, the Saxon king of East Francia, emperor in Rome. The coronation is a conventional starting point for the Holy Roman Empire because it durably linked the German kingdom to Italy and the papacy. The empire grew into a patchwork of territories whose rulers retained considerable power under an emperor, and it lasted until 1806.",
+  "overview": "Charlemagne had revived the Roman imperial title in Western Europe in 800, but his realm broke apart and the title eventually fell vacant. In 962, Pope John XII crowned Otto I, the Saxon king of East Francia, emperor in Rome. The coronation is a conventional starting point for the Holy Roman Empire because it durably linked the German kingdom to Italy and the papacy. The empire grew into a patchwork of territories whose rulers retained considerable power under an emperor, and it lasted until 1806.",
   "keyMoments": [
     {
-      "date": "800 CE",
+      "date": "800",
       "at": {
         "year": 800
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Roman_Empire"
     },
     {
-      "date": "951 CE",
+      "date": "951",
       "at": {
         "year": 951
       },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Otto_the_Great"
     },
     {
-      "date": "2 February 962 CE",
+      "date": "2 February 962",
       "at": {
         "year": 962,
         "month": 2
@@ -30,7 +30,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Otto_the_Great"
     },
     {
-      "date": "963 CE",
+      "date": "963",
       "at": {
         "year": 963
       },
@@ -72,7 +72,7 @@
   "meta": {
     "qid": "Q12548",
     "locale": "en",
-    "subjectDates": "962 CE",
+    "subjectDates": "962",
     "approvedAt": "2026-12-06T08:15:28.586Z",
     "roles": {
       "writer": {

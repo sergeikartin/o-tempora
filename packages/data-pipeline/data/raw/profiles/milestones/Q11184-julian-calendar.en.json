@@ -39,7 +39,7 @@
         "year": 1582
       },
       "title": "Replacement by the Gregorian calendar",
-      "text": "Because the Julian average year of 365.25 days is slightly longer than the actual solar year of roughly 365.2422 days, the calendar gradually drifted by **one day every 128 years**. By 1582, 21 March—the baseline date for calculating Easter—had slipped ten days away from the March equinox where it stood at the Council of Nicaea in 325 CE. **Pope Gregory XIII** promulgated a revised calendar that trimmed occasional leap years and **omitted ten days** from October 1582 in Catholic countries that adopted it immediately.",
+      "text": "Because the Julian average year of 365.25 days is slightly longer than the actual solar year of roughly 365.2422 days, the calendar gradually drifted by **one day every 128 years**. By 1582, 21 March—the baseline date for calculating Easter—had slipped ten days away from the March equinox where it stood at the Council of Nicaea in 325. **Pope Gregory XIII** promulgated a revised calendar that trimmed occasional leap years and **omitted ten days** from October 1582 in Catholic countries that adopted it immediately.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Julian_calendar#Transition_history"
     }
   ],
@@ -83,7 +83,7 @@
     },
     {
       "qid": "Q133331",
-      "reason": "Anchored the baseline date of 21 March for the equinox in 325 CE, whose ten-day drift by 1582 motivated the Gregorian reform."
+      "reason": "Anchored the baseline date of 21 March for the equinox in 325, whose ten-day drift by 1582 motivated the Gregorian reform."
     }
   ],
   "meta": {

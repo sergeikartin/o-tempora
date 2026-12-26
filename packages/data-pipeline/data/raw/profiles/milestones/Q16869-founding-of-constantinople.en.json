@@ -1,8 +1,8 @@
 {
-  "overview": "Before 330 CE, the Roman Empire had ruled for centuries from Rome, a city far from the Danube and Euphrates frontiers and the empire's wealthiest eastern provinces. After reuniting the empire under his sole rule in 324 CE, Constantine the Great rebuilt the ancient Greek colony of Byzantium on the Bosporus strait into a fortified new capital, originally designated Nova Roma (\"New Rome\") and ceremonially consecrated on 11 May 330. Positioned between Europe and Asia and between the Mediterranean and Black seas, Constantinople soon eclipsed Rome as the political and economic center of the empire. It remained the capital of the Eastern Roman (Byzantine) Empire for more than a millennium until the Ottoman conquest in 1453, and then served as the Ottoman capital until 1922.",
+  "overview": "Before 330, the Roman Empire had ruled for centuries from Rome, a city far from the Danube and Euphrates frontiers and the empire's wealthiest eastern provinces. After reuniting the empire under his sole rule in 324, Constantine the Great rebuilt the ancient Greek colony of Byzantium on the Bosporus strait into a fortified new capital, originally designated Nova Roma (\"New Rome\") and ceremonially consecrated on 11 May 330. Positioned between Europe and Asia and between the Mediterranean and Black seas, Constantinople soon eclipsed Rome as the political and economic center of the empire. It remained the capital of the Eastern Roman (Byzantine) Empire for more than a millennium until the Ottoman conquest in 1453, and then served as the Ottoman capital until 1922.",
   "keyMoments": [
     {
-      "date": "324 CE",
+      "date": "324",
       "at": {
         "year": 324
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Constantinople"
     },
     {
-      "date": "324–330 CE",
+      "date": "324–330",
       "period": {
         "start": {
           "year": 324
@@ -59,7 +59,7 @@
     },
     {
       "qid": "Q184549",
-      "reason": "Defeated by Constantine in 324 CE, ending the civil war that allowed Constantine to unite the empire and build a new eastern capital."
+      "reason": "Defeated by Constantine in 324, ending the civil war that allowed Constantine to unite the empire and build a new eastern capital."
     },
     {
       "qid": "Q160077",
@@ -77,7 +77,7 @@
   "meta": {
     "qid": "Q16869",
     "locale": "en",
-    "subjectDates": "330 CE",
+    "subjectDates": "330",
     "approvedAt": "2026-12-25T04:35:21.764Z",
     "roles": {
       "writer": {

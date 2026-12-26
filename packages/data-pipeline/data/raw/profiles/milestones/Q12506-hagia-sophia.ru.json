@@ -97,9 +97,9 @@
   "meta": {
     "qid": "Q12506",
     "locale": "ru",
-    "subjectDates": "532 CE",
+    "subjectDates": "532",
     "approvedAt": "2026-12-23T04:40:37.692Z",
-    "sourceHash": "683d5807931777de",
+    "sourceHash": "a10c6f618d40b2e2",
     "roles": {
       "translator": {
         "model": "gemini-flash",

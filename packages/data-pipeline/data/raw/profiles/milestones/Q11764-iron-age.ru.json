@@ -66,7 +66,7 @@
     "locale": "ru",
     "subjectDates": "1200 BCE",
     "approvedAt": "2026-12-25T05:16:57.876Z",
-    "sourceHash": "7a11550d0fd3014f",
+    "sourceHash": "940a29632126ec9a",
     "roles": {
       "translator": {
         "model": "gemini-flash",

@@ -99,7 +99,7 @@
     "locale": "ru",
     "subjectDates": "10–74 CE",
     "approvedAt": "2026-12-23T04:28:25.157Z",
-    "sourceHash": "25c9050de6b3e07b",
+    "sourceHash": "8617056f96be9fcf",
     "roles": {
       "translator": {
         "model": "gemini-3.1-pro-preview",

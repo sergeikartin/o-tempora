@@ -77,7 +77,7 @@
     "locale": "ru",
     "subjectDates": "350–240 BCE",
     "approvedAt": "2026-12-09T15:42:25.730Z",
-    "sourceHash": "e4f0de0b7093fae2",
+    "sourceHash": "8a1bcbbe905cccc4",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

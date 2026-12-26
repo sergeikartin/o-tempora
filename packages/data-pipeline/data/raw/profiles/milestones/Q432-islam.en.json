@@ -2,7 +2,7 @@
   "overview": "Islam took shape in seventh-century Arabia, where Muhammad preached devotion to one God in Mecca and built a community of followers in Medina. Muslims regard him as the final prophet and the Quran as God's revelation to him. The Five Pillars of Islam are the declaration of faith, daily prayer, almsgiving, fasting during Ramadan, and pilgrimage to Mecca for those able to make it. Islam spread far beyond Arabia, and its two largest branches are Sunni and Shia Islam.",
   "keyMoments": [
     {
-      "date": "c. 610 CE",
+      "date": "c. 610",
       "at": {
         "year": 610,
         "approximate": true
@@ -12,7 +12,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Islam"
     },
     {
-      "date": "622 CE",
+      "date": "622",
       "at": {
         "year": 622
       },
@@ -21,7 +21,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Islam"
     },
     {
-      "date": "630–631 CE",
+      "date": "630–631",
       "period": {
         "start": {
           "year": 630
@@ -35,7 +35,7 @@
       "sourceUrl": "https://www.islam.museum/en/event/year-of-delegations/"
     },
     {
-      "date": "632 CE",
+      "date": "632",
       "at": {
         "year": 632
       },
@@ -85,7 +85,7 @@
   "meta": {
     "qid": "Q432",
     "locale": "en",
-    "subjectDates": "631 CE",
+    "subjectDates": "631",
     "approvedAt": "2026-11-28T12:50:15.606Z",
     "roles": {
       "writer": {

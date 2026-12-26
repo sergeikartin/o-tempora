@@ -65,7 +65,7 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 ### Neutrality & Numbers
 - Neutral, factual tone on all sides of conflicts and disputes; attribute contested causes, responsibility, or figures instead of picking a side.
 - Give commonly cited ranges for contested casualties and mark them as estimates; omit unreliable numbers. Never make light of killing or atrocities.
-- Always use **BCE/CE** (never `BC`/`AD`) in `date` labels and prose; add `CE` only where needed to disambiguate early years (<1000) or cross-era spans.
+- Always use **BCE/CE** (never `BC`/`AD`) in `date` labels and prose. Omit `CE` on standalone years ≥ 100 (e.g., `c. 400`, `532–537`, not `c. 400 CE`); keep `CE` only for 1–2 digit years (< 100, e.g. `80 CE`, `30 or 33 CE`), cross-era spans (`8 BCE–8 CE`, `c. 1000 BCE–400 CE`), or centuries where needed for disambiguation.
 
 ### Pre-Submit Precision Check (before writing `en.draft.json`)
 - **Keep source boundaries intact when tightening prose:** Never drop qualifiers (“likely”, “about”, “in part”, “one interpretation”), upgrade correlation into direct causation, or collapse separate timelines/features into one span (e.g., attributing a later feature’s count to an earlier launch year).

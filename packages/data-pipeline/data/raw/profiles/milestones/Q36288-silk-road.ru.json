@@ -74,7 +74,7 @@
     "locale": "ru",
     "subjectDates": "c. 138 BCE",
     "approvedAt": "2026-12-25T05:31:53.799Z",
-    "sourceHash": "5085ed772e062953",
+    "sourceHash": "e3e5e8909c3758da",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

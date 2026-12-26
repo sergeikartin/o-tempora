@@ -74,7 +74,7 @@
     "locale": "ru",
     "subjectDates": "45 BCE",
     "approvedAt": "2026-12-25T09:25:35.434Z",
-    "sourceHash": "092c8a3ea36e5994",
+    "sourceHash": "b6f059c6c842f860",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

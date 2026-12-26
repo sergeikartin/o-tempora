@@ -68,9 +68,9 @@
   "meta": {
     "qid": "Q8018",
     "locale": "ru",
-    "subjectDates": "354–430 CE",
+    "subjectDates": "354–430",
     "approvedAt": "2026-12-08T17:16:20.734Z",
-    "sourceHash": "57e55ef8ef96104e",
+    "sourceHash": "36e6e4ee0f8a7059",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

@@ -91,7 +91,7 @@
     "locale": "ru",
     "subjectDates": "82 CE",
     "approvedAt": "2026-12-23T04:41:49.302Z",
-    "sourceHash": "fafee5e1600ecd53",
+    "sourceHash": "753c1f4dff4fbe9f",
     "roles": {
       "translator": {
         "model": "gemini-flash",

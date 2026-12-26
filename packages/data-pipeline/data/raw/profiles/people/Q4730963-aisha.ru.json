@@ -85,9 +85,9 @@
   "meta": {
     "qid": "Q4730963",
     "locale": "ru",
-    "subjectDates": "605–678 CE",
+    "subjectDates": "605–678",
     "approvedAt": "2026-12-23T04:36:19.295Z",
-    "sourceHash": "5f2facf8bb7e4807",
+    "sourceHash": "50ba579310a907ee",
     "roles": {
       "translator": {
         "model": "gemini-flash",

@@ -8,7 +8,7 @@
       "sourceUrl": "https://plato.stanford.edu/entries/ibn-sina/"
     },
     {
-      "date": "c. 999 CE",
+      "date": "c. 999",
       "at": {
         "year": 999,
         "approximate": true
@@ -87,7 +87,7 @@
   "meta": {
     "qid": "Q8011",
     "locale": "en",
-    "subjectDates": "980–1037 CE",
+    "subjectDates": "980–1037",
     "approvedAt": "2026-12-05T16:46:15.964Z",
     "roles": {
       "writer": {

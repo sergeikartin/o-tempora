@@ -1,8 +1,8 @@
 {
-  "overview": "Chichen Itza was a major pre-Columbian Maya city on Mexico's Yucatán Peninsula that flourished from the Late Classic through the early Postclassic periods (roughly 600–1200 CE), though later Maya chronicles trace its founding to 455 CE. Built around natural sinkholes called cenotes in a riverless limestone plain, it grew into a regional capital controlling trade across northern and central Yucatán through its coastal port at Isla Cerritos. Its surviving stone monuments—including the Temple of Kukulcán (El Castillo), the Great Ball Court, and El Caracol—blend northern Maya Puuc and Chenes styles with architectural motifs reminiscent of central Mexico. After declining as a regional power around 1100 CE, the city remained a pilgrimage site, briefly resisted Spanish colonization in the 1530s, and is now one of the most visited archaeological sites in Mexico.",
+  "overview": "Chichen Itza was a major pre-Columbian Maya city on Mexico's Yucatán Peninsula that flourished from the Late Classic through the early Postclassic periods (roughly 600–1200), though later Maya chronicles trace its founding to 455. Built around natural sinkholes called cenotes in a riverless limestone plain, it grew into a regional capital controlling trade across northern and central Yucatán through its coastal port at Isla Cerritos. Its surviving stone monuments—including the Temple of Kukulcán (El Castillo), the Great Ball Court, and El Caracol—blend northern Maya Puuc and Chenes styles with architectural motifs reminiscent of central Mexico. After declining as a regional power around 1100, the city remained a pilgrimage site, briefly resisted Spanish colonization in the 1530s, and is now one of the most visited archaeological sites in Mexico.",
   "keyMoments": [
     {
-      "date": "c. 600–900 CE",
+      "date": "c. 600–900",
       "period": {
         "start": {
           "year": 600,
@@ -14,11 +14,11 @@
         }
       },
       "title": "Rise as a northern Maya capital",
-      "text": "Although later chronicles date the city's founding to 455 CE, archaeological evidence shows it rose to regional prominence toward the end of the Early Classic period around 600 CE. Around 800 CE, a Maya group known as the **Itza** arrived and gradually established themselves, giving the site its name, meaning 'at the mouth of the well of the Itza.' As the major southern Maya centers fragmented, the city expanded and may have contributed to the collapse of nearby rivals **Yaxuna** and **Coba**.",
+      "text": "Although later chronicles date the city's founding to 455, archaeological evidence shows it rose to regional prominence toward the end of the Early Classic period around 600. Around 800, a Maya group known as the **Itza** arrived and gradually established themselves, giving the site its name, meaning 'at the mouth of the well of the Itza.' As the major southern Maya centers fragmented, the city expanded and may have contributed to the collapse of nearby rivals **Yaxuna** and **Coba**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Chichen_Itza#Ascendancy"
     },
     {
-      "date": "c. 900–1050 CE",
+      "date": "c. 900–1050",
       "period": {
         "start": {
           "year": 900,
@@ -34,13 +34,13 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Chichen_Itza#Economy"
     },
     {
-      "date": "c. 1100 CE",
+      "date": "c. 1100",
       "at": {
         "year": 1100,
         "approximate": true
       },
       "title": "Decline and shifting power",
-      "text": "Colonial Maya sources such as the Book of Chilam Balam of Chumayel credit **Hunac Ceel**, ruler of **Mayapan**, with conquering the city in the 13th century after leaping into the Sacred Cenote and prophesying his own rise. Modern archaeological data instead indicates that the city declined as an active regional center by 1100 CE, before Mayapan reached its height. Even after elite activity ceased, a local population remained nearby, and the **Sacred Cenote** continued to draw pilgrims until the Spanish arrived.",
+      "text": "Colonial Maya sources such as the Book of Chilam Balam of Chumayel credit **Hunac Ceel**, ruler of **Mayapan**, with conquering the city in the 13th century after leaping into the Sacred Cenote and prophesying his own rise. Modern archaeological data instead indicates that the city declined as an active regional center by 1100, before Mayapan reached its height. Even after elite activity ceased, a local population remained nearby, and the **Sacred Cenote** continued to draw pilgrims until the Spanish arrived.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Chichen_Itza#Decline"
     },
     {
@@ -88,7 +88,7 @@
   "meta": {
     "qid": "Q5859",
     "locale": "en",
-    "subjectDates": "455 CE",
+    "subjectDates": "455",
     "approvedAt": "2026-12-25T04:55:12.038Z",
     "roles": {
       "writer": {

@@ -42,16 +42,17 @@ function toHistoricalYear(year: number): { value: number; bce: boolean } {
     : { value: year, bce: false };
 }
 
-// "1969", "1789–1799", "551–479 BCE", "44 BCE–14 CE", "1950–present"; "c. "
-// leads an approximate date. A CE year below 1000 carries "CE" ("476 CE",
-// "600–900 CE") so it is not read as a bare number.
+// "1969", "1789–1799", "551–479 BCE", "44 BCE–14 CE", "82 CE", "1950–present";
+// "c. " leads an approximate date. Only CE years below 100 carry "CE" ("82 CE",
+// "5–66 CE") so 1–2 digit years aren't read as bare numbers; years >= 100 omit
+// "CE" to match the web UI.
 export function formatDates(span: DateSpan): string {
   const start = toHistoricalYear(span.startYear);
   const end =
     span.endYear === undefined ? undefined : toHistoricalYear(span.endYear);
   const lead = span.approximate ? 'c. ' : '';
   const endLead = span.endApproximate ? 'c. ' : '';
-  const ce = (year: number) => (year < 1000 ? `${year} CE` : `${year}`);
+  const ce = (year: number) => (year < 100 ? `${year} CE` : `${year}`);
 
   if (
     !end ||
@@ -64,6 +65,6 @@ export function formatDates(span: DateSpan): string {
   if (start.bce && end.bce)
     return `${lead}${start.value}–${endLead}${end.value} BCE`;
   if (start.bce) return `${lead}${start.value} BCE–${endLead}${end.value} CE`;
-  const ceSuffix = start.value < 1000 ? ' CE' : '';
+  const ceSuffix = start.value < 100 ? ' CE' : '';
   return `${lead}${start.value}–${endLead}${end.value}${ceSuffix}`;
 }

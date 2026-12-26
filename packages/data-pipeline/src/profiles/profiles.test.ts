@@ -218,8 +218,10 @@ test('formatDates handles BCE/CE, approximate, and ongoing spans', () => {
   assert.equal(formatDates({ startYear: 1879, endYear: 1955 }), '1879–1955');
   assert.equal(formatDates({ startYear: -550, endYear: -478 }), '551–479 BCE');
   assert.equal(formatDates({ startYear: -43, endYear: 14 }), '44 BCE–14 CE');
-  assert.equal(formatDates({ startYear: 400, approximate: true }), 'c. 400 CE');
-  assert.equal(formatDates({ startYear: 570, endYear: 632 }), '570–632 CE');
+  assert.equal(formatDates({ startYear: 82 }), '82 CE');
+  assert.equal(formatDates({ startYear: 5, endYear: 66 }), '5–66 CE');
+  assert.equal(formatDates({ startYear: 400, approximate: true }), 'c. 400');
+  assert.equal(formatDates({ startYear: 570, endYear: 632 }), '570–632');
   assert.equal(formatDates({ startYear: 1950, ongoing: true }), '1950–present');
 });
 

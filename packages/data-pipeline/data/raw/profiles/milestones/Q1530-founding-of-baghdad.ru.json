@@ -57,9 +57,9 @@
   "meta": {
     "qid": "Q1530",
     "locale": "ru",
-    "subjectDates": "762 CE",
+    "subjectDates": "762",
     "approvedAt": "2026-12-07T13:37:47.876Z",
-    "sourceHash": "974b5b4a95fc5ceb",
+    "sourceHash": "8bed2a0a6c784766",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol",

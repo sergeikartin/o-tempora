@@ -73,9 +73,9 @@
   "meta": {
     "qid": "Q42838",
     "locale": "ru",
-    "subjectDates": "970–1020 CE",
+    "subjectDates": "970–1020",
     "approvedAt": "2026-12-23T04:31:45.224Z",
-    "sourceHash": "b628666d763246fd",
+    "sourceHash": "07c958e0f5e59517",
     "roles": {
       "translator": {
         "model": "gemini-flash",

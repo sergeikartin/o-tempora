@@ -61,7 +61,7 @@
     "locale": "ru",
     "subjectDates": "604–600 BCE",
     "approvedAt": "2026-12-06T11:07:05.551Z",
-    "sourceHash": "9eb77efe73b12664",
+    "sourceHash": "3b9f5dc59c4c933b",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",
