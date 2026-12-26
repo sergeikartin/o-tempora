@@ -206,6 +206,18 @@ export function ProfileTimeline({
     [hoveredConnection, xScale, totalWidth, subjectMark.lineY],
   );
 
+  const offTimelineEvent = useMemo(() => {
+    if (!highlightedEventId) return null;
+    if (eventMarks.some((m) => m.event.id === highlightedEventId)) return null;
+    const ev = events.find((e) => e.id === highlightedEventId);
+    if (!ev) return null;
+    return {
+      ev,
+      direction:
+        ev.endYear < domainStart ? ('before' as const) : ('after' as const),
+    };
+  }, [highlightedEventId, eventMarks, events, domainStart]);
+
   const momentsDimClass = projectedConn
     ? styles.momentsDimmedHeavy
     : hoveredConnection
@@ -724,6 +736,28 @@ export function ProfileTimeline({
               })}
             </svg>
           </div>
+
+          {offTimelineEvent && (
+            <div
+              className={`${styles.edgeConnPill} ${offTimelineEvent.direction === 'before' ? styles.edgeConnLeft : styles.edgeConnRight}`}
+              data-edge-event={offTimelineEvent.ev.id}
+            >
+              {offTimelineEvent.direction === 'before' && (
+                <span aria-hidden="true">←</span>
+              )}
+              <span
+                className={styles.edgeConnDot}
+                style={{ background: offTimelineEvent.ev.color }}
+              />
+              <strong>{offTimelineEvent.ev.name}</strong>
+              <span className={styles.edgeConnSpan}>
+                {offTimelineEvent.ev.dateLabel}
+              </span>
+              {offTimelineEvent.direction === 'after' && (
+                <span aria-hidden="true">→</span>
+              )}
+            </div>
+          )}
         </div>
 
         {/* Tooltip anchored directly to the hovered mark */}

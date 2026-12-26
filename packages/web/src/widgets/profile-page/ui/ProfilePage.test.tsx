@@ -665,3 +665,46 @@ test('renders approximate-date dots on approximate Key Moment marks (points and 
   });
   expect(approxSpanBtn.querySelectorAll('circle')).toHaveLength(6);
 });
+
+test('hovering an off-timeline connected World Event shows an edge indicator pill in ProfileTimeline', () => {
+  const datasetWithOffTimelineEvent: MarkDataset = {
+    ...DATASET,
+    milestones: [
+      {
+        id: 'm-modern',
+        slug: 'modern-tribute',
+        name: 'Modern Tribute',
+        fameScore: 80,
+        tagline: 'Centuries after Leonardo',
+        categoryGroup: 'social-culture',
+        regionTags: ['southern-europe'],
+        at: { year: 1950 },
+      },
+    ],
+  };
+
+  const { container } = render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={{
+        ...PROFILE,
+        connections: [
+          ...PROFILE.connections,
+          {
+            slug: 'modern-tribute',
+            name: 'Modern Tribute',
+            lane: 'milestones',
+            reason: 'Commemorated centuries later.',
+          },
+        ],
+      }}
+      dataset={datasetWithOffTimelineEvent}
+    />,
+  );
+
+  const offEventLink = screen.getByRole('link', { name: /Modern Tribute/i });
+  fireEvent.mouseEnter(offEventLink);
+  expect(container.querySelector('[data-edge-event="m-modern"]')).toBeTruthy();
+  fireEvent.mouseLeave(offEventLink);
+  expect(container.querySelector('[data-edge-event="m-modern"]')).toBeNull();
+});

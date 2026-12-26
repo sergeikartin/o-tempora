@@ -35,6 +35,7 @@ export type EventFilterMode = 'relevant' | 'connected' | 'nearby' | 'all';
 
 const MIN_EVENT_WINDOW_YEARS = 30;
 const MAX_PERSON_MOMENT_OVERFLOW_YEARS = 15;
+const MAX_EVENT_MOMENT_OVERFLOW_YEARS = 30;
 
 export interface ParsedKeyMoment {
   index: number;
@@ -276,26 +277,25 @@ export function buildProfileEnvironment(
   );
 
   // Compute contextual timeline window.
-  // For People: lifespan, expanded only for moments near the lifespan so
-  // far-posthumous legacy moments (e.g. a rediscovery centuries later) don't
-  // crush the person's actual life onto a tiny sliver of the axis.
-  // For Conflicts & Milestones: span + dated moments, widened to at least
-  // MIN_EVENT_WINDOW_YEARS centered on the event so point-in-time Milestones
-  // and short Conflicts have a readable contextual timeline.
+  // Expand the subject's span only for moments near that span so far-removed
+  // legacy or background moments (e.g. a translation or rediscovery centuries
+  // later) don't crush the subject's actual era onto a tiny sliver of the axis
+  // or flood World Events with unrelated centuries.
+  // For Conflicts & Milestones, widen short/point spans to at least
+  // MIN_EVENT_WINDOW_YEARS so they have a readable contextual timeline.
+  const maxMomentOverflow = isPerson
+    ? MAX_PERSON_MOMENT_OVERFLOW_YEARS
+    : MAX_EVENT_MOMENT_OVERFLOW_YEARS;
   let timelineStartYear = startYear;
   let timelineEndYear = endYear;
   for (const km of keyMoments) {
     if (
       km.startYear !== null &&
-      (!isPerson ||
-        km.startYear >= startYear - MAX_PERSON_MOMENT_OVERFLOW_YEARS)
+      km.startYear >= startYear - maxMomentOverflow
     ) {
       timelineStartYear = Math.min(timelineStartYear, Math.floor(km.startYear));
     }
-    if (
-      km.endYear !== null &&
-      (!isPerson || km.endYear <= endYear + MAX_PERSON_MOMENT_OVERFLOW_YEARS)
-    ) {
+    if (km.endYear !== null && km.endYear <= endYear + maxMomentOverflow) {
       timelineEndYear = Math.max(timelineEndYear, Math.ceil(km.endYear));
     }
   }
@@ -345,7 +345,8 @@ export function buildProfileEnvironment(
     });
   }
 
-  // World Events overlapping the contextual timeline window (excluding self).
+  // World Events overlapping the contextual timeline window, plus directly
+  // connected Conflicts/Milestones from outside the window (excluding self).
   const eventsWindowStart = isPerson ? startYear : timelineStartYear;
   const eventsWindowEnd = isPerson ? endYear : timelineEndYear;
 
@@ -353,16 +354,18 @@ export function buildProfileEnvironment(
   for (const conflict of dataset.conflicts) {
     if (conflict.id === subject.id || conflict.slug === subject.slug) continue;
     const bounds = entitySpan(conflict, currentYear);
-    if (
-      bounds.end.year < eventsWindowStart ||
-      bounds.start.year > eventsWindowEnd
-    ) {
+    const connection = connMap.get(conflict.slug);
+    const overlapsWindow =
+      bounds.end.year >= eventsWindowStart &&
+      bounds.start.year <= eventsWindowEnd;
+    if (!overlapsWindow && !connection) {
       continue;
     }
+    const overlapsSubject =
+      bounds.end.year >= startYear && bounds.start.year <= endYear;
     const overlapStart = Math.max(startYear, bounds.start.year);
     const overlapEnd = Math.min(endYear, bounds.end.year);
     const isNearby = sharesRegion(subjectRegions, conflict.regionTags);
-    const connection = connMap.get(conflict.slug);
     const relevanceScore =
       conflict.fameScore +
       (isNearby ? 10 : 0) +
@@ -382,9 +385,10 @@ export function buildProfileEnvironment(
       ...(!bounds.isPoint &&
         bounds.end.approximate && { endApproximate: true as const }),
       isPoint: bounds.isPoint,
-      ageLabel: isPerson
-        ? formatAgeSpan(overlapStart - startYear, overlapEnd - startYear)
-        : null,
+      ageLabel:
+        isPerson && overlapsSubject
+          ? formatAgeSpan(overlapStart - startYear, overlapEnd - startYear)
+          : null,
       dateLabel: formatEntitySpan(conflict),
       isNearby,
       hasProfile: Boolean(conflict.hasProfile),
@@ -398,17 +402,19 @@ export function buildProfileEnvironment(
       continue;
     }
     const bounds = entitySpan(milestone, currentYear);
-    if (
-      bounds.end.year < eventsWindowStart ||
-      bounds.start.year > eventsWindowEnd
-    ) {
+    const connection = connMap.get(milestone.slug);
+    const overlapsWindow =
+      bounds.end.year >= eventsWindowStart &&
+      bounds.start.year <= eventsWindowEnd;
+    if (!overlapsWindow && !connection) {
       continue;
     }
+    const overlapsSubject =
+      bounds.end.year >= startYear && bounds.start.year <= endYear;
     const overlapStart = Math.max(startYear, bounds.start.year);
     const overlapEnd = Math.min(endYear, bounds.end.year);
     const isNearby = sharesRegion(subjectRegions, milestone.regionTags);
     const milestoneGroup = milestone.categoryGroup;
-    const connection = connMap.get(milestone.slug);
     const relevanceScore =
       milestone.fameScore +
       (isNearby ? 10 : 0) +
@@ -428,9 +434,10 @@ export function buildProfileEnvironment(
       ...(!bounds.isPoint &&
         bounds.end.approximate && { endApproximate: true as const }),
       isPoint: bounds.isPoint,
-      ageLabel: isPerson
-        ? formatAgeSpan(overlapStart - startYear, overlapEnd - startYear)
-        : null,
+      ageLabel:
+        isPerson && overlapsSubject
+          ? formatAgeSpan(overlapStart - startYear, overlapEnd - startYear)
+          : null,
       dateLabel: formatEntitySpan(milestone),
       isNearby,
       hasProfile: Boolean(milestone.hasProfile),

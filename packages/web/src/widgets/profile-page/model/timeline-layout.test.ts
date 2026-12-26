@@ -312,3 +312,43 @@ test('layoutProfileTimeline preserves approximate flags on Key Moment points and
     (exactPoint?.labelX ?? 0) - (exactPoint?.x1 ?? 0),
   );
 });
+
+test('layoutProfileTimeline omits off-domain connected World Events from SVG marks', () => {
+  const datasetWithFarEvent: MarkDataset = {
+    ...DATASET,
+    milestones: [
+      ...DATASET.milestones,
+      {
+        id: 'm-far',
+        slug: 'far-legacy',
+        name: 'Far Legacy Event',
+        fameScore: 95,
+        tagline: 'Centuries later',
+        categoryGroup: 'social-culture',
+        regionTags: ['southern-europe'],
+        at: { year: 1950 },
+      },
+    ],
+  };
+  const env = buildProfileEnvironment(
+    { entityType: 'person', entity: LEONARDO },
+    {
+      ...PROFILE,
+      connections: [
+        {
+          slug: 'far-legacy',
+          name: 'Far Legacy Event',
+          lane: 'milestones',
+          reason: 'Later commemoration.',
+        },
+      ],
+    },
+    datasetWithFarEvent,
+  );
+
+  // Off-domain connected event stays in env.events, but is not plotted onto the timeline SVG
+  expect(env.events.some((e) => e.id === 'm-far')).toBe(true);
+  const layout = layoutProfileTimeline(env, env.events, 900);
+  expect(layout.eventMarks.some((m) => m.event.id === 'm-far')).toBe(false);
+  expect(layout.eventMarks.some((m) => m.event.id === 'c-italian')).toBe(true);
+});

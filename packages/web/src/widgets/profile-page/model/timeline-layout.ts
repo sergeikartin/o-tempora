@@ -237,9 +237,13 @@ export function layoutProfileTimeline(
 
   // Pack World Events below the axis (row 0 nearest the axis, stacking downward,
   // prioritizing higher relevanceScore so the most important events sit closest
-  // to the axis). Events extending past the left/right bounds bleed into the
-  // edge fade ("fog"), matching the main timeline's overflow treatment.
-  const prioritized = [...events].sort(
+  // to the axis). Exclude off-domain connected events so they don't pile up on
+  // the edges; events partially extending past the bounds bleed into the edge
+  // fade ("fog"), matching the main timeline's overflow treatment.
+  const visibleEvents = events.filter(
+    (e) => e.endYear >= domainStart && e.startYear <= domainEnd,
+  );
+  const prioritized = [...visibleEvents].sort(
     (a, b) => b.relevanceScore - a.relevanceScore || a.startYear - b.startYear,
   );
   const eventRows: Array<Array<{ start: number; end: number }>> = [];
