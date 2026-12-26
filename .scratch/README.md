@@ -1,9 +1,10 @@
 # Tracker
 
-Six active tickets remain. Closed tickets stay in their feature directories with implementation evidence or a superseding reference. `Blocked by:` is satisfied when each dependency is resolved, done or superseded; `ready-for-agent` describes specified work, not whether its dependencies are satisfied.
+Active work spans six polish tickets plus the [Profile-First Navigation & Era-Lens Timeline](profile-first-navigation/spec.md) redesign (8 tickets). Closed tickets stay in their feature directories with implementation evidence or a superseding reference. `Blocked by:` is satisfied when each dependency is resolved, done or superseded; `ready-for-agent` describes specified work, not whether its dependencies are satisfied.
 
 | Work | Status | Next step |
 |---|---|---|
+| [Profile-first navigation & era-lens timeline](profile-first-navigation/spec.md) | Ready (`01` unblocked) | Start with [01 Overview route & reserved slug](profile-first-navigation/issues/01-overview-route-and-reserved-slug.md) |
 | [Branded 404](product-polish/issues/02-branded-404.md) | Partial | Add Landing Page links, then check accessibility and Russian text fit |
 | [Canvas craft](product-polish/issues/07-canvas-craft.md) | Partial | Finish visual/performance audit and owner review |
 | [Empty Lane states](product-polish/issues/08-empty-lane-states.md) | Ready | Implement messages and actions |
