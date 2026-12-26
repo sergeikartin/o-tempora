@@ -2,7 +2,7 @@
   "overview": "Chinese tradition remembers Laozi, the “Old Master,” as an ancient sage who kept the archives of the Zhou court and wrote the Tao Te Ching. Historians cannot establish who he was, and the surviving manuscripts suggest the book took shape over generations. In short, often paradoxical verses, it asks how people can live and govern in keeping with the Tao, or Way, without trying to force events. The work became a foundation of Taoist philosophy and religion, and Taoist believers came to honor Laozi himself as divine.",
   "keyMoments": [
     {
-      "date": "c. 300 BC",
+      "date": "c. 300 BCE",
       "at": {
         "year": -299,
         "approximate": true
@@ -12,19 +12,19 @@
       "sourceUrl": "https://plato.stanford.edu/entries/laozi/#TexTra"
     },
     {
-      "date": "Early 1st century BC",
+      "date": "Early 1st century BCE",
       "title": "A sage enters the histories",
       "text": "In his **Records of the Grand Historian**, Sima Qian described Laozi as a **keeper of the Zhou archives** and a contemporary of Confucius. He also preserved other possible identities for Laozi, including a court astrologer placed generations after Confucius. The historian who gave later readers their best-known account of the sage could only record the stories that had come down to him.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Laozi"
     },
     {
-      "date": "2nd century AD",
+      "date": "2nd century CE",
       "title": "A god who reveals the Way",
       "text": "In the later Han dynasty, an organized Taoist movement called the **Way of the Celestial Masters** traced its beginnings to a new revelation from Laozi. Its followers understood him as a **manifestation of the Tao** itself and saw the ancient teacher as one form he had taken. The book attributed to him had a place in this religious tradition as a scripture that promised believers immortality and salvation.",
       "sourceUrl": "https://plato.stanford.edu/entries/laozi/#LaoSto"
     },
     {
-      "date": "AD 733",
+      "date": "733 CE",
       "at": {
         "year": 733
       },
@@ -66,7 +66,7 @@
   "meta": {
     "qid": "Q9333",
     "locale": "en",
-    "subjectDates": "604–600 BC",
+    "subjectDates": "604–600 BCE",
     "approvedAt": "2026-12-05T16:46:26.359Z",
     "roles": {
       "writer": {

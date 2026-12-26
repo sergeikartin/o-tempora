@@ -105,9 +105,9 @@
   "meta": {
     "qid": "Q8413",
     "locale": "ru",
-    "subjectDates": "AD 272–337",
+    "subjectDates": "272–337 CE",
     "approvedAt": "2026-12-20T04:11:03.956Z",
-    "sourceHash": "36068ea31cf46692",
+    "sourceHash": "91a67ca179a1e790",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

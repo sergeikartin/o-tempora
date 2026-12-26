@@ -1,8 +1,8 @@
 {
-  "overview": "The Silk Road was an interconnected network of overland and maritime trade routes linking China, Central Asia, South Asia, West Asia, East Africa, and the Mediterranean from the second century BC until the mid-15th century. Originating during the Han dynasty's westward expansion, the routes operated mainly through relays of local middlemen rather than single end-to-end journeys. Beyond prized Chinese silk, caravans and ships moved spices, porcelain, paper, gunpowder, horses, glassware, and enslaved people while carrying religions such as Buddhism, Christianity, and Islam—and, eventually, plague. Its decline after the fragmentation of the Mongol Empire and rising Ottoman control over overland paths pushed European powers to seek sea alternatives, ushering in the Age of Discovery.",
+  "overview": "The Silk Road was an interconnected network of overland and maritime trade routes linking China, Central Asia, South Asia, West Asia, East Africa, and the Mediterranean from the second century BCE until the mid-15th century. Originating during the Han dynasty's westward expansion, the routes operated mainly through relays of local middlemen rather than single end-to-end journeys. Beyond prized Chinese silk, caravans and ships moved spices, porcelain, paper, gunpowder, horses, glassware, and enslaved people while carrying religions such as Buddhism, Christianity, and Islam—and, eventually, plague. Its decline after the fragmentation of the Mongol Empire and rising Ottoman control over overland paths pushed European powers to seek sea alternatives, ushering in the Age of Discovery.",
   "keyMoments": [
     {
-      "date": "c. 138–130 BC",
+      "date": "c. 138–130 BCE",
       "period": {
         "start": {
           "year": -137,
@@ -18,13 +18,13 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Initiation_in_China_(130_BCE)"
     },
     {
-      "date": "30 BC – 3rd century AD",
+      "date": "30 BCE – 3rd century CE",
       "title": "Roman appetite fuels relay trade",
-      "text": "Following Rome's conquest of Egypt in 30 BC, east–west commerce surged across both the overland routes and the Indian Ocean. Chinese silk flowed westward through **Parthian** intermediaries to satisfy demand in Rome, Egypt, and Greece, while **glassware**, wine, horses, and gold moved east. Despite Senate edicts condemning silk as immoral and a drain on Roman gold, the trade kept growing—bringing Indian art such as the Pompeii Lakshmi all the way to southern Italy before the Western Roman Empire collapsed.",
+      "text": "Following Rome's conquest of Egypt in 30 BCE, east–west commerce surged across both the overland routes and the Indian Ocean. Chinese silk flowed westward through **Parthian** intermediaries to satisfy demand in Rome, Egypt, and Greece, while **glassware**, wine, horses, and gold moved east. Despite Senate edicts condemning silk as immoral and a drain on Roman gold, the trade kept growing—bringing Indian art such as the Pompeii Lakshmi all the way to southern Italy before the Western Roman Empire collapsed.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Roman_Empire_(30_BCE_%E2%80%93_3rd_century_CE)"
     },
     {
-      "date": "AD 639–751",
+      "date": "639–751 CE",
       "period": {
         "start": {
           "year": 639
@@ -46,7 +46,7 @@
   ],
   "interestingFacts": [
     {
-      "text": "The name **Silk Road** is a modern invention: German geographer Ferdinand von Richthofen popularized the term Seidenstraße in 1877, centuries after the overland network faded. Neither Marco Polo nor medieval writers ever called it a silk road, and historians note the southern branches had already carried **jade** into China as early as 5000 BC.",
+      "text": "The name **Silk Road** is a modern invention: German geographer Ferdinand von Richthofen popularized the term Seidenstraße in 1877, centuries after the overland network faded. Neither Marco Polo nor medieval writers ever called it a silk road, and historians note the southern branches had already carried **jade** into China as early as 5000 BCE.",
       "isLegend": false,
       "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Name_and_contested_significance"
     },
@@ -90,7 +90,7 @@
   "meta": {
     "qid": "Q36288",
     "locale": "en",
-    "subjectDates": "c. 138 BC",
+    "subjectDates": "c. 138 BCE",
     "approvedAt": "2026-12-25T04:35:54.949Z",
     "roles": {
       "writer": {

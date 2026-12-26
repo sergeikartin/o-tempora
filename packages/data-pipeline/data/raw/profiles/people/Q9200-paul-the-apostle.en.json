@@ -2,7 +2,7 @@
   "overview": "Paul was a first-century Jewish missionary from Tarsus, in what is now southern Turkey, who went from persecuting followers of Jesus to spreading their message. He founded Christian communities in Asia Minor and Greece and argued that non-Jews could join them without becoming Jews. Seven New Testament letters, including Romans, Galatians, and 1 Corinthians, are broadly accepted as his work. Written to communities wrestling with questions of faith and daily life, the letters became foundational texts of Christian theology.",
   "keyMoments": [
     {
-      "date": "c. AD 31–36",
+      "date": "c. 31–36 CE",
       "period": {
         "start": {
           "year": 31,
@@ -18,7 +18,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
     },
     {
-      "date": "c. AD 49",
+      "date": "c. 49 CE",
       "at": {
         "year": 49,
         "approximate": true
@@ -28,7 +28,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
     },
     {
-      "date": "c. AD 50–52",
+      "date": "c. 50–52 CE",
       "period": {
         "start": {
           "year": 50,
@@ -44,7 +44,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
     },
     {
-      "date": "c. AD 60–62",
+      "date": "c. 60–62 CE",
       "period": {
         "start": {
           "year": 60,
@@ -101,7 +101,7 @@
   "meta": {
     "qid": "Q9200",
     "locale": "en",
-    "subjectDates": "AD 5–66",
+    "subjectDates": "5–66 CE",
     "approvedAt": "2026-12-05T16:46:24.237Z",
     "roles": {
       "writer": {

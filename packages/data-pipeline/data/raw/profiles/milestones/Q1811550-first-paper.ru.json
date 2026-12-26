@@ -77,9 +77,9 @@
   "meta": {
     "qid": "Q1811550",
     "locale": "ru",
-    "subjectDates": "c. 141 BC",
+    "subjectDates": "c. 141 BCE",
     "approvedAt": "2026-12-23T04:37:17.664Z",
-    "sourceHash": "3b47ca4b72fbfa31",
+    "sourceHash": "278527066aa100e6",
     "roles": {
       "translator": {
         "model": "gemini-flash",

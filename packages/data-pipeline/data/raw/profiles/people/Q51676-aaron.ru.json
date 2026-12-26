@@ -77,9 +77,9 @@
   "meta": {
     "qid": "Q51676",
     "locale": "ru",
-    "subjectDates": "1396–1274 BC",
+    "subjectDates": "1396–1274 BCE",
     "approvedAt": "2026-12-20T13:03:51.950Z",
-    "sourceHash": "7894db29f0de47a1",
+    "sourceHash": "a9f3cf33f2b84f2e",
     "roles": {
       "translator": {
         "model": "unknown",

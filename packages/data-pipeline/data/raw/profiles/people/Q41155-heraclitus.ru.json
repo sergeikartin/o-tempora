@@ -83,9 +83,9 @@
   "meta": {
     "qid": "Q41155",
     "locale": "ru",
-    "subjectDates": "535–470 BC",
+    "subjectDates": "535–470 BCE",
     "approvedAt": "2026-12-20T04:10:47.568Z",
-    "sourceHash": "d14534ea316ca431",
+    "sourceHash": "5e711b0ad914be63",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

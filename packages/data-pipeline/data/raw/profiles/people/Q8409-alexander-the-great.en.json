@@ -2,7 +2,7 @@
   "overview": "Alexander III became king of Macedon at twenty and spent much of his reign on campaign. He conquered the Persian Empire of Darius III, founded Alexandria on Egypt’s Mediterranean coast, and led his army as far as the Punjab in South Asia. After his death, his generals fought over his territories. In the kingdoms that emerged, Greek became a common language across much of the eastern Mediterranean and Near East, a hallmark of the Hellenistic age.",
   "keyMoments": [
     {
-      "date": "336 BC",
+      "date": "336 BCE",
       "at": {
         "year": -335
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Alexander_the_Great"
     },
     {
-      "date": "331 BC",
+      "date": "331 BCE",
       "at": {
         "year": -330
       },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Alexander_the_Great"
     },
     {
-      "date": "326 BC",
+      "date": "326 BCE",
       "at": {
         "year": -325
       },
@@ -29,7 +29,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Alexander_the_Great"
     },
     {
-      "date": "323 BC",
+      "date": "323 BCE",
       "at": {
         "year": -322
       },
@@ -71,7 +71,7 @@
   "meta": {
     "qid": "Q8409",
     "locale": "en",
-    "subjectDates": "356–323 BC",
+    "subjectDates": "356–323 BCE",
     "approvedAt": "2026-11-27T06:08:14.531Z",
     "roles": {
       "writer": {

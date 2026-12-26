@@ -62,9 +62,9 @@
   "meta": {
     "qid": "Q8739",
     "locale": "ru",
-    "subjectDates": "287–212 BC",
+    "subjectDates": "287–212 BCE",
     "approvedAt": "2026-12-06T10:20:37.306Z",
-    "sourceHash": "6c287e322f559e6f",
+    "sourceHash": "bf00bb171615dda1",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

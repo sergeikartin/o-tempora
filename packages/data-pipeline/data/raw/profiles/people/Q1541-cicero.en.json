@@ -1,17 +1,17 @@
 {
-  "overview": "Marcus Tullius Cicero was a Roman statesman, lawyer, orator, and philosopher during the final decades of the Roman Republic. Born to a wealthy provincial family outside the Roman nobility, he won the consulship in 63 BC and suppressed the Catilinarian conspiracy, while his speeches and treatises adapted Greek philosophy into classical Latin prose. After Julius Caesar’s assassination in 44 BC, Cicero rallied the Senate against Mark Antony in speeches called the Philippics, but Antony, Octavian, and Lepidus formed the Second Triumvirate and had Cicero executed in 43 BC. His surviving speeches, treatises, and private letters helped spark the Renaissance revival of classical learning, influenced Enlightenment political thinkers, and remain a vital eyewitness record of the Republic’s collapse.",
+  "overview": "Marcus Tullius Cicero was a Roman statesman, lawyer, orator, and philosopher during the final decades of the Roman Republic. Born to a wealthy provincial family outside the Roman nobility, he won the consulship in 63 BCE and suppressed the Catilinarian conspiracy, while his speeches and treatises adapted Greek philosophy into classical Latin prose. After Julius Caesar’s assassination in 44 BCE, Cicero rallied the Senate against Mark Antony in speeches called the Philippics, but Antony, Octavian, and Lepidus formed the Second Triumvirate and had Cicero executed in 43 BCE. His surviving speeches, treatises, and private letters helped spark the Renaissance revival of classical learning, influenced Enlightenment political thinkers, and remain a vital eyewitness record of the Republic’s collapse.",
   "keyMoments": [
     {
-      "date": "70 BC",
+      "date": "70 BCE",
       "at": {
         "year": -69
       },
       "title": "Making his name in court",
-      "text": "At the request of Sicilians outraged by extortion and temple looting, Cicero prosecuted the island’s former governor, **Gaius Verres**. Verres hired the renowned orator **Quintus Hortensius**, who tried to stall the trial until a friendlier judge took office in 69 BC. Cicero sidestepped the delays by shifting the trial’s format to bring witnesses and evidence forward much sooner, opening with a brief, devastating speech. Nine days later, Hortensius **abandoned the defense** and advised Verres to leave the country, leaving the defendant convicted and fined three million sesterces.",
+      "text": "At the request of Sicilians outraged by extortion and temple looting, Cicero prosecuted the island’s former governor, **Gaius Verres**. Verres hired the renowned orator **Quintus Hortensius**, who tried to stall the trial until a friendlier judge took office in 69 BCE. Cicero sidestepped the delays by shifting the trial’s format to bring witnesses and evidence forward much sooner, opening with a brief, devastating speech. Nine days later, Hortensius **abandoned the defense** and advised Verres to leave the country, leaving the defendant convicted and fined three million sesterces.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gaius_Verres"
     },
     {
-      "date": "63 BC",
+      "date": "63 BCE",
       "at": {
         "year": -62
       },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Catilinarian_conspiracy"
     },
     {
-      "date": "58–57 BC",
+      "date": "58–57 BCE",
       "period": {
         "start": {
           "year": -57
@@ -30,11 +30,11 @@
         }
       },
       "title": "Exile and recall",
-      "text": "Tribune **Publius Clodius Pulcher** targeted Cicero’s 63 BC executions with a retroactive law punishing anyone who killed a Roman citizen without trial. With Clodius’s mobs breaking up his rallies and after declining Caesar’s offer of a legate post carrying immunity, Cicero left Rome. Clodius promptly passed a ban aimed at Cicero personally, seized his Palatine Hill house to turn it into a **shrine to Libertas**, and blocked his return. After Pompey rallied supporters across Italy, the Senate voted **416–1** to bring Cicero home—Clodius alone dissenting.",
+      "text": "Tribune **Publius Clodius Pulcher** targeted Cicero’s 63 BCE executions with a retroactive law punishing anyone who killed a Roman citizen without trial. With Clodius’s mobs breaking up his rallies and after declining Caesar’s offer of a legate post carrying immunity, Cicero left Rome. Clodius promptly passed a ban aimed at Cicero personally, seized his Palatine Hill house to turn it into a **shrine to Libertas**, and blocked his return. After Pompey rallied supporters across Italy, the Senate voted **416–1** to bring Cicero home—Clodius alone dissenting.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Publius_Clodius_Pulcher"
     },
     {
-      "date": "44–43 BC",
+      "date": "44–43 BCE",
       "period": {
         "start": {
           "year": -43
@@ -44,7 +44,7 @@
         }
       },
       "title": "A final stand against Antony",
-      "text": "After Julius Caesar’s assassination, Cicero backed Caesar’s young heir, **Octavian**, to check Mark Antony. In 14 speeches called the **Philippics**—echoing Demosthenes’s attacks on Philip II of Macedon—he helped push the Senate to declare Antony a public enemy. The gamble failed when Antony, Octavian, and Lepidus formed the **Second Triumvirate** and added Cicero to their death list. Caught leaving his Formiae villa in 43 BC, he bared his neck to a soldier; Antony had his hands removed as well, and both head and hands were displayed in the Roman Forum.",
+      "text": "After Julius Caesar’s assassination, Cicero backed Caesar’s young heir, **Octavian**, to check Mark Antony. In 14 speeches called the **Philippics**—echoing Demosthenes’s attacks on Philip II of Macedon—he helped push the Senate to declare Antony a public enemy. The gamble failed when Antony, Octavian, and Lepidus formed the **Second Triumvirate** and added Cicero to their death list. Caught leaving his Formiae villa in 43 BCE, he bared his neck to a soldier; Antony had his hands removed as well, and both head and hands were displayed in the Roman Forum.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Philippicae"
     }
   ],
@@ -73,7 +73,7 @@
   "connections": [
     {
       "qid": "Q1048",
-      "reason": "Caesar invited Cicero to join the First Triumvirate in 60 BC and pardoned him after defeating Pompey at Pharsalus."
+      "reason": "Caesar invited Cicero to join the First Triumvirate in 60 BCE and pardoned him after defeating Pompey at Pharsalus."
     },
     {
       "qid": "Q51673",
@@ -85,11 +85,11 @@
     },
     {
       "qid": "Q125414",
-      "reason": "Pompey helped secure Cicero’s recall from exile in 57 BC, and Cicero later joined his side against Julius Caesar in the civil war."
+      "reason": "Pompey helped secure Cicero’s recall from exile in 57 BCE, and Cicero later joined his side against Julius Caesar in the civil war."
     },
     {
       "qid": "Q75826",
-      "reason": "Catiline led the 63 BC conspiracy that prompted Cicero, as consul, to drive him from Rome and execute five co-conspirators without trial."
+      "reason": "Catiline led the 63 BCE conspiracy that prompted Cicero, as consul, to drive him from Rome and execute five co-conspirators without trial."
     },
     {
       "qid": "Q1025466",
@@ -101,7 +101,7 @@
     },
     {
       "qid": "Q193506",
-      "reason": "During the 63 BC Catilinarian debate, Cato swung the Senate toward executing five arrested conspirators, sharing credit for defeating the plot."
+      "reason": "During the 63 BCE Catilinarian debate, Cato swung the Senate toward executing five arrested conspirators, sharing credit for defeating the plot."
     },
     {
       "qid": "Q117253",
@@ -115,7 +115,7 @@
   "meta": {
     "qid": "Q1541",
     "locale": "en",
-    "subjectDates": "106–43 BC",
+    "subjectDates": "106–43 BCE",
     "approvedAt": "2026-12-21T14:13:17.193Z",
     "roles": {
       "writer": {

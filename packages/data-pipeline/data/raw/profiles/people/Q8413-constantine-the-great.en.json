@@ -1,8 +1,8 @@
 {
-  "overview": "Constantine I was a Roman emperor from AD 306 to 337 who rose from the four-emperor Tetrarchy to become the empire’s sole ruler in 324. The first Roman emperor to convert to Christianity, he helped issue the Edict of Milan in 313 to decriminalize the faith, summoned the First Council of Nicaea in 325, and sponsored major churches including Old St. Peter’s Basilica and the Church of the Holy Sepulchre. He also separated civil and military authority, introduced the gold solidus coin, and refounded the Greek city of Byzantium as Constantinople, creating an eastern imperial capital that lasted more than a millennium. By replacing the Tetrarchy with dynastic succession and tying imperial rule to Christian orthodoxy, his reign marked a decisive shift from classical antiquity toward the Middle Ages.",
+  "overview": "Constantine I was a Roman emperor from 306 to 337 CE who rose from the four-emperor Tetrarchy to become the empire’s sole ruler in 324. The first Roman emperor to convert to Christianity, he helped issue the Edict of Milan in 313 to decriminalize the faith, summoned the First Council of Nicaea in 325, and sponsored major churches including Old St. Peter’s Basilica and the Church of the Holy Sepulchre. He also separated civil and military authority, introduced the gold solidus coin, and refounded the Greek city of Byzantium as Constantinople, creating an eastern imperial capital that lasted more than a millennium. By replacing the Tetrarchy with dynastic succession and tying imperial rule to Christian orthodoxy, his reign marked a decisive shift from classical antiquity toward the Middle Ages.",
   "keyMoments": [
     {
-      "date": "AD 306",
+      "date": "306 CE",
       "at": {
         "year": 306
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
     },
     {
-      "date": "AD 312",
+      "date": "312 CE",
       "at": {
         "year": 312
       },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
     },
     {
-      "date": "AD 325",
+      "date": "325 CE",
       "at": {
         "year": 325
       },
@@ -29,7 +29,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_the_Great"
     },
     {
-      "date": "AD 330",
+      "date": "330 CE",
       "at": {
         "year": 330
       },
@@ -117,7 +117,7 @@
   "meta": {
     "qid": "Q8413",
     "locale": "en",
-    "subjectDates": "AD 272–337",
+    "subjectDates": "272–337 CE",
     "approvedAt": "2026-12-19T17:09:26.089Z",
     "roles": {
       "writer": {

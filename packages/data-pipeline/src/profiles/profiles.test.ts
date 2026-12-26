@@ -214,10 +214,12 @@ test('workspace.findEntities matches by name, Russian name, QID, and Wikipedia U
   assert.deepEqual(noMatch, ['Nonexistent Person']);
 });
 
-test('formatDates handles BC/AD, approximate, and ongoing spans', () => {
+test('formatDates handles BCE/CE, approximate, and ongoing spans', () => {
   assert.equal(formatDates({ startYear: 1879, endYear: 1955 }), '1879–1955');
-  assert.equal(formatDates({ startYear: -550, endYear: -478 }), '551–479 BC');
-  assert.equal(formatDates({ startYear: -43, endYear: 14 }), '44 BC–AD 14');
+  assert.equal(formatDates({ startYear: -550, endYear: -478 }), '551–479 BCE');
+  assert.equal(formatDates({ startYear: -43, endYear: 14 }), '44 BCE–14 CE');
+  assert.equal(formatDates({ startYear: 400, approximate: true }), 'c. 400 CE');
+  assert.equal(formatDates({ startYear: 570, endYear: 632 }), '570–632 CE');
   assert.equal(formatDates({ startYear: 1950, ongoing: true }), '1950–present');
 });
 
@@ -1967,14 +1969,14 @@ test('validateDraft enforces structured at/period Key Moment rules and catches B
   assert.equal(both.ok, false);
   assert.ok(both.issues.some((i) => i.includes('both "at" and "period"')));
 
-  // BCE off-by-one error (44 BC written as -44 instead of -43) is caught
+  // BCE off-by-one error (44 BCE written as -44 instead of -43) is caught
   const bceOffByOne = validateDraft(
     {
       ...baseDraft,
       keyMoments: [
         {
           ...baseDraft.keyMoments[0],
-          date: '15 March 44 BC',
+          date: '15 March 44 BCE',
           at: { year: -44, month: 3 },
         },
       ],
@@ -1984,9 +1986,45 @@ test('validateDraft enforces structured at/period Key Moment rules and catches B
   assert.equal(bceOffByOne.ok, false);
   assert.ok(
     bceOffByOne.issues.some((i) =>
-      i.includes('astronomical year for 44 BC is -43'),
+      i.includes('astronomical year for 44 BCE is -43'),
     ),
   );
+
+  // Legacy BC/AD era labels in English dates or prose are caught, while non-date AD (e.g. Douglas AD bomber) passes
+  const legacyEra = validateDraft(
+    {
+      ...baseDraft,
+      keyMoments: [
+        {
+          ...baseDraft.keyMoments[0],
+          date: 'c. AD 400',
+          text: 'Text referencing **44 BC** and a Douglas AD bomber.',
+        },
+      ],
+    },
+    { locale: 'en', subject: EINSTEIN, subjectByQid },
+  );
+  assert.equal(legacyEra.ok, false);
+  assert.ok(
+    legacyEra.issues.some((i) => i.includes('keyMoments.0.date: use BCE/CE')),
+  );
+  assert.ok(
+    legacyEra.issues.some((i) => i.includes('keyMoments.0.text: use BCE/CE')),
+  );
+
+  const nonDateAd = validateDraft(
+    {
+      ...baseDraft,
+      keyMoments: [
+        {
+          ...baseDraft.keyMoments[0],
+          text: 'Flew aboard a **Douglas AD bomber** in 1951.',
+        },
+      ],
+    },
+    { locale: 'en', subject: EINSTEIN, subjectByQid },
+  );
+  assert.equal(nonDateAd.ok, true, nonDateAd.issues.join('; '));
 
   // Russian drafts must omit at/period (inherited authoritatively from English)
   const en = sampleStoredEn();

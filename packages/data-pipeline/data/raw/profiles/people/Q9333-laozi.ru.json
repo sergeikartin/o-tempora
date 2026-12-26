@@ -59,9 +59,9 @@
   "meta": {
     "qid": "Q9333",
     "locale": "ru",
-    "subjectDates": "604–600 BC",
+    "subjectDates": "604–600 BCE",
     "approvedAt": "2026-12-06T11:07:05.551Z",
-    "sourceHash": "fb729c14bb9e8584",
+    "sourceHash": "9eb77efe73b12664",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

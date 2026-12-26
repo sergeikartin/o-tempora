@@ -55,9 +55,9 @@
   "meta": {
     "qid": "Q12501",
     "locale": "ru",
-    "subjectDates": "701 BC",
+    "subjectDates": "701 BCE",
     "approvedAt": "2026-12-07T13:38:06.930Z",
-    "sourceHash": "99fe47b11099ea93",
+    "sourceHash": "e41e832564296814",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol",

@@ -77,9 +77,9 @@
   "meta": {
     "qid": "Q40662",
     "locale": "ru",
-    "subjectDates": "20 BC–AD 31",
+    "subjectDates": "20 BCE–31 CE",
     "approvedAt": "2026-12-20T04:08:14.380Z",
-    "sourceHash": "2b09689801b7683f",
+    "sourceHash": "ce040ab62398f9ca",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

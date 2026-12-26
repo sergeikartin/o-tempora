@@ -68,9 +68,9 @@
   "meta": {
     "qid": "Q302",
     "locale": "ru",
-    "subjectDates": "4 BC–AD 33",
+    "subjectDates": "4 BCE–33 CE",
     "approvedAt": "2026-12-06T08:37:22.248Z",
-    "sourceHash": "c8465fb67b6111a5",
+    "sourceHash": "73d8336c405f8c76",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol",

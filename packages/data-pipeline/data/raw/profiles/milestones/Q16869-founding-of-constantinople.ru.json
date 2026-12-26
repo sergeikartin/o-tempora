@@ -62,9 +62,9 @@
   "meta": {
     "qid": "Q16869",
     "locale": "ru",
-    "subjectDates": "AD 330",
+    "subjectDates": "330 CE",
     "approvedAt": "2026-12-25T05:32:53.584Z",
-    "sourceHash": "3a848a56e87358fd",
+    "sourceHash": "6e83db3db8b1758f",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

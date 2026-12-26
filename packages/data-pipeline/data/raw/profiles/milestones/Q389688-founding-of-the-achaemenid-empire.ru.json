@@ -68,9 +68,9 @@
   "meta": {
     "qid": "Q389688",
     "locale": "ru",
-    "subjectDates": "551 BC",
+    "subjectDates": "551 BCE",
     "approvedAt": "2026-12-25T09:29:00.960Z",
-    "sourceHash": "2f74de2ee3ba2bff",
+    "sourceHash": "804b1ed77705a784",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

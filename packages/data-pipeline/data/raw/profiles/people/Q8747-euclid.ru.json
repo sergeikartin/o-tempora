@@ -75,9 +75,9 @@
   "meta": {
     "qid": "Q8747",
     "locale": "ru",
-    "subjectDates": "350–240 BC",
+    "subjectDates": "350–240 BCE",
     "approvedAt": "2026-12-09T15:42:25.730Z",
-    "sourceHash": "ee4ff0ac2ca975ef",
+    "sourceHash": "e4f0de0b7093fae2",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

@@ -1,8 +1,8 @@
 {
-  "overview": "Rising on the filled-in bed of Emperor Nero’s private artificial lake in central Rome, the Colosseum—later called the Flavian Amphitheatre for its builders’ family name—is the largest ancient amphitheatre ever built and the largest standing amphitheatre in the world. Construction began under Emperor Vespasian around AD 70–72, reportedly financed by war spoils from the First Jewish–Roman War; his son Titus inaugurated the arena in AD 80 (81 in some sources), and Domitian added further remodeling, including masonry underground tunnels and a top gallery, during his reign (AD 81–96). Built of travertine, volcanic tuff, and concrete, the freestanding oval held an estimated 50,000 to 80,000 spectators for gladiatorial contests, animal hunts, public executions, mythological dramas, and, according to ancient writers, early mock sea battles. After public spectacles ended in the early medieval era, the ruin was reused as housing, workshops, a fortress, a stone quarry, and a Christian shrine—yet even stripped and broken by earthquakes, it remains an enduring symbol of Imperial Rome.",
+  "overview": "Rising on the filled-in bed of Emperor Nero’s private artificial lake in central Rome, the Colosseum—later called the Flavian Amphitheatre for its builders’ family name—is the largest ancient amphitheatre ever built and the largest standing amphitheatre in the world. Construction began under Emperor Vespasian around 70–72 CE, reportedly financed by war spoils from the First Jewish–Roman War; his son Titus inaugurated the arena in 80 CE (81 in some sources), and Domitian added further remodeling, including masonry underground tunnels and a top gallery, during his reign (81–96 CE). Built of travertine, volcanic tuff, and concrete, the freestanding oval held an estimated 50,000 to 80,000 spectators for gladiatorial contests, animal hunts, public executions, mythological dramas, and, according to ancient writers, early mock sea battles. After public spectacles ended in the early medieval era, the ruin was reused as housing, workshops, a fortress, a stone quarry, and a Christian shrine—yet even stripped and broken by earthquakes, it remains an enduring symbol of Imperial Rome.",
   "keyMoments": [
     {
-      "date": "c. AD 70–72",
+      "date": "c. 70–72 CE",
       "period": {
         "start": {
           "year": 70,
@@ -14,20 +14,20 @@
         }
       },
       "title": "Returning land to Rome",
-      "text": "Around AD 70–72 (73–75 in some sources), Emperor **Vespasian** broke ground in the valley devastated by the Great Fire of AD 64, filling in **Nero’s artificial lake** on the former grounds of the Domus Aurea. A reconstructed site inscription credits the project to Vespasian’s share of war booty, widely tied to the **First Jewish–Roman War**, while war captives likely joined skilled Roman engineers, builders, and decorators to raise it. Unlike most amphitheatres built on town outskirts, putting this one downtown returned private imperial grounds back to the Roman public.",
+      "text": "Around 70–72 CE (73–75 in some sources), Emperor **Vespasian** broke ground in the valley devastated by the Great Fire of 64 CE, filling in **Nero’s artificial lake** on the former grounds of the Domus Aurea. A reconstructed site inscription credits the project to Vespasian’s share of war booty, widely tied to the **First Jewish–Roman War**, while war captives likely joined skilled Roman engineers, builders, and decorators to raise it. Unlike most amphitheatres built on town outskirts, putting this one downtown returned private imperial grounds back to the Roman public.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Colosseum"
     },
     {
-      "date": "AD 80",
+      "date": "80 CE",
       "at": {
         "year": 80
       },
       "title": "Inauguration amid disaster",
-      "text": "When **Vespasian** died in AD 79 with three stories complete, his son **Titus** finished the top tier and opened the amphitheatre in AD 80 (81 in some sources). Months after Mount Vesuvius erupted and Rome endured a devastating fire and plague, Titus staged more than **100 days of games** to appease both citizens and gods. Ancient accounts conflict over the scale of the slaughter—reporting 5,000 to more than 9,000 animals killed over the festival—while Titus tossed wooden balls inscribed with prize vouchers into the crowd.",
+      "text": "When **Vespasian** died in 79 CE with three stories complete, his son **Titus** finished the top tier and opened the amphitheatre in 80 CE (81 in some sources). Months after Mount Vesuvius erupted and Rome endured a devastating fire and plague, Titus staged more than **100 days of games** to appease both citizens and gods. Ancient accounts conflict over the scale of the slaughter—reporting 5,000 to more than 9,000 animals killed over the festival—while Titus tossed wooden balls inscribed with prize vouchers into the crowd.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Inaugural_games_of_the_Flavian_Amphitheatre"
     },
     {
-      "date": "AD 81–96",
+      "date": "81–96 CE",
       "period": {
         "start": {
           "year": 81
@@ -37,7 +37,7 @@
         }
       },
       "title": "Building the subterranean stage",
-      "text": "After the wooden under-floor structures used at the AD 80 opening, Emperor **Domitian** rebuilt the hidden labyrinth beneath the arena in sturdy masonry, spanning roughly half a hectare. Set about six meters below the arena floor, its passages concealed animals, scenery, and stage machinery beneath trapdoors so combatants and props could burst unexpectedly into view. During the Flavian period, **28 windlass-driven freight elevators** hoisted caged animals upward—a synchronized cue requiring **224 workers** to operate all at once.",
+      "text": "After the wooden under-floor structures used at the 80 CE opening, Emperor **Domitian** rebuilt the hidden labyrinth beneath the arena in sturdy masonry, spanning roughly half a hectare. Set about six meters below the arena floor, its passages concealed animals, scenery, and stage machinery beneath trapdoors so combatants and props could burst unexpectedly into view. During the Flavian period, **28 windlass-driven freight elevators** hoisted caged animals upward—a synchronized cue requiring **224 workers** to operate all at once.",
       "sourceUrl": "https://colosseo.it/en/opere/elevators-and-platforms-or-the-machinery-behind-the-show/"
     },
     {
@@ -57,7 +57,7 @@
   ],
   "interestingFacts": [
     {
-      "text": "The amphitheatre is believed to take its name from a **30-meter bronze statue** of Nero, later altered into the sun god Sol, that Emperor Hadrian moved beside it around AD 128, reportedly using 24 elephants. Centuries later, an epigram attributed to the **Venerable Bede** warned that when the \"coliseus\" fell, Rome and the world would fall too. Poets like Byron applied that prophecy to the Colosseum, though the original verse meant the vanished statue.",
+      "text": "The amphitheatre is believed to take its name from a **30-meter bronze statue** of Nero, later altered into the sun god Sol, that Emperor Hadrian moved beside it around 128 CE, reportedly using 24 elephants. Centuries later, an epigram attributed to the **Venerable Bede** warned that when the \"coliseus\" fell, Rome and the world would fall too. Poets like Byron applied that prophecy to the Colosseum, though the original verse meant the vanished statue.",
       "isLegend": false,
       "sourceUrl": "https://en.wikipedia.org/wiki/Colossus_of_Nero"
     },
@@ -80,15 +80,15 @@
   "connections": [
     {
       "qid": "Q1419",
-      "reason": "Ordered construction of the Colosseum around AD 70–72 on Nero’s former lake, raising it to the third story before his death in AD 79."
+      "reason": "Ordered construction of the Colosseum around 70–72 CE on Nero’s former lake, raising it to the third story before his death in 79 CE."
     },
     {
       "qid": "Q1421",
-      "reason": "Completed the amphitheatre’s upper tier after succeeding his father Vespasian and inaugurated it in AD 80 with more than 100 days of games."
+      "reason": "Completed the amphitheatre’s upper tier after succeeding his father Vespasian and inaugurated it in 80 CE with more than 100 days of games."
     },
     {
       "qid": "Q1423",
-      "reason": "Remodeled the building during his reign (AD 81–96), upgrading its subterranean hypogeum to masonry and adding a top gallery for extra seating."
+      "reason": "Remodeled the building during his reign (81–96 CE), upgrading its subterranean hypogeum to masonry and adding a top gallery for extra seating."
     },
     {
       "qid": "Q1413",
@@ -96,7 +96,7 @@
     },
     {
       "qid": "Q844886",
-      "reason": "Spoils from Rome’s AD 70 victory in Jerusalem are widely credited with funding construction, while war captives likely supplied unskilled labor."
+      "reason": "Spoils from Rome’s 70 CE victory in Jerusalem are widely credited with funding construction, while war captives likely supplied unskilled labor."
     },
     {
       "qid": "Q215231",
@@ -104,11 +104,11 @@
     },
     {
       "qid": "Q1427",
-      "reason": "Relocated the Colossus of Nero beside the Colosseum around AD 128 to make room for the Temple of Venus and Roma."
+      "reason": "Relocated the Colossus of Nero beside the Colosseum around 128 CE to make room for the Temple of Venus and Roma."
     },
     {
       "qid": "Q159798",
-      "reason": "Banned gladiatorial combat in AD 399 and 404, decades before the last recorded arena bouts around AD 435."
+      "reason": "Banned gladiatorial combat in 399 and 404 CE, decades before the last recorded arena bouts around 435 CE."
     },
     {
       "qid": "Q126711",
@@ -118,7 +118,7 @@
   "meta": {
     "qid": "Q10285",
     "locale": "en",
-    "subjectDates": "AD 82",
+    "subjectDates": "82 CE",
     "approvedAt": "2026-12-22T16:02:54.480Z",
     "roles": {
       "writer": {

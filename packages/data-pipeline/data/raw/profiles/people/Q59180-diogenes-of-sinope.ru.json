@@ -77,9 +77,9 @@
   "meta": {
     "qid": "Q59180",
     "locale": "ru",
-    "subjectDates": "404–322 BC",
+    "subjectDates": "404–322 BCE",
     "approvedAt": "2026-12-20T13:03:39.064Z",
-    "sourceHash": "f34aa451c545f95b",
+    "sourceHash": "4d1f085cc8dc1124",
     "roles": {
       "translator": {
         "model": "unknown",

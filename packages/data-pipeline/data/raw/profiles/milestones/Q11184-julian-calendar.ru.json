@@ -72,9 +72,9 @@
   "meta": {
     "qid": "Q11184",
     "locale": "ru",
-    "subjectDates": "45 BC",
+    "subjectDates": "45 BCE",
     "approvedAt": "2026-12-25T09:25:35.434Z",
-    "sourceHash": "fe0d08dd7f393133",
+    "sourceHash": "092c8a3ea36e5994",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

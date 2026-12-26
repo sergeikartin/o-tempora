@@ -79,7 +79,7 @@
     },
     {
       "qid": "Q844886",
-      "reason": "The Roman destruction of Jerusalem and its Temple in AD 70 formed the defining backdrop for the early Christian world in which the Gospel of Matthew was composed."
+      "reason": "The Roman destruction of Jerusalem and its Temple in 70 CE formed the defining backdrop for the early Christian world in which the Gospel of Matthew was composed."
     },
     {
       "qid": "Q142999",
@@ -87,7 +87,7 @@
     },
     {
       "qid": "Q182123",
-      "reason": "Early Church bishop whose Against Heresies (c. AD 180) is among the oldest surviving sources stating that Matthew issued a written Gospel among the Hebrews in their own dialect."
+      "reason": "Early Church bishop whose Against Heresies (c. 180 CE) is among the oldest surviving sources stating that Matthew issued a written Gospel among the Hebrews in their own dialect."
     },
     {
       "qid": "Q42207",
@@ -105,7 +105,7 @@
   "meta": {
     "qid": "Q43600",
     "locale": "en",
-    "subjectDates": "AD 10–74",
+    "subjectDates": "10–74 CE",
     "approvedAt": "2026-12-21T14:13:19.377Z",
     "roles": {
       "writer": {

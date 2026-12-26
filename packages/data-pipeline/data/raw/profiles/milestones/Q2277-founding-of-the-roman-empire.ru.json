@@ -84,9 +84,9 @@
   "meta": {
     "qid": "Q2277",
     "locale": "ru",
-    "subjectDates": "27 BC",
+    "subjectDates": "27 BCE",
     "approvedAt": "2026-11-19T07:54:31.804Z",
-    "sourceHash": "7debdeac7310ac7a",
+    "sourceHash": "f86dba80b3af8a0d",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol"

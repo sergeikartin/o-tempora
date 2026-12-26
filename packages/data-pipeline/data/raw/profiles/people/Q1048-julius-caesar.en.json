@@ -2,7 +2,7 @@
   "overview": "Julius Caesar was a Roman general and politician in the last decades of the Roman Republic. He led Rome’s conquest of Gaul, wrote an account of his campaigns, and defeated his former ally Pompey in a civil war after crossing the Rubicon. As ruler of Rome he introduced the Julian calendar and took the title of dictator for life. Senators assassinated him in hopes of restoring the Republic, but more civil wars followed, and his adopted heir Octavian eventually became Rome’s first emperor, Augustus.",
   "keyMoments": [
     {
-      "date": "59 BC",
+      "date": "59 BCE",
       "at": {
         "year": -58
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Julius_Caesar"
     },
     {
-      "date": "52 BC",
+      "date": "52 BCE",
       "at": {
         "year": -51
       },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://musee-archeologienationale.fr/en/node/1592"
     },
     {
-      "date": "January 49 BC",
+      "date": "January 49 BCE",
       "at": {
         "year": -48,
         "month": 1
@@ -30,7 +30,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Julius_Caesar"
     },
     {
-      "date": "15 March 44 BC",
+      "date": "15 March 44 BCE",
       "at": {
         "year": -43,
         "month": 3
@@ -47,12 +47,12 @@
       "sourceUrl": "https://penelope.uchicago.edu/Thayer/e/roman/texts/plutarch/lives/caesar%2A.html"
     },
     {
-      "text": "The Roman calendar had slipped out of step with the seasons by the time Caesar set out to replace it. He lengthened 46 BC to **445 days**, inserting two extra months between November and December in addition to the extra month that had already been inserted earlier in the year. That one unusually long year let the new calendar start in step with the seasons in 45 BC.",
+      "text": "The Roman calendar had slipped out of step with the seasons by the time Caesar set out to replace it. He lengthened 46 BCE to **445 days**, inserting two extra months between November and December in addition to the extra month that had already been inserted earlier in the year. That one unusually long year let the new calendar start in step with the seasons in 45 BCE.",
       "isLegend": false,
       "sourceUrl": "https://robinfo.oma.be/en/astro-info/calendar/the-roman-and-julian-calendars/"
     },
     {
-      "text": "A comet appeared in 44 BC during games held in Caesar’s honor a few months after his death. Some Romans took it as a sign that Caesar had joined the gods. An Augustan silver coin pairs the portrait of Caesar’s heir with **a comet labeled ‘Divine Julius’**, putting the family’s claim to divine kinship on money.",
+      "text": "A comet appeared in 44 BCE during games held in Caesar’s honor a few months after his death. Some Romans took it as a sign that Caesar had joined the gods. An Augustan silver coin pairs the portrait of Caesar’s heir with **a comet labeled ‘Divine Julius’**, putting the family’s claim to divine kinship on money.",
       "isLegend": false,
       "sourceUrl": "https://artsandculture.google.com/asset/silver-denarius-caesar-s-comet/LwEoQqFeC66VwQ?hl=en"
     }
@@ -84,7 +84,7 @@
     },
     {
       "qid": "Q11184",
-      "reason": "Caesar introduced the Julian calendar in 45 BC with a regular leap year to keep dates aligned with the seasons."
+      "reason": "Caesar introduced the Julian calendar in 45 BCE with a regular leap year to keep dates aligned with the seasons."
     },
     {
       "qid": "Q51673",
@@ -98,7 +98,7 @@
   "meta": {
     "qid": "Q1048",
     "locale": "en",
-    "subjectDates": "100–44 BC",
+    "subjectDates": "100–44 BCE",
     "approvedAt": "2026-12-04T10:11:59.896Z",
     "roles": {
       "writer": {

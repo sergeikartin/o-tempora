@@ -45,9 +45,9 @@
   "meta": {
     "qid": "Q859",
     "locale": "ru",
-    "subjectDates": "427–347 BC",
+    "subjectDates": "427–347 BCE",
     "approvedAt": "2026-11-27T06:09:53.111Z",
-    "sourceHash": "550af8b1a842c224",
+    "sourceHash": "1f454f070e7c03ec",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol"

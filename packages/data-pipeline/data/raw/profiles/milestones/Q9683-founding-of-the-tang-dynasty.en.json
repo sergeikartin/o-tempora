@@ -1,8 +1,8 @@
 {
-  "overview": "In AD 618, the Sui dynasty collapsed amid widespread turmoil, and the governor Li Yuan proclaimed the founding of the Tang dynasty. Taking the throne as Emperor Gaozu from the capital of Chang'an, he and his sons consolidated power across China over the following years. The Tang dynasty ruled until 907—briefly interrupted by Empress Wu Zetian's Zhou dynasty from 690 to 705—and expanded China's borders beyond those of the earlier Han dynasty. Historians generally regard the era as a high point of Chinese civilization, marked by cosmopolitan culture, standardized civil-service examinations, and lasting influence across East Asia.",
+  "overview": "In 618 CE, the Sui dynasty collapsed amid widespread turmoil, and the governor Li Yuan proclaimed the founding of the Tang dynasty. Taking the throne as Emperor Gaozu from the capital of Chang'an, he and his sons consolidated power across China over the following years. The Tang dynasty ruled until 907—briefly interrupted by Empress Wu Zetian's Zhou dynasty from 690 to 705—and expanded China's borders beyond those of the earlier Han dynasty. Historians generally regard the era as a high point of Chinese civilization, marked by cosmopolitan culture, standardized civil-service examinations, and lasting influence across East Asia.",
   "keyMoments": [
     {
-      "date": "AD 617",
+      "date": "617 CE",
       "at": {
         "year": 617
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
     },
     {
-      "date": "June 18, AD 618",
+      "date": "June 18, 618 CE",
       "at": {
         "year": 618,
         "month": 6
@@ -21,7 +21,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
     },
     {
-      "date": "May 28, AD 621",
+      "date": "May 28, 621 CE",
       "at": {
         "year": 621,
         "month": 5
@@ -31,7 +31,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
     },
     {
-      "date": "July 2, AD 626",
+      "date": "July 2, 626 CE",
       "at": {
         "year": 626,
         "month": 7
@@ -61,7 +61,7 @@
   "connections": [
     {
       "qid": "Q9700",
-      "reason": "Founded the Tang dynasty in AD 618 as Li Yuan and ruled as its first emperor until abdicating in 626."
+      "reason": "Founded the Tang dynasty in 618 CE as Li Yuan and ruled as its first emperor until abdicating in 626."
     },
     {
       "qid": "Q9701",
@@ -79,7 +79,7 @@
   "meta": {
     "qid": "Q9683",
     "locale": "en",
-    "subjectDates": "AD 618",
+    "subjectDates": "618 CE",
     "approvedAt": "2026-12-25T04:44:55.741Z",
     "roles": {
       "writer": {

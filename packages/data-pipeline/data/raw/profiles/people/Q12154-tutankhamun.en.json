@@ -1,8 +1,8 @@
 {
-  "overview": "Tutankhamun was a pharaoh of ancient Egypt’s Eighteenth Dynasty who took the throne at around age eight or nine and ruled from roughly 1332 to 1323 BC. Born Tutankhaten during the upheaval of Akhenaten’s reign, he and his advisors ended state worship of the god Aten, restored the traditional cults led by Amun, and shifted the court from Amarna to Memphis while reviving Thebes as the religious center. After dying around nineteen without surviving heirs—likely from complications of a leg fracture and severe malaria—his royal bloodline ended, and the later king Horemheb usurped his buildings and erased his name from official monuments. Though overshadowed in life by longer-reigning pharaohs, Tutankhamun became ancient Egypt’s best-known ruler in 1922 when Howard Carter unearthed his nearly intact tomb in the Valley of the Kings, yielding more than 5,000 artifacts including his gold funerary mask.",
+  "overview": "Tutankhamun was a pharaoh of ancient Egypt’s Eighteenth Dynasty who took the throne at around age eight or nine and ruled from roughly 1332 to 1323 BCE. Born Tutankhaten during the upheaval of Akhenaten’s reign, he and his advisors ended state worship of the god Aten, restored the traditional cults led by Amun, and shifted the court from Amarna to Memphis while reviving Thebes as the religious center. After dying around nineteen without surviving heirs—likely from complications of a leg fracture and severe malaria—his royal bloodline ended, and the later king Horemheb usurped his buildings and erased his name from official monuments. Though overshadowed in life by longer-reigning pharaohs, Tutankhamun became ancient Egypt’s best-known ruler in 1922 when Howard Carter unearthed his nearly intact tomb in the Valley of the Kings, yielding more than 5,000 artifacts including his gold funerary mask.",
   "keyMoments": [
     {
-      "date": "c. 1332 BC",
+      "date": "c. 1332 BCE",
       "at": {
         "year": -1331,
         "approximate": true
@@ -12,7 +12,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
     },
     {
-      "date": "c. 1330–1329 BC",
+      "date": "c. 1330–1329 BCE",
       "period": {
         "start": {
           "year": -1329,
@@ -28,7 +28,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
     },
     {
-      "date": "c. 1323 BC",
+      "date": "c. 1323 BCE",
       "at": {
         "year": -1322,
         "approximate": true
@@ -103,7 +103,7 @@
   "meta": {
     "qid": "Q12154",
     "locale": "en",
-    "subjectDates": "1341–1323 BC",
+    "subjectDates": "1341–1323 BCE",
     "approvedAt": "2026-12-19T17:07:00.824Z",
     "roles": {
       "writer": {

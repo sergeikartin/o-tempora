@@ -60,6 +60,16 @@ function extractNumbers(text: string, includeRoman: boolean): Set<string> {
   return values;
 }
 
+const LEGACY_ERA_RE =
+  /(?:\b\d{1,4}s?|\b(?:centur(?:y|ies)|millenni(?:um|a)))\s+(?:BC|AD)\b|\bAD\s+\d{1,4}s?\b/;
+
+function checkEraStyle(text: string, where: string, issues: string[]): void {
+  const match = LEGACY_ERA_RE.exec(text);
+  if (match) {
+    issues.push(`${where}: use BCE/CE instead of BC/AD ("${match[0]}")`);
+  }
+}
+
 function checkDateLabel(label: string, where: string, issues: string[]): void {
   if (/\b0\s*(?:BC|BCE|AD|CE)\b/i.test(label) || /^0$/.test(label.trim())) {
     issues.push(`${where}: historical year zero is invalid ("${label}")`);
@@ -111,7 +121,7 @@ function checkStructuredDate(
     for (const bcYear of bcYears) {
       if (year === -bcYear) {
         issues.push(
-          `${label}: astronomical year for ${bcYear} BC is ${1 - bcYear} (year 0 is 1 BC), got ${year}`,
+          `${label}: astronomical year for ${bcYear} BCE is ${1 - bcYear} (year 0 is 1 BCE), got ${year}`,
         );
       }
     }
@@ -165,6 +175,9 @@ export function validateDraft(
 
   forEachProfileTextField(draft, (text, fieldPath) => {
     checkBoldMarkup(text, fieldPath, issues);
+    if (locale === 'en') {
+      checkEraStyle(text, fieldPath, issues);
+    }
   });
   draft.keyMoments.forEach((moment, i) => {
     checkDateLabel(moment.date, `keyMoments.${i}.date`, issues);

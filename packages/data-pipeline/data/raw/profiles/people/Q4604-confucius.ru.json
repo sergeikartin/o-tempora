@@ -70,9 +70,9 @@
   "meta": {
     "qid": "Q4604",
     "locale": "ru",
-    "subjectDates": "551–479 BC",
+    "subjectDates": "551–479 BCE",
     "approvedAt": "2026-12-06T08:37:18.050Z",
-    "sourceHash": "ba9559ef85f06e52",
+    "sourceHash": "5383631f57d819ef",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol",

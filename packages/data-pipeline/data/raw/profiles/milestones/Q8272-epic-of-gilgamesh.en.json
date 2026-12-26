@@ -1,8 +1,8 @@
 {
-  "overview": "The Epic of Gilgamesh is an ancient Mesopotamian poem that stands as the world's oldest surviving work of narrative literature. Drawing on independent Sumerian tales about Gilgamesh, king of Uruk, scribes gradually combined them into a unified Akkadian epic, culminating in the 12-tablet Standard Babylonian edition compiled by Sîn-lēqi-unninni between the 13th and 10th centuries BC. The story follows the tyrannical king and his wild companion Enkidu through monsters and tragedy until Enkidu's death drives Gilgamesh on a futile quest for immortality, where he hears the flood survivor Utnapishtim's tale of a great deluge. Lost for more than two millennia after Mesopotamia fell, the epic was pieced back together from excavated clay tablets in the 19th century and reshaped modern understanding of early myth and literature.",
+  "overview": "The Epic of Gilgamesh is an ancient Mesopotamian poem that stands as the world's oldest surviving work of narrative literature. Drawing on independent Sumerian tales about Gilgamesh, king of Uruk, scribes gradually combined them into a unified Akkadian epic, culminating in the 12-tablet Standard Babylonian edition compiled by Sîn-lēqi-unninni between the 13th and 10th centuries BCE. The story follows the tyrannical king and his wild companion Enkidu through monsters and tragedy until Enkidu's death drives Gilgamesh on a futile quest for immortality, where he hears the flood survivor Utnapishtim's tale of a great deluge. Lost for more than two millennia after Mesopotamia fell, the epic was pieced back together from excavated clay tablets in the 19th century and reshaped modern understanding of early myth and literature.",
   "keyMoments": [
     {
-      "date": "c. 2100 BC",
+      "date": "c. 2100 BCE",
       "at": {
         "year": -2099,
         "approximate": true
@@ -12,13 +12,13 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Sumerian_poems"
     },
     {
-      "date": "c. 18th century BC",
+      "date": "c. 18th century BCE",
       "title": "The Old Babylonian synthesis",
       "text": "Mesopotamian scribes fused the scattered Sumerian tales into a unified Akkadian narrative titled after its opening line, \"Surpassing All Other Kings.\" Only a handful of damaged clay tablets survive today, each named after the museum or archaeological site where it came to light. Even in this fragmentary form, the poem shifts from heroic adventure toward the **grief of losing Enkidu** and a **desperate search for eternal life**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Old_Babylonian_versions"
     },
     {
-      "date": "c. 1300–1000 BC",
+      "date": "c. 1300–1000 BCE",
       "period": {
         "start": {
           "year": -1299,
@@ -67,7 +67,7 @@
     },
     {
       "qid": "Q171191",
-      "reason": "The 7th-century BC Assyrian king collected the best-preserved copies of the Standard Babylonian version in his royal library at Nineveh."
+      "reason": "The 7th-century BCE Assyrian king collected the best-preserved copies of the Standard Babylonian version in his royal library at Nineveh."
     },
     {
       "qid": "Q856544",
@@ -81,7 +81,7 @@
   "meta": {
     "qid": "Q8272",
     "locale": "en",
-    "subjectDates": "2101 BC",
+    "subjectDates": "2101 BCE",
     "approvedAt": "2026-12-25T04:27:40.224Z",
     "roles": {
       "writer": {

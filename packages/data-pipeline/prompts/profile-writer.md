@@ -36,11 +36,11 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 
 ### Key Moments (2 to 4 items; 3–4 usually, 2 for a short single event)
 - Turning points of the life, work, conflict, or milestone, in **chronological order** — focus each card on **one** clear turning point rather than cramming several episodes together.
-- `date`: concise historical date or range matching the evidence (BC/AD where needed; no year 0; no reversed ranges).
-- `at` or `period` (optional structured timeline coordinates matching `@o-tempora/shared-types` `YearMonth` / `Period`, using **astronomical years** where `1 BC = 0`, `44 BC = -43`, `1 AD = 1`):
+- `date`: concise historical date or range matching the evidence (BCE/CE where needed; no year 0; no reversed ranges).
+- `at` or `period` (optional structured timeline coordinates matching `@o-tempora/shared-types` `YearMonth` / `Period`, using **astronomical years** where `1 BCE = 0`, `44 BCE = -43`, `1 CE = 1`):
   - Single point: `"at": { "year": 1905, "month": 6, "approximate": true }` (`month` 1–12 only when evidenced; `approximate: true` only when uncertain/circa).
   - Span: `"period": { "start": { "year": 1494, "approximate": true }, "end": { "year": 1498, "approximate": true } }` (`end` strictly after `start`; set `approximate: true` per endpoint as evidenced).
-  - Omit both `at` and `period` for century-only or undated phrases (e.g., `"5th century BC"`, `"Early in his reign"`).
+  - Omit both `at` and `period` for century-only or undated phrases (e.g., `"5th century BCE"`, `"Early in his reign"`).
 - `title`: short essence in a few words, in **sentence case**. Don’t repeat or echo the title’s wording in the opening sentence.
 - `text`: one natural, flowing paragraph, **3 to 4 sentences (~50–85 words)** — who was involved, what changed, and one concrete, memorable detail (an image, consequence, or irony). Land the turning point’s significance and save the sharpest detail for the end.
 - **No bibliography prose:** Since the UI links `sourceUrl`, don’t name-drop modern websites, museums, or papers in the prose unless attribution is genuinely needed (an ancient account or a disputed claim).
@@ -65,10 +65,11 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 ### Neutrality & Numbers
 - Neutral, factual tone on all sides of conflicts and disputes; attribute contested causes, responsibility, or figures instead of picking a side.
 - Give commonly cited ranges for contested casualties and mark them as estimates; omit unreliable numbers. Never make light of killing or atrocities.
+- Always use **BCE/CE** (never `BC`/`AD`) in `date` labels and prose; add `CE` only where needed to disambiguate early years (<1000) or cross-era spans.
 
 ### Pre-Submit Precision Check (before writing `en.draft.json`)
 - **Keep source boundaries intact when tightening prose:** Never drop qualifiers (“likely”, “about”, “in part”, “one interpretation”), upgrade correlation into direct causation, or collapse separate timelines/features into one span (e.g., attributing a later feature’s count to an earlier launch year).
-- **Reconcile boundary dates with `en.brief.json` (`dates`):** Check every stated birth, death, or event year against `dates`. If historians differ from the dataset’s boundary year (e.g., `322 BC` vs `321 BC`), don’t silently contradict `dates` — either frame around the range/uncertainty or omit the clashing boundary year where unnecessary.
+- **Reconcile boundary dates with `en.brief.json` (`dates`):** Check every stated birth, death, or event year against `dates`. If historians differ from the dataset’s boundary year (e.g., `322 BCE` vs `321 BCE`), don’t silently contradict `dates` — either frame around the range/uncertainty or omit the clashing boundary year where unnecessary.
 - **Cross-check press stats against cached Wikipedia:** Before citing headline counts or launch timelines from a retrospective news piece, verify them against the cached Wikipedia article.
 - **Verify brittle Wikipedia specifics before keeping them:** Spot-check with `search_web` any statutory threshold, exact record date, unit conversion, or surprising coinage/origin taken from Wikipedia, and drop or replace anything primary sources contradict.
 

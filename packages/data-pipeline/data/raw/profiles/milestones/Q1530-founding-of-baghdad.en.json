@@ -1,8 +1,8 @@
 {
-  "overview": "After the Abbasids overthrew the Umayyad dynasty, they made Iraq the base of their new caliphate. In AD 762, Caliph al-Mansur founded Baghdad as his capital on the Tigris, beside an older settlement, and gave the new city the formal name Madinat al-Salam, the City of Peace. The Abbasid court occupied a walled circle, but markets and neighborhoods soon spread beyond it. Baghdad grew into a center of trade and learning where scholars translated major works into Arabic and wrote new ones of their own.",
+  "overview": "After the Abbasids overthrew the Umayyad dynasty, they made Iraq the base of their new caliphate. In 762 CE, Caliph al-Mansur founded Baghdad as his capital on the Tigris, beside an older settlement, and gave the new city the formal name Madinat al-Salam, the City of Peace. The Abbasid court occupied a walled circle, but markets and neighborhoods soon spread beyond it. Baghdad grew into a center of trade and learning where scholars translated major works into Arabic and wrote new ones of their own.",
   "keyMoments": [
     {
-      "date": "AD 762",
+      "date": "762 CE",
       "at": {
         "year": 762
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Baghdad"
     },
     {
-      "date": "AD 773",
+      "date": "773 CE",
       "at": {
         "year": 773
       },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://www.islam.museum/en/invention/karkh-market-relocation-zoning/"
     },
     {
-      "date": "9th century AD",
+      "date": "9th century CE",
       "title": "Greek books find new readers",
       "text": "Under **al-Ma’mun** and his successors, translators with ties to the Abbasid court made more Greek philosophy and science available in Arabic. The philosopher **al-Kindi** worked with a circle of translators, and the Christian physician Hunayn ibn Ishaq led another group that translated Greek works into Syriac and Arabic. Hunayn and his associates made the writings of Galen, a physician from the Roman Empire, available to readers across languages.",
       "sourceUrl": "https://plato.stanford.edu/entries/arabic-islamic-greek/"
@@ -63,7 +63,7 @@
   "meta": {
     "qid": "Q1530",
     "locale": "en",
-    "subjectDates": "AD 762",
+    "subjectDates": "762 CE",
     "approvedAt": "2026-12-05T17:29:09.681Z",
     "roles": {
       "writer": {

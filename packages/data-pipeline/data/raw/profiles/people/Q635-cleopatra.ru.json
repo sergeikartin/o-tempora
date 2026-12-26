@@ -80,9 +80,9 @@
   "meta": {
     "qid": "Q635",
     "locale": "ru",
-    "subjectDates": "69–30 BC",
+    "subjectDates": "69–30 BCE",
     "approvedAt": "2026-11-16T16:43:19.602Z",
-    "sourceHash": "26cbad68eff39970",
+    "sourceHash": "fd13093ca2d106b6",
     "roles": {
       "translator": {
         "model": "gpt-6.1-sol"

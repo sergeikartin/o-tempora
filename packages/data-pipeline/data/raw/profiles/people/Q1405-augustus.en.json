@@ -2,7 +2,7 @@
   "overview": "Augustus rose to power as Julius Caesar’s heir and became the first Roman emperor. Known to historians as Octavian before he took the title Augustus, he defeated Mark Antony and Cleopatra in the civil wars that ended the Roman Republic. He kept the Senate and other republican institutions in place while holding command over most of Rome’s legions. His reign made Egypt a Roman province, reshaped Rome’s army and administration, and began a long period of relative stability within the empire known as the Pax Romana.",
   "keyMoments": [
     {
-      "date": "44 BC",
+      "date": "44 BCE",
       "at": {
         "year": -43
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Augustus"
     },
     {
-      "date": "31 BC",
+      "date": "31 BCE",
       "at": {
         "year": -30
       },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Augustus"
     },
     {
-      "date": "27 BC",
+      "date": "27 BCE",
       "at": {
         "year": -26
       },
@@ -29,18 +29,18 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Augustus"
     },
     {
-      "date": "AD 4",
+      "date": "4 CE",
       "at": {
         "year": 4
       },
       "title": "An heir and a successor",
-      "text": "After the deaths of the two grandsons he had designated as heirs, the emperor adopted his stepson **Tiberius**. He made the adoption conditional on Tiberius adopting his own nephew **Germanicus**, putting two generations of potential successors in place at once. Tiberius went on to share Augustus’s command authority and succeeded him in AD 14.",
+      "text": "After the deaths of the two grandsons he had designated as heirs, the emperor adopted his stepson **Tiberius**. He made the adoption conditional on Tiberius adopting his own nephew **Germanicus**, putting two generations of potential successors in place at once. Tiberius went on to share Augustus’s command authority and succeeded him in 14 CE.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Augustus"
     }
   ],
   "interestingFacts": [
     {
-      "text": "The Roman month after July was once called Sextilis. It became **August** in 8 BC, honoring the ruler who had first held the consulship in that month and counted several victories in it. The two months still set the names of Julius Caesar and his adoptive son side by side.",
+      "text": "The Roman month after July was once called Sextilis. It became **August** in 8 BCE, honoring the ruler who had first held the consulship in that month and counted several victories in it. The two months still set the names of Julius Caesar and his adoptive son side by side.",
       "isLegend": false,
       "sourceUrl": "https://en.wikipedia.org/wiki/Augustus"
     },
@@ -79,7 +79,7 @@
   "meta": {
     "qid": "Q1405",
     "locale": "en",
-    "subjectDates": "63 BC–AD 14",
+    "subjectDates": "63 BCE–14 CE",
     "approvedAt": "2026-12-05T16:58:35.901Z",
     "roles": {
       "writer": {

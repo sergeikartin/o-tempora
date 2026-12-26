@@ -1,8 +1,8 @@
 {
-  "overview": "Commodus was Roman emperor from AD 177 to 192, serving first as co-ruler with his father, Marcus Aurelius, before taking sole power in AD 180. Rejecting his father’s frontier campaigns and austere example, he made peace with the Danubian tribes, devalued Rome’s silver coinage, and left daily government largely to palace favorites as conspiracies multiplied around the throne. Seeking popularity with soldiers and city crowds while taxing and sidelining the Senate, he styled himself as the demigod Hercules and scandalized Romans by performing in the Colosseum as a gladiator. His assassination on 31 December 192 ended the Nerva–Antonine dynasty, triggered the civil strife of the Year of the Five Emperors, and is commonly viewed as marking the end of the Pax Romana.",
+  "overview": "Commodus was Roman emperor from 177 to 192 CE, serving first as co-ruler with his father, Marcus Aurelius, before taking sole power in 180 CE. Rejecting his father’s frontier campaigns and austere example, he made peace with the Danubian tribes, devalued Rome’s silver coinage, and left daily government largely to palace favorites as conspiracies multiplied around the throne. Seeking popularity with soldiers and city crowds while taxing and sidelining the Senate, he styled himself as the demigod Hercules and scandalized Romans by performing in the Colosseum as a gladiator. His assassination on 31 December 192 ended the Nerva–Antonine dynasty, triggered the civil strife of the Year of the Five Emperors, and is commonly viewed as marking the end of the Pax Romana.",
   "keyMoments": [
     {
-      "date": "AD 177",
+      "date": "177 CE",
       "at": {
         "year": 177
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
     },
     {
-      "date": "AD 180",
+      "date": "180 CE",
       "at": {
         "year": 180
       },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
     },
     {
-      "date": "AD 182–190",
+      "date": "182–190 CE",
       "period": {
         "start": {
           "year": 182
@@ -34,7 +34,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Commodus"
     },
     {
-      "date": "AD 192",
+      "date": "192 CE",
       "at": {
         "year": 192
       },
@@ -68,7 +68,7 @@
   "connections": [
     {
       "qid": "Q1430",
-      "reason": "Commodus’s father made him co-emperor in AD 177, ending the adoptive succession of the Five Good Emperors before dying on the Danubian frontier in 180."
+      "reason": "Commodus’s father made him co-emperor in 177 CE, ending the adoptive succession of the Five Good Emperors before dying on the Danubian frontier in 180."
     },
     {
       "qid": "Q1436",
@@ -76,7 +76,7 @@
     },
     {
       "qid": "Q1442",
-      "reason": "Appointed suffect consul in AD 190 under Cleander, Severus emerged victorious from the civil wars following Commodus’s death and had Commodus deified to reinforce his claimed kinship with Marcus Aurelius."
+      "reason": "Appointed suffect consul in 190 CE under Cleander, Severus emerged victorious from the civil wars following Commodus’s death and had Commodus deified to reinforce his claimed kinship with Marcus Aurelius."
     },
     {
       "qid": "Q10285",
@@ -92,17 +92,17 @@
     },
     {
       "qid": "Q1433",
-      "reason": "Co-emperor with Marcus Aurelius until AD 169, Verus was the first husband of Commodus’s eldest sister Lucilla, who later led the 182 plot against Commodus."
+      "reason": "Co-emperor with Marcus Aurelius until 169 CE, Verus was the first husband of Commodus’s eldest sister Lucilla, who later led the 182 plot against Commodus."
     },
     {
       "qid": "Q1440",
-      "reason": "Accused under Commodus of complicity in Salvius Julianus’s alleged plot and acquitted, Julianus later reigned briefly as emperor in AD 193."
+      "reason": "Accused under Commodus of complicity in Salvius Julianus’s alleged plot and acquitted, Julianus later reigned briefly as emperor in 193 CE."
     }
   ],
   "meta": {
     "qid": "Q1434",
     "locale": "en",
-    "subjectDates": "AD 161–192",
+    "subjectDates": "161–192 CE",
     "approvedAt": "2026-12-10T09:59:09.483Z",
     "roles": {
       "writer": {

@@ -1,29 +1,29 @@
 {
-  "overview": "Thales was a sixth-century BC Greek philosopher, mathematician, and astronomer from the Ionian port of Miletus, in modern-day Turkey, and one of Greece’s Seven Sages. Because none of his writings survive, his thought is known only through later authors such as Aristotle and Herodotus, most famously his proposal that water is the single originating principle of all things and that earthquakes occur when waves rock a floating Earth. Ancient accounts also credit him with early geometric theorems and predicting a solar eclipse in 585 BC, though modern scholars caution that later writers likely reconstructed formal proofs and question whether he could have forecast such an eclipse. By seeking physical explanations inside nature itself rather than in divine whims, Thales launched the Milesian school—carried forward by Anaximander and Anaximenes—and came to be regarded as the first natural philosopher in the Western tradition.",
+  "overview": "Thales was a sixth-century BCE Greek philosopher, mathematician, and astronomer from the Ionian port of Miletus, in modern-day Turkey, and one of Greece’s Seven Sages. Because none of his writings survive, his thought is known only through later authors such as Aristotle and Herodotus, most famously his proposal that water is the single originating principle of all things and that earthquakes occur when waves rock a floating Earth. Ancient accounts also credit him with early geometric theorems and predicting a solar eclipse in 585 BCE, though modern scholars caution that later writers likely reconstructed formal proofs and question whether he could have forecast such an eclipse. By seeking physical explanations inside nature itself rather than in divine whims, Thales launched the Milesian school—carried forward by Anaximander and Anaximenes—and came to be regarded as the first natural philosopher in the Western tradition.",
   "keyMoments": [
     {
-      "date": "6th century BC",
+      "date": "6th century BCE",
       "title": "Explaining the cosmos without myth",
       "text": "Rather than blaming earthquakes on divine anger, Thales sought physical causes inside the world itself. Aristotle later reported that Thales named **water** the single underlying principle of all things and held that Earth floats on water, while later ancient accounts add that waves rocking a flat Earth caused earthquakes. With no surviving book by Thales, Aristotle had to infer Thales’s reasoning from the moisture of seeds and nourishment. Still, this search for natural unity inspired **Anaximander and Anaximenes**, establishing the **Milesian school**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
     },
     {
-      "date": "6th century BC",
+      "date": "6th century BCE",
       "title": "Foundations of Greek geometry",
       "text": "Drawing on Eudemus’s lost history, the later writer Proclus credited Thales with bringing the study of mathematics to the Greeks after supposed travels in **Egypt**. Ancient authors linked him to basic propositions—that a diameter bisects a circle, that vertical angles match, and the **inscribed right-triangle theorem** (Thales’s theorem)—alongside tales of measuring pyramids by their shadows. Modern scholars doubt either the Egyptian journeys or formal deductive proofs in his lifetime, viewing those proofs as later reconstructions akin to **Euclid’s Elements**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
     },
     {
-      "date": "585 BC",
+      "date": "585 BCE",
       "at": {
         "year": -584
       },
       "title": "Darkness over an Anatolian battlefield",
-      "text": "In the sixth year of war between **King Alyattes** of Lydia and Cyaxares of Media, Herodotus writes, day suddenly turned into night during combat, prompting both sides to **make peace**. Herodotus added that Thales had foretold the year of the eclipse, which astronomers match to **28 May 585 BC**—the only total solar eclipse over Anatolia in that era. Ancient chronologers used the date to fix Thales’s prime, though modern historians doubt he could have predicted it.",
+      "text": "In the sixth year of war between **King Alyattes** of Lydia and Cyaxares of Media, Herodotus writes, day suddenly turned into night during combat, prompting both sides to **make peace**. Herodotus added that Thales had foretold the year of the eclipse, which astronomers match to **28 May 585 BCE**—the only total solar eclipse over Anatolia in that era. Ancient chronologers used the date to fix Thales’s prime, though modern historians doubt he could have predicted it.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
     },
     {
-      "date": "c. 582 BC",
+      "date": "c. 582 BCE",
       "at": {
         "year": -581,
         "approximate": true
@@ -35,7 +35,7 @@
   ],
   "interestingFacts": [
     {
-      "text": "Ancient writers, including Aristotle, reported that Thales believed **“all things are full of gods,”** reasoning that anything able to cause motion on its own must hold a soul. He pointed to magnetism in lodestones and static electricity in amber as signs that even stone and resin were ensouled. That ancient tie to static electricity earned the sixth-century BC thinker an unlikely monument at **Washington Union Station**: a 1908 sculpture titled “Thales (Electricity).”",
+      "text": "Ancient writers, including Aristotle, reported that Thales believed **“all things are full of gods,”** reasoning that anything able to cause motion on its own must hold a soul. He pointed to magnetism in lodestones and static electricity in amber as signs that even stone and resin were ensouled. That ancient tie to static electricity earned the sixth-century BCE thinker an unlikely monument at **Washington Union Station**: a 1908 sculpture titled “Thales (Electricity).”",
       "isLegend": false,
       "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
     },
@@ -65,7 +65,7 @@
     },
     {
       "qid": "Q26825",
-      "reason": "Recorded the earliest surviving narrative of Thales in the Histories, including the account that he foretold the 585 BC solar eclipse during the Lydian–Median war."
+      "reason": "Recorded the earliest surviving narrative of Thales in the Histories, including the account that he foretold the 585 BCE solar eclipse during the Lydian–Median war."
     },
     {
       "qid": "Q859",
@@ -91,7 +91,7 @@
   "meta": {
     "qid": "Q36303",
     "locale": "en",
-    "subjectDates": "623–546 BC",
+    "subjectDates": "623–546 BCE",
     "approvedAt": "2026-12-19T16:25:27.345Z",
     "roles": {
       "writer": {

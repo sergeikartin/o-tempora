@@ -71,7 +71,7 @@
     "locale": "ru",
     "subjectDates": "1899–1982",
     "approvedAt": "2026-12-19T17:27:50.595Z",
-    "sourceHash": "a1b6cada5c474bc6",
+    "sourceHash": "5a0cff04a14e52e2",
     "roles": {
       "translator": {
         "model": "gemini-4-hydrogen",

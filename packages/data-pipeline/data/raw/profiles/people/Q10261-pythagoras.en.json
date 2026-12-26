@@ -2,7 +2,7 @@
   "overview": "Pythagoras was a Greek philosopher from the island of Samos who founded a community in Croton, in what is now southern Italy. He taught that the soul survived death and could be reborn in another body, and his followers became known for their disciplined way of life. The theorem that bears his name describes how the sides of a right triangle are related, though there is no reliable evidence that he proved it. Later Pythagoreans explored how numbers could explain musical harmony and the structure of the heavens, ideas that helped shape Plato’s philosophy.",
   "keyMoments": [
     {
-      "date": "c. 530 BC",
+      "date": "c. 530 BCE",
       "at": {
         "year": -529,
         "approximate": true
@@ -12,7 +12,7 @@
       "sourceUrl": "https://plato.stanford.edu/entries/pythagoras/"
     },
     {
-      "date": "c. 510 BC",
+      "date": "c. 510 BCE",
       "at": {
         "year": -509,
         "approximate": true
@@ -64,7 +64,7 @@
   "meta": {
     "qid": "Q10261",
     "locale": "en",
-    "subjectDates": "570–495 BC",
+    "subjectDates": "570–495 BCE",
     "approvedAt": "2026-12-04T14:01:02.211Z",
     "roles": {
       "writer": {

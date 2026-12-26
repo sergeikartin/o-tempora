@@ -77,9 +77,9 @@
   "meta": {
     "qid": "Q12154",
     "locale": "ru",
-    "subjectDates": "1341–1323 BC",
+    "subjectDates": "1341–1323 BCE",
     "approvedAt": "2026-12-20T04:13:10.272Z",
-    "sourceHash": "a75593815de49b2d",
+    "sourceHash": "82d5b04bc4523413",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

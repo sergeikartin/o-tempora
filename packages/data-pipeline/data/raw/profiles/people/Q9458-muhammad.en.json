@@ -1,5 +1,5 @@
 {
-  "overview": "Born into a Mecca trading clan around AD 570, Muhammad began reciting monotheistic revelations in his fortieth year that his followers preserved as the Quran, establishing Islam. Driven from his hometown in 622 by hostility from local elites, he moved north to Medina and united rival tribes into a single religious and political community. Over the following decade, through diplomacy and war, he returned to Mecca with minimal bloodshed and brought most of the Arabian Peninsula under Islamic rule before his death in 632.",
+  "overview": "Born into a Mecca trading clan around 570 CE, Muhammad began reciting monotheistic revelations in his fortieth year that his followers preserved as the Quran, establishing Islam. Driven from his hometown in 622 by hostility from local elites, he moved north to Medina and united rival tribes into a single religious and political community. Over the following decade, through diplomacy and war, he returned to Mecca with minimal bloodshed and brought most of the Arabian Peninsula under Islamic rule before his death in 632.",
   "keyMoments": [
     {
       "date": "c. 610",
@@ -119,7 +119,7 @@
   "meta": {
     "qid": "Q9458",
     "locale": "en",
-    "subjectDates": "AD 570–632",
+    "subjectDates": "570–632 CE",
     "approvedAt": "2026-11-26T12:16:44.208Z",
     "roles": {
       "checker": {

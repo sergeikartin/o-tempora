@@ -1,18 +1,18 @@
 {
-  "overview": "For thousands of years after the rise of farming and pottery, heavy loads had to be dragged across the ground or rolled over loose tree logs. Around the mid-fourth millennium BC, communities in Europe and Mesopotamia paired solid wooden disks with axles and bearings, creating the wheel and axle—one of the six simple machines. Later innovations turned heavy cargo carts into fast spoked chariots, water wheels, gears, bicycles, and automobiles, reshaping transport, warfare, and machinery across nearly every settled society.",
+  "overview": "For thousands of years after the rise of farming and pottery, heavy loads had to be dragged across the ground or rolled over loose tree logs. Around the mid-fourth millennium BCE, communities in Europe and Mesopotamia paired solid wooden disks with axles and bearings, creating the wheel and axle—one of the six simple machines. Later innovations turned heavy cargo carts into fast spoked chariots, water wheels, gears, bicycles, and automobiles, reshaping transport, warfare, and machinery across nearly every settled society.",
   "keyMoments": [
     {
-      "date": "c. 3500 BC",
+      "date": "c. 3500 BCE",
       "at": {
         "year": -3499,
         "approximate": true
       },
       "title": "Earliest depictions of four-wheeled wagons",
-      "text": "The first clear images of wheeled transport appear near-simultaneously in two very different regions during the mid-fourth millennium BC. In southern Poland, a **Funnelbeaker ceramic vase** from Bronocice bears incised drawings of five four-wheeled carts complete with axles and draft shafts. Around the same time, clay tablets from the **Sumerian city of Uruk** in Mesopotamia depict wheeled wagons, showing that the technology was already transforming overland hauling from Central Europe to the Near East.",
+      "text": "The first clear images of wheeled transport appear near-simultaneously in two very different regions during the mid-fourth millennium BCE. In southern Poland, a **Funnelbeaker ceramic vase** from Bronocice bears incised drawings of five four-wheeled carts complete with axles and draft shafts. Around the same time, clay tablets from the **Sumerian city of Uruk** in Mesopotamia depict wheeled wagons, showing that the technology was already transforming overland hauling from Central Europe to the Near East.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Bronocice_pot"
     },
     {
-      "date": "c. 3340–3030 BC",
+      "date": "c. 3340–3030 BCE",
       "period": {
         "start": {
           "year": -3339,
@@ -28,13 +28,13 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
     },
     {
-      "date": "c. 2000 BC",
+      "date": "c. 2000 BCE",
       "at": {
         "year": -1999,
         "approximate": true
       },
       "title": "Spoked wheels transform mobility and warfare",
-      "text": "Early solid wooden wheels were sturdy enough for ox carts but far too heavy for speed. Around 2000 BC, the **Sintashta culture** of the Eurasian steppe buried horse-drawn vehicles with **wooden spoked wheels** at sites like Krivoye Lake, leaving distinct soil impressions of hubs, rims, and slender spokes. By cutting weight while keeping structural strength, spoked wheels made fast war chariots possible, soon spreading across the Caucasus, the Near East, and the Mediterranean.",
+      "text": "Early solid wooden wheels were sturdy enough for ox carts but far too heavy for speed. Around 2000 BCE, the **Sintashta culture** of the Eurasian steppe buried horse-drawn vehicles with **wooden spoked wheels** at sites like Krivoye Lake, leaving distinct soil impressions of hubs, rims, and slender spokes. By cutting weight while keeping structural strength, spoked wheels made fast war chariots possible, soon spreading across the Caucasus, the Near East, and the Mediterranean.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sintashta_culture"
     },
     {
@@ -94,7 +94,7 @@
   "meta": {
     "qid": "Q446",
     "locale": "en",
-    "subjectDates": "c. 3501 BC",
+    "subjectDates": "c. 3501 BCE",
     "approvedAt": "2026-12-23T04:23:06.283Z",
     "roles": {
       "writer": {

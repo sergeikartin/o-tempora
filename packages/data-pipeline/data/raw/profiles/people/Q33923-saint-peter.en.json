@@ -2,7 +2,7 @@
   "overview": "Simon Peter was a Jewish fisherman from Galilee who became one of Jesus’ twelve apostles. After the crucifixion he helped lead the community of Jesus’ followers in Jerusalem, where Paul counted him among its pillars. As non-Jews joined the movement, Peter and Paul clashed over whether Jewish and non-Jewish believers could share a meal. Christian tradition places Peter’s death in Rome, and the Catholic Church regards him as Rome’s first bishop and the predecessor of its popes.",
   "keyMoments": [
     {
-      "date": "c. AD 30",
+      "date": "c. 30 CE",
       "at": {
         "year": 30,
         "approximate": true
@@ -12,7 +12,7 @@
       "sourceUrl": "https://bible.usccb.org/bible/matthew/26"
     },
     {
-      "date": "c. AD 30",
+      "date": "c. 30 CE",
       "at": {
         "year": 30,
         "approximate": true
@@ -22,7 +22,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Acts_2"
     },
     {
-      "date": "c. AD 50",
+      "date": "c. 50 CE",
       "at": {
         "year": 50,
         "approximate": true
@@ -32,7 +32,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Incident_at_Antioch"
     },
     {
-      "date": "AD 60s",
+      "date": "60s CE",
       "period": {
         "start": {
           "year": 60
@@ -79,7 +79,7 @@
   "meta": {
     "qid": "Q33923",
     "locale": "en",
-    "subjectDates": "1 BC–AD 67",
+    "subjectDates": "1 BCE–67 CE",
     "approvedAt": "2026-11-28T12:31:29.901Z",
     "roles": {
       "writer": {

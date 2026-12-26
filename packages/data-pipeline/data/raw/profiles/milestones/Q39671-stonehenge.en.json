@@ -1,18 +1,18 @@
 {
-  "overview": "Stonehenge is a prehistoric megalithic monument on Salisbury Plain in Wiltshire, England, built in stages between about 3000 BC and 1600 BC. It began as a circular chalk bank and ditch used as a cremation cemetery, before Neolithic builders raised the iconic ring of towering sarsen stones topped with horizontal lintels and an inner setting of smaller bluestones around 2500 BC. Aligned with the sunrise of the summer solstice and the sunset of the winter solstice, it sits at the heart of a dense ritual landscape of earthworks and burial mounds. Constructed by communities who left no written records, its precise purpose remains debated, yet its engineering and endurance have made it one of the world's most recognizable prehistoric landmarks.",
+  "overview": "Stonehenge is a prehistoric megalithic monument on Salisbury Plain in Wiltshire, England, built in stages between about 3000 BCE and 1600 BCE. It began as a circular chalk bank and ditch used as a cremation cemetery, before Neolithic builders raised the iconic ring of towering sarsen stones topped with horizontal lintels and an inner setting of smaller bluestones around 2500 BCE. Aligned with the sunrise of the summer solstice and the sunset of the winter solstice, it sits at the heart of a dense ritual landscape of earthworks and burial mounds. Constructed by communities who left no written records, its precise purpose remains debated, yet its engineering and endurance have made it one of the world's most recognizable prehistoric landmarks.",
   "keyMoments": [
     {
-      "date": "c. 3000 BC",
+      "date": "c. 3000 BCE",
       "at": {
         "year": -2999,
         "approximate": true
       },
       "title": "The first earthwork cemetery",
-      "text": "Around 3000 BC, builders dug a circular ditch and piled up chalk banks enclosing an area roughly 100 meters wide, with two entrances. Just inside the bank, they created a ring of 56 pits known as the **Aubrey Holes**, which later archaeologists debated as sockets for either timber posts or early stones. People buried cremated human remains inside and around these pits and in the ditch. With perhaps **150 individuals** originally interred there, the site became the largest late Neolithic cemetery in the British Isles.",
+      "text": "Around 3000 BCE, builders dug a circular ditch and piled up chalk banks enclosing an area roughly 100 meters wide, with two entrances. Just inside the bank, they created a ring of 56 pits known as the **Aubrey Holes**, which later archaeologists debated as sockets for either timber posts or early stones. People buried cremated human remains inside and around these pits and in the ditch. With perhaps **150 individuals** originally interred there, the site became the largest late Neolithic cemetery in the British Isles.",
       "sourceUrl": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/"
     },
     {
-      "date": "c. 2500 BC",
+      "date": "c. 2500 BCE",
       "at": {
         "year": -2499,
         "approximate": true
@@ -22,7 +22,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge"
     },
     {
-      "date": "c. 2500–2200 BC",
+      "date": "c. 2500–2200 BCE",
       "period": {
         "start": {
           "year": -2499,
@@ -75,13 +75,13 @@
     },
     {
       "qid": "Q37200",
-      "reason": "Built around 2560 BC, the Great Pyramid of Giza rose at roughly the same time as Stonehenge's massive sarsen circle on Salisbury Plain."
+      "reason": "Built around 2560 BCE, the Great Pyramid of Giza rose at roughly the same time as Stonehenge's massive sarsen circle on Salisbury Plain."
     }
   ],
   "meta": {
     "qid": "Q39671",
     "locale": "en",
-    "subjectDates": "c. 3001 BC",
+    "subjectDates": "c. 3001 BCE",
     "approvedAt": "2026-12-25T04:29:10.628Z",
     "roles": {
       "writer": {

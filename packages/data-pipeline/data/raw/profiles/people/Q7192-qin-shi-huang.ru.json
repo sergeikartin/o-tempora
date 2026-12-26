@@ -59,9 +59,9 @@
   "meta": {
     "qid": "Q7192",
     "locale": "ru",
-    "subjectDates": "258–210 BC",
+    "subjectDates": "258–210 BCE",
     "approvedAt": "2026-12-08T17:00:41.976Z",
-    "sourceHash": "ee1046512b2b67b1",
+    "sourceHash": "e0abd4e5447722dc",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

@@ -1,8 +1,8 @@
 {
-  "overview": "Herodotus was a fifth-century BC Greek historian from Halicarnassus, a city on the coast of what is now Turkey that was then under Persian rule. In the Histories, he traced the rise of the Persian Empire and asked how it came to fight the Greek city-states. He made room for the customs and stories of many peoples, producing one of the earliest surviving works of history in Greek and a major source for the Greco-Persian Wars.",
+  "overview": "Herodotus was a fifth-century BCE Greek historian from Halicarnassus, a city on the coast of what is now Turkey that was then under Persian rule. In the Histories, he traced the rise of the Persian Empire and asked how it came to fight the Greek city-states. He made room for the customs and stories of many peoples, producing one of the earliest surviving works of history in Greek and a major source for the Greco-Persian Wars.",
   "keyMoments": [
     {
-      "date": "c. 450 BC",
+      "date": "c. 450 BCE",
       "at": {
         "year": -449,
         "approximate": true
@@ -12,7 +12,7 @@
       "sourceUrl": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/2A*.html"
     },
     {
-      "date": "c. 443 BC",
+      "date": "c. 443 BCE",
       "at": {
         "year": -442,
         "approximate": true
@@ -22,7 +22,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Herodotus"
     },
     {
-      "date": "c. 430 BC",
+      "date": "c. 430 BCE",
       "at": {
         "year": -429,
         "approximate": true
@@ -70,7 +70,7 @@
   "meta": {
     "qid": "Q26825",
     "locale": "en",
-    "subjectDates": "484–425 BC",
+    "subjectDates": "484–425 BCE",
     "approvedAt": "2026-12-08T16:38:50.312Z",
     "roles": {
       "writer": {

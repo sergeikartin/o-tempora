@@ -55,9 +55,9 @@
   "meta": {
     "qid": "Q9441",
     "locale": "ru",
-    "subjectDates": "566–452 BC",
+    "subjectDates": "566–452 BCE",
     "approvedAt": "2026-11-26T11:45:59.008Z",
-    "sourceHash": "327fbdc9ad92b32a",
+    "sourceHash": "ebeea666c6fb394d",
     "promptVersion": 2
   }
 }

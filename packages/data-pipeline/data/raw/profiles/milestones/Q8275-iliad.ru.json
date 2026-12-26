@@ -55,9 +55,9 @@
   "meta": {
     "qid": "Q8275",
     "locale": "ru",
-    "subjectDates": "801 BC",
+    "subjectDates": "801 BCE",
     "approvedAt": "2026-12-07T13:43:14.225Z",
-    "sourceHash": "3d4eb2f4fb5e20d5",
+    "sourceHash": "d9ea3410b5cee568",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol",

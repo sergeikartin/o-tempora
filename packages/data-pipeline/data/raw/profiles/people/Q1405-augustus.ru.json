@@ -67,9 +67,9 @@
   "meta": {
     "qid": "Q1405",
     "locale": "ru",
-    "subjectDates": "63 BC–AD 14",
+    "subjectDates": "63 BCE–14 CE",
     "approvedAt": "2026-12-06T11:05:48.947Z",
-    "sourceHash": "73a61381fcfe44a6",
+    "sourceHash": "6faa33cc7494fbd2",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

@@ -76,9 +76,9 @@
   "meta": {
     "qid": "Q8011",
     "locale": "ru",
-    "subjectDates": "AD 980–1037",
+    "subjectDates": "980–1037 CE",
     "approvedAt": "2026-12-06T11:06:14.202Z",
-    "sourceHash": "875fa3f48191ab49",
+    "sourceHash": "429a3b0bbd0c68cb",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

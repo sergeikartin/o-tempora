@@ -72,9 +72,9 @@
   "meta": {
     "qid": "Q11761",
     "locale": "ru",
-    "subjectDates": "3300–1200 BC",
+    "subjectDates": "3300–1200 BCE",
     "approvedAt": "2026-12-25T05:06:04.359Z",
-    "sourceHash": "a3f05733a673e8b2",
+    "sourceHash": "5ed424916e4e4980",
     "roles": {
       "translator": {
         "model": "gemini-flash",

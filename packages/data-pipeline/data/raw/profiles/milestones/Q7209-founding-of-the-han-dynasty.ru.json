@@ -58,9 +58,9 @@
   "meta": {
     "qid": "Q7209",
     "locale": "ru",
-    "subjectDates": "203 BC",
+    "subjectDates": "203 BCE",
     "approvedAt": "2026-12-25T09:26:56.414Z",
-    "sourceHash": "95fcaf4c9d85b7e4",
+    "sourceHash": "47023b987000a9b3",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

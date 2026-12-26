@@ -1,8 +1,8 @@
 {
-  "overview": "Socrates was an Athenian philosopher who spent much of his life asking people to explain what they meant by ideas such as justice and courage. He left no writings, and the portraits that survive, especially those by Plato and Xenophon, sometimes disagree. In Plato’s dialogues, he tests a person’s beliefs with questions until the answers expose a contradiction, a practice that helped shape Western philosophy and became known as the Socratic method. An Athenian jury convicted him of impiety and corrupting the young in 399 BC, and he was put to death.",
+  "overview": "Socrates was an Athenian philosopher who spent much of his life asking people to explain what they meant by ideas such as justice and courage. He left no writings, and the portraits that survive, especially those by Plato and Xenophon, sometimes disagree. In Plato’s dialogues, he tests a person’s beliefs with questions until the answers expose a contradiction, a practice that helped shape Western philosophy and became known as the Socratic method. An Athenian jury convicted him of impiety and corrupting the young in 399 BCE, and he was put to death.",
   "keyMoments": [
     {
-      "date": "432–429 BC",
+      "date": "432–429 BCE",
       "period": {
         "start": {
           "year": -431
@@ -16,7 +16,7 @@
       "sourceUrl": "https://plato.stanford.edu/entries/socrates/"
     },
     {
-      "date": "423 BC",
+      "date": "423 BCE",
       "at": {
         "year": -422
       },
@@ -25,7 +25,7 @@
       "sourceUrl": "https://plato.stanford.edu/entries/socrates/"
     },
     {
-      "date": "404–403 BC",
+      "date": "404–403 BCE",
       "period": {
         "start": {
           "year": -403
@@ -39,7 +39,7 @@
       "sourceUrl": "https://classics.mit.edu/Plato/apology.html"
     },
     {
-      "date": "399 BC",
+      "date": "399 BCE",
       "at": {
         "year": -398
       },
@@ -85,7 +85,7 @@
   "meta": {
     "qid": "Q913",
     "locale": "en",
-    "subjectDates": "470–399 BC",
+    "subjectDates": "470–399 BCE",
     "approvedAt": "2026-11-28T12:54:04.213Z",
     "roles": {
       "writer": {

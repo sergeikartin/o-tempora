@@ -84,9 +84,9 @@
   "meta": {
     "qid": "Q36303",
     "locale": "ru",
-    "subjectDates": "623–546 BC",
+    "subjectDates": "623–546 BCE",
     "approvedAt": "2026-12-20T04:10:51.886Z",
-    "sourceHash": "cbd9c0bcd8c9bd90",
+    "sourceHash": "51beece8c6019e25",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

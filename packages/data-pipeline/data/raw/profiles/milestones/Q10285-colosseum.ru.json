@@ -89,9 +89,9 @@
   "meta": {
     "qid": "Q10285",
     "locale": "ru",
-    "subjectDates": "AD 82",
+    "subjectDates": "82 CE",
     "approvedAt": "2026-12-23T04:41:49.302Z",
-    "sourceHash": "5e601f08e4c62b0c",
+    "sourceHash": "fafee5e1600ecd53",
     "roles": {
       "translator": {
         "model": "gemini-flash",

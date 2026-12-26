@@ -1,8 +1,8 @@
 {
-  "overview": "Andrew the Apostle was a first-century Jewish fisherman from Bethsaida in Galilee, the brother of Simon Peter, and one of Jesus’s twelve apostles. In the New Testament Gospels, he leaves his nets beside the Sea of Galilee to follow Jesus, and the Gospel of John portrays him as the first disciple to recognize Jesus as the Messiah and bring Peter to meet him. Early Christian writers credited him with missionary travels around the Black Sea and Greece before tradition placed his martyrdom by crucifixion at Patras around AD 60–70. Honored in Eastern Christianity as the “First-Called” and traditional founder of the church of Constantinople, he later became patron saint of Scotland, Russia, Romania, and Ukraine, and gave his name to the X-shaped saltire cross.",
+  "overview": "Andrew the Apostle was a first-century Jewish fisherman from Bethsaida in Galilee, the brother of Simon Peter, and one of Jesus’s twelve apostles. In the New Testament Gospels, he leaves his nets beside the Sea of Galilee to follow Jesus, and the Gospel of John portrays him as the first disciple to recognize Jesus as the Messiah and bring Peter to meet him. Early Christian writers credited him with missionary travels around the Black Sea and Greece before tradition placed his martyrdom by crucifixion at Patras around 60–70 CE. Honored in Eastern Christianity as the “First-Called” and traditional founder of the church of Constantinople, he later became patron saint of Scotland, Russia, Romania, and Ukraine, and gave his name to the X-shaped saltire cross.",
   "keyMoments": [
     {
-      "date": "c. AD 28–30",
+      "date": "c. 28–30 CE",
       "period": {
         "start": {
           "year": 28,
@@ -18,7 +18,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#With_Jesus"
     },
     {
-      "date": "AD 30s–60s",
+      "date": "30s–60s CE",
       "period": {
         "start": {
           "year": 30
@@ -28,11 +28,11 @@
         }
       },
       "title": "Missions beyond Galilee",
-      "text": "Outside the New Testament, early Christian writers preserved traditions of distant preaching after Jesus’s death. Third-century scholar **Origen**, quoted by historian Eusebius, placed Andrew in **Scythia**, while Hippolytus of Rome reported him preaching in Thrace. Later tradition went further, claiming he founded the church of **Byzantium** in AD 38 under bishop Stachys—the diocese that became the Patriarchate of Constantinople.",
+      "text": "Outside the New Testament, early Christian writers preserved traditions of distant preaching after Jesus’s death. Third-century scholar **Origen**, quoted by historian Eusebius, placed Andrew in **Scythia**, while Hippolytus of Rome reported him preaching in Thrace. Later tradition went further, claiming he founded the church of **Byzantium** in 38 CE under bishop Stachys—the diocese that became the Patriarchate of Constantinople.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Life"
     },
     {
-      "date": "c. AD 60–70",
+      "date": "c. 60–70 CE",
       "period": {
         "start": {
           "year": 60,
@@ -44,7 +44,7 @@
         }
       },
       "title": "Death in Roman Achaea",
-      "text": "Christian tradition places Andrew’s execution at **Patras** around AD 60, though scholars treat the exact year within that decade as uncertain. Early accounts, including the Acts of Andrew known to Gregory of Tours in the sixth century, describe him **bound rather than nailed** to an ordinary upright cross. Only centuries later did tradition and medieval art standardize the **X-shaped cross**—supposedly requested out of humility, because he deemed himself unworthy to die on the same form of cross as Jesus.",
+      "text": "Christian tradition places Andrew’s execution at **Patras** around 60 CE, though scholars treat the exact year within that decade as uncertain. Early accounts, including the Acts of Andrew known to Gregory of Tours in the sixth century, describe him **bound rather than nailed** to an ordinary upright cross. Only centuries later did tradition and medieval art standardize the **X-shaped cross**—supposedly requested out of humility, because he deemed himself unworthy to die on the same form of cross as Jesus.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Life"
     }
   ],
@@ -60,7 +60,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Relics"
     },
     {
-      "text": "Scotland’s **Saltire flag**—a white X on a blue field—owes its origin story to a battlefield legend set in AD 832 near Athelstaneford. Sixteenth-century Scottish chronicles claim an outnumbered King Óengus II saw **white clouds form an X** above the Picts and Scots and vowed to make Andrew Scotland’s patron saint if victory followed. Historical evidence shows Andrew was already venerated in Scotland by the eighth century, and the 1320 Declaration of Arbroath later invoked him as “the first to be an Apostle.”",
+      "text": "Scotland’s **Saltire flag**—a white X on a blue field—owes its origin story to a battlefield legend set in 832 CE near Athelstaneford. Sixteenth-century Scottish chronicles claim an outnumbered King Óengus II saw **white clouds form an X** above the Picts and Scots and vowed to make Andrew Scotland’s patron saint if victory followed. Historical evidence shows Andrew was already venerated in Scotland by the eighth century, and the 1320 Declaration of Arbroath later invoked him as “the first to be an Apostle.”",
       "isLegend": true,
       "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Scotland"
     },
@@ -85,7 +85,7 @@
     },
     {
       "qid": "Q46418",
-      "reason": "Around AD 357, the Roman emperor ordered most of the relics venerated as Andrew’s remains transferred from Patras to Constantinople."
+      "reason": "Around 357 CE, the Roman emperor ordered most of the relics venerated as Andrew’s remains transferred from Patras to Constantinople."
     },
     {
       "qid": "Q16975",
@@ -95,7 +95,7 @@
   "meta": {
     "qid": "Q43399",
     "locale": "en",
-    "subjectDates": "6 BC–AD 70",
+    "subjectDates": "6 BCE–70 CE",
     "approvedAt": "2026-12-15T15:32:08.001Z",
     "roles": {
       "writer": {

@@ -1,17 +1,17 @@
 {
-  "overview": "Before AD 330, the Roman Empire had ruled for centuries from Rome, a city far from the Danube and Euphrates frontiers and the empire's wealthiest eastern provinces. After reuniting the empire under his sole rule in AD 324, Constantine the Great rebuilt the ancient Greek colony of Byzantium on the Bosporus strait into a fortified new capital, originally designated Nova Roma (\"New Rome\") and ceremonially consecrated on 11 May 330. Positioned between Europe and Asia and between the Mediterranean and Black seas, Constantinople soon eclipsed Rome as the political and economic center of the empire. It remained the capital of the Eastern Roman (Byzantine) Empire for more than a millennium until the Ottoman conquest in 1453, and then served as the Ottoman capital until 1922.",
+  "overview": "Before 330 CE, the Roman Empire had ruled for centuries from Rome, a city far from the Danube and Euphrates frontiers and the empire's wealthiest eastern provinces. After reuniting the empire under his sole rule in 324 CE, Constantine the Great rebuilt the ancient Greek colony of Byzantium on the Bosporus strait into a fortified new capital, originally designated Nova Roma (\"New Rome\") and ceremonially consecrated on 11 May 330. Positioned between Europe and Asia and between the Mediterranean and Black seas, Constantinople soon eclipsed Rome as the political and economic center of the empire. It remained the capital of the Eastern Roman (Byzantine) Empire for more than a millennium until the Ottoman conquest in 1453, and then served as the Ottoman capital until 1922.",
   "keyMoments": [
     {
-      "date": "AD 324",
+      "date": "324 CE",
       "at": {
         "year": 324
       },
       "title": "Choosing the site of Byzantium",
-      "text": "Following his restoration of imperial unity, Constantine the Great turned away from Rome, which lay too far from the empire's armies and vulnerable Danube and Euphrates frontiers. He selected the ancient Greek trading city of **Byzantium**, founded around 657 BC on a peninsula between the Golden Horn and the Sea of Marmara. Its commanding position along the **Bosporus strait** offered easy defense, direct sea routes between the Mediterranean and Black seas, and proximity to the rich provinces of **Roman Asia**.",
+      "text": "Following his restoration of imperial unity, Constantine the Great turned away from Rome, which lay too far from the empire's armies and vulnerable Danube and Euphrates frontiers. He selected the ancient Greek trading city of **Byzantium**, founded around 657 BCE on a peninsula between the Golden Horn and the Sea of Marmara. Its commanding position along the **Bosporus strait** offered easy defense, direct sea routes between the Mediterranean and Black seas, and proximity to the rich provinces of **Roman Asia**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Constantinople"
     },
     {
-      "date": "AD 324–330",
+      "date": "324–330 CE",
       "period": {
         "start": {
           "year": 324
@@ -59,7 +59,7 @@
     },
     {
       "qid": "Q184549",
-      "reason": "Defeated by Constantine in AD 324, ending the civil war that allowed Constantine to unite the empire and build a new eastern capital."
+      "reason": "Defeated by Constantine in 324 CE, ending the civil war that allowed Constantine to unite the empire and build a new eastern capital."
     },
     {
       "qid": "Q160077",
@@ -77,7 +77,7 @@
   "meta": {
     "qid": "Q16869",
     "locale": "en",
-    "subjectDates": "AD 330",
+    "subjectDates": "330 CE",
     "approvedAt": "2026-12-25T04:35:21.764Z",
     "roles": {
       "writer": {

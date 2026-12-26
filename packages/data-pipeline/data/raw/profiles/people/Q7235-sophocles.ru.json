@@ -81,9 +81,9 @@
   "meta": {
     "qid": "Q7235",
     "locale": "ru",
-    "subjectDates": "497–406 BC",
+    "subjectDates": "497–406 BCE",
     "approvedAt": "2026-12-19T17:27:54.518Z",
-    "sourceHash": "486498d2a7cd0110",
+    "sourceHash": "7023c46805ecf289",
     "roles": {
       "translator": {
         "model": "gemini-4-hydrogen",

@@ -47,7 +47,7 @@
     "locale": "ru",
     "subjectDates": "2002",
     "approvedAt": "2026-12-07T13:22:02.886Z",
-    "sourceHash": "d7f5e092f364ce2b",
+    "sourceHash": "d4d53da3c6a08c30",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol",

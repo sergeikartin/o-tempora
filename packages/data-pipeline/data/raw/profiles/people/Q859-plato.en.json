@@ -2,7 +2,7 @@
   "overview": "Plato was an Athenian philosopher who wrote dialogues in which his teacher Socrates questions people about the things they think they know. In the Republic, a dispute over whether it pays to be just leads the speakers to imagine a city ruled by philosophers. Plato’s theory of Forms proposed that changing things share in unchanging realities, such as beauty itself. At the Academy he founded in Athens, his student Aristotle began a lifelong argument with that idea.",
   "keyMoments": [
     {
-      "date": "399 BC",
+      "date": "399 BCE",
       "at": {
         "year": -398
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://classics.mit.edu/Plato/apology.html"
     },
     {
-      "date": "380s BC",
+      "date": "380s BCE",
       "period": {
         "start": {
           "year": -388
@@ -25,7 +25,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Plato"
     },
     {
-      "date": "c. 366 BC",
+      "date": "c. 366 BCE",
       "at": {
         "year": -365,
         "approximate": true
@@ -60,7 +60,7 @@
   "meta": {
     "qid": "Q859",
     "locale": "en",
-    "subjectDates": "427–347 BC",
+    "subjectDates": "427–347 BCE",
     "approvedAt": "2026-11-27T06:07:51.571Z",
     "roles": {
       "writer": {

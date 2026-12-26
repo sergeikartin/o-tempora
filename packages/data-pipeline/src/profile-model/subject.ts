@@ -35,31 +35,35 @@ export const SUBJECT_TYPE: Record<ProfileLane, string> = {
 };
 
 // Years are astronomical (docs/adr/0001-astronomical-year-numbering.md); the
-// writer is briefed in BC/AD, so the "no year 0" conversion happens here.
-function bcOrAd(year: number): { value: number; bc: boolean } {
-  return year <= 0 ? { value: 1 - year, bc: true } : { value: year, bc: false };
+// writer is briefed in BCE/CE, so the "no year 0" conversion happens here.
+function toHistoricalYear(year: number): { value: number; bce: boolean } {
+  return year <= 0
+    ? { value: 1 - year, bce: true }
+    : { value: year, bce: false };
 }
 
-// "1969", "1789–1799", "551–479 BC", "44 BC–AD 14", "1950–present"; "c. "
-// leads an approximate date. A CE year below 1000 is written "AD 476" so it
-// is not read as a bare number.
+// "1969", "1789–1799", "551–479 BCE", "44 BCE–14 CE", "1950–present"; "c. "
+// leads an approximate date. A CE year below 1000 carries "CE" ("476 CE",
+// "600–900 CE") so it is not read as a bare number.
 export function formatDates(span: DateSpan): string {
-  const start = bcOrAd(span.startYear);
-  const end = span.endYear === undefined ? undefined : bcOrAd(span.endYear);
+  const start = toHistoricalYear(span.startYear);
+  const end =
+    span.endYear === undefined ? undefined : toHistoricalYear(span.endYear);
   const lead = span.approximate ? 'c. ' : '';
   const endLead = span.endApproximate ? 'c. ' : '';
-  const ce = (year: number) => (year < 1000 ? `AD ${year}` : `${year}`);
+  const ce = (year: number) => (year < 1000 ? `${year} CE` : `${year}`);
 
   if (
     !end ||
     (span.endYear === span.startYear &&
       !!span.approximate === !!span.endApproximate)
   ) {
-    const label = start.bc ? `${start.value} BC` : ce(start.value);
+    const label = start.bce ? `${start.value} BCE` : ce(start.value);
     return `${lead}${label}${span.ongoing && !end ? '–present' : ''}`;
   }
-  if (start.bc && end.bc)
-    return `${lead}${start.value}–${endLead}${end.value} BC`;
-  if (start.bc) return `${lead}${start.value} BC–${endLead}AD ${end.value}`;
-  return `${lead}${ce(start.value)}–${endLead}${end.value}`;
+  if (start.bce && end.bce)
+    return `${lead}${start.value}–${endLead}${end.value} BCE`;
+  if (start.bce) return `${lead}${start.value} BCE–${endLead}${end.value} CE`;
+  const ceSuffix = start.value < 1000 ? ' CE' : '';
+  return `${lead}${start.value}–${endLead}${end.value}${ceSuffix}`;
 }

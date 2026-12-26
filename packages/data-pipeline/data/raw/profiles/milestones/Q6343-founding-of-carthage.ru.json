@@ -62,9 +62,9 @@
   "meta": {
     "qid": "Q6343",
     "locale": "ru",
-    "subjectDates": "c. 815 BC",
+    "subjectDates": "c. 815 BCE",
     "approvedAt": "2026-12-25T09:26:25.469Z",
-    "sourceHash": "e1ad07a91cc7a214",
+    "sourceHash": "ebc13d56dae8deb7",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

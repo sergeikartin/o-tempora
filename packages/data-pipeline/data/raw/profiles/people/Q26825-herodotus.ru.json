@@ -58,9 +58,9 @@
   "meta": {
     "qid": "Q26825",
     "locale": "ru",
-    "subjectDates": "484–425 BC",
+    "subjectDates": "484–425 BCE",
     "approvedAt": "2026-12-08T17:22:57.305Z",
-    "sourceHash": "9b6dea4d1d35d4ab",
+    "sourceHash": "9e26ab4198505d4b",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

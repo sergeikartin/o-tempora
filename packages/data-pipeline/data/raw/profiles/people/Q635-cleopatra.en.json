@@ -1,8 +1,8 @@
 {
-  "overview": "Cleopatra VII ruled Egypt at a time when Roman armies and politicians increasingly decided the fate of the Mediterranean. Through alliances with Julius Caesar and Mark Antony, she tried to preserve her kingdom, but her defeat and death in 30 BC brought Egypt under Roman rule.",
+  "overview": "Cleopatra VII ruled Egypt at a time when Roman armies and politicians increasingly decided the fate of the Mediterranean. Through alliances with Julius Caesar and Mark Antony, she tried to preserve her kingdom, but her defeat and death in 30 BCE brought Egypt under Roman rule.",
   "keyMoments": [
     {
-      "date": "51 BC",
+      "date": "51 BCE",
       "at": {
         "year": -50
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Cleopatra"
     },
     {
-      "date": "48–47 BC",
+      "date": "48–47 BCE",
       "period": {
         "start": {
           "year": -47
@@ -25,7 +25,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Cleopatra"
     },
     {
-      "date": "41–34 BC",
+      "date": "41–34 BCE",
       "period": {
         "start": {
           "year": -40
@@ -39,7 +39,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Cleopatra"
     },
     {
-      "date": "31–30 BC",
+      "date": "31–30 BCE",
       "period": {
         "start": {
           "year": -30
@@ -77,11 +77,11 @@
     },
     {
       "qid": "Q51673",
-      "reason": "Became Cleopatra’s political ally and partner, sharing defeat at Actium in 31 BC."
+      "reason": "Became Cleopatra’s political ally and partner, sharing defeat at Actium in 31 BCE."
     },
     {
       "qid": "Q1405",
-      "reason": "As Octavian, defeated Cleopatra and Antony and annexed Egypt in 30 BC."
+      "reason": "As Octavian, defeated Cleopatra and Antony and annexed Egypt in 30 BCE."
     },
     {
       "qid": "Q39589",
@@ -89,15 +89,15 @@
     },
     {
       "qid": "Q39938",
-      "reason": "Cleopatra’s brother and co-ruler fought her for control of Egypt before his defeat in 47 BC."
+      "reason": "Cleopatra’s brother and co-ruler fought her for control of Egypt before his defeat in 47 BCE."
     },
     {
       "qid": "Q160387",
-      "reason": "The naval defeat of Cleopatra and Antony in 31 BC opened the way to Octavian’s conquest of Egypt."
+      "reason": "The naval defeat of Cleopatra and Antony in 31 BCE opened the way to Octavian’s conquest of Egypt."
     },
     {
       "qid": "Q39991",
-      "reason": "Cleopatra’s father left the throne to Cleopatra and Ptolemy XIII in 51 BC."
+      "reason": "Cleopatra’s father left the throne to Cleopatra and Ptolemy XIII in 51 BCE."
     },
     {
       "qid": "Q40058",
@@ -107,7 +107,7 @@
   "meta": {
     "qid": "Q635",
     "locale": "en",
-    "subjectDates": "69–30 BC",
+    "subjectDates": "69–30 BCE",
     "approvedAt": "2026-11-16T16:43:19.602Z",
     "roles": {
       "writer": {

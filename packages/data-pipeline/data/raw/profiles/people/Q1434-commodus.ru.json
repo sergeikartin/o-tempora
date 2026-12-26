@@ -85,9 +85,9 @@
   "meta": {
     "qid": "Q1434",
     "locale": "ru",
-    "subjectDates": "AD 161–192",
+    "subjectDates": "161–192 CE",
     "approvedAt": "2026-12-10T15:50:00.810Z",
-    "sourceHash": "ec4a4858ad955786",
+    "sourceHash": "598c41cb2c74d5b0",
     "roles": {
       "translator": {
         "model": "gemini-4-hydrogen",

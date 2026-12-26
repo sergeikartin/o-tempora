@@ -67,9 +67,9 @@
   "meta": {
     "qid": "Q9200",
     "locale": "ru",
-    "subjectDates": "AD 5–66",
+    "subjectDates": "5–66 CE",
     "approvedAt": "2026-12-07T13:22:46.477Z",
-    "sourceHash": "34c9d817ea97d72f",
+    "sourceHash": "ba54b39e79660635",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol",

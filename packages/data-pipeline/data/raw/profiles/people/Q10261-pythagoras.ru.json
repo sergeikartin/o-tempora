@@ -56,9 +56,9 @@
   "meta": {
     "qid": "Q10261",
     "locale": "ru",
-    "subjectDates": "570–495 BC",
+    "subjectDates": "570–495 BCE",
     "approvedAt": "2026-12-06T10:20:14.236Z",
-    "sourceHash": "45e8fda3fe3ecf9e",
+    "sourceHash": "6963cc4a6b7487ae",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

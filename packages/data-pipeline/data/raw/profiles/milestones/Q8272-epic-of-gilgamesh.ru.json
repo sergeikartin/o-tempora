@@ -64,9 +64,9 @@
   "meta": {
     "qid": "Q8272",
     "locale": "ru",
-    "subjectDates": "2101 BC",
+    "subjectDates": "2101 BCE",
     "approvedAt": "2026-12-25T05:15:23.152Z",
-    "sourceHash": "573e47e2e16e9941",
+    "sourceHash": "1c1ff8fd83d72744",
     "roles": {
       "translator": {
         "model": "gemini-flash",

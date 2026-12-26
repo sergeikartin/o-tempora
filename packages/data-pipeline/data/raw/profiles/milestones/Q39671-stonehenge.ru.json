@@ -60,9 +60,9 @@
   "meta": {
     "qid": "Q39671",
     "locale": "ru",
-    "subjectDates": "c. 3001 BC",
+    "subjectDates": "c. 3001 BCE",
     "approvedAt": "2026-12-25T05:17:05.129Z",
-    "sourceHash": "d195ce1242d7d113",
+    "sourceHash": "48eecf3ab624f6ca",
     "roles": {
       "translator": {
         "model": "gemini-flash",

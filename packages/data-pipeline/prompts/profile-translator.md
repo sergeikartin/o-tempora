@@ -22,7 +22,7 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 4. **Formatting & numbers:**
    - Use plain text and paired `**...**` bold emphasis only. Every field that has bold in English must keep meaningful bold emphasis in Russian (placed naturally for Russian word order).
    - Preserve all numeric values (Arabic digits or standard Roman-numeral centuries such as `XIX` where idiomatic in Russian).
-   - Format BC/AD dates naturally in Russian (e.g., `до н. э.`, `н. э.`), preserving the exact years.
+   - Format BCE/CE dates naturally in Russian (e.g., `до н. э.`, `н. э.`), preserving the exact years.
 
 ## Output Contracts (Zod-validated)
 

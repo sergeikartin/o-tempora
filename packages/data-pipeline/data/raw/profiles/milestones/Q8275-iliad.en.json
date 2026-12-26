@@ -2,19 +2,19 @@
   "overview": "The Iliad is an ancient Greek poem traditionally attributed to Homer. Drawing on older stories about the Trojan War, it follows a few weeks late in the siege, when Achilles quarrels with the Greek commander Agamemnon and stops fighting. When the Trojan prince Hector kills his companion Patroclus, Achilles returns to battle, and the poem follows his anger from a dispute over honor to a reckoning with grief. Along with the Odyssey, it became a cornerstone of Greek education and a model for later poets such as Virgil.",
   "keyMoments": [
     {
-      "date": "8th–7th century BC",
+      "date": "8th–7th century BCE",
       "title": "An epic takes shape",
       "text": "Greek poets inherited stories about a war at **Troy**, set in a world several centuries older than their own. The poem that emerged in the **Archaic period** opens late in the siege and follows the consequences of one quarrel. Its language mixes forms from different Greek dialects, and scholars still debate when and how the work took its written form.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Iliad"
     },
     {
-      "date": "5th century BC",
+      "date": "5th century BCE",
       "title": "From festival to schoolroom",
-      "text": "By the end of the fifth century BC, the Iliad and its companion poem, the **Odyssey**, were familiar across the Greek world and had become central to education in classical Athens. The poems also belonged to public life. At the **Panathenaic festival**, held in honor of Athena, audiences could hear professional reciters perform Homeric verse.",
+      "text": "By the end of the fifth century BCE, the Iliad and its companion poem, the **Odyssey**, were familiar across the Greek world and had become central to education in classical Athens. The poems also belonged to public life. At the **Panathenaic festival**, held in honor of Athena, audiences could hear professional reciters perform Homeric verse.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Iliad"
     },
     {
-      "date": "10th century AD",
+      "date": "10th century CE",
       "title": "A poem with crowded margins",
       "text": "A Byzantine copy now called the **Venetus A** became the oldest complete manuscript of the poem to survive. Its vellum pages typically carry about 25 lines of verse, surrounded by layers of **ancient commentary**. Much of the scholarship behind those notes is otherwise lost, so even the writing squeezed around the verses helps scholars recover how earlier readers understood the poem.",
       "sourceUrl": "https://www.homermultitext.org/manuscripts/venetusA/"
@@ -63,7 +63,7 @@
   "meta": {
     "qid": "Q8275",
     "locale": "en",
-    "subjectDates": "801 BC",
+    "subjectDates": "801 BCE",
     "approvedAt": "2026-12-06T08:29:07.578Z",
     "roles": {
       "writer": {

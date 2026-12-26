@@ -59,9 +59,9 @@
   "meta": {
     "qid": "Q8409",
     "locale": "ru",
-    "subjectDates": "356–323 BC",
+    "subjectDates": "356–323 BCE",
     "approvedAt": "2026-11-27T06:09:56.677Z",
-    "sourceHash": "b5aa61625a1fb75c",
+    "sourceHash": "0420331a5e66124c",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol"

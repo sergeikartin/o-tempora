@@ -64,9 +64,9 @@
   "meta": {
     "qid": "Q11764",
     "locale": "ru",
-    "subjectDates": "1200 BC",
+    "subjectDates": "1200 BCE",
     "approvedAt": "2026-12-25T05:16:57.876Z",
-    "sourceHash": "44f1554a77432fcc",
+    "sourceHash": "7a11550d0fd3014f",
     "roles": {
       "translator": {
         "model": "gemini-flash",

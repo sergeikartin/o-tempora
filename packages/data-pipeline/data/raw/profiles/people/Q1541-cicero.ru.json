@@ -93,9 +93,9 @@
   "meta": {
     "qid": "Q1541",
     "locale": "ru",
-    "subjectDates": "106–43 BC",
+    "subjectDates": "106–43 BCE",
     "approvedAt": "2026-12-23T04:31:13.395Z",
-    "sourceHash": "0057c8c79c9a64e1",
+    "sourceHash": "c96028508393c039",
     "roles": {
       "translator": {
         "model": "gemini-flash",

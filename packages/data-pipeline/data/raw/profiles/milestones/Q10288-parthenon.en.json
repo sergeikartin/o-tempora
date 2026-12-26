@@ -1,8 +1,8 @@
 {
-  "overview": "After Persian invaders destroyed an earlier temple on the Athenian Acropolis in 480 BC, Athens rebuilt on an ambitious scale with the Parthenon, a marble temple dedicated to the goddess Athena. Begun in 447 BC under the statesman Pericles and substantially completed by 432 BC, it was designed by the architects Ictinos and Callicrates under the artistic supervision of the sculptor Phidias, and it doubled as the treasury of the Delian League. Over the next two millennia it served as a Christian church and an Ottoman mosque before a 1687 Venetian bombardment ignited gunpowder stored inside and tore open its center. Its surviving ruins and sculptures remain among the most recognizable monuments of classical Greek art and the center of a long-running dispute over the Parthenon Marbles.",
+  "overview": "After Persian invaders destroyed an earlier temple on the Athenian Acropolis in 480 BCE, Athens rebuilt on an ambitious scale with the Parthenon, a marble temple dedicated to the goddess Athena. Begun in 447 BCE under the statesman Pericles and substantially completed by 432 BCE, it was designed by the architects Ictinos and Callicrates under the artistic supervision of the sculptor Phidias, and it doubled as the treasury of the Delian League. Over the next two millennia it served as a Christian church and an Ottoman mosque before a 1687 Venetian bombardment ignited gunpowder stored inside and tore open its center. Its surviving ruins and sculptures remain among the most recognizable monuments of classical Greek art and the center of a long-running dispute over the Parthenon Marbles.",
   "keyMoments": [
     {
-      "date": "447–432 BC",
+      "date": "447–432 BCE",
       "period": {
         "start": {
           "year": -446
@@ -12,11 +12,11 @@
         }
       },
       "title": "Rebuilding on the Acropolis",
-      "text": "With **Pericles** championing a grand building program for Athens, architects Ictinos and Callicrates began the present marble temple in 447 BC over the foundations of the Persian-destroyed Older Parthenon. Under **Phidias**, sculptors, quarrymen, and craftsmen from across Greece raised an unusually wide eight-column Doric facade and housed a colossal gold-and-ivory statue of **Athena Parthenos**. Completed by 438 BC with decorative work continuing until about 432 BC, it functioned both as a civic monument and as the Delian League's treasury.",
+      "text": "With **Pericles** championing a grand building program for Athens, architects Ictinos and Callicrates began the present marble temple in 447 BCE over the foundations of the Persian-destroyed Older Parthenon. Under **Phidias**, sculptors, quarrymen, and craftsmen from across Greece raised an unusually wide eight-column Doric facade and housed a colossal gold-and-ivory statue of **Athena Parthenos**. Completed by 438 BCE with decorative work continuing until about 432 BCE, it functioned both as a civic monument and as the Delian League's treasury.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Present_building"
     },
     {
-      "date": "Late 6th–15th centuries AD",
+      "date": "Late 6th–15th centuries CE",
       "title": "A church and then a mosque",
       "text": "Following the closing of pagan temples in the Eastern Roman Empire, the Parthenon was converted into a **Christian church** dedicated to the Virgin Mary, with its entrance shifted to the west and an apse built at the east end. It became a major pilgrimage site and later a Latin Catholic church during the Frankish occupation. After the **Ottoman conquest** of Athens in the mid-15th century, the building was turned into a mosque, complete with a **minaret** raised on the medieval southwest tower.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Christian_church"
@@ -66,7 +66,7 @@
   "connections": [
     {
       "qid": "Q80398",
-      "reason": "Athenian statesman who initiated the mid-5th-century BC Acropolis building program that produced the Parthenon."
+      "reason": "Athenian statesman who initiated the mid-5th-century BCE Acropolis building program that produced the Parthenon."
     },
     {
       "qid": "Q177302",
@@ -74,11 +74,11 @@
     },
     {
       "qid": "Q76026",
-      "reason": "Conflict in which Persian forces destroyed the Older Parthenon in 480 BC, prompting the thanksgiving temple built decades later."
+      "reason": "Conflict in which Persian forces destroyed the Older Parthenon in 480 BCE, prompting the thanksgiving temple built decades later."
     },
     {
       "qid": "Q31900",
-      "reason": "Athenian victory after which the original Older Parthenon was begun on the southern Acropolis around 490–488 BC."
+      "reason": "Athenian victory after which the original Older Parthenon was begun on the southern Acropolis around 490–488 BCE."
     },
     {
       "qid": "Q182062",
@@ -88,7 +88,7 @@
   "meta": {
     "qid": "Q10288",
     "locale": "en",
-    "subjectDates": "501 BC",
+    "subjectDates": "501 BCE",
     "approvedAt": "2026-12-25T04:30:17.353Z",
     "roles": {
       "writer": {

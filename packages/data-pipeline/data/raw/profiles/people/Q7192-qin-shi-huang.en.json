@@ -1,8 +1,8 @@
 {
-  "overview": "Qin Shi Huang began as king of Qin, one of seven major states vying for control of ancient China. After conquering its six rivals by 221 BC, he founded the Qin dynasty and became China’s first emperor. His government standardized writing, weights and measures, connected older fortifications along the northern frontier, and built the burial complex now known for its Terracotta Army. The dynasty fell within a few years of his death, but the centralized government he established became a model for later Chinese dynasties.",
+  "overview": "Qin Shi Huang began as king of Qin, one of seven major states vying for control of ancient China. After conquering its six rivals by 221 BCE, he founded the Qin dynasty and became China’s first emperor. His government standardized writing, weights and measures, connected older fortifications along the northern frontier, and built the burial complex now known for its Terracotta Army. The dynasty fell within a few years of his death, but the centralized government he established became a model for later Chinese dynasties.",
   "keyMoments": [
     {
-      "date": "c. 246 BC",
+      "date": "c. 246 BCE",
       "at": {
         "year": -245,
         "approximate": true
@@ -12,7 +12,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
     },
     {
-      "date": "221 BC",
+      "date": "221 BCE",
       "at": {
         "year": -220
       },
@@ -21,7 +21,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
     },
     {
-      "date": "213 BC",
+      "date": "213 BCE",
       "at": {
         "year": -212
       },
@@ -30,7 +30,7 @@
       "sourceUrl": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-lisi-legalist-memorials.htm"
     },
     {
-      "date": "210 BC",
+      "date": "210 BCE",
       "at": {
         "year": -209
       },
@@ -72,7 +72,7 @@
   "meta": {
     "qid": "Q7192",
     "locale": "en",
-    "subjectDates": "258–210 BC",
+    "subjectDates": "258–210 BCE",
     "approvedAt": "2026-12-08T15:41:14.676Z",
     "roles": {
       "writer": {

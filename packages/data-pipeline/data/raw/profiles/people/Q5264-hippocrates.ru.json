@@ -49,9 +49,9 @@
   "meta": {
     "qid": "Q5264",
     "locale": "ru",
-    "subjectDates": "460–370 BC",
+    "subjectDates": "460–370 BCE",
     "approvedAt": "2026-12-08T17:20:57.602Z",
-    "sourceHash": "894dec5fd023326d",
+    "sourceHash": "94b9a2e72a80eba1",
     "roles": {
       "translator": {
         "model": "gemini-4-neon",

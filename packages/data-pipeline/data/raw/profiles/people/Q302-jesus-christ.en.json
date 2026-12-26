@@ -2,7 +2,7 @@
   "overview": "Jesus of Nazareth was a first-century Jewish preacher from Galilee who taught about the Kingdom of God and called on people to love their neighbors and even their enemies. The New Testament Gospels preserve his teachings in parables and sermons, including the Sermon on the Mount. Roman authorities crucified him in Jerusalem under Pontius Pilate. His followers’ belief that he rose from the dead became central to Christianity, which grew from a Jewish movement into a worldwide religion.",
   "keyMoments": [
     {
-      "date": "c. AD 28–29",
+      "date": "c. 28–29 CE",
       "period": {
         "start": {
           "year": 28,
@@ -18,7 +18,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
     },
     {
-      "date": "From c. AD 28",
+      "date": "From c. 28 CE",
       "at": {
         "year": 28,
         "approximate": true
@@ -28,7 +28,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
     },
     {
-      "date": "AD 30 or 33",
+      "date": "30 or 33 CE",
       "period": {
         "start": {
           "year": 30,
@@ -44,7 +44,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
     },
     {
-      "date": "AD 30 or 33",
+      "date": "30 or 33 CE",
       "period": {
         "start": {
           "year": 30,
@@ -102,7 +102,7 @@
   "meta": {
     "qid": "Q302",
     "locale": "en",
-    "subjectDates": "4 BC–AD 33",
+    "subjectDates": "4 BCE–33 CE",
     "approvedAt": "2026-12-04T10:03:51.543Z",
     "roles": {
       "writer": {

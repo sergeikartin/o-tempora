@@ -2,7 +2,7 @@
   "overview": "Born in Stagira in northern Greece, Aristotle studied under Plato in Athens, tutored the young Alexander of Macedon, and founded the Lyceum, an Athenian research school and library whose members became known as the Peripatetics. Across treatises spanning logic, physics, biology, ethics, politics, rhetoric, and drama, he formalized deductive reasoning and argued that understanding the world begins with close observation of living things and human societies. His writings became the backbone of medieval Islamic, Jewish, and Christian philosophy, earning him the titles \"The First Teacher\" in the Arabic tradition and simply \"The Philosopher\" in Latin Europe.",
   "keyMoments": [
     {
-      "date": "c. 367–347 BC",
+      "date": "c. 367–347 BCE",
       "period": {
         "start": {
           "year": -366,
@@ -14,11 +14,11 @@
         }
       },
       "title": "At Plato's Academy",
-      "text": "Around age seventeen, Aristotle left his native **Stagira** for **Athens** to join Greece's premier philosophical circle under **Plato**. Over the next twenty years he matured into a formidable thinker who pushed back against Platonic dualism, insisting that form and matter belong together in the observable world rather than in a separate realm of ideals. After **Plato** died in 347 BC, Aristotle departed Athens for **Assos** in Asia Minor and the island of **Lesbos**, where he married **Pythias** and teamed up with **Theophrastus** to launch the empirical investigations that marked his break with pure abstraction.",
+      "text": "Around age seventeen, Aristotle left his native **Stagira** for **Athens** to join Greece's premier philosophical circle under **Plato**. Over the next twenty years he matured into a formidable thinker who pushed back against Platonic dualism, insisting that form and matter belong together in the observable world rather than in a separate realm of ideals. After **Plato** died in 347 BCE, Aristotle departed Athens for **Assos** in Asia Minor and the island of **Lesbos**, where he married **Pythias** and teamed up with **Theophrastus** to launch the empirical investigations that marked his break with pure abstraction.",
       "sourceUrl": "https://plato.stanford.edu/entries/aristotle/"
     },
     {
-      "date": "343–340 BC",
+      "date": "343–340 BCE",
       "period": {
         "start": {
           "year": -342
@@ -32,7 +32,7 @@
       "sourceUrl": "https://plato.stanford.edu/entries/aristotle/"
     },
     {
-      "date": "335–323 BC",
+      "date": "335–323 BCE",
       "period": {
         "start": {
           "year": -334
@@ -42,11 +42,11 @@
         }
       },
       "title": "Founding the Lyceum",
-      "text": "Returning to **Athens** for the second and final time in 335 BC, Aristotle established his own school in a public exercise ground dedicated to **Apollo Lykeios**, where a covered walkway, or peripatos, probably earned his followers the name **Peripatetics**. For more than a decade, he and his colleagues turned the **Lyceum** into a collaborative research center spanning logic, physics, biology, ethics, politics, rhetoric, and the arts, gathering manuscripts into what ancient accounts called the first great library of antiquity. From this effort came the treatises — among them **Prior Analytics**, **Nicomachean Ethics**, **Politics**, and **Poetics** — that created the first formal system of deductive logic and anchored scholarship across the Byzantine, Arabic, and Latin worlds for centuries.",
+      "text": "Returning to **Athens** for the second and final time in 335 BCE, Aristotle established his own school in a public exercise ground dedicated to **Apollo Lykeios**, where a covered walkway, or peripatos, probably earned his followers the name **Peripatetics**. For more than a decade, he and his colleagues turned the **Lyceum** into a collaborative research center spanning logic, physics, biology, ethics, politics, rhetoric, and the arts, gathering manuscripts into what ancient accounts called the first great library of antiquity. From this effort came the treatises — among them **Prior Analytics**, **Nicomachean Ethics**, **Politics**, and **Poetics** — that created the first formal system of deductive logic and anchored scholarship across the Byzantine, Arabic, and Latin worlds for centuries.",
       "sourceUrl": "https://plato.stanford.edu/entries/aristotle/"
     },
     {
-      "date": "323 BC",
+      "date": "323 BCE",
       "at": {
         "year": -322
       },
@@ -79,11 +79,11 @@
     },
     {
       "qid": "Q8409",
-      "reason": "The Macedonian prince whom Aristotle tutored in his early teens and whose death in 323 BC triggered the anti-Macedonian backlash in Athens that drove Aristotle into exile."
+      "reason": "The Macedonian prince whom Aristotle tutored in his early teens and whose death in 323 BCE triggered the anti-Macedonian backlash in Athens that drove Aristotle into exile."
     },
     {
       "qid": "Q130650",
-      "reason": "The Macedonian king who summoned Aristotle to Pella around 343 BC to educate his son Alexander, extending ties that began when Aristotle's father served as court physician to Philip's father."
+      "reason": "The Macedonian king who summoned Aristotle to Pella around 343 BCE to educate his son Alexander, extending ties that began when Aristotle's father served as court physician to Philip's father."
     },
     {
       "qid": "Q160362",
@@ -91,7 +91,7 @@
     },
     {
       "qid": "Q193093",
-      "reason": "The Athenian philosophical school where Aristotle studied and taught from around 367 to 347 BC before leaving Greece after Plato's death."
+      "reason": "The Athenian philosophical school where Aristotle studied and taught from around 367 to 347 BCE before leaving Greece after Plato's death."
     },
     {
       "qid": "Q9438",
@@ -105,7 +105,7 @@
   "meta": {
     "qid": "Q868",
     "locale": "en",
-    "subjectDates": "384–321 BC",
+    "subjectDates": "384–321 BCE",
     "approvedAt": "2026-11-26T16:57:39.524Z",
     "roles": {
       "writer": {

@@ -1,20 +1,20 @@
 {
-  "overview": "Archimedes was a Greek mathematician and engineer who lived in third-century BC Syracuse, on the coast of Sicily. In Measurement of a Circle he found tight bounds for pi, and in On Floating Bodies and On the Equilibrium of Planes he worked out the principles of buoyancy and the lever. He died when Rome captured Syracuse during the Second Punic War. His methods for measuring curved areas and volumes anticipated techniques later used in integral calculus.",
+  "overview": "Archimedes was a Greek mathematician and engineer who lived in third-century BCE Syracuse, on the coast of Sicily. In Measurement of a Circle he found tight bounds for pi, and in On Floating Bodies and On the Equilibrium of Planes he worked out the principles of buoyancy and the lever. He died when Rome captured Syracuse during the Second Punic War. His methods for measuring curved areas and volumes anticipated techniques later used in integral calculus.",
   "keyMoments": [
     {
-      "date": "3rd century BC",
+      "date": "3rd century BCE",
       "title": "Closing in on pi",
       "text": "In Measurement of a Circle, Archimedes started with two hexagons, one just inside a circle and one just outside it. Each time he doubled their sides, their perimeters closed in on the circle’s circumference from opposite directions. With **two 96-sided polygons**, he pinned the ratio of circumference to diameter **between 223/71 and 22/7**, two fractions less than three thousandths apart.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Archimedes"
     },
     {
-      "date": "3rd century BC",
+      "date": "3rd century BCE",
       "title": "The law of buoyancy",
       "text": "In On Floating Bodies, Archimedes showed how to calculate the **upward force** a liquid exerts on an object. It equals the **weight of the liquid pushed aside** by the submerged portion. He used geometry to examine how different shapes would settle in water, including curved solids that could float with their flat base below the surface and their tip in the air.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Archimedes"
     },
     {
-      "date": "214–212 BC",
+      "date": "214–212 BCE",
       "period": {
         "start": {
           "year": -213
@@ -24,7 +24,7 @@
         }
       },
       "title": "Rome besieges Syracuse",
-      "text": "During the **Second Punic War**, Syracuse shifted its allegiance from Rome to Carthage, and the Roman commander Marcus Claudius Marcellus moved to take the city. Ancient historians credit defenses devised by Archimedes with helping the city hold out. When **Syracuse fell in 212 BC**, a Roman soldier killed him, despite orders that he be spared according to ancient accounts.",
+      "text": "During the **Second Punic War**, Syracuse shifted its allegiance from Rome to Carthage, and the Roman commander Marcus Claudius Marcellus moved to take the city. Ancient historians credit defenses devised by Archimedes with helping the city hold out. When **Syracuse fell in 212 BCE**, a Roman soldier killed him, despite orders that he be spared according to ancient accounts.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Archimedes"
     }
   ],
@@ -70,7 +70,7 @@
   "meta": {
     "qid": "Q8739",
     "locale": "en",
-    "subjectDates": "287–212 BC",
+    "subjectDates": "287–212 BCE",
     "approvedAt": "2026-12-04T14:25:10.123Z",
     "roles": {
       "writer": {

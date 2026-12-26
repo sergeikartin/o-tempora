@@ -1,8 +1,8 @@
 {
-  "overview": "Built during Egypt's Fourth Dynasty as the tomb of Pharaoh Khufu around 2600–2560 BC, the Great Pyramid of Giza is the largest Egyptian pyramid and the oldest—and only largely intact—of the Seven Wonders of the Ancient World. Rising originally to 146.6 meters (481 feet) from roughly 2.3 million stone blocks weighing about 6 million tonnes, it was faced with smooth white limestone and surrounded by mortuary temples, smaller pyramids for queens, and buried solar boats. For more than 3,700 years it stood as the world's tallest human-made structure. Although its interior was looted in antiquity and most of its outer casing was stripped away in the Middle Ages, it remains one of the most ambitious engineering achievements of the ancient world.",
+  "overview": "Built during Egypt's Fourth Dynasty as the tomb of Pharaoh Khufu around 2600–2560 BCE, the Great Pyramid of Giza is the largest Egyptian pyramid and the oldest—and only largely intact—of the Seven Wonders of the Ancient World. Rising originally to 146.6 meters (481 feet) from roughly 2.3 million stone blocks weighing about 6 million tonnes, it was faced with smooth white limestone and surrounded by mortuary temples, smaller pyramids for queens, and buried solar boats. For more than 3,700 years it stood as the world's tallest human-made structure. Although its interior was looted in antiquity and most of its outer casing was stripped away in the Middle Ages, it remains one of the most ambitious engineering achievements of the ancient world.",
   "keyMoments": [
     {
-      "date": "c. 2560 BC",
+      "date": "c. 2560 BCE",
       "at": {
         "year": -2559,
         "approximate": true
@@ -12,7 +12,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
     },
     {
-      "date": "c. AD 820–832",
+      "date": "c. 820–832 CE",
       "period": {
         "start": {
           "year": 820,
@@ -24,11 +24,11 @@
         }
       },
       "title": "Opening of the Robbers' Tunnel",
-      "text": "For centuries after antiquity, the pyramid's original north entrance was hidden or forgotten. According to medieval tradition, **Abbasid Caliph al-Ma'mun** ordered workers to batter a tunnel directly into the masonry around AD 820–832, breaking through to the Ascending Passage after a dislodged stone revealed the route behind the granite plugs. Many modern scholars argue his expedition actually cleared and enlarged an older breach carved by **ancient tomb robbers**. That forced corridor, still called the **Robbers' Tunnel**, remains the entrance used by visitors today.",
+      "text": "For centuries after antiquity, the pyramid's original north entrance was hidden or forgotten. According to medieval tradition, **Abbasid Caliph al-Ma'mun** ordered workers to batter a tunnel directly into the masonry around 820–832 CE, breaking through to the Ascending Passage after a dislodged stone revealed the route behind the granite plugs. Many modern scholars argue his expedition actually cleared and enlarged an older breach carved by **ancient tomb robbers**. That forced corridor, still called the **Robbers' Tunnel**, remains the entrance used by visitors today.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza#Robbers'_Tunnel"
     },
     {
-      "date": "AD 1356",
+      "date": "1356 CE",
       "at": {
         "year": 1356
       },
@@ -74,11 +74,11 @@
     },
     {
       "qid": "Q192418",
-      "reason": "Earlier Step Pyramid built around 2671 BC that pioneered monumental stone pyramid construction in Egypt before the Great Pyramid."
+      "reason": "Earlier Step Pyramid built around 2671 BCE that pioneered monumental stone pyramid construction in Egypt before the Great Pyramid."
     },
     {
       "qid": "Q26825",
-      "reason": "Fifth-century BC Greek historian who wrote the earliest surviving major account of the Great Pyramid, attributing it to \"Cheops\" and popularizing the claim of forced slave labor."
+      "reason": "Fifth-century BCE Greek historian who wrote the earliest surviving major account of the Great Pyramid, attributing it to \"Cheops\" and popularizing the claim of forced slave labor."
     },
     {
       "qid": "Q61056",
@@ -88,7 +88,7 @@
   "meta": {
     "qid": "Q37200",
     "locale": "en",
-    "subjectDates": "c. 2560 BC",
+    "subjectDates": "c. 2560 BCE",
     "approvedAt": "2026-12-25T04:27:23.863Z",
     "roles": {
       "writer": {

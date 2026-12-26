@@ -49,9 +49,9 @@
   "meta": {
     "qid": "Q8209",
     "locale": "ru",
-    "subjectDates": "AD 870",
+    "subjectDates": "870 CE",
     "approvedAt": "2026-12-07T13:44:21.375Z",
-    "sourceHash": "05bff287d59ac893",
+    "sourceHash": "54205aeac867e9d6",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol",

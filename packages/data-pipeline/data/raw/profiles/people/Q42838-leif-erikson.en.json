@@ -1,5 +1,5 @@
 {
-  "overview": "Leif Erikson was a Norse explorer from the late 10th and early 11th centuries who is widely considered the first known European to set foot in continental North America, roughly five centuries before Christopher Columbus. Raised in Greenland on the frontier settlement founded by his father, Erik the Red, he sailed west around AD 1000 and established a temporary base in a coastal region he named Vinland. Medieval Icelandic sagas preserve conflicting accounts of the journey—whether a storm drove him off course or he retraced an earlier sighting—and a Norse outpost excavated at L'Anse aux Meadows in Newfoundland has confirmed a Viking Age presence across the Atlantic. Though the Norse never built lasting colonies there, Leif's voyage opened the westernmost reach of their North Atlantic expansion and later made him a centerpiece of Nordic heritage in North America.",
+  "overview": "Leif Erikson was a Norse explorer from the late 10th and early 11th centuries who is widely considered the first known European to set foot in continental North America, roughly five centuries before Christopher Columbus. Raised in Greenland on the frontier settlement founded by his father, Erik the Red, he sailed west around 1000 CE and established a temporary base in a coastal region he named Vinland. Medieval Icelandic sagas preserve conflicting accounts of the journey—whether a storm drove him off course or he retraced an earlier sighting—and a Norse outpost excavated at L'Anse aux Meadows in Newfoundland has confirmed a Viking Age presence across the Atlantic. Though the Norse never built lasting colonies there, Leif's voyage opened the westernmost reach of their North Atlantic expansion and later made him a centerpiece of Nordic heritage in North America.",
   "keyMoments": [
     {
       "date": "986",
@@ -59,7 +59,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Brattahl%C3%AD%C3%B0"
     },
     {
-      "text": "For decades, radiocarbon dating could place the Norse outpost at L'Anse aux Meadows only across and beyond the Viking Age. In 2021, scientists pinned down a single year using a global **cosmic radiation event** in AD 993 that spiked carbon-14 in tree rings worldwide. Counting outward to the bark edge on three metal-cut wood pieces pointed to **AD 1021** as the felling year—the earliest known year by which human migration had encircled the planet, though whether that visit belonged to Leif remains unknown.",
+      "text": "For decades, radiocarbon dating could place the Norse outpost at L'Anse aux Meadows only across and beyond the Viking Age. In 2021, scientists pinned down a single year using a global **cosmic radiation event** in 993 CE that spiked carbon-14 in tree rings worldwide. Counting outward to the bark edge on three metal-cut wood pieces pointed to **1021 CE** as the felling year—the earliest known year by which human migration had encircled the planet, though whether that visit belonged to Leif remains unknown.",
       "isLegend": false,
       "sourceUrl": "https://www.nature.com/articles/s41586-021-03972-8"
     },
@@ -76,7 +76,7 @@
     },
     {
       "qid": "Q192823",
-      "reason": "The coastal North American region Leif reached and named around AD 1000, establishing a temporary winter camp called Leifsbudir."
+      "reason": "The coastal North American region Leif reached and named around 1000 CE, establishing a temporary winter camp called Leifsbudir."
     },
     {
       "qid": "Q213801",
@@ -94,7 +94,7 @@
   "meta": {
     "qid": "Q42838",
     "locale": "en",
-    "subjectDates": "AD 970–1020",
+    "subjectDates": "970–1020 CE",
     "approvedAt": "2026-12-21T14:13:18.357Z",
     "roles": {
       "writer": {

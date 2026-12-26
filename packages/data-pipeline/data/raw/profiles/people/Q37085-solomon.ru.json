@@ -89,9 +89,9 @@
   "meta": {
     "qid": "Q37085",
     "locale": "ru",
-    "subjectDates": "1011–931 BC",
+    "subjectDates": "1011–931 BCE",
     "approvedAt": "2026-12-19T17:27:51.607Z",
-    "sourceHash": "20ce240605d78340",
+    "sourceHash": "99c9a39e92c37b64",
     "roles": {
       "translator": {
         "model": "gemini-4-hydrogen",

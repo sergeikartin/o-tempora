@@ -59,9 +59,9 @@
   "meta": {
     "qid": "Q33923",
     "locale": "ru",
-    "subjectDates": "1 BC–AD 67",
+    "subjectDates": "1 BCE–67 CE",
     "approvedAt": "2026-11-28T12:42:33.757Z",
-    "sourceHash": "8e144c1a73ea457d",
+    "sourceHash": "cf0988214126053d",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol"

@@ -1,8 +1,8 @@
 {
-  "overview": "In the Hebrew Bible, Solomon succeeded his father David as king of a united Israel and Judah in Jerusalem, a reign conventionally dated from about 970 to 931 BC. Scripture portrays him as a ruler of exceptional wisdom and wealth who built the First Temple, is traditionally credited with Proverbs, Ecclesiastes, and Song of Songs, and saw his patronage of foreign deities precede the kingdom's breakup after his death. While most scholars allow for a historical tenth-century BC king, the consensus views biblical accounts of an opulent empire as likely exaggerated, and Jerusalem's extent and monumental remains from the era remain contested—with no structures securely identified as Solomon's Temple or palace. Revered as a wise monarch or prophet across Judaism, Christianity, and Islam—where he is known as Sulayman—Solomon also inspired centuries of stories, from the Queen of Sheba's visit to medieval tales of magic.",
+  "overview": "In the Hebrew Bible, Solomon succeeded his father David as king of a united Israel and Judah in Jerusalem, a reign conventionally dated from about 970 to 931 BCE. Scripture portrays him as a ruler of exceptional wisdom and wealth who built the First Temple, is traditionally credited with Proverbs, Ecclesiastes, and Song of Songs, and saw his patronage of foreign deities precede the kingdom's breakup after his death. While most scholars allow for a historical tenth-century BCE king, the consensus views biblical accounts of an opulent empire as likely exaggerated, and Jerusalem's extent and monumental remains from the era remain contested—with no structures securely identified as Solomon's Temple or palace. Revered as a wise monarch or prophet across Judaism, Christianity, and Islam—where he is known as Sulayman—Solomon also inspired centuries of stories, from the Queen of Sheba's visit to medieval tales of magic.",
   "keyMoments": [
     {
-      "date": "c. 970 BC",
+      "date": "c. 970 BCE",
       "at": {
         "year": -969,
         "approximate": true
@@ -12,7 +12,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Solomon"
     },
     {
-      "date": "c. 970–931 BC",
+      "date": "c. 970–931 BCE",
       "period": {
         "start": {
           "year": -969,
@@ -28,7 +28,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Solomon"
     },
     {
-      "date": "c. 970–931 BC",
+      "date": "c. 970–931 BCE",
       "period": {
         "start": {
           "year": -969,
@@ -40,23 +40,23 @@
         }
       },
       "title": "Constructing a permanent sanctuary",
-      "text": "In the biblical account, Solomon built **the First Temple** in Jerusalem for Yahweh and the Ark of the Covenant, aided by materials from **Hiram I of Tyre** and a skilled Tyrian craftsman also named Hiram. Scripture says he then spent 13 years raising an adjoining palace on Ophel hill, alongside city water works and defenses. Conventional chronology sets his reign around 970–931 BC, unlike earlier Temple dates, and although Jerusalem's tenth-century BC remains are debated, **no excavated structures** are securely identified as either building.",
+      "text": "In the biblical account, Solomon built **the First Temple** in Jerusalem for Yahweh and the Ark of the Covenant, aided by materials from **Hiram I of Tyre** and a skilled Tyrian craftsman also named Hiram. Scripture says he then spent 13 years raising an adjoining palace on Ophel hill, alongside city water works and defenses. Conventional chronology sets his reign around 970–931 BCE, unlike earlier Temple dates, and although Jerusalem's tenth-century BCE remains are debated, **no excavated structures** are securely identified as either building.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Solomon"
     },
     {
-      "date": "c. 931 BC",
+      "date": "c. 931 BCE",
       "at": {
         "year": -930,
         "approximate": true
       },
       "title": "A divided inheritance",
-      "text": "Late in his reign, the Hebrew Bible depicts Solomon undone by excess, marrying foreign wives and building shrines to deities such as Ashtoreth and Milcom. As adversaries stirred, scripture says his house was warned it would lose most of the realm after his death, conventionally dated around 931 BC. When his son **Rehoboam** rejected the northern tribes' plea to lighten Solomon's burdens and threatened harsher terms, the biblical account says ten tribes broke away under **Jeroboam**, splitting the monarchy into **Israel and Judah**.",
+      "text": "Late in his reign, the Hebrew Bible depicts Solomon undone by excess, marrying foreign wives and building shrines to deities such as Ashtoreth and Milcom. As adversaries stirred, scripture says his house was warned it would lose most of the realm after his death, conventionally dated around 931 BCE. When his son **Rehoboam** rejected the northern tribes' plea to lighten Solomon's burdens and threatened harsher terms, the biblical account says ten tribes broke away under **Jeroboam**, splitting the monarchy into **Israel and Judah**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Solomon"
     }
   ],
   "interestingFacts": [
     {
-      "text": "Archaeologist Yigael Yadin once linked monumental **six-chambered gates** at Hazor, Megiddo, and Gezer to Solomon's building program. Later scholars such as Israel Finkelstein proposed reassigning them to the ninth-century BC Omride dynasty, a date still argued for Megiddo. Yet radiocarbon modeling of **Gezer's gate stratum** indicates construction likely in the early tenth century BC—ruling out an Omride date there without establishing whether Solomon or another regional polity built it.",
+      "text": "Archaeologist Yigael Yadin once linked monumental **six-chambered gates** at Hazor, Megiddo, and Gezer to Solomon's building program. Later scholars such as Israel Finkelstein proposed reassigning them to the ninth-century BCE Omride dynasty, a date still argued for Megiddo. Yet radiocarbon modeling of **Gezer's gate stratum** indicates construction likely in the early tenth century BCE—ruling out an Omride date there without establishing whether Solomon or another regional polity built it.",
       "isLegend": false,
       "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0293119"
     },
@@ -83,7 +83,7 @@
     },
     {
       "qid": "Q223644",
-      "reason": "The First Temple in Jerusalem, which the Hebrew Bible credits Solomon with building for the Ark of the Covenant—though the linked 996 BC date precedes the conventional c. 970–931 BC reign."
+      "reason": "The First Temple in Jerusalem, which the Hebrew Bible credits Solomon with building for the Ark of the Covenant—though the linked 996 BCE date precedes the conventional c. 970–931 BCE reign."
     },
     {
       "qid": "Q211663",
@@ -91,7 +91,7 @@
     },
     {
       "qid": "Q313219",
-      "reason": "A former official under Solomon who became an adversary late in his reign and led ten northern tribes to form the Kingdom of Israel in 931 BC."
+      "reason": "A former official under Solomon who became an adversary late in his reign and led ten northern tribes to form the Kingdom of Israel in 931 BCE."
     },
     {
       "qid": "Q159888",
@@ -117,7 +117,7 @@
   "meta": {
     "qid": "Q37085",
     "locale": "en",
-    "subjectDates": "1011–931 BC",
+    "subjectDates": "1011–931 BCE",
     "approvedAt": "2026-12-19T16:46:09.781Z",
     "roles": {
       "writer": {

@@ -2,7 +2,7 @@
   "overview": "The Great Wall of China began as separate ramparts built by ancient states to guard their borders. After unifying China, Qin Shi Huang ordered sections of the northern defenses joined and extended to protect his empire from the Xiongnu. Later dynasties built walls along different routes, and the familiar brick and stone stretches near Beijing are largely the work of the Ming dynasty. The walls, towers, and gates guarded the frontier and helped regulate trade and travel, and their surviving stretches became a symbol of China.",
   "keyMoments": [
     {
-      "date": "c. 700 BC",
+      "date": "c. 700 BCE",
       "at": {
         "year": -699,
         "approximate": true
@@ -12,7 +12,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
     },
     {
-      "date": "After 221 BC",
+      "date": "After 221 BCE",
       "at": {
         "year": -220
       },
@@ -65,7 +65,7 @@
   "meta": {
     "qid": "Q12501",
     "locale": "en",
-    "subjectDates": "701 BC",
+    "subjectDates": "701 BCE",
     "approvedAt": "2026-12-06T08:04:49.172Z",
     "roles": {
       "writer": {

@@ -85,9 +85,9 @@
   "meta": {
     "qid": "Q1398",
     "locale": "ru",
-    "subjectDates": "70–19 BC",
+    "subjectDates": "70–19 BCE",
     "approvedAt": "2026-12-23T04:36:11.298Z",
-    "sourceHash": "b9f17eecaba0b456",
+    "sourceHash": "cf92bfcd80b91128",
     "roles": {
       "translator": {
         "model": "gemini-flash",

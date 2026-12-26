@@ -28,7 +28,7 @@
   ],
   "interestingFacts": [
     {
-      "text": "In 1979, excavators recovered two tiny silver scrolls from a Jerusalem burial cave after a **13-year-old volunteer** revealed that a long-ago ceiling collapse had preserved one chamber’s contents. They carry a version of the Priestly Blessing that the Book of Numbers instructs Aaron and his sons to recite over Israel, and—dated to just before Jerusalem’s fall around 587/6 BC—hold the **oldest known surviving citations** of text found in the Hebrew Bible. Scholars note, though, that the amulets prove the blessing’s antiquity, not necessarily that the full Book of Numbers existed yet.",
+      "text": "In 1979, excavators recovered two tiny silver scrolls from a Jerusalem burial cave after a **13-year-old volunteer** revealed that a long-ago ceiling collapse had preserved one chamber’s contents. They carry a version of the Priestly Blessing that the Book of Numbers instructs Aaron and his sons to recite over Israel, and—dated to just before Jerusalem’s fall around 587/6 BCE—hold the **oldest known surviving citations** of text found in the Hebrew Bible. Scholars note, though, that the amulets prove the blessing’s antiquity, not necessarily that the full Book of Numbers existed yet.",
       "isLegend": false,
       "sourceUrl": "https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls"
     },
@@ -77,7 +77,7 @@
   "meta": {
     "qid": "Q51676",
     "locale": "en",
-    "subjectDates": "1396–1274 BC",
+    "subjectDates": "1396–1274 BCE",
     "approvedAt": "2026-12-20T04:49:35.066Z",
     "roles": {
       "writer": {

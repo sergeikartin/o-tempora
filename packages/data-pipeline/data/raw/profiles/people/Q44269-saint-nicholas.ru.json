@@ -85,9 +85,9 @@
   "meta": {
     "qid": "Q44269",
     "locale": "ru",
-    "subjectDates": "AD 270–342",
+    "subjectDates": "270–342 CE",
     "approvedAt": "2026-12-23T04:31:56.348Z",
-    "sourceHash": "06cfbfeb0a0a2a78",
+    "sourceHash": "c53a60ff4a44d771",
     "roles": {
       "translator": {
         "model": "gemini-flash",

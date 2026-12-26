@@ -56,9 +56,9 @@
   "meta": {
     "qid": "Q5859",
     "locale": "ru",
-    "subjectDates": "AD 455",
+    "subjectDates": "455 CE",
     "approvedAt": "2026-12-25T09:28:51.908Z",
-    "sourceHash": "29decb0360da2dae",
+    "sourceHash": "97253e00111bb25b",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

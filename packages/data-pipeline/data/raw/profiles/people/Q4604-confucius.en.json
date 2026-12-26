@@ -2,7 +2,7 @@
   "overview": "Confucius, born Kong Qiu, was a teacher and official in the Chinese state of Lu during the Spring and Autumn period, when the Zhou kings’ authority was weakening. He taught that people could cultivate good judgment through study, ritual, and attention to their responsibilities to others, and that rulers should lead by personal example. The Analects, compiled after his death, preserves sayings and conversations attributed to him. His teachings became central to Confucianism and helped shape education, government, and family life across East Asia.",
   "keyMoments": [
     {
-      "date": "500 BC",
+      "date": "500 BCE",
       "at": {
         "year": -499
       },
@@ -11,7 +11,7 @@
       "sourceUrl": "https://plato.stanford.edu/archives/spr2017/entries/confucius/"
     },
     {
-      "date": "c. 498 BC",
+      "date": "c. 498 BCE",
       "at": {
         "year": -497,
         "approximate": true
@@ -21,7 +21,7 @@
       "sourceUrl": "https://plato.stanford.edu/archives/spr2017/entries/confucius/"
     },
     {
-      "date": "484 BC",
+      "date": "484 BCE",
       "at": {
         "year": -483
       },
@@ -80,7 +80,7 @@
   "meta": {
     "qid": "Q4604",
     "locale": "en",
-    "subjectDates": "551–479 BC",
+    "subjectDates": "551–479 BCE",
     "approvedAt": "2026-12-04T10:29:20.163Z",
     "roles": {
       "writer": {

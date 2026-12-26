@@ -67,9 +67,9 @@
   "meta": {
     "qid": "Q43399",
     "locale": "ru",
-    "subjectDates": "6 BC–AD 70",
+    "subjectDates": "6 BCE–70 CE",
     "approvedAt": "2026-12-20T04:08:19.331Z",
-    "sourceHash": "847960b63ef8e1f7",
+    "sourceHash": "f0775577c0473985",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

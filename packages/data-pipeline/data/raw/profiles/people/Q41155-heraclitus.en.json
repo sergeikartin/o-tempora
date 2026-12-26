@@ -1,32 +1,32 @@
 {
-  "overview": "Heraclitus was an early Greek philosopher active around 500 BC in Ephesus, an Ionian city on the coast of Asia Minor then under Persian rule. In a single papyrus work later known as On Nature—surviving only in over a hundred quoted fragments—he argued that reality is in constant change, bound together by the tension of opposites, ordered by a rational principle he called the logos, and embodied by ever-living fire. His riddling, oracle-like sayings and disdain for conventional beliefs earned him ancient nicknames such as “the Obscure” and “the weeping philosopher.” His ideas helped shape Plato’s Theory of Forms, underpinned Stoic physics, and later inspired thinkers from Georg Wilhelm Friedrich Hegel to Friedrich Nietzsche and Martin Heidegger.",
+  "overview": "Heraclitus was an early Greek philosopher active around 500 BCE in Ephesus, an Ionian city on the coast of Asia Minor then under Persian rule. In a single papyrus work later known as On Nature—surviving only in over a hundred quoted fragments—he argued that reality is in constant change, bound together by the tension of opposites, ordered by a rational principle he called the logos, and embodied by ever-living fire. His riddling, oracle-like sayings and disdain for conventional beliefs earned him ancient nicknames such as “the Obscure” and “the weeping philosopher.” His ideas helped shape Plato’s Theory of Forms, underpinned Stoic physics, and later inspired thinkers from Georg Wilhelm Friedrich Hegel to Friedrich Nietzsche and Martin Heidegger.",
   "keyMoments": [
     {
-      "date": "c. 500 BC",
+      "date": "c. 500 BCE",
       "at": {
         "year": -499,
         "approximate": true
       },
       "title": "One book against the crowd",
-      "text": "Flourishing near the end of the sixth century BC in Persian-ruled **Ephesus**, Heraclitus denounced his fellow citizens and attacked poets and thinkers from Homer to Pythagoras. Calling himself self-taught, he compressed his views on flux, fire, and the logos into a single papyrus roll later known as **On Nature**. According to Diogenes Laërtius, he dedicated the manuscript inside the **Temple of Artemis**, opening the roll with a riddling rebuke comparing waking ignorance to sleep.",
+      "text": "Flourishing near the end of the sixth century BCE in Persian-ruled **Ephesus**, Heraclitus denounced his fellow citizens and attacked poets and thinkers from Homer to Pythagoras. Calling himself self-taught, he compressed his views on flux, fire, and the logos into a single papyrus roll later known as **On Nature**. According to Diogenes Laërtius, he dedicated the manuscript inside the **Temple of Artemis**, opening the roll with a riddling rebuke comparing waking ignorance to sleep.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
     },
     {
-      "date": "4th century BC",
+      "date": "4th century BCE",
       "title": "Athens turns flux into philosophy",
       "text": "In the dialogues of Plato—who learned Heraclitean ideas through the follower Cratylus—ever-shifting physical things offered no reliable anchor for knowledge, helping prompt the **Theory of Forms**. Aristotle criticized Heraclitus for denying the **law of noncontradiction** and treated him as a materialist of fire—a physical reading that influenced the **Stoics**. So extreme did Cratylus push his teacher’s doctrine that Aristotle reported he stopped speaking altogether and merely moved his finger.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
     },
     {
-      "date": "2nd–6th centuries AD",
+      "date": "2nd–6th centuries CE",
       "title": "The book vanishes into fragments",
-      "text": "Heraclitus’s scroll remained accessible into the second century AD, when **Plutarch** and the Christian writer **Clement of Alexandria**—the largest single source of his surviving lines—quoted directly from it. By the sixth century AD, the scholar Simplicius mentioned Heraclitus thirty-two times in his Aristotle commentaries without quoting a word firsthand. The omission suggests the papyrus had grown so scarce that even philosophers at Athens’s **Platonic Academy** could no longer consult it, leaving his thought to survive only in scattered quotations.",
+      "text": "Heraclitus’s scroll remained accessible into the second century CE, when **Plutarch** and the Christian writer **Clement of Alexandria**—the largest single source of his surviving lines—quoted directly from it. By the sixth century CE, the scholar Simplicius mentioned Heraclitus thirty-two times in his Aristotle commentaries without quoting a word firsthand. The omission suggests the papyrus had grown so scarce that even philosophers at Athens’s **Platonic Academy** could no longer consult it, leaving his thought to survive only in scattered quotations.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
     }
   ],
   "interestingFacts": [
     {
-      "text": "Heraclitus’s best-known catchphrase—**panta rhei**, “everything flows”—never appears under that exact wording in his surviving lines. Plato credited him with “everything moves” in the Cratylus, yet the precise Greek slogan was not pinned to him until Simplicius wrote in the sixth century AD. Even his famous **river paradox** survives in three different ancient versions, one of which emphasizes that different waters keep flowing onto those who step into the same rivers.",
+      "text": "Heraclitus’s best-known catchphrase—**panta rhei**, “everything flows”—never appears under that exact wording in his surviving lines. Plato credited him with “everything moves” in the Cratylus, yet the precise Greek slogan was not pinned to him until Simplicius wrote in the sixth century CE. Even his famous **river paradox** survives in three different ancient versions, one of which emphasizes that different waters keep flowing onto those who step into the same rivers.",
       "isLegend": false,
       "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"
     },
@@ -87,7 +87,7 @@
   "meta": {
     "qid": "Q41155",
     "locale": "en",
-    "subjectDates": "535–470 BC",
+    "subjectDates": "535–470 BCE",
     "approvedAt": "2026-12-19T17:09:19.173Z",
     "roles": {
       "writer": {

@@ -84,9 +84,9 @@
   "meta": {
     "qid": "Q1048",
     "locale": "ru",
-    "subjectDates": "100–44 BC",
+    "subjectDates": "100–44 BCE",
     "approvedAt": "2026-12-06T08:38:00.696Z",
-    "sourceHash": "2cc21af817058344",
+    "sourceHash": "c5f92eadc8d581d6",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol",

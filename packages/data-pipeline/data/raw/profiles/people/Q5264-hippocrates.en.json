@@ -2,7 +2,7 @@
   "overview": "Hippocrates was a physician and teacher from the Greek island of Kos who became the best-known name in classical Greek medicine. The Hippocratic Corpus, a collection by several writers, preserves a tradition of watching how illness changes over time and looking for causes in the body and its surroundings. Its writers disagreed on some points, and historians cannot say with certainty which texts Hippocrates himself wrote. The collection also includes the Hippocratic Oath, whose promises to protect patients from harm and respect their privacy still shape modern medical pledges.",
   "keyMoments": [
     {
-      "date": "c. 460 BC",
+      "date": "c. 460 BCE",
       "at": {
         "year": -459,
         "approximate": true
@@ -12,13 +12,13 @@
       "sourceUrl": "https://asu-ghi.sorbonne-universite.fr/en/parutions/hippocrate"
     },
     {
-      "date": "Late 5th–early 4th century BC",
+      "date": "Late 5th–early 4th century BCE",
       "title": "Illness on the page",
       "text": "The first book of **Epidemics** records what happened to individual patients as their symptoms changed. A man named Philiscus, who lived by the wall on Thasos, seemed free of fever on the morning of his third day in bed. The fever returned by evening, and he died on the sixth day. The **day-by-day account** preserved the brief improvement as carefully as the final decline, giving other physicians a case they could compare with their own.",
       "sourceUrl": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0627.tlg006.perseus-eng3%3A1/"
     },
     {
-      "date": "2nd century AD",
+      "date": "2nd century CE",
       "title": "Galen takes up the tradition",
       "text": "Centuries later, the physician **Galen** adopted the Hippocratic notion that health depended on the balance of **bodily fluids** such as blood and bile. He combined it with anatomical findings from Alexandria and with experiments of his own, including investigations of the spinal cord. Medical scholars in Europe and the Middle East would take Galen's writings as a guide to Greek medicine for centuries.",
       "sourceUrl": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html"
@@ -53,7 +53,7 @@
   "meta": {
     "qid": "Q5264",
     "locale": "en",
-    "subjectDates": "460–370 BC",
+    "subjectDates": "460–370 BCE",
     "approvedAt": "2026-12-08T16:38:50.791Z",
     "roles": {
       "writer": {

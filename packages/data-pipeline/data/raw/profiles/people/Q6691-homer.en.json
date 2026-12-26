@@ -1,22 +1,22 @@
 {
-  "overview": "The ancient Greeks credited the Iliad and the Odyssey to Homer, a poet traditionally associated with the eastern Aegean and usually dated to around the eighth century BC. The Iliad follows Achilles through a bitter quarrel in the Greek camp outside Troy, while the Odyssey follows Odysseus on the ten-year journey home to his family on Ithaca. Who composed the poems remains uncertain. They became a mainstay of Greek education and inspired writers from Virgil to James Joyce.",
+  "overview": "The ancient Greeks credited the Iliad and the Odyssey to Homer, a poet traditionally associated with the eastern Aegean and usually dated to around the eighth century BCE. The Iliad follows Achilles through a bitter quarrel in the Greek camp outside Troy, while the Odyssey follows Odysseus on the ten-year journey home to his family on Ithaca. Who composed the poems remains uncertain. They became a mainstay of Greek education and inspired writers from Virgil to James Joyce.",
   "keyMoments": [
     {
-      "date": "Late 8th or early 7th century BC",
+      "date": "Late 8th or early 7th century BCE",
       "title": "Troy in the singers’ voices",
       "text": "Greek singers had been telling stories of the war at Troy for generations when the **Iliad and the Odyssey** took shape. The verses still carry traces of how a singer could compose aloud and keep the rhythm of a line. A goddess could enter as **owl-eyed Athena**, and each new morning brought the singer back to a familiar phrase for the rosy fingers of dawn.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Homer"
     },
     {
-      "date": "Late 6th century BC",
+      "date": "Late 6th century BCE",
       "title": "A relay in Athens",
       "text": "At the **Panathenaia**, a festival in Athens, reciters competed to perform Homer before a crowd. The ancient dialogue Hipparchus credits the son of the Athenian ruler Pisistratus with a rule that made those rivals depend on one another. They had to tell the story **in sequence**, so each reciter had to pick up where the last one had stopped.",
       "sourceUrl": "https://classical-inquiries.chs.harvard.edu/revisiting-platos-rhapsody-a-contribution-to-a-colloquium-about-poetic-misquotations-in-plato/"
     },
     {
-      "date": "3rd–2nd centuries BC",
+      "date": "3rd–2nd centuries BCE",
       "title": "Which words belonged to Homer?",
-      "text": "Copies of the poems disagreed, sometimes even on which lines to include. At the **Library of Alexandria** in Egypt, generations of scholars compared readings and prepared editions of Homer. By about **150 BC**, the surviving scraps of papyrus tell a different story from the earlier ones. Where the earlier copies often differ, the later ones agree much more closely on which verses belong in the poem.",
+      "text": "Copies of the poems disagreed, sometimes even on which lines to include. At the **Library of Alexandria** in Egypt, generations of scholars compared readings and prepared editions of Homer. By about **150 BCE**, the surviving scraps of papyrus tell a different story from the earlier ones. Where the earlier copies often differ, the later ones agree much more closely on which verses belong in the poem.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Homer"
     }
   ],
@@ -49,7 +49,7 @@
   "meta": {
     "qid": "Q6691",
     "locale": "en",
-    "subjectDates": "800–750 BC",
+    "subjectDates": "800–750 BCE",
     "approvedAt": "2026-11-28T12:31:05.661Z",
     "roles": {
       "writer": {

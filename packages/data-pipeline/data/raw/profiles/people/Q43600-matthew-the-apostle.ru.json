@@ -97,9 +97,9 @@
   "meta": {
     "qid": "Q43600",
     "locale": "ru",
-    "subjectDates": "AD 10–74",
+    "subjectDates": "10–74 CE",
     "approvedAt": "2026-12-23T04:28:25.157Z",
-    "sourceHash": "1587079207c1639b",
+    "sourceHash": "25c9050de6b3e07b",
     "roles": {
       "translator": {
         "model": "gemini-3.1-pro-preview",

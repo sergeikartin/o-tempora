@@ -1,5 +1,5 @@
 {
-  "overview": "The Trojan War is the central legendary conflict of Greek mythology, traditionally placed in the late thirteenth or early twelfth century BC. In the story, a coalition of Achaean (Greek) kings led by Agamemnon sailed across the Aegean Sea to besiege the fortified city of Troy after the Trojan prince Paris took Helen from her husband, King Menelaus of Sparta. After ten years of fighting and the deaths of heroes such as Achilles and Hector, the Achaeans captured and burned the city using the ruse of the wooden Trojan Horse. Although scholars debate whether a single war took place, excavations at Hisarlık in northwestern Turkey and Hittite diplomatic records suggest the legend may draw on Late Bronze Age conflicts around the city of Troy.",
+  "overview": "The Trojan War is the central legendary conflict of Greek mythology, traditionally placed in the late thirteenth or early twelfth century BCE. In the story, a coalition of Achaean (Greek) kings led by Agamemnon sailed across the Aegean Sea to besiege the fortified city of Troy after the Trojan prince Paris took Helen from her husband, King Menelaus of Sparta. After ten years of fighting and the deaths of heroes such as Achilles and Hector, the Achaeans captured and burned the city using the ruse of the wooden Trojan Horse. Although scholars debate whether a single war took place, excavations at Hisarlık in northwestern Turkey and Hittite diplomatic records suggest the legend may draw on Late Bronze Age conflicts around the city of Troy.",
   "keyMoments": [
     {
       "date": "Legendary prelude",
@@ -14,7 +14,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
     },
     {
-      "date": "c. 1180 BC (legend)",
+      "date": "c. 1180 BCE (legend)",
       "at": {
         "year": -1179,
         "approximate": true
@@ -34,7 +34,7 @@
         }
       },
       "title": "Rediscovery of Hisarlık",
-      "text": "By the mid-nineteenth century, many European scholars viewed both Troy and the war as pure fiction. That changed in 1868, when **Frank Calvert** persuaded German businessman **Heinrich Schliemann** that the ancient city lay beneath the mound of **Hisarlık** in northwestern Turkey. Subsequent excavations uncovered multiple superimposed cities, including Troy VIIa, which burned violently around 1180 BC and has been regarded since the 1988 excavation campaign as the most likely candidate for Homeric Troy.",
+      "text": "By the mid-nineteenth century, many European scholars viewed both Troy and the war as pure fiction. That changed in 1868, when **Frank Calvert** persuaded German businessman **Heinrich Schliemann** that the ancient city lay beneath the mound of **Hisarlık** in northwestern Turkey. Subsequent excavations uncovered multiple superimposed cities, including Troy VIIa, which burned violently around 1180 BCE and has been regarded since the 1988 excavation campaign as the most likely candidate for Homeric Troy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
     }
   ],
@@ -45,7 +45,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
     },
     {
-      "text": "Hittite diplomatic archives from the Late Bronze Age mention a northwestern Anatolian city called **Wilusa**—widely identified with Greek **Ilios**, or Troy—and a western kingdom called **Ahhiyawa**, often linked to the Achaeans. The Tawagalawa letter, dated around 1250 BC, tells the king of Ahhiyawa that the two powers had previously gone to war over Wilusa before reaching an agreement. Another treaty around 1280 BC names Wilusa's ruler Alaksandu, echoing Paris's alternate name, Alexander.",
+      "text": "Hittite diplomatic archives from the Late Bronze Age mention a northwestern Anatolian city called **Wilusa**—widely identified with Greek **Ilios**, or Troy—and a western kingdom called **Ahhiyawa**, often linked to the Achaeans. The Tawagalawa letter, dated around 1250 BCE, tells the king of Ahhiyawa that the two powers had previously gone to war over Wilusa before reaching an agreement. Another treaty around 1280 BCE names Wilusa's ruler Alaksandu, echoing Paris's alternate name, Alexander.",
       "isLegend": false,
       "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
     },
@@ -80,7 +80,7 @@
   "meta": {
     "qid": "Q42937",
     "locale": "en",
-    "subjectDates": "1258–1180 BC",
+    "subjectDates": "1258–1180 BCE",
     "approvedAt": "2026-12-25T04:46:23.837Z",
     "roles": {
       "writer": {

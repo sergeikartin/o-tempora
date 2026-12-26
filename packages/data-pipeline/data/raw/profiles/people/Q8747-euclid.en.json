@@ -1,8 +1,8 @@
 {
-  "overview": "Euclid was an ancient Greek mathematician generally thought to have worked in Alexandria, Egypt, around 300 BC, though almost nothing certain survives about his life. He is chiefly known for the Elements, a thirteen-book treatise that built plane geometry, number theory, and solid geometry step by step from a small set of definitions, postulates, and common notions, organizing earlier work by thinkers such as Eudoxus and Theaetetus into a unified deductive system. He also wrote surviving works on perspective (Optics), spherical astronomy (Phaenomena), and geometric problems (Data), establishing mathematical foundations in optics as well as geometry. Translated and taught across the medieval Islamic world and Europe for more than two millennia, the Elements remained the benchmark for geometric reasoning until the 19th century, when non-Euclidean geometries and modern axiomatics showed that other consistent systems were possible.",
+  "overview": "Euclid was an ancient Greek mathematician generally thought to have worked in Alexandria, Egypt, around 300 BCE, though almost nothing certain survives about his life. He is chiefly known for the Elements, a thirteen-book treatise that built plane geometry, number theory, and solid geometry step by step from a small set of definitions, postulates, and common notions, organizing earlier work by thinkers such as Eudoxus and Theaetetus into a unified deductive system. He also wrote surviving works on perspective (Optics), spherical astronomy (Phaenomena), and geometric problems (Data), establishing mathematical foundations in optics as well as geometry. Translated and taught across the medieval Islamic world and Europe for more than two millennia, the Elements remained the benchmark for geometric reasoning until the 19th century, when non-Euclidean geometries and modern axiomatics showed that other consistent systems were possible.",
   "keyMoments": [
     {
-      "date": "c. 300 BC",
+      "date": "c. 300 BCE",
       "at": {
         "year": -299,
         "approximate": true
@@ -12,7 +12,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Euclid"
     },
     {
-      "date": "c. 300 BC",
+      "date": "c. 300 BCE",
       "at": {
         "year": -299,
         "approximate": true
@@ -22,7 +22,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Euclid%27s_Elements"
     },
     {
-      "date": "c. 300 BC",
+      "date": "c. 300 BCE",
       "at": {
         "year": -299,
         "approximate": true
@@ -39,7 +39,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Euclid"
     },
     {
-      "text": "Less than one percent of the Elements survives in Greek from before AD 888, the year of the oldest dated complete manuscript. Yet one of its earliest surviving diagrams—accompanying Book II's fifth proposition around AD 75–125—was dug from an **ancient rubbish pile** at Oxyrhynchus, Egypt. Copied in informal capitals on rough glued papyrus with an unlabeled, redrawn figure and no proof, the scrap looks like a **private reader's study sheet**.",
+      "text": "Less than one percent of the Elements survives in Greek from before 888 CE, the year of the oldest dated complete manuscript. Yet one of its earliest surviving diagrams—accompanying Book II's fifth proposition around 75–125 CE—was dug from an **ancient rubbish pile** at Oxyrhynchus, Egypt. Copied in informal capitals on rough glued papyrus with an unlabeled, redrawn figure and no proof, the scrap looks like a **private reader's study sheet**.",
       "isLegend": false,
       "sourceUrl": "https://personal.math.ubc.ca/~cass/euclid/papyrus/"
     },
@@ -87,7 +87,7 @@
   "meta": {
     "qid": "Q8747",
     "locale": "en",
-    "subjectDates": "350–240 BC",
+    "subjectDates": "350–240 BCE",
     "approvedAt": "2026-12-09T15:39:08.783Z",
     "roles": {
       "writer": {

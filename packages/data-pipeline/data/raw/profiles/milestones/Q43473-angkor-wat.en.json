@@ -1,5 +1,5 @@
 {
-  "overview": "Angkor Wat is the largest religious complex in the world, originally built in the early 12th century as a Hindu temple dedicated to Vishnu in Yaśodharapura, the capital of the Khmer Empire (founded in AD 802). Commissioned by King Suryavarman II between 1113 and 1150 as his state temple and likely his mausoleum, it spans 162.6 hectares in modern Siem Reap, Cambodia, combining concentric galleries with a temple-mountain representing Mount Meru. From the late 13th century onward it was gradually converted into a Theravada Buddhist monastery and remained in continuous religious use even after the empire fell, helping preserve it through centuries of neglect. Today its distinctive five-towered silhouette appears on Cambodia’s national flag and serves as the country’s defining cultural symbol.",
+  "overview": "Angkor Wat is the largest religious complex in the world, originally built in the early 12th century as a Hindu temple dedicated to Vishnu in Yaśodharapura, the capital of the Khmer Empire (founded in 802 CE). Commissioned by King Suryavarman II between 1113 and 1150 as his state temple and likely his mausoleum, it spans 162.6 hectares in modern Siem Reap, Cambodia, combining concentric galleries with a temple-mountain representing Mount Meru. From the late 13th century onward it was gradually converted into a Theravada Buddhist monastery and remained in continuous religious use even after the empire fell, helping preserve it through centuries of neglect. Today its distinctive five-towered silhouette appears on Cambodia’s national flag and serves as the country’s defining cultural symbol.",
   "keyMoments": [
     {
       "date": "1113–1150",
@@ -88,7 +88,7 @@
   "meta": {
     "qid": "Q43473",
     "locale": "en",
-    "subjectDates": "AD 802",
+    "subjectDates": "802 CE",
     "approvedAt": "2026-12-25T04:30:24.220Z",
     "roles": {
       "writer": {

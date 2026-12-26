@@ -1,8 +1,8 @@
 {
-  "overview": "The Mahabharata is one of ancient India's two major Sanskrit epics, alongside the Ramayana, and is traditionally attributed to the sage Vyasa. Built over centuries from oral tales before reaching its classic form by the early Gupta period (c. AD 400), it traces a dynastic struggle for the throne of Hastinapura between rival princely cousins, the Pandavas and the Kauravas, culminating in the Kurukshetra War. Over time it grew past 100,000 couplets—roughly ten times the length of the Iliad and Odyssey combined—absorbing embedded tales, debates on ethics and governance, and the Bhagavad Gita, Krishna's dialogue with Prince Arjuna on duty (dharma). Sometimes called the \"fifth Veda,\" it has shaped religion, literature, performing arts, and politics from India to Southeast Asia.",
+  "overview": "The Mahabharata is one of ancient India's two major Sanskrit epics, alongside the Ramayana, and is traditionally attributed to the sage Vyasa. Built over centuries from oral tales before reaching its classic form by the early Gupta period (c. 400 CE), it traces a dynastic struggle for the throne of Hastinapura between rival princely cousins, the Pandavas and the Kauravas, culminating in the Kurukshetra War. Over time it grew past 100,000 couplets—roughly ten times the length of the Iliad and Odyssey combined—absorbing embedded tales, debates on ethics and governance, and the Bhagavad Gita, Krishna's dialogue with Prince Arjuna on duty (dharma). Sometimes called the \"fifth Veda,\" it has shaped religion, literature, performing arts, and politics from India to Southeast Asia.",
   "keyMoments": [
     {
-      "date": "c. 400 BC",
+      "date": "c. 400 BCE",
       "at": {
         "year": -399,
         "approximate": true
@@ -12,13 +12,13 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Mahabharata"
     },
     {
-      "date": "c. AD 400",
+      "date": "c. 400 CE",
       "at": {
         "year": 400,
         "approximate": true
       },
       "title": "Consolidation under the Guptas",
-      "text": "Centuries of expansion and redaction settled the epic into **18 books (parvas)** shaped around formal numerical patterns. Philosophical discourses—including the **Bhagavad Gita** on the eve of battle and discussions of just war (dharmayuddha) barring poisoned arrows and attacks on people in distress—now stood alongside the dynastic feud. A **copper-plate inscription** issued by Maharaja Sharvanatha at Khoh in AD 533–534 confirms the work's vast dimensions, describing it as a collection of 100,000 verses.",
+      "text": "Centuries of expansion and redaction settled the epic into **18 books (parvas)** shaped around formal numerical patterns. Philosophical discourses—including the **Bhagavad Gita** on the eve of battle and discussions of just war (dharmayuddha) barring poisoned arrows and attacks on people in distress—now stood alongside the dynastic feud. A **copper-plate inscription** issued by Maharaja Sharvanatha at Khoh in 533–534 CE confirms the work's vast dimensions, describing it as a collection of 100,000 verses.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mahabharata"
     },
     {
@@ -57,7 +57,7 @@
       "sourceUrl": "https://en.wikisource.org/wiki/The_Mahabharata/Book_1:_Adi_Parva/Section_LXII"
     },
     {
-      "text": "A rare physical clue to the epic's growth turned up far from India in 1906, inside the **Kizil Caves** along the northern Silk Road in Xinjiang, China. Among over 1,000 palm-leaf fragments dated roughly AD 80–230—the **Spitzer Manuscript**—scholars found an early numbered table of contents for the Mahabharata. Two canonical books, the Virata and Anushasana parvas, are absent from the list, suggesting the poem was still expanding or organized under different titles.",
+      "text": "A rare physical clue to the epic's growth turned up far from India in 1906, inside the **Kizil Caves** along the northern Silk Road in Xinjiang, China. Among over 1,000 palm-leaf fragments dated roughly 80–230 CE—the **Spitzer Manuscript**—scholars found an early numbered table of contents for the Mahabharata. Two canonical books, the Virata and Anushasana parvas, are absent from the list, suggesting the poem was still expanding or organized under different titles.",
       "isLegend": false,
       "sourceUrl": "https://en.wikipedia.org/wiki/Spitzer_manuscript"
     },
@@ -95,7 +95,7 @@
     },
     {
       "qid": "Q11359",
-      "reason": "Mathematician and astronomer whose Kali Yuga calculation placed the Kurukshetra War at 3102 BC, a date widely adopted in Indian tradition."
+      "reason": "Mathematician and astronomer whose Kali Yuga calculation placed the Kurukshetra War at 3102 BCE, a date widely adopted in Indian tradition."
     },
     {
       "qid": "Q132537",
@@ -105,7 +105,7 @@
   "meta": {
     "qid": "Q8276",
     "locale": "en",
-    "subjectDates": "c. AD 400",
+    "subjectDates": "c. 400 CE",
     "approvedAt": "2026-12-22T17:19:56.055Z",
     "roles": {
       "writer": {

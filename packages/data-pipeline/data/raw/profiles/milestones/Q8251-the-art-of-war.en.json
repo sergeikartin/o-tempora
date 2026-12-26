@@ -1,8 +1,8 @@
 {
-  "overview": "The Art of War is an ancient Chinese military treatise of 13 chapters composed during the late Spring and Autumn period, roughly the 5th century BC, and traditionally attributed to the strategist Sun Tzu. Rather than celebrating battle, it treats war as a costly, destructive last resort and advises commanders to win quickly through careful planning, logistics, flexibility, and intelligence. Formalized in 1080 as the lead text of China's Seven Military Classics, it shaped East Asian military education for centuries. After reaching Europe in a 1772 French translation and a 1910 annotated English edition, it became one of the most widely studied works on strategy worldwide.",
+  "overview": "The Art of War is an ancient Chinese military treatise of 13 chapters composed during the late Spring and Autumn period, roughly the 5th century BCE, and traditionally attributed to the strategist Sun Tzu. Rather than celebrating battle, it treats war as a costly, destructive last resort and advises commanders to win quickly through careful planning, logistics, flexibility, and intelligence. Formalized in 1080 as the lead text of China's Seven Military Classics, it shaped East Asian military education for centuries. After reaching Europe in a 1772 French translation and a 1910 annotated English edition, it became one of the most widely studied works on strategy worldwide.",
   "keyMoments": [
     {
-      "date": "c. 500–430 BC",
+      "date": "c. 500–430 BCE",
       "period": {
         "start": {
           "year": -499,
@@ -14,7 +14,7 @@
         }
       },
       "title": "Composition of the thirteen chapters",
-      "text": "Writing in the turbulent late Spring and Autumn period, the authors of the treatise organized warfare into 13 focused chapters covering planning, logistics, terrain, fire attacks, and **espionage**. The text framed war as a financial and political burden on the state, urging commanders to calculate odds before fighting and to keep campaigns brief and controlled. Although traditionally credited to **Sun Tzu**, scholars now generally date the earliest core of the work to between 500 and 430 BC.",
+      "text": "Writing in the turbulent late Spring and Autumn period, the authors of the treatise organized warfare into 13 focused chapters covering planning, logistics, terrain, fire attacks, and **espionage**. The text framed war as a financial and political burden on the state, urging commanders to calculate odds before fighting and to keep campaigns brief and controlled. Although traditionally credited to **Sun Tzu**, scholars now generally date the earliest core of the work to between 500 and 430 BCE.",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Art_of_War"
     },
     {
@@ -46,7 +46,7 @@
         "year": 1972
       },
       "title": "Yinqueshan bamboo slip discovery",
-      "text": "On April 10, 1972, construction workers near Linyi in Shandong province accidentally broke into two Western Han tombs dated between 140/134 and 118 BC. Inside, archaeologists recovered **4,942 bamboo strips** containing early fragments of the treatise alongside 16 chapters of a separate work by **Sun Bin**, missing for at least 1,400 years. The find proved that two distinct military texts had circulated under the Sun name, settling centuries of confusion over authorship.",
+      "text": "On April 10, 1972, construction workers near Linyi in Shandong province accidentally broke into two Western Han tombs dated between 140/134 and 118 BCE. Inside, archaeologists recovered **4,942 bamboo strips** containing early fragments of the treatise alongside 16 chapters of a separate work by **Sun Bin**, missing for at least 1,400 years. The find proved that two distinct military texts had circulated under the Sun name, settling centuries of confusion over authorship.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Yinqueshan_Han_Slips"
     }
   ],
@@ -84,7 +84,7 @@
   "meta": {
     "qid": "Q8251",
     "locale": "en",
-    "subjectDates": "c. 500 BC",
+    "subjectDates": "c. 500 BCE",
     "approvedAt": "2026-12-25T04:55:19.651Z",
     "roles": {
       "writer": {

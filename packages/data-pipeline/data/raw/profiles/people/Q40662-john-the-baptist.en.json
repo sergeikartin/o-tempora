@@ -2,7 +2,7 @@
   "overview": "John the Baptist was a first-century Jewish preacher active along the Jordan River who called crowds to repentance and immersed followers in water as a sign of moral renewal. In the New Testament Gospels, he baptizes Jesus of Nazareth and serves as the prophetic forerunner to Jesus's ministry while leading a devoted circle of disciples of his own. Both the Gospels and the Jewish historian Josephus record that the tetrarch Herod Antipas imprisoned and executed John, attributing the arrest either to John's condemnation of Herod's marriage or to fear that his sway over crowds would spark rebellion. Revered as a saint in Christianity and as the prophet Yahya in Islam, he is also a central prophet in Mandaeism and left an enduring imprint on ritual baptism.",
   "keyMoments": [
     {
-      "date": "c. AD 28–29",
+      "date": "c. 28–29 CE",
       "period": {
         "start": {
           "year": 28,
@@ -18,7 +18,7 @@
       "sourceUrl": "https://www.livius.org/articles/religion/messiah/messianic-claimant-5-john-the-baptist"
     },
     {
-      "date": "c. AD 28–30",
+      "date": "c. 28–30 CE",
       "period": {
         "start": {
           "year": 28,
@@ -34,7 +34,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/John_the_Baptist"
     },
     {
-      "date": "c. AD 29–31",
+      "date": "c. 29–31 CE",
       "period": {
         "start": {
           "year": 29,
@@ -50,7 +50,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/John_the_Baptist"
     },
     {
-      "date": "c. AD 30–31",
+      "date": "c. 30–31 CE",
       "period": {
         "start": {
           "year": 30,
@@ -117,7 +117,7 @@
   "meta": {
     "qid": "Q40662",
     "locale": "en",
-    "subjectDates": "20 BC–AD 31",
+    "subjectDates": "20 BCE–31 CE",
     "approvedAt": "2026-12-19T17:07:25.216Z",
     "roles": {
       "writer": {

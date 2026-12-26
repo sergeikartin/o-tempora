@@ -1,5 +1,5 @@
 {
-  "overview": "David was an ancient Israelite ruler, traditionally dated to 1010–970 BC, whom the Hebrew Bible portrays as the second king of a united Israel and Judah. Rising from a Bethlehem shepherd and musician to defeat the Philistine champion Goliath and succeed King Saul, he conquered Jerusalem for his capital, brought the Ark of the Covenant there, and named his son Solomon as heir. Most historians accept him as the founder of Judah’s royal dynasty, though they debate the scale of his realm and note that much of the biblical portrait—along with the Psalms attributed to him—took shape over later centuries. Revered as the ancestor of the expected Messiah in Judaism, a forebear of Jesus in Christianity, and a prophet in Islam, he left an enduring mark on scripture, kingship, and art from Michelangelo’s marble statue to modern literature.",
+  "overview": "David was an ancient Israelite ruler, traditionally dated to 1010–970 BCE, whom the Hebrew Bible portrays as the second king of a united Israel and Judah. Rising from a Bethlehem shepherd and musician to defeat the Philistine champion Goliath and succeed King Saul, he conquered Jerusalem for his capital, brought the Ark of the Covenant there, and named his son Solomon as heir. Most historians accept him as the founder of Judah’s royal dynasty, though they debate the scale of his realm and note that much of the biblical portrait—along with the Psalms attributed to him—took shape over later centuries. Revered as the ancestor of the expected Messiah in Judaism, a forebear of Jesus in Christianity, and a prophet in Islam, he left an enduring mark on scripture, kingship, and art from Michelangelo’s marble statue to modern literature.",
   "keyMoments": [
     {
       "date": "Under King Saul",
@@ -28,7 +28,7 @@
   ],
   "interestingFacts": [
     {
-      "text": "For centuries, no widely accepted record outside the Bible named David, leaving historians with only Israelite scripture to attest his royal line. In 1993, archaeologists digging at Tel Dan in northern Israel pulled an **inscribed Aramean victory stone** from the rubble of an ancient wall. Attributed to a ninth-century BC king of Damascus, its boast of defeating a ruler from the **House of David** gave scholars their earliest extra-biblical reference to his dynasty.",
+      "text": "For centuries, no widely accepted record outside the Bible named David, leaving historians with only Israelite scripture to attest his royal line. In 1993, archaeologists digging at Tel Dan in northern Israel pulled an **inscribed Aramean victory stone** from the rubble of an ancient wall. Attributed to a ninth-century BCE king of Damascus, its boast of defeating a ruler from the **House of David** gave scholars their earliest extra-biblical reference to his dynasty.",
       "isLegend": false,
       "sourceUrl": "https://en.wikipedia.org/wiki/Tel_Dan_stele"
     },
@@ -77,7 +77,7 @@
   "meta": {
     "qid": "Q41370",
     "locale": "en",
-    "subjectDates": "1010–970 BC",
+    "subjectDates": "1010–970 BCE",
     "approvedAt": "2026-12-19T17:09:39.255Z",
     "roles": {
       "writer": {

@@ -2,7 +2,7 @@
   "overview": "Augustine of Hippo was a teacher of rhetoric who became a Christian bishop in Roman North Africa, in what is now Algeria. In Confessions he examined his own conversion and the workings of memory and desire. In The City of God he asked what Christians owed to earthly societies and where they should place their hopes as Roman power faltered. His writings on free will, original sin, and the need for divine grace shaped Western Christianity for centuries, influencing both medieval Catholic thinkers and Protestant reformers.",
   "keyMoments": [
     {
-      "date": "AD 386–387",
+      "date": "386–387 CE",
       "period": {
         "start": {
           "year": 386
@@ -16,7 +16,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Augustine_of_Hippo"
     },
     {
-      "date": "c. AD 396",
+      "date": "c. 396 CE",
       "at": {
         "year": 396,
         "approximate": true
@@ -26,7 +26,7 @@
       "sourceUrl": "https://plato.stanford.edu/entries/augustine/index.html"
     },
     {
-      "date": "c. AD 397–400",
+      "date": "c. 397–400 CE",
       "period": {
         "start": {
           "year": 397,
@@ -42,7 +42,7 @@
       "sourceUrl": "https://plato.stanford.edu/entries/augustine/index.html"
     },
     {
-      "date": "c. AD 413–426",
+      "date": "c. 413–426 CE",
       "period": {
         "start": {
           "year": 413,
@@ -100,7 +100,7 @@
   "meta": {
     "qid": "Q8018",
     "locale": "en",
-    "subjectDates": "AD 354–430",
+    "subjectDates": "354–430 CE",
     "approvedAt": "2026-12-08T16:13:27.194Z",
     "roles": {
       "writer": {

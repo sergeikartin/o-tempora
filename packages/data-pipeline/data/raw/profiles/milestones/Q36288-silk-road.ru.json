@@ -72,9 +72,9 @@
   "meta": {
     "qid": "Q36288",
     "locale": "ru",
-    "subjectDates": "c. 138 BC",
+    "subjectDates": "c. 138 BCE",
     "approvedAt": "2026-12-25T05:31:53.799Z",
-    "sourceHash": "c863a8d43756a841",
+    "sourceHash": "5085ed772e062953",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

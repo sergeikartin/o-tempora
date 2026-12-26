@@ -49,9 +49,9 @@
   "meta": {
     "qid": "Q6691",
     "locale": "ru",
-    "subjectDates": "800–750 BC",
+    "subjectDates": "800–750 BCE",
     "approvedAt": "2026-11-28T12:42:25.085Z",
-    "sourceHash": "a3135f2e722e2d07",
+    "sourceHash": "7bb3721452e07446",
     "roles": {
       "translator": {
         "model": "gpt-6.2-sol"

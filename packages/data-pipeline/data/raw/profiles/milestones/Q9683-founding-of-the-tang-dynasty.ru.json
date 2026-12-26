@@ -64,9 +64,9 @@
   "meta": {
     "qid": "Q9683",
     "locale": "ru",
-    "subjectDates": "AD 618",
+    "subjectDates": "618 CE",
     "approvedAt": "2026-12-25T09:26:57.228Z",
-    "sourceHash": "0822cab1da87f33b",
+    "sourceHash": "94da3b7168684edd",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

@@ -68,9 +68,9 @@
   "meta": {
     "qid": "Q42937",
     "locale": "ru",
-    "subjectDates": "1258–1180 BC",
+    "subjectDates": "1258–1180 BCE",
     "approvedAt": "2026-12-25T09:27:30.687Z",
-    "sourceHash": "d828d1cace0bf988",
+    "sourceHash": "3b56632dcad766f4",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",

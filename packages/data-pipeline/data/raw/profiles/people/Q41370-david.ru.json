@@ -77,9 +77,9 @@
   "meta": {
     "qid": "Q41370",
     "locale": "ru",
-    "subjectDates": "1010–970 BC",
+    "subjectDates": "1010–970 BCE",
     "approvedAt": "2026-12-20T04:10:43.283Z",
-    "sourceHash": "70bff3f41eeededc",
+    "sourceHash": "1b078b5005d731c8",
     "roles": {
       "translator": {
         "model": "gemini-4-helium",
