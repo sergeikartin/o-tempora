@@ -3,24 +3,39 @@
   "keyMoments": [
     {
       "date": "10 April 1912",
+      "at": {
+        "year": 1912,
+        "month": 4
+      },
       "title": "The maiden voyage begins",
       "text": "At noon, Captain **Edward Smith** took the liner out of Southampton, bound for New York by way of Cherbourg and Queenstown. As it passed two moored ships, the movement of the water snapped the lines holding the **SS New York** and swung its stern into the liner's path. A tug towed the drifting ship clear while Smith ordered his engines reversed, averting a collision within minutes of setting out.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
     },
     {
       "date": "14–15 April 1912",
+      "at": {
+        "year": 1912,
+        "month": 4
+      },
       "title": "Iceberg in the North Atlantic",
       "text": "Shortly before midnight on 14 April, lookout Frederick Fleet spotted ice ahead and alerted the bridge. The liner turned too late, and the collision opened seams along its starboard side, flooding more **watertight compartments** than the ship could survive. Its lifeboats had room for only about half the people aboard. The **Carpathia** answered the wireless distress calls and arrived after the liner had gone down, picking up survivors from the boats.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
     },
     {
       "date": "1914",
+      "at": {
+        "year": 1914
+      },
       "title": "Safety rules are rewritten",
       "text": "British and American inquiries into the sinking recommended that ships carry **lifeboat places for everyone aboard** and hold regular drills. The first **International Convention for the Safety of Life at Sea** incorporated many of the recommendations. It also addressed how ships called for help, requiring a continuous radio watch so a distress signal could be heard at any hour.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
     },
     {
       "date": "1 September 1985",
+      "at": {
+        "year": 1985,
+        "month": 9
+      },
       "title": "A boiler gives away the wreck",
       "text": "A joint French and American expedition led by Jean-Louis Michel and Robert Ballard searched the seabed with sonar and cameras. From the research ship Knorr, Ballard's team towed a camera vehicle called **Argo**, looking for scattered wreckage that could be easier to spot than the hull itself. The first fragments appeared shortly before midnight, and a recognizable **steam boiler** in the trail told the team what they had found.",
       "sourceUrl": "https://sanctuaries.noaa.gov/maritime/titanic/past_expeditions.html"

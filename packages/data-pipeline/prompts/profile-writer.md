@@ -37,6 +37,10 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 ### Key Moments (2 to 4 items; 3–4 usually, 2 for a short single event)
 - Turning points of the life, work, conflict, or milestone, in **chronological order** — focus each card on **one** clear turning point rather than cramming several episodes together.
 - `date`: concise historical date or range matching the evidence (BC/AD where needed; no year 0; no reversed ranges).
+- `at` or `period` (optional structured timeline coordinates matching `@o-tempora/shared-types` `YearMonth` / `Period`, using **astronomical years** where `1 BC = 0`, `44 BC = -43`, `1 AD = 1`):
+  - Single point: `"at": { "year": 1905, "month": 6, "approximate": true }` (`month` 1–12 only when evidenced; `approximate: true` only when uncertain/circa).
+  - Span: `"period": { "start": { "year": 1494, "approximate": true }, "end": { "year": 1498, "approximate": true } }` (`end` strictly after `start`; set `approximate: true` per endpoint as evidenced).
+  - Omit both `at` and `period` for century-only or undated phrases (e.g., `"5th century BC"`, `"Early in his reign"`).
 - `title`: short essence in a few words, in **sentence case**. Don’t repeat or echo the title’s wording in the opening sentence.
 - `text`: one natural, flowing paragraph, **3 to 4 sentences (~50–85 words)** — who was involved, what changed, and one concrete, memorable detail (an image, consequence, or irony). Land the turning point’s significance and save the sharpest detail for the end.
 - **No bibliography prose:** Since the UI links `sourceUrl`, don’t name-drop modern websites, museums, or papers in the prose unless attribution is genuinely needed (an ancient account or a disputed claim).
@@ -80,7 +84,7 @@ Write `packages/data-pipeline/.work/<QID>/en.draft.json`:
   "writerThinkingLevel": "<exact thinking/reasoning level, e.g. high/medium>",
   "overview": "...",
   "keyMoments": [
-    { "date": "1905", "title": "...", "text": "...", "sourceUrl": "https://..." }
+    { "date": "1905", "at": { "year": 1905 }, "title": "...", "text": "...", "sourceUrl": "https://..." }
   ],
   "interestingFacts": [
     { "text": "...", "isLegend": false, "sourceUrl": "https://..." }

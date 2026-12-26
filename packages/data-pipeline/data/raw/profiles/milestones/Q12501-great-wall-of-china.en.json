@@ -3,12 +3,19 @@
   "keyMoments": [
     {
       "date": "c. 700 BC",
+      "at": {
+        "year": -699,
+        "approximate": true
+      },
       "title": "Rival states raise barriers",
       "text": "Centuries before China had an emperor, states such as Qi and Chu built **separate defenses** to guard their own territory. The ramparts followed the borders of kingdoms that would later be swallowed up by a single empire. Some builders used stone, while others packed earth and gravel between boards, leaving **solid earthen walls** when the frames came away.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
     },
     {
       "date": "After 221 BC",
+      "at": {
+        "year": -220
+      },
       "title": "An empire redraws the frontier",
       "text": "After the Qin conquered its rivals, **Qin Shi Huang** ordered barriers that divided the old states to be torn down. In the north, he called for new walls to link some of the existing defenses against the **Xiongnu**. Much of that work has eroded, so the exact course of the first emperor’s wall can no longer be traced.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
@@ -21,6 +28,9 @@
     },
     {
       "date": "1644",
+      "at": {
+        "year": 1644
+      },
       "title": "An alliance at Shanhai Pass",
       "text": "When rebels under **Li Zicheng** seized Beijing, Ming commander Wu Sangui made common cause with the Manchus and admitted them through the fortified pass at the coast. The Manchu forces went on to take Beijing for the **Qing dynasty**. As the Qing expanded their empire beyond the wall, they stopped building it as a frontier defense.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China"

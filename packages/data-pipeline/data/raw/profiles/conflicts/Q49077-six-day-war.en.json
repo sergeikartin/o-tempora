@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "May 1967",
+      "at": {
+        "year": 1967,
+        "month": 5
+      },
       "title": "Closure of the Straits of Tiran",
       "text": "On 13 May 1967, Soviet officials falsely warned Egypt and Syria that Israel was massing troops on the Syrian border. **Gamal Abdel Nasser** moved Egyptian forces into the Sinai Peninsula, demanded the withdrawal of **United Nations Emergency Force** peacekeepers, and announced the closure of the **Straits of Tiran** to Israeli shipping on 22 May. With U.S. President Lyndon B. Johnson unable to rally an international flotilla to reopen the waterway, Jordan joined Egypt's defense pact and Israel prepared to strike.",
       "sourceUrl": "https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967"
     },
     {
       "date": "5 June 1967",
+      "at": {
+        "year": 1967,
+        "month": 6
+      },
       "title": "Surprise air strike destroys Egyptian air force",
       "text": "At 7:45 a.m., nearly 200 Israeli jets launched **Operation Focus**, flying low over the Mediterranean and Red Sea to slip beneath radar coverage. Using specialized runway-cratering bombs developed with France, they trapped Egyptian planes on the ground and destroyed over 300 aircraft in a single day, securing total air supremacy. Although a **Jordanian radar station at Ajloun** spotted the incoming wave and signaled the code word for war, Egyptian command failures stopped the warning from reaching the airfields.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Six-Day_War"
     },
     {
       "date": "5–8 June 1967",
+      "at": {
+        "year": 1967,
+        "month": 6
+      },
       "title": "Capture of the Sinai and Jerusalem's Old City",
       "text": "Simultaneous ground offensives broke through Egyptian defenses in the Gaza Strip and the Sinai, turning into a rout once **Field Marshal Abdel Hakim Amer** ordered a general retreat without a structured withdrawal plan. Israeli divisions bypassed fleeing columns to block the western mountain passes and reached the Suez Canal. On the eastern front, Jordan entered the war on 5 June, and by 7 June Israeli paratroopers captured the **Old City of Jerusalem** and seized the **West Bank**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Six-Day_War"
     },
     {
       "date": "9–10 June 1967",
+      "at": {
+        "year": 1967,
+        "month": 6
+      },
       "title": "Assault on the Golan Heights",
       "text": "After initially resisting an uphill attack for fear of heavy losses and Soviet intervention, Defense Minister **Moshe Dayan** ordered an offensive into Syria's fortified plateau on 9 June. Israeli brigades fought through mines and bunkers at close quarters to breach the first defensive line by nightfall. The following day, Syrian units withdrew after **Damascus Radio** prematurely broadcast the fall of Quneitra, leaving Israel in control of the **Golan Heights** when a ceasefire took effect.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Six-Day_War"

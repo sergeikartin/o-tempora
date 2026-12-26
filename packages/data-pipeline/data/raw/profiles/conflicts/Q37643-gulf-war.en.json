@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "August 2, 1990",
+      "at": {
+        "year": 1990,
+        "month": 8
+      },
       "title": "Invasion and annexation of Kuwait",
       "text": "Deeply in debt after the Iran–Iraq War and accusing Kuwait of overproducing oil and slant-drilling into its Rumaila field, Iraq sent roughly 100,000 troops across the border. Within hours, Republican Guard units overran Kuwait City while Kuwait's **al-Sabah royal family** fled to Saudi Arabia. Iraq soon declared Kuwait its **nineteenth province**, prompting unanimous UN Security Council condemnation and an economic embargo days later.",
       "sourceUrl": "https://history.state.gov/milestones/1989-1992/gulf-war"
     },
     {
       "date": "January 1991",
+      "at": {
+        "year": 1991,
+        "month": 1
+      },
       "title": "Coalition air campaign opens",
       "text": "After Iraq ignored a UN deadline to withdraw by January 15, 1991, coalition aircraft and warships launched **Operation Desert Storm** against targets in Iraq and occupied Kuwait. Over 42 days, allied forces flew more than 100,000 sorties and dropped 88,500 tonnes of bombs, crippling Iraq's air defenses, communications, and power grid. Live television broadcasts and **cockpit-camera footage** beamed the bombardment straight into homes worldwide, earning the conflict the nickname \"Video Game War.\"",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_War"
     },
     {
       "date": "January–February 1991",
+      "period": {
+        "start": {
+          "year": 1991,
+          "month": 1
+        },
+        "end": {
+          "year": 1991,
+          "month": 2
+        }
+      },
       "title": "Scud strikes test the coalition",
       "text": "Hoping to provoke Israeli retaliation that might fracture Arab support for the coalition, Iraq fired **88 Scud missiles** at Israel, Saudi Arabia, Bahrain, and Qatar. Under intense diplomatic pressure from President George H. W. Bush, Israeli prime minister **Yitzhak Shamir** withheld a military response while allied Patriot batteries deployed to defend Israeli cities. The restraint kept Egypt, Syria, and Saudi Arabia inside the alliance, neutralizing Baghdad's bid to widen the war.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_War"
     },
     {
       "date": "February 24–28, 1991",
+      "at": {
+        "year": 1991,
+        "month": 2
+      },
       "title": "The 100-hour ground offensive",
       "text": "While Marines pushed directly toward Kuwait City, US and British armored corps executed a sweeping **\"left hook\"** through the southern Iraqi desert to trap elite Republican Guard divisions. Coalition tanks overwhelmed dug-in Iraqi armor in battles including 73 Easting and Medina Ridge, while fleeing convoys were bombed along the **Highway of Death**. A ceasefire halted the fighting after 100 hours, restoring Kuwait's independence while leaving Saddam Hussein in Baghdad.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_War"

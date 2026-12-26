@@ -27,12 +27,40 @@ export const PublicUrlSchema = z
   .min(1)
   .refine(isSafePublicHttpUrl, 'Expected a public http(s) URL');
 
-export const KeyMomentSchema = z.strictObject({
-  date: z.string().trim().min(1),
-  title: z.string().trim().min(1),
-  text: z.string().trim().min(1),
-  sourceUrl: PublicUrlSchema.optional(),
+export const YearMonthSchema = z.strictObject({
+  year: z.number().int(),
+  month: z.number().int().min(1).max(12).optional(),
+  approximate: z.literal(true).optional(),
 });
+
+export const KeyMomentPeriodSchema = z
+  .strictObject({
+    start: YearMonthSchema,
+    end: YearMonthSchema,
+  })
+  .refine(
+    ({ start, end }) =>
+      end.year > start.year ||
+      (end.year === start.year &&
+        start.month !== undefined &&
+        end.month !== undefined &&
+        end.month > start.month),
+    'period.end must be strictly after period.start',
+  );
+
+export const KeyMomentSchema = z
+  .strictObject({
+    date: z.string().trim().min(1),
+    title: z.string().trim().min(1),
+    text: z.string().trim().min(1),
+    sourceUrl: PublicUrlSchema.optional(),
+    at: YearMonthSchema.optional(),
+    period: KeyMomentPeriodSchema.optional(),
+  })
+  .refine(
+    (moment) => !(moment.at && moment.period),
+    'Key Moment cannot specify both "at" and "period"',
+  );
 export type KeyMoment = z.infer<typeof KeyMomentSchema>;
 
 export const InterestingFactSchema = z.strictObject({
@@ -143,7 +171,7 @@ export const CheckVerdictSchema = z
   });
 export type CheckVerdict = z.infer<typeof CheckVerdictSchema>;
 
-export const CURRENT_PROMPT_VERSION = 5;
+export const CURRENT_PROMPT_VERSION = 6;
 
 export const ProfileHarnessSchema = z.enum(['codex', 'claude', 'agy']);
 export type ProfileHarness = z.infer<typeof ProfileHarnessSchema>;

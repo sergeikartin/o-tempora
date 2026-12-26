@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1770",
+      "at": {
+        "year": 1770
+      },
       "title": "A chair in Königsberg",
       "text": "After years of lecturing on subjects from physics to logic, Kant became **professor of logic and metaphysics** at the university where he had studied. In his inaugural dissertation he distinguished **what we receive through the senses** from what the intellect contributes. Two years later he wrote to his former student Markus Herz about a problem the dissertation had left open. How do our concepts relate to the things they are supposed to describe?",
       "sourceUrl": "https://en.wikipedia.org/wiki/Immanuel_Kant"
     },
     {
       "date": "1781",
+      "at": {
+        "year": 1781
+      },
       "title": "What the mind brings to experience",
       "text": "In **Critique of Pure Reason**, Kant argued that we encounter things in space and time because those are the forms through which we experience them. He compared the shift in perspective to the **Copernican revolution**. The first readers struggled with a book that ran to more than 800 pages in German, and Kant followed it two years later with a shorter exposition, the Prolegomena.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Immanuel_Kant"
     },
     {
       "date": "1785",
+      "at": {
+        "year": 1785
+      },
       "title": "A rule for everyone",
       "text": "In **Groundwork of the Metaphysics of Morals**, Kant held that moral duties bind us whatever we happen to want. One way to apply his **categorical imperative** is to ask whether you could will that the principle behind your action become a law for everyone. Consider a promise made with no intention of keeping it. If everyone made false promises whenever it suited them, promises would lose the trust that makes the trick work.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Immanuel_Kant"
     },
     {
       "date": "1795",
+      "at": {
+        "year": 1795
+      },
       "title": "Conditions for a lasting peace",
       "text": "Writing about relations between states, Kant proposed a series of rules in **Toward Perpetual Peace**. He called for countries to phase out **standing armies** and to abandon treaties that quietly leave grounds for another war. He opened the essay by recalling a Dutch innkeeper's sign. Under the words of Kant's title was a picture of a graveyard.",
       "sourceUrl": "https://en.wikisource.org/wiki/Perpetual_Peace/First_Section"

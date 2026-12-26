@@ -3,24 +3,55 @@
   "keyMoments": [
     {
       "date": "c. 42–38 BC",
+      "period": {
+        "start": {
+          "year": -41,
+          "approximate": true
+        },
+        "end": {
+          "year": -37,
+          "approximate": true
+        }
+      },
       "title": "Turning to pastoral verse",
       "text": "After Julius Caesar's assassins fell at Philippi in 42 BC, Octavian expropriated northern Italian farmland to pay his veterans. Virgil drew on the Greek poet Theocritus to compose the **Eclogues**, ten hexameter poems long read—dubiously, modern scholars say—as a petition to save his family farm. The collection vividly registers rural upheaval and established **Arcadia** as a lasting literary ideal. Its fourth poem, picturing a child ushering in a **golden age**, was later interpreted by Christians as prophesying Jesus.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Virgil"
     },
     {
       "date": "c. 37–29 BC",
+      "period": {
+        "start": {
+          "year": -36,
+          "approximate": true
+        },
+        "end": {
+          "year": -28,
+          "approximate": true
+        }
+      },
       "title": "Didactic verse on the land",
       "text": "Probably before 37 BC, Virgil entered the circle of **Gaius Maecenas**, Octavian's political adviser, alongside fellow poets **Horace** and Varius Rufus. At his patron's urging, according to tradition, he spent perhaps eight years writing the **Georgics**, four books on crops, trees, livestock, and beekeeping. Its tone wavers between optimism and pessimism, culminating in the myths of Aristaeus and Orpheus's journey to the underworld. Virgil and Maecenas are said to have taken turns reading it to Octavian upon his return from defeating Antony and Cleopatra at Actium.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Virgil"
     },
     {
       "date": "29–19 BC",
+      "period": {
+        "start": {
+          "year": -28
+        },
+        "end": {
+          "year": -18
+        }
+      },
       "title": "Rome's Trojan origin story",
       "text": "Under **Augustus**'s patronage, Virgil devoted his last eleven years to a twelve-book hexameter epic modeled on **Homer**'s Odyssey and Iliad. The **Aeneid** follows the Trojan refugee Aeneas to Italy to establish Rome's lineage, threading prophecies of Roman history throughout—including a shield depicting the Battle of Actium. Yet the hero loses emotional control in the closing duel, killing Turnus despite his pleas for mercy. That moment sharpens an enduring debate over whether the poem celebrates the Augustan regime or subverts it.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Virgil"
     },
     {
       "date": "19 BC",
+      "at": {
+        "year": -18
+      },
       "title": "Saved from the flames",
       "text": "According to tradition, Virgil sailed to Greece in about 19 BC to revise his unfinished manuscript. After meeting Augustus in Athens, he caught a fever near Megara, crossed back to Italy by ship, and died in Apulia on 21 September 19 BC. He wished that the unedited **Aeneid**—still containing metrically incomplete lines—be burned. **Augustus** overruled that dying wish, ordering literary executors **Lucius Varius Rufus and Plotius Tucca** to publish it with as few changes as possible.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Virgil"

@@ -80,6 +80,12 @@ function connectionFromPeer(
     color: peer.color,
     startYear: peer.birthYear,
     endYear: peer.deathYear,
+    ...(peer.person.lifespan.start.approximate && {
+      startApproximate: true as const,
+    }),
+    ...(peer.person.lifespan.end?.approximate && {
+      endApproximate: true as const,
+    }),
     spanLabel: peer.spanLabel,
     relationToLife: 'during',
   };

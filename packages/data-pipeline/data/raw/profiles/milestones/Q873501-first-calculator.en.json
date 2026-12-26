@@ -3,18 +3,32 @@
   "keyMoments": [
     {
       "date": "1642–1645",
+      "period": {
+        "start": {
+          "year": 1642
+        },
+        "end": {
+          "year": 1645
+        }
+      },
       "title": "Prototypes and public debut",
       "text": "Starting at age 18 in 1642, **Blaise Pascal** worked through **50 prototypes** to turn a fragile spring-driven idea into a sturdy desktop instrument. By shrinking heavy **lantern gears** borrowed from turret clocks, he engineered a drive robust enough to withstand an operator's hand without binding. In 1645, he unveiled the finished machine to the public and dedicated it to French chancellor **Pierre Séguier**, pairing its debut with an appeal to keep untrained craftsmen from copying it badly.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pascaline#History"
     },
     {
       "date": "1649",
+      "at": {
+        "year": 1649
+      },
       "title": "Royal monopoly granted",
       "text": "To protect his design from flawed imitations, Pascal won a **royal privilege** from King **Louis XIV** in 1649—an early precursor to the modern patent. The decree gave him exclusive legal authority to design, manufacture, and sell calculating machines across France. Yet that protection carried a quiet cost: by barring independent artisans from experimenting with the mechanism, it helped keep the Pascaline from spreading beyond a small circle of buyers.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pascaline#Intellectual_property"
     },
     {
       "date": "1654",
+      "at": {
+        "year": 1654
+      },
       "title": "Production comes to a halt",
       "text": "Over roughly a decade, Pascal sold around **twenty machines** tailored for accounting, surveying, and science, yet high manufacturing costs and mechanical complexity kept sales limited. Strained relations with guild-bound craftsmen, whom he expected to execute instructions without understanding the underlying theory, further slowed production. By 1654, commercial work stopped altogether as Pascal turned his energy to religion and philosophy, producing the **Lettres provinciales** and the **Pensées**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pascaline#History"

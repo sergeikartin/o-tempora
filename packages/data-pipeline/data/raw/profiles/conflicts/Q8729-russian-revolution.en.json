@@ -3,24 +3,50 @@
   "keyMoments": [
     {
       "date": "March 1917",
+      "at": {
+        "year": 1917,
+        "month": 3
+      },
       "title": "Bread protests topple the tsar",
       "text": "Strikes in Petrograd erupted into citywide upheaval when women workers rallied on **International Women's Day**, pulling over 50,000 workers off the job to demand bread and an end to war. When Tsar **Nicholas II** ordered the capital's garrison to suppress the crowds by force, troops mutinied and refused to fire. Cut off by revolutionaries while trying to return by train, Nicholas abdicated on 15 March, ending more than three centuries of Romanov rule and giving way to a **Provisional Government** alongside rival workers' councils called Soviets.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Russian_Revolution"
     },
     {
       "date": "April–September 1917",
+      "period": {
+        "start": {
+          "year": 1917,
+          "month": 4
+        },
+        "end": {
+          "year": 1917,
+          "month": 9
+        }
+      },
       "title": "Dual power fractures as Bolsheviks surge",
       "text": "For months, Russia lurched under **dual power**: the Provisional Government managed foreign and military affairs while the Petrograd Soviet held sway over workers and soldiers. Returning from Swiss exile in April, **Vladimir Lenin** demanded all power pass to the Soviets and called for peace, land, and bread—promises that resonated as wartime offensives failed. When General **Lavr Kornilov** sent troops toward Petrograd in August, Bolshevik-influenced rail and telegraph workers helped halt the advance, sending party membership soaring from roughly 24,000 in February to 200,000 by September.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Russian_Revolution"
     },
     {
       "date": "November 1917",
+      "at": {
+        "year": 1917,
+        "month": 11
+      },
       "title": "Armed insurrection installs Bolshevik rule",
       "text": "With the Bolsheviks now holding majorities in Petrograd and Moscow, Lenin pressed the party's Central Committee to overthrow Prime Minister Alexander Kerensky's government. The **Revolutionary Military Committee**, chaired by **Leon Trotsky**, organized the Petrograd uprising on 7 November (25 October on Russia's old Julian calendar), seizing key sites and the Winter Palace with remarkably few initial casualties. Rather than sharing power after winning only 25% of the vote in November's **Constituent Assembly** elections, the Bolsheviks dissolved the assembly in January 1918.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Russian_Revolution"
     },
     {
       "date": "1918–1922",
+      "period": {
+        "start": {
+          "year": 1918
+        },
+        "end": {
+          "year": 1922
+        }
+      },
       "title": "World war exit gives way to civil war",
       "text": "In March 1918, the Bolsheviks fulfilled their pledge to leave World War I by signing the **Treaty of Brest-Litovsk** with Germany, relocating the capital from Petrograd to Moscow under threat of German offensives. Almost immediately, Russia slid into the **Russian Civil War**, as Trotsky's Red Army fought loosely allied White forces backed by Britain, France, the United States, and Japan, alongside peasant armies and independence movements. By 1922, the defeated Whites had been driven back and the victorious Bolsheviks founded the **Soviet Union**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Russian_Revolution"

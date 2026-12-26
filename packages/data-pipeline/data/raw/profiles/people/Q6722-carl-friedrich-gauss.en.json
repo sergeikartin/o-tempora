@@ -3,24 +3,37 @@
   "keyMoments": [
     {
       "date": "1796",
+      "at": {
+        "year": 1796
+      },
       "title": "A 17-sided surprise",
       "text": "As a student at Göttingen, Gauss proved that a regular polygon with seventeen sides could be drawn exactly using only a **straightedge and compass**. The breakthrough came from treating the construction as a problem in **algebra**, a way into a question that went back to ancient Greek geometry. It helped persuade him to pursue mathematics over the study of languages.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
     },
     {
       "date": "1801",
+      "at": {
+        "year": 1801
+      },
       "title": "A book that put remainders to work",
       "text": "In **Disquisitiones Arithmeticae**, Gauss brought scattered results about whole numbers into a single system and added proofs of his own. He introduced the **triple-bar sign ≡** for numbers that leave the same remainder when divided by a chosen number. The idea is familiar from the calendar, where the 2nd, 9th, and 16th of a month all fall on the same weekday.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
     },
     {
       "date": "December 1801",
+      "at": {
+        "year": 1801,
+        "month": 12
+      },
       "title": "Finding Ceres again",
       "text": "The astronomer Giuseppe Piazzi had tracked **Ceres** for only a few weeks before it disappeared in the Sun's glare. Gauss worked out a way to turn that short series of observations into an **orbit prediction**, giving observers a patch of sky to search. When Franz Xaver von Zach recovered Ceres near the end of the year, it was within about half a degree of Gauss's prediction.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
     },
     {
       "date": "1828",
+      "at": {
+        "year": 1828
+      },
       "title": "Curvature from the inside",
       "text": "Work on the Hanover survey led Gauss to ask how much you can learn about a surface while staying on it. In his **Theorema Egregium**, he showed that measurements made entirely along a surface are enough to determine its **Gaussian curvature**. That is why a mapmaker can cut a globe into pieces and still cannot press any patch flat without distorting distances.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"

@@ -3,24 +3,58 @@
   "keyMoments": [
     {
       "date": "c. 1200 BC",
+      "at": {
+        "year": -1199,
+        "approximate": true
+      },
       "title": "Trade collapse pushes smiths toward iron",
       "text": "Around 1200 BC, widespread upheavals in the eastern Mediterranean disrupted the **tin trade** required to cast bronze, forcing metalworkers to seek another metal. Recycling old bronze and experimenting with locally abundant iron ore, smiths gradually mastered **carbon steel**—adding small amounts of carbon and hot-working the metal in specialized furnaces. Because iron had to be smelted above 1,250 °C, far hotter than bronze's copper and tin, the shift took sustained trial and error before steel permanently superseded cast bronze.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Age"
     },
     {
       "date": "c. 1000–550 BC",
+      "period": {
+        "start": {
+          "year": -999,
+          "approximate": true
+        },
+        "end": {
+          "year": -549,
+          "approximate": true
+        }
+      },
       "title": "Near Eastern armies and towns adopt iron",
       "text": "By the start of the first millennium BC, smelted iron weapons had rapidly replaced bronze across West Asia and the Mediterranean, backed by dedicated **bloomery smelting** sites such as Tell Hammeh in Jordan around 930 BC. Earlier historians credited a supposed Hittite monopoly for keeping iron secret, but archaeological finds show bronze-age Anatolia had relatively few iron weapons. In the ancient Near East, the era traditionally ends with the rise of the **Achaemenid Empire** around 550 BC, as written historical accounts become common.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Age"
     },
     {
       "date": "c. 800–1 BC",
+      "period": {
+        "start": {
+          "year": -799,
+          "approximate": true
+        },
+        "end": {
+          "year": 0,
+          "approximate": true
+        }
+      },
       "title": "New toolkits reshape Iron Age Europe",
       "text": "Ironworking spread north and west across Europe from around the late eleventh century BC, eventually anchoring Central Europe's **Hallstatt** and **La Tène** cultures. Smiths hammered swords, spears, scythes, saws, and reaping-hooks into shape rather than casting them, while decorating weapons and ornaments with elaborate curvilinear motifs. In much of Central and Western Europe, the prehistoric period ended abruptly in the first century BC with **Roman conquests**, though iron itself remained the dominant metal for centuries afterward.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Age"
     },
     {
       "date": "c. 1000 BC–AD 400",
+      "period": {
+        "start": {
+          "year": -999,
+          "approximate": true
+        },
+        "end": {
+          "year": 400,
+          "approximate": true
+        }
+      },
       "title": "Iron expands across sub-Saharan Africa",
       "text": "Unlike Eurasia, most of sub-Saharan Africa had no universal Bronze Age and transitioned **directly from stone to iron**, with some archaeologists placing the earliest independent smelting in West and Central Africa before 2000 BC. Bloomery furnaces were operating in Nigeria's **Nok culture** by about 550 BC, and possibly centuries earlier. Over the following millennium, iron and copper working spread south and east alongside the **Bantu expansion**, reaching southern Africa around AD 400.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Age"

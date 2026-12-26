@@ -3,24 +3,50 @@
   "keyMoments": [
     {
       "date": "May–July 1787",
+      "period": {
+        "start": {
+          "year": 1787,
+          "month": 5
+        },
+        "end": {
+          "year": 1787,
+          "month": 7
+        }
+      },
       "title": "Secret debates and hard compromises",
       "text": "Delegates assembled in Philadelphia's State House in May 1787, shuttered the windows, and swore secrecy so they could speak freely. Though sent to revise the Articles of Confederation, they soon began designing an entirely new government. Fierce disputes between large and small states yielded a bicameral Congress: population-based seats in the House and equal representation in the Senate. On slavery, delegates agreed to count **three-fifths of enslaved people** for representation and protected the **Atlantic slave trade until 1808**, leaving a deep contradiction baked into the Union.",
       "sourceUrl": "https://www.archives.gov/founding-docs/constitution/how-did-it-happen"
     },
     {
       "date": "September 17, 1787",
+      "at": {
+        "year": 1787,
+        "month": 9
+      },
       "title": "Signing the final parchment",
       "text": "After months of heated debate, a Committee of Style led primarily by **Gouverneur Morris** condensed twenty-three draft articles into seven in less than four days. At the convention's final session, Benjamin Franklin urged unity despite imperfections, warning that America's enemies expected the states to fracture. Thirty-eight delegates signed the parchment—plus one proxy signature for an absent Delaware member, making thirty-nine—while **George Mason, Elbridge Gerry, and Edmund Randolph** refused to endorse a document they deemed dangerously incomplete.",
       "sourceUrl": "https://www.archives.gov/founding-docs/more-perfect-union"
     },
     {
       "date": "1787–1788",
+      "period": {
+        "start": {
+          "year": 1787
+        },
+        "end": {
+          "year": 1788
+        }
+      },
       "title": "Ratification across the states",
       "text": "Anticipating resistance from state legislatures, the framers bypassed them and called for **special ratifying conventions** requiring approval from nine of the thirteen states. **Federalists** pushed for the new charter—including through the eighty-five essays of The Federalist Papers—while **Anti-Federalists** warned it created an overly powerful central government lacking a bill of rights. The contest was narrow in key states like Massachusetts, Virginia, and New York, where Federalists won over doubters by promising future amendments; New Hampshire cast the decisive ninth vote in June 1788.",
       "sourceUrl": "https://www.archives.gov/founding-docs/more-perfect-union"
     },
     {
       "date": "December 15, 1791",
+      "at": {
+        "year": 1791,
+        "month": 12
+      },
       "title": "Adding the Bill of Rights",
       "text": "To honor promises made during ratification and quiet Anti-Federalist fears, **James Madison** spearheaded a slate of amendments in the first federal Congress. Though initially skeptical that a bill of rights was necessary, Madison guided seventeen proposals through the House, which the Senate trimmed to twelve. President George Washington sent them to the states in October 1789, and by December 1791 three-fourths had ratified ten amendments enshrining freedoms of speech, religion, and due process—the **Bill of Rights**.",
       "sourceUrl": "https://www.archives.gov/founding-docs/more-perfect-union"

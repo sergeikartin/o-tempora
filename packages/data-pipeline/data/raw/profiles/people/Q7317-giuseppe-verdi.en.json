@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "1842",
+      "at": {
+        "year": 1842
+      },
       "title": "Breakthrough out of personal ruin",
       "text": "Starting in 1838, Verdi lost both his young children and his wife Margherita, then saw his second opera, the comedy Un giorno di regno, fold after a single night. Persuaded back to composing by La Scala impresario **Bartolomeo Merelli**, he turned to a libretto already rejected by composer Otto Nicolai. Premiered in March 1842, **Nabucco** launched Verdi's career overnight, returning that autumn for an unequalled **57-performance run** at La Scala and reaching stages from Vienna to Paris within three years.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
     },
     {
       "date": "1851–1853",
+      "period": {
+        "start": {
+          "year": 1851
+        },
+        "end": {
+          "year": 1853
+        }
+      },
       "title": "A defining mid-career trilogy",
       "text": "By the early 1850s, financial independence and post-1848 censorship steered Verdi from patriotic spectacle to intimate drama. In 1851, **Rigoletto** broke old conventions after Verdi defended its hunchbacked hero, appeasing officials over a royal murder plot by demoting the king to a duke. **Il trovatore** and **La traviata** followed in 1853 — the former electrifying traditional closed forms with Romantic urgency, the latter bringing sharp contemporary realism onstage. Though La traviata failed at its Venice premiere, revisions soon carried it across Europe alongside its already triumphant predecessors.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
     },
     {
       "date": "1859–1861",
+      "period": {
+        "start": {
+          "year": 1859
+        },
+        "end": {
+          "year": 1861
+        }
+      },
       "title": "Entering the arena of unification",
       "text": "As the Risorgimento surged in 1859, the slogan **Viva VERDI** spread from Naples across Italy as an acronym cheering **Victor Emmanuel II** as future Italian king. Drawn into active politics, Verdi led a provincial delegation to Turin and met unification architect **Camillo Cavour**, who urged him to stand for office. Elected in February 1861 to what became Italy's first national parliament, he accepted on condition he could resign within months — and scarcely attended after Cavour died later that year.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
     },
     {
       "date": "1887–1893",
+      "period": {
+        "start": {
+          "year": 1887
+        },
+        "end": {
+          "year": 1893
+        }
+      },
       "title": "An unexpected final act",
       "text": "Appearing to retire to his estate after the 1874 Requiem, Verdi went more than fifteen years without a new opera following Aida. Reconciled by publisher Giulio Ricordi with former critic **Arrigo Boito**, the aging composer quietly returned to Shakespeare's plays. At La Scala, **Otello** (1887) and **Falstaff** (1893) — his only comedy since the early flop Un giorno di regno — capped his stage career at age 79, drawing hour-long applause in Milan and crowds of well-wishers in Rome that forced him into a station tool-shed.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"

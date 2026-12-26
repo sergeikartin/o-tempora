@@ -18,11 +18,12 @@ import {
   formatYearMonth,
   formatYearRange,
   today,
+  yearMonthToFractionalYear,
 } from '../../../shared/lib/date';
 import {
   entityColor,
   entitySpan,
-  isKeyMomentSpan,
+  keyMomentSpan,
   type TimelineEntity,
 } from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
@@ -43,6 +44,8 @@ export interface ParsedKeyMoment {
   sourceUrl?: string;
   startYear: number | null;
   endYear: number | null;
+  startApproximate?: true;
+  endApproximate?: true;
   ageLabel: string | null;
   isSpan: boolean;
 }
@@ -235,23 +238,23 @@ export function buildProfileEnvironment(
   for (const c of profile.connections) registerConnection(c);
   for (const b of profile.backlinks ?? []) registerConnection(b);
 
-  // Key Moments using build-time structured astronomical years.
+  // Key Moments using structured YearMonth / Period dates from the Profile.
   const keyMoments: ParsedKeyMoment[] = profile.keyMoments.map(
     (moment, index) => {
-      const mStart = moment.startYear ?? null;
-      const mEnd = moment.endYear ?? mStart;
-      const isSpan = isKeyMomentSpan(moment);
+      const span = keyMomentSpan(moment);
+      const mStart = span ? yearMonthToFractionalYear(span.start) : null;
+      const mEnd = span ? yearMonthToFractionalYear(span.end) : null;
+      const isSpan = Boolean(span && !span.isPoint);
       const isDuringLife =
         isPerson &&
-        mStart !== null &&
-        mEnd !== null &&
-        mStart <= endYear &&
-        mEnd >= startYear;
+        span !== null &&
+        span.start.year <= endYear &&
+        span.end.year >= startYear;
       const ageLabel =
-        isDuringLife && mStart !== null && mEnd !== null
+        isDuringLife && span !== null
           ? formatAgeSpan(
-              Math.max(startYear, mStart) - startYear,
-              Math.min(endYear, mEnd) - startYear,
+              Math.max(startYear, span.start.year) - startYear,
+              Math.min(endYear, span.end.year) - startYear,
             )
           : null;
 
@@ -263,6 +266,9 @@ export function buildProfileEnvironment(
         sourceUrl: moment.sourceUrl,
         startYear: mStart,
         endYear: mEnd,
+        ...(span?.start.approximate && { startApproximate: true as const }),
+        ...(isSpan &&
+          span?.end.approximate && { endApproximate: true as const }),
         ageLabel,
         isSpan,
       };
@@ -284,13 +290,13 @@ export function buildProfileEnvironment(
       (!isPerson ||
         km.startYear >= startYear - MAX_PERSON_MOMENT_OVERFLOW_YEARS)
     ) {
-      timelineStartYear = Math.min(timelineStartYear, km.startYear);
+      timelineStartYear = Math.min(timelineStartYear, Math.floor(km.startYear));
     }
     if (
       km.endYear !== null &&
       (!isPerson || km.endYear <= endYear + MAX_PERSON_MOMENT_OVERFLOW_YEARS)
     ) {
-      timelineEndYear = Math.max(timelineEndYear, km.endYear);
+      timelineEndYear = Math.max(timelineEndYear, Math.ceil(km.endYear));
     }
   }
   if (

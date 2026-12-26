@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "October 1955",
+      "at": {
+        "year": 1955,
+        "month": 10
+      },
       "title": "A rival republic",
       "text": "The Geneva settlement that ended the war with France had drawn a **temporary dividing line** across Vietnam. In the south, Prime Minister Ngô Đình Diệm used a rigged referendum to oust former emperor Bảo Đại and proclaim the **Republic of Vietnam**, with himself as president. With Hồ Chí Minh's government already ruling from Hanoi, Vietnam now had rival republics on either side of a line that was meant to be provisional.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"
     },
     {
       "date": "March 1965",
+      "at": {
+        "year": 1965,
+        "month": 3
+      },
       "title": "America enters the ground war",
       "text": "The United States had been supplying South Vietnam with money, arms, and advisers when Lyndon B. Johnson sent **U.S. Marines** to Da Nang. They initially had a limited assignment, defending the air base. The deployment turned into a much larger **ground war** as U.S. forces took on offensive operations and their numbers in Vietnam approached 200,000 by the end of the year.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"
     },
     {
       "date": "January 1968",
+      "at": {
+        "year": 1968,
+        "month": 1
+      },
       "title": "A shock to U.S. confidence",
       "text": "During the Vietnamese Lunar New Year, North Vietnamese troops and the Viet Cong launched the **Tet Offensive**, bringing fighting to cities across South Vietnam. U.S. and South Vietnamese forces regained lost ground, but the offensive exposed how far the war still was from the victory U.S. commanders had suggested was within reach. In March, **Lyndon B. Johnson** announced that he would seek peace talks and would forgo another run for president.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"
     },
     {
       "date": "April 1975",
+      "at": {
+        "year": 1975,
+        "month": 4
+      },
       "title": "Saigon falls",
       "text": "As North Vietnamese forces approached the South's capital, U.S. helicopters evacuated Americans and some South Vietnamese, while many others were left behind. On 30 April, North Vietnamese troops entered the city and reached the **Independence Palace**. South Vietnamese President Dương Văn Minh announced the **surrender over Radio Saigon**, bringing the war to an end.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vietnam_War"

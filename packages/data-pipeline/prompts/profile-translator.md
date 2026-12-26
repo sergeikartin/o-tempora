@@ -15,7 +15,7 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
    - **Watch recurring calque traps:** Recast English *whose* clauses instead of stacking genitive nouns before `которой`/`которого`; never coordinate a gerund (`деепричастие`) with a passive participle (`причастие`); check verb agreement with quantifiers (`больше половины студентов присоединились`); cut tautologies (`при рождении получивший имя …, родился`; `много лет спустя после смерти`) and literal English metaphors.
 3. **Preserve structure and metadata verbatim:**
    - Exact same array lengths for `keyMoments`, `interestingFacts`, and `connections`.
-   - Exact same `sourceUrl` values on every Key Moment and Interesting Fact.
+   - Exact same `sourceUrl` values on every Key Moment and Interesting Fact; omit `at`/`period` on Key Moments (inherited automatically from English at build time).
    - Exact same `isLegend` booleans on every Interesting Fact.
    - Exact same `connections[].qid` values in the exact same order.
    - Copy `qid`, `subjectDates` (from `dates`), and `sourceHash` verbatim from `ru.brief.json`.

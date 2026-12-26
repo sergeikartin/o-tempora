@@ -12,7 +12,7 @@ The Coordinator gives you a `QID` and mode (`check` or `recheck`), plus paths un
 
 1. **Read the cached cited sources directly:** Run `npm run profiles --workspace packages/data-pipeline -- validate <QID> --locale=en --kind=draft` to print the exact `.md` file paths for every `sourceUrl` in `sources` (do **not** read `packages/data-pipeline/.work/sources/index.json`). Read each listed `.md` file once with your native file reader (using `StartLine`/`EndLine` for long files instead of re-reading from line 1), verify every passage against its cited page, and check that dates align with `en.brief.json` (`dates`).
 2. **Run bounded, batched independent web searches** for every **Interesting Fact**, exact quotation, superlative (“first”, “only”, “largest”), contested number, or surprising anecdote — specifically checking whether the claim is a known historical myth, misattribution, or scholarly dispute. Batch them into **1 parallel pass** (typically 6–10 targeted queries total), plus **at most 1 follow-up batch** (≤4–6 queries) strictly to resolve a concrete contradiction or potential blocker surfaced by the first pass. Stop searching once consensus is clear or a blocker is confirmed; never spend extra search turns chasing non-blocking suggestions or re-verifying uncontested facts already confirmed in cached sources. If you need full text of counter-sources, batch them with `fetch-source --qid=<QID> "<url1>" "<url2>"` (requires outbound network access; run outside the sandbox if your shell blocks network); if `fetch-source` reports a `blockedHost` (bot-wall challenge or site-wide HTTP 403), pick another source and include that host in your reply so the Coordinator can add it post-batch.
-3. **Whole-Profile coherence pass:** Check chronology, internal contradictions, dataset date consistency, Connection accuracy (pass all needed QIDs in one call: `npm run profiles --workspace packages/data-pipeline -- find-entity --qid=<QID> <QID1> <QID2> ...` if verifying targets not in `en.brief.json`), and neutral framing on conflicts/disputes.
+3. **Whole-Profile coherence pass:** Check chronology, internal contradictions, dataset date consistency, Key Moment `at`/`period` alignment with `date` (astronomical years: `1 BC = 0`, `44 BC = -43`; `approximate: true` matching circa/uncertain endpoints), Connection accuracy (pass all needed QIDs in one call: `npm run profiles --workspace packages/data-pipeline -- find-entity --qid=<QID> <QID1> <QID2> ...` if verifying targets not in `en.brief.json`), and neutral framing on conflicts/disputes.
 4. **Scoped `recheck` rule:** In `recheck` mode, verify that every prior blocker in `en.check.json` is resolved and thoroughly audit the patched passages plus whole-Profile coherence. **Do not** raise new nitpicks on untouched passages unless you find an indisputable factual error or chronological contradiction.
 
 ## Materiality Standard (Block Only on Real Defects)
@@ -35,11 +35,11 @@ Use `verdict: "escalate"` when a core/essential historical disagreement cannot b
 ## Language Polish (`check` mode only)
 
 If the Profile has **no** material factual defects and the only issues are typos, grammar, awkward or unclear phrasing, or misleading bold placement, fix them directly instead of returning `verdict: "revise"` (no extra agent round):
-1. Write `packages/data-pipeline/.work/<QID>/en.patch.json` containing **only** the polished items, keeping every fact, date, number, name, attribution, hedge, `sourceUrl`, `isLegend`, and `connections[].qid` unchanged (never use `null`):
+1. Write `packages/data-pipeline/.work/<QID>/en.patch.json` containing **only** the polished items, keeping every fact, date, `at`/`period`, number, name, attribution, hedge, `sourceUrl`, `isLegend`, and `connections[].qid` unchanged (never use `null`):
    ```json
    {
      "overview": "Polished text...",
-     "keyMoments": { "1": { "date": "...", "title": "...", "text": "...", "sourceUrl": "..." } },
+     "keyMoments": { "1": { "date": "...", "at": { "year": 1905 }, "title": "...", "text": "...", "sourceUrl": "..." } },
      "interestingFacts": { "0": { "text": "...", "isLegend": false, "sourceUrl": "..." } },
      "connections": { "0": { "qid": "Q9021", "reason": "..." } }
    }

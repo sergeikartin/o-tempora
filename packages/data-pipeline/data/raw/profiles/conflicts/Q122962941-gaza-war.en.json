@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "7 October 2023",
+      "at": {
+        "year": 2023,
+        "month": 10
+      },
       "title": "Hamas launches cross-border attack",
       "text": "During the Jewish holiday of Simchat Torah, Hamas fired between 3,000 and 5,000 rockets from Gaza into Israel while roughly 3,000 militants breached the border fence by land, sea, and air. Attackers struck military posts, kibbutzim, and an outdoor music festival near Re'im, where at least 325 people were killed. In total, **1,195 Israelis and foreign nationals** died and **251 hostages** were carried into Gaza, making it the deadliest single day in Israel's history and prompting an immediate declaration of war.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gaza_war#October_7_attacks"
     },
     {
       "date": "27 October – 1 December 2023",
+      "at": {
+        "year": 2023,
+        "month": 10
+      },
       "title": "Ground invasion and first truce",
       "text": "After nearly three weeks of heavy airstrikes and a tightened siege, Israel deployed more than 100,000 soldiers into northern Gaza on 27 October 2023, fighting urban battles around hospitals and refugee camps. On 24 November, a **Qatari-brokered truce** paused active fighting for seven days, allowing Hamas to release dozens of hostages in exchange for Palestinians held in Israeli prisons. The **first ceasefire** collapsed on 1 December, with both sides blaming the other for failing to extend it.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gaza_war#Initial_invasion_and_first_ceasefire_(October%E2%80%93November_2023)"
     },
     {
       "date": "May – October 2024",
+      "period": {
+        "start": {
+          "year": 2024,
+          "month": 5
+        },
+        "end": {
+          "year": 2024,
+          "month": 10
+        }
+      },
       "title": "Rafah offensive and death of Sinwar",
       "text": "In May 2024, Israeli troops pushed into the southern city of Rafah and seized the Gaza side of the **Rafah Crossing** to Egypt, forcing an estimated 600,000 Palestinians to flee within days. Fighting also intensified around Khan Yunis and northern Gaza, while aid deliveries fell sharply amid security breakdowns and restrictions. On 16 October, Israeli ground forces killed Hamas leader **Yahya Sinwar** during a shootout in Tal as-Sultan, a major turning point that prompted renewed calls from Washington to end the war.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gaza_war#Continued_operations_throughout_Gaza_(October%E2%80%93December_2024)"
     },
     {
       "date": "October 2025",
+      "at": {
+        "year": 2025,
+        "month": 10
+      },
       "title": "Third ceasefire and peace plan",
       "text": "After a second ceasefire in early 2025 broke down in March and Israel launched a renewed offensive toward Gaza City, US President Donald Trump introduced a **20-point peace plan** in late September 2025. Both Israel and Hamas agreed to its first phase, and a **third ceasefire** took effect on 10 October alongside a partial Israeli withdrawal to the contested Yellow Line. The deal freed the remaining 20 living Israeli hostages in exchange for nearly 2,000 Palestinian detainees and prisoners, though sporadic airstrikes and disputes over disarmament continued.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gaza_war#Third_ceasefire_(September_2025_%E2%80%93_present)"

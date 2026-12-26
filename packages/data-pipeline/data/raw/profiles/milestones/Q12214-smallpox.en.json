@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1500s–1700s",
+      "period": {
+        "start": {
+          "year": 1500
+        },
+        "end": {
+          "year": 1709
+        }
+      },
       "title": "Global spread and early inoculation",
       "text": "As European explorers and the transatlantic slave trade crossed the oceans in the 16th century, they carried smallpox to the Americas, triggering catastrophic epidemics among Indigenous populations with no prior immunity. Meanwhile, communities in China began practicing **variolation**—exposing healthy people to material from smallpox sores to induce a milder, protective infection—a method Europe adopted in the first half of the 18th century. Despite these early efforts, the disease still killed an estimated **400,000 Europeans each year** and caused a third of all blindness.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Smallpox"
     },
     {
       "date": "1796",
+      "at": {
+        "year": -1795
+      },
       "title": "Jenner tests cowpox vaccination",
       "text": "English physician **Edward Jenner** investigated country lore that milkmaids who caught mild cowpox seemed immune to smallpox. He inoculated eight-year-old **James Phipps** with matter from a cowpox sore on milkmaid Sarah Nelmes, then repeatedly exposed the boy to the variola virus. When Phipps never fell ill, Jenner proved that cowpox conferred protection, publishing his findings in 1798 and launching the era of **vaccination**.",
       "sourceUrl": "https://www.cdc.gov/smallpox/about/history.html"
     },
     {
       "date": "1967",
+      "at": {
+        "year": -1966
+      },
       "title": "Intensified global eradication campaign",
       "text": "With smallpox still causing an estimated 15 million cases and two million deaths a year, the **World Health Organization** launched an intensified global eradication program. Armed with higher-quality freeze-dried vaccine, the **bifurcated needle**, and rapid house-to-house surveillance and containment, health workers systematically broke chains of transmission. By 1971 the disease was eliminated from South America, followed by **Asia** in 1975.",
       "sourceUrl": "https://www.cdc.gov/smallpox/about/history.html"
     },
     {
       "date": "1977–1980",
+      "period": {
+        "start": {
+          "year": 1977
+        },
+        "end": {
+          "year": 1980
+        }
+      },
       "title": "Last natural case and eradication",
       "text": "In October 1977, hospital cook **Ali Maow Maalin** in Merca, Somalia, contracted variola minor after riding in a vehicle with two infected children, becoming the last person in history to catch smallpox naturally. Following rigorous international verification, the **33rd World Health Assembly** formally declared the world free of smallpox on May 8, 1980. Nearly two centuries after Jenner expressed hope for its annihilation, smallpox became the only **human infectious disease** ever eradicated.",
       "sourceUrl": "https://www.cdc.gov/smallpox/about/history.html"

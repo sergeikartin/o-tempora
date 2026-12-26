@@ -3,18 +3,35 @@
   "keyMoments": [
     {
       "date": "1992",
+      "at": {
+        "year": 1992
+      },
       "title": "A treaty sets the rules",
       "text": "The countries of the European Community signed the **Maastricht Treaty**, setting out how they would move toward a shared currency. Joining meant meeting **economic conditions** on matters such as inflation, government debt and budget deficits. The United Kingdom and Denmark secured exemptions from the move to a single currency, so the treaty set up a monetary union that could go ahead without every member taking part.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Euro"
     },
     {
       "date": "1 January 1999",
+      "at": {
+        "year": 1999,
+        "month": 1
+      },
       "title": "The euro goes on the books",
       "text": "Eleven European Union countries began using a shared currency in **banking and electronic payments**. Conversion rates for their national currencies were **fixed permanently**, with one euro worth exactly 1.95583 German marks. A payment could now be recorded in euros, even though a shopper in Germany would still reach for marks and one in France would still pay in francs.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Euro"
     },
     {
       "date": "January–February 2002",
+      "period": {
+        "start": {
+          "year": 2002,
+          "month": 1
+        },
+        "end": {
+          "year": 2002,
+          "month": 2
+        }
+      },
       "title": "New cash fills the tills",
       "text": "Banks and retailers began receiving stocks of the new money months before **twelve countries** put it into circulation on New Year’s Day. By 3 January, 96 percent of cash machines in the euro area were issuing the new notes. In many of those countries, shoppers could still spend their old cash for a short time, but by March the euro was the **sole legal tender** across the area.",
       "sourceUrl": "https://www.ecb.europa.eu/euro/changeover/2002/html/index.en.html"

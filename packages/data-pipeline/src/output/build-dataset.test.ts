@@ -225,6 +225,7 @@ async function seedRawFixture(root: string): Promise<{
     keyMoments: [
       {
         date: '1843',
+        at: { year: 1843 },
         title: 'Published notes',
         text: 'Published notes on the **Analytical Engine**.',
         sourceUrl: 'https://en.wikipedia.org/wiki/Ada_Example',
@@ -393,7 +394,7 @@ test('buildDataset assembles Marks, Detail buckets, Profiles, backlinks, and sub
     adaRuBuilt.image,
     'https://commons.wikimedia.org/wiki/Special:Redirect/file/Ada.jpg',
   );
-  assert.equal(adaRuBuilt.keyMoments[0]?.startYear, 1843);
+  assert.deepEqual(adaRuBuilt.keyMoments[0]?.at, { year: 1843 });
   assert.equal(adaRuBuilt.interestingFacts[0]?.isLegend, false);
   assert.equal(adaRuBuilt.connections[0]?.name, 'Аналитическая машина');
   assert.equal(adaRuBuilt.backlinks?.[0]?.slug, 'analytical-engine');

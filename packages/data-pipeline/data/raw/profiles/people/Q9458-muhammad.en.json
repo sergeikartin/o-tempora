@@ -3,24 +3,47 @@
   "keyMoments": [
     {
       "date": "c. 610",
+      "at": {
+        "year": 610,
+        "approximate": true
+      },
       "title": "First revelation on Mount Hira",
       "text": "Orphaned by age six and raised by his uncle **Abu Talib**, Muhammad worked the Syrian caravan routes before marrying his wealthy employer, **Khadija**, around 595. According to Islamic tradition, around his fortieth year he retreated alone to the **Cave of Hira** outside **Mecca** and encountered the angel **Gabriel**, who commanded him to recite words that became the opening revelations of the **Quran**. Shaken and uncertain, he hurried down the mountainside to Khadija, who wrapped him in a cloak, became his first believer, and backed him even after his public preaching against idols and for the poor turned Mecca's ruling **Quraysh** merchants against him.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad"
     },
     {
       "date": "622",
+      "at": {
+        "year": 622
+      },
       "title": "The Hijra to Medina",
       "text": "After thirteen years of mounting opposition in Mecca—and the deaths in 619 of both Khadija and Abu Talib—Muhammad accepted an offer to arbitrate between feuding tribes in the oasis of **Yathrib**, soon known as **Medina**. Slipping away from a reported **Quraysh** assassination plot with his companion **Abu Bakr**, he arrived in Medina in September 622, completing a migration so foundational that the **Islamic calendar** still counts that year as Year 1. There he raised the first mosque on simple tree-trunk pillars and issued the **Constitution of Medina**, a pact binding Muslim emigrants, local converts, and Jewish clans into a shared defense community.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad"
     },
     {
       "date": "624–628",
+      "period": {
+        "start": {
+          "year": 624
+        },
+        "end": {
+          "year": 628
+        }
+      },
       "title": "War with Mecca and the truce at Hudaybiyya",
       "text": "Open conflict with Mecca turned decisive in 624 at the **Battle of Badr**, where Muhammad's force of roughly 300 men seized the wells and defeated a Meccan army more than three times its size, killing prominent **Quraysh** leaders. After a bruising setback at **Uhud** in 625, he stalled a 10,000-strong Meccan coalition in 627 by digging a deep ditch across Medina's open cavalry approaches—a fortification tactic unfamiliar in Arabia, credited to **Salman the Persian**, that gave the **Battle of the Trench** its name. The following year, rather than attacking Mecca, Muhammad marched in pilgrim attire and declared he had come to worship rather than fight, negotiating the **Treaty of Hudaybiyya**: seemingly one-sided concessions in exchange for a ten-year truce that freed him to win allies across the peninsula.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad"
     },
     {
       "date": "629–632",
+      "period": {
+        "start": {
+          "year": 629
+        },
+        "end": {
+          "year": 632
+        }
+      },
       "title": "Return to Mecca and final years",
       "text": "When a Meccan-allied clan raided a tribe aligned with Medina, Muhammad declared the truce broken and marched on **Mecca** in late 629 or early 630 with an army of 10,000 men. The city surrendered with minimal bloodshed; Muhammad issued a general amnesty for nearly all his former enemies and cleared the **Kaaba** of its pre-Islamic idols, rededicating the shrine to monotheistic worship. He led a final **Farewell Pilgrimage** back to Mecca before dying in Medina on **8 June 632**, leaving most of Arabia united under Islam—and a dispute over whether **Abu Bakr** or his cousin **Ali** should lead next that laid the roots of the **Sunni–Shia** divide.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad"

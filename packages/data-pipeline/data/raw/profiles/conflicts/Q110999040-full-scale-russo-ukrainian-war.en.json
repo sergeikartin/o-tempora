@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "24 February 2022",
+      "at": {
+        "year": 2022,
+        "month": 2
+      },
       "title": "Russia widens the war",
       "text": "Russian president Vladimir Putin announced a military operation before dawn. Within minutes, **Russian forces invaded Ukraine** from several directions as missiles struck across the country. Ukrainian president Volodymyr Zelenskyy declared **martial law** and ordered a general mobilisation that evening. A war previously concentrated in the east had reached the capital and cities across the country in a single day.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
     },
     {
       "date": "April 2022",
+      "at": {
+        "year": 2022,
+        "month": 4
+      },
       "title": "Kyiv holds",
       "text": "Ukraine’s defenders stopped Russian forces outside the capital, and Russia **withdrew from northern Ukraine** by early April. Its troops shifted their focus to the Donbas in the east, leaving the Ukrainian government in control of Kyiv. When Ukrainian troops reentered **Bucha**, a town just outside the capital, they uncovered evidence of killings that had taken place during the occupation.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
     },
     {
       "date": "May 2022",
+      "at": {
+        "year": 2022,
+        "month": 5
+      },
       "title": "The fall of Mariupol",
       "text": "After weeks of siege, some of the last civilians and Ukrainian defenders in the port city took refuge in the **Azovstal steelworks**. The United Nations helped arrange civilian evacuations from the plant. In mid-May, Ukrainian troops began to leave the works and pass into Russian custody, bringing the siege to an end and giving Russia and its allies **full control of Mariupol**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
     },
     {
       "date": "11 November 2022",
+      "at": {
+        "year": 2022,
+        "month": 11
+      },
       "title": "Ukraine retakes Kherson",
       "text": "Ukrainian troops entered the southern city after Russian forces withdrew to the opposite bank of the **Dnipro River**. Only weeks earlier, Moscow had announced the annexation of Kherson and three other Ukrainian regions, a move condemned by the United Nations. Russia’s withdrawal meant it had **lost its foothold on the river’s western bank** even as it claimed the region as its own.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"

@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1882–1883",
+      "period": {
+        "start": {
+          "year": 1882
+        },
+        "end": {
+          "year": 1883
+        }
+      },
       "title": "From neo-Gothic draft to Gaudí's vision",
       "text": "Inspired by bookseller José María Bocabella to build an expiatory temple funded by donations, Bishop Urquinaona laid the cornerstone on 19 March 1882 to a conventional neo-Gothic design by **Francisco de Paula del Villar**. After technical disputes over material costs led Villar to resign the following year, **Antoni Gaudí** took over in 1883 and scrapped the standard plan. From 1914 he worked exclusively on the temple, though when he died in 1926 only **one bell tower**—dedicated to Saint Barnabas—stood complete.",
       "sourceUrl": "https://sagradafamilia.org/en/history-of-the-temple"
     },
     {
       "date": "1936",
+      "at": {
+        "year": 1936
+      },
       "title": "Fire and war shatter the workshop",
       "text": "During the **Spanish Civil War** in July 1936, anarchists from the Iberian Anarchist Federation set fire to the crypt and broke into the church's workshop. The attack burned Gaudí's plans and photographs and smashed his **plaster models**, leaving future builders without much of the original blueprint. When **Francesc de Paula Quintana** took over site management in 1939, construction could continue only by piecing together salvaged fragments alongside published plans and photographs.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
     },
     {
       "date": "2010",
+      "at": {
+        "year": 2010
+      },
       "title": "Consecrated as a working basilica",
       "text": "After the main nave was covered and an organ installed in mid-2010, the still-unfinished building could finally host regular liturgies. On 7 November 2010, **Pope Benedict XVI** consecrated the church and designated it a **minor basilica** in front of a congregation of **6,500 people** inside. Another 50,000 followed the Mass outside, where more than 100 bishops and 300 priests distributed Holy Communion.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
     },
     {
       "date": "2026",
+      "at": {
+        "year": 2026
+      },
       "title": "Crowned as the world's tallest church",
       "text": "On 20 February 2026, workers placed the upper arm of the giant cross atop the central **Tower of Jesus Christ**, completing its exterior at **172.5 metres**. The milestone secured its lead over Ulm Minster, which it had already passed the previous October, making the Sagrada Família the **tallest church in the world**. On 10 June 2026, coinciding with the centenary of Gaudí's death, Pope Leo XIV blessed and inaugurated the newly illuminated tower.",
       "sourceUrl": "https://sagradafamilia.org/en/history-of-the-temple"

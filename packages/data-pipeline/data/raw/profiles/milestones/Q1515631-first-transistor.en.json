@@ -3,18 +3,34 @@
   "keyMoments": [
     {
       "date": "1945–1946",
+      "period": {
+        "start": {
+          "year": 1945
+        },
+        "end": {
+          "year": 1946
+        }
+      },
       "title": "Surface states stall the first design",
       "text": "After returning to Bell Labs in early 1945, **William Shockley** organized a solid-state physics group to seek semiconductor replacements for vacuum tubes and electromechanical switches in the telephone network. In April 1945 he conceived a field-effect amplifier using wartime germanium and silicon technology, but the device failed to work. A year later, theoretical physicist **John Bardeen** proposed that electrons trapped on the semiconductor surface were blocking electric fields from penetrating inside, prompting him and **Walter Brattain** to investigate those surface states.",
       "sourceUrl": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
     },
     {
       "date": "December 16, 1947",
+      "at": {
+        "year": 1947,
+        "month": 12
+      },
       "title": "Two gold contacts amplify current",
       "text": "Their surface research culminated in the first working semiconductor amplifier when **Bardeen** and **Brattain** built a makeshift device on a small block of high-purity **germanium**. Brattain attached a strip of gold foil over the tip of a plastic triangle and carefully sliced through the foil at the point to create two electrically isolated contacts pressed against the crystal by a spring. A small signal on one contact modulated the current flowing through the other, achieving **amplification up to 100 times**.",
       "sourceUrl": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
     },
     {
       "date": "December 23, 1947",
+      "at": {
+        "year": 1947,
+        "month": 12
+      },
       "title": "Lab demonstration and public debut",
       "text": "One week after the breakthrough, the inventors demonstrated their amplifier to Bell Labs officials, a moment Shockley called \"a magnificent Christmas present.\" Electrical engineer **John Pierce** later coined the name **\"transistor,\"** and Bell Labs publicly unveiled the device at a New York press conference on June 30, 1948, with a spokesman saying it might have \"far-reaching significance in electronics and electrical communication.\" Despite its fragile mechanical design, thousands were soon produced inside a metal cartridge as the Bell Labs **Type A** transistor.",
       "sourceUrl": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"

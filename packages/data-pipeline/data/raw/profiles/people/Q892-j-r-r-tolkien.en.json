@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1916–1917",
+      "period": {
+        "start": {
+          "year": 1916
+        },
+        "end": {
+          "year": 1917
+        }
+      },
       "title": "An early story of Middle-earth",
       "text": "Tolkien served as a British army signals officer at the **Battle of the Somme** until trench fever sent him back to England. During his recovery in Staffordshire, he began writing about a hidden city of Elves that falls to an enemy army. **The Fall of Gondolin** became the first of his Book of Lost Tales, an early attempt to set down the legends behind his invented world.",
       "sourceUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
     },
     {
       "date": "1936",
+      "at": {
+        "year": 1936
+      },
       "title": "A defense of the monsters",
       "text": "Scholars had often mined the Old English poem Beowulf for historical evidence and regarded its monsters as a distraction. In his lecture **Beowulf: The Monsters and the Critics**, Tolkien argued that the poem needed those creatures to tell its story about human courage and mortality. The lecture helped change how scholars read the poem by putting **its art as poetry** at the center of the discussion.",
       "sourceUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
     },
     {
       "date": "1937",
+      "at": {
+        "year": 1937
+      },
       "title": "Bilbo finds his readers",
       "text": "Susan Dagnall, who worked for a London publisher, persuaded Tolkien to submit a story he had written for his children. **The Hobbit** reached readers with maps and illustrations drawn by the author himself in its early editions. Children and adults took to Bilbo Baggins’s adventure, and the publishers’ request for **a sequel** gave Tolkien a reason to return to Middle-earth.",
       "sourceUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
     },
     {
       "date": "1954–1955",
+      "period": {
+        "start": {
+          "year": 1954
+        },
+        "end": {
+          "year": 1955
+        }
+      },
       "title": "A larger Middle-earth",
       "text": "The requested follow-up grew into a darker novel that drew on legends Tolkien had been writing for years. More than a decade of work produced **The Lord of the Rings**, published in three volumes with maps and appendices tracing the world beyond the main story. Readers could even see **the One Ring’s inscription** in Tolkien’s own calligraphy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"

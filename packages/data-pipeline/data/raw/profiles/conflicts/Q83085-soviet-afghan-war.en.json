@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "December 1979",
+      "at": {
+        "year": 1979,
+        "month": 12
+      },
       "title": "Invasion and palace coup",
       "text": "On 25 December 1979, the **Soviet 40th Army** crossed into Afghanistan after months of turmoil inside the ruling People's Democratic Party of Afghanistan. Two days later, Soviet special forces disguised in Afghan uniforms launched **Operation Storm-333**, seizing key buildings in Kabul and storming the **Tajbeg Palace**. Afghan leader Hafizullah Amin was killed in the assault, and Moscow installed rival faction leader Babrak Karmal as head of government, declaring it was fulfilling a 1978 friendship treaty.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
     },
     {
       "date": "1980–1985",
+      "period": {
+        "start": {
+          "year": 1980
+        },
+        "end": {
+          "year": 1985
+        }
+      },
       "title": "Guerrilla stalemate in the mountains",
       "text": "Moscow expected to stabilize the country and withdraw within a year, but its presence united fractured Afghan groups against foreign occupation. Soviet forces controlled the cities and main roads while the **mujahideen** operated across roughly 80 percent of the mountainous countryside, supplied through **Pakistan** with billions of dollars in covert aid. By the mid-1980s, Soviet troop strength peaked at around 115,000, yet nine major offensives into the **Panjshir Valley** failed to break the insurgency.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
     },
     {
       "date": "April 1988",
+      "at": {
+        "year": 1988,
+        "month": 4
+      },
       "title": "The Geneva Accords",
       "text": "After years of United Nations–brokered talks, Afghanistan and Pakistan signed the **Geneva Accords** on 14 April 1988, with the United States and the Soviet Union acting as guarantors. The agreements committed both neighbors to non-interference, outlined plans for the voluntary return of refugees, and set a fixed **nine-month timetable** for a full Soviet pullout. Because the **mujahideen** were excluded from the negotiations and rejected the terms, the settlement ended Soviet occupation without ending Afghanistan's war.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Geneva_Accords_(1988)"
     },
     {
       "date": "February 1989",
+      "at": {
+        "year": 1989,
+        "month": 2
+      },
       "title": "Final Soviet withdrawal",
       "text": "The pullout proceeded in two stages, starting in May 1988 and temporarily pausing in November amid attacks on retreating columns. On 15 February 1989, the last Soviet military column crossed the border back into the **Uzbek SSR**, ending the nine-year intervention. Officially, Moscow recorded **14,453 military deaths**, though later Russian General Staff reports placed 40th Army fatalities above 26,000. Left fighting alone, **Mohammad Najibullah's** government survived until the Soviet Union collapsed and stopped sending aid in 1992.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"

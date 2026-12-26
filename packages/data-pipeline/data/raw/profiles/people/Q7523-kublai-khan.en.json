@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1260–1264",
+      "period": {
+        "start": {
+          "year": 1260
+        },
+        "end": {
+          "year": 1264
+        }
+      },
       "title": "Two brothers claim the throne",
       "text": "When Möngke Khan died on campaign, rival assemblies proclaimed Kublai and his younger brother **Ariq Böke** Great Khan. Kublai drew support from northern China, while Ariq Böke was backed by many Mongol princes and officials around Karakorum, the old imperial capital. Ariq Böke surrendered at **Shangdu** in 1264, but the western khans stayed away when the victor called a new council.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Kublai_Khan"
     },
     {
       "date": "1271",
+      "at": {
+        "year": 1271
+      },
       "title": "A dynasty takes shape",
       "text": "Kublai proclaimed the **Great Yuan**, giving Mongol rule in China a dynastic name and claiming the mantle of earlier Chinese emperors. He drew on Chinese advisers and institutions to govern, with the central administration based at **Dadu**, the city he built at what is now Beijing. The new name asserted a right to rule all China even though the Southern Song still held much of the south.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Kublai_Khan"
     },
     {
       "date": "1279",
+      "at": {
+        "year": 1279
+      },
       "title": "The Southern Song falls",
       "text": "The surrender of the young **Emperor Gong** in 1276 left Song loyalists fighting on under two other boy emperors in succession. Three years later, Yuan forces defeated the last Song fleet at **Yamen**, off the southern coast. The defeat extinguished the last Southern Song court and brought northern and southern China under Kublai's dynasty.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Kublai_Khan"
     },
     {
       "date": "1281",
+      "at": {
+        "year": 1281
+      },
       "title": "A second invasion fails",
       "text": "Seven years after his first attempt to conquer Japan, Kublai sent fleets from **Korea and southern China** toward Kyushu. Japanese coastal defenses and attacks frustrated the forces that reached Hakata Bay, while a typhoon devastated the ships from southern China. Neither expedition put Japan under Yuan rule, and wrecks linked to the second invasion still lie off **Takashima Island**.",
       "sourceUrl": "https://www.nippon.com/en/articles/-/13795/"

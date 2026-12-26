@@ -3,24 +3,43 @@
   "keyMoments": [
     {
       "date": "1985–1998",
+      "period": {
+        "start": {
+          "year": 1985
+        },
+        "end": {
+          "year": 1998
+        }
+      },
       "title": "Missionary years in Peru",
       "text": "Robert Francis Prevost arrived in Chulucanas in 1985, focusing initially on disaster relief after **El Niño rainstorms**. Returning in 1988 after earning his canon law doctorate, he spent a decade leading the Augustinian seminary in **Trujillo**, ministering to outskirts parishes and recruiting local friars. Amid political violence and corruption under President **Alberto Fujimori**, he defended local communities against both army abuses and Shining Path guerrillas. That decade turned a Chicago math graduate into a fluent Spanish speaker with lasting Latin American roots.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
     },
     {
       "date": "2023",
+      "at": {
+        "year": 2023
+      },
       "title": "Vetting the world's bishops",
       "text": "Although early friction with Cardinal Jorge Bergoglio in Buenos Aires in 2004 once led Prevost to doubt he would ever lead a diocese, the two reconciled and he went on to serve in Peru's Diocese of Chiclayo. In January 2023, **Pope Francis** summoned him to Rome as prefect of the **Dicastery for Bishops**, despite Prevost's preference to stay in Peru. Elevated to **cardinal** that September, he evaluated episcopal candidates worldwide—turning a low-profile missionary into a serious papal contender.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
     },
     {
       "date": "May 2025",
+      "at": {
+        "year": 2025,
+        "month": 5
+      },
       "title": "A dark-horse conclave victory",
       "text": "Having texted a friend, \"I'm an American, I can't be elected,\" Prevost won the papacy on May 8, 2025, on the fourth ballot. Wearing the traditional stole and mozzetta Francis had skipped, he addressed up to 150,000 people from St. Peter's loggia in Italian and greeted his former Peruvian diocese in Spanish. The **first US-born pontiff** and first from the **Order of Saint Augustine** took the name Leo XIV after **Leo XIII**, signaling a focus on social justice and artificial intelligence.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
     },
     {
       "date": "July 2026",
+      "at": {
+        "year": 2026,
+        "month": 7
+      },
       "title": "Break with traditionalist bishops",
       "text": "Defying two papal appeals, the **Society of Saint Pius X** consecrated four new prelates in Écône, Switzerland, on July 1, 2026, without Rome's mandate. Echoing Archbishop Marcel Lefebvre's 1988 rupture, the Vatican declared both consecrating bishops and the four new prelates under **automatic excommunication** the next day. A doctrinal declaration published in December with Leo's approval confirmed that ruling and stated SSPX priests lacked the usual faculties to hear confessions or assist at marriages validly. Without full records, officials estimated 300,000 to 600,000 followers—not all formally adherent—in what historians called the church's **largest schism since at least 1870**.",
       "sourceUrl": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/01/261201d.html"

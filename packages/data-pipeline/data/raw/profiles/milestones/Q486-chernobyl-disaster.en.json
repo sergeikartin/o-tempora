@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "26 April 1986",
+      "at": {
+        "year": 1986,
+        "month": 4
+      },
       "title": "Reactor 4 explodes during a late-night safety test",
       "text": "Delayed by grid demand until the night shift, engineers ran a turbine coast-down experiment after Unit 4's output plunged to 30 megawatts—far below the planned 700—and was coaxed back to 200 with most control rods withdrawn. At 1:23 a.m., pressing the **AZ-5 emergency shutdown button** sent graphite-tipped rods into the core, displacing neutron-absorbing water and triggering a runaway power surge. Two explosions tore loose the **1,000-tonne cover plate**, killed **two plant workers**, and hurled incandescent fuel and graphite across neighboring roofs.",
       "sourceUrl": "https://world-nuclear.org/information-library/appendices/chernobyl-accident-appendix-1-sequence-of-events"
     },
     {
       "date": "27–28 April 1986",
+      "at": {
+        "year": 1986,
+        "month": 4
+      },
       "title": "Pripyat evacuates and Sweden breaks the silence",
       "text": "For more than a day, Soviet officials stayed silent while nearby townspeople went about an ordinary weekend beside the smoking station. Roughly 36 hours after the blast, authorities bused out nearly 50,000 residents of **Pripyat**, assuring families they would return in three days; the city was never resettled. On 28 April, drifting fallout tripped alarms at Sweden's **Forsmark Nuclear Power Plant**, over 1,000 kilometers away. Pressed by Swedish diplomats, Soviet television finally aired a terse **20-second acknowledgment** that evening.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Chernobyl_disaster"
     },
     {
       "date": "May–November 1986",
+      "period": {
+        "start": {
+          "year": 1986,
+          "month": 5
+        },
+        "end": {
+          "year": 1986,
+          "month": 11
+        }
+      },
       "title": "Containment crews entomb the wrecked reactor",
       "text": "After helicopter crews dropped some 5,000 tonnes of boron, lead, sand, clay, and dolomite to curb the initial plume, hundreds of thousands of Soviet recovery workers—known as **liquidators**—cleared debris and sealed off a 30-kilometer exclusion zone. Within seven months, builders working in intense radiation fields encased the shattered reactor in a makeshift steel-and-concrete shelter dubbed the **sarcophagus**. The emergency response carried a steep immediate toll: **28 firefighters and plant staff** died of acute radiation syndrome by late July.",
       "sourceUrl": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident"
     },
     {
       "date": "November 2016",
+      "at": {
+        "year": 2016,
+        "month": 11
+      },
       "title": "Giant steel arch covers the crumbling shelter",
       "text": "Intended to last only 20 to 30 years, the decaying 1986 shelter threatened to collapse and expose roughly 200 tonnes of radioactive debris still inside. Backed by 45 donor countries, engineers built the 36,000-tonne **New Safe Confinement** away from the ruins and slid the 110-meter-tall arch over Unit 4 on rails. Designed to protect the site for **100 years** and enable remote dismantling, the world's largest movable land-based structure suffered a six-meter roof breach in a **February 2025 drone strike**, forcing renewed international repairs.",
       "sourceUrl": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident"

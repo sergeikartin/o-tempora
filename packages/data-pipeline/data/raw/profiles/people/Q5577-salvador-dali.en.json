@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1929",
+      "at": {
+        "year": 1929
+      },
       "title": "Joining the Surrealists",
       "text": "Co-writing the silent short **Un Chien Andalou** with filmmaker **Luis Buñuel**, the young Catalan painter jolted avant-garde audiences with an opening scene of a razor slashing an eyeball. Later that year his first Paris solo exhibition won praise from **André Breton**, bringing him officially into the Surrealist circle. That August he also met Gala, then married to poet Paul Éluard, who became his lifelong muse and business manager—fueling a rupture that saw his father throw him out of the family home that December.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
     },
     {
       "date": "1931",
+      "at": {
+        "year": 1931
+      },
       "title": "Melting watches on canvas",
       "text": "Applying his **paranoiac-critical method** of deliberately inducing hallucinations, the painter turned dream logic into razor-sharp realism in **The Persistence of Memory**. Against Catalonia's Cap de Creus coast, three limp timepieces drape across the scene—one over a distorted self-portrait—while a solid, ant-swarmed orange watch rests face-down on a block. After a 1931 Paris debut, dealer Julien Levy bought the painting for $250 and exhibited it in New York in 1932. Donated to the **Museum of Modern Art** in 1934, it became Surrealism's signature icon.",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory"
     },
     {
       "date": "1939",
+      "at": {
+        "year": 1939
+      },
       "title": "Expelled from Surrealism",
       "text": "Political friction had simmered since 1934, when the artist refused to denounce fascism and narrowly survived a trial before André Breton's leftist circle. Staying noncommittal during the **Spanish Civil War**—even after Nationalist forces executed his close friend Federico García Lorca—he praised Catholicism and the Falange upon **Francisco Franco**'s victory, prompting Luis Buñuel to sever ties. Breton banished him that May and later coined the derisive anagram **Avida Dollars** for his appetite for fame and fortune.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
     },
     {
       "date": "1948–1954",
+      "period": {
+        "start": {
+          "year": 1948
+        },
+        "end": {
+          "year": 1954
+        }
+      },
       "title": "Homecoming and nuclear mysticism",
       "text": "After eight years of commercial success in the United States, the painter resettled in Port Lligat and publicly embraced the **Catholic faith** alongside Francisco Franco's regime. That political allegiance outraged anti-Franco peers—Pablo Picasso refused ever to mention his name again—even as his studio output took a sharp turn. Blending classicism, Christian iconography, and atomic physics, he forged **Nuclear Mysticism** in works such as **Christ of Saint John of the Cross** and The Disintegration of the Persistence of Memory.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"

@@ -3,24 +3,43 @@
   "keyMoments": [
     {
       "date": "27 May 1703",
+      "at": {
+        "year": 1703,
+        "month": 5
+      },
       "title": "A fort on Hare Island",
       "text": "Russian forces had just captured the Swedish stronghold of Nyenskans when Peter the Great picked a different site farther down the Neva. During the **Great Northern War**, he began the **Peter and Paul Fortress** on an island a few kilometres from the Gulf of Finland. The city dates its founding from the day work began on that island outpost.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg"
     },
     {
       "date": "1712",
+      "at": {
+        "year": 1712
+      },
       "title": "The court moves to the Baltic",
       "text": "Less than a decade after founding the city, Peter transferred the **seat of government** from Moscow to the banks of the Neva. The court took up residence in a port still taking shape, where architects were drawing up plans for whole districts. The move came nine years before the **Treaty of Nystad** ended the war with Sweden.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg"
     },
     {
       "date": "7 November 1917",
+      "at": {
+        "year": 1917,
+        "month": 11
+      },
       "title": "The Winter Palace falls",
       "text": "The building that had housed Russia's emperors was now the seat of the **Provisional Government**, which had taken office after the monarchy fell. Bolshevik forces took the palace and overthrew that government. The uprising became known as the **October Revolution** because it took place on 25 October under the calendar Russia still used at the time.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg"
     },
     {
       "date": "1941–1944",
+      "period": {
+        "start": {
+          "year": 1941
+        },
+        "end": {
+          "year": 1944
+        }
+      },
       "title": "A city under siege",
       "text": "German forces besieged **Leningrad** in September 1941, cutting the city off from its normal food supplies. Civilians died in vast numbers during the 872-day blockade, most of them from starvation. The city looked to nearby Lake Ladoga for supplies, and in winter the **Road of Life** ran across its frozen surface.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg"

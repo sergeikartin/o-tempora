@@ -34,6 +34,7 @@ import {
   resolveDraftSourcePaths,
 } from './sources.ts';
 import { workFile } from './store.ts';
+import { validateDraft } from './validate.ts';
 import { computeLocalePromptHash, createProfileWorkspace } from './workflow.ts';
 
 const EINSTEIN: ProfileSubject = {
@@ -1921,4 +1922,108 @@ test('workspace.validateCommitted validates committed profiles and catches defec
   );
   assert.ok(badRes.issues.some((i) => i.includes('Q999999')));
   assert.ok(badRes.issues.some((i) => i.includes('subjectDates')));
+});
+
+test('validateDraft enforces structured at/period Key Moment rules and catches BCE off-by-one errors', () => {
+  const subjectByQid = new Map(SUBJECTS.map((s) => [s.qid, s]));
+  const baseDraft = sampleEnDraft();
+
+  // Valid at + period passes
+  const ok = validateDraft(
+    {
+      ...baseDraft,
+      keyMoments: [
+        {
+          ...baseDraft.keyMoments[0],
+          at: { year: 1905, month: 6 },
+        },
+        {
+          ...baseDraft.keyMoments[1],
+          period: {
+            start: { year: 1915, approximate: true },
+            end: { year: 1919 },
+          },
+        },
+      ],
+    },
+    { locale: 'en', subject: EINSTEIN, subjectByQid },
+  );
+  assert.equal(ok.ok, true, ok.issues.join('; '));
+
+  // Mutually exclusive at and period fails schema
+  const both = validateDraft(
+    {
+      ...baseDraft,
+      keyMoments: [
+        {
+          ...baseDraft.keyMoments[0],
+          at: { year: 1905 },
+          period: { start: { year: 1905 }, end: { year: 1906 } },
+        },
+      ],
+    },
+    { locale: 'en', subject: EINSTEIN, subjectByQid },
+  );
+  assert.equal(both.ok, false);
+  assert.ok(both.issues.some((i) => i.includes('both "at" and "period"')));
+
+  // BCE off-by-one error (44 BC written as -44 instead of -43) is caught
+  const bceOffByOne = validateDraft(
+    {
+      ...baseDraft,
+      keyMoments: [
+        {
+          ...baseDraft.keyMoments[0],
+          date: '15 March 44 BC',
+          at: { year: -44, month: 3 },
+        },
+      ],
+    },
+    { locale: 'en', subject: EINSTEIN, subjectByQid },
+  );
+  assert.equal(bceOffByOne.ok, false);
+  assert.ok(
+    bceOffByOne.issues.some((i) =>
+      i.includes('astronomical year for 44 BC is -43'),
+    ),
+  );
+
+  // Russian drafts must omit at/period (inherited authoritatively from English)
+  const en = sampleStoredEn();
+  const ruWithAt = validateDraft(
+    {
+      qid: 'Q937',
+      subjectDates: '1879–1955',
+      sourceHash: computeEnglishSourceHash(en),
+      overview: 'Альберт Эйнштейн изменил **современную физику**.',
+      keyMoments: [
+        {
+          date: '1905',
+          at: { year: 1905 },
+          title: 'Год чудес',
+          text: 'Он опубликовал **специальную теорию относительности** в Берне.',
+          sourceUrl: en.keyMoments[0]?.sourceUrl,
+        },
+        {
+          date: '1915–1919',
+          title: 'Подтверждение затмением',
+          text: 'Общая теория прошла проверку во время **затмения 1919 года**.',
+          sourceUrl: en.keyMoments[1]?.sourceUrl,
+        },
+      ],
+      interestingFacts: [
+        {
+          text: 'В **1930** году он запатентовал холодильник с Лео Силардом.',
+          isLegend: false,
+          sourceUrl: en.interestingFacts[0]?.sourceUrl,
+        },
+      ],
+      connections: [
+        { qid: 'Q9021', reason: 'Планк убедил Эйнштейна переехать в Берлин.' },
+      ],
+    },
+    { locale: 'ru', subject: EINSTEIN, subjectByQid, englishProfile: en },
+  );
+  assert.equal(ruWithAt.ok, false);
+  assert.ok(ruWithAt.issues.some((i) => i.includes('omit "at"/"period"')));
 });

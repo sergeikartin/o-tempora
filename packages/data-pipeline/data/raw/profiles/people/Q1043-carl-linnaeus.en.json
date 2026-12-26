@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1732",
+      "at": {
+        "year": 1732
+      },
       "title": "Fieldwork in Lapland",
       "text": "Linnaeus left Uppsala with a journal and sheets of paper for **pressing plants**. He traveled around the Gulf of Bothnia and made trips inland, sometimes dismounting to inspect a flower or a rock. His observations became the basis of **Flora Lapponica**, a catalogue that recorded where plants grew as well as what they looked like.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Linnaeus"
     },
     {
       "date": "1735",
+      "at": {
+        "year": 1735
+      },
       "title": "Nature on a page",
       "text": "While in the Dutch Republic, Linnaeus published the first edition of **Systema Naturae**. It divided nature into **three kingdoms**, one each for plants, animals, and minerals, and sorted each kingdom into smaller groups. A reader could take in the arrangement of an entire kingdom on a two-page table. His contemporaries compared the tables to maps that could be hung on a wall.",
       "sourceUrl": "https://www.linnean.org/research-collections/on-display/staircase/naming-nature"
     },
     {
       "date": "1753",
+      "at": {
+        "year": 1753
+      },
       "title": "Plant names in two words",
       "text": "Naturalists had often referred to plants by strings of Latin words that described their features. In **Species Plantarum**, Linnaeus gave thousands of plants short names while keeping descriptions alongside them. A plantain once identified by a phrase about its hairy leaves and cylindrical flower spike could now be called **Plantago media**. The book became the starting point for the scientific names of most plants.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Species_Plantarum"
     },
     {
       "date": "1758",
+      "at": {
+        "year": 1758
+      },
       "title": "A name for our species",
       "text": "The tenth edition of Systema Naturae applied two-part names consistently to animals and helped set the starting point for modern zoological naming. It gave humans the name **Homo sapiens** and placed them among the **primates**, the new name for the group in which Linnaeus had already put humans alongside apes. The edition also assigned stereotypes about behavior to geographic groups of humans, helping lay the groundwork for scientific racism.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Linnaeus"

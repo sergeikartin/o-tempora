@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "25 May 1553",
+      "at": {
+        "year": 1553,
+        "month": 5
+      },
       "title": "A political match at Durham House",
       "text": "As King Edward VI's health faltered in spring 1553, England's most powerful minister moved to bind his family to a Protestant Tudor heir. In a **triple wedding** on 25 May, **John Dudley, Duke of Northumberland**, married his younger son **Lord Guildford Dudley** to Jane, while linking Jane's sister and his own daughter to major earldoms. Raised in classical humanist scholarship and committed to the reformed church, the teenage noblewoman had been placed squarely in position for the throne.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jane_Grey#Contracts_for_marriage"
     },
     {
       "date": "June–10 July 1553",
+      "period": {
+        "start": {
+          "year": 1553,
+          "month": 6
+        },
+        "end": {
+          "year": 1553,
+          "month": 7
+        }
+      },
       "title": "A dying king's altered succession",
       "text": "Determined to prevent a Catholic restoration, **Edward VI** issued **letters patent** in June 1553 bypassing both his half-sisters **Mary and Elizabeth** to settle the crown on Jane and her male heirs. After the young monarch's death on 6 July, councilors summoned a reluctant Jane to Syon House and pressed her to accept the throne. Proclaimed sovereign on 10 July to murmurs of public unease, she still held her ground inside the Tower, refusing Guildford's demand to be made king and offering him only a dukedom.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jane_Grey#Claim_to_the_throne_and_accession"
     },
     {
       "date": "19 July 1553",
+      "at": {
+        "year": 1553,
+        "month": 7
+      },
       "title": "Toppled after nine days",
       "text": "While Jane awaited coronation in London, **Mary Tudor** rallied East Anglian gentry and an army of nearly 20,000 at Framlingham Castle. Once Northumberland marched out with 1,500 troops to confront her, members of the **Privy Council** withdrew to Baynard's Castle on 19 July and staged a swift **coup d'état** in Mary's favor. Jane's own father relinquished command of the Tower to proclaim her rival on Tower Hill, turning the young monarch from sovereign to prisoner inside the same fortress walls.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jane_Grey#Claim_to_the_throne_and_accession"
     },
     {
       "date": "12 February 1554",
+      "at": {
+        "year": 1554,
+        "month": 2
+      },
       "title": "Execution on Tower Green",
       "text": "Though convicted of high treason in November 1553, Jane initially had her sentence suspended by Queen Mary, who viewed the teenager as Northumberland's pawn. That mercy ended in January 1554 when **Wyatt's Rebellion** erupted against Mary's planned marriage to **Philip of Spain** and Jane's father joined the uprising. Deeming her survival too dangerous, the Crown beheaded Guildford on 12 February; after watching his body return past her window, the 16- or 17-year-old recited Psalm 51 and went to the block on **Tower Green**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jane_Grey#Trial_and_execution"

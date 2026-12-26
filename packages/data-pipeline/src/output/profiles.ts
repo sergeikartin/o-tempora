@@ -14,7 +14,6 @@ import {
   type ProfileSubject,
   validateCommittedProfile,
 } from '../profile-model/index.ts';
-import { parseKeyMomentYears } from './moment-years.ts';
 
 function resolveConnections(
   qid: string,
@@ -118,21 +117,21 @@ export function shipProfiles(
 
     const keyMoments = profile.keyMoments.map((moment, i) => {
       const enMoment = authoritativeEn?.keyMoments[i];
-      const sourceUrl = enMoment ? enMoment.sourceUrl : moment.sourceUrl;
-      const years = parseKeyMomentYears(
-        enMoment ? enMoment.date : moment.date,
-        subject.dateSpan,
-      );
-      return {
+      const authoritativeMoment = enMoment ?? moment;
+      const sourceUrl = authoritativeMoment.sourceUrl;
+      const base = {
         date: moment.date,
         title: moment.title,
         text: moment.text,
         ...(sourceUrl ? { sourceUrl } : {}),
-        ...(years.startYear !== undefined
-          ? { startYear: years.startYear }
-          : {}),
-        ...(years.endYear !== undefined ? { endYear: years.endYear } : {}),
       };
+      if (authoritativeMoment.period) {
+        return { ...base, period: authoritativeMoment.period };
+      }
+      if (authoritativeMoment.at) {
+        return { ...base, at: authoritativeMoment.at };
+      }
+      return base;
     });
 
     const interestingFacts = profile.interestingFacts.map((fact, i) => {

@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1948",
+      "at": {
+        "year": 1948
+      },
       "title": "Nationalists take power",
       "text": "On 26 May 1948, **Daniel François Malan**’s Herenigde Nasionale Party, allied with the smaller Afrikaner Party, defeated incumbent Prime Minister **Jan Smuts**’s United Party in an election restricted almost exclusively to white voters—about 20 percent of the population. Winning 79 seats to their rivals’ 71, the coalition launched 46 years of nationalist rule. Yet the victory hinged on **rural vote weighting** written into the 1910 constitution: Smuts’s party actually won 49.2 percent of the ballots cast to the HNP’s 37.7 percent, and Smuts lost his own seat.",
       "sourceUrl": "https://en.wikipedia.org/wiki/1948_South_African_general_election"
     },
     {
       "date": "1950",
+      "at": {
+        "year": 1950
+      },
       "title": "Racial lines fixed in law",
       "text": "Following the 1949 ban on interracial marriage, Parliament enacted the twin pillars of grand apartheid in 1950: the **Population Registration Act** and the **Group Areas Act**. Together, they required every resident aged 16 and older to hold an identity card recording an assigned race (or, for Black Africans, a separate pass book under tightened pass laws) and partitioned cities into zones reserved for specific groups. The rules enabled **mass forced removals** that uprooted roughly 3.5 million people—overwhelmingly Black Africans, alongside hundreds of thousands of Coloured and Indian South Africans—between 1960 and 1983, while official review boards settling ambiguous cases sometimes assigned members of the same family to different races.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Apartheid#Legislation"
     },
     {
       "date": "1960",
+      "at": {
+        "year": 1960
+      },
       "title": "Sharpeville pushes resistance underground",
       "text": "On 21 March 1960, crowds mobilized by the Pan Africanist Congress defied mandatory pass books. In the township of Sharpeville, police opened fire, killing **69 people** and triggering a **state of emergency** with more than 18,000 arrests. Authorities banned both the African National Congress and the Pan Africanist Congress, driving many leaders into exile or hiding. With the main liberation parties outlawed, the ANC moved beyond peaceful protest, forming **Umkhonto we Sizwe** and launching its first sabotage attacks on 16 December 1961.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Apartheid#Internal_resistance"
     },
     {
       "date": "1990–1994",
+      "period": {
+        "start": {
+          "year": 1990
+        },
+        "end": {
+          "year": 1994
+        }
+      },
       "title": "Negotiating the end of minority rule",
       "text": "On 2 February 1990, President **F. W. de Klerk** announced to Parliament that he would repeal discriminatory laws and lift the 30-year ban on leading anti-apartheid groups. Talks with **Nelson Mandela** and the ANC soon followed, charting a transition to majority rule—even as political violence surged, causing about 14,000 deaths between 1990 and 1994 according to the Truth and Reconciliation Commission. Yet on 27 April 1994, roughly **20 million South Africans** voted peacefully in the country’s first universal-suffrage election, ending 46 years of National Party rule.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Apartheid#Final_years_of_apartheid"

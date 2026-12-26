@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "c. 1308",
+      "at": {
+        "year": 1308,
+        "approximate": true
+      },
       "title": "Composing the poem in exile",
       "text": "After **Pope Boniface VIII**'s allies drove Dante's White Guelph faction from Florence in 1302, the exiled poet began his epic of the afterlife. Breaking with medieval convention, he wrote of human salvation not in learned Latin but in everyday Tuscan verse using interlocking **terza rima** stanzas. That political banishment left its mark across the poem, filling Hell and Purgatory with biting prophecies of exile and the eternal damnation of his Florentine rivals.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
     },
     {
       "date": "c. 1320–1321",
+      "period": {
+        "start": {
+          "year": 1320,
+          "approximate": true
+        },
+        "end": {
+          "year": 1321,
+          "approximate": true
+        }
+      },
       "title": "Completing the three-part epic",
       "text": "Dante finished his 14,233-line poem shortly before his death, capping **Paradiso** with a mystical ascent through the nine celestial spheres of Heaven. Led by **Beatrice** and finally **Saint Bernard of Clairvaux**, the pilgrim moves from the moral lessons of cardinal and theological virtues to the Empyrean beyond space and time. The poem closes as Dante's own will aligns with the divine love that moves the sun and the other stars.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
     },
     {
       "date": "1472",
+      "at": {
+        "year": 1472
+      },
       "title": "First printed edition in Foligno",
       "text": "On 11 April 1472, printers **Johann Numeister** and **Evangelista Angelini da Trevi** issued the first printed edition of the poem in Foligno, Italy, under its original title, La Comedia. Only **300 copies** were produced, turning a work that had circulated for a century and a half purely in manuscript into a printed classic. Just fourteen copies of that first run are known to survive today.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"
     },
     {
       "date": "1555",
+      "at": {
+        "year": 1555
+      },
       "title": "Earning the title Divine Comedy",
       "text": "Nearly two centuries after **Giovanni Boccaccio** first praised the poem as divine in his 1350s biography of Dante, the epithet finally reached the title page. In 1555, Venetian humanist **Lodovico Dolce** edited a new edition published by Gabriele Giolito de' Ferrari that printed the title as **La Divina Comedia**. That phrasing stuck, giving the poem the name by which it is known worldwide today.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Divine_Comedy"

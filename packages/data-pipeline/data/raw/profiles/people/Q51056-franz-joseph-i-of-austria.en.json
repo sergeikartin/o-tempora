@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1848",
+      "at": {
+        "year": 1848
+      },
       "title": "An emperor at eighteen",
       "text": "The Habsburg court had taken refuge in Olomouc, in Moravia, when **Ferdinand I abdicated** on 2 December. His brother Franz Karl gave up his own claim, opening the way for his eighteen-year-old son to become emperor. The court hoped a new ruler could restore its authority during the **revolutions of 1848**. In Hungary, the parliament refused to recognize him as king and called the country to arms.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria"
     },
     {
       "date": "1866",
+      "at": {
+        "year": 1866
+      },
       "title": "Prussia takes the lead",
       "text": "The struggle for leadership among the German states turned on Austria’s defeat at **Königgrätz**. Franz Joseph accepted peace terms that recognized the dissolution of the **German Confederation**, which Austria had led. The terms cleared the way for a new federation of northern German states under Prussia, with the Habsburg monarchy left outside it.",
       "sourceUrl": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/ghdi%3Adocument-1846"
     },
     {
       "date": "1867",
+      "at": {
+        "year": 1867
+      },
       "title": "Two governments, one monarch",
       "text": "On 8 June, Franz Joseph and Elisabeth were crowned king and queen of Hungary. Under the **Austro-Hungarian Compromise**, Hungary gained its own parliament and government for domestic affairs, while the two halves continued to handle **foreign policy and military affairs** together. Franz Joseph now ruled one half as emperor and the other as king.",
       "sourceUrl": "https://www.habsburger.net/en/chapter/empire-two-halves-compromise-hungary"
     },
     {
       "date": "1914",
+      "at": {
+        "year": 1914
+      },
       "title": "A declaration by telegram",
       "text": "After his nephew and heir Franz Ferdinand was killed in Sarajevo, Franz Joseph authorized Foreign Minister Leopold Berchtold to **declare war on Serbia**. The draft telegram he approved cited a reported **Serbian attack near Kovin** on the Danube. When the report proved false, Berchtold struck the claim and sent the declaration on 28 July without consulting the emperor again.",
       "sourceUrl": "https://wk1.staatsarchiv.at/diplomatie-zwischen-krieg-und-frieden/kriegserklaerung-oesterreich-ungarns-an-serbien-1914/index.html"

@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1960",
+      "at": {
+        "year": 1960
+      },
       "title": "From Rome to the paid ranks",
       "text": "At 18, Cassius Clay traveled to the Olympics a few months out of high school. He reached the **light heavyweight final**, where he beat the Polish veteran Zbigniew Pietrzykowski for **Olympic gold**. By the end of October he had left amateur boxing behind, winning a six-round decision over Tunney Hunsaker in his first professional bout.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali"
     },
     {
       "date": "1964",
+      "at": {
+        "year": 1964
+      },
       "title": "The Liston upset",
       "text": "Few expected the 22-year-old challenger to leave Miami Beach with the heavyweight crown. He used his speed to get clear of **Sonny Liston** and had the better of the sixth round. When Liston failed to come out for the seventh, the title went to Cassius Clay. The new champion soon made his ties to the **Nation of Islam** public and took the name Muhammad Ali.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali"
     },
     {
       "date": "1967–1971",
+      "period": {
+        "start": {
+          "year": 1967
+        },
+        "end": {
+          "year": 1971
+        }
+      },
       "title": "The cost of refusing the draft",
       "text": "At an induction center in Houston, Ali stayed put when his name was called, citing his faith and opposition to the **Vietnam War**. A jury convicted him of refusing induction, and boxing authorities stripped him of his title and suspended his license. He lost more than three years in the ring but returned to boxing while his appeal was still pending. The **U.S. Supreme Court** overturned his conviction in 1971.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali"
     },
     {
       "date": "1974",
+      "at": {
+        "year": 1974
+      },
       "title": "A second heavyweight crown",
       "text": "George Foreman entered the **Rumble in the Jungle** in Zaire as the unbeaten favorite. Ali spent much of the bout along the ropes, covering up and letting Foreman tire himself in a tactic remembered as the **rope-a-dope**. He knocked Foreman out in the eighth round to regain the title. The fight was scheduled for before dawn in Kinshasa to reach U.S. viewers the previous evening.",
       "sourceUrl": "https://origins.osu.edu/milestones/the-rumble-in-the-jungle"

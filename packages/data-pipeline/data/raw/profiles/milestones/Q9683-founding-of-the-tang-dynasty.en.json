@@ -3,24 +3,39 @@
   "keyMoments": [
     {
       "date": "AD 617",
+      "at": {
+        "year": 617
+      },
       "title": "Rebellion at Taiyuan and capture of Chang'an",
       "text": "As the Sui dynasty unraveled, **Li Yuan**, governor of Taiyuan and Duke of Tang, rose in open rebellion alongside his sons and his daughter **Princess Pingyang**, who raised and commanded her own troops. By winter, his forces had occupied the capital of Chang'an. Rather than seizing the throne immediately, Li Yuan relegated Emperor Yang of Sui to the status of retired emperor and governed as regent for the child-emperor **Yang You**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
     },
     {
       "date": "June 18, AD 618",
+      "at": {
+        "year": 618,
+        "month": 6
+      },
       "title": "Proclamation of the new dynasty",
       "text": "Word reached Chang'an that Emperor Yang of Sui had been murdered by General **Yuwen Huaji**. With the last viable Sui ruler gone, Li Yuan dropped the pretense of regency and declared himself **Emperor Gaozu**, inaugurating the Tang dynasty. The move transferred formal legitimacy from the collapsing Sui house to the **Li family**, though rival factions still contested much of China.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
     },
     {
       "date": "May 28, AD 621",
+      "at": {
+        "year": 621,
+        "month": 5
+      },
       "title": "Victory at the Battle of Hulao",
       "text": "Securing the new empire required defeating rival warlords, and Gaozu's son **Li Shimin** proved to be the dynasty's sharpest battlefield commander. Having led troops since age 18, he confronted a numerically superior force under **Dou Jiande** near Luoyang. Using effective cavalry charges, Li Shimin broke the opposing army and cleared a major obstacle to Tang reunification.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"
     },
     {
       "date": "July 2, AD 626",
+      "at": {
+        "year": 626,
+        "month": 7
+      },
       "title": "The Xuanwu Gate Incident",
       "text": "Fearing assassination by his rivals at court, Li Shimin ambushed and killed his brothers—the crown prince **Li Jiancheng** and **Li Yuanji**—in a sudden palace coup. Shortly afterward, Emperor Gaozu abdicated in favor of his surviving son, who took the throne as **Emperor Taizong**. Although the bloodshed broke with Confucian ideals of filial piety, Taizong proved a capable ruler who stabilized the young empire.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Tang_dynasty#Establishment"

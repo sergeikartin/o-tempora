@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1876",
+      "at": {
+        "year": 1876
+      },
       "title": "A workshop built for invention",
       "text": "A telegraph that could carry **four messages on one wire** helped pay for a new laboratory in Menlo Park, New Jersey. Edison put experimenters and machinists to work there, so they could build and test designs in the same place. That arrangement made **industrial research** an ongoing business, with a workshop and a staff ready for the next idea.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Edison"
     },
     {
       "date": "1877",
+      "at": {
+        "year": 1877
+      },
       "title": "A machine gives sound back",
       "text": "Edison's work on recording telegraph messages led to a device that could capture and replay the human voice. The first **phonograph** recorded on a thin sheet of **tinfoil wrapped around a cylinder**, and the recordings wore out quickly. Yet demonstrations of a voice coming back from the machine made him famous well before he had a version ready for everyday use.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Edison"
     },
     {
       "date": "1882",
+      "at": {
+        "year": 1882
+      },
       "title": "Electric light by subscription",
       "text": "On September 4, Edison’s company began supplying customers in lower Manhattan with **direct current** from a steam-powered generating station on Pearl Street. The opening showed how lamps, generators, and wires could work together as **a commercial utility**. Even the meter took some ingenuity: it collected zinc on a plate that could be weighed to calculate the customer's bill.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Edison"
     },
     {
       "date": "1894",
+      "at": {
+        "year": 1894
+      },
       "title": "Moving pictures go on sale",
       "text": "From his laboratory in West Orange, Edison brought a new kind of entertainment to market. William Kennedy Laurie Dickson and his colleagues used the **Kinetograph** camera to produce short films for the **Kinetoscope**, a cabinet that showed them through a peephole. At the Holland brothers’ New York parlor, a quarter bought a look at five films, each through a separate machine.",
       "sourceUrl": "https://www.loc.gov/static/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/early-motion-picture-productions.html"

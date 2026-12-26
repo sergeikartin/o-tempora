@@ -3,24 +3,48 @@
   "keyMoments": [
     {
       "date": "1939–1945",
+      "period": {
+        "start": {
+          "year": 1939
+        },
+        "end": {
+          "year": 1945
+        }
+      },
       "title": "Coordinating Vatican wartime relief",
       "text": "Serving under Pope Pius XII as a senior official in the Secretariat of State during World War II, Montini created an **information office for prisoners of war and refugees** that received almost ten million requests and issued over eleven million replies between 1939 and 1947. He also helped establish the Pontifical Commission for Assistance, which handed out nearly two million portions of free food in Rome during 1944 alone. The effort extended **Church asylum** to Jews, Allied escapees, anti-Fascists, and other displaced people, supporting some **15,000 refugees at Castel Gandolfo**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Paul_VI"
     },
     {
       "date": "1963–1965",
+      "period": {
+        "start": {
+          "year": 1963
+        },
+        "end": {
+          "year": 1965
+        }
+      },
       "title": "Completing the unfinished council",
       "text": "Six days after his election in June 1963, Paul VI announced he would reconvene the **Second Vatican Council**, left suspended during the interregnum without tangible results. Over three sessions he mediated between rival factions, issuing a note affirming papal primacy while postponing the vote on religious freedom until the fourth session in 1965, a year after the decree on ecumenism passed. In September 1965 he founded the permanent **Synod of Bishops**, and on 8 December the assembly closed with every final text approved, centered on what he called its ultimate aim: the **universal call to holiness**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Paul_VI"
     },
     {
       "date": "January 1964",
+      "at": {
+        "year": 1964,
+        "month": 1
+      },
       "title": "Opening the papacy to the world",
       "text": "Leaving Italy for the first time by a pope in more than a century, Paul VI visited **Jordan and Israel** in January 1964—the first reigning pontiff to travel by airplane. On 6 January, on the Mount of Olives in Jordanian-controlled East Jerusalem, he met **Ecumenical Patriarch Athenagoras I**, restoring high-level contact with Eastern Orthodoxy after centuries apart. That encounter produced the **joint declaration of 7 December 1965**, read simultaneously in Rome and Istanbul to rescind the mutual excommunications of 1054 without formally ending the Great Schism.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Paul_VI"
     },
     {
       "date": "July 1968",
+      "at": {
+        "year": 1968,
+        "month": 7
+      },
       "title": "Reaffirming the ban on contraception",
       "text": "After two years of study, Paul VI set aside a consultative commission report backed by **64 members** and aligned instead with a **four-member minority** fearing that reversal would discredit earlier papal teaching. Dated 25 July 1968, his encyclical **Humanae vitae** prohibited artificial birth control while allowing couples to rely on natural infertile cycles. While drawing notable support in Latin America, the letter prompted theologians to appeal to individual conscience within two days and triggered the twentieth century’s first widespread, open lay dissent against Church teaching.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Humanae_vitae"

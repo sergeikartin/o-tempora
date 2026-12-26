@@ -3,24 +3,39 @@
   "keyMoments": [
     {
       "date": "29 August 1526",
+      "at": {
+        "year": 1526,
+        "month": 8
+      },
       "title": "The Hungarian crown falls vacant",
       "text": "Suleiman’s army defeated the forces of Louis II at the **Battle of Mohács**, and Louis died in the aftermath without an heir. Rival groups of Hungarian nobles backed different kings: the Habsburg Ferdinand of Austria and John Zápolya, who had Suleiman’s support. The contest over the **Hungarian succession** turned a single Ottoman victory into decades of rivalry with the Habsburgs.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
     },
     {
       "date": "c. 1534",
+      "at": {
+        "year": 1534,
+        "approximate": true
+      },
       "title": "A break with palace custom",
       "text": "Around the middle of the 1530s, Suleiman **married Hürrem Sultan**, a woman from Ruthenia who had been brought into the imperial household as a slave. An Ottoman sultan rarely married a concubine, and the mothers of princes customarily went with their sons when the young men took up posts in the provinces. Hürrem instead **stayed at court**, where she wielded influence of her own.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
     },
     {
       "date": "1555",
+      "at": {
+        "year": 1555
+      },
       "title": "A settlement with Safavid Iran",
       "text": "After years of campaigning, Suleiman and Shah Tahmasp I agreed to the **Peace of Amasya**. They divided disputed lands in the Caucasus, and the Ottomans kept much of Iraq, including **Baghdad**. Suleiman’s forces had occupied the Safavid capital of Tabriz during an earlier campaign, but the terms left it in Tahmasp’s hands.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
     },
     {
       "date": "September 1566",
+      "at": {
+        "year": 1566,
+        "month": 9
+      },
       "title": "The last campaign",
       "text": "Suleiman died in his tent while his army was besieging **Szigetvár**, a fortress in Hungary. His chief minister, Sokollu Mehmed Pasha, withheld the news from the troops while the fortress fell and preparations were made for **Selim II** to succeed his father. A courier carried word to Selim while the army remained unaware that the man who had led it to Szigetvár was dead.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"

@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1908",
+      "at": {
+        "year": 1908
+      },
       "title": "A desk job built for writing",
       "text": "After earning a law doctorate and enduring ten-hour days at a private insurer, the young writer joined the **Bohemian workers' accident insurance institute** in July 1908. Finishing at 2 p.m. finally gave him free afternoons for literature, even though his father dismissed the post as a mere bread job. Rapidly promoted, he handled appeals from factory owners, wrote well-received **annual reports**, and processed compensation claims for **industrial injuries**—including fingers and limbs lost to unguarded lathes and rotary saws.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Kafka"
     },
     {
       "date": "1912",
+      "at": {
+        "year": 1912
+      },
       "title": "Breakthrough in Prague",
       "text": "On 13 August 1912, the writer met **Felice Bauer** of Berlin at Max Brod's home, sparking a five-year correspondence and two engagements without marriage. On the night of 22 September, he wrote **The Judgment** in one sitting—calling it a \"complete opening of body and soul\"—and that year also drafted **The Metamorphosis**, turning a traveling salesman into a monstrous vermin. Although his first book, Contemplation, appeared at year's end, his early work attracted scant public attention.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Kafka"
     },
     {
       "date": "1917–1922",
+      "period": {
+        "start": {
+          "year": 1917
+        },
+        "end": {
+          "year": 1922
+        }
+      },
       "title": "Illness and country recovery",
       "text": "Diagnosed with **tuberculosis** in 1917, the writer spent much of the next seven months on **sick leave** in the Bohemian village of Zürau, where his sister Ottla managed a brother-in-law's farm. Rather than approve his retirement requests, his employer repeatedly extended his absence as he slept beside an open winter window and cleared ice from his washbasin. Returning to work in April 1918, he alternated office stints with sanatorium stays until the insurer finally granted **early retirement** on 1 July 1922.",
       "sourceUrl": "https://kafkamuseum.cz/en/paths-to-recovery"
     },
     {
       "date": "1924–1939",
+      "period": {
+        "start": {
+          "year": 1924
+        },
+        "end": {
+          "year": 1939
+        }
+      },
       "title": "A final instruction overturned",
       "text": "Following the writer's death in June 1924, his friend **Max Brod** refused written orders to burn the remaining papers and manuscripts. Publishing a long justification, Brod edited the archive into print, bringing out **The Trial, The Castle, and Amerika** among five major works and collections by 1937. When Nazi forces threatened Prague in March 1939, he fled on one of the last trains with the papers in **a suitcase**, sailing across the Mediterranean to refuge in Tel Aviv.",
       "sourceUrl": "https://visit.bodleian.ox.ac.uk/franz-kafka-and-the-bodleian-libraries"

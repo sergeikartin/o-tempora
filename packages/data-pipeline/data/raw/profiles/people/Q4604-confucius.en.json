@@ -3,18 +3,28 @@
   "keyMoments": [
     {
       "date": "500 BC",
+      "at": {
+        "year": -499
+      },
       "title": "A test of diplomacy",
       "text": "Duke Ding of Lu met the ruler of neighboring Qi at Jiagu to seal a **peace agreement**. The ancient Zuo Commentary puts Confucius in charge of the meeting’s ceremonial rules and credits him with getting Qi to withdraw its armed men. In the same account, Lu came away from the meeting with something more tangible than a signed oath: **land that Qi had taken**.",
       "sourceUrl": "https://plato.stanford.edu/archives/spr2017/entries/confucius/"
     },
     {
       "date": "c. 498 BC",
+      "at": {
+        "year": -497,
+        "approximate": true
+      },
       "title": "In search of a ruler",
       "text": "After Duke Ding failed to bring a powerful family’s fortress under his control, Confucius **left Lu** with some of his students. Early accounts place them in states including Wei and Song, where he sought a ruler who would act on his ideas about government. The Analects remembers the trip from the roadside as well as the court: in **Chen**, their food ran out and his companions grew too weak to stand.",
       "sourceUrl": "https://plato.stanford.edu/archives/spr2017/entries/confucius/"
     },
     {
       "date": "484 BC",
+      "at": {
+        "year": -483
+      },
       "title": "Back to teaching in Lu",
       "text": "Traditional accounts place his homecoming after years of travel, with the **Ji family** still the strongest in Lu. He spoke with officials and the new ruler, Duke Ai, but appears to have devoted most of his remaining years to **teaching**. Sima Qian’s later account also ties him to the Spring and Autumn Annals, the local court chronicle that later generations treated as a classic.",
       "sourceUrl": "https://plato.stanford.edu/archives/spr2017/entries/confucius/"

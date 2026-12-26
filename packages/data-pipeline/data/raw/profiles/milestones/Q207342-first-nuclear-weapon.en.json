@@ -3,18 +3,30 @@
   "keyMoments": [
     {
       "date": "July 16, 1945",
+      "at": {
+        "year": 1945,
+        "month": 7
+      },
       "title": "A flash before sunrise",
       "text": "Rain and lightning delayed the experiment on the Jornada del Muerto desert plain. At 5:29 a.m., the team led by physicist **Kenneth Bainbridge** witnessed the **first nuclear detonation**. People far beyond the military range saw the sky light up, and radioactive fallout reached areas where nearby residents had been left in their homes.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)"
     },
     {
       "date": "July 21, 1945",
+      "at": {
+        "year": 1945,
+        "month": 7
+      },
       "title": "The report reaches Potsdam",
       "text": "While Allied leaders were meeting in Germany, **Harry S. Truman** received a detailed report on the explosion from Manhattan Project chief **Leslie Groves**. It followed a series of coded messages that had already signaled the test had succeeded. One of those messages read like a doctor's update after an operation, a disguise for news that the United States had a working atomic bomb.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)"
     },
     {
       "date": "August 6–9, 1945",
+      "at": {
+        "year": 1945,
+        "month": 8
+      },
       "title": "Atomic weapons used in war",
       "text": "The United States dropped an atomic bomb on **Hiroshima** on August 6 and another on **Nagasaki** three days later. Tens of thousands died immediately in Hiroshima, and the Nagasaki bombing killed or injured about 60 percent of the city's population. Tens of thousands more died from the effects of the two bombings in the months and years that followed. A Red Cross delegate who reached Hiroshima later that month reported that most hospitals had been destroyed or badly damaged.",
       "sourceUrl": "https://www.icrc.org/en/document/protect-all-humanity-ratifying-nuclear-weapon-ban-treaty"

@@ -3,24 +3,37 @@
   "keyMoments": [
     {
       "date": "1096",
+      "at": {
+        "year": 1096
+      },
       "title": "Early clerical teaching begins",
       "text": "By the late eleventh century, scholars led by clerics such as **Theobald of Étampes** were lecturing in Oxford on theology and canon law. No surviving royal decree or papal bull records a formal founding, leaving historians with only scattered references to instruction already under way. Those modest church-based gatherings formed the nucleus of what would become the **oldest university in the English-speaking world**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Founding"
     },
     {
       "date": "1167",
+      "at": {
+        "year": 1167
+      },
       "title": "Paris ban accelerates growth",
       "text": "Amid political and ecclesiastical tensions with France and the Church, **King Henry II** barred English subjects from studying at the University of Paris. Scholars returned across the Channel in large numbers and settled in Oxford, turning its small teaching community into a thriving academic hub. Within two decades, figures such as the historian **Gerald of Wales** were lecturing there, and in 1190 the first known foreign scholar, Emo of Friesland, arrived.",
       "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Founding"
     },
     {
       "date": "1209",
+      "at": {
+        "year": 1209
+      },
       "title": "Town-gown conflict births Cambridge",
       "text": "Escalating friction between students and townspeople erupted into violence, prompting a group of Oxford academics to flee northeast for safety. Those departing masters settled in **Cambridge**, where they established a rival university that would eventually share Oxford's collegiate model and centuries-long **duopoly** over English higher education. Back in Oxford, the masters were formally recognized as a corporate **universitas** in 1231 and received a royal charter in 1248.",
       "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Founding"
     },
     {
       "date": "7 October 1920",
+      "at": {
+        "year": 1920,
+        "month": 10
+      },
       "title": "Women gain full membership",
       "text": "More than four decades after the first women's colleges opened in rooms above an Oxford baker's shop, the university admitted women as **full members** eligible to take degrees. Progress remained uneven: in 1927, university dons imposed a **quota** capping female students at one-quarter the number of men, a restriction not lifted until 1957. The formerly all-women colleges gained full collegiate status two years later, and Oriel became the last men's college to admit women in 1985.",
       "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Oxford#Women's_education"

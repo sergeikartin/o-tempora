@@ -3,18 +3,33 @@
   "keyMoments": [
     {
       "date": "12 June 1817",
+      "at": {
+        "year": 1817,
+        "month": 6
+      },
       "title": "Drais takes to the road",
       "text": "On his wooden **running machine**, Karl Drais rode from his home in Mannheim to a horse relay station in what is now Rheinau and back. He covered **about 14 kilometres in an hour**. On a machine he powered by pushing his feet against the ground, he travelled faster than a stagecoach.",
       "sourceUrl": "https://www.helmholtz.de/newsroom/artikel/die-zukunft-hat-zwei-raeder/"
     },
     {
       "date": "1819",
+      "at": {
+        "year": 1819
+      },
       "title": "London remakes the dandy horse",
       "text": "During a **brief vogue in Britain and France**, makers began turning out versions of Drais’s machine. Among them was **Denis Johnson**, a London coachmaker who reshaped the wooden frame into a curve. The curve gave him room to fit larger wheels while keeping the seat between them.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Dandy_horse"
     },
     {
       "date": "1860s",
+      "period": {
+        "start": {
+          "year": 1860
+        },
+        "end": {
+          "year": 1869
+        }
+      },
       "title": "Pedals reach the front wheel",
       "text": "The running machine gave French makers a layout to build on. They attached **cranks and pedals** to the hub of the **front wheel**, so a rider could keep both feet on the machine while moving. On this early pedal bicycle, the same wheel was responsible for both steering and driving it forward.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Dandy_horse"

@@ -3,24 +3,42 @@
   "keyMoments": [
     {
       "date": "31–30 BC",
+      "period": {
+        "start": {
+          "year": -30
+        },
+        "end": {
+          "year": -29
+        }
+      },
       "title": "Actium and the conquest of Egypt",
       "text": "In 31 BC, **Octavian's fleet**, led by Marcus Agrippa, defeated **Mark Antony and Cleopatra** at the **Battle of Actium** off western Greece. Antony and Cleopatra returned to Egypt. The war ended the following year after Octavian invaded Egypt and both took their own lives.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Actium"
     },
     {
       "date": "28 BC",
+      "at": {
+        "year": -27
+      },
       "title": "The census of 28 BC",
       "text": "Octavian shared the consulship with **Agrippa** in 28 BC, when a **census of Roman citizens** was taken. In his own account, Octavian says he performed the purification ceremony that went with it, the first in forty-one years. According to Cassius Dio, Octavian was also made **princeps senatus**, the Senate’s first-ranking member, and revoked regulations dating from the triumvirate.",
       "sourceUrl": "https://www.livius.org/sources/content/augustus-res-gestae/"
     },
     {
       "date": "January 27 BC",
+      "at": {
+        "year": -26,
+        "month": 1
+      },
       "title": "The Republic 'restored'",
       "text": "In **January 27 BC**, Octavian presented his settlement as a transfer of authority to the **Senate and Roman people**. He received a ten-year command over a group of provinces containing most of the army, including Syria, Gaul and parts of Spain. The Senate also gave him the name **Augustus**. He kept decisive military power while presenting his rule in republican terms.",
       "sourceUrl": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/53%2A.html"
     },
     {
       "date": "23 BC",
+      "at": {
+        "year": -22
+      },
       "title": "Power without the consulship",
       "text": "In **23 BC**, Augustus gave up his regular hold on the **consulship** and took on **tribunician power**. According to the historian Cassius Dio, Augustus also received command superior to that of provincial governors. Historians debate whether that superior command dates to this settlement. Augustus could now exercise tribunician authority while leaving the consulship open to others.",
       "sourceUrl": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/53%2A.html"

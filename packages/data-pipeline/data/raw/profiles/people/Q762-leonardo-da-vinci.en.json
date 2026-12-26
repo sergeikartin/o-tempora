@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "c. 1470–1475",
+      "period": {
+        "start": {
+          "year": 1470,
+          "approximate": true
+        },
+        "end": {
+          "year": 1475,
+          "approximate": true
+        }
+      },
       "title": "An angel in The Baptism of Christ",
       "text": "Leonardo trained in the Florence workshop of **Andrea del Verrocchio**. Both artists worked on The Baptism of Christ, a panel with two angels kneeling by the river. The Uffizi identifies one angel as Leonardo’s and suggests that he also painted parts of the river landscape.",
       "sourceUrl": "https://www.uffizi.it/en/artworks/verrocchio-leonardo-baptism-of-christ"
     },
     {
       "date": "c. 1494–1498",
+      "period": {
+        "start": {
+          "year": 1494,
+          "approximate": true
+        },
+        "end": {
+          "year": 1498,
+          "approximate": true
+        }
+      },
       "title": "The Last Supper in Milan",
       "text": "For **Ludovico Sforza**, Leonardo painted the wall of a dining hall at Santa Maria delle Grazie in Milan. The painted room seems to extend the real one. Working on dry plaster gave Leonardo time to revise the scene, but the same technique contributed to early paint loss.",
       "sourceUrl": "https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/"
     },
     {
       "date": "By October 1503",
+      "at": {
+        "year": 1503,
+        "month": 10
+      },
       "title": "The Mona Lisa takes shape",
       "text": "The Louvre cites an October 1503 note as evidence that Leonardo had already begun the portrait of **Lisa Gherardini**, the wife of a Florentine silk merchant. He painted her turning toward the viewer and used glazes to soften the edges of her features. He kept the portrait for years, continuing to work on it.",
       "sourceUrl": "https://collections.louvre.fr/en/ark%3A/53355/cl010062370"
     },
     {
       "date": "1516",
+      "at": {
+        "year": 1516
+      },
       "title": "A new patron in France",
       "text": "At the invitation of **Francis I**, Leonardo moved to France in 1516. He settled at the Clos Lucé in Amboise and served the king as a painter, architect and engineer. Leonardo studied the region’s waterways and envisioned a royal palace and drew up plans for a town at Romorantin.",
       "sourceUrl": "https://www.vinci-closluce.com/en/leonardo-da-vinci/"

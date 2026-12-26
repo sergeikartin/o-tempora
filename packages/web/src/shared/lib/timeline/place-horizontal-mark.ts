@@ -99,8 +99,9 @@ export function placeHorizontalMark({
 
   const barStartTail = startApproximate && !clipsLeft ? APPROX_BAR_TAIL_PX : 0;
   const barEndTail = endApproximate && !clipsRight ? APPROX_BAR_TAIL_PX : 0;
-  const pointExtent = startApproximate ? APPROX_POINT_TAIL_PX : pointRadius;
-  const pointLabelOffset = startApproximate
+  const pointApprox = Boolean(startApproximate || endApproximate);
+  const pointExtent = pointApprox ? APPROX_POINT_TAIL_PX : pointRadius;
+  const pointLabelOffset = pointApprox
     ? APPROX_POINT_LABEL_OFFSET_PX
     : POINT_LABEL_OFFSET_PX;
 

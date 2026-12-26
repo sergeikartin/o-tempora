@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1517",
+      "at": {
+        "year": 1517
+      },
       "title": "A challenge to indulgences",
       "text": "To help finance the construction of St. Peter's Basilica in Rome, Pope Leo X authorized a campaign selling certificates of indulgence, aggressively promoted in Germany by the Dominican friar Johann Tetzel. On 31 October 1517, **Martin Luther**, a theology professor at Wittenberg, sent a letter of protest with his **Ninety-five Theses** to Archbishop Albert of Brandenburg. Though intended as an academic disputation on abuses, the Latin text was soon printed in Basel, Leipzig, and Nuremberg, turning a local clerical quarrel into a Europe-wide rupture.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Reformation"
     },
     {
       "date": "1521",
+      "at": {
+        "year": 1521
+      },
       "title": "Outlawed at the Diet of Worms",
       "text": "After burning the papal bull threatening him with excommunication, Luther was summoned before **Emperor Charles V** at the Diet of Worms in April 1521 and refused to recant unless refuted by Scripture. The remaining assembly placed him under an imperial ban, exposing his followers to imprisonment and confiscation. His patron, **Frederick the Wise**, staged an abduction and hid Luther at Wartburg Castle, where in ten months he translated the New Testament into High German—a work that helped shape the modern German language.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Reformation"
     },
     {
       "date": "1545–1563",
+      "period": {
+        "start": {
+          "year": 1545
+        },
+        "end": {
+          "year": 1563
+        }
+      },
       "title": "Catholic renewal at Trent",
       "text": "Convoked by Pope Paul III to address the crisis, the **Council of Trent** met in three sessions between 1545 and 1563. The council reaffirmed apostolic tradition alongside Scripture and upheld the role of good works in salvation, rejecting core Lutheran doctrines. It also targeted abuses by mandating diocesan seminaries, annual visitations, and a revised catechism. Paired with new orders such as the **Jesuits**, the council forged a disciplined Counter-Reformation Catholicism that reclaimed lost ground in Central Europe.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Reformation"
     },
     {
       "date": "1618–1648",
+      "period": {
+        "start": {
+          "year": 1618
+        },
+        "end": {
+          "year": 1648
+        }
+      },
       "title": "Wars of religion and settlement",
       "text": "Confessional rivalries culminated in the **Thirty Years' War**, pitting the Catholic Habsburgs and their allies against Protestant German princes backed at various times by Denmark, Sweden, and France; fighting devastated Germany, killing an estimated 25 to 40 percent of its population. The **Peace of Westphalia** in 1648 recognized the right of each prince to choose Catholicism, Lutheranism, or Calvinism for his state and guaranteed minority Christians limited rights to worship. Pope Innocent X condemned the treaty, but Catholic and Protestant sovereigns alike ignored him.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Reformation"

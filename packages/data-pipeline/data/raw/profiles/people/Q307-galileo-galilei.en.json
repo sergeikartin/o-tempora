@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "1609–1610",
+      "period": {
+        "start": {
+          "year": 1609
+        },
+        "end": {
+          "year": 1610
+        }
+      },
       "title": "A telescope turns skyward",
       "text": "After hearing about a spyglass, Galileo built a more powerful telescope and trained it on the sky. In **Starry Messenger**, he reported mountains and valleys on the Moon. He also identified **four moons circling Jupiter** itself.",
       "sourceUrl": "https://catalogue.museogalileo.it/multimedia/GalileosAstronomyBis.html"
     },
     {
       "date": "1615–1616",
+      "period": {
+        "start": {
+          "year": 1615
+        },
+        "end": {
+          "year": 1616
+        }
+      },
       "title": "A warning in Rome",
       "text": "Galileo went to **Rome** to argue against condemning the theory that Earth moves around the Sun. Cardinal Robert Bellarmine warned him against holding or defending that theory. The **Congregation of the Index** suspended Nicolaus Copernicus’s book pending corrections.",
       "sourceUrl": "https://plato.stanford.edu/entries/galileo/"
     },
     {
       "date": "1632–1633",
+      "period": {
+        "start": {
+          "year": 1632
+        },
+        "end": {
+          "year": 1633
+        }
+      },
       "title": "The Inquisition puts Galileo on trial",
       "text": "Galileo’s **Dialogue Concerning the Two Chief World Systems** favored the view that Earth moves around the Sun. The Roman Inquisition ordered him to Rome, judged him vehemently suspect of heresy, and made him recant. His prison sentence was commuted to **house arrest**, which he eventually served at his villa in Arcetri.",
       "sourceUrl": "https://plato.stanford.edu/entries/galileo/"
     },
     {
       "date": "1638",
+      "at": {
+        "year": 1638
+      },
       "title": "Weighing time",
       "text": "Galileo’s **Two New Sciences** appeared in Leiden. In the book’s account, a ball took half as long to roll a quarter of the way down a sloping board as it took to roll the whole length. The account describes collecting water as the ball rolled and **weighing it after each run** to compare the times.",
       "sourceUrl": "https://galileoandeinstein.phys.virginia.edu/tns_draft/tns_160to243.html"

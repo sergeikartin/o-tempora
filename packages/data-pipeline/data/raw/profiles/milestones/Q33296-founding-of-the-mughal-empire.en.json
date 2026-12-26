@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "1524–1525",
+      "period": {
+        "start": {
+          "year": 1524
+        },
+        "end": {
+          "year": 1525
+        }
+      },
       "title": "Crossing into Punjab",
       "text": "Internal rebellions inside the Delhi Sultanate drew Babur south from Kabul when Punjab's governor, **Daulat Khan Lodi**, and Ibrahim Lodi's uncle invited him to intervene. An initial 1524 raid ended with Babur burning Lahore and withdrawing, but by late 1525 he crossed the Indus again. When Daulat Khan switched sides, his army melted away before Babur's approach, making Babur master of **Punjab** within three weeks.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Babur"
     },
     {
       "date": "21 April 1526",
+      "at": {
+        "year": 1526,
+        "month": 4
+      },
       "title": "Victory at Panipat",
       "text": "North of Delhi, Babur's roughly **12,000 troops** faced Ibrahim Lodi's far larger army of 50,000 to 70,000 soldiers—some accounts estimate 100,000—and about 1,000 war elephants. Borrowing an Ottoman tactic, Babur lashed **700 baggage wagons** into a defensive front for his 15 to 20 cannons and matchlock-men, while horse archers encircled the enemy flanks. Panicked by cannon fire, the elephants broke ranks; **Ibrahim Lodi** was killed alongside an estimated 20,000 of his men, opening Delhi and Agra to Babur.",
       "sourceUrl": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
     },
     {
       "date": "16 March 1527",
+      "at": {
+        "year": 1527,
+        "month": 3
+      },
       "title": "Defeat of Rana Sanga at Khanwa",
       "text": "Capturing Delhi did not secure northern India, because the Rajput ruler **Rana Sanga of Mewar** rallied a coalition of Rajputs and former Lodi loyalists to drive Babur out. Meeting them near Agra at Khanwa, Babur again shielded his field guns behind linked carts, with Ottoman gunner **Mustafa Rumi** directing the culverin fire. Aided by the defection of Hindu chief Silhadi's 6,000 troops, Babur shattered the Rajput cavalry charges and broke the strongest remaining threat to his new throne.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Babur"
     },
     {
       "date": "May 1529",
+      "at": {
+        "year": 1529,
+        "month": 5
+      },
       "title": "Consolidation at the Ghaghra",
       "text": "To secure the eastern Gangetic plain, Babur marched down the Ganges against an alliance of Afghan Lodi loyalists under **Sultan Mahmud Lodi** and the **Sultanate of Bengal** under Nusrat Shah. In his final major campaign, Babur combined field artillery with coordinated cavalry maneuvers to defeat the coalition along the Ghaghra River. Nusrat Shah promptly sued for peace and Mahmud Lodi's influence collapsed, ending organized Afghan resistance to Mughal rule during Babur's lifetime.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Babur"

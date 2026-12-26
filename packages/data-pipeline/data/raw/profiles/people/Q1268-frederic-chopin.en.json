@@ -3,24 +3,47 @@
   "keyMoments": [
     {
       "date": "1830–1831",
+      "period": {
+        "start": {
+          "year": 1830
+        },
+        "end": {
+          "year": 1831
+        }
+      },
       "title": "Leaving Warsaw for good",
       "text": "At twenty, Chopin set out with his friend Tytus Woyciechowski to build on his early successes as a pianist. They had barely left Poland when the **November Uprising** began, and Woyciechowski went home to enlist while Chopin stayed in Vienna. On his way to Paris the following year, Chopin learned that the rebellion had been crushed and poured his anguish into **a private journal**. He settled in Paris and never returned to Poland.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
     },
     {
       "date": "1832",
+      "at": {
+        "year": 1832
+      },
       "title": "A foothold in Paris",
       "text": "Chopin made his public debut in the French capital at **Pleyel’s salons**, where the critic François-Joseph Fétis praised the originality of his piano writing. Patrons soon introduced him to private gatherings where listeners could hear his playing at close range. By the end of the year he was making a living from **teaching and publishing**, giving him the freedom to turn down the sort of large public concerts that many virtuosos relied on.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
     },
     {
       "date": "1838–1839",
+      "period": {
+        "start": {
+          "year": 1838
+        },
+        "end": {
+          "year": 1839
+        }
+      },
       "title": "A winter of preludes",
       "text": "Chopin traveled to Mallorca with the novelist George Sand and her children in the hope that the climate would ease his illness. They ended up in a **former monastery at Valldemossa** that offered little shelter from the cold. While waiting for his own instrument to arrive from Paris, he worked on a locally made piano. Once his Pleyel arrived, he finished the **24 Preludes**, a set of short pieces that moves through every major and minor key.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
     },
     {
       "date": "16 November 1848",
+      "at": {
+        "year": 1848,
+        "month": 11
+      },
       "title": "A final public performance",
       "text": "After months of engagements in Britain arranged with the help of his Scottish pupil **Jane Stirling**, Chopin was seriously ill. He still took the stage at **London’s Guildhall** for a benefit concert. It was his last public appearance, and he spent it raising money for refugees from the country he had left eighteen years earlier.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"

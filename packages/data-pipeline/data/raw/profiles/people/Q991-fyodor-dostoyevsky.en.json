@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1846",
+      "at": {
+        "year": 1846
+      },
       "title": "A debut in letters",
       "text": "A fellow writer took the manuscript of Dostoyevsky’s first novel to the poet Nikolay Nekrasov, who passed it along to the influential critic **Vissarion Belinsky**. Belinsky championed it, and its publication brought the former military engineer into Saint Petersburg’s literary circles. In **Poor Folk**, the lives of two people scraping by in the capital unfold through the letters they write to each other.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
     },
     {
       "date": "1849",
+      "at": {
+        "year": 1849
+      },
       "title": "The last-minute reprieve",
       "text": "Russian authorities arrested Dostoyevsky for his activities in the **Petrashevsky Circle**, whose members discussed censorship, serfdom and banned writing. Sentenced to death, he was taken to a square in Saint Petersburg and learned only there that his sentence had been commuted. Four years of **hard labor in Siberia** followed. In The Idiot, a character asks what it feels like to count down the minutes you believe you have left to live.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
     },
     {
       "date": "1866",
+      "at": {
+        "year": 1866
+      },
       "title": "Inside a murderer’s mind",
       "text": "The Russian Messenger began running **Crime and Punishment** in installments, taking readers into the cramped world of a former student in Saint Petersburg. **Rodion Raskolnikov** persuades himself that a person capable of great deeds can break ordinary moral rules, then murders a pawnbroker. The killing comes early enough that readers spend much of the novel watching his argument crumble under the weight of his own guilt.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
     },
     {
       "date": "1879–1880",
+      "period": {
+        "start": {
+          "year": 1879
+        },
+        "end": {
+          "year": 1880
+        }
+      },
       "title": "A murder with no easy answers",
       "text": "The installments of **The Brothers Karamazov**, Dostoyevsky’s final novel, followed three brothers whose father is murdered. The crime draws together questions that none of them can settle for the others, from who bears responsibility for a death to how anyone can believe in a just God. In **The Grand Inquisitor**, Ivan imagines Christ returning to earth and being thrown in prison by a church official.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"

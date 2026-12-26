@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1717",
+      "at": {
+        "year": 1717
+      },
       "title": "From Weimar to Köthen",
       "text": "Prince Leopold offered Bach a post directing music at his court, but leaving his employers proved difficult. The **Weimar court detained him** for almost a month for pressing too hard to be released from his duties. Once dismissed, he took up his post at Köthen, where the prince’s Calvinist services had little use for elaborate church music. Bach’s new job gave him room to concentrate on **instrumental music**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
     },
     {
       "date": "1721",
+      "at": {
+        "year": 1721
+      },
       "title": "Six concertos for a margrave",
       "text": "While working at Köthen, Bach sent **Christian Ludwig of Brandenburg** a manuscript containing six concertos. The pieces placed different combinations of instruments in the foreground, giving the set a variety unusual even among the leading concerto composers of the day. The manuscript also held a discreet bid for future employment: in its French dedication to the margrave, the composer signed himself **Jean Sebastien Bach**.",
       "sourceUrl": "https://blogs.loc.gov/music/2014/02/pondering-bachs-brandenburg-concertos/"
     },
     {
       "date": "1723",
+      "at": {
+        "year": 1723
+      },
       "title": "Leipzig’s new cantor",
       "text": "After two other candidates turned down the post, Bach took charge of **church music in Leipzig**. He trained the boys at St. Thomas School and supplied music for four churches, chiefly St. Thomas and St. Nicholas. Sunday services and feast days called for cantatas, works for singers and instruments that often drew on the day’s readings. In his first year he supplied cantatas for nearly every service that called for one, forming his **first Leipzig cantata cycle**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
     },
     {
       "date": "1747",
+      "at": {
+        "year": 1747
+      },
       "title": "The king’s tune",
       "text": "At Potsdam, **Frederick II of Prussia** played Bach a melody and challenged him to turn it into a fugue on the spot. Bach improvised three interwoven parts on the king’s theme, but when Frederick asked for six, he used a theme of his own and promised to develop the royal one later. The printed **Musical Offering** he sent the king that year included a six-part fugue built on Frederick’s melody.",
       "sourceUrl": "https://frederick.mml.ox.ac.uk/item11"

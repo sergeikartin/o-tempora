@@ -3,24 +3,60 @@
   "keyMoments": [
     {
       "date": "January–June 1919",
+      "period": {
+        "start": {
+          "year": 1919,
+          "month": 1
+        },
+        "end": {
+          "year": 1919,
+          "month": 6
+        }
+      },
       "title": "Allied negotiations in Paris",
       "text": "Representatives of 27 nations gathered in Paris in January 1919, though defeated Germany and Bolshevik Russia were excluded from the talks. Major decisions fell to the **Big Four**—Georges Clemenceau of France, David Lloyd George of Britain, Woodrow Wilson of the United States, and Vittorio Emanuele Orlando of Italy—who met in 145 closed sessions. Clemenceau pressed for harsh limits to safeguard France, Wilson championed a **League of Nations**, and Lloyd George sought a balance that would keep Germany economically viable. The result was a fragile compromise that satisfied none of the victors fully.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
     },
     {
       "date": "May–June 1919",
+      "period": {
+        "start": {
+          "year": 1919,
+          "month": 5
+        },
+        "end": {
+          "year": 1919,
+          "month": 6
+        }
+      },
       "title": "The German ultimatum and signing",
       "text": "When the draft terms were presented on May 7, German leaders of every party condemned them as a dictated peace, and Chancellor Philipp Scheidemann resigned rather than sign. After the Allies threatened to invade across the Rhine within 24 hours, Germany's new government under **Gustav Bauer** capitulated once military leaders confirmed the army could not resume fighting. Foreign Minister Hermann Müller and Colonial Minister Johannes Bell signed the document on **June 28, 1919**. China became the only Allied nation present to refuse its signature, protesting the transfer of German concessions in Shandong to Japan.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
     },
     {
       "date": "1919–1920",
+      "period": {
+        "start": {
+          "year": 1919
+        },
+        "end": {
+          "year": 1920
+        }
+      },
       "title": "United States Senate rejection",
       "text": "Although **Woodrow Wilson** had made the League of Nations the centerpiece of the peace, he had excluded prominent Republicans from the Paris delegation despite losing control of the Senate in 1918. Senators led by **Henry Cabot Lodge** objected to Article 10, arguing it could pull the United States into war without congressional approval. After Wilson rejected Lodge's reservations and suffered a debilitating stroke, the treaty fell **seven votes short** of ratification in March 1920. Washington signed a separate peace with Germany in 1921 and never joined the League.",
       "sourceUrl": "https://history.state.gov/milestones/1914-1920/paris-peace"
     },
     {
       "date": "1921–1936",
+      "period": {
+        "start": {
+          "year": 1921
+        },
+        "end": {
+          "year": 1936
+        }
+      },
       "title": "Reparations crisis and unraveling",
       "text": "In 1921, an Allied commission set Germany's total reparations obligation at **132 billion gold marks**, though only part of that sum was expected to be paid immediately. After Germany defaulted on coal and timber deliveries, French and Belgian troops occupied the industrial Ruhr in 1923, triggering passive resistance and **crippling hyperinflation**. The Dawes and Young plans eased payments during the late 1920s, but the Great Depression shattered the system and Hitler halted reparations in 1933. By March 1936, German troops had openly re-entered the **demilitarized Rhineland**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"

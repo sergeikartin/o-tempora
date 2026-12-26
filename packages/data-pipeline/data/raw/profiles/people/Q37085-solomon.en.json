@@ -3,24 +3,52 @@
   "keyMoments": [
     {
       "date": "c. 970 BC",
+      "at": {
+        "year": -969,
+        "approximate": true
+      },
       "title": "Winning a contested crown",
       "text": "According to the First Book of Kings, court factions maneuvered as an aging David grew too frail to stay warm, and Solomon's elder half-brother **Adonijah** moved to declare himself king. **Bathsheba** and the prophet Nathan outmaneuvered him, persuading David to have the priest Zadok anoint Solomon despite his younger birth. In that account, Solomon then secured power through an extensive **purge of rivals**, removing David's chief general Joab and placing loyalists in military, civic, and religious posts.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Solomon"
     },
     {
       "date": "c. 970–931 BC",
+      "period": {
+        "start": {
+          "year": -969,
+          "approximate": true
+        },
+        "end": {
+          "year": -930,
+          "approximate": true
+        }
+      },
       "title": "Ruling on a disputed child",
       "text": "In the First Book of Kings, God appeared to the new king in a dream and invited him to ask for any gift. Passing over long life or his enemies' death, Solomon asked for **wisdom** to govern his people, earning divine favor. His renown crystallized in the Judgment of Solomon, when two women claimed the same infant and he ordered the baby **cut in half**. One woman immediately renounced her claim to spare the child's life, proving herself the **true mother** through compassion.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Solomon"
     },
     {
       "date": "c. 970–931 BC",
+      "period": {
+        "start": {
+          "year": -969,
+          "approximate": true
+        },
+        "end": {
+          "year": -930,
+          "approximate": true
+        }
+      },
       "title": "Constructing a permanent sanctuary",
       "text": "In the biblical account, Solomon built **the First Temple** in Jerusalem for Yahweh and the Ark of the Covenant, aided by materials from **Hiram I of Tyre** and a skilled Tyrian craftsman also named Hiram. Scripture says he then spent 13 years raising an adjoining palace on Ophel hill, alongside city water works and defenses. Conventional chronology sets his reign around 970–931 BC, unlike earlier Temple dates, and although Jerusalem's tenth-century BC remains are debated, **no excavated structures** are securely identified as either building.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Solomon"
     },
     {
       "date": "c. 931 BC",
+      "at": {
+        "year": -930,
+        "approximate": true
+      },
       "title": "A divided inheritance",
       "text": "Late in his reign, the Hebrew Bible depicts Solomon undone by excess, marrying foreign wives and building shrines to deities such as Ashtoreth and Milcom. As adversaries stirred, scripture says his house was warned it would lose most of the realm after his death, conventionally dated around 931 BC. When his son **Rehoboam** rejected the northern tribes' plea to lighten Solomon's burdens and threatened harsher terms, the biblical account says ten tribes broke away under **Jeroboam**, splitting the monarchy into **Israel and Judah**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Solomon"

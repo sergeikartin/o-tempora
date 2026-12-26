@@ -3,24 +3,56 @@
   "keyMoments": [
     {
       "date": "494–287 BC",
+      "period": {
+        "start": {
+          "year": -493
+        },
+        "end": {
+          "year": -286
+        }
+      },
       "title": "Plebeians win political equality",
       "text": "Early Rome was dominated by about 50 closed patrician families who monopolized high office and priesthoods, leaving common citizens little direct say. In 494 BC, indebted plebeians staged the first **secessio plebis**, withdrawing their labor and military service until the Senate created the office of **tribune of the plebs**, armed with sacrosanctity and veto power. Over two centuries, legislative breakthroughs opened the consulship and major priesthoods to plebeians, culminating in the **lex Hortensia** of 287 BC, which made plebiscites binding on all citizens without prior Senate approval.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#Rise_of_the_plebeian_nobility"
     },
     {
       "date": "264–146 BC",
+      "period": {
+        "start": {
+          "year": -263
+        },
+        "end": {
+          "year": -145
+        }
+      },
       "title": "Defeat of Carthage and Mediterranean dominance",
       "text": "Rome's rivalry with **Carthage** erupted into three devastating Punic Wars that reshaped the ancient Mediterranean. After turning naval warfare into infantry battles to win the first war, Rome endured catastrophic losses against Hannibal—including the annihilation of tens of thousands of soldiers at Cannae—before **Scipio Africanus** defeated him at Zama in 202 BC. In 146 BC, Rome utterly destroyed both Carthage and the Greek city of **Corinth**, cementing its status as the region's unrivaled superpower.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#Punic_Wars_and_expansion_in_the_Mediterranean"
     },
     {
       "date": "88–81 BC",
+      "period": {
+        "start": {
+          "year": -87
+        },
+        "end": {
+          "year": -80
+        }
+      },
       "title": "Sulla marches on Rome",
       "text": "When rival politicians stripped **Lucius Cornelius Sulla** of his eastern military command, he shattered centuries of republican taboo by leading his loyal army directly into the city of Rome. After returning from war against Mithridates VI, Sulla won a brutal civil war and introduced **proscriptions**, posting public lists of political enemies who could be legally killed for their property. Appointed dictator in 82 BC, he overhauled the constitution to strengthen the Senate before resigning and retiring—leaving behind a lethal precedent that generals could seize the state by force.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#First_civil_wars"
     },
     {
       "date": "49–27 BC",
+      "period": {
+        "start": {
+          "year": -48
+        },
+        "end": {
+          "year": -26
+        }
+      },
       "title": "Civil wars end the Republic",
       "text": "Defying a Senate order to surrender his armies, **Julius Caesar** crossed the Rubicon in 49 BC, sparking a civil war against Pompey that ended with Caesar appointed dictator for life. His assassination by senators on the Ides of March in 44 BC failed to restore the old order; instead, it triggered another round of civil wars among his heirs. After defeating Mark Antony and Cleopatra at the **Battle of Actium** in 31 BC, Octavian consolidated supreme power and received the title **Augustus** in 27 BC, marking the dawn of the Roman Empire.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic#End_of_the_Republic"

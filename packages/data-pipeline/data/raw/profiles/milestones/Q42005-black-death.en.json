@@ -3,24 +3,56 @@
   "keyMoments": [
     {
       "date": "1346–1347",
+      "period": {
+        "start": {
+          "year": 1346
+        },
+        "end": {
+          "year": 1347
+        }
+      },
       "title": "Infection breaches Caffa",
       "text": "When plague struck the Golden Horde army besieging the Genoese Black Sea port of **Caffa** in Crimea, Khan **Jani Beg**’s forces suffered devastating losses and lifted the blockade in 1347. A widely repeated chronicle claimed the attackers catapulted infected corpses over the walls, though archival records show its Italian notary author never left Piacenza during the siege. However the bacterium entered the port, fleeing Genoese ships carried the contagion across the Black Sea, turning a regional siege into a Mediterranean catastrophe.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Siege_of_Caffa"
     },
     {
       "date": "October 1347–June 1348",
+      "period": {
+        "start": {
+          "year": 1347,
+          "month": 10
+        },
+        "end": {
+          "year": 1348,
+          "month": 6
+        }
+      },
       "title": "Maritime routes carry the plague across Europe",
       "text": "Twelve Genoese galleys docked in **Sicily** in October 1347, seeding an epidemic that quickly crossed to Genoa, Venice, Pisa, and Marseille in early 1348. By June 1348, outbreaks had struck France, Spain, Portugal, and England, tearing through crowded cities where half or more of residents could perish. In Siena, the chronicler **Agnolo di Tura** wrote that no one could be found to bury the dead for money or friendship—and that he buried **five of his own children** with his own hands.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Death"
     },
     {
       "date": "September 1348–January 1349",
+      "period": {
+        "start": {
+          "year": 1348,
+          "month": 9
+        },
+        "end": {
+          "year": 1349,
+          "month": 1
+        }
+      },
       "title": "Cairo suffers a devastating outbreak",
       "text": "Having spread inland from Alexandria, the disease hit the Mamluk capital—then the largest city in the Mediterranean world—and reached its deadliest peak between October 1348 and January 1349. The sultan **an-Nasir Hasan** fled to his residence outside **Egypt**’s capital until late December while burials overwhelmed public order. An estimated **200,000 residents**, roughly a third of the city’s population, died during the wave, leaving entire quarters as empty ruins for a century.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Death_in_the_Middle_East"
     },
     {
       "date": "February 1349",
+      "at": {
+        "year": 1349,
+        "month": 2
+      },
       "title": "Scapegoating culminates in the Strasbourg massacre",
       "text": "Driven by false rumors of well poisoning—backed by confessions extracted under torture—a mob led by local guilds and indebted nobles overthrew the council protecting the city’s **Jews**. On **14 February 1349**, St. Valentine’s Day, an estimated **2,000 people** were burned on a wooden platform in the Jewish cemetery, even though the plague had not yet reached the city. Christian debts to the victims were canceled and their cash divided among artisans, yet that summer the epidemic arrived anyway and killed an estimated 16,000 residents.",
       "sourceUrl": "https://sourcebooks.fordham.edu/jewish/1348-jewsblackdeath.asp"

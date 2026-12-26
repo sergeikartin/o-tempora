@@ -3,12 +3,20 @@
   "keyMoments": [
     {
       "date": "c. 530 BC",
+      "at": {
+        "year": -529,
+        "approximate": true
+      },
       "title": "A community takes shape in Croton",
       "text": "At about forty, Pythagoras left the Aegean island of Samos and settled in a Greek city on the coast of southern Italy. He attracted followers who adopted a **disciplined way of life** that governed food, worship and conduct. Some teachings took the form of **rules passed down by word of mouth**, including an instruction to put on the right shoe first.",
       "sourceUrl": "https://plato.stanford.edu/entries/pythagoras/"
     },
     {
       "date": "c. 510 BC",
+      "at": {
+        "year": -509,
+        "approximate": true
+      },
       "title": "Opposition turns violent",
       "text": "The Pythagoreans had become influential in Croton, and their close-knit group drew hostility. Ancient accounts disagree on the details, but some of the earliest suggest that **attacks on the Pythagoreans** drove their founder to another Greek city in southern Italy. He appears to have spent his final years in **Metapontum**, away from the city where he had built his following.",
       "sourceUrl": "https://plato.stanford.edu/entries/pythagoras/"

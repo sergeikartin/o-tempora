@@ -3,6 +3,14 @@
   "keyMoments": [
     {
       "date": "1113–1150",
+      "period": {
+        "start": {
+          "year": 1113
+        },
+        "end": {
+          "year": 1150
+        }
+      },
       "title": "State temple built for Vishnu",
       "text": "Angkor Wat was commissioned by King **Suryavarman II** on the suggestion of his adviser Divākarapaṇḍita, with construction beginning in 1122 and ending upon the king’s death in 1150. Built from five to ten million sandstone blocks quarried from **Mount Kulen** roughly 40 kilometers northeast, the monument united Khmer temple-mountain design with concentric galleries around a central quincunx of towers. Work halted abruptly when Suryavarman II died, leaving parts of the extensive bas-relief galleries unfinished.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat#Construction"
@@ -15,12 +23,28 @@
     },
     {
       "date": "1860–1864",
+      "period": {
+        "start": {
+          "year": 1860
+        },
+        "end": {
+          "year": 1864
+        }
+      },
       "title": "Popularized in the West by Henri Mouhot",
       "text": "Although Portuguese visitors such as **António da Madalena** had described the ruins in 1586, Angkor Wat remained largely unknown in Europe until French naturalist **Henri Mouhot** reached the site in 1860 with missionary Charles-Émile Bouillevaux. Mouhot’s posthumous 1864 travel account praised the temple as grander than anything left by Greece or Rome, capturing Western imagination. That artistic legacy partly spurred France to establish a protectorate over **Cambodia** in 1863 and later press Siam to return Siem Reap and neighboring provinces.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat#European_rediscovery"
     },
     {
       "date": "1992–2004",
+      "period": {
+        "start": {
+          "year": 1992
+        },
+        "end": {
+          "year": 2004
+        }
+      },
       "title": "World Heritage listing and international rescue",
       "text": "Decades of civil war under the **Khmer Rouge**, neglect, and widespread sculpture looting halted conservation work that French archaeologists had begun in 1908. Following an appeal by King **Norodom Sihanouk**, the Angkor archaeological area was inscribed as a **UNESCO World Heritage Site** in 1992 and simultaneously placed on the List of World Heritage in Danger. An international coordinating committee established in 1993 united teams from France, Japan, India, Germany, and the United States to stabilize the ruins, allowing Angkor to be removed from the danger list in 2004.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat#Restoration_and_conservation_challenges"

@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1904",
+      "at": {
+        "year": 1904
+      },
       "title": "Crossing into European exile",
       "text": "In June 1904, Joyce took his first outing with **Nora Barnacle**, a Galway chambermaid who remained his partner until his death. That October, weeks after leaving a Martello tower near Dublin after a late-night shooting incident, the couple departed Ireland on borrowed funds. Settling by 1905 in **Trieste**, he made the city his main base until 1920—and immortalized that June date as the setting of **Ulysses**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/James_Joyce"
     },
     {
       "date": "1914–1916",
+      "period": {
+        "start": {
+          "year": 1914
+        },
+        "end": {
+          "year": 1916
+        }
+      },
       "title": "Literary breakthrough",
       "text": "For over eight years, nervous firms blocked **Dubliners** over fears of indecency and libel—after Dublin publisher Maunsel and Company refused to issue it in 1912, its printer destroyed the sheets. Joyce's luck turned in June 1914 when London publisher Grant Richards released the stories, just as **Ezra Pound** began championing his career. Pound persuaded The Egoist to serialize **A Portrait of the Artist as a Young Man** before its 1916 book release, cementing Joyce's place in the modernist movement.",
       "sourceUrl": "https://en.wikipedia.org/wiki/James_Joyce"
     },
     {
       "date": "1922",
+      "at": {
+        "year": 1922
+      },
       "title": "A defiant debut in Paris",
       "text": "After a New York trial fined magazine editors for printing obscene instalments, American publishers backed away and no English printer would touch Joyce's Homeric novel. Bookshop owner **Sylvia Beach** stepped in, releasing **Ulysses** in 1922 through her Rive Gauche store, **Shakespeare and Company**. Postal officials in both countries soon confiscated mailed copies, turning the novel into contraband smuggled past customs until bans lifted in the mid-1930s.",
       "sourceUrl": "https://en.wikipedia.org/wiki/James_Joyce"
     },
     {
       "date": "1923–1939",
+      "period": {
+        "start": {
+          "year": 1923
+        },
+        "end": {
+          "year": 1939
+        }
+      },
       "title": "Completing Finnegans Wake",
       "text": "Beginning in 1923, Joyce spent 16 years building an experimental novel from multilingual puns, even as worsening eye problems left him practically blind in his left eye despite repeated operations. When early serial chapters drew criticism from supporters including Ezra Pound and his brother Stanislaus, **Samuel Beckett** and fellow writers published essays defending the work. Aided by **T. S. Eliot**, Faber and Faber issued **Finnegans Wake** in 1939—a cyclical narrative whose final words loop directly back into its opening line.",
       "sourceUrl": "https://en.wikipedia.org/wiki/James_Joyce"

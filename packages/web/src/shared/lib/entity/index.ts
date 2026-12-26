@@ -20,7 +20,7 @@ export type { EntityType, SelectedEntityRef } from './ref';
 export { ENTITY_TYPES } from './ref';
 export {
   entitySpan,
-  isKeyMomentSpan,
+  keyMomentSpan,
   spanYears,
   type YearSpan,
 } from './span';

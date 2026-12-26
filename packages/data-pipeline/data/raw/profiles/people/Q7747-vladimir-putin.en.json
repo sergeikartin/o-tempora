@@ -3,24 +3,43 @@
   "keyMoments": [
     {
       "date": "1999–2000",
+      "period": {
+        "start": {
+          "year": 1999
+        },
+        "end": {
+          "year": 2000
+        }
+      },
       "title": "From security chief to the Kremlin",
       "text": "Named prime minister in August 1999 after heading the **Federal Security Service**, Putin was endorsed by President **Boris Yeltsin** as his preferred successor. Capitalizing on a law-and-order reputation and a military campaign against **Chechen separatists**, he overtook Communist front-runner Gennady Zyuganov in the polls by autumn. After Yeltsin resigned, Putin became acting president and won election to his first full term less than three months later, in March 2000.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin"
     },
     {
       "date": "2012",
+      "at": {
+        "year": 2012
+      },
       "title": "Back in the Kremlin",
       "text": "Barred by term limits from a third consecutive presidency in 2008, Putin spent four years as prime minister under **Dmitry Medvedev** before reclaiming the top office in 2012. Allegations of election fraud fueled **mass protests**, and his administration answered with sweeping legal restrictions. Authorities applied a **foreign agents law** to organizations receiving international funding, toughened penalties on public assembly, and curtailed liberal media outlets that had previously operated fairly independently.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin"
     },
     {
       "date": "March 2014",
+      "at": {
+        "year": 2014,
+        "month": 3
+      },
       "title": "Crossing a post-Soviet border",
       "text": "Following the February 2014 ouster of Ukrainian president **Viktor Yanukovych**, Russian forces occupied Crimea and Moscow annexed the peninsula in March. Putin also backed an armed insurgency in eastern Ukraine, declaring Crimea an inseparable part of Russia and blaming the upheaval on the West. The **annexation of Crimea** brought Russia’s suspension from the **G8** and Western sanctions that compounded a financial crisis alongside falling oil prices, yet Putin’s domestic approval reached 87 percent.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin"
     },
     {
       "date": "February 2022",
+      "at": {
+        "year": 2022,
+        "month": 2
+      },
       "title": "Ordering troops across the border",
       "text": "In February 2022, Putin launched a **full-scale invasion of Ukraine**, prompting international condemnation and sweeping new sanctions. In September 2022, he announced a **partial mobilization** and claimed the annexation of four Ukrainian regions that Russian forces did not fully control. Wartime censorship laws brought thousands of prosecutions at home for criticizing the conflict, while the **International Criminal Court** issued a March 2023 arrest warrant over alleged war crimes involving the unlawful deportation of Ukrainian children.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin"

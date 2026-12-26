@@ -3,18 +3,29 @@
   "keyMoments": [
     {
       "date": "206 BC",
+      "at": {
+        "year": -205
+      },
       "title": "Rival kingdoms after Qin collapse",
       "text": "Four years after the death of **Qin Shi Huang**, the Qin dynasty collapsed into rebellion and fractured into Eighteen Kingdoms. Two former rebel leaders, **Xiang Yu** of Chu and **Liu Bang** of Han, emerged as the main rivals for hegemony over China. Xiang Yu assigned Liu Bang the small, remote fief of Hanzhong on the Han River, setting off the four-year Chu–Han Contention.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Han_dynasty"
     },
     {
       "date": "December 203 BC",
+      "at": {
+        "year": -202,
+        "month": 12
+      },
       "title": "Decisive victory at Gaixia",
       "text": "After unifying northern China, Han General-in-Chief **Han Xin** coordinated a multi-pronged winter invasion of Chu and trapped **Xiang Yu** at Gaixia. Outnumbered, Xiang Yu's veterans were pinned by a double envelopment and surrounded in their camp, where Han infantry sang traditional Chu songs to induce homesickness and desertions. Xiang Yu fled with 800 cavalry and committed suicide after a last stand by the Wu River.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Gaixia"
     },
     {
       "date": "February 202 BC",
+      "at": {
+        "year": -201,
+        "month": 2
+      },
       "title": "Enthronement of Emperor Gaozu",
       "text": "With major resistance crushed, Liu Bang ascended the throne as **Emperor Gaozu** and established his new capital at **Chang'an**. To secure his rule, he kept thirteen centrally controlled commanderies in the west while dividing the eastern two-thirds among ten semi-autonomous kingdoms led by his commanders. By 196 BC, suspicious of non-relatives' loyalty, the court had replaced all but one of those kings with members of the **Liu family**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Han_dynasty"

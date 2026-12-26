@@ -3,24 +3,39 @@
   "keyMoments": [
     {
       "date": "14 May 1955",
+      "at": {
+        "year": 1955,
+        "month": 5
+      },
       "title": "Alliance formed in Warsaw",
       "text": "Days after **West Germany** formally entered NATO, the Soviet Union and seven Eastern European states signed the **Treaty of Friendship, Cooperation and Mutual Assistance** at Warsaw's Presidential Palace. Moscow sought to counterbalance a rearmed West Germany and tighten its grip over neighboring communist capitals amid rising civil unrest. Though the text promised mutual non-interference and collective decisions, every senior military commander was simultaneously a high-ranking Soviet officer.",
       "sourceUrl": "https://history.state.gov/milestones/1953-1960/warsaw-treaty"
     },
     {
       "date": "November 1956",
+      "at": {
+        "year": 1956,
+        "month": 11
+      },
       "title": "First intervention against a member",
       "text": "When Hungarian Prime Minister **Imre Nagy** announced Hungary's withdrawal from the alliance during the **Hungarian Revolution**, Soviet troops invaded and removed his government. The crackdown crushed the nationwide revolt and killed an estimated 2,500 Hungarian citizens. Afterward, Moscow signed bilateral 20-year treaties with Poland, East Germany, Romania, and Hungary to formalize the stationing of Soviet forces across Eastern Europe.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Warsaw_Pact"
     },
     {
       "date": "August 1968",
+      "at": {
+        "year": 1968,
+        "month": 8
+      },
       "title": "Joint invasion of Czechoslovakia",
       "text": "The alliance's largest—and sole multinational—combat operation struck one of its own founding members when forces marched into **Czechoslovakia** to end reformist policies there. Every member state took part except **Romania** and **Albania**, with East Germany contributing only minimal support. Albania, which had withheld support since 1961 amid the Soviet–Albanian split, formally withdrew from the pact less than a month later.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Warsaw_Pact"
     },
     {
       "date": "1991",
+      "at": {
+        "year": 1991
+      },
       "title": "Military and political dissolution",
       "text": "Following the **Revolutions of 1989** and East Germany's exit in September 1990 ahead of German reunification, the remaining six members met in Budapest on **25 February 1991** and declared the alliance disbanded. On **1 July 1991** in Prague, Czechoslovak President **Václav Havel** formally ended the 1955 treaty itself. The Soviet Union dissolved five months later, turning the alliance's Moscow headquarters into the seat of a new post-Soviet defense secretariat.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Warsaw_Pact"

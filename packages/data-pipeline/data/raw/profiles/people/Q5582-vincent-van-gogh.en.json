@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1885",
+      "at": {
+        "year": 1885
+      },
       "title": "The Potato Eaters",
       "text": "In Nuenen, in the Netherlands, Van Gogh set himself a test as a figure painter. In **The Potato Eaters**, he used dark earth colours and gave the farm workers bony hands. He wanted the hands reaching toward the dish to show that these people had worked the soil for the food they were about to eat.",
       "sourceUrl": "https://www.vangoghmuseum.nl/en/collection/s0005V1962"
     },
     {
       "date": "1886–1888",
+      "period": {
+        "start": {
+          "year": 1886
+        },
+        "end": {
+          "year": 1888
+        }
+      },
       "title": "A brighter palette in Paris",
       "text": "His brother Theo introduced him to modern painters’ work, including **Claude Monet’s**. Van Gogh began using brighter colours and short strokes, taking up subjects such as cafés and boulevards. He and Theo also collected Japanese woodcuts, whose bold outlines and abrupt cropping gave him more ways to compose a picture.",
       "sourceUrl": "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/from-dark-to-light"
     },
     {
       "date": "1888",
+      "at": {
+        "year": 1888
+      },
       "title": "The Yellow House",
       "text": "Van Gogh rented rooms in Arles for a painters’ colony he called the **Studio of the South**. Paul Gauguin came to live and work with him. In December, Van Gogh was hospitalised after injuring his ear, and Gauguin left, ending the experiment. The project gave Van Gogh a reason to paint the flowers now so closely associated with him. In August 1888, he painted a series of **Sunflowers** to decorate the house for Gauguin’s arrival.",
       "sourceUrl": "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/south-of-france"
     },
     {
       "date": "1889–1890",
+      "period": {
+        "start": {
+          "year": 1889
+        },
+        "end": {
+          "year": 1890
+        }
+      },
       "title": "From Saint-Rémy to Auvers",
       "text": "Van Gogh admitted himself to the psychiatric hospital at Saint-Rémy and soon returned to painting. There he made **The Starry Night**, setting a cypress and a village he imagined beneath a sky alive with stars. He left the clinic for **Auvers-sur-Oise**, where he painted in the surrounding countryside until shortly before his death in July 1890.",
       "sourceUrl": "https://www.musee-estrine.fr/en/vincent-van-gogh-en/"

@@ -3,24 +3,42 @@
   "keyMoments": [
     {
       "date": "c. 1858",
+      "at": {
+        "year": 1858,
+        "approximate": true
+      },
       "title": "Learning to paint outdoors",
       "text": "As a teenager in Le Havre, Monet earned money drawing caricatures and portraits of acquaintances until the landscape artist **Eugène Boudin** took him on excursions along the coast. Boudin urged him to abandon studio formulas and work **directly from nature** in changing seaside light, redirecting the young artist’s ambitions for good. By 1859, Monet had moved to Paris to pursue painting seriously, defying his merchant father’s wishes. Years later, he still credited Boudin as the master to whom he **owed everything**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Claude_Monet"
     },
     {
       "date": "1874",
+      "at": {
+        "year": 1874
+      },
       "title": "An insult names a movement",
       "text": "In April 1874, Monet helped lead Degas, Pissarro, Renoir, and Sisley in an **independent Paris exhibition**, showing over two hundred works by thirty artists. Among his entries was **Impression, Sunrise**, a misty 1872 view of Le Havre harbor painted from a hotel room. Reviewing the show for Le Charivari, critic **Louis Leroy** seized on the title to mock the group, declaring embryonic wallpaper more finished than that seascape. Intended to ridicule the painters, his coinage stuck as the name of their movement.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Impression,_Sunrise"
     },
     {
       "date": "1890–1895",
+      "period": {
+        "start": {
+          "year": 1890
+        },
+        "end": {
+          "year": 1895
+        }
+      },
       "title": "Chasing changing weather across repeated subjects",
       "text": "Restless with Impressionism’s limits, Monet began returning to the same motif—**haystacks, poplars, and Rouen Cathedral**—over and over under shifting skies. As conditions changed through the day, he rotated between as many as **eight canvases at once**, spending roughly an hour on each before the light moved on. Exhibiting 15 haystack views in 1891 and 20 cathedral façades in 1895 brought him major critical and financial triumph. Rather than solid stacks or stone, the real subject had become **time itself** moving across a single form.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Claude_Monet"
     },
     {
       "date": "1922",
+      "at": {
+        "year": 1922
+      },
       "title": "Designing the Orangerie Water Lilies",
       "text": "In the wake of World War I, Monet’s friend **Georges Clemenceau** steered his state gift of massive pond murals away from the Musée Rodin to Paris’s old citrus conservatory, the Orangerie. Once the donation was finalized in 1922, Monet collaborated with architect **Camille Lefèvre** on **two skylight-lit oval rooms** shaped like an infinity symbol to display eight two-meter-high panels spanning 91 meters. Oriented east to west along the sun’s path, the gallery opened in May 1927—months after Monet’s death—as the Musée Claude Monet.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Orangerie"

@@ -3,24 +3,56 @@
   "keyMoments": [
     {
       "date": "AD 386–387",
+      "period": {
+        "start": {
+          "year": 386
+        },
+        "end": {
+          "year": 387
+        }
+      },
       "title": "Conversion in Milan",
       "text": "While teaching rhetoric in Milan, Augustine heard **Ambrose** preach and found in his sermons new ways to read the Bible. Augustine later recalled hearing a childlike voice in a garden urging him to pick up a book and read, so he opened the letters of Paul. He gave up his teaching post, and at **Easter 387** Ambrose baptized him and his son Adeodatus together.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Augustine_of_Hippo"
     },
     {
       "date": "c. AD 396",
+      "at": {
+        "year": 396,
+        "approximate": true
+      },
       "title": "Bishop of Hippo",
       "text": "After returning to North Africa, Augustine had been ordained a priest in the port of **Hippo Regius**, now Annaba. About five years later he succeeded the local bishop, taking on duties that ranged from preaching to settling disputes. The skills he had once used to train public speakers now served him in **sermons for an ordinary congregation**, where he had to make difficult ideas clear to people with little formal education.",
       "sourceUrl": "https://plato.stanford.edu/entries/augustine/index.html"
     },
     {
       "date": "c. AD 397–400",
+      "period": {
+        "start": {
+          "year": 397,
+          "approximate": true
+        },
+        "end": {
+          "year": 400,
+          "approximate": true
+        }
+      },
       "title": "A life examined in writing",
       "text": "As bishop, Augustine wrote **Confessions**, recounting his youth and conversion in the form of a prayer addressed to God. He tried to understand his past through the Christian idea of **grace**, help that God gives without anyone earning it. Eventually the story of his life gives way to questions about memory and time, and the book ends with Augustine reading the opening of Genesis.",
       "sourceUrl": "https://plato.stanford.edu/entries/augustine/index.html"
     },
     {
       "date": "c. AD 413–426",
+      "period": {
+        "start": {
+          "year": 413,
+          "approximate": true
+        },
+        "end": {
+          "year": 426,
+          "approximate": true
+        }
+      },
       "title": "Two cities, two loves",
       "text": "After the **sack of Rome in 410**, some defenders of Rome’s traditional religion blamed the disaster on the abandonment of its gods. Augustine answered them in **The City of God**, then widened the argument into an account of human history. He described two communities defined by what people love most, God or themselves, whose members live side by side in earthly societies.",
       "sourceUrl": "https://plato.stanford.edu/entries/augustine/index.html"

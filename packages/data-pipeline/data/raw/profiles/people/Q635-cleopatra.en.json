@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "51 BC",
+      "at": {
+        "year": -50
+      },
       "title": "A throne shared with a brother",
       "text": "When her father **Ptolemy XII** died, **Cleopatra** inherited the Egyptian throne alongside her younger brother **Ptolemy XIII**. Their joint reign became a struggle for power: the queen who had inherited a kingdom was eventually driven out of it.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cleopatra"
     },
     {
       "date": "48–47 BC",
+      "period": {
+        "start": {
+          "year": -47
+        },
+        "end": {
+          "year": -46
+        }
+      },
       "title": "Caesar restores her rule",
       "text": "**Julius Caesar** arrived in Egypt during Cleopatra’s struggle with her brother and backed her claim to power. Fighting in and around Alexandria ended with **Ptolemy XIII’s defeat and death**, and Cleopatra returned to the throne. Her new fellow ruler was another younger brother, **Ptolemy XIV**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cleopatra"
     },
     {
       "date": "41–34 BC",
+      "period": {
+        "start": {
+          "year": -40
+        },
+        "end": {
+          "year": -33
+        }
+      },
       "title": "A partnership with Antony",
       "text": "Cleopatra met **Mark Antony** at Tarsus, beginning a political and personal partnership with a Roman commander. At the **Donations of Alexandria**, Antony publicly assigned territories and royal titles to Cleopatra and their children. He also recognized **Caesarion**, Cleopatra’s son, as Julius Caesar’s son—a challenge to **Octavian**, Caesar’s adopted heir.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cleopatra"
     },
     {
       "date": "31–30 BC",
+      "period": {
+        "start": {
+          "year": -30
+        },
+        "end": {
+          "year": -29
+        }
+      },
       "title": "Defeat ends the kingdom",
       "text": "The forces of **Octavian** defeated Antony and Cleopatra at the naval **Battle of Actium**. The following year, Octavian invaded Egypt; Antony and Cleopatra both died, and **Egypt became a Roman province**. Cleopatra’s attempt to keep her dynasty in power ended with Rome taking control of the kingdom itself.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cleopatra"

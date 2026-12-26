@@ -3,24 +3,58 @@
   "keyMoments": [
     {
       "date": "c. AD 28–29",
+      "period": {
+        "start": {
+          "year": 28,
+          "approximate": true
+        },
+        "end": {
+          "year": 29,
+          "approximate": true
+        }
+      },
       "title": "Baptism in the Jordan",
       "text": "John the Baptist called on people to turn away from sin and baptized them in the **Jordan River**. Jesus came to John to be baptized, an episode most historians accept as having happened. The Gospel of Mark places the encounter before the start of his **public ministry** and describes the Holy Spirit descending like a dove as he comes up out of the water.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
     },
     {
       "date": "From c. AD 28",
+      "at": {
+        "year": 28,
+        "approximate": true
+      },
       "title": "A circle of disciples",
       "text": "In Galilee, Jesus preached about the **Kingdom of God**, often using short stories called parables. The Gospels describe him choosing **twelve apostles** from among his followers, some of whom helped lead the movement after his death. In Matthew and Mark, the first recruits are fishermen who leave their nets behind as soon as he calls.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
     },
     {
       "date": "AD 30 or 33",
+      "period": {
+        "start": {
+          "year": 30,
+          "approximate": true
+        },
+        "end": {
+          "year": 33,
+          "approximate": true
+        }
+      },
       "title": "Crucifixion in Jerusalem",
       "text": "Jesus went to Jerusalem with his followers to observe **Passover**, the Jewish festival. The Gospels describe a confrontation at the Second Temple and later recount his arrest. The Roman prefect **Pontius Pilate** ordered his execution by crucifixion. According to the Gospels, a sign on the cross identified him as **King of the Jews**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"
     },
     {
       "date": "AD 30 or 33",
+      "period": {
+        "start": {
+          "year": 30,
+          "approximate": true
+        },
+        "end": {
+          "year": 33,
+          "approximate": true
+        }
+      },
       "title": "Followers proclaim the resurrection",
       "text": "After the execution, Jesus’s followers said they had seen him alive, and **belief in his resurrection** became the foundation of the early Christian movement. The Gospels give different accounts of who saw him and when. All four place **Mary Magdalene** at the tomb on Sunday morning, where she finds the stone already moved from the entrance.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jesus"

@@ -3,24 +3,37 @@
   "keyMoments": [
     {
       "date": "1886",
+      "at": {
+        "year": 1886
+      },
       "title": "Patenting the first practical car",
       "text": "Designing a purpose-built three-wheeler around a compact four-stroke engine, Benz applied on 29 January 1886 for **patent DRP 37435** covering a vehicle powered by gas. The patent was granted that November, after he had already driven an improved **Benz Patent-Motorwagen** publicly around Mannheim that July. That outing stood in sharp contrast to his demonstration outside the factory the previous autumn, when the stubborn prototype finally started and **crashed into a wall**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
     },
     {
       "date": "August 1888",
+      "at": {
+        "year": 1888,
+        "month": 8
+      },
       "title": "A secret road trip proves the car",
       "text": "Reluctant to risk a bold public test, Benz was outdone by his wife, **Bertha**, who departed around dawn on 5 August 1888 with their sons Eugen and Richard—without telling him. Covering over 100 kilometers from Mannheim to Pforzheim, she made the **first long-distance trip** in an internal-combustion car, refueling at a Wiesloch pharmacy and having a cobbler nail leather onto the wooden brakes. Her arrival telegram drew wide attention and spurred **brake linings** and a hill-climbing gear.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Bertha_Benz"
     },
     {
       "date": "1894",
+      "at": {
+        "year": 1894
+      },
       "title": "Turning the car into a factory product",
       "text": "After perfecting two-wheel steering for four-wheeled cars, Benz followed his larger, pricier carriages in 1894 with a compact successor: the **Benz Velo**, officially named the Velocipede. Built on light wire wheels—67 that first year and 134 in 1895—it reached **over 1,200 units** through 1902, becoming the world’s first standardized, series-produced automobile. Reaching up to 19 km/h (12 mph), the model soon spread well beyond Germany and became the **first car in South Africa**, demonstrated before President Paul Kruger in January 1897.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Benz_Velo"
     },
     {
       "date": "1926",
+      "at": {
+        "year": 1926
+      },
       "title": "Uniting two rivals under one badge",
       "text": "Strained by Germany’s postwar economic crisis and hyperinflation, longtime rivals Benz & Cie. and Daimler-Motoren-Gesellschaft pooled their operations through a 1924 agreement before formally merging on 28 June 1926 as **Daimler-Benz**. Their cars adopted the combined **Mercedes-Benz** name, pairing Benz’s surname with DMG’s flagship Mercedes model, beneath a new badge wrapping Daimler’s three-pointed star in Benz’s traditional laurels. Benz—who had stepped back from daily design decades earlier—sat on the new board until his death in 1929.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Benz"

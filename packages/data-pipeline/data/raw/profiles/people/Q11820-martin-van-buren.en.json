@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1827–1828",
+      "period": {
+        "start": {
+          "year": 1827
+        },
+        "end": {
+          "year": 1828
+        }
+      },
       "title": "Forging the Democratic coalition",
       "text": "After a fractured four-candidate race threw the 1824 presidency into the House of Representatives, Van Buren set out to rebuild national politics around organized two-party rivalry. Drawing on his New York **Albany Regency** machine, he united northern and southern factions behind War of 1812 hero **Andrew Jackson**. Jackson swept the 1828 election as Van Buren won New York's governorship, stepping down shortly afterward to serve as secretary of state and help consolidate the new **Democratic Party**.",
       "sourceUrl": "https://millercenter.org/president/vanburen/life-before-the-presidency"
     },
     {
       "date": "1837",
+      "at": {
+        "year": 1837
+      },
       "title": "The Panic of 1837",
       "text": "Two months after Van Buren took office, New York banks stopped redeeming paper money in gold or silver, triggering a **five-year depression** of bank failures and high unemployment. Rejecting calls to revive a national bank, he urged Congress to store federal revenue in government vaults through an **Independent Treasury**. Conservative Democrats and **Whig opponents** blocked the plan until 1840, leaving voters to turn him out of office that autumn while the economy remained mired in crisis.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Van_Buren"
     },
     {
       "date": "1838",
+      "at": {
+        "year": 1838
+      },
       "title": "Enforcing the Trail of Tears",
       "text": "Continuing Andrew Jackson's removal policy, Van Buren ordered General **Winfield Scott** in 1838 to compel the remaining Cherokee in the Southeast to leave their homelands under the 1835 **Treaty of New Echota**. Troops confined Cherokee families in internment camps through a summer of heat and drought before the forced removal west along the **Trail of Tears**, during which an estimated 4,000 Cherokee died. Writer Ralph Waldo Emerson wrote to protest the treatment of the Cherokee, yet Van Buren told Congress in December 1838 that they had \"emigrated without any apparent reluctance.\"",
       "sourceUrl": "https://www.presidency.ucsb.edu/documents/second-annual-message-4"
     },
     {
       "date": "1848",
+      "at": {
+        "year": 1848
+      },
       "title": "Bolting on an anti-slavery ticket",
       "text": "Four years after losing the 1844 Democratic presidential nomination over his opposition to annexing Texas, Van Buren broke with the party he had helped create. Endorsed by the newly formed **Free Soil Party**, he ran alongside **Charles Francis Adams**—son of his former rival John Quincy Adams—in backing the **Wilmot Proviso** to ban slavery in territories acquired from Mexico. He won 10.1 percent of the popular vote with no electoral votes, the strongest third-party showing in a U.S. presidential race to that point.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Van_Buren"

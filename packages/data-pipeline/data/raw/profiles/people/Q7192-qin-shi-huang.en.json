@@ -3,24 +3,37 @@
   "keyMoments": [
     {
       "date": "c. 246 BC",
+      "at": {
+        "year": -245,
+        "approximate": true
+      },
       "title": "A boy inherits Qin",
       "text": "When **King Zhuangxiang** died, his son Zheng inherited a kingdom already at war with its neighbors. He was still a boy, so the prime minister, **Lü Buwei**, governed as regent. The man now running Qin had made his fortune as a merchant before helping Zheng’s father secure the very throne the boy had inherited.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
     },
     {
       "date": "221 BC",
+      "at": {
+        "year": -220
+      },
       "title": "The first emperor",
       "text": "Qin had already defeated five of its six rival kingdoms when **Qi** surrendered, ending the Warring States period. King Zheng adopted a new title, **huangdi**, usually translated as emperor, and called himself the First Emperor. He intended his heirs to follow as Second Emperor, Third Emperor, and onward, a numbering scheme that lasted only through his immediate successor.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
     },
     {
       "date": "213 BC",
+      "at": {
+        "year": -212
+      },
       "title": "The order to burn books",
       "text": "Acting on the advice of his minister **Li Si**, the emperor ordered **privately held copies of certain classics and philosophical works** destroyed. The Han historian Sima Qian records that practical books on subjects such as medicine and agriculture were spared. Li Si even proposed that anyone who wanted to pursue learning should take government officials as their teachers.",
       "sourceUrl": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-lisi-legalist-memorials.htm"
     },
     {
       "date": "210 BC",
+      "at": {
+        "year": -209
+      },
       "title": "A death kept secret",
       "text": "The emperor fell ill on a tour of eastern China and died far from his capital. In **Sima Qian’s account**, Chancellor Li Si kept the death quiet and conspired with the court official Zhao Gao to put a younger son, **Huhai**, on the throne. As the party traveled home, the smell of fish carried near the imperial carriage masked the smell of the body.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"

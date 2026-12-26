@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1499–1500",
+      "period": {
+        "start": {
+          "year": 1499
+        },
+        "end": {
+          "year": 1500
+        }
+      },
       "title": "Turning toward scripture",
       "text": "Invited to England by his pupil William Blount, Erasmus spent six months forging lifelong friendships in Oxford and London, notably with **Thomas More** and **John Colet**. Colet's Bible lectures, modeled on early Christian writers rather than medieval debates, steered him from scholastic theology and spurred him to study **Greek**. The trip ended bitterly: following bad legal advice, he tried to leave England via Dover with roughly £20 in gifts and savings, and customs officials seized nearly all of it, leaving him only six gold angels.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Erasmus"
     },
     {
       "date": "1511",
+      "at": {
+        "year": 1511
+      },
       "title": "Mocking the powerful in print",
       "text": "Written while staying at Thomas More's London house and first printed in Paris, **The Praise of Folly** let Folly herself lecture society—skewering vain rulers, superstitious devotion, and nitpicking theologians before pivoting to a defense of humble Christian faith. It swiftly became a **European sensation**, passing through numerous editions and translations into Czech, French, and German within Erasmus's lifetime. Pope Leo X was said to find the joke amusing, yet backlash from offended theologians made Erasmus almost regret releasing it.",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Praise_of_Folly"
     },
     {
       "date": "1516",
+      "at": {
+        "year": 1516
+      },
       "title": "Challenging the standard Latin Bible",
       "text": "Working with Basel printer **Johann Froben**, Erasmus released **Novum Instrumentum omne** in March 1516, setting a Greek New Testament beside a lightly revised Latin text and scholarly notes. Spain's Complutensian Polyglot had been printed in 1514 but remained unpublished until 1522, so Erasmus's edition **reached readers first** and exposed centuries of copyist errors in the Vulgate. Rushed out in months with proofreading left partly to assistants, it appeared riddled with typos—Erasmus later admitted it was \"precipitated rather than published.\"",
       "sourceUrl": "https://en.wikipedia.org/wiki/Novum_Instrumentum_omne"
     },
     {
       "date": "1524",
+      "at": {
+        "year": 1524
+      },
       "title": "A public clash on salvation",
       "text": "After years of resisting calls to pick a side in the Reformation, Erasmus finally published **On Free Will**, a measured challenge to Martin Luther's claim that sinners are saved by grace alone without free will. Arguing that Scripture left the question ambiguous, Erasmus urged deferring to **traditional Church consensus** rather than tearing Christendom apart. Luther fired back the next year with **On the Bondage of the Will**, mocking his rival's skepticism—\"The Holy Spirit is no Sceptic!\"—and sealing a split that left Erasmus caught between two hostile camps.",
       "sourceUrl": "https://plato.stanford.edu/entries/erasmus/"

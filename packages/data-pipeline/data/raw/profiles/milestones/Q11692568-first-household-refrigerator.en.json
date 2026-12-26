@@ -3,18 +3,27 @@
   "keyMoments": [
     {
       "date": "1913",
+      "at": {
+        "year": 1913
+      },
       "title": "A new job for the icebox",
       "text": "Fred W. Wolf Jr. designed a **plug-in cooling unit** that sat on top of an ordinary icebox. A thermostat controlled the temperature automatically, and the condenser released heat to the surrounding air, so the machine needed no water connection. Wolf took parts of the words “domestic electric refrigerator” to give the machine its name, **DOMELRE**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/DOMELRE"
     },
     {
       "date": "1914",
+      "at": {
+        "year": 1914
+      },
       "title": "From workshop to market",
       "text": "Wolf’s **Mechanical Refrigerator Company** began producing the appliance in Chicago. An early model cost **900 dollars**, a substantial investment for a household accustomed to buying its ice a block at a time. Even at a time when several inventors were trying to bring mechanical cooling into the home, Wolf found buyers for hundreds of units.",
       "sourceUrl": "https://en.wikipedia.org/wiki/DOMELRE"
     },
     {
       "date": "1916",
+      "at": {
+        "year": 1916
+      },
       "title": "An automaker buys the rights",
       "text": "**Henry Joy**, president of the Packard Motor Car Company, bought the rights to Wolf’s invention. An improved version went on sale under the name **ISKO**. The machine that had started out in Chicago thus reached more customers under a different name, though the company that sold the new model eventually went bankrupt.",
       "sourceUrl": "https://en.wikipedia.org/wiki/DOMELRE"

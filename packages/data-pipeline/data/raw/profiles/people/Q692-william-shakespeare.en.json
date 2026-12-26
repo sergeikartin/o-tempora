@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1592",
+      "at": {
+        "year": 1592
+      },
       "title": "A rival takes notice",
       "text": "A pamphlet attributed to the playwright Robert Greene mocked a rival as an **‘upstart crow’**. It twisted a line from **Henry VI, Part 3**, turning a reference to a woman into a jab at a player. A pun on Shakespeare’s name helped make the target recognizable. The earliest surviving reference to his theatre work was an attempt to put him in his place.",
       "sourceUrl": "https://en.wikipedia.org/wiki/William_Shakespeare"
     },
     {
       "date": "1599",
+      "at": {
+        "year": 1599
+      },
       "title": "A stage across the Thames",
       "text": "After a dispute with their landlord, members of the **Lord Chamberlain’s Men** helped build a new playhouse in Southwark. Shakespeare held a share in the venture, and Julius Caesar was among the first plays staged there. The builders made **the Globe** from timbers salvaged from the troupe’s old playhouse in Shoreditch.",
       "sourceUrl": "https://en.wikipedia.org/wiki/William_Shakespeare"
     },
     {
       "date": "1603",
+      "at": {
+        "year": 1603
+      },
       "title": "A royal patron",
       "text": "When **James I** succeeded Elizabeth I, he took Shakespeare’s troupe under his patronage. As **the King’s Men**, they became regular performers at court as well as players for paying audiences. When James made his formal entry into London the following year, the playwright was allotted four and a half yards of red cloth to wear in the procession.",
       "sourceUrl": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/early-modern/william-shakespeare-life/"
     },
     {
       "date": "1623",
+      "at": {
+        "year": 1623
+      },
       "title": "The plays survive in print",
       "text": "Seven years after Shakespeare’s death, his fellow actors John Heminge and Henry Condell brought together 36 of his plays in a single large volume. The book, now known as the **First Folio**, arranged them as comedies, histories, and tragedies. **Eighteen had never appeared in print** and might otherwise have been lost, including Macbeth and The Tempest.",
       "sourceUrl": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/"

@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1844",
+      "at": {
+        "year": 1844
+      },
       "title": "First public telegraph line",
       "text": "Samuel Morse originally planned to transmit only numerals and look up each word in a codebook, but his partner **Alfred Vail** expanded the design in 1840 to cover letters and special characters. On May 24, 1844, the new system officially opened the **Baltimore–Washington telegraph line** with the biblical quotation **What hath God wrought**. Vail's alphabetic version became known as American Morse code and carried North American landline and railroad traffic for decades.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Morse_code"
     },
     {
       "date": "1848–1865",
+      "period": {
+        "start": {
+          "year": 1848
+        },
+        "end": {
+          "year": 1865
+        }
+      },
       "title": "Standardized for international use",
       "text": "American Morse relied on varying dash lengths and internal pauses within characters, which caused confusion on long or noisy lines. In 1848, **Friedrich Gerke** simplified the system into the Hamburg alphabet, leaving only two uniform elements—the dot and the dash—with consistent spacing. Germany and Austria adopted his revision in 1851, and it formed the basis for **International Morse code** in 1865, leaving only four letters unchanged from the original design.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Morse_code"
     },
     {
       "date": "1890s–1910s",
+      "period": {
+        "start": {
+          "year": 1890
+        },
+        "end": {
+          "year": 1919
+        }
+      },
       "title": "Expansion into wireless radio",
       "text": "Because early radio transmitters could not carry human voice reliably, **radiotelegraphy** quickly adopted Morse code as its primary language in the 1890s. Ships, airships, and eventually military aircraft used short and long tone pulses to communicate across oceans and battlefields. By the late 1920s, pilots were required to learn the code to identify **navigational beacons** broadcasting continuous two- or three-letter identifiers along flight routes.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Morse_code"
     },
     {
       "date": "1999",
+      "at": {
+        "year": 1999
+      },
       "title": "End of commercial maritime service",
       "text": "Satellite communications eventually overtook manual telegraphy, and in 1999 the **Global Maritime Distress and Safety System** replaced Morse code as the international standard for maritime distress. On July 12, 1999, the United States sent its final commercial Morse code transmission. Fittingly, the station signed off with Samuel Morse's original 1844 phrase, **What hath God wrought**, followed by the procedural signal SK for end of contact.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Morse_code"

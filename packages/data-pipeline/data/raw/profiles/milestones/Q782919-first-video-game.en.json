@@ -3,24 +3,47 @@
   "keyMoments": [
     {
       "date": "1961–early 1962",
+      "period": {
+        "start": {
+          "year": 1961
+        },
+        "end": {
+          "year": 1962
+        }
+      },
       "title": "Space operas meet a new minicomputer",
       "text": "Anticipating MIT’s new **DEC PDP-1** minicomputer, Steve Russell, Martin Graetz, and Wayne Wiitanen conceived a dogfight inspired by E. E. “Doc” Smith’s Lensman novels. Russell initially stalled on programming it, claiming no trigonometric routine existed to calculate ship trajectories. **Alan Kotok** drove to Digital Equipment Corporation, picked up a tape holding an existing **trigonometric routine**, and slammed it down in front of him. Out of excuses, Russell began coding at the end of December 1961 and had rotatable ships running by February 1962.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Spacewar!#Development"
     },
     {
       "date": "Spring 1962",
+      "at": {
+        "year": 1962
+      },
       "title": "Collaborative upgrades and a public debut",
       "text": "Because MIT programmers freely shared and modified code, Russell’s basic shooter expanded quickly over the spring. Graduate student **Dan Edwards** optimized the drawing routines to introduce a central star’s **gravity well**, while Martin Graetz added a **hyperspace** jump to escape enemy fire. Showcased at MIT’s Science Open House in late April and presented at a user-group meeting in May, the finished game proved so popular that the host laboratory soon restricted play to lunch breaks and after hours.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Spacewar!#Development"
     },
     {
       "date": "1963–late 1960s",
+      "period": {
+        "start": {
+          "year": 1963
+        },
+        "end": {
+          "year": 1969,
+          "approximate": true
+        }
+      },
       "title": "Spreading beyond one laboratory",
       "text": "Leaving the code in the public domain let departing programmers carry it to other institutions and adapt it to newer machines. Russell installed a version at **Stanford’s Artificial Intelligence Laboratory** in 1963, where demand grew so heavy that researchers created a 1966 time-sharing mode—dubbed “Spacewar mode”—so games could run alongside research jobs. After 1967, as computers with displays multiplied beyond a few dozen, outside variants introduced **space mines**, cloaking devices, and two-screen cockpit views.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Spacewar!"
     },
     {
       "date": "1971",
+      "at": {
+        "year": 1971
+      },
       "title": "The leap into coin-operated arcades",
       "text": "For nearly a decade, the program circulated free of charge among labs and universities, far from any consumer market. In 1971, Bill Pitts and Hugh Tuck adapted it into **Galaxy Game**, a coin-operated machine at Stanford driven by a PDP-11 minicomputer; far pricier than typical arcade equipment, it never moved past prototypes. That same year, **Nolan Bushnell** and Ted Dabney replaced general-purpose computers with purpose-built hardware to release **Computer Space**, the first commercially sold arcade video game.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Early_history_of_video_games#A_new_industry"

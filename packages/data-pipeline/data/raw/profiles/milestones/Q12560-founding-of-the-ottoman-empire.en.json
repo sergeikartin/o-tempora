@@ -3,18 +3,28 @@
   "keyMoments": [
     {
       "date": "c. 1299",
+      "at": {
+        "year": 1299,
+        "approximate": true
+      },
       "title": "A principality takes shape",
       "text": "The retreat of **Seljuk authority** left much of Anatolia divided among local Turkish rulers. In Bithynia, on the edge of Byzantine territory, Osman I built up his own domain with followers who included **Turkish groups and defectors from Byzantine lands**. Historians conventionally date the foundation to 1299, but surviving evidence leaves the details of those first years hazy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ottoman_Empire"
     },
     {
       "date": "1302",
+      "at": {
+        "year": 1302
+      },
       "title": "Victory at Bapheus",
       "text": "Osman had begun pressing **Nicaea**, a major Byzantine city in northwestern Anatolia. On 27 July a **Byzantine imperial force** met him at Bapheus and was defeated. The encounter made a mark on the written record as well as on the frontier: it features in the work of George Pachymeres, a Byzantine historian who lived at the time.",
       "sourceUrl": "https://belleten.gov.tr/eng/abstarct/2716/eng"
     },
     {
       "date": "1326",
+      "at": {
+        "year": 1326
+      },
       "title": "Bursa becomes the capital",
       "text": "**Orhan**, Osman's son, captured the northwestern Anatolian city of Bursa from Byzantine rule. He made it the **Ottoman capital**, giving the emerging state an urban center in the region where his father had expanded it. The new seat of power was itself one of the cities the young dynasty had taken from its old neighbor.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ottoman_Empire"

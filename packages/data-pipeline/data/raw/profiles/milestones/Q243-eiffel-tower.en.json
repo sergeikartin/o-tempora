@@ -3,24 +3,45 @@
   "keyMoments": [
     {
       "date": "January–February 1887",
+      "period": {
+        "start": {
+          "year": 1887,
+          "month": 1
+        },
+        "end": {
+          "year": 1887,
+          "month": 2
+        }
+      },
       "title": "The project breaks ground",
       "text": "Crews began digging the foundations on the Champ de Mars in January, weeks after **Gustave Eiffel signed the construction contract**. In February, artists including the writer Guy de Maupassant published **a protest in Le Temps**, arguing that a metal tower would overwhelm the city's monuments. They asked readers to picture an enormous smokestack casting its shadow across Paris.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
     },
     {
       "date": "March 1888",
+      "at": {
+        "year": 1888,
+        "month": 3
+      },
       "title": "The four legs meet",
       "text": "The iron pieces came ready to assemble from a factory in Levallois-Perret, but the four inward-slanting legs still had to line up with the beams of the first platform. Workers used **hydraulic jacks at the foot of each leg** and temporary supports resting on sand to make fine adjustments. By the end of March they had **joined the legs at the first level**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
     },
     {
       "date": "May 1889",
+      "at": {
+        "year": 1889,
+        "month": 5
+      },
       "title": "The public climbs the tower",
       "text": "When the tower **opened to fairgoers on 15 May**, the lifts still weren't ready. Visitors could reach the summit on foot, a climb of **1,710 steps**. Nearly 30,000 people made the climb before the lifts went into service later that month, taking in a view that no building in Paris had offered before.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
     },
     {
       "date": "1909",
+      "at": {
+        "year": 1909
+      },
       "title": "Wireless gives it a future",
       "text": "As Eiffel's original concession was running out, the tower had proved its value as a **wireless telegraph antenna**. A permanent radio centre was built underground near the south leg in 1909, and the city allowed the tower to stay. From 1910 the Paris Observatory used it to **transmit the time to ships at sea**, turning a fairground attraction into a service people could use far beyond Paris.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"

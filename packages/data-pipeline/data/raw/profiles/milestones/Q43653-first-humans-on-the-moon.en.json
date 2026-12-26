@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "July 16, 1969",
+      "at": {
+        "year": 1969,
+        "month": 7
+      },
       "title": "Leaving Earth",
       "text": "A **Saturn V rocket** lifted Armstrong, Aldrin, and Collins from Florida into an orbit around Earth. About two and a half hours later, its upper stage fired again to send them **toward the Moon**. To bring the lunar lander along, Collins pulled the command module away from the rocket stage, turned it around, and docked nose to nose with Eagle, which was still tucked inside the stage.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11"
     },
     {
       "date": "July 20, 1969",
+      "at": {
+        "year": 1969,
+        "month": 7
+      },
       "title": "Touchdown at Tranquility Base",
       "text": "As **Eagle** approached the Moon, its guidance computer sounded repeated overload alarms, but Mission Control cleared the crew to continue. Armstrong took partial manual control to steer past a boulder field while Aldrin called out flight data. With the engine kicking up lunar dust, Armstrong used the rocks still visible through it to judge the lander’s motion before setting it down in the **Sea of Tranquility**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11"
     },
     {
       "date": "July 21, 1969",
+      "at": {
+        "year": 1969,
+        "month": 7
+      },
       "title": "The first moonwalk",
       "text": "Just before 3 a.m. UTC, still **July 20 in the United States**, Armstrong stepped from Eagle’s footpad onto the Moon as a camera on the lander sent back grainy black-and-white pictures. Aldrin followed about nineteen minutes later. Over roughly two and a half hours outside, the pair planted a flag and gathered rocks and soil. Armstrong tucked the **first soil sample** into a thigh pocket in case they had to hurry back inside.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11"
     },
     {
       "date": "July 24, 1969",
+      "at": {
+        "year": 1969,
+        "month": 7
+      },
       "title": "Home in the Pacific",
       "text": "Armstrong and Aldrin had lifted off from the Moon in Eagle’s upper section and rejoined Collins for the trip home. The three splashed down in **Columbia**, which tipped upside down until flotation bags rolled it upright. Navy crews brought the astronauts aboard the USS Hornet, where they entered a **quarantine trailer** as a precaution against any microorganisms they might have carried back.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11"

@@ -3,18 +3,30 @@
   "keyMoments": [
     {
       "date": "March 1961",
+      "at": {
+        "year": 1961,
+        "month": 3
+      },
       "title": "The last rehearsals",
       "text": "Soviet engineers needed to know whether the Vostok capsule could keep a passenger alive and bring it safely back. Two orbital test flights in March carried **dogs and instrumented mannequins** in place of cosmonauts. Both missions recovered their passengers safely, giving the team two successful tests of the **life support and recovery systems** before Gagarin’s launch.",
       "sourceUrl": "https://www.nasa.gov/history/60-years-ago-soviets-select-their-first-cosmonauts/"
     },
     {
       "date": "12 April 1961",
+      "at": {
+        "year": 1961,
+        "month": 4
+      },
       "title": "A human reaches orbit",
       "text": "The Soviet rocket rose from **Baikonur** at 9:07 a.m. Moscow time with only Yuri Gagarin aboard. About ten minutes later, the final stage shut down and **Vostok 1 entered orbit**. As the capsule crossed the Pacific, Gagarin kept radioing for news about his trajectory. By the time Radio Moscow announced the flight, he was already passing the southern tip of South America.",
       "sourceUrl": "https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1"
     },
     {
       "date": "12 April 1961",
+      "at": {
+        "year": 1961,
+        "month": 4
+      },
       "title": "Two parachutes over Saratov",
       "text": "As Vostok 1 began its return, a bundle of wires kept the equipment module attached to the capsule, and the two **tumbled together** until the wires broke. At about seven kilometres above the ground, Gagarin **ejected as planned** and the capsule later opened its own parachute. A farmer near the landing site saw a man in a bright orange suit descend from the sky.",
       "sourceUrl": "https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1"

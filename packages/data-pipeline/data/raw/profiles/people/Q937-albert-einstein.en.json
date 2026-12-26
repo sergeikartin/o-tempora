@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1905",
+      "at": {
+        "year": 1905
+      },
       "title": "Special relativity from Bern",
       "text": "While working at the patent office, Einstein published a paper on **special relativity** in which light travels at a fixed speed in empty space. In a separate paper he treated light as packets of energy to explain how it can knock electrons out of a material. It was his work on this effect that the **1921 Nobel Prize** citation singled out.",
       "sourceUrl": "https://library.ethz.ch/en/collections-and-archives/platforms/einstein-online/beamter-im-patentamt-1900-1909.html"
     },
     {
       "date": "1915–1919",
+      "period": {
+        "start": {
+          "year": 1915
+        },
+        "end": {
+          "year": 1919
+        }
+      },
       "title": "An eclipse tests general relativity",
       "text": "Einstein’s **new theory of gravity** predicted that the Sun would bend the light from distant stars. During the eclipse, astronomers could photograph stars near the darkened Sun and see whether their apparent positions shifted. Two sets of measurements agreed with his prediction, and news of the result made him internationally famous.",
       "sourceUrl": "https://arxiv.org/abs/2010.13744"
     },
     {
       "date": "1933",
+      "at": {
+        "year": 1933
+      },
       "title": "Exile in Princeton",
       "text": "Einstein had accepted a post at the **Institute for Advanced Study** the year before, intending to divide his time between Princeton and Berlin. After the Nazis took power, he gave up his German citizenship in March. He arrived in the United States in October and made Princeton his home.",
       "sourceUrl": "https://history.aip.org/exhibits/einstein/chron.htm"
     },
     {
       "date": "1939",
+      "at": {
+        "year": 1939
+      },
       "title": "A warning for Roosevelt",
       "text": "Einstein signed a letter warning **Franklin D. Roosevelt** that Germany might develop an atomic bomb. It urged the administration to move quickly on nuclear research. The letter was dated in August. The economist **Alexander Sachs** met with Roosevelt in October to discuss it.",
       "sourceUrl": "https://docsteach.org/document/letter-from-albert-einstein-to-president-franklin-d-roosevelt/"

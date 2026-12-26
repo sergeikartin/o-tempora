@@ -15,12 +15,19 @@
     },
     {
       "date": "585 BC",
+      "at": {
+        "year": -584
+      },
       "title": "Darkness over an Anatolian battlefield",
       "text": "In the sixth year of war between **King Alyattes** of Lydia and Cyaxares of Media, Herodotus writes, day suddenly turned into night during combat, prompting both sides to **make peace**. Herodotus added that Thales had foretold the year of the eclipse, which astronomers match to **28 May 585 BC**—the only total solar eclipse over Anatolia in that era. Ancient chronologers used the date to fix Thales’s prime, though modern historians doubt he could have predicted it.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
     },
     {
       "date": "c. 582 BC",
+      "at": {
+        "year": -581,
+        "approximate": true
+      },
       "title": "Ranked foremost among the wise",
       "text": "Diogenes Laërtius traces the **Seven Sages** to the archonship of Damasias at Athens, placing Thales ahead of civic figures such as **Solon** of Athens and Pittacus of Mytilene. Each sage became linked to a maxim at the **Temple of Apollo at Delphi**, with one tradition attributing “know thyself” to Thales. Yet while the others served mainly as lawgivers, Plutarch observed that Thales stood apart by carrying inquiry beyond practical affairs into speculative philosophy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus"

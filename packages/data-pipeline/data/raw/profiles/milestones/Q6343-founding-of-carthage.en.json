@@ -3,6 +3,10 @@
   "keyMoments": [
     {
       "date": "c. 814 BC",
+      "at": {
+        "year": -813,
+        "approximate": true
+      },
       "title": "Tyrian settlers choose the peninsula",
       "text": "Settlers from **Tyre** established the colony on a hilly, triangular peninsula overlooking the Gulf of Tunis, connected to the mainland by a narrow strip of land that made it easy to defend. The site sat beside the **Strait of Sicily**, a vital bottleneck between eastern and western Mediterranean sea lanes, with the Lake of Tunis behind it offering fish and sheltered anchorage. Unlike most Phoenician outposts of fewer than 1,000 people, Carthage linked two major trade networks—from southern Spain to Tyre and from North Africa to Sicily, Italy, and Greece.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ancient_Carthage"
@@ -15,6 +19,16 @@
     },
     {
       "date": "c. 550–509 BC",
+      "period": {
+        "start": {
+          "year": -549,
+          "approximate": true
+        },
+        "end": {
+          "year": -508,
+          "approximate": true
+        }
+      },
       "title": "Independence and western Mediterranean power",
       "text": "Around the middle of the sixth century BC, Carthage emerged as an **independent maritime state** while Tyre fell under Persian domination. Under leaders such as **Mago I**, it reorganized its military, enlisted Libyan, Iberian, Sardinian, and Corsican mercenaries, and brought nearby Phoenician colonies under direct Carthaginian control. By **509 BC**, Carthage signed its first treaty with Rome demarcating commercial zones—the earliest textual proof of its control over Sicily and Sardinia and its standing as at least Rome's equal.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ancient_Carthage"

@@ -3,24 +3,43 @@
   "keyMoments": [
     {
       "date": "April 1492",
+      "at": {
+        "year": 1492,
+        "month": 4
+      },
       "title": "A bargain at Santa Fe",
       "text": "After years of lobbying, Columbus secured the support of Isabella of Castile and Ferdinand of Aragon for his plan to sail west to Asia. Under the **Capitulations of Santa Fe**, he would become **Admiral of the Ocean Sea** and govern the lands he claimed for the monarchs. Before he had even sailed, the agreement promised him a tenth of the proceeds from trade within his new jurisdiction.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Christopher_Columbus"
     },
     {
       "date": "12 October 1492",
+      "at": {
+        "year": 1492,
+        "month": 10
+      },
       "title": "Landfall in the Bahamas",
       "text": "A lookout aboard the **Pinta** sighted land in the early hours, five weeks after the fleet left the Canary Islands. The crew had reached **Guanahani**, an inhabited island in the Bahamas. Columbus went ashore to claim it for the monarchs who had sent him looking for Asia and gave it a Spanish name, San Salvador, meaning Holy Savior.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Christopher_Columbus"
     },
     {
       "date": "1493–1494",
+      "period": {
+        "start": {
+          "year": 1493
+        },
+        "end": {
+          "year": 1494
+        }
+      },
       "title": "A colony on Hispaniola",
       "text": "Columbus crossed the Atlantic a second time with **seventeen ships** carrying settlers and supplies, from horses and cattle to seeds for planting. On the north coast of Hispaniola, he founded **La Isabela** as a base for Spanish rule in the Caribbean. The settlers built a walled town with a waterfront plaza and a fortified storehouse, but food shortages and disease set in early.",
       "sourceUrl": "https://www.floridamuseum.ufl.edu/histarch/research/dominican-republic/la-isabela/"
     },
     {
       "date": "1500",
+      "at": {
+        "year": 1500
+      },
       "title": "Arrest on Hispaniola",
       "text": "The Spanish monarchs sent **Francisco de Bobadilla** to Hispaniola after complaints about Columbus’s rule reached their court. Bobadilla took over as governor, seized Columbus’s property and sent him **back to Spain in chains**. The monarchs released Columbus and eventually backed a fourth voyage, while leaving the government of Hispaniola in other hands.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Christopher_Columbus"

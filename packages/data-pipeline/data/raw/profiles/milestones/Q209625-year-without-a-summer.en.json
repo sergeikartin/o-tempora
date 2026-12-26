@@ -3,24 +3,56 @@
   "keyMoments": [
     {
       "date": "April 1815",
+      "at": {
+        "year": 1815,
+        "month": 4
+      },
       "title": "A colossal blast on Sumbawa",
       "text": "On April 10, 1815, **Mount Tambora** erupted on the Indonesian island of Sumbawa. Sulfur gas rose into the stratosphere, where it formed a haze of tiny droplets. Winds carried this **sulfate veil** around the globe. It scattered incoming sunlight, and average temperatures over land fell by about one degree Celsius for a time.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Year_Without_a_Summer#Description"
     },
     {
       "date": "May–August 1816",
+      "period": {
+        "start": {
+          "year": 1816,
+          "month": 5
+        },
+        "end": {
+          "year": 1816,
+          "month": 8
+        }
+      },
       "title": "Summer frosts ruin North American harvests",
       "text": "A persistent **dry fog** hung over the eastern United States, dimming the sun until naked-eye sunspots appeared. **June snow** fell in Albany, New York, and Dennysville, Maine, while frosts struck every month and lake and river ice appeared as far south as northwestern Pennsylvania in July and August. At most a quarter of New England's corn proved edible, and oat prices jumped from 12 cents a bushel in 1815 to 92 cents in 1816. Struggling families abandoned the Northeast by the thousands, fueling **westward migration** toward western New York and the Northwest Territory.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Year_Without_a_Summer#North_America"
     },
     {
       "date": "June–July 1816",
+      "period": {
+        "start": {
+          "year": 1816,
+          "month": 6
+        },
+        "end": {
+          "year": 1816,
+          "month": 7
+        }
+      },
       "title": "Stormy skies spark a gothic literary contest",
       "text": "Confined inside Villa Diodati by incessant Swiss rain, **Mary Shelley**, Percy Bysshe Shelley, **Lord Byron**, and John William Polidori read German ghost stories until Byron proposed a contest to write the scariest tale. From those stormy nights grew Shelley's **Frankenstein** and a Byron fragment that Polidori later developed into The Vampyre, a forerunner of Dracula. One midday so dark that fowls went to roost and candles burned as at midnight also moved Byron to write his apocalyptic poem Darkness.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Year_Without_a_Summer#Societal_effects"
     },
     {
       "date": "1816–1819",
+      "period": {
+        "start": {
+          "year": 1816
+        },
+        "end": {
+          "year": 1819
+        }
+      },
       "title": "Hunger and riots convulse post-war Europe",
       "text": "Still recovering from the **Napoleonic Wars**, western Europe endured severe **famine** under cold, relentless rains as wheat, oat, and potato harvests failed across Britain and Ireland. Soaring prices drove desperate crowds to bakeries and grain markets in Europe's most violent unrest since the French Revolution, while a flooded Rhine impeded grain shipments. From 1816 to 1819, deprivation also precipitated **typhus epidemics** across Ireland, Italy, Switzerland, and Scotland, claiming more than 65,000 lives as disease spread out of Ireland.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Year_Without_a_Summer#Europe"

@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "1443–1446",
+      "period": {
+        "start": {
+          "year": 1443
+        },
+        "end": {
+          "year": 1446
+        }
+      },
       "title": "Creation and royal promulgation",
       "text": "Around late 1443 to early 1444, **King Sejong the Great** introduced a new 28-letter script to his court so that ordinary people could express themselves without mastering Chinese characters. After developing literary applications, the court formally published the system in 1446 through the **Hunminjeongeum** and its companion commentary, the **Hunminjeongeum Haerye**. Conservative elites quickly protested, arguing that a native script broke with Confucian deference to Chinese civilization and threatened their own status as Hanja-literate gatekeepers.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Origin"
     },
     {
       "date": "1504",
+      "at": {
+        "year": 1504
+      },
       "title": "Royal crackdown on the script",
       "text": "After learning that anonymous criticisms of his rule had been written in Hangul, **King Yeonsangun** persecuted users of the script during the **Second Literati Purge of 1504**. Despite royal hostility and exclusion from traditional Confucian curricula, Hangul survived largely outside elite male scholarship. Women frequently taught it inside the home, and **Buddhist adopters** and the Bureau of Interpreters helped keep it alive until popular novels and poetry began flourishing in the 17th century.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Spread"
     },
     {
       "date": "1894–1896",
+      "period": {
+        "start": {
+          "year": 1894
+        },
+        "end": {
+          "year": 1896
+        }
+      },
       "title": "Official recognition and modern press",
       "text": "As Korea's isolation ended in the late 19th century, reformers recast Hangul as a symbol of national identity. On 21 November 1894, the **Joseon government** decreed pure Hangul the preferred script for administrative documents, though mixed script remained allowed. Two years later, **The Independent** (Tongnip sinmun) launched as one of Korea's earliest independent modern newspapers, breaking from elite convention by publishing in pure Hangul.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Enlightenment_and_Korean_Empire_periods"
     },
     {
       "date": "1933–1945",
+      "period": {
+        "start": {
+          "year": 1933
+        },
+        "end": {
+          "year": 1945
+        }
+      },
       "title": "Unified spelling and mass literacy",
       "text": "During Japanese colonial rule, the **Korean Language Society** published its landmark **Unified Hangul Orthography** in 1933, which became the foundation for modern spelling in both Koreas. Colonial authorities later repressed the movement, arresting and torturing society members starting in 1942. After **liberation in 1945**, both North and South Korea launched major literacy campaigns, and within a decade a significant majority of Koreans in both countries could read at least Hangul.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hangul#Colonial_period"

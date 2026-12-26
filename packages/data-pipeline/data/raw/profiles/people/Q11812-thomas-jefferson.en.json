@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1776",
+      "at": {
+        "year": 1776
+      },
       "title": "The case for independence",
       "text": "The Continental Congress assigned a **committee of five** to explain why the colonies were breaking with Britain. Jefferson did most of the writing in rented rooms in Philadelphia, drawing in part on George Mason’s draft of the Virginia Declaration of Rights. The committee and Congress edited his draft before adopting it on **July 4**, keeping the argument that governments owe their authority to the people they govern.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson"
     },
     {
       "date": "1800–1801",
+      "period": {
+        "start": {
+          "year": 1800
+        },
+        "end": {
+          "year": 1801
+        }
+      },
       "title": "A presidency decided in the House",
       "text": "John Adams’s Federalists lost the election, but Jefferson and his own running mate, **Aaron Burr**, tied in the Electoral College. The House of Representatives took **36 ballots** to choose Jefferson, with the final vote coming in February 1801. After an acrimonious campaign and weeks of uncertainty, power passed peacefully between rival parties.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson"
     },
     {
       "date": "1803",
+      "at": {
+        "year": 1803
+      },
       "title": "Far more than New Orleans",
       "text": "Jefferson sent negotiators to secure a port vital to American trade on the **Mississippi River**. Napoleon offered the whole Louisiana Territory instead, and the negotiators agreed to pay **$15 million**. Jefferson initially doubted whether the Constitution authorized the purchase, but he backed ratification, and the agreement roughly doubled the territory claimed by the United States.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson"
     },
     {
       "date": "1819–1825",
+      "period": {
+        "start": {
+          "year": 1819
+        },
+        "end": {
+          "year": 1825
+        }
+      },
       "title": "A campus built around books",
       "text": "In retirement Jefferson helped secure a charter for the **University of Virginia** and went on to design buildings and plan what students would study. He called the layout an **Academical Village**, with colonnades linking pavilions where professors taught and lived. At the head of the lawn stood a library modeled on Rome’s Pantheon, a visible sign that the new university would have no church at its center.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Jefferson"

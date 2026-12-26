@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1919",
+      "at": {
+        "year": 1919
+      },
       "title": "Covenant attached to Versailles",
       "text": "At the Paris Peace Conference, delegates embedded the organization's charter directly into Part I of the **Treaty of Versailles**, signed on 28 June 1919. **Woodrow Wilson** insisted on linking the two documents, believing a standing international body would soften any flaws in the peace terms. The Covenant bound members to respect each other's territorial integrity and seek arbitration before war, taking effect on 10 January 1920 with headquarters in neutral Geneva.",
       "sourceUrl": "https://history.state.gov/milestones/1914-1920/league"
     },
     {
       "date": "1920",
+      "at": {
+        "year": 1920
+      },
       "title": "United States stays out",
       "text": "Despite Wilson's campaign for ratification, Senate Republicans led by **Henry Cabot Lodge** objected to collective security commitments that might pull the country into foreign wars without Congressional approval. On 19 March 1920, the Senate voted 49–35 on the treaty, falling short of the two-thirds majority required. Without the world's rising economic power, **Geneva** immediately lost decisive diplomatic leverage over future crises.",
       "sourceUrl": "https://history.state.gov/milestones/1914-1920/league"
     },
     {
       "date": "1933–1937",
+      "period": {
+        "start": {
+          "year": 1933
+        },
+        "end": {
+          "year": 1937
+        }
+      },
       "title": "Major powers walk out",
       "text": "The 1930s exposed the League's inability to restrain its own permanent Council members. After it condemned the occupation of Manchuria, **Japan** withdrew in 1933, followed the same year by Nazi **Germany**. When **Italy** invaded Abyssinia in 1935 and the League refused to recognize the conquest, it withdrew in 1937, fatally weakening collective security before World War II.",
       "sourceUrl": "https://en.wikipedia.org/wiki/League_of_Nations"
     },
     {
       "date": "1946",
+      "at": {
+        "year": 1946
+      },
       "title": "Dissolution and UN handover",
       "text": "Largely sidelined during World War II, the League held its final Assembly session in Geneva on 18 April 1946 with delegates from 34 nations. It transferred roughly $22 million in assets—including the **Palace of Nations** and its archives—to the new **United Nations**, alongside agencies such as the International Labour Organization. British delegate Robert Cecil closed the era with a blunt farewell: \"The League is dead. Long live the United Nations.\"",
       "sourceUrl": "https://en.wikipedia.org/wiki/League_of_Nations"

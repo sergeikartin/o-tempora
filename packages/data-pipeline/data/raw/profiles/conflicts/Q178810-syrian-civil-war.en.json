@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "March 2011",
+      "at": {
+        "year": 2011,
+        "month": 3
+      },
       "title": "Protests escalate into armed conflict",
       "text": "Inspired by the wider **Arab Spring**, large-scale demonstrations broke out across Syria demanding reforms and an end to **Bashar al-Assad's** rule. Security forces responded with lethal crackdowns and mass detentions, triggering military defections and the formation of armed opposition groups such as the **Free Syrian Army**. What began as a civilian uprising in poorer regions including Daraa and Homs widened by 2012 into a full-scale nationwide civil war.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"
     },
     {
       "date": "August 2013",
+      "at": {
+        "year": 2013,
+        "month": 8
+      },
       "title": "Ghouta chemical attack shocks the world",
       "text": "On 21 August 2013, rockets carrying the nerve agent **sarin** struck opposition-held suburbs of Damascus, killing hundreds of civilians in the deadliest use of chemical weapons since the Iran–Iraq War. United Nations inspectors later confirmed the large-scale use of sarin, intensifying international pressure on Damascus. The crisis pushed Syria to join the **Chemical Weapons Convention**, leading to a joint UN–OPCW mission to dismantle its declared chemical stockpile.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"
     },
     {
       "date": "September 2015",
+      "at": {
+        "year": 2015,
+        "month": 9
+      },
       "title": "Russia intervenes to back Assad",
       "text": "After years of battlefield setbacks for government forces, **Russia** launched airstrikes and ground operations in support of Assad's military, joining earlier intervention by Iran and **Hezbollah**. Russian airpower sharply shifted momentum in the war, enabling pro-government forces to recapture Syria's largest pre-war city in the four-year **Battle of Aleppo** in 2016. The intervention helped cement a military stalemate that persisted until late 2024.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"
     },
     {
       "date": "November–December 2024",
+      "period": {
+        "start": {
+          "year": 2024,
+          "month": 11
+        },
+        "end": {
+          "year": 2024,
+          "month": 12
+        }
+      },
       "title": "Assad regime collapses in a lightning offensive",
       "text": "In late November 2024, an opposition coalition led by **Hay'at Tahrir al-Sham** launched a surprise offensive in northwestern Syria, capturing Aleppo in three days as the Syrian Army crumbled. Advancing rapidly south through Hama and Homs while southern rebels rose up in Daraa and near the capital, insurgents entered Damascus on 7–8 December. **Bashar al-Assad** fled to Moscow for asylum, bringing over 60 years of Ba'athist rule to a sudden end.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war"

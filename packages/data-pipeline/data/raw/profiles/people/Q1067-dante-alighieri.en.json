@@ -3,18 +3,32 @@
   "keyMoments": [
     {
       "date": "1290s",
+      "period": {
+        "start": {
+          "year": 1290
+        },
+        "end": {
+          "year": 1299
+        }
+      },
       "title": "A book for Beatrice",
       "text": "After **Beatrice Portinari** died in 1290, Dante gathered earlier love poems into **The New Life**, a book that mixes verse with the story of how he came to write it. In prose, he recalls the power that a simple greeting from Beatrice once held for him. Over the course of the book, the poet who longs for a greeting becomes a poet who finds his purpose in praising her.",
       "sourceUrl": "https://plato.stanford.edu/archives/sum2024/entries/dante/"
     },
     {
       "date": "1302",
+      "at": {
+        "year": 1302
+      },
       "title": "Banished from Florence",
       "text": "Dante had served as one of Florence’s priors, the officials who governed the city, and belonged to the White Guelph faction. After the rival **Black Guelphs** took power, the new authorities fined and banished him on charges of corruption. A further sentence threatened him with **death by burning** if he fell into Florentine custody. He spent the rest of his life moving among Italian cities and never saw Florence again.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Dante_Alighieri"
     },
     {
       "date": "1317",
+      "at": {
+        "year": 1317
+      },
       "title": "The Inferno finds readers",
       "text": "Dante was still alive when verses from the Inferno found their way into the hands of a notary in **Bologna**. He copied three lines in which Virgil warns Charon, the ferryman of the dead, against questioning Dante’s passage. The date comes from the unusual place the notary chose to write them: the **cover of a court register** from 1317.",
       "sourceUrl": "https://archiviodistatobologna.it/attivita/la-fortuna-di-dante-e-i-suoi-primi-cultori-nei-documenti-dellarchivio-di-stato-di-bologna/4-curia-del-podesta-giudici-ad-maleficia-accusationes-reg-39a-1317-i-sem/"

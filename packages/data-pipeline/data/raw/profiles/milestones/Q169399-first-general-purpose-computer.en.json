@@ -3,18 +3,29 @@
   "keyMoments": [
     {
       "date": "1943",
+      "at": {
+        "year": 1943
+      },
       "title": "A wartime contract",
       "text": "The U.S. Army needed tables that told artillery crews how to aim under different conditions, and calculating them with mechanical equipment took time. **John Mauchly and J. Presper Eckert** proposed speeding up the arithmetic with electronic circuits. The Army put up **$61,700 for six months of research**, and work started in secret at the University of Pennsylvania under the name Project PX.",
       "sourceUrl": "https://en.wikipedia.org/wiki/ENIAC"
     },
     {
       "date": "February 1946",
+      "at": {
+        "year": 1946,
+        "month": 2
+      },
       "title": "5,000 numbers in one second",
       "text": "At the University of Pennsylvania, engineer Arthur Burks showed reporters how quickly the machine could add a long list of numbers. A second demonstration worked out the path of a shell **in less time than the shell would take to fly it**. Getting the machine ready for a demonstration took more than pressing a button: **six women programmers** did the largely uncredited work of turning mathematical problems into settings the machine could run.",
       "sourceUrl": "https://spectrum.ieee.org/untold-history-of-ai-invisible-woman-programmed-americas-first-electronic-computer"
     },
     {
       "date": "April 1948",
+      "at": {
+        "year": 1948,
+        "month": 4
+      },
       "title": "Instructions move into switches",
       "text": "Originally, a cable could tell the machine to multiply after it had finished adding, so changing the order meant moving the cable. After a redesign, the operators set **coded instructions** in banks of switches that had previously held numerical constants. The computer could read those instructions in sequence or jump to a different step when a calculation called for it. In April it ran a program **840 instructions long** in this new mode.",
       "sourceUrl": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/"

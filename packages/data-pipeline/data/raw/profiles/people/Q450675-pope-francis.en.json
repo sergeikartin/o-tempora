@@ -3,24 +3,42 @@
   "keyMoments": [
     {
       "date": "1998–2013",
+      "period": {
+        "start": {
+          "year": 1998
+        },
+        "end": {
+          "year": 2013
+        }
+      },
       "title": "Buenos Aires's Slum Bishop",
       "text": "When Jorge Mario Bergoglio took over the archdiocese of Argentina's capital in 1998, he sold off its bank shares to pull it back from near-bankruptcy and doubled the number of priests working in the city's shantytowns. Regularly visiting the impoverished neighborhoods himself, he became known locally as the **villero bishop**, or slum bishop. Even after **Pope John Paul II** made him a cardinal in 2001, Bergoglio turned down the ornate episcopal palace for a small apartment, where he cooked his own meals and rode public transit across the city.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Francis"
     },
     {
       "date": "13 March 2013",
+      "at": {
+        "year": 2013,
+        "month": 3
+      },
       "title": "First Pope from the Americas",
       "text": "Following **Pope Benedict XVI**'s resignation, cardinals in the **2013 papal conclave** elected Bergoglio on the fifth ballot, making him the first **Jesuit** pontiff and the first born outside Europe since the eighth century. After Brazilian Cardinal Cláudio Hummes embraced him and whispered, \"Don't forget the poor,\" Bergoglio chose the name **Francis** in honor of Francis of Assisi and stepped onto St. Peter's balcony in a plain white cassock without the traditional red, ermine-trimmed cape. He greeted the crowd with a casual \"Good evening,\" moved into the **Domus Sanctae Marthae** guesthouse instead of the Apostolic Palace, and rode back from his election in a minivan with the other cardinals before stopping by his pre-conclave residence to collect his bags and pay his own bill.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Francis"
     },
     {
       "date": "2015",
+      "at": {
+        "year": 2015
+      },
       "title": "Care for Our Common Home",
       "text": "In 2015, Francis issued **Laudato si'**, an encyclical taking its title—\"Praise be to you\"—from **Saint Francis of Assisi**'s canticle celebrating nature as Mother Earth. Rather than addressing Catholics alone, he wrote explicitly to **every person living on this planet**, drawing on scientific research and Orthodox **Patriarch Bartholomew** to confront climate degradation, unchecked consumption, and what he called a throwaway culture. Refusing to treat ecology and poverty as separate crises, he framed environmental ruin as a moral wound falling hardest on the vulnerable, calling the plundered earth itself among the most abandoned and maltreated of the poor.",
       "sourceUrl": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html"
     },
     {
       "date": "2025",
+      "at": {
+        "year": 2025
+      },
       "title": "A Less European Conclave",
       "text": "By the time Francis died on **21 April 2025**, his twelve years of appointments had reshaped the **College of Cardinals** that would choose his successor. Cardinals he elevated made up **80 percent** of the 135 voting-age electors, shrinking Europe's share from 51 percent in 2013 to 40 percent while lifting the Asia-Pacific region from 10 to 18 percent and sub-Saharan Africa from 8 to 12 percent. Even though Europe remained overrepresented relative to its share of the world's Catholics, Francis had decisively tilted the church's highest electoral body away from its historic European base.",
       "sourceUrl": "https://www.pewresearch.org/short-reads/2025/04/21/under-pope-francis-the-college-of-cardinals-became-less-european/"

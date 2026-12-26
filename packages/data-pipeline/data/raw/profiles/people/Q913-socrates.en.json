@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "432–429 BC",
+      "period": {
+        "start": {
+          "year": -431
+        },
+        "end": {
+          "year": -428
+        }
+      },
       "title": "On campaign at Potidaea",
       "text": "Athens sent Socrates out as a **foot soldier** when the city of Potidaea revolted. His unit stayed on campaign for nearly three years, into the opening years of Athens’s war with Sparta. In Plato’s Symposium, the future general **Alcibiades** recalls being wounded during the expedition and credits his fellow soldier with saving both his life and his armor.",
       "sourceUrl": "https://plato.stanford.edu/entries/socrates/"
     },
     {
       "date": "423 BC",
+      "at": {
+        "year": -422
+      },
       "title": "A philosopher on the comic stage",
       "text": "At an Athenian festival, **Aristophanes** presented a comedy in which a character named Socrates teaches people how to wriggle out of paying their debts. In the surviving version of **Clouds**, the philosopher hangs in a basket to study the heavens. Plato’s Apology has Socrates bring up the play at his trial a quarter of a century later as an example of how Athenians had been misled about him.",
       "sourceUrl": "https://plato.stanford.edu/entries/socrates/"
     },
     {
       "date": "404–403 BC",
+      "period": {
+        "start": {
+          "year": -403
+        },
+        "end": {
+          "year": -402
+        }
+      },
       "title": "An order refused",
       "text": "After Athens lost its war with Sparta, a small group known as the **Thirty** took power in the city. In Plato’s Apology, Socrates recalls how the new rulers summoned him and four others to bring back **Leon of Salamis** for execution. The other four went and fetched Leon. Socrates walked home and later said he might have been killed for it had the regime lasted longer.",
       "sourceUrl": "https://classics.mit.edu/Plato/apology.html"
     },
     {
       "date": "399 BC",
+      "at": {
+        "year": -398
+      },
       "title": "The jury’s verdict",
       "text": "An Athenian jury found the philosopher guilty of **impiety and corrupting the young**. In Plato’s Apology, when asked to propose a penalty, he suggests the city owes him free meals at its public dining hall, an honor given to Olympic victors. He eventually offers to pay a fine guaranteed by his friends, but the jury **sentences him to death**.",
       "sourceUrl": "https://classics.mit.edu/Plato/apology.html"

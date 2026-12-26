@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "13 August 1961",
+      "at": {
+        "year": 1961,
+        "month": 8
+      },
       "title": "Border sealed overnight",
       "text": "On Saturday evening, 12 August 1961, East German leader **Walter Ulbricht** signed the order to close the sector boundary during a government garden party at Döllnsee. By midnight, troops and police were tearing up border streets and stringing barbed wire across the 43 kilometers dividing East and West Berlin, a day remembered as **Barbed Wire Sunday**. Four days later, the first concrete blocks replaced the wire—barely two months after Ulbricht had publicly declared that no one intended to erect a wall.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
     },
     {
       "date": "26 June 1963",
+      "at": {
+        "year": 1963,
+        "month": 6
+      },
       "title": "Solidarity from the West",
       "text": "Twenty-two months after construction began, U.S. President **John F. Kennedy** stood on the steps of **Rathaus Schöneberg** to address a crowd of 450,000 West Berliners. Straying from his prepared script, he compared the city's status to ancient Roman citizenship and declared, \"Ich bin ein Berliner!\" Aimed as much at the Kremlin as at anxious locals, the speech became a defining Cold War pledge that the United States would not abandon West Berlin to East German occupation.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
     },
     {
       "date": "12 June 1987",
+      "at": {
+        "year": 1987,
+        "month": 6
+      },
       "title": "Challenge at the Brandenburg Gate",
       "text": "Marking Berlin's 750th anniversary, U.S. President **Ronald Reagan** spoke directly beside the barrier at the **Brandenburg Gate**. Addressing Soviet leader **Mikhail Gorbachev**, he argued that genuine openness and peace required one unmistakable gesture: \"Mr. Gorbachev, tear down this Wall!\" At the time it sounded aspirational—East German leader Erich Honecker would later predict the structure might stand for 50 to 100 more years—yet within 30 months the border gates swung open.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
     },
     {
       "date": "9 November 1989",
+      "at": {
+        "year": 1989,
+        "month": 11
+      },
       "title": "The wall opens by mistake",
       "text": "After weeks of Peaceful Revolution protests and mass departures through Hungary and Czechoslovakia, East German spokesman **Günter Schabowski** was handed a note easing travel rules—without being told they were meant to start the next day. Pressed by a reporter at a live press conference, he improvised that the change took effect immediately, sending thousands straight to the checkpoints. Overwhelmed guards at **Bornholmer Straße** finally lifted the gate at 10:45 p.m., as East Berliners poured through to meet **West Berliners** waiting with flowers and champagne.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"

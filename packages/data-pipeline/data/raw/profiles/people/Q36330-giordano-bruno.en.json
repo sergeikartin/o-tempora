@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1576",
+      "at": {
+        "year": 1576
+      },
       "title": "Flight from the Dominican monastery",
       "text": "After joining the order in Naples at seventeen, Bruno quickly drew suspicion for forbidden books and free thinking. In later testimony, he said superiors twice opened proceedings against him—for casting away saints' images and for pointing a novice to controversial texts. Then he was reported for defending the **Arian heresy**, and an annotated copy of banned **Erasmus** writings turned up hidden in the latrine. Learning an indictment was being prepared, he shed his habit and **escaped Naples**, starting years on the move across Europe.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
     },
     {
       "date": "1584",
+      "at": {
+        "year": 1584
+      },
       "title": "The cosmological dialogues in London",
       "text": "Living at the French embassy under ambassador Michel de Castelnau, Bruno turned a brief English stay into his most productive period. In **The Ash Wednesday Supper** and **On the Infinite, Universe and Worlds**, he rejected solid planetary spheres and pictured an endless cosmos of distant suns and inhabited worlds, drawing on Nicholas of Cusa, while Thomas Digges had already published an infinite-universe model in 1576. The sharp tone of those works offended readers and cost him friends. Some were printed secretly by **John Charlewood**, bearing false Venice or Paris title pages.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
     },
     {
       "date": "1592–1593",
+      "period": {
+        "start": {
+          "year": 1592
+        },
+        "end": {
+          "year": 1593
+        }
+      },
       "title": "Betrayal in Venice and transfer to Rome",
       "text": "Drawn back from the Holy Roman Empire, Bruno applied unsuccessfully for a Padua mathematics chair that went to **Galileo Galilei** a year later. Moving to Venice in March 1592 to teach memory techniques to patrician **Giovanni Mocenigo**, he let slip heterodox ideas within about two months, and his host denounced him. Arrested in May, Bruno defended his views as philosophical rather than dogmatic. Venetian authorities resisted extraditing him for months, yet finally yielded to the **Roman Inquisition** and sent him to Rome in January 1593.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"
     },
     {
       "date": "1600",
+      "at": {
+        "year": 1600
+      },
       "title": "Sentence and execution at Campo de' Fiori",
       "text": "After seven years of Roman confinement, Bruno refused Inquisitor **Cardinal Bellarmine**'s demand for a full recantation, holding to his cosmology against charges over Catholic doctrine, magic, reincarnation, and multiple worlds. On 20 January 1600, **Pope Clement VIII** declared him a heretic and ordered him handed over to the secular arm. When the Inquisition formally read his death sentence on 8 February, he reportedly replied that they perhaps pronounced it with greater fear than he received it. On 17 February, stripped naked with his tongue imprisoned, he was **burned alive**, his ashes thrown into the Tiber.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Giordano_Bruno"

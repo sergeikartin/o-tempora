@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "July 1567",
+      "at": {
+        "year": 1567,
+        "month": 7
+      },
       "title": "A crown in the cradle",
       "text": "Five months after his father's murder, Scottish Protestant rebels forced **Mary, Queen of Scots** to abdicate in favor of her thirteen-month-old son. Anointed at Stirling's Church of the Holy Rude with reformer **John Knox** preaching, James was raised a Protestant at Stirling Castle while Mary fled to England, remaining confined there until her 1587 execution without ever seeing him again. As regents managed a turbulent minority, his senior tutor **George Buchanan** beat the boy king regularly yet instilled a lifelong passion for literature and learning.",
       "sourceUrl": "https://en.wikipedia.org/wiki/James_VI_and_I"
     },
     {
       "date": "March 1603",
+      "at": {
+        "year": 1603,
+        "month": 3
+      },
       "title": "Succeeding the last Tudor",
       "text": "When **Elizabeth I** died childless on 24 March, James—a great-great-grandson of Henry VII—became the first monarch to rule England, Scotland, and Ireland together. Arranged in advance with English minister Robert Cecil, this **Union of the Crowns** passed peacefully. Moving south to London, James proclaimed himself **King of Great Britain** the next year, though both parliaments resisted full political merger. Amazed by England's wealth, he remarked he had swapped a stony couch for a deep feather bed, returning to Scotland only once.",
       "sourceUrl": "https://en.wikipedia.org/wiki/James_VI_and_I"
     },
     {
       "date": "November 1605",
+      "at": {
+        "year": 1605,
+        "month": 11
+      },
       "title": "Treason before the state opening",
       "text": "On the night of 4–5 November, **Guy Fawkes** was caught in the cellars of the parliament buildings guarding wood beside thirty-six barrels of gunpowder meant to kill the king and those attending Parliament. Exposure of the **Gunpowder Plot** rallied national relief and enabled chief minister Robert Cecil to win rare subsidies. After Fawkes and his co-conspirators were executed, James approved harsher anti-Catholic laws, introducing a 1606 **Oath of Allegiance** that could require subjects to swear loyalty and deny papal power to depose him.",
       "sourceUrl": "https://en.wikipedia.org/wiki/James_VI_and_I"
     },
     {
       "date": "December 1621",
+      "at": {
+        "year": 1621,
+        "month": 12
+      },
       "title": "Defending the royal prerogative",
       "text": "Summoned to fund an expedition after Catholic forces ousted James's son-in-law in the **Thirty Years' War**, the House of Commons granted limited subsidies while petitioning for war with Spain and a Protestant bride for Prince Charles. Rebuked by the king for interfering in state affairs, members recorded a formal **Protestation** asserting parliamentary **freedom of speech**. Unwilling to yield royal prerogative, James ripped the protest from the record book and dissolved Parliament in January 1622, deepening constitutional disputes that later troubled his successor Charles I.",
       "sourceUrl": "https://en.wikipedia.org/wiki/James_VI_and_I"

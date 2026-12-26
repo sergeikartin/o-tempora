@@ -3,18 +3,32 @@
   "keyMoments": [
     {
       "date": "1673",
+      "at": {
+        "year": 1673
+      },
       "title": "A letter from Delft",
       "text": "The physician **Reinier de Graaf** urged his friend to share what he could see through his homemade microscopes. London’s **Royal Society** published Leeuwenhoek’s observations of mould, bees and lice in its journal. It was the beginning of a correspondence that lasted half a century, with Leeuwenhoek writing to London in his everyday Dutch.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
     },
     {
       "date": "1676–1677",
+      "period": {
+        "start": {
+          "year": 1676
+        },
+        "end": {
+          "year": 1677
+        }
+      },
       "title": "Witnesses at the lens",
       "text": "In a letter to London, Leeuwenhoek described **tiny creatures moving in water**. The account strained even his readers’ growing trust in his lenses. **Witnesses in Delft** looked for themselves and attested to what they saw, giving the Royal Society testimony from people who had put their own eyes to the instrument.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
     },
     {
       "date": "1680",
+      "at": {
+        "year": 1680
+      },
       "title": "A fellow across the water",
       "text": "The London physician **William Croone** nominated the Delft merchant for membership in the Royal Society. In February the society elected him **a fellow**, an honour Leeuwenhoek welcomed from home. He never attended a meeting in London, and his letters continued to carry his observations across the North Sea.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"

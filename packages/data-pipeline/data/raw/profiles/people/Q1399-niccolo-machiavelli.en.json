@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1498",
+      "at": {
+        "year": 1498
+      },
       "title": "A post in the republic",
       "text": "In the months after the fall of the preacher Girolamo Savonarola, the republic appointed Machiavelli to lead its **second chancery**, an office that drafted official documents. He also became secretary to the council responsible for **diplomacy and war**. The job soon took him from composing letters in Florence to explaining the republic’s failed assault on Pisa at the court of Louis XII of France.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli"
     },
     {
       "date": "1502",
+      "at": {
+        "year": 1502
+      },
       "title": "At the court of Cesare Borgia",
       "text": "A mission for Florence brought Machiavelli into close contact with a duke carving out a state in central Italy. He was at **Senigallia** when Borgia seized commanders who had rebelled against him, and he wrote an account of the episode. In **The Prince**, the duke’s rise and sudden loss of power became a case through which Machiavelli examined what skill could achieve when fortune turned against a ruler.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli"
     },
     {
       "date": "1512–1513",
+      "period": {
+        "start": {
+          "year": 1512
+        },
+        "end": {
+          "year": 1513
+        }
+      },
       "title": "A fallen republic, a new book",
       "text": "After the **Medici** returned to Florence, they dismissed Machiavelli from office. Suspected of joining a plot against them, he was imprisoned and tortured in early 1513. After his release he withdrew to the family farm and began writing **The Prince**. By offering advice on ruling to the family that had dismissed him, he hoped to find his way back into public life.",
       "sourceUrl": "https://plato.stanford.edu/entries/machiavelli/#Biog"
     },
     {
       "date": "1520–1525",
+      "period": {
+        "start": {
+          "year": 1520
+        },
+        "end": {
+          "year": 1525
+        }
+      },
       "title": "An invitation from the Medici",
       "text": "Cardinal **Giulio de’ Medici** hired the former republican official to write a history of Florence. The commission meant that the family that had ended his diplomatic career was now paying him to explain the city’s past. By the time he delivered the **Florentine Histories** in Rome in 1525, the cardinal who had hired him had become Pope Clement VII.",
       "sourceUrl": "https://plato.stanford.edu/entries/machiavelli/#Biog"

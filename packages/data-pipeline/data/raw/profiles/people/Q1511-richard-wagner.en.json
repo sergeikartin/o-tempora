@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1849",
+      "at": {
+        "year": 1849
+      },
       "title": "Flight from Dresden",
       "text": "After playing a minor supporting role in the failed **May Uprising**, Wagner faced an arrest warrant in May 1849 and went into exile in Zürich, staying out of Germany for over a decade. Cut off from German opera houses and steady pay, he turned to essays such as “The Artwork of the Future” and “Opera and Drama,” laying out his vision of **music drama** while also publishing his first antisemitic polemic, **“Judaism in Music.”** His friend Franz Liszt kept his name alive by staging Lohengrin in Weimar in his absence.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Wagner"
     },
     {
       "date": "1864–1865",
+      "period": {
+        "start": {
+          "year": 1864
+        },
+        "end": {
+          "year": 1865
+        }
+      },
       "title": "Rescued by a teenage king",
       "text": "Deep in debt and unable to mount his newest score in Vienna—where it gained a reputation as “impossible” to sing—Wagner’s fortunes flipped when the 18-year-old **King Ludwig II** took the Bavarian throne in 1864. An ardent admirer, Ludwig cleared his considerable debts and summoned him to Munich to stage his operas. The following June, **Tristan und Isolde** premiered there, stretching traditional harmony toward atonality—even as Wagner’s affair with **Cosima**, the conductor’s wife, scandalized the court and soon forced him out of the city.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Wagner"
     },
     {
       "date": "1876",
+      "at": {
+        "year": 1876
+      },
       "title": "The complete Ring premieres",
       "text": "Saved from looming collapse by a royal loan, Wagner inaugurated his custom-built **Bayreuth Festspielhaus** in August 1876 with the first full staging of **Der Ring des Nibelungen**—twenty-eight years after he drafted its earliest libretto. Monarchs and composers including Tchaikovsky filled the hall for the roughly fifteen-hour cycle, drawing both rapture and a French newspaper’s verdict dismissing it as the dream of a lunatic. Yet **Friedrich Nietzsche** began breaking with Wagner over the festival’s German nationalism, and the triumph ended roughly 150,000 marks in debt.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Wagner"
     },
     {
       "date": "1882",
+      "at": {
+        "year": 1882
+      },
       "title": "A final work built for Bayreuth",
       "text": "In January 1882 Wagner completed **Parsifal**, the only opera written specifically for his own theater, weaving Holy Grail legend with Buddhist renunciation drawn from **Arthur Schopenhauer**. Dogged by severe angina attacks, he watched it launch the second Bayreuth Festival on 26 July. At the sixteenth and final performance on 29 August, he slipped unseen into the pit in Act 3, took the baton from conductor **Hermann Levi**, and led the score to its close—dying of a heart attack in Venice the following February.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Parsifal"

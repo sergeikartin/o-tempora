@@ -3,24 +3,43 @@
   "keyMoments": [
     {
       "date": "1925",
+      "at": {
+        "year": 1925
+      },
       "title": "Moving shadows at Selfridges",
       "text": "Shoppers at a London department store watched John Logie Baird send **live images** from one part of his apparatus to another. His scanner used a rotating disc with two sets of eight holes, so the picture had little detail. The audience could see a shape move on the screen, but the **silhouette** gave them only its outline.",
       "sourceUrl": "https://spectrum.ieee.org/first-tv"
     },
     {
       "date": "26 January 1926",
+      "at": {
+        "year": 1926,
+        "month": 1
+      },
       "title": "A face comes into focus",
       "text": "Members of the Royal Institution gathered at Baird’s Soho laboratory to see if he could send more than a shadow. A pair of **synchronized discs** scanned reflected light at one end and rebuilt the picture at the other. The resulting image had just **30 lines**, yet the visitors could see a person moving and speaking.",
       "sourceUrl": "https://spectrum.ieee.org/first-tv"
     },
     {
       "date": "September 1929",
+      "at": {
+        "year": 1929,
+        "month": 9
+      },
       "title": "Pictures go on the air",
       "text": "Baird began a **regular experimental service** in Britain using a BBC radio transmitter and his 30-line system. The broadcasts took television out of the demonstration room and let people with receivers tune in. There was only one transmitter available, so **two minutes of picture alternated with two minutes of sound** until a new setup made it possible to transmit both together.",
       "sourceUrl": "https://blog.scienceandmediamuseum.org.uk/history-of-british-television-timeline/"
     },
     {
       "date": "1936–1937",
+      "period": {
+        "start": {
+          "year": 1936
+        },
+        "end": {
+          "year": 1937
+        }
+      },
       "title": "The BBC chooses electronic television",
       "text": "The BBC opened its new television service at Alexandra Palace in London using **Baird’s 240-line system** one week and **Marconi-EMI’s 405-line system** the next. The two systems were incompatible, and the electronic one could show finer detail. The BBC dropped Baird’s system in February 1937, less than four months after the service opened.",
       "sourceUrl": "https://blog.scienceandmediamuseum.org.uk/history-of-british-television-timeline/"

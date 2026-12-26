@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1952",
+      "at": {
+        "year": 1952
+      },
       "title": "Civil disobedience goes national",
       "text": "The African National Congress and the South African Indian Congress brought volunteers together to openly break six laws used to enforce apartheid. As national volunteer leader of the **Defiance Campaign**, Mandela became one of the country’s best-known opponents of segregation. The government prosecuted him and other organizers under the **Suppression of Communism Act**. He received a suspended sentence of nine months’ hard labor for his part in a campaign of nonviolent protest.",
       "sourceUrl": "https://www.nelsonmandela.org/biography"
     },
     {
       "date": "1964",
+      "at": {
+        "year": 1964
+      },
       "title": "A defense from the dock",
       "text": "Already serving a prison term, Mandela faced new charges of sabotage at the **Rivonia Trial**. With the death penalty a possibility, he told the court that a democratic society with equal opportunities was an ideal he was prepared to die for. Eight defendants were sentenced to **life in prison**. Seven, including Mandela, were taken to Robben Island, while Denis Goldberg, the only white man among those sentenced, was sent to Pretoria Prison.",
       "sourceUrl": "https://www.nelsonmandela.org/biography"
     },
     {
       "date": "1990",
+      "at": {
+        "year": 1990
+      },
       "title": "Out of prison after 27 years",
       "text": "After his government lifted the ban on the African National Congress, President **F. W. de Klerk** ordered Mandela’s unconditional release. Television cameras showed Mandela walking out of Victor Verster Prison hand in hand with his wife, Winnie Madikizela-Mandela. Hours later at Cape Town’s City Hall, he called for **negotiations** and insisted that the country’s Black majority must have the right to vote.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nelson_Mandela"
     },
     {
       "date": "1994",
+      "at": {
+        "year": 1994
+      },
       "title": "A government of former rivals",
       "text": "Mandela cast a ballot at Ohlange High School in South Africa’s **first national election open to voters of all races**. The ANC won a majority, and the new National Assembly elected him president. After his May inauguration in Pretoria, he led a **Government of National Unity** that included the National Party, the same party that had put apartheid into law.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nelson_Mandela"

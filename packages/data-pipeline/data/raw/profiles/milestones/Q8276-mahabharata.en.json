@@ -3,24 +3,48 @@
   "keyMoments": [
     {
       "date": "c. 400 BC",
+      "at": {
+        "year": -399,
+        "approximate": true
+      },
       "title": "First external mentions",
       "text": "Long before manuscripts existed, charioteer bards carried a dynamic war tale likely rooted in **Iron Age Kuru** politics of northern India. Two early Sanskrit works—Panini's grammar **Ashtadhyayi** and the ritual manual **Ashvalayana Grihyasutra**—preserve the oldest known mentions of the terms Bharata and Mahabharata. Scholars caution, however, that Panini's wording may not yet prove he knew the full poem. Unlike the Vedas, memorized letter for letter, this popular narrative shifted continuously as reciters updated its language and wove in new episodes.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mahabharata"
     },
     {
       "date": "c. AD 400",
+      "at": {
+        "year": 400,
+        "approximate": true
+      },
       "title": "Consolidation under the Guptas",
       "text": "Centuries of expansion and redaction settled the epic into **18 books (parvas)** shaped around formal numerical patterns. Philosophical discourses—including the **Bhagavad Gita** on the eve of battle and discussions of just war (dharmayuddha) barring poisoned arrows and attacks on people in distress—now stood alongside the dynastic feud. A **copper-plate inscription** issued by Maharaja Sharvanatha at Khoh in AD 533–534 confirms the work's vast dimensions, describing it as a collection of 100,000 verses.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mahabharata"
     },
     {
       "date": "1582–1586",
+      "period": {
+        "start": {
+          "year": 1582
+        },
+        "end": {
+          "year": 1586
+        }
+      },
       "title": "A Mughal court translation",
       "text": "In 1582 Emperor Akbar ordered the Sanskrit epic rendered into Persian, the literary language of his empire, at Fatehpur Sikri's House of Translation. Hindu scholars explained the verses in Hindi, while **Naqib Khan**, poet Faizi, and historian **Abd al-Qadir Badayuni** turned them into Persian over 1584–1586. Akbar titled the result **Razmnama (\"Book of War\")** and ordered illustrated copies distributed among his nobles. Badayuni resented the assignment, privately dismissing the epic in his chronicle as a \"stock of useless fables.\"",
       "sourceUrl": "https://en.wikipedia.org/wiki/Razmnama"
     },
     {
       "date": "1919–1966",
+      "period": {
+        "start": {
+          "year": 1919
+        },
+        "end": {
+          "year": 1966
+        }
+      },
       "title": "The Pune critical edition",
       "text": "Beginning in April 1919, scholars at the **Bhandarkar Oriental Research Institute** spent nearly five decades collating surviving versions of the epic into a single scholarly text. Editors consulted **1,259 manuscripts**, reconstructing a core constituted text across 18 books while recording variant readings in an extensive apparatus. Released on September 22, 1966, the 19-volume set filled more than 15,000 pages—and spurred a catalog of over 150,000 index cards mapping the epic's cultural world.",
       "sourceUrl": "https://bori.ac.in/mahabharata/"

@@ -3,24 +3,48 @@
   "keyMoments": [
     {
       "date": "June 1937",
+      "at": {
+        "year": 1937,
+        "month": 6
+      },
       "title": "Rising from the Manchurian resistance",
       "text": "At 25, Kim led 200 guerrillas in a **raid on Poch'onbo** on 4 June 1937, destroying local government offices and burning a Japanese police station and post office. Just as important was his political coordination with the **Korean Fatherland Restoration Association**, an anti-Japanese united front based in Manchuria. The strike put the **\"Tiger\"** on Japanese wanted lists and earned him stature among Chinese guerrillas—a modest skirmish North Korean biographies later inflated into a great national victory.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung#Communist_and_guerrilla_activities"
     },
     {
       "date": "1945–1948",
+      "period": {
+        "start": {
+          "year": 1945
+        },
+        "end": {
+          "year": 1948
+        }
+      },
       "title": "Taking power in the divided north",
       "text": "After 26 years in exile, the 33-year-old **Soviet Red Army** captain landed at Wonsan in September 1945 with Korean so rusty that Soviet officials coached him through a speech. With **Joseph Stalin**'s backing, Kim sidelined rivals to lead the northern administration in 1946, redistributing over half the farmland and nationalizing heavy industry. When Korea split into rival states in 1948, he became premier of the **Democratic People's Republic of Korea**, where his first statues soon appeared.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung"
     },
     {
       "date": "1950–1953",
+      "period": {
+        "start": {
+          "year": 1950
+        },
+        "end": {
+          "year": 1953
+        }
+      },
       "title": "A bid to unify the peninsula",
       "text": "In June 1950, with Stalin's approval and Mao Zedong's reluctant consent, Kim launched an **invasion of South Korea** that quickly captured Seoul. A U.S.-led **United Nations counteroffensive** reversed the war, seizing Pyongyang in October and forcing Kim's government to flee north until Chinese troops crossed the Yalu River. Grinding trench warfare ended in a **1953 armistice** near the 38th parallel after an estimated 2.5 million or more deaths—yet Kim declared victory at home.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung#Korean_War"
     },
     {
       "date": "May 1967",
+      "at": {
+        "year": 1967,
+        "month": 5
+      },
       "title": "The turn to total orthodoxy",
       "text": "After surviving a leadership challenge from veterans in the **Kapsan faction incident**, Kim instituted the **Monolithic Ideological System** in May 1967 to make his rule absolute. Citizens needed travel certificates to leave their home county, his portraits were mass-produced nationwide, and printing his name in bold or larger type became mandatory. Even Soviet Pravda and China's People's Daily were banned, while works by **Karl Marx, Vladimir Lenin, and Mao Zedong** were pulled from libraries.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Il-sung#Introduction_of_the_Monolithic_Ideological_System"

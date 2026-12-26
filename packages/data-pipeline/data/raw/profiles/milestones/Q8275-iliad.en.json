@@ -21,6 +21,14 @@
     },
     {
       "date": "1488–1489",
+      "period": {
+        "start": {
+          "year": 1488
+        },
+        "end": {
+          "year": 1489
+        }
+      },
       "title": "The Greek text goes to press",
       "text": "In Florence, the scholar Demetrius Chalkokondyles edited the Iliad and Odyssey for the **first printed edition of Homer in Greek**. The project was an early large undertaking for Greek printing, and its text provided the basis for the **Aldine edition of 1504**. Even the new type recalled the world of pen and ink, since its shapes followed the handwriting of a Greek scribe.",
       "sourceUrl": "https://library.chethams.com/collections/101-treasures-of-chethams/homer-editio-princeps/"

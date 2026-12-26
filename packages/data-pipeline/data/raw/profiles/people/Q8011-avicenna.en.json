@@ -9,18 +9,29 @@
     },
     {
       "date": "c. AD 999",
+      "at": {
+        "year": 999,
+        "approximate": true
+      },
       "title": "Bukhara falls",
       "text": "The **Qarakhanids** took Bukhara in 999, bringing down the Samanid court there. Avicenna had held a post in the **Samanid administration**, and he left for Gurganj in Khwarazm around this time. He would spend much of his working life seeking patronage from one ruler after another, though his autobiography says only that necessity drove him from Bukhara.",
       "sourceUrl": "https://plato.stanford.edu/entries/ibn-sina/"
     },
     {
       "date": "c. 1025",
+      "at": {
+        "year": 1025,
+        "approximate": true
+      },
       "title": "A handbook for physicians",
       "text": "Avicenna organized medical knowledge into the **five books of the Canon of Medicine**. Its subjects ranged from the general principles of medicine to diseases of particular organs and ways of preparing **compound remedies**. The structure gave readers a way to move from explanations of how the body works to the practical details of treatment within a single work.",
       "sourceUrl": "https://www.uu.nl/en/special-collections/collections/manuscripts/medieval-medical/liber-canonis-medicinae-by-avicenna"
     },
     {
       "date": "By 1037",
+      "at": {
+        "year": 1037
+      },
       "title": "An encyclopedia of philosophy",
       "text": "At **Ala al-Dawla’s court in Isfahan**, Avicenna completed a work he called **The Book of Healing**. He took the fields Aristotle and his successors had studied and made them parts of a single system, from formal reasoning to the study of nature. His idea of philosophy had room for the workings of the soul as well as geometry, music and the stars.",
       "sourceUrl": "https://plato.stanford.edu/entries/ibn-sina/"

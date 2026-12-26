@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1040–1044",
+      "period": {
+        "start": {
+          "year": 1040
+        },
+        "end": {
+          "year": 1044
+        }
+      },
       "title": "Compiled during wartime",
       "text": "Concerned that government officials knew too little about the military classics—and facing war with the Tanguts of **Western Xia**—Emperor Renzong commissioned a compendium of all known military knowledge. A team led by chief editor **Zeng Gongliang**, astronomer Yang Weide, and scholar Ding Du worked for five years to assemble classical passages alongside contemporary technology. Because Zeng was a civil official rather than a general, historians note the book was likely aimed at other bureaucrats; **Emperor Renzong** himself wrote the preface when it appeared in 1044.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
     },
     {
       "date": "1044",
+      "at": {
+        "year": 1044
+      },
       "title": "Earliest written gunpowder formulas",
       "text": "Before this text, gunpowder recipes remained unrecorded secrets, even though Chinese armies had already used **fire arrows** and fuses in the 10th century. The compendium revealed three exact chemical recipes by weight: a **fireball formula**, a caltrop fireball with hooks to latch onto wooden structures, and a poisonous smoke ball. Unlike modern black powder, these low-nitrate mixtures burned fiercely as **incendiaries and smoke weapons** rather than acting as high-velocity gun propellants.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
     },
     {
       "date": "1044",
+      "at": {
+        "year": 1044
+      },
       "title": "Fish compasses and brass flamethrowers",
       "text": "Beyond chemical recipes, the manual documented cutting-edge hardware for land and sea. To help troops navigate on dark nights, it described the **south-pointing fish**, a thin leaf of iron heated red-hot, quenched with its tail pointing north to lock in magnetism, and floated in a bowl of water. It also preserved the oldest illustration of a **double-acting piston flamethrower**, a brass tank with a pump cylinder that shot a continuous blast of ignited petroleum from city ramparts.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
     },
     {
       "date": "1126–1510",
+      "period": {
+        "start": {
+          "year": 1126
+        },
+        "end": {
+          "year": 1510
+        }
+      },
       "title": "Lost at Kaifeng, saved by woodblocks",
       "text": "Because the government restricted access to keep military secrets out of enemy hands, only a few handwritten copies circulated outside the Imperial Library. When invading Jurchens sacked the Northern Song capital of **Kaifeng** in 1126, the original manuscript was lost. A surviving copy was reprinted in **1231** during the Southern Song dynasty, and its woodblocks were later re-carved directly from tracings for a **1510 Ming edition**—the oldest complete copy extant today.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wujing_Zongyao"

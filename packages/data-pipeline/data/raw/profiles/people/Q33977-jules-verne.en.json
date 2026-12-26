@@ -3,24 +3,47 @@
   "keyMoments": [
     {
       "date": "January 1852",
+      "at": {
+        "year": 1852,
+        "month": 1
+      },
       "title": "Refusing the family law practice",
       "text": "Pierre Verne long expected his eldest son to leave Paris and settle into a secure legal career in Nantes. Early breaks—a comedy staged in 1850 through **Alexandre Dumas** and his son, plus two adventure stories in the magazine Musée des familles—tipped the balance toward literature instead. When his father offered to hand over his law office in January 1852, Verne turned it down and immersed himself in research at the **Bibliothèque nationale de France**. As he told his father, knowing who he was meant knowing what he could become.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jules_Verne#Literary_debut"
     },
     {
       "date": "1862–1863",
+      "period": {
+        "start": {
+          "year": 1862
+        },
+        "end": {
+          "year": 1863
+        }
+      },
       "title": "A life-changing deal with Hetzel",
       "text": "After years as a Paris stockbroker writing before dawn, Verne met **Pierre-Jules Hetzel**, the publisher of Victor Hugo and George Sand. Hetzel accepted an adventure manuscript in 1862, and Verne delivered the revised **Five Weeks in a Balloon** two weeks later, published in January 1863. A long-term contract soon guaranteed him a flat fee for three volumes a year, giving him a steady income and a reliable outlet at last. Serialized in the publisher's family magazine, those books grew into the **Voyages extraordinaires**, launched three years later to chart science and the universe.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jules_Verne#Hetzel"
     },
     {
       "date": "1869",
+      "at": {
+        "year": 1869
+      },
       "title": "The standoff over Captain Nemo",
       "text": "Verne had long accommodated his publisher's edits—even rewriting the ending of Captain Hatteras so the title character survived—until **Twenty Thousand Leagues Under the Seas** broke that harmony around 1869. He originally designed the submariner as a Polish scientist avenging his family, killed by Russians during the **January Uprising**. Worried about losing the lucrative Russian market, Hetzel insisted the hero fight the slave trade instead. Verne resisted fiercely before forging a compromise that **left Nemo's past mysterious**, cooling the partnership—after which he often rejected Hetzel's suggestions outright.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jules_Verne#Hetzel"
     },
     {
       "date": "1886–1887",
+      "period": {
+        "start": {
+          "year": 1886
+        },
+        "end": {
+          "year": 1887
+        }
+      },
       "title": "A shooting and two major losses",
       "text": "On 9 March 1886, as Verne returned home, his 26-year-old nephew Gaston fired twice at him with a pistol. The first shot missed, but the second struck Verne's left leg and left him with a **permanent limp**. Kept largely out of the press, the attack ended with Gaston confined to a **mental asylum** for the rest of his life. **Hetzel** died eight days later, followed by Verne's mother in February 1887—losses that ushered in a final period marked by darker works.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jules_Verne#Later_years"

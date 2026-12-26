@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1661",
+      "at": {
+        "year": 1661
+      },
       "title": "The king takes charge",
       "text": "When **Cardinal Mazarin** died in March, the 22-year-old monarch told his ministers he would appoint no successor. They would still advise him, but he would make the decisions himself and expected them to report to him directly. He made the point with an example from ordinary government business: even a **passport** was to require his authorization.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XIV_of_France"
     },
     {
       "date": "1682",
+      "at": {
+        "year": 1682
+      },
       "title": "Versailles becomes the seat of power",
       "text": "On 6 May the French **court and government** took up residence west of Paris, on the site of a hunting lodge Louis had inherited from his father. The palace now housed the people who ran the kingdom as well as the royal household. You could see the change in the floor plan. Architect **Jules Hardouin-Mansart** had joined four pavilions used by the secretaries of state to create the Ministers’ Wings.",
       "sourceUrl": "https://en.chateauversailles.fr/discover/history/key-dates/versailles-capital-kingdom-1682"
     },
     {
       "date": "1685",
+      "at": {
+        "year": 1685
+      },
       "title": "Protections for Protestants revoked",
       "text": "The **Edict of Fontainebleau** overturned the settlement that Louis’s grandfather Henry IV had made with France’s Protestants almost a century earlier. It ordered Protestant churches demolished and gave pastors who refused to convert about two weeks to leave. Other **Huguenots**, as French Protestants were known, were forbidden to emigrate and had to have their children baptized as Catholics.",
       "sourceUrl": "https://museeprotestant.org/en/notice/the-edict-of-fontainebleau-or-the-revocation-1685/"
     },
     {
       "date": "1700",
+      "at": {
+        "year": 1700
+      },
       "title": "A grandson inherits Spain",
       "text": "Charles II of Spain died childless and left his empire to a French prince, provided it stayed intact. Louis accepted the will on behalf of his grandson, who became **Philip V of Spain**. Fears that the French and Spanish crowns might eventually unite helped bring on the **War of the Spanish Succession**. Philip kept Spain and its overseas empire in the peace settlement, but gave up his claim to the French throne.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XIV_of_France"

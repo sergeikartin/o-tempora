@@ -3,24 +3,53 @@
   "keyMoments": [
     {
       "date": "c. 367–347 BC",
+      "period": {
+        "start": {
+          "year": -366,
+          "approximate": true
+        },
+        "end": {
+          "year": -346,
+          "approximate": true
+        }
+      },
       "title": "At Plato's Academy",
       "text": "Around age seventeen, Aristotle left his native **Stagira** for **Athens** to join Greece's premier philosophical circle under **Plato**. Over the next twenty years he matured into a formidable thinker who pushed back against Platonic dualism, insisting that form and matter belong together in the observable world rather than in a separate realm of ideals. After **Plato** died in 347 BC, Aristotle departed Athens for **Assos** in Asia Minor and the island of **Lesbos**, where he married **Pythias** and teamed up with **Theophrastus** to launch the empirical investigations that marked his break with pure abstraction.",
       "sourceUrl": "https://plato.stanford.edu/entries/aristotle/"
     },
     {
       "date": "343–340 BC",
+      "period": {
+        "start": {
+          "year": -342
+        },
+        "end": {
+          "year": -339
+        }
+      },
       "title": "Tutoring a future conqueror",
       "text": "Summoned from **Lesbos** to the Macedonian capital of **Pella** by **King Philip II**, Aristotle took charge of educating the monarch's thirteen-year-old son, **Alexander**. The pairing of classical Greece's preeminent philosopher with the boy who would become **Alexander the Great** has tempted historians into endless speculation ever since. In reality, almost nothing concrete is known of their lessons, and the tutoring likely lasted just two or three years before the fifteen-year-old prince was pulled away to serve as a deputy military commander for his father.",
       "sourceUrl": "https://plato.stanford.edu/entries/aristotle/"
     },
     {
       "date": "335–323 BC",
+      "period": {
+        "start": {
+          "year": -334
+        },
+        "end": {
+          "year": -322
+        }
+      },
       "title": "Founding the Lyceum",
       "text": "Returning to **Athens** for the second and final time in 335 BC, Aristotle established his own school in a public exercise ground dedicated to **Apollo Lykeios**, where a covered walkway, or peripatos, probably earned his followers the name **Peripatetics**. For more than a decade, he and his colleagues turned the **Lyceum** into a collaborative research center spanning logic, physics, biology, ethics, politics, rhetoric, and the arts, gathering manuscripts into what ancient accounts called the first great library of antiquity. From this effort came the treatises — among them **Prior Analytics**, **Nicomachean Ethics**, **Politics**, and **Poetics** — that created the first formal system of deductive logic and anchored scholarship across the Byzantine, Arabic, and Latin worlds for centuries.",
       "sourceUrl": "https://plato.stanford.edu/entries/aristotle/"
     },
     {
       "date": "323 BC",
+      "at": {
+        "year": -322
+      },
       "title": "Leaving Athens",
       "text": "When **Alexander the Great** died, hostility to Macedon put his former tutor at risk in Athens. Aristotle left for **Chalcis** on the island of Euboea. An ancient story has him recalling the execution of Socrates as he left, saying he wanted to spare the Athenians a second offense against philosophy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Aristotle"

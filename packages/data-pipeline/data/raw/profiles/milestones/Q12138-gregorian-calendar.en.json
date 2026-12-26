@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "24 February 1582",
+      "at": {
+        "year": 1582,
+        "month": 2
+      },
       "title": "A papal bull rewrites time",
       "text": "Pope **Gregory XIII** issued the bull **Inter gravissimas**, putting into force a reform worked out by a papal commission. Its core plan came from the Calabrian physician **Aloysius Lilius**, and the Jesuit mathematician **Christopher Clavius** refined it and later wrote its long defence. The new rule kept a leap day every four years but **skipped it in century years not divisible by 400**, so 1600 and 2000 stay leap years while 1700, 1800 and 1900 do not. Lilius did not live to see the reform; his brother **Antonio** presented his proposal to the Church.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gregorian_calendar#Gregorian_reform"
     },
     {
       "date": "October 1582",
+      "at": {
+        "year": 1582,
+        "month": 10
+      },
       "title": "Ten days vanish",
       "text": "In **Spain, Portugal, the Papal States and Poland–Lithuania**, people went to bed on **Thursday 4 October 1582** and woke up on **Friday 15 October**. The days of the week ran on unbroken; only the dates jumped. The jump pulled the spring equinox back to around 21 March, the equinox date the reformers associated with the **Council of Nicaea** and sought to restore for calculating Easter.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Adoption_of_the_Gregorian_calendar"
     },
     {
       "date": "September 1752",
+      "at": {
+        "year": 1752,
+        "month": 9
+      },
       "title": "Britain finally switches",
       "text": "**Great Britain** and its American colonies adopted the Gregorian calendar in 1752, 170 years after the initial reform, under the **Calendar (New Style) Act 1750**. By then the gap had grown to **eleven days**, so **Wednesday 2 September 1752** was followed by **Thursday 14 September**. The act also moved the start of the legal year in England and its colonies from 25 March to 1 January; Scotland already began its year on 1 January.",
       "sourceUrl": "https://en.wikisource.org/wiki/Calendar_(New_Style)_Act_1750"
     },
     {
       "date": "February 1918",
+      "at": {
+        "year": 1918,
+        "month": 2
+      },
       "title": "Russia jumps thirteen days",
       "text": "Imperial Russia kept the Julian calendar, which the **Russian Orthodox Church** also used, so by the 20th century the country was **thirteen days** behind most of Europe. Soon after taking power, the **Bolshevik** government decreed the switch: **31 January 1918** was followed by **14 February 1918**. The change left a lasting oddity. The **October Revolution** happened on 25 October by the old calendar, which is 7 November by the new one, so the Soviet Union celebrated its October anniversary every November.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Adoption_of_the_Gregorian_calendar#Adoption_in_Eastern_Europe"

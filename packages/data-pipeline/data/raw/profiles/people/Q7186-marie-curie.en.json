@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1891",
+      "at": {
+        "year": 1891
+      },
       "title": "A place to study in Paris",
       "text": "Marie Skłodowska went to **the Sorbonne** to continue her studies. She earned degrees in physics and mathematics, and in Paris met the physicist **Pierre Curie**, whom she married in 1895.",
       "sourceUrl": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
     },
     {
       "date": "1898",
+      "at": {
+        "year": 1898
+      },
       "title": "Two elements in one ore",
       "text": "Marie Curie found that **pitchblende**, an ore containing uranium, gave off more radiation than its uranium and thorium could account for. She and Pierre Curie separated samples and measured their radioactivity to decide which fractions to investigate next. The search pointed to **polonium and radium**, and the Curies named polonium after Marie’s native Poland.",
       "sourceUrl": "https://history.aip.org/exhibits/curie/brief/03_radium/radium_7.html"
     },
     {
       "date": "1903",
+      "at": {
+        "year": 1903
+      },
       "title": "The physics prize",
       "text": "Marie Curie earned a doctorate for her research on radioactive substances. That year the **Nobel Prize in Physics** recognized two stages of the work. Henri Becquerel received half for discovering spontaneous radioactivity, and Marie and Pierre Curie shared the other half for investigating it.",
       "sourceUrl": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
     },
     {
       "date": "1911",
+      "at": {
+        "year": 1911
+      },
       "title": "A chemistry prize of her own",
       "text": "After Pierre Curie’s death, Marie Curie kept investigating the elements they had discovered. Working with **André Debierne**, she isolated radium as a metal in 1910. The next year the **Nobel Prize in Chemistry** recognized the discovery of radium and polonium and her work isolating and studying radium. This time she was the sole recipient.",
       "sourceUrl": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"

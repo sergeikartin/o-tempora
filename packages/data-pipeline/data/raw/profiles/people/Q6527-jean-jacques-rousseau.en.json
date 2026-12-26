@@ -3,24 +3,38 @@
   "keyMoments": [
     {
       "date": "1750",
+      "at": {
+        "year": 1750
+      },
       "title": "A prize for doubting progress",
       "text": "On his way to visit his imprisoned friend Denis Diderot, Rousseau later recalled, he spotted a contest announcement in a newspaper. The **Academy of Dijon** had asked whether advances in the arts and sciences had improved morals. His **Discourse on the Arts and Sciences** argued that refinements in culture could hide vanity and corrode civic virtue. The academy gave first prize to an essay that challenged the moral value of the very pursuits it existed to encourage.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
     },
     {
       "date": "1755",
+      "at": {
+        "year": 1755
+      },
       "title": "Where inequality comes from",
       "text": "Dijon’s academy posed another question, this time about the origins of inequality. In the **Discourse on Inequality**, Rousseau answered with an imagined account of how people came to depend on one another and how laws came to protect the advantages of the wealthy. He summed up the shift toward **private property** in a scene anyone could picture: someone fenced off a piece of land, called it theirs, and found others willing to believe them.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
     },
     {
       "date": "April 1762",
+      "at": {
+        "year": 1762,
+        "month": 4
+      },
       "title": "Citizens as lawmakers",
       "text": "In **The Social Contract**, Rousseau asked how people could obey laws and still be free. His answer was that citizens must make laws together for their shared interests, which he called the **general will**. Lawmaking belonged to the citizens as a body, while government officials carried out their decisions. Under such an arrangement, each person would obey laws they had a hand in making.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
     },
     {
       "date": "May 1762",
+      "at": {
+        "year": 1762,
+        "month": 5
+      },
       "title": "An education book brings exile",
       "text": "In **Émile**, an invented pupil learns by exploring a world his tutor has carefully arranged. The book’s most immediate trouble came from its **Savoyard vicar**, whose account of faith challenged religious doctrines that Catholic and Protestant authorities held dear. Paris condemned the book, and Geneva condemned it alongside The Social Contract. Rousseau fled France to avoid arrest, in search of a refuge in Switzerland.",
       "sourceUrl": "https://plato.stanford.edu/entries/rousseau/"

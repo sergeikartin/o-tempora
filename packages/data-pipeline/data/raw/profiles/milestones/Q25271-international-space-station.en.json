@@ -3,24 +3,52 @@
   "keyMoments": [
     {
       "date": "September–November 1993",
+      "period": {
+        "start": {
+          "year": 1993,
+          "month": 9
+        },
+        "end": {
+          "year": 1993,
+          "month": 11
+        }
+      },
       "title": "Rival station plans merge",
       "text": "Facing mounting costs for **Space Station Freedom** and severe post-Soviet budget shortages for **Mir-2**, Washington and Moscow agreed to combine forces. In September, U.S. Vice President **Al Gore** and Russian Prime Minister Viktor Chernomyrdin announced expanded cooperation, and a formal agreement on November 1 fused the two programs into the International Space Station. As a dress rehearsal, NASA would send Space Shuttles to dock with Russia's existing Mir station while American astronauts trained for long-duration stays aboard.",
       "sourceUrl": "https://en.wikipedia.org/wiki/International_Space_Station#Conception"
     },
     {
       "date": "November–December 1998",
+      "period": {
+        "start": {
+          "year": 1998,
+          "month": 11
+        },
+        "end": {
+          "year": 1998,
+          "month": 12
+        }
+      },
       "title": "Construction begins in space",
       "text": "On November 20, a Russian Proton rocket launched **Zarya**—built in Russia but financed by the United States—to supply early power, propulsion, and guidance. Two weeks later, Space Shuttle Endeavour carried the American **Unity** node aloft, and astronauts joined the two modules in orbit. Though the linkup united hardware from former Cold War rivals, both sections lacked **life-support systems**, leaving the fledgling station uncrewed for two years.",
       "sourceUrl": "https://en.wikipedia.org/wiki/International_Space_Station#Assembly"
     },
     {
       "date": "November 2, 2000",
+      "at": {
+        "year": 2000,
+        "month": 11
+      },
       "title": "Permanent habitation begins",
       "text": "After Russia's **Zvezda** service module added living quarters and life support, a Soyuz capsule docked to its aft port while passing over central Kazakhstan. Inside were NASA commander **William Shepherd** and Russian cosmonauts Yuri Gidzenko and Sergei Krikalev—the **Expedition 1** crew. When the hatch swung open just over an hour later, Gidzenko and Krikalev floated inside first at Shepherd's request, beginning an uninterrupted human presence in orbit that has lasted ever since.",
       "sourceUrl": "https://www.nasa.gov/image-article/looking-back-international-space-station-start-of-expedition-1/"
     },
     {
       "date": "February 2003",
+      "at": {
+        "year": 2003,
+        "month": 2
+      },
       "title": "A disaster halts assembly",
       "text": "When Space Shuttle **Columbia** and its STS-107 crew were lost during reentry on February 1, NASA grounded its remaining orbiters, freezing major station construction for more than two years. During the hiatus, resident crews shrank to **two people**. Because both astronauts exited together on Russian-segment spacewalks, **no one remained inside** to monitor onboard systems—a risk underscored in February 2004 when a coolant-line kink overheated one cosmonaut's suit and cut the spacewalk short.",
       "sourceUrl": "https://www.nasa.gov/reference/international-space-station/"

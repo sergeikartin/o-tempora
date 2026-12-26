@@ -3,18 +3,46 @@
   "keyMoments": [
     {
       "date": "c. AD 28–30",
+      "period": {
+        "start": {
+          "year": 28,
+          "approximate": true
+        },
+        "end": {
+          "year": 30,
+          "approximate": true
+        }
+      },
       "title": "The first summons",
       "text": "In the Gospel of John, Andrew starts out as a follower of **John the Baptist** before John’s testimony prompts him to seek out Jesus. Matthew and Mark instead place the call beside the Sea of Galilee, where Jesus finds Andrew and **Simon Peter** fishing and promises to make them **fishers of men**. Yet it was John’s account—recognizing the Messiah and bringing his brother along—that earned Andrew the Eastern Orthodox title Protokletos, “the first called.”",
       "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#With_Jesus"
     },
     {
       "date": "AD 30s–60s",
+      "period": {
+        "start": {
+          "year": 30
+        },
+        "end": {
+          "year": 69
+        }
+      },
       "title": "Missions beyond Galilee",
       "text": "Outside the New Testament, early Christian writers preserved traditions of distant preaching after Jesus’s death. Third-century scholar **Origen**, quoted by historian Eusebius, placed Andrew in **Scythia**, while Hippolytus of Rome reported him preaching in Thrace. Later tradition went further, claiming he founded the church of **Byzantium** in AD 38 under bishop Stachys—the diocese that became the Patriarchate of Constantinople.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Life"
     },
     {
       "date": "c. AD 60–70",
+      "period": {
+        "start": {
+          "year": 60,
+          "approximate": true
+        },
+        "end": {
+          "year": 70,
+          "approximate": true
+        }
+      },
       "title": "Death in Roman Achaea",
       "text": "Christian tradition places Andrew’s execution at **Patras** around AD 60, though scholars treat the exact year within that decade as uncertain. Early accounts, including the Acts of Andrew known to Gregory of Tours in the sixth century, describe him **bound rather than nailed** to an ordinary upright cross. Only centuries later did tradition and medieval art standardize the **X-shaped cross**—supposedly requested out of humility, because he deemed himself unworthy to die on the same form of cross as Jesus.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_the_Apostle#Life"

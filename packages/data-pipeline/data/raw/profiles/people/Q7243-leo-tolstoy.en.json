@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1854–1855",
+      "period": {
+        "start": {
+          "year": 1854
+        },
+        "end": {
+          "year": 1855
+        }
+      },
       "title": "An officer writes from Sevastopol",
       "text": "Tolstoy served in the Russian artillery during the **Crimean War**. He drew on the siege for his **Sevastopol Sketches**, which helped establish his reputation as a writer. In the first sketch, he puts the reader in the shoes of a visitor touring the besieged city. In a makeshift hospital, there are so many wounded men that most of them are lying on the floor.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sevastopol_Sketches"
     },
     {
       "date": "1869",
+      "at": {
+        "year": 1869
+      },
       "title": "An epic appears in full",
       "text": "Tolstoy followed fictional Russian families through the **Napoleonic Wars**, moving from St. Petersburg drawing rooms to the battlefield at Borodino. He set their stories alongside essays questioning how much power a commander like Napoleon really had over events. As the complete **War and Peace** took shape, his wife Sophia made clean copies by hand of passages he kept revising.",
       "sourceUrl": "https://en.wikipedia.org/wiki/War_and_Peace"
     },
     {
       "date": "1894",
+      "at": {
+        "year": 1894
+      },
       "title": "A faith without force",
       "text": "Tolstoy took Jesus' instruction to turn the other cheek in the **Sermon on the Mount** as a rule for public life as well as private conduct. In **The Kingdom of God Is Within You**, he argued that Christians should refuse to use violence even to resist evil. That rule called into question the authority of governments that depended on armies and laws enforced by force.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Leo_Tolstoy"
     },
     {
       "date": "1909–1910",
+      "period": {
+        "start": {
+          "year": 1909
+        },
+        "end": {
+          "year": 1910
+        }
+      },
       "title": "Letters to Gandhi",
       "text": "A copy of **A Letter to a Hindu** prompted Gandhi to write to Tolstoy in 1909 for permission to publish it. Tolstoy agreed and encouraged Gandhi's campaign against discriminatory laws in the Transvaal, in southern Africa. In 1910 Gandhi wrote with news of **Tolstoy Farm**, which his friend Hermann Kallenbach had named in the writer's honor and made available to people in the campaign.",
       "sourceUrl": "https://opinionmagazine.co.uk/mahatma-gandhi-and-leo-tolstoy-correspondence/"

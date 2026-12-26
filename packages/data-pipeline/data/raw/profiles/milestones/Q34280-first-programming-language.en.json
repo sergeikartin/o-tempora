@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1939",
+      "at": {
+        "year": 1939
+      },
       "title": "Conception in a 1939 notebook",
       "text": "After finishing his mechanical Z1 computer in 1938, German engineer **Konrad Zuse**—self-taught in computing—discovered that the diagram system he had invented for switching circuits already existed as **propositional calculus**. Because simple logic alone could not express even basic arithmetic, he began seeking a broader formal language capable of describing complete procedures. In May 1939, he recorded in his notebook a plan to build a **calculus of plans**, setting out to bridge mathematical logic and programmable machines.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
     },
     {
       "date": "1942–1945",
+      "period": {
+        "start": {
+          "year": 1942
+        },
+        "end": {
+          "year": 1945
+        }
+      },
       "title": "Drafted during wartime collapse",
       "text": "Between 1942 and 1945, Zuse expanded his notation into a complete language equipped with loops, conditionals, subroutines, and structured data built from single bits. As Allied bombing destroyed his earlier computers, he evacuated his surviving **Z4 machine** to the Alpine village of Hinterstein and finished an unpublished **1945 book manuscript**. While the American **ENIAC still required physical rewiring** for every new task, Nazi Germany's collapse prevented Zuse from submitting his work and kept it hidden for years.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
     },
     {
       "date": "1948",
+      "at": {
+        "year": 1948
+      },
       "title": "An overlooked public debut",
       "text": "Barred by postwar Allied restrictions from building computers, Zuse introduced his system in a **1948 Archiv der Mathematik paper** and presented it at the annual meeting of German applied mathematicians. Although he also lectured on the language at the University of Munich that winter, the proposal attracted little notice. Swiss pioneer **Heinz Rutishauser**, who later helped create **ALGOL**, recognized it as the very first attempt at an algorithmic language—lamenting that it never received the attention it deserved.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
     },
     {
       "date": "1972–2000",
+      "period": {
+        "start": {
+          "year": 1972
+        },
+        "end": {
+          "year": 2000
+        }
+      },
       "title": "Waking a Sleeping Beauty",
       "text": "In 1957, Zuse had voiced hope that his neglected notation would eventually come to life after years of obscurity. That revival began when the language was **republished with commentary in 1972**, bringing his decades-old design back into view. Three years later, **Joachim Hohmann** built the **first compiler** for his 1975 dissertation, followed by independent implementations at the Free University of Berlin in 1998 and 2000 that ran Zuse's wartime language half a century after its creation.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"

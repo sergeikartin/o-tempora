@@ -3,18 +3,34 @@
   "keyMoments": [
     {
       "date": "April 3, 1973",
+      "at": {
+        "year": 1973,
+        "month": 4
+      },
       "title": "A call from the sidewalk",
       "text": "Just before a scheduled demonstration in New York City, **Martin Cooper** picked up Motorola's prototype on the street and placed a call. Bringing the handset outdoors showed that a caller could leave both the office and the car behind. Cooper chose a listener who knew exactly what the demonstration meant: **Joel Engel**, his counterpart at rival Bell Labs.",
       "sourceUrl": "https://insight.ieeeusa.org/articles/your-engineering-heritage-the-foundations-of-mobile-and-cellular-telephony/"
     },
     {
       "date": "October 1981",
+      "at": {
+        "year": 1981,
+        "month": 10
+      },
       "title": "Room on the airwaves",
       "text": "A prototype could show what one caller could do, but commercial service needed dedicated radio frequencies. The **Federal Communications Commission** announced it would set aside two bands for cellular calls. It also chose to award **two licenses per market**, reserving one for an existing landline company and opening the other to a competitor.",
       "sourceUrl": "https://insight.ieeeusa.org/articles/your-engineering-heritage-the-foundations-of-mobile-and-cellular-telephony/"
     },
     {
       "date": "1983–1984",
+      "period": {
+        "start": {
+          "year": 1983
+        },
+        "end": {
+          "year": 1984
+        }
+      },
       "title": "A handset goes on sale",
       "text": "U.S. regulators **approved the DynaTAC 8000X** in September 1983, and Motorola began producing it in quantity the following April. It was the first handheld cellular phone customers could buy, with a display that let them call up to 30 stored numbers. The price of carrying a phone away from the car was **$3,995**, before the cost of service.",
       "sourceUrl": "https://en.wikipedia.org/wiki/DynaTAC"

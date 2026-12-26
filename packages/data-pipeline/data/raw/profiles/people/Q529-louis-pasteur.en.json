@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1848",
+      "at": {
+        "year": 1848
+      },
       "title": "Sorting mirror-image crystals",
       "text": "Chemists could not explain why tartaric acid derived from living things rotated **polarized light** while racemic (paratartaric) acid—an industrial byproduct from refining wine tartar—did not. Inspecting its sodium-ammonium salts, Pasteur spotted tiny asymmetric faces on the crystals and separated the **left- and right-handed forms** into two piles. Dissolved separately, one pile twisted light to the left and the other to the right, canceling out when mixed equally. The experiment gave the first demonstration of **molecular chirality**, launching the study of optical isomerism.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur#Molecular_asymmetry"
     },
     {
       "date": "1856–1858",
+      "period": {
+        "start": {
+          "year": 1856
+        },
+        "end": {
+          "year": 1858
+        }
+      },
       "title": "Living yeasts in Lille",
       "text": "Asked by a local distiller in 1856 why batches of beetroot alcohol were spoiling, Pasteur turned his laboratory to **fermentation**. Prominent chemists including **Justus von Liebig** argued that the process was purely chemical decomposition, yet Pasteur showed that living yeast produced alcohol while stray microbes turned fermenting vats sour with lactic acid. Tracing spoilage to microorganisms later led him to patent controlled heating for wine in 1865, launching **pasteurization** and reshaping ideas about infection.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur#Fermentation_and_germ_theory_of_diseases"
     },
     {
       "date": "1862",
+      "at": {
+        "year": 1862
+      },
       "title": "Broth that never spoiled",
       "text": "To settle a fierce scientific debate over **spontaneous generation**, Pasteur set out to test whether microorganisms could emerge on their own inside sterile liquid. Boiling broth inside **swan-neck flasks** whose long curved tubes admitted air while trapping dust, he showed that nothing grew unless the liquid was tilted to touch the contaminated neck. Flasks opened at high altitudes, where air carried less dust, also showed far less growth. His results won the **Alhumbert Prize** and anchored germ theory.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur#Spontaneous_generation"
     },
     {
       "date": "1885",
+      "at": {
+        "year": 1885
+      },
       "title": "A gamble outside the law",
       "text": "In July 1885, Pasteur risked prosecution for practicing medicine without a license by authorizing an experimental **rabies vaccine** for **Joseph Meister**, a nine-year-old boy badly mauled by a rabid dog. Using a method developed in his lab with Émile Roux from dried rabbit nerve tissue, physician Jacques-Joseph Grancher administered 13 inoculations over 11 days with progressively less weakened virus. Meister survived, making Pasteur an international hero and sparking global donations that founded the **Pasteur Institute** in 1887.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur#Rabies"

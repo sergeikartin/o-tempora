@@ -3,24 +3,50 @@
   "keyMoments": [
     {
       "date": "February 1862",
+      "at": {
+        "year": 1862,
+        "month": 2
+      },
       "title": "A breakthrough in Tennessee",
       "text": "Less than a year after working in his family’s Illinois leather shop, Grant combined infantry and Navy gunboats to strike Confederate defenses on the **Cumberland River**. When defenders at **Fort Donelson** routed one Union flank, he rode seven miles over freezing roads to rally his lines and block their escape. Asked for terms on February 16, he demanded unconditional surrender, capturing over 12,000 soldiers in the Union’s **first major victory**. Promoted to major general, he was soon dubbed \"Unconditional Surrender Grant\" by Northern newspapers.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ulysses_S._Grant"
     },
     {
       "date": "April–July 1863",
+      "period": {
+        "start": {
+          "year": 1863,
+          "month": 4
+        },
+        "end": {
+          "year": 1863,
+          "month": 7
+        }
+      },
       "title": "A gamble on the Mississippi",
       "text": "Determined to take **Vicksburg**, the Confederacy’s main Mississippi River stronghold, Grant sent **David Dixon Porter**’s gunboats running past its batteries at night. Crossing downstream and cutting loose from most of his supply lines, he defeated defending forces inland and pinned them inside the city. After two costly assaults failed, a **seven-week siege** ended in surrender on July 4, 1863. Vicksburg’s fall sealed Union control of the river, splitting the Confederacy in two and transforming the war’s strategic balance.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ulysses_S._Grant"
     },
     {
       "date": "April 1865",
+      "at": {
+        "year": 1865,
+        "month": 4
+      },
       "title": "Ending the Civil War in Virginia",
       "text": "After driving **Robert E. Lee** from Petersburg and trapping his dwindling army, a mud-splattered Grant met the Confederate general, wearing a new uniform, at **Appomattox Court House** on April 9. Grant’s surrender terms paroled Lee’s troops to go home, let them keep horses and mules for farming, and offered **25,000 rations** to feed the hungry men. When Union troops began firing a hundred-gun victory salute, he ordered the celebration stopped. Though scattered fighting persisted briefly, the handshake marked the Civil War’s symbolic end.",
       "sourceUrl": "https://home.nps.gov/articles/000/grant-at-appomattox-court-house.htm"
     },
     {
       "date": "1870–1872",
+      "period": {
+        "start": {
+          "year": 1870
+        },
+        "end": {
+          "year": 1872
+        }
+      },
       "title": "Enforcing Black civil rights",
       "text": "When **Ku Klux Klan** violence threatened Southern Reconstruction governments, Grant deployed the newly created **Department of Justice** and three **Enforcement Acts** to prosecute the group. Suspending habeas corpus in part of South Carolina, he backed U.S. marshals with federal troops, arresting over 470 Klansmen while hundreds more fled. By 1872 the Klan’s power had collapsed, and Black Southerners voted in record numbers. Yet economic depression, administration scandals, and Northern fatigue soon undercut enforcement, ending Reconstruction shortly after Grant left office.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ulysses_S._Grant"

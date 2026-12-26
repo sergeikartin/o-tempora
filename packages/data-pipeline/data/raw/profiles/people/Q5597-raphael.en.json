@@ -3,24 +3,53 @@
   "keyMoments": [
     {
       "date": "1500–1501",
+      "period": {
+        "start": {
+          "year": 1500
+        },
+        "end": {
+          "year": 1501
+        }
+      },
       "title": "A commission in his own name",
       "text": "At seventeen, Raphael was named a **master** in the contract for an altarpiece in Città di Castello. His partner on the work, Evangelista da Pian di Meleto, had worked for Raphael’s father, the court painter of Urbino. The **Baronci Altarpiece** is Raphael’s earliest documented commission, though only fragments of the painting survive.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Raphael"
     },
     {
       "date": "c. 1506–1507",
+      "period": {
+        "start": {
+          "year": 1506,
+          "approximate": true
+        },
+        "end": {
+          "year": 1507,
+          "approximate": true
+        }
+      },
       "title": "A more intimate Madonna",
       "text": "A small panel from Raphael’s years of studying Florentine art shows how freely he adapted **Leonardo da Vinci’s Benois Madonna**. In the **Madonna of the Pinks**, Mary and the infant Christ sit in a bedchamber, their attention fixed on the flowers passing between them. The carnations hint at Christ’s suffering to come, but at first glance the painting catches the familiar sight of a mother delighting her child.",
       "sourceUrl": "https://www.nationalgallery.org.uk/paintings/raphael-the-madonna-of-the-pinks-la-madonna-dei-garofani/"
     },
     {
       "date": "1508–1511",
+      "period": {
+        "start": {
+          "year": 1508
+        },
+        "end": {
+          "year": 1511
+        }
+      },
       "title": "A room in the papal palace",
       "text": "Pope **Julius II** brought Raphael to Rome and gave him the walls of a room intended as his private library. Raphael painted **The School of Athens** there, setting a gathering of ancient thinkers beneath towering arches. On the other walls he gave poetry and Christian theology their own scenes, and the pope went on to entrust him with more rooms.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Raphael"
     },
     {
       "date": "1514",
+      "at": {
+        "year": 1514
+      },
       "title": "From frescoes to a basilica",
       "text": "When Donato Bramante died, Raphael took over as **architect of the new St. Peter’s**. He had to carry forward an unfinished project that would continue long after his own death. Later architects substantially changed his design, but surviving drawings preserve something of his vision for the vast church, including a nave lined with **massive piers**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Raphael"

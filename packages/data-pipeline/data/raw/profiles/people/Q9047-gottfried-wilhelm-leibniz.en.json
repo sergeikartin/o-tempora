@@ -3,18 +3,27 @@
   "keyMoments": [
     {
       "date": "1672",
+      "at": {
+        "year": 1672
+      },
       "title": "A diplomat studies mathematics",
       "text": "The Elector of Mainz sent Leibniz to Paris on a **diplomatic mission**, giving him access to scholars and manuscripts he could scarcely have found at home. The Dutch mathematician **Christiaan Huygens** tutored him in recent advances in mathematics and physics. Leibniz also studied unpublished papers by Blaise Pascal that, by his own account, helped set him on the path to calculus.",
       "sourceUrl": "https://plato.stanford.edu/entries/leibniz/"
     },
     {
       "date": "1684",
+      "at": {
+        "year": 1684
+      },
       "title": "Calculus goes into print",
       "text": "A short article in the journal Acta Eruditorum gave readers rules for finding **maxima and minima**, the high and low points of a changing quantity. The rules worked with **differentials**, tiny changes in quantities that Leibniz marked with the letter d. That letter survives in the notation students use today to calculate how fast one quantity changes as another varies.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz#Calculus"
     },
     {
       "date": "1710",
+      "at": {
+        "year": 1710
+      },
       "title": "A defense of divine goodness",
       "text": "In his **Theodicy**, Leibniz asked how suffering could exist in a world created by a wise, good, and all-powerful God. He argued that God had chosen the **best of all possible worlds**, judged as a whole. A terrible event alone, in this view, could no more settle the question than an ugly piece of a mosaic could tell you what the whole picture looks like.",
       "sourceUrl": "https://plato.stanford.edu/entries/leibniz/"

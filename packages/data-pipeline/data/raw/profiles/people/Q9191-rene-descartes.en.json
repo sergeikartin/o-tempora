@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1633",
+      "at": {
+        "year": 1633
+      },
       "title": "The book he held back",
       "text": "When Descartes learned that the Roman Inquisition had condemned **Galileo**, he abandoned plans to publish **The World**. He had spent four years working on the manuscript, a sweeping account of the physical world. When he went into print four years later, readers saw a more limited sample of his ideas in three essays on optics, weather and geometry, introduced by Discourse on the Method.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes"
     },
     {
       "date": "1637",
+      "at": {
+        "year": 1637
+      },
       "title": "Equations for curves",
       "text": "Among the essays published with Discourse on the Method was **La Géométrie**, a short work that brought algebra to bear on problems inherited from ancient Greek mathematics. For a problem described by Pappus of Alexandria, Descartes showed how **two unknown lengths** could be related in an equation. By choosing values for one length and solving for the other, he could find points on the same curve one by one.",
       "sourceUrl": "https://plato.stanford.edu/entries/descartes-mathematics/"
     },
     {
       "date": "1641",
+      "at": {
+        "year": 1641
+      },
       "title": "What doubt cannot undo",
       "text": "In **Meditations on First Philosophy**, Descartes puts readers in the position of someone who can no longer trust what they see or hear. A dream might feel exactly like waking life, and a powerful deceiver might fool them even as they reason. He finds a limit to the exercise in the **act of doubting** itself: even if he is being deceived, he must exist to be deceived.",
       "sourceUrl": "https://plato.stanford.edu/entries/descartes/"
     },
     {
       "date": "1643–1649",
+      "period": {
+        "start": {
+          "year": 1643
+        },
+        "end": {
+          "year": 1649
+        }
+      },
       "title": "A princess presses him on the mind",
       "text": "In her first surviving letter to Descartes, **Elisabeth of Bohemia** asked how the mind could set any part of the body in motion if it had no physical dimensions. Her question pressed him to explain how things he considered fundamentally different could still act on each other. Their letters eventually turned to emotion, and her request to define the passions prompted the work published as **The Passions of the Soul**.",
       "sourceUrl": "https://plato.stanford.edu/entries/elisabeth-bohemia/"

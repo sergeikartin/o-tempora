@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "October 1929",
+      "at": {
+        "year": 1929,
+        "month": 10
+      },
       "title": "The Wall Street crash",
       "text": "Years of margin buying, often with just 10 percent down, unraveled when the **Dow Jones Industrial Average** fell nearly 13 percent on **Black Monday**, October 28, and almost 12 percent the next day. Intervention by the Federal Reserve Bank of New York helped keep city banks open, yet shaken households and firms cut spending, deepening a slowdown begun that summer. Scholars still debate whether the drop caused or signaled the downturn, but the index fell 89 percent from its September 1929 peak by July 1932 and did not recover it until **November 1954**.",
       "sourceUrl": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
     },
     {
       "date": "September 1931",
+      "at": {
+        "year": 1931,
+        "month": 9
+      },
       "title": "Britain leaves the gold standard",
       "text": "Speculative attacks on the pound forced the United Kingdom to abandon fixed **gold convertibility**, freeing domestic monetary policy and prompting Scandinavian trading partners to follow. Expecting the dollar to break next, investors converted dollar assets into gold, and the **New York Federal Reserve** raised its rediscount rate sharply in October to halt the outflow. Defending the peg squeezed domestic credit instead: it contributed to **522 commercial bank closures** that October alone, while gold-bloc leader France did not hit bottom until 1935.",
       "sourceUrl": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/default.htm"
     },
     {
       "date": "March 1933",
+      "at": {
+        "year": 1933,
+        "month": 3
+      },
       "title": "The national bank holiday",
       "text": "Thirty-six hours after taking office, **Franklin D. Roosevelt** suspended all banking transactions at 1:00 a.m. on March 6, following a panic that had left every Federal Reserve Bank locked two days earlier. Treasury officials even printed $10 million in emergency scrip before shelving it as \"stage money,\" backing reopened banks with asset-secured currency instead. Congress passed the **Emergency Banking Act** on March 9. By March 15, banks holding 90 percent of U.S. banking resources had reopened, though roughly **4,000 banks** stayed closed forever.",
       "sourceUrl": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933"
     },
     {
       "date": "1939–1941",
+      "period": {
+        "start": {
+          "year": 1939
+        },
+        "end": {
+          "year": 1941
+        }
+      },
       "title": "Wartime mobilization ends the slump",
       "text": "When **World War II** erupted in 1939, conscription and munitions orders absorbed idle European labor. Still near 15 percent unemployment in 1940, the United States saw defense orders and the draft push joblessness below 10 percent in 1941; after entering the war that December, mobilization eventually drew over **10 million people** from the civilian workforce into uniform. Though some economists dispute war spending's role, most mark the conflict as the slump's end: government-financed capital spending rose from 5 percent of U.S. industrial capital investment in 1940 to **67 percent by 1943**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Depression"

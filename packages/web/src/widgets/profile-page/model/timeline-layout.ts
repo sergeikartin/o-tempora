@@ -41,6 +41,8 @@ export interface HoveredTimelineConnection {
   color: string;
   startYear: number | null;
   endYear: number | null;
+  startApproximate?: true;
+  endApproximate?: true;
   spanLabel: string;
   relationToLife: 'before' | 'during' | 'after';
 }
@@ -63,6 +65,8 @@ export interface MomentMarkLayout {
   isPeriod: boolean;
   x1: number;
   x2: number;
+  approxStart: boolean;
+  approxEnd: boolean;
   labelX: number;
   labelAnchor: 'start' | 'end';
   row: number;
@@ -109,6 +113,8 @@ export interface ProfileTimelineLayout {
 export interface ProjectedConnectionLayout {
   x1: number;
   x2: number;
+  approxStart: boolean;
+  approxEnd: boolean;
   lineY: number;
   labelX: number;
   labelY: number;
@@ -160,6 +166,8 @@ export function layoutProfileTimeline(
       leftEdge,
       rightEdge,
       totalWidth,
+      startApproximate: moment.startApproximate,
+      endApproximate: moment.endApproximate,
     });
     const row =
       packIntervalIntoRows(topRows, placed.occStart, placed.occEnd) + 1;
@@ -182,6 +190,8 @@ export function layoutProfileTimeline(
         isPeriod: placed.isPeriod,
         x1: placed.x1,
         x2: placed.x2,
+        approxStart: Boolean(moment.startApproximate),
+        approxEnd: Boolean(moment.endApproximate),
         labelX: placed.labelX,
         labelAnchor: placed.labelAnchor,
         row,
@@ -337,6 +347,8 @@ export function layoutProjectedConnection(
   return {
     x1,
     x2,
+    approxStart: Boolean(hoveredConnection.startApproximate) && !extendsLeft,
+    approxEnd: Boolean(hoveredConnection.endApproximate) && !extendsRight,
     lineY,
     labelX: Math.max(leftEdge + 4, labelX),
     labelY,

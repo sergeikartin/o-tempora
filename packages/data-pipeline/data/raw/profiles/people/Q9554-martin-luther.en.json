@@ -3,24 +3,37 @@
   "keyMoments": [
     {
       "date": "31 October 1517",
+      "at": {
+        "year": 1517,
+        "month": 10
+      },
       "title": "A dispute goes to press",
       "text": "Luther wrote to **Archbishop Albert of Mainz** to protest a campaign that sold indulgences, church grants that reduced penalties for sins. He attached his **Ninety-five Theses**, challenging promises that buying an indulgence could assure salvation. Whether he also nailed the theses to a church door is disputed, but printers in several German towns were already circulating the Latin text by the end of the year.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Luther"
     },
     {
       "date": "1521",
+      "at": {
+        "year": 1521
+      },
       "title": "Refusal at Worms",
       "text": "Books lay on a table before Luther at the **Diet of Worms**, an assembly presided over by Emperor Charles V. Asked if he stood by what he had written, Luther took a day to think and then said he would retract his teachings only if Scripture or clear reasoning convinced him. The emperor's **Edict of Worms** declared him an outlaw, banned his writings and made it a crime to shelter him.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Luther"
     },
     {
       "date": "1534",
+      "at": {
+        "year": 1534
+      },
       "title": "The whole Bible in German",
       "text": "Twelve years after Luther's German New Testament appeared, **Hans Lufft's Wittenberg press** issued the complete Bible. Scholars including **Philipp Melanchthon** helped translate it, although the title page credited Luther alone for the translation. The edition traveled through the German-speaking lands, spreading Protestant teachings and helping to shape a common written German across regions.",
       "sourceUrl": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-luther-bible-1534"
     },
     {
       "date": "1543",
+      "at": {
+        "year": 1543
+      },
       "title": "A call for persecution",
       "text": "Twenty years after urging Christians to treat Jews more kindly in the hope they would convert, Luther published **On the Jews and Their Lies**. He urged rulers to destroy Jewish homes and synagogues and impose **forced labor** on Jews. Jewish advocate Josel of Rosheim petitioned Strasbourg's council to ban sales of Luther's anti-Jewish writings. The council initially refused but banned local sales after a pastor in Hochfelden urged his congregation to kill Jews.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Luther"

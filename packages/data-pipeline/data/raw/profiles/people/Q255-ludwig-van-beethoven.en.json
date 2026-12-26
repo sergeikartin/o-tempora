@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1792",
+      "at": {
+        "year": 1792
+      },
       "title": "From Bonn to Vienna",
       "text": "Beethoven moved from Bonn to Vienna, where he studied composition with **Joseph Haydn**. He gained an early reputation there for playing and improvising at the piano.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
     },
     {
       "date": "1802",
+      "at": {
+        "year": 1802
+      },
       "title": "A letter kept private",
       "text": "At **Heiligenstadt** outside Vienna, Beethoven wrote a letter intended for his brothers. In it he described his despair over his worsening hearing. He described suicidal thoughts and a renewed resolve to keep composing. The letter stayed among his papers and was discovered after his death.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Heiligenstadt_Testament"
     },
     {
       "date": "1805",
+      "at": {
+        "year": 1805
+      },
       "title": "The Eroica at the Theater an der Wien",
       "text": "Vienna's **Theater an der Wien** hosted a public performance of Beethoven's **Third Symphony**. The work was unusually long for a symphony of its time. Its second movement is a funeral march, and the symphony is known as the Eroica, or heroic symphony.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Symphony_No._3_(Beethoven)"
     },
     {
       "date": "1824",
+      "at": {
+        "year": 1824
+      },
       "title": "Voices enter the Ninth",
       "text": "An orchestra performed Beethoven's **Ninth Symphony** in Vienna. The first three movements were entirely instrumental. Then solo singers and a choir joined the orchestra for the finale, singing words from **Friedrich Schiller's** poem Ode to Joy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"

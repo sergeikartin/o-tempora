@@ -3,18 +3,33 @@
   "keyMoments": [
     {
       "date": "399 BC",
+      "at": {
+        "year": -398
+      },
       "title": "Athens condemns his teacher",
       "text": "An Athenian jury convicted **Socrates** on charges of impiety and corrupting the young and sentenced him to death. Plato returned to the trial in the **Apology**, his account of his teacher’s defense. The speech turns the examination back on the jurors, asking why they take such care over their wealth and reputation yet give so little thought to the condition of their souls.",
       "sourceUrl": "https://classics.mit.edu/Plato/apology.html"
     },
     {
       "date": "380s BC",
+      "period": {
+        "start": {
+          "year": -388
+        },
+        "end": {
+          "year": -379
+        }
+      },
       "title": "A school beside an olive grove",
       "text": "Near a sacred olive grove outside Athens, Plato brought students together to study philosophy and mathematics. The school became known as the **Academy**. Its early premises included a house and garden, and much of the teaching probably took place outdoors. Among those who came to study there was a young man from Stagira named **Aristotle**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Plato"
     },
     {
       "date": "c. 366 BC",
+      "at": {
+        "year": -365,
+        "approximate": true
+      },
       "title": "A pupil on the throne",
       "text": "When a new ruler took power in the Sicilian city of Syracuse, Plato’s friend **Dion** invited him to court to teach the young man philosophy. Plato accepted, but his pupil **Dionysius II** grew suspicious of Dion, his own uncle, and sent him into exile. Plato tried to reconcile the two before returning to Athens.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Plato"

@@ -3,24 +3,52 @@
   "keyMoments": [
     {
       "date": "August 1942",
+      "at": {
+        "year": 1942,
+        "month": 8
+      },
       "title": "Aerial bombardment flattens the city",
       "text": "On 23 August 1942, the German Sixth Army reached the outskirts of Stalingrad as **Luftflotte 4** dropped roughly 1,000 tons of bombs on the city. It was the heaviest single aerial bombardment on the Eastern Front to that point, obliterating at least **90 percent of the housing stock**. Many civilians remained trapped in the city, and tens of thousands are estimated to have been killed or wounded—though exact figures remain debated—leaving a wasteland of rubble that later favored the defenders.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#Initial_attack"
     },
     {
       "date": "September–October 1942",
+      "period": {
+        "start": {
+          "year": 1942,
+          "month": 9
+        },
+        "end": {
+          "year": 1942,
+          "month": 10
+        }
+      },
       "title": "Close-quarters war inside the factories",
       "text": "In mid-September, German assaults drove the Soviet 62nd Army back into narrow strips along the west bank of the Volga, igniting room-by-room fighting that Germans called **Rattenkrieg**, or \"rat war.\" To blunt German air and artillery superiority, commander **Vasily Chuikov** ordered troops to \"hug\" enemy lines closely inside the **Red October**, Barrikady, and Stalingrad Tractor factories. By mid-November, German forces held roughly 90 percent of the ruined city, yet Soviet ferries kept supplying the defenders across the river under relentless fire.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#Fighting_in_the_industrial_district"
     },
     {
       "date": "November 1942",
+      "at": {
+        "year": 1942,
+        "month": 11
+      },
       "title": "Operation Uranus traps the Sixth Army",
       "text": "On 19 November 1942, Soviet planners led by **Georgy Zhukov** and **Aleksandr Vasilevsky** launched **Operation Uranus**, a two-pronged counteroffensive targeting weakly equipped Romanian armies guarding the German Sixth Army's flanks. The pincers broke through across the steppes and met on 23 November at Kalach, sealing the ring around roughly 330,000 Axis personnel. Hitler forbade a breakout and relied on a Luftwaffe airlift that delivered far below the required 750 tons a day, leaving the trapped troops to starve in brutal winter cold.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#Operation_Uranus"
     },
     {
       "date": "January–February 1943",
+      "period": {
+        "start": {
+          "year": 1943,
+          "month": 1
+        },
+        "end": {
+          "year": 1943,
+          "month": 2
+        }
+      },
       "title": "Encircled German forces capitulate",
       "text": "After relief efforts collapsed, the Red Army opened **Operation Koltso** on 10 January 1943 with nearly 7,000 guns, launchers, and mortars, splitting the starving pocket into smaller cauldrons. On 30 January, Hitler promoted commander **Friedrich Paulus** to field marshal, noting no German or Prussian field marshal had ever surrendered—a veiled call to fight to the death or commit suicide. Instead, Paulus surrendered his southern pocket on 31 January, and the final northern pocket capitulated on 2 February, leaving around **91,000 prisoners** in Soviet hands.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad#Soviet_victory"

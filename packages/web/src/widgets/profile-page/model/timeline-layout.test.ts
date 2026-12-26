@@ -71,23 +71,22 @@ const PROFILE: Profile = {
   overview: 'Polymath.',
   keyMoments: [
     {
-      date: '1495',
+      date: '1495–1498',
+      period: { start: { year: 1495 }, end: { year: 1498 } },
       title: 'The Last Supper',
       text: 'Painted in Milan.',
-      startYear: 1495,
-      endYear: 1498,
     },
     {
       date: '1496',
+      at: { year: 1496 },
       title: 'Treatise on Painting',
       text: 'Overlapping moment in Milan.',
-      startYear: 1496,
     },
     {
       date: '1710',
+      at: { year: 1710 },
       title: 'Far posthumous rediscovery',
       text: 'Outside the timeline domain.',
-      startYear: 1710,
     },
   ],
   interestingFacts: [],
@@ -256,4 +255,60 @@ test('layoutProjectedConnection returns null for non-contemporary connections an
   expect(projected?.extendsLeft).toBe(false);
   expect(projected?.extendsRight).toBe(true);
   expect(projected?.x2).toBe(900);
+});
+
+test('layoutProfileTimeline preserves approximate flags on Key Moment points and spans and offsets approximate point labels', () => {
+  const approxProfile: Profile = {
+    ...PROFILE,
+    keyMoments: [
+      {
+        date: 'c. 1470',
+        at: { year: 1470, approximate: true },
+        title: 'Approximate point',
+        text: 'Single approximate year.',
+      },
+      {
+        date: '1480',
+        at: { year: 1480 },
+        title: 'Exact point',
+        text: 'Single exact year.',
+      },
+      {
+        date: '1494–c. 1498',
+        period: {
+          start: { year: 1494 },
+          end: { year: 1498, approximate: true },
+        },
+        title: 'Approximate end span',
+        text: 'Exact start, approximate end.',
+      },
+    ],
+  };
+
+  const env = buildProfileEnvironment(
+    { entityType: 'person', entity: LEONARDO },
+    approxProfile,
+    DATASET,
+  );
+  const layout = layoutProfileTimeline(env, env.events, 900);
+
+  const approxPoint = layout.momentMarks.find(
+    (m) => m.moment.title === 'Approximate point',
+  );
+  const exactPoint = layout.momentMarks.find(
+    (m) => m.moment.title === 'Exact point',
+  );
+  const approxEndSpan = layout.momentMarks.find(
+    (m) => m.moment.title === 'Approximate end span',
+  );
+
+  expect(approxPoint?.approxStart).toBe(true);
+  expect(approxPoint?.approxEnd).toBe(false);
+  expect(exactPoint?.approxStart).toBe(false);
+  expect(approxEndSpan?.approxStart).toBe(false);
+  expect(approxEndSpan?.approxEnd).toBe(true);
+  // Approximate point label clears the right-hand approximate dots (28px vs 13px)
+  expect((approxPoint?.labelX ?? 0) - (approxPoint?.x1 ?? 0)).toBeGreaterThan(
+    (exactPoint?.labelX ?? 0) - (exactPoint?.x1 ?? 0),
+  );
 });

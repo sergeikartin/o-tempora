@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "14 July 1789",
+      "at": {
+        "year": 1789,
+        "month": 7
+      },
       "title": "The Bastille falls",
       "text": "While deputies at Versailles challenged royal authority in the **National Assembly**, Parisians feared the king would use troops to break it up. A crowd and soldiers who joined them took the **Bastille**, a royal fortress and prison in Paris. Only seven prisoners were inside, but the fall of a building that embodied royal power showed how much control the king had already lost in his capital.",
       "sourceUrl": "https://en.wikipedia.org/wiki/French_Revolution"
     },
     {
       "date": "September 1792",
+      "at": {
+        "year": 1792,
+        "month": 9
+      },
       "title": "France becomes a republic",
       "text": "Louis XVI's powers had already been suspended after the August uprising in Paris. The newly elected **National Convention** abolished the monarchy a day after French forces stopped a Prussian advance at Valmy. The **First Republic** marked the break with royal rule by dating official acts from Year I, as though France itself had started over.",
       "sourceUrl": "https://en.wikipedia.org/wiki/French_Revolution"
     },
     {
       "date": "September 1793–July 1794",
+      "period": {
+        "start": {
+          "year": 1793,
+          "month": 9
+        },
+        "end": {
+          "year": 1794,
+          "month": 7
+        }
+      },
       "title": "The Reign of Terror",
       "text": "Facing war abroad and revolts at home, the Convention gave the **Committee of Public Safety** sweeping authority and put the new constitution on hold. The **Law of Suspects** opened the way for mass arrests, and thousands were executed across France. In July 1794, the Convention turned against Maximilien Robespierre, one of the committee’s leading figures, who was executed along with close allies.",
       "sourceUrl": "https://en.wikipedia.org/wiki/French_Revolution"
     },
     {
       "date": "November 1799",
+      "at": {
+        "year": 1799,
+        "month": 11
+      },
       "title": "Bonaparte takes power",
       "text": "Years of war and political deadlock had left the five directors who governed France increasingly dependent on the army. One of them, **Emmanuel-Joseph Sieyès**, enlisted the general Napoleon Bonaparte in a bid to replace the Directory. The coup installed a **Consulate** of three men, and the general whom Sieyès had brought in emerged as First Consul.",
       "sourceUrl": "https://en.wikipedia.org/wiki/French_Revolution"

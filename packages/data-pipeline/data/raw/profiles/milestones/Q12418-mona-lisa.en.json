@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1503",
+      "at": {
+        "year": 1503
+      },
       "title": "A portrait takes shape",
       "text": "Leonardo was working on a likeness of **Lisa del Giocondo** in Florence by October. In the painting generally identified with that portrait, he set a seated woman with folded hands against a landscape that stretches back to misty mountains. He blurred the boundaries between light and shadow with a technique called **sfumato**, leaving no hard line to tell the eye exactly where her smile ends.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mona_Lisa"
     },
     {
       "date": "1516–1519",
+      "period": {
+        "start": {
+          "year": 1516
+        },
+        "end": {
+          "year": 1519
+        }
+      },
       "title": "Leonardo takes the portrait to France",
       "text": "King **Francis I** invited the painter to live and work near the royal château at Amboise in 1516. Leonardo is thought to have brought the panel with him and may still have been refining it during his French years. The portrait never went to the Giocondo family and instead entered the **French royal collection**, setting it on the path from an Italian workshop to a museum in Paris.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mona_Lisa"
     },
     {
       "date": "1797",
+      "at": {
+        "year": 1797
+      },
       "title": "From palace to public gallery",
       "text": "The portrait had hung at the royal palaces of Fontainebleau and **Versailles** before the French Revolution. It went on permanent display at the **Louvre** in 1797, making a work once kept at court available to museum visitors. Its time in the gallery would have a curious interruption when the picture briefly hung in Napoleon’s bedroom at the Tuileries Palace.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mona_Lisa"
     },
     {
       "date": "1911–1914",
+      "period": {
+        "start": {
+          "year": 1911
+        },
+        "end": {
+          "year": 1914
+        }
+      },
       "title": "A theft makes headlines",
       "text": "When the portrait vanished from the Louvre in August 1911, newspaper coverage made the disappearance an international story. The search lasted more than two years before **Vincenzo Peruggia**, a former Louvre worker, tried to sell it in Florence. It was displayed there before **returning to Paris** in January 1914, by which time the search had made the portrait familiar to readers who had never set foot in the Louvre.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mona_Lisa"

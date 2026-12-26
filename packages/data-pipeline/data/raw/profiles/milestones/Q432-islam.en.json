@@ -3,24 +3,42 @@
   "keyMoments": [
     {
       "date": "c. AD 610",
+      "at": {
+        "year": 610,
+        "approximate": true
+      },
       "title": "Revelation near Mecca",
       "text": "According to Islamic tradition, Muhammad withdrew to the **Cave of Hira** to reflect. There, the angel Gabriel brought him the first verses of what became the **Quran**. Muhammad went on to preach the worship of one God in Mecca, where pilgrims then came to a shrine filled with idols.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Islam"
     },
     {
       "date": "AD 622",
+      "at": {
+        "year": 622
+      },
       "title": "A new home in Medina",
       "text": "Facing opposition in Mecca, Muhammad and his followers migrated north to **Yathrib**, an oasis town later known as Medina. There, the newcomers and local converts formed a community with Muhammad as its leader. The move, known as the **Hijra**, became the starting point of the calendar by which Muslims date Ramadan and the pilgrimage to Mecca.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Islam"
     },
     {
       "date": "AD 630–631",
+      "period": {
+        "start": {
+          "year": 630
+        },
+        "end": {
+          "year": 631
+        }
+      },
       "title": "Delegations arrive in Medina",
       "text": "After Muhammad took Mecca, more communities across Arabia recognized his authority. The early biographer Ibn Hisham describes the **Year of Delegations** as a time when Arab tribes sent representatives to Medina. One account tells how envoys of **Abd al-Qays** received instruction in prayer, almsgiving, fasting, and reciting the Quran.",
       "sourceUrl": "https://www.islam.museum/en/event/year-of-delegations/"
     },
     {
       "date": "AD 632",
+      "at": {
+        "year": 632
+      },
       "title": "The first caliph",
       "text": "When Muhammad died, some of his companions chose **Abu Bakr** to lead the community as its first caliph. Shia Muslims regard **Ali ibn Abi Talib**, Muhammad's cousin and son-in-law, as his rightful successor. Disagreements over who was entitled to lead the community became one of the roots of the Sunni and Shia traditions.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Islam"

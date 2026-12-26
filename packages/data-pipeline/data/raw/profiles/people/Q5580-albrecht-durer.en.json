@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "1494–1495",
+      "period": {
+        "start": {
+          "year": 1494
+        },
+        "end": {
+          "year": 1495
+        }
+      },
       "title": "First trip across the Alps",
       "text": "Within three months of his 1494 marriage in Nuremberg, Dürer traveled alone into Italy, perhaps prompted by an outbreak of plague. He probably reached Venice, encountering an artistic culture focused on **proportion and anatomy**—interests tied to Antonio del Pollaiuolo and prints he studied after Andrea Mantegna. Returning home in 1495 to **open his own workshop**, he carried back **Alpine watercolor sketches** of real places that later anchored his prints.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer"
     },
     {
       "date": "1498",
+      "at": {
+        "year": 1498
+      },
       "title": "Elevating the printed image",
       "text": "In 1498, Dürer issued fifteen large woodcut illustrations for the **Apocalypse**, transforming a craft long confined to routine book decoration. Printed in both Latin and German with the scenes placed ahead of the text, these **portable prints** spread his fame across Europe while he was still in his twenties. Specialist craftsmen likely carved the pearwood blocks rather than Dürer himself, **destroying his original drawings** on the wood as they cut.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Apocalypse_(D%C3%BCrer)"
     },
     {
       "date": "1512–1519",
+      "period": {
+        "start": {
+          "year": 1512
+        },
+        "end": {
+          "year": 1519
+        }
+      },
       "title": "Grand designs for the crown",
       "text": "From 1512, Holy Roman Emperor **Maximilian I** became Dürer’s chief patron, bringing him into a court circle of scholars and astronomers where artists enjoyed rare esteem. Alongside collaborators including Johannes Stabius and **Willibald Pirckheimer**, Dürer supervised the **Triumphal Arch**, a colossal woodcut assembled from 195 separate blocks and standing nearly three and a half meters tall. Though Maximilian was often cash-strapped and sometimes failed to pay, he arranged an imperial pension—a mark of prestige Dürer later traveled to the Netherlands to renew.",
       "sourceUrl": "https://sammlungenonline.albertina.at/objects/101289/die-ehrenpforte-kaiser-maximilians-i"
     },
     {
       "date": "1525–1528",
+      "period": {
+        "start": {
+          "year": 1525
+        },
+        "end": {
+          "year": 1528
+        }
+      },
       "title": "Geometry and proportion in the vernacular",
       "text": "Slowed in his final years by an illness caught in the Netherlands, Dürer turned from painting to theoretical treatises written in his native German rather than Latin. His 1525 **Four Books on Measurement**—a pioneering geometry text for artists and craftspeople, later cited by Galileo and Kepler—was followed by a fortification manual and his posthumous **Four Books on Human Proportion**. To turn abstract math into workshop prose, he used graphic vernacular terms like **Schneckenlinie**, or “snail-line,” for a spiral.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer"

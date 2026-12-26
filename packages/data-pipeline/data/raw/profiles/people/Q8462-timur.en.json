@@ -3,24 +3,37 @@
   "keyMoments": [
     {
       "date": "1370",
+      "at": {
+        "year": 1370
+      },
       "title": "An empire takes shape",
       "text": "After defeating his former ally Amir Husayn, Timur took control of the western Chagatai Khanate and made **Samarkand** his capital. Mongol custom reserved the title of khan for descendants of Genghis Khan, so he installed a **figurehead khan** and ruled as emir. He also married the princess Saray Mulk Khanum, whose ancestry let him claim the title of royal son-in-law.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Timur"
     },
     {
       "date": "1395",
+      "at": {
+        "year": 1395
+      },
       "title": "A former ally defeated",
       "text": "Timur had helped **Tokhtamysh** gain power in the Golden Horde, but their interests collided in the Caucasus. He defeated Tokhtamysh decisively at the **Terek River**, ending years of war between them. His forces went on to devastate Sarai, the Horde’s capital on the lower Volga, and Astrakhan, disrupting trade along the river.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Timur"
     },
     {
       "date": "1398",
+      "at": {
+        "year": 1398
+      },
       "title": "The sack of Delhi",
       "text": "The **Delhi Sultanate** had already lost much of its territory when Timur crossed the Indus. He defeated the sultan’s forces outside the capital in December, then his army **plundered the city**, killing and enslaving residents. The campaign left Delhi badly weakened, and Timur returned to Central Asia without making northern India part of his empire.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Timur"
     },
     {
       "date": "July 1402",
+      "at": {
+        "year": 1402,
+        "month": 7
+      },
       "title": "An Ottoman sultan captured",
       "text": "As **Bayezid I** extended Ottoman rule across Anatolia, some of the local rulers he displaced turned to Timur for protection. The two armies met at the **Battle of Ankara**, where Timur defeated Bayezid and took him prisoner. The sultan died in captivity, and his sons spent more than a decade fighting for his throne.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Timur"

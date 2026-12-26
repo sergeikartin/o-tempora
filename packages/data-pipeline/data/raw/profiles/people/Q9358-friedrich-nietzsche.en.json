@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1872",
+      "at": {
+        "year": 1872
+      },
       "title": "A quarrel among classicists",
       "text": "While teaching at Basel, the young professor argued in **The Birth of Tragedy** that Greek tragedy grew out of a union between the measured forms he associated with Apollo and the wild energy he associated with Dionysus. He found hope for a modern revival of tragedy in **Richard Wagner’s music**. Wagner praised the book, but a fellow classicist, Ulrich von Wilamowitz-Möllendorff, published a pamphlet attacking its scholarship.",
       "sourceUrl": "https://plato.stanford.edu/entries/nietzsche-life-works/"
     },
     {
       "date": "1879",
+      "at": {
+        "year": 1879
+      },
       "title": "Leaving Basel",
       "text": "At 34, recurring headaches and trouble with his eyesight made regular teaching untenable, and Nietzsche **resigned his professorship**. A university pension helped him live as an **independent writer**. He looked for places where his health might improve, spending many summers in the Swiss village of Sils Maria and many winters in cities such as Genoa and Nice.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
     },
     {
       "date": "1883–1885",
+      "period": {
+        "start": {
+          "year": 1883
+        },
+        "end": {
+          "year": 1885
+        }
+      },
       "title": "Philosophy in the voice of a prophet",
       "text": "In **Thus Spoke Zarathustra**, Nietzsche gave his ideas to a solitary sage who speaks in parables. The book poses the challenge of **eternal recurrence**. Could you embrace your life if you had to live every detail of it again and again? Nietzsche borrows the rhythms and imagery of scripture even as his prophet calls inherited values into question.",
       "sourceUrl": "https://plato.stanford.edu/entries/nietzsche-life-works/"
     },
     {
       "date": "1889",
+      "at": {
+        "year": 1889
+      },
       "title": "His writing comes to an end",
       "text": "After suffering a **breakdown in Turin**, Nietzsche sent friends a series of alarming letters, some signed “Dionysus.” His former Basel colleague **Franz Overbeck** came to Italy and took him back to Switzerland for treatment. The cause of the breakdown remains uncertain, but it ended Nietzsche’s writing career, and his mother and then his sister cared for him in his remaining years.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"

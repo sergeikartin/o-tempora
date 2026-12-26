@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1861",
+      "at": {
+        "year": 1861
+      },
       "title": "Estranged from the throne",
       "text": "During army maneuvers in Ireland, the prince spent three nights with actress Nellie Clifden, prompting his ailing father, **Prince Albert**, to travel to Cambridge to reprimand him. Albert died less than three weeks later in December, and **Queen Victoria** blamed her son, telling her eldest daughter she could never look at him \"without a shudder.\" Even as ministers later widened his access to government papers, she **denied him a substantive governing role** until 1898, leaving him to pioneer royal ceremonial duties.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII"
     },
     {
       "date": "1901",
+      "at": {
+        "year": 1901
+      },
       "title": "A long-awaited accession",
       "text": "After nearly 60 years as **heir apparent**, the 59-year-old prince succeeded Queen Victoria in January, refusing the double name Albert Edward so his father's name would \"stand alone.\" He restored full pageantry to the **State Opening of Parliament**, broadened court society, backed **Army reform** after the Second Boer War, and separately supported Royal Navy modernization. Long dismissed as a playboy, he lifted royal popularity to levels a contemporary compared with the 1660s—and, his private secretary claimed, became the first British heir to accede out of debt.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII"
     },
     {
       "date": "1903–1904",
+      "period": {
+        "start": {
+          "year": 1903
+        },
+        "end": {
+          "year": 1904
+        }
+      },
       "title": "A thaw across the Channel",
       "text": "Fluent in French and German, the king reinvented royal diplomacy through state visits, notably a May 1903 trip to Paris as guest of President Émile Loubet. His warmth helped create the atmosphere for the 1904 **Entente Cordiale**, settling colonial disputes—above all over British interests in Egypt and French interests in Morocco—and bringing Britain and France closer. The accord ended centuries of rivalry and Britain's \"**splendid isolation**\" from Europe, while feeding the suspicion of his nephew **Wilhelm II**, who later blamed him for World War I.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII"
     },
     {
       "date": "1909–1910",
+      "period": {
+        "start": {
+          "year": 1909
+        },
+        "end": {
+          "year": 1910
+        }
+      },
       "title": "Caught in a constitutional storm",
       "text": "When the Conservative-dominated **House of Lords** rejected the Liberal **People's Budget** in November 1909, a bitter battle over peers' powers engulfed the crown. Liberal ministers floated creating new peers to break the deadlock, which the king refused to contemplate without another election. Dispirited by the class hostility, he introduced his son as \"the last King of England.\" Though the budget passed in April 1910, he died on 6 May mid-crisis, leaving the **Parliament Act 1911** to curb the Lords' veto.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VII"

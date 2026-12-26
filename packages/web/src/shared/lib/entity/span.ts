@@ -37,16 +37,28 @@ export function entitySpan(
   return { start: entity.at, end: entity.at, isPoint: true, isOngoing: false };
 }
 
-// A Key Moment spanning multiple astronomical years (parsed at build time) is
-// drawn as a capsule; a single-year or undated moment as a dot.
-export function isKeyMomentSpan(
-  moment: Pick<ProfileKeyMoment, 'startYear' | 'endYear'>,
-): boolean {
-  return (
-    moment.startYear !== undefined &&
-    moment.endYear !== undefined &&
-    moment.endYear > moment.startYear
-  );
+// Structured astronomical span for a Key Moment (`at` or `period`), or null
+// for century-only / undated moments that have no timeline mark.
+export function keyMomentSpan(
+  moment: Pick<ProfileKeyMoment, 'at' | 'period'>,
+): EntitySpan | null {
+  if (moment.period) {
+    return {
+      start: moment.period.start,
+      end: moment.period.end,
+      isPoint: false,
+      isOngoing: false,
+    };
+  }
+  if (moment.at) {
+    return {
+      start: moment.at,
+      end: moment.at,
+      isPoint: true,
+      isOngoing: false,
+    };
+  }
+  return null;
 }
 
 export interface YearSpan {

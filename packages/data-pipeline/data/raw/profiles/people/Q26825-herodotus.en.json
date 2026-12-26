@@ -3,18 +3,30 @@
   "keyMoments": [
     {
       "date": "c. 450 BC",
+      "at": {
+        "year": -449,
+        "approximate": true
+      },
       "title": "Up the Nile",
       "text": "In the second book of the Histories, Herodotus says he traveled as far as **Elephantine**, an island near Egypt’s southern frontier. He distinguishes what he saw for himself from what he learned by asking about the country farther upriver. The distinction comes just as he describes the powerful current beyond Elephantine, where boats, he says, had to be **roped on both sides like oxen in a harness**.",
       "sourceUrl": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/2A*.html"
     },
     {
       "date": "c. 443 BC",
+      "at": {
+        "year": -442,
+        "approximate": true
+      },
       "title": "A new home in Italy",
       "text": "Herodotus appears to have joined the settlers of **Thurii**, a Greek colony in southern Italy backed by Athens. The move gave him a second civic identity, visible in the way ancient readers knew his work. The surviving text of the Histories opens by naming him as a native of Halicarnassus. Aristotle quotes a version that calls him **Herodotus of Thurii**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Herodotus"
     },
     {
       "date": "c. 430 BC",
+      "at": {
+        "year": -429,
+        "approximate": true
+      },
       "title": "Writing the Histories",
       "text": "The surviving text mentions incidents from the opening years of the **Peloponnesian War**, when Athens and Sparta were fighting each other. Those references place Herodotus at work roughly half a century after Xerxes invaded Greece, when some of the events he studied were still within living memory. In his opening lines he asks **why the Greeks and their opponents went to war** and promises to preserve the deeds of both sides.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Herodotus"

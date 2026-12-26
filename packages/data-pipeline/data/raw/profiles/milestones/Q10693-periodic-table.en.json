@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1869",
+      "at": {
+        "year": 1869
+      },
       "title": "An order worth testing",
       "text": "Dmitri Mendeleev circulated a printed chart that set the known elements in order largely by **atomic weight** and brought out similarities in their chemistry. Where the numbers and the chemistry clashed, he was willing to question the numbers. On his chart, the published weight of **beryllium** kept it from fitting where its behavior suggested it belonged, so he replaced that weight with a figure about a third lower.",
       "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_periodic_table"
     },
     {
       "date": "1875",
+      "at": {
+        "year": 1875
+      },
       "title": "A prediction pays off",
       "text": "While studying a zinc ore called sphalerite, French chemist Paul-Émile Lecoq de Boisbaudran found a new metal and named it **gallium**. Mendeleev recognized it as **eka-aluminium**, the element he had described in advance based on the space below aluminium in his table. Lecoq de Boisbaudran had made the discovery without knowing of the prediction, giving chemists an independent test of what the table could tell them.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Periodic_table"
     },
     {
       "date": "1900–1902",
+      "period": {
+        "start": {
+          "year": 1900
+        },
+        "end": {
+          "year": 1902
+        }
+      },
       "title": "A column for the noble gases",
       "text": "Argon barely reacted with other elements, and discoveries such as neon and xenon showed that it had company. In 1900, William Ramsay and Mendeleev agreed that these gases belonged in **a group of their own** between the halogens, such as chlorine, and the alkali metals, such as sodium. In 1902, Mendeleev added them to his table under the label **group zero**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_periodic_table"
     },
     {
       "date": "1913–1914",
+      "period": {
+        "start": {
+          "year": 1913
+        },
+        "end": {
+          "year": 1914
+        }
+      },
       "title": "Counting the elements",
       "text": "English physicist Henry Moseley measured the characteristic **X-rays** given off by different elements and found a pattern tied to the charge of their nuclei. This gave chemists a way to order elements by **atomic number**, now understood as the number of protons. It explained why tellurium belongs before iodine despite having a higher atomic weight. Tellurium atoms have 52 protons and iodine atoms have 53.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Periodic_table"

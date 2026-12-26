@@ -3,24 +3,38 @@
   "keyMoments": [
     {
       "date": "1952",
+      "at": {
+        "year": 1952
+      },
       "title": "Across South America",
       "text": "Still a medical student, Guevara set out from Argentina with his friend Alberto Granado on a journey that took them from **Chile’s copper mines** to a community of people with leprosy on the **Peruvian Amazon**. The encounters gave him a close view of the poverty and illness he later cited in explaining his turn toward politics. The trip began on a motorcycle, but in Peru the two travelers took to the river on a wooden raft given to them by the patients.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Che_Guevara"
     },
     {
       "date": "1954",
+      "at": {
+        "year": 1954
+      },
       "title": "A coup in Guatemala",
       "text": "Guevara was living in Guatemala when a **CIA-backed operation** forced President Jacobo Árbenz to resign. He had backed Árbenz’s effort to redistribute unused land to landless farmers, and the defeat hardened his belief that social reform had to be defended by force. After seeking refuge at the Argentine consulate, he left for **Mexico**, where he would meet the Cuban exiles who gave that conviction a new cause.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Che_Guevara"
     },
     {
       "date": "December 1958",
+      "at": {
+        "year": 1958,
+        "month": 12
+      },
       "title": "Batista loses Santa Clara",
       "text": "Guevara led rebel forces into the fight for **Santa Clara**, a provincial capital in central Cuba. Taking the city gave Fidel Castro’s movement a decisive victory, and Batista fled Cuba in the early hours of **New Year’s Day**. The rebels’ own station, Radio Rebelde, reported the city’s fall after government-controlled news outlets had reported that Guevara himself was dead.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Che_Guevara"
     },
     {
       "date": "October 1967",
+      "at": {
+        "year": 1967,
+        "month": 10
+      },
       "title": "The last campaign",
       "text": "Guevara had hoped an uprising in Bolivia would spread across Latin America, but his band struggled to recruit locally. On October 8, **U.S.-trained Bolivian soldiers** captured him and took him to the village of La Higuera, where he was **executed the next day** on Bolivian orders. Authorities publicly said he had died of battle wounds, an account contradicted by reports from CIA officers on the ground.",
       "sourceUrl": "https://nsarchive.gwu.edu/briefing-book/cuba-intelligence/2020-10-09/che-guevara-cia-mountains-bolivia"

@@ -3,18 +3,30 @@
   "keyMoments": [
     {
       "date": "30 November 2022",
+      "at": {
+        "year": 2022,
+        "month": 11
+      },
       "title": "A chatbot anyone could try",
       "text": "OpenAI put a conversational version of **GPT-3.5** online as a **free research preview**. People could follow up on the same answer, asking for more detail or pressing the chatbot to reconsider an error. OpenAI also invited users to flag problematic replies from inside the chat, so the public rollout doubled as a way to discover weaknesses the developers had missed.",
       "sourceUrl": "https://openai.com/index/chatgpt/"
     },
     {
       "date": "14 March 2023",
+      "at": {
+        "year": 2023,
+        "month": 3
+      },
       "title": "A more capable model arrives",
       "text": "OpenAI gave **ChatGPT Plus** subscribers access to **GPT-4**, which did better than its predecessor on tests involving more complex instructions. At launch, subscribers could use it for text conversations. OpenAI also showed that the model could interpret pictures and diagrams, but ordinary ChatGPT users had to wait to try image inputs.",
       "sourceUrl": "https://openai.com/index/gpt-4-research/"
     },
     {
       "date": "31 October 2024",
+      "at": {
+        "year": 2024,
+        "month": 10
+      },
       "title": "Search moves into the conversation",
       "text": "OpenAI introduced **ChatGPT Search** inside the chat, initially for paying subscribers and people on the SearchGPT waitlist. Instead of leaving for a separate search engine to look up news or a sports score, a user could ask in the same conversation and get an answer drawn from the web. A **Sources panel** let readers open the pages behind the answer.",
       "sourceUrl": "https://openai.com/index/introducing-chatgpt-search/"

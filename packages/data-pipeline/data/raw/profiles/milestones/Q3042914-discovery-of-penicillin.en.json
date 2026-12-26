@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1928",
+      "at": {
+        "year": 1928
+      },
       "title": "A contaminated culture plate",
       "text": "Returning from summer holiday on 3 September 1928, **Alexander Fleming** and his former student Daniel Merlin Pryce examined a culture plate of Staphylococcus aureus left on a bench at St Mary's Hospital in London. A blue-green Penicillium mould had contaminated the dish, leaving a clear ring where bacteria could not grow. Fleming isolated the mould, showed it could kill several pathogens including **Streptococcus** and diphtheria, and named its broth filtrate penicillin the following March, though his 1929 paper drew little attention and contained chemical errors that stalled purification.",
       "sourceUrl": "https://en.wikipedia.org/wiki/History_of_penicillin"
     },
     {
       "date": "1940",
+      "at": {
+        "year": 1940
+      },
       "title": "Oxford proves it works in mice",
       "text": "After reviving Fleming's largely forgotten paper in 1939, **Howard Florey**, **Ernst Chain**, and colleagues at Oxford spent months overcoming penicillin's chemical instability to extract a small, purified supply. On 25 May 1940, Florey injected eight mice with a deadly strain of **Streptococcus** and treated four of them with penicillin. By the next morning all four untreated mice were dead while the treated group survived, prompting Florey to describe the result as a miracle.",
       "sourceUrl": "https://www.sciencemuseum.org.uk/objects-and-stories/how-was-penicillin-developed"
     },
     {
       "date": "1941–1944",
+      "period": {
+        "start": {
+          "year": 1941
+        },
+        "end": {
+          "year": 1944
+        }
+      },
       "title": "Scaling up in wartime America",
       "text": "With British factories strained by World War II, **Howard Florey** and **Norman Heatley** flew to the United States in June 1941 carrying mould spores smeared inside their coat pockets so the sample would not be lost. At the USDA laboratory in Peoria, researchers added **corn steep liquor** to the growth medium, boosting yields tenfold, and developed deep-tank fermentation alongside **Pfizer** and other firms. In March 1944, Pfizer opened the first full-scale deep-submergence plant, turning a scarce lab curiosity into a mass-produced Allied wartime drug.",
       "sourceUrl": "https://en.wikipedia.org/wiki/History_of_penicillin"
     },
     {
       "date": "1945",
+      "at": {
+        "year": 1945
+      },
       "title": "Nobel Prize and global availability",
       "text": "On 25 October 1945, **Alexander Fleming**, **Ernst Chain**, and **Howard Florey** were jointly awarded the **Nobel Prize in Physiology or Medicine** for the discovery of penicillin and its curative effect in various infectious diseases, sharing the prize equally three ways. That same year, **Dorothy Hodgkin** confirmed penicillin's chemical structure through X-ray crystallography, enabling semisynthetic derivatives such as ampicillin and amoxicillin. As wartime restrictions eased, penicillin reached civilian hospitals worldwide and opened the modern antibiotic era.",
       "sourceUrl": "https://www.nobelprize.org/prizes/medicine/1945/summary/"

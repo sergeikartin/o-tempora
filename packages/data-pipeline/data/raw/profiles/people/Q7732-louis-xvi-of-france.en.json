@@ -3,24 +3,39 @@
   "keyMoments": [
     {
       "date": "1778",
+      "at": {
+        "year": 1778
+      },
       "title": "France joins the American war",
       "text": "The French crown had already sent supplies to the American rebels in secret when it signed a **Treaty of Alliance** with the United States. Louis and his ministers saw a chance to weaken Britain, France’s rival in the **Seven Years’ War**. French troops and ships helped force a British surrender at Yorktown in 1781, but the war added to the debts that Louis’s government would struggle to finance.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XVI_of_France"
     },
     {
       "date": "June 1789",
+      "at": {
+        "year": 1789,
+        "month": 6
+      },
       "title": "Deputies claim the right to govern",
       "text": "To address the financial crisis, Louis called the **Estates General** to Versailles for its first meeting since 1614. A dispute over voting led the deputies who represented commoners, joined by some clergy, to declare themselves a **National Assembly**. Finding their usual meeting hall shut, they moved to a nearby indoor tennis court, where they pledged to stay together until France had a constitution.",
       "sourceUrl": "https://en.chateauversailles.fr/discover/history/key-dates/versailles-heart-french-revolution"
     },
     {
       "date": "June 1791",
+      "at": {
+        "year": 1791,
+        "month": 6
+      },
       "title": "The flight to Varennes",
       "text": "Louis and Marie Antoinette slipped out of Paris with their children, heading for **Montmédy**, a fortress town near the northeastern border. They were stopped at **Varennes** and brought back to the capital under guard. The National Assembly initially presented the escape as a kidnapping, even though Louis had left behind a written declaration explaining why he had chosen to leave.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XVI_of_France"
     },
     {
       "date": "January 1793",
+      "at": {
+        "year": 1793,
+        "month": 1
+      },
       "title": "A former king faces judgment",
       "text": "After the abolition of the monarchy, Louis stood trial before the **National Convention** under the name Louis Capet. The deputies found him guilty and sentenced him to death, and on 21 January he was executed by guillotine in the **Place de la Révolution**. Among those who had voted for his death was his own cousin, the Duke of Orléans, who now went by the name Philippe Égalité.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XVI_of_France"

@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "c. 1438",
+      "at": {
+        "year": 1438,
+        "approximate": true
+      },
       "title": "Defense of Cusco against the Chankas",
       "text": "When the rival Chankas marched on the small Cusco confederation, the reigning ruler Viracocha Inca and his designated heir Inca Urco abandoned the city for a nearby fort. **Cusi Yupanqui** stayed behind with loyal generals, rallying the defense and repelling the **Chanka assault** before winning a decisive victory at **Yahuar Pampa**. Afterward, a bitter dispute erupted when Viracocha tried to reserve the traditional victory ritual—stepping on the captured Chanka leaders—for Urco, triggering a brief civil war that left Cusi Yupanqui in control.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pachacuti"
     },
     {
       "date": "c. 1438",
+      "at": {
+        "year": 1438,
+        "approximate": true
+      },
       "title": "Reorganization into Tawantinsuyu",
       "text": "Crowned Sapa Inca, Cusi Yupanqui took the regnal name **Pachacuti**—meaning 'Earth Shaker' or 'the turn of the world'—and transformed Cusco from a regional town into an imperial capital. He divided the realm into four provincial quarters (**suyus**)—Chinchaysuyu, Antisuyu, Kuntisuyu, and Qullasuyu—whose corners met at Cusco, with nobles and migrants living in sectors matching their home provinces. Using the wealth and prestige of victory, he also rebuilt the city's great sun temple, **Qurikancha**, cementing imperial authority over the valley.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Inca_Empire"
     },
     {
       "date": "c. 1450",
+      "at": {
+        "year": 1450,
+        "approximate": true
+      },
       "title": "Diplomacy, labor, and imperial roads",
       "text": "To expand beyond the Cusco valley without constant warfare, Pachacuti dispatched spies to assess neighboring chiefdoms and invited their leaders to **lavish feasts and gift exchanges** that gradually turned alliance into submission. Through this system of obligatory reciprocity, the state mobilized massive workforces to construct irrigation terraces, storehouses, and the **Qhapaq Ñan** road network linking distant highlands. During these same campaigns along the Urubamba valley, Pachacuti founded the royal estate of **Machu Picchu**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pachacuti"
     },
     {
       "date": "1463–1493",
+      "period": {
+        "start": {
+          "year": 1463
+        },
+        "end": {
+          "year": 1493
+        }
+      },
       "title": "Expansion to its Andean height",
       "text": "After his favorite son Amaru Yupanqui showed little aptitude for warfare, Pachacuti replaced him as co-ruler with **Túpac Inca Yupanqui**, who launched major northern campaigns in 1463. Túpac Inca defeated the **Kingdom of Chimor**, the empire's only serious coastal rival, and extended Inca rule into modern-day Ecuador and Chile. His son **Huayna Capac** later added territory in Ecuador, bringing the empire across thousands of kilometers of mountains, deserts, and coast.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Inca_Empire"

@@ -3,24 +3,48 @@
   "keyMoments": [
     {
       "date": "June 1215",
+      "at": {
+        "year": 1215,
+        "month": 6
+      },
       "title": "Sealing the charter at Runnymede",
       "text": "Following the defeat of his allies at the Battle of Bouvines in 1214, King John faced armed rebellion led by barons who seized London in May 1215. Archbishop **Stephen Langton** mediated talks on the neutral water-meadow of **Runnymede**, where John affixed his royal seal on 15 June to terms promising church freedom, limits on feudal taxation, and lawful judgment. The agreement also created a council of 25 barons empowered to seize royal castles if the king broke his word.",
       "sourceUrl": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/"
     },
     {
       "date": "August 1215",
+      "at": {
+        "year": 1215,
+        "month": 8
+      },
       "title": "Papal annulment and civil war",
       "text": "Neither side honored the peace accord, and John—who had made himself a papal vassal in 1213—appealed to **Pope Innocent III** to undo the settlement. In late August, the pope declared the charter illegal, unjust, and void forever because John had been forced to accept it. Fighting quickly escalated into the **First Barons' War**, and the rebels offered the English throne to Prince Louis of France before John died in October 1216.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta#Great_Charter_of_1215"
     },
     {
       "date": "1216–1217",
+      "period": {
+        "start": {
+          "year": 1216
+        },
+        "end": {
+          "year": 1217
+        }
+      },
       "title": "Reissue after John's death",
       "text": "To win back rebel barons, the regency government of John's nine-year-old son, **Henry III**, reissued a stripped-down charter in 1216 that dropped the radical enforcement council of 25 barons. After loyalist victories ended the war with the **Treaty of Lambeth** in 1217, a revised version was issued alongside a separate **Charter of the Forest**. That pairing gave the larger document the Latin name Magna Carta—literally 'Great Charter'—to tell the two apart.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta#Great_Charter_of_1217"
     },
     {
       "date": "1225–1297",
+      "period": {
+        "start": {
+          "year": 1225
+        },
+        "end": {
+          "year": 1297
+        }
+      },
       "title": "Tax bargains and statute law",
       "text": "Short of money to defend his French lands in 1225, Henry III reissued Magna Carta of his 'spontaneous and free will' in exchange for a **£40,000 tax grant**, tying royal revenue directly to baronial consent. His son, **Edward I**, repeated the bargain in 1297 when armed nobles resisted new taxes. Edward's **Confirmatio Cartarum** formally entered the charter onto England's statute book, where monarchs continued to reaffirm it for centuries.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta#Great_Charter_of_1297"

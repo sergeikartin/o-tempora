@@ -3,24 +3,55 @@
   "keyMoments": [
     {
       "date": "January–February 1547",
+      "period": {
+        "start": {
+          "year": 1547,
+          "month": 1
+        },
+        "end": {
+          "year": 1547,
+          "month": 2
+        }
+      },
       "title": "A boy takes the Tudor throne",
       "text": "When Henry VIII died on 28 January, officials led by the prince’s uncle **Edward Seymour** delayed announcing the death while securing nine-year-old Edward’s succession. Setting aside Henry’s plan for collective regency rule, the executors named Seymour **Lord Protector** with near-monarchical power. At Westminster Abbey on 20 February, Archbishop Thomas Cranmer crowned Edward in shortened rites and hailed him as a **second Josiah** to banish religious images. Afterward, the young king dined in Westminster Hall with his crown still on his head.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VI_of_England"
     },
     {
       "date": "1549",
+      "at": {
+        "year": 1549
+      },
       "title": "Rebellions break the protectorate",
       "text": "Armed uprisings shook England after Somerset’s Scottish campaigns drained royal finances and social discontent deepened. Thousands died in the **Prayer Book Rebellion** in Devon and Cornwall over the new English liturgy, while **Kett’s Rebellion** in Norfolk challenged landlords enclosing common grazing land. Blamed for the turmoil, Somerset carried Edward to Windsor Castle in October, prompting the eleven-year-old to write, “Me thinks I am in prison.” Within days the council arrested Somerset, ending his rule and opening the path to power for **John Dudley**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VI_of_England"
     },
     {
       "date": "1551–1552",
+      "period": {
+        "start": {
+          "year": 1551
+        },
+        "end": {
+          "year": 1552
+        }
+      },
       "title": "Remaking worship in English",
       "text": "As **Supreme Head** of the church, fourteen-year-old Edward backed Archbishop **Thomas Cranmer** in rewriting the liturgy. Enforced by a second Act of Uniformity, the **1552 Book of Common Prayer** rejected a bodily presence of Christ in the bread and wine, describing spiritual reception through faith. After printing began that autumn, John Knox’s sermon against kneeling helped prompt a last-minute clarification, yet the posture remained. While Cranmer’s doctrinal Forty-two Articles were published separately in 1553, the prayer book became the enduring foundation of Church of England services.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VI_of_England#Reformation"
     },
     {
       "date": "June–July 1553",
+      "period": {
+        "start": {
+          "year": 1553,
+          "month": 6
+        },
+        "end": {
+          "year": 1553,
+          "month": 7
+        }
+      },
       "title": "Gamble to block a Catholic heir",
       "text": "Bedridden at fifteen with a fatal lung illness, Edward resolved to keep his half-sister **Mary** from taking the crown and undoing Protestant reform. His **Devise for the Succession** defied Henry VIII’s succession statute to bypass Mary and Elizabeth for **Lady Jane Grey**, backed by over 100 elite signatures. After Edward died at Greenwich Palace on 6 July, Jane was proclaimed queen four days later. Yet the realm rallied to Mary’s lawful claim, toppling Jane in just nine days.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VI_of_England#Devise_for_the_succession"

@@ -3,24 +3,50 @@
   "keyMoments": [
     {
       "date": "c. 3500 BC",
+      "at": {
+        "year": -3499,
+        "approximate": true
+      },
       "title": "Earliest depictions of four-wheeled wagons",
       "text": "The first clear images of wheeled transport appear near-simultaneously in two very different regions during the mid-fourth millennium BC. In southern Poland, a **Funnelbeaker ceramic vase** from Bronocice bears incised drawings of five four-wheeled carts complete with axles and draft shafts. Around the same time, clay tablets from the **Sumerian city of Uruk** in Mesopotamia depict wheeled wagons, showing that the technology was already transforming overland hauling from Central Europe to the Near East.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Bronocice_pot"
     },
     {
       "date": "c. 3340–3030 BC",
+      "period": {
+        "start": {
+          "year": -3339,
+          "approximate": true
+        },
+        "end": {
+          "year": -3029,
+          "approximate": true
+        }
+      },
       "title": "Oldest surviving wooden wheel and axle",
       "text": "Discovered in a Slovenian peat bog in 2002, the **Ljubljana Marshes Wheel** is the oldest surviving wooden wheel yet found. Measuring 72 centimeters across and built from two **ash planks** held together by four cross braces, it turned on an oak axle wedged tightly so that wheel and axle rotated together. Preserved in waterlogged marshland for over five millennia, it shows that early Neolithic builders had already moved beyond crude tree-trunk slices to joined carpentry.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
     },
     {
       "date": "c. 2000 BC",
+      "at": {
+        "year": -1999,
+        "approximate": true
+      },
       "title": "Spoked wheels transform mobility and warfare",
       "text": "Early solid wooden wheels were sturdy enough for ox carts but far too heavy for speed. Around 2000 BC, the **Sintashta culture** of the Eurasian steppe buried horse-drawn vehicles with **wooden spoked wheels** at sites like Krivoye Lake, leaving distinct soil impressions of hubs, rims, and slender spokes. By cutting weight while keeping structural strength, spoked wheels made fast war chariots possible, soon spreading across the Caucasus, the Near East, and the Mediterranean.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sintashta_culture"
     },
     {
       "date": "1870s",
+      "period": {
+        "start": {
+          "year": -1878
+        },
+        "end": {
+          "year": -1869
+        }
+      },
       "title": "Wire spokes and pneumatic tires arrive",
       "text": "For nearly four thousand years, the wooden spoked wheel evolved little in its basic layout. That changed in the 1870s with the introduction of **tensioned wire spokes**, which replaced heavy wooden rods in compression with thin steel wires pulled taut to keep the rim stiff and light. Paired soon after with **pneumatic tires** filled with compressed air, the modern wheel sharply reduced rolling resistance and vibration, paving the way for practical bicycles and automobiles.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wheel"

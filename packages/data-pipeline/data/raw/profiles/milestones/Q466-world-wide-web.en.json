@@ -3,24 +3,39 @@
   "keyMoments": [
     {
       "date": "March 1989",
+      "at": {
+        "year": 1989,
+        "month": 3
+      },
       "title": "A proposal for linked documents",
       "text": "CERN’s records could be hard to track down as people came and went and projects changed. **Tim Berners-Lee** proposed using **hypertext**, in which a reader could follow links directly from one document to another. Those links could cross between independent computers, so the laboratory’s collaborators could share information without moving it into a single filing system.",
       "sourceUrl": "https://en.wikipedia.org/wiki/World_Wide_Web"
     },
     {
       "date": "1990",
+      "at": {
+        "year": 1990
+      },
       "title": "The prototype goes live",
       "text": "By the end of the year, Berners-Lee had a **browser** that could display pages and a **server** at CERN that could send them. The system gave each page an address and used a common set of rules to request it. The first website doubled as a guide to the project, with instructions for setting up a server so readers could start publishing their own pages.",
       "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
     },
     {
       "date": "August 1991",
+      "at": {
+        "year": 1991,
+        "month": 8
+      },
       "title": "An invitation beyond CERN",
       "text": "Berners-Lee announced the software on **Internet newsgroups**, opening the project to people far beyond the laboratory. The release included a simple text browser written by CERN student **Nicola Pellow**. The original browser ran only on NeXT computers, but Pellow’s version meant people using other types of machine could also follow links.",
       "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
     },
     {
       "date": "April 1993",
+      "at": {
+        "year": 1993,
+        "month": 4
+      },
       "title": "CERN opens the software",
       "text": "CERN put the project’s **source code** in the **public domain**, so anyone could use the software and build on it without paying royalties. The decision came as browsers such as Mosaic were making the Web easier to explore. The laboratory released the tools for publishing new sites as well as the tools for reading them.",
       "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"

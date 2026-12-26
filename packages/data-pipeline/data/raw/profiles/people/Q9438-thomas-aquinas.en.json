@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1243–1244",
+      "period": {
+        "start": {
+          "year": 1243
+        },
+        "end": {
+          "year": 1244
+        }
+      },
       "title": "Choosing the Dominicans over his family",
       "text": "Sent to **Monte Cassino** as a boy, the young nobleman was groomed to succeed his uncle as Benedictine abbot. After moving to study in Naples, he resolved at nineteen to join the mendicant friars instead. On his mother Theodora's orders, **his brothers seized him on the road to Rome** and held him prisoner in family castles for nearly a year. Unable to break his resolve, she finally spared the household's dignity with a **secret nighttime escape through a window**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Aquinas#Conflict_with_his_Family"
     },
     {
       "date": "1256",
+      "at": {
+        "year": 1256
+      },
       "title": "First Paris regency",
       "text": "Secular professors contested the right of mendicant friars to hold university chairs, turning his advancement into a sharp institutional clash. Direct intervention by **Pope Alexander IV** secured his appointment as regent master early in the year. Answering attacks from **William of Saint-Amour** with a defense of religious life, he stayed until 1259 beginning the **Summa contra Gentiles** and fielding unscripted questions on any topic from academic audiences.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Aquinas"
     },
     {
       "date": "1265",
+      "at": {
+        "year": 1265
+      },
       "title": "Beginning the Summa Theologiae",
       "text": "Ordered by the **Dominican Chapter of Anagni** to teach in Rome, he took charge of an experimental school at the convent of **Santa Sabina**. Before then, the order's Roman Province had offered only basic convent lessons, with no specialized training in philosophy. While shaping that new curriculum, he drafted the opening of the monumental work that made his name—intended, echoing St. Paul, as **milk for beginners** rather than meat for advanced scholars.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Aquinas"
     },
     {
       "date": "1273–1274",
+      "period": {
+        "start": {
+          "year": 1273
+        },
+        "end": {
+          "year": 1274
+        }
+      },
       "title": "Abrupt silence in Naples",
       "text": "On 6 December 1273, while celebrating Mass, he reportedly experienced an unusually long ecstasy and abandoned his routine. Pressed by his secretary **Reginald of Piperno** to resume dictating, he refused, saying everything he had written seemed like straw—leaving the **Summa Theologiae** unfinished. Setting out the next year for the **Second Council of Lyon**, he struck his head on a fallen tree branch along the Appian Way and died at Fossanova Abbey on 7 March 1274.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Aquinas"

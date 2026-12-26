@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "553–550 BC",
+      "period": {
+        "start": {
+          "year": -552
+        },
+        "end": {
+          "year": -549
+        }
+      },
       "title": "Overthrow of the Median Empire",
       "text": "Starting from the Persian heartland of Persis, Cyrus the Great launched a rebellion against the **Median Empire** in 553 BC. By 550 BC, his forces had defeated the Medes, captured King **Astyages**, and seized the Median capital of **Ecbatana**. Rather than ruling merely as a conqueror, Cyrus styled himself as Astyages' successor and absorbed the entire realm—along with its unfinished rivalries against Lydia and Babylon.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
     },
     {
       "date": "546 BC",
+      "at": {
+        "year": -545
+      },
       "title": "Conquest of the Lydian Kingdom",
       "text": "King **Croesus** of Lydia moved into former Median territory in Asia Minor, hoping to exploit the upheaval in Ecbatana. Cyrus counterattacked, captured the capital of **Sardis**, and brought down the Lydian Kingdom in 546 BC. When a local official named Pactyes then sparked a revolt after Cyrus departed, Persian commanders—first Mazares and then Harpagus—spent about four years subduing the rebellious cities of the region.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
     },
     {
       "date": "539 BC",
+      "at": {
+        "year": -538
+      },
       "title": "Capture of Babylon",
       "text": "In October 539 BC, Cyrus won a decisive battle at Opis, took Sippar without a fight, and captured **Babylon** itself, taking King **Nabonidus** prisoner. He portrayed the victory as restoring divine order after Nabonidus had favored the moon god Sin over Marduk. Under Cyrus, the **Babylonian captivity** of the Jews ended, allowing exiles to return to Judah and rebuild Jerusalem.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
     },
     {
       "date": "525–522 BC",
+      "period": {
+        "start": {
+          "year": -524
+        },
+        "end": {
+          "year": -521
+        }
+      },
       "title": "Egypt annexed and Darius takes power",
       "text": "Cyrus's son Cambyses II added Phoenicia, Cyprus, and **Egypt** in 525 BC, defeating Pharaoh Psamtik III at Pelusium in the Nile Delta. After Cambyses died on his return from Egypt in 522 BC, a disputed succession briefly put a claimed brother—described by later rivals as a **magus impostor**—on the throne for seven months. **Darius I** overthrew him that same year and went on to reorganize the empire's taxes, coinage, and roads.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Achaemenid_Empire"

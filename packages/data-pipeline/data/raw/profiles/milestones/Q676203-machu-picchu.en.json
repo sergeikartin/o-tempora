@@ -3,24 +3,55 @@
   "keyMoments": [
     {
       "date": "c. 1420–1450",
+      "period": {
+        "start": {
+          "year": 1420,
+          "approximate": true
+        },
+        "end": {
+          "year": 1450,
+          "approximate": true
+        }
+      },
       "title": "Construction of a royal mountain retreat",
       "text": "Inca emperor **Pachacuti** established a stone country palace on the eastern face of the Peruvian Andes after conquering the lower Urubamba Valley. Colonial Spanish accounts placed his rise in 1438 and the estate’s founding between 1440 and 1450. **Radiocarbon dating** of bones and teeth from 26 buried retainers, however, pushed active occupation back to about **AD 1420**—at least two decades earlier. Showing little wear from heavy construction labor, those skeletons indicate the palace was already hosting royal courts.",
       "sourceUrl": "https://news.yale.edu/2021/08/04/machu-picchu-older-expected-study-reveals"
     },
     {
       "date": "c. 1530s",
+      "period": {
+        "start": {
+          "year": 1530,
+          "approximate": true
+        },
+        "end": {
+          "year": 1539,
+          "approximate": true
+        }
+      },
       "title": "End of imperial occupation",
       "text": "After Pachacuti’s death, his royal lineage maintained the estate for decades until the **Spanish conquest** shattered Inca rule. Around the 1530s, its estimated 750 residents—possibly thinned by **smallpox** spreading ahead of European forces—departed, leaving no contemporary written record. Late 16th-century Spanish documents still noted local indigenous talk of returning, yet **dense vegetation** steadily reclaimed the stone plazas and agricultural terraces. For more than three centuries, the ridge-top citadel remained virtually unknown outside the surrounding valleys.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu"
     },
     {
       "date": "1911–1915",
+      "period": {
+        "start": {
+          "year": 1911
+        },
+        "end": {
+          "year": 1915
+        }
+      },
       "title": "International rediscovery and excavation",
       "text": "Searching for the lost Neo-Inca capital, Yale historian **Hiram Bingham III** reached the ridge on 24 July 1911 behind local farmer Melchor Arteaga, who brought him to Quechua families farming terraces before one farmer’s 11-year-old son, Pablito, led him to the main ruins. Returning from 1912 to 1915 with **National Geographic** backing, his teams cleared, mapped, and excavated the granite complex, bringing it international fame. They also shipped thousands of vessels, metal objects, and human bones to Yale—collections returned to **Cusco** a century later.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu"
     },
     {
       "date": "1983",
+      "at": {
+        "year": 1983
+      },
       "title": "Global protection amid a visitor surge",
       "text": "Two years after Peru designated 325.92 square kilometers around the citadel a **Historic Sanctuary**, UNESCO inscribed the ruins and surrounding Andean cloud forest as a mixed cultural and natural **World Heritage Site**. Global recognition helped fuel a steep travel boom, with annual visits quadrupling since 2000 to surpass **1.5 million** in 2025. To protect the fragile terraces and mountain wildlife from overcrowding and degradation, Peruvian authorities enforce a no-fly zone, regulated entry systems, and daily caps of 4,500 to 5,600 visitors.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu"

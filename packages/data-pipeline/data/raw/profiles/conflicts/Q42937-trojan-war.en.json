@@ -15,12 +15,24 @@
     },
     {
       "date": "c. 1180 BC (legend)",
+      "at": {
+        "year": -1179,
+        "approximate": true
+      },
       "title": "Trojan Horse and sack of the city",
       "text": "After the deaths of Achilles and Paris, **Odysseus** devised the war's decisive stratagem: a giant hollow wooden horse left as a supposed offering to Athena while the Greek fleet hid behind the island of Tenedos. Ignoring warnings from Cassandra and **Laocoön**, the Trojans dragged the horse inside their walls and celebrated what they thought was victory. At night, hidden Greek soldiers emerged, opened the gates to the returning fleet, and killed or enslaved much of the population before burning the city to the ground.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"
     },
     {
       "date": "1868–1988",
+      "period": {
+        "start": {
+          "year": 1868
+        },
+        "end": {
+          "year": 1988
+        }
+      },
       "title": "Rediscovery of Hisarlık",
       "text": "By the mid-nineteenth century, many European scholars viewed both Troy and the war as pure fiction. That changed in 1868, when **Frank Calvert** persuaded German businessman **Heinrich Schliemann** that the ancient city lay beneath the mound of **Hisarlık** in northwestern Turkey. Subsequent excavations uncovered multiple superimposed cities, including Troy VIIa, which burned violently around 1180 BC and has been regarded since the 1988 excavation campaign as the most likely candidate for Homeric Troy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_War"

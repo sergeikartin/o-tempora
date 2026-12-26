@@ -3,6 +3,16 @@
   "keyMoments": [
     {
       "date": "c. 138–130 BC",
+      "period": {
+        "start": {
+          "year": -137,
+          "approximate": true
+        },
+        "end": {
+          "year": -129,
+          "approximate": true
+        }
+      },
       "title": "Han missions open the west",
       "text": "Seeking an alliance against the nomadic **Xiongnu**, Emperor Wu of Han dispatched imperial envoy **Zhang Qian** into Central Asia, where he visited regions including the Fergana Valley and Bactria. His reports on wealthy urban kingdoms and powerful horses prompted China to expand across the Hexi Corridor and Tarim Basin, extending defensive walls and sending up to ten embassies a year westward. These diplomatic and military campaigns linked China directly to Central Asian networks reaching Parthia and the Mediterranean.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Initiation_in_China_(130_BCE)"
@@ -15,6 +25,14 @@
     },
     {
       "date": "AD 639–751",
+      "period": {
+        "start": {
+          "year": 639
+        },
+        "end": {
+          "year": 751
+        }
+      },
       "title": "Tang dynasty sparks a golden age",
       "text": "After defeating the Göktürks, the **Tang dynasty** conquered the Western Regions in 639 and reopened direct land connections across Central Asia. A second Pax Sinica followed, allowing **Persian and Sogdian merchants** to thrive in cosmopolitan cities like Chang'an while Chinese ships pushed deeper into the Persian Gulf and Red Sea. That imperial reach lasted until the Abbasid victory at the **Battle of Talas** in 751 and the devastating An Lushan Rebellion weakened Tang control over the western corridors.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Silk_Road#Tang_dynasty_(7th_century)"

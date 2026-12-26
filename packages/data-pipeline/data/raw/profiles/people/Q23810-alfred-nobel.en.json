@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1864",
+      "at": {
+        "year": 1864
+      },
       "title": "A fatal Stockholm explosion",
       "text": "Soon after Nobel returned from Russia and invented a detonator to trigger liquid nitroglycerin, catastrophe struck on 3 September 1864 at the family’s Heleneborg factory. A preparation shed blew up, **killing five people**, including his younger brother **Emil**, and costing Nobel his license to manufacture explosives there. Shaken by the loss yet determined to make the volatile oil safe, he founded **Nitroglycerin AB** and moved operations to isolated Vinterviken.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Alfred_Nobel"
     },
     {
       "date": "1867",
+      "at": {
+        "year": 1867
+      },
       "title": "Taming the volatile oil",
       "text": "Seeking to stabilize nitroglycerin, Nobel mixed it with **kieselguhr**, an absorbent inert earth that turned the liquid into a safer, manageable paste. Patented in 1867 and first demonstrated at a quarry in Redhill, England, the compound came into wide use in **mining and transport construction** worldwide. Hoping to move past earlier controversies over dangerous blasts, Nobel wrote “Nobel’s Safety Powder” into his patent before naming it **dynamite**, from the Greek word for power.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Alfred_Nobel"
     },
     {
       "date": "1887–1891",
+      "period": {
+        "start": {
+          "year": 1887
+        },
+        "end": {
+          "year": 1891
+        }
+      },
       "title": "Backlash in France prompts a move",
       "text": "Building on his gelignite research, Nobel patented **ballistite** in 1887, a smokeless propellant that preceded cordite and still finds use in rocket propulsion. Licensing the compound to Italy in 1889 brought accusations of **high treason** against France, where he had lived since 1873. In 1891, ending nearly two decades in Paris, he moved to **Sanremo**, Italy, acquiring Villa Nobel overlooking the Mediterranean Sea, where he died in 1896.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ballistite"
     },
     {
       "date": "1895",
+      "at": {
+        "year": 1895
+      },
       "title": "A final testament redirects his fortune",
       "text": "At the Swedish-Norwegian Club in Paris on 27 November 1895, Nobel signed his last will, setting aside his estate for **five annual prizes**. After taxes and individual bequests, it committed **94 percent of his assets**—31,225,000 Swedish kronor—to honor work in physics, chemistry, physiology or medicine, literature, and peace without distinction of nationality. Drawn up **unbeknownst to his family** and without consulting the awarding bodies he named, the brief document defined how he would be remembered after 1896.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Alfred_Nobel"

@@ -3,24 +3,50 @@
   "keyMoments": [
     {
       "date": "1 September 1939",
+      "at": {
+        "year": 1939,
+        "month": 9
+      },
       "title": "Germany invades Poland",
       "text": "German troops crossed into **Poland** on 1 September 1939, days after Nazi Germany and the Soviet Union concluded the **Molotov–Ribbentrop Pact**. Two days later **Britain and France declared war on Germany**, turning a regional invasion into a European war. On 17 September the **Soviet Union invaded eastern Poland**. Germany and the Soviet Union divided the country after agreeing on spheres of influence in a secret protocol to the pact.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
     },
     {
       "date": "1941–1943",
+      "period": {
+        "start": {
+          "year": 1941
+        },
+        "end": {
+          "year": 1943
+        }
+      },
       "title": "Barbarossa and Stalingrad",
       "text": "On 22 June 1941 Germany broke its pact with the Soviet Union and launched **Operation Barbarossa**. German forces advanced toward Moscow, where a Soviet counteroffensive pushed them back in December. Fighting reached **Stalingrad** on the Volga in 1942, and Soviet forces encircled the German **Sixth Army**. Its commander, Friedrich Paulus, entered Soviet captivity before the remaining German forces in the city surrendered on 2 February 1943.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
     },
     {
       "date": "7 December 1941",
+      "at": {
+        "year": 1941,
+        "month": 12
+      },
       "title": "Pearl Harbor brings in the United States",
       "text": "Japan, already at war with China since 1937, sent carrier aircraft against the **US Pacific Fleet at Pearl Harbor** in Hawaii on the morning of 7 December 1941, sinking or damaging battleships and killing more than 2,400 Americans. The **United States declared war on Japan** the next day, and on 11 December **Germany and Italy declared war on the United States**, bringing the United States into the war against Germany and Italy as well. The US aircraft carriers escaped the attack. Six months later, US carrier aircraft fatally damaged four Japanese carriers at the **Battle of Midway**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
     },
     {
       "date": "May–September 1945",
+      "period": {
+        "start": {
+          "year": 1945,
+          "month": 5
+        },
+        "end": {
+          "year": 1945,
+          "month": 9
+        }
+      },
       "title": "Surrender in Europe, atomic bombs in Asia",
       "text": "With Soviet troops in Berlin and Hitler dead by suicide, **Germany surrendered unconditionally**. Britain marked **Victory in Europe Day** on 8 May 1945. In August, the United States dropped atomic bombs on **Hiroshima** and **Nagasaki**, and the Soviet Union declared war on Japan and invaded Manchuria. Emperor Hirohito announced Japan's surrender in a radio broadcast on 15 August. Japan signed the formal surrender aboard **USS Missouri** in Tokyo Bay on 2 September 1945.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Surrender_of_Japan"

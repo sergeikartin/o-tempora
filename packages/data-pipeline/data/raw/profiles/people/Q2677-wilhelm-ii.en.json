@@ -3,24 +3,49 @@
   "keyMoments": [
     {
       "date": "1890",
+      "at": {
+        "year": 1890
+      },
       "title": "Break with Bismarck",
       "text": "After clashing over **anti-Socialist laws** and labor reforms for striking miners, Wilhelm turned on the aging chancellor who had built the empire. Furious to learn that **Otto von Bismarck** had opened coalition talks with the Catholic Centre Party without consulting the throne, the emperor confronted him and forced his resignation in March 1890. Choosing more pliant civil servants to pursue his **New Course**, Wilhelm claimed direct sway over policy—a rupture immortalized two weeks later by Punch's famous cartoon \"Dropping the Pilot.\"",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#Dismissal_of_Bismarck"
     },
     {
       "date": "1897–1900",
+      "period": {
+        "start": {
+          "year": 1897
+        },
+        "end": {
+          "year": 1900
+        }
+      },
       "title": "Launching the naval arms race",
       "text": "Determined to build a fleet to rival Britain's Royal Navy, the emperor appointed Admiral **Alfred von Tirpitz** in 1897 to lead Germany's shipbuilding drive. Backed by Wilhelm, Tirpitz pushed through **naval bills** in 1898 and 1900 under his **Risk Theory**, aiming to threaten Britain into accepting German demands with a powerful battlefleet concentrated in the North Sea. The buildup backfired diplomatically, making Germany Britain's most feared rival, and severely strained German finances once construction shifted to costly dreadnoughts.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#Naval_arms_race_with_Britain"
     },
     {
       "date": "June–July 1914",
+      "period": {
+        "start": {
+          "year": 1914,
+          "month": 6
+        },
+        "end": {
+          "year": 1914,
+          "month": 7
+        }
+      },
       "title": "The blank cheque to Vienna",
       "text": "Shocked by Archduke Franz Ferdinand's June 1914 assassination, Wilhelm backed Austria-Hungary's use of force against Serbia—a pledge remembered as the **blank cheque**. After his North Sea cruise, he returned on 27 July and read Serbia's reply the next morning, judging every pretext for war gone. Yet his belated push to restrain Vienna was overtaken hours later when **Austria-Hungary** declared war on Serbia, triggering Russian mobilization. When General **Helmuth von Moltke** insisted Germany could not redirect its attack from France, a panicked Wilhelm told him his famous uncle would have answered differently.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#World_War_I"
     },
     {
       "date": "November 1918",
+      "at": {
+        "year": 1918,
+        "month": 11
+      },
       "title": "Abdication and exile",
       "text": "As Germany's collapse deepened and mutiny hit his prized **Imperial Navy**, Wilhelm remained at headquarters in Spa, Belgium, hoping to surrender the imperial crown while keeping Prussia's. The constitution tied both thrones together, however, and on 9 November Chancellor Prince Max of Baden announced he had yielded both—hours before a **republic** was proclaimed in Berlin. Told by General Wilhelm Groener that the army would no longer fight for him, Wilhelm crossed into the neutral **Netherlands** the next day and formally abdicated on 28 November.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor#Abdication_and_exile"

@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "December 1958",
+      "at": {
+        "year": 1958,
+        "month": 12
+      },
       "title": "From seminary teacher to diocesan leader",
       "text": "After repeatedly being passed over for promotion because of his frail health, Albino Luciani was appointed **Bishop of Vittorio Veneto** in northern Italy by Pope **John XXIII**. The pontiff consecrated him personally later that month, beginning an episcopate guided by Luciani's chosen motto, \"Humilitas.\" Promising to be a teacher and servant, he went on to attend all sessions of the **Second Vatican Council** from 1962 to 1965.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_I"
     },
     {
       "date": "1969–1973",
+      "period": {
+        "start": {
+          "year": 1969
+        },
+        "end": {
+          "year": 1973
+        }
+      },
       "title": "A shepherd on the lagoon",
       "text": "Pope **Paul VI** named Luciani **Patriarch of Venice** in December 1969 and created him a **cardinal** in March 1973. As Venice's pastor, he established family counseling clinics for the poor and urged his priests to embrace simplicity. At the 1971 Synod of Bishops in Rome, he urged dioceses in wealthy industrialized countries to give around one percent of their income to poorer nations—not as charity, he argued, but as reparation for social sin.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_I"
     },
     {
       "date": "26 August 1978",
+      "at": {
+        "year": 1978,
+        "month": 8
+      },
       "title": "A reluctant choice in the conclave",
       "text": "Following Paul VI's death, cardinals in Rome elected Albino Luciani on the **fourth ballot**. Asked if he accepted, the startled Venetian asked God to forgive the cardinals for what they had done, then took the **first double papal name** to honor John XXIII and Paul VI. Rejecting the **papal coronation** for an inauguration Mass, he broke from protocol by speaking as \"I\" instead of the royal \"we,\" though Vatican aides quietly restored the formal \"we\" in official press releases.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_I"
     },
     {
       "date": "28 September 1978",
+      "at": {
+        "year": 1978,
+        "month": 9
+      },
       "title": "A sudden death in the palace",
       "text": "During evening prayers on 28 September, the new pontiff suffered minutes of severe **chest pain** yet insisted that his doctor not be called. That night he died in bed, likely from a **heart attack**, ending a **33-day pontificate**. Two sisters found him early the next morning with his bedside lamp still lit and typewritten sheets in his hands, though the first Vatican notice credited his private secretary, Father John Magee, with the discovery. His unexpected passing soon spawned lasting conspiracy theories.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_Paul_I"

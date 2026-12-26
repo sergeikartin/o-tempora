@@ -3,6 +3,10 @@
   "keyMoments": [
     {
       "date": "c. 460 BC",
+      "at": {
+        "year": -459,
+        "approximate": true
+      },
       "title": "A family trade",
       "text": "Born on the Greek island of **Kos**, Hippocrates belonged to the **Asclepiads**, a family that traced its lineage to the healing god Asclepius. According to later accounts, his father and grandfather taught him medicine, and he went on to teach his own sons as well as paying pupils from outside the family. Plato could use him as a familiar example of someone a student might pay to learn a profession.",
       "sourceUrl": "https://asu-ghi.sorbonne-universite.fr/en/parutions/hippocrate"

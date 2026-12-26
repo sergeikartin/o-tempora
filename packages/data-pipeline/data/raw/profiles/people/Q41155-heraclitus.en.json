@@ -3,6 +3,10 @@
   "keyMoments": [
     {
       "date": "c. 500 BC",
+      "at": {
+        "year": -499,
+        "approximate": true
+      },
       "title": "One book against the crowd",
       "text": "Flourishing near the end of the sixth century BC in Persian-ruled **Ephesus**, Heraclitus denounced his fellow citizens and attacked poets and thinkers from Homer to Pythagoras. Calling himself self-taught, he compressed his views on flux, fire, and the logos into a single papyrus roll later known as **On Nature**. According to Diogenes Laërtius, he dedicated the manuscript inside the **Temple of Artemis**, opening the roll with a riddling rebuke comparing waking ignorance to sleep.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Heraclitus"

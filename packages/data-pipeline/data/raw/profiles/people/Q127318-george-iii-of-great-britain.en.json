@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1760",
+      "at": {
+        "year": 1760
+      },
       "title": "Claiming a British identity",
       "text": "At twenty-two, George succeeded his grandfather **George II** on 25 October 1760, becoming the first ruler of the House of Hanover born in Great Britain and raised speaking English as his first language. Into Lord Hardwicke's draft for his opening speech to Parliament, he inserted the line: \"Born and educated in this country, I glory in the name of Britain.\" He also placed the **Crown Estate** under Parliamentary control in exchange for a **civil list annuity**—and never once visited Hanover.",
       "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom"
     },
     {
       "date": "1775–1783",
+      "period": {
+        "start": {
+          "year": 1775
+        },
+        "end": {
+          "year": 1783
+        }
+      },
       "title": "Loss of the American colonies",
       "text": "When fighting erupted at Lexington and Concord in April 1775, George branded rebel leaders traitors and ignored Congressional petitions. The following year's **Declaration of Independence** listed twenty-seven grievances against king and legislature before France and Spain joined the war. George kept Prime Minister **Lord North** in office until the 1781 surrender at **Yorktown** broke parliamentary support. After drafting an undelivered abdication notice, the king authorized peace talks recognizing the United States and privately conceded, \"America is lost!\"",
       "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom#American_War_of_Independence"
     },
     {
       "date": "1801",
+      "at": {
+        "year": 1801
+      },
       "title": "Two realms merged, a reform blocked",
       "text": "On 1 January 1801, parliamentary acts uniting Great Britain and Ireland created the **United Kingdom**, and George used the occasion to drop the centuries-old title **King of France**. He turned down the title of emperor, yet stood firm when Prime Minister **William Pitt the Younger** sought to lift legal restrictions on Catholics. Insisting that emancipation would violate his coronation oath to uphold Protestantism, George opposed the plan; faced with royal and public resistance, Pitt left office in March.",
       "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom#War_in_Europe"
     },
     {
       "date": "1810–1811",
+      "period": {
+        "start": {
+          "year": 1810
+        },
+        "end": {
+          "year": 1811
+        }
+      },
       "title": "Seclusion and the Prince Regent",
       "text": "Already nearly blind from cataracts, George suffered a severe mental relapse in late 1810 that he blamed on stress after his youngest daughter **Princess Amelia** died. Accepting the **Regency Act 1811**, he yielded royal authority to his eldest son, the future **George IV**. After briefly rallying in May, he became permanently incapacitated by year's end and retreated to Windsor Castle, where blindness, deafness, and dementia later kept him from grasping his elevation as King of Hanover in 1814 or his wife's death in 1818.",
       "sourceUrl": "https://en.wikipedia.org/wiki/George_III_of_the_United_Kingdom#Final_years_and_death"

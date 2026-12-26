@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1497",
+      "at": {
+        "year": 1497
+      },
       "title": "A test in the night sky",
       "text": "While studying church law in Bologna, Copernicus worked with the astronomer Domenico Maria Novara. On March 9 they watched the Moon pass in front of **Aldebaran**, the brightest star in Taurus. Copernicus later used this observation in his work on **the Moon’s motion**, a problem he had encountered while reading a critique of Ptolemy’s astronomy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
     },
     {
       "date": "By 1514",
+      "at": {
+        "year": 1514
+      },
       "title": "A new model in manuscript",
       "text": "Copernicus shared the **Commentariolus**, a short outline of his theory, in handwritten copies. It put Earth among the planets circling the Sun and explained the sky’s daily sweep by **Earth’s rotation**. It also offered a new way to understand why a planet can seem to reverse course against the stars: the observer is watching it from a planet that is itself in motion.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
     },
     {
       "date": "1540",
+      "at": {
+        "year": 1540
+      },
       "title": "A student takes the theory to press",
       "text": "The young mathematician **Georg Joachim Rheticus** had come to Frombork to study with Copernicus, whose full account was still in manuscript. Rheticus put the theory into a letter to a fellow scholar, printed in Gdańsk as the **First Report**. The first printed explanation of the Copernican model thus reached readers three years before Copernicus’s own book.",
       "sourceUrl": "https://plato.stanford.edu/entries/copernicus/"
     },
     {
       "date": "1543",
+      "at": {
+        "year": 1543
+      },
       "title": "The book goes public",
       "text": "**On the Revolutions of the Celestial Spheres** appeared in Nuremberg with a dedication to Pope Paul III. It gave readers a full mathematical account of a system with Earth in motion. But the theologian Andreas Osiander inserted an **unsigned preface** that invited readers to treat the model as a tool for calculation without having to believe the world really worked that way.",
       "sourceUrl": "https://plato.stanford.edu/entries/copernicus/"

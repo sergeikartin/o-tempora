@@ -3,18 +3,30 @@
   "keyMoments": [
     {
       "date": "23 October 1917",
+      "at": {
+        "year": 1917,
+        "month": 10
+      },
       "title": "The vote for an uprising",
       "text": "Vladimir Lenin urged the Bolsheviks’ **Central Committee** to act while the party had growing support in the councils of Petrograd and Moscow. Two committee members, Lev Kamenev and Grigory Zinoviev, voted against his proposal. The **10 to 2** vote committed the party leadership to preparing an armed uprising.",
       "sourceUrl": "https://en.wikipedia.org/wiki/October_Revolution#Planning"
     },
     {
       "date": "7–8 November 1917",
+      "at": {
+        "year": 1917,
+        "month": 11
+      },
       "title": "The fall of the Winter Palace",
       "text": "By the evening of 7 November, Bolshevik-led forces controlled much of Petrograd, while ministers of the **Provisional Government** held out inside the palace. Prime Minister **Alexander Kerensky** had left the capital to seek loyal troops, and some palace defenders withdrew as the night wore on. The insurgents arrested the remaining ministers early on 8 November and took them to the Peter and Paul Fortress.",
       "sourceUrl": "https://en.wikipedia.org/wiki/October_Revolution#Revolution"
     },
     {
       "date": "8–9 November 1917",
+      "at": {
+        "year": 1917,
+        "month": 11
+      },
       "title": "From uprising to government",
       "text": "At its second sitting, the **Second Congress of Soviets** approved an all-Bolshevik cabinet headed by Lenin. The congress had already backed the transfer of power to the councils after many Menshevik and Socialist Revolutionary delegates walked out in protest. The decree creating the **Council of People’s Commissars** gave it a temporary mandate to govern until the Constituent Assembly met.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Second_All-Russian_Congress_of_Soviets_of_Workers%27_and_Soldiers%27_Deputies#Chronicle_of_the_Congress"

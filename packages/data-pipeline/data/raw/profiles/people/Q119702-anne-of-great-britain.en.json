@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1688",
+      "at": {
+        "year": 1688
+      },
       "title": "Breaking with her father",
       "text": "When **William of Orange** invaded in November 1688, Anne—raised Anglican on Charles II's orders—refused to support the Catholic king and wrote approving the landing. After John Churchill and her husband deserted, **James II** ordered **Sarah Churchill** put under house arrest, so both women fled Whitehall down a back staircase. Learning of the betrayal, James lamented that even his children had forsaken him before escaping to France in December. Told in London that he had fled, Anne simply asked for her usual game of cards.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain"
     },
     {
       "date": "1700–1701",
+      "period": {
+        "start": {
+          "year": 1700
+        },
+        "end": {
+          "year": 1701
+        }
+      },
       "title": "A Protestant succession secured",
       "text": "In July 1700, Anne's sole surviving child, **Prince William, Duke of Gloucester**, died at age 11, six months after her final stillbirth. With William III childless, she was the last heir remaining under the 1689 Bill of Rights. To bar a Catholic restoration, England's Parliament passed the **Act of Settlement 1701**, placing **Sophia of Hanover** and her Protestant descendants behind Anne in the succession. Over 50 Catholics with stronger claims were excluded—and Anne had already accepted the settlement when her exiled father died in September 1701.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain"
     },
     {
       "date": "1707",
+      "at": {
+        "year": 1707
+      },
       "title": "Forging Great Britain",
       "text": "Because England's Act of Settlement did not bind Scotland, the Scottish Estates passed the Act of Security, threatening a separate Protestant monarch unless granted free trade. England answered with the **Alien Act 1705**, threatening sanctions unless Scotland repealed the measure or negotiated union. The resulting **Acts of Union** took effect on 1 May 1707, merging both kingdoms into **Great Britain**—with one parliament and Europe's largest free trade area. At St Paul's thanksgiving service, a Scottish witness wrote that nobody appeared more sincerely devout and thankful than the Queen.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain"
     },
     {
       "date": "1710–1713",
+      "period": {
+        "start": {
+          "year": 1710
+        },
+        "end": {
+          "year": 1713
+        }
+      },
       "title": "Turning toward peace",
       "text": "As the costly War of the Spanish Succession soured in 1710, Anne dismissed key Whigs and backed **Robert Harley** to negotiate with France. To overturn an anti-treaty majority in the House of Lords, she took the unprecedented step of creating twelve new peers at once—and dismissed the **Duke of Marlborough** from army command the same day. The maneuver cleared the **Peace of Utrecht**, ending Britain's fighting. Even then, Anne protested that ennobling Abigail Masham's husband would cost her a useful servant, insisting she had never meant to make Abigail a great lady.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain"

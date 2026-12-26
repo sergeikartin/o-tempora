@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1883",
+      "at": {
+        "year": 1883
+      },
       "title": "Electrostatic deflection fails",
       "text": "German physicist **Heinrich Hertz** tried to prove that cathode rays were electrically neutral by passing them between charged metal plates inside a glass tube. When the glowing beam refused to bend, he took the result as evidence against charged particles, reinforcing arguments that the rays behaved like waves. Fourteen years later, **J. J. Thomson** identified the flaw: Hertz had placed the plates inside a conductive region of the tube, creating a **screening effect** that shielded the beam from the applied field.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Electron"
     },
     {
       "date": "1897",
+      "at": {
+        "year": 1897
+      },
       "title": "Bending rays in a high vacuum",
       "text": "At Cambridge's Cavendish Laboratory, **J. J. Thomson** pumped a glass discharge tube far emptier than earlier experimenters had and placed parallel aluminum plates along the beam. When the upper plate turned negative, the glowing spot on the far wall shifted down; reversing the battery moved it up. Balancing electric and magnetic forces yielded a **mass-to-charge ratio** over a thousand times lower than hydrogen's ion—measured around the same time by **Emil Wiechert** and Walter Kaufmann—yet Thomson proposed the particles were universal building blocks inside every atom.",
       "sourceUrl": "https://en.wikipedia.org/wiki/J._J._Thomson"
     },
     {
       "date": "1909–1911",
+      "period": {
+        "start": {
+          "year": 1909
+        },
+        "end": {
+          "year": 1911
+        }
+      },
       "title": "Oil drops pin down the charge",
       "text": "Earlier efforts by Thomson's team relied on clouds of electrified water mist, which vanished too fast for steady readings. American physicists **Robert Millikan** and **Harvey Fletcher** switched to oil droplets instead, balancing them in midair against gravity with an electric field. Their **oil-drop experiment**, carried out in 1909 and published in 1911, could measure the charge on as few as 1 to 150 ions—replacing a volatile mist with a precision gauge of electricity's basic unit.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Electron"
     },
     {
       "date": "1913",
+      "at": {
+        "year": 1913
+      },
       "title": "Discrete orbits unlock hydrogen's light",
       "text": "Building on **Ernest Rutherford**'s picture of a dense, positively charged nucleus ringed by light electrons, Danish physicist **Niels Bohr** proposed that those electrons occupy **quantized energy states** set by angular momentum. An electron could shift between levels only by absorbing or emitting a photon of a matching frequency. That rule accurately reproduced hydrogen's spectral lines, yet failed to explain line intensities or the spectra of more complex atoms.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Electron"

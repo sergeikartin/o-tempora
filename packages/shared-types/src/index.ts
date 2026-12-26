@@ -157,16 +157,23 @@ export interface MarkDataset {
 }
 
 // Allow only bold runs so the panel can render markup as elements without injecting HTML.
-export interface ProfileKeyMoment {
+interface ProfileKeyMomentBase {
   date: string;
   title: string;
   text: string;
   sourceUrl?: string;
-  // Astronomical years (ADR 0001) parsed at build time from the English `date`
-  // so both locales share identical numeric coordinates on the Profile timeline.
-  startYear?: number;
-  endYear?: number;
 }
+
+// Structured astronomical date (`at` for a single point, `period` for a
+// multi-year span, or neither for century-only / undated moments), reusing
+// the same YearMonth/Period primitives as Conflicts and Milestones.
+export type ProfileKeyMoment =
+  | (ProfileKeyMomentBase & { at?: undefined; period?: undefined })
+  | (ProfileKeyMomentBase & { at: YearMonth; period?: undefined })
+  | (ProfileKeyMomentBase & {
+      period: { start: YearMonth; end: YearMonth };
+      at?: undefined;
+    });
 
 interface ProfileInterestingFact {
   text: string;

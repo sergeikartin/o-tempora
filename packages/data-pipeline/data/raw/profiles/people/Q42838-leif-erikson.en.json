@@ -3,24 +3,45 @@
   "keyMoments": [
     {
       "date": "986",
+      "at": {
+        "year": 986
+      },
       "title": "Moving to the Greenland frontier",
       "text": "Banished from Iceland—just as his own father had once been forced out of Norway for manslaughter—**Erik the Red** led colonists west to found Greenland's first **permanent Norse settlement**. Leif, likely born in Iceland in the 970s, grew up at the estate of **Brattahlíð** with his two brothers, a sister, and Tyrker, a trusted thrall the sagas say he called his foster father. Raised on that remote fjord farm on the far rim of the Norse world, he came of age within sailing reach of the North American coast.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Leif_Erikson"
     },
     {
       "date": "c. 1000",
+      "at": {
+        "year": 1000,
+        "approximate": true
+      },
       "title": "Conversion in Norway",
       "text": "Sailing east to serve **King Olaf Tryggvason**, Leif was driven off course to the Hebrides, where saga accounts say a summer romance with the noblewoman Thorgunna left him a son, Thorgils. At Olaf's court he accepted **Christianity**, and later sagas claim the king charged him with converting Greenland, though scholars suspect that mission was a later invention. According to the Saga of Erik the Red, the faith divided his parents: his mother converted, while **Erik the Red** reacted coldly.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Leif_Erikson"
     },
     {
       "date": "c. 1000",
+      "at": {
+        "year": 1000,
+        "approximate": true
+      },
       "title": "First European landing in North America",
       "text": "Two sagas written around 1200 disagree on how the westward crossing began. The Saga of Erik the Red says storms blew Leif off course from Norway to a shore bearing wild grapes, self-sown wheat, and maples. The Saga of the Greenlanders instead has him buy **Bjarni Herjólfsson's** ship—after Bjarni sighted the coast without landing—and lead 35 men past rocky Helluland and forested Markland to build a winter camp, **Leifsbudir**, in **Vinland**. Leif never returned, yet his voyage drew later Norse expeditions westward.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Leif_Erikson"
     },
     {
       "date": "c. 1000–1020",
+      "period": {
+        "start": {
+          "year": 1000,
+          "approximate": true
+        },
+        "end": {
+          "year": 1020,
+          "approximate": true
+        }
+      },
       "title": "Ruling the Greenland colony",
       "text": "The winter after Leif returned from Vinland, Erik the Red died, elevating his son to **paramount chief** of Greenland. Remaining there to govern rather than sailing west again, Leif stayed behind while others from Greenland and Iceland—including **Thorfinn Karlsefni**—launched short-lived attempts to settle the new coast. Surviving sagas last record Leif alive in 1018, and by 1025 authority over Eiriksfjord had passed to his son **Thorkell**. Fittingly for a figure known mainly through later tales, his own death went unrecorded.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Leif_Erikson"

@@ -3,24 +3,37 @@
   "keyMoments": [
     {
       "date": "1969",
+      "at": {
+        "year": 1969
+      },
       "title": "Investiture at Caernarfon",
       "text": "Eleven years after giving Charles the title of **Prince of Wales**, Elizabeth II formally invested him at Caernarfon Castle. He had spent a term in Aberystwyth studying Welsh language and history in the months before the ceremony. Thousands of guests attended as television carried the pageantry to a wider audience, while the event drew opposition from **Welsh nationalists**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles,_Prince_of_Wales"
     },
     {
       "date": "1976",
+      "at": {
+        "year": 1976
+      },
       "title": "A charity for young people",
       "text": "When Charles left active service in the **Royal Navy**, he put his severance pay into projects for young people facing high unemployment. The **Prince’s Trust**, now called the King’s Trust, grew from those programs and came to help young people develop skills and find work. One of its early projects turned an old cricket pavilion into a space for aspiring musicians.",
       "sourceUrl": "https://www.royal.uk/news-and-activity/2026-05-18/50-years-of-the-kings-trust"
     },
     {
       "date": "1996",
+      "at": {
+        "year": 1996
+      },
       "title": "A royal divorce",
       "text": "Charles and **Diana, Princess of Wales**, had been formally separated for nearly four years when their marriage ended in August. By then each had gone on television to discuss the breakdown, and Charles had publicly acknowledged his affair with **Camilla Parker Bowles**. After the divorce, Charles and Diana shared custody of their sons, William and Harry.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles,_Prince_of_Wales"
     },
     {
       "date": "September 2022",
+      "at": {
+        "year": 2022,
+        "month": 9
+      },
       "title": "The crown passes to Charles",
       "text": "When **Elizabeth II** died, Charles became king at 73, the oldest person to accede to the British throne. The following day he paid tribute to his mother in his first address as monarch and named his elder son, William, Prince of Wales. The **Accession Council** proclaimed him king the next morning, in a ceremony broadcast on television for the first time.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles,_Prince_of_Wales"

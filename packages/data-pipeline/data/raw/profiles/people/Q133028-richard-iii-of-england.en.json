@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "1471",
+      "at": {
+        "year": 1471
+      },
       "title": "Winning back the Yorkist throne",
       "text": "Forced into exile in Burgundy by the Earl of Warwick's rebellion, the 18-year-old Richard returned to England with **Edward IV** in March 1471. His followers brought some of the earliest reinforcements, and he fought hard at **Barnet and Tewkesbury** to end Lancastrian resistance. Two days after Tewkesbury, as Constable of England, he helped sentence captured Lancastrians. Soon after, he received Warwick's forfeited castle at **Middleham**—where Richard himself had been raised—cementing his rise as northern England's dominant lord.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Richard_III_of_England"
     },
     {
       "date": "April–July 1483",
+      "period": {
+        "start": {
+          "year": 1483,
+          "month": 4
+        },
+        "end": {
+          "year": 1483,
+          "month": 7
+        }
+      },
       "title": "Claiming the crown",
       "text": "After Edward IV died in April 1483, Richard became **Lord Protector** for the 12-year-old **Edward V**. Before a coronation could occur, he arrested the boy's uncle, Earl Rivers, and had Lord Hastings executed on conspiracy charges. On 22 June, a sermon outside Old St. Paul's declared Edward IV's marriage invalid—barring his sons from the throne. An assembly proclaimed Richard king, and he was crowned at **Westminster Abbey** on 6 July; later that summer, the two young princes vanished from the Tower of London.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Richard_III_of_England"
     },
     {
       "date": "October–November 1483",
+      "period": {
+        "start": {
+          "year": 1483,
+          "month": 10
+        },
+        "end": {
+          "year": 1483,
+          "month": 11
+        }
+      },
       "title": "Crushing his first major rising",
       "text": "Within months of the coronation, former supporters of Edward IV plotted a revolt nominally led by Richard's one-time ally, the **Duke of Buckingham**. Buckingham raised troops in Wales and the Marches while **Henry Tudor** sailed from Brittany to join them. A storm scattered Henry's ships and stalled Buckingham's army, which deserted as Richard closed in; caught in disguise, the duke was beheaded in **Salisbury** on 2 November. The plot collapsed, yet Henry later fled to Paris and secured French troops for another invasion.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Richard_III_of_England"
     },
     {
       "date": "22 August 1485",
+      "at": {
+        "year": 1485,
+        "month": 8
+      },
       "title": "Last king killed in battle",
       "text": "Richard met **Henry Tudor**'s smaller force at the **Battle of Bosworth Field** in Leicestershire. When Baron Stanley stood aside and his brother **Sir William Stanley** joined Tudor's side, Richard gambled on a cavalry charge straight at his rival. He killed Henry's standard-bearer and reportedly came within a sword's length of him before Stanley's men surrounded and killed him. His death ended 331 years of Plantagenet rule; his naked corpse was carried to Leicester tied across a horse and hastily buried in Greyfriars Church.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Richard_III_of_England"

@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "1955–1956",
+      "period": {
+        "start": {
+          "year": 1955
+        },
+        "end": {
+          "year": 1956
+        }
+      },
       "title": "A city stays off the buses",
       "text": "When police arrested **Rosa Parks** for refusing to give up her seat to a white passenger, local organizers called for a one-day boycott. Black leaders chose King, a young pastor, to head the association that kept the protest going, and volunteers built a network of about 300 cars to give riders a way to get to work. After **federal courts struck down bus segregation**, King took one of the first integrated rides with fellow organizers.",
       "sourceUrl": "https://kinginstitute.stanford.edu/montgomery-bus-boycott"
     },
     {
       "date": "April 1963",
+      "at": {
+        "year": 1963,
+        "month": 4
+      },
       "title": "An answer from jail",
       "text": "King and local organizers challenged segregation in Birmingham, Alabama, through sit-ins and marches. He was arrested on Good Friday for **defying a court order** against the protests, and eight local clergymen publicly criticized the demonstrations. King argued that Black Americans had already waited long enough for equal rights, beginning his **Letter from Birmingham Jail** in the margins of the very newspaper that had printed the clergymen’s statement.",
       "sourceUrl": "https://kinginstitute.stanford.edu/birmingham-campaign"
     },
     {
       "date": "August 28, 1963",
+      "at": {
+        "year": 1963,
+        "month": 8
+      },
       "title": "A dream takes the national stage",
       "text": "Around a quarter of a million people gathered at the Lincoln Memorial for the **March on Washington for Jobs and Freedom**, which called for civil rights legislation and an end to discrimination in hiring. King began with prepared remarks about America’s unfulfilled promises. He then set the manuscript aside and spoke of a future in which his children would be judged by their character, giving **“I Have a Dream”** its defining passage.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr."
     },
     {
       "date": "March 1965",
+      "at": {
+        "year": 1965,
+        "month": 3
+      },
       "title": "Selma reaches Montgomery",
       "text": "Local activists in Selma, Alabama, had long worked to register Black voters, and national civil rights groups joined their campaign. State troopers attacked the first march on **Bloody Sunday**, and King turned a second march back after prayers at the bridge. With federal protection, thousands reached the state capitol on the third attempt, adding to the pressure for the **Voting Rights Act**, which President Lyndon B. Johnson signed that August.",
       "sourceUrl": "https://kinginstitute.stanford.edu/selma-montgomery-march"

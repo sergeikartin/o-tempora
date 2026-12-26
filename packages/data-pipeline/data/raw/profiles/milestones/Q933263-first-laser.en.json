@@ -3,18 +3,33 @@
   "keyMoments": [
     {
       "date": "1958",
+      "at": {
+        "year": 1958
+      },
       "title": "The race for an optical maser",
       "text": "Charles Townes and Arthur Schawlow published a landmark paper proposing an **optical maser** operating at infrared or visible wavelengths, igniting a race among major research groups including IBM, Bell Labs, and Columbia University. At a 1959 conference, Schawlow warned that pink ruby would require too much pumping energy to work. **Theodore Maiman**, who had studied ruby fluorescence for years, considered that judgment too pessimistic and quietly decided to test the crystal anyway.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ruby_laser#History"
     },
     {
       "date": "May 16, 1960",
+      "at": {
+        "year": 1960,
+        "month": 5
+      },
       "title": "First coherent light from pink ruby",
       "text": "Working at Hughes Research Laboratories in Malibu on a $50,000 budget, Maiman fired a **pink ruby rod** measuring just 1 cm by 1.5 cm inside a helical xenon flashtube. On May 16, 1960, the device emitted the first beam of **coherent visible light**—deep red radiation at 694.3 nanometers with rays aligned in phase. After Physical Review Letters rejected his report twice, Maiman published the breakthrough in Nature on **August 6, 1960**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Theodore_Maiman#Career"
     },
     {
       "date": "1961–1962",
+      "period": {
+        "start": {
+          "year": 1961
+        },
+        "end": {
+          "year": 1962
+        }
+      },
       "title": "From pulsed spikes to practical beams",
       "text": "Early ruby lasers emitted a jagged series of spikes rather than a single clean flash or steady stream. In 1961, Robert W. Hellwarth introduced **Q-switching** to pack that energy into one intense pulse, turning ruby lasers into the standard for military rangefinders by 1964. A year later, Willard Boyle at Bell Labs end-pumped a tiny rod with a mercury arc lamp to produce a continuous train of pulses, enabling the first laser applications in **medicine** for scar and tattoo removal.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ruby_laser#History"

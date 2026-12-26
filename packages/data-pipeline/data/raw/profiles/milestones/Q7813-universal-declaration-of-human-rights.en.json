@@ -3,18 +3,28 @@
   "keyMoments": [
     {
       "date": "1947",
+      "at": {
+        "year": 1947
+      },
       "title": "The first drafts take shape",
       "text": "The UN Commission on Human Rights entrusted the drafting to a committee led by **Eleanor Roosevelt**. Canadian lawyer John Peters Humphrey prepared a blueprint, which French jurist René Cassin used to shape a draft. In Roosevelt’s account of an early meeting, China’s **Peng-chun Chang** urged the group to draw on ideas beyond the West and suggested the UN staff spend a few months studying Confucianism.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
     },
     {
       "date": "10 December 1948",
+      "at": {
+        "year": 1948,
+        "month": 12
+      },
       "title": "The vote in Paris",
       "text": "Delegates gathered at the Palais de Chaillot to decide whether to adopt a common statement of rights. The **General Assembly** accepted the text as a standard for governments and peoples, giving its protections a reach beyond any one country’s constitution. Of the 58 member states, **48 voted in favour**, eight abstained, and two did not vote. None voted against.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
     },
     {
       "date": "1966",
+      "at": {
+        "year": 1966
+      },
       "title": "Two treaties follow",
       "text": "The General Assembly adopted two covenants that turned many of the Declaration’s principles into treaty obligations. One covered **civil and political rights**, including freedom of expression, while the other covered **economic, social and cultural rights**, including education. Both entered into force in 1976 and became binding on the states that joined them.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"

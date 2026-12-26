@@ -3,24 +3,50 @@
   "keyMoments": [
     {
       "date": "c. 1332 BC",
+      "at": {
+        "year": -1331,
+        "approximate": true
+      },
       "title": "Boy king of a waning era",
       "text": "At eight or nine years old, following the brief reigns of **Smenkhkare** and the female ruler **Neferneferuaten**, young Tutankhaten ascended Egypt’s throne under the royal name Nebkheperure. Guided by senior courtiers, he married **Ankhesenpaaten**, a daughter of Akhenaten, while the royal court still operated from Akhenaten’s capital at Amarna. Even his original name—meaning “living image of Aten”—carried the stamp of the fading religious experiment his reign would soon undo.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
     },
     {
       "date": "c. 1330–1329 BC",
+      "period": {
+        "start": {
+          "year": -1329,
+          "approximate": true
+        },
+        "end": {
+          "year": -1328,
+          "approximate": true
+        }
+      },
       "title": "Return to the old temples",
       "text": "By his third regnal year, Tutankhamun’s government ended state worship of the Aten, lifted the ban on **Amun**, and abandoned Amarna—administering Egypt from Memphis while reviving **Thebes** as its religious heart. Shedding their Aten-linked names, the king and queen became Tutankhamun and Ankhesenamun, and the **Restoration Stela** recorded lavish endowments for neglected cults. At Karnak, royal builders even adapted sphinxes made for Akhenaten and Nefertiti by adding new ram heads and statues of the young pharaoh.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
     },
     {
       "date": "c. 1323 BC",
+      "at": {
+        "year": -1322,
+        "approximate": true
+      },
       "title": "Sudden loss and a borrowed grave",
       "text": "Around age nineteen, Tutankhamun died unexpectedly—likely from a compound leg fracture worsened by severe malaria—leaving no heir after two daughters died at or soon after birth. Because his grander royal tomb remained unfinished, he was buried in a small non-royal tomb adapted for the purpose while his elder official **Ay** presided over the funeral and claimed the throne. His passing ended the **Eighteenth Dynasty royal bloodline**, and commander-in-chief **Horemheb** later took power and erased Tutankhamun’s name from official monuments.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"
     },
     {
       "date": "1922–1923",
+      "period": {
+        "start": {
+          "year": 1922
+        },
+        "end": {
+          "year": 1923
+        }
+      },
       "title": "Forgotten steps beneath the valley",
       "text": "After a systematic search begun in 1915 with patron **Lord Carnarvon**, British archaeologist **Howard Carter** uncovered the entrance staircase of tomb KV62 on 4 November 1922 and broke its inner seal the following February. Though raided twice soon after burial, it remained the only royal tomb in the Valley of the Kings found **nearly intact**, holding the king’s undisturbed mummy and 5,398 objects. Ten years of cataloging transformed an erased teenage ruler into a modern global sensation.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Tutankhamun"

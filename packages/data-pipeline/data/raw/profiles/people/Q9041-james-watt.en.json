@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "1765",
+      "at": {
+        "year": 1765
+      },
       "title": "Condensing steam outside the cylinder",
       "text": "Repairing a University of Glasgow demonstration model of **Thomas Newcomen's engine** in 1763, Watt noticed it barely ran even after fixing. Measurements revealed that roughly three-quarters of the steam's heat vanished into repeatedly reheating the metal after each cooling jet of water. In May 1765, while crossing **Glasgow Green**, he envisioned keeping the main cylinder hot and routing spent steam into a **separate condenser**. A miniature prototype worked that same year, though sealing a full-sized piston proved far harder than imagining it.",
       "sourceUrl": "https://en.wikipedia.org/wiki/James_Watt#Early_experiments_with_steam"
     },
     {
       "date": "1775–1776",
+      "period": {
+        "start": {
+          "year": 1775
+        },
+        "end": {
+          "year": 1776
+        }
+      },
       "title": "A partnership brings the engine to market",
       "text": "After early backer John Roebuck ran into severe financial trouble, Birmingham manufacturer **Matthew Boulton** took over his share, and an **Act of Parliament** in 1775 extended Watt's patent to 1800. Ironmaster **John Wilkinson** overcame the machining bottleneck with precision boring, letting the new firm launch commercial pumping engines in 1776. The 50-inch cylinder installed at Tipton, Boulton boasted, did not err \"on the thickness of an old shilling in any part.\" Instead of simply selling machines, the partners licensed them for a share of the fuel their customers saved.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Watt_steam_engine"
     },
     {
       "date": "1781–1788",
+      "period": {
+        "start": {
+          "year": 1781
+        },
+        "end": {
+          "year": 1788
+        }
+      },
       "title": "Adapting steam for factory machinery",
       "text": "Early versions only pumped water up and down, confining them largely to mines. Blocked by a rival patent on the crank, the firm achieved continuous rotation using a **sun and planet gear** suggested by employee William Murdoch. Double-acting pistons soon followed, joined by the **parallel motion** linkage—a mechanism Watt prized highly—to guide straight piston rods from an arcing beam. Paired with a **centrifugal governor** adapted from windmills, these upgrades freed factories to rise far from rivers and water wheels.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Watt_steam_engine"
     },
     {
       "date": "1793–1799",
+      "period": {
+        "start": {
+          "year": 1793
+        },
+        "end": {
+          "year": 1799
+        }
+      },
       "title": "Courtroom battles defend the patent",
       "text": "As rival engineers copied the separate condenser without permission, Cornish mine owners stopped paying royalties; by 1795 the firm had collected just £2,500 of the £21,000 owed. Watt went to court against **Edward Bull** in 1793, winning injunctions that held disputed fees in escrow while patent validity faced challenge. Most infringers settled, including the partners' own friend **John Wilkinson**, who had secretly built roughly 20 engines. A decisive 1799 victory over **Jonathan Hornblower** sealed the monopoly just before it expired in 1800.",
       "sourceUrl": "https://en.wikipedia.org/wiki/James_Watt#Patent_trials"

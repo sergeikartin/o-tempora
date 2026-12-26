@@ -1031,7 +1031,14 @@ export function createProfileWorkspace({
           connectionNamesRu,
           englishProfile: {
             overview: english.overview,
-            keyMoments: english.keyMoments,
+            keyMoments: english.keyMoments.map(
+              ({ date, title, text, sourceUrl }) => ({
+                date,
+                title,
+                text,
+                ...(sourceUrl ? { sourceUrl } : {}),
+              }),
+            ),
             interestingFacts: english.interestingFacts,
             connections: english.connections,
           },

@@ -3,6 +3,14 @@
   "keyMoments": [
     {
       "date": "447–432 BC",
+      "period": {
+        "start": {
+          "year": -446
+        },
+        "end": {
+          "year": -431
+        }
+      },
       "title": "Rebuilding on the Acropolis",
       "text": "With **Pericles** championing a grand building program for Athens, architects Ictinos and Callicrates began the present marble temple in 447 BC over the foundations of the Persian-destroyed Older Parthenon. Under **Phidias**, sculptors, quarrymen, and craftsmen from across Greece raised an unusually wide eight-column Doric facade and housed a colossal gold-and-ivory statue of **Athena Parthenos**. Completed by 438 BC with decorative work continuing until about 432 BC, it functioned both as a civic monument and as the Delian League's treasury.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Present_building"
@@ -15,12 +23,24 @@
     },
     {
       "date": "26 September 1687",
+      "at": {
+        "year": 1687,
+        "month": 9
+      },
       "title": "Explosion during the Venetian siege",
       "text": "For over two thousand years the temple's outer shell had remained largely intact, until Venetian forces under **Francesco Morosini** besieged the Ottoman-held Acropolis during the Morean War. A mortar shell struck the Parthenon, which the garrison was using as a **gunpowder magazine** and shelter. The blast blew out the roof and central walls, toppled fourteen side columns, and killed about **three hundred people**, reducing the monument to a ruin.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Partial_destruction"
     },
     {
       "date": "1801–1812",
+      "period": {
+        "start": {
+          "year": 1801
+        },
+        "end": {
+          "year": 1812
+        }
+      },
       "title": "Removal of the sculptures",
       "text": "Working with permission from Ottoman officials whose legal authority is still disputed, agents of **Thomas Bruce, 7th Earl of Elgin**, removed about half of the surviving Parthenon sculptures and shipped them to Britain. Now housed largely in the **British Museum**, the pieces became known as the Elgin or Parthenon Marbles. Since 1983, the Greek government has formally sought their return to reunite them with the fragments in the **Acropolis Museum**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon#Dispute_over_the_marbles"

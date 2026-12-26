@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1761",
+      "at": {
+        "year": 1761
+      },
       "title": "Appointment to the Esterházy court",
       "text": "When Count Morzin dismissed his musicians, **Prince Paul Anton Esterházy** swiftly engaged Haydn as Vice-Kapellmeister; he became full director in 1766. As a liveried house officer serving Paul Anton and his successor **Nikolaus I**, he ran concerts, operas, and chamber music for nearly three decades. Often working at remote **Eszterháza** in rural Hungary cut him off from other composers and trends, yet gave him daily access to his own orchestra—leaving him, as he put it, \"forced to become original.\"",
       "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Haydn"
     },
     {
       "date": "1779",
+      "at": {
+        "year": 1779
+      },
       "title": "A contract that opened Europe",
       "text": "Previously, every score Haydn wrote belonged solely to the Esterházy family. **Renegotiated terms** freed him to take outside commissions and sell directly to publishers at home and abroad, shifting his focus from court operas toward symphonies and chamber music. In 1781 he unveiled the **Op. 33 string quartets**, advertising them as written in \"a new and completely special way,\" followed by the **Paris symphonies** (1785–1786). Print turned a liveried palace servant into Europe's leading composer while he remained duty-bound in rural Hungary.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Haydn"
     },
     {
       "date": "1791–1795",
+      "period": {
+        "start": {
+          "year": 1791
+        },
+        "end": {
+          "year": 1795
+        }
+      },
       "title": "From court servant to London star",
       "text": "After Prince Nikolaus died in 1790 and his successor dismissed most of the orchestra, impresario **Johann Peter Salomon** brought Haydn to England—letting the 58-year-old composer see the sea for the first time. Over two visits, large public concerts made him financially secure and brought an honorary doctorate from **Oxford**. For those halls he wrote the twelve **London symphonies**, including the \"Surprise\" and \"Drumroll,\" leaving England after a successful 1795 benefit billed as \"Dr. Haydn's night\"—days Haydn considered the happiest of his life, according to his biographer.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Haydn"
     },
     {
       "date": "1798",
+      "at": {
+        "year": 1798
+      },
       "title": "Premiere of The Creation",
       "text": "Inspired by hearing Handel's oratorios in England, Haydn crafted a large-scale choral work from a libretto reworked by **Gottfried van Swieten** using Genesis, the Psalms, and Paradise Lost. Sponsored by Viennese noblemen, the **1798 private premiere** drew hundreds outside Schwarzenberg Palace, requiring about 30 special police to keep order. Famous for a sudden C-major chord on \"Licht\" (Light) emerging from the opening Chaos, the work sold out its 1799 public debut and received nearly forty more Viennese performances during Haydn's life.",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Creation_(Haydn)"

@@ -3,24 +3,42 @@
   "keyMoments": [
     {
       "date": "771",
+      "at": {
+        "year": 771
+      },
       "title": "The end of joint rule",
       "text": "When Pepin the Short died in 768, his sons inherited separate territories and held their coronations in different towns. Relations soured when **Carloman** withdrew from a campaign in Aquitaine and his older brother carried on alone. After Carloman's sudden death in 771, Charlemagne took control of his brother's lands and became **sole king of the Franks**. Carloman's widow fled with her children to the Lombard court.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charlemagne"
     },
     {
       "date": "773–774",
+      "period": {
+        "start": {
+          "year": 773
+        },
+        "end": {
+          "year": 774
+        }
+      },
       "title": "The Lombard crown changes hands",
       "text": "Pope Adrian I asked for help recovering towns taken by the Lombard king Desiderius. The Frankish army crossed the Alps and laid siege to **Pavia**, Desiderius's capital. When the city surrendered in 774, Charlemagne seized the royal treasury and made himself **king of the Lombards**. Desiderius was sent to a monastery.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charlemagne"
     },
     {
       "date": "785",
+      "at": {
+        "year": 785
+      },
       "title": "Widukind accepts baptism",
       "text": "Years of war in Saxony had brought raids, mass executions at **Verden** and the enslavement of captives. In 785 the Saxon leader **Widukind** agreed to end his resistance and convert to Christianity. His submission ended that phase of the war. At the baptism, the Frankish king himself stood as godfather to the man who had led the resistance.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charlemagne"
     },
     {
       "date": "25 December 800",
+      "at": {
+        "year": 800,
+        "month": 12
+      },
       "title": "An emperor in Rome",
       "text": "After enemies attacked **Pope Leo III**, the pope turned to the Frankish king for help. Charlemagne went to Rome, where Leo swore an oath denying the charges against him. At Christmas Mass in **St. Peter's Basilica**, Leo placed a crown on Charlemagne's head, bringing back an imperial title that had been absent in the West for more than three centuries.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charlemagne"

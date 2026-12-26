@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "622–625",
+      "period": {
+        "start": {
+          "year": 622
+        },
+        "end": {
+          "year": 625
+        }
+      },
       "title": "The flight from Mecca",
       "text": "Tipped off about an assassination plot in 622, Muhammad escaped to Yathrib—soon known as Medina—while Ali stayed behind as his decoy. After returning valuables entrusted to Muhammad, Ali followed on the **Hijra**, entered a **pact of brotherhood** with him, and married his daughter **Fatima** around 623–625. Those bonds placed Ali at the center of the young Muslim community as Muhammad's secretary, Quran scribe, and battlefield standard-bearer.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ali"
     },
     {
       "date": "632",
+      "at": {
+        "year": 632
+      },
       "title": "A contested succession",
       "text": "Returning from the Hajj pilgrimage in 632, Muhammad halted at **Ghadir Khumm** and declared that whoever held him as mawla held Ali as mawla—a word Shias read as designation to lead, while Sunni interpreters generally read it as friendship or support. Months later, while Ali and close kin prepared Muhammad's burial, companions met at **Saqifa** in his absence and appointed **Abu Bakr** as first caliph. Ali eventually accepted Abu Bakr's rule, then largely withdrew from public life for the next two decades.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ali"
     },
     {
       "date": "656",
+      "at": {
+        "year": 656
+      },
       "title": "Taking office amid revolt",
       "text": "After Egyptian dissidents assassinated the third caliph, **Uthman**, in 656, companions and residents of Medina urged Ali to take the caliphate. He dismissed nearly all of Uthman's governors and divided treasury funds equally, antagonizing powerful rivals who rallied around calls to avenge Uthman. When Muhammad's widow **Aisha** joined Talha and Zubayr to seize Basra, Ali raised troops in Iraq and defeated them at the **Battle of the Camel** in December, pardoning war prisoners before making Kufa his capital.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ali"
     },
     {
       "date": "657–661",
+      "period": {
+        "start": {
+          "year": 657
+        },
+        "end": {
+          "year": 661
+        }
+      },
       "title": "Arbitration, schism, and death",
       "text": "Refusing dismissal, Syria's governor **Mu'awiya** met Ali at the **Battle of Siffin** in 657, where fighting halted after Syrian troops raised Quran pages on their lances. Pressured by his own camp into inconclusive truce talks, Ali alienated hardliners who broke away as the **Kharijites**, whom he crushed at Nahrawan. In January 661, a Kharijite struck Ali with a poison-coated sword during morning prayer in Kufa; he died two days later, and Mu'awiya took power that year to found the Umayyad Caliphate.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ali"

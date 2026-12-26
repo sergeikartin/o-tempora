@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1556",
+      "at": {
+        "year": 1556
+      },
       "title": "The throne survives Panipat",
       "text": "Just months after Akbar succeeded his father Humayun, the general Hemu seized Delhi and proclaimed himself ruler. The young emperor's regent, **Bairam Khan**, rallied the Mughal army and met Hemu north of the city at the **Second Battle of Panipat**. The Mughal victory reversed the loss of Delhi and Agra, giving Akbar a base in northern India from which to expand.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Akbar"
     },
     {
       "date": "1562",
+      "at": {
+        "year": 1562
+      },
       "title": "A marriage brings Amer into the empire",
       "text": "Akbar married **Mariam-uz-Zamani**, the daughter of Raja Bharmal of Amer, forging an alliance with her Hindu Rajput family. Bharmal gained high rank at court, and his grandson **Man Singh** rose to command Mughal armies. Other Rajput houses also allied with Akbar, though some resisted. The bride herself became the mother of Prince Salim, who succeeded Akbar as Emperor Jahangir.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Akbar"
     },
     {
       "date": "1572–1573",
+      "period": {
+        "start": {
+          "year": 1572
+        },
+        "end": {
+          "year": 1573
+        }
+      },
       "title": "Gujarat gives the empire a coast",
       "text": "Akbar sent his forces into the independent **Sultanate of Gujarat**, a center of textile production and overseas trade. The campaign brought **Surat** under Mughal rule, connecting the empire's inland territories with a major port on the Arabian Sea. Surat also opened onto a religious route, as pilgrims from across the subcontinent embarked there for the Hajj.",
       "sourceUrl": "https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire"
     },
     {
       "date": "1575",
+      "at": {
+        "year": 1575
+      },
       "title": "A hall for religious debate",
       "text": "At his capital, **Fatehpur Sikri**, Akbar built a meeting hall called the **Ibadat Khana**, or House of Worship. He initially invited Muslim scholars and mystics to discuss questions of faith in his presence. Over time, the emperor widened the invitation across religious lines, bringing Hindu and Jain thinkers and even Jesuit missionaries into court debates.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Akbar"

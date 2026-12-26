@@ -3,24 +3,43 @@
   "keyMoments": [
     {
       "date": "1969",
+      "at": {
+        "year": 1969
+      },
       "title": "Congress breaks in two",
       "text": "Three years after becoming prime minister, Gandhi defied the senior party leaders who had helped bring her to office. She backed an independent candidate for India's presidency and moved to **nationalize fourteen major banks**. The leadership expelled her from Congress, but **most of its members of Parliament** sided with her. Her faction lost its majority and still managed to govern with support from other parties.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi"
     },
     {
       "date": "December 1971",
+      "at": {
+        "year": 1971,
+        "month": 12
+      },
       "title": "Bangladesh wins independence",
       "text": "As Pakistan's army cracked down on the independence movement in East Pakistan, Gandhi's government backed Bengali fighters. India **entered the war openly** in December, after Pakistan struck Indian air bases. Indian and Bengali forces advanced on Dhaka, where Pakistan's eastern command surrendered on 16 December. **Bangladesh emerged as an independent country**, ending Pakistan's rule over its eastern territory.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi"
     },
     {
       "date": "1975–1977",
+      "period": {
+        "start": {
+          "year": 1975
+        },
+        "end": {
+          "year": 1977
+        }
+      },
       "title": "Rule under the Emergency",
       "text": "The Allahabad High Court set aside Gandhi's 1971 election to Parliament after finding that she had misused government resources in her campaign. With protests mounting, the president declared a **state of emergency** at her government's urging. The authorities **censored the press** and detained political opponents as Gandhi governed by decree. When she called elections in 1977, voters threw out her government, and Raj Narain, the man who had challenged her in court, took her seat.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi"
     },
     {
       "date": "June 1984",
+      "at": {
+        "year": 1984,
+        "month": 6
+      },
       "title": "Operation Blue Star",
       "text": "Amid escalating violence in Punjab, Gandhi sent the Indian army into the **Golden Temple complex** in Amritsar, where the Sikh militant leader Jarnail Singh Bhindranwale and armed followers had taken up positions. Fighters and pilgrims were killed. The operation also badly damaged the **Akal Takht**, one of Sikhism's most important seats of religious authority. The assault provoked outrage among Sikhs in India and abroad.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi"

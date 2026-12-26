@@ -3,24 +3,56 @@
   "keyMoments": [
     {
       "date": "1788–1793",
+      "period": {
+        "start": {
+          "year": 1788
+        },
+        "end": {
+          "year": 1793
+        }
+      },
       "title": "A reluctant theologian's youth",
       "text": "At eighteen, Hegel entered the Tübinger Stift, a state-funded Protestant seminary attached to the University of Tübingen, where he became roommates with poet **Friedrich Hölderlin** and future philosopher **Friedrich Schelling**. Disliking orthodox theology and admiring ancient Greece, the three watched the **French Revolution** unfold with shared enthusiasm. Although the 1793 Reign of Terror dampened Hegel's hopes, he stayed loyal to the revolution's principles — while still imagining a future explaining other thinkers to the public, not building his own system.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
     },
     {
       "date": "1806–1807",
+      "period": {
+        "start": {
+          "year": 1806
+        },
+        "end": {
+          "year": 1807
+        }
+      },
       "title": "A breakthrough written beside battle",
       "text": "Running out of money at the University of Jena, Hegel rushed to finish the **Phenomenology of Spirit** as French troops closed in. The day before the 14 October 1806 **Battle of Jena**, he saw Napoleon ride out on reconnaissance and described the emperor to a friend as a **world-soul** on horseback. When the book appeared in 1807, it drew mostly negative reviews, and collapsing enrollment left Hegel broke — pushing him to edit a pro-French newspaper in Bamberg.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
     },
     {
       "date": "1812–1816",
+      "period": {
+        "start": {
+          "year": 1812
+        },
+        "end": {
+          "year": 1816
+        }
+      },
       "title": "A major treatise from Nuremberg",
       "text": "Still lacking a university chair after his newspaper stint, Hegel worked from 1808 to 1816 as headmaster of a Bavarian secondary school, teaching Greek, German, higher mathematics, and philosophy by dictating numbered paragraphs. Alongside those classes, he published the three-volume **Science of Logic** (1812–1816), often called his \"Greater Logic.\" By uniting **logic with metaphysics**, the treatise traced how pure categories like being and nothing pass into each other to produce **becoming**, laying the foundation of his mature system.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
     },
     {
       "date": "1818–1831",
+      "period": {
+        "start": {
+          "year": 1818
+        },
+        "end": {
+          "year": 1831
+        }
+      },
       "title": "Holding court in the Prussian capital",
       "text": "In 1818, Hegel accepted the chair of philosophy at the **University of Berlin**, filling a post vacant since **Johann Gottlieb Fichte** died four years earlier. There he published **Elements of the Philosophy of Right** and drew students from across Germany and beyond despite a notoriously poor delivery. Although reactionary Prussian officials placed him and his pupils under surveillance, he later served as university rector and received a royal decoration in 1831 — the year he died after returning during a cholera epidemic.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"

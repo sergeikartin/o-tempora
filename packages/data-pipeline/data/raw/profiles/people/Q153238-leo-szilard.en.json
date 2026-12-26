@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1933",
+      "at": {
+        "year": 1933
+      },
       "title": "An idea in London",
       "text": "Shortly after moving to England, Szilárd read a newspaper report dismissing the prospect of harnessing energy from atoms. He began to think about a **chain reaction** in which one atomic event could set off others, releasing energy as the process continued. Years before anyone demonstrated such a reaction, he sought **patent protection** for the idea.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Leo_Szilard"
     },
     {
       "date": "1939",
+      "at": {
+        "year": 1939
+      },
       "title": "A letter for Roosevelt",
       "text": "Working in the United States, Szilárd feared that uranium research in Germany could lead to an atomic bomb. He drafted a warning for **Franklin D. Roosevelt** and enlisted his old collaborator **Albert Einstein** to sign it. The letter helped persuade the president to bring scientists and government officials together to investigate uranium.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Leo_Szilard"
     },
     {
       "date": "1942",
+      "at": {
+        "year": 1942
+      },
       "title": "Proof beneath the stands",
       "text": "Under the stands of a University of Chicago athletic field, Szilárd watched an experiment that he and **Enrico Fermi** had spent years working toward. On December 2, the reactor known as **Chicago Pile-1** sustained a controlled nuclear chain reaction. The idea Szilárd had conceived in London was now something his colleagues could observe and measure.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Leo_Szilard"
     },
     {
       "date": "1945",
+      "at": {
+        "year": 1945
+      },
       "title": "A petition to the president",
       "text": "As the war with Japan continued, Szilárd asked other Manhattan Project scientists to sign a **petition to President Truman**. They urged him to make the **terms of surrender** public and give Japan an opportunity to accept them before using the atomic bomb. The physicist who had once pressed a president to take the prospect of a bomb seriously was now asking another to set limits on its use.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Leo_Szilard"

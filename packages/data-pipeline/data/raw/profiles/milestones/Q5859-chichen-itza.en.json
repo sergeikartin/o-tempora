@@ -3,24 +3,56 @@
   "keyMoments": [
     {
       "date": "c. 600–900 AD",
+      "period": {
+        "start": {
+          "year": 600,
+          "approximate": true
+        },
+        "end": {
+          "year": 900,
+          "approximate": true
+        }
+      },
       "title": "Rise as a northern Maya capital",
       "text": "Although later chronicles date the city's founding to AD 455, archaeological evidence shows it rose to regional prominence toward the end of the Early Classic period around AD 600. Around AD 800, a Maya group known as the **Itza** arrived and gradually established themselves, giving the site its name, meaning 'at the mouth of the well of the Itza.' As the major southern Maya centers fragmented, the city expanded and may have contributed to the collapse of nearby rivals **Yaxuna** and **Coba**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Chichen_Itza#Ascendancy"
     },
     {
       "date": "c. 900–1050 AD",
+      "period": {
+        "start": {
+          "year": 900,
+          "approximate": true
+        },
+        "end": {
+          "year": 1050,
+          "approximate": true
+        }
+      },
       "title": "Maritime trade and monumental peak",
       "text": "During the 10th and early 11th centuries, the city consolidated control over north and central Yucatán, linking its interior capital to a circum-peninsular sea network through the port of **Isla Cerritos**. Maritime trade brought distant goods unavailable locally, including obsidian from central Mexico and gold from southern Central America, while military tribute supplied high-value wealth. Across its densely built core of at least five square kilometers, over 80 paved causeways called **sacbeob** connected painted stone temples in red, green, blue, and purple.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Chichen_Itza#Economy"
     },
     {
       "date": "c. 1100 AD",
+      "at": {
+        "year": 1100,
+        "approximate": true
+      },
       "title": "Decline and shifting power",
       "text": "Colonial Maya sources such as the Book of Chilam Balam of Chumayel credit **Hunac Ceel**, ruler of **Mayapan**, with conquering the city in the 13th century after leaping into the Sacred Cenote and prophesying his own rise. Modern archaeological data instead indicates that the city declined as an active regional center by AD 1100, before Mayapan reached its height. Even after elite activity ceased, a local population remained nearby, and the **Sacred Cenote** continued to draw pilgrims until the Spanish arrived.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Chichen_Itza#Decline"
     },
     {
       "date": "1532–1534",
+      "period": {
+        "start": {
+          "year": 1532
+        },
+        "end": {
+          "year": 1534
+        }
+      },
       "title": "Failed Spanish siege",
       "text": "Aiming to establish a colonial capital in the Yucatán interior, **Francisco de Montejo the Younger** marched into the city in late 1532, renamed it Ciudad Real, and began dividing surrounding lands among his soldiers. Initially unopposed, the Spaniards soon faced mounting Maya hostility that cut off their coastal supply lines and forced them to barricade themselves inside the ancient ruins. After an all-out assault cost **150 troops**, Montejo abandoned the city under cover of darkness in 1534, and all Spaniards were driven from the peninsula the next year.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Chichen_Itza#Spanish_conquest"

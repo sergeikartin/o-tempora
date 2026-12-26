@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1759",
+      "at": {
+        "year": 1759
+      },
       "title": "Learning to judge ourselves",
       "text": "While teaching moral philosophy at Glasgow, Smith turned his lectures into **The Theory of Moral Sentiments**. He argued that people learn to assess their conduct by imagining how it looks to someone who has no stake in the matter. He called this figure the **impartial spectator**, a way of explaining how you can feel ashamed of something you did even when nobody saw you do it.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Smith"
     },
     {
       "date": "1764–1766",
+      "period": {
+        "start": {
+          "year": 1764
+        },
+        "end": {
+          "year": 1766
+        }
+      },
       "title": "From lecture hall to Grand Tour",
       "text": "Smith gave up his university chair to tutor Henry Scott, the young **Duke of Buccleuch**, on a tour of Europe. In Paris he met **François Quesnay** and other thinkers who challenged the trade restrictions common at the time. The job reshaped his life back in Scotland, too. The Duke's pension gave Smith the freedom to devote years to writing The Wealth of Nations.",
       "sourceUrl": "https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/"
     },
     {
       "date": "1776",
+      "at": {
+        "year": 1776
+      },
       "title": "Rethinking national wealth",
       "text": "In **The Wealth of Nations**, Smith measured a country's prosperity by what its labour supplied to its people. That approach challenged a system that treated the accumulation of gold and silver as an economic goal and shielded favoured merchants from foreign competition. He also warned readers to scrutinise **laws proposed by merchants**, whose profits could rise at the public's expense.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Smith"
     },
     {
       "date": "1778",
+      "at": {
+        "year": 1778
+      },
       "title": "Taking a job at customs",
       "text": "Two years after publishing his case for freer trade, Smith became a **commissioner of customs** in Scotland, helping administer the duties already in force. The job brought him to **Panmure House** in Edinburgh, where he lived with his mother and cousin. There he hosted members of the city's intellectual circle and kept revising both of his major books alongside his government work.",
       "sourceUrl": "https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/"

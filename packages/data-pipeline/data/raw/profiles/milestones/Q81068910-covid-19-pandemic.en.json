@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "31 December 2019",
+      "at": {
+        "year": 2019,
+        "month": 12
+      },
       "title": "An alert from Wuhan",
       "text": "On the last day of the year, the World Health Organization's China office picked up a notice from the city's health commission about a **cluster of unexplained pneumonia**. Health authorities elsewhere began asking for details, and within days the WHO had shared an alert with its member countries. On 9 January, the WHO reported that **Chinese authorities had identified a new coronavirus** as the cause.",
       "sourceUrl": "https://www.who.int/news/item/29-06-2020-covidtimeline"
     },
     {
       "date": "11 March 2020",
+      "at": {
+        "year": 2020,
+        "month": 3
+      },
       "title": "The outbreak goes global",
       "text": "The World Health Organization had already declared an **international health emergency** in January. With many countries now facing large clusters or sustained local transmission, it described COVID-19 as a **pandemic**. The WHO urged governments to test for infection, isolate patients and trace their contacts, warning that the outbreak demanded action across society as well as in hospitals.",
       "sourceUrl": "https://www.who.int/news/item/29-06-2020-covidtimeline"
     },
     {
       "date": "24 February 2021",
+      "at": {
+        "year": 2021,
+        "month": 2
+      },
       "title": "A vaccine shipment to Ghana",
       "text": "A flight landed in Accra carrying **600,000 doses** of the Oxford–AstraZeneca vaccine made in India. It was the first international delivery by **COVAX**, an initiative to help countries obtain doses regardless of their ability to pay. The flight from Mumbai had stopped in Dubai to pick up another essential part of a mass vaccination campaign: a shipment of syringes.",
       "sourceUrl": "https://www.who.int/news/item/24-02-2021-covid-19-vaccine-doses-shipped-by-the-covax-facility-head-to-ghana-marking-beginning-of-global-rollout"
     },
     {
       "date": "5 May 2023",
+      "at": {
+        "year": 2023,
+        "month": 5
+      },
       "title": "The emergency designation ends",
       "text": "After more than three years, the World Health Organization lifted its **international health emergency** designation for COVID-19. Its advisers cited falling deaths and hospital admissions alongside widespread immunity. They called for a shift to **long-term management**, including folding COVID-19 monitoring into routine health programs. The virus continued to circulate after the designation ended.",
       "sourceUrl": "https://www.who.int/news/item/05-05-2023-statement-on-the-fifteenth-meeting-of-the-international-health-regulations-(2005)-emergency-committee-regarding-the-coronavirus-disease-(covid-19)-pandemic"

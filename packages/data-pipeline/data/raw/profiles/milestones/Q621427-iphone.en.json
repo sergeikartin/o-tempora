@@ -3,24 +3,39 @@
   "keyMoments": [
     {
       "date": "2005",
+      "at": {
+        "year": 2005
+      },
       "title": "Secret Project Purple 2 begins",
       "text": "After envisioning a finger-driven touchscreen device without a stylus as early as 2000, Steve Jobs steered a group of Apple engineers in 2005 to turn the prototype into a mobile phone. Burned by the clumsy Motorola ROKR E1 collaboration, Apple broke carrier precedent by securing full in-house control over hardware and software from partner **Cingular Wireless**, later part of AT&T. Over a thirty-month span, the secretive collaboration spent an estimated **$150 million** building a handset unlike anything on the market.",
       "sourceUrl": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
     },
     {
       "date": "January 9, 2007",
+      "at": {
+        "year": 2007,
+        "month": 1
+      },
       "title": "Macworld unveiling in San Francisco",
       "text": "Stepping onstage before an expo crowd, Steve Jobs introduced an 11.6-millimeter-thick handset combining a mobile phone, an iPod, and internet access behind touchscreen controls instead of traditional buttons. Saying he had waited two and a half years for the moment, Jobs declared the software five years ahead of rivals he dismissed as \"baby software\" and said Apple had filed more than 200 patents. Investors reacted immediately: Apple shares jumped **more than 5 percent**, while BlackBerry maker **Research In Motion** fell just over 5 percent.",
       "sourceUrl": "https://www.theguardian.com/technology/2007/jan/09/news.newmedia"
     },
     {
       "date": "June 29, 2007",
+      "at": {
+        "year": 2007,
+        "month": 6
+      },
       "title": "Opening day across America",
       "text": "Days before the June 29 debut, thousands of buyers waited outside Apple and AT&T stores, where the 4 GB model sold for $499 and the 8 GB version for $599 on a two-year contract. Many outlets reported stock shortages within an hour, and **270,000 units** sold during the first 30 hours. Seventy-four days after release, Apple hit its **one millionth** handset sold, before the phone had even launched in Europe.",
       "sourceUrl": "https://www.engadget.com/2007-07-25-apple-sold-270-000-iphones-in-the-first-30-hours.html"
     },
     {
       "date": "July 11, 2008",
+      "at": {
+        "year": 2008,
+        "month": 7
+      },
       "title": "Platform opens as first model ends",
       "text": "After the 2007 announcement, market firm ABI Research argued the device was not a true smartphone at all, only a high-end feature phone, because users could not install outside software—a gap Apple moved to close with a **developer toolkit** in March 2008. Four months later, iPhone OS 2.0 launched as a free upgrade alongside the successor iPhone 3G, introducing the **App Store** and turning the handset into a third-party software platform. That same day, Apple discontinued the original model after **6,124,000 units** sold.",
       "sourceUrl": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"

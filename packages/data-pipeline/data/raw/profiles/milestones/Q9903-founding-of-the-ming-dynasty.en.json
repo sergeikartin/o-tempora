@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1351–1356",
+      "period": {
+        "start": {
+          "year": 1351
+        },
+        "end": {
+          "year": 1356
+        }
+      },
       "title": "From peasant uprising to Nanjing",
       "text": "When Yellow River flooding and heavy taxation pushed peasants into open revolt in 1351, the **Red Turbans**—affiliated with the Buddhist White Lotus secret society—became a major anti-Yuan force. **Zhu Yuanzhang** joined their ranks in 1352 and quickly built a reputation as a capable commander after marrying the foster daughter of a rebel leader. In 1356 his forces captured **Nanjing**, turning the strategically placed Yangtze city into the political and military base from which he would later launch his bid for the throne.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ming_dynasty"
     },
     {
       "date": "1363",
+      "at": {
+        "year": 1363
+      },
       "title": "Decisive clash on Lake Poyang",
       "text": "With Yuan authority collapsing, rebel leaders turned on one another for control of China. On **Lake Poyang**, Zhu Yuanzhang's outnumbered fleet confronted the massive tower ships of his archrival **Chen Youliang**, leader of the Han faction. When shifting winds favored his side, Zhu unleashed **fire ships** and gunpowder weapons that destroyed much of the opposing fleet; Chen was killed by an arrow during a breakout attempt on 4 October, leaving Zhu in uncontested control of the fertile Yangtze valley.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Lake_Poyang"
     },
     {
       "date": "1368",
+      "at": {
+        "year": 1368
+      },
       "title": "Proclamation of the Great Ming",
       "text": "After eliminating his remaining southern rival, Zhu Yuanzhang proclaimed himself the **Hongwu Emperor** on 23 January 1368 and renamed his state the **Great Ming**. While his southern armies swept through Fujian, Guangdong, and Guangxi, a northern expedition of 250,000 troops under generals **Xu Da** and Chang Yuchun marched on the Yuan capital of Dadu. The city fell in early September, forcing the last Yuan emperor, Toghon Temür, to flee north to Shangdu; the victors renamed the captured capital Beiping, meaning 'Pacified North'.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hongwu_Emperor"
     },
     {
       "date": "1380",
+      "at": {
+        "year": 1380
+      },
       "title": "Consolidating power in the throne",
       "text": "To secure the new dynasty against court intrigue, the Hongwu Emperor executed Chancellor **Hu Weiyong** in 1380 on suspicion of plotting a coup. He then abolished the **Chancellery** altogether, assuming direct executive control as both head of state and chief minister—a precedent followed for most of the Ming era. Deeply wary of officials and subjects alike, he also created the **Embroidered Uniform Guard**, a palace secret police whose purges eventually claimed tens of thousands of lives.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ming_dynasty"

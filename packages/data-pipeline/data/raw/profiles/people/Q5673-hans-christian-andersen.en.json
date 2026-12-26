@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1819–1822",
+      "period": {
+        "start": {
+          "year": 1819
+        },
+        "end": {
+          "year": 1822
+        }
+      },
       "title": "From the stage to school",
       "text": "At fourteen, the son of a shoemaker and a washerwoman left Odense for Copenhagen, hoping to make a living as a performer. He tried his luck at the **Royal Danish Theatre**, but his singing voice changed and he turned his attention to writing. Theater director **Jonas Collin** persuaded King Frederick VI to help pay for his schooling. By the time he went to grammar school in Slagelse, he had already published a ghost story.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
     },
     {
       "date": "1835",
+      "at": {
+        "year": 1835
+      },
       "title": "Four stories in a booklet",
       "text": "A Copenhagen publisher issued the first installment of **Fairy Tales Told for Children** as a slim booklet. Three of the four tales drew on stories Andersen had heard as a child, including **The Princess and the Pea**. The fourth, Little Ida’s Flowers, was a story of his own about flowers that come alive at night. Some Danish critics objected to the informal style, the very quality that made the stories sound as if someone were telling them in the room.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
     },
     {
       "date": "1846",
+      "at": {
+        "year": 1846
+      },
       "title": "A new audience in Britain",
       "text": "A year before Andersen first visited England, readers there could buy his fairy tales in **English translation**. One of the early translators, **Mary Howitt**, called her collection Wonderful Stories for Children. More editions followed as the tales found an audience. Some translators worked from versions already published in German, so a story could pass through two languages before it reached an English child.",
       "sourceUrl": "https://museumodense.dk/udgivelser/hans-christian-andersen-an-infectious-genius/"
     },
     {
       "date": "1867",
+      "at": {
+        "year": 1867
+      },
       "title": "Odense welcomes him home",
       "text": "On 6 December, Andersen returned to the town hall he had visited as a child to receive the title of **honorary citizen**. In his speech, he compared himself to Aladdin, looking out from his palace at the streets where he had once walked as a poor boy. That evening the town’s artisans came to the square in a **torchlight procession**, and he listened to them sing from an open window.",
       "sourceUrl": "https://museumodense.dk/udgivelser/aeresborger/"

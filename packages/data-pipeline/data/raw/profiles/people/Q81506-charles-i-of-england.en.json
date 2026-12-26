@@ -3,24 +3,43 @@
   "keyMoments": [
     {
       "date": "1629",
+      "at": {
+        "year": 1629
+      },
       "title": "Parliament dissolved for eleven years",
       "text": "When disputes over customs duties and religion peaked, members of the Commons held Speaker **Sir John Finch** down in his chair on 2 March to pass protest resolutions before an adjournment took effect. Charles shut down the legislature and jailed nine protest leaders, inaugurating the **Personal Rule** that lasted until 1640. Cut off from parliamentary subsidies, the crown revived long-dormant knighthood fines and expanded **ship money**—once a coastal wartime tax—across inland England in peacetime.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles_I_of_England"
     },
     {
       "date": "1637–1640",
+      "period": {
+        "start": {
+          "year": 1637
+        },
+        "end": {
+          "year": 1640
+        }
+      },
       "title": "A prayer book sparks war in Scotland",
       "text": "Without consulting Edinburgh’s assembly or Parliament, Charles ordered an English-style liturgy read in his northern kingdom in 1637, igniting riots and uniting Scots behind the **National Covenant**. When Scotland abolished bishops, the ensuing **Bishops’ Wars** ended with Covenanter veterans defeating English troops at Newburn and occupying Newcastle. Under the Treaty of Ripon, Charles agreed to pay the occupying Scots £850 a day, forcing him to summon the hostile **Long Parliament**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles_I_of_England"
     },
     {
       "date": "January 1642",
+      "at": {
+        "year": 1642,
+        "month": 1
+      },
       "title": "Armed raid on the Commons",
       "text": "Accusing five opposition lawmakers of high treason, Charles marched into England’s lower chamber with soldiers on 4 January to seize them himself—an unprecedented breach by a reigning monarch. Forewarned, the **Five Members** escaped by boat, and Speaker **William Lenthall** famously knelt to tell the king he could speak only as the House directed him. Charles left muttering that “all my birds have flown” and fled London days later, shattering his support as England slid toward **civil war**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles_I_of_England"
     },
     {
       "date": "January 1649",
+      "at": {
+        "year": 1649,
+        "month": 1
+      },
       "title": "Tried and beheaded at Whitehall",
       "text": "After Royalist armies fell and troops purged moderate lawmakers, the **Rump Parliament** created a special court in Westminster Hall to charge Charles with high treason. Refusing to plead, he denied any earthly tribunal could judge a God-appointed king, while commissioners ruled the crown an office bound by law. Condemned as a “tyrant, traitor, murderer, and public enemy,” he mounted a scaffold outside the **Banqueting House** on 30 January and died in one blow, ushering in the **Commonwealth** republic.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles_I_of_England"

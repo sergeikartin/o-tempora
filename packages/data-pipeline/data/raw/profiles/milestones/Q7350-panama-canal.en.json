@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1881–1889",
+      "period": {
+        "start": {
+          "year": 1881
+        },
+        "end": {
+          "year": 1889
+        }
+      },
       "title": "Collapse of the French venture",
       "text": "Fresh from completing the Suez Canal, entrepreneur **Ferdinand de Lesseps** dismissed engineering proposals for a lock-and-lake route and committed his company to a **channel cut at sea level** across Panama. Digging began in January 1881 with a workforce that reached about 40,000, roughly nine-tenths Afro-Caribbean laborers from the West Indies. Torrential Chagres River floods, landslides at Culebra, and yellow fever and malaria—whose mosquito transmission was then unknown—devastated the camps. By May 1889 the venture went bankrupt, leaving an estimated **22,000 workers dead** and 800,000 investors’ savings lost.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Panama_Canal"
     },
     {
       "date": "1903",
+      "at": {
+        "year": 1903
+      },
       "title": "Washington backs a breakaway republic",
       "text": "After Colombia’s congress rejected a proposed canal treaty, deeming its financial terms unacceptable, President **Theodore Roosevelt** threw U.S. backing behind Panamanian separatists. American warships deployed to Panama City and Colón, and Panama declared independence on 3 November 1903. The new republic promptly named **Philippe Bunau-Varilla**, a French engineer from the failed earlier attempt, as its envoy. The resulting **Hay–Bunau-Varilla Treaty** granted Washington a 10-mile-wide Canal Zone for $10 million upfront plus $250,000 annually—guaranteeing Panama’s independence while sowing a lasting irritant in bilateral relations.",
       "sourceUrl": "https://history.state.gov/milestones/1899-1913/panama-canal"
     },
     {
       "date": "1914",
+      "at": {
+        "year": 1914
+      },
       "title": "Ships finally cross the isthmus",
       "text": "Appointed chief engineer in 1907, Army officer **George Washington Goethals** drove the lock-and-lake project to completion two years ahead of its 1916 target, at a U.S. cost of almost $500 million. In October 1913, President Woodrow Wilson telegraphed from the White House to detonate the Gamboa Dike and flood the Culebra Cut. On 15 August 1914, the cargo ship **SS Ancon** made the formal opening transit—built at the cost of roughly **5,600 workers’ lives** during the American phase, mostly West Indian laborers. Even with a nearly seven-month landslide closure in 1915–1916, Chilean ports suffered a severe drop in traffic.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Panama_Canal"
     },
     {
       "date": "1977",
+      "at": {
+        "year": 1977
+      },
       "title": "Washington agrees to step aside",
       "text": "After decades of tension—including 1964 riots over flying Panama’s flag in the Canal Zone that briefly severed diplomatic ties—President **Jimmy Carter** and Panamanian leader **Omar Torrijos** signed two treaties on 7 September 1977. One guaranteed permanent neutrality and Washington’s right to defend it; the other ended the Canal Zone in 1979 and scheduled full transfer for **31 December 1999**. Facing fierce Senate opposition, both agreements cleared the two-thirds threshold by a vote of 68 to 32 in 1978. Despite later upheaval, including the 1989 U.S. invasion, Panama took control as scheduled.",
       "sourceUrl": "https://history.state.gov/milestones/1977-1980/panama-canal"

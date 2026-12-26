@@ -3,24 +3,45 @@
   "keyMoments": [
     {
       "date": "c. 3000 BC",
+      "at": {
+        "year": -2999,
+        "approximate": true
+      },
       "title": "The first earthwork cemetery",
       "text": "Around 3000 BC, builders dug a circular ditch and piled up chalk banks enclosing an area roughly 100 meters wide, with two entrances. Just inside the bank, they created a ring of 56 pits known as the **Aubrey Holes**, which later archaeologists debated as sockets for either timber posts or early stones. People buried cremated human remains inside and around these pits and in the ditch. With perhaps **150 individuals** originally interred there, the site became the largest late Neolithic cemetery in the British Isles.",
       "sourceUrl": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/"
     },
     {
       "date": "c. 2500 BC",
+      "at": {
+        "year": -2499,
+        "approximate": true
+      },
       "title": "Raising the sarsen circle",
       "text": "Workers hauled 30 massive sandstone blocks called **sarsens** roughly 15 miles from West Woods in Wiltshire to erect the famous outer circle and five central **trilithons**—pairs of uprights capped by a single lintel. Rather than simply stacking the rocks, builders shaped them using **woodworking-style joints**, carving mortise-and-tenon fittings and curved tongue-and-groove lintels to lock the ring together. Some uprights weigh around 25 tons, and the tallest trilithon rose more than 24 feet high. Their inward-facing surfaces were smoothed more finely than their backs, showing careful attention to how the circle looked from within.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge"
     },
     {
       "date": "c. 2500–2200 BC",
+      "period": {
+        "start": {
+          "year": -2499,
+          "approximate": true
+        },
+        "end": {
+          "year": -2199,
+          "approximate": true
+        }
+      },
       "title": "Bluestones from distant Wales",
       "text": "Alongside the local sarsens, builders incorporated smaller **bluestones**—including igneous dolerite—brought roughly 150 miles from the **Preseli Hills** in southwestern Wales. Over the following centuries, these stones were rearranged multiple times into a double arc, then a circle and oval, and finally a horseshoe mirroring the central trilithons. Archaeological evidence of ancient quarrying at **Craig Rhos-y-felin** confirmed the rocks were moved by human effort rather than glaciers. Whether hauled to unite distant communities or to relocate a venerated Welsh circle, their journey remains one of Neolithic Britain's most ambitious feats.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge"
     },
     {
       "date": "1918",
+      "at": {
+        "year": -1917
+      },
       "title": "A private auction saves a landmark",
       "text": "After centuries in private hands, Stonehenge went up for auction in 1915, and local barrister **Cecil Chubb** bought it on a whim for £6,600 because he thought a local resident should own it. Three years later, he gifted the monument and 30 acres of surrounding downland to the **British nation**. Chubb attached practical conditions: admission fees would go to the Red Cross, serving soldiers would pay a reduced rate, and local villagers would enter free. Beginning in 1927, public fundraising and the **National Trust** gradually bought back surrounding farmland, eventually clearing away a First World War airfield from the skyline.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge"

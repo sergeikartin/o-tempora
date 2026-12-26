@@ -15,6 +15,14 @@
     },
     {
       "date": "214–212 BC",
+      "period": {
+        "start": {
+          "year": -213
+        },
+        "end": {
+          "year": -211
+        }
+      },
       "title": "Rome besieges Syracuse",
       "text": "During the **Second Punic War**, Syracuse shifted its allegiance from Rome to Carthage, and the Roman commander Marcus Claudius Marcellus moved to take the city. Ancient historians credit defenses devised by Archimedes with helping the city hold out. When **Syracuse fell in 212 BC**, a Roman soldier killed him, despite orders that he be spared according to ancient accounts.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Archimedes"

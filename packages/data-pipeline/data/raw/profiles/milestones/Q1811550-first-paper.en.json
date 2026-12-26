@@ -3,12 +3,23 @@
   "keyMoments": [
     {
       "date": "179–141 BC",
+      "period": {
+        "start": {
+          "year": -178
+        },
+        "end": {
+          "year": -140
+        }
+      },
       "title": "A buried map in Gansu",
       "text": "Early **Western Han** papermakers already worked with matted plant fibers before paper became a common writing medium. At **Fangmatan** in China’s Gansu province, an occupant of Tomb 5 was buried with what was likely a paper map depicting mountains, waterways, and roads laid on his chest. Water damage destroyed nearly all of it, yet archaeologists excavating the site in 1986 recovered a single **5.6 by 2.6 cm fragment**—the oldest surviving piece of paper yet found.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fangmatan"
     },
     {
       "date": "AD 105",
+      "at": {
+        "year": 105
+      },
       "title": "Cai Lun’s imperial recipe",
       "text": "Heavy bamboo slips and costly silk limited how easily Han officials could keep records. In **AD 105**, the palace eunuch **Cai Lun**—head of the imperial workshop—submitted a cheaper, refined pulp process to Emperor He using **tree bark**, hemp waste, old rags, and fishing nets. Workers boiled and beat the fibers, mixed them with water, and drained sheets on wooden sieves to dry. The resulting product spread so widely across China that it became known as the \"paper of Lord Cai.\"",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cai_Lun"
@@ -21,6 +32,9 @@
     },
     {
       "date": "1282",
+      "at": {
+        "year": 1282
+      },
       "title": "Water power in Aragon",
       "text": "From Islamic Iberia—where papermaking was well established at Xàtiva by **1150**—the craft crossed into Christian Europe. In 1282, King **Peter III of Aragon** decreed the earliest clearly documented **water-powered paper mill** in Europe, exempting local Muslim papermakers from working there and protecting their right to keep beating pulp by hand—a concession reflecting apparent local resentment. As papermaking centers multiplied across Italy from the late 13th century, paper fell to one-sixth the price of parchment and continued dropping, preparing Europe for print.",
       "sourceUrl": "https://en.wikipedia.org/wiki/History_of_paper"

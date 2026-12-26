@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "1187–1205",
+      "period": {
+        "start": {
+          "year": 1187
+        },
+        "end": {
+          "year": 1205
+        }
+      },
       "title": "Unifying the steppe tribes",
       "text": "After being defeated by his former friend Jamukha in 1187, Temüjin rebuilt his following with support from the **Jin dynasty** and his father's ally Toghrul. Over the next decade, he eradicated the Tatars in 1202, defeated Toghrul after their alliance ruptured in 1203, and subjugated the Naimans. By 1205, Jamukha had been executed and Temüjin stood as the undisputed ruler of the Mongolian steppe.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Background"
     },
     {
       "date": "1206",
+      "at": {
+        "year": 1206
+      },
       "title": "The kurultai proclaims Genghis Khan",
       "text": "At a great **kurultai** assembly in 1206, the shaman Teb Tenggeri proclaimed Temüjin ruler of the **Great Mongol Nation**, awarding him the title Genghis Khan. To prevent old clan feuds from tearing the state apart, he reorganized the population into ninety-five units of a thousand men called minqad, subdivided into hundreds and tens. Loyalty replaced lineage, allowing commanders of low birth to outrank the khan's own relatives.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Early_organization"
     },
     {
       "date": "1206–1227",
+      "period": {
+        "start": {
+          "year": 1206
+        },
+        "end": {
+          "year": 1227
+        }
+      },
       "title": "Institutions of a new empire",
       "text": "Genghis Khan backed his military reforms with a legal code known as the **Yassa**, which outlawed the selling of women, theft, fighting among Mongols, and hunting during the breeding season. He appointed his stepbrother Shikhikhutug as supreme judge and ordered the captured Uyghur scribe **Tata-tonga** to adapt the Uyghur alphabet into the Mongolian script. He also decreed **religious freedom**, exempting both the poor and the clergy from taxation.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Early_organization"
     },
     {
       "date": "1227–1294",
+      "period": {
+        "start": {
+          "year": 1227
+        },
+        "end": {
+          "year": 1294
+        }
+      },
       "title": "Expansion and division into four khanates",
       "text": "By the time Genghis Khan died in 1227, the empire stretched from the Pacific Ocean to the Caspian Sea, twice the size of the Roman Empire. His successors conquered China, Eastern Europe, and Persia, but wars over succession tore the unified state apart. By **Kublai Khan**'s death in 1294, it had fractured into four autonomous realms: the **Yuan dynasty**, the Golden Horde, the Chagatai Khanate, and the **Ilkhanate**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_Empire#Division_of_the_empire"

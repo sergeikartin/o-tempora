@@ -3,24 +3,39 @@
   "keyMoments": [
     {
       "date": "November 1799",
+      "at": {
+        "year": 1799,
+        "month": 11
+      },
       "title": "A general takes power",
       "text": "The government that ran France, the Directory, was deeply unpopular when Napoleon returned from his expedition to Egypt. He joined politicians who wanted to replace it, and soldiers cleared resisting legislators from their meeting hall during the **coup of 18 Brumaire**. The new constitution gave France three consuls, but the office of **First Consul** put real power in Napoleon’s hands.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Napoleon"
     },
     {
       "date": "March 1804",
+      "at": {
+        "year": 1804,
+        "month": 3
+      },
       "title": "One civil code for France",
       "text": "The laws governing an inheritance could once depend on where in France a family lived. A commission of jurists drafted national rules under Napoleon, who took part in the debates that shaped the **Civil Code of 1804**. It secured property rights and gave legitimate children equal rights to inherit, while tightening restrictions on divorce and placing **married women under their husbands’ authority**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Napoleon"
     },
     {
       "date": "1812",
+      "at": {
+        "year": 1812
+      },
       "title": "The retreat from Moscow",
       "text": "Napoleon marched a multinational army into Russia and occupied **Moscow** after the bloody Battle of Borodino. Much of the city burned, and Tsar Alexander I refused to negotiate. After weeks of waiting, Napoleon withdrew, losing men to combat, hunger, disease and cold. The **destruction of much of his army** gave his opponents a chance to unite against him.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Napoleon"
     },
     {
       "date": "June 1815",
+      "at": {
+        "year": 1815,
+        "month": 6
+      },
       "title": "The last defeat",
       "text": "After escaping exile on Elba and retaking power in Paris, Napoleon marched into what is now Belgium to face a new coalition. At **Waterloo**, the Duke of Wellington’s army held its ground until Prussian forces under Gebhard von Blücher arrived in strength. Four days later Napoleon abdicated, and the British sent him to **Saint Helena**, deep in the South Atlantic, where he spent the rest of his life.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Napoleon"

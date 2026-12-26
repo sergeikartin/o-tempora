@@ -3,24 +3,42 @@
   "keyMoments": [
     {
       "date": "May 1498",
+      "at": {
+        "year": 1498,
+        "month": 5
+      },
       "title": "Landfall on the Malabar Coast",
       "text": "After rounding the Cape of Good Hope, the expedition hired a pilot at **Malindi** who knew the monsoon winds. He guided the fleet across the Indian Ocean to **Calicut**, where da Gama sought trading terms from the ruler, known as the Zamorin. The meeting yielded no agreement, and the ruler’s officials wondered why the gifts from Portugal’s king included barrels of oil and a cask of honey but no gold or silver.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
     },
     {
       "date": "1498–1499",
+      "period": {
+        "start": {
+          "year": 1498
+        },
+        "end": {
+          "year": 1499
+        }
+      },
       "title": "A costly return",
       "text": "The fleet had crossed from Malindi to India in 23 days, but the voyage back across the Indian Ocean took more than three months. **Scurvy** ravaged the crews, and by the time the ships reached Malindi again, too few sailors remained fit to man all three vessels. Da Gama ordered the **São Rafael** sunk and divided its crew between the two ships that would make it home.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
     },
     {
       "date": "1502",
+      "at": {
+        "year": 1502
+      },
       "title": "Warships off Calicut",
       "text": "Da Gama sailed back with an armed fleet after a riot destroyed the Portuguese trading post that Pedro Álvares Cabral had established in Calicut. He ordered the killing of **Muslim pilgrims** aboard a ship his fleet intercepted, then **bombarded Calicut** after talks failed. He did not force the Zamorin to submit and loaded spices at Cochin and Cannanore, where earlier expeditions had made alliances.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
     },
     {
       "date": "1524",
+      "at": {
+        "year": 1524
+      },
       "title": "A brief term as viceroy",
       "text": "After two decades away from India, da Gama returned with orders from **John III** to replace the governor, Duarte de Menezes, whose administration had drawn complaints. He took the title of **viceroy** and began replacing officials with his own appointees. The command lasted only about three months after his arrival: he fell ill and died in Cochin on Christmas Eve.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vasco_da_Gama"

@@ -86,10 +86,12 @@ const PROFILE: Profile = {
   keyMoments: [
     {
       date: 'c. 1494–1498',
+      period: {
+        start: { year: 1494, approximate: true },
+        end: { year: 1498, approximate: true },
+      },
       title: 'The Last Supper',
       text: 'Painted in **Milan**.',
-      startYear: 1494,
-      endYear: 1498,
     },
   ],
   interestingFacts: [{ text: 'Wrote in mirror script.', isLegend: true }],
@@ -609,4 +611,57 @@ test('direct timeline hover avoids selection halo while card hover and click app
     fireEvent.scroll(eventsLane);
     expect(eventsLane.dataset.hasMoreBelow).toBe('false');
   }
+});
+
+test('renders approximate-date dots on approximate Key Moment marks (points and spans) and omits them on exact marks', () => {
+  const approxProfile: Profile = {
+    ...PROFILE,
+    keyMoments: [
+      {
+        date: 'c. 1470',
+        at: { year: 1470, approximate: true },
+        title: 'Approximate point',
+        text: 'Approximate point moment.',
+      },
+      {
+        date: '1480',
+        at: { year: 1480 },
+        title: 'Exact point',
+        text: 'Exact point moment.',
+      },
+      {
+        date: 'c. 1494–1498',
+        period: {
+          start: { year: 1494, approximate: true },
+          end: { year: 1498, approximate: true },
+        },
+        title: 'Approximate span',
+        text: 'Approximate span moment.',
+      },
+    ],
+  };
+
+  render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={approxProfile}
+      dataset={DATASET}
+    />,
+  );
+
+  // Approximate point has dot + halo + 6 symmetric approximate-tail circles (8 total)
+  const approxPointBtn = screen.getByRole('button', {
+    name: /Approximate point/i,
+  });
+  expect(approxPointBtn.querySelectorAll('circle')).toHaveLength(8);
+
+  // Exact point has only dot + halo (2 total)
+  const exactPointBtn = screen.getByRole('button', { name: /Exact point/i });
+  expect(exactPointBtn.querySelectorAll('circle')).toHaveLength(2);
+
+  // Approximate span has 3 circles on each end (6 total)
+  const approxSpanBtn = screen.getByRole('button', {
+    name: /Approximate span/i,
+  });
+  expect(approxSpanBtn.querySelectorAll('circle')).toHaveLength(6);
 });

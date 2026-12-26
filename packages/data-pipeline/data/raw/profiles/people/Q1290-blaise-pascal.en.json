@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1642",
+      "at": {
+        "year": 1642
+      },
       "title": "A calculator for the tax office",
       "text": "In Rouen, Pascal set out to spare his father Étienne some of the arithmetic that came with collecting taxes. He began developing the **Pascaline**, a machine that added and subtracted with numbered wheels and **carried digits automatically**. Some models had wheels with different numbers of teeth to match the units used in French accounts, where twenty sols made a livre and twelve deniers made a sol.",
       "sourceUrl": "https://www.arts-et-metiers.net/musee/machine-arithmetique-de-pascal-6-chiffres-sans-sous-ni-deniers"
     },
     {
       "date": "1648",
+      "at": {
+        "year": 1648
+      },
       "title": "A barometer goes up a mountain",
       "text": "To test whether **air pressure falls with altitude**, Pascal asked his brother-in-law Florin Périer to take a mercury tube up the **Puy de Dôme**. The column of mercury dropped near the summit and rose as Périer came back down. A friar watched a matching instrument below, where the mercury stayed at the same height throughout the day.",
       "sourceUrl": "https://plato.stanford.edu/entries/pascal/"
     },
     {
       "date": "1654",
+      "at": {
+        "year": 1654
+      },
       "title": "The odds of an unfinished game",
       "text": "If two gamblers stop playing before either has won, how should they split the pot? In letters to **Pierre de Fermat**, Pascal worked out how each player’s share should reflect their chance of winning if play continued. The exchange helped lay the foundations of **mathematical probability** by showing how to put a value on outcomes that had yet to happen.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Blaise_Pascal"
     },
     {
       "date": "1656–1657",
+      "period": {
+        "start": {
+          "year": 1656
+        },
+        "end": {
+          "year": 1657
+        }
+      },
       "title": "A church dispute goes public",
       "text": "When the Sorbonne moved to censure the theologian Antoine Arnauld, Pascal published a defense under a pseudonym. The **Provincial Letters** appeared one at a time, as if a correspondent in Paris were explaining the affair to someone outside the capital. Arnauld still lost his place at the Sorbonne, but the series grew into a **satire of Jesuit moral reasoning** that readers could follow without a theology degree.",
       "sourceUrl": "https://plato.stanford.edu/entries/pascal/"

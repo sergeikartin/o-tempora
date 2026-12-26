@@ -15,12 +15,26 @@
     },
     {
       "date": "c. 336 BC",
+      "at": {
+        "year": -335,
+        "approximate": true
+      },
       "title": "Standing his ground before a king",
       "text": "In later years, Diogenes lived near the **Craneum** gymnasium outside Corinth, where ancient tradition sets his boldest clash with power. Likely in 336 BC, after **Alexander the Great** was named commander of the expedition against Persia, the monarch sought out the philosopher who had skipped the formal welcome. Asked what favor he wanted, Diogenes reportedly told him to **step out of his sunlight**—prompting Alexander to tell his laughing courtiers that, were he not Alexander, he would be Diogenes.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Diogenes#Later_life_in_Corinth"
     },
     {
       "date": "c. 324–321 BC",
+      "period": {
+        "start": {
+          "year": -323,
+          "approximate": true
+        },
+        "end": {
+          "year": -320,
+          "approximate": true
+        }
+      },
       "title": "Final wishes ignored",
       "text": "Diogenes likely died of old age in or near Corinth, around 324–321 BC, though legends tied his end to the night of Alexander's death and invented causes from eating raw octopus to holding his breath. Indifferent to custom, he had asked to be left unburied outside the walls for wild animals, arguing the dead feel nothing. Instead, his followers reportedly fought over his funeral, the **Corinthians** buried him beside the western gate, and **Sinope** later raised a bronze statue praising his **self-sufficiency**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Diogenes#Death"

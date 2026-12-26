@@ -3,24 +3,45 @@
   "keyMoments": [
     {
       "date": "20 March – 15 April 2003",
+      "at": {
+        "year": 2003,
+        "month": 3
+      },
       "title": "Invasion and fall of Baghdad",
       "text": "On 20 March 2003, forces from the United States, the United Kingdom, Australia, and Poland launched a ground and air assault backed by Kurdish Peshmerga fighters in the north. Coalition troops moved rapidly toward **Baghdad**, which fell on 9 April and ended Saddam Hussein's 24-year rule, followed six days later by the capture of his hometown, **Tikrit**. Amid the celebratory crowds and sudden collapse of authority, widespread looting erupted—including **250,000 short tons of ordnance** that later helped arm the insurgency.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Iraq_War"
     },
     {
       "date": "May 2003",
+      "at": {
+        "year": 2003,
+        "month": 5
+      },
       "title": "De-Ba'athification and disbanding the army",
       "text": "Days after arriving in Iraq, Coalition Provisional Authority head **Paul Bremer** issued two sweeping decrees that reshaped the occupation. Order 1 purged **85,000 to 100,000 Ba'ath Party members** from government jobs—including 40,000 schoolteachers—while Order 2 dissolved the **Iraqi Army**, leaving hundreds of thousands of armed soldiers unemployed. In the week before the army was disbanded, no coalition troops died in hostile action; the week after, five American soldiers were killed as former troops turned toward resistance.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Iraq_War"
     },
     {
       "date": "2007",
+      "at": {
+        "year": 2007
+      },
       "title": "Troop surge and sectarian peak",
       "text": "To stem escalating sectarian bloodshed, Washington deployed more than 20,000 additional troops in **2007**, bringing total US forces in Iraq to roughly 170,000, and paired military pressure with the **Anbar Awakening**, a US-backed alliance of Sunni tribes fighting al-Qaeda. Violence began receding from its 2006 highs later that year, though analysts debated how much credit belonged to the surge versus covert operations. Even as troop deaths declined, Iraq endured the war's deadliest single attack on 14 August, when coordinated suicide bombings killed nearly **800 Yazidi civilians** in Kahtaniya.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Iraq_War"
     },
     {
       "date": "4 December 2008 – 18 December 2011",
+      "period": {
+        "start": {
+          "year": 2008,
+          "month": 12
+        },
+        "end": {
+          "year": 2011,
+          "month": 12
+        }
+      },
       "title": "Withdrawal agreement and final exit",
       "text": "On 4 December 2008, Iraq approved the **US–Iraq Status of Forces Agreement**, setting a binding deadline of 31 December 2011 for all American forces to depart. Under President **Barack Obama**, the last combat brigades exited in August 2010 and the remaining troops crossed into Kuwait on **18 December 2011**, ending the formal US military mission. The next day, Iraqi authorities issued an arrest warrant for Sunni Vice President Tariq al-Hashimi, underscoring how fragile the country's sectarian peace remained.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Iraq_War"

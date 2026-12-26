@@ -134,16 +134,18 @@ const PROFILE: Profile = {
   keyMoments: [
     {
       date: 'c. 1494–1498',
+      period: {
+        start: { year: 1494, approximate: true },
+        end: { year: 1498, approximate: true },
+      },
       title: 'The Last Supper',
       text: 'Painted in Milan.',
-      startYear: 1494,
-      endYear: 1498,
     },
     {
       date: '1516',
+      at: { year: 1516 },
       title: 'Move to France',
       text: 'Entered the service of Francis I.',
-      startYear: 1516,
     },
   ],
   interestingFacts: [{ text: 'Wrote in mirror script.', isLegend: false }],
@@ -192,6 +194,8 @@ test('buildProfileEnvironment uses build-time moment years and merges outgoing +
     date: '~1494–1498',
     startYear: 1494,
     endYear: 1498,
+    startApproximate: true,
+    endApproximate: true,
     isSpan: true,
   });
   expect(env.keyMoments[1]).toMatchObject({
@@ -199,6 +203,7 @@ test('buildProfileEnvironment uses build-time moment years and merges outgoing +
     endYear: 1516,
     isSpan: false,
   });
+  expect(env.keyMoments[1]?.startApproximate).toBeUndefined();
 
   // Before / After non-contemporary connections
   expect(env.connections.peopleBefore.map((c) => c.slug)).toEqual([
@@ -281,9 +286,9 @@ test('buildProfileEnvironment frames point-in-time Milestones with a 30-year con
     keyMoments: [
       {
         date: '1455',
+        at: { year: 1455 },
         title: 'First edition',
         text: 'Printed in Mainz.',
-        startYear: 1455,
       },
     ],
     interestingFacts: [],
@@ -319,9 +324,9 @@ test('buildProfileEnvironment includes overlapping conflicts for Conflict subjec
     keyMoments: [
       {
         date: '1494',
+        at: { year: 1494 },
         title: 'French invasion',
         text: 'Charles VIII crossed the Alps.',
-        startYear: 1494,
       },
     ],
     interestingFacts: [],
@@ -349,21 +354,21 @@ test('buildProfileEnvironment omits age labels for posthumous moments and ignore
     keyMoments: [
       {
         date: '1516',
+        at: { year: 1516 },
         title: 'Move to France',
         text: 'Entered the service of Francis I.',
-        startYear: 1516,
       },
       {
         date: '1526',
+        at: { year: 1526 },
         title: 'Early posthumous edition',
         text: 'Published 7 years after death.',
-        startYear: 1526,
       },
       {
         date: '1710',
+        at: { year: 1710 },
         title: 'Centuries-later rediscovery',
         text: 'Rediscovered nearly 200 years after death.',
-        startYear: 1710,
       },
     ],
   };

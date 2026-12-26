@@ -3,24 +3,39 @@
   "keyMoments": [
     {
       "date": "1915",
+      "at": {
+        "year": 1915
+      },
       "title": "Fall over Gallipoli",
       "text": "As First Lord of the Admiralty, Churchill pushed to force the **Dardanelles** and knock the Ottoman Empire out of the First World War. After mines halted an Anglo-French fleet in March, Allied landings stalled in an eight-month campaign claiming **more than 100,000 lives**, with Ottoman totals still disputed. Conservatives demanded his removal from the navy to join a coalition government in May. By November he had resigned from cabinet, soon trading Whitehall for command of an infantry battalion on the **Western Front**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gallipoli_campaign"
     },
     {
       "date": "May 1940",
+      "at": {
+        "year": 1940,
+        "month": 5
+      },
       "title": "Refusing peace talks",
       "text": "On 10 May 1940, as Germany invaded Belgium, Luxembourg, and the Netherlands, Churchill replaced Neville Chamberlain and formed an all-party **war cabinet**. His first speech to Parliament offered only “blood, toil, tears and sweat” in pursuit of victory. Weeks later, with Allied forces retreating to Dunkirk, Foreign Secretary **Lord Halifax** proposed exploring a settlement through still-neutral Italy. Unsure of Chamberlain’s backing, Churchill won solid support from the **outer cabinet**, swinging Chamberlain to fight on and leaving Halifax isolated.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Winston_Churchill"
     },
     {
       "date": "July 1945",
+      "at": {
+        "year": 1945,
+        "month": 7
+      },
       "title": "Voted out mid-summit",
       "text": "Ten weeks after Germany’s surrender, Churchill opened the **Potsdam Conference** with Harry S. Truman and Joseph Stalin, bringing Labour leader **Clement Attlee** alongside him. Nine days in, he flew home for the delayed count of Britain’s 5 July general election, where voters prioritized postwar reform. On 26 July, Labour’s **landslide victory** ended his premiership—sending Attlee back to finish the talks in his seat. When Clementine suggested defeat might be “a blessing in disguise,” Churchill replied: “At the moment it seems very effectively disguised.”",
       "sourceUrl": "https://en.wikipedia.org/wiki/Winston_Churchill"
     },
     {
       "date": "5 March 1946",
+      "at": {
+        "year": 1946,
+        "month": 3
+      },
       "title": "Warning in Missouri",
       "text": "Introduced by President **Harry S. Truman** at Westminster College in Fulton, Churchill spoke as a private citizen and turned a Midwestern gymnasium into a world stage. Reviewing Europe’s postwar divide, he declared that **“an iron curtain”** had descended from Stettin in the Baltic to Trieste in the Adriatic, placing Central and Eastern capitals under growing Moscow control. To keep peace alongside the United Nations, he proposed a **“special relationship”** between the British Commonwealth and the United States—giving the coming standoff between East and West its defining image.",
       "sourceUrl": "https://www.nationalchurchillmuseum.org/sinews-of-peace-iron-curtain-speech.html"

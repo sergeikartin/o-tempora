@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "8 November 1895",
+      "at": {
+        "year": 1895,
+        "month": 11
+      },
       "title": "A glow in the dark",
       "text": "In his Würzburg laboratory, Röntgen wrapped a glass discharge tube in **black cardboard** to block its visible light. When he switched on the tube, a **coated screen** nearby lit up in the darkened room. Something coming from the tube could pass through the wrapping. In later tests, the screen still lit up behind a book a thousand pages thick.",
       "sourceUrl": "https://webserver.lemoyne.edu/~giunta/Roentgen.html"
     },
     {
       "date": "22 December 1895",
+      "at": {
+        "year": 1895,
+        "month": 12
+      },
       "title": "The hand with a ring",
       "text": "Röntgen used a **photographic plate** to capture what the new rays could reveal beneath the skin. His wife, Anna Bertha Röntgen, placed her hand between the tube and the plate. The rays passed more easily through flesh than through **bone and metal**, leaving the finger bones and a dark band where she wore a ring.",
       "sourceUrl": "https://www.intermediatheque.jp/en/press/view/id/PR056/year/2020"
     },
     {
       "date": "28 December 1895",
+      "at": {
+        "year": 1895,
+        "month": 12
+      },
       "title": "The unknown gets a name",
       "text": "Röntgen submitted his findings to Würzburg’s Physical and Medical Society in a report now known in English as **On a New Kind of Rays**. He used the letter **X** to stand for the unknown nature of the radiation and sent printed copies of the report to other scientists. An English translation appeared in Nature less than a month later.",
       "sourceUrl": "https://blogs.loc.gov/inside_adams/2013/08/no-opera-no-x-rays/"
     },
     {
       "date": "3 February 1896",
+      "at": {
+        "year": 1896,
+        "month": 2
+      },
       "title": "A fracture on a plate",
       "text": "At Dartmouth College in New Hampshire, physician Gilman Frost brought a boy named Eddie McCarthy into the physics laboratory, where his brother Edwin had been testing the new rays. Eddie had **broken a bone in his forearm** two weeks earlier. The brothers’ experiment produced an **image of the break**, giving doctors a way to see an injury through intact skin.",
       "sourceUrl": "https://archive.dartmouthalumnimagazine.com/article/1930/4/1/the-first-x-ray-experiment-in-america"

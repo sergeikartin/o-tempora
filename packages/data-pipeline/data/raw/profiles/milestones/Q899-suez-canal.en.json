@@ -3,24 +3,43 @@
   "keyMoments": [
     {
       "date": "1859–1864",
+      "period": {
+        "start": {
+          "year": 1859
+        },
+        "end": {
+          "year": 1864
+        }
+      },
       "title": "The digging begins",
       "text": "The first excavation began on the Mediterranean shore at the site of **Port Said** in April 1859. Ferdinand de Lesseps’s company planned a sea-level channel that ships could sail through without locks to raise or lower them. Much of the early digging fell to **Egyptian laborers conscripted for the job**, a practice that ended in 1864 while the canal was still under construction.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal"
     },
     {
       "date": "17 November 1869",
+      "at": {
+        "year": 1869,
+        "month": 11
+      },
       "title": "A royal convoy sails through",
       "text": "Egypt’s ruler **Isma’il Pasha** welcomed dignitaries to Port Said, where a temporary mosque and church stood side by side for the opening ceremonies. The French Empress Eugénie’s yacht led the procession into the canal. Near Lake Timsah, the French ship **Péluse ran aground**, and most ships behind it had to anchor in the channel overnight.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal"
     },
     {
       "date": "1956",
+      "at": {
+        "year": 1956
+      },
       "title": "Egypt takes over the canal",
       "text": "After the United States and Britain withdrew their offer to help fund the Aswan High Dam, President Gamal Abdel Nasser **nationalized the canal company** and intended to use canal revenues to pay for the dam. Israel, Britain, and France invaded Egypt that autumn. A ceasefire and withdrawal followed, leaving the canal in **Egyptian hands**, and traffic resumed the next spring after clearance with United Nations assistance.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal"
     },
     {
       "date": "March 2021",
+      "at": {
+        "year": 2021,
+        "month": 3
+      },
       "title": "One ship stops traffic",
       "text": "The container ship **Ever Given** ran aground on 23 March and ended up sideways across the canal. Ships queued at both ends while shipping companies weighed the long detour around southern Africa. Traffic resumed after the vessel was **refloated six days later**, and the canal had a backlog of hundreds of ships to clear.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal"

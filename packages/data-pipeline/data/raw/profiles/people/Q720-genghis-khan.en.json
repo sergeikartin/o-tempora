@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "1206",
+      "at": {
+        "year": 1206
+      },
       "title": "The assembly on the Onon",
       "text": "After defeating his rivals on the steppe, Temüjin convened an assembly near the source of the Onon River. There he was recognized as **Genghis Khan**, ruler of the united Mongols. The Secret History of the Mongols records that the gathering raised a white banner with nine tails.",
       "sourceUrl": "https://mongolia-unspun.mn/history"
     },
     {
       "date": "1211–1215",
+      "period": {
+        "start": {
+          "year": 1211
+        },
+        "end": {
+          "year": 1215
+        }
+      },
       "title": "The fall of Zhongdu",
       "text": "Genghis Khan invaded northern China, then ruled by the Jin dynasty. The Jin paid tribute to end a siege and moved their court south to Kaifeng. The Mongols renewed the siege, and in 1215 they sacked **Zhongdu**, the former capital on the site of present-day Beijing.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan"
     },
     {
       "date": "1219–1221",
+      "period": {
+        "start": {
+          "year": 1219
+        },
+        "end": {
+          "year": 1221
+        }
+      },
       "title": "War with Khwarazm",
       "text": "After the governor of Otrar had merchants from a Mongol caravan killed and the shah killed a Mongol envoy, Genghis Khan invaded the **Khwarazmian Empire**. His armies took Bukhara and Samarkand. The shah fled and died on an island in the Caspian Sea.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan"
     },
     {
       "date": "1226–1227",
+      "period": {
+        "start": {
+          "year": 1226
+        },
+        "end": {
+          "year": 1227
+        }
+      },
       "title": "The final campaign",
       "text": "Genghis Khan returned to war against **Western Xia**, a kingdom in what is now northwestern China. He died in 1227 of uncertain causes while the campaign was still underway. The Mongols kept his death secret, and the Xia capital fell soon afterward.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan"

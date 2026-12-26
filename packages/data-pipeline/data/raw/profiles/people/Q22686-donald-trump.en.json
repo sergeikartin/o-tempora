@@ -3,24 +3,45 @@
   "keyMoments": [
     {
       "date": "2004",
+      "at": {
+        "year": 2004
+      },
       "title": "The television boardroom",
       "text": "On NBC’s **The Apprentice**, Trump judged contestants as they competed in business challenges for a chance to work for him. Each round brought them before him in a boardroom, where he dismissed a losing contestant. The show made his image as a New York dealmaker familiar to viewers across the country.",
       "sourceUrl": "https://millercenter.org/president/trump/life-presidency"
     },
     {
       "date": "November 2016",
+      "at": {
+        "year": 2016,
+        "month": 11
+      },
       "title": "A path through the Electoral College",
       "text": "Trump narrowly carried Pennsylvania, Michigan, and Wisconsin in the presidential election against Democrat Hillary Clinton. Clinton received more votes nationwide, but Trump won the **Electoral College**, 304 votes to 227.",
       "sourceUrl": "https://millercenter.org/president/trump/campaigns-and-elections"
     },
     {
       "date": "January–February 2021",
+      "period": {
+        "start": {
+          "year": 2021,
+          "month": 1
+        },
+        "end": {
+          "year": 2021,
+          "month": 2
+        }
+      },
       "title": "The Capitol attack and its aftermath",
       "text": "After losing the election to Joe Biden, Trump falsely claimed he had won. A mob of his supporters interrupted the electoral vote count on January 6 by breaking into the Capitol. The House **impeached Trump** on a charge of incitement of insurrection, and the Senate acquitted him after he left office.",
       "sourceUrl": "https://guides.loc.gov/federal-impeachment/donald-trump"
     },
     {
       "date": "November 2024",
+      "at": {
+        "year": 2024,
+        "month": 11
+      },
       "title": "A second election victory",
       "text": "Running with JD Vance, Trump defeated Democrat Kamala Harris to win a second term. The results in Pennsylvania, Michigan, and Wisconsin helped give him **312 electoral votes** to Harris’s 226.",
       "sourceUrl": "https://www.archives.gov/electoral-college/2024"

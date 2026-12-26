@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "1942–1943",
+      "period": {
+        "start": {
+          "year": 1942
+        },
+        "end": {
+          "year": 1943
+        }
+      },
       "title": "A laboratory on a mesa",
       "text": "General Leslie Groves picked a theoretical physicist with little experience running large projects to lead the **Manhattan Project’s weapons laboratory**. Oppenheimer knew the New Mexico country from years of riding there and proposed a mesa near Santa Fe where a private boys’ school stood. When the laboratory opened in 1943, researchers arrived at a remote site that still used buildings from the **Los Alamos Ranch School**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
     },
     {
       "date": "July 16, 1945",
+      "at": {
+        "year": 1945,
+        "month": 7
+      },
       "title": "Trinity at dawn",
       "text": "In the early morning darkness of the New Mexico desert, Oppenheimer watched from a control bunker as years of work culminated in the **first nuclear detonation**. General Thomas Farrell recalled him gripping a post as the countdown ended, then visibly relaxing after the flash and roar. Within a month, the United States had used atomic bombs against **Hiroshima and Nagasaki**, and the secret project became public knowledge.",
       "sourceUrl": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
     },
     {
       "date": "October 1949",
+      "at": {
+        "year": 1949,
+        "month": 10
+      },
       "title": "A warning against escalation",
       "text": "The Soviet Union’s first atomic test sharpened a debate in Washington over whether to build a far more powerful **hydrogen bomb**. The advisory committee Oppenheimer chaired recommended against developing it, citing doubts about feasibility and the prospect of mass civilian deaths. President **Harry Truman** ordered the program to proceed in January 1950, setting aside that advice.",
       "sourceUrl": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
     },
     {
       "date": "June 29, 1954",
+      "at": {
+        "year": 1954,
+        "month": 6
+      },
       "title": "Cut off from nuclear policy",
       "text": "When his clearance was suspended, Oppenheimer requested a hearing where officials scrutinized his past Communist associations and his opposition to the hydrogen bomb program. The hearing board found no evidence of disloyalty, but its majority recommended against restoring his access. The **Atomic Energy Commission** voted 4 to 1 to deny him **security clearance**, effectively ending his role as a government adviser on nuclear policy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"

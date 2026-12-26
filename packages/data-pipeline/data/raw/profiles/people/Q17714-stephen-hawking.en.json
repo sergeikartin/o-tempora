@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1963",
+      "at": {
+        "year": 1963
+      },
       "title": "A diagnosis at twenty-one",
       "text": "Growing clumsiness at Oxford and slightly slurred speech at Cambridge led to medical tests in 1963 that identified a rare, slow-progressing form of **motor neurone disease** (ALS). Doctors initially gave him two years to live, plunging him briefly into depression before his supervisor **Dennis Sciama** drew him back to cosmology. Hawking later recalled that facing an early death made life seem worth living. He went on to outlive that estimate by **more than 50 years**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking#Disability"
     },
     {
       "date": "1965–1970",
+      "period": {
+        "start": {
+          "year": 1965
+        },
+        "end": {
+          "year": 1970
+        }
+      },
       "title": "Reversing a black hole proof",
       "text": "Amid debate between Big Bang and Steady-state cosmology, Hawking adapted **Roger Penrose**'s work on black hole singularities to the expanding universe in his 1965 thesis. His essay won an auxiliary 1966 **Adams Prize** (while Penrose took the main prize), and in 1970 the pair published a **joint proof** that—without assuming the perfect symmetry of Alexander Friedmann's models—an expanding universe obeying general relativity must contain a singularity under broad energy and causality conditions. When Cambridge placed that thesis online in 2017, it quickly became the repository's most requested item.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking#Career"
     },
     {
       "date": "1974",
+      "at": {
+        "year": 1974
+      },
       "title": "Finding a leak in black holes",
       "text": "After meeting Yakov Zeldovich and Alexei Starobinsky in Moscow, Hawking tried checking their claim that rotating black holes shed particles through quantum uncertainty. Annoyed when his calculations clashed with his own black hole area law—yet backed Jacob Bekenstein's entropy idea—he announced in 1974 that black holes emit **Hawking radiation** and may eventually evaporate. By the late 1970s, physicists widely accepted the once-controversial result as a **major breakthrough**, even though physicist John G. Taylor had dismissed it after a lecture as \"absolute rubbish.\"",
       "sourceUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking#Career"
     },
     {
       "date": "1988",
+      "at": {
+        "year": 1988
+      },
       "title": "Turning cosmology into a bestseller",
       "text": "To fund his children's education, Hawking skipped academic presses and signed with mass-market publisher Bantam Books to write for general readers. After a 1985 tracheotomy took his remaining speech, one of his first messages on a new **speech-generating device** asked an assistant to help finish the draft. Pushed through repeated non-technical rewrites by editor Peter Guzzardi, **A Brief History of Time** appeared in 1988, stayed on the Sunday Times bestseller list for a record-breaking **237 weeks**, and had Newsweek dubbing him \"Master of the Universe.\"",
       "sourceUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking#Career"

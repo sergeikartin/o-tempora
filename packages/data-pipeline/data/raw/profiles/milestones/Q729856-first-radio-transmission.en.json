@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1896",
+      "at": {
+        "year": 1896
+      },
       "title": "First radio patent",
       "text": "After Italy's postal and telegraph ministry left his funding request unanswered, twenty-one-year-old Marconi traveled to London in early 1896 and won support from **William Preece**, chief electrical engineer of Britain's General Post Office. On June 2, Marconi applied for **British Patent No. 12,039**, the first patent for a radio communication system, and staged his first British government demonstration the following month. Its breakthrough lay less in discovering new physics than in turning laboratory gear—a grounded vertical antenna, a spark transmitter, and a refined detector—into a portable telegraph.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
     },
     {
       "date": "1901–1902",
+      "period": {
+        "start": {
+          "year": 1901
+        },
+        "end": {
+          "year": 1902
+        }
+      },
       "title": "Testing the Atlantic",
       "text": "Many scientists expected radio waves to travel only along a line of sight, stopping near the visual horizon. On December 12, 1901, Marconi announced that a kite-lifted antenna in Newfoundland had caught three faint clicks—the Morse letter **S**—sent about 2,200 miles from Cornwall, though skeptics still dispute the unverified daytime claim. Two months later, better-documented trials aboard the **SS Philadelphia** proved medium-wave signals could reach **2,100 miles** by audio at night—triple their roughly 700-mile daytime reach—opening the way for regular transoceanic traffic.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Guglielmo_Marconi#Transatlantic_transmissions"
     },
     {
       "date": "1906",
+      "at": {
+        "year": 1906
+      },
       "title": "The Berlin agreement",
       "text": "Early maritime radio ran under competing national and corporate practices, with Marconi vessels transmitting CQD for emergencies from 1904. Signed on November 3, 1906, the first **International Radiotelegraph Convention** established one worldwide emergency call: an unbroken Morse sequence of three dots, three dashes, and three dots. When the rule took effect in July 1908, the rhythm—soon called **SOS**—was among the earliest used in an actual wreck aboard the liner **RMS Slavonia** in June 1909, turning rival radio systems into a shared lifeline.",
       "sourceUrl": "https://en.wikipedia.org/wiki/SOS#History"
     },
     {
       "date": "1912",
+      "at": {
+        "year": 1912
+      },
       "title": "A turning point at sea",
       "text": "After the **RMS Titanic** struck an iceberg on April 14, 1912, operators Jack Phillips and Harold Bride stayed in the ship's Marconi room until power nearly failed, summoning the **RMS Carpathia**. Phillips first tapped out CQD before Bride jokingly reminded him to try **SOS**, calling it the new code and adding it might be his last chance to send it. Bride survived on an overturned lifeboat while Phillips perished—a sacrifice that made the tragedy an enduring symbol of shipboard wireless.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Harold_Bride#The_sinking"

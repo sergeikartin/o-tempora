@@ -3,24 +3,52 @@
   "keyMoments": [
     {
       "date": "1922–1929",
+      "period": {
+        "start": {
+          "year": 1922
+        },
+        "end": {
+          "year": 1929
+        }
+      },
       "title": "The fight to succeed Lenin",
       "text": "As **general secretary**, Stalin oversaw the workings of the Communist Party, a job that gave him a base of influence before Lenin died. He allied with Grigory Zinoviev and Lev Kamenev to isolate **Leon Trotsky**, then turned on his former allies when they challenged him. In 1929, Trotsky was forced out of the Soviet Union and Stalin had emerged as the dominant figure in the party.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Stalin"
     },
     {
       "date": "1928–1933",
+      "period": {
+        "start": {
+          "year": 1928
+        },
+        "end": {
+          "year": 1933
+        }
+      },
       "title": "Factories rise as farms are seized",
       "text": "The **first five-year plan** shifted the Soviet economy toward central planning and poured resources into heavy industry, raising a steel city at Magnitogorsk. In the countryside, **forced collectivization** put private farms under collective control, and many families labeled wealthy peasants lost their property and were deported. State grain seizures and disruption in agriculture helped turn poor harvests into a famine that killed millions, with Ukraine and Kazakhstan among the hardest hit.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Stalin"
     },
     {
       "date": "1936–1938",
+      "period": {
+        "start": {
+          "year": 1936
+        },
+        "end": {
+          "year": 1938
+        }
+      },
       "title": "The Great Purge",
       "text": "In Moscow, longtime Bolsheviks faced fabricated conspiracy charges in **public show trials** and were executed. Under Stalin, the **NKVD secret police** carried the terror far beyond the party leadership, arresting people from military commanders to village priests. Hundreds of thousands were executed, many condemned by three-person panels that could pass sentence without a regular trial.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Stalin"
     },
     {
       "date": "February 1945",
+      "at": {
+        "year": 1945,
+        "month": 2
+      },
       "title": "The Allies bargain at Yalta",
       "text": "With Germany nearing defeat, Stalin met **Franklin Roosevelt and Winston Churchill** at a resort in Crimea to decide how the Allies would govern postwar Germany. He agreed that the Soviet Union would enter the war against Japan in exchange for territorial and strategic concessions in Asia. The Allies also pledged **free elections** in liberated Europe, a promise soon at odds with Soviet efforts to secure control in the east.",
       "sourceUrl": "https://history.state.gov/milestones/1937-1945/yalta-conf"

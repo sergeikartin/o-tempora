@@ -3,24 +3,64 @@
   "keyMoments": [
     {
       "date": "c. 3300–3000 BC",
+      "period": {
+        "start": {
+          "year": -3299,
+          "approximate": true
+        },
+        "end": {
+          "year": -2999,
+          "approximate": true
+        }
+      },
       "title": "First cities and writing emerge",
       "text": "The Near East entered the era first, led by **Sumer** in Mesopotamia and **Early Dynastic Egypt** after the unification of Upper and Lower Egypt. Copper and tin melted at temperatures within reach of existing pottery kilns, giving early metalworkers a practical edge long before iron smelting became viable. Alongside bronze, these societies built centralized governments, intensive year-round agriculture, and monumental architecture, while **cuneiform** and **hieroglyphs** turned administrative tallies into the world's earliest writing systems.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Bronze_Age#Near_East"
     },
     {
       "date": "c. 2300–1600 BC",
+      "period": {
+        "start": {
+          "year": -2299,
+          "approximate": true
+        },
+        "end": {
+          "year": -1599,
+          "approximate": true
+        }
+      },
       "title": "Metallurgy spreads across Eurasia",
       "text": "Rather than arriving everywhere at once, bronze production spread along rivers and overland routes from the **Indus Valley Civilization** to Central Asia's Oxus civilization and Central Europe's Únětice culture. In China's Central Plains, large-scale casting emerged at Erlitou sites and matured into elaborate **ritual bronzes**—such as tripod vessels decorated with stylized animal faces and cast inscriptions. Because tin deposits were rare compared with copper, securing the alloy tied distant regions together, even in places where ordinary farmers still relied on stone tools.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Bronze_Age#Asia"
     },
     {
       "date": "c. 1550–1250 BC",
+      "period": {
+        "start": {
+          "year": -1549,
+          "approximate": true
+        },
+        "end": {
+          "year": -1249,
+          "approximate": true
+        }
+      },
       "title": "Mediterranean trade reaches its peak",
       "text": "In the Late Bronze Age, powers such as **New Kingdom Egypt**, the **Hittite Empire**, and **Mycenaean Greece** were bound together by dense maritime exchange across the eastern Mediterranean. Tin and charcoal flowed to Cyprus to be alloyed with local copper and shipped abroad, alongside luxury goods traded between royal courts. When the cargo ship off **Uluburun** sank around 1320 BC, its hold still carried copper and tin ingots in the standard 10:1 bronze ratio, mixed with elephant tusks, glass ingots, and gold jewelry.",
       "sourceUrl": "https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/"
     },
     {
       "date": "c. 1200–1150 BC",
+      "period": {
+        "start": {
+          "year": -1199,
+          "approximate": true
+        },
+        "end": {
+          "year": -1149,
+          "approximate": true
+        }
+      },
       "title": "Eastern Mediterranean collapse",
       "text": "Near the end of the 2nd millennium BC, a cascading crisis swept across the Aegean, Anatolia, and the Levant, bringing famine, drought, warfare, and disruptions to the long-distance tin trade. After 1180 BC, amid turmoil often linked to the sudden arrival of the **Sea Peoples**, the **Hittite Empire** disintegrated into independent city-states while Mycenaean centers collapsed. As the fragile trade networks that sustained bronze broke down, communities turned increasingly to iron, inaugurating the **Iron Age**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Bronze_Age#Aegean_collapse"

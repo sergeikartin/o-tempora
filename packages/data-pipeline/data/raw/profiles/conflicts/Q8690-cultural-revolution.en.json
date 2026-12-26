@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1966",
+      "at": {
+        "year": 1966
+      },
       "title": "Red August and the Four Olds",
       "text": "After Mao's May 1966 notification warned that revisionists had infiltrated the party, students turned against school administrators and formed **Red Guards**. On 18 August, over a million youths packed Tiananmen Square to see Mao don a Red Guard armband, while a central directive days later barred police from intervening in their activities. During Beijing's **Red August**, 1,772 people were murdered and mobs tore through temples, libraries, and tombs to erase the **Four Olds**—old ideas, culture, customs, and habits.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"
     },
     {
       "date": "1967",
+      "at": {
+        "year": 1967
+      },
       "title": "Factional power seizures",
       "text": "In January 1967, worker-led rebels in Shanghai overthrew the municipal government in the **January Storm**, inspiring similar takeovers in 24 more provinces within three weeks. New **revolutionary committees** replaced party branches and courts, but rival factions—each claiming to defend Mao—turned on one another with seized military weapons. By year's end, armed clashes had spread to major cities and national industrial output had **fallen by 14 percent**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"
     },
     {
       "date": "1968–1971",
+      "period": {
+        "start": {
+          "year": 1968
+        },
+        "end": {
+          "year": 1971
+        }
+      },
       "title": "Restoring order and Lin Biao's fall",
       "text": "Exhausted by campus warfare, Mao sent workers to disarm students at Tsinghua University in July 1968 and launched the **Down to the Countryside Movement**, relocating over 10 million urban youths to rural areas over the next decade. Defense Minister **Lin Biao** was written into the 1969 party constitution as Mao's successor, raising the military's political weight. Two years later, Lin died in a **plane crash in Mongolia** while allegedly fleeing after a failed coup plot, shattering public belief in the movement's rhetoric.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"
     },
     {
       "date": "1976",
+      "at": {
+        "year": 1976
+      },
       "title": "Mao's death and the Gang of Four",
       "text": "Premier Zhou Enlai's death in January 1976 ignited mass mourning in Tiananmen Square that turned into a protest against Mao's radical allies, the **Gang of Four**. When Mao died on 9 September, the country closed in grief, leaving the radicals—led by his widow, Jiang Qing—isolated from party elders and the military. On 6 October, an elite security unit arrested the Gang in a **bloodless coup**, bringing the decade of upheaval to a close.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cultural_Revolution"

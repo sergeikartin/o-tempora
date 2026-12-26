@@ -3,6 +3,10 @@
   "keyMoments": [
     {
       "date": "c. 2100 BC",
+      "at": {
+        "year": -2099,
+        "approximate": true
+      },
       "title": "Independent Sumerian poems",
       "text": "Five standalone stories composed in Sumerian celebrate Gilgamesh, king of Uruk, circulating separately rather than as a single connected narrative. Episodes featuring the **Cedar Forest**, the **Bull of Heaven**, and Enkidu's descent to the Netherworld laid the groundwork for the later epic. Unlike his celebrated role as Gilgamesh's equal in later versions, Enkidu appears in these early poems as his **servant**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Sumerian_poems"
@@ -15,12 +19,25 @@
     },
     {
       "date": "c. 1300–1000 BC",
+      "period": {
+        "start": {
+          "year": -1299,
+          "approximate": true
+        },
+        "end": {
+          "year": -999,
+          "approximate": true
+        }
+      },
       "title": "The Standard Babylonian edition",
       "text": "The Babylonian scholar **Sîn-lēqi-unninni** reworked the older epic into a 12-tablet Akkadian edition opening with \"He who saw the deep.\" He brought mortality and wisdom to the center of the poem, repeating Tablet I's opening lines at the end of Tablet XI so the story comes **full circle**. A later **Tablet XII** appended an Akkadian translation of an older Sumerian Netherworld poem, even though it leaves Enkidu mysteriously alive.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Standard_Babylonian_version"
     },
     {
       "date": "1872",
+      "at": {
+        "year": -1871
+      },
       "title": "Rediscovery in Nineveh's ruins",
       "text": "Sorting through roughly 15,000 cuneiform fragments excavated from King **Ashurbanipal's** royal library in Nineveh, scholar **George Smith** deciphered Tablet XI's account of a catastrophic flood. When he read his translation before London's Society of Biblical Archaeology, the parallels to the biblical story of Noah sparked an immediate sensation. More than two millennia after it vanished from memory, the ancient epic re-entered **world literature**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh#Discovery"

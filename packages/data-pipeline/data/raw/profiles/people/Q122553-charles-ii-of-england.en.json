@@ -3,24 +3,43 @@
   "keyMoments": [
     {
       "date": "3 September 1651",
+      "at": {
+        "year": 1651,
+        "month": 9
+      },
       "title": "Defeat at Worcester",
       "text": "After Scottish Covenanters crowned him at Scone in January 1651, Charles led a largely Scottish army south into England against the republican regime. Religious divisions excluded many experienced soldiers, and few English Royalists joined. **Oliver Cromwell** crushed the invasion, forcing Charles to escape to Normandy six weeks later and begin **nine years in exile**. Carrying a **£1,000 bounty**—with death awaiting anyone who sheltered him—he had to evade capture despite standing over six feet tall.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"
     },
     {
       "date": "May 1660",
+      "at": {
+        "year": 1660,
+        "month": 5
+      },
       "title": "Return to the throne",
       "text": "Cromwell's death in 1658 left England under his inexperienced son Richard, who resigned the following year amid unrest. **George Monck**, Governor of Scotland, marched into London and forced Parliament to clear the way for a new election. Charles answered with the **Declaration of Breda**, pledging parliamentary cooperation, liberty of conscience, and broad pardons. Reaching London to public acclaim on **29 May**, his 30th birthday, he spared most former foes—yet ten regicides were executed that October, with three more in 1662, and Cromwell's body was posthumously decapitated.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"
     },
     {
       "date": "1670",
+      "at": {
+        "year": 1670
+      },
       "title": "The secret French pact",
       "text": "Short of funds after the Second Anglo-Dutch War, Charles turned to his cousin **Louis XIV of France**. Under the **Treaty of Dover**, Louis pledged two million livres in two instalments plus 6,000 troops to suppress opposition if Charles announced his **conversion to Catholicism** \"as soon as the welfare of his kingdom will permit,\" and three million livres a year (roughly £225,000–£230,000) to fight the Dutch. Charles kept the pact—especially that clause—secret. Whether he meant to convert remains unclear, yet his French alignment alienated Parliament.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"
     },
     {
       "date": "1679–1681",
+      "period": {
+        "start": {
+          "year": 1679
+        },
+        "end": {
+          "year": 1681
+        }
+      },
       "title": "The Exclusion Crisis",
       "text": "Fabricated warnings of a \"Popish Plot\" against the king ignited anti-Catholic hysteria over his Catholic brother and heir, **James, Duke of York**. Parliamentary bills aiming to bar James from the throne split politics into **Whigs and Tories**, backing and opposing exclusion respectively. Rather than concede, Charles dissolved Parliament repeatedly—ending the final Oxford session in March 1681 after just days—and ruled alone until his death. Following the foiled 1683 **Rye House Plot** against him and James, Whig leaders were executed, two on flimsy evidence, or forced into exile.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"

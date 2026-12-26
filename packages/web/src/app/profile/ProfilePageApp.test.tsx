@@ -68,9 +68,9 @@ const adaProfile: Profile = {
   keyMoments: [
     {
       date: '1843',
+      at: { year: 1843 },
       title: 'Notes on the Analytical Engine',
       text: 'Published the first algorithm.',
-      startYear: 1843,
     },
   ],
   interestingFacts: [],

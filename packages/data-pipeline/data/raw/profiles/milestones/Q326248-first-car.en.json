@@ -3,18 +3,30 @@
   "keyMoments": [
     {
       "date": "29 January 1886",
+      "at": {
+        "year": 1886,
+        "month": 1
+      },
       "title": "Benz files his patent",
       "text": "After getting his prototype to move under its own power in 1885, Carl Benz kept testing and rebuilding it in Mannheim. In January he submitted the **patent application** for a vehicle driven by a **single-cylinder engine**. The design put the engine behind the seat, where a belt helped carry its power to the wheels. By the time he filed the drawings, the machine itself had already changed.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
     },
     {
       "date": "3 July 1886",
+      "at": {
+        "year": 1886,
+        "month": 7
+      },
       "title": "The Motorwagen in public",
       "text": "Carl Benz took his motorized tricycle onto **Mannheim’s Ringstraße**, where the Neue Badische Landeszeitung reported that the morning’s test had gone well. A month earlier, the same paper had described the steering and brake levers in front of the seat. To set the car in motion or stop it, the driver moved a **separate lever** that shifted the drive belt between a loose pulley and a fixed one.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
     },
     {
       "date": "August 1888",
+      "at": {
+        "year": 1888,
+        "month": 8
+      },
       "title": "Bertha Benz takes the road",
       "text": "Bertha Benz set out with her sons Eugen and Richard from **Mannheim to Pforzheim** without telling her husband beforehand. The three reached their destination after more than twelve hours on mostly unpaved roads, giving the **petrol car** a public test beyond its home town. With no filling stations along the way, they replenished their fuel at a chemist’s shop.",
       "sourceUrl": "https://group.mercedes-benz.com/company/tradition/founders-pioneers/bertha-benz.html"

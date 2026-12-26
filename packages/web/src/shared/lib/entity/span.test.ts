@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import type { Conflict, Person } from '../../types';
-import { entitySpan, isKeyMomentSpan } from './span';
+import { entitySpan, keyMomentSpan } from './span';
 
 test('entitySpan runs a living person to the current year', () => {
   const alive = {
@@ -42,10 +42,25 @@ test('entitySpan reads a closed Period, and a point as equal ends', () => {
   });
 });
 
-test('isKeyMomentSpan uses structured astronomical years rather than date string heuristics', () => {
-  expect(isKeyMomentSpan({ startYear: 1494, endYear: 1498 })).toBe(true);
-  expect(isKeyMomentSpan({ startYear: -489, endYear: -478 })).toBe(true);
-  expect(isKeyMomentSpan({ startYear: 1989 })).toBe(false);
-  expect(isKeyMomentSpan({ startYear: 1989, endYear: 1989 })).toBe(false);
-  expect(isKeyMomentSpan({})).toBe(false);
+test('keyMomentSpan resolves structured YearMonth/Period dates and returns null when undated', () => {
+  expect(
+    keyMomentSpan({
+      period: {
+        start: { year: 1494, approximate: true },
+        end: { year: 1498, approximate: true },
+      },
+    }),
+  ).toEqual({
+    start: { year: 1494, approximate: true },
+    end: { year: 1498, approximate: true },
+    isPoint: false,
+    isOngoing: false,
+  });
+  expect(keyMomentSpan({ at: { year: 1989, month: 11 } })).toEqual({
+    start: { year: 1989, month: 11 },
+    end: { year: 1989, month: 11 },
+    isPoint: true,
+    isOngoing: false,
+  });
+  expect(keyMomentSpan({})).toBeNull();
 });

@@ -3,24 +3,51 @@
   "keyMoments": [
     {
       "date": "1892–1893",
+      "period": {
+        "start": {
+          "year": 1892
+        },
+        "end": {
+          "year": 1893
+        }
+      },
       "title": "Unexpected path to the throne",
       "text": "George joined the Royal Navy at twelve, expecting a life at sea rather than the crown. In January 1892, his elder brother **Prince Albert Victor** died of pneumonia during an influenza pandemic, weeks after George himself survived typhoid fever. Leaving active command behind, George became Duke of York and married his brother's former fiancée, **Mary of Teck**, in 1893. Though shy in speech, he found a lifelong adviser who later read his state papers and helped write his speeches.",
       "sourceUrl": "https://en.wikipedia.org/wiki/George_V"
     },
     {
       "date": "1910–1911",
+      "period": {
+        "start": {
+          "year": 1910
+        },
+        "end": {
+          "year": 1911
+        }
+      },
       "title": "Curtailing the House of Lords",
       "text": "Taking the crown in May 1910, George immediately confronted a constitutional deadlock between Prime Minister **H. H. Asquith**'s Liberal government and Conservative peers blocking reform. Split by opposing advice from his own private secretaries, the inexperienced monarch reluctantly promised to create enough Liberal peers to outvote the upper chamber if voters backed Asquith in December's election. Rather than see its ranks flooded, the upper house relented and passed the **Parliament Act 1911**. Though George felt browbeaten by his ministers, the measure permanently broke the peers' absolute veto and cemented the supremacy of the elected **House of Commons**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/George_V#National_politics"
     },
     {
       "date": "1917",
+      "at": {
+        "year": 1917
+      },
       "title": "Rebranding the royal dynasty",
       "text": "Wartime anger at Germany—ruled by his first cousin **Kaiser Wilhelm II**—exposed the crown's heritage in the House of **Saxe-Coburg and Gotha**. When H. G. Wells mocked Britain's \"alien and uninspiring court,\" George retorted, \"I may be uninspiring, but I'll be damned if I'm alien.\" In July 1917, he renamed the dynasty the **House of Windsor** and renounced German titles for himself and his British kin. Relatives took English surnames like Mountbatten and Cambridge, shedding German trappings as Europe's other monarchies fell.",
       "sourceUrl": "https://en.wikipedia.org/wiki/George_V#First_World_War"
     },
     {
       "date": "1926–1931",
+      "period": {
+        "start": {
+          "year": 1926
+        },
+        "end": {
+          "year": 1931
+        }
+      },
       "title": "From empire to Commonwealth",
       "text": "As Britain's self-governing Dominions outgrew colonial oversight, George hosted the 1926 **Imperial Conference** in London, where leaders declared them equal communities not subordinate to one another. Five years later, the **Statute of Westminster 1931** codified their legislative independence and barred altering the royal succession without every Dominion parliament's consent. Ending Westminster's supremacy left the crown as their central constitutional bond. The statute redefined the monarch as the symbol of free association across the **British Commonwealth of Nations**, united by common allegiance.",
       "sourceUrl": "https://en.wikipedia.org/wiki/George_V#Post-war_reign"

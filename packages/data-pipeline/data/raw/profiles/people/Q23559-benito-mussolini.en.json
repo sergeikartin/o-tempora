@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "October 1922",
+      "at": {
+        "year": 1922,
+        "month": 10
+      },
       "title": "March on Rome",
       "text": "In late October 1922, nearly 30,000 fascist militants gathered across northern Italy and outside the capital to demand Prime Minister Luigi Facta's resignation. Facta prepared a **state of siege** order to stop them, but **King Victor Emmanuel III** refused to sign it, fearing civil war. On 30 October the monarch instead appointed Mussolini to form a cabinet, transferring power through constitutional channels rather than outright conquest. Even the heroic image was staged: Mussolini stayed behind during most of the operation, yet posed for photographs marching alongside the **Blackshirts**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini#March_on_Rome"
     },
     {
       "date": "January 1925",
+      "at": {
+        "year": 1925,
+        "month": 1
+      },
       "title": "End of parliamentary democracy",
       "text": "The June 1924 killing of socialist deputy **Giacomo Matteotti**, days after he exposed fascist election fraud and violence, plunged the regime into crisis. Opposition lawmakers walked out in the **Aventine Secession** as evidence pointed straight to Mussolini's inner circle. Facing an ultimatum from his own militia commanders, he addressed the Chamber on 3 January 1925 and claimed responsibility for squad violence without mentioning Matteotti. Over 1925–1926, strict press censorship, government-appointed local officials (podestàs), and bans on opposition parties turned Italy into a **one-party state**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini"
     },
     {
       "date": "1935–1936",
+      "period": {
+        "start": {
+          "year": 1935
+        },
+        "end": {
+          "year": 1936
+        }
+      },
       "title": "Conquest of Ethiopia",
       "text": "In October 1935, Mussolini launched a war against Emperor Haile Selassie despite condemnation from the **League of Nations**, personally radioing operational orders—including directives involving **chemical weapons**. After Italian troops entered Addis Ababa in May 1936, he proclaimed the Italian Empire from Rome at the height of his domestic popularity. Yet sanctions alienated him from Britain and France, nudging him into the **Rome-Berlin Axis** with Adolf Hitler, while soaring costs led his own trade undersecretary to warn that the empire was swallowing Italy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini#Foreign_policy"
     },
     {
       "date": "July 1943",
+      "at": {
+        "year": 1943,
+        "month": 7
+      },
       "title": "Dismissal and arrest",
       "text": "Following defeats in North Africa and the **Allied invasion of Sicily**, senior fascists forced Mussolini to convene the Grand Council—its first meeting since entering the war. Early on 25 July, after an overnight session, members voted 19–7 (with one abstention) to restore royal authority, yet Mussolini treated it as merely advisory and worked later that day. That afternoon, **Victor Emmanuel III** dismissed him and had police whisk him away in a **Red Cross ambulance**. When radio announced his downfall that evening, crowds rejoiced, hoping the war would end.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Benito_Mussolini#Dismissal_and_arrest"

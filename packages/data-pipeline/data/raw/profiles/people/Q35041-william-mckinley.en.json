@@ -3,24 +3,42 @@
   "keyMoments": [
     {
       "date": "1861–1865",
+      "period": {
+        "start": {
+          "year": 1861
+        },
+        "end": {
+          "year": 1865
+        }
+      },
       "title": "From private to brevet major",
       "text": "Joining the 23rd Ohio Infantry in 1861, McKinley fought through the **American Civil War** and formed a lifelong political alliance with his officer and mentor **Rutherford B. Hayes**. Under heavy fire at the **Battle of Antietam** in 1862, he delivered rations to soldiers on the line, an action that won him a lieutenant's commission. Leaving the army in 1865 as a brevet major, he became the last Civil War veteran to serve as president.",
       "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley#Civil_War"
     },
     {
       "date": "1896",
+      "at": {
+        "year": 1896
+      },
       "title": "A campaign from home",
       "text": "Backed by Ohio organizer **Mark Hanna**, McKinley won the 1896 Republican nomination amid a deep depression. Rather than match rival William Jennings Bryan's whistle-stop tour, he championed tariffs and the **gold standard** in a scripted **Front Porch Campaign**. He took about 51 percent of the nationwide popular vote, drawing strong support in the Northeast and much of the Midwest to end the post-Civil War stalemate. In Canton, subsidized rail fares brought so many delegations that visitors whittled pieces off his porch as souvenirs.",
       "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley#General_election_campaign"
     },
     {
       "date": "1898",
+      "at": {
+        "year": 1898
+      },
       "title": "A sudden imperial turn",
       "text": "When the battleship USS Maine exploded in Havana in February 1898 and talks with Spain collapsed, McKinley referred the crisis to Congress, which declared the **Spanish–American War**. Directing troops and fleets by telegraph and telephone, he oversaw U.S. victories in Cuba and Manila Bay and signed the **annexation of Hawaii** that summer. Under the December **Treaty of Paris**, Spain relinquished Cuba and ceded Puerto Rico, Guam, and the Philippines. In 1899, after Washington asserted sovereignty over the islands, U.S. troops fought Filipino independence forces.",
       "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley"
     },
     {
       "date": "September 1901",
+      "at": {
+        "year": 1901,
+        "month": 9
+      },
       "title": "An assassin in the receiving line",
       "text": "Reelected in 1900, McKinley visited the **Pan-American Exposition** in Buffalo, refusing his secretary's requests to drop the public reception. On September 6, 1901, anarchist **Leon Czolgosz** hid a gun in a handkerchief and fired twice at close range, sending one bullet into the president's stomach. As a mob set upon his attacker, McKinley urged aides to call them off and tell his wife, Ida, gently. He died eight days later, making **Theodore Roosevelt** president.",
       "sourceUrl": "https://en.wikipedia.org/wiki/William_McKinley#Assassination"

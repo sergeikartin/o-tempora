@@ -3,24 +3,43 @@
   "keyMoments": [
     {
       "date": "1962–1965",
+      "period": {
+        "start": {
+          "year": 1962
+        },
+        "end": {
+          "year": 1965
+        }
+      },
       "title": "A professor at Vatican II",
       "text": "When Catholic bishops assembled in Rome to consider the Church’s place in the modern world, Ratzinger served as a **theological adviser** to Cardinal Josef Frings of Cologne. At Frings’s request, he helped draft an alternative text on **Scripture and tradition** with Karl Rahner, and copies circulated privately among bishops and their advisers. The draft was set aside, and both theologians went on to help revise the text that became the council’s constitution on divine revelation.",
       "sourceUrl": "https://www.catholicculture.org/culture/library/view.cfm?id=8053"
     },
     {
       "date": "2001",
+      "at": {
+        "year": 2001
+      },
       "title": "Rome takes charge of abuse cases",
       "text": "Local bishops had largely been left to handle allegations of **sexual abuse by priests**. In some cases, bishops simply moved abusers to another parish, where they could harm more children. With John Paul II’s approval, Ratzinger brought the Church’s processing of these cases under the **Congregation for the Doctrine of the Faith**, the Vatican office he led.",
       "sourceUrl": "https://www.pbs.org/newshour/world/pope-benedict-xvi-implicated-in-report-on-sexual-abuse-in-german-diocese"
     },
     {
       "date": "19 April 2005",
+      "at": {
+        "year": 2005,
+        "month": 4
+      },
       "title": "Election in the Sistine Chapel",
       "text": "After John Paul II died, the cardinals gathered beneath Michelangelo’s Last Judgment to choose his successor. They elected Ratzinger on the **fourth ballot**, on the second day of voting, and he took the name Benedict XVI. The next day, Germany’s Bild newspaper claimed the Bavarian’s election for the whole country with the headline **Wir sind Papst!** (‘We are pope!’).",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI"
     },
     {
       "date": "February 2013",
+      "at": {
+        "year": 2013,
+        "month": 2
+      },
       "title": "A pope steps down",
       "text": "Addressing the assembled cardinals **in Latin**, Benedict said his strength had ebbed and gave them the date he would leave. On 28 February he became the **first pope to resign since Gregory XII** in 1415. He continued to wear a white cassock in retirement and gave up the Fisherman’s Ring, the insignia of his office. Two cuts across its face made it unusable.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI"

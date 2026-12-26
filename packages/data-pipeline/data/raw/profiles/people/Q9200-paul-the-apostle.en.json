@@ -3,24 +3,58 @@
   "keyMoments": [
     {
       "date": "c. AD 31–36",
+      "period": {
+        "start": {
+          "year": 31,
+          "approximate": true
+        },
+        "end": {
+          "year": 36,
+          "approximate": true
+        }
+      },
       "title": "The road to Damascus",
       "text": "Paul says in his letters that he had **persecuted the followers of Jesus** before an experience he understood as a revelation of Christ. Acts gives the episode a setting on the way to Damascus and says that the encounter temporarily blinded him. The man who had come to seize believers, in that telling, had to be **led into the city by the hand**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
     },
     {
       "date": "c. AD 49",
+      "at": {
+        "year": 49,
+        "approximate": true
+      },
       "title": "Who could join?",
       "text": "Paul and Barnabas took a dispute about **circumcision for non-Jewish converts** to the leaders of the Jerusalem church. According to Acts, the gathering decided that circumcision would not be required. The decision gave Paul's mission room to grow beyond Jewish communities, though it did not settle every question about how **Jewish and non-Jewish believers** would live and worship together.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
     },
     {
       "date": "c. AD 50–52",
+      "period": {
+        "start": {
+          "year": 50,
+          "approximate": true
+        },
+        "end": {
+          "year": 52,
+          "approximate": true
+        }
+      },
       "title": "A congregation in Corinth",
       "text": "Paul made the Greek city a base for about **eighteen months** and founded a Christian community there. He stayed in touch after leaving, and his surviving letters to the Corinthians address everything from rivalries in the congregation to what people did at their communal meals. According to Acts, his base in the city began with a shared trade. He worked at **making tents** with Priscilla and Aquila, who became fellow missionaries.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
     },
     {
       "date": "c. AD 60–62",
+      "period": {
+        "start": {
+          "year": 60,
+          "approximate": true
+        },
+        "end": {
+          "year": 62,
+          "approximate": true
+        }
+      },
       "title": "A prisoner in Rome",
       "text": "In Acts, Paul reaches the imperial capital in custody after **appealing his case to Caesar**. He spends two years under guard, receiving visitors and teaching from a rented home. The book ends there, with an audience still coming **to his door**, and gives no verdict in the case that brought him to Rome.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Paul_the_Apostle"

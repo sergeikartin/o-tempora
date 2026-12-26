@@ -79,6 +79,45 @@ function checkDateLabel(label: string, where: string, issues: string[]): void {
   }
 }
 
+function checkStructuredDate(
+  moment: ProfileDraft['keyMoments'][number],
+  where: string,
+  locale: ProfileLocale,
+  issues: string[],
+): void {
+  if (locale === 'ru') {
+    if (moment.at || moment.period) {
+      issues.push(
+        `${where}: omit "at"/"period" in Russian drafts (inherited from English)`,
+      );
+    }
+    return;
+  }
+  const bcYears = [...moment.date.matchAll(/\b(\d{1,4})\s*(?:BC|BCE)\b/gi)].map(
+    (match) => Number(match[1]),
+  );
+  if (bcYears.length === 0) return;
+
+  const points = moment.period
+    ? [
+        { label: `${where}.period.start.year`, year: moment.period.start.year },
+        { label: `${where}.period.end.year`, year: moment.period.end.year },
+      ]
+    : moment.at
+      ? [{ label: `${where}.at.year`, year: moment.at.year }]
+      : [];
+
+  for (const { label, year } of points) {
+    for (const bcYear of bcYears) {
+      if (year === -bcYear) {
+        issues.push(
+          `${label}: astronomical year for ${bcYear} BC is ${1 - bcYear} (year 0 is 1 BC), got ${year}`,
+        );
+      }
+    }
+  }
+}
+
 function checkBoldMarkup(text: string, where: string, issues: string[]): void {
   try {
     assertBoldOnlyMarkup(text, where);
@@ -129,6 +168,7 @@ export function validateDraft(
   });
   draft.keyMoments.forEach((moment, i) => {
     checkDateLabel(moment.date, `keyMoments.${i}.date`, issues);
+    checkStructuredDate(moment, `keyMoments.${i}`, locale, issues);
   });
 
   issues.push(

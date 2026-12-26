@@ -3,24 +3,38 @@
   "keyMoments": [
     {
       "date": "August 1844",
+      "at": {
+        "year": 1844,
+        "month": 8
+      },
       "title": "A partnership takes shape",
       "text": "On his way back from England, **Friedrich Engels** stopped in Paris and sought out Marx, whom he had met briefly in Cologne. Engels brought firsthand knowledge of the mill districts of Manchester and their workers, while Marx was deep in his own study of political economy. Before Engels left the city, they began what became **The Holy Family**, a critique of fellow German philosophers. The visit turned a cool acquaintance into a collaboration that lasted the rest of Marx’s life.",
       "sourceUrl": "https://libcom.org/book/export/html/59749"
     },
     {
       "date": "February 1848",
+      "at": {
+        "year": 1848,
+        "month": 2
+      },
       "title": "A programme for workers",
       "text": "The **Communist League** asked Marx and Engels to set out what it stood for. The two answered with **The Communist Manifesto**, a pamphlet that traced historical change through struggles between classes and argued that wage workers in industrial societies could act together to take political power. Published in German in London, it ended by asking workers to see their cause as one that crossed national borders.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Marx"
     },
     {
       "date": "1849",
+      "at": {
+        "year": 1849
+      },
       "title": "Exile becomes permanent",
       "text": "As the **European Revolutions of 1848** faltered, Prussian authorities shut down the radical Cologne daily that Marx edited and ordered him out of the country. Its last issue appeared in red ink. He went first to Paris, where he again faced expulsion, then found **refuge in London**. The city he reached after losing his newspaper became his base for the rest of his life.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Marx"
     },
     {
       "date": "1867",
+      "at": {
+        "year": 1867
+      },
       "title": "Where profit comes from",
       "text": "Years of research, much of it in the British Museum’s reading room, went into the first volume of **Capital**. Marx argued that workers can create more value in a working day than they receive in wages, and that this **surplus value** is the source of capitalist profit. The volume was the only one he published himself. Engels assembled the next two from manuscripts Marx left behind.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Marx"

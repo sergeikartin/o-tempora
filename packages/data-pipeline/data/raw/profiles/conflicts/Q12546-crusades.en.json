@@ -3,24 +3,36 @@
   "keyMoments": [
     {
       "date": "1095",
+      "at": {
+        "year": 1095
+      },
       "title": "The call at Clermont",
       "text": "The Byzantine emperor Alexios I sent envoys to ask for troops as Turkish rulers gained ground in Anatolia. Later that year, at a church council in France, **Pope Urban II** called for an expedition to aid eastern Christians and offered **spiritual rewards** to those who joined. Bishop Adhemar of Le Puy took the cross and soon became the pope’s representative on the expedition.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Crusades"
     },
     {
       "date": "1099",
+      "at": {
+        "year": 1099
+      },
       "title": "The capture of Jerusalem",
       "text": "The army of the **First Crusade** reached the city in June, after years on the march from Europe. Genoese craftsmen helped the crusaders build the siege towers they used to break into the city in July. Crusaders killed many inhabitants and chose **Godfrey of Bouillon** to govern, but most who had fulfilled their vows then left for home.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Crusades"
     },
     {
       "date": "1187",
+      "at": {
+        "year": 1187
+      },
       "title": "Saladin reverses the conquest",
       "text": "At the **Battle of Hattin**, Saladin defeated the combined army of the Kingdom of Jerusalem and took its king, Guy of Lusignan, prisoner. Without its field army, the kingdom could do little to defend the city, which **surrendered in October** after a short siege. Tyre held out, and its archbishop carried the appeal for help to Western Europe as the pope called the Third Crusade.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Crusades"
     },
     {
       "date": "1291",
+      "at": {
+        "year": 1291
+      },
       "title": "Acre falls",
       "text": "The Mamluk sultan **al-Ashraf Khalil** took the port in May after a six-week siege. The remaining Crusader strongholds along the coast were soon lost or abandoned. In August the Knights Templar withdrew to Cyprus, and the Mamluks took their last mainland fortress, **Château Pèlerin**, without a fight.",
       "sourceUrl": "https://crusadesatlas.org/en/olay/tortosa-ve-atlitin-tahliyesi"

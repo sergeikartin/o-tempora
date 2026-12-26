@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "26 July 1945",
+      "at": {
+        "year": 1945,
+        "month": 7
+      },
       "title": "Potsdam ultimatum and target orders",
       "text": "Following the successful Trinity nuclear test on 16 July, Allied leaders demanded Japan's unconditional surrender or \"prompt and utter destruction\" without mentioning the atomic bomb. The day before, General Thomas T. Handy had authorized atomic strikes on Hiroshima, Kokura, Niigata, or Nagasaki—cities largely spared from firebombing so blast damage could be measured. After Japan's government ignored the ultimatum, U.S. crews readied two Manhattan Project weapons: the uranium bomb **Little Boy** and the plutonium implosion bomb **Fat Man**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
     },
     {
       "date": "6 August 1945",
+      "at": {
+        "year": 1945,
+        "month": 8
+      },
       "title": "Destruction of Hiroshima",
       "text": "At 08:15 local time, the B-29 bomber **Enola Gay**, piloted by Colonel Paul Tibbets, dropped **Little Boy** over Hiroshima, a major port, industrial center, and military headquarters. Armed in flight to avoid a catastrophic takeoff crash, the weapon detonated about 580 meters above the city, missing the Aioi Bridge by roughly 240 meters and exploding over Shima Surgical Clinic. The blast and firestorm destroyed about 69 percent of Hiroshima's buildings, killed an estimated **90,000 to 166,000 people** by year's end, and incapacitated over 90 percent of its doctors and nurses.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
     },
     {
       "date": "9 August 1945",
+      "at": {
+        "year": 1945,
+        "month": 8
+      },
       "title": "Diversion to Nagasaki",
       "text": "Three days later, **Bockscar**, piloted by Major Charles Sweeney, carried **Fat Man** toward its primary target of Kokura, but clouds and drifting smoke from a firebombing raid on nearby Yahata obscured the city across three runs. Short on fuel because of a failed reserve pump, the crew diverted to secondary target Nagasaki, where a break in the clouds allowed a visual drop at 11:01 local time. Surrounding hills confined the blast to the Urakami Valley, where an estimated **60,000 to 80,000 people** died by the end of 1945.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
     },
     {
       "date": "15 August 1945",
+      "at": {
+        "year": 1945,
+        "month": 8
+      },
       "title": "Japan's surrender",
       "text": "On the night of 9–10 August, after Japan's war council deadlocked following the second bombing and the Soviet invasion of Manchuria, Emperor **Hirohito** broke the impasse and agreed to accept Allied terms preserving the imperial institution. On 14 August he recorded a surrender broadcast, aired the next day despite an attempted military coup, citing \"a new and most cruel bomb.\" Further atomic attacks were halted after Truman barred releasing a third bomb without his express authority, and Japan signed the **instrument of surrender** on 2 September 1945.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"

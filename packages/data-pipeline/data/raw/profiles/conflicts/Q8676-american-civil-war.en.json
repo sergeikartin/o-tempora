@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "April 1861",
+      "at": {
+        "year": 1861,
+        "month": 4
+      },
       "title": "The first shots",
       "text": "South Carolina had seceded, but a federal garrison still held **Fort Sumter** in Charleston Harbor. When President Abraham Lincoln announced that he would send food to the garrison, Confederate forces opened fire and the fort surrendered the following day. Lincoln then called for **75,000 militiamen**, and four more slave states joined the Confederacy in the weeks that followed.",
       "sourceUrl": "https://en.wikipedia.org/wiki/American_Civil_War"
     },
     {
       "date": "January 1863",
+      "at": {
+        "year": 1863,
+        "month": 1
+      },
       "title": "Freedom becomes a war aim",
       "text": "Abraham Lincoln issued the **Emancipation Proclamation** on New Year’s Day, declaring enslaved people free in designated areas still in rebellion. It exempted the loyal slave states and certain areas already under Union control, and its enforcement depended on how far federal authority could reach. The proclamation also authorized **Black men to serve in the Union Army and Navy**, giving those who had gained freedom a way to fight for it directly.",
       "sourceUrl": "https://www.archives.gov/milestone-documents/emancipation-proclamation"
     },
     {
       "date": "July 1863",
+      "at": {
+        "year": 1863,
+        "month": 7
+      },
       "title": "The Confederacy is split",
       "text": "High on a bluff above the Mississippi, **Vicksburg** had blocked the Union from controlling the whole river. The Confederate garrison surrendered on July 4 after a 47-day siege. When **Port Hudson** in Louisiana fell five days later, the Union controlled the Mississippi and cut the Confederacy’s lands west of the river off from the rest of the South.",
       "sourceUrl": "https://www.nps.gov/vick/learn/historyculture/copy-of-troops-in-the-campaign-siege-and-defense-of-vicksburg.htm"
     },
     {
       "date": "April 1865",
+      "at": {
+        "year": 1865,
+        "month": 4
+      },
       "title": "Lee surrenders at Appomattox",
       "text": "Robert E. Lee met **Ulysses S. Grant** in a private home on April 9 and surrendered the Army of Northern Virginia. Other Confederate armies were still in the field, but the loss of Lee’s army hastened the Confederacy’s collapse. Grant let the surrendered soldiers return home and agreed they could **keep their own horses and mules** for farming.",
       "sourceUrl": "https://home.nps.gov/articles/000/grant-at-appomattox-court-house.htm"

@@ -3,24 +3,50 @@
   "keyMoments": [
     {
       "date": "1518–1519",
+      "period": {
+        "start": {
+          "year": 1518
+        },
+        "end": {
+          "year": 1519
+        }
+      },
       "title": "Spain backs the voyage",
       "text": "After Manuel I of Portugal turned down his proposal, Magellan took it to **Charles I of Spain**, the future Holy Roman Emperor Charles V. He argued that the Spice Islands might lie within Spain’s share of the world under its treaty with Portugal and proposed reaching them by sailing west. Charles gave him command, and **five ships** sailed from Sanlúcar de Barrameda in September 1519.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
     },
     {
       "date": "October–November 1520",
+      "period": {
+        "start": {
+          "year": 1520,
+          "month": 10
+        },
+        "end": {
+          "year": 1520,
+          "month": 11
+        }
+      },
       "title": "A passage through Patagonia",
       "text": "After wintering on the South American coast, the expedition entered a channel near the continent’s southern tip and found a **route from the Atlantic into the Pacific**. One ship, the **San Antonio**, turned back to Spain while the others were still exploring the strait. Only three of the original five ships reached the open ocean at the far end in late November.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
     },
     {
       "date": "6 March 1521",
+      "at": {
+        "year": 1521,
+        "month": 3
+      },
       "title": "The fleet reaches Guam",
       "text": "More than three months after leaving the strait, the crews had run dangerously low on food and water, and some had died of **scurvy**. At **Guam**, Chamorro people boarded the ships and took several items, including a boat. The Chamorro may have understood this as an exchange, but Magellan’s crew treated it as theft and retaliated ashore, killing several islanders and burning houses.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
     },
     {
       "date": "27 April 1521",
+      "at": {
+        "year": 1521,
+        "month": 4
+      },
       "title": "Magellan dies at Mactan",
       "text": "Magellan had made an alliance with **Rajah Humabon** of Cebu and intervened on his side against **Lapulapu**, a ruler on the neighboring island of Mactan. Lapulapu’s forces repelled the expedition’s men and killed Magellan. His companions had to continue the search for the Spice Islands without him, and they never recovered his body.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"

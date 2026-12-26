@@ -9,18 +9,41 @@
     },
     {
       "date": "1202",
+      "at": {
+        "year": 1202
+      },
       "title": "A manual built for everyday trade",
       "text": "In 1202, Fibonacci completed **Liber Abaci**, an influential explanation of decimal arithmetic using what he called the **method of the Indians**: ten digits including a zero arranged by place value. Focusing on practical problems, the treatise demonstrated how positional numerals worked in commercial bookkeeping, currency exchange, weights and measures, and interest. Though European adoption unfolded gradually, the work made business calculation easier and faster and assisted the growth of **banking and accounting**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fibonacci"
     },
     {
       "date": "c. 1225–1226",
+      "period": {
+        "start": {
+          "year": 1225,
+          "approximate": true
+        },
+        "end": {
+          "year": 1226,
+          "approximate": true
+        }
+      },
       "title": "A challenge from an imperial scholar",
       "text": "Around 1225–1226, Fibonacci met **Emperor Frederick II** in Pisa, where court philosopher **John of Palermo** posed a series of difficult mathematical questions. Fibonacci included answers to some of those challenges alongside other problems in his undated work Flos, offering a pioneering approximation to a cubic equation. He also dedicated **Liber quadratorum** to the emperor, tackling a court puzzle about a square number that remains a square when 5 is added or subtracted.",
       "sourceUrl": "https://www.treccani.it/enciclopedia/leonardo-fibonacci_(Dizionario-Biografico)/"
     },
     {
       "date": "c. 1240–1241",
+      "period": {
+        "start": {
+          "year": 1240,
+          "approximate": true
+        },
+        "end": {
+          "year": 1241,
+          "approximate": true
+        }
+      },
       "title": "Public recognition in later life",
       "text": "Around 1240–1241, the **Republic of Pisa** recorded a grant awarding the mathematician an annual **civic stipend** for his service to the city. Addressing him as Master Leonardo Bigollo—an epithet scholars interpret as “traveler”—the document honored his work as an **accounting advisor** on municipal estimates and calculations. Nothing further is documented about his final years, and the exact date and circumstances of his death remain uncertain, though he probably died in Pisa after receiving the stipend.",
       "sourceUrl": "https://www.treccani.it/enciclopedia/leonardo-fibonacci_(Dizionario-Biografico)/"

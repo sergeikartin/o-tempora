@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1761",
+      "at": {
+        "year": 1761
+      },
       "title": "Coal by canal",
       "text": "The Duke of Bridgewater backed a new waterway to carry coal from his mines at Worsley to the growing town of Manchester. On the **Bridgewater Canal**, a horse could tow a barge carrying far more than it could pull in a cart. Within a year, **the price of coal in Manchester fell by half**, showing other investors what a canal could do for a town’s fuel supply.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Industrial_Revolution"
     },
     {
       "date": "1771",
+      "at": {
+        "year": 1771
+      },
       "title": "Spinning moves into the mill",
       "text": "Richard Arkwright put his spinning machines to work at **Cromford** in Derbyshire, where a waterwheel supplied the power. The **water frame** made cotton yarn strong enough for the lengthwise threads that a loom keeps under tension. British weavers could now make cloth entirely from cotton using this machine-spun yarn for those threads, a job for which they had often used linen.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Industrial_Revolution"
     },
     {
       "date": "1780s",
+      "period": {
+        "start": {
+          "year": 1780
+        },
+        "end": {
+          "year": 1789
+        }
+      },
       "title": "Steam turns factory machinery",
       "text": "Earlier steam engines were used chiefly to pump water out of mines. **James Watt and Matthew Boulton** brought a more economical engine to market, and Watt developed a version that could keep a shaft turning. The **rotary engine** could drive machinery in a mill, giving manufacturers a source of power that did not depend on a river turning a wheel.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Industrial_Revolution"
     },
     {
       "date": "1804",
+      "at": {
+        "year": 1804
+      },
       "title": "Steam takes to the rails",
       "text": "In South Wales, **Richard Trevithick** sent a locomotive down a tramroad linking the Penydarren ironworks to the canal wharf at Abercynon. The trip showed that a steam engine could move a heavy load along rails under its own power. On that **first recorded railway journey by steam**, the locomotive hauled ten tons of iron, and about seventy people hitched a ride.",
       "sourceUrl": "https://museum.wales/swansea/whatson/10191/Penydarren---Steam-Day/"

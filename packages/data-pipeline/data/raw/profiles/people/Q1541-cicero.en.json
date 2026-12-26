@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "70 BC",
+      "at": {
+        "year": -69
+      },
       "title": "Making his name in court",
       "text": "At the request of Sicilians outraged by extortion and temple looting, Cicero prosecuted the island’s former governor, **Gaius Verres**. Verres hired the renowned orator **Quintus Hortensius**, who tried to stall the trial until a friendlier judge took office in 69 BC. Cicero sidestepped the delays by shifting the trial’s format to bring witnesses and evidence forward much sooner, opening with a brief, devastating speech. Nine days later, Hortensius **abandoned the defense** and advised Verres to leave the country, leaving the defendant convicted and fined three million sesterces.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gaius_Verres"
     },
     {
       "date": "63 BC",
+      "at": {
+        "year": -62
+      },
       "title": "Suppressing a plot against Rome",
       "text": "As consul, Cicero denounced senator **Catiline** before the Senate, driving him out of the city to join an armed uprising. With help from envoys of a Gallic tribe, Cicero exposed five co-conspirators in Rome who confessed their guilt. **Julius Caesar** urged custody or life imprisonment, but Cato the Younger swung the Senate toward death. Cicero had the five men **executed without trial**, earning the title father of the fatherland—and a fatal vulnerability that would later send him into exile.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Catilinarian_conspiracy"
     },
     {
       "date": "58–57 BC",
+      "period": {
+        "start": {
+          "year": -57
+        },
+        "end": {
+          "year": -56
+        }
+      },
       "title": "Exile and recall",
       "text": "Tribune **Publius Clodius Pulcher** targeted Cicero’s 63 BC executions with a retroactive law punishing anyone who killed a Roman citizen without trial. With Clodius’s mobs breaking up his rallies and after declining Caesar’s offer of a legate post carrying immunity, Cicero left Rome. Clodius promptly passed a ban aimed at Cicero personally, seized his Palatine Hill house to turn it into a **shrine to Libertas**, and blocked his return. After Pompey rallied supporters across Italy, the Senate voted **416–1** to bring Cicero home—Clodius alone dissenting.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Publius_Clodius_Pulcher"
     },
     {
       "date": "44–43 BC",
+      "period": {
+        "start": {
+          "year": -43
+        },
+        "end": {
+          "year": -42
+        }
+      },
       "title": "A final stand against Antony",
       "text": "After Julius Caesar’s assassination, Cicero backed Caesar’s young heir, **Octavian**, to check Mark Antony. In 14 speeches called the **Philippics**—echoing Demosthenes’s attacks on Philip II of Macedon—he helped push the Senate to declare Antony a public enemy. The gamble failed when Antony, Octavian, and Lepidus formed the **Second Triumvirate** and added Cicero to their death list. Caught leaving his Formiae villa in 43 BC, he bared his neck to a soldier; Antony had his hands removed as well, and both head and hands were displayed in the Roman Forum.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Philippicae"

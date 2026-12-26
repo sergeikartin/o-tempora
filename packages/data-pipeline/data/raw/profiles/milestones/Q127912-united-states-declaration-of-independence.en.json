@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "June 7–11, 1776",
+      "at": {
+        "year": 1776,
+        "month": 6
+      },
       "title": "Lee introduces independence and a committee forms",
       "text": "Acting on instructions from Virginia, **Richard Henry Lee** proposed to the Second Continental Congress on June 7 that the colonies dissolve all allegiance to the British Crown. Because several delegations lacked authority to vote for separation, Congress postponed debate for three weeks so they could seek new instructions. Anticipating approval, it appointed a **Committee of Five**—John Adams, Benjamin Franklin, Thomas Jefferson, Robert R. Livingston, and Roger Sherman—on June 11 to draft a statement explaining the break.",
       "sourceUrl": "https://www.archives.gov/founding-docs/declaration-history"
     },
     {
       "date": "July 2, 1776",
+      "at": {
+        "year": 1776,
+        "month": 7
+      },
       "title": "Congress votes to sever ties with Britain",
       "text": "After reconvening on July 1, twelve colonies voted on July 2 to adopt the **Lee Resolution**, formally declaring the United Colonies free and independent states while New York abstained pending new instructions. That vote was the actual legal act of separation from Great Britain. In a letter written the next day, **John Adams** predicted that July 2—not July 4—would be celebrated by future generations with parades, bells, and bonfires as America's great anniversary festival.",
       "sourceUrl": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
     },
     {
       "date": "July 4, 1776",
+      "at": {
+        "year": 1776,
+        "month": 7
+      },
       "title": "Final text adopted and rushed to press",
       "text": "Over two days of debate, Congress edited **Thomas Jefferson**'s draft, cutting roughly a fourth of the text—including a passage blaming King George III for forcing slavery on the colonies—before approving the final wording on July 4. That evening, Philadelphia printer **John Dunlap** worked through the night to produce broadsides carrying only the names of Congress President John Hancock and Secretary Charles Thomson. By morning, dispatch riders were carrying copies to colonial assemblies and Continental Army commanders.",
       "sourceUrl": "https://www.archives.gov/founding-docs/declaration-history"
     },
     {
       "date": "August 2, 1776",
+      "at": {
+        "year": 1776,
+        "month": 8
+      },
       "title": "Delegates sign the engrossed parchment",
       "text": "After New York endorsed independence on July 9, Congress ordered the text hand-lettered on parchment with the heading \"unanimous.\" Clerk **Timothy Matlack** engrossed the sheet, and on August 2 delegates began signing beneath **John Hancock**'s large, centered signature, ordered geographically from New Hampshire to Georgia. Ultimately **56 delegates** signed, though several absentees added their names later and a few who voted for adoption never signed.",
       "sourceUrl": "https://www.archives.gov/founding-docs/declaration-history"

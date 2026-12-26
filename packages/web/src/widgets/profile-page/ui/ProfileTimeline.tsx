@@ -334,7 +334,9 @@ export function ProfileTimeline({
                     x={subjectMark.x1}
                     y={subjectMark.dotY}
                     fill={env.color}
-                    approximate={subjectMark.approxStart}
+                    approximate={
+                      subjectMark.approxStart || subjectMark.approxEnd
+                    }
                     className={styles.subjectApproxDots}
                     scaleClassName={styles.approxScale}
                   />
@@ -417,6 +419,16 @@ export function ProfileTimeline({
                           strokeWidth={PERIOD_LINE_HEIGHT}
                           strokeLinecap="round"
                         />
+                        <BarApproxDots
+                          x1={item.x1}
+                          x2={item.x2}
+                          y={item.lineY}
+                          fill={env.color}
+                          approxStart={item.approxStart}
+                          approxEnd={item.approxEnd}
+                          className={styles.approxDots}
+                          scaleClassName={styles.approxScale}
+                        />
                         <text
                           className={`${styles.label} ${item.labelAnchor === 'end' ? styles.labelEnd : ''}`}
                           x={item.labelX}
@@ -441,6 +453,14 @@ export function ProfileTimeline({
                           cy={item.dotY}
                           r={MOMENT_POINT_RADIUS}
                           fill={env.color}
+                        />
+                        <PointApproxDots
+                          x={item.x1}
+                          y={item.dotY}
+                          fill={env.color}
+                          approximate={item.approxStart || item.approxEnd}
+                          className={styles.approxDots}
+                          scaleClassName={styles.approxScale}
                         />
                         <text
                           className={`${styles.label} ${styles.pointLabel} ${item.labelAnchor === 'end' ? styles.labelEnd : ''}`}
@@ -481,6 +501,16 @@ export function ProfileTimeline({
                   stroke={projectedConn.conn.color}
                   strokeWidth={SELECTED_LINE_HEIGHT_PX}
                   strokeLinecap="round"
+                />
+                <BarApproxDots
+                  x1={projectedConn.x1}
+                  x2={projectedConn.x2}
+                  y={projectedConn.lineY}
+                  fill={projectedConn.conn.color}
+                  approxStart={projectedConn.approxStart}
+                  approxEnd={projectedConn.approxEnd}
+                  className={styles.subjectApproxDots}
+                  capRadius={SELECTED_LINE_HEIGHT_PX / 2}
                 />
                 {projectedConn.extendsLeft && (
                   <text
@@ -674,7 +704,7 @@ export function ProfileTimeline({
                           x={item.x1}
                           y={item.markerY}
                           fill={item.event.color}
-                          approximate={item.approxStart}
+                          approximate={item.approxStart || item.approxEnd}
                           className={styles.approxDots}
                           scaleClassName={styles.approxScale}
                         />

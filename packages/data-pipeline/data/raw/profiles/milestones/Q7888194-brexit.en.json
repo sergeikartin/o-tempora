@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "23 June 2016",
+      "at": {
+        "year": 2016,
+        "month": 6
+      },
       "title": "The referendum vote to leave",
       "text": "Fulfilling a campaign promise made under pressure from Eurosceptic Conservatives and the rising UK Independence Party, Prime Minister **David Cameron** held an in-or-out referendum on EU membership. Voters backed **Leave** by 51.89% to 48.11%, exposing sharp geographic divides: most of England and Wales voted to exit, while London, Scotland, Northern Ireland, and Gibraltar voted to remain. Cameron resigned the following month, setting off four years of constitutional and political upheaval.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"
     },
     {
       "date": "29 March 2017",
+      "at": {
+        "year": 2017,
+        "month": 3
+      },
       "title": "Article 50 is triggered",
       "text": "After the UK Supreme Court ruled that Parliament had to authorize formal notification, Prime Minister **Theresa May** invoked **Article 50** of the Treaty on European Union, starting a two-year countdown to departure. Hoping to strengthen her negotiating hand, May called a snap general election in June 2017, but the Conservatives lost their Commons majority and had to rely on Northern Ireland's Democratic Unionist Party. That narrow arithmetic made passing any withdrawal deal extraordinarily difficult.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"
     },
     {
       "date": "15 January 2019",
+      "at": {
+        "year": 2019,
+        "month": 1
+      },
       "title": "Historic Commons defeat",
       "text": "When May brought her negotiated withdrawal agreement to the House of Commons, MPs rejected it by **432 votes to 202**—the largest defeat ever suffered by a sitting British government. Eurosceptic Conservatives objected to the **Irish backstop** and financial settlement, while opposition parties wanted a closer union or a second referendum. Parliament rejected the deal twice more, forcing three Article 50 extensions and eventually prompting May's resignation in July 2019.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"
     },
     {
       "date": "31 January 2020",
+      "at": {
+        "year": 2020,
+        "month": 1
+      },
       "title": "Formal departure from the EU",
       "text": "After **Boris Johnson** negotiated a revised deal with new Northern Ireland arrangements and won an 80-seat Conservative majority in December 2019, both the UK and European parliaments ratified the agreement. At **11 p.m. GMT**, a countdown clock lit up 10 Downing Street as Britain officially left the EU, ending Union citizenship for British nationals. Trade and travel remained largely unchanged during an eleven-month transition until a permanent trade pact was signed in late December.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Brexit"

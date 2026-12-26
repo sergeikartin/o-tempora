@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "1923–1924",
+      "period": {
+        "start": {
+          "year": 1923
+        },
+        "end": {
+          "year": 1924
+        }
+      },
       "title": "A failed coup in Munich",
       "text": "Hitler and former general Erich Ludendorff tried to overthrow the Bavarian government in the **Beer Hall Putsch**. Police stopped them, and Hitler was convicted of treason and sentenced to five years in prison. He spent just over a year in custody, working at Landsberg Prison on the first volume of **Mein Kampf**, which set out his antisemitism and plans for territorial expansion.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Adolf_Hitler#Beer_Hall_Putsch_and_Landsberg_Prison"
     },
     {
       "date": "March 1933",
+      "at": {
+        "year": 1933,
+        "month": 3
+      },
       "title": "The cabinet gains sweeping powers",
       "text": "Less than two months after Hitler became chancellor, German lawmakers met in Berlin’s **Kroll Opera House** to vote on a bill giving his cabinet the power to make laws without them. The Nazis barred Communist deputies and some Social Democrats from taking their seats and stationed uniformed men in the chamber to intimidate those present. The **Enabling Act** passed on March 23, with only Social Democrats casting votes against it.",
       "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/the-enabling-act"
     },
     {
       "date": "September 1939",
+      "at": {
+        "year": 1939,
+        "month": 9
+      },
       "title": "The invasion of Poland",
       "text": "In August 1939, Hitler secured a **nonaggression pact with the Soviet Union**. It included a secret agreement to divide Poland between the two powers. Germany's attack on Poland on September 1 began **World War II in Europe**. Britain and France declared war on Germany two days later, and Soviet forces invaded eastern Poland later that month.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Adolf_Hitler#Start_of_World_War_II"
     },
     {
       "date": "January 1942",
+      "at": {
+        "year": 1942,
+        "month": 1
+      },
       "title": "The machinery of genocide",
       "text": "Mass killings of Jews were already underway when **Reinhard Heydrich** gathered senior Nazi officials at a villa outside central Berlin. At the **Wannsee Conference**, he told them that Hitler had put him and his office in charge of coordinating the murder of Europe’s Jews. The scope outlined at the meeting reached beyond occupied territory, counting Jews in Britain and neutral countries as intended targets.",
       "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution"

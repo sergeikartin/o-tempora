@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "4 April 1949",
+      "at": {
+        "year": 1949,
+        "month": 4
+      },
       "title": "A pact across the Atlantic",
       "text": "France, Britain, Belgium, the Netherlands and Luxembourg had already made a regional defense pact. Negotiations in Washington brought the United States and Canada into a wider agreement, and **twelve countries** signed the North Atlantic Treaty in the U.S. capital. Its **Article 5** treated an armed attack covered by the treaty as an attack on all of them, making defense across the Atlantic a shared responsibility.",
       "sourceUrl": "https://en.wikipedia.org/wiki/NATO"
     },
     {
       "date": "2 April 1951",
+      "at": {
+        "year": 1951,
+        "month": 4
+      },
       "title": "A military command takes shape",
       "text": "As the allies began planning Europe’s defense together, they established **Supreme Headquarters Allied Powers Europe** under **Dwight D. Eisenhower**, who had led the Allied invasion of Normandy seven years earlier. When Eisenhower activated the new command on 2 April 1951, its permanent complex west of Paris was not yet ready. Until that site opened later that year, staff worked out of makeshift rooms at the Hotel Astoria in central Paris, balancing typewriters on washbasins.",
       "sourceUrl": "https://www.nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/france-and-nato"
     },
     {
       "date": "12 March 1999",
+      "at": {
+        "year": 1999,
+        "month": 3
+      },
       "title": "Three former rivals join",
       "text": "**Poland, Hungary and the Czech Republic** formally joined at a ceremony in Independence, Missouri, led by U.S. Secretary of State Madeleine Albright. The defense pledge now covered territory once held by members of the rival **Warsaw Pact**. For Albright the change was personal: she was born in Czechoslovakia, and her family settled in the United States after the communist takeover in 1948.",
       "sourceUrl": "https://www.nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/czechia-and-nato"
     },
     {
       "date": "September–October 2001",
+      "period": {
+        "start": {
+          "year": 2001,
+          "month": 9
+        },
+        "end": {
+          "year": 2001,
+          "month": 10
+        }
+      },
       "title": "The defense pledge is put to use",
       "text": "After the September 11 attacks, NATO invoked **Article 5 for the first time**, initially on the condition that investigators confirm that the attacks had been directed from abroad. The allies confirmed their decision in October after reviewing the evidence. Within days, at the United States’ request, **Operation Eagle Assist** sent NATO radar planes to help patrol American skies.",
       "sourceUrl": "https://www.nato.int/en/what-we-do/introduction-to-nato/collective-defence-and-article-5"

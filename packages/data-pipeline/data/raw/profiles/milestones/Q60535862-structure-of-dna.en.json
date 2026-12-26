@@ -3,18 +3,28 @@
   "keyMoments": [
     {
       "date": "1952",
+      "at": {
+        "year": 1952
+      },
       "title": "An X in the photograph",
       "text": "At King’s College London, **Rosalind Franklin and Raymond Gosling** recorded the pattern made when X-rays scattered from DNA fibers. The image, known as **Photo 51**, showed an X-shaped arrangement of dark spots, a clue that the molecule was wound in a helix. The image would appear in print the following year, in the same journal issue as Watson and Crick’s model.",
       "sourceUrl": "https://digital.sciencehistory.org/works/mjir8wn"
     },
     {
       "date": "April 1953",
+      "at": {
+        "year": 1953,
+        "month": 4
+      },
       "title": "The two strands fit together",
       "text": "Watson and Crick published their model in Nature on April 25. The two strands carried their chemical bases on the inside, where **adenine paired with thymine** and **cytosine with guanine**. This explained why the amounts of the bases roughly matched in pairs, a pattern Erwin Chargaff had measured, and suggested that either strand could serve as a guide for building its partner.",
       "sourceUrl": "https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix"
     },
     {
       "date": "1958",
+      "at": {
+        "year": 1958
+      },
       "title": "Bacteria test the copying idea",
       "text": "Matthew Meselson and Franklin Stahl used **E. coli bacteria** to test what happened to the original DNA when a cell made a copy. Their results showed that each new DNA molecule contained **one old strand and one new strand**. The experiment confirmed a prediction of the double helix model: each of the original strands guided the construction of a new partner.",
       "sourceUrl": "https://www.genome.gov/25520258/online-education-kit-1958-semiconservative-replication-of-dna"

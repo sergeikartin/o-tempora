@@ -3,18 +3,30 @@
   "keyMoments": [
     {
       "date": "c. AD 820",
+      "at": {
+        "year": 820,
+        "approximate": true
+      },
       "title": "Handbook for the sky",
       "text": "Al-Khwarizmi dedicated the **Zīj al-Sindhind** to Caliph al-Maʾmun. Drawing on Indian astronomy, he brought together tables and instructions for tasks such as finding **the positions of the Sun, Moon and planets** and calculating eclipses. Astronomers from Baghdad to al-Andalus built on or challenged his tables, and Latin versions of later revisions outlived the Arabic original.",
       "sourceUrl": "https://www.islamsci.mcgill.ca/RASI/BEA/Khwarizmi_BEA.htm"
     },
     {
       "date": "c. AD 820",
+      "at": {
+        "year": 820,
+        "approximate": true
+      },
       "title": "A rule for each equation",
       "text": "In his book on algebra, al-Khwarizmi took problems that looked different and reduced them to **six standard forms**. He wrote the calculations out in words and used diagrams to show why the rules worked. In one diagram, he fills four empty corners with little squares to make one large square, turning a calculation into a picture of **completing the square**.",
       "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
     },
     {
       "date": "c. AD 825",
+      "at": {
+        "year": 825,
+        "approximate": true
+      },
       "title": "Arithmetic with place value",
       "text": "In a separate book on Indian reckoning, al-Khwarizmi explained how to compute with **decimal numerals**. A digit could stand for units, tens or hundreds depending on where it appeared, and **zero held an empty place**. The Arabic text is lost, but its methods survived in medieval Latin adaptations, helping readers in Europe learn to calculate with the digits they now use every day.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi#Arithmetic"

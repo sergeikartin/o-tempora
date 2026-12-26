@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "1914–1918",
+      "period": {
+        "start": {
+          "year": 1914
+        },
+        "end": {
+          "year": 1918
+        }
+      },
       "title": "Service along the Western Front",
       "text": "Keen to see combat after joining the **Grenadier Guards** in June 1914, the young heir apparent was barred from active duty by War Secretary Lord Kitchener, who feared the blow if the enemy captured him. Edward still visited frontline trenches repeatedly, earning the **Military Cross** in 1916 and lasting popularity among veterans. According to Edward, witnessing those unending horrors later led him to support **appeasement** with Germany.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VIII"
     },
     {
       "date": "December 1936",
+      "at": {
+        "year": 1936,
+        "month": 12
+      },
       "title": "Abdicating the British throne",
       "text": "Less than a year after succeeding George V, Edward sparked a constitutional crisis over his resolve to marry **Wallis Simpson**, an American seeking her second divorce. Prime Minister **Stanley Baldwin**, the Church of England, and Dominion governments opposed the match and rejected a morganatic compromise leaving her without a queen's title. Refusing to give her up, Edward signed the **instruments of abdication** on 10 December, and Parliament's abdication act took effect on 11 December, ending his 326-day reign as his brother became George VI.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VIII#Abdication"
     },
     {
       "date": "October 1937",
+      "at": {
+        "year": 1937,
+        "month": 10
+      },
       "title": "Meeting Hitler at the Berghof",
       "text": "Four months after marrying Wallis in France without royal family attendance, the Duke of Windsor toured Germany **against British government advice**. Heavily publicized by German media, the trip saw Edward give full **Nazi salutes** and meet **Adolf Hitler** at his Bavarian retreat. Hitler later called the abdication a severe loss for Germany, while the tour left Edward dogged by lasting suspicions of pro-Nazi sympathies.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VIII"
     },
     {
       "date": "July 1940",
+      "at": {
+        "year": 1940,
+        "month": 7
+      },
       "title": "Wartime exile in the Atlantic",
       "text": "After Germany invaded France in 1940, Edward and Wallis fled to neutral Portugal, where Nazi agents launched **Operation Willi** to lure or kidnap him back toward Spain. Alarmed by warnings that the duke could become a center of pro-Nazi intrigue, Prime Minister **Winston Churchill** threatened him with a court-martial unless he returned to British soil. Appointed **Governor of the Bahamas**, Edward spent nearly five years sidelined in a distant colony he privately dismissed as third-class.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edward_VIII#Second_World_War"

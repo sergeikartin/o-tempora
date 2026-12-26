@@ -3,24 +3,44 @@
   "keyMoments": [
     {
       "date": "c. 2560 BC",
+      "at": {
+        "year": -2559,
+        "approximate": true
+      },
       "title": "Completion and casing of Khufu's tomb",
       "text": "Constructed over roughly two decades by thousands of conscripted laborers rather than enslaved crews as later Greek writers claimed, the monument combined local limestone core blocks with white limestone ferried from Tura and granite beams weighing up to 80 tonnes shipped more than 900 km from Aswan. Its four base sides are aligned within a tenth of a degree of the cardinal directions, and its **original white limestone casing** fitted together with joints averaging just 0.5 millimeters wide. Inside, an uninscribed **King's Chamber** housed Khufu's granite sarcophagus beneath five stacked relieving chambers designed to bear the weight above.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
     },
     {
       "date": "c. AD 820–832",
+      "period": {
+        "start": {
+          "year": 820,
+          "approximate": true
+        },
+        "end": {
+          "year": 832,
+          "approximate": true
+        }
+      },
       "title": "Opening of the Robbers' Tunnel",
       "text": "For centuries after antiquity, the pyramid's original north entrance was hidden or forgotten. According to medieval tradition, **Abbasid Caliph al-Ma'mun** ordered workers to batter a tunnel directly into the masonry around AD 820–832, breaking through to the Ascending Passage after a dislodged stone revealed the route behind the granite plugs. Many modern scholars argue his expedition actually cleared and enlarged an older breach carved by **ancient tomb robbers**. That forced corridor, still called the **Robbers' Tunnel**, remains the entrance used by visitors today.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza#Robbers'_Tunnel"
     },
     {
       "date": "AD 1356",
+      "at": {
+        "year": 1356
+      },
       "title": "Stripping of the outer limestone",
       "text": "Earthquakes in northern Egypt loosened the monument's smooth exterior, leaving piles of fallen masonry around its base. In 1356, Bahri Sultan **An-Nasir Nasir-ad-Din al-Hasan** is said to have carted away many of the fine **white Tura limestone casing stones** to construct buildings in nearby Cairo. What remained exposed—and what visitors see today—are the rougher stepped **backing stones** of the underlying core, reducing the pyramid's height from 146.6 meters to 138.5 meters.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza#Casing"
     },
     {
       "date": "1837",
+      "at": {
+        "year": -1836
+      },
       "title": "Rediscovery of Khufu's name inside",
       "text": "When British explorer **Howard Vyse** blasted upward from the lowest relieving chamber in 1837, he broke into four sealed compartments above the King's Chamber that had been inaccessible since construction. Painted in red ochre on the rough stone walls were **work-gang graffiti** naming Pharaoh Khufu—including a crew called \"The white crown of Khnum-Khufu is powerful.\" Those marks provided direct physical proof attributing the monument to the Fourth Dynasty king, confirming that Herodotus's \"Cheops\" and Manetho's \"Souphis\" were the same ruler.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza#Relieving_chambers"

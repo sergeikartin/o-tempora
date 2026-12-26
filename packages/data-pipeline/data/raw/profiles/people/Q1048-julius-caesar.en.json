@@ -3,24 +3,38 @@
   "keyMoments": [
     {
       "date": "59 BC",
+      "at": {
+        "year": -58
+      },
       "title": "A pact at the top",
       "text": "When Caesar took office as consul, one of Rome’s two chief elected officials, he had the backing of Pompey and Crassus. Their informal alliance, known as the **First Triumvirate**, helped him pass a law granting land to Pompey’s veterans and secure a **military command in Gaul**. Caesar’s fellow consul Bibulus resisted, then withdrew to his house and kept issuing decrees from there.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Julius_Caesar"
     },
     {
       "date": "52 BC",
+      "at": {
+        "year": -51
+      },
       "title": "Victory at Alesia",
       "text": "The Gallic leader **Vercingetorix** withdrew with his army to a hilltop stronghold in what is now eastern France. The Romans built **two rings of fortifications**, one facing the hill and the other facing outward toward an expected relief army. When the Roman army held against attacks from both directions, Vercingetorix surrendered, breaking the coalition that had challenged Caesar’s conquest.",
       "sourceUrl": "https://musee-archeologienationale.fr/en/node/1592"
     },
     {
       "date": "January 49 BC",
+      "at": {
+        "year": -48,
+        "month": 1
+      },
       "title": "A river becomes a dividing line",
       "text": "The Senate had told Caesar to give up his command, and attempts at a compromise had failed. He brought a single legion across the **Rubicon**, the river marking the boundary between his province and Italy. The crossing opened a **Roman civil war**, and Pompey and many senators withdrew south as Caesar advanced.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Julius_Caesar"
     },
     {
       "date": "15 March 44 BC",
+      "at": {
+        "year": -43,
+        "month": 3
+      },
       "title": "The Ides of March",
       "text": "Caesar had recently become **dictator for life**, deepening fears among some senators that he would rule as a king. A group of conspirators led in part by **Brutus and Cassius** killed him at a Senate meeting, hoping to restore republican government. Ancient accounts place his death at the foot of a statue of Pompey, the rival he had defeated in the civil war.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Julius_Caesar"

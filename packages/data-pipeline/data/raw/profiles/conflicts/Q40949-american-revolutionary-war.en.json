@@ -3,24 +3,40 @@
   "keyMoments": [
     {
       "date": "April 1775",
+      "at": {
+        "year": 1775,
+        "month": 4
+      },
       "title": "First clashes at Lexington and Concord",
       "text": "British troops marched out of Boston to seize Patriot militia ordnance stored at Concord and arrest rebel leaders John Hancock and Samuel Adams. Warned beforehand by dispatch riders, local militias met the column in a brief skirmish at Lexington—later called the shot heard round the world—before running battles pushed the British back to Boston with around 300 casualties. Militia forces then besieged the city, turning years of political resistance into open war.",
       "sourceUrl": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
     },
     {
       "date": "October 1777",
+      "at": {
+        "year": 1777,
+        "month": 10
+      },
       "title": "Burgoyne surrenders at Saratoga",
       "text": "British planners hoped to isolate New England by marching **John Burgoyne** south from Canada along the Hudson Valley to meet forces from New York. Instead, retreating American troops under Horatio Gates blocked roads and stripped the countryside, leaving Burgoyne isolated, outnumbered, and short of supplies. After costly setbacks at Freeman's Farm and Bemis Heights, around **6,222 British and German soldiers** capitulated on October 17, giving France the proof of American viability that led to a formal **Treaty of Alliance** in February 1778.",
       "sourceUrl": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
     },
     {
       "date": "October 1781",
+      "at": {
+        "year": 1781,
+        "month": 10
+      },
       "title": "Franco-American trap closes at Yorktown",
       "text": "Moving north into Virginia, British General **Charles Cornwallis** fortified Yorktown expecting evacuation by the Royal Navy. Instead, French Admiral de Grasse defeated a British relief fleet's attempt to break through at the **Battle of the Chesapeake**, trapping Cornwallis by sea while George Washington and Rochambeau closed in by land. After days of heavy bombardment and dwindling supplies, Cornwallis negotiated surrender on October 17, effectively ending major fighting in North America and breaking British political will to continue the war.",
       "sourceUrl": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
     },
     {
       "date": "September 1783",
+      "at": {
+        "year": 1783,
+        "month": 9
+      },
       "title": "Treaty of Paris seals independence",
       "text": "Signed on September 3, 1783, by British representative **David Hartley** and American negotiators **John Adams, Benjamin Franklin, and John Jay**, the definitive treaty ended the conflict. Great Britain formally recognized the United States as an independent nation and agreed to generous boundaries stretching west to the Mississippi River, paving the way for westward expansion. The peace brought the young republic into international diplomacy alongside Europe's established powers, while separate treaties settled Britain's wars with France and Spain.",
       "sourceUrl": "https://www.archives.gov/milestone-documents/treaty-of-paris"

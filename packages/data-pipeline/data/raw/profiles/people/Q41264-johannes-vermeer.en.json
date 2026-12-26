@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1653",
+      "at": {
+        "year": 1653
+      },
       "title": "Master painter in Delft",
       "text": "Vermeer grew up around paintings sold by his father, a Delft innkeeper and art dealer. In 1653 he married **Catharina Bolnes** in a village church near Delft and joined the **Guild of Saint Luke**, the city’s professional association for painters. His earliest surviving canvases as a master were large paintings on biblical and mythological subjects.",
       "sourceUrl": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/past/vermeer/vermeer-exhibition-text"
     },
     {
       "date": "1656–1658",
+      "period": {
+        "start": {
+          "year": 1656
+        },
+        "end": {
+          "year": 1658
+        }
+      },
       "title": "A turn to everyday life",
       "text": "His early canvases depicted saints and figures from mythology. In 1656 **The Procuress**, a scene in a brothel, marked a change in subject. By the time he painted **The Milkmaid** around 1658, a woman pouring milk could carry an entire picture. He painted over a rack of jugs behind her head, leaving a bare wall to set off her figure.",
       "sourceUrl": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/past/vermeer/vermeer-exhibition-text"
     },
     {
       "date": "1672–1675",
+      "period": {
+        "start": {
+          "year": 1672
+        },
+        "end": {
+          "year": 1675
+        }
+      },
       "title": "The art market falters",
       "text": "French troops invaded the Dutch Republic in 1672, the **Year of Disaster**, worsening an already weak market for paintings. Vermeer struggled to sell his own work and was left with unsold paintings by other artists. After his sudden death in 1675, his widow **Catharina Bolnes** asked the States of Holland and West Friesland for access to a family trust, saying that his losses and the strain of supporting their children had overwhelmed him.",
       "sourceUrl": "https://www.garyschwartzarthistorian.nl/1-vermeers-frenzy/"
     },
     {
       "date": "1866",
+      "at": {
+        "year": 1866
+      },
       "title": "A catalogue revives his reputation",
       "text": "For generations, few collectors knew Vermeer’s name, and some of his paintings bore false signatures of better-known artists. The French critic **Théophile Thoré-Bürger** tracked down pictures in museums and private collections and published a **catalogue of Vermeer’s work** in 1866. He listed more than seventy possible works, including some he still hoped to find, and brought the Delft painter to an international audience.",
       "sourceUrl": "https://artsandculture.google.com/story/rediscovering-vermeer-mauritshuis/CwWBo-zBwKmiLw?hl=en"

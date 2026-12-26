@@ -3,24 +3,53 @@
   "keyMoments": [
     {
       "date": "c. AD 70–72",
+      "period": {
+        "start": {
+          "year": 70,
+          "approximate": true
+        },
+        "end": {
+          "year": 72,
+          "approximate": true
+        }
+      },
       "title": "Returning land to Rome",
       "text": "Around AD 70–72 (73–75 in some sources), Emperor **Vespasian** broke ground in the valley devastated by the Great Fire of AD 64, filling in **Nero’s artificial lake** on the former grounds of the Domus Aurea. A reconstructed site inscription credits the project to Vespasian’s share of war booty, widely tied to the **First Jewish–Roman War**, while war captives likely joined skilled Roman engineers, builders, and decorators to raise it. Unlike most amphitheatres built on town outskirts, putting this one downtown returned private imperial grounds back to the Roman public.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Colosseum"
     },
     {
       "date": "AD 80",
+      "at": {
+        "year": 80
+      },
       "title": "Inauguration amid disaster",
       "text": "When **Vespasian** died in AD 79 with three stories complete, his son **Titus** finished the top tier and opened the amphitheatre in AD 80 (81 in some sources). Months after Mount Vesuvius erupted and Rome endured a devastating fire and plague, Titus staged more than **100 days of games** to appease both citizens and gods. Ancient accounts conflict over the scale of the slaughter—reporting 5,000 to more than 9,000 animals killed over the festival—while Titus tossed wooden balls inscribed with prize vouchers into the crowd.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Inaugural_games_of_the_Flavian_Amphitheatre"
     },
     {
       "date": "AD 81–96",
+      "period": {
+        "start": {
+          "year": 81
+        },
+        "end": {
+          "year": 96
+        }
+      },
       "title": "Building the subterranean stage",
       "text": "After the wooden under-floor structures used at the AD 80 opening, Emperor **Domitian** rebuilt the hidden labyrinth beneath the arena in sturdy masonry, spanning roughly half a hectare. Set about six meters below the arena floor, its passages concealed animals, scenery, and stage machinery beneath trapdoors so combatants and props could burst unexpectedly into view. During the Flavian period, **28 windlass-driven freight elevators** hoisted caged animals upward—a synchronized cue requiring **224 workers** to operate all at once.",
       "sourceUrl": "https://colosseo.it/en/opere/elevators-and-platforms-or-the-machinery-behind-the-show/"
     },
     {
       "date": "1744–1750",
+      "period": {
+        "start": {
+          "year": 1744
+        },
+        "end": {
+          "year": 1750
+        }
+      },
       "title": "Saved as a sacred ruin",
       "text": "After centuries of looting—fallen blocks recycled into Roman palaces and churches, marble burned for quicklime—Pope **Benedict XIV** issued an edict banning desecration and stone removal in 1744. He authorized the **Stations of the Cross** in 1749 and consecrated the monument to the Passion of Christ and Christian martyrs for the **1750 Jubilee**. That protection helped preserve what remained, though historians note there is no surviving evidence proving the martyrdom claim, nor any record that anyone suggested it before the 16th century.",
       "sourceUrl": "https://colosseo.it/en/opere/the-colosseums-consecration-as-place-of-worship-and-shrine-to-the-christian-martyrs/"

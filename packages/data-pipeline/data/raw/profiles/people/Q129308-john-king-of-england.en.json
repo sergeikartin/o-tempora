@@ -3,24 +3,42 @@
   "keyMoments": [
     {
       "date": "1204",
+      "at": {
+        "year": 1204
+      },
       "title": "Collapse of continental rule",
       "text": "When war with **Philip II of France** resumed in 1202, John captured his nephew Arthur of Brittany at Mirebeau. Harsh treatment of noble prisoners and rumours of Arthur's murder alienated regional nobles in Anjou and Brittany, driving them to Philip. After John's relief attempt failed, the key fortress of **Château Gaillard** fell in March 1204—just before his mother Eleanor died. By August, Philip held Normandy, Anjou, and Poitou, leaving John only the Duchy of **Aquitaine**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/John,_King_of_England"
     },
     {
       "date": "1208–1213",
+      "period": {
+        "start": {
+          "year": 1208
+        },
+        "end": {
+          "year": 1213
+        }
+      },
       "title": "Clash with the papacy",
       "text": "Refusing to accept **Stephen Langton** as Archbishop of Canterbury provoked **Pope Innocent III**, who barred most English church services in 1208 and excommunicated John in November 1209. John retaliated by seizing church revenues—about 14 percent of the English church's annual income—until French invasion fears mounted in 1213. At Dover that May, he reversed course, surrendering England and Ireland as **papal fiefs** for 1,000 marks annually. Though some chroniclers viewed it as humiliation, Innocent became a firm ally who pressed Philip to abandon his invasion.",
       "sourceUrl": "https://en.wikipedia.org/wiki/John,_King_of_England"
     },
     {
       "date": "15 June 1215",
+      "at": {
+        "year": 1215,
+        "month": 6
+      },
       "title": "Sealing Magna Carta at Runnymede",
       "text": "After John's coalition lost at **Bouvines** in July 1214, rebellious barons renounced their allegiance and entered London in May 1215. Cornered, John met them on a Thames meadow and sealed a charter advised by **Stephen Langton**, confirming English church liberties, limiting feudal inheritance fees, and granting rights to free men under the watch of **25 barons**. The peace quickly collapsed: in late August, papal bulls declared the charter null and void, plunging England into civil war by September.",
       "sourceUrl": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/"
     },
     {
       "date": "1216",
+      "at": {
+        "year": 1216
+      },
       "title": "Final campaign and death",
       "text": "After **Prince Louis of France** landed in Kent in May 1216 to aid the rebels, John pushed across eastern England in September, relieving Lincoln and reaching Lynn, likely to order continental supplies. Contracting dysentery there, he died at **Newark Castle** on the night of 18–19 October 1216, leaving a military stalemate to his nine-year-old son, **Henry III**. Under protector William Marshal, loyalists defeated Louis in 1217 and reissued an edited Magna Carta, ensuring the charter's survival.",
       "sourceUrl": "https://en.wikipedia.org/wiki/John,_King_of_England"

@@ -3,24 +3,42 @@
   "keyMoments": [
     {
       "date": "1439",
+      "at": {
+        "year": 1439
+      },
       "title": "A workshop secret goes to court",
       "text": "When Gutenberg's business partner Andreas Dritzehn died in Strasbourg, his brothers sued to recover what he had invested or take his place. Witnesses in the **Strasbourg lawsuit** mentioned lead, molds and a **wooden press** made for the workshop. The records offer a rare glimpse of the tools Gutenberg was working with in the 1430s, though they leave open whether he had printed anything with them yet.",
       "sourceUrl": "https://www.gutenberg-gesellschaft.de/en/johannes-gutenberg/gutenberg-in-strasbourg/seite"
     },
     {
       "date": "1454–1455",
+      "period": {
+        "start": {
+          "year": 1454
+        },
+        "end": {
+          "year": 1455
+        }
+      },
       "title": "The Bible comes off the press",
       "text": "Gutenberg brought out a large **Latin Bible** in Mainz with funding from Johann Fust. The text was set in dense black letters modeled on handwriting, and the workshop produced an estimated 160 to 185 copies on paper and parchment. The **42-line Bible** owes its name to the layout the printers settled on while they worked: in some copies, early pages still show 40 or 41 lines.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gutenberg_Bible"
     },
     {
       "date": "November 1455",
+      "at": {
+        "year": 1455,
+        "month": 11
+      },
       "title": "Fust demands repayment",
       "text": "Gutenberg's backer went to court in Mainz over **two advances of 800 guilders** each. The money had paid for a workshop and financed the Bible venture, but Johann Fust now wanted repayment and interest. The exact terms of the judgment are unclear, and Gutenberg probably lost much of the equipment for the Bible. The surviving **notary's record** gives historians a rare account of how the venture was financed.",
       "sourceUrl": "https://www.mainz.de/en/microsite/gutenberg/zeit/zeitleiste_gutenberg"
     },
     {
       "date": "1465",
+      "at": {
+        "year": 1465
+      },
       "title": "A place at court",
       "text": "Archbishop Adolf of Nassau took the printer into his household as a **gentleman of the court**. The appointment exempted Gutenberg from the usual **taxes and duties** owed by Mainz citizens. Its rewards were also practical: a court outfit and yearly provisions of grain and wine, benefits he was to receive for the rest of his life.",
       "sourceUrl": "https://www.mainz.de/en/microsite/gutenberg/zeit/zeitleiste_gutenberg"

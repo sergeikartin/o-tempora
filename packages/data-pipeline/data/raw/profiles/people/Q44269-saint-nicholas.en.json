@@ -3,6 +3,9 @@
   "keyMoments": [
     {
       "date": "AD 325",
+      "at": {
+        "year": 325
+      },
       "title": "Debated seat at Nicaea",
       "text": "An early sixth-century list names Nicholas among the bishops at the **First Council of Nicaea**, convened to settle the dispute over **Arianism**. Yet neither Athanasius of Alexandria nor the historian Eusebius—both present—ever mentions him, and his name appears only on longer attendee rolls, leaving historians divided over whether he took part. Over a millennium afterward, folklore claimed he lost his temper and **slapped an unnamed Arian**—subsequently turned into Arius himself—and was stripped of his bishop's vestments.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Nicholas"
@@ -15,12 +18,23 @@
     },
     {
       "date": "1087",
+      "at": {
+        "year": 1087
+      },
       "title": "Bones seized by Bari sailors",
       "text": "After the **Battle of Manzikert** in 1071 left Myra under Seljuk Turkish rule—and following the 1054 East–West Schism—merchants and sailors from Bari worried access to the tomb might become difficult. In spring 1087 they removed most of the skeleton from the sarcophagus over the objections of Orthodox monks and carried it back to southern Italy. Two years later **Pope Urban II** personally placed the remains beneath the altar of a new basilica, drawing **First Crusade** troops who spread the cult across western Europe. Orthodox Christians and Turks long called it theft; Bari insisted it was a rescue.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Nicholas"
     },
     {
       "date": "1812–1823",
+      "period": {
+        "start": {
+          "year": 1812
+        },
+        "end": {
+          "year": 1823
+        }
+      },
       "title": "Reinvented as Santa Claus",
       "text": "New York writers recast the Anatolian bishop to tame a rowdy holiday. In the 1812 revision of \"A History of New York\" (first published in 1809), **Washington Irving** depicted a pipe-smoking Dutch burgher riding over treetops in a wagon, dropping presents down chimneys. An 1821 booklet added a sleigh with a **flying reindeer** on Christmas Eve. Two years later, \"**A Visit from St. Nicholas**\"—commonly credited to Clement Clarke Moore, though authorship is disputed—sent a plump, jolly elf down the chimney himself.",
       "sourceUrl": "https://historyguild.org/revisiting-the-knickerbocker-origin-story-of-santa-claus/"

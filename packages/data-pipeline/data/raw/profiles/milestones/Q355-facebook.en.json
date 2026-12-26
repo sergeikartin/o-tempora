@@ -3,24 +3,47 @@
   "keyMoments": [
     {
       "date": "2004–2005",
+      "period": {
+        "start": {
+          "year": 2004
+        },
+        "end": {
+          "year": 2005
+        }
+      },
       "title": "Campus Takeoff and a New Name",
       "text": "In February 2004, **Mark Zuckerberg** launched **Thefacebook** for Harvard students, borrowing its name from the printed sheets distributed to freshmen with student and staff profiles. Within a month, more than half of the undergraduate body had joined, fueling a swift rollout to Boston-area schools, the Ivy League, and campuses across the United States. In August 2005, the company dropped the \"The\" by paying **$200,000** for the **Facebook.com** domain, and a month later opened registration to U.S. high schools.",
       "sourceUrl": "https://www.theguardian.com/technology/2007/jul/25/media.newmedia"
     },
     {
       "date": "September 2006",
+      "at": {
+        "year": 2006,
+        "month": 9
+      },
       "title": "News Feed and Global Access",
       "text": "Two product shifts in a single month reshaped the service from an academic directory into a mass social platform. First, Facebook unveiled the **News Feed**, placing an automated stream of friends' profile changes, events, and relationship updates on every user's homepage; backlash from members alarmed at how easily others could track their activity forced **Mark Zuckerberg** to apologize and add privacy filters. Later that month, Facebook dropped its school-and-workplace barrier and opened registration to anyone aged 13 or older with a valid email address, setting off rapid global growth.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Facebook"
     },
     {
       "date": "2012",
+      "at": {
+        "year": 2012
+      },
       "title": "Public Debut and One Billion Users",
       "text": "Wall Street initially doubted that a desktop-era social network could survive the shift to smartphones. After **Facebook** went public in May 2012 at $38 a share, its stock tumbled to $21 by early October amid fears that mobile devices would undercut advertising revenue. That same month, **Mark Zuckerberg** confirmed the platform had crossed **one billion monthly active users**—roughly one in seven people on Earth—with 219 billion shared photos and 1.13 trillion Likes logged to date. Even as investors fretted over mobile, roughly 600 million of those users were already connecting via mobile devices, and one in ten reportedly used Facebook exclusively on mobile.",
       "sourceUrl": "https://www.theguardian.com/technology/2012/oct/04/facebook-hits-billion-users-a-month"
     },
     {
       "date": "2018–2019",
+      "period": {
+        "start": {
+          "year": 2018
+        },
+        "end": {
+          "year": 2019
+        }
+      },
       "title": "Cambridge Analytica and a Record Fine",
       "text": "Years of permissive rules for outside app developers collided with global politics in 2018. Investigations revealed that third-party apps—most notoriously one supplying political consultancy **Cambridge Analytica**—had harvested personal data not only from people who used the apps, but from tens of millions of their unwitting friends. Concluding that **Facebook** had repeatedly subverted user privacy settings in violation of a 2011 settlement, the U.S. **Federal Trade Commission** imposed a record **$5 billion** civil penalty in July 2019 alongside 20 years of outside oversight. Yet two dissenting commissioners noted that the deal spared **Mark Zuckerberg** personal liability and left the company's behavioral-advertising model intact.",
       "sourceUrl": "https://arstechnica.com/tech-policy/2019/07/ftc-fines-facebook-5-billion-imposes-new-privacy-oversight/"

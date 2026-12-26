@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1925",
+      "at": {
+        "year": 1925
+      },
       "title": "A medical dream cut short",
       "text": "Riding home on 17 September, eighteen-year-old Kahlo was impaled by an iron handrail in a **streetcar collision**, fracturing her spine, pelvis, and right leg. Confined to bed in a plaster corset, she abandoned plans to study medicine and turned to painting using her father’s oils and a custom **bed easel**. An overhead mirror put her own reflection before her, launching a lifelong **self-portrait** practice rooted in chronic pain.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Frida_Kahlo"
     },
     {
       "date": "1929",
+      "at": {
+        "year": 1929
+      },
       "title": "A union that remade her style",
       "text": "After asking muralist **Diego Rivera** to judge her early paintings, Kahlo married him—twenty-one years her senior—in August at Coyoacán’s town hall, a pairing her parents called a “marriage between an elephant and a dove.” Settling in Cuernavaca later that year for his mural commission, she turned away from European painterly models toward flattened perspective and **Mexican folk motifs**. She also began wearing the flowing **Tehuana dress** of the Isthmus of Tehuantepec, turning daily attire into a statement of anti-colonial pride.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Frida_Kahlo"
     },
     {
       "date": "1938–1939",
+      "period": {
+        "start": {
+          "year": 1938
+        },
+        "end": {
+          "year": 1939
+        }
+      },
       "title": "International breakthrough",
       "text": "French Surrealist **André Breton** hailed Kahlo’s painting as “a ribbon around a bomb” in 1938 and arranged her first solo show at Manhattan’s **Julien Levy Gallery**, selling half of her twenty-five works despite the Great Depression. Reaching Paris in 1939, she found Breton had neither cleared her paintings from customs nor secured a gallery, prompting Marcel Duchamp to salvage the show. Though the exhibition lost money and Kahlo scorned the Surrealists, the Louvre acquired **The Frame**, making her the first Mexican artist in its collection.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Frida_Kahlo"
     },
     {
       "date": "1953",
+      "at": {
+        "year": 1953
+      },
       "title": "A bed inside the gallery",
       "text": "Knowing Kahlo had little time left, photographer **Lola Álvarez Bravo** staged the artist’s **first solo exhibition in Mexico** in April at Galería Arte Contemporáneo. Ordered by doctors to stay on bed rest, Kahlo instead sent her **four-poster bed** ahead to the venue and arrived by ambulance on a stretcher for the opening. Greeting guests from the bed, she hosted the evening four months before gangrene forced the amputation of her right leg and fifteen months before her death.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Frida_Kahlo"

@@ -71,6 +71,7 @@ function storedProfile(overrides: Partial<StoredProfile> = {}): StoredProfile {
     keyMoments: [
       {
         date: '1687',
+        at: { year: 1687 },
         title: 'The Principia',
         text: 'He published the **Principia**.',
         sourceUrl: 'https://en.wikipedia.org/wiki/Isaac_Newton#Principia',
@@ -111,7 +112,7 @@ test('committed English Profiles ship cleanly and drop meta fields', () => {
         title: 'The Principia',
         text: 'He published the **Principia**.',
         sourceUrl: 'https://en.wikipedia.org/wiki/Isaac_Newton#Principia',
-        startYear: 1687,
+        at: { year: 1687 },
       },
     ],
     interestingFacts: [{ text: 'No apple hit him.', isLegend: true }],
@@ -186,12 +187,12 @@ test('Russian Profiles ship only when matching current English sourceHash and in
   assert.equal(warnings.length, 0);
   const profile = shipped.get('isaac-newton');
   assert.ok(profile);
-  // English owns sourceUrl, isLegend, and parsed startYear/endYear authoritatively
+  // English owns sourceUrl, isLegend, and structured at/period authoritatively
   assert.equal(
     profile.keyMoments[0]?.sourceUrl,
     'https://en.wikipedia.org/wiki/Isaac_Newton#Principia',
   );
-  assert.equal(profile.keyMoments[0]?.startYear, 1687);
+  assert.deepEqual(profile.keyMoments[0]?.at, { year: 1687 });
   assert.equal(profile.interestingFacts[0]?.isLegend, true);
   assert.equal(profile.connections[0]?.name, 'Готфрид Вильгельм Лейбниц');
 
@@ -485,8 +486,68 @@ test('shipProfiles computes deterministic incoming backlinks in both locales', (
       lane: 'people',
     },
   ]);
-  // Russian moment inherits English parsed startYear even though Russian date text is "1687 год"
-  assert.equal(ruShipped.get('isaac-newton')?.keyMoments[0]?.startYear, 1687);
+  // Russian moment inherits English structured date even though Russian date text is "1687 год"
+  assert.deepEqual(ruShipped.get('isaac-newton')?.keyMoments[0]?.at, {
+    year: 1687,
+  });
+});
+
+test('shipProfiles propagates structured at/period dates from English to both locales', () => {
+  const en = storedProfile({
+    keyMoments: [
+      {
+        date: 'c. 1666',
+        at: { year: 1666, approximate: true },
+        title: 'Annus mirabilis',
+        text: 'Major breakthroughs.',
+      },
+      {
+        date: '1684–c. 1687',
+        period: {
+          start: { year: 1684 },
+          end: { year: 1687, approximate: true },
+        },
+        title: 'Writing the Principia',
+        text: 'Drafted the work.',
+      },
+    ],
+  });
+  const ru = storedProfile({
+    overview: 'Ньютон.',
+    keyMoments: [
+      { date: 'ок. 1666', title: 'Год чудес', text: 'Главные открытия.' },
+      {
+        date: '1684–ок. 1687',
+        title: 'Написание «Начал»',
+        text: 'Работа над трудом.',
+      },
+    ],
+    meta: {
+      qid: 'Q935',
+      locale: 'ru',
+      subjectDates: '1643–1727',
+      approvedAt: '2026-11-26T00:00:00.000Z',
+      sourceHash: computeEnglishSourceHash(en),
+    },
+  });
+
+  const enShipped = shipProfiles([rawRecord(en)], SUBJECTS, 'en');
+  const ruShipped = shipProfiles(
+    [rawRecord(en), rawRecord(ru, 'people/Q935-isaac-newton.ru.json')],
+    SUBJECTS,
+    'ru',
+  );
+
+  for (const shipped of [enShipped, ruShipped]) {
+    const moments = shipped.get('isaac-newton')?.keyMoments;
+    assert.deepEqual(moments?.[0]?.at, { year: 1666, approximate: true });
+    assert.equal(moments?.[0]?.period, undefined);
+    assert.deepEqual(moments?.[1]?.period, {
+      start: { year: 1684 },
+      end: { year: 1687, approximate: true },
+    });
+    assert.equal(moments?.[1]?.at, undefined);
+  }
 });
 
 test('formatProfilesByDetailLevel counts shipped en/ru profiles and totals per level', () => {

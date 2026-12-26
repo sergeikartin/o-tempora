@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1163",
+      "at": {
+        "year": 1163
+      },
       "title": "Cornerstone laid for a new Gothic cathedral",
       "text": "Between March and April 1163, workers laid the cornerstone of Notre-Dame on the site of the demolished Cathedral of Saint Étienne, in the presence of **King Louis VII** and **Pope Alexander III**. Driven by **Bishop Maurice de Sully**, construction replaced the cramped Romanesque church with a soaring design built in four major phases through the mid-13th century. Early masters harnessed **flying buttresses** and thinner stone walls to lift the vaults higher and admit light through vast stained-glass windows.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#Construction"
     },
     {
       "date": "1804",
+      "at": {
+        "year": 1804
+      },
       "title": "Imperial coronation inside the restored church",
       "text": "After years as a Revolutionary Temple of Reason and a food warehouse, Notre-Dame was returned to Catholic use under the **Concordat of 1801**. On 2 December 1804, **Napoleon Bonaparte** transformed the battered medieval interior with Neoclassical decorations and whitewashed stonework for his coronation as **Emperor of the French**. By staging the ceremony beneath Gothic vaults instead of in a traditional royal abbey, he linked his new empire directly to the heart of Paris.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#French_Revolution_and_Napoleon"
     },
     {
       "date": "1844–1864",
+      "period": {
+        "start": {
+          "year": 1844
+        },
+        "end": {
+          "year": 1864
+        }
+      },
       "title": "Restoration saves the decaying landmark",
       "text": "By the 1830s, Notre-Dame was so dilapidated that city officials considered demolishing it, until **Victor Hugo** rallied public opinion with his 1831 novel Notre-Dame de Paris. In 1844, **King Louis Philippe I** commissioned architects Jean-Baptiste Lassus and **Eugène Viollet-le-Duc** to restore the building. Working from drawings and engravings over two decades, Viollet-le-Duc replaced missing stonework, populated the upper gallery with mythical chimeras, and raised a taller, ornate oak-and-lead flèche to replace the one removed in 1786.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#19th-century_restoration"
     },
     {
       "date": "2019–2024",
+      "period": {
+        "start": {
+          "year": 2019
+        },
+        "end": {
+          "year": 2024
+        }
+      },
       "title": "Fire destroys the roof and sparks rebuilding",
       "text": "On 15 April 2019, a fire broke out in the attic and destroyed Notre-Dame’s centuries-old oak roof framing and Viollet-le-Duc’s **750-tonne flèche**, which collapsed as roughly 500 firefighters battled the blaze. Quick work inside the north tower saved the bells, main stone façade, and medieval rose windows from collapse. Following a massive stabilization and reconstruction effort using a thousand mature French oaks, the cathedral **reopened on 7 December 2024** with a ceremony attended by 1,500 dignitaries.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris#2019_fire"

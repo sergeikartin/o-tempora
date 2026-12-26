@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1888",
+      "at": {
+        "year": 1888
+      },
       "title": "A motor that starts itself",
       "text": "Tesla patented an **alternating-current induction motor** he had developed in a Manhattan laboratory the previous year. A rotating magnetic field turned the motor, which could start on its own without the sparking contacts that made some earlier motors costly to maintain. After Tesla demonstrated the design to electrical engineers, **George Westinghouse licensed the motor and transformer patents** as a basis for developing motors for his company’s growing alternating-current business.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nikola_Tesla"
     },
     {
       "date": "1893",
+      "at": {
+        "year": 1893
+      },
       "title": "Choosing a system for Niagara",
       "text": "Edward Dean Adams asked Tesla how best to send electricity from Niagara Falls to customers. The proposals included direct current and even compressed air, but Tesla advised Adams that **two-phase alternating current** would be the most reliable. After weighing competing systems, the Cataract Construction Company **contracted Westinghouse Electric to build the two-phase generators** and General Electric to build the distribution system.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nikola_Tesla"
     },
     {
       "date": "1898",
+      "at": {
+        "year": 1898
+      },
       "title": "Steering from shore",
       "text": "Tesla secured a U.S. patent for a way to control a moving vessel from a distance. In his experimental boat, **wireless signals** carried instructions from the operator to machinery aboard. The operator could start or stop the motor and steer the boat from a distance, making **remote control** a working device at a time when wireless communication itself was still new.",
       "sourceUrl": "https://patents.google.com/patent/US613809A/en"
     },
     {
       "date": "1901–1905",
+      "period": {
+        "start": {
+          "year": 1901
+        },
+        "end": {
+          "year": 1905
+        }
+      },
       "title": "The tower on Long Island",
       "text": "Banker **J. P. Morgan** backed a new laboratory at Shoreham, New York, in exchange for a share in Tesla’s wireless patents. Tesla expanded his plans, aiming to send signals and eventually electric power across great distances. As investors put money into Guglielmo Marconi’s system, Tesla struggled to raise more funds, and work stopped in 1905 with the **Wardenclyffe transmitter** unfinished.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nikola_Tesla"

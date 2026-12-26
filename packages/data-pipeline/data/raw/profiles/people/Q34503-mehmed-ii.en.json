@@ -3,24 +3,41 @@
   "keyMoments": [
     {
       "date": "1444–1446",
+      "period": {
+        "start": {
+          "year": 1444
+        },
+        "end": {
+          "year": 1446
+        }
+      },
       "title": "A boy on an unsteady throne",
       "text": "After making peace with Hungary, **Murad II** abdicated in 1444 and left his twelve-year-old son to rule the Ottoman Empire. Within months, a European crusade under **John Hunyadi** broke the truce, forcing Murad back from retirement to win the **Battle of Varna**. Court unrest then prompted Murad to resume the sultanate in 1446. Retaining the royal title only on paper while governing Manisa, Mehmed waited until his father’s death in 1451 to reclaim power.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mehmed_the_Conqueror"
     },
     {
       "date": "1453",
+      "at": {
+        "year": 1453
+      },
       "title": "Warships hauled across the hills",
       "text": "After sealing the Bosporus with Rumelihisarı, twenty-one-year-old Mehmed besieged Constantinople with massive artillery, including a giant bombard designed by Orban. When a chain barred the **Golden Horn**, his crews laid a timber track behind Genoese Galata and dragged dozens of light galleys overland into the harbor. Forced to stretch thin along the sea walls, **Constantine XI**’s garrison collapsed on **29 May 1453** after nearly two months of siege. Mehmed made the city his capital and claimed the title Caesar of Rome.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mehmed_the_Conqueror"
     },
     {
       "date": "1473",
+      "at": {
+        "year": 1473
+      },
       "title": "Victory at Otlukbeli",
       "text": "Backing **Karamanid claimants** who had fled to his court, **Uzun Hasan** of the Aq Qoyunlu confederation forged ties with Venice and launched raids across Anatolia in 1472. Marching east the next year, Mehmed shattered the eastern ruler’s army at the **Battle of Otlukbeli** on 11 August 1473, where his opponent’s right wing collapsed and a son, Zeynel, was killed. Uzun Hasan fled the field, securing Ottoman predominance in the struggle to consolidate control over Karaman and central Anatolia.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Otlukbeli"
     },
     {
       "date": "1479",
+      "at": {
+        "year": 1479
+      },
       "title": "Peace on the sultan’s terms",
       "text": "After sixteen years of war, Mehmed pressed the siege of **Shkodra** in 1478 while Ottoman raiders swept through Venetian territory in Friuli. Isolated and struck by plague, Venice signed the **Treaty of Constantinople** on 25 January 1479, ceding Shkodra, **Lemnos**, and the Mani Peninsula while renouncing claims to Negroponte and Krujë, already lost in wartime. The republic also promised 100,000 ducats toward outstanding debts and 10,000 ducats annually for Ottoman trading privileges, sharply weakening its Levantine position.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Constantinople_(1479)"

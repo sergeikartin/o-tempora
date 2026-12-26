@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "1600–1601",
+      "period": {
+        "start": {
+          "year": 1600
+        },
+        "end": {
+          "year": 1601
+        }
+      },
       "title": "Joining the Prague observatory",
       "text": "After a 1600 Catholic decree forced Protestants to convert or leave Graz, Kepler relocated to Bohemia to assist the Danish astronomer **Tycho Brahe** near Prague. When Tycho died unexpectedly in October 1601, Emperor Rudolf II named Kepler **imperial mathematician**, giving the Lutheran scholar religious shelter at the Habsburg court. Although Tycho's heirs claimed legal ownership of his manuscripts, Kepler retained and worked from Tycho's closely guarded **observations of Mars** amid years of custody disputes.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
     },
     {
       "date": "1609",
+      "at": {
+        "year": 1609
+      },
       "title": "The first two planetary laws",
       "text": "Wrestling with Tycho's Mars data, Kepler refused to overlook an eight-arcminute error in his traditional orbit model. Using his equal-area speed rule, he endured roughly forty failed trials with egg-shaped ovals before realizing the planet traces an **ellipse** with the Sun at one focus. Delayed by disputes with Tycho's heirs, **Astronomia Nova** appeared in 1609, breaking ancient circular astronomy by treating orbits as **physical paths** shaped by solar force.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
     },
     {
       "date": "1618–1619",
+      "period": {
+        "start": {
+          "year": 1618
+        },
+        "end": {
+          "year": 1619
+        }
+      },
       "title": "The third law in Harmonice Mundi",
       "text": "Moving to Linz after losing his first wife and royal patron, Kepler soon faced the outbreak of the **Thirty Years' War**, Lutheran excommunication, and a daughter's death. Setting aside tedious astronomical tables during those years, he returned to an earlier search for musical proportions across the cosmos. In **Harmonice Mundi**, Kepler revealed his **third law**—discovered in March 1618—showing that a planet's squared orbital period is proportional to the cube of its mean solar distance, a ratio Newton later used to derive inverse-square gravity.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"
     },
     {
       "date": "1627",
+      "at": {
+        "year": 1627
+      },
       "title": "Completing the Rudolphine Tables",
       "text": "Decades of calculation, negotiations with Tycho's heirs, and a 1626 peasant siege that burned his Linz printing works nearly derailed Kepler's crowning astronomical catalog. With his manuscript spared from the flames, he relocated to Ulm and printed the **Rudolphine Tables** in 1627 after streamlining his math with **logarithms**. Four years later, astronomer Pierre Gassendi vindicated those planetary predictions by catching the **1631 transit of Mercury** on the scheduled day—the first such transit ever observed.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Kepler"

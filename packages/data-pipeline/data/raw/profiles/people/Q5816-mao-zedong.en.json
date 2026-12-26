@@ -3,24 +3,52 @@
   "keyMoments": [
     {
       "date": "1934–1935",
+      "period": {
+        "start": {
+          "year": 1934
+        },
+        "end": {
+          "year": 1935
+        }
+      },
       "title": "Taking command on the Long March",
       "text": "Driven from its Jiangxi base by Kuomintang encirclement in October 1934, roughly 100,000 Red Army soldiers and cadres broke through the lines. In **Zunyi** in January 1935, party leaders elected Mao to the Politburo Standing Committee and brought him into military command, giving him **de facto leadership** after conventional tactics faltered. Favoring guerrilla warfare, he steered his column north through rivers, swamps, and mountains toward Shaanxi to confront Japan. Only **7,000 to 8,000 survivors** arrived in October 1935, leaving Mao the CCP's dominant figure.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mao_Zedong"
     },
     {
       "date": "1 October 1949",
+      "at": {
+        "year": 1949,
+        "month": 10
+      },
       "title": "Proclaiming a new republic",
       "text": "After decisive victories over Kuomintang forces earlier that year, Mao stood atop **Tiananmen** and declared the founding of the **People's Republic of China**. Fighting continued across the south and west; after Chongqing fell on 30 November and Communist troops closed in on Chengdu, **Chiang Kai-shek** fled the mainland for Taiwan on 10 December. That winter, Mao traveled to Moscow to negotiate Soviet aid under a treaty reflecting Joseph Stalin's dominance. Decades of civil war and foreign intervention gave way to Communist rule over mainland China.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mao_Zedong"
     },
     {
       "date": "1958–1962",
+      "period": {
+        "start": {
+          "year": 1958
+        },
+        "end": {
+          "year": 1962
+        }
+      },
       "title": "The Great Leap Forward",
       "text": "Aiming to industrialize China rapidly through mass mobilization, Mao merged rural collectives into huge **people's communes** and diverted peasants to steelmaking and infrastructure. Pressured to meet targets, officials inflated harvest figures while the state collected grain based on **fictitious yields**—even continuing net grain exports through 1960. When Marshal Peng Dehuai criticized the campaign at the 1959 Lushan Conference, Mao dismissed him and intensified enforcement. Drought, floods, and policy drove the **Great Chinese Famine**, killing an estimated 15 to 55 million people, mostly in the countryside.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Great_Leap_Forward"
     },
     {
       "date": "1966–1976",
+      "period": {
+        "start": {
+          "year": 1966
+        },
+        "end": {
+          "year": 1976
+        }
+      },
       "title": "Unleashing the Cultural Revolution",
       "text": "Bruised by the Great Leap Forward and fearing a new privileged elite, Mao launched a 1966 purge for **continuous revolution**. The campaign shattered traditional heritage and engulfed tens of millions in persecution; estimated deaths range from at least 400,000 to millions, including President Liu Shaoqi. Mao's chosen successor, **Lin Biao**, died in a 1971 plane crash—reportedly fleeing China, as the party accused him of plotting to depose Mao. Historians often date the turmoil's end to Mao's death and the 1976 arrest of the **Gang of Four**.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mao_Zedong"

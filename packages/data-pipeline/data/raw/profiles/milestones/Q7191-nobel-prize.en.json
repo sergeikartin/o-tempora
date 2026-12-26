@@ -3,18 +3,38 @@
   "keyMoments": [
     {
       "date": "1895–1900",
+      "period": {
+        "start": {
+          "year": 1895
+        },
+        "end": {
+          "year": 1900
+        }
+      },
       "title": "A fortune for five prizes",
       "text": "In Paris in November 1895, Alfred Nobel signed a will directing that most of his estate be invested to pay for annual awards. After his death, his **executors** had to turn those instructions into a system for choosing winners and funding the prizes. The **Nobel Foundation** was established in 1900 to manage the money, while separate institutions would choose the recipients.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nobel_Prize"
     },
     {
       "date": "10 December 1901",
+      "at": {
+        "year": 1901,
+        "month": 12
+      },
       "title": "The inaugural awards",
       "text": "On the fifth anniversary of Nobel’s death, the new awards debuted in two capitals. In Stockholm, the physics prize honoured **Wilhelm Röntgen** for discovering X-rays, while the literature award went to the French poet Sully Prudhomme. The **Peace Prize** was announced in Christiania, now Oslo, and shared by Red Cross co-founder Henry Dunant and French peace advocate Frédéric Passy.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nobel_Prize"
     },
     {
       "date": "1968–1969",
+      "period": {
+        "start": {
+          "year": 1968
+        },
+        "end": {
+          "year": 1969
+        }
+      },
       "title": "An award for economics",
       "text": "To mark its 300th anniversary, **Sweden’s central bank** gave the Nobel Foundation money to establish a prize in memory of Alfred Nobel. The Royal Swedish Academy of Sciences made the first award in 1969 to Ragnar Frisch and Jan Tinbergen for developing and applying **mathematical models of how economies change**. The new prize joined the Nobel ceremonies under its own name.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nobel_Prize"

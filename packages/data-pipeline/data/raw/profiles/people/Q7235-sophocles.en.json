@@ -3,24 +3,46 @@
   "keyMoments": [
     {
       "date": "468 BC",
+      "at": {
+        "year": -467
+      },
       "title": "Upset at the spring festival",
       "text": "In 468 BC, Sophocles took first prize at Athens's **City Dionysia**, defeating **Aeschylus**, who had long dominated the tragic stage. According to Plutarch, the presiding magistrate broke with the usual lottery for jurors and asked the general **Cimon** and his fellow commanders to pick the winner. Although modern scholars think the younger poet had likely debuted two years earlier, this triumph launched nearly half a century of theatrical preeminence. Plutarch adds that Aeschylus left Athens for Sicily soon after the defeat.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sophocles#Life"
     },
     {
       "date": "443–439 BC",
+      "period": {
+        "start": {
+          "year": -442
+        },
+        "end": {
+          "year": -438
+        }
+      },
       "title": "High civic and military office",
       "text": "Beyond the theater, Sophocles participated in public life during **Pericles**'s ascendancy, serving in 443/2 BC as one of the Hellenotamiai, the treasurers overseeing **Delian League** tribute from Athens's allies. Ancient sources add that he was elected one of ten generals for 441/0 BC, serving alongside Pericles in the 440–439 BC **Samian campaign**. That role placed him inside Athens's governing circle at its height. Later lore even claimed Antigone won him the generalship, a link modern scholars find improbable.",
       "sourceUrl": "https://livingpoets.awh.durham.ac.uk/w/index.php/Sophocles:_A_Guide_to_Selected_Sources#Sophocles_and_Politics"
     },
     {
       "date": "413–411 BC",
+      "period": {
+        "start": {
+          "year": -412
+        },
+        "end": {
+          "year": -410
+        }
+      },
       "title": "Steadying Athens in wartime crisis",
       "text": "After Athens lost its expeditionary force in **Sicily** in 413 BC during the **Peloponnesian War**, the city appointed ten respected elders as **probouloi**—emergency commissioners empowered to bypass the assembly and expedite the war effort. Sophocles, then in his eighties, served on this board, which later played a role in the oligarchic coup of the Four Hundred in 411 BC. Having lived through the Persian Wars as a youth, the aging dramatist now confronted Athens's deepening wartime turmoil from inside the government.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Proboulos"
     },
     {
       "date": "401 BC",
+      "at": {
+        "year": -400
+      },
       "title": "Posthumous premiere in Athens",
       "text": "After Sophocles died at age ninety or ninety-one, his grandson—a fellow playwright also named Sophocles—brought **Oedipus at Colonus** to the stage in 401 BC. The drama follows the banished **King Oedipus** and his daughter **Antigone** to Colonus, where the exiled ruler finds protection in Athens and dies peacefully. Alongside Philoctetes from 409 BC, it is one of only two surviving plays by Sophocles with a secure performance date. Fittingly, the playwright set his final work in the rural Attic community where he was likely born.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sophocles#Works_and_legacy"
