@@ -7,10 +7,9 @@ import type {
 import { expect, test } from 'vitest';
 import {
   buildProfileEnvironment,
-  filterContemporaries,
   groupByField,
   groupByGeneration,
-  selectEventsByMode,
+  selectCuratedEvents,
   stripTrailingYears,
 } from './environment';
 
@@ -223,23 +222,11 @@ test('buildProfileEnvironment uses build-time moment years and merges outgoing +
   expect(mich?.connection?.reason).toBe('Rival in Florence.');
 });
 
-test('filterContemporaries and groupByGeneration bucket peers and keep connections surfaced', () => {
+test('groupByGeneration ranks connections, curated profiles, and overview peers seamlessly and preserves all connections past band limits', () => {
   const env = buildProfileEnvironment(LEONARDO_ENTITY, PROFILE, DATASET);
 
-  // Default: profiled + nearby excludes unprofiled Verrocchio and distant Babur
-  const filtered = filterContemporaries(
-    env.contemporaries,
-    'profiled',
-    'nearby',
-  );
-  expect(filtered.map((p) => p.person.slug).sort()).toEqual([
-    'christopher-columbus',
-    'michelangelo',
-  ]);
-
-  // All peers + whole world includes Verrocchio (elder) and Babur (rising)
-  const all = filterContemporaries(env.contemporaries, 'all', 'all');
-  const groups = groupByGeneration(all);
+  const groups = groupByGeneration(env.contemporaries);
+  // Unprofiled Andrea del Verrocchio is blended in automatically in elders
   expect(groups.find((g) => g.bucket === 'elders')?.items[0]?.person.slug).toBe(
     'andrea-del-verrocchio',
   );
@@ -250,27 +237,27 @@ test('filterContemporaries and groupByGeneration bucket peers and keep connectio
   expect(
     groups.find((g) => g.bucket === 'rising')?.items.map((p) => p.person.slug),
   ).toEqual(['michelangelo', 'babur']);
+
+  // Tight band limit trims non-connected peers while keeping every connection
+  const capped = groupByGeneration(env.contemporaries, 1);
+  expect(
+    capped.find((g) => g.bucket === 'rising')?.items.map((p) => p.person.slug),
+  ).toEqual(['michelangelo']);
 });
 
-test('selectEventsByMode filters World Events by mode', () => {
+test('selectCuratedEvents pins direct connections and sorts chronologically', () => {
   const env = buildProfileEnvironment(LEONARDO_ENTITY, PROFILE, DATASET);
 
-  const relevant = selectEventsByMode(env.events, 'relevant', 10);
-  expect(relevant.map((e) => e.slug)).toEqual([
+  const curated = selectCuratedEvents(env.events, 12);
+  expect(curated.map((e) => e.slug)).toEqual([
     'gutenberg-bible',
     'italian-wars',
     'battle-of-marignano',
   ]);
 
-  const connected = selectEventsByMode(env.events, 'connected');
-  expect(connected.map((e) => e.slug)).toEqual(['italian-wars']);
-
-  const all = selectEventsByMode(env.events, 'all');
-  expect(all.map((e) => e.slug)).toEqual([
-    'gutenberg-bible',
-    'italian-wars',
-    'battle-of-marignano',
-  ]);
+  // Limit of 1 still preserves the direct connection
+  const tight = selectCuratedEvents(env.events, 1);
+  expect(tight.map((e) => e.slug)).toEqual(['italian-wars']);
 });
 
 test('stripTrailingYears removes parenthesized lifespan years from taglines', () => {
@@ -346,7 +333,7 @@ test('buildProfileEnvironment includes overlapping conflicts for Conflict subjec
   );
   expect(env.subjectType).toBe('conflict');
 
-  const relevant = selectEventsByMode(env.events, 'relevant', 10);
+  const relevant = selectCuratedEvents(env.events, 12);
   expect(relevant.some((e) => e.slug === 'battle-of-marignano')).toBe(true);
 
   const fields = groupByField(env.contemporaries);

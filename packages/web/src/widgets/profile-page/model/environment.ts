@@ -29,9 +29,6 @@ import {
 import { m } from '../../../shared/paraglide/messages.js';
 
 export type GenerationBucket = 'elders' | 'peers' | 'rising';
-export type GeoScope = 'all' | 'nearby';
-export type PeerScope = 'all' | 'profiled';
-export type EventFilterMode = 'relevant' | 'connected' | 'nearby' | 'all';
 
 const MIN_EVENT_WINDOW_YEARS = 30;
 const MAX_PERSON_MOMENT_OVERFLOW_YEARS = 15;
@@ -63,6 +60,7 @@ export interface ContemporaryPerson {
   generation: GenerationBucket;
   isNearby: boolean;
   hasProfile: boolean;
+  relevanceScore: number;
   color: string;
   spanLabel: string;
   overlapAgeLabel: string | null;
@@ -328,14 +326,21 @@ export function buildProfileEnvironment(
     const generation: GenerationBucket =
       ageDiff <= -15 ? 'elders' : ageDiff >= 15 ? 'rising' : 'peers';
 
+    const isNearby = sharesRegion(subjectRegions, person.regionTags);
+    const sameDomain =
+      subjectDomain !== undefined && person.occupationDomain === subjectDomain;
+    const relevanceScore =
+      person.fameScore + (isNearby ? 10 : 0) + (sameDomain ? 4 : 0);
+
     contemporaries.push({
       person,
       birthYear: pBirth,
       deathYear: pDeath,
       overlapYears,
       generation,
-      isNearby: sharesRegion(subjectRegions, person.regionTags),
+      isNearby,
       hasProfile: Boolean(person.hasProfile),
+      relevanceScore,
       color: entityColor({ entityType: 'person', entity: person }),
       spanLabel: formatEntitySpan(person),
       overlapAgeLabel: isPerson
@@ -528,76 +533,56 @@ export function buildProfileEnvironment(
   };
 }
 
-export function filterContemporaries(
-  contemporaries: readonly ContemporaryPerson[],
-  peerScope: PeerScope,
-  geoScope: GeoScope,
-): ContemporaryPerson[] {
-  return contemporaries.filter((c) => {
-    if (c.connection) return true;
-    if (peerScope === 'profiled' && !c.hasProfile) return false;
-    if (geoScope === 'nearby' && !c.isNearby) return false;
-    return true;
-  });
-}
-
-export function selectEventsByMode(
+export function selectCuratedEvents(
   events: readonly LifetimeEvent[],
-  mode: EventFilterMode,
-  curatedLimit = 10,
+  limit = 12,
 ): LifetimeEvent[] {
-  if (mode === 'all') {
-    return [...events].sort((a, b) => a.startYear - b.startYear);
-  }
-  if (mode === 'connected') {
-    return events
-      .filter((e) => Boolean(e.connection))
-      .sort((a, b) => a.startYear - b.startYear);
-  }
-
-  if (mode === 'nearby') {
-    return events
-      .filter((e) => Boolean(e.connection) || e.isNearby)
-      .sort((a, b) => a.startYear - b.startYear);
-  }
-
-  // 'relevant': always include all direct connections + top remaining by relevanceScore.
   const connected = events.filter((e) => Boolean(e.connection));
   const others = events
     .filter((e) => !e.connection)
     .sort((a, b) => b.relevanceScore - a.relevanceScore);
-  const fillCount = Math.max(0, curatedLimit - connected.length);
+  const fillCount = Math.max(0, limit - connected.length);
   return [...connected, ...others.slice(0, fillCount)].sort(
     (a, b) => a.startYear - b.startYear,
   );
 }
 
-function pinConnectedFirst(
-  a: ContemporaryPerson,
-  b: ContemporaryPerson,
-  tieBreak: () => number,
-): number {
+function comparePeers(a: ContemporaryPerson, b: ContemporaryPerson): number {
   const connDiff =
     Number(Boolean(b.connection)) - Number(Boolean(a.connection));
   if (connDiff !== 0) return connDiff;
-  return tieBreak();
+  const profileDiff = Number(b.hasProfile) - Number(a.hasProfile);
+  if (profileDiff !== 0) return profileDiff;
+  return b.relevanceScore - a.relevanceScore;
 }
 
-export function groupByGeneration(peers: readonly ContemporaryPerson[]): Array<{
+function sliceBand(
+  items: readonly ContemporaryPerson[],
+  limit: number,
+): ContemporaryPerson[] {
+  const connectedCount = items.filter((p) => Boolean(p.connection)).length;
+  return items.slice(0, Math.max(limit, connectedCount));
+}
+
+export function groupByGeneration(
+  peers: readonly ContemporaryPerson[],
+  limitPerBand = 6,
+): Array<{
   bucket: GenerationBucket;
   items: ContemporaryPerson[];
 }> {
-  const elders = peers
-    .filter((p) => p.generation === 'elders')
-    .sort((a, b) => pinConnectedFirst(a, b, () => a.birthYear - b.birthYear));
-  const exactPeers = peers
-    .filter((p) => p.generation === 'peers')
-    .sort((a, b) =>
-      pinConnectedFirst(a, b, () => b.person.fameScore - a.person.fameScore),
-    );
-  const rising = peers
-    .filter((p) => p.generation === 'rising')
-    .sort((a, b) => pinConnectedFirst(a, b, () => a.birthYear - b.birthYear));
+  const elders = sliceBand(
+    peers.filter((p) => p.generation === 'elders').sort(comparePeers),
+    limitPerBand,
+  );
+  const exactPeers = sliceBand(
+    peers.filter((p) => p.generation === 'peers').sort(comparePeers),
+    limitPerBand,
+  );
+  const rising = sliceBand(
+    peers.filter((p) => p.generation === 'rising').sort(comparePeers),
+    limitPerBand,
+  );
 
   return [
     { bucket: 'elders', items: elders },
@@ -608,6 +593,7 @@ export function groupByGeneration(peers: readonly ContemporaryPerson[]): Array<{
 
 export function groupByField(
   peers: readonly ContemporaryPerson[],
+  limitPerBand = 4,
 ): Array<{ domain: OccupationDomain; items: ContemporaryPerson[] }> {
   const map = new Map<OccupationDomain, ContemporaryPerson[]>();
   for (const peer of peers) {
@@ -618,15 +604,13 @@ export function groupByField(
   return [...map.entries()]
     .map(([domain, items]) => ({
       domain,
-      items: items.sort((a, b) =>
-        pinConnectedFirst(a, b, () => b.person.fameScore - a.person.fameScore),
-      ),
+      totalCount: items.length,
+      items: sliceBand(items.sort(comparePeers), limitPerBand),
     }))
     .sort((a, b) => {
       const aHasConn = a.items.some((i) => Boolean(i.connection));
       const bHasConn = b.items.some((i) => Boolean(i.connection));
-      return (
-        Number(bHasConn) - Number(aHasConn) || b.items.length - a.items.length
-      );
-    });
+      return Number(bHasConn) - Number(aHasConn) || b.totalCount - a.totalCount;
+    })
+    .map(({ domain, items }) => ({ domain, items }));
 }

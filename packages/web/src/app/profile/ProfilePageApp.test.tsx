@@ -146,7 +146,7 @@ test('loads the Profile through the injected EntityContentStore and DatasetLoade
   expect(view.queryByRole('dialog')).toBeNull();
 });
 
-test('defers extended dataset on core Profile Pages until Search focus or All peers click', async () => {
+test('defers extended dataset on core Profile Pages until Search focus', async () => {
   const loader = createMemoryDatasetLoader({
     core: base,
     extended,
@@ -167,7 +167,7 @@ test('defers extended dataset on core Profile Pages until Search focus or All pe
 
   expect(requestSpy).not.toHaveBeenCalled();
 
-  fireEvent.click(view.getByRole('button', { name: 'All peers' }));
+  fireEvent.focus(view.getByRole('combobox'));
   expect(requestSpy).toHaveBeenCalledTimes(1);
 
   await waitFor(() =>

@@ -27,8 +27,7 @@ The HTML entries load Umami directly. The dev server strips the script to suppre
 | `profile_view_on_timeline` | `entityType` | Profile Page masthead "View on Timeline" click |
 | `profile_external_link` | `kind` (wikipedia, source) | Profile Page Wikipedia or source link click |
 | `profile_timeline_click` | `kind` (moment, event) | Profile Timeline Key Moment or World Event mark click |
-| `profile_filter_change` | `filter` (geo, peers, events), `value` | Profile Page World Around Them filter change |
-| `profile_entity_click` | `section` (peers, events), `target` (profile, timeline, peek) | Profile Page peer, World Event, or inline peek link click |
+| `profile_entity_click` | `section` (peers, events), `target` (profile, overview) | Profile Page peer or World Event link click |
 
 `period` is the viewport center’s century bucket, such as “1800s” or “3rd century BCE.” `curiosity` is an ID from the fixed Curiosity list.
 

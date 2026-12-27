@@ -23,14 +23,10 @@ import {
   buildProfileEnvironment,
   type ConnectedEntityItem,
   type ContemporaryPerson,
-  type EventFilterMode,
-  filterContemporaries,
-  type GeoScope,
   groupByField,
   groupByGeneration,
   type LifetimeEvent,
-  type PeerScope,
-  selectEventsByMode,
+  selectCuratedEvents,
   stripTrailingYears,
 } from '../model/environment';
 import styles from './ProfilePage.module.css';
@@ -38,8 +34,6 @@ import {
   type HoveredTimelineConnection,
   ProfileTimeline,
 } from './ProfileTimeline';
-
-const PEER_COLLAPSE_LIMIT = 8;
 
 const EMPTY_PROFILE: Profile = {
   overview: '',
@@ -61,7 +55,6 @@ export interface ProfilePageProps {
   overview?: OverviewContent;
   dataset: MarkDataset;
   anchor?: ProfileAnchor;
-  onRequestAllPeers?: () => void;
 }
 
 function portraitSrc(url: string): string {
@@ -112,16 +105,12 @@ export function ProfilePage({
   overview,
   dataset,
   anchor,
-  onRequestAllPeers,
 }: ProfilePageProps) {
   const effectiveProfile = profile ?? EMPTY_PROFILE;
   const env = useMemo(
     () => buildProfileEnvironment(subject, effectiveProfile, dataset),
     [subject, effectiveProfile, dataset],
   );
-  const [geoScope, setGeoScope] = useState<GeoScope>('nearby');
-  const [peerScope, setPeerScope] = useState<PeerScope>('profiled');
-  const [eventMode, setEventMode] = useState<EventFilterMode>('relevant');
   const [hoveredConnection, setHoveredConnection] =
     useState<HoveredTimelineConnection | null>(null);
   // Split direct timeline hover from card/row cross-highlight & pinned/anchored
@@ -152,9 +141,6 @@ export function ProfilePage({
   const activeEventForList =
     hoveredTimelineEventId ?? hoveredListEventId ?? pinnedEventId;
   const highlightedEventForTimeline = hoveredListEventId ?? pinnedEventId;
-  const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>(
-    {},
-  );
   const [portraitFailed, setPortraitFailed] = useState(false);
 
   const momentRefs = useRef<Record<number, HTMLElement | null>>({});
@@ -173,35 +159,18 @@ export function ProfilePage({
     scrollIntoViewRespectingMotion(target);
   }, [anchor]);
 
-  const peers = useMemo(
-    () => filterContemporaries(env.contemporaries, peerScope, geoScope),
-    [env.contemporaries, peerScope, geoScope],
+  const genGroups = useMemo(
+    () => groupByGeneration(env.contemporaries),
+    [env.contemporaries],
   );
-
-  const genGroups = useMemo(() => groupByGeneration(peers), [peers]);
-  const fieldGroups = useMemo(() => groupByField(peers), [peers]);
-
-  const relevantEvents = useMemo(
-    () => selectEventsByMode(env.events, 'relevant', 10),
+  const fieldGroups = useMemo(
+    () => groupByField(env.contemporaries),
+    [env.contemporaries],
+  );
+  const displayedEvents = useMemo(
+    () => selectCuratedEvents(env.events),
     [env.events],
   );
-  const connectedEvents = useMemo(
-    () => selectEventsByMode(env.events, 'connected'),
-    [env.events],
-  );
-  const nearbyEvents = useMemo(
-    () => selectEventsByMode(env.events, 'nearby'),
-    [env.events],
-  );
-  const displayedEvents = useMemo(() => {
-    if (eventMode === 'relevant') return relevantEvents;
-    if (eventMode === 'connected') return connectedEvents;
-    if (eventMode === 'nearby') return nearbyEvents;
-    return env.events;
-  }, [eventMode, relevantEvents, connectedEvents, nearbyEvents, env.events]);
-
-  const toggleGroup = (key: string) =>
-    setExpandedGroups((prev) => ({ ...prev, [key]: !prev[key] }));
 
   function focusMoment(index: number) {
     trackEvent('profile_timeline_click', { kind: 'moment' });
@@ -250,9 +219,11 @@ export function ProfilePage({
             </span>
           </div>
           <p className={styles.connReason}>{conn.reason}</p>
-          <p className={styles.connectedPeerMeta}>
-            {DOMAIN_LABELS[peer.person.occupationDomain]}
-          </p>
+          {env.subjectType === 'person' && (
+            <p className={styles.connectedPeerMeta}>
+              {DOMAIN_LABELS[peer.person.occupationDomain]}
+            </p>
+          )}
         </>
       );
 
@@ -401,7 +372,7 @@ export function ProfilePage({
   const hasAnyPeers =
     env.connections.peopleBefore.length > 0 ||
     env.connections.peopleAfter.length > 0 ||
-    peers.length > 0;
+    env.contemporaries.length > 0;
 
   const image = profile?.image ?? overview?.details?.image;
   const imageAttribution =
@@ -677,88 +648,9 @@ export function ProfilePage({
 
       {/* 4. The World Around Them */}
       <section className={styles.worldSection}>
-        <div className={styles.worldHeader}>
-          <h2 className={styles.worldTitle}>
-            {m.profileWorldHeading({ name: env.subject.name })}
-          </h2>
-          <div className={styles.scopeControls}>
-            <div className={styles.pillGroup}>
-              <button
-                type="button"
-                className={
-                  geoScope === 'nearby' ? styles.pillActive : styles.pill
-                }
-                aria-pressed={geoScope === 'nearby'}
-                onClick={() => {
-                  if (geoScope !== 'nearby') {
-                    trackEvent('profile_filter_change', {
-                      filter: 'geo',
-                      value: 'nearby',
-                    });
-                  }
-                  setGeoScope('nearby');
-                }}
-              >
-                {m.profileScopeNearby()}
-              </button>
-              <button
-                type="button"
-                className={geoScope === 'all' ? styles.pillActive : styles.pill}
-                aria-pressed={geoScope === 'all'}
-                onClick={() => {
-                  if (geoScope !== 'all') {
-                    trackEvent('profile_filter_change', {
-                      filter: 'geo',
-                      value: 'all',
-                    });
-                  }
-                  setGeoScope('all');
-                }}
-              >
-                {m.profileScopeWorld()}
-              </button>
-            </div>
-            <div className={styles.pillGroup}>
-              <button
-                type="button"
-                className={
-                  peerScope === 'profiled' ? styles.pillActive : styles.pill
-                }
-                aria-pressed={peerScope === 'profiled'}
-                onClick={() => {
-                  if (peerScope !== 'profiled') {
-                    trackEvent('profile_filter_change', {
-                      filter: 'peers',
-                      value: 'profiled',
-                    });
-                  }
-                  setPeerScope('profiled');
-                }}
-              >
-                {m.profileScopeProfiled()}
-              </button>
-              <button
-                type="button"
-                className={
-                  peerScope === 'all' ? styles.pillActive : styles.pill
-                }
-                aria-pressed={peerScope === 'all'}
-                onClick={() => {
-                  if (peerScope !== 'all') {
-                    trackEvent('profile_filter_change', {
-                      filter: 'peers',
-                      value: 'all',
-                    });
-                  }
-                  onRequestAllPeers?.();
-                  setPeerScope('all');
-                }}
-              >
-                {m.profileScopeAllPeers()}
-              </button>
-            </div>
-          </div>
-        </div>
+        <h2 className={styles.worldTitle}>
+          {m.profileWorldHeading({ name: env.subject.name })}
+        </h2>
 
         <div className={styles.grid}>
           {/* Left Column: Generations & Connections (Person) or People Alive Then (Conflict/Milestone) */}
@@ -785,12 +677,6 @@ export function ProfilePage({
                 {env.subjectType === 'person'
                   ? genGroups.map((group) => {
                       if (group.items.length === 0) return null;
-                      const isExpanded = Boolean(expandedGroups[group.bucket]);
-                      const visibleItems = isExpanded
-                        ? group.items
-                        : group.items.slice(0, PEER_COLLAPSE_LIMIT);
-                      const hiddenCount =
-                        group.items.length - visibleItems.length;
                       const meta = genLabels[group.bucket];
 
                       return (
@@ -804,71 +690,23 @@ export function ProfilePage({
                             </span>
                           </div>
                           <ul className={styles.peerList}>
-                            {visibleItems.map((peer) => renderPeerRow(peer))}
+                            {group.items.map((peer) => renderPeerRow(peer))}
                           </ul>
-                          {hiddenCount > 0 && (
-                            <button
-                              type="button"
-                              className={styles.moreBtn}
-                              onClick={() => toggleGroup(group.bucket)}
-                            >
-                              {m.profileShowMore({ count: hiddenCount })}
-                            </button>
-                          )}
-                          {isExpanded &&
-                            group.items.length > PEER_COLLAPSE_LIMIT && (
-                              <button
-                                type="button"
-                                className={styles.moreBtn}
-                                onClick={() => toggleGroup(group.bucket)}
-                              >
-                                {m.profileShowLess()}
-                              </button>
-                            )}
                         </div>
                       );
                     })
-                  : fieldGroups.map((group) => {
-                      const groupKey = `field-${group.domain}`;
-                      const isExpanded = Boolean(expandedGroups[groupKey]);
-                      const visibleItems = isExpanded
-                        ? group.items
-                        : group.items.slice(0, PEER_COLLAPSE_LIMIT);
-                      const hiddenCount =
-                        group.items.length - visibleItems.length;
-
-                      return (
-                        <div key={group.domain} className={styles.genBand}>
-                          <div className={styles.genBandHead}>
-                            <h4 className={styles.genBandTitle}>
-                              {DOMAIN_LABELS[group.domain]}
-                            </h4>
-                          </div>
-                          <ul className={styles.peerList}>
-                            {visibleItems.map((peer) => renderPeerRow(peer))}
-                          </ul>
-                          {hiddenCount > 0 && (
-                            <button
-                              type="button"
-                              className={styles.moreBtn}
-                              onClick={() => toggleGroup(groupKey)}
-                            >
-                              {m.profileShowMore({ count: hiddenCount })}
-                            </button>
-                          )}
-                          {isExpanded &&
-                            group.items.length > PEER_COLLAPSE_LIMIT && (
-                              <button
-                                type="button"
-                                className={styles.moreBtn}
-                                onClick={() => toggleGroup(groupKey)}
-                              >
-                                {m.profileShowLess()}
-                              </button>
-                            )}
+                  : fieldGroups.map((group) => (
+                      <div key={group.domain} className={styles.genBand}>
+                        <div className={styles.genBandHead}>
+                          <h4 className={styles.genBandTitle}>
+                            {DOMAIN_LABELS[group.domain]}
+                          </h4>
                         </div>
-                      );
-                    })}
+                        <ul className={styles.peerList}>
+                          {group.items.map((peer) => renderPeerRow(peer))}
+                        </ul>
+                      </div>
+                    ))}
 
                 {renderNonContemporaryBand(
                   m.profileGenAfter(),
@@ -886,61 +724,6 @@ export function ProfilePage({
               <h3 className={styles.sectionTitle}>
                 {m.profileWorldEventsHeading()}
               </h3>
-            </div>
-
-            <div className={styles.eventFilters} role="tablist">
-              {(
-                [
-                  [
-                    'relevant',
-                    m.profileEventFilterRelevant({
-                      count: relevantEvents.length,
-                    }),
-                  ],
-                  ...(connectedEvents.length > 0
-                    ? ([
-                        [
-                          'connected',
-                          m.profileEventFilterConnected({
-                            count: connectedEvents.length,
-                          }),
-                        ],
-                      ] as const)
-                    : []),
-                  [
-                    'nearby',
-                    m.profileEventFilterNearby({ count: nearbyEvents.length }),
-                  ],
-                  [
-                    'all',
-                    m.profileEventFilterAll({ count: env.events.length }),
-                  ],
-                ] as const
-              ).map(([key, label]) => (
-                <button
-                  key={key}
-                  type="button"
-                  role="tab"
-                  aria-selected={eventMode === key}
-                  className={
-                    eventMode === key
-                      ? styles.evFilterActive
-                      : styles.evFilterBtn
-                  }
-                  onClick={() => {
-                    if (eventMode !== key) {
-                      trackEvent('profile_filter_change', {
-                        filter: 'events',
-                        value: key,
-                      });
-                    }
-                    setEventMode(key);
-                    setPinnedEventId(null);
-                  }}
-                >
-                  {label}
-                </button>
-              ))}
             </div>
 
             {displayedEvents.length === 0 ? (

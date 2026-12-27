@@ -181,7 +181,7 @@ test('hovering a contemporary or non-contemporary connection projects onto Profi
   ).toBeTruthy();
 });
 
-test('unprofiled peers and World Events link directly to /entry/?s=<slug> without inline peeks', () => {
+test('unprofiled peers and World Events appear directly without filters and link to /entry/?s=<slug> without inline peeks', () => {
   const { container } = render(
     <ProfilePage
       subject={LEONARDO_SUBJECT}
@@ -190,13 +190,12 @@ test('unprofiled peers and World Events link directly to /entry/?s=<slug> withou
     />,
   );
 
-  // Switch peer scope to "All peers" to reveal unprofiled Andrea del Verrocchio
-  fireEvent.click(screen.getByRole('button', { name: 'All peers' }));
   const verrLink = screen.getByRole('link', {
     name: /Andrea del Verrocchio/i,
   });
   expect(verrLink.getAttribute('href')).toBe('/entry/?s=andrea-del-verrocchio');
   expect(container.querySelector('[data-inline-peek]')).toBeNull();
+  expect(screen.queryByRole('tablist')).toBeNull();
 });
 
 test('Overview mode renders Person, Conflict, and Milestone without Story Band or "from Wikipedia" label', () => {
@@ -507,23 +506,6 @@ test('tracks low-cardinality analytics events for Profile Page interactions', ()
   fireEvent.click(screen.getByRole('button', { name: /Italian Wars/i }));
   expect(trackEvent).toHaveBeenLastCalledWith('profile_timeline_click', {
     kind: 'event',
-  });
-
-  // Scope & event filters (no-op clicks do not fire)
-  trackEvent.mockClear();
-  fireEvent.click(screen.getByRole('button', { name: 'All peers' }));
-  expect(trackEvent).toHaveBeenLastCalledWith('profile_filter_change', {
-    filter: 'peers',
-    value: 'all',
-  });
-  trackEvent.mockClear();
-  fireEvent.click(screen.getByRole('button', { name: 'All peers' }));
-  expect(trackEvent).not.toHaveBeenCalled();
-
-  fireEvent.click(screen.getByRole('tab', { name: /All \(/i }));
-  expect(trackEvent).toHaveBeenLastCalledWith('profile_filter_change', {
-    filter: 'events',
-    value: 'all',
   });
 
   // Unprofiled peer link navigates directly to Overview Page

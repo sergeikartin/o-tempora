@@ -85,7 +85,7 @@ export function ProfilePageApp({
   }, [initialSlug, isEntryRoute]);
 
   // Curated Profiles live in `marks.core`, so defer the ~1.1 MB `marks.extended`
-  // chunk to idle prefetch or explicit demand (Search focus / "All peers").
+  // chunk to idle prefetch or explicit demand (Search focus).
   // Overview Pages (`/entry/`) and any extended-tier slug still request it eagerly.
   const cachedCore = datasetLoader.getCachedCore();
   const isSlugInCore = Boolean(
@@ -390,7 +390,6 @@ export function ProfilePageApp({
               profile={profile}
               dataset={datasets}
               anchor={anchor}
-              onRequestAllPeers={requestExtended}
             />
           ) : !slug || (extendedStatus === 'ready' && !subject) ? (
             <main className={styles.statusBox}>
