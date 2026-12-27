@@ -71,7 +71,7 @@ test('Search, Filters, Help and the language link are reachable with no Detail L
   const { getByRole, queryByRole } = renderTopBar();
 
   expect(
-    getByRole('combobox', { name: 'Search people, conflicts, milestones' }),
+    getByRole('combobox', { name: 'Search people and events' }),
   ).toBeTruthy();
   expect(queryByRole('button', { name: /^Detail Level/ })).toBeNull();
   expect(getByRole('button', { name: 'Filters' })).toBeTruthy();

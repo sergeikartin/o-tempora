@@ -43,7 +43,7 @@ test('header keeps only Logo and language switch, while main body holds Search, 
   expect(within(main).getByRole('combobox')).toBeTruthy();
   expect(
     within(main)
-      .getByRole('link', { name: 'Explore the Timeline' })
+      .getByRole('link', { name: 'Open the full timeline' })
       .getAttribute('href'),
   ).toBe('/timeline/');
 });
@@ -107,7 +107,7 @@ test('global Search in the hero lazily loads datasets on focus/type and routes p
 test('renders all 5 featured profile hooks linking directly to their anchored Profile Page passages', () => {
   render(<LandingPage />);
   const hooksRegion = screen.getByRole('region', {
-    name: 'Start with a profile',
+    name: 'Five stories from the timeline',
   });
   const links = within(hooksRegion).getAllByRole('link');
   expect(links).toHaveLength(5);
