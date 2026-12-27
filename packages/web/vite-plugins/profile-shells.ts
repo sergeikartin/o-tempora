@@ -1,6 +1,7 @@
 import {
   existsSync,
   mkdirSync,
+  readdirSync,
   readFileSync,
   rmSync,
   writeFileSync,
@@ -13,8 +14,13 @@ import {
   type MarkDataset,
   type Milestone,
   type Person,
+  type Profile,
 } from '@o-tempora/shared-types';
-import type { Plugin } from 'vite';
+import { createElement } from 'react';
+import { renderToString } from 'react-dom/server';
+import type { Plugin, ResolvedConfig } from 'vite';
+import { criticalFontPreloadHrefs } from './critical-font-preload.ts';
+import { withSsrServer } from './ssr-server.ts';
 
 const SITE_ORIGIN = 'https://otempora.info';
 const DEV_EXCLUDED_SEGMENTS = new Set([
@@ -145,12 +151,36 @@ export function assertNoReservedProfileSlugs(
   }
 }
 
+export interface RenderProfileShellOptions {
+  bodyHtml?: string;
+  fontPreloadHrefs?: readonly string[];
+}
+
+function replaceFontPreloads(
+  html: string,
+  fontPreloadHrefs: readonly string[],
+): string {
+  const withoutFontPreloads = html.replace(
+    /^[ \t]*<link\s+rel="preload"[^>]*as="font"[^>]*>\r?\n?/gm,
+    '',
+  );
+  if (fontPreloadHrefs.length === 0) return withoutFontPreloads;
+  const tags = fontPreloadHrefs
+    .map(
+      (href) =>
+        `    <link rel="preload" href="${href}" as="font" type="font/woff2" crossorigin="">`,
+    )
+    .join('\n');
+  return withoutFontPreloads.replace('<head>', () => `<head>\n${tags}`);
+}
+
 export function renderProfileShellHtml(
   templateHtml: string,
   entry: ProfileShellEntry,
   locale: 'en' | 'ru',
   hasEn: boolean,
   hasRu: boolean,
+  options: RenderProfileShellOptions = {},
 ): string {
   const title = `${entry.name} — O Tempora`;
   const dateSpan = formatShellDateSpan(entry, locale);
@@ -186,14 +216,33 @@ export function renderProfileShellHtml(
     `<meta name="twitter:description" content="${escapeHtmlAttr(description)}" />`,
   );
 
-  return templateHtml
-    .replace(/<html lang="[^"]*">/, `<html lang="${locale}">`)
-    .replace(/<title>[^<]*<\/title>/, `<title>${escapeHtmlAttr(title)}</title>`)
+  let html = templateHtml
+    .replace(/<html lang="[^"]*">/, () => `<html lang="${locale}">`)
+    .replace(
+      /<title>[^<]*<\/title>/,
+      () => `<title>${escapeHtmlAttr(title)}</title>`,
+    )
     .replace(
       /<meta name="description" content="[^"]*"\s*\/>/,
-      `<meta name="description" content="${escapeHtmlAttr(description)}" />`,
+      () =>
+        `<meta name="description" content="${escapeHtmlAttr(description)}" />`,
     )
-    .replace('<!-- PROFILE_META_PLACEHOLDER -->', metaLines.join('\n    '));
+    .replace('<!-- PROFILE_META_PLACEHOLDER -->', () =>
+      metaLines.join('\n    '),
+    );
+
+  if (options.fontPreloadHrefs) {
+    html = replaceFontPreloads(html, options.fontPreloadHrefs);
+  }
+
+  if (options.bodyHtml !== undefined) {
+    html = html.replace(
+      '<div id="root"></div>',
+      () => `<div id="root">${options.bodyHtml}</div>`,
+    );
+  }
+
+  return html;
 }
 
 export function buildSitemapXml(
@@ -277,13 +326,89 @@ export function buildSitemapXml(
   return lines.join('\n');
 }
 
+async function emitLocaleProfilePages(
+  locale: 'en' | 'ru',
+  entities: ReadonlyMap<string, ProfileShellEntry>,
+  siblingEntities: ReadonlyMap<string, ProfileShellEntry>,
+  templateHtml: string,
+  outDir: string,
+  resolvedConfig: ResolvedConfig,
+  fontPreloadHrefs?: readonly string[],
+): Promise<void> {
+  if (entities.size === 0) return;
+
+  await withSsrServer(locale, resolvedConfig, async (server) => {
+    const [
+      { ProfilePageApp },
+      { createViteDatasetLoader },
+      { createMemoryEntityContentStore },
+    ] = await Promise.all([
+      server.ssrLoadModule(
+        resolve(resolvedConfig.root, 'src/app/profile/ProfilePageApp.tsx'),
+      ),
+      server.ssrLoadModule(resolve(resolvedConfig.root, 'src/app/datasets.ts')),
+      server.ssrLoadModule(
+        resolve(resolvedConfig.root, 'src/shared/api/index.ts'),
+      ),
+    ]);
+
+    const datasetLoader = createViteDatasetLoader({ locale });
+    await datasetLoader.loadCore();
+
+    for (const [slug, entry] of entities) {
+      const profilePath = resolve(
+        BUILT_DATA_DIR,
+        'profiles',
+        locale,
+        `${slug}.json`,
+      );
+      if (!existsSync(profilePath)) {
+        throw new Error(
+          `o-tempora:profile-shells: missing Profile JSON "${profilePath}"`,
+        );
+      }
+      const profile = JSON.parse(readFileSync(profilePath, 'utf8')) as Profile;
+      const contentStore = createMemoryEntityContentStore({
+        profiles: { [`${locale}/${slug}`]: profile },
+        eager: true,
+      });
+
+      const hasEn = locale === 'en' ? true : siblingEntities.has(slug);
+      const hasRu = locale === 'ru' ? true : siblingEntities.has(slug);
+      const hasSiblingLocale = locale === 'en' ? hasRu : hasEn;
+
+      const bodyHtml = renderToString(
+        createElement(ProfilePageApp, {
+          datasetLoader,
+          contentStore,
+          initialSlug: slug,
+          hasSiblingLocale,
+        }),
+      );
+
+      const dir =
+        locale === 'ru' ? resolve(outDir, 'ru', slug) : resolve(outDir, slug);
+      mkdirSync(dir, { recursive: true });
+      writeFileSync(
+        resolve(dir, 'index.html'),
+        renderProfileShellHtml(templateHtml, entry, locale, hasEn, hasRu, {
+          bodyHtml,
+          fontPreloadHrefs,
+        }),
+      );
+    }
+  });
+}
+
 export function profileShellsPlugin(): Plugin {
   let outDir = '';
   let isBuild = false;
+  let resolvedConfig: ResolvedConfig;
 
   return {
     name: 'o-tempora:profile-shells',
     configResolved(config) {
+      resolvedConfig = config;
       outDir = resolve(config.root, config.build.outDir);
       isBuild = config.command === 'build';
     },
@@ -334,7 +459,7 @@ export function profileShellsPlugin(): Plugin {
         ruEntities.has(parsed.slug),
       );
     },
-    closeBundle() {
+    async closeBundle() {
       if (!isBuild) return;
       const templatePath = resolve(outDir, 'profile', 'index.html');
       if (!existsSync(templatePath)) {
@@ -348,36 +473,33 @@ export function profileShellsPlugin(): Plugin {
       assertNoReservedProfileSlugs(enEntities.keys(), ruEntities.keys());
 
       const templateHtml = readFileSync(templatePath, 'utf8');
+      const assetsDir = resolve(outDir, 'assets');
+      const assetFileNames = existsSync(assetsDir)
+        ? readdirSync(assetsDir).map((name) => `assets/${name}`)
+        : [];
+      const ruFontPreloadHrefs = criticalFontPreloadHrefs(
+        assetFileNames,
+        'ru',
+        'profile',
+      );
 
-      for (const [slug, entry] of enEntities) {
-        const dir = resolve(outDir, slug);
-        mkdirSync(dir, { recursive: true });
-        writeFileSync(
-          resolve(dir, 'index.html'),
-          renderProfileShellHtml(
-            templateHtml,
-            entry,
-            'en',
-            true,
-            ruEntities.has(slug),
-          ),
-        );
-      }
-
-      for (const [slug, entry] of ruEntities) {
-        const dir = resolve(outDir, 'ru', slug);
-        mkdirSync(dir, { recursive: true });
-        writeFileSync(
-          resolve(dir, 'index.html'),
-          renderProfileShellHtml(
-            templateHtml,
-            entry,
-            'ru',
-            enEntities.has(slug),
-            true,
-          ),
-        );
-      }
+      await emitLocaleProfilePages(
+        'en',
+        enEntities,
+        ruEntities,
+        templateHtml,
+        outDir,
+        resolvedConfig,
+      );
+      await emitLocaleProfilePages(
+        'ru',
+        ruEntities,
+        enEntities,
+        templateHtml,
+        outDir,
+        resolvedConfig,
+        ruFontPreloadHrefs,
+      );
 
       // Remove intermediate /profile/ entry so /profile/ returns 404.
       rmSync(resolve(outDir, 'profile'), { recursive: true, force: true });

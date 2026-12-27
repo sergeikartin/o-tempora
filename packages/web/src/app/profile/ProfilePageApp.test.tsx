@@ -8,6 +8,8 @@ import {
   within,
 } from '@testing-library/react';
 import { Suspense } from 'react';
+import { hydrateRoot } from 'react-dom/client';
+import { renderToString } from 'react-dom/server';
 import { afterEach, expect, test, vi } from 'vitest';
 import { createMemoryEntityContentStore } from '../../shared/api';
 import * as routes from '../../shared/config';
@@ -304,4 +306,76 @@ test('renders Overview Page in Russian locale with Russian footer and Wikipedia 
   expect(
     container.querySelector('[data-switch-language]')?.getAttribute('href'),
   ).toBe('/entry/?s=charles-babbage');
+});
+
+test('prerendered Profile HTML hydrates cleanly without mismatches, including #moment-1 arrivals', async () => {
+  const errorSpy = vi.spyOn(console, 'error').mockImplementation(() => {});
+  const ssrLoader = createMemoryDatasetLoader({
+    core: base,
+    extended,
+    waitForRequest: true,
+  });
+  const ssrStore = createMemoryEntityContentStore({
+    profiles: { 'en/ada-lovelace': adaProfile },
+    eager: true,
+  });
+
+  const ssrHtml = renderToString(
+    <ProfilePageApp
+      datasetLoader={ssrLoader}
+      contentStore={ssrStore}
+      initialSlug="ada-lovelace"
+      hasSiblingLocale
+    />,
+  );
+  expect(ssrHtml).toContain('Ada Lovelace');
+  expect(ssrHtml).toContain('First computer programmer.');
+  expect(ssrHtml).toContain('href="/ru/ada-lovelace/"');
+
+  const altLink = document.createElement('link');
+  altLink.rel = 'alternate';
+  altLink.hreflang = 'ru';
+  altLink.href = 'https://otempora.info/ru/ada-lovelace/';
+  document.head.appendChild(altLink);
+
+  const container = document.createElement('div');
+  container.innerHTML = ssrHtml;
+  document.body.appendChild(container);
+  window.history.replaceState(null, '', '/ada-lovelace/#moment-1');
+
+  const clientLoader = createMemoryDatasetLoader({
+    core: base,
+    extended,
+    waitForRequest: true,
+  });
+  const clientStore = createMemoryEntityContentStore({
+    profiles: { 'en/ada-lovelace': adaProfile },
+    eager: true,
+  });
+
+  let root!: ReturnType<typeof hydrateRoot>;
+  try {
+    await act(async () => {
+      root = hydrateRoot(
+        container,
+        <ProfilePageApp
+          datasetLoader={clientLoader}
+          contentStore={clientStore}
+        />,
+      );
+    });
+
+    expect(errorSpy).not.toHaveBeenCalled();
+    await waitFor(() =>
+      expect(
+        container.querySelector('#moment-1')?.getAttribute('data-anchored'),
+      ).toBe('true'),
+    );
+  } finally {
+    await act(async () => {
+      root?.unmount();
+    });
+    container.remove();
+    altLink.remove();
+  }
 });

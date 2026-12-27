@@ -39,15 +39,12 @@ import {
 } from '../datasets';
 import styles from './ProfilePageApp.module.css';
 
-function parseSlugFromLocation(): string {
-  return (
-    window.location.pathname
-      .replace(/^\/ru(?=\/|$)/, '')
-      .replace(/^\/+|\/+$/g, '') || ''
-  );
+export function parseProfileSlugFromPathname(pathname: string): string {
+  return pathname.replace(/^\/ru(?=\/|$)/, '').replace(/^\/+|\/+$/g, '') || '';
 }
 
 function hasSiblingLocaleProfileInHead(locale: 'en' | 'ru'): boolean {
+  if (typeof document === 'undefined') return false;
   const otherLocale = locale === 'ru' ? 'en' : 'ru';
   return (
     document.querySelector(
@@ -59,11 +56,16 @@ function hasSiblingLocaleProfileInHead(locale: 'en' | 'ru'): boolean {
 export interface ProfilePageAppProps {
   datasetLoader?: DatasetLoader;
   contentStore?: EntityContentStore;
+  // Provided during build-time prerendering when window/document are absent.
+  initialSlug?: string;
+  hasSiblingLocale?: boolean;
 }
 
 export function ProfilePageApp({
   datasetLoader = defaultDatasetLoader,
   contentStore = defaultEntityContentStore,
+  initialSlug,
+  hasSiblingLocale,
 }: ProfilePageAppProps = {}) {
   // Load extended dataset right away so contemporaries, events, Overview
   // subjects, and Search cover the full dataset.
@@ -72,16 +74,20 @@ export function ProfilePageApp({
   });
   const locale = getLocale();
   const isEntryRoute = useMemo(
-    () => isEntryPathname(window.location.pathname),
-    [],
-  );
-  const slug = useMemo(
     () =>
-      isEntryRoute
-        ? (readEntrySlug(window.location.search) ?? '')
-        : parseSlugFromLocation(),
-    [isEntryRoute],
+      initialSlug !== undefined
+        ? false
+        : typeof window !== 'undefined' &&
+          isEntryPathname(window.location.pathname),
+    [initialSlug],
   );
+  const slug = useMemo(() => {
+    if (initialSlug !== undefined) return initialSlug;
+    if (typeof window === 'undefined') return '';
+    return isEntryRoute
+      ? (readEntrySlug(window.location.search) ?? '')
+      : parseProfileSlugFromPathname(window.location.pathname);
+  }, [initialSlug, isEntryRoute]);
 
   const subject = useMemo(
     () => (slug ? findEntity(datasets, { slug }) : null),
@@ -262,19 +268,20 @@ export function ProfilePageApp({
         ? detailsResult.status
         : 'loading';
 
-  const [anchor, setAnchor] = useState<ProfileAnchor | undefined>(
-    () => readEntityLinkAnchor(window.location.hash) ?? undefined,
-  );
+  // Defer reading window.location.hash until after mount so prerendered
+  // Profile HTML hydrates identically on #moment-<n> / #fact-<n> arrivals.
+  const [anchor, setAnchor] = useState<ProfileAnchor | undefined>(undefined);
   const [searchQuery, setSearchQuery] = useState('');
 
-  // Honor hash changes for #moment-<n> / #fact-<n> Profile Anchors.
+  // Honor initial hash and hash changes for #moment-<n> / #fact-<n> Profile Anchors.
   useEffect(() => {
     if (isEntryRoute) return;
-    const onHashChange = () => {
+    const syncAnchor = () => {
       setAnchor(readEntityLinkAnchor(window.location.hash) ?? undefined);
     };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
+    syncAnchor();
+    window.addEventListener('hashchange', syncAnchor);
+    return () => window.removeEventListener('hashchange', syncAnchor);
   }, [isEntryRoute]);
 
   const hasSearchQuery = searchQuery.trim().length > 0;
@@ -301,9 +308,10 @@ export function ProfilePageApp({
     if (isEntryRoute) {
       return switchLanguageEntryHref(slug);
     }
-    const hasSibling = hasSiblingLocaleProfileInHead(locale);
+    const hasSibling =
+      hasSiblingLocale ?? hasSiblingLocaleProfileInHead(locale);
     return switchLanguageProfileHref(slug, hasSibling);
-  }, [isEntryRoute, locale, slug]);
+  }, [hasSiblingLocale, isEntryRoute, locale, slug]);
 
   return (
     <div className={styles.shell}>

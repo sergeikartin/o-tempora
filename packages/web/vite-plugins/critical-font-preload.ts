@@ -35,6 +35,18 @@ const CRITICAL_FONT_PATTERN_BY_LOCALE: Record<
   },
 };
 
+export function criticalFontPreloadHrefs(
+  assetFileNames: readonly string[],
+  locale: EntryLocale,
+  kind: EntryKind,
+): string[] {
+  const pattern = CRITICAL_FONT_PATTERN_BY_LOCALE[locale][kind];
+  return assetFileNames
+    .filter((fileName) => pattern.test(fileName))
+    .sort()
+    .map((fileName) => `/${fileName}`);
+}
+
 export function criticalFontPreloadPlugin(): Plugin {
   return {
     name: 'o-tempora:critical-font-preload',
@@ -44,21 +56,22 @@ export function criticalFontPreloadPlugin(): Plugin {
       handler(_html, ctx) {
         if (!ctx.bundle) return [];
         const { locale, kind } = htmlEntry(ctx.path);
-        const pattern = CRITICAL_FONT_PATTERN_BY_LOCALE[locale][kind];
-        return Object.values(ctx.bundle)
+        const assetFileNames = Object.values(ctx.bundle)
           .filter((output): output is Asset => output.type === 'asset')
-          .filter((asset) => pattern.test(asset.fileName))
-          .map((asset) => ({
+          .map((asset) => asset.fileName);
+        return criticalFontPreloadHrefs(assetFileNames, locale, kind).map(
+          (href) => ({
             tag: 'link',
             injectTo: 'head-prepend' as const,
             attrs: {
               rel: 'preload',
-              href: `/${asset.fileName}`,
+              href,
               as: 'font',
               type: 'font/woff2',
               crossorigin: '',
             },
-          }));
+          }),
+        );
       },
     },
   };

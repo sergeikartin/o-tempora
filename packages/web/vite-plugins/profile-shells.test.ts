@@ -121,6 +121,54 @@ test('renderProfileShellHtml sets title, description, canonical, and paired href
   expect(enOnly).not.toContain('hreflang="ru"');
 });
 
+test('renderProfileShellHtml injects prerendered bodyHtml verbatim and swaps RU font preloads', () => {
+  const template = `<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="preload" href="/assets/golos-text-latin-400-normal-abc.woff2" as="font" type="font/woff2" crossorigin="">
+    <title>O Tempora</title>
+    <meta name="description" content="Default" />
+    <!-- PROFILE_META_PLACEHOLDER -->
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>`;
+
+  const ruHtml = renderProfileShellHtml(
+    template,
+    {
+      slug: 'leonardo-da-vinci',
+      name: 'Леонардо да Винчи',
+      tagline: 'Итальянский художник',
+      startYear: 1452,
+      endYear: 1519,
+    },
+    'ru',
+    true,
+    true,
+    {
+      bodyHtml:
+        '<main><h1>Леонардо да Винчи</h1><p>Cost $100 and $&amp;</p></main>',
+      fontPreloadHrefs: [
+        '/assets/brygada-1918-cyrillic-600-normal-c61.woff2',
+        '/assets/golos-text-cyrillic-400-normal-c40.woff2',
+      ],
+    },
+  );
+
+  expect(ruHtml).toContain(
+    '<div id="root"><main><h1>Леонардо да Винчи</h1><p>Cost $100 and $&amp;</p></main></div>',
+  );
+  expect(ruHtml).not.toContain('golos-text-latin-400-normal-abc.woff2');
+  expect(ruHtml).toContain(
+    '<link rel="preload" href="/assets/brygada-1918-cyrillic-600-normal-c61.woff2" as="font" type="font/woff2" crossorigin="">',
+  );
+  expect(ruHtml).toContain(
+    '<link rel="preload" href="/assets/golos-text-cyrillic-400-normal-c40.woff2" as="font" type="font/woff2" crossorigin="">',
+  );
+});
+
 test('buildSitemapXml includes base routes and paired profile URLs', () => {
   const xml = buildSitemapXml(
     ['leonardo-da-vinci', 'en-only'],

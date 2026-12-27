@@ -1,14 +1,9 @@
 import path from 'node:path';
 import { createElement, type ReactElement } from 'react';
 import { renderToReadableStream } from 'react-dom/server';
-import type {
-  IndexHtmlTransformContext,
-  Plugin,
-  ResolvedConfig,
-  ViteDevServer,
-} from 'vite';
-import { createServer } from 'vite';
+import type { IndexHtmlTransformContext, Plugin, ResolvedConfig } from 'vite';
 import { type EntryLocale, htmlEntry } from './html-entry.ts';
+import { withSsrServer } from './ssr-server.ts';
 
 // Match the client’s initial scroll positions before first paint to prevent
 // a visible jump on hydration. Critical CSS makes the scroll geometry available.
@@ -52,39 +47,6 @@ var sn=fmt(s.n),en=fmt(e.n);
 vr.textContent=s.b===e.b&&s.n===e.n?(s.b?sn+${isRu ? `' \\u0432\\u0435\\u043a \\u0434\\u043e \\u043d. \\u044d.'` : `' century BCE'`}:sn+${isRu ? `' \\u0432\\u0435\\u043a'` : `' century'`}):s.b===e.b?(s.b?sn+' \\u2013 '+en+${isRu ? `' \\u0432\\u0435\\u043a\\u0430 \\u0434\\u043e \\u043d. \\u044d.'` : `' century BCE'`}:sn+' \\u2013 '+en+${isRu ? `' \\u0432\\u0435\\u043a\\u0430'` : `' century'`}):sn+${isRu ? `' \\u0432\\u0435\\u043a \\u0434\\u043e \\u043d. \\u044d. \\u2013 '` : `' century BCE \\u2013 '`}+en+${isRu ? `' \\u0432\\u0435\\u043a \\u043d. \\u044d.'` : `' century CE'`};
 }
 })()</script>`;
-}
-
-// A throwaway Vite SSR module graph for one entry's render, reusing the real
-// build's resolved css/resolve config (web/docs/adr/0013) so CSS-Module class
-// hashes match the build output. Called once per HTML entry, so each entry
-// gets isolated module instances and no Paraglide locale state leaks between
-// them.
-async function withSsrServer<T>(
-  locale: EntryLocale,
-  resolvedConfig: ResolvedConfig,
-  render: (server: ViteDevServer) => Promise<T>,
-): Promise<T> {
-  const server = await createServer({
-    configFile: false,
-    root: resolvedConfig.root,
-    resolve: resolvedConfig.resolve,
-    css: resolvedConfig.css,
-    plugins: [(await import('@vitejs/plugin-react')).default()],
-    appType: 'custom',
-    server: { middlewareMode: true, hmr: false },
-    logLevel: 'error',
-  });
-  try {
-    const runtime = await server.ssrLoadModule(
-      path.resolve(resolvedConfig.root, 'src/shared/paraglide/runtime.js'),
-    );
-    // Must land before any module that reads getLocale() at import time
-    // (config/routes.ts) evaluates.
-    runtime.overwriteGetLocale(() => locale);
-    return await render(server);
-  } finally {
-    await server.close();
-  }
 }
 
 async function renderToHtml(element: ReactElement): Promise<string> {
