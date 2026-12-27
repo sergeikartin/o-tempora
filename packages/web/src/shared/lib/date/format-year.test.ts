@@ -229,12 +229,22 @@ test('formatCenturyRange formats single centuries, same-era spans, and cross-era
   expect(formatCenturyRange(-490, -410)).toBe('5th century BCE');
   expect(formatCenturyRange(-490, -350)).toBe('5th – 4th century BCE');
   expect(formatCenturyRange(-60, 60)).toBe('1st century BCE – 1st century CE');
-  // Inset avoids flickering on a tiny sliver of an adjacent century
+  // Focuses on the central band rather than the whole range
   expect(formatCenturyRange(1798, 1902)).toBe('19th century');
+  expect(formatCenturyRange(1480, 1630)).toBe('16th century');
+  expect(formatCenturyRange(1495, 1645)).toBe('16th century');
+  expect(formatCenturyRange(1510, 1660)).toBe('16th – 17th century');
+  expect(formatCenturyRange(1525, 1675)).toBe('16th – 17th century');
+  // Wide viewports still resolve to the central century rather than 3+ centuries
+  expect(formatCenturyRange(1400, 1700)).toBe('16th century');
+  // Narrow mobile viewports still switch when a boundary sits near center
+  expect(formatCenturyRange(1576, 1623)).toBe('16th – 17th century');
+  expect(formatCenturyRange(1560, 1607)).toBe('16th century');
 
   overwriteGetLocale(() => 'ru');
   expect(formatCenturyRange(1710, 1790)).toBe('XVIII век');
   expect(formatCenturyRange(1740, 1860)).toBe('XVIII – XIX века');
+  expect(formatCenturyRange(1480, 1630)).toBe('XVI век');
   expect(formatCenturyRange(-490, -410)).toBe('V век до н. э.');
   expect(formatCenturyRange(-490, -350)).toBe('V – IV века до н. э.');
   expect(formatCenturyRange(-60, 60)).toBe('I век до н. э. – I век н. э.');

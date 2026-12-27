@@ -38,9 +38,9 @@ if(sc)sc.scrollLeft=target;
 if(vr&&sc){
 var startYear=${defaultStartYear}+(target-${scrollContainerTargetLeft})/${pixelsPerYear};
 var endYear=startYear+sc.clientWidth/${pixelsPerYear};
-var inset=Math.min(10,(endYear-startYear)*0.1);
+var mid=(startYear+endYear)/2,half=Math.min(25,(endYear-startYear)/6);
 var c=function(y){var r=Math.round(y);return r<=0?{n:Math.ceil((1-r)/100),b:1}:{n:Math.floor((r-1)/100)+1,b:0};};
-var s=c(startYear+inset),e=c(endYear-inset);
+var s=c(mid-half),e=c(mid+half);
 var fmt=${
     isRu
       ? `function(n){var a=[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']],o='';for(var i=0;i<a.length;i++){while(n>=a[i][0]){o+=a[i][1];n-=a[i][0];}}return o;}`

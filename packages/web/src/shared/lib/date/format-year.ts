@@ -164,15 +164,18 @@ function formatCenturyNumber(n: number): string {
  * Formats a visible year window as a localized century or century-span
  * overview heading (e.g. "18th century", "18th – 19th century",
  * "5th century BCE", "1st century BCE – 1st century CE", and Russian
- * equivalents with Roman numerals). Insets slightly inside the viewport edges
- * so a sliver of an adjacent century doesn't flicker the heading.
+ * equivalents with Roman numerals). Samples the central band of the viewport
+ * (middle third, capped at ±25 years) so adjacent centuries at the edges do
+ * not widen the heading and two centuries appear only when a boundary sits
+ * near the center.
  */
 export function formatCenturyRange(startYear: number, endYear: number): string {
   const low = Math.min(startYear, endYear);
   const high = Math.max(startYear, endYear);
-  const inset = Math.min(10, (high - low) * 0.1);
-  const start = centuryForYear(low + inset);
-  const end = centuryForYear(high - inset);
+  const mid = (low + high) / 2;
+  const halfSpan = Math.min(25, (high - low) / 6);
+  const start = centuryForYear(mid - halfSpan);
+  const end = centuryForYear(mid + halfSpan);
 
   const startStr = formatCenturyNumber(start.number);
   const endStr = formatCenturyNumber(end.number);
