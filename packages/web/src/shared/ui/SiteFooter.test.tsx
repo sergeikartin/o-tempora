@@ -14,12 +14,15 @@ test('renders compact colophon links in English', () => {
   const footer = screen.getByRole('contentinfo');
 
   expect(
+    screen.getByRole('link', { name: 'All profiles' }).getAttribute('href'),
+  ).toBe('/profiles/');
+  expect(
     screen.getByRole('link', { name: 'Data & licenses' }).getAttribute('href'),
   ).toBe(DATA_LICENSE_URL);
   expect(
     screen.getByRole('link', { name: 'GitHub' }).getAttribute('href'),
   ).toBe(GITHUB_REPO_URL);
-  expect(footer.querySelectorAll('a')).toHaveLength(2);
+  expect(footer.querySelectorAll('a')).toHaveLength(3);
 });
 
 test('renders localized Russian colophon links', () => {
@@ -28,6 +31,9 @@ test('renders localized Russian colophon links', () => {
   const footer = screen.getByRole('contentinfo');
 
   expect(
+    screen.getByRole('link', { name: 'Все профили' }).getAttribute('href'),
+  ).toBe('/ru/profiles/');
+  expect(
     screen
       .getByRole('link', { name: 'Данные и лицензии' })
       .getAttribute('href'),
@@ -35,5 +41,5 @@ test('renders localized Russian colophon links', () => {
   expect(
     screen.getByRole('link', { name: 'GitHub' }).getAttribute('href'),
   ).toBe(GITHUB_REPO_URL);
-  expect(footer.querySelectorAll('a')).toHaveLength(2);
+  expect(footer.querySelectorAll('a')).toHaveLength(3);
 });

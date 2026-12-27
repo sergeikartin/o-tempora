@@ -67,11 +67,6 @@ export function ProfilePageApp({
   initialSlug,
   hasSiblingLocale,
 }: ProfilePageAppProps = {}) {
-  // Load extended dataset right away so contemporaries, events, Overview
-  // subjects, and Search cover the full dataset.
-  const { datasets, extendedStatus } = useLocaleDatasets(datasetLoader, {
-    eagerExtended: true,
-  });
   const locale = getLocale();
   const isEntryRoute = useMemo(
     () =>
@@ -88,6 +83,18 @@ export function ProfilePageApp({
       ? (readEntrySlug(window.location.search) ?? '')
       : parseProfileSlugFromPathname(window.location.pathname);
   }, [initialSlug, isEntryRoute]);
+
+  // Curated Profiles live in `marks.core`, so defer the ~1.1 MB `marks.extended`
+  // chunk to idle prefetch or explicit demand (Search focus / "All peers").
+  // Overview Pages (`/entry/`) and any extended-tier slug still request it eagerly.
+  const cachedCore = datasetLoader.getCachedCore();
+  const isSlugInCore = Boolean(
+    slug && cachedCore && findEntity(cachedCore, { slug }),
+  );
+  const { datasets, extendedStatus, requestExtended } = useLocaleDatasets(
+    datasetLoader,
+    { eagerExtended: isEntryRoute || !isSlugInCore },
+  );
 
   const subject = useMemo(
     () => (slug ? findEntity(datasets, { slug }) : null),
@@ -285,6 +292,10 @@ export function ProfilePageApp({
   }, [isEntryRoute]);
 
   const hasSearchQuery = searchQuery.trim().length > 0;
+  useEffect(() => {
+    if (hasSearchQuery) requestExtended();
+  }, [hasSearchQuery, requestExtended]);
+
   const searchStatus = !hasSearchQuery
     ? undefined
     : extendedStatus === 'ready'
@@ -321,6 +332,7 @@ export function ProfilePageApp({
         searchResults={searchResults}
         searchStatus={searchStatus}
         onSelectSearchResult={handleSelectSearchResult}
+        onSearchFocus={requestExtended}
         switchLanguageHref={languageSwitchHref}
       />
 
@@ -378,6 +390,7 @@ export function ProfilePageApp({
               profile={profile}
               dataset={datasets}
               anchor={anchor}
+              onRequestAllPeers={requestExtended}
             />
           ) : !slug || (extendedStatus === 'ready' && !subject) ? (
             <main className={styles.statusBox}>

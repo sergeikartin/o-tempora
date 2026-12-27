@@ -98,6 +98,8 @@ export default defineConfig({
         landingRu: 'ru/index.html',
         timeline: 'timeline/index.html',
         timelineRu: 'ru/timeline/index.html',
+        profiles: 'profiles/index.html',
+        profilesRu: 'ru/profiles/index.html',
         profile: 'profile/index.html',
         entry: 'entry/index.html',
         entryRu: 'ru/entry/index.html',

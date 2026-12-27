@@ -61,6 +61,7 @@ export interface ProfilePageProps {
   overview?: OverviewContent;
   dataset: MarkDataset;
   anchor?: ProfileAnchor;
+  onRequestAllPeers?: () => void;
 }
 
 function portraitSrc(url: string): string {
@@ -111,6 +112,7 @@ export function ProfilePage({
   overview,
   dataset,
   anchor,
+  onRequestAllPeers,
 }: ProfilePageProps) {
   const effectiveProfile = profile ?? EMPTY_PROFILE;
   const env = useMemo(
@@ -748,6 +750,7 @@ export function ProfilePage({
                       value: 'all',
                     });
                   }
+                  onRequestAllPeers?.();
                   setPeerScope('all');
                 }}
               >

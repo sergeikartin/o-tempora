@@ -18,6 +18,12 @@ export function profilePageHref(
   return locale === 'ru' ? `/ru/${slug}/` : `/${slug}/`;
 }
 
+export function profilesIndexHref(
+  locale: 'en' | 'ru' = getLocale() === 'ru' ? 'ru' : 'en',
+): string {
+  return locale === 'ru' ? '/ru/profiles/' : '/profiles/';
+}
+
 export function entryPageHref(
   slug: string,
   locale: 'en' | 'ru' = getLocale() === 'ru' ? 'ru' : 'en',

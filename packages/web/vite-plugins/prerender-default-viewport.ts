@@ -112,6 +112,26 @@ async function renderLandingHtml(
   });
 }
 
+async function renderProfilesIndexHtml(
+  locale: EntryLocale,
+  resolvedConfig: ResolvedConfig,
+): Promise<string> {
+  return withSsrServer(locale, resolvedConfig, async (server) => {
+    const [{ ProfilesIndexPage }, { createViteDatasetLoader }] =
+      await Promise.all([
+        server.ssrLoadModule(
+          path.resolve(resolvedConfig.root, 'src/app/profiles/index.ts'),
+        ),
+        server.ssrLoadModule(
+          path.resolve(resolvedConfig.root, 'src/app/datasets.ts'),
+        ),
+      ]);
+    const datasetLoader = createViteDatasetLoader({ locale });
+    await datasetLoader.loadCore();
+    return renderToHtml(createElement(ProfilesIndexPage, { datasetLoader }));
+  });
+}
+
 export function prerenderDefaultViewportPlugin(): Plugin {
   let resolvedConfig: ResolvedConfig;
   return {
@@ -130,7 +150,17 @@ export function prerenderDefaultViewportPlugin(): Plugin {
           const landingHtml = await renderLandingHtml(locale, resolvedConfig);
           return html.replace(
             '<div id="root"></div>',
-            `<div id="root">${landingHtml}</div>`,
+            () => `<div id="root">${landingHtml}</div>`,
+          );
+        }
+        if (kind === 'profiles') {
+          const profilesHtml = await renderProfilesIndexHtml(
+            locale,
+            resolvedConfig,
+          );
+          return html.replace(
+            '<div id="root"></div>',
+            () => `<div id="root">${profilesHtml}</div>`,
           );
         }
         const {

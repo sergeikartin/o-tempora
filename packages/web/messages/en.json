@@ -196,5 +196,22 @@
   "overviewReadOnWikipedia": "Read on Wikipedia ↗",
   "profileBackToTimeline": "Explore the timeline →",
   "profilePeopleAliveHeading": "People Alive Then",
-  "profileOngoing": "ongoing"
+  "profileOngoing": "ongoing",
+  "timelinePageHeading": "Global World History Timeline",
+  "footerAllProfiles": "All profiles",
+  "profilesIndexHeading": "All Historical Profiles",
+  "profilesIndexSubtitle": "{count} curated profiles of people, conflicts, and milestones from 800 BCE to today.",
+  "profilesIndexFilterPlaceholder": "Filter profiles by name or topic…",
+  "profilesIndexFilterAriaLabel": "Filter profiles",
+  "profilesIndexFilterAll": "All ({count})",
+  "profilesIndexFilterPeople": "People ({count})",
+  "profilesIndexFilterConflicts": "Conflicts ({count})",
+  "profilesIndexFilterMilestones": "Milestones ({count})",
+  "profilesIndexEmpty": "No profiles match your filter.",
+  "profilesEraAntiquity": "Antiquity (before 500 CE)",
+  "profilesEraMiddleAges": "Middle Ages (500–1499)",
+  "profilesEraEarlyModern": "Early Modern (1500–1799)",
+  "profilesEraNineteenth": "19th Century (1800–1899)",
+  "profilesEraModern": "20th & 21st Century (1900–present)",
+  "profilesEraNavAriaLabel": "Jump to historical era"
 }

@@ -32,10 +32,219 @@ const DEV_EXCLUDED_SEGMENTS = new Set([
 
 export interface ProfileShellEntry {
   slug: string;
+  kind: 'person' | 'conflict' | 'milestone';
   name: string;
   tagline: string;
   startYear: number;
   endYear?: number;
+}
+
+const GENERIC_TAGLINE_PATTERN = /^(?:aspect of history|аспект истории)$/i;
+
+function stripTrailingYears(tagline: string): string {
+  return tagline
+    .replace(/\.+$/, '')
+    .replace(/\s*\([^)]*\d{3,4}[^)]*\)\s*$/, '')
+    .replace(/\.+$/, '')
+    .trim();
+}
+
+function formatIsoYear(year: number): string {
+  if (year < 0) {
+    return `-${String(Math.abs(year)).padStart(4, '0')}`;
+  }
+  return String(year).padStart(4, '0');
+}
+
+export function formatProfileTitle(name: string, locale: 'en' | 'ru'): string {
+  const candidates =
+    locale === 'ru'
+      ? [
+          `${name}: хронология и современники | O Tempora`,
+          `${name}: хронология | O Tempora`,
+          `${name} — O Tempora`,
+        ]
+      : [
+          `${name} Timeline & Contemporaries | O Tempora`,
+          `${name} Timeline | O Tempora`,
+          `${name} — O Tempora`,
+        ];
+  for (const candidate of candidates) {
+    if (candidate.length <= 60) return candidate;
+  }
+  return candidates[candidates.length - 1] ?? `${name} — O Tempora`;
+}
+
+function truncateDescription(text: string, maxLength = 155): string {
+  const normalized = text.replace(/\s+/g, ' ').trim();
+  if (normalized.length <= maxLength) return normalized;
+
+  const head = normalized.slice(0, maxLength);
+  const sentenceBoundary = Math.max(
+    head.lastIndexOf('. '),
+    head.lastIndexOf('! '),
+    head.lastIndexOf('? '),
+  );
+  if (sentenceBoundary >= 100) {
+    return head.slice(0, sentenceBoundary + 1);
+  }
+
+  const cut = normalized.slice(0, maxLength - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  const prefix = (lastSpace >= 80 ? cut.slice(0, lastSpace) : cut).replace(
+    /[,;:—–-]+$/,
+    '',
+  );
+  return `${prefix}…`;
+}
+
+export function formatProfileDescription(
+  entry: ProfileShellEntry,
+  locale: 'en' | 'ru',
+  overview?: string,
+): string {
+  const dateSpan = formatShellDateSpan(entry, locale);
+  const rawTagline = stripTrailingYears(entry.tagline);
+  const cleanTagline = GENERIC_TAGLINE_PATTERN.test(rawTagline)
+    ? ''
+    : rawTagline;
+  const cleanOverview = overview
+    ? overview.replaceAll('**', '').replace(/\s+/g, ' ').trim()
+    : '';
+
+  // Many profile overviews already open with "<Name> (<years>) ..."; use them
+  // directly rather than repeating the name, dates, and tagline twice.
+  const overviewOpensWithLifespan =
+    cleanOverview.length >= 100 &&
+    /^[^.]{1,60}\([^)]*\d{3,4}[^)]*\)/.test(cleanOverview);
+
+  const prefix = `${entry.name} (${dateSpan})`;
+  let combined: string;
+  if (overviewOpensWithLifespan) {
+    combined = cleanOverview;
+  } else if (cleanTagline && cleanOverview) {
+    const withTagline = `${prefix} — ${cleanTagline}.`;
+    combined =
+      withTagline.length < 130
+        ? `${withTagline} ${cleanOverview}`
+        : withTagline;
+  } else if (cleanOverview) {
+    combined = `${prefix} — ${cleanOverview}`;
+  } else if (cleanTagline) {
+    combined = `${prefix} — ${cleanTagline}.`;
+  } else {
+    combined = `${prefix} — O Tempora.`;
+  }
+
+  return truncateDescription(combined, 155);
+}
+
+function buildProfileJsonLd(
+  entry: ProfileShellEntry,
+  locale: 'en' | 'ru',
+  title: string,
+  description: string,
+  canonicalUrl: string,
+  profile?: Profile,
+): string {
+  const homeUrl = locale === 'ru' ? `${SITE_ORIGIN}/ru/` : `${SITE_ORIGIN}/`;
+  const profilesUrl =
+    locale === 'ru'
+      ? `${SITE_ORIGIN}/ru/profiles/`
+      : `${SITE_ORIGIN}/profiles/`;
+  const homeName = locale === 'ru' ? 'Главная' : 'Home';
+  const profilesName = locale === 'ru' ? 'Все профили' : 'All profiles';
+  const entityId = `${canonicalUrl}#entity`;
+
+  const cleanTagline = stripTrailingYears(entry.tagline)
+    .replace(/\.+$/, '')
+    .trim();
+  const entityDescription =
+    cleanTagline && !GENERIC_TAGLINE_PATTERN.test(cleanTagline)
+      ? cleanTagline
+      : description;
+
+  const subjectNode: Record<string, unknown> = {
+    '@id': entityId,
+    '@type':
+      entry.kind === 'person'
+        ? 'Person'
+        : entry.kind === 'conflict'
+          ? 'Event'
+          : 'Thing',
+    name: entry.name,
+    description: entityDescription,
+  };
+
+  if (entry.kind === 'person') {
+    subjectNode.birthDate = formatIsoYear(entry.startYear);
+    if (entry.endYear !== undefined) {
+      subjectNode.deathDate = formatIsoYear(entry.endYear);
+    }
+  } else if (entry.kind === 'conflict') {
+    subjectNode.startDate = formatIsoYear(entry.startYear);
+    if (entry.endYear !== undefined) {
+      subjectNode.endDate = formatIsoYear(entry.endYear);
+    }
+  }
+
+  if (profile?.wikipediaUrl) {
+    subjectNode.sameAs = profile.wikipediaUrl;
+  }
+  if (profile?.image) {
+    subjectNode.image = profile.image;
+  }
+
+  const graph = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: homeName,
+            item: homeUrl,
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: profilesName,
+            item: profilesUrl,
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: entry.name,
+            item: canonicalUrl,
+          },
+        ],
+      },
+      {
+        '@type': 'Article',
+        headline: title,
+        description,
+        inLanguage: locale,
+        url: canonicalUrl,
+        mainEntityOfPage: {
+          '@type': 'WebPage',
+          '@id': canonicalUrl,
+        },
+        about: { '@id': entityId },
+        publisher: {
+          '@type': 'Organization',
+          name: 'O Tempora',
+          url: `${SITE_ORIGIN}/`,
+          logo: `${SITE_ORIGIN}/apple-touch-icon.png`,
+        },
+        image: profile?.image ?? `${SITE_ORIGIN}/og-image.png`,
+      },
+      subjectNode,
+    ],
+  };
+
+  return JSON.stringify(graph).replace(/</g, '\\u003c');
 }
 
 function escapeHtmlAttr(value: string): string {
@@ -113,19 +322,25 @@ export function loadProfiledEntities(
     const file = resolve(dataDir, `marks.${tier}${suffix}.json`);
     if (!existsSync(file)) continue;
     const dataset = JSON.parse(readFileSync(file, 'utf8')) as MarkDataset;
-    const allEntries: Array<Person | Conflict | Milestone> = [
-      ...dataset.people,
-      ...dataset.conflicts,
-      ...dataset.milestones,
+    const typedGroups: Array<{
+      kind: ProfileShellEntry['kind'];
+      entries: Array<Person | Conflict | Milestone>;
+    }> = [
+      { kind: 'person', entries: dataset.people },
+      { kind: 'conflict', entries: dataset.conflicts },
+      { kind: 'milestone', entries: dataset.milestones },
     ];
-    for (const entry of allEntries) {
-      if (!entry.hasProfile) continue;
-      result.set(entry.slug, {
-        slug: entry.slug,
-        name: entry.name,
-        tagline: entry.tagline,
-        ...extractShellYears(entry),
-      });
+    for (const { kind, entries } of typedGroups) {
+      for (const entry of entries) {
+        if (!entry.hasProfile) continue;
+        result.set(entry.slug, {
+          slug: entry.slug,
+          kind,
+          name: entry.name,
+          tagline: entry.tagline,
+          ...extractShellYears(entry),
+        });
+      }
     }
   }
   return result;
@@ -154,6 +369,7 @@ export function assertNoReservedProfileSlugs(
 export interface RenderProfileShellOptions {
   bodyHtml?: string;
   fontPreloadHrefs?: readonly string[];
+  profile?: Profile;
 }
 
 function replaceFontPreloads(
@@ -182,11 +398,12 @@ export function renderProfileShellHtml(
   hasRu: boolean,
   options: RenderProfileShellOptions = {},
 ): string {
-  const title = `${entry.name} — O Tempora`;
-  const dateSpan = formatShellDateSpan(entry, locale);
-  const description = entry.tagline
-    ? `${entry.name} (${dateSpan}) — ${entry.tagline}.`
-    : `${entry.name} (${dateSpan}) — O Tempora.`;
+  const title = formatProfileTitle(entry.name, locale);
+  const description = formatProfileDescription(
+    entry,
+    locale,
+    options.profile?.overview,
+  );
   const canonicalPath =
     locale === 'ru' ? `/ru/${entry.slug}/` : `/${entry.slug}/`;
   const canonicalUrl = `${SITE_ORIGIN}${canonicalPath}`;
@@ -194,6 +411,7 @@ export function renderProfileShellHtml(
   const ruUrl = `${SITE_ORIGIN}/ru/${entry.slug}/`;
 
   const metaLines: string[] = [
+    `<meta http-equiv="content-language" content="${locale}" />`,
     `<link rel="canonical" href="${canonicalUrl}" />`,
   ];
   if (hasEn) {
@@ -212,8 +430,16 @@ export function renderProfileShellHtml(
     `<meta property="og:description" content="${escapeHtmlAttr(description)}" />`,
     `<meta property="og:url" content="${canonicalUrl}" />`,
     `<meta property="og:locale" content="${locale === 'ru' ? 'ru_RU' : 'en_US'}" />`,
+  );
+  if (hasEn && hasRu) {
+    metaLines.push(
+      `<meta property="og:locale:alternate" content="${locale === 'ru' ? 'en_US' : 'ru_RU'}" />`,
+    );
+  }
+  metaLines.push(
     `<meta name="twitter:title" content="${escapeHtmlAttr(title)}" />`,
     `<meta name="twitter:description" content="${escapeHtmlAttr(description)}" />`,
+    `<script type="application/ld+json">${buildProfileJsonLd(entry, locale, title, description, canonicalUrl, options.profile)}</script>`,
   );
 
   let html = templateHtml
@@ -280,6 +506,18 @@ export function buildSitemapXml(
     `    <xhtml:link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/timeline/" />`,
     `    <xhtml:link rel="alternate" hreflang="ru" href="${SITE_ORIGIN}/ru/timeline/" />`,
     `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/timeline/" />`,
+    '  </url>',
+    '  <url>',
+    `    <loc>${SITE_ORIGIN}/profiles/</loc>`,
+    `    <xhtml:link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/profiles/" />`,
+    `    <xhtml:link rel="alternate" hreflang="ru" href="${SITE_ORIGIN}/ru/profiles/" />`,
+    `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/profiles/" />`,
+    '  </url>',
+    '  <url>',
+    `    <loc>${SITE_ORIGIN}/ru/profiles/</loc>`,
+    `    <xhtml:link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/profiles/" />`,
+    `    <xhtml:link rel="alternate" hreflang="ru" href="${SITE_ORIGIN}/ru/profiles/" />`,
+    `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/profiles/" />`,
     '  </url>',
   ];
 
@@ -394,6 +632,7 @@ async function emitLocaleProfilePages(
         renderProfileShellHtml(templateHtml, entry, locale, hasEn, hasRu, {
           bodyHtml,
           fontPreloadHrefs,
+          profile,
         }),
       );
     }
@@ -451,12 +690,22 @@ export function profileShellsPlugin(): Plugin {
           ? ruEntities.get(parsed.slug)
           : enEntities.get(parsed.slug);
       if (!entry) return html;
+      const profilePath = resolve(
+        BUILT_DATA_DIR,
+        'profiles',
+        parsed.locale,
+        `${parsed.slug}.json`,
+      );
+      const profile = existsSync(profilePath)
+        ? (JSON.parse(readFileSync(profilePath, 'utf8')) as Profile)
+        : undefined;
       return renderProfileShellHtml(
         html,
         entry,
         parsed.locale,
         enEntities.has(parsed.slug),
         ruEntities.has(parsed.slug),
+        { profile },
       );
     },
     async closeBundle() {

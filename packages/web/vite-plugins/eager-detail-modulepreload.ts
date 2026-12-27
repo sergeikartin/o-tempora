@@ -33,7 +33,7 @@ export function eagerDetailModulePreloadPlugin(): Plugin {
       handler(_html, ctx) {
         if (!ctx.bundle) return [];
         const { locale, kind } = htmlEntry(ctx.path);
-        if (kind !== 'timeline') return [];
+        if (kind !== 'timeline' && kind !== 'profiles') return [];
         return Object.values(ctx.bundle)
           .filter((output): output is Chunk => output.type === 'chunk')
           .filter((chunk) => eagerDetailChunkLocale(chunk) === locale)

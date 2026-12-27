@@ -2,6 +2,8 @@ import { expect, test } from 'vitest';
 import {
   assertNoReservedProfileSlugs,
   buildSitemapXml,
+  formatProfileDescription,
+  formatProfileTitle,
   parseProfilePath,
   renderProfileShellHtml,
 } from './profile-shells';
@@ -65,7 +67,7 @@ test('assertNoReservedProfileSlugs rejects reserved paths and 2-letter locale co
   );
 });
 
-test('renderProfileShellHtml sets title, description, canonical, and paired hreflang', () => {
+test('renderProfileShellHtml sets title, enriched description, canonical, paired hreflang, and JSON-LD', () => {
   const template = `<!doctype html>
 <html lang="en">
   <head>
@@ -79,19 +81,36 @@ test('renderProfileShellHtml sets title, description, canonical, and paired href
     template,
     {
       slug: 'leonardo-da-vinci',
+      kind: 'person',
       name: 'Leonardo da Vinci',
-      tagline: 'Italian Renaissance polymath',
+      tagline: 'Italian Renaissance polymath (1452–1519)',
       startYear: 1452,
       endYear: 1519,
     },
     'en',
     true,
     true,
+    {
+      profile: {
+        overview:
+          'Painter, engineer, and **anatomist** whose notebooks anticipated modern science.',
+        keyMoments: [],
+        interestingFacts: [],
+        connections: [],
+        wikipediaUrl: 'https://en.wikipedia.org/wiki/Leonardo_da_Vinci',
+        image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Leo.jpg',
+      },
+    },
   );
   expect(enHtml).toContain('<html lang="en">');
-  expect(enHtml).toContain('<title>Leonardo da Vinci — O Tempora</title>');
   expect(enHtml).toContain(
-    'content="Leonardo da Vinci (1452–1519) — Italian Renaissance polymath."',
+    '<meta http-equiv="content-language" content="en" />',
+  );
+  expect(enHtml).toContain(
+    '<title>Leonardo da Vinci Timeline &amp; Contemporaries | O Tempora</title>',
+  );
+  expect(enHtml).toContain(
+    'content="Leonardo da Vinci (1452–1519) — Italian Renaissance polymath. Painter, engineer, and anatomist whose notebooks anticipated modern science."',
   );
   expect(enHtml).toContain(
     '<link rel="canonical" href="https://otempora.info/leonardo-da-vinci/" />',
@@ -102,12 +121,23 @@ test('renderProfileShellHtml sets title, description, canonical, and paired href
   expect(enHtml).toContain(
     '<link rel="alternate" hreflang="x-default" href="https://otempora.info/leonardo-da-vinci/" />',
   );
+  expect(enHtml).toContain(
+    '<meta property="og:locale:alternate" content="ru_RU" />',
+  );
+  expect(enHtml).toContain('<script type="application/ld+json">');
+  expect(enHtml).toContain('"@type":"Person"');
+  expect(enHtml).toContain('"birthDate":"1452"');
+  expect(enHtml).toContain('"deathDate":"1519"');
+  expect(enHtml).toContain(
+    '"sameAs":"https://en.wikipedia.org/wiki/Leonardo_da_Vinci"',
+  );
 
-  // English-only profile omits ru hreflang
+  // English-only profile omits ru hreflang and og:locale:alternate
   const enOnly = renderProfileShellHtml(
     template,
     {
       slug: 'julius-caesar',
+      kind: 'person',
       name: 'Julius Caesar',
       tagline: 'Roman general',
       startYear: -99,
@@ -118,7 +148,58 @@ test('renderProfileShellHtml sets title, description, canonical, and paired href
     false,
   );
   expect(enOnly).toContain('100 BCE–44 BCE');
+  expect(enOnly).toContain(
+    '<title>Julius Caesar Timeline &amp; Contemporaries | O Tempora</title>',
+  );
   expect(enOnly).not.toContain('hreflang="ru"');
+  expect(enOnly).not.toContain('og:locale:alternate');
+  expect(enOnly).toContain('"birthDate":"-0099"');
+});
+
+test('formatProfileTitle and formatProfileDescription stay concise and drop generic taglines', () => {
+  expect(formatProfileTitle('Aristotle', 'en')).toBe(
+    'Aristotle Timeline & Contemporaries | O Tempora',
+  );
+  expect(
+    formatProfileTitle(
+      'Basilica and Expiatory Church of the Holy Family',
+      'en',
+    ),
+  ).toBe('Basilica and Expiatory Church of the Holy Family — O Tempora');
+  expect(formatProfileTitle('Аристотель', 'ru')).toBe(
+    'Аристотель: хронология и современники | O Tempora',
+  );
+
+  const genericDesc = formatProfileDescription(
+    {
+      slug: 'first-paper',
+      kind: 'milestone',
+      name: 'First paper',
+      tagline: 'Aspect of history',
+      startYear: -140,
+    },
+    'en',
+    'Early Han Dynasty craftsmen pressed plant fibers into sheets.',
+  );
+  expect(genericDesc).not.toContain('Aspect of history');
+  expect(genericDesc).toContain('141 BCE');
+  expect(genericDesc.length).toBeLessThanOrEqual(155);
+
+  const lifespanOverview = formatProfileDescription(
+    {
+      slug: 'claude-monet',
+      kind: 'person',
+      name: 'Claude Monet',
+      tagline: 'French painter (1840–1926).',
+      startYear: 1840,
+      endYear: 1926,
+    },
+    'en',
+    'Claude Monet (1840–1926) was a French painter and a founder of Impressionism, the late-19th-century movement centered on light and perception.',
+  );
+  expect(lifespanOverview).toBe(
+    'Claude Monet (1840–1926) was a French painter and a founder of Impressionism, the late-19th-century movement centered on light and perception.',
+  );
 });
 
 test('renderProfileShellHtml injects prerendered bodyHtml verbatim and swaps RU font preloads', () => {
@@ -139,6 +220,7 @@ test('renderProfileShellHtml injects prerendered bodyHtml verbatim and swaps RU 
     template,
     {
       slug: 'leonardo-da-vinci',
+      kind: 'person',
       name: 'Леонардо да Винчи',
       tagline: 'Итальянский художник',
       startYear: 1452,
@@ -169,7 +251,7 @@ test('renderProfileShellHtml injects prerendered bodyHtml verbatim and swaps RU 
   );
 });
 
-test('buildSitemapXml includes base routes and paired profile URLs', () => {
+test('buildSitemapXml includes base routes, profiles directory, and paired profile URLs', () => {
   const xml = buildSitemapXml(
     ['leonardo-da-vinci', 'en-only'],
     ['leonardo-da-vinci'],
@@ -182,6 +264,10 @@ test('buildSitemapXml includes base routes and paired profile URLs', () => {
   expect(xml).toContain(
     `<loc>https://otempora.info/ru/timeline/</loc>\n    <xhtml:link rel="alternate" hreflang="en" href="https://otempora.info/timeline/" />\n    <xhtml:link rel="alternate" hreflang="ru" href="https://otempora.info/ru/timeline/" />\n    <xhtml:link rel="alternate" hreflang="x-default" href="https://otempora.info/timeline/" />`,
   );
+  expect(xml).toContain(
+    `<loc>https://otempora.info/profiles/</loc>\n    <xhtml:link rel="alternate" hreflang="en" href="https://otempora.info/profiles/" />\n    <xhtml:link rel="alternate" hreflang="ru" href="https://otempora.info/ru/profiles/" />\n    <xhtml:link rel="alternate" hreflang="x-default" href="https://otempora.info/profiles/" />`,
+  );
+  expect(xml).toContain('<loc>https://otempora.info/ru/profiles/</loc>');
   expect(xml).toContain('<loc>https://otempora.info/leonardo-da-vinci/</loc>');
   expect(xml).toContain(
     '<loc>https://otempora.info/ru/leonardo-da-vinci/</loc>',

@@ -196,5 +196,22 @@
   "overviewReadOnWikipedia": "Читать в Википедии ↗",
   "profileBackToTimeline": "Перейти к шкале времени →",
   "profilePeopleAliveHeading": "Люди той эпохи",
-  "profileOngoing": "продолжается"
+  "profileOngoing": "продолжается",
+  "timelinePageHeading": "Общая шкала мировой истории",
+  "footerAllProfiles": "Все профили",
+  "profilesIndexHeading": "Все исторические профили",
+  "profilesIndexSubtitle": "{count} профилей людей, конфликтов и вех с 800 года до н. э. по сегодняшний день.",
+  "profilesIndexFilterPlaceholder": "Фильтр профилей по имени или теме…",
+  "profilesIndexFilterAriaLabel": "Фильтр профилей",
+  "profilesIndexFilterAll": "Все ({count})",
+  "profilesIndexFilterPeople": "Люди ({count})",
+  "profilesIndexFilterConflicts": "Конфликты ({count})",
+  "profilesIndexFilterMilestones": "Вехи ({count})",
+  "profilesIndexEmpty": "Нет профилей, подходящих под фильтр.",
+  "profilesEraAntiquity": "Древний мир (до 500 г.)",
+  "profilesEraMiddleAges": "Средние века (500–1499)",
+  "profilesEraEarlyModern": "Раннее Новое время (1500–1799)",
+  "profilesEraNineteenth": "XIX век (1800–1899)",
+  "profilesEraModern": "XX и XXI века (с 1900 г.)",
+  "profilesEraNavAriaLabel": "Переход к исторической эпохе"
 }

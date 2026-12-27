@@ -17,7 +17,7 @@ interface AppProps {
 export function App({ datasetLoader }: AppProps = {}) {
   return (
     <>
-      <h1 className={styles.srOnly}>{m.siteTitle()}</h1>
+      <h1 className={styles.srOnly}>{m.timelinePageHeading()}</h1>
       <Suspense fallback={<div className={styles.loading} />}>
         <AppContent datasetLoader={datasetLoader} />
       </Suspense>

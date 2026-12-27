@@ -145,6 +145,35 @@ test('loads the Profile through the injected EntityContentStore and DatasetLoade
   expect(view.queryByRole('dialog')).toBeNull();
 });
 
+test('defers extended dataset on core Profile Pages until Search focus or All peers click', async () => {
+  const loader = createMemoryDatasetLoader({
+    core: base,
+    extended,
+    waitForRequest: true,
+  });
+  const requestSpy = vi.spyOn(loader, 'requestExtended');
+  const store = createMemoryEntityContentStore({
+    profiles: { 'en/ada-lovelace': adaProfile },
+    eager: true,
+  });
+
+  const { container } = await renderProfilePage(
+    '/ada-lovelace/',
+    store,
+    loader,
+  );
+  const view = within(container);
+
+  expect(requestSpy).not.toHaveBeenCalled();
+
+  fireEvent.click(view.getByRole('button', { name: 'All peers' }));
+  expect(requestSpy).toHaveBeenCalledTimes(1);
+
+  await waitFor(() =>
+    expect(container.textContent).toContain('Charles Babbage'),
+  );
+});
+
 test('eagerly requests extended datasets so extended-tier subjects load', async () => {
   const store = createMemoryEntityContentStore({
     profiles: { 'en/mary-shelley': shelleyProfile },

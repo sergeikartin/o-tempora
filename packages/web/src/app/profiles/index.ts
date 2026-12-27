@@ -1,0 +1,1 @@
+export { ProfilesIndexPage } from './ProfilesIndexPage';
