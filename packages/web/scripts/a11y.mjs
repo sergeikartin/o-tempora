@@ -8,6 +8,7 @@
 // Needs a Playwright Chromium: `npx playwright install chromium`.
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
+import { availableParallelism } from 'node:os';
 import { chromium } from '@playwright/test';
 import { preview } from 'vite';
 
@@ -25,43 +26,58 @@ const VIEWPORTS = [
 const LOCALE_PREFIXES = ['', '/ru'];
 const ENTITY_QUERY = '?e=albert-einstein';
 
-const STATES = [
-  { name: 'landing', path: '/' },
-  { name: 'timeline', path: '/timeline/' },
+// Grouped by URL so interactive states on the same route (e.g. Timeline
+// dialogs) reuse one loaded page instead of reloading from scratch.
+const ROUTES = [
   {
-    name: 'filters open',
-    path: '/timeline/',
-    open: (page) => page.click('button[aria-haspopup="dialog"]'),
+    path: '/',
+    checks: [{ name: 'landing' }],
   },
   {
-    name: 'help & about open',
     path: '/timeline/',
-    open: (page) => page.click('button[aria-keyshortcuts="?"]'),
+    checks: [
+      { name: 'timeline' },
+      {
+        name: 'filters open',
+        before: async (page) => {
+          await page.click('button[aria-haspopup="dialog"]');
+          await page.waitForSelector('[role="dialog"]');
+        },
+        after: async (page) => {
+          await page.keyboard.press('Escape');
+          await page.waitForSelector('[role="dialog"]', { state: 'detached' });
+        },
+      },
+      {
+        name: 'help & about open',
+        before: async (page) => {
+          await page.click('button[aria-keyshortcuts="?"]');
+          await page.waitForSelector('[role="dialog"]');
+        },
+      },
+    ],
   },
   {
-    name: 'era lens open',
     path: `/timeline/${ENTITY_QUERY}`,
-    open: (page) => page.waitForSelector('[data-era-banner]'),
+    ready: (page) => page.waitForSelector('[data-era-banner]'),
+    checks: [{ name: 'era lens open' }],
   },
+  // Person (span) + Milestone (point) cover both subjectType branches and
+  // span/point rendering; Conflict shares the non-person template.
   {
-    name: 'profile page (person)',
     path: '/leonardo-da-vinci/',
-    open: (page) => page.waitForSelector('main h1'),
+    ready: (page) => page.waitForSelector('main h1'),
+    checks: [{ name: 'profile page (person)' }],
   },
   {
-    name: 'profile page (conflict)',
-    path: '/world-war-ii/',
-    open: (page) => page.waitForSelector('main h1'),
-  },
-  {
-    name: 'profile page (milestone)',
     path: '/periodic-table/',
-    open: (page) => page.waitForSelector('main h1'),
+    ready: (page) => page.waitForSelector('main h1'),
+    checks: [{ name: 'profile page (milestone)' }],
   },
   {
-    name: 'overview page',
     path: '/entry/?s=charles-babbage',
-    open: (page) => page.waitForSelector('main h1'),
+    ready: (page) => page.waitForSelector('main h1'),
+    checks: [{ name: 'overview page' }],
   },
 ];
 
@@ -72,15 +88,60 @@ function isBaselined(ruleId, target) {
   );
 }
 
+async function runAxe(page) {
+  return page.evaluate(async () => {
+    const { violations } = await window.axe.run();
+    return violations.flatMap((violation) =>
+      violation.nodes.map((node) => ({
+        rule: violation.id,
+        target: node.target.join(' '),
+      })),
+    );
+  });
+}
+
+async function runRoute({ context, baseUrl, prefix, viewport, route }) {
+  const page = await context.newPage();
+  const failures = [];
+  let runs = 0;
+  try {
+    await page.goto(`${baseUrl}${prefix}${route.path}`, {
+      waitUntil: 'networkidle',
+    });
+    await route.ready?.(page);
+    await page.evaluate(axeSource);
+
+    for (const check of route.checks) {
+      await check.before?.(page);
+      await page.waitForTimeout(400);
+      const violations = await runAxe(page);
+      runs += 1;
+      for (const { rule, target } of violations) {
+        if (isBaselined(rule, target)) continue;
+        failures.push(
+          `${prefix || '/en'} ${viewport.width}px [${check.name}] ${rule}: ${target}`,
+        );
+      }
+      await check.after?.(page);
+    }
+  } finally {
+    await page.close();
+  }
+  return { failures, runs };
+}
+
 const server = await preview({ preview: { port: 4199, strictPort: false } });
 const origin = server.resolvedUrls?.local[0];
 if (!origin) throw new Error('vite preview reported no local URL');
+const baseUrl = origin.replace(/\/$/, '');
 
 const browser = await chromium.launch();
+const contexts = [];
 const failures = [];
 let runs = 0;
 
 try {
+  const tasks = [];
   for (const prefix of LOCALE_PREFIXES) {
     for (const viewport of VIEWPORTS) {
       const context = await browser.newContext({
@@ -88,35 +149,32 @@ try {
         hasTouch: viewport.width < 800,
         isMobile: viewport.width < 800,
       });
-      for (const state of STATES) {
-        const page = await context.newPage();
-        const url = `${origin.replace(/\/$/, '')}${prefix}${state.path}`;
-        await page.goto(url, { waitUntil: 'networkidle' });
-        await state.open?.(page);
-        await page.waitForTimeout(400);
-        await page.evaluate(axeSource);
-        const violations = await page.evaluate(async () => {
-          const { violations } = await window.axe.run();
-          return violations.flatMap((violation) =>
-            violation.nodes.map((node) => ({
-              rule: violation.id,
-              target: node.target.join(' '),
-            })),
-          );
-        });
-        runs += 1;
-        for (const { rule, target } of violations) {
-          if (isBaselined(rule, target)) continue;
-          failures.push(
-            `${prefix || '/en'} ${viewport.width}px [${state.name}] ${rule}: ${target}`,
-          );
-        }
-        await page.close();
+      contexts.push(context);
+      for (const route of ROUTES) {
+        tasks.push({ context, baseUrl, prefix, viewport, route });
       }
-      await context.close();
     }
   }
+
+  const results = new Array(tasks.length);
+  const concurrency = Math.max(1, Math.min(8, availableParallelism()));
+  let nextIndex = 0;
+  async function worker() {
+    while (nextIndex < tasks.length) {
+      const index = nextIndex++;
+      results[index] = await runRoute(tasks[index]);
+    }
+  }
+
+  await Promise.all(
+    Array.from({ length: Math.min(concurrency, tasks.length) }, worker),
+  );
+  for (const result of results) {
+    runs += result.runs;
+    failures.push(...result.failures);
+  }
 } finally {
+  await Promise.all(contexts.map((context) => context.close()));
   await browser.close();
   await server.close();
 }
