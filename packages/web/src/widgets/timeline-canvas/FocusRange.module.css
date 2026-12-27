@@ -6,7 +6,7 @@
   min-height: 60px;
   padding: 6px 16px;
   background-color: var(--color-bg-base);
-  font-family: Fraunces, serif;
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: clamp(26px, 3.2vw, 44px);
   line-height: 1.08;

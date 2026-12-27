@@ -42,7 +42,7 @@
   top: 2px;
   transform: translateX(-50%);
   white-space: nowrap;
-  font-family: Archivo, sans-serif;
+  font-family: var(--font-body);
   font-variant-numeric: tabular-nums;
   font-size: 10px;
   color: var(--color-text-secondary);

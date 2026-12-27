@@ -97,7 +97,7 @@
 }
 
 .headline {
-  font-family: Fraunces, Georgia, serif;
+  font-family: var(--font-display);
   font-size: clamp(2rem, 3.6vw, 2.85rem);
   font-weight: 600;
   line-height: 1.06;
@@ -139,7 +139,7 @@
 }
 
 .hooksHeading {
-  font-family: Fraunces, Georgia, serif;
+  font-family: var(--font-display);
   font-size: 16px;
   font-weight: 600;
   line-height: 1.2;
@@ -201,7 +201,7 @@
 }
 
 .hookName {
-  font-family: Fraunces, Georgia, serif;
+  font-family: var(--font-display);
   font-size: 15.5px;
   font-weight: 600;
   line-height: 1.2;
@@ -309,7 +309,7 @@
 }
 
 .timelineBandHeading {
-  font-family: Fraunces, Georgia, serif;
+  font-family: var(--font-display);
   font-size: clamp(1.25rem, 1.9vw, 1.55rem);
   font-weight: 600;
   line-height: 1.18;

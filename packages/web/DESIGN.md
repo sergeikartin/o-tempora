@@ -28,59 +28,59 @@ colors:
   milestone-social-culture: "#946513"
 typography:
   focus-range:
-    fontFamily: "Fraunces, serif"
+    fontFamily: "\"Brygada 1918\", Georgia, serif"
     fontSize: "clamp(26px, 3.2vw, 44px)"
     fontWeight: 600
     lineHeight: 1.08
   panel-heading:
-    fontFamily: "Fraunces, serif"
+    fontFamily: "\"Brygada 1918\", Georgia, serif"
     fontSize: "20px"
     fontWeight: 600
     lineHeight: 1.2
   wordmark:
-    fontFamily: "Fraunces, serif"
+    fontFamily: "\"Brygada 1918\", Georgia, serif"
     fontSize: "18px"
     fontWeight: 600
     lineHeight: 1.2
   body:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "14px"
     fontWeight: 400
     lineHeight: 1.5
   body-sm:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "13px"
     fontWeight: 400
     lineHeight: 1.5
   control:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "12px"
     fontWeight: 400
     lineHeight: 1.4
   caption:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "11px"
     fontWeight: 400
     lineHeight: 1.4
   lane-label:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "11px"
     fontWeight: 400
     lineHeight: 1
   eyebrow:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "11px"
     fontWeight: 600
     lineHeight: 1.2
     letterSpacing: "0.06em"
   axis-label:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "10px"
     fontWeight: 400
     lineHeight: 1
     fontFeature: "tnum"
   badge:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "10px"
     fontWeight: 400
     lineHeight: 1.2
@@ -139,7 +139,7 @@ components:
 <!-- impeccable:design-map -->
 Name: O Tempora
 Colors: primary: oxblood #8a2a1a; secondary: conflict-red #8c2d2b; neutral: parchment #f2e9d2; primary: oxblood-deep #6e2013; secondary: domain-sports #9a5c73; secondary: domain-business-law #347830 (+16 more in the sidecar)
-Fonts: Fraunces (focus-range, panel-heading, wordmark); Archivo (body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
+Fonts: Brygada 1918 (focus-range, panel-heading, wordmark); Golos Text (body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
 Spacing: space-1 4px, space-1-5 6px, space-2 8px, space-2-5 10px, space-3 12px, space-4 16px, space-5 20px, space-6 24px
 Radius: sm 6px, md 8px, lg 12px, xl 16px, full 9999px
 Elevation:

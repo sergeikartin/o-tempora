@@ -27,6 +27,9 @@
   --color-domain-humanities: #4e4993;
   --color-domain-sports: #9a5c73;
 
+  --font-display: "Brygada 1918", Georgia, serif;
+  --font-body: "Golos Text", sans-serif;
+
   --top-bar-height: 56px;
 
   --radius-full: 9999px;
@@ -68,7 +71,7 @@ html {
 }
 
 body {
-  font-family: Archivo, sans-serif;
+  font-family: var(--font-body);
   /* The gutter around the minimap card shows the page behind it, so it needs the same parchment as the canvas. */
   background-color: var(--color-bg-base);
 }

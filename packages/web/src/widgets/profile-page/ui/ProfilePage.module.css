@@ -61,7 +61,7 @@
 }
 
 .title {
-  font-family: Fraunces, Georgia, serif;
+  font-family: var(--font-display);
   font-size: clamp(2rem, 3.2vw, 2.75rem);
   font-weight: 600;
   line-height: 1.06;
@@ -282,7 +282,7 @@
 }
 
 .sectionTitle {
-  font-family: Fraunces, Georgia, serif;
+  font-family: var(--font-display);
   font-size: 19px;
   font-weight: 600;
   line-height: 1.2;
@@ -344,7 +344,7 @@
 }
 
 .momentTitle {
-  font-family: Fraunces, Georgia, serif;
+  font-family: var(--font-display);
   font-size: 17px;
   font-weight: 600;
   line-height: 1.25;
@@ -429,7 +429,7 @@
 }
 
 .worldTitle {
-  font-family: Fraunces, Georgia, serif;
+  font-family: var(--font-display);
   font-size: 24px;
   font-weight: 600;
   line-height: 1.18;
@@ -560,7 +560,7 @@
   border: 1px solid var(--color-border-strong);
   box-shadow: 0 2px 6px
     color-mix(in srgb, var(--color-text-primary) 15%, transparent);
-  font-family: Archivo, sans-serif;
+  font-family: var(--font-body);
   font-variant-numeric: tabular-nums;
   font-size: 11px;
   line-height: 1.35;

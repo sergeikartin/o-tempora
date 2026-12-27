@@ -97,7 +97,7 @@
 }
 
 .name {
-  font-family: Archivo, sans-serif;
+  font-family: var(--font-body);
   font-size: 11px;
   /* Transform scaling avoids the baseline shift caused by changing font-size. */
   transform-box: fill-box;

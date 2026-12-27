@@ -54,8 +54,8 @@ const bundle = {
     '/repo/packages/data-pipeline/dist/data/marks.extended.ru.json',
   ),
   'assets/main-vwx.js': chunk('assets/main-vwx.js', '/repo/src/main.tsx'),
-  'assets/archivo-latin-400-normal-yz1.woff2': asset(
-    'assets/archivo-latin-400-normal-yz1.woff2',
+  'assets/golos-text-latin-400-normal-yz1.woff2': asset(
+    'assets/golos-text-latin-400-normal-yz1.woff2',
   ),
   // The real rolldown output types are opaque native handles that plain
   // fixtures can't satisfy structurally; this plugin only ever reads the

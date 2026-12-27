@@ -63,7 +63,7 @@
   left: 0;
   transform: translateX(-50%);
   white-space: nowrap;
-  font-family: Archivo, sans-serif;
+  font-family: var(--font-body);
   font-variant-numeric: tabular-nums;
   font-size: 9px;
   color: var(--color-text-secondary);
@@ -168,7 +168,7 @@
   border: 1px solid var(--color-border-subtle);
   box-shadow: 0 2px 6px
     color-mix(in srgb, var(--color-text-primary) 15%, transparent);
-  font-family: Archivo, sans-serif;
+  font-family: var(--font-body);
   font-variant-numeric: tabular-nums;
   font-size: 11px;
   line-height: 1.4;

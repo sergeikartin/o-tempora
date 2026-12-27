@@ -1,8 +1,8 @@
 // Self-host the fonts so first paint does not depend on a third-party request.
-import '@fontsource/archivo/400.css';
-import '@fontsource/archivo/600.css';
-import '@fontsource/archivo/700.css';
-import '@fontsource/fraunces/600.css';
+import '@fontsource/brygada-1918/600.css';
+import '@fontsource/golos-text/400.css';
+import '@fontsource/golos-text/600.css';
+import '@fontsource/golos-text/700.css';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { App } from './app';
 import { defaultDatasetLoader } from './app/datasets';

@@ -37,35 +37,44 @@ function chunk(fileName: string) {
 }
 
 const bundle = {
-  'assets/archivo-latin-400-normal-abc.woff2': asset(
-    'assets/archivo-latin-400-normal-abc.woff2',
+  'assets/golos-text-latin-400-normal-abc.woff2': asset(
+    'assets/golos-text-latin-400-normal-abc.woff2',
   ),
-  'assets/archivo-latin-700-normal-def.woff2': asset(
-    'assets/archivo-latin-700-normal-def.woff2',
+  'assets/golos-text-latin-700-normal-def.woff2': asset(
+    'assets/golos-text-latin-700-normal-def.woff2',
   ),
-  'assets/archivo-latin-500-normal-yzz.woff2': asset(
-    'assets/archivo-latin-500-normal-yzz.woff2',
+  'assets/golos-text-latin-500-normal-yzz.woff2': asset(
+    'assets/golos-text-latin-500-normal-yzz.woff2',
   ),
-  'assets/archivo-latin-600-normal-ghi.woff2': asset(
-    'assets/archivo-latin-600-normal-ghi.woff2',
+  'assets/golos-text-latin-600-normal-ghi.woff2': asset(
+    'assets/golos-text-latin-600-normal-ghi.woff2',
   ),
-  'assets/archivo-latin-ext-400-normal-jkl.woff2': asset(
-    'assets/archivo-latin-ext-400-normal-jkl.woff2',
+  'assets/golos-text-latin-ext-400-normal-jkl.woff2': asset(
+    'assets/golos-text-latin-ext-400-normal-jkl.woff2',
   ),
-  'assets/archivo-latin-ext-600-normal-jkm.woff2': asset(
-    'assets/archivo-latin-ext-600-normal-jkm.woff2',
+  'assets/golos-text-latin-ext-600-normal-jkm.woff2': asset(
+    'assets/golos-text-latin-ext-600-normal-jkm.woff2',
   ),
-  'assets/archivo-vietnamese-400-normal-mno.woff2': asset(
-    'assets/archivo-vietnamese-400-normal-mno.woff2',
+  'assets/golos-text-cyrillic-400-normal-c40.woff2': asset(
+    'assets/golos-text-cyrillic-400-normal-c40.woff2',
   ),
-  'assets/archivo-latin-400-normal-pqr.woff': asset(
-    'assets/archivo-latin-400-normal-pqr.woff',
+  'assets/golos-text-cyrillic-600-normal-c60.woff2': asset(
+    'assets/golos-text-cyrillic-600-normal-c60.woff2',
   ),
-  'assets/fraunces-latin-600-normal-stu.woff2': asset(
-    'assets/fraunces-latin-600-normal-stu.woff2',
+  'assets/golos-text-cyrillic-700-normal-c70.woff2': asset(
+    'assets/golos-text-cyrillic-700-normal-c70.woff2',
   ),
-  'assets/fraunces-latin-ext-600-normal-stv.woff2': asset(
-    'assets/fraunces-latin-ext-600-normal-stv.woff2',
+  'assets/golos-text-latin-400-normal-pqr.woff': asset(
+    'assets/golos-text-latin-400-normal-pqr.woff',
+  ),
+  'assets/brygada-1918-latin-600-normal-stu.woff2': asset(
+    'assets/brygada-1918-latin-600-normal-stu.woff2',
+  ),
+  'assets/brygada-1918-cyrillic-600-normal-c61.woff2': asset(
+    'assets/brygada-1918-cyrillic-600-normal-c61.woff2',
+  ),
+  'assets/brygada-1918-latin-ext-600-normal-stv.woff2': asset(
+    'assets/brygada-1918-latin-ext-600-normal-stv.woff2',
   ),
   'assets/main-vwx.js': chunk('assets/main-vwx.js'),
   // The real rolldown output types are opaque native handles that plain
@@ -103,30 +112,58 @@ function preloadedFontTags(
   } as IndexHtmlTransformContext);
 }
 
-test('preloads the latin 400/600/700, latin-ext 400, and fraunces-latin 600 woff2 files', () => {
+test('preloads the latin 400/600/700, latin-ext 400, and brygada-1918-latin 600 woff2 files on EN timeline', () => {
   const hrefs = preloadedFontTags(bundle)
     .map((tag) => tag.attrs.href)
     .sort();
   expect(hrefs).toEqual([
-    '/assets/archivo-latin-400-normal-abc.woff2',
-    '/assets/archivo-latin-600-normal-ghi.woff2',
-    '/assets/archivo-latin-700-normal-def.woff2',
-    '/assets/archivo-latin-ext-400-normal-jkl.woff2',
-    '/assets/fraunces-latin-600-normal-stu.woff2',
+    '/assets/brygada-1918-latin-600-normal-stu.woff2',
+    '/assets/golos-text-latin-400-normal-abc.woff2',
+    '/assets/golos-text-latin-600-normal-ghi.woff2',
+    '/assets/golos-text-latin-700-normal-def.woff2',
+    '/assets/golos-text-latin-ext-400-normal-jkl.woff2',
+  ]);
+});
+
+test('preloads latin and cyrillic faces on RU timeline', () => {
+  const hrefs = preloadedFontTags(bundle, '/ru/timeline/index.html')
+    .map((tag) => tag.attrs.href)
+    .sort();
+  expect(hrefs).toEqual([
+    '/assets/brygada-1918-cyrillic-600-normal-c61.woff2',
+    '/assets/brygada-1918-latin-600-normal-stu.woff2',
+    '/assets/golos-text-cyrillic-400-normal-c40.woff2',
+    '/assets/golos-text-cyrillic-600-normal-c60.woff2',
+    '/assets/golos-text-cyrillic-700-normal-c70.woff2',
+    '/assets/golos-text-latin-400-normal-abc.woff2',
+    '/assets/golos-text-latin-600-normal-ghi.woff2',
+    '/assets/golos-text-latin-700-normal-def.woff2',
   ]);
 });
 
 test('preloads only the landing faces on the landing entries', () => {
-  for (const path of ['/index.html', '/ru/index.html']) {
-    const hrefs = preloadedFontTags(bundle, path)
+  expect(
+    preloadedFontTags(bundle, '/index.html')
       .map((tag) => tag.attrs.href)
-      .sort();
-    expect(hrefs).toEqual([
-      '/assets/archivo-latin-400-normal-abc.woff2',
-      '/assets/archivo-latin-600-normal-ghi.woff2',
-      '/assets/fraunces-latin-600-normal-stu.woff2',
-    ]);
-  }
+      .sort(),
+  ).toEqual([
+    '/assets/brygada-1918-latin-600-normal-stu.woff2',
+    '/assets/golos-text-latin-400-normal-abc.woff2',
+    '/assets/golos-text-latin-600-normal-ghi.woff2',
+  ]);
+
+  expect(
+    preloadedFontTags(bundle, '/ru/index.html')
+      .map((tag) => tag.attrs.href)
+      .sort(),
+  ).toEqual([
+    '/assets/brygada-1918-cyrillic-600-normal-c61.woff2',
+    '/assets/brygada-1918-latin-600-normal-stu.woff2',
+    '/assets/golos-text-cyrillic-400-normal-c40.woff2',
+    '/assets/golos-text-cyrillic-600-normal-c60.woff2',
+    '/assets/golos-text-latin-400-normal-abc.woff2',
+    '/assets/golos-text-latin-600-normal-ghi.woff2',
+  ]);
 });
 
 test('sets font preload attributes required to avoid a double fetch', () => {

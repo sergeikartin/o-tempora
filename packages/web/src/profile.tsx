@@ -1,7 +1,7 @@
-import '@fontsource/archivo/400.css';
-import '@fontsource/archivo/600.css';
-import '@fontsource/archivo/700.css';
-import '@fontsource/fraunces/600.css';
+import '@fontsource/brygada-1918/600.css';
+import '@fontsource/golos-text/400.css';
+import '@fontsource/golos-text/600.css';
+import '@fontsource/golos-text/700.css';
 import { createRoot } from 'react-dom/client';
 import { defaultDatasetLoader } from './app/datasets';
 import { ProfilePageApp } from './app/profile';

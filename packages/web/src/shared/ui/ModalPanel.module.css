@@ -58,7 +58,7 @@
 }
 
 .heading {
-  font-family: Fraunces, serif;
+  font-family: var(--font-display);
   font-size: 20px;
   font-weight: 600;
   margin-bottom: 8px;

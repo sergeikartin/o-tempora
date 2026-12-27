@@ -28,60 +28,60 @@ colors:
   milestone-social-culture: "#946513"
 typography:
   focus-range:
-    fontFamily: "Fraunces, serif"
+    fontFamily: "\"Brygada 1918\", Georgia, serif"
     fontSize: "56px"
     fontWeight: 600
     lineHeight: 1
     fontFeature: "tnum"
   panel-heading:
-    fontFamily: "Fraunces, serif"
+    fontFamily: "\"Brygada 1918\", Georgia, serif"
     fontSize: "20px"
     fontWeight: 600
     lineHeight: 1.2
   wordmark:
-    fontFamily: "Fraunces, serif"
+    fontFamily: "\"Brygada 1918\", Georgia, serif"
     fontSize: "18px"
     fontWeight: 600
     lineHeight: 1.2
   body:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "14px"
     fontWeight: 400
     lineHeight: 1.5
   body-sm:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "13px"
     fontWeight: 400
     lineHeight: 1.5
   control:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "12px"
     fontWeight: 400
     lineHeight: 1.4
   caption:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "11px"
     fontWeight: 400
     lineHeight: 1.4
   lane-label:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "11px"
     fontWeight: 400
     lineHeight: 1
   eyebrow:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "11px"
     fontWeight: 600
     lineHeight: 1.2
     letterSpacing: "0.06em"
   axis-label:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "10px"
     fontWeight: 400
     lineHeight: 1
     fontFeature: "tnum"
   badge:
-    fontFamily: "Archivo, sans-serif"
+    fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "10px"
     fontWeight: 400
     lineHeight: 1.2
@@ -193,23 +193,23 @@ Reserve Deep Oxblood outlines for keyboard focus. Offset them by 1–2px, inward
 
 ## Typography
 
-**Display Font:** Fraunces 600 (with serif fallback)
-**Body Font:** Archivo 400/600/700 (with sans-serif fallback)
+**Display Font:** Brygada 1918 600 (with serif fallback)
+**Body Font:** Golos Text 400/600/700 (with sans-serif fallback)
 
-Use Archivo for UI, labels and data, with tabular figures for years and dates. Use Fraunces for the headings and wordmark listed below.
+Use Golos Text for UI, labels and data, with tabular figures for years and dates. Use Brygada 1918 for the headings and wordmark listed below.
 
 ### Hierarchy
-- **Focus Range** (Fraunces 600, 56px, 1; 32px below 960px): The years of the selection, or the visible window when nothing is selected, as the screen's heading, tabular figures.
-- **Panel Heading** (Fraunces 600, 20px, 1.2): Entity name in the detail panel and heading of the About panel.
-- **Wordmark** (Fraunces 600, 18px): "O Tempora" beside the 24px seal mark.
-- **Landing Headline and Lede** (Fraunces 600): the page title is 32–56px at 1.06 and the curiosity sentence is 24–34px at 1.2. Short landscape layouts use 26px and 20px respectively.
-- **Landing Pitch** (Archivo 400, 16px, 1.5, Faded Ink): the explanation under the landing headline. A ruled picker precedes the story. Its 14px outlined chips follow a 13px Faded Ink prompt. Below 640px and in short viewports, a previous/next stepper replaces the chips and prompt. Landing axis ticks are 12px.
-- **Body** (Archivo 400, 14px, 1.5): Descriptions in the detail panel. Keep lines near 55 characters in the 440px panel.
-- **Body Small** (Archivo 400, 13px, 1.5): Date lines, buttons and links; taglines in italic.
-- **Control** (Archivo 400, 12px, 1.4): Pills, inputs, results, the Detail Level trigger and rows; 600 for an active pill, the selected level and its row.
-- **Caption and Lane Label** (Archivo 400, 11px): Image attribution, Detail Level row descriptions, the trigger's "Detail Level" prefix, and entry labels on the timeline.
-- **Eyebrow** (Archivo 600, 11px, 0.06em, uppercase in CSS): Section headings in Faded Ink.
-- **Axis Label and Badge** (Archivo 400, 10px): Year Axis ticks and the type badge in search results; nothing smaller occurs.
+- **Focus Range** (Brygada 1918 600, 56px, 1; 32px below 960px): The years of the selection, or the visible window when nothing is selected, as the screen's heading, tabular figures.
+- **Panel Heading** (Brygada 1918 600, 20px, 1.2): Entity name in the detail panel and heading of the About panel.
+- **Wordmark** (Brygada 1918 600, 18px): "O Tempora" beside the 24px seal mark.
+- **Landing Headline and Lede** (Brygada 1918 600): the page title is 32–56px at 1.06 and the curiosity sentence is 24–34px at 1.2. Short landscape layouts use 26px and 20px respectively.
+- **Landing Pitch** (Golos Text 400, 16px, 1.5, Faded Ink): the explanation under the landing headline. A ruled picker precedes the story. Its 14px outlined chips follow a 13px Faded Ink prompt. Below 640px and in short viewports, a previous/next stepper replaces the chips and prompt. Landing axis ticks are 12px.
+- **Body** (Golos Text 400, 14px, 1.5): Descriptions in the detail panel. Keep lines near 55 characters in the 440px panel.
+- **Body Small** (Golos Text 400, 13px, 1.5): Date lines, buttons and links; taglines in italic.
+- **Control** (Golos Text 400, 12px, 1.4): Pills, inputs, results, the Detail Level trigger and rows; 600 for an active pill, the selected level and its row.
+- **Caption and Lane Label** (Golos Text 400, 11px): Image attribution, Detail Level row descriptions, the trigger's "Detail Level" prefix, and entry labels on the timeline.
+- **Eyebrow** (Golos Text 600, 11px, 0.06em, uppercase in CSS): Section headings in Faded Ink.
+- **Axis Label and Badge** (Golos Text 400, 10px): Year Axis ticks and the type badge in search results; nothing smaller occurs.
 
 ## Layout
 
@@ -265,7 +265,7 @@ Round where the hand touches, gentle where it reads. Pills, inputs, close button
 - **Profile sources:** Key Moments and Interesting Facts with a source show an underlined Faded Ink "Source ↗" link below the passage on Profile Pages, 11px type, darkening to Ink on hover with a Deep Oxblood focus ring. Links open in a new tab. Passages without a source omit the link.
 - **Corner style:** 12px; panel edges square against the viewport; mobile sheet 8px on its top corners.
 - **Background:** Ledger Paper with a 1px Hairline border. Floating cards carry the Card shadow.
-- **Detail panel:** 440px right drawer, 260px image slot, 20px body padding, sticky header (name in Fraunces, dates, italic tagline in Faded Ink, plus an oxblood pill "Open Profile Page →" action for profiled entities) over a Hairline rule that appears once content passes beneath, a 200ms slide. Shows the Profile overview (for direct `/timeline/?e=<slug>` visits to profiled entities) or Wikipedia Description, the Wikipedia button, and a dashed Parchment "Profile in progress" notice for unprofiled entities.
+- **Detail panel:** 440px right drawer, 260px image slot, 20px body padding, sticky header (name in Brygada 1918, dates, italic tagline in Faded Ink, plus an oxblood pill "Open Profile Page →" action for profiled entities) over a Hairline rule that appears once content passes beneath, a 200ms slide. Shows the Profile overview (for direct `/timeline/?e=<slug>` visits to profiled entities) or Wikipedia Description, the Wikipedia button, and a dashed Parchment "Profile in progress" notice for unprofiled entities.
 - **Profile Page:** Dedicated reading view (`/<slug>/` and `/ru/<slug>/`) with a Masthead (portrait/image, name, dates, tagline, overview, "View on Timeline" and Wikipedia actions), a sticky timeline sharing the parchment surface, `ZebraLayer`, `YearAxis`, `LaneCaption`, and mark geometry, Ledger Paper cards for Key Moments and Interesting Facts (legends carry a filled Oxblood "Legend" pill badge; `#moment-<n>` / `#fact-<n>` Profile Anchors scroll to and highlight the matching passage), and a filterable World Around Them section for contemporaries, Connections, and World Events.
 
 ### Timeline Marks and Year Axis (signature)
@@ -274,7 +274,7 @@ Round where the hand touches, gentle where it reads. Pills, inputs, close button
 
 ### Navigation
 - **Top Bar:** A 56px Ledger Paper strip with a Hairline underline: wordmark, search pill, Detail Level switch, then a Filters pill button and a 32px round `?` Help button, followed by a pill link labeled in the destination language. The Filters button carries an Oxblood count badge while filters are active. 44px tall controls on coarse pointers.
-- **Filters Panel:** A 400px Ledger Paper popover (12px radius, Popover shadow) under the Filters button, titled in Fraunces with a `×` close; eyebrow-headed pill lists for Occupation, Conflicts & Milestones and Region, scrolling inside. At 960px and below it is a bottom sheet over a scrim.
+- **Filters Panel:** A 400px Ledger Paper popover (12px radius, Popover shadow) under the Filters button, titled in Brygada 1918 with a `×` close; eyebrow-headed pill lists for Occupation, Conflicts & Milestones and Region, scrolling inside. At 960px and below it is a bottom sheet over a scrim.
 - **Help footer:** About appears as an underlined button in the Help panel footer, below a Hairline top rule.
 
 ### Motion

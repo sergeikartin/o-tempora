@@ -1,21 +1,38 @@
 import type { IndexHtmlTransformContext, Plugin } from 'vite';
-import { type EntryKind, htmlEntry } from './html-entry.ts';
+import { type EntryKind, type EntryLocale, htmlEntry } from './html-entry.ts';
 
 type BundleOutput = NonNullable<IndexHtmlTransformContext['bundle']>[string];
 type Asset = Extract<BundleOutput, { type: 'asset' }>;
 
 // Preload only the font variants used in the prerendered first viewport.
-const CRITICAL_TIMELINE_FONT_PATTERN =
-  /^assets\/(?:archivo-latin-(?:400|600|700)|archivo-latin-ext-400|fraunces-latin-600)-normal-.*\.woff2$/;
+const CRITICAL_TIMELINE_FONT_PATTERN_EN =
+  /^assets\/(?:golos-text-latin-(?:400|600|700)|golos-text-latin-ext-400|brygada-1918-latin-600)-normal-.*\.woff2$/;
 
-const CRITICAL_LANDING_FONT_PATTERN =
-  /^assets\/(?:archivo-latin-(?:400|600)|fraunces-latin-600)-normal-.*\.woff2$/;
+const CRITICAL_LANDING_FONT_PATTERN_EN =
+  /^assets\/(?:golos-text-latin-(?:400|600)|brygada-1918-latin-600)-normal-.*\.woff2$/;
 
-const CRITICAL_FONT_PATTERN_BY_KIND: Record<EntryKind, RegExp> = {
-  timeline: CRITICAL_TIMELINE_FONT_PATTERN,
-  landing: CRITICAL_LANDING_FONT_PATTERN,
-  profile: CRITICAL_TIMELINE_FONT_PATTERN,
-  entry: CRITICAL_TIMELINE_FONT_PATTERN,
+const CRITICAL_TIMELINE_FONT_PATTERN_RU =
+  /^assets\/(?:golos-text-(?:latin|cyrillic)-(?:400|600|700)|brygada-1918-(?:latin|cyrillic)-600)-normal-.*\.woff2$/;
+
+const CRITICAL_LANDING_FONT_PATTERN_RU =
+  /^assets\/(?:golos-text-(?:latin|cyrillic)-(?:400|600)|brygada-1918-(?:latin|cyrillic)-600)-normal-.*\.woff2$/;
+
+const CRITICAL_FONT_PATTERN_BY_LOCALE: Record<
+  EntryLocale,
+  Record<EntryKind, RegExp>
+> = {
+  en: {
+    timeline: CRITICAL_TIMELINE_FONT_PATTERN_EN,
+    landing: CRITICAL_LANDING_FONT_PATTERN_EN,
+    profile: CRITICAL_TIMELINE_FONT_PATTERN_EN,
+    entry: CRITICAL_TIMELINE_FONT_PATTERN_EN,
+  },
+  ru: {
+    timeline: CRITICAL_TIMELINE_FONT_PATTERN_RU,
+    landing: CRITICAL_LANDING_FONT_PATTERN_RU,
+    profile: CRITICAL_TIMELINE_FONT_PATTERN_RU,
+    entry: CRITICAL_TIMELINE_FONT_PATTERN_RU,
+  },
 };
 
 export function criticalFontPreloadPlugin(): Plugin {
@@ -26,7 +43,8 @@ export function criticalFontPreloadPlugin(): Plugin {
       order: 'post',
       handler(_html, ctx) {
         if (!ctx.bundle) return [];
-        const pattern = CRITICAL_FONT_PATTERN_BY_KIND[htmlEntry(ctx.path).kind];
+        const { locale, kind } = htmlEntry(ctx.path);
+        const pattern = CRITICAL_FONT_PATTERN_BY_LOCALE[locale][kind];
         return Object.values(ctx.bundle)
           .filter((output): output is Asset => output.type === 'asset')
           .filter((asset) => pattern.test(asset.fileName))
