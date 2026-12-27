@@ -224,13 +224,13 @@ export function buildSitemapXml(
     `    <loc>${SITE_ORIGIN}/timeline/</loc>`,
     `    <xhtml:link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/timeline/" />`,
     `    <xhtml:link rel="alternate" hreflang="ru" href="${SITE_ORIGIN}/ru/timeline/" />`,
-    `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/" />`,
+    `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/timeline/" />`,
     '  </url>',
     '  <url>',
     `    <loc>${SITE_ORIGIN}/ru/timeline/</loc>`,
     `    <xhtml:link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/timeline/" />`,
     `    <xhtml:link rel="alternate" hreflang="ru" href="${SITE_ORIGIN}/ru/timeline/" />`,
-    `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/" />`,
+    `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/timeline/" />`,
     '  </url>',
   ];
 

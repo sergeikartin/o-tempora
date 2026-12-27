@@ -31,7 +31,7 @@ English is served from the domain root; every other locale gets its own `/<local
 | `/entry/?s=<slug>` | `entry/index.html` (`src/profile.tsx`) | `noindex` | Auto-generated Overview Page, English |
 | `/ru/entry/?s=<slug>` | `ru/entry/index.html` (`src/profile.tsx`) | `noindex` | Auto-generated Overview Page, Russian |
 
-Canonical routes carry paired `hreflang` links (`x-default` points to `/` on Landing/Timeline and to `/<slug>/` on Profile Pages). `dist/sitemap.xml` includes Landing, Timeline, and curated Profile Pages, and excludes `/entry/` and `/ru/entry/`.
+Canonical routes carry paired `hreflang` links (`x-default` points to the English route in each pair: `/`, `/timeline/`, or `/<slug>/`). `dist/sitemap.xml` includes Landing, Timeline, and curated Profile Pages, and excludes `/entry/` and `/ru/entry/`.
 
 Language switching rules:
 - Landing Page: preserves the chosen Curiosity `#<id>` hash (`/` ↔ `/ru/`).

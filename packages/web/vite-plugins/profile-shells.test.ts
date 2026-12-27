@@ -128,6 +128,12 @@ test('buildSitemapXml includes base routes and paired profile URLs', () => {
   );
   expect(xml).toContain('<loc>https://otempora.info/</loc>');
   expect(xml).toContain('<loc>https://otempora.info/timeline/</loc>');
+  expect(xml).toContain(
+    `<loc>https://otempora.info/timeline/</loc>\n    <xhtml:link rel="alternate" hreflang="en" href="https://otempora.info/timeline/" />\n    <xhtml:link rel="alternate" hreflang="ru" href="https://otempora.info/ru/timeline/" />\n    <xhtml:link rel="alternate" hreflang="x-default" href="https://otempora.info/timeline/" />`,
+  );
+  expect(xml).toContain(
+    `<loc>https://otempora.info/ru/timeline/</loc>\n    <xhtml:link rel="alternate" hreflang="en" href="https://otempora.info/timeline/" />\n    <xhtml:link rel="alternate" hreflang="ru" href="https://otempora.info/ru/timeline/" />\n    <xhtml:link rel="alternate" hreflang="x-default" href="https://otempora.info/timeline/" />`,
+  );
   expect(xml).toContain('<loc>https://otempora.info/leonardo-da-vinci/</loc>');
   expect(xml).toContain(
     '<loc>https://otempora.info/ru/leonardo-da-vinci/</loc>',
