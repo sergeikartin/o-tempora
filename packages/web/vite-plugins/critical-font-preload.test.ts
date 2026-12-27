@@ -123,6 +123,7 @@ test('preloads only the landing faces on the landing entries', () => {
       .sort();
     expect(hrefs).toEqual([
       '/assets/archivo-latin-400-normal-abc.woff2',
+      '/assets/archivo-latin-600-normal-ghi.woff2',
       '/assets/fraunces-latin-600-normal-stu.woff2',
     ]);
   }

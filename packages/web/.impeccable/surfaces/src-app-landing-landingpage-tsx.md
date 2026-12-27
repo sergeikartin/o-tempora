@@ -2,21 +2,25 @@
 version: 1
 slug: "src-app-landing-landingpage-tsx"
 primary_target: "src/app/landing/LandingPage.tsx"
-related_targets: ["src/app/landing/LandingPage.module.css"]
+related_targets:
+  [
+    "src/app/landing/LandingPage.module.css",
+    "src/app/landing/PanoramicAxisBand.tsx",
+    "src/app/landing/curiosities.ts",
+    "src/features/search-timeline-entities/ui/SearchBar.tsx",
+    "src/features/search-timeline-entities/ui/SearchBar.module.css",
+  ]
 ---
 
 # Landing page (/ and /ru/)
 
-Mode: Persuade. A visitor arriving from a shared link can open the selected story’s passage on its Profile Page. Dates come from the published dataset and each historical connection is documented in the linked Profile.
+Mode: Persuade. Cold visitors arriving from a shared link immediately see what O Tempora does, can search ~4,600 figures and events from a prominent hero input, can jump into five surprising historical overlaps, or step into the 2,800-year Global Timeline — all above the desktop fold in one calm Ledger & Ink broadsheet.
 
 ## Direction contract
 
-A Fraunces sentence introduces one of seven Curiosities. The figure places the people and events on a common axis, and a caption explains the connection. Visitors choose which story to read next.
-
-The page uses Ledger & Ink parchment, ink text and one oxblood call to action. People appear above the ruler and events below. Dates use tabular figures. Periods use round-capped bars in the timeline palette, cut square where the window clips them. A single date appears as a dot.
-
-The headline and pitch introduce the picker, which stays in place as stories change. At 760px and wider the story and its action sit beside the figure. The figure shares the parchment surface, `ZebraLayer`, and `YearAxis` primitives with the timeline and Profile Pages. Below 640px and in short viewports, previous and next buttons replace the chips. Short landscape phones keep the figure beside the story. The action stays above the fold at 360×640. The selected story travels in the URL hash and across the language switch.
-
-FORM: Quiet Folio with a case switcher; user-chosen over a scroll of curiosities and an auto-rotating hero (seed:d12fb562934fb476, reroll 3, assigned form kept).
-
-FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+- **THESIS:** O Tempora distills its landing page to three non-overlapping paths above the desktop fold — prominent search, five surprising historical overlap hooks, and one spacious 2,800-year panoramic timeline band — refusing both redundant entry lists and competing miniature charts.
+- **OWN-WORLD:** Established Ledger & Ink system: warm parchment ground (`#f2e9d2`), ledger paper (`#fbf6e9`), white raised input (`#ffffff`), axis-bar tint (`#ebddbd`), iron-gall ink (`#241a10`), faded ink (`#6b6046`), one oxblood primary seal (`#8a2a1a` / `#6e2013`) reserved for the Explore the Timeline CTA, domain/conflict/milestone mark colors, Fraunces display and Archivo body/tabular numerals, hairline rules, and real `YearAxis` / `ZebraLayer` primitives.
+- **STORY:** The visitor reads the one-line thesis, searches any person, conflict, or milestone directly in the hero, clicks one of five surprising chronological overlap hooks into a curated Profile Page passage, or opens the full 2,800-year Global Timeline from the spacious panoramic band below.
+- **FIRST VIEWPORT:** Minimal single-row top bar (`Logo` left, `Language` right); below it, a single-column stacked broadsheet leading with the Fraunces headline, one-line pitch, and full-measure prominent search input, followed by a compact five-row hairline-ruled chronological "Start with a profile" ledger (explaining that each row opens a life timeline, contemporaries & world events; each row shows tabular year, two-mark overlap glyph, destination Profile name, concise overlap hook, and arrow), anchored above a full-width, generously spaced "See the bigger picture" panoramic `YearAxis` band with the single oxblood primary CTA — fitting cleanly inside 1440×900 desktop in both EN and RU.
+- **FORM:** Single-column Stacked Search & Overlap Ledger over Panoramic Band (seed: none (pinned) — user-directed shape brief + pivot: "now i dont like 2 column hero, lets make it single column and stacked", "5 hooks", "Keep the current sparse marks on the strip, just give the band generous height and padding", "Minimal utility bar: only Logo on the left and Language switcher on the right").
+- **FINISH:** "unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance"

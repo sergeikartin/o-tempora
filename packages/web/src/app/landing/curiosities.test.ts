@@ -43,13 +43,11 @@ const profiles = import.meta.glob<ShippedProfile>(
 
 // Pin a distinctive phrase in both editions so a reordered passage fails here.
 const EXPECTED_ANCHOR_TARGETS: Record<string, Record<'en' | 'ru', string>> = {
-  'shelley-summer': { en: 'Villa Diodati', ru: 'вилле Диодати' },
-  'vermeer-leeuwenhoek': { en: 'Catharina Bolnes', ru: 'Катарины Болнес' },
-  'einstein-szilard': { en: 'refrigerator', ru: 'холодильника' },
-  'leonardo-michelangelo': { en: 'Battle of Cascina', ru: 'битвы при Кашине' },
-  'tolstoy-gandhi': { en: 'Tolstoy Farm', ru: 'ферме Толстого' },
   'charlemagne-elephant': { en: 'Abul-Abbas', ru: 'Абуль-Аббас' },
-  'curie-x-rays': { en: 'dynamo', ru: 'динамо-машины' },
+  'vermeer-leeuwenhoek': { en: 'Catharina Bolnes', ru: 'Катарины Болнес' },
+  'shelley-summer': { en: 'Villa Diodati', ru: 'вилле Диодати' },
+  'tolstoy-gandhi': { en: 'Tolstoy Farm', ru: 'ферме Толстого' },
+  'einstein-szilard': { en: 'refrigerator', ru: 'холодильника' },
 };
 
 function publishedDates(mark: CuriosityMark): { start: Month; end?: Month } {
@@ -61,29 +59,20 @@ function publishedDates(mark: CuriosityMark): { start: Month; end?: Month } {
   throw new Error(`${mark.slug} has no dates`);
 }
 
+test('ships five chronological overlap hooks with unique ids', () => {
+  expect(CURIOSITIES).toHaveLength(5);
+  const ids = CURIOSITIES.map((curiosity) => curiosity.id);
+  expect(new Set(ids).size).toBe(ids.length);
+  const years = CURIOSITIES.map((curiosity) => Number(curiosity.year));
+  expect(years).toEqual([...years].sort((a, b) => a - b));
+});
+
 test('every curiosity mark matches the published dataset to the month', () => {
   for (const curiosity of CURIOSITIES) {
     for (const mark of curiosity.marks) {
       const published = publishedDates(mark);
       expect(mark.start, `${mark.slug} start`).toEqual(published.start);
       expect(mark.end, `${mark.slug} end`).toEqual(published.end);
-    }
-  }
-});
-
-test('curiosity ids are unique', () => {
-  const ids = CURIOSITIES.map((curiosity) => curiosity.id);
-  expect(new Set(ids).size).toBe(ids.length);
-});
-
-test('each curiosity window holds the part of the story it tells', () => {
-  for (const curiosity of CURIOSITIES) {
-    const [from, to] = curiosity.window;
-    expect(from).toBeLessThan(to);
-    for (const mark of curiosity.marks) {
-      const endYear = mark.end?.year ?? mark.start.year;
-      expect(endYear).toBeGreaterThanOrEqual(from);
-      expect(mark.start.year).toBeLessThanOrEqual(to);
     }
   }
 });

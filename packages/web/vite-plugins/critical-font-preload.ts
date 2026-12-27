@@ -9,7 +9,7 @@ const CRITICAL_TIMELINE_FONT_PATTERN =
   /^assets\/(?:archivo-latin-(?:400|600|700)|archivo-latin-ext-400|fraunces-latin-600)-normal-.*\.woff2$/;
 
 const CRITICAL_LANDING_FONT_PATTERN =
-  /^assets\/(?:archivo-latin-400|fraunces-latin-600)-normal-.*\.woff2$/;
+  /^assets\/(?:archivo-latin-(?:400|600)|fraunces-latin-600)-normal-.*\.woff2$/;
 
 const CRITICAL_FONT_PATTERN_BY_KIND: Record<EntryKind, RegExp> = {
   timeline: CRITICAL_TIMELINE_FONT_PATTERN,

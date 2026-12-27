@@ -1,4 +1,5 @@
 import '@fontsource/archivo/400.css';
+import '@fontsource/archivo/600.css';
 import '@fontsource/fraunces/600.css';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { LandingPage } from './app/landing';
