@@ -116,6 +116,47 @@ test('buildPeople keeps a person with a plausible lifespan, including one near t
   assert.equal(people.length, 1);
 });
 
+test('buildPeople marks BCE dates without a month as approximate', () => {
+  const { people } = buildPeople([
+    taggedPerson({
+      id: '13633',
+      birthyear: -799,
+      birthmonth: undefined,
+      deathyear: -749,
+      deathmonth: undefined,
+    }),
+    taggedPerson({
+      id: '1',
+      birthyear: -99,
+      birthmonth: 7,
+      deathyear: -43,
+      deathmonth: 3,
+    }),
+  ]);
+  assert.deepEqual(people[0]?.lifespan, {
+    start: { year: -799, approximate: true },
+    end: { year: -749, approximate: true },
+  });
+  assert.deepEqual(people[1]?.lifespan, {
+    start: { year: -99, month: 7 },
+    end: { year: -43, month: 3 },
+  });
+});
+
+test('buildConflicts and buildMilestones drop reversed date ranges', () => {
+  const conflictResult = buildConflicts([
+    taggedConflict({ id: 'Q99', year: 1940, endYear: 1939 }),
+  ]);
+  assert.equal(conflictResult.entries.length, 0);
+  assert.equal(conflictResult.report.reasons['implausible date range'], 1);
+
+  const milestoneResult = buildMilestones([
+    taggedMilestone({ id: 'Q599141', year: 165, endYear: 1 }),
+  ]);
+  assert.equal(milestoneResult.milestones.length, 0);
+  assert.equal(milestoneResult.report.reasons['implausible date range'], 1);
+});
+
 test('buildPeople drops a person with no mappable occupation domain', () => {
   const rows = [taggedPerson({ occupationDomain: undefined })];
   const { people, report } = buildPeople(rows);

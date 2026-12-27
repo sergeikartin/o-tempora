@@ -76,13 +76,6 @@ function yearMonth(
   };
 }
 
-function optionalYearMonth(
-  year: number | undefined,
-  month: number | undefined,
-): YearMonth | undefined {
-  return year === undefined ? undefined : yearMonth(year, month);
-}
-
 interface ValidatedEventRow<C> {
   name: string;
   article: string;
@@ -135,6 +128,31 @@ function validateEventRow<C>(
     month: row.month,
     category: row.category,
   };
+}
+
+function isReversedPeriod(
+  startYear: number,
+  startMonth: number | undefined,
+  endYear: number,
+  endMonth: number | undefined,
+): boolean {
+  return (
+    endYear < startYear ||
+    (endYear === startYear &&
+      startMonth !== undefined &&
+      endMonth !== undefined &&
+      endMonth < startMonth)
+  );
+}
+
+// Pantheon's CSV lacks precision/circa qualifiers, so BCE dates without a
+// recorded month are treated as approximate estimates rather than exact years.
+function personYearMonth(year: number, month: number | undefined): YearMonth {
+  return yearMonth(
+    year,
+    month,
+    year < 0 && month === undefined ? true : undefined,
+  );
 }
 
 // Above the longest verified human lifespan (Jeanne Calment, 122 years): slack
@@ -192,8 +210,11 @@ export function buildPeople(
       id: row.id,
       name: resolveField(row.name, row.nameRu, lang),
       lifespan: {
-        start: yearMonth(row.birthyear, row.birthmonth),
-        end: optionalYearMonth(row.deathyear, row.deathmonth),
+        start: personYearMonth(row.birthyear, row.birthmonth),
+        end:
+          row.deathyear === undefined
+            ? undefined
+            : personYearMonth(row.deathyear, row.deathmonth),
       },
       occupationDomain: row.occupationDomain,
       regionTags: row.regionTags,
@@ -223,6 +244,19 @@ export function buildConflicts(
     if (!validated) continue;
     if (row.sitelinks <= 0) {
       record(reasons, 'missing sitelinks (enrichment failed)');
+      continue;
+    }
+
+    if (
+      row.endYear !== undefined &&
+      isReversedPeriod(
+        validated.year,
+        validated.month,
+        row.endYear,
+        row.endMonth,
+      )
+    ) {
+      record(reasons, 'implausible date range');
       continue;
     }
 
@@ -287,6 +321,19 @@ export function buildMilestones(
     if (!validated) continue;
     if (row.sitelinks <= 0) {
       record(reasons, 'missing sitelinks (enrichment failed)');
+      continue;
+    }
+
+    if (
+      row.endYear !== undefined &&
+      isReversedPeriod(
+        validated.year,
+        validated.month,
+        row.endYear,
+        row.endMonth,
+      )
+    ) {
+      record(reasons, 'implausible date range');
       continue;
     }
 

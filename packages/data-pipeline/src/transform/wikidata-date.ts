@@ -13,10 +13,19 @@ export function parseIsoMonth(iso: string): number | undefined {
 }
 
 // Wikidata's own precision codes (https://www.wikidata.org/wiki/Help:Dates):
-// 11 = day, 10 = month, 9 = year. A "01" month/day in the ISO value below
-// this threshold is Wikidata's own placeholder for "unknown", not a real
-// date component — must not be surfaced as one.
+// 11 = day, 10 = month, 9 = year, 8 = decade, 7 = century, 6 = millennium.
+// A "01" month/day in the ISO value below MONTH_OR_FINER_PRECISION is
+// Wikidata's placeholder for "unknown", not a real date component.
 export const MONTH_OR_FINER_PRECISION = 10;
+export const YEAR_OR_FINER_PRECISION = 9;
+
+export function isApproximatePrecision(
+  precisionValue: string | undefined,
+): boolean {
+  if (precisionValue === undefined) return false;
+  const precision = Number(precisionValue);
+  return Number.isFinite(precision) && precision < YEAR_OR_FINER_PRECISION;
+}
 
 export function parseMonthIfKnown(
   iso: string,

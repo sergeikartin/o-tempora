@@ -2629,7 +2629,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D1%8F"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Knapp%20of%20Howar%202.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Knapp%20of%20Howar%202.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q188371",
@@ -4380,7 +4381,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%BE%D1%81_%D0%BE_%D0%93%D0%B8%D0%BB%D1%8C%D0%B3%D0%B0%D0%BC%D0%B5%D1%88%D0%B5"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/GilgameshTablet.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/GilgameshTablet.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q12418",
@@ -6968,7 +6970,8 @@
       "countries": [
         "Q843"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mohenjodaro%20Sindh.jpeg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mohenjodaro%20Sindh.jpeg",
+      "approximateDate": true
     },
     {
       "id": "Q333661",
@@ -7035,7 +7038,8 @@
       "countries": [
         "Q41"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Minoan%20Ash.png"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Minoan%20Ash.png",
+      "approximateDate": true
     },
     {
       "id": "Q3699044",
@@ -7058,7 +7062,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%80%D1%81%D1%82%D0%B8%D1%81%D1%82%D1%8B%D0%B9_%D0%BC%D0%B0%D0%BC%D0%BE%D0%BD%D1%82"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Woolly%20mammoth%20model%20Royal%20BC%20Museum%20in%20Victoria.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Woolly%20mammoth%20model%20Royal%20BC%20Museum%20in%20Victoria.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q815567",
@@ -7541,7 +7546,8 @@
       "countries": [
         "Q41"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Parthenon%20in%20Athens.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Parthenon%20in%20Athens.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q202927",
@@ -7564,7 +7570,8 @@
       "countries": [
         "Q796"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ancient%20ziggurat%20at%20Ali%20Air%20Base%20Iraq%202005.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ancient%20ziggurat%20at%20Ali%20Air%20Base%20Iraq%202005.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q132783",
@@ -7612,7 +7619,8 @@
       "countries": [
         "Q148"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Wall%20of%20China%20at%20Jinshanling-edit.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Wall%20of%20China%20at%20Jinshanling-edit.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q733610",
@@ -7732,7 +7740,8 @@
         "Q2320005",
         "Q2277"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ancientlibraryalex.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ancientlibraryalex.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q13164",
@@ -9059,7 +9068,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB%D0%B8%D0%B0%D0%B4%D0%B0"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P.%20Oxy.%20221.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P.%20Oxy.%20221.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q856544",
@@ -9769,7 +9779,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BE%D1%81%D0%BF%D0%B0"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Child%20with%20Smallpox%20Bangladesh.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Child%20with%20Smallpox%20Bangladesh.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q5333520",
@@ -12237,7 +12248,8 @@
       "countries": [
         "Q34266"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Zass%20impaling.png"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Zass%20impaling.png",
+      "approximateDate": true
     },
     {
       "id": "Q522837",
@@ -12418,8 +12430,6 @@
       "name": "Antonine Plague",
       "nameRu": "Антонинова чума",
       "category": "public-health",
-      "year": 165,
-      "endYear": 1,
       "tagline": "pandemic",
       "taglineRu": "Эпидемия чумы (165 - 180 годы н.э.)",
       "sitelinks": 42,
@@ -12435,7 +12445,9 @@
       },
       "countries": [
         "Q1747689"
-      ]
+      ],
+      "year": 165,
+      "endYear": 180
     },
     {
       "id": "Q312492",

@@ -720,7 +720,11 @@
     {
       "id": "Q766437",
       "name": "Rif War",
-      "category": "war"
+      "category": "war",
+      "date": {
+        "year": 1921,
+        "endYear": 1926
+      }
     },
     {
       "id": "Q223126",
@@ -740,7 +744,13 @@
     {
       "id": "Q190882",
       "name": "Phony War",
-      "category": "military-operation"
+      "category": "military-operation",
+      "date": {
+        "year": 1939,
+        "month": 9,
+        "endYear": 1940,
+        "endMonth": 5
+      }
     },
     {
       "id": "Q362",
@@ -765,7 +775,11 @@
     {
       "id": "Q75984",
       "name": "Dirty War",
-      "category": "military-operation"
+      "category": "military-operation",
+      "date": {
+        "year": 1974,
+        "endYear": 1983
+      }
     },
     {
       "id": "Q48249",

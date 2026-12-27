@@ -3487,10 +3487,8 @@
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Desembarco%20de%20Alhucemas%2C%20por%20Jos%C3%A9%20Moreno%20Carbonero.jpg",
       "tagline": "1921–1926 war between Spain and Berber tribes of Morocco",
       "taglineRu": "колониальный конфликт между Испанией и Францией с одной стороны и берберским эмиратом Риф с другой",
-      "year": 1911,
-      "month": 6,
-      "endYear": 1927,
-      "endMonth": 7
+      "year": 1921,
+      "endYear": 1926
     },
     {
       "id": "Q223126",
@@ -3595,9 +3593,9 @@
       "tagline": "eight-month period at the start of World War II, during which there was only one limited military land operation on the Western Front",
       "taglineRu": "период Второй мировой войны с 3 сентября 1939 по 10 мая 1940 года",
       "year": 1939,
-      "month": 10,
-      "endYear": 1958,
-      "endMonth": 4
+      "month": 9,
+      "endYear": 1940,
+      "endMonth": 5
     },
     {
       "id": "Q362",
@@ -3725,8 +3723,8 @@
       ],
       "tagline": "period of state terrorism in Argentina from 1974 to 1983",
       "taglineRu": "общее название для мер государственного терроризма, предпринимавшихся аргентинскими военными диктатурами",
-      "year": 1955,
-      "endYear": 1989
+      "year": 1974,
+      "endYear": 1983
     },
     {
       "id": "Q48249",

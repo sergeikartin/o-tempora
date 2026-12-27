@@ -7,7 +7,11 @@ import {
   MILESTONE_CATEGORIES,
   type MilestoneCategory,
 } from '../curated-categories.ts';
-import { parseIsoYear, parseMonthIfKnown } from '../transform/wikidata-date.ts';
+import {
+  isApproximatePrecision,
+  parseIsoYear,
+  parseMonthIfKnown,
+} from '../transform/wikidata-date.ts';
 import { type Lane, parseLaneFlag } from './lane.ts';
 import {
   articleVar,
@@ -41,6 +45,9 @@ export interface CuratedConflict {
   // For curator reference. Display names come from Wikidata.
   name: string;
   category: ConflictCategory;
+  // Optional date override replacing all resolved Wikidata date fields together
+  // (mirrors CuratedMilestone.date).
+  date?: DateOverride;
 }
 
 interface CuratedConflictsFile {
@@ -176,7 +183,8 @@ function isCuratedConflict(value: unknown): value is CuratedConflict {
     typeof candidate.id === 'string' &&
     typeof candidate.name === 'string' &&
     typeof candidate.category === 'string' &&
-    (CONFLICT_CATEGORIES as readonly string[]).includes(candidate.category)
+    (CONFLICT_CATEGORIES as readonly string[]).includes(candidate.category) &&
+    (candidate.date === undefined || isDateOverride(candidate.date))
   );
 }
 
@@ -339,12 +347,22 @@ function reduceCuratedEnrichmentBindings(
       entry.countries.push(countryId);
 
     if (entry.year === undefined && row.date?.value) {
-      if (row.dateCirca?.value === 'true') entry.approximateDate = true;
+      if (
+        row.dateCirca?.value === 'true' ||
+        isApproximatePrecision(row.datePrecision?.value)
+      ) {
+        entry.approximateDate = true;
+      }
       entry.year = parseIsoYear(row.date.value);
       entry.month = parseMonthIfKnown(row.date.value, row.datePrecision?.value);
     }
     if (entry.endYear === undefined && row.endDate?.value) {
-      if (row.endDateCirca?.value === 'true') entry.endApproximateDate = true;
+      if (
+        row.endDateCirca?.value === 'true' ||
+        isApproximatePrecision(row.endDatePrecision?.value)
+      ) {
+        entry.endApproximateDate = true;
+      }
       entry.endYear = parseIsoYear(row.endDate.value);
       entry.endMonth = parseMonthIfKnown(
         row.endDate.value,
@@ -377,6 +395,7 @@ const CONFLICTS_CONFIG: CuratedLaneConfig<CuratedConflict, EnrichedConflict> = {
   collectQueryIds: (selected) => selected.map((conflict) => conflict.id),
   buildEnriched: (conflict, enrichmentById) => {
     const enrichment = enrichmentById.get(conflict.id);
+    const date = resolveDate(conflict.date, enrichment);
     return {
       id: conflict.id,
       name: enrichment?.name,
@@ -389,12 +408,7 @@ const CONFLICTS_CONFIG: CuratedLaneConfig<CuratedConflict, EnrichedConflict> = {
       image: enrichment?.image,
       tagline: enrichment?.tagline,
       taglineRu: enrichment?.taglineRu,
-      approximateDate: enrichment?.approximateDate,
-      endApproximateDate: enrichment?.endApproximateDate,
-      year: enrichment?.year,
-      month: enrichment?.month,
-      endYear: enrichment?.endYear,
-      endMonth: enrichment?.endMonth,
+      ...date,
     };
   },
 };

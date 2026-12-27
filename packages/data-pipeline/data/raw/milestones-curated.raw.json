@@ -3392,7 +3392,11 @@
     {
       "id": "Q599141",
       "name": "Antonine Plague",
-      "category": "public-health"
+      "category": "public-health",
+      "date": {
+        "year": 165,
+        "endYear": 180
+      }
     },
     {
       "id": "Q312492",

@@ -385,3 +385,86 @@ test('fetchMilestonesEnrichment applies displayName, date overrides, and fameSou
     },
   ]);
 });
+
+test('fetchConflictsEnrichment supports date overrides and marks precision < 9 as approximate', async (t) => {
+  t.mock.method(console, 'log', () => {});
+  const rawDir = await createTempRawDir(t);
+  await writeFile(
+    path.join(rawDir, 'conflicts-curated.raw.json'),
+    JSON.stringify({
+      conflicts: [
+        {
+          id: 'Q190882',
+          name: 'Phoney War',
+          category: 'military-operation',
+          date: { year: 1939, month: 9, endYear: 1940, endMonth: 5 },
+        },
+        {
+          id: 'Q8275',
+          name: 'Ancient Conflict',
+          category: 'war',
+        },
+      ],
+    }),
+  );
+
+  const client = createSparqlClient([
+    {
+      event: { type: 'uri', value: 'http://www.wikidata.org/entity/Q190882' },
+      nameEn: { type: 'literal', value: 'Phoney War' },
+      sitelinks: { type: 'literal', value: '59' },
+      date: { type: 'literal', value: '1939-10-01T00:00:00Z' },
+      datePrecision: { type: 'literal', value: '10' },
+      endDate: { type: 'literal', value: '1958-04-01T00:00:00Z' },
+      endDatePrecision: { type: 'literal', value: '10' },
+    },
+    {
+      event: { type: 'uri', value: 'http://www.wikidata.org/entity/Q8275' },
+      nameEn: { type: 'literal', value: 'Ancient Conflict' },
+      sitelinks: { type: 'literal', value: '40' },
+      date: { type: 'literal', value: '-0800-01-01T00:00:00Z' },
+      datePrecision: { type: 'literal', value: '7' },
+      dateCirca: { type: 'literal', value: 'false' },
+      endDate: { type: 'literal', value: '-0750-01-01T00:00:00Z' },
+      endDatePrecision: { type: 'literal', value: '8' },
+      endDateCirca: { type: 'literal', value: 'false' },
+    },
+  ]);
+
+  await fetchConflictsEnrichment(undefined, { rawDir, client });
+
+  const written = validateEnrichedConflictsFile(
+    JSON.parse(
+      await readFile(
+        path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
+        'utf8',
+      ),
+    ),
+  );
+  assert.deepEqual(written.conflicts, [
+    {
+      id: 'Q190882',
+      name: 'Phoney War',
+      category: 'military-operation',
+      sitelinks: 59,
+      articleUrls: {},
+      countries: [],
+      year: 1939,
+      month: 9,
+      endYear: 1940,
+      endMonth: 5,
+    },
+    {
+      id: 'Q8275',
+      name: 'Ancient Conflict',
+      category: 'war',
+      sitelinks: 40,
+      articleUrls: {},
+      countries: [],
+      approximateDate: true,
+      endApproximateDate: true,
+      year: -800,
+      endYear: -750,
+    },
+  ]);
+});
