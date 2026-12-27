@@ -82,7 +82,8 @@ export function TopBar({
           <button
             type="button"
             className={`${styles.button} ${styles.helpButton}`}
-            aria-label={m.helpLabel()}
+            aria-label={m.helpHeading()}
+            title={m.helpHeading()}
             aria-keyshortcuts="?"
             onClick={onOpenHelp}
           >

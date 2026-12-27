@@ -72,8 +72,8 @@ Two groups supply colors for the 22 Milestone categories. Both clear 3:1 against
 |---|---|---|
 | `text-xs` | `10px` | Minimum type floor: Year Axis ticks, Minimap/Scrubber century ticks, Search lane/Profile badges, Legend badges, portrait attribution |
 | `text-caption` | `11px` | Timeline lane labels, `LaneCaption` strips, eyebrows, tooltips, source links, secondary metadata, Filters count badge |
-| `text-control` | `12px` | Filter pills, compact Search input & result rows, Top Bar buttons, language switch, Profile Masthead action buttons, era banner |
-| `text-body-sm` | `13px` | Help & About body, secondary descriptions, peer/event names, footer, empty-state copy, coarse-pointer filter pills |
+| `text-control` | `12px` | Filter pills, compact Search input & result rows, Top Bar buttons, language switch, Profile Masthead action buttons, era banner, site footer |
+| `text-body-sm` | `13px` | Help & About body, secondary descriptions, peer/event names, empty-state copy, coarse-pointer filter pills |
 | `text-body` | `14px` | Profile Key Moments & Interesting Facts prose, Landing timeline callout body & CTA, prominent Search result rows |
 | `text-lead` | `16px` | Landing pitch, overlap ledger headings, prominent Search input, coarse-pointer Search inputs (prevents iOS zoom) |
 | `text-wordmark` | `18px` | "O Tempora" wordmark beside the 24px seal |

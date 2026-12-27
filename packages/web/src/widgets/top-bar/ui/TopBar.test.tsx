@@ -75,7 +75,7 @@ test('Search, Filters, Help and the language link are reachable with no Detail L
   ).toBeTruthy();
   expect(queryByRole('button', { name: /^Detail Level/ })).toBeNull();
   expect(getByRole('button', { name: 'Filters' })).toBeTruthy();
-  expect(getByRole('button', { name: 'Help' })).toBeTruthy();
+  expect(getByRole('button', { name: 'Help & About' })).toBeTruthy();
   expect(getByRole('link', { name: 'RU — Русский' }).getAttribute('href')).toBe(
     '/ru/timeline/',
   );
@@ -91,14 +91,14 @@ test('omitting filters or onOpenHelp hides those buttons', () => {
   });
 
   expect(queryByRole('button', { name: /^Filters/ })).toBeNull();
-  expect(queryByRole('button', { name: 'Help' })).toBeNull();
+  expect(queryByRole('button', { name: 'Help & About' })).toBeNull();
 });
 
 test('the Help button calls onOpenHelp', () => {
   const onOpenHelp = vi.fn();
   const { getByRole } = renderTopBar({ onOpenHelp });
 
-  fireEvent.click(getByRole('button', { name: 'Help' }));
+  fireEvent.click(getByRole('button', { name: 'Help & About' }));
 
   expect(onOpenHelp).toHaveBeenCalledTimes(1);
 });
@@ -267,7 +267,8 @@ test('Tab wraps inside the open panel instead of leaving it', () => {
 
 test('the Help button and Filters close button hide decorative glyphs from assistive technology', () => {
   const view = renderTopBar();
-  const helpButton = view.getByRole('button', { name: 'Help' });
+  const helpButton = view.getByRole('button', { name: 'Help & About' });
+  expect(helpButton.getAttribute('title')).toBe('Help & About');
   expect(helpButton.querySelector('[aria-hidden="true"]')?.textContent).toBe(
     '?',
   );

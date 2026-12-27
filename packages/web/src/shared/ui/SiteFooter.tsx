@@ -11,28 +11,25 @@ export function SiteFooter({ className }: SiteFooterProps = {}) {
     <footer
       className={className ? `${styles.footer} ${className}` : styles.footer}
     >
-      <p className={styles.group}>
-        <span>{m.landingFooterData()}</span>
-        <a
-          className={styles.link}
-          href={DATA_LICENSE_URL}
-          target="_blank"
-          rel="noreferrer"
-        >
-          {m.landingFooterLicense()}
-        </a>
-      </p>
-      <p className={styles.group}>
-        <span>{m.aboutMadeBy()}</span>
-        <a
-          className={styles.link}
-          href={GITHUB_REPO_URL}
-          target="_blank"
-          rel="noreferrer"
-        >
-          {m.landingFooterSource()}
-        </a>
-      </p>
+      <a
+        className={styles.link}
+        href={DATA_LICENSE_URL}
+        target="_blank"
+        rel="noreferrer"
+      >
+        {m.landingFooterLicense()}
+      </a>
+      <span className={styles.sep} aria-hidden="true">
+        ·
+      </span>
+      <a
+        className={styles.link}
+        href={GITHUB_REPO_URL}
+        target="_blank"
+        rel="noreferrer"
+      >
+        {m.landingFooterSource()}
+      </a>
     </footer>
   );
 }

@@ -25,9 +25,9 @@ test('shows updated Timeline help notes and About & attribution together without
   expect(container.textContent).toContain('Lines and dots');
   expect(container.textContent).toContain('Profiles & Search');
   expect(container.textContent).toContain('Pantheon 2.0');
-  expect(container.textContent).toContain('MIT License');
-  expect(getByRole('link', { name: /Full data license/i })).toBeTruthy();
-  expect(getByRole('link', { name: /View source on GitHub/i })).toBeTruthy();
+  expect(container.textContent).toContain('MIT');
+  expect(getByRole('link', { name: 'Data & licenses' })).toBeTruthy();
+  expect(getByRole('link', { name: 'GitHub' })).toBeTruthy();
 
   // Retired instructions must not appear
   expect(container.textContent).not.toMatch(/Detail Level/i);

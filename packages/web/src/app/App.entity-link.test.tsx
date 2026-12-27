@@ -232,5 +232,5 @@ test('Help button and ? shortcut open the combined Help & About modal', async ()
   const dialog = await view.findByRole('dialog', { name: 'Help & About' });
   expect(dialog.textContent).toContain('How to read the timeline');
   expect(dialog.textContent).toContain('Pantheon 2.0');
-  expect(dialog.textContent).toContain('MIT License');
+  expect(dialog.textContent).toContain('MIT');
 });

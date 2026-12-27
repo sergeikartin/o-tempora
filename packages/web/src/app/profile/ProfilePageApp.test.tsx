@@ -133,8 +133,10 @@ test('loads the Profile through the injected EntityContentStore and DatasetLoade
     expect(container.textContent).toContain('First computer programmer.'),
   );
   expect(container.textContent).toContain('Ada Lovelace');
-  expect(view.queryByRole('button', { name: 'Help' })).toBeNull();
-  expect(view.getByRole('contentinfo').textContent).toContain('Pantheon 2.0');
+  expect(view.queryByRole('button', { name: 'Help & About' })).toBeNull();
+  expect(view.getByRole('contentinfo').textContent).toContain(
+    'Data & licenses',
+  );
 
   // Pressing ? does not open a Help dialog on Profile Pages
   fireEvent.keyDown(document, { key: '?' });
@@ -227,7 +229,9 @@ test('/entry/?s=<unprofiled-slug> renders Overview Page, updates document.title,
     view.getByRole('heading', { level: 1, name: 'Charles Babbage' }),
   ).toBeTruthy();
   expect(container.querySelector('[data-profile-timeline]')).toBeTruthy();
-  expect(view.getByRole('contentinfo').textContent).toContain('Pantheon 2.0');
+  expect(view.getByRole('contentinfo').textContent).toContain(
+    'Data & licenses',
+  );
 
   const retryButton = await view.findByRole('button', { name: 'Try again' });
   await act(async () => {
@@ -294,7 +298,9 @@ test('renders Overview Page in Russian locale with Russian footer and Wikipedia 
     ),
   );
   expect(view.getByRole('link', { name: 'Читать в Википедии ↗' })).toBeTruthy();
-  expect(view.getByRole('contentinfo').textContent).toContain('Pantheon 2.0');
+  expect(view.getByRole('contentinfo').textContent).toContain(
+    'Данные и лицензии',
+  );
   expect(
     container.querySelector('[data-switch-language]')?.getAttribute('href'),
   ).toBe('/entry/?s=charles-babbage');
