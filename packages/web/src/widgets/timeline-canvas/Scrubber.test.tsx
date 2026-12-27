@@ -1,6 +1,5 @@
-// @vitest-environment jsdom
-// happy-dom strips CSS max() from style.width, which this suite asserts.
 import { cleanup, fireEvent, render } from '@testing-library/react';
+import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, expect, test, vi } from 'vitest';
 import { buildXScale, REFERENCE_PIXELS_PER_YEAR } from './options';
 import { Scrubber } from './Scrubber';
@@ -94,12 +93,18 @@ test('moves after the drag ends are ignored', () => {
 });
 
 test('the thumb never shrinks below its visible floor', () => {
-  const { thumb } = renderScrubber({
-    viewportStartYear: 1800,
-    viewportEndYear: 1801,
-  });
+  // happy-dom strips CSS max() from element.style.width, so assert on React's
+  // serialized inline style directly.
+  const html = renderToStaticMarkup(
+    <Scrubber
+      viewportStartYear={1800}
+      viewportEndYear={1801}
+      onCenterYearChange={() => {}}
+      onCenterYearJump={() => {}}
+    />,
+  );
 
-  expect(thumb.style.width).toContain('16px');
+  expect(html).toContain('16px');
 });
 
 test('exposes keyboard-operable slider semantics and steps on Arrow, Page, Home, and End keys', () => {

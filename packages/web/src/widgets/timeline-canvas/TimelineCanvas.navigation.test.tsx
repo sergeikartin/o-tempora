@@ -1,5 +1,3 @@
-// @vitest-environment jsdom
-// happy-dom's WheelEvent omits MouseEvent modifier keys (shiftKey).
 import { act, cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
 import { buildActiveFilters } from '../../shared/lib/entity';
@@ -87,9 +85,17 @@ test('ctrl+wheel and +/- keyboard keys do not zoom the fixed-scale timeline', as
 
 test('shift+wheel pans horizontally, clamped to the start of the timeline', () => {
   const { scrollContainer } = renderCanvas(100);
-  fireEvent.wheel(scrollContainer, { shiftKey: true, deltaY: 60 });
+  // happy-dom's WheelEvent omits MouseEvent modifier keys, so attach shiftKey.
+  const dispatchShiftWheel = (deltaY: number) => {
+    const event = Object.assign(
+      new WheelEvent('wheel', { deltaY, bubbles: true, cancelable: true }),
+      { shiftKey: true },
+    );
+    scrollContainer.dispatchEvent(event);
+  };
+  dispatchShiftWheel(60);
   expect(scrollContainer.scrollLeft).toBe(160);
-  fireEvent.wheel(scrollContainer, { shiftKey: true, deltaY: -500 });
+  dispatchShiftWheel(-500);
   expect(scrollContainer.scrollLeft).toBe(0);
 });
 
