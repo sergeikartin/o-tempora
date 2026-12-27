@@ -76,8 +76,11 @@ test('Search, Filters, Help and the language link are reachable with no Detail L
   expect(queryByRole('button', { name: /^Detail Level/ })).toBeNull();
   expect(getByRole('button', { name: 'Filters' })).toBeTruthy();
   expect(getByRole('button', { name: 'Help' })).toBeTruthy();
-  expect(getByRole('link', { name: 'Русский' }).getAttribute('href')).toBe(
+  expect(getByRole('link', { name: 'RU — Русский' }).getAttribute('href')).toBe(
     '/ru/timeline/',
+  );
+  expect(getByRole('navigation', { name: 'Language' }).textContent).toBe(
+    'EN/RU',
   );
 });
 

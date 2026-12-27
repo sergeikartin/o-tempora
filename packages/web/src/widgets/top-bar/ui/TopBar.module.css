@@ -105,9 +105,8 @@
   font-weight: 600;
 }
 
-.languageLink {
-  flex: none;
-  text-decoration: none;
+.languageSwitch:not(:first-child) {
+  margin-inline-start: var(--space-1);
 }
 
 @media (pointer: coarse) {
@@ -149,5 +148,9 @@
 
   .button {
     padding-inline: 10px;
+  }
+
+  .languageSwitch:not(:first-child) {
+    margin-inline-start: 2px;
   }
 }

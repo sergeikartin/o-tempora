@@ -1,6 +1,7 @@
 export { BarApproxDots, PointApproxDots } from './ApproxDots';
 export { ErrorBoundary } from './ErrorBoundary';
 export { LaneCaption } from './LaneCaption';
+export { LanguageSwitch } from './LanguageSwitch';
 export { Logo } from './Logo';
 export { ModalPanel } from './ModalPanel';
 export { RichText } from './RichText';

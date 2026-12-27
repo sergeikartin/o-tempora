@@ -162,9 +162,9 @@ test('?e=<profiled-slug> highlights the era band, shows banner with Back to prof
   expect(
     view.getByRole('link', { name: 'Back to profile' }).getAttribute('href'),
   ).toBe('/mary-shelley/');
-  expect(view.getByRole('link', { name: 'Русский' }).getAttribute('href')).toBe(
-    '/ru/timeline/?e=mary-shelley',
-  );
+  expect(
+    view.getByRole('link', { name: 'RU — Русский' }).getAttribute('href'),
+  ).toBe('/ru/timeline/?e=mary-shelley');
 
   // Filtering out Arts still keeps Mary Shelley pinned and the era lens active
   fireEvent.click(view.getByRole('button', { name: 'Filters' }));
@@ -178,9 +178,9 @@ test('?e=<profiled-slug> highlights the era band, shows banner with Back to prof
   expect(container.querySelector('[data-era-banner]')).toBeNull();
   expect(container.querySelector('[data-era-highlight]')).toBeNull();
   expect(window.location.search).toBe('');
-  expect(view.getByRole('link', { name: 'Русский' }).getAttribute('href')).toBe(
-    '/ru/timeline/',
-  );
+  expect(
+    view.getByRole('link', { name: 'RU — Русский' }).getAttribute('href'),
+  ).toBe('/ru/timeline/');
 });
 
 test('?e=<unprofiled-point-milestone> loads extended data, draws crisp vertical line, pins temporary mark, and routes click to /entry/?s=<slug>', async () => {

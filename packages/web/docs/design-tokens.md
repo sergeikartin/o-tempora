@@ -12,14 +12,14 @@ Marks and filter swatches share a palette per lane across the Global Timeline, P
 |---|---|---|
 | `color-bg-base` | `#F2E9D2` | Page and canvas background; close button fill (parchment) |
 | `color-bg-surface` | `#FBF6E9` | Top Bar, Filters Panel, floating cards, Profile cards, tooltips, Help & About modal, hover fill of pills and search inputs (ledger) |
-| `color-bg-surface-raised` | `#FFFFFF` | Interactive controls (filter pills, search input, search results dropdown, Top Bar buttons, language switch, Wikipedia button) and primary button label text (white sheet) |
+| `color-bg-surface-raised` | `#FFFFFF` | Interactive controls (filter pills, search input, search results dropdown, Top Bar buttons, Wikipedia button) and primary button label text (white sheet) |
 | `color-border-subtle` | `#E0D3AC` | Default borders, Top Bar/Landing header underline, dividers |
-| `color-border-strong` | `#C7B383` | Strong ledger rules, decade ticks, panel header rules, sticky timeline card border |
-| `color-border-control` | `#837757` | Borders of interactive controls (filter pills, search input, Top Bar buttons, language switch, Wikipedia button, expand/clear buttons) — 3.7:1 on `color-bg-base`, 4.4:1 on `color-bg-surface-raised`; hover steps to `color-text-secondary` |
+| `color-border-strong` | `#C7B383` | Strong ledger rules, decade ticks, panel header rules, sticky timeline card border, language switch separator |
+| `color-border-control` | `#837757` | Borders of interactive controls (filter pills, search input, Top Bar buttons, Wikipedia button, expand/clear buttons) — 3.7:1 on `color-bg-base`, 4.4:1 on `color-bg-surface-raised`; hover steps to `color-text-secondary` |
 | `color-border-emphasis` | `#837757` | Year Axis century ticks and century tab borders (darkest tick layer) |
 | `color-text-primary` | `#241A10` | Primary text and every timeline entry label (ink) |
 | `color-text-secondary` | `#6B6046` | Dates, captions, placeholders, eyebrows, tick labels, secondary links (faded ink) |
-| `color-accent-selected` | `#8A2A1A` | Primary accent: active filter pill ring, primary CTA button fills, era-highlight band/banner, search-match emphasis, minimap viewport rectangle, scrubber thumb, caret color (oxblood) |
+| `color-accent-selected` | `#8A2A1A` | Primary accent: active filter pill ring, active language indicator, primary CTA button fills, era-highlight band/banner, search-match emphasis, minimap viewport rectangle, scrubber thumb, caret color (oxblood) |
 | `color-focus-ring` | `#6E2013` | Keyboard focus outline (`2px` solid) and primary CTA hover fill (deep oxblood) |
 | `color-selection-halo` | `#241A10` at 14% | Selected, cross-highlighted, or search-jumped mark halo, extending 8px beyond the mark (`color-mix(in srgb, var(--color-text-primary) 14%, transparent)`) |
 | `color-scrim` | `#241A10` at 40% | Warm-ink backdrop scrim behind `ModalPanel` and the mobile Filters bottom sheet (`color-mix(in srgb, var(--color-text-primary) 40%, transparent)`) |
@@ -141,7 +141,7 @@ Honors `prefers-reduced-motion: reduce`: `src/app/global.css` collapses `--motio
 
 | Token | Value | Usage |
 |---|---|---|
-| `radius-full` | `9999px` | Filter pills, search inputs, Top Bar action buttons, language switch, close buttons, era banner, color swatches, badges |
+| `radius-full` | `9999px` | Filter pills, search inputs, Top Bar action buttons, close buttons, era banner, color swatches, badges |
 | `radius-sm` | `6px` | Search result rows, tooltips, century axis tabs, scrubber focus ring, compact hover rows |
 | `radius-md` | `8px` | Rectangular action buttons (`See era on Timeline`, `Wikipedia ↗`, `Explore the Timeline`, `Try again`), portraits, connected peer/event cards, mobile sheet top corners |
 | `radius-lg` | `12px` | Cards and panels (Minimap, desktop Filters popover, Search dropdown, Profile Story/World/Timeline cards, Landing panoramic band, empty-state card) |

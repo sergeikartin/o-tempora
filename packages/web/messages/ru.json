@@ -62,7 +62,7 @@
   "profileSourceLink": "Источник ↗",
   "profileInProgressHeading": "Профиль в работе",
   "profileInProgressBody": "Ключевые моменты, интересные факты и связи для этой записи ещё готовятся.",
-  "switchLanguageLabel": "English",
+  "languageSwitchAriaLabel": "Язык",
   "aboutLabel": "О проекте",
   "aboutHeading": "О проекте",
   "aboutDescription": "O Tempora — интерактивная временная шкала всемирной истории: Люди, Конфликты и Вехи, период примерно с 800 года до н. э. по настоящее время.",

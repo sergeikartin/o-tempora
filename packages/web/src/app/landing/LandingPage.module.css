@@ -33,37 +33,6 @@
   flex: 0 0 auto;
 }
 
-.topBarLang {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: 32px;
-  padding-inline: var(--space-3);
-  border: 1px solid var(--color-border-control);
-  border-radius: var(--radius-full);
-  background: var(--color-bg-surface-raised);
-  color: var(--color-text-primary);
-  font-size: var(--text-control);
-  white-space: nowrap;
-  text-decoration: none;
-  touch-action: manipulation;
-  transition:
-    border-color var(--motion-duration-fast) var(--motion-easing),
-    background-color var(--motion-duration-fast) var(--motion-easing);
-}
-
-.topBarLang::after {
-  content: "";
-  position: absolute;
-  inset: -6px 0;
-}
-
-.topBarLang:hover {
-  border-color: var(--color-text-secondary);
-  background: var(--color-bg-surface);
-}
-
 /* Main container */
 .content {
   flex: 1 1 auto;
@@ -359,7 +328,6 @@
 }
 
 /* Focus rings */
-.topBarLang:focus-visible,
 .hookRow:focus-visible,
 .timelineBandBtn:focus-visible {
   outline: 2px solid var(--color-focus-ring);
@@ -419,11 +387,5 @@
 @media (max-width: 640px) {
   .timelineBandBtn {
     width: 100%;
-  }
-}
-
-@media (pointer: coarse) {
-  .topBarLang {
-    height: var(--touch-target-min);
   }
 }

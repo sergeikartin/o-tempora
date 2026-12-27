@@ -6,8 +6,7 @@ import {
 } from '../../../features/search-timeline-entities';
 import { LANDING_HREF } from '../../../shared/config';
 import { m } from '../../../shared/paraglide/messages.js';
-import { getLocale } from '../../../shared/paraglide/runtime.js';
-import { Logo } from '../../../shared/ui';
+import { LanguageSwitch, Logo } from '../../../shared/ui';
 import { FiltersPanel } from './FiltersPanel';
 import styles from './TopBar.module.css';
 
@@ -90,14 +89,10 @@ export function TopBar({
             <span aria-hidden="true">?</span>
           </button>
         )}
-        <a
-          className={`${styles.button} ${styles.languageLink}`}
+        <LanguageSwitch
+          className={styles.languageSwitch}
           href={switchLanguageHref}
-          lang={getLocale() === 'ru' ? 'en' : 'ru'}
-          data-switch-language
-        >
-          {m.switchLanguageLabel()}
-        </a>
+        />
       </div>
     </header>
   );

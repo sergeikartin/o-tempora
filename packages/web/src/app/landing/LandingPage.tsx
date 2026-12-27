@@ -13,8 +13,7 @@ import {
 import { entityLinkHash } from '../../shared/lib/entity';
 import { trackEvent } from '../../shared/lib/track-event';
 import { m } from '../../shared/paraglide/messages.js';
-import { getLocale } from '../../shared/paraglide/runtime.js';
-import { Logo, SiteFooter } from '../../shared/ui';
+import { LanguageSwitch, Logo, SiteFooter } from '../../shared/ui';
 import {
   type DatasetLoader,
   defaultDatasetLoader,
@@ -162,14 +161,7 @@ export function LandingPage({
           <div className={styles.topBarLogo}>
             <Logo />
           </div>
-          <a
-            className={styles.topBarLang}
-            href={SIBLING_LANDING_HREF}
-            lang={getLocale() === 'ru' ? 'en' : 'ru'}
-            data-switch-language
-          >
-            {m.switchLanguageLabel()}
-          </a>
+          <LanguageSwitch href={SIBLING_LANDING_HREF} />
         </div>
       </header>
 

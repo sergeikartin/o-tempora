@@ -33,8 +33,11 @@ test('header keeps only Logo and language switch, while main body holds Search, 
   expect(within(header).queryByRole('combobox')).toBeNull();
   const headerLinks = within(header).getAllByRole('link');
   expect(headerLinks).toHaveLength(1);
-  expect(headerLinks[0]?.textContent).toBe('Русский');
+  expect(headerLinks[0]?.textContent).toBe('RU');
   expect(headerLinks[0]?.getAttribute('href')).toBe('/ru/');
+  expect(
+    within(header).getByRole('navigation', { name: 'Language' }).textContent,
+  ).toBe('EN/RU');
 
   const main = screen.getByRole('main');
   expect(within(main).getByRole('combobox')).toBeTruthy();
