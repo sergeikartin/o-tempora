@@ -2,33 +2,34 @@
 
 <!-- UI/visual design tokens. Read before touching styling. -->
 
-This doc is the source of truth for token values. `packages/web/DESIGN.md` mirrors them in its frontmatter for design tooling; change a value here first, then there.
+This doc is the source of truth for token values. `packages/web/DESIGN.md` mirrors them in its frontmatter for design tooling, and `packages/web/src/app/global.css` defines their CSS custom properties; change a value here first, then sync `global.css` and `DESIGN.md`.
 
-Visual style guide (Artifact, mirrors this doc): https://claude.ai/code/artifact/a7a65576-55d0-4602-b113-7b178bdb0a57
-
-Marks and filter swatches share a palette per lane across the main timeline, Profile Pages, and Landing Page cutouts. Color identifies People’s Occupation Domain and the Milestones group. Conflicts share one color. Labels stay Ink (`11px` Golos Text), above People periods, below Conflict and Milestone periods, and to the right of points. [Component rules](../DESIGN.md)
+Marks and filter swatches share a palette per lane across the Global Timeline, Profile & Overview Pages, and Landing Page ledger/panorama. Color identifies People’s Occupation Domain and the Milestones group. Conflicts share one color. Labels stay Ink (`11px` Golos Text), above People periods, below Conflict and Milestone periods, and to the right of points. [Component rules](../DESIGN.md)
 
 ## Color Palette
 
-| Token | Hex | Usage |
+| Token | Value | Usage |
 |---|---|---|
-| `color-bg-base` | `#F2E9D2` | Page background (parchment) |
-| `color-bg-surface` | `#FBF6E9` | Top Bar, Filters Panel, cards, detail panel, search results (ledger) |
-| `color-bg-surface-raised` | `#FFFFFF` | Filter chips, filter pills |
-| `color-border-subtle` | `#E0D3AC` | Default borders, dividers |
-| `color-border-strong` | `#C7B383` | Hover/active borders |
-| `color-border-control` | `#837757` | Borders of interactive controls (filter pills, search input, Detail Level trigger, zoom, Filters and Help buttons) — 3.7:1 on `color-bg-base`, 4.4:1 on `color-bg-surface-raised`; hover steps to `color-text-secondary` |
-| `color-border-emphasis` | `#837757` | Year Axis's century tick mark (darkest of its three tick layers) |
-| `color-text-primary` | `#241A10` | Primary text (ink) |
-| `color-text-secondary` | `#6B6046` | Secondary/muted text (faded ink) |
-| `color-accent-selected` | `#8A2A1A` | Viewport indicator, focus ring (oxblood) |
-| `color-selection-halo` | `#241A10` at 14% | Selected or search-jumped mark halo, extending 8px beyond the mark |
-| `color-focus-ring` | `#6E2013` | Keyboard focus outline |
-| `color-bg-axis` | `#EBDDBD` | Year Axis ruler background |
+| `color-bg-base` | `#F2E9D2` | Page and canvas background; close button fill (parchment) |
+| `color-bg-surface` | `#FBF6E9` | Top Bar, Filters Panel, floating cards, Profile cards, tooltips, Help & About modal, hover fill of pills and search inputs (ledger) |
+| `color-bg-surface-raised` | `#FFFFFF` | Interactive controls (filter pills, search input, search results dropdown, Top Bar buttons, language switch, Wikipedia button) and primary button label text (white sheet) |
+| `color-border-subtle` | `#E0D3AC` | Default borders, Top Bar/Landing header underline, dividers |
+| `color-border-strong` | `#C7B383` | Strong ledger rules, decade ticks, panel header rules, sticky timeline card border |
+| `color-border-control` | `#837757` | Borders of interactive controls (filter pills, search input, Top Bar buttons, language switch, Wikipedia button, expand/clear buttons) — 3.7:1 on `color-bg-base`, 4.4:1 on `color-bg-surface-raised`; hover steps to `color-text-secondary` |
+| `color-border-emphasis` | `#837757` | Year Axis century ticks and century tab borders (darkest tick layer) |
+| `color-text-primary` | `#241A10` | Primary text and every timeline entry label (ink) |
+| `color-text-secondary` | `#6B6046` | Dates, captions, placeholders, eyebrows, tick labels, secondary links (faded ink) |
+| `color-accent-selected` | `#8A2A1A` | Primary accent: active filter pill ring, primary CTA button fills, era-highlight band/banner, search-match emphasis, minimap viewport rectangle, scrubber thumb, caret color (oxblood) |
+| `color-focus-ring` | `#6E2013` | Keyboard focus outline (`2px` solid) and primary CTA hover fill (deep oxblood) |
+| `color-selection-halo` | `#241A10` at 14% | Selected, cross-highlighted, or search-jumped mark halo, extending 8px beyond the mark (`color-mix(in srgb, var(--color-text-primary) 14%, transparent)`) |
+| `color-scrim` | `#241A10` at 40% | Warm-ink backdrop scrim behind `ModalPanel` and the mobile Filters bottom sheet (`color-mix(in srgb, var(--color-text-primary) 40%, transparent)`) |
+| `color-bg-axis` | `#EBDDBD` | Year Axis ruler background (painted at 82% opacity) |
+
+Text selection (`::selection` in `global.css`) uses `color-mix(in srgb, var(--color-accent-selected) 22%, transparent)` globally across all surfaces.
 
 ## Conflict Color
 
-All Conflict lines and dots use Conflict Red, a darker step of the Politics & Religion hue. D3 uses `CONFLICT_COLOR` and the Minimap reads `--color-conflict` from `global.css`.
+All Conflict lines and dots use Conflict Red, a darker step of the Politics & Religion hue. `CONFLICT_COLOR` in `src/shared/config/conflict-color.ts` references `var(--color-conflict)` from `global.css`, shared by D3 marks, Landing panorama, Profile pages, Filters swatches, and the Minimap.
 
 | Token | Hex |
 |---|---|
@@ -36,7 +37,7 @@ All Conflict lines and dots use Conflict Red, a darker step of the Politics & Re
 
 ## Occupation Domain Palette
 
-Use this order for People marks and Occupation filters. Adjacent pairs are checked under simulated protanopia and deuteranopia, so rerun those checks if the order changes. Each hue clears 3:1 against parchment at resting opacity.
+Use this order for People marks and Occupation filters. Adjacent pairs are checked under simulated protanopia and deuteranopia, so rerun those checks if the order changes. Each hue clears 3:1 against parchment at resting opacity. `DOMAIN_COLORS` references each token via `var(...)`.
 
 | Domain | Token | Hex |
 |---|---|---|
@@ -51,42 +52,97 @@ Use this order for People marks and Occupation filters. Adjacent pairs are check
 
 ## Milestone Category Palette
 
-Two groups supply colors for the 22 Milestone categories. Both clear 3:1 against parchment at resting opacity. The two group colors plus Conflict Red meet the lightness, chroma and color-vision separation targets (minimum simulated ΔE 8.1 under protanopia). [Category grouping](../../../docs/adr/0002-milestone-category-group-conflicts-blanket-toggle.md)
+Two groups supply colors for the 22 Milestone categories. Both clear 3:1 against parchment at resting opacity. The two group colors plus Conflict Red meet the lightness, chroma and color-vision separation targets (minimum simulated ΔE 8.1 under protanopia). `MILESTONE_CATEGORY_GROUP_COLORS` references both tokens via `var(...)`. [Category grouping](../../../docs/adr/0002-milestone-category-group-conflicts-blanket-toggle.md)
 
-| Group | Hex | Rhymes with (People domain) | `MilestoneCategory` values |
-|---|---|---|---|
-| Science & Innovation | `#008255` | Science & Technology | `science-theory`, `medicine-health`, `communication`, `transportation`, `everyday-technology`, `food-agriculture`, `energy-industry` |
-| Society & Culture | `#946513` | Public Figures | `public-health`, `media-culture`, `landmarks`, `infrastructure`, `expedition`, `society-administration`, `culture-arts`, `religion-mythology`, `environment-geology`, `commerce-finance`, `social-movements`, `sports-entertainment`, `philosophy-education`, `law-jurisprudence`, `archaeology-anthropology` |
+| Group | Token | Hex | Rhymes with (People domain) | `MilestoneCategory` values |
+|---|---|---|---|---|
+| Science & Innovation | `color-milestone-science-innovation` | `#008255` | Science & Technology | `science-theory`, `medicine-health`, `communication`, `transportation`, `everyday-technology`, `food-agriculture`, `energy-industry` |
+| Society & Culture | `color-milestone-social-culture` | `#946513` | Public Figures | `public-health`, `media-culture`, `landmarks`, `infrastructure`, `expedition`, `society-administration`, `culture-arts`, `religion-mythology`, `environment-geology`, `commerce-finance`, `social-movements`, `sports-entertainment`, `philosophy-education`, `law-jurisprudence`, `archaeology-anthropology` |
 
 ## Typography
 
 | Role | Typeface |
 |---|---|
-| Display | Brygada 1918, serif (`--font-display`, weight 600) |
-| Body / UI / Data | Golos Text (`--font-body`), with tabular numerals for years and dates |
+| Display | Brygada 1918, Georgia, serif (`--font-display`, weight 600) |
+| Body / UI / Data | Golos Text, sans-serif (`--font-body`, weights 400/600/700), with `font-variant-numeric: tabular-nums` for years and dates |
+
+### Type Scale
+
+| Token | Value | Usage |
+|---|---|---|
+| `text-xs` | `10px` | Minimum type floor: Year Axis ticks, Minimap/Scrubber century ticks, Search lane/Profile badges, Legend badges, portrait attribution |
+| `text-caption` | `11px` | Timeline lane labels, `LaneCaption` strips, eyebrows, tooltips, source links, secondary metadata, Filters count badge |
+| `text-control` | `12px` | Filter pills, compact Search input & result rows, Top Bar buttons, language switch, Profile Masthead action buttons, era banner |
+| `text-body-sm` | `13px` | Help & About body, secondary descriptions, peer/event names, footer, empty-state copy, coarse-pointer filter pills |
+| `text-body` | `14px` | Profile Key Moments & Interesting Facts prose, Landing timeline callout body & CTA, prominent Search result rows |
+| `text-lead` | `16px` | Landing pitch, overlap ledger headings, prominent Search input, coarse-pointer Search inputs (prevents iOS zoom) |
+| `text-wordmark` | `18px` | "O Tempora" wordmark beside the 24px seal |
+| `text-panel-heading` | `20px` | Filters Panel heading, Help & About modal heading, Profile card section headings, zero-match empty-state heading |
+| `text-section-heading` | `24px` | Profile "The World Around" section heading |
+
+Fluid display titles (`Landing` hero `h1`, `Profile` Masthead `h1`, and Global Timeline `FocusRange` century heading `clamp(26px, 3.2vw, 44px)` desktop / `clamp(18px, 5vw, 28px)` below `960px`) scale with `clamp()` in their respective CSS Modules.
+
+## Spacing & Layout
+
+| Token | Value | Usage |
+|---|---|---|
+| `space-1` | `4px` | Tight gaps, dropdown inset padding, pill vertical padding |
+| `space-1-5` | `6px` | Compact control gaps, pill list spacing, Top Bar vertical padding |
+| `space-2` | `8px` | Control group gaps, inline icon spacing, popover offset |
+| `space-2-5` | `10px` | Section heading gap, pill horizontal padding, compact row padding |
+| `space-3` | `12px` | Card/minimap inset margins, button horizontal padding, mobile Top Bar padding |
+| `space-4` | `16px` | Panel horizontal padding, Top Bar desktop horizontal padding |
+| `space-5` | `20px` | Panel vertical padding, filter section stack spacing |
+| `space-6` | `24px` | Section separation, modal padding, Profile grid column gap |
+| `top-bar-height` | `56px` | Standard height of the Top Bar and Landing header |
+| `touch-target-min` | `44px` | Minimum hit target height/width under `@media (pointer: coarse)` |
+
+## Elevation & Shadows
+
+All floating shadows are tinted with warm Ink (`--color-text-primary`, `#241A10`) rather than pure black.
+
+| Token | Value | Usage |
+|---|---|---|
+| `shadow-tooltip` | `0 2px 6px rgba(36, 26, 16, 0.15)` | `ProfileTimeline` and peer/event hover tooltips, off-timeline edge connection pills |
+| `shadow-dropdown` | `0 4px 12px rgba(36, 26, 16, 0.16)` | `SearchBar` results dropdown |
+| `shadow-card` | `0 4px 16px rgba(36, 26, 16, 0.12)` | Minimap card, minimap placeholder, zero-match empty-state card |
+| `shadow-popover` | `0 8px 24px rgba(36, 26, 16, 0.18)` | Desktop `FiltersPanel` popover |
+| `shadow-modal` | `0 8px 32px rgba(36, 26, 16, 0.24)` | Help & About modal (`ModalPanel`) |
+| `shadow-sticky` | `0 10px 24px -6px rgba(36, 26, 16, 0.18), 0 2px 6px -2px rgba(36, 26, 16, 0.10)` | Stuck `ProfileTimeline` card (`[data-stuck="true"]`) |
+
+## Z-Index Scale
+
+| Token | Value | Usage |
+|---|---|---|
+| `z-axis` | `2` | `YearAxis` over lane zebra wash and era-highlight overlays |
+| `z-sticky` | `20` | Sticky `ProfileTimeline` card; Landing hero stacking above panoramic band |
+| `z-tooltip` | `30` | Hover tooltips on Profile pages and `ProfileTimeline` |
+| `z-header` | `40` | `TopBar` and Landing top header |
+| `z-dropdown` | `50` | `SearchBar` results dropdown |
+| `z-modal` | `150` | `ModalPanel` backdrop (`150`) and dialog surface (`calc(var(--z-modal) + 1)`, `151`) |
 
 ## Mark Opacity
 
 | Token | Value | Usage |
 |---|---|---|
-| `mark-opacity-resting` | `0.8` | Resting opacity of every lane line and dot; hover and selection restore `1`. Labels are unaffected. Every domain, group and Conflict color is set dark enough to hold at least 3:1 against parchment at this opacity. |
+| `mark-opacity-resting` | `0.8` | Resting opacity of every lane line and dot; hover, keyboard focus, and selection restore `1`. Labels are unaffected. Every domain, group, and Conflict color holds at least 3:1 against parchment at this opacity. |
 
 ## Motion
 
-Honors `prefers-reduced-motion: reduce`: `src/app/global.css` collapses `--motion-duration-*` to `0.01ms`, CSS transitions gate on `@media (prefers-reduced-motion: no-preference)`, and JS animations read `prefers-reduced-motion: reduce`. See [CSS animation scope](adr/0006-css-animation-scope-and-detail-panel-always-mounted.md) for what is and isn't animated.
+Honors `prefers-reduced-motion: reduce`: `src/app/global.css` collapses `--motion-duration-fast` and `--motion-duration-base` to `0.01ms`, so CSS transitions collapse automatically without gating every rule on a media query. Entrance keyframes and hover arrow shifts (`ModalPanel` fade-in, Landing arrow nudge) additionally gate on `@media (prefers-reduced-motion: no-preference)`, and JS smooth scrolling/glides check `prefers-reduced-motion: reduce`.
 
 | Token | Value | Usage |
 |---|---|---|
-| `motion-duration-fast` | `120ms` | Hover feedback (lane marks, language switcher, viewport rect) |
-| `motion-duration-base` | `200ms` | DetailPanel open/close slide |
-| `motion-easing` | `cubic-bezier(0.4, 0, 0.2, 1)` | All of the above |
+| `motion-duration-fast` | `120ms` | Hover and focus feedback (lane marks, filter pills, Top Bar controls, minimap viewport rect, sticky card shadow) |
+| `motion-duration-base` | `200ms` | Modal entrance (`ModalPanel`) and Minimap fade-in |
+| `motion-easing` | `cubic-bezier(0.4, 0, 0.2, 1)` | Shared easing for all transitions and animations |
 
 ## Border Radius Scale
 
 | Token | Value | Usage |
 |---|---|---|
-| `radius-full` | `9999px` | Filter chips |
-| `radius-sm` | `6px` | Search result rows, tooltips |
-| `radius-md` | `8px` | Buttons, controls, cards (Period lines use `stroke-linecap: round` instead of a corner radius) |
-| `radius-lg` | `12px` | Panels |
+| `radius-full` | `9999px` | Filter pills, search inputs, Top Bar action buttons, language switch, close buttons, era banner, color swatches, badges |
+| `radius-sm` | `6px` | Search result rows, tooltips, century axis tabs, scrubber focus ring, compact hover rows |
+| `radius-md` | `8px` | Rectangular action buttons (`See era on Timeline`, `Wikipedia ↗`, `Explore the Timeline`, `Try again`), portraits, connected peer/event cards, mobile sheet top corners |
+| `radius-lg` | `12px` | Cards and panels (Minimap, desktop Filters popover, Search dropdown, Profile Story/World/Timeline cards, Landing panoramic band, empty-state card) |
 | `radius-xl` | `16px` | Modals (`ModalPanel`) |

@@ -7,6 +7,7 @@ import {
   selectTimelineGridCadence,
   selectYearAxisLabelStep,
   type TimelineLinearScale,
+  YEAR_AXIS_LABEL_STEP_LADDER,
 } from '../config';
 import {
   formatYear,
@@ -26,8 +27,9 @@ interface YearAxisProps {
   visibleEndYear: number;
   /**
    * Optional insets for fixed-width timeline cards (ProfileTimeline,
-   * CuriosityFigure). Clamps edge labels inward inside `[left, totalWidth - right]`
-   * and suppresses colliding lower-priority neighbors (century > unclamped > clamped).
+   * PanoramicAxisBand). Clamps edge labels inward inside `[left, totalWidth - right]`,
+   * steps up cleanly when localized labels would collide inside the range, and
+   * suppresses colliding lower-priority edge neighbors (century > unclamped > clamped).
    */
   edgeInsets?: YearAxisEdgeInsets;
 }
@@ -39,10 +41,72 @@ interface AxisLabel {
   isCentury: boolean;
 }
 
-const MIN_LABEL_GAP_PX = 6;
+interface PlacedLabel extends AxisLabel {
+  halfW: number;
+  wasClamped: boolean;
+  priority: number;
+}
+
+const MIN_LABEL_GAP_PX = 4;
+
+function estimateTextWidthPx(text: string, charPx: number): number {
+  let width = 0;
+  for (const ch of text) {
+    width += ch === ' ' || ch === '.' ? charPx * 0.5 : charPx;
+  }
+  return width;
+}
 
 function estimateAxisLabelWidthPx(text: string, isCentury: boolean): number {
-  return isCentury ? text.length * 6.5 + 16 : text.length * 6 + 4;
+  return isCentury
+    ? estimateTextWidthPx(text, 5.9) + 15
+    : estimateTextWidthPx(text, 5.9) + 1;
+}
+
+function buildPlacedLabels(
+  clampedStart: number,
+  clampedEnd: number,
+  totalWidth: number,
+  xScale: TimelineLinearScale,
+  stepYears: number,
+  majorSeamYears: number,
+  edgeInsets: YearAxisEdgeInsets,
+): PlacedLabel[] {
+  return roundTickYearsInRange(clampedStart, clampedEnd, stepYears).map(
+    (year) => {
+      const isCentury = isRoundTickYear(year, majorSeamYears);
+      const text = formatYear(year);
+      const rawX = xScale(year);
+      const halfW = estimateAxisLabelWidthPx(text, isCentury) / 2;
+      const minX = edgeInsets.left + halfW;
+      const maxX = totalWidth - edgeInsets.right - halfW;
+      const clampedX =
+        minX <= maxX ? Math.min(maxX, Math.max(minX, rawX)) : totalWidth / 2;
+      const wasClamped = Math.abs(clampedX - rawX) > 0.5;
+      return {
+        year,
+        text,
+        x: clampedX,
+        isCentury,
+        halfW,
+        wasClamped,
+        priority: isCentury ? 2 : wasClamped ? 0 : 1,
+      };
+    },
+  );
+}
+
+function hasInteriorCollision(placed: readonly PlacedLabel[]): boolean {
+  for (let i = 1; i < placed.length; i += 1) {
+    const prev = placed[i - 1];
+    const curr = placed[i];
+    if (!prev || !curr) continue;
+    if (prev.wasClamped || curr.wasClamped) continue;
+    if (curr.x - curr.halfW < prev.x + prev.halfW + MIN_LABEL_GAP_PX) {
+      return true;
+    }
+  }
+  return false;
 }
 
 function labelsInRange(
@@ -57,43 +121,54 @@ function labelsInRange(
   const totalWidth = xScale.range()[1] ?? 0;
   const clampedStart = Math.max(startYear, domainStart ?? startYear);
   const clampedEnd = Math.min(endYear, domainEnd ?? endYear);
-  const rawLabels = roundTickYearsInRange(
+
+  if (!edgeInsets) {
+    return roundTickYearsInRange(clampedStart, clampedEnd, stepYears).map(
+      (year) => ({
+        year,
+        text: formatYear(year),
+        x: xScale(year),
+        isCentury: isRoundTickYear(year, majorSeamYears),
+      }),
+    );
+  }
+
+  // Step up along the clean label-step ladder whenever localized interior
+  // labels (e.g. Russian "400 до н. э." beside "1 до н. э.") would collide
+  // at the base step, avoiding asymmetric dropouts across BCE vs. CE.
+  const startIdx = Math.max(
+    0,
+    YEAR_AXIS_LABEL_STEP_LADDER.findIndex((step) => step >= stepYears),
+  );
+  let placed = buildPlacedLabels(
     clampedStart,
     clampedEnd,
-    stepYears,
-  ).map((year) => {
-    const isCentury = isRoundTickYear(year, majorSeamYears);
-    const text = formatYear(year);
-    return {
-      year,
-      text,
-      x: xScale(year),
-      isCentury,
-    };
-  });
-
-  if (!edgeInsets) return rawLabels;
-
-  interface PlacedLabel extends AxisLabel {
-    halfW: number;
-    priority: number;
+    totalWidth,
+    xScale,
+    YEAR_AXIS_LABEL_STEP_LADDER[startIdx] ?? stepYears,
+    majorSeamYears,
+    edgeInsets,
+  );
+  for (
+    let idx = startIdx + 1;
+    idx < YEAR_AXIS_LABEL_STEP_LADDER.length && hasInteriorCollision(placed);
+    idx += 1
+  ) {
+    const nextStep = YEAR_AXIS_LABEL_STEP_LADDER[idx];
+    if (nextStep === undefined) break;
+    placed = buildPlacedLabels(
+      clampedStart,
+      clampedEnd,
+      totalWidth,
+      xScale,
+      nextStep,
+      majorSeamYears,
+      edgeInsets,
+    );
   }
 
   const kept: PlacedLabel[] = [];
-  for (const label of rawLabels) {
-    const halfW = estimateAxisLabelWidthPx(label.text, label.isCentury) / 2;
-    const minX = edgeInsets.left + halfW;
-    const maxX = totalWidth - edgeInsets.right - halfW;
-    const clampedX =
-      minX <= maxX ? Math.min(maxX, Math.max(minX, label.x)) : totalWidth / 2;
-    const wasClamped = Math.abs(clampedX - label.x) > 0.5;
-    const candidate: PlacedLabel = {
-      ...label,
-      x: clampedX,
-      halfW,
-      priority: label.isCentury ? 2 : wasClamped ? 0 : 1,
-    };
-
+  for (const candidate of placed) {
     let dominated = false;
     while (kept.length > 0) {
       const prev = kept[kept.length - 1];

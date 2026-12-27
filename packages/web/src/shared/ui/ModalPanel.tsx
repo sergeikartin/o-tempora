@@ -54,7 +54,7 @@ export function ModalPanel({
           aria-label={closeButtonAriaLabel}
           className={styles.closeButton}
         >
-          ×
+          <span aria-hidden="true">×</span>
         </button>
         <h2 className={styles.heading}>{heading}</h2>
         {children}

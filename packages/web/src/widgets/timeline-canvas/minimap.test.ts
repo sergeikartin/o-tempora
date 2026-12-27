@@ -1,13 +1,19 @@
-import { expect, test } from 'vitest';
+import { afterEach, expect, test } from 'vitest';
 import { PAN_MIN_YEAR } from '../../shared/config';
 import { centuryBoundariesInRange, today } from '../../shared/lib/date';
+import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
 import type { Conflict, Milestone, Person } from '../../shared/types';
 import { computeRowAssignment } from './map-to-items';
 import {
+  centuryStripTicks,
   centuryTicksInRange,
   computeDensityProfile,
   logScaleHeightPx,
 } from './minimap';
+
+afterEach(() => {
+  overwriteGetLocale(() => 'en');
+});
 
 const REFERENCE_PIXELS_PER_YEAR = 8;
 
@@ -203,4 +209,55 @@ test('logScaleHeightPx compresses the dynamic range so a low depth stays visuall
   // Under a linear scale, depth 2 of 30 would render at ~6.7% height —
   // log1p compresses the gap enough that it renders well above that.
   expect(lowHeight / highHeight).toBeGreaterThan(2 / maxDepth);
+});
+
+test('centuryStripTicks picks a uniform century step on desktop and mobile widths in both locales', () => {
+  function assertUniformStep(trackWidthPx: number, locale: 'en' | 'ru') {
+    overwriteGetLocale(() => locale);
+    const shown = centuryStripTicks(trackWidthPx).filter((t) => t.showLabel);
+    expect(shown.length).toBeGreaterThanOrEqual(3);
+    // Consecutive shown ticks differ by a single uniform step (allowing the
+    // 1-year calendar offset across the 1 BCE / 1 CE boundary).
+    const gaps = new Set<number>();
+    for (let i = 1; i < shown.length; i += 1) {
+      const prev = shown[i - 1]?.startYear ?? 0;
+      const curr = shown[i]?.startYear ?? 0;
+      const rawGap = curr - prev;
+      const normalized = prev === 1 ? rawGap + 1 : rawGap;
+      gaps.add(normalized);
+    }
+    expect(gaps.size).toBe(1);
+    return shown;
+  }
+
+  const desktopEn = assertUniformStep(1414, 'en');
+  expect(desktopEn[0]?.label).toBe('800 BCE');
+  expect(desktopEn[0]?.labelAlign).toBe('start');
+  expect(desktopEn.at(-1)?.label).toBe('2000');
+  expect(desktopEn.at(-1)?.labelAlign).toBe('end');
+
+  const desktopRu = assertUniformStep(1414, 'ru');
+  expect(desktopRu.some((t) => t.label.includes('до н. э.'))).toBe(true);
+
+  const mobileEn = assertUniformStep(366, 'en');
+  expect(mobileEn.map((t) => t.label)).toEqual([
+    '500 BCE',
+    '1',
+    '500',
+    '1000',
+    '1500',
+    '2000',
+  ]);
+  expect(mobileEn.at(-1)?.labelAlign).toBe('end');
+
+  const mobileRu = assertUniformStep(366, 'ru');
+  expect(mobileRu.map((t) => t.label)).toEqual([
+    '500 до н. э.',
+    '1',
+    '500',
+    '1000',
+    '1500',
+    '2000',
+  ]);
+  expect(mobileRu.at(-1)?.labelAlign).toBe('end');
 });

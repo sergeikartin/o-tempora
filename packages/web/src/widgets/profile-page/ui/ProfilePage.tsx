@@ -404,6 +404,10 @@ export function ProfilePage({
   const image = profile?.image ?? overview?.details?.image;
   const imageAttribution =
     profile?.imageAttribution ?? overview?.details?.imageAttribution;
+  const wikipediaUrl = profile?.wikipediaUrl ?? overview?.details?.wikipediaUrl;
+  const wikipediaLabel = profile
+    ? m.profileWikipedia()
+    : m.overviewReadOnWikipedia();
 
   return (
     <main className={styles.page}>
@@ -430,18 +434,18 @@ export function ProfilePage({
           <div className={styles.mastheadCopy}>
             <div className={styles.titleRow}>
               <h1 className={styles.title}>{env.subject.name}</h1>
-              {profile && (
+              {wikipediaUrl && (
                 <div className={styles.mastheadLinks}>
                   <a
                     className={styles.wikiLink}
-                    href={profile.wikipediaUrl}
+                    href={wikipediaUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() =>
                       trackEvent('profile_external_link', { kind: 'wikipedia' })
                     }
                   >
-                    {m.profileWikipedia()}
+                    {wikipediaLabel}
                   </a>
                 </div>
               )}
@@ -502,7 +506,9 @@ export function ProfilePage({
               <p className={styles.overview}>
                 <RichText text={profile.overview} />
               </p>
-            ) : overview ? (
+            ) : overview &&
+              (overview.status === 'failed' ||
+                overview.details?.description) ? (
               <div className={styles.overviewBlock}>
                 {overview.status === 'failed' ? (
                   <div className={styles.overviewError}>
@@ -518,28 +524,11 @@ export function ProfilePage({
                     </button>
                   </div>
                 ) : (
-                  <>
-                    {overview.details?.description && (
-                      <p className={styles.overview}>
-                        {overview.details.description}
-                      </p>
-                    )}
-                    {overview.details?.wikipediaUrl && (
-                      <a
-                        className={styles.overviewWikiLink}
-                        href={overview.details.wikipediaUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={() =>
-                          trackEvent('profile_external_link', {
-                            kind: 'wikipedia',
-                          })
-                        }
-                      >
-                        {m.overviewReadOnWikipedia()}
-                      </a>
-                    )}
-                  </>
+                  overview.details?.description && (
+                    <p className={styles.overview}>
+                      {overview.details.description}
+                    </p>
+                  )
                 )}
               </div>
             ) : null}

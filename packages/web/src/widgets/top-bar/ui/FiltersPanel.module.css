@@ -14,19 +14,18 @@
 
 .panel {
   position: absolute;
-  top: calc(100% + 8px);
+  top: calc(100% + var(--space-2));
   right: 0;
   z-index: 3;
   display: flex;
   flex-direction: column;
   width: 400px;
-  max-width: calc(100vw - 24px);
-  max-height: calc(100vh - var(--top-bar-height) - 24px);
+  max-width: calc(100vw - var(--space-6));
+  max-height: calc(100vh - var(--top-bar-height) - var(--space-6));
   background: var(--color-bg-surface);
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-lg);
-  box-shadow: 0 8px 24px
-    color-mix(in srgb, var(--color-text-primary) 18%, transparent);
+  box-shadow: var(--shadow-popover);
   color: var(--color-text-primary);
 }
 
@@ -35,13 +34,53 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 12px 8px 16px;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-2-5) var(--space-4);
+  border-bottom: 1px solid var(--color-border-subtle);
 }
 
 .title {
   font-family: var(--font-display);
-  font-size: 18px;
+  font-size: var(--text-panel-heading);
   font-weight: 600;
+  min-width: 0;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.clearButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  padding: var(--space-1) var(--space-2-5);
+  border: 1px solid var(--color-border-control);
+  border-radius: var(--radius-full);
+  background: var(--color-bg-surface-raised);
+  color: var(--color-accent-selected);
+  font: inherit;
+  font-size: var(--text-control);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    border-color var(--motion-duration-fast) var(--motion-easing),
+    background-color var(--motion-duration-fast) var(--motion-easing);
+}
+
+.clearButton:hover {
+  border-color: var(--color-accent-selected);
+  background: var(--color-bg-surface);
+}
+
+.clearButton:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
 }
 
 .closeButton {
@@ -71,12 +110,12 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
-  padding: 4px 16px 16px;
+  padding: 12px 16px 16px;
 }
 
 @media (max-width: 960px) {
   .backdrop {
-    background: rgba(0, 0, 0, 0.4);
+    background: var(--color-scrim);
   }
 
   .panel {
@@ -87,5 +126,29 @@
     max-height: 80vh;
     border-width: 1px 0 0;
     border-radius: var(--radius-md) var(--radius-md) 0 0;
+  }
+}
+
+@media (pointer: coarse) {
+  .header {
+    gap: var(--space-3);
+    padding: var(--space-2-5) var(--space-2-5) var(--space-2-5) var(--space-4);
+  }
+
+  .clearButton {
+    min-height: var(--touch-target-min);
+    padding: var(--space-2) 14px;
+    font-size: var(--text-body-sm);
+    touch-action: manipulation;
+  }
+
+  .closeButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--touch-target-min);
+    height: var(--touch-target-min);
+    font-size: 20px;
+    touch-action: manipulation;
   }
 }

@@ -164,6 +164,13 @@ describe('syncMarkJoin', () => {
     const name = svg.querySelector('.d3-name');
     expect(name?.textContent).toBe('Alpha');
     expect(name?.getAttribute('x')).toBe('10');
+
+    const group = svg.querySelector('.d3-person');
+    expect(group?.getAttribute('role')).toBe('link');
+    expect(group?.getAttribute('tabindex')).toBe('0');
+    expect(group?.getAttribute('aria-label')).toBe('Alpha');
+    expect(group?.getAttribute('data-entity-id')).toBe('p1');
+    expect(group?.getAttribute('data-entity-type')).toBe('person');
   });
 
   test('renders multi-line tspans with preserved trailing spaces for range and point marks', () => {

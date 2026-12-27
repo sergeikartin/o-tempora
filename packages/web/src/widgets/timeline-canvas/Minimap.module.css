@@ -4,12 +4,11 @@
    for the century-tick strip. A floating card inset from the canvas edges with
    the same card surface as the Filters Panel, so it reads as an overview control, not a
    second years axis. */
-/* Also the positioning root for .tooltip and .viewportRect: .track needs
-   overflow: hidden to bound the ridge, which would clip .tooltip's bottom: 100%
-   offset (above .centuryStrip + .track) and stop .viewportRect spanning into
+/* Also the positioning root for .viewportRect: .track needs overflow: hidden
+   to bound the ridge, which would stop .viewportRect spanning into
    .centuryStrip. Sized to content via flex: 0 0 auto; flex-direction: column
    stacks .centuryStrip above .track, and the absolutely positioned
-   .tooltip/.viewportRect leave that flow. */
+   .viewportRect leaves that flow. */
 .wrapper {
   position: relative;
   display: flex;
@@ -19,9 +18,13 @@
   background-color: var(--color-bg-surface);
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-lg);
-  box-shadow: 0 4px 16px
-    color-mix(in srgb, var(--color-text-primary) 12%, transparent);
-  --minimap-inset: 12px;
+  box-shadow: var(--shadow-card);
+  --minimap-inset: var(--space-3);
+}
+
+.wrapper:has(.track:focus-visible) {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
 }
 
 @keyframes fadeIn {
@@ -31,8 +34,8 @@
 }
 
 /* Top-edge century-tick strip — thin, non-interactive (pointer-events: none
-   so it never intercepts .track/.viewportRect's own click/drag/hover
-   handling), ticks always shown but labels thinned once they'd collide (see
+   so it never intercepts .track/.viewportRect's own click/drag handling),
+   ticks always shown but labels thinned once they'd collide (see
    Minimap.tsx's centuryTicks memo). Left transparent so .wrapper's surface
    shows through behind the ticks. */
 .centuryStrip {
@@ -65,8 +68,17 @@
   white-space: nowrap;
   font-family: var(--font-body);
   font-variant-numeric: tabular-nums;
-  font-size: 9px;
+  font-size: var(--text-xs);
   color: var(--color-text-secondary);
+}
+
+.centuryLabel[data-align="start"] {
+  left: 2px;
+  transform: none;
+}
+
+.centuryLabel[data-align="end"] {
+  transform: translateX(-100%);
 }
 
 .track {
@@ -75,7 +87,12 @@
   overflow: hidden;
   border-radius: 0 0 calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px);
   cursor: pointer;
+  touch-action: none;
   animation: fadeIn var(--motion-duration-base) var(--motion-easing);
+}
+
+.track:focus {
+  outline: none;
 }
 
 .ridge {
@@ -129,6 +146,7 @@
   border-left: 1px solid var(--color-accent-selected);
   border-right: 1px solid var(--color-accent-selected);
   cursor: grab;
+  touch-action: none;
   /* No left/width transition: a track click-to-jump already arrives as per-frame
      scrollLeft values eased by TimelineCanvas's rAF loop, so the rect glides in
      lockstep; a CSS transition on top would lag the lanes. Other pan sources
@@ -151,37 +169,4 @@
     var(--color-accent-selected) 28%,
     transparent
   );
-}
-
-/* Hover tooltip: exact date/Row-Depth numbers the log scale compresses away.
-   Follows the cursor's x (inline `left` in Minimap.tsx), centered via
-   translateX and clamped to the track's bounds. No edge-flip logic: it scrolls
-   out of view with the track if it would overflow. */
-.tooltip {
-  position: absolute;
-  bottom: 100%;
-  transform: translateX(-50%);
-  margin-bottom: 4px;
-  padding: 4px 8px;
-  border-radius: 6px;
-  background-color: var(--color-bg-surface);
-  border: 1px solid var(--color-border-subtle);
-  box-shadow: 0 2px 6px
-    color-mix(in srgb, var(--color-text-primary) 15%, transparent);
-  font-family: var(--font-body);
-  font-variant-numeric: tabular-nums;
-  font-size: 11px;
-  line-height: 1.4;
-  color: var(--color-text-primary);
-  white-space: nowrap;
-  pointer-events: none;
-  z-index: 2;
-}
-
-.tooltipDate {
-  font-weight: 600;
-}
-
-.tooltipRow {
-  color: var(--color-text-secondary);
 }

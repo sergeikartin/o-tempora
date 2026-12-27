@@ -1,10 +1,12 @@
 import { expect, test } from 'vitest';
+import { LANE_CAPTION_GUTTER_PX } from '../../shared/config';
 import { today } from '../../shared/lib/date';
 import type { Conflict, Milestone, Person } from '../../shared/types';
 import {
   buildPersonLayout,
   compactRows,
   computeRowAssignment,
+  LANE_LEFT_FADE_PX,
   mapConflicts,
   mapMilestones,
   mapPeople,
@@ -264,7 +266,10 @@ test('a label stays at its bar start while the bar begins inside the viewport', 
   expect(pinnedLabelX(longLived, 100 - PINNED_LABEL_INSET_PX)).toBe(100);
 });
 
-test('a label whose bar began off-screen slides to the viewport edge', () => {
+test('a label whose bar began off-screen slides cleanly past the lane caption gutter and left fade zone', () => {
+  expect(PINNED_LABEL_INSET_PX).toBeGreaterThan(
+    LANE_CAPTION_GUTTER_PX + LANE_LEFT_FADE_PX,
+  );
   expect(pinnedLabelX(longLived, 150)).toBe(150 + PINNED_LABEL_INSET_PX);
 });
 

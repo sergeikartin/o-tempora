@@ -100,7 +100,6 @@ const ConflictsMilestonesLaneImpl = forwardRef<
       width={totalWidth}
       height={totalHeight}
       className={styles.svg}
-      role="img"
       aria-label={m.conflictsMilestonesHeading()}
     >
       <g className="zoomGroup">

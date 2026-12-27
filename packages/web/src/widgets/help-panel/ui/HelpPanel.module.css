@@ -3,28 +3,28 @@
 }
 
 .aboutSection {
-  margin-top: 20px;
-  padding-top: 16px;
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
   border-top: 1px solid var(--color-border-subtle);
 }
 
 .sectionHeading {
-  font-size: 11px;
+  font-size: var(--text-caption);
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--color-text-secondary);
-  margin-bottom: 10px;
+  margin-bottom: var(--space-2-5);
 }
 
 .subHeading {
-  font-size: 11px;
+  font-size: var(--text-caption);
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--color-text-secondary);
   margin-top: 14px;
-  margin-bottom: 6px;
+  margin-bottom: var(--space-1-5);
 }
 
 .list {
@@ -32,11 +32,11 @@
 }
 
 .entry + .entry {
-  margin-top: 10px;
+  margin-top: var(--space-2-5);
 }
 
 .term {
-  font-size: 11px;
+  font-size: var(--text-caption);
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -46,38 +46,38 @@
 
 .description {
   margin: 0;
-  font-size: 13.5px;
+  font-size: var(--text-body-sm);
   line-height: 1.5;
 }
 
 .aboutLead {
-  font-size: 13.5px;
+  font-size: var(--text-body-sm);
   line-height: 1.5;
   color: var(--color-text-secondary);
-  margin-bottom: 8px;
+  margin-bottom: var(--space-2);
 }
 
 .body {
-  font-size: 13px;
+  font-size: var(--text-body-sm);
   line-height: 1.5;
-  margin-bottom: 8px;
+  margin-bottom: var(--space-2);
 }
 
 .citation {
-  font-size: 12px;
+  font-size: var(--text-control);
   line-height: 1.5;
   font-style: italic;
   color: var(--color-text-secondary);
   border-left: 2px solid var(--color-border-strong);
-  padding-left: 10px;
-  margin-bottom: 8px;
+  padding-left: var(--space-2-5);
+  margin-bottom: var(--space-2);
 }
 
 .link {
   display: inline-flex;
   align-items: center;
   min-height: 32px;
-  font-size: 13px;
+  font-size: var(--text-body-sm);
   color: var(--color-text-secondary);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -91,4 +91,10 @@
 .link:focus-visible {
   outline: 2px solid var(--color-focus-ring);
   outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .link {
+    min-height: var(--touch-target-min);
+  }
 }

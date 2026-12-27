@@ -14,7 +14,7 @@ colors:
   oxblood: "#8a2a1a"
   oxblood-deep: "#6e2013"
   selection-halo: "#241a1024"
-  scrim: "#00000066"
+  scrim: "#241a1066"
   conflict-red: "#8c2d2b"
   domain-sports: "#9a5c73"
   domain-business-law: "#347830"
@@ -32,6 +32,11 @@ typography:
     fontSize: "clamp(26px, 3.2vw, 44px)"
     fontWeight: 600
     lineHeight: 1.08
+  section-heading:
+    fontFamily: "\"Brygada 1918\", Georgia, serif"
+    fontSize: "24px"
+    fontWeight: 600
+    lineHeight: 1.18
   panel-heading:
     fontFamily: "\"Brygada 1918\", Georgia, serif"
     fontSize: "20px"
@@ -42,11 +47,16 @@ typography:
     fontSize: "18px"
     fontWeight: 600
     lineHeight: 1.2
+  lead:
+    fontFamily: "\"Golos Text\", sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: 1.48
   body:
     fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "14px"
     fontWeight: 400
-    lineHeight: 1.5
+    lineHeight: 1.6
   body-sm:
     fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "13px"
@@ -82,7 +92,7 @@ typography:
   badge:
     fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "10px"
-    fontWeight: 400
+    fontWeight: 600
     lineHeight: 1.2
     letterSpacing: "0.02em"
 rounded:
@@ -117,15 +127,42 @@ components:
     textColor: "{colors.ink}"
     typography: "{typography.control}"
     rounded: "{rounded.full}"
-    padding: "6px 10px"
+    padding: "6px 10px 6px 30px"
+  search-input-prominent:
+    backgroundColor: "{colors.white-sheet}"
+    textColor: "{colors.ink}"
+    typography: "{typography.lead}"
+    rounded: "{rounded.full}"
+    padding: "12px 16px 12px 40px"
+    height: "50px"
+  button-primary:
+    backgroundColor: "{colors.oxblood}"
+    textColor: "{colors.white-sheet}"
+    typography: "{typography.body}"
+    rounded: "{rounded.md}"
+    padding: "11px 22px"
+  button-primary-hover:
+    backgroundColor: "{colors.oxblood-deep}"
+  button-secondary:
+    backgroundColor: "{colors.white-sheet}"
+    textColor: "{colors.ink}"
+    typography: "{typography.control}"
+    rounded: "{rounded.md}"
+    padding: "5px 12px"
+  close-button:
+    backgroundColor: "{colors.parchment}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.full}"
+    size: "28px"
   card:
     backgroundColor: "{colors.ledger-paper}"
     textColor: "{colors.ink}"
     rounded: "{rounded.lg}"
-    padding: "12px"
+    padding: "20px 24px"
   era-banner:
     backgroundColor: "{colors.ledger-paper}"
     textColor: "{colors.ink}"
+    typography: "{typography.control}"
     rounded: "{rounded.full}"
     padding: "6px 12px"
   year-axis:
@@ -138,15 +175,16 @@ components:
 
 <!-- impeccable:design-map -->
 Name: O Tempora
-Colors: primary: oxblood #8a2a1a; secondary: conflict-red #8c2d2b; neutral: parchment #f2e9d2; primary: oxblood-deep #6e2013; secondary: domain-sports #9a5c73; secondary: domain-business-law #347830 (+16 more in the sidecar)
-Fonts: Brygada 1918 (focus-range, panel-heading, wordmark); Golos Text (body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
+Colors: primary: oxblood #8a2a1a; secondary: conflict-red #8c2d2b; neutral: parchment #f2e9d2; primary: oxblood-deep #6e2013; secondary: domain-sports #9a5c73; secondary: domain-business-law #347830 (+18 more in the sidecar)
+Fonts: Brygada 1918 (focus-range, section-heading, panel-heading, wordmark); Golos Text (lead, body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
 Spacing: space-1 4px, space-1-5 6px, space-2 8px, space-2-5 10px, space-3 12px, space-4 16px, space-5 20px, space-6 24px
 Radius: sm 6px, md 8px, lg 12px, xl 16px, full 9999px
 Elevation:
-- Card: 0 4px 16px rgba(36, 26, 16, 0.12)
 - Tooltip: 0 2px 6px rgba(36, 26, 16, 0.15)
-- Dropdown: 0 4px 12px rgba(0, 0, 0, 0.15)
+- Dropdown: 0 4px 12px rgba(36, 26, 16, 0.16)
+- Card: 0 4px 16px rgba(36, 26, 16, 0.12)
 - Popover: 0 8px 24px rgba(36, 26, 16, 0.18)
-- Modal: 0 8px 32px rgba(0, 0, 0, 0.25)
+- Modal: 0 8px 32px rgba(36, 26, 16, 0.24)
+- Sticky: 0 10px 24px -6px rgba(36, 26, 16, 0.18), 0 2px 6px -2px rgba(36, 26, 16, 0.10)
 Map: docs/design-tokens.md
 Full: .impeccable/design-full.md (read a section when you need its detail)

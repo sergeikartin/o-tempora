@@ -117,9 +117,9 @@ test('clicking a result calls onSelectResult and clears the query', () => {
   expect(onQueryChange).toHaveBeenCalledWith('');
 });
 
-test('ArrowDown then Enter selects the first result', () => {
+test('pre-highlights the first result so Enter selects it immediately, and ArrowDown/ArrowUp cycle results', () => {
   const onSelectResult = vi.fn();
-  const { getByRole } = render(
+  const { getByRole, getAllByRole } = render(
     <SearchBar
       query="ar"
       onQueryChange={vi.fn()}
@@ -129,10 +129,105 @@ test('ArrowDown then Enter selects the first result', () => {
   );
 
   const input = getByRole('combobox');
+  const options = getAllByRole('option');
+  expect(options[0]?.getAttribute('aria-selected')).toBe('true');
+  expect(options[1]?.getAttribute('aria-selected')).toBe('false');
+  expect(input.getAttribute('aria-activedescendant')).toBe(
+    options[0]?.getAttribute('id'),
+  );
+
+  fireEvent.keyDown(input, { key: 'Enter' });
+  expect(onSelectResult).toHaveBeenCalledWith(results[0]);
+
+  onSelectResult.mockClear();
+  fireEvent.keyDown(input, { key: 'ArrowDown' });
+  expect(options[1]?.getAttribute('aria-selected')).toBe('true');
+  fireEvent.keyDown(input, { key: 'ArrowUp' });
+  expect(options[0]?.getAttribute('aria-selected')).toBe('true');
+
   fireEvent.keyDown(input, { key: 'ArrowDown' });
   fireEvent.keyDown(input, { key: 'Enter' });
+  expect(onSelectResult).toHaveBeenCalledWith(results[1]);
+});
 
-  expect(onSelectResult).toHaveBeenCalledWith(results[0]);
+test('dismisses the dropdown on outside pointerdown or blur outside, and reopens on focus or input', () => {
+  const { getByRole, queryByRole } = render(
+    <div>
+      <SearchBar
+        query="ar"
+        onQueryChange={vi.fn()}
+        results={results}
+        onSelectResult={vi.fn()}
+      />
+      <button type="button">Outside</button>
+    </div>,
+  );
+
+  const input = getByRole('combobox');
+  const outside = getByRole('button', { name: 'Outside' });
+  expect(queryByRole('listbox')).toBeTruthy();
+
+  fireEvent.pointerDown(outside);
+  expect(queryByRole('listbox')).toBeNull();
+  expect(input.getAttribute('aria-expanded')).toBe('false');
+
+  fireEvent.focus(input);
+  expect(queryByRole('listbox')).toBeTruthy();
+  expect(input.getAttribute('aria-expanded')).toBe('true');
+
+  // Moving focus to the clear button inside the container keeps the dropdown open
+  const clearButton = getByRole('button', { name: 'Clear search' });
+  fireEvent.focusOut(input, { relatedTarget: clearButton });
+  expect(queryByRole('listbox')).toBeTruthy();
+
+  // Moving focus outside the container dismisses the dropdown
+  fireEvent.focusOut(clearButton, { relatedTarget: outside });
+  expect(queryByRole('listbox')).toBeNull();
+
+  // Typing reopens the dropdown
+  fireEvent.change(input, { target: { value: 'ari' } });
+  expect(queryByRole('listbox')).toBeTruthy();
+});
+
+test('shows a clear button when query is non-empty, clears the query and returns focus to input (EN & RU)', () => {
+  const onQueryChange = vi.fn();
+  const { queryByRole, rerender, getByRole } = render(
+    <SearchBar
+      query=""
+      onQueryChange={onQueryChange}
+      results={[]}
+      onSelectResult={vi.fn()}
+    />,
+  );
+  expect(queryByRole('button', { name: 'Clear search' })).toBeNull();
+
+  rerender(
+    <SearchBar
+      query="ar"
+      onQueryChange={onQueryChange}
+      results={results}
+      onSelectResult={vi.fn()}
+    />,
+  );
+  const clearButton = getByRole('button', { name: 'Clear search' });
+  expect(clearButton.querySelector('[aria-hidden="true"]')?.textContent).toBe(
+    '×',
+  );
+  fireEvent.click(clearButton);
+  expect(onQueryChange).toHaveBeenCalledWith('');
+  expect(document.activeElement).toBe(getByRole('combobox'));
+
+  cleanup();
+  overwriteGetLocale(() => 'ru');
+  const ru = render(
+    <SearchBar
+      query="ар"
+      onQueryChange={vi.fn()}
+      results={results}
+      onSelectResult={vi.fn()}
+    />,
+  );
+  expect(ru.getByRole('button', { name: 'Очистить поиск' })).toBeTruthy();
 });
 
 test('Escape clears the query without selecting anything', () => {

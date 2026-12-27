@@ -38,7 +38,7 @@ export const LANE_CAPTION_GUTTER_PX = 18;
 export const DECADE_STEP_YEARS = 10;
 export const QUARTER_CENTURY_STEP_YEARS = 25;
 export const CENTURY_STEP_YEARS = 100;
-const LABEL_STEP_LADDER_YEARS = [
+export const YEAR_AXIS_LABEL_STEP_LADDER = [
   10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000,
 ] as const;
 export const RULER_HEIGHT = 20;
@@ -86,7 +86,7 @@ export function selectTimelineGridCadence(
 }
 
 export function selectYearAxisLabelStep(pixelsPerYear: number): number {
-  for (const step of LABEL_STEP_LADDER_YEARS) {
+  for (const step of YEAR_AXIS_LABEL_STEP_LADDER) {
     if (pixelsPerYear * step >= MIN_DECADE_LABEL_SPACING_PX) return step;
   }
   return COARSEST_GRID_TIER.majorSeamYears;

@@ -21,7 +21,7 @@ const PANORAMA_END_YEAR = 2025;
 const PEOPLE_LANE_HEIGHT = 50;
 const EVENTS_LANE_HEIGHT = 44;
 const MIN_BAR_WIDTH_PX = 14;
-const AXIS_EDGE_INSETS = { left: 16, right: 16 } as const;
+const AXIS_EDGE_INSETS = { left: 8, right: 8 } as const;
 
 interface PanoramaMark {
   slug: string;

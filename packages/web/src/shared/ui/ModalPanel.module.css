@@ -1,10 +1,10 @@
 .backdrop {
   position: fixed;
   inset: 0;
-  z-index: 150;
+  z-index: var(--z-modal);
   border: none;
   padding: 0;
-  background: rgba(0, 0, 0, 0.4);
+  background: var(--color-scrim);
   cursor: default;
 }
 
@@ -16,11 +16,11 @@
   width: min(480px, 90vw);
   max-height: 80vh;
   overflow-y: auto;
-  z-index: 151;
-  padding: 24px;
+  z-index: calc(var(--z-modal) + 1);
+  padding: var(--space-6);
   background: var(--color-bg-surface);
   border-radius: var(--radius-xl);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  box-shadow: var(--shadow-modal);
   color: var(--color-text-primary);
 }
 
@@ -59,7 +59,23 @@
 
 .heading {
   font-family: var(--font-display);
-  font-size: 20px;
+  font-size: var(--text-panel-heading);
   font-weight: 600;
-  margin-bottom: 8px;
+  margin-bottom: var(--space-2);
+}
+
+@media (pointer: coarse) {
+  .closeButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--touch-target-min);
+    height: var(--touch-target-min);
+    font-size: 20px;
+    touch-action: manipulation;
+  }
+
+  .heading {
+    margin-inline-end: 40px;
+  }
 }

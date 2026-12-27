@@ -10,6 +10,7 @@ import { afterEach, expect, test, vi } from 'vitest';
 import * as routes from '../../shared/config';
 import { entityLinkHash } from '../../shared/lib/entity';
 import { trackEvent } from '../../shared/lib/track-event';
+import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
 import type { Person } from '../../shared/types';
 import { createMemoryDatasetLoader } from '../datasets';
 import { CURIOSITIES } from './curiosities';
@@ -19,6 +20,7 @@ vi.mock('../../shared/lib/track-event');
 
 afterEach(() => {
   cleanup();
+  overwriteGetLocale(() => 'en');
   vi.clearAllMocks();
   vi.restoreAllMocks();
   document.head.innerHTML = '';
@@ -167,7 +169,7 @@ test('prefetches Profile Page assets and target profile only when a hook shows i
   ]);
 });
 
-test('renders the panoramic timeline band with the shared YearAxis and SVG marks', () => {
+test('renders the panoramic timeline band with the shared YearAxis and SVG marks in EN and RU', () => {
   const { container } = render(<LandingPage />);
   expect(container.querySelector('.year-axis-ruler')).toBeTruthy();
   expect(container.querySelectorAll('svg line').length).toBeGreaterThanOrEqual(
@@ -176,4 +178,22 @@ test('renders the panoramic timeline band with the shared YearAxis and SVG marks
   expect(
     container.querySelectorAll('svg circle').length,
   ).toBeGreaterThanOrEqual(1);
+  const enLabels = Array.from(
+    container.querySelectorAll('.year-axis-label'),
+  ).map((el) => el.textContent);
+  expect(enLabels).toContain('600 BCE');
+  expect(enLabels).toContain('400 BCE');
+  expect(enLabels).toContain('200 BCE');
+  expect(enLabels).toContain('1 BCE');
+
+  cleanup();
+  overwriteGetLocale(() => 'ru');
+  const ruRender = render(<LandingPage />);
+  const ruLabels = Array.from(
+    ruRender.container.querySelectorAll('.year-axis-label'),
+  ).map((el) => el.textContent);
+  expect(ruLabels).toContain('600 до н. э.');
+  expect(ruLabels).toContain('400 до н. э.');
+  expect(ruLabels).toContain('200 до н. э.');
+  expect(ruLabels).toContain('1 до н. э.');
 });

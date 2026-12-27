@@ -87,7 +87,7 @@ export function TopBar({
             aria-keyshortcuts="?"
             onClick={onOpenHelp}
           >
-            ?
+            <span aria-hidden="true">?</span>
           </button>
         )}
         <a

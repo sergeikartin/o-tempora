@@ -4,7 +4,13 @@ import {
   DOMAIN_COLORS,
   MILESTONE_CATEGORY_GROUP_COLORS,
 } from '../../shared/config';
-import { today, yearMonthToFractionalYear } from '../../shared/lib/date';
+import {
+  formatYearMonth,
+  formatYearRange,
+  today,
+  yearMonthToFractionalYear,
+} from '../../shared/lib/date';
+import { m } from '../../shared/paraglide/messages.js';
 import type {
   Conflict,
   Milestone,
@@ -45,9 +51,26 @@ function ensureMinimumRangeWidthYears(
   return endYear <= startYear ? startYear + 1 : endYear;
 }
 
+function formatSpanDateLabel(period: Period, fallbackOngoing: boolean): string {
+  if (period.end) {
+    return formatYearRange(
+      period.start.year,
+      period.end.year,
+      period.start.approximate,
+      period.end.approximate,
+    );
+  }
+  const start = formatYearMonth({
+    year: period.start.year,
+    approximate: period.start.approximate,
+  });
+  return fallbackOngoing ? `${start} – ${m.profileOngoing()}` : `${start}–`;
+}
+
 export interface PersonItem {
   id: string;
   name: string;
+  ariaLabel: string;
   startYear: number;
   endYear: number;
   startApproximate?: true;
@@ -69,6 +92,7 @@ export function mapPeople(people: Person[]): PersonItem[] {
     return {
       id: person.id,
       name: person.name,
+      ariaLabel: `${person.name} (${formatSpanDateLabel(person.lifespan, false)})`,
       startYear: personStartYear,
       endYear: ensureMinimumRangeWidthYears(personStartYear, personEndYear),
       ...(person.lifespan.start.approximate && {
@@ -103,13 +127,19 @@ export function personPixelInterval(
   };
 }
 
-// Inset past the lane caption gutter and into the left fade mask so pinned
-// labels stay legible instead of starting faded at the gutter edge.
-export const PINNED_LABEL_INSET_PX = LANE_CAPTION_GUTTER_PX + 24;
+// Width of the left-edge dissolve zone immediately right of the lane caption
+// gutter (shared with TimelineCanvas.module.css via --lane-left-fade).
+export const LANE_LEFT_FADE_PX = 16;
+
+// Inset strictly past the lane caption gutter + left dissolve zone so pinned
+// labels render at full ink opacity instead of ghosting their opening letters.
+export const PINNED_LABEL_INSET_PX =
+  LANE_CAPTION_GUTTER_PX + LANE_LEFT_FADE_PX + 4;
 
 export interface PersonLayout {
   id: string;
   name: string;
+  ariaLabel?: string;
   x1: number;
   x2: number;
   startApproximate?: true;
@@ -142,6 +172,7 @@ export function buildPersonLayout(
     return {
       id: item.id,
       name: item.name,
+      ariaLabel: item.ariaLabel,
       x1,
       x2,
       ...(item.startApproximate && { startApproximate: true as const }),
@@ -187,6 +218,7 @@ export function pinnedLabelX(
 export interface ConflictItem {
   id: string;
   name: string;
+  ariaLabel: string;
   startYear: number;
   endYear: number;
   startApproximate?: true;
@@ -203,9 +235,16 @@ export function mapConflicts(conflicts: Conflict[]): ConflictItem[] {
       : { start: entry.at, end: undefined };
     const isPoint = !isConflict;
     const startYear = yearMonthToFractionalYear(period.start);
+    const dateLabel = isPoint
+      ? formatYearMonth({
+          year: period.start.year,
+          approximate: period.start.approximate,
+        })
+      : formatSpanDateLabel(period, true);
     return {
       id: entry.id,
       name: entry.name,
+      ariaLabel: `${entry.name} (${dateLabel})`,
       startYear,
       endYear: isPoint
         ? startYear
@@ -282,6 +321,7 @@ export function conflictPixelInterval(
 export interface MilestoneItem {
   id: string;
   name: string;
+  ariaLabel: string;
   startYear: number;
   endYear: number;
   startApproximate?: true;
@@ -299,9 +339,16 @@ export function mapMilestones(milestones: Milestone[]): MilestoneItem[] {
       : { start: milestone.at, end: undefined };
     const isPoint = !isPeriodShaped;
     const startYear = yearMonthToFractionalYear(period.start);
+    const dateLabel = isPoint
+      ? formatYearMonth({
+          year: period.start.year,
+          approximate: period.start.approximate,
+        })
+      : formatSpanDateLabel(period, true);
     return {
       id: milestone.id,
       name: milestone.name,
+      ariaLabel: `${milestone.name} (${dateLabel})`,
       startYear,
       endYear: isPoint
         ? startYear
@@ -336,6 +383,7 @@ export function milestonePixelInterval(
 export interface RangeLayout {
   id: string;
   name: string;
+  ariaLabel?: string;
   lines: string[];
   x1: number;
   x2: number;
@@ -356,6 +404,7 @@ export interface RangeLayout {
 
 export interface PointLayout {
   id: string;
+  ariaLabel?: string;
   lines: string[];
   x: number;
   approximate?: true;
@@ -423,6 +472,7 @@ export function buildRangeAndPointLayout(
       return {
         id: item.id,
         name: item.name,
+        ariaLabel: item.ariaLabel,
         lines: wrapMarkLabelLines(item.name),
         x1: xScale(item.startYear),
         x2: xScale(item.endYear),
@@ -447,6 +497,7 @@ export function buildRangeAndPointLayout(
       return {
         id: item.id,
         name: item.name,
+        ariaLabel: item.ariaLabel,
         lines: wrapMarkLabelLines(item.name),
         x1: xScale(item.startYear),
         x2: xScale(item.endYear),
@@ -472,6 +523,7 @@ export function buildRangeAndPointLayout(
       const { start: hitX1, end: hitX2 } = conflictPixelInterval(item, xScale);
       return {
         id: item.id,
+        ariaLabel: item.ariaLabel,
         lines: wrapMarkLabelLines(item.name),
         x: xScale(item.startYear),
         ...(item.startApproximate && { approximate: true as const }),
@@ -490,6 +542,7 @@ export function buildRangeAndPointLayout(
       const { start: hitX1, end: hitX2 } = milestonePixelInterval(item, xScale);
       return {
         id: item.id,
+        ariaLabel: item.ariaLabel,
         lines: wrapMarkLabelLines(item.name),
         x: xScale(item.startYear),
         ...(item.startApproximate && { approximate: true as const }),

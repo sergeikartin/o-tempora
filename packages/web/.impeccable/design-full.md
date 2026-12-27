@@ -14,7 +14,7 @@ colors:
   oxblood: "#8a2a1a"
   oxblood-deep: "#6e2013"
   selection-halo: "#241a1024"
-  scrim: "#00000066"
+  scrim: "#241a1066"
   conflict-red: "#8c2d2b"
   domain-sports: "#9a5c73"
   domain-business-law: "#347830"
@@ -29,10 +29,14 @@ colors:
 typography:
   focus-range:
     fontFamily: "\"Brygada 1918\", Georgia, serif"
-    fontSize: "56px"
+    fontSize: "clamp(26px, 3.2vw, 44px)"
     fontWeight: 600
-    lineHeight: 1
-    fontFeature: "tnum"
+    lineHeight: 1.08
+  section-heading:
+    fontFamily: "\"Brygada 1918\", Georgia, serif"
+    fontSize: "24px"
+    fontWeight: 600
+    lineHeight: 1.18
   panel-heading:
     fontFamily: "\"Brygada 1918\", Georgia, serif"
     fontSize: "20px"
@@ -43,11 +47,16 @@ typography:
     fontSize: "18px"
     fontWeight: 600
     lineHeight: 1.2
+  lead:
+    fontFamily: "\"Golos Text\", sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: 1.48
   body:
     fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "14px"
     fontWeight: 400
-    lineHeight: 1.5
+    lineHeight: 1.6
   body-sm:
     fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "13px"
@@ -83,7 +92,7 @@ typography:
   badge:
     fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "10px"
-    fontWeight: 400
+    fontWeight: 600
     lineHeight: 1.2
     letterSpacing: "0.02em"
 rounded:
@@ -118,26 +127,28 @@ components:
     textColor: "{colors.ink}"
     typography: "{typography.control}"
     rounded: "{rounded.full}"
-    padding: "6px 10px"
-  switch-trigger:
+    padding: "6px 10px 6px 30px"
+  search-input-prominent:
     backgroundColor: "{colors.white-sheet}"
     textColor: "{colors.ink}"
-    typography: "{typography.control}"
+    typography: "{typography.lead}"
     rounded: "{rounded.full}"
-    padding: "0 12px"
-  switch-pip-reached:
-    backgroundColor: "{colors.oxblood}"
+    padding: "12px 16px 12px 40px"
+    height: "50px"
   button-primary:
     backgroundColor: "{colors.oxblood}"
     textColor: "{colors.white-sheet}"
-    typography: "{typography.body-sm}"
+    typography: "{typography.body}"
     rounded: "{rounded.md}"
-    padding: "8px 14px"
-  icon-button:
+    padding: "11px 22px"
+  button-primary-hover:
+    backgroundColor: "{colors.oxblood-deep}"
+  button-secondary:
     backgroundColor: "{colors.white-sheet}"
     textColor: "{colors.ink}"
+    typography: "{typography.control}"
     rounded: "{rounded.md}"
-    size: "28px"
+    padding: "5px 12px"
   close-button:
     backgroundColor: "{colors.parchment}"
     textColor: "{colors.ink}"
@@ -147,12 +158,13 @@ components:
     backgroundColor: "{colors.ledger-paper}"
     textColor: "{colors.ink}"
     rounded: "{rounded.lg}"
-    padding: "12px"
-  detail-panel:
+    padding: "20px 24px"
+  era-banner:
     backgroundColor: "{colors.ledger-paper}"
     textColor: "{colors.ink}"
-    width: "440px"
-    padding: "20px"
+    typography: "{typography.control}"
+    rounded: "{rounded.full}"
+    padding: "6px 12px"
   year-axis:
     backgroundColor: "{colors.axis-bar}"
     textColor: "{colors.faded-ink}"
@@ -163,123 +175,145 @@ components:
 
 ## Overview
 
-“The Scribe’s Chronicle” uses the Ledger & Ink palette of parchment, iron-gall text and oxblood for interactive state. Keep the controls compact and the marks prominent. Labels use short, sentence-case nouns. The site uses a single light theme.
+**Creative North Star: "The Scribe’s Chronicle"**
+
+O Tempora sets world history as a single-theme parchment ledger: warm Parchment ground, Ledger Paper editorial cards, iron-gall Ink typography, and one Oxblood Seal accent for active interactive states and primary actions. Chrome stays quiet and compact so historical marks, dates, and prose remain prominent across all three surfaces — the Landing Page, Curated Profile & Overview Pages, and the Global Timeline.
+
+Labels use plain, sentence-case nouns with zero marketing filler, gradients, or chrome imagery. Entity portraits appear only on Profile and Overview Pages.
+
+**Key Characteristics:**
+- Warm three-sheet paper hierarchy (Parchment, Ledger Paper, White Sheet) with Ink-tinted elevation and zero pure-black shadows.
+- One semantic accent (Oxblood Seal) for active pills, primary CTAs, era-highlight overlays, search-match highlights, and viewport indicators.
+- Shared timeline visual grammar (`ZebraLayer`, `YearAxis`, `LaneCaption`, round-cap period bars, point dots, tapered approximate-date tails) across Landing, Profile Pages, and Global Timeline.
+- Bilingual parity (English and Russian) and first-class touch support (`44px` minimum targets on coarse pointers, responsive down to `360–390px`).
 
 ## Colors
 
-Token values and palette order are listed in [Design tokens](../docs/design-tokens.md).
+Canonical CSS custom property definitions live in [Design tokens](../docs/design-tokens.md) and `src/app/global.css`.
 
 ### Primary
-- **Oxblood Seal** (#8a2a1a): The only accent. Active pill border, reached Detail Level pips, primary button fill, search-match emphasis, the minimap viewport rectangle and the scrubber thumb. 6.4:1 or better as text on parchment and ledger paper.
-- **Deep Oxblood** (#6e2013): Keyboard focus ring only (2px outline, 8.3:1 or better on every ground).
+- **Oxblood Seal** (`#8a2a1a`): The sole interactive accent — active filter pill rings, primary CTA button fills, era-highlight band/banner, search-match bolding, Profile/Legend badges, minimap viewport rectangle, scrubber thumb, and search caret. Clears 6.4:1 as text on Parchment and Ledger Paper.
+- **Deep Oxblood** (`#6e2013`): Keyboard focus ring (`2px` solid outline, 8.3:1+ on every ground) and primary CTA hover fill.
 
-### Data encoding
-
-People use the Occupation Domain palette in its fixed order. Milestones use two category-group colors, and Conflicts use a single red. Keep labels in Ink. Round-cap lines encode periods and dots encode points in time. Check new mark colors against the existing palette and retain at least 3:1 contrast against parchment at resting opacity.
+### Data Encoding
+People use the 8-color Occupation Domain palette in its fixed color-vision-checked order (`--color-domain-*`), Milestones use two category-group hues (`--color-milestone-science-innovation` `#008255`, `--color-milestone-social-culture` `#946513`), and Conflicts share Conflict Red (`--color-conflict` `#8c2d2b`). `DOMAIN_COLORS`, `MILESTONE_CATEGORY_GROUP_COLORS`, and `CONFLICT_COLOR` all reference `:root` CSS variables directly so SVG marks and DOM swatches stay in lockstep. Keep entry labels in Ink. Round-cap lines encode periods and dots encode single-year points; every hue clears 3:1 against Parchment at resting opacity (`0.8`).
 
 ### Neutral
-- **Parchment** (#f2e9d2): Page and canvas background; also the fill of close buttons.
-- **Ledger Paper** (#fbf6e9): Floating cards, panels, tooltips, and the hover state of pills.
-- **White Sheet** (#ffffff): Interactive controls only: pills, search input, dropdown, zoom buttons, the Detail Level trigger and its list.
-- **Axis Bar** (#ebddbd): Year Axis ruler, painted at 82% so the zebra bands show through.
-- **Ink** (#241a10): All primary text and every entry label.
-- **Faded Ink** (#6b6046): Dates, captions, placeholders, eyebrows, tick labels (4.6:1 or better).
-- **Control Border** (#837757): Borders of every interactive control and the century ticks (3.7:1 on parchment). Hover steps to Faded Ink.
-- **Hairline** (#e0d3ac) and **Strong Rule** (#c7b383): Decorative dividers and decade ticks only; below 3:1 by design.
-- **Selection Halo** (#241a10 at 14%): Translucent ink fill drawn 8px beyond a selected mark.
-- **Scrim** (#000000 at 40%): Behind sheets and the About modal.
+- **Parchment** (`#f2e9d2`): Page and timeline canvas background; close button fill.
+- **Ledger Paper** (`#fbf6e9`): Top Bar, Filters Panel, Profile cards, floating cards, tooltips, Help & About modal, and pill/input hover fills.
+- **White Sheet** (`#ffffff`): Interactive controls (filter pills, search input, search results dropdown, Top Bar buttons, language switch, Wikipedia button) and primary button label text.
+- **Axis Bar** (`#ebddbd`): Year Axis ruler background painted at 82% opacity so zebra bands show through.
+- **Ink** (`#241a10`): Primary text and every timeline label.
+- **Faded Ink** (`#6b6046`): Dates, captions, placeholders, eyebrows, tick labels, secondary links (4.6:1+ contrast).
+- **Control Border** (`#837757`): Interactive control borders and Year Axis century ticks/tabs (3.7:1 on Parchment, 4.4:1 on White Sheet). Hover steps to Faded Ink.
+- **Hairline** (`#e0d3ac`) and **Strong Rule** (`#c7b383`): Structural dividers, Top Bar/Landing header underline, and decade ticks.
+- **Selection Halo** (`#241a10` at 14%): Translucent ink halo drawn 8px beyond a selected, pinned, or cross-highlighted mark.
+- **Scrim** (`#241a10` at 40%): Warm-ink backdrop scrim behind `ModalPanel` and the mobile Filters bottom sheet.
+- **Text Selection** (`::selection`): Global Oxblood tint at 22% across all three surfaces.
 
-Reserve Deep Oxblood outlines for keyboard focus. Offset them by 1–2px, inward for joined controls. Use Control Border for interactive outlines and Faded Ink on hover.
+**The Focus Ring Rule.** Reserve Deep Oxblood outlines for `:focus-visible` (2px solid, 1–2px offset). Never confuse focus outlines with resting or active control borders.
 
 ## Typography
 
-**Display Font:** Brygada 1918 600 (with serif fallback)
-**Body Font:** Golos Text 400/600/700 (with sans-serif fallback)
-
-Use Golos Text for UI, labels and data, with tabular figures for years and dates. Use Brygada 1918 for the headings and wordmark listed below.
+**Display Font:** Brygada 1918 (600, Georgia serif fallback) for screen headings, panel titles, and wordmark.
+**Body / UI / Data Font:** Golos Text (400 / 600 / 700, sans-serif fallback) with `font-variant-numeric: tabular-nums` for years, lifespans, counts, and axis ticks.
 
 ### Hierarchy
-- **Focus Range** (Brygada 1918 600, 56px, 1; 32px below 960px): The years of the selection, or the visible window when nothing is selected, as the screen's heading, tabular figures.
-- **Panel Heading** (Brygada 1918 600, 20px, 1.2): Entity name in the detail panel and heading of the About panel.
-- **Wordmark** (Brygada 1918 600, 18px): "O Tempora" beside the 24px seal mark.
-- **Landing Headline and Lede** (Brygada 1918 600): the page title is 32–56px at 1.06 and the curiosity sentence is 24–34px at 1.2. Short landscape layouts use 26px and 20px respectively.
-- **Landing Pitch** (Golos Text 400, 16px, 1.5, Faded Ink): the explanation under the landing headline. A ruled picker precedes the story. Its 14px outlined chips follow a 13px Faded Ink prompt. Below 640px and in short viewports, a previous/next stepper replaces the chips and prompt. Landing axis ticks are 12px.
-- **Body** (Golos Text 400, 14px, 1.5): Descriptions in the detail panel. Keep lines near 55 characters in the 440px panel.
-- **Body Small** (Golos Text 400, 13px, 1.5): Date lines, buttons and links; taglines in italic.
-- **Control** (Golos Text 400, 12px, 1.4): Pills, inputs, results, the Detail Level trigger and rows; 600 for an active pill, the selected level and its row.
-- **Caption and Lane Label** (Golos Text 400, 11px): Image attribution, Detail Level row descriptions, the trigger's "Detail Level" prefix, and entry labels on the timeline.
-- **Eyebrow** (Golos Text 600, 11px, 0.06em, uppercase in CSS): Section headings in Faded Ink.
-- **Axis Label and Badge** (Golos Text 400, 10px): Year Axis ticks and the type badge in search results; nothing smaller occurs.
+- **Fluid Page Titles:** Landing `h1` (`clamp(2rem, 3.6vw, 2.85rem)`), Profile Masthead `h1` (`clamp(2rem, 3.2vw, 2.75rem)`), and Global Timeline `FocusRange` century overview heading (`clamp(26px, 3.2vw, 44px)` desktop; `clamp(18px, 5vw, 28px)` at `<= 960px`), all in Brygada 1918 600.
+- **Section Heading** (`--text-section-heading`, 24px, Brygada 1918 600, 1.18): Profile "The World Around" heading.
+- **Panel Heading** (`--text-panel-heading`, 20px, Brygada 1918 600, 1.2): Filters Panel heading, Help & About modal heading, Profile card headings, zero-match empty-state heading.
+- **Wordmark** (`--text-wordmark`, 18px, Brygada 1918 600, 1.2): "O Tempora" beside the 24px seal mark.
+- **Lead** (`--text-lead`, 16px, Golos Text 400, 1.48): Landing pitch, overlap ledger subject names (Brygada 1918 600), prominent Search input, and coarse-pointer Search inputs (prevents iOS Safari auto-zoom).
+- **Body** (`--text-body`, 14px, Golos Text 400, 1.6): Profile Key Moments & Interesting Facts prose, Landing timeline callout body & CTA, prominent Search result rows.
+- **Body Small** (`--text-body-sm`, 13px, Golos Text 400, 1.5): Help & About prose, Landing overlap descriptions, peer/event names, site footer, empty-state copy, coarse-pointer filter pills.
+- **Control** (`--text-control`, 12px, Golos Text 400/600, 1.4): Filter pills (600 when active), compact Search input & result rows, Top Bar buttons, language switch, Profile Masthead action buttons, era banner.
+- **Caption & Lane Label** (`--text-caption`, 11px, Golos Text 400): Timeline lane labels, tooltips, source links, secondary metadata, Filters count badge.
+- **Eyebrow & Lane Caption** (`--text-caption`, 11px, Golos Text 600/700, 0.06em tracking, uppercase): Filters section headings, Help & About headings, vertical `LaneCaption` strips.
+- **Axis Label & Badge** (`--text-xs`, 10px, Golos Text 400/600): Year Axis ticks, Minimap/Scrubber century ticks, Search lane & Profile badges, Legend badges, portrait attribution. Nothing smaller occurs anywhere in the app.
 
 ## Layout
 
-A full-viewport canvas read left to right, with the Focus Range as a 72px heading strip above the lanes and the Year Axis as a ruler between them. People sit above the axis and Conflicts and Milestones below it, the most famous rows hugging the axis so importance radiates outward. A 56px Top Bar above it holds search, Detail Level, the Filters button, Help and the language switch. The Filters Panel opens as a popover beneath it. A minimap card sits beneath the lanes on desktop; on phones a 24px scrubber strip sits between the Focus Range and the lanes instead.
+### Three Surfaces
+1. **Landing Page (`/`, `/ru/`):** Minimal `56px` Ledger top header (`Logo` + White Sheet language switch pill over a Hairline underline), single-column stacked hero (`980px` measure) with thesis, pitch, and prominent global Search pill, a hairline-ruled chronological ledger of five surprising historical overlaps (with two-mark SVG glyphs linking to anchored Profile passages), a full-width `PanoramicAxisBand` ("See the bigger picture") into `/timeline/`, and a compact `SiteFooter`.
+2. **Curated Profile Pages (`/<slug>/`) & Overview Pages (`/entry/?s=<slug>`):** Shared `TopBar` (`Logo`, compact Search pill, language switch), editorial Masthead (`1280px` max width) with optional portrait, title + consistent `Wikipedia ↗` / `Read on Wikipedia ↗` button, dates/lifespan/tagline, domain & regions, and overview or Wikipedia description (with retry fallback). Curated Profiles display a two-column Story Band (Key Moments + Interesting Facts) above the `See era on Timeline` primary CTA and sticky `ProfileTimeline`; Overview Pages lead directly from Masthead into `See era on Timeline` + `ProfileTimeline`. Both conclude with the filterable "World Around" two-column grid (Generations & Connections + tabbed World Events) and `SiteFooter`.
+3. **Global Timeline (`/timeline/`, `/ru/timeline/`):** Full-viewport (`100vh`) flex column with `TopBar` (`Logo`, compact Search pill, `Filters` button with active count badge, `?` Help & About button, language switch), `FocusRange` century overview strip (paired with the dismissible Era-highlighting lens banner when `?e=<slug>` is active), fixed-scale (~1 century/screen) pannable canvas (People above `YearAxis`, Conflicts & Milestones below, over a faint 25-year zebra wash and century seams, plus an optional era-highlight band/line and zero-match empty-state card), and desktop `Minimap` card (`> 960px`) or phone `Scrubber` strip (`<= 960px`).
 
-Spacing is a short ladder of 4, 6, 8, 10, 12, 16, 20 and 24px. Controls sit 8px from canvas corners, cards are inset 12px, and sections are separated by 24px. At 960px and below the Top Bar wraps to two rows (search, Filters and Help, then the language switch and Detail Level) and drops the wordmark, the Filters Panel and the detail panel become bottom sheets (80vh max) over a scrim, the Focus Range shrinks to 32px, and the minimap gives way to the scrubber. Zoom buttons are hidden on coarse pointers in favour of pinch.
-
-Background texture is a faint 25-year zebra wash with century seams in Control Border at 45%. There are no gradients and no imagery in chrome; entity photos appear only in the detail panel and Profile Pages.
+### Spacing & Breakpoints
+Spacing follows an 8-step ladder (`--space-1` 4px through `--space-6` 24px).
+- **`<= 960px`:** Global Timeline swaps Minimap for the 24px `Scrubber` strip, converts `FiltersPanel` from a 400px desktop popover into a bottom sheet (`80vh` max) over the warm-ink scrim, and scales down `FocusRange`. Profile Pages collapse Story Band and World Around grids to one column and unstick `ProfileTimeline` (also unstuck when viewport height `<= 680px`).
+- **`<= 760px`:** Landing overlap ledger rows stack description copy beneath the date/glyph/name header.
+- **`<= 640px`:** `TopBar` wraps cleanly to two rows — row 1 keeps `Logo` + action buttons (`Logo` is never dropped), row 2 gives `SearchBar` full width. Landing CTA button spans full width; Profile Masthead stacks portrait and title vertically.
+- **`@media (pointer: coarse)`:** Enforces `--touch-target-min: 44px` on interactive buttons, pills, links, search input (`16px` font-size), clear/close buttons, era banner actions, and footer links; suppresses hover-only peer/event tooltips.
 
 ## Elevation & Depth
 
-Layer Parchment, Ledger Paper and White Sheet. Use shadows on floating surfaces and tone or hairlines on inline surfaces.
+Layer Parchment, Ledger Paper, and White Sheet using hairlines for inline structure and Ink-tinted (`#241a10`) shadows for floating surfaces.
 
 ### Shadow Vocabulary
-- **Card** (`box-shadow: 0 4px 16px rgba(36, 26, 16, 0.12)`): Minimap card.
-- **Tooltip** (`box-shadow: 0 2px 6px rgba(36, 26, 16, 0.15)`): Minimap hover tooltip.
-- **Dropdown** (`box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15)`): Search results.
-- **Drawer** (`box-shadow: 8px 0 32px rgba(0, 0, 0, 0.15)`): The detail side panel (x offset flipped for the right edge).
-- **Popover** (`box-shadow: 0 8px 24px rgba(36, 26, 16, 0.18)`): Filters Panel on desktop.
-- **Modal** (`box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25)`): About modal.
+- **Tooltip** (`--shadow-tooltip`: `0 2px 6px rgba(36, 26, 16, 0.15)`): `ProfileTimeline` hover tooltips, peer/event tooltips, and off-timeline edge connection pills.
+- **Dropdown** (`--shadow-dropdown`: `0 4px 12px rgba(36, 26, 16, 0.16)`): `SearchBar` results dropdown.
+- **Card** (`--shadow-card`: `0 4px 16px rgba(36, 26, 16, 0.12)`): Minimap card, minimap placeholder, zero-match empty-state card.
+- **Popover** (`--shadow-popover`: `0 8px 24px rgba(36, 26, 16, 0.18)`): Desktop `FiltersPanel` popover.
+- **Modal** (`--shadow-modal`: `0 8px 32px rgba(36, 26, 16, 0.24)`): Help & About `ModalPanel`.
+- **Sticky** (`--shadow-sticky`: `0 10px 24px -6px rgba(36, 26, 16, 0.18), 0 2px 6px -2px rgba(36, 26, 16, 0.10)`): Stuck `ProfileTimeline` card.
 
-Draw an 8px-wider Selection Halo behind selected or search-jumped marks and retain the mark’s lane color.
+### Layering (Z-Index Scale)
+`--z-axis` (`2`) < `--z-sticky` (`20`) < `--z-tooltip` (`30`) < `--z-header` (`40`) < `--z-dropdown` (`50`) < `--z-modal` (`150`, panel `151`).
 
 ## Shapes
 
-Round where the hand touches, gentle where it reads. Pills, inputs, close buttons, the Detail Level trigger and swatches are fully round (9999px); small rectangular buttons and the zoom group use 8px; tooltips, result rows and point markers use 6px; cards, the dropdown and the minimap use 12px; the About modal uses 16px. Period marks are lines with round caps, never boxes. A point in time is a dot.
+Round where the hand touches, gentle where it reads:
+- **Fully round (`--radius-full`, `9999px`):** Filter pills, both SearchBar variants, Top Bar buttons, language switch, close buttons, era banner, color swatches, count/profile/legend badges.
+- **Small (`--radius-sm`, `6px`):** Search result rows, tooltips, century axis tabs, scrubber focus ring, compact hover rows.
+- **Medium (`--radius-md`, `8px`):** Rectangular buttons (`See era on Timeline`, `Wikipedia ↗`, `Explore the Timeline`, `Try again`), portraits, connected peer/event cards, mobile sheet top corners.
+- **Large (`--radius-lg`, `12px`):** Cards and panels (Minimap, desktop Filters popover, Search dropdown, Profile cards, Landing panoramic band, empty-state card).
+- **Extra-large (`--radius-xl`, `16px`):** Modals (`ModalPanel`).
+- **Marks:** Period marks are round-cap lines (`stroke-linecap: round`), never boxes; single-year marks are dots; approximate dates use tapered dot tails.
 
 ## Components
 
-### Pills (filters)
-- **Style:** White Sheet fill, 1px Control Border, fully round, 12px Ink text, 4px/10px padding, a 10px colour swatch dot leading where the pill is a domain.
-- **Hover:** Border to Faded Ink, fill to Ledger Paper.
-- **Active:** Oxblood border plus an inset 1px oxblood ring, Ledger Paper fill, weight 600. Stays oxblood on hover.
-- **Focus:** 2px Deep Oxblood outline, 1px offset.
+### Pills (Filters & Profile Scope Toggles)
+Consistent across `FilterPillList`, `RegionFilterGroups` (with expandable macro-region rows and circular chevron expand buttons), and Profile Page scope toggles:
+- **Rest:** White Sheet fill, `1px` Control Border, `9999px` radius, `12px` Ink text, leading `10px` swatch dot for color-encoded lanes.
+- **Hover:** Border steps to Faded Ink, fill to Ledger Paper.
+- **Active:** Oxblood border + `inset 0 0 0 1px` Oxblood ring, Ledger Paper fill, Ink text at weight `600`. Stays Oxblood on hover. Partial macro-region selection shows a subtle 6% Oxblood tint and numeric `selected/total` count.
+- **Focus:** `2px` Deep Oxblood outline (`1–2px` offset).
 
-### Search
-- **Style:** Same pill language as filters (White Sheet, Control Border, fully round, 6px/10px padding). Placeholder in Faded Ink.
-- **Results:** White Sheet dropdown with Hairline border and 12px radius. Rows use a 6px radius and Ledger Paper on hover or when active. The 10px uppercase lane badge uses Faded Ink and matched text uses Oxblood at weight 700.
-
-### Detail Level Switch
-- **Style:** One pill, 32px tall: a Faded Ink "Detail Level" prefix, the selected level's name in Ink at 600, four 10×4px pips (one per level reached, Oxblood; the rest Hairline) and a `▾` glyph. White Sheet fill, 1px Control Border, hover to Ledger Paper with a Faded Ink border. Open, it takes the active-pill treatment (Oxblood border plus inset ring, Ledger Paper fill) and the glyph flips.
-- **List:** Opens beneath the pill as a White Sheet panel (Hairline border, 12px radius, Dropdown shadow), at least 300px wide and right-aligned to the pill. Each row is 44px tall with a 6px radius: level name at 12px, its one-line description at 11px in Faded Ink, and its pips on the right. The selected row is Ledger Paper with an Oxblood inset ring and a 600 name. Picking a row closes the list and returns focus to the pill; Escape or a press outside closes it too.
-- **State:** A level whose data is still loading pulses the pill's opacity, gated on motion preference, and is announced to assistive tech.
-- **Size:** The pill is 280px in the Top Bar and fills the space beside the language switch on the second row at 960px and below. At 420px and below, pips appear only in the list so the selected level fits in the trigger.
+### Search (`SearchBar`)
+Unified pill language across compact (`TopBar`) and prominent (`Landing`) variants:
+- **Input:** White Sheet fill, `1px` Control Border, `9999px` radius, leading magnifying-glass SVG (`14px` compact, `18px` prominent), Oxblood caret, Faded Ink placeholder, inline `×` clear button when non-empty (returns focus to input), Ledger Paper hover, `2px` Deep Oxblood focus outline. Compact is ~30px tall (`44px` coarse); prominent is `50px` tall (`16px` text).
+- **Results Dropdown:** White Sheet card (`12px` radius, Hairline border, Dropdown shadow, `--z-dropdown`), `6px`-radius rows highlighting on hover/keyboard selection in Ledger Paper, `10px` uppercase lane badge in Faded Ink, matched substring in bold Oxblood, subtle Oxblood-tinted `Profile` pill badge on curated Profiles.
 
 ### Buttons
-- **Primary:** Oxblood fill, White Sheet text, 13px, 8px radius, 8px/14px padding. Used for the Wikipedia link.
-- **Icon and zoom:** 28px square, White Sheet fill, 1px Control Border, 8px radius; zoom buttons form a joined vertical group with dividers and no gap. Glyphs `+` and `−` rather than words.
-- **Close:** 28px round, Parchment fill, no border, `×` glyph.
-- **Text link:** Underlined Faded Ink at 12px, darkening to Ink on hover.
+- **Primary CTA:** Oxblood Seal fill, White Sheet (`#ffffff`) text, weight `600`, `8px` radius (`9999px` on zero-match empty-state card), hover to Deep Oxblood. Used for `Explore the Timeline`, `See era on Timeline`, and `Clear filters`.
+- **Secondary / Action:** White Sheet fill, `1px` Control Border, Ink text, `8px` radius (`Wikipedia ↗` / `Read on Wikipedia ↗`) or `9999px` radius (`TopBar` Filters, `?` Help, language switch, `FiltersPanel` `Clear all`, `EraBanner` `Clear`).
+- **Close:** `28px` round (`44px` coarse), Parchment fill, no border, `×` glyph.
+- **Text Link:** Underlined Faded Ink (`text-underline-offset: 3px`), darkening to Ink on hover (`Source ↗`, footer links, Help & About attribution links).
 
-### Cards and Panels
-- **Profile sources:** Key Moments and Interesting Facts with a source show an underlined Faded Ink "Source ↗" link below the passage on Profile Pages, 11px type, darkening to Ink on hover with a Deep Oxblood focus ring. Links open in a new tab. Passages without a source omit the link.
-- **Corner style:** 12px; panel edges square against the viewport; mobile sheet 8px on its top corners.
-- **Background:** Ledger Paper with a 1px Hairline border. Floating cards carry the Card shadow.
-- **Detail panel:** 440px right drawer, 260px image slot, 20px body padding, sticky header (name in Brygada 1918, dates, italic tagline in Faded Ink, plus an oxblood pill "Open Profile Page →" action for profiled entities) over a Hairline rule that appears once content passes beneath, a 200ms slide. Shows the Profile overview (for direct `/timeline/?e=<slug>` visits to profiled entities) or Wikipedia Description, the Wikipedia button, and a dashed Parchment "Profile in progress" notice for unprofiled entities.
-- **Profile Page:** Dedicated reading view (`/<slug>/` and `/ru/<slug>/`) with a Masthead (portrait/image, name, dates, tagline, overview, "View on Timeline" and Wikipedia actions), a sticky timeline sharing the parchment surface, `ZebraLayer`, `YearAxis`, `LaneCaption`, and mark geometry, Ledger Paper cards for Key Moments and Interesting Facts (legends carry a filled Oxblood "Legend" pill badge; `#moment-<n>` / `#fact-<n>` Profile Anchors scroll to and highlight the matching passage), and a filterable World Around Them section for contemporaries, Connections, and World Events.
+### Navigation, Filters & Help Modal
+- **Top Bar & Landing Header:** `56px` Ledger Paper strip with a `1px` Hairline bottom border (`--z-header`). Every surface shares the same White Sheet language switch pill.
+- **Filters Panel:** `400px` Ledger Paper popover (`12px` radius, Popover shadow) with `20px` Brygada 1918 title, conditional Oxblood `Clear all` pill, `×` close button, and scrolling eyebrow-headed sections for Occupation, Conflicts & Milestones, and expandable macro-regions (5 macro-regions expanding to 22 subregions). Becomes a bottom sheet over the warm-ink scrim at `<= 960px`.
+- **Help & About Modal (`HelpPanel` / `ModalPanel`):** Single combined dialog (`16px` radius, Modal shadow, `--z-modal`) opened via `?` button or `?` key on the Global Timeline, closing on Escape or backdrop click. Covers navigation, marks, colors, profiles/search, keyboard shortcuts, and Pantheon 2.0 / Wikidata / MIT attribution.
 
-### Timeline Marks and Year Axis (signature)
-- **Marks:** Round-cap lines and dots at 0.8 opacity at rest, 1 on hover and selection. Lane labels 11px Ink, the label scaling 1.15 on hover.
-- **Year Axis:** An Axis Bar ruler with three tick weights climbing the border ladder (decade in Strong Rule, century in Control Border), century tabs in White Sheet with bold Ink labels, tick labels at 10px tabular figures.
-
-### Navigation
-- **Top Bar:** A 56px Ledger Paper strip with a Hairline underline: wordmark, search pill, Detail Level switch, then a Filters pill button and a 32px round `?` Help button, followed by a pill link labeled in the destination language. The Filters button carries an Oxblood count badge while filters are active. 44px tall controls on coarse pointers.
-- **Filters Panel:** A 400px Ledger Paper popover (12px radius, Popover shadow) under the Filters button, titled in Brygada 1918 with a `×` close; eyebrow-headed pill lists for Occupation, Conflicts & Milestones and Region, scrolling inside. At 960px and below it is a bottom sheet over a scrim.
-- **Help footer:** About appears as an underlined button in the Help panel footer, below a Hairline top rule.
+### Timeline Marks, Year Axis, Minimap & Scrubber (Signature)
+- **Marks:** Round-cap lines (`0.8` resting opacity, `1` on hover/focus/selection, thickening to `9px` / `r: 7px`) and `11px` Ink labels scaling `1.15` on hover/focus. Keyboard-focusable (`tabIndex=0`, Enter/Space activates).
+- **Year Axis:** Axis Bar ruler at 82% opacity with Strong Rule decade ticks, Control Border century ticks, White Sheet century tabs (`6px` radius, bold Ink), and `10px` tabular tick labels.
+- **Minimap & Scrubber:** Keyboard-operable `role="slider"` controls (Arrow/Page/Home/End keys). Desktop Minimap is a floating Ledger Paper card (`12px` radius, Card shadow) with `10px` century tick strip, log-scaled People/Events density ridge, and draggable Oxblood viewport rect. Mobile Scrubber is a `24px` strip with `10px` century ticks and an Oxblood thumb with a `44px` upward touch hit area.
 
 ### Motion
-Hover feedback runs 120ms and panel slides and fades 200ms on `cubic-bezier(0.4, 0, 0.2, 1)`. Animate transform and opacity only. Under `prefers-reduced-motion: reduce` both durations collapse to near zero through the shared tokens.
+Hover/focus feedback runs `120ms` (`--motion-duration-fast`) and modal/minimap fades run `200ms` (`--motion-duration-base`) on `cubic-bezier(0.4, 0, 0.2, 1)`. Under `prefers-reduced-motion: reduce`, both tokens collapse to `0.01ms` on `:root`.
 
-## Interface details
+## Do's and Don'ts
 
-Use text glyphs for compact controls (`×`, `+`, `−`, `«`). Keep chrome at 12px or larger apart from the ticks, badges and captions in the type hierarchy. Keep chrome free of gradients, imagery and emoji. Keep copy plain and omit marketing language and exclamation marks.
+### Do:
+- **Do** consume every color, type step, spacing value, radius, shadow, z-index, and motion duration from `src/app/global.css` custom properties.
+- **Do** use warm Ink (`#241a10`) for all shadows and scrims, and White Sheet (`#ffffff`) text on Oxblood Seal (`#8a2a1a`) primary buttons.
+- **Do** keep active filter and scope pills in the Ledger Paper + `1px` Oxblood border + `1px` inset Oxblood ring idiom with `600` Ink text.
+- **Do** verify `44px` coarse-pointer hit targets, `16px` mobile search inputs, and zero horizontal overflow in both English and Russian at `390×844`.
+- **Do** keep `10px` (`--text-xs`) as the strict minimum font size and `12px` (`--text-control`) as the floor for interactive chrome.
+
+### Don't:
+- **Don't** use pure-black `rgba(0, 0, 0, ...)` shadows/scrims, gradients, or chrome imagery.
+- **Don't** invent fractional half-pixel font sizes or raw hex/z-index values in CSS Modules or shared color configs.
+- **Don't** drop the `Logo` at mobile breakpoints or hide keyboard focus outlines.
+- **Don't** reintroduce removed V0 patterns (Detail Level switch, side detail drawer, `+`/`−` zoom buttons, or marketing copy).

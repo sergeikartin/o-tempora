@@ -82,6 +82,7 @@ function AppContent({ datasetLoader = defaultDatasetLoader }: AppProps) {
                 conflicts={datasets.conflicts}
                 milestones={datasets.milestones}
                 filters={activeFilters}
+                onClearFilters={timelineFilters.clearAll}
                 onEntityClick={navigation.openMark}
                 eraHighlight={navigation.eraHighlight}
                 onClearEra={navigation.clearEra}

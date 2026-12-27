@@ -1,4 +1,4 @@
-import { useId, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import type { EntityType } from '../../../shared/lib/entity';
 import { m } from '../../../shared/paraglide/messages.js';
 import { splitOnMatch } from '../lib/highlight-match';
@@ -35,42 +35,120 @@ export function SearchBar({
   onFocus,
   variant = 'compact',
 }: SearchBarProps) {
-  const [activeIndex, setActiveIndex] = useState(-1);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [isDismissed, setIsDismissed] = useState(false);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const pointerDownInsideRef = useRef(false);
   const listId = useId();
-  const isOpen = query.trim().length > 0;
+  const hasQuery = query.trim().length > 0;
+  const isOpen = hasQuery && !isDismissed;
   const statusMessage =
     status === 'ready'
       ? isOpen && results.length === 0
         ? m.searchNoResults()
         : null
       : STATUS_MESSAGE[status]();
+  const showDropdown = !isDismissed && (isOpen || Boolean(statusMessage));
+  const clampedActiveIndex =
+    results.length === 0
+      ? -1
+      : activeIndex >= 0 && activeIndex < results.length
+        ? activeIndex
+        : 0;
+
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+    function handlePointerDownCapture() {
+      pointerDownInsideRef.current = true;
+      const reset = () => {
+        pointerDownInsideRef.current = false;
+      };
+      window.addEventListener('pointerup', reset, { once: true });
+      window.addEventListener('pointercancel', reset, { once: true });
+    }
+    function handleFocusOut(event: FocusEvent) {
+      if (pointerDownInsideRef.current) return;
+      const next = event.relatedTarget;
+      if (next instanceof Node && container?.contains(next)) return;
+      setIsDismissed(true);
+    }
+    container.addEventListener('pointerdown', handlePointerDownCapture, {
+      capture: true,
+    });
+    container.addEventListener('focusout', handleFocusOut);
+    return () => {
+      container.removeEventListener('pointerdown', handlePointerDownCapture, {
+        capture: true,
+      });
+      container.removeEventListener('focusout', handleFocusOut);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!showDropdown) return;
+    function handleOutsidePointerDown(event: PointerEvent) {
+      const container = containerRef.current;
+      if (
+        container &&
+        event.target instanceof Node &&
+        !container.contains(event.target)
+      ) {
+        setIsDismissed(true);
+      }
+    }
+    document.addEventListener('pointerdown', handleOutsidePointerDown);
+    return () =>
+      document.removeEventListener('pointerdown', handleOutsidePointerDown);
+  }, [showDropdown]);
 
   function selectResult(result: SearchResult) {
     onSelectResult(result);
     onQueryChange('');
-    setActiveIndex(-1);
+    setActiveIndex(0);
+    setIsDismissed(false);
+  }
+
+  function handleClear() {
+    onQueryChange('');
+    setActiveIndex(0);
+    setIsDismissed(false);
+    inputRef.current?.focus();
   }
 
   function handleKeyDown(event: React.KeyboardEvent<HTMLInputElement>) {
     if (event.key === 'Escape') {
-      if (!isOpen) return;
+      if (!isOpen && query.length === 0) return;
       event.preventDefault();
       event.stopPropagation();
       onQueryChange('');
-      setActiveIndex(-1);
+      setActiveIndex(0);
+      setIsDismissed(false);
       return;
     }
-    if (!isOpen || results.length === 0) return;
+    if (!hasQuery || results.length === 0) return;
     if (event.key === 'ArrowDown') {
       event.preventDefault();
-      setActiveIndex((current) => (current + 1) % results.length);
+      if (isDismissed) {
+        setIsDismissed(false);
+        setActiveIndex(0);
+        return;
+      }
+      setActiveIndex((clampedActiveIndex + 1) % results.length);
     } else if (event.key === 'ArrowUp') {
       event.preventDefault();
+      if (isDismissed) {
+        setIsDismissed(false);
+        setActiveIndex(results.length - 1);
+        return;
+      }
       setActiveIndex(
-        (current) => (current - 1 + results.length) % results.length,
+        (clampedActiveIndex - 1 + results.length) % results.length,
       );
     } else if (event.key === 'Enter') {
-      const result = results[activeIndex];
+      if (!isOpen) return;
+      const result = results[clampedActiveIndex];
       if (!result) return;
       event.preventDefault();
       selectResult(result);
@@ -78,20 +156,26 @@ export function SearchBar({
   }
 
   const isProminent = variant === 'prominent';
+  const hasClearButton = query.length > 0;
 
   return (
     <div
+      ref={containerRef}
       className={
         isProminent
           ? `${styles.container} ${styles.prominent}`
           : styles.container
       }
     >
-      {isProminent && (
+      <div className={styles.inputWrapper}>
         <svg
-          className={styles.searchIcon}
-          width="18"
-          height="18"
+          className={
+            isProminent
+              ? `${styles.searchIcon} ${styles.searchIconProminent}`
+              : styles.searchIcon
+          }
+          width={isProminent ? 18 : 14}
+          height={isProminent ? 18 : 14}
           viewBox="0 0 20 20"
           fill="none"
           stroke="currentColor"
@@ -103,32 +187,56 @@ export function SearchBar({
           <circle cx="9" cy="9" r="5.5" />
           <path d="m13.2 13.2 3.3 3.3" />
         </svg>
-      )}
-      <input
-        type="text"
-        className={
-          isProminent
-            ? `${styles.input} ${styles.inputProminent}`
-            : styles.input
-        }
-        value={query}
-        onFocus={onFocus}
-        onChange={(event) => {
-          onQueryChange(event.target.value);
-          setActiveIndex(-1);
-        }}
-        onKeyDown={handleKeyDown}
-        placeholder={m.searchPlaceholder()}
-        aria-label={m.searchInputAriaLabel()}
-        role="combobox"
-        aria-expanded={isOpen}
-        aria-controls={isOpen ? listId : undefined}
-        aria-activedescendant={
-          activeIndex >= 0 ? `${listId}-${activeIndex}` : undefined
-        }
-        autoComplete="off"
-      />
-      {(isOpen || statusMessage) && (
+        <input
+          ref={inputRef}
+          type="text"
+          className={[
+            styles.input,
+            isProminent && styles.inputProminent,
+            hasClearButton && styles.inputWithClear,
+          ]
+            .filter(Boolean)
+            .join(' ')}
+          value={query}
+          onFocus={() => {
+            setIsDismissed(false);
+            onFocus?.();
+          }}
+          onClick={() => setIsDismissed(false)}
+          onChange={(event) => {
+            setIsDismissed(false);
+            onQueryChange(event.target.value);
+            setActiveIndex(0);
+          }}
+          onKeyDown={handleKeyDown}
+          placeholder={m.searchPlaceholder()}
+          aria-label={m.searchInputAriaLabel()}
+          role="combobox"
+          aria-expanded={isOpen}
+          aria-controls={isOpen ? listId : undefined}
+          aria-activedescendant={
+            isOpen && clampedActiveIndex >= 0
+              ? `${listId}-${clampedActiveIndex}`
+              : undefined
+          }
+          autoComplete="off"
+        />
+        {hasClearButton && (
+          <button
+            type="button"
+            className={
+              isProminent
+                ? `${styles.clearButton} ${styles.clearButtonProminent}`
+                : styles.clearButton
+            }
+            aria-label={m.searchClearAriaLabel()}
+            onClick={handleClear}
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+        )}
+      </div>
+      {showDropdown && (
         <div className={styles.dropdown}>
           {statusMessage && (
             <div role="status" className={styles.status}>
@@ -144,7 +252,7 @@ export function SearchBar({
             >
               {results.map((result, index) => {
                 const nameSplit = splitOnMatch(result.name, query);
-                const isActive = index === activeIndex;
+                const isActive = index === clampedActiveIndex;
                 return (
                   <div
                     key={`${result.entityType}-${result.id}`}

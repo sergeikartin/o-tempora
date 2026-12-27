@@ -15,6 +15,7 @@
     transparent
   );
   --color-focus-ring: #6e2013;
+  --color-scrim: color-mix(in srgb, var(--color-text-primary) 40%, transparent);
   --color-conflict: #8c2d2b;
   --color-bg-axis: #ebddbd;
 
@@ -27,16 +28,62 @@
   --color-domain-humanities: #4e4993;
   --color-domain-sports: #9a5c73;
 
+  --color-milestone-science-innovation: #008255;
+  --color-milestone-social-culture: #946513;
+
   --font-display: "Brygada 1918", Georgia, serif;
   --font-body: "Golos Text", sans-serif;
 
+  --text-xs: 10px;
+  --text-caption: 11px;
+  --text-control: 12px;
+  --text-body-sm: 13px;
+  --text-body: 14px;
+  --text-lead: 16px;
+  --text-wordmark: 18px;
+  --text-panel-heading: 20px;
+  --text-section-heading: 24px;
+
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-2-5: 10px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
   --top-bar-height: 56px;
+  --touch-target-min: 44px;
 
   --radius-full: 9999px;
   --radius-sm: 6px;
   --radius-md: 8px;
   --radius-lg: 12px;
   --radius-xl: 16px;
+
+  --shadow-tooltip: 0 2px 6px
+    color-mix(in srgb, var(--color-text-primary) 15%, transparent);
+  --shadow-dropdown: 0 4px 12px
+    color-mix(in srgb, var(--color-text-primary) 16%, transparent);
+  --shadow-card: 0 4px 16px
+    color-mix(in srgb, var(--color-text-primary) 12%, transparent);
+  --shadow-popover: 0 8px 24px
+    color-mix(in srgb, var(--color-text-primary) 18%, transparent);
+  --shadow-modal: 0 8px 32px
+    color-mix(in srgb, var(--color-text-primary) 24%, transparent);
+  --shadow-sticky:
+    0 10px 24px -6px
+    color-mix(in srgb, var(--color-text-primary) 18%, transparent),
+    0 2px 6px -2px
+    color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+
+  --z-axis: 2;
+  --z-sticky: 20;
+  --z-tooltip: 30;
+  --z-header: 40;
+  --z-dropdown: 50;
+  --z-modal: 150;
 
   --mark-opacity-resting: 0.8;
 
@@ -58,14 +105,18 @@
   padding: 0;
 }
 
+::selection {
+  background: color-mix(in srgb, var(--color-accent-selected) 22%, transparent);
+}
+
 html,
 body,
 #root {
   height: 100%;
 }
 
-/* Clipping the x axis lets the Minimap tooltip extend past the window without
-   creating page scrollbars or changing how overflow-y resolves. */
+/* Prevent horizontal page scrollbars from overflowing elements without
+   changing how overflow-y or sticky positioning resolves. */
 html {
   overflow-x: clip;
 }

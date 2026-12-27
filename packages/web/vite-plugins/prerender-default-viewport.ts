@@ -25,6 +25,7 @@ function pinScrollScript(
   const isRu = locale === 'ru';
   return `<script>(function(){
 var pl=document.querySelector('[class*="peopleLane"]');
+var ax=document.querySelector('[class*="axisViewport"]');
 var cm=document.querySelector('[class*="conflictsMilestonesLane"]');
 var sc=document.querySelector('[class*="scrollContainer"]');
 var vr=document.querySelector('[class*="focusRange"]');
@@ -33,6 +34,7 @@ var scMax=sc&&sc.scrollWidth-sc.clientWidth;
 var target=Math.max(0,Math.min(${scrollContainerTargetLeft},scMax));
 if(pl)pl.scrollTop=plScrollHeight;
 if(pl)pl.scrollLeft=target;
+if(ax)ax.scrollLeft=target;
 if(cm)cm.scrollLeft=target;
 if(sc)sc.scrollLeft=target;
 if(vr&&sc){

@@ -22,6 +22,11 @@ export function FiltersPanel({ onClose, filters }: FiltersPanelProps) {
     onClose,
   });
 
+  function handleClearAll() {
+    filters.clearAll();
+    closeButtonRef.current?.focus();
+  }
+
   return (
     <>
       <button
@@ -40,15 +45,26 @@ export function FiltersPanel({ onClose, filters }: FiltersPanelProps) {
       >
         <div className={styles.header}>
           <h2 className={styles.title}>{m.filtersLabel()}</h2>
-          <button
-            ref={closeButtonRef}
-            type="button"
-            className={styles.closeButton}
-            aria-label={m.closeFiltersAriaLabel()}
-            onClick={onClose}
-          >
-            ×
-          </button>
+          <div className={styles.headerActions}>
+            {filters.activeCount > 0 && (
+              <button
+                type="button"
+                className={styles.clearButton}
+                onClick={handleClearAll}
+              >
+                {m.filtersClearAll()}
+              </button>
+            )}
+            <button
+              ref={closeButtonRef}
+              type="button"
+              className={styles.closeButton}
+              aria-label={m.closeFiltersAriaLabel()}
+              onClick={onClose}
+            >
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
         </div>
         <div className={styles.body}>
           <TimelineFilterSections filters={filters} />

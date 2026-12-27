@@ -1,11 +1,13 @@
 import * as d3 from 'd3';
 import {
+  type KeyboardEvent as ReactKeyboardEvent,
   type PointerEvent as ReactPointerEvent,
+  useEffect,
   useMemo,
   useRef,
   useState,
 } from 'react';
-import { formatYear } from '../../shared/lib/date';
+import { formatYearRange } from '../../shared/lib/date';
 import { useMeasuredWidthPx } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
 import type { Conflict, Milestone, Person } from '../../shared/types';
@@ -16,6 +18,7 @@ import {
   logScaleHeightPx,
 } from './minimap';
 import {
+  buildXScale,
   FALLBACK_VIEWPORT_WIDTH_PX,
   REFERENCE_PIXELS_PER_YEAR,
 } from './options';
@@ -23,6 +26,10 @@ import {
 // Enforced via CSS min-width on .viewportRect; the drag math needs the same
 // floor to convert a pointer move into a scrollLeft delta.
 const MIN_VIEWPORT_RECT_PX = 24;
+
+// Keyboard step sizes for the slider (matches the 25-year zebra band & century cadence).
+const SLIDER_STEP_YEARS = 25;
+const SLIDER_PAGE_STEP_YEARS = 100;
 
 // SVG viewBox space for the ridge: arbitrary units scaled to the track by
 // preserveAspectRatio="none", so resizing never recomputes the path.
@@ -54,20 +61,12 @@ interface MinimapProps {
   onScrollLeftJump: (scrollLeft: number) => void;
 }
 
-interface HoverInfo {
-  xRatio: number;
-  year: number;
-  peopleDepth: number;
-  eventsDepth: number;
-}
-
 // An SVG area sparkline over the full pannable range, People's Row Depth
 // mirrored above a center baseline against Conflicts+Milestones below
 // (web/docs/adr/0004). A press on the track jumps the viewport there, dragging
-// the translucent .viewportRect pans, and a hover tooltip gives exact
-// date/Row-Depth numbers the log scale compresses away. A decorative century
-// tick strip along the top edge never intercepts the track's or rect's
-// handlers.
+// the translucent .viewportRect pans, and arrow/page/home/end keys step through
+// time when the track slider is focused. A decorative century tick strip along
+// the top edge never intercepts the track's or rect's handlers.
 export function Minimap({
   people,
   conflicts,
@@ -82,12 +81,23 @@ export function Minimap({
 }: MinimapProps) {
   const trackRef = useRef<HTMLDivElement>(null);
   const rectDragRef = useRef<{
+    pointerId: number;
     pointerX: number;
     startScrollLeft: number;
     trackWidthPx: number;
   } | null>(null);
   const [isRectDragging, setIsRectDragging] = useState(false);
-  const [hover, setHover] = useState<HoverInfo | null>(null);
+
+  useEffect(() => {
+    if (!isRectDragging) return;
+    function clearDragOnBlur() {
+      rectDragRef.current = null;
+      setIsRectDragging(false);
+    }
+    window.addEventListener('blur', clearDragOnBlur);
+    return () => window.removeEventListener('blur', clearDragOnBlur);
+  }, [isRectDragging]);
+
   // TimelineCanvas re-measures viewportWidthPx only on mount and zoom, so a
   // window resize leaves it stale while .track (CSS flex) resizes. The rect
   // ratio math tolerates that (re-derived from totalWidth each render), but
@@ -99,6 +109,12 @@ export function Minimap({
     viewportWidthPx || FALLBACK_VIEWPORT_WIDTH_PX;
   const effectiveTrackWidthPx =
     measuredTrackWidthPx || effectiveViewportWidthPx;
+
+  const [domainMinYear, domainMaxYear] = useMemo(
+    () => buildXScale(REFERENCE_PIXELS_PER_YEAR).scale.domain() as number[],
+    [],
+  ) as [number, number];
+  const domainYears = domainMaxYear - domainMinYear;
 
   // The fixed Reference Scale computeRowAssignment uses, not the live viewport
   // width: row gaps and label widths are fixed pixel quantities, so another
@@ -163,21 +179,33 @@ export function Minimap({
       ? (scrollLeft / maxScrollLeftForRect) * (1 - rectWidthRatio)
       : 0;
 
-  function bucketIndexForRatio(ratio: number): number {
-    return Math.min(
-      bucketCount - 1,
-      Math.max(0, Math.round(ratio * (bucketCount - 1))),
-    );
-  }
+  const visibleStartRatio =
+    totalWidth > 0 ? Math.min(1, Math.max(0, scrollLeft / totalWidth)) : 0;
+  const visibleEndRatio =
+    totalWidth > 0
+      ? Math.min(
+          1,
+          Math.max(0, (scrollLeft + effectiveViewportWidthPx) / totalWidth),
+        )
+      : 1;
+  const visibleStartYear = Math.round(
+    domainMinYear + visibleStartRatio * domainYears,
+  );
+  const visibleEndYear = Math.round(
+    domainMinYear + visibleEndRatio * domainYears,
+  );
+  const currentCenterYear = Math.round((visibleStartYear + visibleEndYear) / 2);
 
   function handleRectPointerDown(event: ReactPointerEvent<HTMLDivElement>) {
-    if (event.pointerType !== 'mouse' || event.button !== 0) return;
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
     // Stops this press from reaching the track's click-to-jump (React events
     // bubble): a press on the rect drags it instead.
     event.stopPropagation();
+    if (rectDragRef.current !== null) return;
     const track = trackRef.current;
     if (!track) return;
     rectDragRef.current = {
+      pointerId: event.pointerId,
       pointerX: event.clientX,
       startScrollLeft: scrollLeft,
       trackWidthPx: track.clientWidth,
@@ -192,7 +220,7 @@ export function Minimap({
 
   function handleRectPointerMove(event: ReactPointerEvent<HTMLDivElement>) {
     const drag = rectDragRef.current;
-    if (!drag) return;
+    if (!drag || drag.pointerId !== event.pointerId) return;
     const maxScrollLeft = Math.max(totalWidth - drag.trackWidthPx, 0);
     if (maxScrollLeft <= 0) return;
     // Same MIN_VIEWPORT_RECT_PX floor as the rect's CSS min-width, so a dragged
@@ -213,7 +241,8 @@ export function Minimap({
   }
 
   function endRectDrag(event: ReactPointerEvent<HTMLDivElement>) {
-    if (!rectDragRef.current) return;
+    const drag = rectDragRef.current;
+    if (!drag || drag.pointerId !== event.pointerId) return;
     rectDragRef.current = null;
     try {
       event.currentTarget.releasePointerCapture?.(event.pointerId);
@@ -224,7 +253,7 @@ export function Minimap({
   }
 
   function handleTrackPointerDown(event: ReactPointerEvent<HTMLDivElement>) {
-    if (event.pointerType !== 'mouse' || event.button !== 0) return;
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
     const track = trackRef.current;
     if (!track) return;
     const rect = track.getBoundingClientRect();
@@ -239,28 +268,39 @@ export function Minimap({
     );
   }
 
-  // Recovers the precision the log scale compresses: exact date and Row Depth
-  // per series at the cursor.
-  function handleTrackPointerMove(event: ReactPointerEvent<HTMLDivElement>) {
-    const track = trackRef.current;
-    if (!track) return;
-    const rect = track.getBoundingClientRect();
-    if (rect.width <= 0) return;
-    const xRatio = Math.min(
-      1,
-      Math.max(0, (event.clientX - rect.left) / rect.width),
-    );
-    const bucketIndex = bucketIndexForRatio(xRatio);
-    setHover({
-      xRatio,
-      year: profile.years[bucketIndex] ?? 0,
-      peopleDepth: profile.peopleDepth[bucketIndex] ?? 0,
-      eventsDepth: profile.eventsDepth[bucketIndex] ?? 0,
-    });
-  }
-
-  function handleTrackPointerLeave() {
-    setHover(null);
+  function handleTrackKeyDown(event: ReactKeyboardEvent<HTMLDivElement>) {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const pxPerYear = domainYears > 0 ? totalWidth / domainYears : 0;
+    let target: number | null = null;
+    switch (event.key) {
+      case 'ArrowLeft':
+      case 'ArrowDown':
+        target = scrollLeft - SLIDER_STEP_YEARS * pxPerYear;
+        break;
+      case 'ArrowRight':
+      case 'ArrowUp':
+        target = scrollLeft + SLIDER_STEP_YEARS * pxPerYear;
+        break;
+      case 'PageDown':
+        target = scrollLeft - SLIDER_PAGE_STEP_YEARS * pxPerYear;
+        break;
+      case 'PageUp':
+        target = scrollLeft + SLIDER_PAGE_STEP_YEARS * pxPerYear;
+        break;
+      case 'Home':
+        target = 0;
+        break;
+      case 'End':
+        target = maxScrollLeftForRect;
+        break;
+      default:
+        return;
+    }
+    event.preventDefault();
+    event.stopPropagation();
+    const clamped = Math.min(Math.max(target, 0), maxScrollLeftForRect);
+    if (event.repeat) onScrollLeftChange(clamped);
+    else onScrollLeftJump(clamped);
   }
 
   return (
@@ -277,7 +317,12 @@ export function Minimap({
             style={{ left: `${tick.leftPercent}%` }}
           >
             {tick.showLabel && (
-              <span className={styles.centuryLabel}>{tick.label}</span>
+              <span
+                className={styles.centuryLabel}
+                data-align={tick.labelAlign}
+              >
+                {tick.label}
+              </span>
             )}
           </div>
         ))}
@@ -286,14 +331,15 @@ export function Minimap({
         ref={trackRef}
         className={styles.track}
         data-testid="minimap-track"
-        // role="img": a bare div's generic role can't take an accessible name (an
-        // aria-label there is invalid ARIA), and img fits a density graphic. The
-        // click/drag interaction stays mouse/touch-only like the canvas marks.
-        role="img"
+        role="slider"
+        tabIndex={0}
         aria-label={m.minimapAriaLabel()}
+        aria-valuemin={Math.round(domainMinYear)}
+        aria-valuemax={Math.round(domainMaxYear)}
+        aria-valuenow={currentCenterYear}
+        aria-valuetext={formatYearRange(visibleStartYear, visibleEndYear)}
         onPointerDown={handleTrackPointerDown}
-        onPointerMove={handleTrackPointerMove}
-        onPointerLeave={handleTrackPointerLeave}
+        onKeyDown={handleTrackKeyDown}
       >
         <svg
           className={styles.ridge}
@@ -336,25 +382,8 @@ export function Minimap({
         onPointerMove={handleRectPointerMove}
         onPointerUp={endRectDrag}
         onPointerCancel={endRectDrag}
+        onLostPointerCapture={endRectDrag}
       />
-      {hover && (
-        <div
-          className={styles.tooltip}
-          data-testid="minimap-tooltip"
-          style={{ left: `${hover.xRatio * 100}%` }}
-          role="tooltip"
-        >
-          <div className={styles.tooltipDate}>
-            {formatYear(Math.round(hover.year))}
-          </div>
-          <div className={styles.tooltipRow}>
-            People: {hover.peopleDepth} rows
-          </div>
-          <div className={styles.tooltipRow}>
-            Conflicts+Milestones: {hover.eventsDepth} rows
-          </div>
-        </div>
-      )}
     </div>
   );
 }

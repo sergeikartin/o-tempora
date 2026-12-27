@@ -153,49 +153,152 @@ export function logScaleHeightPx(
   return (Math.log1p(depth) / Math.log1p(maxDepth)) * maxHeightPx;
 }
 
-// Rough per-character width for the century strip's 9px labels (see
-// options.ts's AVG_CHAR_WIDTH_PX, tuned for 11px) plus breathing room; enough
-// to bound label width for the thinning pass without DOM measurement.
-const CENTURY_LABEL_CHAR_WIDTH_PX = 5;
-const CENTURY_LABEL_GAP_PX = 6;
+// Character-aware width estimation for the century strip's 10px labels so
+// localized BCE strings ("800 до н. э.") aren't over-inflated by narrow spaces
+// and periods while staying conservative enough to prevent overlap.
+const CENTURY_LABEL_CHAR_WIDTH_PX = 6.5;
+const CENTURY_LABEL_GAP_PX = 8;
+const CENTURY_LABEL_EDGE_INSET_PX = 2;
 
-function estimateCenturyLabelWidthPx(label: string): number {
-  return label.length * CENTURY_LABEL_CHAR_WIDTH_PX + CENTURY_LABEL_GAP_PX;
+const CENTURY_LABEL_STEPS_YEARS = [100, 200, 300, 400, 500, 600, 1000] as const;
+
+function estimateCenturyLabelTextWidthPx(label: string): number {
+  let width = 0;
+  for (const ch of label) {
+    width +=
+      ch === ' ' || ch === '.'
+        ? CENTURY_LABEL_CHAR_WIDTH_PX * 0.5
+        : CENTURY_LABEL_CHAR_WIDTH_PX;
+  }
+  return width;
 }
+
+export type CenturyStripLabelAlign = 'start' | 'center' | 'end';
 
 export interface CenturyStripTick {
   startYear: number;
   label: string;
   leftPercent: number;
   showLabel: boolean;
+  labelAlign: CenturyStripLabelAlign;
+}
+
+function matchesCenturyStep(startYear: number, stepYears: number): boolean {
+  if (startYear === 1) return true;
+  if (startYear <= 0) return (1 - startYear) % stepYears === 0;
+  return startYear % stepYears === 0;
+}
+
+function labelSpanForTick(
+  xPx: number,
+  widthPx: number,
+  trackWidthPx: number,
+): { align: CenturyStripLabelAlign; left: number; right: number } {
+  const halfW = widthPx / 2;
+  if (xPx - halfW < CENTURY_LABEL_EDGE_INSET_PX) {
+    const left = xPx + CENTURY_LABEL_EDGE_INSET_PX;
+    return { align: 'start', left, right: left + widthPx };
+  }
+  if (xPx + halfW > trackWidthPx - CENTURY_LABEL_EDGE_INSET_PX) {
+    return { align: 'end', left: xPx - widthPx, right: xPx };
+  }
+  return { align: 'center', left: xPx - halfW, right: xPx + halfW };
 }
 
 // Ticks at every century boundary across the pannable range, on the same
 // REFERENCE_PIXELS_PER_YEAR scale as the Minimap's ridge so they line up with
-// it. Labels use formatYear's numeric style ("1500", "100 BCE"), as YearAxis
-// does, not centuryBoundaryForYear's ordinals. They thin out left to right,
-// keeping a label only if it clears the previous shown label's rendered width;
-// lengths vary ("1800" vs. "800 BCE"), so a flat gap like YearAxis's
-// MIN_DECADE_LABEL_SPACING_PX would overlap.
+// it. Labels pick a single uniform step interval from CENTURY_LABEL_STEPS_YEARS
+// that fits `trackWidthPx` without overlap, and edge-align near [0, trackWidthPx]
+// so edge labels ("800 BCE", "2000") never clip past the strip bounds.
 export function centuryStripTicks(trackWidthPx: number): CenturyStripTick[] {
   const { scale: refScale, totalWidth: refTotalWidthPx } = buildXScale(
     REFERENCE_PIXELS_PER_YEAR,
   );
   if (refTotalWidthPx <= 0) return [];
   const [, domainMaxYear] = refScale.domain();
-  let lastLabelRightEdgePx = -Infinity;
-  return centuryTicksInRange(MIN_YEAR, domainMaxYear ?? MIN_YEAR).map(
+  const rawTicks = centuryTicksInRange(MIN_YEAR, domainMaxYear ?? MIN_YEAR).map(
     (boundary) => {
       const label = formatYear(boundary.startYear);
       const leftPercent =
         (refScale(boundary.startYear) / refTotalWidthPx) * 100;
       const xPx = (leftPercent / 100) * trackWidthPx;
-      // Labels are centered under their tick (translateX(-50%)), so collisions
-      // are checked on each label's half-widths, not its x position.
-      const halfWidthPx = estimateCenturyLabelWidthPx(label) / 2;
-      const showLabel = xPx - halfWidthPx >= lastLabelRightEdgePx;
-      if (showLabel) lastLabelRightEdgePx = xPx + halfWidthPx;
-      return { startYear: boundary.startYear, label, leftPercent, showLabel };
+      const widthPx = estimateCenturyLabelTextWidthPx(label);
+      return {
+        startYear: boundary.startYear,
+        label,
+        leftPercent,
+        xPx,
+        widthPx,
+      };
     },
   );
+
+  if (trackWidthPx <= 0) {
+    return rawTicks.map(({ startYear, label, leftPercent }) => ({
+      startYear,
+      label,
+      leftPercent,
+      showLabel: matchesCenturyStep(startYear, 1000),
+      labelAlign: 'center' as const,
+    }));
+  }
+
+  for (const step of CENTURY_LABEL_STEPS_YEARS) {
+    let fits = true;
+    let lastRight = -Infinity;
+    const aligns = new Map<number, CenturyStripLabelAlign>();
+    for (const tick of rawTicks) {
+      if (!matchesCenturyStep(tick.startYear, step)) continue;
+      const span = labelSpanForTick(tick.xPx, tick.widthPx, trackWidthPx);
+      if (
+        span.left < 0 ||
+        span.right > trackWidthPx ||
+        span.left < lastRight + CENTURY_LABEL_GAP_PX
+      ) {
+        fits = false;
+        break;
+      }
+      lastRight = span.right;
+      aligns.set(tick.startYear, span.align);
+    }
+    if (fits) {
+      return rawTicks.map(({ startYear, label, leftPercent }) => {
+        const align = aligns.get(startYear);
+        return {
+          startYear,
+          label,
+          leftPercent,
+          showLabel: align !== undefined,
+          labelAlign: align ?? 'center',
+        };
+      });
+    }
+  }
+
+  // Fallback for ultra-narrow tracks: keep non-overlapping coarsest-step labels.
+  let lastRight = -Infinity;
+  return rawTicks.map(({ startYear, label, leftPercent, xPx, widthPx }) => {
+    if (!matchesCenturyStep(startYear, 1000)) {
+      return {
+        startYear,
+        label,
+        leftPercent,
+        showLabel: false,
+        labelAlign: 'center' as const,
+      };
+    }
+    const span = labelSpanForTick(xPx, widthPx, trackWidthPx);
+    const showLabel =
+      span.left >= 0 &&
+      span.right <= trackWidthPx &&
+      span.left >= lastRight + CENTURY_LABEL_GAP_PX;
+    if (showLabel) lastRight = span.right;
+    return {
+      startYear,
+      label,
+      leftPercent,
+      showLabel,
+      labelAlign: span.align,
+    };
+  });
 }

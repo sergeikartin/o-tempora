@@ -54,21 +54,34 @@
   transition: transform var(--motion-duration-fast) var(--motion-easing);
 }
 
-:global(.d3-person):hover .line {
+:global(.d3-person):focus {
+  outline: none;
+}
+
+:global(.d3-person):focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+:global(.d3-person):hover .line,
+:global(.d3-person):focus-visible .line {
   stroke-width: 9px;
   opacity: 1;
 }
 
-:global(.d3-person):hover .approxDots {
+:global(.d3-person):hover .approxDots,
+:global(.d3-person):focus-visible .approxDots {
   opacity: 1;
 }
 
 :global(.d3-person):hover .approxDots :global(.d3-approx-scale),
+:global(.d3-person):focus-visible .approxDots :global(.d3-approx-scale),
 .approxDots.searchHighlight :global(.d3-approx-scale) {
   transform: scale(1.15);
 }
 
-:global(.d3-person):hover .name {
+:global(.d3-person):hover .name,
+:global(.d3-person):focus-visible .name {
   transform: scale(1.15);
 }
 

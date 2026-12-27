@@ -34,7 +34,7 @@ import { LaneCaption, YearAxis, ZebraLayer } from '../../shared/ui';
 import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
 import { FocusRange } from './FocusRange';
 import { Minimap } from './Minimap';
-import { computeRowAssignment } from './map-to-items';
+import { computeRowAssignment, LANE_LEFT_FADE_PX } from './map-to-items';
 import {
   buildXScale,
   type DragSample,
@@ -62,14 +62,29 @@ const DRAG_CLICK_SUPPRESSION_PX = 4;
 // per gesture (docs/observability.md).
 const PAN_TRACK_DEBOUNCE_MS = 500;
 
-// Keyboard shortcuts defer to text fields and form controls.
+// Keyboard shortcuts defer to text fields, sliders, and form controls.
 const KEY_OWNING_CONTROL =
-  'input, textarea, select, fieldset, [contenteditable]';
+  'input, textarea, select, fieldset, [contenteditable], [role="slider"]';
 
 function isKeyOwningTarget(target: EventTarget | null): boolean {
   return (
     target instanceof Element && target.closest(KEY_OWNING_CONTROL) !== null
   );
+}
+
+function resolveEntityRef(
+  target: EventTarget | null,
+): SelectedEntityRef | null {
+  if (!(target instanceof Element)) return null;
+  const mark = target.closest<SVGElement>('[data-entity-id]');
+  if (!mark) return null;
+  const id = mark.getAttribute('data-entity-id');
+  const entityTypeAttr = mark.getAttribute('data-entity-type');
+  const entityType = ENTITY_TYPES.find(
+    (candidate) => candidate === entityTypeAttr,
+  );
+  if (!id || !entityType) return null;
+  return { id, entityType };
 }
 
 // Buckets a viewport-center year into its century so pan event data stays low-cardinality.
@@ -93,6 +108,7 @@ interface TimelineCanvasProps {
   conflicts: Conflict[];
   milestones: Milestone[];
   filters: ActiveFilters;
+  onClearFilters?: () => void;
   onEntityClick: (ref: SelectedEntityRef) => void;
   eraHighlight?: EraHighlight | null;
   onClearEra?: () => void;
@@ -105,6 +121,7 @@ export function TimelineCanvas({
   conflicts,
   milestones,
   filters,
+  onClearFilters,
   onEntityClick,
   eraHighlight = null,
   onClearEra,
@@ -123,6 +140,7 @@ export function TimelineCanvas({
 
   const scrollRef = useRef<HTMLDivElement>(null);
   const peopleLaneRef = useRef<HTMLElement>(null);
+  const yearAxisViewportRef = useRef<HTMLDivElement>(null);
   const peopleLaneJumpIdRef = useRef<string | null>(null);
   const conflictsMilestonesLaneRef = useRef<HTMLElement>(null);
   const peopleLanePinRef = useRef<LabelPinningHandle>(null);
@@ -179,6 +197,7 @@ export function TimelineCanvas({
     );
     for (const lane of [
       peopleLaneRef.current,
+      yearAxisViewportRef.current,
       conflictsMilestonesLaneRef.current,
     ]) {
       if (!lane) continue;
@@ -194,6 +213,8 @@ export function TimelineCanvas({
       updateHorizontalFades(newScrollLeft);
       if (peopleLaneRef.current)
         peopleLaneRef.current.scrollLeft = newScrollLeft;
+      if (yearAxisViewportRef.current)
+        yearAxisViewportRef.current.scrollLeft = newScrollLeft;
       peopleLanePinRef.current?.pinLabelsToViewport(newScrollLeft);
       conflictsMilestonesLanePinRef.current?.pinLabelsToViewport(newScrollLeft);
       if (conflictsMilestonesLaneRef.current)
@@ -293,6 +314,15 @@ export function TimelineCanvas({
     () => visibleMilestones(milestones, filters),
     [milestones, filters],
   );
+  const hasActiveFilters =
+    filters.selectedDomains.length > 0 ||
+    filters.selectedRegions.length > 0 ||
+    filters.selectedConflictsMilestonesValues.length > 0;
+  const showEmptyFilterState =
+    hasActiveFilters &&
+    filteredPeople.length === 0 &&
+    filteredConflicts.length === 0 &&
+    filteredMilestones.length === 0;
 
   const highlightedPersonIds = useMemo(
     () =>
@@ -603,7 +633,7 @@ export function TimelineCanvas({
     if (target !== null) handleTrackJump(target);
   }
 
-  // Delegated click listener across all three lanes.
+  // Delegated click, keyboard activation, and focus scroll-into-view across all lanes.
   useEffect(() => {
     const container = scrollRef.current;
     if (!container) return;
@@ -616,21 +646,87 @@ export function TimelineCanvas({
       const hit =
         document.elementFromPoint?.(event.clientX, event.clientY) ??
         event.target;
-      if (!(hit instanceof Element)) return;
-      const mark = hit.closest<SVGElement>('[data-entity-id]');
-      if (!mark) return;
-      const id = mark.getAttribute('data-entity-id');
-      const entityTypeAttr = mark.getAttribute('data-entity-type');
-      const entityType = ENTITY_TYPES.find(
-        (candidate) => candidate === entityTypeAttr,
+      const ref = resolveEntityRef(hit);
+      if (!ref) return;
+      onEntityClick(ref);
+    }
+
+    function handleMarkKeyDown(event: KeyboardEvent) {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      const ref = resolveEntityRef(event.target);
+      if (!ref) return;
+      event.preventDefault();
+      onEntityClick(ref);
+    }
+
+    function handleMarkFocusIn(event: FocusEvent) {
+      if (!container || !(event.target instanceof Element)) return;
+      const mark = event.target.closest<SVGGElement>(
+        '.d3-person, .d3-range, .d3-point-group',
       );
-      if (!id || !entityType) return;
-      onEntityClick({ id, entityType });
+      if (!mark) return;
+      const laneEl = mark.closest<HTMLElement>('section');
+      const hit = mark.querySelector<SVGRectElement>('.d3-hit');
+      if (hit) {
+        const hitX = Number(hit.getAttribute('x'));
+        const hitWidth = Number(hit.getAttribute('width'));
+        const clientWidth = container.clientWidth;
+        if (
+          Number.isFinite(hitX) &&
+          Number.isFinite(hitWidth) &&
+          clientWidth > 0
+        ) {
+          const viewLeft = container.scrollLeft + LANE_CAPTION_GUTTER_PX + 8;
+          const viewRight = container.scrollLeft + clientWidth - 16;
+          const markRight = hitX + hitWidth;
+          const isOffscreenLeft = hitX < viewLeft && markRight < viewLeft + 40;
+          const isOffscreenRight = hitX > viewRight - 40;
+          if (isOffscreenLeft || isOffscreenRight) {
+            const desired =
+              hitWidth > clientWidth - LANE_CAPTION_GUTTER_PX - 32
+                ? hitX - LANE_CAPTION_GUTTER_PX - 24
+                : hitX + hitWidth / 2 - clientWidth / 2;
+            const maxScrollLeft = Math.max(
+              totalWidthRef.current - clientWidth,
+              0,
+            );
+            const target = Math.min(Math.max(desired, 0), maxScrollLeft);
+            cancelPanAnimation();
+            syncScrollLeft(target);
+            setScrollLeft(target);
+          } else if (laneEl && laneEl.scrollLeft !== container.scrollLeft) {
+            laneEl.scrollLeft = container.scrollLeft;
+          }
+        }
+      }
+      if (laneEl) {
+        const laneRect = laneEl.getBoundingClientRect();
+        const markRect = mark.getBoundingClientRect();
+        if (laneRect.height > 0 && markRect.height > 0) {
+          if (
+            markRect.top < laneRect.top + 8 ||
+            markRect.bottom > laneRect.bottom - 8
+          ) {
+            const markTopWithinLane =
+              markRect.top - laneRect.top + laneEl.scrollTop;
+            laneEl.scrollTop = Math.max(
+              0,
+              markTopWithinLane - laneEl.clientHeight / 2 + markRect.height / 2,
+            );
+          }
+        }
+      }
     }
 
     container.addEventListener('click', handleClick);
-    return () => container.removeEventListener('click', handleClick);
-  }, [onEntityClick]);
+    container.addEventListener('keydown', handleMarkKeyDown);
+    container.addEventListener('focusin', handleMarkFocusIn);
+    return () => {
+      container.removeEventListener('click', handleClick);
+      container.removeEventListener('keydown', handleMarkKeyDown);
+      container.removeEventListener('focusin', handleMarkFocusIn);
+    };
+  }, [onEntityClick, cancelPanAnimation, syncScrollLeft]);
 
   function clampedScrollLeft(target: number): number {
     const container = scrollRef.current;
@@ -717,6 +813,7 @@ export function TimelineCanvas({
       style={
         {
           '--lane-caption-gutter': `${LANE_CAPTION_GUTTER_PX}px`,
+          '--lane-left-fade': `${LANE_LEFT_FADE_PX}px`,
         } as CSSProperties
       }
     >
@@ -773,98 +870,130 @@ export function TimelineCanvas({
         )}
       </div>
 
-      <div
-        ref={scrollRef}
-        className={
-          isDragging
-            ? `${styles.scrollContainer} ${styles.dragging}`
-            : styles.scrollContainer
-        }
-        onPointerDown={handlePointerDown}
-        onPointerMove={handlePointerMove}
-        onPointerUp={endDrag}
-        onPointerCancel={endDrag}
-      >
-        <ZebraLayer xScale={scale} />
-        {eraHighlight && (
+      <div className={styles.canvasArea}>
+        <div
+          ref={scrollRef}
+          className={
+            isDragging
+              ? `${styles.scrollContainer} ${styles.dragging}`
+              : styles.scrollContainer
+          }
+          onPointerDown={handlePointerDown}
+          onPointerMove={handlePointerMove}
+          onPointerUp={endDrag}
+          onPointerCancel={endDrag}
+        >
           <div
-            className={styles.eraOverlay}
+            className={styles.scrollWidthTrack}
             style={{ width: totalWidth }}
             aria-hidden="true"
-          >
-            {eraHighlight.isPoint ? (
-              <div
-                className={styles.eraPointLine}
-                data-era-highlight="point"
-                style={{ left: eraStartX }}
-              />
-            ) : (
-              <>
+          />
+          <ZebraLayer xScale={scale} />
+          {eraHighlight && (
+            <div
+              className={styles.eraOverlay}
+              style={{ width: totalWidth }}
+              aria-hidden="true"
+            >
+              {eraHighlight.isPoint ? (
                 <div
-                  className={styles.eraBand}
-                  data-era-highlight="band"
-                  style={{
-                    left: eraStartX,
-                    width: Math.max(2, eraEndX - eraStartX),
-                  }}
-                />
-                <div
-                  className={styles.eraBound}
-                  data-era-bound="start"
+                  className={styles.eraPointLine}
+                  data-era-highlight="point"
                   style={{ left: eraStartX }}
                 />
-                <div
-                  className={styles.eraBound}
-                  data-era-bound="end"
-                  style={{ left: eraEndX }}
-                />
-              </>
-            )}
+              ) : (
+                <>
+                  <div
+                    className={styles.eraBand}
+                    data-era-highlight="band"
+                    style={{
+                      left: eraStartX,
+                      width: Math.max(2, eraEndX - eraStartX),
+                    }}
+                  />
+                  <div
+                    className={styles.eraBound}
+                    data-era-bound="start"
+                    style={{ left: eraStartX }}
+                  />
+                  <div
+                    className={styles.eraBound}
+                    data-era-bound="end"
+                    style={{ left: eraEndX }}
+                  />
+                </>
+              )}
+            </div>
+          )}
+          <section
+            ref={peopleLaneRef}
+            className={styles.peopleLane}
+            // biome-ignore lint/a11y/noNoninteractiveTabindex: a scrollable region must be keyboard-focusable so its rows can be scrolled without a pointer
+            tabIndex={0}
+            aria-label={m.peopleHeading()}
+          >
+            <LaneCaption label={m.peopleHeading()} positioning="sticky" />
+            <PeopleLane
+              ref={peopleLanePinRef}
+              people={filteredPeople}
+              xScale={scale}
+              personRowFor={personRowFor}
+              selectedIds={highlightedPersonIds}
+            />
+          </section>
+          <div ref={yearAxisViewportRef} className={styles.axisViewport}>
+            <div className={styles.yearAxis} style={{ width: totalWidth }}>
+              <YearAxis
+                xScale={scale}
+                visibleStartYear={visibleStartYear}
+                visibleEndYear={visibleEndYear}
+              />
+            </div>
+          </div>
+          <section
+            ref={conflictsMilestonesLaneRef}
+            className={styles.conflictsMilestonesLane}
+            // biome-ignore lint/a11y/noNoninteractiveTabindex: a scrollable region must be keyboard-focusable so its rows can be scrolled without a pointer
+            tabIndex={0}
+            aria-label={m.conflictsMilestonesHeading()}
+          >
+            <LaneCaption
+              label={m.conflictsMilestonesHeading()}
+              positioning="sticky"
+            />
+            <ConflictsMilestonesLane
+              ref={conflictsMilestonesLanePinRef}
+              conflicts={filteredConflicts}
+              milestones={filteredMilestones}
+              xScale={scale}
+              eventsRowFor={eventsRowFor}
+              selectedIds={highlightedEventIds}
+            />
+          </section>
+        </div>
+        {showEmptyFilterState && (
+          <div className={styles.emptyOverlay}>
+            <div
+              className={styles.emptyCard}
+              role="status"
+              data-empty-filter-state
+            >
+              <p className={styles.emptyTitle}>
+                {m.timelineEmptyFiltersHeading()}
+              </p>
+              <p className={styles.emptyBody}>{m.timelineEmptyFiltersBody()}</p>
+              {onClearFilters && (
+                <button
+                  type="button"
+                  className={styles.emptyClearButton}
+                  onClick={onClearFilters}
+                >
+                  {m.timelineClearFilters()}
+                </button>
+              )}
+            </div>
           </div>
         )}
-        <section
-          ref={peopleLaneRef}
-          className={styles.peopleLane}
-          // biome-ignore lint/a11y/noNoninteractiveTabindex: a scrollable region must be keyboard-focusable so its rows can be scrolled without a pointer
-          tabIndex={0}
-          aria-label={m.peopleHeading()}
-        >
-          <LaneCaption label={m.peopleHeading()} positioning="sticky" />
-          <PeopleLane
-            ref={peopleLanePinRef}
-            people={filteredPeople}
-            xScale={scale}
-            personRowFor={personRowFor}
-            selectedIds={highlightedPersonIds}
-          />
-        </section>
-        <div className={styles.yearAxis} style={{ width: totalWidth }}>
-          <YearAxis
-            xScale={scale}
-            visibleStartYear={visibleStartYear}
-            visibleEndYear={visibleEndYear}
-          />
-        </div>
-        <section
-          ref={conflictsMilestonesLaneRef}
-          className={styles.conflictsMilestonesLane}
-          // biome-ignore lint/a11y/noNoninteractiveTabindex: a scrollable region must be keyboard-focusable so its rows can be scrolled without a pointer
-          tabIndex={0}
-          aria-label={m.conflictsMilestonesHeading()}
-        >
-          <LaneCaption
-            label={m.conflictsMilestonesHeading()}
-            positioning="sticky"
-          />
-          <ConflictsMilestonesLane
-            ref={conflictsMilestonesLanePinRef}
-            conflicts={filteredConflicts}
-            milestones={filteredMilestones}
-            xScale={scale}
-            eventsRowFor={eventsRowFor}
-            selectedIds={highlightedEventIds}
-          />
-        </section>
       </div>
       {!isMobileViewport &&
         (isMinimapIdle ? (

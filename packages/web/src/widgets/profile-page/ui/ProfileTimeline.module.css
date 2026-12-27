@@ -8,7 +8,7 @@
 .timelineCard {
   position: sticky;
   top: 0;
-  z-index: 20;
+  z-index: var(--z-sticky);
   background-color: var(--color-bg-base);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-lg);
@@ -17,11 +17,7 @@
 }
 
 .timelineCard[data-stuck="true"] {
-  box-shadow:
-    0 10px 24px -6px
-    color-mix(in srgb, var(--color-text-primary) 18%, transparent),
-    0 2px 6px -2px
-    color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+  box-shadow: var(--shadow-sticky);
 }
 
 @media (max-width: 960px), (max-height: 680px) {
@@ -62,7 +58,7 @@
 
 .axisWrap {
   position: relative;
-  z-index: 2;
+  z-index: var(--z-axis);
   overflow: hidden;
 }
 
@@ -99,7 +95,7 @@
     to right,
     #000 var(--lane-caption-gutter),
     transparent var(--lane-caption-gutter),
-    #000 calc(var(--lane-caption-gutter) + 40px)
+    #000 calc(var(--lane-caption-gutter) + 16px)
   );
 }
 
@@ -169,7 +165,15 @@
 
 .markGroup {
   cursor: pointer;
+}
+
+.markGroup:focus {
   outline: none;
+}
+
+.markGroup:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
 }
 
 .hitArea {
@@ -322,34 +326,33 @@
 
 .edgeConnPill {
   position: absolute;
-  bottom: 8px;
+  bottom: var(--space-2);
   z-index: 4;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 4px 10px;
+  gap: var(--space-1-5);
+  padding: var(--space-1) var(--space-2-5);
   border-radius: var(--radius-full);
   background: var(--color-bg-surface);
   border: 1px solid var(--color-border-strong);
-  box-shadow: 0 2px 6px
-    color-mix(in srgb, var(--color-text-primary) 15%, transparent);
-  font-size: 11px;
+  box-shadow: var(--shadow-tooltip);
+  font-size: var(--text-caption);
   color: var(--color-text-primary);
   pointer-events: none;
 }
 
 .edgeConnLeft {
-  left: calc(var(--lane-caption-gutter) + 10px);
+  left: calc(var(--lane-caption-gutter) + var(--space-2-5));
 }
 
 .edgeConnRight {
-  right: 10px;
+  right: var(--space-2-5);
 }
 
 .edgeConnDot {
   width: 8px;
   height: 8px;
-  border-radius: 9999px;
+  border-radius: var(--radius-full);
   flex-shrink: 0;
 }
 
@@ -365,15 +368,14 @@
   border-radius: var(--radius-sm);
   background-color: var(--color-bg-surface);
   border: 1px solid var(--color-border-strong);
-  box-shadow: 0 2px 6px
-    color-mix(in srgb, var(--color-text-primary) 15%, transparent);
+  box-shadow: var(--shadow-tooltip);
   font-family: var(--font-body);
   font-variant-numeric: tabular-nums;
-  font-size: 11px;
+  font-size: var(--text-caption);
   line-height: 1.38;
   color: var(--color-text-primary);
   pointer-events: none;
-  z-index: 30;
+  z-index: var(--z-tooltip);
 }
 
 .tooltipAbove {

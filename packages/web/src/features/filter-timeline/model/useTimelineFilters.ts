@@ -1,5 +1,9 @@
 import { useCallback, useMemo, useState } from 'react';
-import type { ConflictsMilestonesFilterValue } from '../../../shared/config';
+import {
+  type ConflictsMilestonesFilterValue,
+  MACRO_REGION_SUBREGIONS,
+  type MacroRegion,
+} from '../../../shared/config';
 import {
   type ActiveFilters,
   buildActiveFilters,
@@ -23,7 +27,7 @@ function useMultiSelectFilter<T extends string>(filterName: string) {
     [filterName],
   );
 
-  return [selected, toggle] as const;
+  return [selected, toggle, setSelected] as const;
 }
 
 export interface TimelineFilters {
@@ -31,21 +35,60 @@ export interface TimelineFilters {
   activeCount: number;
   toggleDomain: (domain: OccupationDomain) => void;
   toggleRegion: (region: Region) => void;
+  toggleMacroRegion: (macroRegion: MacroRegion) => void;
   toggleConflictsMilestonesValue: (
     value: ConflictsMilestonesFilterValue,
   ) => void;
+  clearAll: () => void;
   toActiveFilters: (pinnedSlug?: string | null) => ActiveFilters;
 }
 
 export function useTimelineFilters(): TimelineFilters {
-  const [selectedDomains, toggleDomain] =
+  const [selectedDomains, toggleDomain, setSelectedDomains] =
     useMultiSelectFilter<OccupationDomain>('occupation_domain');
-  const [selectedRegions, toggleRegion] =
+  const [selectedRegions, toggleRegion, setSelectedRegions] =
     useMultiSelectFilter<Region>('region');
-  const [selectedConflictsMilestonesValues, toggleConflictsMilestonesValue] =
-    useMultiSelectFilter<ConflictsMilestonesFilterValue>(
-      'conflicts_milestones',
-    );
+  const [
+    selectedConflictsMilestonesValues,
+    toggleConflictsMilestonesValue,
+    setSelectedConflictsMilestonesValues,
+  ] = useMultiSelectFilter<ConflictsMilestonesFilterValue>(
+    'conflicts_milestones',
+  );
+
+  const toggleMacroRegion = useCallback(
+    (macroRegion: MacroRegion) => {
+      const subregions = MACRO_REGION_SUBREGIONS[macroRegion];
+      setSelectedRegions((current) => {
+        const allSelected = subregions.every((region) =>
+          current.includes(region),
+        );
+        if (allSelected) {
+          return current.filter((region) => !subregions.includes(region));
+        }
+        const missing = subregions.filter(
+          (region) => !current.includes(region),
+        );
+        return [...current, ...missing];
+      });
+      trackEvent('filter_toggle', {
+        filter: 'macro_region',
+        value: macroRegion,
+      });
+    },
+    [setSelectedRegions],
+  );
+
+  const clearAll = useCallback(() => {
+    setSelectedDomains([]);
+    setSelectedRegions([]);
+    setSelectedConflictsMilestonesValues([]);
+    trackEvent('filter_toggle', { filter: 'all', value: 'clear' });
+  }, [
+    setSelectedDomains,
+    setSelectedRegions,
+    setSelectedConflictsMilestonesValues,
+  ]);
 
   const selection = useMemo<TimelineFilterSelection>(
     () => ({
@@ -73,7 +116,9 @@ export function useTimelineFilters(): TimelineFilters {
       activeCount,
       toggleDomain,
       toggleRegion,
+      toggleMacroRegion,
       toggleConflictsMilestonesValue,
+      clearAll,
       toActiveFilters,
     }),
     [
@@ -81,7 +126,9 @@ export function useTimelineFilters(): TimelineFilters {
       activeCount,
       toggleDomain,
       toggleRegion,
+      toggleMacroRegion,
       toggleConflictsMilestonesValue,
+      clearAll,
       toActiveFilters,
     ],
   );

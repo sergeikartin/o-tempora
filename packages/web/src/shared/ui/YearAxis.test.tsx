@@ -9,9 +9,13 @@ import {
   PAN_MIN_YEAR,
   RULER_HEIGHT,
 } from '../config';
+import { overwriteGetLocale } from '../paraglide/runtime.js';
 import { YearAxis } from './YearAxis';
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  overwriteGetLocale(() => 'en');
+});
 
 function scaleFor(domainStart: number, domainEnd: number, width = 2000) {
   return d3.scaleLinear().domain([domainStart, domainEnd]).range([0, width]);
@@ -510,4 +514,70 @@ test('renderToStaticMarkup renders real decade-label text for a BCE/CE fixture',
   expect(staticHtml).toContain('100 BCE');
   expect(staticHtml).toContain('1 BCE');
   expect(staticHtml).toContain('>50<');
+});
+
+test('edgeInsets keeps Russian panoramic BCE/CE ticks symmetric without asymmetric dropouts', () => {
+  overwriteGetLocale(() => 'ru');
+
+  // Desktop panoramic measure (~978px): all 200y Russian BCE ticks fit beside "1 до н. э."
+  const desktop = render(
+    <YearAxis
+      xScale={createLinearScale([-800, 2025], [0, 978])}
+      visibleStartYear={-800}
+      visibleEndYear={2025}
+      edgeInsets={{ left: 8, right: 8 }}
+    />,
+  );
+  const desktopTexts = Array.from(
+    desktop.container.querySelectorAll('.year-axis-label'),
+  ).map((el) => el.textContent);
+  expect(desktopTexts).toContain('600 до н. э.');
+  expect(desktopTexts).toContain('400 до н. э.');
+  expect(desktopTexts).toContain('200 до н. э.');
+  expect(desktopTexts).toContain('1 до н. э.');
+  cleanup();
+
+  // Tablet width (~710px) where 200y Russian BCE labels would collide: steps up
+  // uniformly to 500y across the entire axis instead of dropping individual BCE ticks.
+  const tablet = render(
+    <YearAxis
+      xScale={createLinearScale([-800, 2025], [0, 710])}
+      visibleStartYear={-800}
+      visibleEndYear={2025}
+      edgeInsets={{ left: 8, right: 8 }}
+    />,
+  );
+  const tabletTexts = Array.from(
+    tablet.container.querySelectorAll('.year-axis-label'),
+  ).map((el) => el.textContent);
+  expect(tabletTexts).toEqual([
+    '500 до н. э.',
+    '1 до н. э.',
+    '500',
+    '1000',
+    '1500',
+    '2000',
+  ]);
+  cleanup();
+
+  // Phone width (~356px): preserves 500 до н. э. symmetrically alongside 1 до н. э. and CE ticks.
+  const mobile = render(
+    <YearAxis
+      xScale={createLinearScale([-800, 2025], [0, 356])}
+      visibleStartYear={-800}
+      visibleEndYear={2025}
+      edgeInsets={{ left: 8, right: 8 }}
+    />,
+  );
+  const mobileTexts = Array.from(
+    mobile.container.querySelectorAll('.year-axis-label'),
+  ).map((el) => el.textContent);
+  expect(mobileTexts).toEqual([
+    '500 до н. э.',
+    '1 до н. э.',
+    '500',
+    '1000',
+    '1500',
+    '2000',
+  ]);
 });

@@ -62,3 +62,16 @@
   height: 10px;
   border-radius: var(--radius-full);
 }
+
+@media (pointer: coarse) {
+  .list {
+    gap: 8px;
+  }
+
+  .pill {
+    min-height: var(--touch-target-min);
+    padding: 8px 14px;
+    font-size: 13px;
+    touch-action: manipulation;
+  }
+}

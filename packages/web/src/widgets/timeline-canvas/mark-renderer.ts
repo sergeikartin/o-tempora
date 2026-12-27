@@ -213,6 +213,13 @@ export const PERSON_MARK: MarkDescriptor<PersonLayout> = {
   centerY: (d) => d.lineY,
   haloGeometryAttrs: ['x1', 'x2', 'y1', 'y2'],
   zoomCounterScaleSelectors: ['.d3-name-zoom', `.${APPROX_ZOOM_CLASS}`],
+  groupAttrs: (d) => ({
+    role: 'link',
+    tabindex: 0,
+    'aria-label': d.ariaLabel ?? d.name,
+    'data-entity-id': d.id,
+    'data-entity-type': 'person',
+  }),
   hitAttrs: (d) => {
     const startX = d.x1 - (d.startApproximate ? APPROX_BAR_TAIL_PX : 0);
     return {
@@ -270,7 +277,14 @@ export const RANGE_MARK: MarkDescriptor<RangeLayout> = {
   centerY: (d) => d.markerY,
   haloGeometryAttrs: ['x1', 'x2', 'y1', 'y2'],
   zoomCounterScaleSelectors: ['.d3-range-name-zoom', `.${APPROX_ZOOM_CLASS}`],
-  groupAttrs: (d) => ({ 'data-row': d.row }),
+  groupAttrs: (d) => ({
+    'data-row': d.row,
+    role: 'link',
+    tabindex: 0,
+    'aria-label': d.ariaLabel ?? d.name,
+    'data-entity-id': d.id,
+    'data-entity-type': d.kind,
+  }),
   hitAttrs: (d) => ({
     x: d.hitX1 - HIT_AREA_PADDING_PX,
     width: d.hitX2 - d.hitX1 + HIT_AREA_PADDING_PX * 2,
@@ -343,7 +357,14 @@ export const POINT_MARK: MarkDescriptor<PointLayout> = {
     '.d3-dot-halo',
     `.${APPROX_ZOOM_CLASS}`,
   ],
-  groupAttrs: (d) => ({ 'data-row': d.row }),
+  groupAttrs: (d) => ({
+    'data-row': d.row,
+    role: 'link',
+    tabindex: 0,
+    'aria-label': d.ariaLabel ?? d.lines.join(' '),
+    'data-entity-id': d.id,
+    'data-entity-type': d.kind,
+  }),
   hitAttrs: (d) => ({
     x: d.hitX1 - HIT_AREA_PADDING_PX,
     width: d.hitX2 - d.hitX1 + HIT_AREA_PADDING_PX * 2,
@@ -593,8 +614,9 @@ export function syncMarkJoin<Datum extends { id: string }>(
       (update) =>
         update.interrupt().style('opacity', 1).style('pointer-events', null),
       (exit) =>
-        // pointer-events: none first, so a fading-out mark can't be hovered or clicked.
+        // pointer-events: none and no tabindex first, so a fading-out mark can't be hovered, clicked, or focused.
         exit
+          .attr('tabindex', null)
           .style('pointer-events', 'none')
           .transition()
           .duration(durationMs)

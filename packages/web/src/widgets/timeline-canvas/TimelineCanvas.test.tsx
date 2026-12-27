@@ -178,7 +178,7 @@ test('the full-height 25-year zebra striping is split into a BCE and a CE region
   ).toBeCloseTo(totalWidth);
 });
 
-test('renders a single year axis between People and Conflicts+Milestones', () => {
+test('renders a single year axis between People and Conflicts+Milestones inside an edge-faded axis viewport', () => {
   const { container } = render(
     <TimelineCanvas
       people={fixturePeople}
@@ -190,6 +190,11 @@ test('renders a single year axis between People and Conflicts+Milestones', () =>
   );
 
   expect(container.querySelectorAll('.year-axis-ruler')).toHaveLength(1);
+  const axisViewport = container.querySelector(
+    '[class*="axisViewport"]',
+  ) as HTMLElement | null;
+  expect(axisViewport).toBeTruthy();
+  expect(axisViewport?.getAttribute('data-has-more-left')).toBe('true');
 });
 
 test('mouse-dragging the scroll container pans it; releasing stops the pan', () => {
@@ -460,6 +465,46 @@ test('Occupation Domain and Region filters exclude non-matching profiles unless 
     />,
   );
   expect(container.querySelector('[data-entity-id="Q868"]')).toBeTruthy();
+  expect(container.querySelector('[data-empty-filter-state]')).toBeNull();
+});
+
+test('shows a zero-match empty state with a Clear filters action only when active filters leave no visible entries', () => {
+  const onClearFilters = vi.fn();
+  const { container, getByRole, queryByRole, rerender } = render(
+    <TimelineCanvas
+      people={[]}
+      conflicts={[]}
+      milestones={[]}
+      filters={defaultFilters}
+      onClearFilters={onClearFilters}
+      onEntityClick={noopEntityClick}
+    />,
+  );
+
+  // Unfiltered timeline does not show the filter empty state.
+  expect(queryByRole('status')).toBeNull();
+
+  // Active filters with 0 matching entries render the status card + recovery button.
+  rerender(
+    <TimelineCanvas
+      people={fixturePeople}
+      conflicts={fixtureConflicts}
+      milestones={fixtureMilestones}
+      filters={buildActiveFilters({
+        ...EMPTY_FILTER_SELECTION,
+        selectedDomains: ['sports'],
+        selectedRegions: ['melanesia'],
+      })}
+      onClearFilters={onClearFilters}
+      onEntityClick={noopEntityClick}
+    />,
+  );
+
+  const status = getByRole('status');
+  expect(status.textContent).toContain('No entries match these filters');
+  fireEvent.click(getByRole('button', { name: 'Clear filters' }));
+  expect(onClearFilters).toHaveBeenCalledTimes(1);
+  expect(container.querySelector('[data-empty-filter-state]')).toBe(status);
 });
 
 test('renders shaded band + two dashed bounds for period eraHighlight and crisp vertical line for point Milestone', () => {
@@ -565,4 +610,48 @@ test('clicking a mark reports its entity id/type; empty space or invalid entity 
   line.setAttribute('data-entity-type', 'not-a-real-type');
   fireEvent.click(line);
   expect(onEntityClick).not.toHaveBeenCalled();
+});
+
+test('marks are keyboard-focusable links with descriptive labels, activate on Enter/Space, and scroll into view on focus', () => {
+  const onEntityClick = vi.fn();
+  const { container, getByRole } = render(
+    <TimelineCanvas
+      people={fixturePeople}
+      conflicts={fixtureConflicts}
+      milestones={fixtureMilestones}
+      filters={defaultFilters}
+      onEntityClick={onEntityClick}
+    />,
+  );
+  const scrollContainer = container.querySelector(
+    '[class*="scrollContainer"]',
+  ) as HTMLElement;
+  Object.defineProperty(scrollContainer, 'clientWidth', {
+    value: 1000,
+    configurable: true,
+  });
+  Object.defineProperty(scrollContainer, 'scrollLeft', {
+    value: 20000,
+    writable: true,
+  });
+
+  const aristotleLink = getByRole('link', { name: /Aristotle.*384.*322 BCE/ });
+  expect(aristotleLink.getAttribute('tabindex')).toBe('0');
+
+  fireEvent.focusIn(aristotleLink);
+  expect(scrollContainer.scrollLeft).toBeLessThan(20000);
+
+  fireEvent.keyDown(aristotleLink, { key: 'Enter' });
+  expect(onEntityClick).toHaveBeenCalledWith({
+    id: 'Q868',
+    entityType: 'person',
+  });
+
+  onEntityClick.mockClear();
+  const koreanWarLink = getByRole('link', { name: /Korean War.*1950.*1953/ });
+  fireEvent.keyDown(koreanWarLink, { key: ' ' });
+  expect(onEntityClick).toHaveBeenCalledWith({
+    id: 'Q8663',
+    entityType: 'conflict',
+  });
 });

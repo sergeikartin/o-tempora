@@ -113,7 +113,6 @@ const PeopleLaneImpl = forwardRef<LabelPinningHandle, PeopleLaneProps>(
           width={totalWidth}
           height={initialSvgHeightPx}
           className={styles.svg}
-          role="img"
           aria-label={m.peopleHeading()}
         >
           <g

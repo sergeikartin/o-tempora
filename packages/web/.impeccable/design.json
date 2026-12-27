@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T08:19:42.399+00:00",
+  "generatedAt": "2026-12-27T13:00:00.000Z",
   "title": "Design System: O Tempora",
   "extensions": {
     "colorMeta": {
@@ -178,6 +178,36 @@
           "#e88e7c",
           "#fcb9ab",
           "#ffe9e4"
+        ]
+      },
+      "selection-halo": {
+        "role": "neutral",
+        "displayName": "Selection Halo",
+        "canonical": "#241a1024",
+        "tonalRamp": [
+          "#1e140a",
+          "#382d23",
+          "#55493e",
+          "#73675b",
+          "#93867a",
+          "#b4a79a",
+          "#d7c9bb",
+          "#faecde"
+        ]
+      },
+      "scrim": {
+        "role": "neutral",
+        "displayName": "Warm Ink Scrim",
+        "canonical": "#241a1066",
+        "tonalRamp": [
+          "#1e140a",
+          "#382d23",
+          "#55493e",
+          "#73675b",
+          "#93867a",
+          "#b4a79a",
+          "#d7c9bb",
+          "#faecde"
         ]
       },
       "conflict-red": {
@@ -360,115 +390,118 @@
     "typographyMeta": {
       "focus-range": {
         "displayName": "Focus Range",
-        "purpose": "The selected years or the visible window as the screen heading."
+        "purpose": "Localized century overview heading above the Global Timeline lanes."
+      },
+      "section-heading": {
+        "displayName": "Section Heading",
+        "purpose": "Profile 'The World Around' section heading."
       },
       "panel-heading": {
         "displayName": "Panel Heading",
-        "purpose": "Entity name and About heading."
+        "purpose": "Filters Panel, Help & About modal, Profile card, and empty-state headings."
       },
       "wordmark": {
         "displayName": "Wordmark",
-        "purpose": "O Tempora beside the seal mark."
+        "purpose": "O Tempora beside the 24px seal mark."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Landing pitch, overlap names, prominent and coarse-pointer Search inputs."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Descriptions in the detail panel."
+        "purpose": "Profile Key Moments and Interesting Facts prose, Landing callout copy and CTA."
       },
       "body-sm": {
         "displayName": "Body Small",
-        "purpose": "Date lines, buttons, links, italic taglines."
+        "purpose": "Help & About prose, peer/event names, site footer, empty-state copy."
       },
       "control": {
         "displayName": "Control",
-        "purpose": "Pills, inputs, results, switch labels."
+        "purpose": "Filter pills, compact Search input/results, Top Bar buttons, era banner."
       },
       "caption": {
         "displayName": "Caption",
-        "purpose": "Attribution and switch descriptions."
+        "purpose": "Tooltips, source links, secondary metadata, Filters count badge."
       },
       "lane-label": {
         "displayName": "Lane Label",
-        "purpose": "Entry labels on the timeline."
+        "purpose": "Entry labels on the timeline canvas and ProfileTimeline."
       },
       "eyebrow": {
         "displayName": "Eyebrow",
-        "purpose": "Uppercase section headings."
+        "purpose": "Uppercase section headings and vertical LaneCaption strips."
       },
       "axis-label": {
         "displayName": "Axis Label",
-        "purpose": "Year Axis tick labels."
+        "purpose": "Year Axis, Minimap, and Scrubber tabular tick labels."
       },
       "badge": {
         "displayName": "Badge",
-        "purpose": "Type badge in search results."
+        "purpose": "Search lane/Profile badges, Legend badges, and portrait attribution."
       }
     },
     "shadows": [
       {
-        "name": "card",
-        "value": "0 4px 16px rgba(36, 26, 16, 0.12)",
-        "purpose": "Minimap card."
-      },
-      {
         "name": "tooltip",
         "value": "0 2px 6px rgba(36, 26, 16, 0.15)",
-        "purpose": "Minimap hover tooltip."
+        "purpose": "ProfileTimeline and peer/event hover tooltips, edge connection pills."
       },
       {
         "name": "dropdown",
-        "value": "0 4px 12px rgba(0, 0, 0, 0.15)",
-        "purpose": "Search results."
+        "value": "0 4px 12px rgba(36, 26, 16, 0.16)",
+        "purpose": "SearchBar results dropdown."
       },
       {
-        "name": "drawer",
-        "value": "8px 0 32px rgba(0, 0, 0, 0.15)",
-        "purpose": "The detail side panel (x offset flipped for the right edge)."
+        "name": "card",
+        "value": "0 4px 16px rgba(36, 26, 16, 0.12)",
+        "purpose": "Minimap card, minimap placeholder, zero-match empty-state card."
       },
       {
         "name": "popover",
         "value": "0 8px 24px rgba(36, 26, 16, 0.18)",
-        "purpose": "Filters Panel on desktop."
+        "purpose": "Desktop FiltersPanel popover."
       },
       {
         "name": "modal",
-        "value": "0 8px 32px rgba(0, 0, 0, 0.25)",
-        "purpose": "About modal."
+        "value": "0 8px 32px rgba(36, 26, 16, 0.24)",
+        "purpose": "Help & About ModalPanel."
+      },
+      {
+        "name": "sticky",
+        "value": "0 10px 24px -6px rgba(36, 26, 16, 0.18), 0 2px 6px -2px rgba(36, 26, 16, 0.10)",
+        "purpose": "Stuck ProfileTimeline card."
       }
     ],
     "motion": [
       {
         "name": "duration-fast",
         "value": "120ms",
-        "purpose": "Hover feedback."
+        "purpose": "Hover and focus feedback across marks, pills, and controls."
       },
       {
         "name": "duration-base",
         "value": "200ms",
-        "purpose": "Panel slides and fades."
+        "purpose": "ModalPanel entrance and Minimap fade-in."
       },
       {
         "name": "easing",
         "value": "cubic-bezier(0.4, 0, 0.2, 1)",
-        "purpose": "Shared easing for hover feedback and panel transitions."
-      },
-      {
-        "name": "detail-level-loading",
-        "value": "900ms ease-in-out",
-        "purpose": "Opacity pulse while Detail Level data loads, when reduced motion is off."
+        "purpose": "Shared easing for all transitions and animations; durations collapse to 0.01ms under prefers-reduced-motion."
       }
     ],
     "breakpoints": [
       {
-        "name": "mobile",
+        "name": "tablet-mobile",
         "value": "960px"
       },
       {
-        "name": "landing-stepper",
-        "value": "640px"
+        "name": "landing-ledger-stack",
+        "value": "760px"
       },
       {
-        "name": "compact-detail-level",
-        "value": "420px"
+        "name": "compact-header",
+        "value": "640px"
       }
     ]
   },
@@ -477,47 +510,47 @@
       "name": "Filter Pill",
       "kind": "chip",
       "refersTo": "pill",
-      "description": "Multi-select filter for an Occupation Domain, Region or lane group; the swatch carries the lane colour.",
-      "html": "<ul style=\"list-style:none;display:flex;gap:6px;flex-wrap:wrap\"><li><button class=\"ds-pill\"><span class=\"ds-swatch\" style=\"background:#347830\"></span>Business &amp; Law</button></li><li><button class=\"ds-pill ds-pill-active\"><span class=\"ds-swatch\" style=\"background:#4e4993\"></span>Humanities</button></li></ul>",
-      "css": ".ds-pill{display:flex;align-items:center;gap:8px;padding:4px 10px;border-radius:9999px;background:var(--color-bg-surface-raised, #fff);border:1px solid var(--color-border-control, #837757);font:inherit;font-family:'Golos Text', sans-serif;font-size:12px;color:var(--color-text-primary, #241a10);cursor:pointer;transition:border-color 120ms cubic-bezier(.4,0,.2,1),background-color 120ms cubic-bezier(.4,0,.2,1)}.ds-pill:hover{border-color:var(--color-text-secondary, #6b6046);background:var(--color-bg-surface, #fbf6e9)}.ds-pill:focus-visible{outline: 2px solid var(--color-focus-ring, #6e2013); outline-offset: 1px;}.ds-pill-active{border-color:var(--color-accent-selected, #8a2a1a);background:var(--color-bg-surface, #fbf6e9);font-weight:600;box-shadow:inset 0 0 0 1px var(--color-accent-selected, #8a2a1a)}.ds-pill-active:hover{border-color:var(--color-accent-selected, #8a2a1a)}.ds-swatch{flex:0 0 auto;width:10px;height:10px;border-radius:9999px}"
+      "description": "Multi-select filter or Profile scope toggle pill; active state uses Ledger Paper with an Oxblood border and 1px inset ring.",
+      "html": "<ul style=\"list-style:none;display:flex;gap:6px;flex-wrap:wrap;padding:0;margin:0\"><li><button class=\"ds-pill\"><span class=\"ds-swatch\" style=\"background:#347830\"></span>Business &amp; Law</button></li><li><button class=\"ds-pill ds-pill-active\"><span class=\"ds-swatch\" style=\"background:#4e4993\"></span>Humanities</button></li></ul>",
+      "css": ".ds-pill{display:flex;align-items:center;gap:8px;padding:4px 10px;border-radius:9999px;background:var(--color-bg-surface-raised, #fff);border:1px solid var(--color-border-control, #837757);font:inherit;font-family:'Golos Text', sans-serif;font-size:12px;color:var(--color-text-primary, #241a10);cursor:pointer;transition:border-color 120ms cubic-bezier(.4,0,.2,1),background-color 120ms cubic-bezier(.4,0,.2,1)}.ds-pill:hover{border-color:var(--color-text-secondary, #6b6046);background:var(--color-bg-surface, #fbf6e9)}.ds-pill:focus-visible{outline:2px solid var(--color-focus-ring, #6e2013);outline-offset:1px}.ds-pill-active{border-color:var(--color-accent-selected, #8a2a1a);background:var(--color-bg-surface, #fbf6e9);font-weight:600;box-shadow:inset 0 0 0 1px var(--color-accent-selected, #8a2a1a)}.ds-pill-active:hover{border-color:var(--color-accent-selected, #8a2a1a)}.ds-swatch{flex:0 0 auto;width:10px;height:10px;border-radius:9999px}"
     },
     {
       "name": "Search Input",
       "kind": "input",
       "refersTo": "search-input",
-      "description": "Pill-shaped search field with a ledger-paper hover; matches show in oxblood.",
-      "html": "<input class=\"ds-search\" type=\"text\" placeholder=\"Search people, conflicts, milestones\" />",
-      "css": ".ds-search{box-sizing:border-box;width:100%;padding:6px 10px;border-radius:9999px;background:var(--color-bg-surface-raised, #fff);border:1px solid var(--color-border-control, #837757);font:inherit;font-family:'Golos Text', sans-serif;font-size:12px;color:var(--color-text-primary, #241a10);transition:border-color 120ms cubic-bezier(.4,0,.2,1),background-color 120ms cubic-bezier(.4,0,.2,1)}.ds-search::placeholder{color:var(--color-text-secondary, #6b6046)}.ds-search:hover{border-color:var(--color-text-secondary, #6b6046);background:var(--color-bg-surface, #fbf6e9)}.ds-search:focus-visible{outline: 2px solid var(--color-focus-ring, #6e2013); outline-offset: 1px;}"
-    },
-    {
-      "name": "Detail Level Switch",
-      "kind": "custom",
-      "refersTo": "switch-trigger",
-      "description": "The current Detail Level and four progress pips in a pill that opens the level list.",
-      "html": "<details class=\"ds-switch\"><summary class=\"ds-trigger\"><span class=\"ds-prefix\">Detail Level</span><strong class=\"ds-value\">Mainstream</strong><span class=\"ds-pips\" aria-hidden=\"true\"><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip\"></span><span class=\"ds-pip\"></span></span><span class=\"ds-chevron\" aria-hidden=\"true\">▾</span></summary><ul class=\"ds-levels\"><li class=\"ds-level\"><span>Legendary</span><span class=\"ds-description\">The most famous entries</span><span class=\"ds-pips\" aria-hidden=\"true\"><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip\"></span><span class=\"ds-pip\"></span><span class=\"ds-pip\"></span></span></li><li class=\"ds-level\" aria-current=\"true\"><span>Mainstream</span><span class=\"ds-description\">Widely known entries</span><span class=\"ds-pips\" aria-hidden=\"true\"><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip\"></span><span class=\"ds-pip\"></span></span></li><li class=\"ds-level\"><span>Specialized</span><span class=\"ds-description\">Less widely known entries</span><span class=\"ds-pips\" aria-hidden=\"true\"><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip\"></span></span></li><li class=\"ds-level\"><span>Deep Cut</span><span class=\"ds-description\">The most detailed view</span><span class=\"ds-pips\" aria-hidden=\"true\"><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip ds-reached\"></span><span class=\"ds-pip ds-reached\"></span></span></li></ul></details>",
-      "css": ".ds-switch{position:relative;width:280px;max-width:100%;font:12px/1.4 'Golos Text',sans-serif;color:var(--color-text-primary,#241a10)} .ds-trigger{display:flex;align-items:center;gap:8px;height:32px;padding:0 12px;list-style:none;cursor:pointer;border:1px solid var(--color-border-control,#837757);border-radius:9999px;background:var(--color-bg-surface-raised,#fff);transition:border-color 120ms cubic-bezier(.4,0,.2,1),background-color 120ms cubic-bezier(.4,0,.2,1)} .ds-trigger::-webkit-details-marker{display:none} .ds-trigger:hover{border-color:var(--color-text-secondary,#6b6046);background:var(--color-bg-surface,#fbf6e9)} .ds-trigger:focus-visible{outline:2px solid var(--color-focus-ring,#6e2013);outline-offset:1px} .ds-switch[open] .ds-trigger{border-color:var(--color-accent-selected,#8a2a1a);box-shadow:inset 0 0 0 1px var(--color-accent-selected,#8a2a1a);background:var(--color-bg-surface,#fbf6e9)} .ds-prefix,.ds-description{color:var(--color-text-secondary,#6b6046);font-size:11px} .ds-value{flex:1;min-width:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap} .ds-chevron{color:var(--color-text-secondary,#6b6046);font-size:10px} .ds-switch[open] .ds-chevron{transform:rotate(180deg)} .ds-pips{display:inline-flex;gap:3px} .ds-pip{width:10px;height:4px;border-radius:9999px;background:var(--color-border-subtle,#e0d3ac)} .ds-pip.ds-reached{background:var(--color-accent-selected,#8a2a1a)} .ds-levels{display:grid;gap:2px;margin:6px 0 0;padding:4px;list-style:none;border:1px solid var(--color-border-subtle,#e0d3ac);border-radius:12px;background:var(--color-bg-surface-raised,#fff);box-shadow:0 4px 12px rgba(0,0,0,.15)} .ds-level{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;gap:2px 12px;min-height:44px;padding:0 10px;border-radius:6px} .ds-level .ds-pips{grid-area:1 / 2 / span 2 / 3} .ds-level[aria-current]{background:var(--color-bg-surface,#fbf6e9);box-shadow:inset 0 0 0 1px var(--color-accent-selected,#8a2a1a)} .ds-level[aria-current]>span:first-child{font-weight:600} @media(max-width:420px){.ds-trigger .ds-pips{display:none}}"
+      "description": "Pill-shaped global search field shared by TopBar (compact) and Landing (prominent) with leading magnifying glass and Oxblood caret.",
+      "html": "<div class=\"ds-search-wrap\"><svg class=\"ds-search-icon\" width=\"14\" height=\"14\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"9\" r=\"5.5\"/><path d=\"m13.2 13.2 3.3 3.3\"/></svg><input class=\"ds-search\" type=\"text\" placeholder=\"Search people, conflicts, milestones…\" /></div>",
+      "css": ".ds-search-wrap{position:relative;width:280px}.ds-search-icon{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:var(--color-text-secondary, #6b6046);pointer-events:none}.ds-search{box-sizing:border-box;width:100%;padding:6px 10px 6px 30px;border-radius:9999px;background:var(--color-bg-surface-raised, #fff);border:1px solid var(--color-border-control, #837757);font:inherit;font-family:'Golos Text', sans-serif;font-size:12px;color:var(--color-text-primary, #241a10);caret-color:var(--color-accent-selected, #8a2a1a);transition:border-color 120ms cubic-bezier(.4,0,.2,1),background-color 120ms cubic-bezier(.4,0,.2,1)}.ds-search::placeholder{color:var(--color-text-secondary, #6b6046)}.ds-search:hover{border-color:var(--color-text-secondary, #6b6046);background:var(--color-bg-surface, #fbf6e9)}.ds-search:focus-visible{outline:2px solid var(--color-focus-ring, #6e2013);outline-offset:1px}"
     },
     {
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The single oxblood call to action, such as the Wikipedia link in the detail panel.",
-      "html": "<a class=\"ds-btn\" href=\"#\">Read on Wikipedia</a>",
-      "css": ".ds-btn{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--color-accent-selected, #8a2a1a);color:var(--color-bg-surface-raised, #fff);font-family:'Golos Text', sans-serif;font-size:13px;text-decoration:none}.ds-btn:hover{background:var(--color-focus-ring, #6e2013)}.ds-btn:focus-visible{outline:2px solid var(--color-focus-ring, #6e2013);outline-offset:2px}"
+      "description": "Oxblood Seal call to action with crisp White Sheet label text, used for Explore the Timeline and See era on Timeline.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Explore the Timeline</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:8px;background:var(--color-accent-selected, #8a2a1a);color:var(--color-bg-surface-raised, #fff);font-family:'Golos Text', sans-serif;font-size:14px;font-weight:600;text-decoration:none;transition:background-color 120ms cubic-bezier(.4,0,.2,1)}.ds-btn:hover{background:var(--color-focus-ring, #6e2013)}.ds-btn:focus-visible{outline:2px solid var(--color-focus-ring, #6e2013);outline-offset:2px}"
     },
     {
-      "name": "Zoom Controls",
+      "name": "Secondary Action Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "White Sheet button with Control Border used for Wikipedia links on Profile and Overview Mastheads.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">Wikipedia ↗</a>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:5px 12px;border:1px solid var(--color-border-control, #837757);border-radius:8px;background:var(--color-bg-surface-raised, #fff);color:var(--color-text-primary, #241a10);font-family:'Golos Text', sans-serif;font-size:12px;text-decoration:none;transition:border-color 120ms cubic-bezier(.4,0,.2,1),background-color 120ms cubic-bezier(.4,0,.2,1)}.ds-btn-secondary:hover{border-color:var(--color-text-secondary, #6b6046);background:var(--color-bg-surface, #fbf6e9)}.ds-btn-secondary:focus-visible{outline:2px solid var(--color-focus-ring, #6e2013);outline-offset:2px}"
+    },
+    {
+      "name": "Era Banner",
       "kind": "custom",
-      "refersTo": "icon-button",
-      "description": "Joined vertical group of 28px glyph buttons with a Control Border outline.",
-      "html": "<div class=\"ds-zoom\"><button aria-label=\"Zoom in\">+</button><button aria-label=\"Zoom out\">&minus;</button></div>",
-      "css": ".ds-zoom{display:inline-flex;flex-direction:column;border:1px solid var(--color-border-control, #837757);border-radius:8px;overflow:hidden}.ds-zoom button{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border:none;border-bottom:1px solid var(--color-border-control, #837757);background:var(--color-bg-surface-raised, #fff);color:var(--color-text-primary, #241a10);font-family:'Golos Text', sans-serif;font-size:16px;line-height:1;cursor:pointer}.ds-zoom button:last-child{border-bottom:none}.ds-zoom button:hover{background:var(--color-bg-surface, #fbf6e9)}.ds-zoom button:focus-visible{outline:2px solid var(--color-focus-ring, #6e2013);outline-offset:-2px}"
+      "refersTo": "era-banner",
+      "description": "Dismissible pill banner shown when viewing a highlighted era on the Global Timeline (/timeline/?e=<slug>).",
+      "html": "<div class=\"ds-era\"><strong>Viewing Leonardo da Vinci’s era</strong><a class=\"ds-era-link\" href=\"#\">Back to profile</a><button class=\"ds-era-clear\">Clear</button></div>",
+      "css": ".ds-era{display:inline-flex;align-items:center;gap:12px;padding:6px 12px;border-radius:9999px;border:1px solid #b18367;background:#f4e6d8;color:var(--color-text-primary, #241a10);font-family:'Golos Text', sans-serif;font-size:12px}.ds-era-link{color:var(--color-accent-selected, #8a2a1a);font-weight:600;text-decoration:underline;text-underline-offset:2px}.ds-era-clear{padding:2px 9px;border:1px solid var(--color-border-control, #837757);border-radius:9999px;background:var(--color-bg-surface-raised, #fff);color:var(--color-text-primary, #241a10);font:inherit;font-weight:600;cursor:pointer}.ds-era-clear:hover{border-color:var(--color-text-secondary, #6b6046);background:var(--color-bg-surface, #fbf6e9)}.ds-era-clear:focus-visible,.ds-era-link:focus-visible{outline:2px solid var(--color-focus-ring, #6e2013);outline-offset:2px}"
     },
     {
       "name": "Close Button",
       "kind": "button",
       "refersTo": "close-button",
-      "description": "28px round parchment button with a × glyph, used in panels and drawers.",
+      "description": "28px round parchment button (44px on coarse pointers) with a × glyph, used in FiltersPanel and ModalPanel.",
       "html": "<button class=\"ds-close\" aria-label=\"Close\">&times;</button>",
       "css": ".ds-close{width:28px;height:28px;border:none;border-radius:9999px;background:var(--color-bg-base, #f2e9d2);color:var(--color-text-primary, #241a10);font-size:16px;line-height:1;cursor:pointer}.ds-close:focus-visible{outline:2px solid var(--color-focus-ring, #6e2013);outline-offset:2px}"
     },
@@ -525,20 +558,39 @@
       "name": "Floating Card",
       "kind": "card",
       "refersTo": "card",
-      "description": "Ledger-paper card with a hairline border and soft ink-tinted shadow; eyebrow heading over pills.",
-      "html": "<section class=\"ds-card\"><h3 class=\"ds-eyebrow\">Occupation</h3><p class=\"ds-card-body\">Pills, inputs and sections sit on this surface.</p></section>",
-      "css": ".ds-card{width:280px;padding:12px;background:var(--color-bg-surface, #fbf6e9);border:1px solid var(--color-border-subtle, #e0d3ac);border-radius:12px;box-shadow:0 4px 16px rgba(36,26,16,.12);font-family:'Golos Text', sans-serif;color:var(--color-text-primary, #241a10)}.ds-eyebrow{margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--color-text-secondary, #6b6046)}.ds-card-body{margin:0;font-size:13px;line-height:1.5}"
-    },
-    {
-      "name": "Entity Heading",
-      "kind": "custom",
-      "description": "Detail-panel header: Brygada 1918 name, dated line and italic tagline in Faded Ink.",
-      "html": "<div class=\"ds-entity\"><h3 class=\"ds-name\">Leonardo da Vinci</h3><p class=\"ds-date\">1452 &ndash; 1519</p><p class=\"ds-tagline\">Italian polymath of the Renaissance</p></div>",
-      "css": ".ds-entity{width:300px;font-family:'Golos Text', sans-serif;color:var(--color-text-primary, #241a10)}.ds-name{margin:0;font-family:'Brygada 1918',Georgia,serif;font-size:20px;font-weight:600;line-height:1.2}.ds-date{margin:4px 0 10px;font-size:13px;color:var(--color-text-secondary, #6b6046);font-variant-numeric:tabular-nums}.ds-tagline{margin:0;font-size:13px;font-style:italic;color:var(--color-text-secondary, #6b6046)}"
+      "description": "Ledger-paper card with a hairline border and warm Ink-tinted shadow; eyebrow heading over content.",
+      "html": "<section class=\"ds-card\"><h3 class=\"ds-eyebrow\">Occupation</h3><p class=\"ds-card-body\">Pills, minimap density ridges, and empty states sit on this surface.</p></section>",
+      "css": ".ds-card{width:280px;padding:16px;background:var(--color-bg-surface, #fbf6e9);border:1px solid var(--color-border-subtle, #e0d3ac);border-radius:12px;box-shadow:0 4px 16px rgba(36,26,16,.12);font-family:'Golos Text', sans-serif;color:var(--color-text-primary, #241a10)}.ds-eyebrow{margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--color-text-secondary, #6b6046)}.ds-card-body{margin:0;font-size:13px;line-height:1.5}"
     }
   ],
   "narrative": {
     "northStar": "The Scribe’s Chronicle",
-    "overview": "“The Scribe’s Chronicle” uses the Ledger & Ink palette of parchment, iron-gall text and oxblood for interactive state. Keep the controls compact and the marks prominent. Labels use short, sentence-case nouns. The site uses a single light theme."
+    "overview": "O Tempora sets world history as a single-theme parchment ledger: warm Parchment ground, Ledger Paper editorial cards, iron-gall Ink typography, and one Oxblood Seal accent for active interactive states and primary actions. Chrome stays quiet and compact so historical marks, dates, and prose remain prominent across all three surfaces — the Landing Page, Curated Profile & Overview Pages, and the Global Timeline.\n\nLabels use plain, sentence-case nouns with zero marketing filler, gradients, or chrome imagery. Entity portraits appear only on Profile and Overview Pages.",
+    "keyCharacteristics": [
+      "Warm three-sheet paper hierarchy (Parchment, Ledger Paper, White Sheet) with Ink-tinted elevation and zero pure-black shadows.",
+      "One semantic accent (Oxblood Seal) for active pills, primary CTAs, era-highlight overlays, search-match highlights, and viewport indicators.",
+      "Shared timeline visual grammar (ZebraLayer, YearAxis, LaneCaption, round-cap period bars, point dots, tapered approximate-date tails) across Landing, Profile Pages, and Global Timeline.",
+      "Bilingual parity (English and Russian) and first-class touch support (44px minimum targets on coarse pointers, responsive down to 360–390px)."
+    ],
+    "rules": [
+      {
+        "name": "The Focus Ring Rule",
+        "body": "Reserve Deep Oxblood outlines for :focus-visible (2px solid, 1–2px offset). Never confuse focus outlines with resting or active control borders.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do consume every color, type step, spacing value, radius, shadow, z-index, and motion duration from src/app/global.css custom properties.",
+      "Do use warm Ink (#241a10) for all shadows and scrims, and White Sheet (#ffffff) text on Oxblood Seal (#8a2a1a) primary buttons.",
+      "Do keep active filter and scope pills in the Ledger Paper + 1px Oxblood border + 1px inset Oxblood ring idiom with 600 Ink text.",
+      "Do verify 44px coarse-pointer hit targets, 16px mobile search inputs, and zero horizontal overflow in both English and Russian at 390×844.",
+      "Do keep 10px (--text-xs) as the strict minimum font size and 12px (--text-control) as the floor for interactive chrome."
+    ],
+    "donts": [
+      "Don't use pure-black rgba(0, 0, 0, ...) shadows/scrims, gradients, or chrome imagery.",
+      "Don't invent fractional half-pixel font sizes or raw hex/z-index values in CSS Modules or shared color configs.",
+      "Don't drop the Logo at mobile breakpoints or hide keyboard focus outlines.",
+      "Don't reintroduce removed V0 patterns (Detail Level switch, side detail drawer, +/− zoom buttons, or marketing copy)."
+    ]
   }
 }

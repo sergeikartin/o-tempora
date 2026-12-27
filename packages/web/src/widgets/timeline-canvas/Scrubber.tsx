@@ -1,4 +1,11 @@
-import { type PointerEvent as ReactPointerEvent, useMemo, useRef } from 'react';
+import {
+  type KeyboardEvent as ReactKeyboardEvent,
+  type PointerEvent as ReactPointerEvent,
+  useEffect,
+  useMemo,
+  useRef,
+} from 'react';
+import { formatYearRange } from '../../shared/lib/date';
 import { useMeasuredWidthPx } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
 import { centuryStripTicks } from './minimap';
@@ -8,6 +15,11 @@ import styles from './Scrubber.module.css';
 // Mirrors --scrubber-thumb-min-width in Scrubber.module.css: the visible floor
 // for a thumb whose span is a sliver of the whole range.
 const THUMB_MIN_WIDTH_PX = 16;
+const FALLBACK_SCRUBBER_WIDTH_PX = 360;
+
+// Keyboard step sizes for the slider (matches the 25-year zebra band & century cadence).
+const SLIDER_STEP_YEARS = 25;
+const SLIDER_PAGE_STEP_YEARS = 100;
 
 interface ScrubberProps {
   viewportStartYear: number;
@@ -33,7 +45,8 @@ function thumbGeometry(
 
 // The phone-width stand-in for the Minimap: century ticks over the full
 // pannable range with a thumb for the visible viewport. A tap on the track
-// jumps there; dragging the thumb pans.
+// jumps there; dragging the thumb pans; arrow/page/home/end keys step through
+// time when the track slider is focused.
 export function Scrubber({
   viewportStartYear,
   viewportEndYear,
@@ -49,9 +62,20 @@ export function Scrubber({
     startYear: viewportStartYear,
     endYear: viewportEndYear,
   };
-  // Years from the pointer to the thumb's centre at grab time, so the thumb
-  // doesn't snap its centre under the finger.
-  const grabOffsetYearsRef = useRef<number | null>(null);
+  // Active pointer and years from the pointer to the thumb's centre at grab
+  // time, so the thumb doesn't snap its centre under the finger and a second
+  // pointer never hijacks the drag.
+  const grabRef = useRef<{ pointerId: number; offsetYears: number } | null>(
+    null,
+  );
+
+  useEffect(() => {
+    function clearGrabOnBlur() {
+      grabRef.current = null;
+    }
+    window.addEventListener('blur', clearGrabOnBlur);
+    return () => window.removeEventListener('blur', clearGrabOnBlur);
+  }, []);
 
   const [domainMinYear, domainMaxYear] = useMemo(
     () => buildXScale(REFERENCE_PIXELS_PER_YEAR).scale.domain() as number[],
@@ -61,9 +85,11 @@ export function Scrubber({
 
   const trackWidthPx = useMeasuredWidthPx(trackRef);
   const centuryTicks = useMemo(
-    () => centuryStripTicks(trackWidthPx),
+    () => centuryStripTicks(trackWidthPx || FALLBACK_SCRUBBER_WIDTH_PX),
     [trackWidthPx],
   );
+
+  const centerYear = (viewportStartYear + viewportEndYear) / 2;
 
   function yearAtPointer(clientX: number): number | null {
     const rect = trackRef.current?.getBoundingClientRect();
@@ -78,13 +104,54 @@ export function Scrubber({
     if (year !== null) onCenterYearJump(year);
   }
 
+  function handleTrackKeyDown(event: ReactKeyboardEvent<HTMLDivElement>) {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    let targetYear: number | null = null;
+    switch (event.key) {
+      case 'ArrowLeft':
+      case 'ArrowDown':
+        targetYear = centerYear - SLIDER_STEP_YEARS;
+        break;
+      case 'ArrowRight':
+      case 'ArrowUp':
+        targetYear = centerYear + SLIDER_STEP_YEARS;
+        break;
+      case 'PageDown':
+        targetYear = centerYear - SLIDER_PAGE_STEP_YEARS;
+        break;
+      case 'PageUp':
+        targetYear = centerYear + SLIDER_PAGE_STEP_YEARS;
+        break;
+      case 'Home':
+        targetYear = domainMinYear;
+        break;
+      case 'End':
+        targetYear = domainMaxYear;
+        break;
+      default:
+        return;
+    }
+    event.preventDefault();
+    event.stopPropagation();
+    const clamped = Math.min(
+      Math.max(targetYear, domainMinYear),
+      domainMaxYear,
+    );
+    if (event.repeat) onCenterYearChange(clamped);
+    else onCenterYearJump(clamped);
+  }
+
   function handleThumbPointerDown(event: ReactPointerEvent<HTMLDivElement>) {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
     event.stopPropagation();
+    if (grabRef.current !== null) return;
     const year = yearAtPointer(event.clientX);
     if (year === null) return;
     const { startYear, endYear } = viewportRef.current;
-    grabOffsetYearsRef.current = year - (startYear + endYear) / 2;
+    grabRef.current = {
+      pointerId: event.pointerId,
+      offsetYears: year - (startYear + endYear) / 2,
+    };
     try {
       event.currentTarget.setPointerCapture?.(event.pointerId);
     } catch {
@@ -93,15 +160,16 @@ export function Scrubber({
   }
 
   function handleThumbPointerMove(event: ReactPointerEvent<HTMLDivElement>) {
-    const grabOffsetYears = grabOffsetYearsRef.current;
-    if (grabOffsetYears === null) return;
+    const grab = grabRef.current;
+    if (!grab || grab.pointerId !== event.pointerId) return;
     const year = yearAtPointer(event.clientX);
-    if (year !== null) onCenterYearChange(year - grabOffsetYears);
+    if (year !== null) onCenterYearChange(year - grab.offsetYears);
   }
 
   function endThumbDrag(event: ReactPointerEvent<HTMLDivElement>) {
-    if (grabOffsetYearsRef.current === null) return;
-    grabOffsetYearsRef.current = null;
+    const grab = grabRef.current;
+    if (!grab || grab.pointerId !== event.pointerId) return;
+    grabRef.current = null;
     try {
       event.currentTarget.releasePointerCapture?.(event.pointerId);
     } catch {
@@ -114,9 +182,18 @@ export function Scrubber({
       ref={trackRef}
       className={styles.track}
       data-testid="scrubber-track"
-      role="img"
+      role="slider"
+      tabIndex={0}
       aria-label={m.scrubberAriaLabel()}
+      aria-valuemin={Math.round(domainMinYear)}
+      aria-valuemax={Math.round(domainMaxYear)}
+      aria-valuenow={Math.round(centerYear)}
+      aria-valuetext={formatYearRange(
+        Math.round(viewportStartYear),
+        Math.round(viewportEndYear),
+      )}
       onPointerDown={handleTrackPointerDown}
+      onKeyDown={handleTrackKeyDown}
     >
       <div className={styles.ticks} aria-hidden="true">
         {centuryTicks.map((tick) => (
@@ -126,7 +203,9 @@ export function Scrubber({
             style={{ left: `${tick.leftPercent}%` }}
           >
             {tick.showLabel && (
-              <span className={styles.tickLabel}>{tick.label}</span>
+              <span className={styles.tickLabel} data-align={tick.labelAlign}>
+                {tick.label}
+              </span>
             )}
           </div>
         ))}
@@ -144,6 +223,7 @@ export function Scrubber({
         onPointerMove={handleThumbPointerMove}
         onPointerUp={endThumbDrag}
         onPointerCancel={endThumbDrag}
+        onLostPointerCapture={endThumbDrag}
       />
     </div>
   );

@@ -4,12 +4,12 @@ import {
   CONFLICTS_MILESTONES_FILTER_VALUES,
   DOMAIN_COLORS,
   DOMAIN_LABELS,
-  REGION_LABELS,
 } from '../../../shared/config';
 import { m } from '../../../shared/paraglide/messages.js';
-import { OCCUPATION_DOMAINS, REGIONS } from '../../../shared/types';
+import { OCCUPATION_DOMAINS } from '../../../shared/types';
 import type { TimelineFilters } from '../model/useTimelineFilters';
 import { FilterPillList } from './FilterPillList';
+import { RegionFilterGroups } from './RegionFilterGroups';
 import styles from './TimelineFilterSections.module.css';
 
 interface TimelineFilterSectionsProps {
@@ -23,6 +23,7 @@ export function TimelineFilterSections({
     selection,
     toggleDomain,
     toggleRegion,
+    toggleMacroRegion,
     toggleConflictsMilestonesValue,
   } = filters;
 
@@ -50,12 +51,10 @@ export function TimelineFilterSections({
       </section>
       <section className={styles.section}>
         <h3 className={styles.heading}>{m.regionHeading()}</h3>
-        <FilterPillList
-          values={REGIONS}
+        <RegionFilterGroups
           selected={selection.selectedRegions}
-          onToggle={toggleRegion}
-          labelOf={(region) => REGION_LABELS[region]}
-          layout="wrap"
+          onToggleRegion={toggleRegion}
+          onToggleMacroRegion={toggleMacroRegion}
         />
       </section>
     </>

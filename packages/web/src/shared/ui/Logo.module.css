@@ -1,7 +1,7 @@
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: var(--space-2);
 }
 
 .mark {
@@ -12,7 +12,7 @@
 
 .wordmark {
   font-family: var(--font-display);
-  font-size: 18px;
+  font-size: var(--text-wordmark);
   font-weight: 600;
   color: var(--color-text-primary);
 }

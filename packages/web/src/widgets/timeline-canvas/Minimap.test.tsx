@@ -154,21 +154,29 @@ test("a press on the viewport rect does not also trigger the track's own click-t
   expect(onScrollLeftChange).not.toHaveBeenCalled();
 });
 
-test('renders century tick marks spanning the pannable domain, with at least one label shown', () => {
-  const { getByTestId } = render(<Minimap {...defaultProps} people={[]} />);
+test('renders century tick marks spanning the pannable domain, with uniformly spaced edge-aligned labels', () => {
+  const { getByTestId } = render(
+    <Minimap {...defaultProps} viewportWidthPx={1414} people={[]} />,
+  );
   const strip = getByTestId('minimap-century-strip');
   const ticks = strip.querySelectorAll('[class*="centuryTick"]');
   // Dozens of centuries across the real PAN_MIN_YEAR-to-today domain — not
   // asserting an exact count, since PAN_MIN_YEAR and "today" both drift.
   expect(ticks.length).toBeGreaterThan(15);
-  const labels = strip.querySelectorAll('[class*="centuryLabel"]');
+  const labels = Array.from(
+    strip.querySelectorAll<HTMLElement>('[class*="centuryLabel"]'),
+  );
   expect(labels.length).toBeGreaterThan(0);
   expect(labels.length).toBeLessThan(ticks.length);
+  expect(labels[0]?.textContent).toBe('800 BCE');
+  expect(labels[0]?.getAttribute('data-align')).toBe('start');
+  expect(labels.at(-1)?.textContent).toBe('2000');
+  expect(labels.at(-1)?.getAttribute('data-align')).toBe('end');
 });
 
-test('hovering the track shows a tooltip with the date and Row Depth at that position; leaving hides it', () => {
+test('hovering the track does not render a tooltip', () => {
   const people = [person('a', 1000, 1900)];
-  const { getByTestId, queryByTestId } = render(
+  const { getByTestId, queryByRole, queryByTestId } = render(
     <Minimap
       {...defaultProps}
       people={people}
@@ -189,17 +197,138 @@ test('hovering the track shows a tooltip with the date and Row Depth at that pos
       toJSON: () => ({}),
     }) as DOMRect;
 
-  expect(queryByTestId('minimap-tooltip')).toBeNull();
-
   fireEvent.pointerMove(track, {
     pointerType: 'mouse',
     clientX: 100,
     pointerId: 1,
   });
 
-  const tooltip = getByTestId('minimap-tooltip');
-  expect(tooltip.textContent).toMatch(/rows/);
-
-  fireEvent.pointerLeave(track, { pointerType: 'mouse', pointerId: 1 });
+  expect(queryByRole('tooltip')).toBeNull();
   expect(queryByTestId('minimap-tooltip')).toBeNull();
+});
+
+test('exposes keyboard-operable slider semantics and steps on Arrow, Page, Home, and End keys', () => {
+  const onScrollLeftJump = vi.fn();
+  const { getByRole } = render(
+    <Minimap
+      {...defaultProps}
+      people={[]}
+      onScrollLeftJump={onScrollLeftJump}
+    />,
+  );
+  const slider = getByRole('slider', { name: 'Timeline density minimap' });
+  expect(slider.tabIndex).toBe(0);
+  expect(slider.getAttribute('aria-valuemin')).toBeTruthy();
+  expect(slider.getAttribute('aria-valuemax')).toBeTruthy();
+  expect(slider.getAttribute('aria-valuenow')).toBeTruthy();
+  expect(slider.getAttribute('aria-valuetext')).toBeTruthy();
+
+  fireEvent.keyDown(slider, { key: 'ArrowRight' });
+  const afterRight = onScrollLeftJump.mock.calls.at(-1)?.[0] as number;
+  expect(afterRight).toBeGreaterThan(defaultProps.scrollLeft);
+
+  fireEvent.keyDown(slider, { key: 'ArrowLeft' });
+  const afterLeft = onScrollLeftJump.mock.calls.at(-1)?.[0] as number;
+  expect(afterLeft).toBeLessThan(defaultProps.scrollLeft);
+
+  fireEvent.keyDown(slider, { key: 'PageUp' });
+  const afterPageUp = onScrollLeftJump.mock.calls.at(-1)?.[0] as number;
+  expect(afterPageUp).toBeGreaterThan(afterRight);
+
+  fireEvent.keyDown(slider, { key: 'PageDown' });
+  const afterPageDown = onScrollLeftJump.mock.calls.at(-1)?.[0] as number;
+  expect(afterPageDown).toBeLessThan(afterLeft);
+
+  fireEvent.keyDown(slider, { key: 'Home' });
+  expect(onScrollLeftJump.mock.calls.at(-1)?.[0]).toBe(0);
+
+  fireEvent.keyDown(slider, { key: 'End' });
+  expect(onScrollLeftJump.mock.calls.at(-1)?.[0]).toBe(
+    defaultProps.totalWidth - defaultProps.viewportWidthPx,
+  );
+});
+
+test('supports touch and pen pointers for track jump and viewport rect drag', () => {
+  const onScrollLeftJump = vi.fn();
+  const onScrollLeftChange = vi.fn();
+  const { getByTestId } = render(
+    <Minimap
+      {...defaultProps}
+      people={[]}
+      onScrollLeftJump={onScrollLeftJump}
+      onScrollLeftChange={onScrollLeftChange}
+    />,
+  );
+  const track = getByTestId('minimap-track');
+  const rect = getByTestId('minimap-viewport-rect');
+  Object.defineProperty(track, 'clientWidth', {
+    value: 200,
+    configurable: true,
+  });
+  track.getBoundingClientRect = () =>
+    ({
+      left: 0,
+      top: 0,
+      width: 200,
+      height: 56,
+      right: 200,
+      bottom: 56,
+      x: 0,
+      y: 0,
+      toJSON: () => ({}),
+    }) as DOMRect;
+
+  fireEvent.pointerDown(track, {
+    pointerType: 'touch',
+    clientX: 100,
+    pointerId: 10,
+  });
+  expect(onScrollLeftJump).toHaveBeenCalledWith(1900);
+
+  // Touch drag on viewport rect, ignoring a second finger mid-drag
+  fireEvent.pointerDown(rect, {
+    pointerType: 'touch',
+    clientX: 100,
+    pointerId: 11,
+  });
+  fireEvent.pointerDown(rect, {
+    pointerType: 'touch',
+    clientX: 150,
+    pointerId: 12,
+  });
+  fireEvent.pointerMove(rect, {
+    pointerType: 'touch',
+    clientX: 180,
+    pointerId: 12,
+  });
+  expect(onScrollLeftChange).not.toHaveBeenCalled();
+
+  fireEvent.pointerMove(rect, {
+    pointerType: 'touch',
+    clientX: 115,
+    pointerId: 11,
+  });
+  expect(onScrollLeftChange).toHaveBeenCalledTimes(1);
+
+  // Interrupted by pointercancel -> subsequent drag still works
+  fireEvent.pointerCancel(rect, { pointerType: 'touch', pointerId: 11 });
+  onScrollLeftChange.mockClear();
+  fireEvent.pointerMove(rect, {
+    pointerType: 'touch',
+    clientX: 130,
+    pointerId: 11,
+  });
+  expect(onScrollLeftChange).not.toHaveBeenCalled();
+
+  fireEvent.pointerDown(rect, {
+    pointerType: 'pen',
+    clientX: 100,
+    pointerId: 13,
+  });
+  fireEvent.pointerMove(rect, {
+    pointerType: 'pen',
+    clientX: 110,
+    pointerId: 13,
+  });
+  expect(onScrollLeftChange).toHaveBeenCalledTimes(1);
 });
