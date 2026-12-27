@@ -13,7 +13,7 @@ import { trackEvent } from '../../shared/lib/track-event';
 import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
 import type { Person } from '../../shared/types';
 import { createMemoryDatasetLoader } from '../datasets';
-import { CURIOSITIES } from './curiosities';
+import { CURIOSITIES, formatCuriositySpan } from './curiosities';
 import { LandingPage } from './LandingPage';
 
 vi.mock('../../shared/lib/track-event');
@@ -27,7 +27,7 @@ afterEach(() => {
   window.history.replaceState(null, '', '/');
 });
 
-test('header keeps only Logo and language switch, while main body holds Search, 5 overlap hooks, and panoramic Timeline band', () => {
+test('header keeps only Logo and language switch, while main body holds Search, 5 featured profiles, and panoramic Timeline band', () => {
   render(<LandingPage />);
   const header = screen.getByRole('banner');
   expect(within(header).queryByRole('combobox')).toBeNull();
@@ -104,7 +104,7 @@ test('global Search in the hero lazily loads datasets on focus/type and routes p
   await waitFor(() => expect(navSpy).toHaveBeenCalledWith('/ada-lovelace/'));
 });
 
-test('renders all 5 profile starter hooks linking directly to their anchored Profile Page passages', () => {
+test('renders all 5 featured profile hooks linking directly to their anchored Profile Page passages', () => {
   render(<LandingPage />);
   const hooksRegion = screen.getByRole('region', {
     name: 'Start with a profile',
@@ -117,13 +117,13 @@ test('renders all 5 profile starter hooks linking directly to their anchored Pro
     expect(link?.getAttribute('href')).toBe(
       `/${item.lead}/${entityLinkHash(item.anchor)}`,
     );
-    expect(link?.textContent).toContain(item.year);
+    expect(link?.textContent).toContain(formatCuriositySpan(item));
     expect(link?.textContent).toContain(item.name());
     expect(link?.textContent).toContain(item.lede());
   }
 });
 
-test('prefetches Profile Page assets and target profile only when a hook shows intent, and tracks clicks', () => {
+test('prefetches Profile Page assets, highlights marks on the panorama band, and tracks clicks', () => {
   const manifest = document.createElement('script');
   manifest.type = 'application/json';
   manifest.id = 'profile-prefetch';
@@ -132,15 +132,23 @@ test('prefetches Profile Page assets and target profile only when a hook shows i
     { href: '/assets/profile-abc.css', as: 'style' },
   ]);
   document.head.append(manifest);
-  render(<LandingPage />);
+  const { container } = render(<LandingPage />);
   expect(document.head.querySelectorAll('link[rel="prefetch"]')).toHaveLength(
     0,
   );
+  expect(container.querySelectorAll('[data-highlighted="true"]')).toHaveLength(
+    0,
+  );
 
-  const shelleyLink = screen.getByRole('link', {
-    name: /Mary Shelley/i,
+  const michelangeloLink = screen.getByRole('link', {
+    name: /Michelangelo/i,
   });
-  fireEvent.focus(shelleyLink);
+  fireEvent.focus(michelangeloLink);
+
+  // Lead overlap highlights both Michelangelo and Leonardo da Vinci on the panorama.
+  expect(container.querySelectorAll('[data-highlighted="true"]')).toHaveLength(
+    2,
+  );
 
   const hrefs = () =>
     [...document.head.querySelectorAll('link[rel="prefetch"]')].map((link) =>
@@ -149,26 +157,34 @@ test('prefetches Profile Page assets and target profile only when a hook shows i
   expect(hrefs()).toEqual([
     '/assets/profile-abc.js',
     '/assets/profile-abc.css',
-    '/mary-shelley/',
-    '/profiles/en/mary-shelley.json',
+    '/michelangelo/',
+    '/profiles/en/michelangelo.json',
   ]);
 
-  fireEvent.click(shelleyLink);
+  fireEvent.click(michelangeloLink);
   expect(trackEvent).toHaveBeenLastCalledWith('landing_cta_click', {
-    curiosity: 'shelley-summer',
+    curiosity: 'michelangelo-leonardo',
   });
 
-  const vermeerLink = screen.getByRole('link', {
-    name: /Johannes Vermeer/i,
+  fireEvent.blur(michelangeloLink);
+  expect(container.querySelectorAll('[data-highlighted="true"]')).toHaveLength(
+    0,
+  );
+
+  const hagiaLink = screen.getByRole('link', {
+    name: /Hagia Sophia/i,
   });
-  fireEvent.pointerEnter(vermeerLink);
+  fireEvent.pointerEnter(hagiaLink);
+  expect(container.querySelectorAll('[data-highlighted="true"]')).toHaveLength(
+    1,
+  );
   expect(hrefs()).toEqual([
     '/assets/profile-abc.js',
     '/assets/profile-abc.css',
-    '/mary-shelley/',
-    '/profiles/en/mary-shelley.json',
-    '/johannes-vermeer/',
-    '/profiles/en/johannes-vermeer.json',
+    '/michelangelo/',
+    '/profiles/en/michelangelo.json',
+    '/hagia-sophia/',
+    '/profiles/en/hagia-sophia.json',
   ]);
 });
 

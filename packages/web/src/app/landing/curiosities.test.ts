@@ -4,7 +4,12 @@ import {
   meetsFameScoreFloor,
 } from '@o-tempora/shared-types';
 import { expect, test } from 'vitest';
-import { CURIOSITIES, type CuriosityMark } from './curiosities';
+import {
+  COMPANION_CURIOSITIES,
+  CURIOSITIES,
+  type CuriosityMark,
+  LEAD_CURIOSITY,
+} from './curiosities';
 
 interface DatasetEntry {
   slug: string;
@@ -43,11 +48,17 @@ const profiles = import.meta.glob<ShippedProfile>(
 
 // Pin a distinctive phrase in both editions so a reordered passage fails here.
 const EXPECTED_ANCHOR_TARGETS: Record<string, Record<'en' | 'ru', string>> = {
-  'charlemagne-elephant': { en: 'Abul-Abbas', ru: 'Абуль-Аббас' },
-  'vermeer-leeuwenhoek': { en: 'Catharina Bolnes', ru: 'Катарины Болнес' },
-  'shelley-summer': { en: 'Villa Diodati', ru: 'вилле Диодати' },
-  'tolstoy-gandhi': { en: 'Tolstoy Farm', ru: 'ферме Толстого' },
-  'einstein-szilard': { en: 'refrigerator', ru: 'холодильника' },
+  'michelangelo-leonardo': { en: 'Battle of Cascina', ru: 'битвы при Кашине' },
+  'caesar-calendar': { en: '445 days', ru: '445 дней' },
+  'hagia-sophia-runes': { en: 'Halfdan', ru: 'Хальвдан' },
+  'prague-defenestration': {
+    en: 'Baron von Hohenfall',
+    ru: 'барона Высокого Падения',
+  },
+  'hawking-time-travelers': {
+    en: 'time travelers',
+    ru: 'путешественников во времени',
+  },
 };
 
 function publishedDates(mark: CuriosityMark): { start: Month; end?: Month } {
@@ -59,12 +70,16 @@ function publishedDates(mark: CuriosityMark): { start: Month; end?: Month } {
   throw new Error(`${mark.slug} has no dates`);
 }
 
-test('ships five chronological overlap hooks with unique ids', () => {
+test('ships five featured profiles (one lead overlap + four chronological companions) with unique ids', () => {
   expect(CURIOSITIES).toHaveLength(5);
+  expect(LEAD_CURIOSITY.marks.length).toBeGreaterThanOrEqual(2);
+  expect(COMPANION_CURIOSITIES).toHaveLength(4);
   const ids = CURIOSITIES.map((curiosity) => curiosity.id);
   expect(new Set(ids).size).toBe(ids.length);
-  const years = CURIOSITIES.map((curiosity) => Number(curiosity.year));
-  expect(years).toEqual([...years].sort((a, b) => a - b));
+  const companionYears = COMPANION_CURIOSITIES.map(
+    (curiosity) => curiosity.marks[0].start.year,
+  );
+  expect(companionYears).toEqual([...companionYears].sort((a, b) => a - b));
 });
 
 test('every curiosity mark matches the published dataset to the month', () => {
@@ -127,7 +142,7 @@ test.each(['', '.ru'] as const)(
 );
 
 test.each(['en', 'ru'] as const)(
-  '%s ships every mark and links the lead passage to a companion',
+  '%s ships every mark and verifies each anchored passage (and companion connection when paired)',
   async (locale) => {
     for (const curiosity of CURIOSITIES) {
       const { kind, index } = curiosity.anchor;
@@ -142,14 +157,16 @@ test.each(['en', 'ru'] as const)(
         expect(passages[index - 1]?.text, curiosity.id).toContain(
           EXPECTED_ANCHOR_TARGETS[curiosity.id]?.[locale],
         );
-        expect(
-          profile.connections.some((link) =>
-            curiosity.marks.some(
-              (m) => m.slug !== curiosity.lead && m.slug === link.slug,
+        if (curiosity.marks.length > 1) {
+          expect(
+            profile.connections.some((link) =>
+              curiosity.marks.some(
+                (m) => m.slug !== curiosity.lead && m.slug === link.slug,
+              ),
             ),
-          ),
-          curiosity.id,
-        ).toBe(true);
+            curiosity.id,
+          ).toBe(true);
+        }
       }
     }
   },

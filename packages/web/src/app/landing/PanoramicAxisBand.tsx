@@ -1,4 +1,4 @@
-import { useMemo, useRef } from 'react';
+import { Fragment, useMemo, useRef } from 'react';
 import {
   CONFLICT_COLOR,
   createLinearScale,
@@ -32,13 +32,20 @@ interface PanoramaMark {
 }
 
 // Sparse landmark specimen marks anchoring antiquity through the 20th century
-// across all three lanes, combined with the 5 hero overlap hooks below.
+// across all three lanes, combined with the 5 featured profiles below.
 const LANDMARK_PANORAMA_MARKS: readonly PanoramaMark[] = [
   {
     slug: 'cleopatra',
     kind: 'person',
     startYear: -68,
     endYear: -29,
+    color: DOMAIN_COLORS.institutions,
+  },
+  {
+    slug: 'charlemagne',
+    kind: 'person',
+    startYear: 748,
+    endYear: 814,
     color: DOMAIN_COLORS.institutions,
   },
   {
@@ -141,10 +148,17 @@ function ArrowRight() {
   );
 }
 
-export function PanoramicAxisBand() {
+export interface PanoramicAxisBandProps {
+  highlightedSlugs?: ReadonlySet<string>;
+}
+
+export function PanoramicAxisBand({
+  highlightedSlugs,
+}: PanoramicAxisBandProps = {}) {
   const stripRef = useRef<HTMLDivElement>(null);
   const measuredWidth = useMeasuredWidthPx(stripRef);
   const totalWidth = measuredWidth || FALLBACK_BAND_WIDTH_PX;
+  const hasHighlight = Boolean(highlightedSlugs && highlightedSlugs.size > 0);
 
   const { xScale, peopleBars, eventMarks } = useMemo(() => {
     const scale = createLinearScale(
@@ -210,6 +224,14 @@ export function PanoramicAxisBand() {
     return { xScale: scale, peopleBars: people, eventMarks: events };
   }, [totalWidth]);
 
+  const markOpacityClass = (slug: string, baseClass: string | undefined) => {
+    const base = baseClass ?? '';
+    if (!hasHighlight) return base;
+    return highlightedSlugs?.has(slug)
+      ? `${base} ${styles.panoramaMarkHighlighted ?? ''}`.trim()
+      : `${base} ${styles.panoramaMarkDimmed ?? ''}`.trim();
+  };
+
   return (
     <aside
       className={styles.timelineBand}
@@ -225,19 +247,36 @@ export function PanoramicAxisBand() {
           className={styles.panoramaSvg}
           aria-hidden="true"
         >
-          {peopleBars.map((bar) => (
-            <line
-              key={bar.slug}
-              className={styles.markLine}
-              x1={bar.x1}
-              x2={bar.x2}
-              y1={bar.y}
-              y2={bar.y}
-              stroke={bar.color}
-              strokeWidth={PERIOD_LINE_HEIGHT}
-              strokeLinecap="round"
-            />
-          ))}
+          {peopleBars.map((bar) => {
+            const isHighlighted = highlightedSlugs?.has(bar.slug) ?? false;
+            return (
+              <Fragment key={bar.slug}>
+                {isHighlighted && (
+                  <line
+                    className={styles.panoramaHalo}
+                    x1={bar.x1}
+                    x2={bar.x2}
+                    y1={bar.y}
+                    y2={bar.y}
+                    stroke="var(--color-selection-halo)"
+                    strokeWidth={PERIOD_LINE_HEIGHT + 12}
+                    strokeLinecap="round"
+                  />
+                )}
+                <line
+                  className={markOpacityClass(bar.slug, styles.markLine)}
+                  data-highlighted={isHighlighted || undefined}
+                  x1={bar.x1}
+                  x2={bar.x2}
+                  y1={bar.y}
+                  y2={bar.y}
+                  stroke={bar.color}
+                  strokeWidth={PERIOD_LINE_HEIGHT}
+                  strokeLinecap="round"
+                />
+              </Fragment>
+            );
+          })}
         </svg>
         <div className={styles.axisWrap}>
           <YearAxis
@@ -253,30 +292,56 @@ export function PanoramicAxisBand() {
           className={styles.panoramaSvg}
           aria-hidden="true"
         >
-          {eventMarks.map((mark) =>
-            mark.isPoint ? (
-              <circle
-                key={mark.slug}
-                className={styles.markDot}
-                cx={mark.cx}
-                cy={mark.y}
-                r={POINT_RADIUS}
-                fill={mark.color}
-              />
+          {eventMarks.map((mark) => {
+            const isHighlighted = highlightedSlugs?.has(mark.slug) ?? false;
+            return mark.isPoint ? (
+              <Fragment key={mark.slug}>
+                {isHighlighted && (
+                  <circle
+                    className={styles.panoramaHalo}
+                    cx={mark.cx}
+                    cy={mark.y}
+                    r={POINT_RADIUS + 6}
+                    fill="var(--color-selection-halo)"
+                  />
+                )}
+                <circle
+                  className={markOpacityClass(mark.slug, styles.markDot)}
+                  data-highlighted={isHighlighted || undefined}
+                  cx={mark.cx}
+                  cy={mark.y}
+                  r={POINT_RADIUS}
+                  fill={mark.color}
+                />
+              </Fragment>
             ) : (
-              <line
-                key={mark.slug}
-                className={styles.markLine}
-                x1={mark.x1}
-                x2={mark.x2}
-                y1={mark.y}
-                y2={mark.y}
-                stroke={mark.color}
-                strokeWidth={PERIOD_LINE_HEIGHT}
-                strokeLinecap="round"
-              />
-            ),
-          )}
+              <Fragment key={mark.slug}>
+                {isHighlighted && (
+                  <line
+                    className={styles.panoramaHalo}
+                    x1={mark.x1}
+                    x2={mark.x2}
+                    y1={mark.y}
+                    y2={mark.y}
+                    stroke="var(--color-selection-halo)"
+                    strokeWidth={PERIOD_LINE_HEIGHT + 12}
+                    strokeLinecap="round"
+                  />
+                )}
+                <line
+                  className={markOpacityClass(mark.slug, styles.markLine)}
+                  data-highlighted={isHighlighted || undefined}
+                  x1={mark.x1}
+                  x2={mark.x2}
+                  y1={mark.y}
+                  y2={mark.y}
+                  stroke={mark.color}
+                  strokeWidth={PERIOD_LINE_HEIGHT}
+                  strokeLinecap="round"
+                />
+              </Fragment>
+            );
+          })}
         </svg>
       </div>
 
