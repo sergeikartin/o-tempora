@@ -20,8 +20,37 @@ const PANORAMA_START_YEAR = -800;
 const PANORAMA_END_YEAR = 2025;
 const PEOPLE_LANE_HEIGHT = 50;
 const EVENTS_LANE_HEIGHT = 44;
+const PEOPLE_TRACK_YS = [37, 24, 11] as const;
+const EVENT_TRACK_YS = [10, 22, 34] as const;
+const COMPACT_EVENT_TRACK_YS = [8, 17, 26, 35] as const;
 const MIN_BAR_WIDTH_PX = 14;
+const COMPACT_MIN_BAR_WIDTH_PX = 8;
+const COMPACT_BAND_BREAKPOINT_PX = 560;
+const TRACK_GAP_PX = 5;
 const AXIS_EDGE_INSETS = { left: 8, right: 8 } as const;
+
+function pickTrackY(
+  trackEnds: number[],
+  trackYs: readonly [number, ...number[]],
+  left: number,
+  right: number,
+): number {
+  let bestTrack = 0;
+  for (let i = 0; i < trackEnds.length; i += 1) {
+    if ((trackEnds[i] ?? Number.NEGATIVE_INFINITY) + TRACK_GAP_PX <= left) {
+      trackEnds[i] = right;
+      return trackYs[i] ?? trackYs[0];
+    }
+    if (
+      (trackEnds[i] ?? Number.POSITIVE_INFINITY) <
+      (trackEnds[bestTrack] ?? Number.POSITIVE_INFINITY)
+    ) {
+      bestTrack = i;
+    }
+  }
+  trackEnds[bestTrack] = right;
+  return trackYs[bestTrack] ?? trackYs[0];
+}
 
 interface PanoramaMark {
   slug: string;
@@ -166,34 +195,42 @@ export function PanoramicAxisBand({
       [0, totalWidth],
     );
 
+    const isCompact = totalWidth < COMPACT_BAND_BREAKPOINT_PX;
+    const minBarWidth = isCompact ? COMPACT_MIN_BAR_WIDTH_PX : MIN_BAR_WIDTH_PX;
+    const eventTrackYs = isCompact ? COMPACT_EVENT_TRACK_YS : EVENT_TRACK_YS;
+    const capRadius = PERIOD_LINE_HEIGHT / 2;
+    const peopleTrackEnds = PEOPLE_TRACK_YS.map(() => Number.NEGATIVE_INFINITY);
     const people = PANORAMA_MARKS.filter((item) => item.kind === 'person')
       .slice()
       .sort((a, b) => a.startYear - b.startYear)
-      .map((item, index) => {
+      .map((item) => {
         const rawX1 = scale(item.startYear);
         const rawX2 = scale(item.endYear ?? item.startYear);
-        const x1 = Math.max(
-          8,
-          Math.min(totalWidth - MIN_BAR_WIDTH_PX - 8, rawX1),
+        const x1 = Math.max(8, Math.min(totalWidth - minBarWidth - 8, rawX1));
+        const x2 = Math.min(totalWidth - 8, Math.max(x1 + minBarWidth, rawX2));
+        const y = pickTrackY(
+          peopleTrackEnds,
+          PEOPLE_TRACK_YS,
+          x1 - capRadius,
+          x2 + capRadius,
         );
-        const x2 = Math.min(
-          totalWidth - 8,
-          Math.max(x1 + MIN_BAR_WIDTH_PX, rawX2),
-        );
-        // Three generously spaced tracks so dense modern figures breathe clearly.
-        const tracks = [37, 24, 11];
-        const y = tracks[index % tracks.length] ?? 24;
         return { slug: item.slug, x1, x2, y, color: item.color };
       });
 
+    const eventTrackEnds = eventTrackYs.map(() => Number.NEGATIVE_INFINITY);
     const events = PANORAMA_MARKS.filter((item) => item.kind !== 'person')
       .slice()
       .sort((a, b) => a.startYear - b.startYear)
-      .map((item, index) => {
+      .map((item) => {
         const rawX1 = scale(item.startYear);
-        const y = index % 2 === 0 ? 14 : 30;
         if (item.endYear === undefined) {
           const cx = Math.max(8, Math.min(totalWidth - 8, rawX1));
+          const y = pickTrackY(
+            eventTrackEnds,
+            eventTrackYs,
+            cx - POINT_RADIUS,
+            cx + POINT_RADIUS,
+          );
           return {
             slug: item.slug,
             isPoint: true as const,
@@ -203,13 +240,13 @@ export function PanoramicAxisBand({
           };
         }
         const rawX2 = scale(item.endYear);
-        const x1 = Math.max(
-          8,
-          Math.min(totalWidth - MIN_BAR_WIDTH_PX - 8, rawX1),
-        );
-        const x2 = Math.min(
-          totalWidth - 8,
-          Math.max(x1 + MIN_BAR_WIDTH_PX, rawX2),
+        const x1 = Math.max(8, Math.min(totalWidth - minBarWidth - 8, rawX1));
+        const x2 = Math.min(totalWidth - 8, Math.max(x1 + minBarWidth, rawX2));
+        const y = pickTrackY(
+          eventTrackEnds,
+          eventTrackYs,
+          x1 - capRadius,
+          x2 + capRadius,
         );
         return {
           slug: item.slug,
@@ -251,18 +288,20 @@ export function PanoramicAxisBand({
             const isHighlighted = highlightedSlugs?.has(bar.slug) ?? false;
             return (
               <Fragment key={bar.slug}>
-                {isHighlighted && (
-                  <line
-                    className={styles.panoramaHalo}
-                    x1={bar.x1}
-                    x2={bar.x2}
-                    y1={bar.y}
-                    y2={bar.y}
-                    stroke="var(--color-selection-halo)"
-                    strokeWidth={PERIOD_LINE_HEIGHT + 12}
-                    strokeLinecap="round"
-                  />
-                )}
+                <line
+                  className={
+                    isHighlighted
+                      ? `${styles.panoramaHalo} ${styles.panoramaHaloVisible}`
+                      : styles.panoramaHalo
+                  }
+                  x1={bar.x1}
+                  x2={bar.x2}
+                  y1={bar.y}
+                  y2={bar.y}
+                  stroke="var(--color-selection-halo)"
+                  strokeWidth={PERIOD_LINE_HEIGHT + 12}
+                  strokeLinecap="round"
+                />
                 <line
                   className={markOpacityClass(bar.slug, styles.markLine)}
                   data-highlighted={isHighlighted || undefined}
@@ -296,15 +335,17 @@ export function PanoramicAxisBand({
             const isHighlighted = highlightedSlugs?.has(mark.slug) ?? false;
             return mark.isPoint ? (
               <Fragment key={mark.slug}>
-                {isHighlighted && (
-                  <circle
-                    className={styles.panoramaHalo}
-                    cx={mark.cx}
-                    cy={mark.y}
-                    r={POINT_RADIUS + 6}
-                    fill="var(--color-selection-halo)"
-                  />
-                )}
+                <circle
+                  className={
+                    isHighlighted
+                      ? `${styles.panoramaHalo} ${styles.panoramaHaloVisible}`
+                      : styles.panoramaHalo
+                  }
+                  cx={mark.cx}
+                  cy={mark.y}
+                  r={POINT_RADIUS + 6}
+                  fill="var(--color-selection-halo)"
+                />
                 <circle
                   className={markOpacityClass(mark.slug, styles.markDot)}
                   data-highlighted={isHighlighted || undefined}
@@ -316,18 +357,20 @@ export function PanoramicAxisBand({
               </Fragment>
             ) : (
               <Fragment key={mark.slug}>
-                {isHighlighted && (
-                  <line
-                    className={styles.panoramaHalo}
-                    x1={mark.x1}
-                    x2={mark.x2}
-                    y1={mark.y}
-                    y2={mark.y}
-                    stroke="var(--color-selection-halo)"
-                    strokeWidth={PERIOD_LINE_HEIGHT + 12}
-                    strokeLinecap="round"
-                  />
-                )}
+                <line
+                  className={
+                    isHighlighted
+                      ? `${styles.panoramaHalo} ${styles.panoramaHaloVisible}`
+                      : styles.panoramaHalo
+                  }
+                  x1={mark.x1}
+                  x2={mark.x2}
+                  y1={mark.y}
+                  y2={mark.y}
+                  stroke="var(--color-selection-halo)"
+                  strokeWidth={PERIOD_LINE_HEIGHT + 12}
+                  strokeLinecap="round"
+                />
                 <line
                   className={markOpacityClass(mark.slug, styles.markLine)}
                   data-highlighted={isHighlighted || undefined}

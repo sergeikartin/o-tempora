@@ -210,9 +210,7 @@ test('shows a clear button when query is non-empty, clears the query and returns
     />,
   );
   const clearButton = getByRole('button', { name: 'Clear search' });
-  expect(clearButton.querySelector('[aria-hidden="true"]')?.textContent).toBe(
-    '×',
-  );
+  expect(clearButton.querySelector('svg[aria-hidden="true"]')).toBeTruthy();
   fireEvent.click(clearButton);
   expect(onQueryChange).toHaveBeenCalledWith('');
   expect(document.activeElement).toBe(getByRole('combobox'));

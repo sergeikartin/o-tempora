@@ -12,7 +12,7 @@ import { entityLinkHash } from '../../shared/lib/entity';
 import * as trackEventModule from '../../shared/lib/track-event';
 import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
 import type { Person } from '../../shared/types';
-import { createMemoryDatasetLoader } from '../datasets';
+import { createMemoryDatasetLoader, type DatasetLoader } from '../datasets';
 import { CURIOSITIES, formatCuriositySpan } from './curiosities';
 import { LandingPage } from './LandingPage';
 
@@ -108,6 +108,44 @@ test('global Search in the hero lazily loads datasets on focus/type and routes p
   expect(adaOption.textContent).toContain('Profile');
   fireEvent.click(adaOption.querySelector('button') as HTMLElement);
   await waitFor(() => expect(navSpy).toHaveBeenCalledWith('/ada-lovelace/'));
+});
+
+test('retries loading the Search dataset after a failure once the visitor clears and types again', async () => {
+  let attempt = 0;
+  const ada: Person = {
+    id: 'p-ada',
+    slug: 'ada-lovelace',
+    name: 'Ada Lovelace',
+    lifespan: { start: { year: 1815 }, end: { year: 1852 } },
+    occupationDomain: 'science-technology',
+    regionTags: ['northern-europe'],
+    fameScore: 95,
+    tagline: 'English mathematician',
+    hasProfile: true,
+  };
+  const empty = { people: [], conflicts: [], milestones: [] };
+  const loader: DatasetLoader = {
+    getCachedCore: () => undefined,
+    loadCore: vi.fn(async () => {
+      attempt += 1;
+      if (attempt === 1) throw new Error('offline');
+      return { people: [ada], conflicts: [], milestones: [] };
+    }),
+    loadExtended: vi.fn(async () => empty),
+    requestExtended: vi.fn(),
+  };
+
+  render(<LandingPage datasetLoader={loader} />);
+  const search = screen.getByRole('combobox');
+  fireEvent.change(search, { target: { value: 'Ada' } });
+  expect(await screen.findByText(/Search is unavailable/i)).toBeTruthy();
+
+  fireEvent.change(search, { target: { value: '' } });
+  fireEvent.change(search, { target: { value: 'Ada' } });
+  expect(
+    await screen.findByRole('option', { name: /Ada Lovelace/i }),
+  ).toBeTruthy();
+  expect(loader.loadCore).toHaveBeenCalledTimes(2);
 });
 
 test('renders all 5 featured profile hooks linking directly to their anchored Profile Page passages', () => {

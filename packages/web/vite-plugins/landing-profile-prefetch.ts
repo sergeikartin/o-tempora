@@ -64,13 +64,23 @@ export function landingProfilePrefetchPlugin(): Plugin {
           }
         }
 
+        const profileClosure = staticImportClosure(bundle, profileEntry);
+        const eagerLocaleChunks = chunks.filter(
+          (chunk) => eagerDetailChunkLocale(chunk) === locale,
+        );
+        // Vite drops the HTML entry stub itself from output; only its static
+        // imports and locale core dataset chunk are emitted as prefetchable JS.
         const scripts = [
-          ...staticImportClosure(bundle, profileEntry),
-          ...chunks.filter((chunk) => eagerDetailChunkLocale(chunk) === locale),
+          ...profileClosure.filter((chunk) => chunk !== profileEntry),
+          ...eagerLocaleChunks,
         ];
-        const styles = scripts.flatMap((chunk) => [
-          ...(chunk.viteMetadata?.importedCss ?? []),
-        ]);
+        const styles = [
+          ...new Set(
+            [...profileClosure, ...eagerLocaleChunks].flatMap((chunk) => [
+              ...(chunk.viteMetadata?.importedCss ?? []),
+            ]),
+          ),
+        ];
         const assets: { href: string; as: string; fileName: string }[] = [
           ...scripts.map((chunk) => ({
             href: `/${chunk.fileName}`,

@@ -97,6 +97,11 @@
   background: var(--color-bg-surface);
 }
 
+.input:focus,
+.input:focus:hover {
+  background: var(--color-bg-surface-raised);
+}
+
 .input:focus-visible {
   outline: 2px solid var(--color-focus-ring);
   outline-offset: 1px;

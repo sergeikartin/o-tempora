@@ -232,7 +232,19 @@ export function SearchBar({
             aria-label={m.searchClearAriaLabel()}
             onClick={handleClear}
           >
-            <span aria-hidden="true">×</span>
+            <svg
+              width={isProminent ? 16 : 14}
+              height={isProminent ? 16 : 14}
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.75"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5.5 5.5 14.5 14.5M14.5 5.5 5.5 14.5" />
+            </svg>
           </button>
         )}
       </div>

@@ -48,11 +48,11 @@
   z-index: var(--z-sticky);
   display: flex;
   flex-direction: column;
-  gap: clamp(16px, 2vh, 22px);
+  gap: clamp(14px, 1.8vh, 20px);
   width: 100%;
   max-width: var(--landing-measure);
   margin-inline: auto;
-  padding-block: clamp(14px, 1.8vh, 20px) clamp(12px, 1.5vh, 16px);
+  padding-block: clamp(16px, 2vh, 22px) clamp(14px, 1.8vh, 20px);
 }
 
 .intro {
@@ -82,6 +82,7 @@
 
 .searchHint {
   margin-top: var(--space-1-5);
+  padding-inline: 14px;
   color: var(--color-text-secondary);
   font-size: var(--text-control);
   line-height: 1.4;
@@ -117,7 +118,7 @@
 
 .folio {
   display: grid;
-  grid-template-columns: minmax(0, 0.98fr) minmax(0, 1.52fr);
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.56fr);
   background: var(--color-bg-surface);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-lg);
@@ -138,8 +139,17 @@
   transition: background-color var(--motion-duration-fast) var(--motion-easing);
 }
 
-.leadCard:hover {
+.leadCard:hover,
+.leadCard:focus-visible {
   background: var(--color-bg-surface-raised);
+}
+
+.leadCard:active {
+  background: color-mix(
+    in srgb,
+    var(--color-bg-base) 55%,
+    var(--color-bg-surface)
+  );
 }
 
 .leadHeader {
@@ -159,7 +169,8 @@
   transition: color var(--motion-duration-fast) var(--motion-easing);
 }
 
-.leadCard:hover .leadName {
+.leadCard:hover .leadName,
+.leadCard:focus-visible .leadName {
   color: var(--color-accent-selected);
 }
 
@@ -184,7 +195,7 @@
 .leadChartMomentLine {
   position: absolute;
   z-index: 0;
-  top: 6px;
+  top: 23px;
   bottom: 20px;
   width: 0;
   border-left: 1px dashed
@@ -209,15 +220,21 @@
 .leadChartLabelRow {
   display: flex;
   align-items: baseline;
-  gap: 5px;
   white-space: nowrap;
+}
+
+.leadChartLabelGroup {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding-inline: 3px;
+  margin-inline-start: -3px;
+  border-radius: 2px;
+  background: var(--color-bg-base);
 }
 
 .leadChartLabel,
 .leadChartLabelStrong {
-  padding-inline: 2px;
-  border-radius: 2px;
-  background: var(--color-bg-base);
   font-size: var(--text-caption);
   line-height: 1.15;
   color: var(--color-text-primary);
@@ -228,9 +245,6 @@
 }
 
 .leadChartYears {
-  padding-inline: 2px;
-  border-radius: 2px;
-  background: var(--color-bg-base);
   font-size: var(--text-xs);
   font-variant-numeric: tabular-nums;
   line-height: 1.15;
@@ -251,7 +265,8 @@
   transition: opacity var(--motion-duration-fast) var(--motion-easing);
 }
 
-.leadCard:hover .leadChartBar {
+.leadCard:hover .leadChartBar,
+.leadCard:focus-visible .leadChartBar {
   opacity: 1;
 }
 
@@ -265,12 +280,28 @@
 .leadChartTick,
 .leadChartTickAccent {
   position: absolute;
-  top: 3px;
+  top: 4px;
   transform: translateX(-50%);
   font-size: var(--text-xs);
   font-variant-numeric: tabular-nums;
   line-height: 1;
   white-space: nowrap;
+}
+
+.leadChartTick::before,
+.leadChartTickAccent::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 1px;
+  height: 3px;
+  transform: translateX(-50%);
+  background: var(--color-border-strong);
+}
+
+.leadChartTickAccent::before {
+  background: var(--color-accent-selected);
 }
 
 .leadChartTick {
@@ -328,8 +359,17 @@
   transition: background-color var(--motion-duration-fast) var(--motion-easing);
 }
 
-.companionRow:hover {
+.companionRow:hover,
+.companionRow:focus-visible {
   background: var(--color-bg-surface-raised);
+}
+
+.companionRow:active {
+  background: color-mix(
+    in srgb,
+    var(--color-bg-base) 55%,
+    var(--color-bg-surface)
+  );
 }
 
 .companionBody {
@@ -340,15 +380,24 @@
 }
 
 .companionTop {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  align-items: start;
+  column-gap: 8px;
+}
+
+.companionTitleGroup {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 4px 8px;
+  align-items: baseline;
+  gap: 2px 8px;
+  min-width: 0;
 }
 
 .markGlyph {
   display: block;
   flex-shrink: 0;
+  margin-top: 4px;
 }
 
 .companionName {
@@ -360,7 +409,8 @@
   transition: color var(--motion-duration-fast) var(--motion-easing);
 }
 
-.companionRow:hover .companionName {
+.companionRow:hover .companionName,
+.companionRow:focus-visible .companionName {
   color: var(--color-accent-selected);
 }
 
@@ -387,7 +437,8 @@
   transition: color var(--motion-duration-fast) var(--motion-easing);
 }
 
-.companionRow:hover .companionArrow {
+.companionRow:hover .companionArrow,
+.companionRow:focus-visible .companionArrow {
   color: var(--color-accent-selected);
 }
 
@@ -398,7 +449,9 @@
 }
 
 .companionRow:hover .markLine,
-.companionRow:hover .markDot {
+.companionRow:hover .markDot,
+.companionRow:focus-visible .markLine,
+.companionRow:focus-visible .markDot {
   opacity: 1;
 }
 
@@ -409,8 +462,8 @@
   width: 100%;
   max-width: var(--landing-measure);
   margin-inline: auto;
-  padding-top: 2px;
-  padding-bottom: clamp(12px, 1.8vh, 20px);
+  padding-top: 0;
+  padding-bottom: clamp(12px, 1.6vh, 18px);
 }
 
 .timelineBand {
@@ -456,7 +509,13 @@
 }
 
 .panoramaHalo {
+  opacity: 0;
+  pointer-events: none;
   transition: opacity var(--motion-duration-fast) var(--motion-easing);
+}
+
+.panoramaHaloVisible {
+  opacity: 1;
 }
 
 .timelineBandBody {
@@ -464,8 +523,8 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px 28px;
-  padding: clamp(14px, 1.7vw, 20px) clamp(20px, 2.6vw, 28px);
+  gap: 14px 24px;
+  padding: clamp(14px, 1.6vw, 18px) 20px;
 }
 
 .timelineBandCopy {
@@ -479,11 +538,12 @@
   font-weight: 600;
   line-height: 1.18;
   letter-spacing: -0.015em;
+  text-wrap: balance;
 }
 
 .timelineBandText {
   margin-top: 5px;
-  max-width: 58ch;
+  max-width: 74ch;
   font-size: var(--text-body);
   line-height: 1.48;
   color: var(--color-text-secondary);
@@ -549,8 +609,11 @@
   }
 
   .timelineBandBtn:hover svg,
+  .timelineBandBtn:focus-visible svg,
   .leadCard:hover .leadAction svg,
-  .companionRow:hover .companionArrow svg {
+  .leadCard:focus-visible .leadAction svg,
+  .companionRow:hover .companionArrow svg,
+  .companionRow:focus-visible .companionArrow svg {
     transform: translateX(3px);
   }
 }
@@ -577,6 +640,10 @@
     min-height: 60px;
     padding: 12px 16px;
   }
+
+  .timelineBandBody {
+    padding: 16px 18px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -591,6 +658,10 @@
   .companionText {
     padding-left: 0;
     margin-top: 2px;
+  }
+
+  .timelineBandBody {
+    padding: 14px;
   }
 }
 

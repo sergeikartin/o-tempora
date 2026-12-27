@@ -139,14 +139,18 @@ function LeadOverlapTimeline({ curiosity }: { curiosity: Curiosity }) {
                 className={styles.leadChartLabelRow}
                 style={{ paddingLeft: left }}
               >
-                <span
-                  className={
-                    isLead ? styles.leadChartLabelStrong : styles.leadChartLabel
-                  }
-                >
-                  {label}
+                <span className={styles.leadChartLabelGroup}>
+                  <span
+                    className={
+                      isLead
+                        ? styles.leadChartLabelStrong
+                        : styles.leadChartLabel
+                    }
+                  >
+                    {label}
+                  </span>
+                  <span className={styles.leadChartYears}>{years}</span>
                 </span>
-                <span className={styles.leadChartYears}>{years}</span>
               </div>
               <div className={styles.leadChartBarSlot}>
                 <span
@@ -224,6 +228,7 @@ export function LandingPage({
         setSearchLoadState('ready');
       },
       () => {
+        searchLoadStartedRef.current = false;
         setSearchLoadState('failed');
       },
     );
@@ -232,9 +237,13 @@ export function LandingPage({
   const handleSearchQueryChange = useCallback(
     (nextQuery: string) => {
       setSearchQuery(nextQuery);
-      if (nextQuery.trim().length > 0) ensureSearchIndex();
+      if (nextQuery.trim().length > 0) {
+        ensureSearchIndex();
+      } else if (searchLoadState === 'failed') {
+        setSearchLoadState('idle');
+      }
     },
-    [ensureSearchIndex],
+    [ensureSearchIndex, searchLoadState],
   );
 
   const searchResults = useTimelineSearch({
@@ -366,11 +375,13 @@ export function LandingPage({
                         <span className={styles.companionBody}>
                           <span className={styles.companionTop}>
                             <MarkGlyph mark={leadMark} />
-                            <span className={styles.companionName}>
-                              {item.name()}
-                            </span>
-                            <span className={styles.companionSpan}>
-                              {formatCuriositySpan(item)}
+                            <span className={styles.companionTitleGroup}>
+                              <span className={styles.companionName}>
+                                {item.name()}
+                              </span>
+                              <span className={styles.companionSpan}>
+                                {formatCuriositySpan(item)}
+                              </span>
                             </span>
                           </span>
                           <span className={styles.companionText}>
