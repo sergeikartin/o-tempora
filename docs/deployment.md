@@ -14,7 +14,7 @@ Run `npm run build` from the repo root. Vite writes the HTML entries, generated 
 
 ## Profiles and Details
 
-Profile Pages fetch `/profiles/<locale>/<slug>.json` for curated entities, and Overview Pages (`/entry/?s=<slug>`) fetch `/details/<locale>/<0..f>.json` for unprofiled entities. The dev server serves the files directly from `packages/data-pipeline/dist/data/` (built automatically by `predev`/`prebuild`). When Vite writes the production bundle, `vite-plugins/profiles-static.ts` copies `profiles/` and `details/` to `dist/`. GitHub Pages serves the files with `Cache-Control: max-age=600`, so a changed Profile can take up to ten minutes to reach a returning visitor.
+Profile Pages fetch `/profiles/<locale>/<slug>.json` for curated entities, and Overview Pages (`/entry/?s=<slug>`) fetch `/details/<locale>/<0..f>.json` for unprofiled entities. The dev server serves the files directly from `packages/data-pipeline/dist/data/` (built automatically by `dev`/`build`). When Vite writes the production bundle, `vite-plugins/profiles-static.ts` copies `profiles/` and `details/` to `dist/`. GitHub Pages serves the files with `Cache-Control: max-age=600`, so a changed Profile can take up to ten minutes to reach a returning visitor.
 
 ## URL structure
 

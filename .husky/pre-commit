@@ -2,14 +2,13 @@ npx lint-staged
 
 staged=$(git diff --cached --name-only)
 if echo "$staged" | grep -q '^packages/web/'; then
-  npm run typecheck --workspace packages/web
-  npm run lint:boundaries --workspace packages/web
+  (cd packages/web && node --run typecheck && node --run lint:boundaries)
 fi
 if echo "$staged" | grep -q '^packages/data-pipeline/'; then
-  npm run typecheck --workspace packages/data-pipeline
+  (cd packages/data-pipeline && node --run typecheck)
 fi
 staged_profiles=$(git diff --cached --name-only --diff-filter=ACMR -- 'packages/data-pipeline/data/raw/profiles/*.json' 'packages/data-pipeline/data/raw/profiles/*/*.json')
 if [ -n "$staged_profiles" ]; then
   # shellcheck disable=SC2086
-  npm run profiles --workspace packages/data-pipeline -- validate-committed $staged_profiles
+  (cd packages/data-pipeline && node --run profiles -- validate-committed $staged_profiles)
 fi
