@@ -200,7 +200,7 @@
   "timelinePageHeading": "Общая шкала мировой истории",
   "footerAllProfiles": "Все профили",
   "profilesIndexHeading": "Все исторические профили",
-  "profilesIndexSubtitle": "{count} профилей людей, конфликтов и вех с 800 года до н. э. по сегодняшний день.",
+  "profilesIndexSubtitle": "{count} профилей людей, конфликтов и вех от древности до наших дней.",
   "profilesIndexFilterPlaceholder": "Фильтр профилей по имени или теме…",
   "profilesIndexFilterAriaLabel": "Фильтр профилей",
   "profilesIndexFilterAll": "Все ({count})",
