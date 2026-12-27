@@ -23,7 +23,7 @@
 
 ## Era-highlighting lens (`?e=<slug>`)
 
-- `useSelectionNavigation` resolves `/timeline/?e=<slug>` against `marks.core` + `marks.extended`, requesting `marks.extended` on demand if `<slug>` is not yet in `marks.core` and silently stripping `?e=` via `replaceState` if unknown.
+- `App`’s era lens resolves `/timeline/?e=<slug>` against `marks.core` + `marks.extended`, requesting `marks.extended` on demand if `<slug>` is not yet in `marks.core` and silently stripping `?e=` via `replaceState` if unknown.
 - Arriving with a valid `?e=<slug>` centers horizontally on the subject’s midpoint at the fixed scale (and centers vertically inside `PeopleLane` when the subject is a Person), highlights the subject’s mark, and renders an era overlay spanning all lanes:
   - Period entities (People, Conflicts, period Milestones): a shaded vertical time band bounded by two dashed vertical lines (consistent with `ProfileTimeline`).
   - Single-year Milestones: one crisp vertical marker line at that year.

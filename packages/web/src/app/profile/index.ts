@@ -1,4 +1,1 @@
-export {
-  ProfilePageApp,
-  parseProfileSlugFromPathname,
-} from './ProfilePageApp';
+export { ProfilePageApp, type ProfilePageAppProps } from './ProfilePageApp';

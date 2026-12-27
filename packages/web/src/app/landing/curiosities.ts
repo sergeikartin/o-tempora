@@ -1,10 +1,10 @@
+import type { ProfileAnchor } from '../../shared/config';
 import {
   CONFLICT_COLOR,
   DOMAIN_COLORS,
   MILESTONE_CATEGORY_GROUP_COLORS,
 } from '../../shared/config';
 import { formatYear, formatYearRange } from '../../shared/lib/date';
-import type { ProfileAnchor } from '../../shared/lib/entity';
 import { m } from '../../shared/paraglide/messages.js';
 import type { MilestoneCategoryGroup, YearMonth } from '../../shared/types';
 

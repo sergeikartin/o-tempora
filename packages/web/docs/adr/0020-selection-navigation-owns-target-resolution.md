@@ -1,5 +1,6 @@
 ---
-status: accepted
+status: superseded
+superseded-by: ../../../docs/adr/0015-overview-pages-profiles-only-timeline-and-era-lens.md
 ---
 
 # Selection navigation owns target resolution

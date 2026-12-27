@@ -13,14 +13,11 @@ import {
 import {
   DOMAIN_LABELS,
   entityPageHref,
-  REGION_LABELS,
-  TIMELINE_HREF,
-} from '../../../shared/config';
-import {
-  entityLinkSearch,
   type ProfileAnchor,
-  type TimelineEntity,
-} from '../../../shared/lib/entity';
+  REGION_LABELS,
+  timelineHref,
+} from '../../../shared/config';
+import type { TimelineEntity } from '../../../shared/lib/entity';
 import { scrollIntoViewRespectingMotion } from '../../../shared/lib/motion';
 import { trackEvent } from '../../../shared/lib/track-event';
 import { m } from '../../../shared/paraglide/messages.js';
@@ -65,10 +62,6 @@ export interface ProfilePageProps {
 
 function portraitSrc(url: string): string {
   return url.includes('?') ? `${url}&width=500` : `${url}?width=500`;
-}
-
-function timelineEntityHref(slug: string): string {
-  return `${TIMELINE_HREF}${entityLinkSearch(slug)}`;
 }
 
 function connectionFromPeer(
@@ -674,7 +667,7 @@ export function ProfilePage({
           </h2>
           <a
             className={styles.timelineBtn}
-            href={timelineEntityHref(env.subject.slug)}
+            href={timelineHref(env.subject.slug)}
             onClick={() =>
               trackEvent('profile_view_on_timeline', {
                 entityType: env.subjectType,

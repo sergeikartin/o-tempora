@@ -137,6 +137,7 @@
   position: absolute;
   top: 0;
   bottom: 0;
+  transform: translateX(-50%);
   min-width: 24px; /* mirrors MIN_VIEWPORT_RECT_PX in Minimap.tsx */
   background-color: color-mix(
     in srgb,

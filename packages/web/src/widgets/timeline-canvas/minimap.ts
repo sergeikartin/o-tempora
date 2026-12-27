@@ -1,3 +1,4 @@
+import { PAN_MIN_YEAR } from '../../shared/config';
 import {
   type CenturyBoundary,
   centuryBoundariesInRange,
@@ -12,7 +13,7 @@ import {
   milestonePixelInterval,
   personPixelInterval,
 } from './map-to-items';
-import { buildXScale, MIN_YEAR, REFERENCE_PIXELS_PER_YEAR } from './options';
+import { buildXScale } from './options';
 
 // Resolution of the bucketed Row Depth series: enough buckets to trace shape
 // across ~4,800 years without a per-year sample.
@@ -212,27 +213,25 @@ function labelSpanForTick(
 // that fits `trackWidthPx` without overlap, and edge-align near [0, trackWidthPx]
 // so edge labels ("800 BCE", "2000") never clip past the strip bounds.
 export function centuryStripTicks(trackWidthPx: number): CenturyStripTick[] {
-  const { scale: refScale, totalWidth: refTotalWidthPx } = buildXScale(
-    REFERENCE_PIXELS_PER_YEAR,
-  );
+  const { scale: refScale, totalWidth: refTotalWidthPx } = buildXScale();
   if (refTotalWidthPx <= 0) return [];
   const [, domainMaxYear] = refScale.domain();
-  const rawTicks = centuryTicksInRange(MIN_YEAR, domainMaxYear ?? MIN_YEAR).map(
-    (boundary) => {
-      const label = formatYear(boundary.startYear);
-      const leftPercent =
-        (refScale(boundary.startYear) / refTotalWidthPx) * 100;
-      const xPx = (leftPercent / 100) * trackWidthPx;
-      const widthPx = estimateCenturyLabelTextWidthPx(label);
-      return {
-        startYear: boundary.startYear,
-        label,
-        leftPercent,
-        xPx,
-        widthPx,
-      };
-    },
-  );
+  const rawTicks = centuryTicksInRange(
+    PAN_MIN_YEAR,
+    domainMaxYear ?? PAN_MIN_YEAR,
+  ).map((boundary) => {
+    const label = formatYear(boundary.startYear);
+    const leftPercent = (refScale(boundary.startYear) / refTotalWidthPx) * 100;
+    const xPx = (leftPercent / 100) * trackWidthPx;
+    const widthPx = estimateCenturyLabelTextWidthPx(label);
+    return {
+      startYear: boundary.startYear,
+      label,
+      leftPercent,
+      xPx,
+      widthPx,
+    };
+  });
 
   if (trackWidthPx <= 0) {
     return rawTicks.map(({ startYear, label, leftPercent }) => ({

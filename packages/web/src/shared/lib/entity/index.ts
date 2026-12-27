@@ -1,13 +1,5 @@
 export { entityColor, findEntity, type TimelineEntity } from './entity';
 export {
-  entityLinkHash,
-  entityLinkSearch,
-  type ProfileAnchor,
-  readEntityLinkAnchor,
-  readEntityLinkSlug,
-  readEntrySlug,
-} from './entity-link';
-export {
   type ActiveFilters,
   buildActiveFilters,
   EMPTY_FILTER_SELECTION,

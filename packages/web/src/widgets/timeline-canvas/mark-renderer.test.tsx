@@ -1,5 +1,6 @@
 import { cleanup, render } from '@testing-library/react';
 import { afterEach, describe, expect, test } from 'vitest';
+import { HIT_AREA_PADDING_PX } from '../../shared/config';
 import type { Conflict, Person } from '../../shared/types';
 import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
 import cmStyles from './ConflictsMilestonesLane.module.css';
@@ -18,9 +19,8 @@ import {
   renderMarksHtml,
   syncMarkJoin,
   syncSelectionHighlight,
-  zoomCounterScaleSelector,
 } from './mark-renderer';
-import { buildXScale, HIT_AREA_PADDING_PX } from './options';
+import { buildXScale } from './options';
 import { PeopleLane } from './PeopleLane';
 import peopleStyles from './PeopleLane.module.css';
 
@@ -312,15 +312,6 @@ describe('syncSelectionHighlight', () => {
     syncSelectionHighlight(svg, [PERSON_MARK], fakeStyles, ['missing']);
     expect(svg.querySelector('.d3-line-halo')).toBeNull();
   });
-});
-
-test('zoomCounterScaleSelector combines all counter-scaled selectors for the given descriptors', () => {
-  expect(zoomCounterScaleSelector([PERSON_MARK])).toBe(
-    '.d3-name-zoom, .d3-approx-zoom',
-  );
-  expect(zoomCounterScaleSelector([RANGE_MARK, POINT_MARK])).toBe(
-    '.d3-range-name-zoom, .d3-approx-zoom, .d3-point-name-zoom, .d3-dot, .d3-dot-halo',
-  );
 });
 
 describe('approximate date outward tapering dots', () => {

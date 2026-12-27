@@ -30,8 +30,8 @@ async function startLocaleServer(
     const runtime = await server.ssrLoadModule(
       path.resolve(resolvedConfig.root, 'src/shared/paraglide/runtime.js'),
     );
-    // Must land before any module that reads getLocale() at import time
-    // (config/routes.ts) evaluates.
+    // Must land before any module that evaluates Paraglide messages at import
+    // time (such as taxonomy label tables in shared/config) loads.
     runtime.overwriteGetLocale(() => locale);
     return server;
   } catch (error) {

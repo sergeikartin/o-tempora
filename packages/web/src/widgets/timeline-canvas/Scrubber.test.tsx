@@ -1,15 +1,13 @@
 import { cleanup, fireEvent, render } from '@testing-library/react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, expect, test, vi } from 'vitest';
-import { buildXScale, REFERENCE_PIXELS_PER_YEAR } from './options';
+import { buildXScale } from './options';
 import { Scrubber } from './Scrubber';
 
 afterEach(cleanup);
 
 const TRACK_WIDTH_PX = 200;
-const [domainMinYear = 0, domainMaxYear = 0] = buildXScale(
-  REFERENCE_PIXELS_PER_YEAR,
-).scale.domain();
+const [domainMinYear = 0, domainMaxYear = 0] = buildXScale().scale.domain();
 const domainYears = domainMaxYear - domainMinYear;
 
 function renderScrubber(
@@ -17,10 +15,9 @@ function renderScrubber(
 ) {
   const utils = render(
     <Scrubber
-      viewportStartYear={1740}
-      viewportEndYear={1860}
-      onCenterYearChange={() => {}}
-      onCenterYearJump={() => {}}
+      viewportRange={{ startYear: 1740, endYear: 1860 }}
+      onSeekCenterYear={() => {}}
+      onJumpCenterYear={() => {}}
       {...props}
     />,
   );
@@ -41,8 +38,8 @@ function renderScrubber(
 }
 
 test('a tap on the track jumps to the year under the pointer', () => {
-  const onCenterYearJump = vi.fn();
-  const { track } = renderScrubber({ onCenterYearJump });
+  const onJumpCenterYear = vi.fn();
+  const { track } = renderScrubber({ onJumpCenterYear });
 
   fireEvent.pointerDown(track, {
     pointerType: 'touch',
@@ -50,15 +47,15 @@ test('a tap on the track jumps to the year under the pointer', () => {
     pointerId: 1,
   });
 
-  expect(onCenterYearJump).toHaveBeenCalledWith(
+  expect(onJumpCenterYear).toHaveBeenCalledWith(
     domainMinYear + domainYears / 2,
   );
 });
 
 test('dragging the thumb reports the centre year, keeping the grab offset', () => {
-  const onCenterYearChange = vi.fn();
-  const onCenterYearJump = vi.fn();
-  const { thumb } = renderScrubber({ onCenterYearChange, onCenterYearJump });
+  const onSeekCenterYear = vi.fn();
+  const onJumpCenterYear = vi.fn();
+  const { thumb } = renderScrubber({ onSeekCenterYear, onJumpCenterYear });
   const yearsPerPx = domainYears / TRACK_WIDTH_PX;
   const grabX = 100;
 
@@ -73,23 +70,23 @@ test('dragging the thumb reports the centre year, keeping the grab offset', () =
     pointerId: 1,
   });
 
-  expect(onCenterYearJump).not.toHaveBeenCalled();
-  expect(onCenterYearChange).toHaveBeenCalledTimes(1);
-  expect(onCenterYearChange.mock.calls[0]?.[0]).toBeCloseTo(
+  expect(onJumpCenterYear).not.toHaveBeenCalled();
+  expect(onSeekCenterYear).toHaveBeenCalledTimes(1);
+  expect(onSeekCenterYear.mock.calls[0]?.[0]).toBeCloseTo(
     1800 + 10 * yearsPerPx,
     6,
   );
 });
 
 test('moves after the drag ends are ignored', () => {
-  const onCenterYearChange = vi.fn();
-  const { thumb } = renderScrubber({ onCenterYearChange });
+  const onSeekCenterYear = vi.fn();
+  const { thumb } = renderScrubber({ onSeekCenterYear });
 
   fireEvent.pointerDown(thumb, { pointerType: 'touch', clientX: 100 });
   fireEvent.pointerUp(thumb, { pointerType: 'touch', clientX: 100 });
   fireEvent.pointerMove(thumb, { pointerType: 'touch', clientX: 120 });
 
-  expect(onCenterYearChange).not.toHaveBeenCalled();
+  expect(onSeekCenterYear).not.toHaveBeenCalled();
 });
 
 test('the thumb never shrinks below its visible floor', () => {
@@ -97,10 +94,9 @@ test('the thumb never shrinks below its visible floor', () => {
   // serialized inline style directly.
   const html = renderToStaticMarkup(
     <Scrubber
-      viewportStartYear={1800}
-      viewportEndYear={1801}
-      onCenterYearChange={() => {}}
-      onCenterYearJump={() => {}}
+      viewportRange={{ startYear: 1800, endYear: 1801 }}
+      onSeekCenterYear={() => {}}
+      onJumpCenterYear={() => {}}
     />,
   );
 
@@ -108,8 +104,8 @@ test('the thumb never shrinks below its visible floor', () => {
 });
 
 test('exposes keyboard-operable slider semantics and steps on Arrow, Page, Home, and End keys', () => {
-  const onCenterYearJump = vi.fn();
-  const { getByRole } = renderScrubber({ onCenterYearJump });
+  const onJumpCenterYear = vi.fn();
+  const { getByRole } = renderScrubber({ onJumpCenterYear });
   const slider = getByRole('slider', { name: 'Timeline position scrubber' });
 
   expect(slider.tabIndex).toBe(0);
@@ -123,27 +119,27 @@ test('exposes keyboard-operable slider semantics and steps on Arrow, Page, Home,
   expect(slider.getAttribute('aria-valuetext')).toBe('1740 – 1860');
 
   fireEvent.keyDown(slider, { key: 'ArrowRight' });
-  expect(onCenterYearJump).toHaveBeenLastCalledWith(1825);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(1825);
 
   fireEvent.keyDown(slider, { key: 'ArrowLeft' });
-  expect(onCenterYearJump).toHaveBeenLastCalledWith(1775);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(1775);
 
   fireEvent.keyDown(slider, { key: 'PageUp' });
-  expect(onCenterYearJump).toHaveBeenLastCalledWith(1900);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(1900);
 
   fireEvent.keyDown(slider, { key: 'PageDown' });
-  expect(onCenterYearJump).toHaveBeenLastCalledWith(1700);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(1700);
 
   fireEvent.keyDown(slider, { key: 'Home' });
-  expect(onCenterYearJump).toHaveBeenLastCalledWith(domainMinYear);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(domainMinYear);
 
   fireEvent.keyDown(slider, { key: 'End' });
-  expect(onCenterYearJump).toHaveBeenLastCalledWith(domainMaxYear);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(domainMaxYear);
 });
 
 test('ignores a second pointer mid-drag and resets on pointercancel or window blur', () => {
-  const onCenterYearChange = vi.fn();
-  const { thumb } = renderScrubber({ onCenterYearChange });
+  const onSeekCenterYear = vi.fn();
+  const { thumb } = renderScrubber({ onSeekCenterYear });
 
   fireEvent.pointerDown(thumb, {
     pointerType: 'touch',
@@ -160,7 +156,7 @@ test('ignores a second pointer mid-drag and resets on pointercancel or window bl
     clientX: 160,
     pointerId: 2,
   });
-  expect(onCenterYearChange).not.toHaveBeenCalled();
+  expect(onSeekCenterYear).not.toHaveBeenCalled();
 
   fireEvent.blur(window);
   fireEvent.pointerMove(thumb, {
@@ -168,7 +164,7 @@ test('ignores a second pointer mid-drag and resets on pointercancel or window bl
     clientX: 115,
     pointerId: 1,
   });
-  expect(onCenterYearChange).not.toHaveBeenCalled();
+  expect(onSeekCenterYear).not.toHaveBeenCalled();
 
   // Next drag works cleanly after blur recovery
   fireEvent.pointerDown(thumb, {
@@ -181,7 +177,7 @@ test('ignores a second pointer mid-drag and resets on pointercancel or window bl
     clientX: 110,
     pointerId: 3,
   });
-  expect(onCenterYearChange).toHaveBeenCalledTimes(1);
+  expect(onSeekCenterYear).toHaveBeenCalledTimes(1);
 });
 
 test('renders uniformly spaced century labels with edge alignment so boundary years never clip', () => {

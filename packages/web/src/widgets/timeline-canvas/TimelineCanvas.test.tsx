@@ -289,28 +289,22 @@ test('dragging the Minimap viewport rect scrolls the container', async () => {
   fireEvent.pointerDown(rect, {
     pointerType: 'mouse',
     button: 0,
-    clientX: 500,
+    clientX: 50,
     pointerId: 1,
   });
   fireEvent.pointerMove(rect, {
     pointerType: 'mouse',
-    clientX: 490,
+    clientX: 40,
     pointerId: 1,
   });
 
-  const rectWidthPx = Math.max(24, (100 / totalWidth) * 100);
-  const maxScrollLeft = totalWidth - 100;
-  const scrollLeftPerRectPx = maxScrollLeft / (100 - rectWidthPx);
-  const expectedScrollLeft = Math.min(
-    Math.max(startScrollLeft - 10 * scrollLeftPerRectPx, 0),
-    maxScrollLeft,
-  );
+  const expectedScrollLeft = Math.max(startScrollLeft - 0.1 * totalWidth, 0);
   expect(scrollContainer.scrollLeft).toBeCloseTo(expectedScrollLeft);
 
   fireEvent.pointerUp(rect, { pointerType: 'mouse', pointerId: 1 });
   fireEvent.pointerMove(rect, {
     pointerType: 'mouse',
-    clientX: 300,
+    clientX: 20,
     pointerId: 1,
   });
   expect(scrollContainer.scrollLeft).toBeCloseTo(expectedScrollLeft);
@@ -330,6 +324,10 @@ test('clicking the Minimap track outside the viewport rect jumps toward the clic
     '[class*="scrollContainer"]',
   ) as HTMLElement;
   const track = await findByTestId('minimap-track');
+  Object.defineProperty(scrollContainer, 'clientWidth', {
+    value: 1000,
+    configurable: true,
+  });
   Object.defineProperty(scrollContainer, 'scrollLeft', {
     value: 0,
     writable: true,
@@ -364,9 +362,9 @@ test('clicking the Minimap track outside the viewport rect jumps toward the clic
     pointerId: 2,
   });
 
-  const maxScrollLeft = totalWidth - 200;
+  const maxScrollLeft = totalWidth - 1000;
   const expectedScrollLeft = Math.min(
-    Math.max((100 / 200) * totalWidth - 100, 0),
+    Math.max((100 / 200) * totalWidth - 500, 0),
     maxScrollLeft,
   );
   expect(scrollContainer.scrollLeft).toBeCloseTo(expectedScrollLeft);

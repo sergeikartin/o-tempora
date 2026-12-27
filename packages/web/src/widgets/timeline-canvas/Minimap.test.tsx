@@ -3,6 +3,7 @@ import { afterEach, expect, test, vi } from 'vitest';
 import type { Person } from '../../shared/types';
 import { Minimap } from './Minimap';
 import { computeRowAssignment } from './map-to-items';
+import { buildXScale } from './options';
 
 afterEach(cleanup);
 
@@ -19,6 +20,9 @@ function person(id: string, startYear: number, endYear: number): Person {
   };
 }
 
+const [domainMinYear = 0, domainMaxYear = 0] = buildXScale().scale.domain();
+const domainYears = domainMaxYear - domainMinYear;
+
 const emptyRowAssignment = computeRowAssignment([], [], []);
 
 const defaultProps = {
@@ -26,11 +30,9 @@ const defaultProps = {
   milestones: [],
   personRowFor: emptyRowAssignment.personRowFor,
   eventsRowFor: emptyRowAssignment.eventsRowFor,
-  totalWidth: 4000,
-  viewportWidthPx: 800,
-  scrollLeft: 1000,
-  onScrollLeftChange: () => {},
-  onScrollLeftJump: () => {},
+  viewportRange: { startYear: 1740, endYear: 1860 },
+  onSeekCenterYear: () => {},
+  onJumpCenterYear: () => {},
 };
 
 test('renders a non-empty ridge path for a series with active entities, and a flat one for an empty series', () => {
@@ -51,20 +53,16 @@ test('renders a non-empty ridge path for a series with active entities, and a fl
   expect(peopleArea.getAttribute('d')).not.toBe(eventsArea.getAttribute('d'));
 });
 
-test('a press on the track jumps the viewport toward the click position', () => {
-  const onScrollLeftJump = vi.fn();
+test('a press on the track jumps the viewport to the year under the click position', () => {
+  const onJumpCenterYear = vi.fn();
   const { getByTestId } = render(
     <Minimap
       {...defaultProps}
       people={[]}
-      onScrollLeftJump={onScrollLeftJump}
+      onJumpCenterYear={onJumpCenterYear}
     />,
   );
   const track = getByTestId('minimap-track');
-  Object.defineProperty(track, 'clientWidth', {
-    value: 200,
-    configurable: true,
-  });
   track.getBoundingClientRect = () =>
     ({
       left: 0,
@@ -85,18 +83,18 @@ test('a press on the track jumps the viewport toward the click position', () => 
     pointerId: 1,
   });
 
-  // Click dead-center of the track jumps to center the full domain on that
-  // point: clickRatio 0.5 * totalWidth(4000) - half the track width(100).
-  expect(onScrollLeftJump).toHaveBeenCalledWith(1900);
+  expect(onJumpCenterYear).toHaveBeenCalledWith(
+    domainMinYear + domainYears / 2,
+  );
 });
 
-test('dragging the viewport rect reports a scrollLeft delta proportional to the drag distance', () => {
-  const onScrollLeftChange = vi.fn();
+test('dragging the viewport rect reports a center-year delta proportional to the drag distance', () => {
+  const onSeekCenterYear = vi.fn();
   const { getByTestId } = render(
     <Minimap
       {...defaultProps}
       people={[]}
-      onScrollLeftChange={onScrollLeftChange}
+      onSeekCenterYear={onSeekCenterYear}
     />,
   );
   const track = getByTestId('minimap-track');
@@ -109,30 +107,31 @@ test('dragging the viewport rect reports a scrollLeft delta proportional to the 
   fireEvent.pointerDown(rect, {
     pointerType: 'mouse',
     button: 0,
-    clientX: 500,
+    clientX: 100,
     pointerId: 1,
   });
   fireEvent.pointerMove(rect, {
     pointerType: 'mouse',
-    clientX: 510,
+    clientX: 110,
     pointerId: 1,
   });
 
-  expect(onScrollLeftChange).toHaveBeenCalledTimes(1);
-  const [reported] = onScrollLeftChange.mock.calls[0] as [number];
-  // scrollLeft(1000) started well clear of both bounds, and the rect isn't
-  // floor-clamped at this track/timeline ratio, so a rightward drag should
-  // move scrollLeft up from its start.
-  expect(reported).toBeGreaterThan(defaultProps.scrollLeft);
+  expect(onSeekCenterYear).toHaveBeenCalledTimes(1);
+  expect(onSeekCenterYear.mock.calls[0]?.[0]).toBeCloseTo(
+    1800 + (10 / 200) * domainYears,
+    6,
+  );
 });
 
 test("a press on the viewport rect does not also trigger the track's own click-to-jump", () => {
-  const onScrollLeftChange = vi.fn();
+  const onSeekCenterYear = vi.fn();
+  const onJumpCenterYear = vi.fn();
   const { getByTestId } = render(
     <Minimap
       {...defaultProps}
       people={[]}
-      onScrollLeftChange={onScrollLeftChange}
+      onSeekCenterYear={onSeekCenterYear}
+      onJumpCenterYear={onJumpCenterYear}
     />,
   );
   const track = getByTestId('minimap-track');
@@ -145,19 +144,16 @@ test("a press on the viewport rect does not also trigger the track's own click-t
   fireEvent.pointerDown(rect, {
     pointerType: 'mouse',
     button: 0,
-    clientX: 500,
+    clientX: 100,
     pointerId: 1,
   });
 
-  // Only the rect-drag handler's setup should have run — no jump call from
-  // the track's own pointerdown handler.
-  expect(onScrollLeftChange).not.toHaveBeenCalled();
+  expect(onSeekCenterYear).not.toHaveBeenCalled();
+  expect(onJumpCenterYear).not.toHaveBeenCalled();
 });
 
-test('renders century tick marks spanning the pannable domain, with uniformly spaced edge-aligned labels', () => {
-  const { getByTestId } = render(
-    <Minimap {...defaultProps} viewportWidthPx={1414} people={[]} />,
-  );
+test('renders century tick marks spanning the pannable domain, with uniformly spaced labels', () => {
+  const { getByTestId } = render(<Minimap {...defaultProps} people={[]} />);
   const strip = getByTestId('minimap-century-strip');
   const ticks = strip.querySelectorAll('[class*="centuryTick"]');
   // Dozens of centuries across the real PAN_MIN_YEAR-to-today domain — not
@@ -168,10 +164,17 @@ test('renders century tick marks spanning the pannable domain, with uniformly sp
   );
   expect(labels.length).toBeGreaterThan(0);
   expect(labels.length).toBeLessThan(ticks.length);
-  expect(labels[0]?.textContent).toBe('800 BCE');
-  expect(labels[0]?.getAttribute('data-align')).toBe('start');
-  expect(labels.at(-1)?.textContent).toBe('2000');
-  expect(labels.at(-1)?.getAttribute('data-align')).toBe('end');
+  expect(labels.map((el) => el.textContent)).toEqual([
+    '600 BCE',
+    '300 BCE',
+    '1',
+    '300',
+    '600',
+    '900',
+    '1200',
+    '1500',
+    '1800',
+  ]);
 });
 
 test('hovering the track does not render a tooltip', () => {
@@ -208,55 +211,53 @@ test('hovering the track does not render a tooltip', () => {
 });
 
 test('exposes keyboard-operable slider semantics and steps on Arrow, Page, Home, and End keys', () => {
-  const onScrollLeftJump = vi.fn();
+  const onJumpCenterYear = vi.fn();
   const { getByRole } = render(
     <Minimap
       {...defaultProps}
       people={[]}
-      onScrollLeftJump={onScrollLeftJump}
+      onJumpCenterYear={onJumpCenterYear}
     />,
   );
   const slider = getByRole('slider', { name: 'Timeline density minimap' });
   expect(slider.tabIndex).toBe(0);
-  expect(slider.getAttribute('aria-valuemin')).toBeTruthy();
-  expect(slider.getAttribute('aria-valuemax')).toBeTruthy();
-  expect(slider.getAttribute('aria-valuenow')).toBeTruthy();
-  expect(slider.getAttribute('aria-valuetext')).toBeTruthy();
+  expect(slider.getAttribute('aria-valuemin')).toBe(
+    String(Math.round(domainMinYear)),
+  );
+  expect(slider.getAttribute('aria-valuemax')).toBe(
+    String(Math.round(domainMaxYear)),
+  );
+  expect(slider.getAttribute('aria-valuenow')).toBe('1800');
+  expect(slider.getAttribute('aria-valuetext')).toBe('1740 – 1860');
 
   fireEvent.keyDown(slider, { key: 'ArrowRight' });
-  const afterRight = onScrollLeftJump.mock.calls.at(-1)?.[0] as number;
-  expect(afterRight).toBeGreaterThan(defaultProps.scrollLeft);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(1825);
 
   fireEvent.keyDown(slider, { key: 'ArrowLeft' });
-  const afterLeft = onScrollLeftJump.mock.calls.at(-1)?.[0] as number;
-  expect(afterLeft).toBeLessThan(defaultProps.scrollLeft);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(1775);
 
   fireEvent.keyDown(slider, { key: 'PageUp' });
-  const afterPageUp = onScrollLeftJump.mock.calls.at(-1)?.[0] as number;
-  expect(afterPageUp).toBeGreaterThan(afterRight);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(1900);
 
   fireEvent.keyDown(slider, { key: 'PageDown' });
-  const afterPageDown = onScrollLeftJump.mock.calls.at(-1)?.[0] as number;
-  expect(afterPageDown).toBeLessThan(afterLeft);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(1700);
 
   fireEvent.keyDown(slider, { key: 'Home' });
-  expect(onScrollLeftJump.mock.calls.at(-1)?.[0]).toBe(0);
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(domainMinYear);
 
   fireEvent.keyDown(slider, { key: 'End' });
-  expect(onScrollLeftJump.mock.calls.at(-1)?.[0]).toBe(
-    defaultProps.totalWidth - defaultProps.viewportWidthPx,
-  );
+  expect(onJumpCenterYear).toHaveBeenLastCalledWith(domainMaxYear);
 });
 
 test('supports touch and pen pointers for track jump and viewport rect drag', () => {
-  const onScrollLeftJump = vi.fn();
-  const onScrollLeftChange = vi.fn();
+  const onJumpCenterYear = vi.fn();
+  const onSeekCenterYear = vi.fn();
   const { getByTestId } = render(
     <Minimap
       {...defaultProps}
       people={[]}
-      onScrollLeftJump={onScrollLeftJump}
-      onScrollLeftChange={onScrollLeftChange}
+      onJumpCenterYear={onJumpCenterYear}
+      onSeekCenterYear={onSeekCenterYear}
     />,
   );
   const track = getByTestId('minimap-track');
@@ -283,7 +284,9 @@ test('supports touch and pen pointers for track jump and viewport rect drag', ()
     clientX: 100,
     pointerId: 10,
   });
-  expect(onScrollLeftJump).toHaveBeenCalledWith(1900);
+  expect(onJumpCenterYear).toHaveBeenCalledWith(
+    domainMinYear + domainYears / 2,
+  );
 
   // Touch drag on viewport rect, ignoring a second finger mid-drag
   fireEvent.pointerDown(rect, {
@@ -301,24 +304,24 @@ test('supports touch and pen pointers for track jump and viewport rect drag', ()
     clientX: 180,
     pointerId: 12,
   });
-  expect(onScrollLeftChange).not.toHaveBeenCalled();
+  expect(onSeekCenterYear).not.toHaveBeenCalled();
 
   fireEvent.pointerMove(rect, {
     pointerType: 'touch',
     clientX: 115,
     pointerId: 11,
   });
-  expect(onScrollLeftChange).toHaveBeenCalledTimes(1);
+  expect(onSeekCenterYear).toHaveBeenCalledTimes(1);
 
   // Interrupted by pointercancel -> subsequent drag still works
   fireEvent.pointerCancel(rect, { pointerType: 'touch', pointerId: 11 });
-  onScrollLeftChange.mockClear();
+  onSeekCenterYear.mockClear();
   fireEvent.pointerMove(rect, {
     pointerType: 'touch',
     clientX: 130,
     pointerId: 11,
   });
-  expect(onScrollLeftChange).not.toHaveBeenCalled();
+  expect(onSeekCenterYear).not.toHaveBeenCalled();
 
   fireEvent.pointerDown(rect, {
     pointerType: 'pen',
@@ -330,5 +333,5 @@ test('supports touch and pen pointers for track jump and viewport rect drag', ()
     clientX: 110,
     pointerId: 13,
   });
-  expect(onScrollLeftChange).toHaveBeenCalledTimes(1);
+  expect(onSeekCenterYear).toHaveBeenCalledTimes(1);
 });

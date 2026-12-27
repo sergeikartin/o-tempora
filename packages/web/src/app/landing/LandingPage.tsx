@@ -1,9 +1,12 @@
 import { useCallback, useMemo, useState } from 'react';
 import { SearchBar } from '../../features/search-timeline-entities';
 import { type DatasetLoader, defaultDatasetLoader } from '../../shared/api';
-import { profilePageHref, SIBLING_LANDING_HREF } from '../../shared/config';
+import {
+  entityLinkHash,
+  profilePageHref,
+  switchLanguageLandingHref,
+} from '../../shared/config';
 import { formatYear, formatYearRange } from '../../shared/lib/date';
-import { entityLinkHash } from '../../shared/lib/entity';
 import { trackEvent } from '../../shared/lib/track-event';
 import { m } from '../../shared/paraglide/messages.js';
 import { LanguageSwitch, Logo, SiteFooter } from '../../shared/ui';
@@ -209,7 +212,7 @@ export function LandingPage({
           <div className={styles.topBarLogo}>
             <Logo />
           </div>
-          <LanguageSwitch href={SIBLING_LANDING_HREF} />
+          <LanguageSwitch href={switchLanguageLandingHref()} />
         </div>
       </header>
 

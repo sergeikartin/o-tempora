@@ -12,6 +12,8 @@ import {
 import {
   DEFAULT_VIEWPORT_START_YEAR,
   entityPageHref,
+  LANE_CAPTION_GUTTER_PX,
+  PAN_MIN_YEAR,
 } from '../../shared/config';
 import { centuryBoundaryForYear } from '../../shared/lib/date';
 import {
@@ -44,10 +46,7 @@ import {
   INERTIA_MIN_SPEED_PX_PER_MS,
   inertiaStep,
   keyPanStepPx,
-  LANE_CAPTION_GUTTER_PX,
   type LabelPinningHandle,
-  MIN_YEAR,
-  REFERENCE_PIXELS_PER_YEAR,
   releaseVelocityPxPerMs,
   VIEWPORT_BUFFER_RATIO,
   wheelDeltaPx,
@@ -103,8 +102,8 @@ function isWithinTimelineDomain(
   const span = entitySpan(entity);
   const { startYear, endYear } = spanYears(span);
   return span.isPoint
-    ? startYear >= MIN_YEAR
-    : endYear > MIN_YEAR || startYear >= MIN_YEAR;
+    ? startYear >= PAN_MIN_YEAR
+    : endYear > PAN_MIN_YEAR || startYear >= PAN_MIN_YEAR;
 }
 
 export interface EraHighlight {
@@ -189,10 +188,7 @@ export function TimelineCanvas({
   const suppressNextClickRef = useRef(false);
 
   // Fixed ~1-century desktop scale (no zoom).
-  const { scale, totalWidth } = useMemo(
-    () => buildXScale(REFERENCE_PIXELS_PER_YEAR),
-    [],
-  );
+  const { scale, totalWidth } = useMemo(() => buildXScale(), []);
   const totalWidthRef = useRef(totalWidth);
   totalWidthRef.current = totalWidth;
   const scaleRef = useRef(scale);
@@ -311,6 +307,10 @@ export function TimelineCanvas({
   const viewportEndYear = Math.min(
     scale.invert(scrollLeft + effectiveViewportWidthPx),
     scale.domain()[1] ?? Number.POSITIVE_INFINITY,
+  );
+  const viewportRange = useMemo(
+    () => ({ startYear: viewportStartYear, endYear: viewportEndYear }),
+    [viewportStartYear, viewportEndYear],
   );
   const visibleStartYear = scale.invert(scrollLeft - viewportBufferPx);
   const visibleEndYear = scale.invert(
@@ -628,22 +628,20 @@ export function TimelineCanvas({
   function scrollLeftForCenterYear(centerYear: number): number | null {
     const container = scrollRef.current;
     if (!container) return null;
-    const maxScrollLeft = Math.max(
-      totalWidthRef.current - container.clientWidth,
-      0,
-    );
+    const widthPx = container.clientWidth || FALLBACK_VIEWPORT_WIDTH_PX;
+    const maxScrollLeft = Math.max(totalWidthRef.current - widthPx, 0);
     return Math.min(
-      Math.max(scale(centerYear) - container.clientWidth / 2, 0),
+      Math.max(scale(centerYear) - widthPx / 2, 0),
       maxScrollLeft,
     );
   }
 
-  function handleScrubberCenterYearChange(centerYear: number) {
+  function handleSeekCenterYear(centerYear: number) {
     const target = scrollLeftForCenterYear(centerYear);
     if (target !== null) handleScrollLeftChange(target);
   }
 
-  function handleScrubberCenterYearJump(centerYear: number) {
+  function handleJumpCenterYear(centerYear: number) {
     const target = scrollLeftForCenterYear(centerYear);
     if (target !== null) handleTrackJump(target);
   }
@@ -877,10 +875,9 @@ export function TimelineCanvas({
       <div className={styles.scrubberSlot}>
         {isMobileViewport && (
           <Scrubber
-            viewportStartYear={viewportStartYear}
-            viewportEndYear={viewportEndYear}
-            onCenterYearChange={handleScrubberCenterYearChange}
-            onCenterYearJump={handleScrubberCenterYearJump}
+            viewportRange={viewportRange}
+            onSeekCenterYear={handleSeekCenterYear}
+            onJumpCenterYear={handleJumpCenterYear}
           />
         )}
       </div>
@@ -1018,11 +1015,9 @@ export function TimelineCanvas({
             milestones={filteredMilestones}
             personRowFor={personRowFor}
             eventsRowFor={eventsRowFor}
-            totalWidth={totalWidth}
-            viewportWidthPx={viewportWidthPx}
-            scrollLeft={scrollLeft}
-            onScrollLeftChange={handleScrollLeftChange}
-            onScrollLeftJump={handleTrackJump}
+            viewportRange={viewportRange}
+            onSeekCenterYear={handleSeekCenterYear}
+            onJumpCenterYear={handleJumpCenterYear}
           />
         ) : (
           <div className={styles.minimapPlaceholder} aria-hidden="true" />

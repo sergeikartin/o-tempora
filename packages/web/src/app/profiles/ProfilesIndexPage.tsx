@@ -5,15 +5,14 @@ import {
   useLocaleDatasets,
 } from '../../shared/api';
 import {
-  LANDING_HREF,
+  landingHref,
   profilePageHref,
-  profilesIndexHref,
-  TIMELINE_HREF,
+  switchLanguageProfilesIndexHref,
+  timelineHref,
 } from '../../shared/config';
 import { formatYear, formatYearRange } from '../../shared/lib/date';
 import { entityColor } from '../../shared/lib/entity';
 import { m } from '../../shared/paraglide/messages.js';
-import { getLocale } from '../../shared/paraglide/runtime.js';
 import type { Conflict, Milestone, Person } from '../../shared/types';
 import { LanguageSwitch, Logo, SiteFooter } from '../../shared/ui';
 import styles from './ProfilesIndexPage.module.css';
@@ -195,17 +194,17 @@ export function ProfilesIndexPage({
     })).filter((group) => group.items.length > 0);
   }, [filteredItems]);
 
-  const siblingHref = profilesIndexHref(getLocale() === 'ru' ? 'en' : 'ru');
+  const siblingHref = switchLanguageProfilesIndexHref();
 
   return (
     <div className={styles.page}>
       <header className={styles.topBar}>
         <div className={styles.topBarInner}>
-          <a className={styles.logoLink} href={LANDING_HREF}>
+          <a className={styles.logoLink} href={landingHref()}>
             <Logo />
           </a>
           <div className={styles.topBarActions}>
-            <a className={styles.navLink} href={TIMELINE_HREF}>
+            <a className={styles.navLink} href={timelineHref()}>
               {m.timelineNavLabel()}
             </a>
             <LanguageSwitch href={siblingHref} />

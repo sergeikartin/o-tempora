@@ -102,18 +102,16 @@ const ConflictsMilestonesLaneImpl = forwardRef<
       className={styles.svg}
       aria-label={m.conflictsMilestonesHeading()}
     >
-      <g className="zoomGroup">
-        <g
-          className="ranges"
-          // biome-ignore lint/security/noDangerouslySetInnerHtml: initialRangesHtmlProp is our own pure templater's output (mark-renderer.ts), not user input.
-          dangerouslySetInnerHTML={initialRangesHtmlProp}
-        />
-        <g
-          className="points"
-          // biome-ignore lint/security/noDangerouslySetInnerHtml: same as g.ranges above.
-          dangerouslySetInnerHTML={initialPointsHtmlProp}
-        />
-      </g>
+      <g
+        className="ranges"
+        // biome-ignore lint/security/noDangerouslySetInnerHtml: initialRangesHtmlProp is our own pure templater's output (mark-renderer.ts), not user input.
+        dangerouslySetInnerHTML={initialRangesHtmlProp}
+      />
+      <g
+        className="points"
+        // biome-ignore lint/security/noDangerouslySetInnerHtml: same as g.ranges above.
+        dangerouslySetInnerHTML={initialPointsHtmlProp}
+      />
     </svg>
   );
 });

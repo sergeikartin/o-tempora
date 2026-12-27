@@ -339,6 +339,12 @@ test('renders Overview Page in Russian locale with Russian footer and Wikipedia 
   expect(
     container.querySelector('[data-switch-language]')?.getAttribute('href'),
   ).toBe('/entry/?s=charles-babbage');
+  expect(container.querySelector('header a')?.getAttribute('href')).toBe(
+    '/ru/',
+  );
+  expect(
+    view.getByRole('link', { name: /Эпоха на шкале/i }).getAttribute('href'),
+  ).toBe('/ru/timeline/?e=charles-babbage');
 });
 
 test('prerendered Profile HTML hydrates cleanly without mismatches, including #moment-1 arrivals', async () => {

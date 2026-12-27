@@ -5,7 +5,7 @@ import {
   DOMAIN_COLORS,
   MILESTONE_CATEGORY_GROUP_COLORS,
   PERIOD_LINE_HEIGHT,
-  TIMELINE_HREF,
+  timelineHref,
 } from '../../shared/config';
 import { useMeasuredWidthPx } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
@@ -400,7 +400,7 @@ export function PanoramicAxisBand({
             {m.landingTimelineCalloutBody()}
           </p>
         </div>
-        <a className={styles.timelineBandBtn} href={TIMELINE_HREF}>
+        <a className={styles.timelineBandBtn} href={timelineHref()}>
           {m.landingTimelineCalloutCta()}
           <ArrowRight />
         </a>

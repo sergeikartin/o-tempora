@@ -8,20 +8,18 @@ import {
   useLocaleDatasets,
 } from '../../shared/api';
 import {
-  isEntryPathname,
-  LANDING_HREF,
+  landingHref,
+  type ProfileAnchor,
+  type ProfileOrEntryRoute,
+  parseProfileOrEntryRoute,
   profilePageHref,
+  readEntityLinkAnchor,
   replaceLocation,
   switchLanguageEntryHref,
   switchLanguageProfileHref,
-  TIMELINE_HREF,
+  timelineHref,
 } from '../../shared/config';
-import {
-  findEntity,
-  type ProfileAnchor,
-  readEntityLinkAnchor,
-  readEntrySlug,
-} from '../../shared/lib/entity';
+import { findEntity } from '../../shared/lib/entity';
 import { logError } from '../../shared/lib/log-error';
 import { m } from '../../shared/paraglide/messages.js';
 import { getLocale } from '../../shared/paraglide/runtime.js';
@@ -29,10 +27,6 @@ import { ErrorBoundary, SiteFooter } from '../../shared/ui';
 import { ProfilePage } from '../../widgets/profile-page';
 import { TopBar } from '../../widgets/top-bar';
 import styles from './ProfilePageApp.module.css';
-
-export function parseProfileSlugFromPathname(pathname: string): string {
-  return pathname.replace(/^\/ru(?=\/|$)/, '').replace(/^\/+|\/+$/g, '') || '';
-}
 
 function hasSiblingLocaleProfileInHead(locale: 'en' | 'ru'): boolean {
   if (typeof document === 'undefined') return false;
@@ -59,21 +53,20 @@ export function ProfilePageApp({
   hasSiblingLocale,
 }: ProfilePageAppProps = {}) {
   const locale = getLocale();
-  const isEntryRoute = useMemo(
-    () =>
-      initialSlug !== undefined
-        ? false
-        : typeof window !== 'undefined' &&
-          isEntryPathname(window.location.pathname),
-    [initialSlug],
-  );
-  const slug = useMemo(() => {
-    if (initialSlug !== undefined) return initialSlug;
-    if (typeof window === 'undefined') return '';
-    return isEntryRoute
-      ? (readEntrySlug(window.location.search) ?? '')
-      : parseProfileSlugFromPathname(window.location.pathname);
-  }, [initialSlug, isEntryRoute]);
+  const route = useMemo<ProfileOrEntryRoute>(() => {
+    if (initialSlug !== undefined) {
+      return { kind: 'profile', slug: initialSlug };
+    }
+    if (typeof window === 'undefined') {
+      return { kind: 'profile', slug: '' };
+    }
+    return parseProfileOrEntryRoute(
+      window.location.pathname,
+      window.location.search,
+    );
+  }, [initialSlug]);
+  const isEntryRoute = route.kind === 'entry';
+  const slug = route.slug;
 
   // Curated Profiles live in `marks.core`, so defer the ~1.1 MB `marks.extended`
   // chunk to idle prefetch or explicit demand (Search focus).
@@ -307,10 +300,10 @@ export function ProfilePageApp({
               <main className={styles.statusBox}>
                 <p className={styles.statusText}>{m.entryMissingSlug()}</p>
                 <div className={styles.statusLinks}>
-                  <a className={styles.statusLink} href={LANDING_HREF}>
+                  <a className={styles.statusLink} href={landingHref()}>
                     {m.backToHome()}
                   </a>
-                  <a className={styles.statusLink} href={TIMELINE_HREF}>
+                  <a className={styles.statusLink} href={timelineHref()}>
                     {m.profileBackToTimeline()}
                   </a>
                 </div>
@@ -330,10 +323,10 @@ export function ProfilePageApp({
               <main className={styles.statusBox}>
                 <p className={styles.statusText}>{m.entryNotFound()}</p>
                 <div className={styles.statusLinks}>
-                  <a className={styles.statusLink} href={LANDING_HREF}>
+                  <a className={styles.statusLink} href={landingHref()}>
                     {m.backToHome()}
                   </a>
-                  <a className={styles.statusLink} href={TIMELINE_HREF}>
+                  <a className={styles.statusLink} href={timelineHref()}>
                     {m.profileBackToTimeline()}
                   </a>
                 </div>
@@ -355,10 +348,10 @@ export function ProfilePageApp({
             <main className={styles.statusBox}>
               <p className={styles.statusText}>{m.profileNotFound()}</p>
               <div className={styles.statusLinks}>
-                <a className={styles.statusLink} href={LANDING_HREF}>
+                <a className={styles.statusLink} href={landingHref()}>
                   {m.backToHome()}
                 </a>
-                <a className={styles.statusLink} href={TIMELINE_HREF}>
+                <a className={styles.statusLink} href={timelineHref()}>
                   {m.profileBackToTimeline()}
                 </a>
               </div>
@@ -373,7 +366,7 @@ export function ProfilePageApp({
               >
                 {m.detailsRetry()}
               </button>
-              <a className={styles.statusLink} href={TIMELINE_HREF}>
+              <a className={styles.statusLink} href={timelineHref()}>
                 {m.profileBackToTimeline()}
               </a>
             </main>

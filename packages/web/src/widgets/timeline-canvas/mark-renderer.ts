@@ -1,32 +1,30 @@
 import * as d3 from 'd3';
-import { APPROX_BAR_DOTS, APPROX_POINT_DOTS } from '../../shared/config';
-import { motionDurationMs } from '../../shared/lib/motion';
-import type { PersonLayout, PointLayout, RangeLayout } from './map-to-items';
 import {
-  APPROX_BAR_TAIL_PX,
-  APPROX_POINT_LABEL_OFFSET_PX,
+  APPROX_BAR_DOTS,
+  APPROX_POINT_DOTS,
   HIT_AREA_PADDING_PX,
-  MILESTONES_LABEL_LINE_HEIGHT_PX,
+  LABEL_TEXT_HEIGHT_PX,
   PERIOD_LINE_HEIGHT,
-  POINT_LABEL_OFFSET_PX,
-  POINT_RADIUS,
-  pointHitHeight,
-  pointHitY,
-  pointLabelY,
   SELECTED_LINE_HEIGHT_PX,
   SELECTED_POINT_RADIUS_PX,
   SELECTION_HALO_PX,
-} from './options';
+} from '../../shared/config';
+import { motionDurationMs } from '../../shared/lib/motion';
+import {
+  APPROX_BAR_TAIL_PX,
+  APPROX_POINT_LABEL_OFFSET_PX,
+  POINT_LABEL_OFFSET_PX,
+  POINT_RADIUS,
+} from '../../shared/types';
+import type { PersonLayout, PointLayout, RangeLayout } from './map-to-items';
+import { pointHitHeight, pointHitY, pointLabelY } from './options';
 
 type Attrs = Record<string, string | number>;
 type StyleMap = Record<string, string | undefined>;
 
 /**
  * One of a mark's 4 fixed DOM children — built once per entering datum, in
- * declaration order, from a `<rect>`/`<line>`/`<circle>`/`<text>`, optionally
- * wrapped in its own `<g>` (the zoom-animation counter-scale target for a
- * label — the wrapper must be a separate node from the text it counter-scales
- * so hover transitions on the text don't lag behind zoom frames).
+ * declaration order, from a `<rect>`/`<line>`/`<circle>`/`<text>`.
  */
 interface MarkShapePart {
   tag: 'rect' | 'line' | 'circle' | 'text';
@@ -36,7 +34,6 @@ interface MarkShapePart {
   styleKey: string;
   /** Attrs fixed at creation time — never touched again by the update selection. */
   attrs?: Attrs;
-  wrapperClass?: string;
 }
 
 interface MarkParts {
@@ -130,14 +127,13 @@ function buildPointApproxTails(d: PointLayout): ApproxTailSpec[] {
 }
 
 const APPROX_DOTS_MARKER_CLASS = 'd3-approx-dots';
-const APPROX_ZOOM_CLASS = 'd3-approx-zoom';
 const APPROX_SCALE_CLASS = 'd3-approx-scale';
 
 /**
  * Complete rendering specification for one Mark shape (person line, range line,
- * or point dot). Shared by prerender HTML generation, live D3 joins, selection
- * highlight syncing, and zoom counter-scale targeting so geometry, DOM
- * structure, and marker classes live in one place.
+ * or point dot). Shared by prerender HTML generation, live D3 joins, and
+ * selection highlight syncing so geometry, DOM structure, and marker classes
+ * live in one place.
  */
 export interface MarkDescriptor<Datum extends { id: string }> {
   readonly groupSelector: string;
@@ -146,7 +142,6 @@ export interface MarkDescriptor<Datum extends { id: string }> {
   readonly centerYAttr: 'y1' | 'cy';
   readonly centerY: (d: Datum) => number;
   readonly haloGeometryAttrs: readonly string[];
-  readonly zoomCounterScaleSelectors: readonly string[];
   readonly groupAttrs?: (d: Datum) => Attrs;
   readonly hitAttrs: (d: Datum) => Attrs;
   readonly haloAttrs: (d: Datum) => Attrs;
@@ -156,10 +151,10 @@ export interface MarkDescriptor<Datum extends { id: string }> {
   readonly labelContent: (d: Datum) => LabelContent;
 }
 
-/** Structural subset of MarkDescriptor needed by datum-independent operations (highlights, zoom selectors). */
+/** Structural subset of MarkDescriptor needed by datum-independent operations (highlights). */
 export type AnyMarkDescriptor = Pick<
   MarkDescriptor<{ id: string }>,
-  'parts' | 'haloGeometryAttrs' | 'zoomCounterScaleSelectors'
+  'parts' | 'haloGeometryAttrs'
 >;
 
 const MARK_ID_SELECTOR = '.d3-hit';
@@ -206,13 +201,11 @@ export const PERSON_MARK: MarkDescriptor<PersonLayout> = {
       markerClass: 'd3-name',
       styleKey: 'name',
       attrs: { 'dominant-baseline': 'hanging' },
-      wrapperClass: 'd3-name-zoom',
     },
   },
   centerYAttr: 'y1',
   centerY: (d) => d.lineY,
   haloGeometryAttrs: ['x1', 'x2', 'y1', 'y2'],
-  zoomCounterScaleSelectors: ['.d3-name-zoom', `.${APPROX_ZOOM_CLASS}`],
   groupAttrs: (d) => ({
     role: 'link',
     tabindex: 0,
@@ -270,13 +263,11 @@ export const RANGE_MARK: MarkDescriptor<RangeLayout> = {
       markerClass: 'd3-range-name',
       styleKey: 'label',
       attrs: { 'text-anchor': 'start', 'dominant-baseline': 'hanging' },
-      wrapperClass: 'd3-range-name-zoom',
     },
   },
   centerYAttr: 'y1',
   centerY: (d) => d.markerY,
   haloGeometryAttrs: ['x1', 'x2', 'y1', 'y2'],
-  zoomCounterScaleSelectors: ['.d3-range-name-zoom', `.${APPROX_ZOOM_CLASS}`],
   groupAttrs: (d) => ({
     'data-row': d.row,
     role: 'link',
@@ -291,7 +282,7 @@ export const RANGE_MARK: MarkDescriptor<RangeLayout> = {
     y: d.markerY - PERIOD_LINE_HEIGHT / 2 - HIT_AREA_PADDING_PX,
     height:
       d.labelY +
-      d.lines.length * MILESTONES_LABEL_LINE_HEIGHT_PX -
+      d.lines.length * LABEL_TEXT_HEIGHT_PX -
       (d.markerY - PERIOD_LINE_HEIGHT / 2) +
       HIT_AREA_PADDING_PX * 2,
     'data-entity-id': d.id,
@@ -345,18 +336,11 @@ export const POINT_MARK: MarkDescriptor<PointLayout> = {
       markerClass: 'd3-point-name',
       styleKey: 'label',
       attrs: { 'text-anchor': 'start', 'dominant-baseline': 'central' },
-      wrapperClass: 'd3-point-name-zoom',
     },
   },
   centerYAttr: 'cy',
   centerY: (d) => d.markerY,
   haloGeometryAttrs: ['cx', 'cy'],
-  zoomCounterScaleSelectors: [
-    '.d3-point-name-zoom',
-    '.d3-dot',
-    '.d3-dot-halo',
-    `.${APPROX_ZOOM_CLASS}`,
-  ],
   groupAttrs: (d) => ({
     'data-row': d.row,
     role: 'link',
@@ -412,7 +396,7 @@ interface TspanSpec {
 // the source name across both prerender HTML and live D3 joins.
 function buildTspanSpecs(lines: readonly string[]): TspanSpec[] {
   return lines.map((line, i) => ({
-    dy: i === 0 ? 0 : MILESTONES_LABEL_LINE_HEIGHT_PX,
+    dy: i === 0 ? 0 : LABEL_TEXT_HEIGHT_PX,
     text: i < lines.length - 1 ? `${line} ` : line,
   }));
 }
@@ -445,8 +429,7 @@ function renderPartHtml(
   innerHtml = '',
 ): string {
   const classAttr = partClassAttr(part, styles);
-  const el = `<${part.tag} class="${classAttr}"${part.attrs ? attrsToHtml(part.attrs) : ''}${attrsToHtml(dynamicAttrs)}>${innerHtml}</${part.tag}>`;
-  return part.wrapperClass ? `<g class="${part.wrapperClass}">${el}</g>` : el;
+  return `<${part.tag} class="${classAttr}"${part.attrs ? attrsToHtml(part.attrs) : ''}${attrsToHtml(dynamicAttrs)}>${innerHtml}</${part.tag}>`;
 }
 
 function renderLabelInnerHtml(content: LabelContent): string {
@@ -480,7 +463,7 @@ function renderApproxTailsHtml(
             `<circle cx="${dot.cx}" cy="0" r="${dot.r}" fill="${escapeHtml(tail.fill)}" opacity="${dot.opacity}"></circle>`,
         )
         .join('');
-      return `<g class="d3-approx-tail" transform="translate(${tail.anchorX}, ${tail.anchorY})"><g class="${APPROX_ZOOM_CLASS}"><g class="${APPROX_SCALE_CLASS}">${circles}</g></g></g>`;
+      return `<g class="d3-approx-tail" transform="translate(${tail.anchorX}, ${tail.anchorY})"><g class="${APPROX_SCALE_CLASS}">${circles}</g></g>`;
     })
     .join('');
   return `<g class="${approxDotsClassAttr(styles)}" data-entity-id="${escapeHtml(id)}">${inner}</g>`;
@@ -529,10 +512,7 @@ function appendPart<Datum>(
   part: MarkShapePart,
   styles: StyleMap,
 ): d3.Selection<Element, Datum, SVGGElement, unknown> {
-  const parent = part.wrapperClass
-    ? g.append('g').attr('class', part.wrapperClass)
-    : g;
-  const el = parent.append(part.tag).attr('class', partClassAttr(part, styles));
+  const el = g.append(part.tag).attr('class', partClassAttr(part, styles));
   if (part.attrs) {
     for (const [name, value] of Object.entries(part.attrs)) {
       el.attr(name, value);
@@ -648,9 +628,7 @@ export function syncMarkJoin<Datum extends { id: string }>(
   applyPartAttrs(groups, halo.markerClass, descriptor.haloAttrs);
   applyPartAttrs(groups, mark.markerClass, descriptor.markAttrs);
 
-  const labelContainerSelector = label.wrapperClass
-    ? `.${label.wrapperClass}`
-    : `.${label.markerClass}`;
+  const labelSelector = `.${label.markerClass}`;
   groups.each(function (d) {
     const tails = descriptor.approxTails(d);
     const existing = this.querySelector<SVGGElement>(
@@ -665,7 +643,7 @@ export function syncMarkJoin<Datum extends { id: string }>(
       (() => {
         const el = document.createElementNS('http://www.w3.org/2000/svg', 'g');
         el.setAttribute('class', approxDotsClassAttr(styles));
-        const before = this.querySelector(labelContainerSelector);
+        const before = this.querySelector(labelSelector);
         this.insertBefore(el, before);
         return el;
       })();
@@ -675,11 +653,7 @@ export function syncMarkJoin<Datum extends { id: string }>(
       .data(tails)
       .join((enter) => {
         const tailG = enter.append('g').attr('class', 'd3-approx-tail');
-        tailG
-          .append('g')
-          .attr('class', APPROX_ZOOM_CLASS)
-          .append('g')
-          .attr('class', APPROX_SCALE_CLASS);
+        tailG.append('g').attr('class', APPROX_SCALE_CLASS);
         return tailG;
       })
       .attr('transform', (t) => `translate(${t.anchorX}, ${t.anchorY})`)
@@ -815,13 +789,4 @@ export function syncSelectionHighlight(
       );
     }
   }
-}
-
-/** Combined CSS selector for every counter-scaled node in the given mark kinds during zoom animation. */
-export function zoomCounterScaleSelector(
-  descriptors: readonly AnyMarkDescriptor[],
-): string {
-  return Array.from(
-    new Set(descriptors.flatMap((d) => d.zoomCounterScaleSelectors)),
-  ).join(', ');
 }

@@ -2,7 +2,7 @@ import { useCallback, useState } from 'react';
 import type { TimelineFilters } from '../../../features/filter-timeline';
 import { SearchBar } from '../../../features/search-timeline-entities';
 import type { DatasetLoader } from '../../../shared/api';
-import { LANDING_HREF } from '../../../shared/config';
+import { landingHref } from '../../../shared/config';
 import { m } from '../../../shared/paraglide/messages.js';
 import { LanguageSwitch, Logo } from '../../../shared/ui';
 import { FiltersPanel } from './FiltersPanel';
@@ -26,7 +26,7 @@ export function TopBar({
 
   return (
     <header className={styles.topBar}>
-      <a className={styles.logo} href={LANDING_HREF}>
+      <a className={styles.logo} href={landingHref()}>
         <Logo />
       </a>
       <div className={styles.search}>

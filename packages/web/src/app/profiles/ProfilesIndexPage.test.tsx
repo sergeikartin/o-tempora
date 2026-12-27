@@ -134,6 +134,9 @@ test('renders Russian directory links and language switch', () => {
     screen.getByRole('link', { name: /Julius Caesar/i }).getAttribute('href'),
   ).toBe('/ru/julius-caesar/');
   expect(
+    screen.getByRole('link', { name: 'Шкала времени' }).getAttribute('href'),
+  ).toBe('/ru/timeline/');
+  expect(
     document.querySelector('[data-switch-language]')?.getAttribute('href'),
   ).toBe('/profiles/');
 });

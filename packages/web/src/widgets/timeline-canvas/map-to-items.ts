@@ -2,7 +2,12 @@ import type * as d3 from 'd3';
 import {
   CONFLICT_COLOR,
   DOMAIN_COLORS,
+  LABEL_TEXT_HEIGHT_PX,
+  LANE_CAPTION_GUTTER_PX,
+  LANE_PADDING_Y,
   MILESTONE_CATEGORY_GROUP_COLORS,
+  MILESTONES_MARKER_LABEL_GAP,
+  ROW_GAP,
 } from '../../shared/config';
 import {
   formatYearMonth,
@@ -11,30 +16,22 @@ import {
   yearMonthToFractionalYear,
 } from '../../shared/lib/date';
 import { m } from '../../shared/paraglide/messages.js';
-import type {
-  Conflict,
-  Milestone,
-  MilestoneCategoryGroup,
-  OccupationDomain,
-  Period,
-  Person,
-} from '../../shared/types';
 import {
   APPROX_BAR_TAIL_PX,
   APPROX_POINT_LABEL_OFFSET_PX,
   APPROX_POINT_TAIL_PX,
+  type Conflict,
   estimateLabelWidthPx,
-  LANE_CAPTION_GUTTER_PX,
-  LANE_TOP_PADDING,
-  MILESTONES_LABEL_LINE_HEIGHT_PX,
-  MILESTONES_MARKER_LABEL_GAP,
+  type Milestone,
+  type MilestoneCategoryGroup,
+  type OccupationDomain,
+  type Period,
+  type Person,
   POINT_LABEL_OFFSET_PX,
   POINT_RADIUS,
-  personLabelYForRow,
-  personLineCenterYForRow,
-  ROW_GAP,
   wrapMarkLabelLines,
-} from './options';
+} from '../../shared/types';
+import { personLabelYForRow, personLineCenterYForRow } from './options';
 
 export interface PixelInterval {
   start: number;
@@ -447,20 +444,20 @@ export function buildRangeAndPointLayout(
   }
   const markerYs: number[] = [];
   const labelStarts: number[] = [];
-  let y = LANE_TOP_PADDING + POINT_RADIUS; // marker center for row 0
+  let y = LANE_PADDING_Y + POINT_RADIUS; // marker center for row 0
   for (let row = 0; row < maxLinesByRow.length; row += 1) {
     markerYs[row] = y;
     const labelY = y + POINT_RADIUS + MILESTONES_MARKER_LABEL_GAP;
     labelStarts[row] = labelY;
     y =
       labelY +
-      (maxLinesByRow[row] ?? 1) * MILESTONES_LABEL_LINE_HEIGHT_PX +
+      (maxLinesByRow[row] ?? 1) * LABEL_TEXT_HEIGHT_PX +
       ROW_GAP +
       POINT_RADIUS;
   }
   const totalHeight = y - POINT_RADIUS;
 
-  const fallbackMarkerY = LANE_TOP_PADDING + POINT_RADIUS;
+  const fallbackMarkerY = LANE_PADDING_Y + POINT_RADIUS;
   const fallbackLabelY =
     fallbackMarkerY + POINT_RADIUS + MILESTONES_MARKER_LABEL_GAP;
 

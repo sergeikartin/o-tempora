@@ -9,7 +9,7 @@ import {
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import { createMemoryDatasetLoader } from '../../shared/api';
 import * as routes from '../../shared/config';
-import { entityLinkHash } from '../../shared/lib/entity';
+import { entityLinkHash } from '../../shared/config';
 import * as trackEventModule from '../../shared/lib/track-event';
 import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
 import type { Person } from '../../shared/types';
@@ -221,4 +221,14 @@ test('renders the panoramic timeline band with the shared YearAxis and SVG marks
   expect(ruLabels).toContain('400 до н. э.');
   expect(ruLabels).toContain('200 до н. э.');
   expect(ruLabels).toContain('1 до н. э.');
+  expect(
+    ruRender.container
+      .querySelector('[data-switch-language]')
+      ?.getAttribute('href'),
+  ).toBe('/');
+  expect(
+    within(ruRender.container)
+      .getByRole('link', { name: 'Открыть полную шкалу' })
+      .getAttribute('href'),
+  ).toBe('/ru/timeline/');
 });
