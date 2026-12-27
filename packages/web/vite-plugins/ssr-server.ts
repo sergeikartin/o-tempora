@@ -3,15 +3,19 @@ import type { ResolvedConfig, ViteDevServer } from 'vite';
 import { createServer } from 'vite';
 import type { EntryLocale } from './html-entry.ts';
 
-// A throwaway Vite SSR module graph reusing the real build's resolved
-// css/resolve config (web/docs/adr/0013) so CSS-Module class hashes match the
-// build output. Runs once per locale so Paraglide locale state never leaks
-// across locales while amortizing startup across many renders.
-export async function withSsrServer<T>(
+// Reuse one Vite SSR module graph per locale across a build so CSS-Module
+// class hashes match the real build (web/docs/adr/0013) without paying
+// server startup per HTML entry, while keeping Paraglide locale state isolated
+// between `en` and `ru`.
+const serversByConfig = new WeakMap<
+  ResolvedConfig,
+  Map<EntryLocale, Promise<ViteDevServer>>
+>();
+
+async function startLocaleServer(
   locale: EntryLocale,
   resolvedConfig: ResolvedConfig,
-  render: (server: ViteDevServer) => Promise<T>,
-): Promise<T> {
+): Promise<ViteDevServer> {
   const server = await createServer({
     configFile: false,
     root: resolvedConfig.root,
@@ -29,8 +33,52 @@ export async function withSsrServer<T>(
     // Must land before any module that reads getLocale() at import time
     // (config/routes.ts) evaluates.
     runtime.overwriteGetLocale(() => locale);
-    return await render(server);
-  } finally {
+    return server;
+  } catch (error) {
     await server.close();
+    throw error;
   }
+}
+
+function getOrCreateLocaleServer(
+  locale: EntryLocale,
+  resolvedConfig: ResolvedConfig,
+): Promise<ViteDevServer> {
+  let byLocale = serversByConfig.get(resolvedConfig);
+  if (!byLocale) {
+    byLocale = new Map();
+    serversByConfig.set(resolvedConfig, byLocale);
+  }
+  const existing = byLocale.get(locale);
+  if (existing) return existing;
+
+  const created = startLocaleServer(locale, resolvedConfig);
+  byLocale.set(locale, created);
+  return created;
+}
+
+export async function withSsrServer<T>(
+  locale: EntryLocale,
+  resolvedConfig: ResolvedConfig,
+  render: (server: ViteDevServer) => Promise<T>,
+): Promise<T> {
+  const server = await getOrCreateLocaleServer(locale, resolvedConfig);
+  return render(server);
+}
+
+export async function closeSsrServers(
+  resolvedConfig: ResolvedConfig,
+): Promise<void> {
+  const byLocale = serversByConfig.get(resolvedConfig);
+  if (!byLocale) return;
+  serversByConfig.delete(resolvedConfig);
+  const servers = await Promise.allSettled([...byLocale.values()]);
+  await Promise.all(
+    servers
+      .filter(
+        (result): result is PromiseFulfilledResult<ViteDevServer> =>
+          result.status === 'fulfilled',
+      )
+      .map((result) => result.value.close()),
+  );
 }

@@ -3,7 +3,7 @@ import { createElement, type ReactElement } from 'react';
 import { renderToReadableStream } from 'react-dom/server';
 import type { IndexHtmlTransformContext, Plugin, ResolvedConfig } from 'vite';
 import { type EntryLocale, htmlEntry } from './html-entry.ts';
-import { withSsrServer } from './ssr-server.ts';
+import { closeSsrServers, withSsrServer } from './ssr-server.ts';
 
 // Match the client’s initial scroll positions before first paint to prevent
 // a visible jump on hydration. Critical CSS makes the scroll geometry available.
@@ -139,6 +139,11 @@ export function prerenderDefaultViewportPlugin(): Plugin {
     apply: 'build',
     configResolved(config) {
       resolvedConfig = config;
+    },
+    async buildEnd(error) {
+      if (error && resolvedConfig) {
+        await closeSsrServers(resolvedConfig);
+      }
     },
     transformIndexHtml: {
       order: 'post',

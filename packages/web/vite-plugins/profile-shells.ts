@@ -20,7 +20,7 @@ import { createElement } from 'react';
 import { renderToString } from 'react-dom/server';
 import type { Plugin, ResolvedConfig } from 'vite';
 import { criticalFontPreloadHrefs } from './critical-font-preload.ts';
-import { withSsrServer } from './ssr-server.ts';
+import { closeSsrServers, withSsrServer } from './ssr-server.ts';
 
 const SITE_ORIGIN = 'https://otempora.info';
 const DEV_EXCLUDED_SEGMENTS = new Set([
@@ -732,23 +732,27 @@ export function profileShellsPlugin(): Plugin {
         'profile',
       );
 
-      await emitLocaleProfilePages(
-        'en',
-        enEntities,
-        ruEntities,
-        templateHtml,
-        outDir,
-        resolvedConfig,
-      );
-      await emitLocaleProfilePages(
-        'ru',
-        ruEntities,
-        enEntities,
-        templateHtml,
-        outDir,
-        resolvedConfig,
-        ruFontPreloadHrefs,
-      );
+      try {
+        await emitLocaleProfilePages(
+          'en',
+          enEntities,
+          ruEntities,
+          templateHtml,
+          outDir,
+          resolvedConfig,
+        );
+        await emitLocaleProfilePages(
+          'ru',
+          ruEntities,
+          enEntities,
+          templateHtml,
+          outDir,
+          resolvedConfig,
+          ruFontPreloadHrefs,
+        );
+      } finally {
+        await closeSsrServers(resolvedConfig);
+      }
 
       // Remove intermediate /profile/ entry so /profile/ returns 404.
       rmSync(resolve(outDir, 'profile'), { recursive: true, force: true });
