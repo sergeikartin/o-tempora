@@ -17,8 +17,8 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  padding: 48px 24px;
+  gap: var(--space-3);
+  padding: 48px var(--space-6);
   text-align: center;
 }
 
@@ -26,32 +26,65 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 16px;
+  gap: var(--space-4);
 }
 
 .statusText {
-  font-size: 15px;
+  font-size: var(--text-body);
+  line-height: 1.5;
   color: var(--color-text-secondary);
 }
 
 .statusLink {
+  display: inline-flex;
+  align-items: center;
   color: var(--color-accent-selected);
+  font-size: var(--text-body);
   font-weight: 600;
   text-decoration: underline;
-  text-underline-offset: 2px;
+  text-underline-offset: 3px;
+  border-radius: 3px;
+  transition: color var(--motion-duration-fast) var(--motion-easing);
+}
+
+.statusLink:hover {
+  color: var(--color-focus-ring);
+}
+
+.statusLink:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
 }
 
 .retryButton {
-  padding: 6px 12px;
-  border: 1px solid var(--color-border-strong);
+  min-height: 32px;
+  padding: 5px var(--space-3);
+  border: 1px solid var(--color-border-control);
   border-radius: var(--radius-md);
-  background: var(--color-bg-surface);
+  background: var(--color-bg-surface-raised);
   color: var(--color-text-primary);
-  font-size: 13px;
+  font-size: var(--text-control);
+  font-weight: 600;
   cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--motion-duration-fast) var(--motion-easing),
+    border-color var(--motion-duration-fast) var(--motion-easing);
+}
+
+.retryButton:hover {
+  border-color: var(--color-text-secondary);
+  background: var(--color-bg-surface);
 }
 
 .retryButton:focus-visible {
   outline: 2px solid var(--color-focus-ring);
   outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .statusLink,
+  .retryButton {
+    min-height: var(--touch-target-min);
+  }
 }

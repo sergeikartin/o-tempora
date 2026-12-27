@@ -63,6 +63,7 @@ interface ProfileTimelineProps {
   onClickMoment: (index: number) => void;
   onHoverEvent: (eventId: string | null) => void;
   onClickEvent: (event: LifetimeEvent) => void;
+  onHeightChange?: (heightPx: number) => void;
 }
 
 export function ProfileTimeline({
@@ -75,6 +76,7 @@ export function ProfileTimeline({
   onClickMoment,
   onHoverEvent,
   onClickEvent,
+  onHeightChange,
 }: ProfileTimelineProps) {
   const sentinelRef = useRef<HTMLDivElement>(null);
   const containerRef = useRef<HTMLElement>(null);
@@ -87,18 +89,49 @@ export function ProfileTimeline({
 
   useEffect(() => {
     const sentinel = sentinelRef.current;
-    if (!sentinel || typeof IntersectionObserver === 'undefined') return;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const entry = entries[0];
-        if (!entry) return;
-        setIsStuck(!entry.isIntersecting && entry.boundingClientRect.top < 0);
-      },
-      { threshold: 0 },
-    );
-    observer.observe(sentinel);
-    return () => observer.disconnect();
+    if (!sentinel) return;
+    let observer: IntersectionObserver | null = null;
+    if (typeof IntersectionObserver !== 'undefined') {
+      observer = new IntersectionObserver(
+        (entries) => {
+          const entry = entries[0];
+          if (!entry) return;
+          setIsStuck(!entry.isIntersecting && entry.boundingClientRect.top < 0);
+        },
+        { threshold: 0 },
+      );
+      observer.observe(sentinel);
+    }
+
+    // Also check on scroll/resize so fast jumps or scrollTo calls that skip
+    // past the 1px sentinel in a single frame still update stuck state.
+    const syncStuck = () => {
+      setIsStuck(sentinel.getBoundingClientRect().top < 0);
+    };
+    window.addEventListener('scroll', syncStuck, { passive: true });
+    window.addEventListener('resize', syncStuck, { passive: true });
+
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener('scroll', syncStuck);
+      window.removeEventListener('resize', syncStuck);
+    };
   }, []);
+
+  useLayoutEffect(() => {
+    if (!onHeightChange) return;
+    const cardEl = containerRef.current;
+    if (!cardEl) return;
+    const report = () => {
+      const h = Math.round(cardEl.getBoundingClientRect().height);
+      if (h > 0) onHeightChange(h);
+    };
+    report();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(report);
+    observer.observe(cardEl);
+    return () => observer.disconnect();
+  }, [onHeightChange]);
 
   function showTooltipForMark(
     target: SVGGElement,
@@ -398,8 +431,20 @@ export function ProfileTimeline({
                       onHoverMoment(null);
                       setMarkTooltip(null);
                     }}
-                    onFocus={() => onHoverMoment(item.moment.index)}
-                    onBlur={() => onHoverMoment(null)}
+                    onFocus={(e) => {
+                      onHoverMoment(item.moment.index);
+                      showTooltipForMark(e.currentTarget, item.midX, {
+                        title: item.moment.title,
+                        dates: item.moment.ageLabel
+                          ? `${item.moment.date} · ${item.moment.ageLabel}`
+                          : item.moment.date,
+                        note: item.moment.text.replaceAll('**', ''),
+                      });
+                    }}
+                    onBlur={() => {
+                      onHoverMoment(null);
+                      setMarkTooltip(null);
+                    }}
                   >
                     <rect
                       className={styles.hitArea}
@@ -524,34 +569,15 @@ export function ProfileTimeline({
                   className={styles.subjectApproxDots}
                   capRadius={SELECTED_LINE_HEIGHT_PX / 2}
                 />
-                {projectedConn.extendsLeft && (
-                  <text
-                    className={styles.edgeArrow}
-                    x={LANE_CAPTION_GUTTER_PX + 4}
-                    y={projectedConn.lineY}
-                    dominantBaseline="central"
-                  >
-                    ←
-                  </text>
-                )}
-                {projectedConn.extendsRight && (
-                  <text
-                    className={styles.edgeArrow}
-                    x={totalWidth - 4}
-                    y={projectedConn.lineY}
-                    textAnchor="end"
-                    dominantBaseline="central"
-                  >
-                    →
-                  </text>
-                )}
                 <text
                   className={styles.connLabel}
                   x={projectedConn.labelX}
                   y={projectedConn.labelY}
                   dominantBaseline="hanging"
                 >
+                  {projectedConn.extendsLeft ? '← ' : ''}
                   {projectedConn.conn.name}
+                  {projectedConn.extendsRight ? ' →' : ''}
                 </text>
               </g>
             )}
@@ -644,8 +670,21 @@ export function ProfileTimeline({
                       onHoverEvent(null);
                       setMarkTooltip(null);
                     }}
-                    onFocus={() => onHoverEvent(item.event.id)}
-                    onBlur={() => onHoverEvent(null)}
+                    onFocus={(e) => {
+                      onHoverEvent(item.event.id);
+                      showTooltipForMark(e.currentTarget, item.midX, {
+                        title: item.event.name,
+                        dates: item.event.ageLabel
+                          ? `${item.event.dateLabel} · ${item.event.ageLabel}`
+                          : item.event.dateLabel,
+                        note:
+                          item.event.connection?.reason ?? item.event.tagline,
+                      });
+                    }}
+                    onBlur={() => {
+                      onHoverEvent(null);
+                      setMarkTooltip(null);
+                    }}
                   >
                     <rect
                       className={styles.hitArea}
@@ -761,22 +800,30 @@ export function ProfileTimeline({
         </div>
 
         {/* Tooltip anchored directly to the hovered mark */}
-        {markTooltip && (
-          <div
-            className={`${styles.tooltip} ${markTooltip.placement === 'above' ? styles.tooltipAbove : styles.tooltipBelow}`}
-            role="tooltip"
-            style={{
-              left: Math.max(140, Math.min(totalWidth - 140, markTooltip.x)),
-              top: markTooltip.y,
-            }}
-          >
-            <div className={styles.tooltipTitle}>{markTooltip.title}</div>
-            <div className={styles.tooltipDate}>{markTooltip.dates}</div>
-            {markTooltip.note && (
-              <div className={styles.tooltipNote}>{markTooltip.note}</div>
-            )}
-          </div>
-        )}
+        {markTooltip &&
+          (() => {
+            const halfTooltip = Math.min(140, Math.max(0, totalWidth / 2 - 8));
+            const clampedX = Math.max(
+              halfTooltip,
+              Math.min(totalWidth - halfTooltip, markTooltip.x),
+            );
+            return (
+              <div
+                className={`${styles.tooltip} ${markTooltip.placement === 'above' ? styles.tooltipAbove : styles.tooltipBelow}`}
+                role="tooltip"
+                style={{
+                  left: clampedX,
+                  top: markTooltip.y,
+                }}
+              >
+                <div className={styles.tooltipTitle}>{markTooltip.title}</div>
+                <div className={styles.tooltipDate}>{markTooltip.dates}</div>
+                {markTooltip.note && (
+                  <div className={styles.tooltipNote}>{markTooltip.note}</div>
+                )}
+              </div>
+            );
+          })()}
       </section>
     </>
   );

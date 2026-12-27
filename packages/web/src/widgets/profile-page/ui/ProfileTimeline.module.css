@@ -13,10 +13,15 @@
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-lg);
   overflow: visible;
-  transition: box-shadow var(--motion-duration-fast) var(--motion-easing);
+  transition:
+    box-shadow var(--motion-duration-fast) var(--motion-easing),
+    border-radius var(--motion-duration-fast) var(--motion-easing);
 }
 
 .timelineCard[data-stuck="true"] {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-top-color: transparent;
   box-shadow: var(--shadow-sticky);
 }
 
@@ -26,6 +31,9 @@
   }
 
   .timelineCard[data-stuck="true"] {
+    border-top-left-radius: var(--radius-lg);
+    border-top-right-radius: var(--radius-lg);
+    border-top-color: var(--color-border-strong);
     box-shadow: none;
   }
 }
@@ -51,8 +59,8 @@
 
 .topLane {
   position: relative;
-  border-top-left-radius: var(--radius-lg);
-  border-top-right-radius: var(--radius-lg);
+  border-top-left-radius: inherit;
+  border-top-right-radius: inherit;
   overflow: hidden;
 }
 
@@ -143,7 +151,7 @@
 
 .subjectLabel {
   font-family: var(--font-body);
-  font-size: 11px;
+  font-size: var(--text-caption);
   font-weight: 700;
   fill: var(--color-text-primary);
   user-select: none;
@@ -230,7 +238,7 @@
 
 .label {
   font-family: var(--font-body);
-  font-size: 11px;
+  font-size: var(--text-caption);
   fill: var(--color-text-primary);
   user-select: none;
   transform-box: fill-box;
@@ -308,20 +316,13 @@
 
 .connLabel {
   font-family: var(--font-body);
-  font-size: 12px;
+  font-size: var(--text-control);
   font-weight: 600;
   fill: var(--color-text-primary);
   paint-order: stroke;
   stroke: var(--color-bg-base);
   stroke-width: 3px;
   stroke-linejoin: round;
-}
-
-.edgeArrow {
-  font-family: var(--font-body);
-  font-size: 12px;
-  font-weight: 700;
-  fill: var(--color-text-secondary);
 }
 
 .edgeConnPill {
@@ -331,6 +332,7 @@
   display: inline-flex;
   align-items: center;
   gap: var(--space-1-5);
+  max-width: calc(100% - var(--lane-caption-gutter) - var(--space-5));
   padding: var(--space-1) var(--space-2-5);
   border-radius: var(--radius-full);
   background: var(--color-bg-surface);
@@ -338,6 +340,9 @@
   box-shadow: var(--shadow-tooltip);
   font-size: var(--text-caption);
   color: var(--color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   pointer-events: none;
 }
 
@@ -363,7 +368,7 @@
 
 .tooltip {
   position: absolute;
-  max-width: 280px;
+  max-width: min(280px, calc(100% - var(--space-4)));
   padding: 5px 9px;
   border-radius: var(--radius-sm);
   background-color: var(--color-bg-surface);

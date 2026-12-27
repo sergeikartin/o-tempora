@@ -694,3 +694,74 @@ test('hovering an off-timeline connected World Event shows an edge indicator pil
   fireEvent.mouseLeave(offEventLink);
   expect(container.querySelector('[data-edge-event="m-modern"]')).toBeNull();
 });
+
+test('omits empty Story Band panels when key moments or interesting facts are absent', () => {
+  const { rerender } = render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={{ ...PROFILE, interestingFacts: [] }}
+      dataset={DATASET}
+    />,
+  );
+  expect(screen.getByRole('heading', { name: 'Key moments' })).toBeTruthy();
+  expect(
+    screen.queryByRole('heading', { name: 'Interesting facts' }),
+  ).toBeNull();
+
+  rerender(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={{ ...PROFILE, keyMoments: [], interestingFacts: [] }}
+      dataset={DATASET}
+    />,
+  );
+  expect(screen.queryByRole('heading', { name: 'Key moments' })).toBeNull();
+  expect(
+    screen.queryByRole('heading', { name: 'Interesting facts' }),
+  ).toBeNull();
+});
+
+test('updates ProfileTimeline stuck state on window scroll past the sentinel', () => {
+  const { container } = render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={PROFILE}
+      dataset={DATASET}
+    />,
+  );
+  const timeline = container.querySelector('[data-profile-timeline]');
+  const sentinel = timeline?.previousElementSibling;
+  expect(sentinel).toBeTruthy();
+  if (!sentinel) return;
+
+  let sentinelTop = 120;
+  vi.spyOn(sentinel, 'getBoundingClientRect').mockImplementation(
+    () => ({ top: sentinelTop }) as DOMRect,
+  );
+
+  fireEvent.scroll(window);
+  expect(timeline?.getAttribute('data-stuck')).toBeNull();
+
+  sentinelTop = -40;
+  fireEvent.scroll(window);
+  expect(timeline?.getAttribute('data-stuck')).toBe('true');
+
+  sentinelTop = 10;
+  fireEvent.scroll(window);
+  expect(timeline?.getAttribute('data-stuck')).toBeNull();
+});
+
+test('hides portrait figure on error', () => {
+  const { container } = render(
+    <ProfilePage
+      subject={LEONARDO_SUBJECT}
+      profile={PROFILE}
+      dataset={DATASET}
+    />,
+  );
+  const img = container.querySelector('img[width="220"]');
+  expect(img).toBeTruthy();
+  if (!img) return;
+  fireEvent.error(img);
+  expect(container.querySelector('img[width="220"]')).toBeNull();
+});
