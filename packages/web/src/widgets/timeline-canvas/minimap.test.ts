@@ -88,6 +88,18 @@ test("computeDensityProfile marks depth 1 across a single person's full lifespan
   expect(outsideLifespan).toBe(0);
 });
 
+test('computeDensityProfile ignores entities wholly before PAN_MIN_YEAR instead of clamping them into bucket 0', () => {
+  const ancient = person(
+    'ancient',
+    PAN_MIN_YEAR - 500,
+    PAN_MIN_YEAR - 400,
+    90,
+    0,
+  );
+  const profile = profileFor([ancient], [], []);
+  expect(profile.peopleDepth.every((depth) => depth === 0)).toBe(true);
+});
+
 test('computeDensityProfile raises People depth to 2 where two lifespans overlap, keeping 1 where only one does', () => {
   const overlapping = [
     person('a', 1000, 1100, 90, 0),

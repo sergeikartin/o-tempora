@@ -17,7 +17,9 @@ import { centuryBoundaryForYear } from '../../shared/lib/date';
 import {
   type ActiveFilters,
   ENTITY_TYPES,
+  entitySpan,
   type SelectedEntityRef,
+  spanYears,
   visibleConflicts,
   visibleMilestones,
   visiblePeople,
@@ -44,6 +46,7 @@ import {
   keyPanStepPx,
   LANE_CAPTION_GUTTER_PX,
   type LabelPinningHandle,
+  MIN_YEAR,
   REFERENCE_PIXELS_PER_YEAR,
   releaseVelocityPxPerMs,
   VIEWPORT_BUFFER_RATIO,
@@ -90,6 +93,18 @@ function resolveEntityRef(
 // Buckets a viewport-center year into its century so pan event data stays low-cardinality.
 function periodBucket(year: number): string {
   return centuryBoundaryForYear(Math.round(year)).label;
+}
+
+// Omits marks whose span ends before the pannable domain starts so off-canvas
+// labels (e.g. a point just left of MIN_YEAR) cannot bleed past x = 0.
+function isWithinTimelineDomain(
+  entity: Person | Conflict | Milestone,
+): boolean {
+  const span = entitySpan(entity);
+  const { startYear, endYear } = spanYears(span);
+  return span.isPoint
+    ? startYear >= MIN_YEAR
+    : endYear > MIN_YEAR || startYear >= MIN_YEAR;
 }
 
 export interface EraHighlight {
@@ -303,15 +318,15 @@ export function TimelineCanvas({
   );
 
   const filteredPeople = useMemo(
-    () => visiblePeople(people, filters),
+    () => visiblePeople(people, filters).filter(isWithinTimelineDomain),
     [people, filters],
   );
   const filteredConflicts = useMemo(
-    () => visibleConflicts(conflicts, filters),
+    () => visibleConflicts(conflicts, filters).filter(isWithinTimelineDomain),
     [conflicts, filters],
   );
   const filteredMilestones = useMemo(
-    () => visibleMilestones(milestones, filters),
+    () => visibleMilestones(milestones, filters).filter(isWithinTimelineDomain),
     [milestones, filters],
   );
   const hasActiveFilters =

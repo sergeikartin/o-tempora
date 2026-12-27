@@ -44,6 +44,7 @@ function bucketDepths(
   if (refTotalWidth <= 0) return depths;
   const bucketWidthPx = refTotalWidth / bucketCount;
   for (const interval of intervals) {
+    if (interval.endYear < 0 || interval.startYear > refTotalWidth) continue;
     const row = rowOf.get(interval.id) ?? 0;
     const startBucket = Math.min(
       bucketCount - 1,

@@ -1,11 +1,18 @@
 import { cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import {
+  CENTURY_STEP_YEARS,
+  PAN_MIN_YEAR,
+  phaseOffsetYears,
+  QUARTER_CENTURY_STEP_YEARS,
+} from '../../shared/config';
+import {
   buildActiveFilters,
   EMPTY_FILTER_SELECTION,
 } from '../../shared/lib/entity';
 import type { Conflict, Milestone, Person } from '../../shared/types';
 import * as mapToItems from './map-to-items';
+import { REFERENCE_PIXELS_PER_YEAR } from './options';
 import { type EraHighlight, TimelineCanvas } from './TimelineCanvas';
 
 afterEach(cleanup);
@@ -166,9 +173,24 @@ test('the full-height 25-year zebra striping is split into a BCE and a CE region
   );
   expect(zebraBands).toHaveLength(2);
   const [bceBand, ceBand] = zebraBands as [HTMLElement, HTMLElement];
-  expect(bceBand.style.getPropertyValue('--zebra-offset-px')).not.toBe(
-    ceBand.style.getPropertyValue('--zebra-offset-px'),
+  expect(
+    parseFloat(bceBand.style.getPropertyValue('--zebra-offset-px')),
+  ).toBeCloseTo(
+    REFERENCE_PIXELS_PER_YEAR *
+      phaseOffsetYears(QUARTER_CENTURY_STEP_YEARS, 1, PAN_MIN_YEAR),
   );
+  expect(
+    parseFloat(bceBand.style.getPropertyValue('--century-seam-offset-px')),
+  ).toBeCloseTo(
+    REFERENCE_PIXELS_PER_YEAR *
+      phaseOffsetYears(CENTURY_STEP_YEARS, 1, PAN_MIN_YEAR),
+  );
+  expect(parseFloat(ceBand.style.getPropertyValue('--zebra-offset-px'))).toBe(
+    0,
+  );
+  expect(
+    parseFloat(ceBand.style.getPropertyValue('--century-seam-offset-px')),
+  ).toBe(0);
   const zebraLayer = container.querySelector(
     '[class*="zebraLayer"]',
   ) as HTMLElement;
@@ -654,4 +676,80 @@ test('marks are keyboard-focusable links with descriptive labels, activate on En
     id: 'Q8663',
     entityType: 'conflict',
   });
+});
+
+test('omits pre-domain marks before PAN_MIN_YEAR while keeping marks inside or crossing PAN_MIN_YEAR', () => {
+  const preDomainPerson: Person = {
+    id: 'Q-solomon',
+    slug: 'solomon',
+    name: 'Solomon',
+    lifespan: { start: { year: -1010 }, end: { year: -930 } },
+    occupationDomain: 'institutions',
+    regionTags: [],
+    fameScore: 95,
+    tagline: '',
+    hasProfile: true,
+  };
+  const crossingPerson: Person = {
+    id: 'Q-dido',
+    slug: 'dido',
+    name: 'Dido',
+    lifespan: {
+      start: { year: PAN_MIN_YEAR - 40 },
+      end: { year: PAN_MIN_YEAR + 40 },
+    },
+    occupationDomain: 'institutions',
+    regionTags: [],
+    fameScore: 90,
+    tagline: '',
+    hasProfile: true,
+  };
+  const preDomainConflict: Conflict = {
+    id: 'Q-trojan',
+    slug: 'trojan-war',
+    name: 'Trojan War',
+    period: { start: { year: -1257 }, end: { year: -1179 } },
+    regionTags: [],
+    fameScore: 90,
+    tagline: '',
+    hasProfile: true,
+  };
+  const preDomainPoint: Milestone = {
+    id: 'Q-pre-point',
+    slug: 'pre-point',
+    name: 'Pre-domain point',
+    at: { year: PAN_MIN_YEAR - 5 },
+    categoryGroup: 'social-culture',
+    regionTags: [],
+    fameScore: 85,
+    tagline: '',
+    hasProfile: true,
+  };
+  const carthage: Milestone = {
+    id: 'Q6343',
+    slug: 'founding-of-carthage',
+    name: 'Founding of Carthage',
+    at: { year: -814, approximate: true },
+    categoryGroup: 'social-culture',
+    regionTags: ['northern-africa'],
+    fameScore: 83,
+    tagline: 'Historical city in Tunisia',
+    hasProfile: true,
+  };
+
+  const { container } = render(
+    <TimelineCanvas
+      people={[preDomainPerson, crossingPerson]}
+      conflicts={[preDomainConflict]}
+      milestones={[preDomainPoint, carthage]}
+      filters={defaultFilters}
+      onEntityClick={noopEntityClick}
+    />,
+  );
+
+  expect(container.querySelector('[data-entity-id="Q-solomon"]')).toBeNull();
+  expect(container.querySelector('[data-entity-id="Q-trojan"]')).toBeNull();
+  expect(container.querySelector('[data-entity-id="Q-pre-point"]')).toBeNull();
+  expect(container.querySelector('[data-entity-id="Q-dido"]')).toBeTruthy();
+  expect(container.querySelector('[data-entity-id="Q6343"]')).toBeTruthy();
 });
