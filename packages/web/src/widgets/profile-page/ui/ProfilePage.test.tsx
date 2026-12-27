@@ -6,17 +6,21 @@ import {
   render,
   screen,
 } from '@testing-library/react';
-import { afterEach, expect, test, vi } from 'vitest';
-import { trackEvent } from '../../../shared/lib/track-event';
+import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import * as trackEventModule from '../../../shared/lib/track-event';
 import { ProfilePage } from './ProfilePage';
 
-vi.mock('../../../shared/lib/track-event', () => ({
-  trackEvent: vi.fn(),
-}));
+let trackEvent: ReturnType<typeof vi.spyOn>;
+
+beforeEach(() => {
+  trackEvent = vi
+    .spyOn(trackEventModule, 'trackEvent')
+    .mockImplementation(() => {});
+});
 
 afterEach(() => {
   cleanup();
-  vi.mocked(trackEvent).mockClear();
+  vi.restoreAllMocks();
 });
 
 const LEONARDO: Person = {
@@ -506,13 +510,13 @@ test('tracks low-cardinality analytics events for Profile Page interactions', ()
   });
 
   // Scope & event filters (no-op clicks do not fire)
-  vi.mocked(trackEvent).mockClear();
+  trackEvent.mockClear();
   fireEvent.click(screen.getByRole('button', { name: 'All peers' }));
   expect(trackEvent).toHaveBeenLastCalledWith('profile_filter_change', {
     filter: 'peers',
     value: 'all',
   });
-  vi.mocked(trackEvent).mockClear();
+  trackEvent.mockClear();
   fireEvent.click(screen.getByRole('button', { name: 'All peers' }));
   expect(trackEvent).not.toHaveBeenCalled();
 

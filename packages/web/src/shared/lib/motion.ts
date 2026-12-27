@@ -6,8 +6,9 @@
 const durationCacheMs = new Map<string, number>();
 let reducedMotionQuery: MediaQueryList | undefined;
 
-function invalidateDurationCache() {
+export function invalidateDurationCache() {
   durationCacheMs.clear();
+  reducedMotionQuery = undefined;
 }
 
 function parseCssDurationMs(raw: string): number {

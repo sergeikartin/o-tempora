@@ -122,6 +122,7 @@ afterEach(() => {
   overwriteGetLocale(() => 'en');
   document.title = 'O Tempora';
   vi.restoreAllMocks();
+  window.history.replaceState(null, '', '/');
 });
 
 test('loads the Profile through the injected EntityContentStore and DatasetLoader with footer and no Help button', async () => {

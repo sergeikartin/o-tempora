@@ -1,3 +1,5 @@
+// @vitest-environment jsdom
+// happy-dom's WheelEvent omits MouseEvent modifier keys (shiftKey).
 import { act, cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
 import { buildActiveFilters } from '../../shared/lib/entity';

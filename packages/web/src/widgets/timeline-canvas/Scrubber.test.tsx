@@ -1,3 +1,5 @@
+// @vitest-environment jsdom
+// happy-dom strips CSS max() from style.width, which this suite asserts.
 import { cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import { buildXScale, REFERENCE_PIXELS_PER_YEAR } from './options';

@@ -6,17 +6,23 @@ import {
   waitFor,
   within,
 } from '@testing-library/react';
-import { afterEach, expect, test, vi } from 'vitest';
+import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import * as routes from '../../shared/config';
 import { entityLinkHash } from '../../shared/lib/entity';
-import { trackEvent } from '../../shared/lib/track-event';
+import * as trackEventModule from '../../shared/lib/track-event';
 import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
 import type { Person } from '../../shared/types';
 import { createMemoryDatasetLoader } from '../datasets';
 import { CURIOSITIES, formatCuriositySpan } from './curiosities';
 import { LandingPage } from './LandingPage';
 
-vi.mock('../../shared/lib/track-event');
+let trackEvent: ReturnType<typeof vi.spyOn>;
+
+beforeEach(() => {
+  trackEvent = vi
+    .spyOn(trackEventModule, 'trackEvent')
+    .mockImplementation(() => {});
+});
 
 afterEach(() => {
   cleanup();

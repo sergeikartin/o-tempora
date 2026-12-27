@@ -1,6 +1,6 @@
 import { act, renderHook, waitFor } from '@testing-library/react';
-import { beforeEach, expect, test, vi } from 'vitest';
-import { logError } from '../shared/lib/log-error';
+import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import * as logErrorModule from '../shared/lib/log-error';
 import type { Person } from '../shared/types';
 import {
   createMemoryDatasetLoader,
@@ -11,7 +11,7 @@ import {
   validateEntries,
 } from './datasets';
 
-vi.mock('../shared/lib/log-error', () => ({ logError: vi.fn() }));
+let logError: ReturnType<typeof vi.spyOn>;
 
 function person(overrides: Partial<Person> = {}): Person {
   return {
@@ -43,7 +43,11 @@ const extendedData: LocaleDatasets = {
 };
 
 beforeEach(() => {
-  vi.mocked(logError).mockClear();
+  logError = vi.spyOn(logErrorModule, 'logError').mockImplementation(() => {});
+});
+
+afterEach(() => {
+  vi.restoreAllMocks();
 });
 
 test('validateEntries keeps well-formed entries', () => {

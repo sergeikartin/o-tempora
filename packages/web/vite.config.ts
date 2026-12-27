@@ -117,7 +117,51 @@ export default defineConfig(({ command }) => {
       },
     },
     test: {
-      environment: 'jsdom',
+      pool: 'threads',
+      isolate: false,
+      projects: [
+        {
+          extends: true,
+          test: {
+            name: 'node',
+            environment: 'node',
+            include: ['**/*.test.ts'],
+            exclude: [
+              '**/node_modules/**',
+              '**/dist/**',
+              'src/app/datasets.test.ts',
+              'src/features/search-timeline-entities/model/useTimelineSearch.test.ts',
+              'src/shared/lib/motion.test.ts',
+              'src/shared/lib/track-event.test.ts',
+              'src/shared/lib/viewport/viewport.test.ts',
+            ],
+          },
+        },
+        {
+          extends: true,
+          test: {
+            name: 'dom',
+            environment: 'happy-dom',
+            environmentOptions: {
+              happyDOM: {
+                settings: {
+                  navigation: {
+                    disableMainFrameNavigation: true,
+                  },
+                },
+              },
+            },
+            include: [
+              '**/*.test.tsx',
+              'src/app/datasets.test.ts',
+              'src/features/search-timeline-entities/model/useTimelineSearch.test.ts',
+              'src/shared/lib/motion.test.ts',
+              'src/shared/lib/track-event.test.ts',
+              'src/shared/lib/viewport/viewport.test.ts',
+            ],
+          },
+        },
+      ],
     },
   };
 });

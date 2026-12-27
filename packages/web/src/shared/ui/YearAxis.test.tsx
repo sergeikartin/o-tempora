@@ -484,7 +484,11 @@ function normalizeInlineStyleSpacing(html: string): string {
         .replace(/;\s+/g, ';')
         .replace(/:\s+/g, ':')
         .replace(/;$/, '')
-        .replace(/:0px\b/g, ':0')}"`,
+        .replace(/:0px\b/g, ':0')
+        .replace(
+          /(\d+\.\d+)px/g,
+          (_m, n: string) => `${Number(Number(n).toFixed(4))}px`,
+        )}"`,
   );
 }
 

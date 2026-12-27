@@ -1,3 +1,7 @@
+/// <reference types="node" />
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { BUILT_DATA_DIR } from '@o-tempora/data-pipeline/data-dir';
 import {
   DETAIL_LEVEL_FAME_SCORE_FLOORS,
   type MarkDataset,
@@ -20,19 +24,17 @@ interface DatasetEntry {
 }
 type Month = { year: number; month?: number };
 
-const enModules = import.meta.glob<MarkDataset>(
-  '../../../../data-pipeline/dist/data/marks.{core,extended}.json',
-  { eager: true, import: 'default' },
+function readJson<T>(filePath: string): T {
+  return JSON.parse(readFileSync(filePath, 'utf8')) as T;
+}
+
+const enTiers = (['core', 'extended'] as const).map((tier) =>
+  readJson<MarkDataset>(resolve(BUILT_DATA_DIR, `marks.${tier}.json`)),
 );
 const dataset = new Map<string, DatasetEntry>(
-  Object.values(enModules)
+  enTiers
     .flatMap((tier) => [...tier.people, ...tier.conflicts, ...tier.milestones])
     .map((entry) => [entry.slug, entry]),
-);
-
-const markModules = import.meta.glob<MarkDataset>(
-  '../../../../data-pipeline/dist/data/marks.*.json',
-  { import: 'default' },
 );
 
 interface ShippedProfile {
@@ -40,11 +42,6 @@ interface ShippedProfile {
   connections: { slug: string }[];
   interestingFacts: { text: string }[];
 }
-
-const profiles = import.meta.glob<ShippedProfile>(
-  '../../../../data-pipeline/dist/data/profiles/{en,ru}/*.json',
-  { import: 'default' },
-);
 
 // Pin a distinctive phrase in both editions so a reordered passage fails here.
 const EXPECTED_ANCHOR_TARGETS: Record<string, Record<'en' | 'ru', string>> = {
@@ -103,19 +100,13 @@ test('each lead is one of its curiosity’s marks', () => {
 
 test.each(['', '.ru'] as const)(
   'each lead is eligible at Deep Cut and listed in marks%s datasets',
-  async (suffix) => {
-    const loadCore =
-      markModules[
-        `../../../../data-pipeline/dist/data/marks.core${suffix}.json`
-      ];
-    const loadExtended =
-      markModules[
-        `../../../../data-pipeline/dist/data/marks.extended${suffix}.json`
-      ];
-    if (!loadCore || !loadExtended) {
-      throw new Error(`Missing marks${suffix} datasets`);
-    }
-    const [core, extended] = await Promise.all([loadCore(), loadExtended()]);
+  (suffix) => {
+    const core = readJson<MarkDataset>(
+      resolve(BUILT_DATA_DIR, `marks.core${suffix}.json`),
+    );
+    const extended = readJson<MarkDataset>(
+      resolve(BUILT_DATA_DIR, `marks.extended${suffix}.json`),
+    );
     const combined = {
       people: [...core.people, ...extended.people],
       conflicts: [...core.conflicts, ...extended.conflicts],
@@ -143,15 +134,19 @@ test.each(['', '.ru'] as const)(
 
 test.each(['en', 'ru'] as const)(
   '%s ships every mark and verifies each anchored passage (and companion connection when paired)',
-  async (locale) => {
+  (locale) => {
     for (const curiosity of CURIOSITIES) {
       const { kind, index } = curiosity.anchor;
       for (const mark of curiosity.marks) {
-        const path = `../../../../data-pipeline/dist/data/profiles/${locale}/${mark.slug}.json`;
-        const load = profiles[path];
-        expect(load, path).toBeDefined();
-        if (mark.slug !== curiosity.lead || !load) continue;
-        const profile = await load();
+        const profilePath = resolve(
+          BUILT_DATA_DIR,
+          'profiles',
+          locale,
+          `${mark.slug}.json`,
+        );
+        expect(existsSync(profilePath), profilePath).toBe(true);
+        if (mark.slug !== curiosity.lead) continue;
+        const profile = readJson<ShippedProfile>(profilePath);
         const passages =
           kind === 'moment' ? profile.keyMoments : profile.interestingFacts;
         expect(passages[index - 1]?.text, curiosity.id).toContain(

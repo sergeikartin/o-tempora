@@ -1,15 +1,18 @@
 import { cleanup, render } from '@testing-library/react';
-import { afterEach, expect, test } from 'vitest';
+import { afterEach, expect, test, vi } from 'vitest';
 import { buildActiveFilters } from '../../shared/lib/entity';
 import type { Person } from '../../shared/types';
 import { TimelineCanvas } from './TimelineCanvas';
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
 
 let mobileMatches = false;
 
 function mockMatchMedia() {
-  window.matchMedia = ((query: string) => ({
+  vi.stubGlobal('matchMedia', (query: string) => ({
     get matches() {
       return query.includes('max-width') ? mobileMatches : false;
     },
@@ -20,7 +23,7 @@ function mockMatchMedia() {
     addListener: () => {},
     removeListener: () => {},
     dispatchEvent: () => false,
-  })) as unknown as typeof window.matchMedia;
+  }));
 }
 
 const aristotle: Person = {

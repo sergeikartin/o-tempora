@@ -101,6 +101,7 @@ beforeEach(() => {
 afterEach(() => {
   cleanup();
   vi.restoreAllMocks();
+  window.history.replaceState(null, '', '/');
 });
 
 test('renders curated Profiles only, no Detail Level switch, no zoom buttons, and clicking a mark opens its Profile Page', async () => {

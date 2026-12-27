@@ -1,8 +1,11 @@
 import { act, cleanup, renderHook } from '@testing-library/react';
-import { afterEach, beforeEach, expect, test } from 'vitest';
+import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import { MOBILE_BREAKPOINT_PX, useIsMobileViewport } from './viewport';
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
 
 let changeListener: (() => void) | null = null;
 let currentMatches = false;
@@ -13,7 +16,7 @@ let currentMatches = false;
 beforeEach(() => {
   changeListener = null;
   currentMatches = false;
-  window.matchMedia = ((query: string) => ({
+  vi.stubGlobal('matchMedia', (query: string) => ({
     get matches() {
       return currentMatches;
     },
@@ -28,7 +31,7 @@ beforeEach(() => {
     addListener: () => {},
     removeListener: () => {},
     dispatchEvent: () => false,
-  })) as unknown as typeof window.matchMedia;
+  }));
 });
 
 test(`useIsMobileViewport queries max-width: ${MOBILE_BREAKPOINT_PX}px`, () => {

@@ -1,13 +1,15 @@
 import { act, cleanup, fireEvent, render } from '@testing-library/react';
-import { afterEach, beforeAll, expect, test } from 'vitest';
+import { afterAll, afterEach, beforeAll, expect, test, vi } from 'vitest';
 import { buildActiveFilters } from '../../shared/lib/entity';
+import { invalidateDurationCache } from '../../shared/lib/motion';
 import type { Person } from '../../shared/types';
 import { TimelineCanvas } from './TimelineCanvas';
 
 afterEach(cleanup);
 
 beforeAll(() => {
-  window.matchMedia = ((query: string) => ({
+  invalidateDurationCache();
+  vi.stubGlobal('matchMedia', (query: string) => ({
     matches: query.includes('prefers-reduced-motion'),
     media: query,
     onchange: null,
@@ -16,11 +18,17 @@ beforeAll(() => {
     addListener: () => {},
     removeListener: () => {},
     dispatchEvent: () => false,
-  })) as unknown as typeof window.matchMedia;
+  }));
   document.documentElement.style.setProperty(
     '--motion-duration-base',
     '0.01ms',
   );
+});
+
+afterAll(() => {
+  vi.unstubAllGlobals();
+  document.documentElement.style.removeProperty('--motion-duration-base');
+  invalidateDurationCache();
 });
 
 const aristotle: Person = {
