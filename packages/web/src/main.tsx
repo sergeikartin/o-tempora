@@ -5,7 +5,7 @@ import '@fontsource/golos-text/600.css';
 import '@fontsource/golos-text/700.css';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { App } from './app';
-import { defaultDatasetLoader } from './app/datasets';
+import { defaultDatasetLoader } from './shared/api';
 import { initMonitoring } from './shared/lib/init-monitoring';
 import './app/global.css';
 

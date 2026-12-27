@@ -1,9 +1,7 @@
 import { useCallback, useState } from 'react';
 import type { TimelineFilters } from '../../../features/filter-timeline';
-import {
-  SearchBar,
-  type SearchResult,
-} from '../../../features/search-timeline-entities';
+import { SearchBar } from '../../../features/search-timeline-entities';
+import type { DatasetLoader } from '../../../shared/api';
 import { LANDING_HREF } from '../../../shared/config';
 import { m } from '../../../shared/paraglide/messages.js';
 import { LanguageSwitch, Logo } from '../../../shared/ui';
@@ -11,24 +9,14 @@ import { FiltersPanel } from './FiltersPanel';
 import styles from './TopBar.module.css';
 
 interface TopBarProps {
-  searchQuery: string;
-  onSearchQueryChange: (query: string) => void;
-  searchResults: SearchResult[];
-  searchStatus?: 'loading' | 'ready' | 'unavailable';
-  onSelectSearchResult: (result: SearchResult) => void;
-  onSearchFocus?: () => void;
+  datasetLoader?: DatasetLoader;
   filters?: TimelineFilters;
   onOpenHelp?: () => void;
   switchLanguageHref: string;
 }
 
 export function TopBar({
-  searchQuery,
-  onSearchQueryChange,
-  searchResults,
-  searchStatus,
-  onSelectSearchResult,
-  onSearchFocus,
+  datasetLoader,
   filters,
   onOpenHelp,
   switchLanguageHref,
@@ -42,14 +30,7 @@ export function TopBar({
         <Logo />
       </a>
       <div className={styles.search}>
-        <SearchBar
-          query={searchQuery}
-          onQueryChange={onSearchQueryChange}
-          results={searchResults}
-          status={searchQuery.trim() ? searchStatus : undefined}
-          onSelectResult={onSelectSearchResult}
-          onFocus={onSearchFocus}
-        />
+        <SearchBar datasetLoader={datasetLoader} />
       </div>
       <div className={styles.actions}>
         {filters && (

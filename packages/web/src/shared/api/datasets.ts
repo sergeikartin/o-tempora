@@ -1,7 +1,7 @@
 import { use, useCallback, useEffect, useMemo, useState } from 'react';
-import { logError } from '../shared/lib/log-error';
-import { getLocale } from '../shared/paraglide/runtime.js';
-import type { Conflict, MarkDataset, Milestone, Person } from '../shared/types';
+import { logError } from '../lib/log-error';
+import { getLocale } from '../paraglide/runtime.js';
+import type { Conflict, MarkDataset, Milestone, Person } from '../types';
 
 export type LocaleDatasets = MarkDataset;
 export type ExtendedDatasetStatus = 'loading' | 'ready' | 'failed';
@@ -143,21 +143,29 @@ export function createViteDatasetLoader(
 
   function ensureExtendedPromise(): Promise<LocaleDatasets> {
     if (extendedPromise) return extendedPromise;
-    extendedPromise = new Promise<LocaleDatasets>((resolve, reject) => {
+    const pending = new Promise<LocaleDatasets>((resolve, reject) => {
       triggerExtended = () => {
         if (extendedStarted) return;
         extendedStarted = true;
         loadTier('extended', getTargetLocale(), importers).then(
           resolve,
-          reject,
+          (error: unknown) => {
+            if (extendedPromise === pending) {
+              extendedPromise = null;
+              triggerExtended = null;
+              extendedStarted = false;
+            }
+            reject(error);
+          },
         );
       };
     });
     // The idle prefetch can fail before the app mounts. Report failures once
-    // while leaving the original promise available for subscribers to handle.
-    extendedPromise.catch((error: unknown) =>
+    // per failed attempt while leaving the promise available for subscribers.
+    pending.catch((error: unknown) =>
       logError(error, { detailLevel: 'extended' }),
     );
+    extendedPromise = pending;
     return extendedPromise;
   }
 
@@ -166,9 +174,10 @@ export function createViteDatasetLoader(
     triggerExtended?.();
   }
 
-  // Extended tier (Levels 3+4) starts at idle or on explicit request (Detail
-  // Level switch, Search query, Profile Page mount, or off-level Entity Link /
-  // Connection). Save-Data and slow connections wait for an explicit request.
+  // Extended tier starts at idle or on explicit request (Search focus/query,
+  // Profile/Overview Page mount, or off-tier Entity Link). Save-Data and slow
+  // connections wait for an explicit request; `idleScheduled` stays latched so
+  // a failed idle prefetch does not auto-loop.
   function scheduleIdlePrefetch(): void {
     if (idleScheduled || extendedStarted) return;
     idleScheduled = true;
@@ -183,12 +192,17 @@ export function createViteDatasetLoader(
     },
     loadCore() {
       if (!corePromise) {
-        corePromise = loadTier('core', getTargetLocale(), importers).then(
+        const pending = loadTier('core', getTargetLocale(), importers).then(
           (data) => {
             coreCache = data;
             return data;
           },
+          (error: unknown) => {
+            if (corePromise === pending) corePromise = null;
+            throw error;
+          },
         );
+        corePromise = pending;
         scheduleIdlePrefetch();
       }
       return corePromise;
@@ -210,7 +224,7 @@ export type MemoryDatasetEntry =
   | (() => LocaleDatasets | Promise<LocaleDatasets>);
 
 export interface MemoryDatasetLoaderOptions {
-  core: LocaleDatasets | Promise<LocaleDatasets>;
+  core: MemoryDatasetEntry;
   extended?: MemoryDatasetEntry;
   // When true, extended waits until `requestExtended()` is called before
   // resolving (simulating Save-Data / slow-connection deferral).
@@ -249,11 +263,11 @@ export function createMemoryDatasetLoader(
   const extendedEntry = options.extended ?? EMPTY_DATASETS;
   const waitForRequest = options.waitForRequest ?? false;
 
-  let coreCache: LocaleDatasets | undefined = isPromiseLike<LocaleDatasets>(
-    options.core,
-  )
-    ? undefined
-    : options.core;
+  let coreCache: LocaleDatasets | undefined =
+    typeof options.core === 'function' ||
+    isPromiseLike<LocaleDatasets>(options.core)
+      ? undefined
+      : options.core;
   let corePromise: Promise<LocaleDatasets> | null = null;
   let extendedPromise: Promise<LocaleDatasets> | null = null;
   let triggerExtended: (() => void) | null = null;
@@ -263,16 +277,33 @@ export function createMemoryDatasetLoader(
     if (extendedPromise) return extendedPromise;
     if (!waitForRequest) {
       extendedStarted = true;
-      extendedPromise = resolveMemoryEntry(extendedEntry);
+      const pending = resolveMemoryEntry(extendedEntry).catch(
+        (error: unknown) => {
+          if (extendedPromise === pending) {
+            extendedPromise = null;
+            extendedStarted = false;
+          }
+          throw error;
+        },
+      );
+      extendedPromise = pending;
       return extendedPromise;
     }
-    extendedPromise = new Promise<LocaleDatasets>((resolve, reject) => {
+    const pending = new Promise<LocaleDatasets>((resolve, reject) => {
       triggerExtended = () => {
         if (extendedStarted) return;
         extendedStarted = true;
-        resolveMemoryEntry(extendedEntry).then(resolve, reject);
+        resolveMemoryEntry(extendedEntry).then(resolve, (error: unknown) => {
+          if (extendedPromise === pending) {
+            extendedPromise = null;
+            triggerExtended = null;
+            extendedStarted = false;
+          }
+          reject(error);
+        });
       };
     });
+    extendedPromise = pending;
     return extendedPromise;
   }
 
@@ -282,10 +313,17 @@ export function createMemoryDatasetLoader(
     },
     loadCore() {
       if (!corePromise) {
-        corePromise = Promise.resolve(options.core).then((data) => {
-          coreCache = data;
-          return data;
-        });
+        const pending = resolveMemoryEntry(options.core).then(
+          (data) => {
+            coreCache = data;
+            return data;
+          },
+          (error: unknown) => {
+            if (corePromise === pending) corePromise = null;
+            throw error;
+          },
+        );
+        corePromise = pending;
       }
       return corePromise;
     },

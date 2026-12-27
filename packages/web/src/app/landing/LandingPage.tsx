@@ -1,26 +1,12 @@
-import { useCallback, useMemo, useRef, useState } from 'react';
-import {
-  SearchBar,
-  type SearchResult,
-  useTimelineSearch,
-} from '../../features/search-timeline-entities';
-import {
-  entityPageHref,
-  navigateTo,
-  profilePageHref,
-  SIBLING_LANDING_HREF,
-} from '../../shared/config';
+import { useCallback, useMemo, useState } from 'react';
+import { SearchBar } from '../../features/search-timeline-entities';
+import { type DatasetLoader, defaultDatasetLoader } from '../../shared/api';
+import { profilePageHref, SIBLING_LANDING_HREF } from '../../shared/config';
 import { formatYear, formatYearRange } from '../../shared/lib/date';
 import { entityLinkHash } from '../../shared/lib/entity';
 import { trackEvent } from '../../shared/lib/track-event';
 import { m } from '../../shared/paraglide/messages.js';
 import { LanguageSwitch, Logo, SiteFooter } from '../../shared/ui';
-import {
-  type DatasetLoader,
-  defaultDatasetLoader,
-  type LocaleDatasets,
-  mergeDatasets,
-} from '../datasets';
 import {
   COMPANION_CURIOSITIES,
   CURIOSITIES,
@@ -194,16 +180,6 @@ export interface LandingPageProps {
 export function LandingPage({
   datasetLoader = defaultDatasetLoader,
 }: LandingPageProps = {}) {
-  // Lazy Search dataset state: stays unloaded during SSR and initial paint,
-  // fetching `marks.core` + `marks.extended` on demand once the visitor focuses
-  // or types in the Search bar.
-  const [searchQuery, setSearchQuery] = useState('');
-  const [searchIndex, setSearchIndex] = useState<LocaleDatasets | null>(null);
-  const [searchLoadState, setSearchLoadState] = useState<
-    'idle' | 'loading' | 'ready' | 'failed'
-  >('idle');
-  const searchLoadStartedRef = useRef(false);
-
   // Active featured profile hovered or focused — cross-highlights its exact
   // mark(s) on the 2,800-year panoramic axis band below.
   const [activeCuriosityId, setActiveCuriosityId] = useState<string | null>(
@@ -216,55 +192,6 @@ export function LandingPage({
     if (!item) return undefined;
     return new Set(item.marks.map((mark) => mark.slug));
   }, [activeCuriosityId]);
-
-  const ensureSearchIndex = useCallback(() => {
-    if (searchLoadStartedRef.current) return;
-    searchLoadStartedRef.current = true;
-    setSearchLoadState('loading');
-    datasetLoader.requestExtended();
-    Promise.all([datasetLoader.loadCore(), datasetLoader.loadExtended()]).then(
-      ([core, extended]) => {
-        setSearchIndex(mergeDatasets(core, extended));
-        setSearchLoadState('ready');
-      },
-      () => {
-        searchLoadStartedRef.current = false;
-        setSearchLoadState('failed');
-      },
-    );
-  }, [datasetLoader]);
-
-  const handleSearchQueryChange = useCallback(
-    (nextQuery: string) => {
-      setSearchQuery(nextQuery);
-      if (nextQuery.trim().length > 0) {
-        ensureSearchIndex();
-      } else if (searchLoadState === 'failed') {
-        setSearchLoadState('idle');
-      }
-    },
-    [ensureSearchIndex, searchLoadState],
-  );
-
-  const searchResults = useTimelineSearch({
-    query: searchQuery,
-    index: searchIndex,
-  });
-
-  const hasSearchQuery = searchQuery.trim().length > 0;
-  const searchStatus = !hasSearchQuery
-    ? undefined
-    : searchLoadState === 'ready'
-      ? 'ready'
-      : searchLoadState === 'failed'
-        ? 'unavailable'
-        : 'loading';
-
-  const handleSelectSearchResult = useCallback((result: SearchResult) => {
-    setSearchQuery('');
-    trackEvent('search_jump', { entityType: result.entityType });
-    navigateTo(entityPageHref(result));
-  }, []);
 
   const activateCuriosity = useCallback((item: Curiosity) => {
     prefetchProfile(item.lead);
@@ -293,15 +220,7 @@ export function LandingPage({
             <p className={styles.pitch}>{m.landingPitch()}</p>
 
             <div className={styles.heroSearch}>
-              <SearchBar
-                variant="prominent"
-                query={searchQuery}
-                onQueryChange={handleSearchQueryChange}
-                results={searchResults}
-                status={searchStatus}
-                onSelectResult={handleSelectSearchResult}
-                onFocus={ensureSearchIndex}
-              />
+              <SearchBar datasetLoader={datasetLoader} variant="prominent" />
               <p className={styles.searchHint}>{m.landingSearchHint()}</p>
             </div>
           </div>

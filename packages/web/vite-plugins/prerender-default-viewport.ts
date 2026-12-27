@@ -76,7 +76,7 @@ async function renderDefaultViewportHtml(
         path.resolve(resolvedConfig.root, 'src/app/App.tsx'),
       ),
       server.ssrLoadModule(
-        path.resolve(resolvedConfig.root, 'src/app/datasets.ts'),
+        path.resolve(resolvedConfig.root, 'src/shared/api/index.ts'),
       ),
       server.ssrLoadModule(
         path.resolve(
@@ -123,7 +123,7 @@ async function renderProfilesIndexHtml(
           path.resolve(resolvedConfig.root, 'src/app/profiles/index.ts'),
         ),
         server.ssrLoadModule(
-          path.resolve(resolvedConfig.root, 'src/app/datasets.ts'),
+          path.resolve(resolvedConfig.root, 'src/shared/api/index.ts'),
         ),
       ]);
     const datasetLoader = createViteDatasetLoader({ locale });

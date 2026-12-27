@@ -1,145 +1,234 @@
-import { cleanup, fireEvent, render } from '@testing-library/react';
-import { afterEach, expect, test, vi } from 'vitest';
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  waitFor,
+} from '@testing-library/react';
+import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import {
+  createMemoryDatasetLoader,
+  type LocaleDatasets,
+} from '../../../shared/api';
+import * as routes from '../../../shared/config';
+import * as trackEventModule from '../../../shared/lib/track-event';
 import { overwriteGetLocale } from '../../../shared/paraglide/runtime.js';
-import type { SearchResult } from '../model/useTimelineSearch';
+import type { Conflict, Person } from '../../../shared/types';
 import { SearchBar } from './SearchBar';
+
+let navigateTo: ReturnType<typeof vi.spyOn>;
+let trackEvent: ReturnType<typeof vi.spyOn>;
+
+const aristotle: Person = {
+  id: 'Q868',
+  slug: 'aristotle',
+  name: 'Aristotle',
+  lifespan: { start: { year: -383 }, end: { year: -321 } },
+  occupationDomain: 'humanities',
+  regionTags: ['southern-europe'],
+  fameScore: 90,
+  tagline: 'Ancient Greek philosopher',
+  hasProfile: true,
+};
+
+const koreanWar: Conflict = {
+  id: 'Q8214',
+  slug: 'korean-war',
+  name: 'Korean War',
+  period: { start: { year: 1950 }, end: { year: 1953 } },
+  regionTags: ['eastern-asia'],
+  fameScore: 85,
+  tagline: 'Armed conflict on the Korean Peninsula',
+};
+
+const coreData: LocaleDatasets = {
+  people: [aristotle],
+  conflicts: [],
+  milestones: [],
+};
+
+const extendedData: LocaleDatasets = {
+  people: [],
+  conflicts: [koreanWar],
+  milestones: [],
+};
+
+function makeLoader() {
+  return createMemoryDatasetLoader({
+    core: coreData,
+    extended: extendedData,
+    waitForRequest: true,
+  });
+}
+
+beforeEach(() => {
+  navigateTo = vi.spyOn(routes, 'navigateTo').mockImplementation(() => {});
+  trackEvent = vi
+    .spyOn(trackEventModule, 'trackEvent')
+    .mockImplementation(() => {});
+});
 
 afterEach(() => {
   cleanup();
   overwriteGetLocale(() => 'en');
+  vi.restoreAllMocks();
 });
 
-const results: SearchResult[] = [
-  {
-    id: 'Q868',
-    slug: 'aristotle',
-    entityType: 'person',
-    name: 'Aristotle',
-    fameScore: 90,
-    hasProfile: true,
-  },
-  {
-    id: 'Q8214',
-    slug: 'korean-war',
-    entityType: 'conflict',
-    name: 'Korean War',
-    fameScore: 85,
-  },
-];
+test('stays dataset-free on mount, loads lazily on focus, and renders no dropdown while empty', () => {
+  const loader = makeLoader();
+  const loadCoreSpy = vi.spyOn(loader, 'loadCore');
+  const requestExtendedSpy = vi.spyOn(loader, 'requestExtended');
 
-test('renders no dropdown when the query is empty', () => {
-  const { queryByRole } = render(
-    <SearchBar
-      query=""
-      onQueryChange={vi.fn()}
-      results={[]}
-      onSelectResult={vi.fn()}
-    />,
+  const { getByRole, queryByRole } = render(
+    <SearchBar datasetLoader={loader} variant="prominent" />,
   );
+
   expect(queryByRole('listbox')).toBeNull();
+  expect(loadCoreSpy).not.toHaveBeenCalled();
+  expect(requestExtendedSpy).not.toHaveBeenCalled();
+
+  fireEvent.focus(getByRole('combobox'));
+  expect(loadCoreSpy).toHaveBeenCalledTimes(1);
+  expect(requestExtendedSpy).toHaveBeenCalledTimes(1);
 });
 
-test('shows a "no matches" row when the query has no results', () => {
-  const { getByText } = render(
-    <SearchBar
-      query="zzz"
-      onQueryChange={vi.fn()}
-      results={[]}
-      onSelectResult={vi.fn()}
-    />,
+test('shows a loading status while extended data is pending, then renders results or "No matches"', async () => {
+  let resolveExtended!: (data: LocaleDatasets) => void;
+  const loader = createMemoryDatasetLoader({
+    core: coreData,
+    extended: new Promise<LocaleDatasets>((resolve) => {
+      resolveExtended = resolve;
+    }),
+    waitForRequest: true,
+  });
+
+  const { getByRole, findByText, queryByText } = render(
+    <SearchBar datasetLoader={loader} />,
   );
-  expect(getByText('No matches')).toBeTruthy();
+
+  const input = getByRole('combobox');
+  fireEvent.change(input, { target: { value: 'zzz' } });
+  expect(await findByText(/Loading/i)).toBeTruthy();
+
+  await act(async () => {
+    resolveExtended(extendedData);
+  });
+
+  expect(await findByText('No matches')).toBeTruthy();
+  expect(queryByText(/Loading/i)).toBeNull();
 });
 
-test('renders a subtle Profile badge only on curated Profile results (EN & RU)', () => {
-  const { getAllByRole } = render(
-    <SearchBar
-      query="ar"
-      onQueryChange={vi.fn()}
-      results={results}
-      onSelectResult={vi.fn()}
-    />,
+test('retries loading after a failure on clear+type or re-focus', async () => {
+  let coreAttempts = 0;
+  const loader = createMemoryDatasetLoader({
+    core: () => {
+      coreAttempts += 1;
+      if (coreAttempts === 1) return Promise.reject(new Error('offline'));
+      return coreData;
+    },
+    extended: extendedData,
+    waitForRequest: true,
+  });
+
+  const { getByRole, findByText, findByRole } = render(
+    <SearchBar datasetLoader={loader} />,
   );
-  const options = getAllByRole('option');
+
+  const input = getByRole('combobox');
+  fireEvent.change(input, { target: { value: 'Aristotle' } });
+  expect(await findByText(/Search is unavailable/i)).toBeTruthy();
+
+  // Clear and re-type triggers a fresh attempt
+  fireEvent.change(input, { target: { value: '' } });
+  fireEvent.change(input, { target: { value: 'Aristotle' } });
+  expect(await findByRole('option', { name: /Aristotle/i })).toBeTruthy();
+  expect(coreAttempts).toBe(2);
+
+  // Re-focusing while failed also retries directly
+  cleanup();
+  let extendedAttempts = 0;
+  const extendedFailLoader = createMemoryDatasetLoader({
+    core: coreData,
+    extended: () => {
+      extendedAttempts += 1;
+      if (extendedAttempts === 1) return Promise.reject(new Error('offline'));
+      return extendedData;
+    },
+    waitForRequest: true,
+  });
+  const second = render(<SearchBar datasetLoader={extendedFailLoader} />);
+  const secondInput = second.getByRole('combobox');
+  fireEvent.change(secondInput, { target: { value: 'Korean' } });
+  expect(await second.findByText(/Search is unavailable/i)).toBeTruthy();
+
+  fireEvent.focus(secondInput);
+  expect(
+    await second.findByRole('option', { name: /Korean War/i }),
+  ).toBeTruthy();
+  expect(extendedAttempts).toBe(2);
+});
+
+test('renders a subtle Profile badge only on curated Profile results (EN & RU) and bolds the matched substring', async () => {
+  const { getByRole, findAllByRole, getByText } = render(
+    <SearchBar datasetLoader={makeLoader()} />,
+  );
+
+  fireEvent.change(getByRole('combobox'), { target: { value: 'ar' } });
+  const options = await findAllByRole('option');
   expect(options).toHaveLength(2);
   expect(options[0]?.textContent).toContain('Profile');
   expect(options[1]?.textContent).not.toContain('Profile');
+  expect(getByText('Ar', { selector: 'strong' })).toBeTruthy();
 
   cleanup();
   overwriteGetLocale(() => 'ru');
-  const ru = render(
-    <SearchBar
-      query="ar"
-      onQueryChange={vi.fn()}
-      results={results}
-      onSelectResult={vi.fn()}
-    />,
-  );
-  const ruOptions = ru.getAllByRole('option');
+  const ru = render(<SearchBar datasetLoader={makeLoader()} />);
+  fireEvent.change(ru.getByRole('combobox'), { target: { value: 'ar' } });
+  const ruOptions = await ru.findAllByRole('option');
   expect(ruOptions[0]?.textContent).toContain('Профиль');
   expect(ruOptions[1]?.textContent).not.toContain('Профиль');
 });
 
-test('calls onFocus when the input is focused so callers can lazily load extended data', () => {
-  const onFocus = vi.fn();
-  const { getByRole } = render(
-    <SearchBar
-      query=""
-      onQueryChange={vi.fn()}
-      results={[]}
-      onSelectResult={vi.fn()}
-      onFocus={onFocus}
-      variant="prominent"
-    />,
+test('clicking a result tracks search_jump, routes to Profile or Overview page, and clears the query', async () => {
+  const { getByRole, findAllByRole } = render(
+    <SearchBar datasetLoader={makeLoader()} />,
   );
 
-  fireEvent.focus(getByRole('combobox'));
-  expect(onFocus).toHaveBeenCalledTimes(1);
+  const input = getByRole('combobox') as HTMLInputElement;
+  fireEvent.change(input, { target: { value: 'ar' } });
+  const options = await findAllByRole('option');
+
+  fireEvent.click(options[1]?.querySelector('button') as HTMLElement);
+  expect(trackEvent).toHaveBeenLastCalledWith('search_jump', {
+    entityType: 'conflict',
+  });
+  expect(navigateTo).toHaveBeenLastCalledWith('/entry/?s=korean-war');
+  expect(input.value).toBe('');
+
+  fireEvent.change(input, { target: { value: 'ar' } });
+  const nextOptions = await findAllByRole('option');
+  fireEvent.click(nextOptions[0]?.querySelector('button') as HTMLElement);
+  expect(trackEvent).toHaveBeenLastCalledWith('search_jump', {
+    entityType: 'person',
+  });
+  expect(navigateTo).toHaveBeenLastCalledWith('/aristotle/');
 });
 
-test('clicking a result calls onSelectResult and clears the query', () => {
-  const onSelectResult = vi.fn();
-  const onQueryChange = vi.fn();
-  const { getAllByRole } = render(
-    <SearchBar
-      query="ar"
-      onQueryChange={onQueryChange}
-      results={results}
-      onSelectResult={onSelectResult}
-    />,
-  );
-
-  fireEvent.click(
-    getAllByRole('option')[1]?.querySelector('button') as HTMLElement,
-  );
-
-  expect(onSelectResult).toHaveBeenCalledWith(results[1]);
-  expect(onQueryChange).toHaveBeenCalledWith('');
-});
-
-test('pre-highlights the first result so Enter selects it immediately, and ArrowDown/ArrowUp cycle results', () => {
-  const onSelectResult = vi.fn();
-  const { getByRole, getAllByRole } = render(
-    <SearchBar
-      query="ar"
-      onQueryChange={vi.fn()}
-      results={results}
-      onSelectResult={onSelectResult}
-    />,
+test('pre-highlights the first result so Enter selects it immediately, and ArrowDown/ArrowUp cycle results', async () => {
+  const { getByRole, findAllByRole } = render(
+    <SearchBar datasetLoader={makeLoader()} />,
   );
 
   const input = getByRole('combobox');
-  const options = getAllByRole('option');
+  fireEvent.change(input, { target: { value: 'ar' } });
+  const options = await findAllByRole('option');
+
   expect(options[0]?.getAttribute('aria-selected')).toBe('true');
   expect(options[1]?.getAttribute('aria-selected')).toBe('false');
   expect(input.getAttribute('aria-activedescendant')).toBe(
     options[0]?.getAttribute('id'),
   );
 
-  fireEvent.keyDown(input, { key: 'Enter' });
-  expect(onSelectResult).toHaveBeenCalledWith(results[0]);
-
-  onSelectResult.mockClear();
   fireEvent.keyDown(input, { key: 'ArrowDown' });
   expect(options[1]?.getAttribute('aria-selected')).toBe('true');
   fireEvent.keyDown(input, { key: 'ArrowUp' });
@@ -147,25 +236,21 @@ test('pre-highlights the first result so Enter selects it immediately, and Arrow
 
   fireEvent.keyDown(input, { key: 'ArrowDown' });
   fireEvent.keyDown(input, { key: 'Enter' });
-  expect(onSelectResult).toHaveBeenCalledWith(results[1]);
+  expect(navigateTo).toHaveBeenCalledWith('/entry/?s=korean-war');
 });
 
-test('dismisses the dropdown on outside pointerdown or blur outside, and reopens on focus or input', () => {
-  const { getByRole, queryByRole } = render(
+test('dismisses the dropdown on outside pointerdown or blur outside, and reopens on focus or input', async () => {
+  const { getByRole, findByRole, queryByRole } = render(
     <div>
-      <SearchBar
-        query="ar"
-        onQueryChange={vi.fn()}
-        results={results}
-        onSelectResult={vi.fn()}
-      />
+      <SearchBar datasetLoader={makeLoader()} />
       <button type="button">Outside</button>
     </div>,
   );
 
   const input = getByRole('combobox');
   const outside = getByRole('button', { name: 'Outside' });
-  expect(queryByRole('listbox')).toBeTruthy();
+  fireEvent.change(input, { target: { value: 'ar' } });
+  expect(await findByRole('listbox')).toBeTruthy();
 
   fireEvent.pointerDown(outside);
   expect(queryByRole('listbox')).toBeNull();
@@ -189,72 +274,41 @@ test('dismisses the dropdown on outside pointerdown or blur outside, and reopens
   expect(queryByRole('listbox')).toBeTruthy();
 });
 
-test('shows a clear button when query is non-empty, clears the query and returns focus to input (EN & RU)', () => {
-  const onQueryChange = vi.fn();
-  const { queryByRole, rerender, getByRole } = render(
-    <SearchBar
-      query=""
-      onQueryChange={onQueryChange}
-      results={[]}
-      onSelectResult={vi.fn()}
-    />,
+test('shows a clear button when query is non-empty, clears the query and returns focus to input (EN & RU)', async () => {
+  const { queryByRole, getByRole, findByRole } = render(
+    <SearchBar datasetLoader={makeLoader()} />,
   );
+  const input = getByRole('combobox') as HTMLInputElement;
   expect(queryByRole('button', { name: 'Clear search' })).toBeNull();
 
-  rerender(
-    <SearchBar
-      query="ar"
-      onQueryChange={onQueryChange}
-      results={results}
-      onSelectResult={vi.fn()}
-    />,
-  );
+  fireEvent.change(input, { target: { value: 'ar' } });
+  await findByRole('listbox');
   const clearButton = getByRole('button', { name: 'Clear search' });
   expect(clearButton.querySelector('svg[aria-hidden="true"]')).toBeTruthy();
   fireEvent.click(clearButton);
-  expect(onQueryChange).toHaveBeenCalledWith('');
-  expect(document.activeElement).toBe(getByRole('combobox'));
+  expect(input.value).toBe('');
+  expect(document.activeElement).toBe(input);
 
   cleanup();
   overwriteGetLocale(() => 'ru');
-  const ru = render(
-    <SearchBar
-      query="ар"
-      onQueryChange={vi.fn()}
-      results={results}
-      onSelectResult={vi.fn()}
-    />,
+  const ru = render(<SearchBar datasetLoader={makeLoader()} />);
+  fireEvent.change(ru.getByRole('combobox'), { target: { value: 'ар' } });
+  await waitFor(() =>
+    expect(ru.getByRole('button', { name: 'Очистить поиск' })).toBeTruthy(),
   );
-  expect(ru.getByRole('button', { name: 'Очистить поиск' })).toBeTruthy();
 });
 
-test('Escape clears the query without selecting anything', () => {
-  const onQueryChange = vi.fn();
-  const onSelectResult = vi.fn();
-  const { getByRole } = render(
-    <SearchBar
-      query="ar"
-      onQueryChange={onQueryChange}
-      results={results}
-      onSelectResult={onSelectResult}
-    />,
+test('Escape clears the query without navigating', async () => {
+  const { getByRole, findAllByRole } = render(
+    <SearchBar datasetLoader={makeLoader()} />,
   );
 
-  fireEvent.keyDown(getByRole('combobox'), { key: 'Escape' });
+  const input = getByRole('combobox') as HTMLInputElement;
+  fireEvent.change(input, { target: { value: 'ar' } });
+  await findAllByRole('option');
 
-  expect(onQueryChange).toHaveBeenCalledWith('');
-  expect(onSelectResult).not.toHaveBeenCalled();
-});
+  fireEvent.keyDown(input, { key: 'Escape' });
 
-test('bolds the matched substring within a result name', () => {
-  const { getByText } = render(
-    <SearchBar
-      query="ar"
-      onQueryChange={vi.fn()}
-      results={results}
-      onSelectResult={vi.fn()}
-    />,
-  );
-  const strong = getByText('Ar', { selector: 'strong' });
-  expect(strong).toBeTruthy();
+  expect(input.value).toBe('');
+  expect(navigateTo).not.toHaveBeenCalled();
 });

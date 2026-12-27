@@ -1,18 +1,32 @@
-import { useEffect, useId, useRef, useState } from 'react';
+import { useCallback, useEffect, useId, useRef, useState } from 'react';
+import {
+  type DatasetLoader,
+  defaultDatasetLoader,
+  type LocaleDatasets,
+  mergeDatasets,
+} from '../../../shared/api';
+import { entityPageHref, navigateTo } from '../../../shared/config';
 import type { EntityType } from '../../../shared/lib/entity';
+import { trackEvent } from '../../../shared/lib/track-event';
 import { m } from '../../../shared/paraglide/messages.js';
 import { splitOnMatch } from '../lib/highlight-match';
-import type { SearchResult } from '../model/useTimelineSearch';
+import {
+  type SearchResult,
+  useTimelineSearch,
+} from '../model/useTimelineSearch';
 import styles from './SearchBar.module.css';
 
 export interface SearchBarProps {
-  query: string;
-  onQueryChange: (query: string) => void;
-  results: SearchResult[];
-  status?: 'loading' | 'ready' | 'unavailable';
-  onSelectResult: (result: SearchResult) => void;
-  onFocus?: () => void;
+  datasetLoader?: DatasetLoader;
   variant?: 'compact' | 'prominent';
+}
+
+type LoadStatus = 'idle' | 'loading' | 'ready' | 'failed';
+
+interface SearchLoadState {
+  loader: DatasetLoader;
+  status: LoadStatus;
+  index: LocaleDatasets | null;
 }
 
 const ENTITY_TYPE_LABEL: Record<EntityType, () => string> = {
@@ -27,21 +41,85 @@ const STATUS_MESSAGE = {
 };
 
 export function SearchBar({
-  query,
-  onQueryChange,
-  results,
-  status = 'ready',
-  onSelectResult,
-  onFocus,
+  datasetLoader = defaultDatasetLoader,
   variant = 'compact',
-}: SearchBarProps) {
+}: SearchBarProps = {}) {
+  const [query, setQuery] = useState('');
   const [activeIndex, setActiveIndex] = useState(0);
   const [isDismissed, setIsDismissed] = useState(false);
+  const [loadState, setLoadState] = useState<SearchLoadState>({
+    loader: datasetLoader,
+    status: 'idle',
+    index: null,
+  });
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const pointerDownInsideRef = useRef(false);
+  const requestIdRef = useRef(0);
+  const inFlightLoaderRef = useRef<DatasetLoader | null>(null);
   const listId = useId();
+
+  const currentStatus: LoadStatus =
+    loadState.loader === datasetLoader ? loadState.status : 'idle';
+  const currentIndex =
+    loadState.loader === datasetLoader ? loadState.index : null;
+
+  useEffect(() => {
+    return () => {
+      requestIdRef.current += 1;
+      if (inFlightLoaderRef.current === datasetLoader) {
+        inFlightLoaderRef.current = null;
+      }
+    };
+  }, [datasetLoader]);
+
+  const ensureSearchIndex = useCallback(() => {
+    if (currentIndex !== null || inFlightLoaderRef.current === datasetLoader) {
+      return;
+    }
+    const requestId = ++requestIdRef.current;
+    inFlightLoaderRef.current = datasetLoader;
+    setLoadState({ loader: datasetLoader, status: 'loading', index: null });
+
+    const corePromise = datasetLoader.loadCore();
+    const extendedPromise = datasetLoader.loadExtended();
+    datasetLoader.requestExtended();
+
+    Promise.all([corePromise, extendedPromise]).then(
+      ([core, extended]) => {
+        if (requestIdRef.current !== requestId) return;
+        inFlightLoaderRef.current = null;
+        setLoadState({
+          loader: datasetLoader,
+          status: 'ready',
+          index: mergeDatasets(core, extended),
+        });
+      },
+      () => {
+        if (requestIdRef.current !== requestId) return;
+        inFlightLoaderRef.current = null;
+        setLoadState({
+          loader: datasetLoader,
+          status: 'failed',
+          index: null,
+        });
+      },
+    );
+  }, [currentIndex, datasetLoader]);
+
+  const results = useTimelineSearch({
+    query,
+    index: currentIndex,
+  });
+
   const hasQuery = query.trim().length > 0;
+  const status: 'loading' | 'ready' | 'unavailable' = !hasQuery
+    ? 'ready'
+    : currentStatus === 'ready'
+      ? 'ready'
+      : currentStatus === 'failed'
+        ? 'unavailable'
+        : 'loading';
   const isOpen = hasQuery && !isDismissed;
   const statusMessage =
     status === 'ready'
@@ -103,17 +181,25 @@ export function SearchBar({
       document.removeEventListener('pointerdown', handleOutsidePointerDown);
   }, [showDropdown]);
 
+  function resetFailedLoad() {
+    if (currentStatus === 'failed') {
+      setLoadState({ loader: datasetLoader, status: 'idle', index: null });
+    }
+  }
+
   function selectResult(result: SearchResult) {
-    onSelectResult(result);
-    onQueryChange('');
+    trackEvent('search_jump', { entityType: result.entityType });
+    navigateTo(entityPageHref(result));
+    setQuery('');
     setActiveIndex(0);
     setIsDismissed(false);
   }
 
   function handleClear() {
-    onQueryChange('');
+    setQuery('');
     setActiveIndex(0);
     setIsDismissed(false);
+    resetFailedLoad();
     inputRef.current?.focus();
   }
 
@@ -122,9 +208,10 @@ export function SearchBar({
       if (!isOpen && query.length === 0) return;
       event.preventDefault();
       event.stopPropagation();
-      onQueryChange('');
+      setQuery('');
       setActiveIndex(0);
       setIsDismissed(false);
+      resetFailedLoad();
       return;
     }
     if (!hasQuery || results.length === 0) return;
@@ -200,13 +287,19 @@ export function SearchBar({
           value={query}
           onFocus={() => {
             setIsDismissed(false);
-            onFocus?.();
+            ensureSearchIndex();
           }}
           onClick={() => setIsDismissed(false)}
           onChange={(event) => {
+            const nextQuery = event.target.value;
             setIsDismissed(false);
-            onQueryChange(event.target.value);
+            setQuery(nextQuery);
             setActiveIndex(0);
+            if (nextQuery.trim().length > 0) {
+              if (currentStatus === 'idle') ensureSearchIndex();
+            } else {
+              resetFailedLoad();
+            }
           }}
           onKeyDown={handleKeyDown}
           placeholder={m.searchPlaceholder()}

@@ -7,10 +7,10 @@ import {
   within,
 } from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import { createMemoryDatasetLoader, type LocaleDatasets } from '../shared/api';
 import * as routes from '../shared/config';
 import type { Milestone, Person } from '../shared/types';
 import { App } from './App';
-import { createMemoryDatasetLoader, type LocaleDatasets } from './datasets';
 
 const maryShelley: Person = {
   id: 'p-shelley',

@@ -11,11 +11,14 @@ import { Suspense } from 'react';
 import { hydrateRoot } from 'react-dom/client';
 import { renderToString } from 'react-dom/server';
 import { afterEach, expect, test, vi } from 'vitest';
-import { createMemoryEntityContentStore } from '../../shared/api';
+import {
+  createMemoryDatasetLoader,
+  createMemoryEntityContentStore,
+  type LocaleDatasets,
+} from '../../shared/api';
 import * as routes from '../../shared/config';
 import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
 import type { Person } from '../../shared/types';
-import { createMemoryDatasetLoader, type LocaleDatasets } from '../datasets';
 import { ProfilePageApp } from './ProfilePageApp';
 
 const ada: Person = {

@@ -1,5 +1,10 @@
 import { useMemo, useState } from 'react';
 import {
+  type DatasetLoader,
+  defaultDatasetLoader,
+  useLocaleDatasets,
+} from '../../shared/api';
+import {
   LANDING_HREF,
   profilePageHref,
   profilesIndexHref,
@@ -11,11 +16,6 @@ import { m } from '../../shared/paraglide/messages.js';
 import { getLocale } from '../../shared/paraglide/runtime.js';
 import type { Conflict, Milestone, Person } from '../../shared/types';
 import { LanguageSwitch, Logo, SiteFooter } from '../../shared/ui';
-import {
-  type DatasetLoader,
-  defaultDatasetLoader,
-  useLocaleDatasets,
-} from '../datasets';
 import styles from './ProfilesIndexPage.module.css';
 
 type EntryKind = 'person' | 'conflict' | 'milestone';

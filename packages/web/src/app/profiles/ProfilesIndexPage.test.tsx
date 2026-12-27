@@ -6,9 +6,12 @@ import {
   within,
 } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
+import {
+  createMemoryDatasetLoader,
+  type LocaleDatasets,
+} from '../../shared/api';
 import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
 import type { Conflict, Milestone, Person } from '../../shared/types';
-import { createMemoryDatasetLoader, type LocaleDatasets } from '../datasets';
 import { ProfilesIndexPage } from './ProfilesIndexPage';
 
 const caesar: Person = {

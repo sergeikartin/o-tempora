@@ -2,8 +2,8 @@ import '@fontsource/brygada-1918/600.css';
 import '@fontsource/golos-text/400.css';
 import '@fontsource/golos-text/600.css';
 import { createRoot, hydrateRoot } from 'react-dom/client';
-import { defaultDatasetLoader } from './app/datasets';
 import { ProfilesIndexPage } from './app/profiles';
+import { defaultDatasetLoader } from './shared/api';
 import { initMonitoring } from './shared/lib/init-monitoring';
 import './app/global.css';
 

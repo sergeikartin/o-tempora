@@ -578,13 +578,11 @@ async function emitLocaleProfilePages(
   await withSsrServer(locale, resolvedConfig, async (server) => {
     const [
       { ProfilePageApp },
-      { createViteDatasetLoader },
-      { createMemoryEntityContentStore },
+      { createMemoryEntityContentStore, createViteDatasetLoader },
     ] = await Promise.all([
       server.ssrLoadModule(
         resolve(resolvedConfig.root, 'src/app/profile/ProfilePageApp.tsx'),
       ),
-      server.ssrLoadModule(resolve(resolvedConfig.root, 'src/app/datasets.ts')),
       server.ssrLoadModule(
         resolve(resolvedConfig.root, 'src/shared/api/index.ts'),
       ),

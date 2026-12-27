@@ -1,5 +1,9 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import type { SearchResult } from '../features/search-timeline-entities';
+import {
+  type DatasetLoader,
+  defaultDatasetLoader,
+  useLocaleDatasets,
+} from '../shared/api';
 import {
   entityPageHref,
   navigateTo,
@@ -13,13 +17,7 @@ import {
   readEntityLinkSlug,
   type SelectedEntityRef,
 } from '../shared/lib/entity';
-import { trackEvent } from '../shared/lib/track-event';
 import type { EraHighlight } from '../widgets/timeline-canvas';
-import {
-  type DatasetLoader,
-  defaultDatasetLoader,
-  useLocaleDatasets,
-} from './datasets';
 
 function stripEraSlugFromLocation() {
   if (typeof window === 'undefined') return;
@@ -94,21 +92,12 @@ export function useSelectionNavigation(
     [datasets],
   );
 
-  const openSearchResult = useCallback((result: SearchResult) => {
-    trackEvent('search_jump', { entityType: result.entityType });
-    navigateTo(entityPageHref(result));
-  }, []);
-
   return {
     datasets,
-    extendedStatus,
-    requestExtended,
-    eraSlug,
     eraHighlight,
     clearEra,
     pinnedSlug: eraHighlight?.slug ?? null,
     siblingLocaleHref: switchLanguageHref(eraSlug),
     openMark,
-    openSearchResult,
   };
 }

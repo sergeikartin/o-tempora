@@ -1,7 +1,7 @@
 import { act, renderHook, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
-import * as logErrorModule from '../shared/lib/log-error';
-import type { Person } from '../shared/types';
+import * as logErrorModule from '../lib/log-error';
+import type { Person } from '../types';
 import {
   createMemoryDatasetLoader,
   createViteDatasetLoader,
@@ -182,29 +182,85 @@ test('createViteDatasetLoader skips idle prefetch on Save-Data and loads on requ
   expect(extendedEn).toHaveBeenCalledTimes(1);
 });
 
-test('createViteDatasetLoader logs extended prefetch failures once', async () => {
+test('createViteDatasetLoader evicts rejected core and extended promises so retries refetch without looping idle prefetch', async () => {
+  let coreAttempts = 0;
+  let extendedAttempts = 0;
+  const idleCallbacks: Array<() => void> = [];
   const failure = new Error('chunk 404');
+
+  const coreEn = vi.fn(async () => {
+    coreAttempts += 1;
+    if (coreAttempts === 1) throw failure;
+    return { default: base };
+  });
+  const extendedEn = vi.fn(async () => {
+    extendedAttempts += 1;
+    if (extendedAttempts === 1) throw failure;
+    return { default: extendedData };
+  });
+
   const loader = createViteDatasetLoader({
     locale: 'en',
     importers: {
-      core: {
-        en: async () => ({ default: base }),
-        ru: async () => ({ default: base }),
-      },
-      extended: {
-        en: async () => {
-          throw failure;
-        },
-        ru: async () => {
-          throw failure;
-        },
-      },
+      core: { en: coreEn, ru: coreEn },
+      extended: { en: extendedEn, ru: extendedEn },
     },
-    isSlowConnection: () => true,
+    isSlowConnection: () => false,
+    scheduleIdle: (cb) => {
+      idleCallbacks.push(cb);
+    },
   });
 
-  const promise = loader.loadExtended();
-  loader.requestExtended();
-  await expect(promise).rejects.toThrow('chunk 404');
+  await expect(loader.loadCore()).rejects.toThrow('chunk 404');
+  expect(loader.getCachedCore()).toBeUndefined();
+
+  const core = await loader.loadCore();
+  expect(core.people.map((p) => p.id)).toEqual(['p1']);
+  expect(coreEn).toHaveBeenCalledTimes(2);
+  expect(idleCallbacks).toHaveLength(1);
+
+  const firstExtended = loader.loadExtended();
+  idleCallbacks[0]?.();
+  await expect(firstExtended).rejects.toThrow('chunk 404');
   expect(logError).toHaveBeenCalledWith(failure, { detailLevel: 'extended' });
+  expect(idleCallbacks).toHaveLength(1);
+
+  const retryExtended = loader.loadExtended();
+  loader.requestExtended();
+  const ext = await retryExtended;
+  expect(ext.people.map((p) => p.id)).toEqual(['p3', 'p4']);
+  expect(extendedEn).toHaveBeenCalledTimes(2);
+  expect(idleCallbacks).toHaveLength(1);
+});
+
+test('createMemoryDatasetLoader evicts rejected core and extended factories so retries succeed', async () => {
+  let coreAttempts = 0;
+  let extendedAttempts = 0;
+  const loader = createMemoryDatasetLoader({
+    core: () => {
+      coreAttempts += 1;
+      if (coreAttempts === 1) return Promise.reject(new Error('offline'));
+      return base;
+    },
+    extended: () => {
+      extendedAttempts += 1;
+      if (extendedAttempts === 1) return Promise.reject(new Error('offline'));
+      return extendedData;
+    },
+    waitForRequest: true,
+  });
+
+  await expect(loader.loadCore()).rejects.toThrow('offline');
+  expect(loader.getCachedCore()).toBeUndefined();
+  const core = await loader.loadCore();
+  expect(core.people.map((p) => p.id)).toEqual(['p1']);
+
+  const firstExtended = loader.loadExtended();
+  loader.requestExtended();
+  await expect(firstExtended).rejects.toThrow('offline');
+
+  const retryExtended = loader.loadExtended();
+  loader.requestExtended();
+  const ext = await retryExtended;
+  expect(ext.people.map((p) => p.id)).toEqual(['p3', 'p4']);
 });

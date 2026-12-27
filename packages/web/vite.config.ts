@@ -21,7 +21,7 @@ import { profilesStaticPlugin } from './vite-plugins/profiles-static.ts';
 // loading `src/main.tsx`), and the Profile Page template (`profile/index.html`,
 // loading `src/profile.tsx`, fanned out into `/<slug>/` and `/ru/<slug>/` by
 // `profile-shells.ts`), sharing JS/CSS chunks (docs/deployment.md,
-// docs/adr/0007, docs/adr/0013). `src/app/datasets.ts` does the per-locale
+// docs/adr/0007, docs/adr/0013). `src/shared/api/datasets.ts` does the per-locale
 // dynamic data imports that keep each page load single-language.
 export default defineConfig(({ command }) => {
   const shouldRunParaglidePlugin =
@@ -129,7 +129,7 @@ export default defineConfig(({ command }) => {
             exclude: [
               '**/node_modules/**',
               '**/dist/**',
-              'src/app/datasets.test.ts',
+              'src/shared/api/datasets.test.ts',
               'src/features/search-timeline-entities/model/useTimelineSearch.test.ts',
               'src/shared/lib/motion.test.ts',
               'src/shared/lib/track-event.test.ts',
@@ -153,7 +153,7 @@ export default defineConfig(({ command }) => {
             },
             include: [
               '**/*.test.tsx',
-              'src/app/datasets.test.ts',
+              'src/shared/api/datasets.test.ts',
               'src/features/search-timeline-entities/model/useTimelineSearch.test.ts',
               'src/shared/lib/motion.test.ts',
               'src/shared/lib/track-event.test.ts',

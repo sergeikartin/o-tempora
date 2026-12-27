@@ -16,7 +16,7 @@ export function eagerDetailChunkLocale(chunk: Chunk): 'en' | 'ru' | null {
   return match[1] ? 'ru' : 'en';
 }
 
-// Detail Level 1+2 datasets (src/app/datasets.ts) are dynamic-imported JSON
+// Detail Level 1+2 datasets (src/shared/api/datasets.ts) are dynamic-imported JSON
 // emitted as their own content-hashed chunks, reached only through a runtime
 // locale branch — not a statically-reachable literal import at the entry —
 // so Vite's default modulepreload analysis can't see them. Each locale's

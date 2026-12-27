@@ -50,10 +50,6 @@ function makeFilters(
 function renderTopBar(overrides: Partial<TopBarProps> = {}) {
   return render(
     <TopBar
-      searchQuery=""
-      onSearchQueryChange={vi.fn()}
-      searchResults={[]}
-      onSelectSearchResult={vi.fn()}
       filters={makeFilters()}
       onOpenHelp={vi.fn()}
       switchLanguageHref="/ru/timeline/"

@@ -1,18 +1,15 @@
 import type { EntityDetails, Profile } from '@o-tempora/shared-types';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
-  type SearchResult,
-  useTimelineSearch,
-} from '../../features/search-timeline-entities';
-import {
+  type DatasetLoader,
+  defaultDatasetLoader,
   defaultEntityContentStore,
   type EntityContentStore,
+  useLocaleDatasets,
 } from '../../shared/api';
 import {
-  entityPageHref,
   isEntryPathname,
   LANDING_HREF,
-  navigateTo,
   profilePageHref,
   replaceLocation,
   switchLanguageEntryHref,
@@ -26,17 +23,11 @@ import {
   readEntrySlug,
 } from '../../shared/lib/entity';
 import { logError } from '../../shared/lib/log-error';
-import { trackEvent } from '../../shared/lib/track-event';
 import { m } from '../../shared/paraglide/messages.js';
 import { getLocale } from '../../shared/paraglide/runtime.js';
 import { ErrorBoundary, SiteFooter } from '../../shared/ui';
 import { ProfilePage } from '../../widgets/profile-page';
 import { TopBar } from '../../widgets/top-bar';
-import {
-  type DatasetLoader,
-  defaultDatasetLoader,
-  useLocaleDatasets,
-} from '../datasets';
 import styles from './ProfilePageApp.module.css';
 
 export function parseProfileSlugFromPathname(pathname: string): string {
@@ -91,10 +82,9 @@ export function ProfilePageApp({
   const isSlugInCore = Boolean(
     slug && cachedCore && findEntity(cachedCore, { slug }),
   );
-  const { datasets, extendedStatus, requestExtended } = useLocaleDatasets(
-    datasetLoader,
-    { eagerExtended: isEntryRoute || !isSlugInCore },
-  );
+  const { datasets, extendedStatus } = useLocaleDatasets(datasetLoader, {
+    eagerExtended: isEntryRoute || !isSlugInCore,
+  });
 
   const subject = useMemo(
     () => (slug ? findEntity(datasets, { slug }) : null),
@@ -278,7 +268,6 @@ export function ProfilePageApp({
   // Defer reading window.location.hash until after mount so prerendered
   // Profile HTML hydrates identically on #moment-<n> / #fact-<n> arrivals.
   const [anchor, setAnchor] = useState<ProfileAnchor | undefined>(undefined);
-  const [searchQuery, setSearchQuery] = useState('');
 
   // Honor initial hash and hash changes for #moment-<n> / #fact-<n> Profile Anchors.
   useEffect(() => {
@@ -290,30 +279,6 @@ export function ProfilePageApp({
     window.addEventListener('hashchange', syncAnchor);
     return () => window.removeEventListener('hashchange', syncAnchor);
   }, [isEntryRoute]);
-
-  const hasSearchQuery = searchQuery.trim().length > 0;
-  useEffect(() => {
-    if (hasSearchQuery) requestExtended();
-  }, [hasSearchQuery, requestExtended]);
-
-  const searchStatus = !hasSearchQuery
-    ? undefined
-    : extendedStatus === 'ready'
-      ? 'ready'
-      : extendedStatus === 'failed'
-        ? 'unavailable'
-        : 'loading';
-
-  const searchResults = useTimelineSearch({
-    query: searchQuery,
-    index: extendedStatus === 'ready' ? datasets : null,
-  });
-
-  function handleSelectSearchResult(result: SearchResult) {
-    setSearchQuery('');
-    trackEvent('search_jump', { entityType: result.entityType });
-    navigateTo(entityPageHref(result));
-  }
 
   const languageSwitchHref = useMemo(() => {
     if (isEntryRoute) {
@@ -327,12 +292,7 @@ export function ProfilePageApp({
   return (
     <div className={styles.shell}>
       <TopBar
-        searchQuery={searchQuery}
-        onSearchQueryChange={setSearchQuery}
-        searchResults={searchResults}
-        searchStatus={searchStatus}
-        onSelectSearchResult={handleSelectSearchResult}
-        onSearchFocus={requestExtended}
+        datasetLoader={datasetLoader}
         switchLanguageHref={languageSwitchHref}
       />
 
