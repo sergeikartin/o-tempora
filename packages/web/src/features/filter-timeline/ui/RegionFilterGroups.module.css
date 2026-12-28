@@ -49,11 +49,7 @@
 
 .macroPillPartial {
   border-color: var(--color-accent-selected);
-  background: color-mix(
-    in srgb,
-    var(--color-accent-selected) 6%,
-    var(--color-bg-surface)
-  );
+  background: var(--color-accent-tint);
   font-weight: 600;
 }
 

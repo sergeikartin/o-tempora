@@ -97,10 +97,10 @@ typography:
     letterSpacing: "0.02em"
 rounded:
   xs: "3px"
-  sm: "6px"
-  md: "8px"
-  lg: "12px"
-  xl: "16px"
+  sm: "4px"
+  md: "6px"
+  lg: "8px"
+  xl: "12px"
   full: "9999px"
 spacing:
   space-1: "4px"
@@ -133,7 +133,7 @@ components:
     backgroundColor: "{colors.white-sheet}"
     textColor: "{colors.ink}"
     typography: "{typography.lead}"
-    rounded: "{rounded.full}"
+    rounded: "{rounded.lg}"
     padding: "12px 16px 12px 40px"
     height: "50px"
   button-primary:
@@ -179,7 +179,7 @@ Name: O Tempora
 Colors: primary: oxblood #8a2a1a; secondary: conflict-red #8c2d2b; neutral: parchment #f2e9d2; primary: oxblood-deep #6e2013; secondary: domain-sports #9a5c73; secondary: domain-business-law #347830 (+18 more in the sidecar)
 Fonts: Brygada 1918 (focus-range, section-heading, panel-heading, wordmark); Golos Text (lead, body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
 Spacing: space-1 4px, space-1-5 6px, space-2 8px, space-2-5 10px, space-3 12px, space-4 16px, space-5 20px, space-6 24px
-Radius: xs 3px, sm 6px, md 8px, lg 12px, xl 16px, full 9999px
+Radius: xs 3px, sm 4px, md 6px, lg 8px, xl 12px, full 9999px
 Elevation:
 - Tooltip: 0 2px 6px rgba(36, 26, 16, 0.15)
 - Dropdown: 0 4px 12px rgba(36, 26, 16, 0.16)

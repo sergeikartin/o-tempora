@@ -45,7 +45,9 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
-  margin-bottom: var(--space-3);
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-2-5);
+  border-bottom: var(--rule-ledger);
 }
 
 .heading {
