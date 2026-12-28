@@ -107,10 +107,10 @@ test('renderProfileShellHtml sets title, enriched description, canonical, paired
     '<meta http-equiv="content-language" content="en" />',
   );
   expect(enHtml).toContain(
-    '<title>Leonardo da Vinci Timeline &amp; Contemporaries | O Tempora</title>',
+    '<title>Leonardo da Vinci: Facts &amp; Timeline | O Tempora</title>',
   );
   expect(enHtml).toContain(
-    'content="Leonardo da Vinci (1452–1519) — Italian Renaissance polymath. Painter, engineer, and anatomist whose notebooks anticipated modern science."',
+    'content="Leonardo da Vinci (1452–1519) — Italian Renaissance polymath. Key moments, interesting facts, and what happened while they lived."',
   );
   expect(enHtml).toContain(
     '<link rel="canonical" href="https://otempora.info/leonardo-da-vinci/" />',
@@ -149,25 +149,35 @@ test('renderProfileShellHtml sets title, enriched description, canonical, paired
   );
   expect(enOnly).toContain('100 BCE–44 BCE');
   expect(enOnly).toContain(
-    '<title>Julius Caesar Timeline &amp; Contemporaries | O Tempora</title>',
+    '<title>Julius Caesar: Facts, Timeline &amp; Contemporaries | O Tempora</title>',
   );
   expect(enOnly).not.toContain('hreflang="ru"');
   expect(enOnly).not.toContain('og:locale:alternate');
   expect(enOnly).toContain('"birthDate":"-0099"');
 });
 
-test('formatProfileTitle and formatProfileDescription stay concise and drop generic taglines', () => {
-  expect(formatProfileTitle('Aristotle', 'en')).toBe(
-    'Aristotle Timeline & Contemporaries | O Tempora',
+test('formatProfileTitle and formatProfileDescription vary by kind and stay concise', () => {
+  expect(formatProfileTitle('Aristotle', 'en', 'person')).toBe(
+    'Aristotle: Facts, Timeline & Contemporaries | O Tempora',
+  );
+  expect(formatProfileTitle('World War II', 'en', 'conflict')).toBe(
+    'World War II: Timeline, Facts & Era | O Tempora',
+  );
+  expect(formatProfileTitle('Hagia Sophia', 'en', 'milestone')).toBe(
+    'Hagia Sophia: Facts, Timeline & Era | O Tempora',
   );
   expect(
     formatProfileTitle(
       'Basilica and Expiatory Church of the Holy Family',
       'en',
+      'milestone',
     ),
   ).toBe('Basilica and Expiatory Church of the Holy Family — O Tempora');
-  expect(formatProfileTitle('Аристотель', 'ru')).toBe(
-    'Аристотель: хронология и современники | O Tempora',
+  expect(formatProfileTitle('Аристотель', 'ru', 'person')).toBe(
+    'Аристотель: факты, хронология и современники | O Tempora',
+  );
+  expect(formatProfileTitle('Первая мировая война', 'ru', 'conflict')).toBe(
+    'Первая мировая война: хронология, факты и эпоха | O Tempora',
   );
 
   const genericDesc = formatProfileDescription(
@@ -179,26 +189,42 @@ test('formatProfileTitle and formatProfileDescription stay concise and drop gene
       startYear: -140,
     },
     'en',
-    'Early Han Dynasty craftsmen pressed plant fibers into sheets.',
   );
   expect(genericDesc).not.toContain('Aspect of history');
   expect(genericDesc).toContain('141 BCE');
+  expect(genericDesc).toContain('interesting facts');
   expect(genericDesc.length).toBeLessThanOrEqual(155);
 
-  const lifespanOverview = formatProfileDescription(
+  const longTaglineDesc = formatProfileDescription(
     {
       slug: 'claude-monet',
       kind: 'person',
       name: 'Claude Monet',
-      tagline: 'French painter (1840–1926).',
+      tagline:
+        'French painter and founder of Impressionism whose plein air landscapes reshaped nineteenth-century European art',
       startYear: 1840,
       endYear: 1926,
     },
     'en',
-    'Claude Monet (1840–1926) was a French painter and a founder of Impressionism, the late-19th-century movement centered on light and perception.',
   );
-  expect(lifespanOverview).toBe(
-    'Claude Monet (1840–1926) was a French painter and a founder of Impressionism, the late-19th-century movement centered on light and perception.',
+  expect(longTaglineDesc).toContain(
+    'Key moments, interesting facts, and what happened while they lived.',
+  );
+  expect(longTaglineDesc.length).toBeLessThanOrEqual(155);
+
+  const ruDesc = formatProfileDescription(
+    {
+      slug: 'leonardo-da-vinci',
+      kind: 'person',
+      name: 'Леонардо да Винчи',
+      tagline: 'Итальянский художник и учёный',
+      startYear: 1452,
+      endYear: 1519,
+    },
+    'ru',
+  );
+  expect(ruDesc).toBe(
+    'Леонардо да Винчи (1452–1519) — итальянский художник и учёный. Ключевые моменты, интересные факты и события эпохи.',
   );
 });
 

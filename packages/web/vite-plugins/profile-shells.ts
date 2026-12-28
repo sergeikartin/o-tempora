@@ -56,19 +56,53 @@ function formatIsoYear(year: number): string {
   return String(year).padStart(4, '0');
 }
 
-export function formatProfileTitle(name: string, locale: 'en' | 'ru'): string {
+export function formatProfileTitle(
+  name: string,
+  locale: 'en' | 'ru',
+  kind: ProfileShellEntry['kind'] = 'person',
+): string {
   const candidates =
     locale === 'ru'
-      ? [
-          `${name}: хронология и современники | O Tempora`,
-          `${name}: хронология | O Tempora`,
-          `${name} — O Tempora`,
-        ]
-      : [
-          `${name} Timeline & Contemporaries | O Tempora`,
-          `${name} Timeline | O Tempora`,
-          `${name} — O Tempora`,
-        ];
+      ? kind === 'person'
+        ? [
+            `${name}: факты, хронология и современники | O Tempora`,
+            `${name}: факты и хронология | O Tempora`,
+            `${name}: хронология | O Tempora`,
+            `${name} — O Tempora`,
+          ]
+        : kind === 'conflict'
+          ? [
+              `${name}: хронология, факты и эпоха | O Tempora`,
+              `${name}: хронология и факты | O Tempora`,
+              `${name}: хронология | O Tempora`,
+              `${name} — O Tempora`,
+            ]
+          : [
+              `${name}: факты, хронология и эпоха | O Tempora`,
+              `${name}: хронология и факты | O Tempora`,
+              `${name}: хронология | O Tempora`,
+              `${name} — O Tempora`,
+            ]
+      : kind === 'person'
+        ? [
+            `${name}: Facts, Timeline & Contemporaries | O Tempora`,
+            `${name}: Facts & Timeline | O Tempora`,
+            `${name} Timeline | O Tempora`,
+            `${name} — O Tempora`,
+          ]
+        : kind === 'conflict'
+          ? [
+              `${name}: Timeline, Facts & Era | O Tempora`,
+              `${name}: Timeline & Facts | O Tempora`,
+              `${name} Timeline | O Tempora`,
+              `${name} — O Tempora`,
+            ]
+          : [
+              `${name}: Facts, Timeline & Era | O Tempora`,
+              `${name}: Timeline & Facts | O Tempora`,
+              `${name} Timeline | O Tempora`,
+              `${name} — O Tempora`,
+            ];
   for (const candidate of candidates) {
     if (candidate.length <= 60) return candidate;
   }
@@ -98,45 +132,74 @@ function truncateDescription(text: string, maxLength = 155): string {
   return `${prefix}…`;
 }
 
+function normalizeRussianTaglineStart(tagline: string): string {
+  if (tagline.length < 2) return tagline;
+  const first = tagline[0] ?? '';
+  const second = tagline[1] ?? '';
+  if (
+    first === first.toUpperCase() &&
+    first !== first.toLowerCase() &&
+    second === second.toLowerCase() &&
+    second !== second.toUpperCase()
+  ) {
+    return `${first.toLowerCase()}${tagline.slice(1)}`;
+  }
+  return tagline;
+}
+
 export function formatProfileDescription(
   entry: ProfileShellEntry,
   locale: 'en' | 'ru',
-  overview?: string,
+  _overview?: string,
 ): string {
+  const maxLength = 155;
   const dateSpan = formatShellDateSpan(entry, locale);
   const rawTagline = stripTrailingYears(entry.tagline);
   const cleanTagline = GENERIC_TAGLINE_PATTERN.test(rawTagline)
     ? ''
-    : rawTagline;
-  const cleanOverview = overview
-    ? overview.replaceAll('**', '').replace(/\s+/g, ' ').trim()
-    : '';
+    : locale === 'ru'
+      ? normalizeRussianTaglineStart(rawTagline)
+      : rawTagline;
 
-  // Many profile overviews already open with "<Name> (<years>) ..."; use them
-  // directly rather than repeating the name, dates, and tagline twice.
-  const overviewOpensWithLifespan =
-    cleanOverview.length >= 100 &&
-    /^[^.]{1,60}\([^)]*\d{3,4}[^)]*\)/.test(cleanOverview);
+  const suffix =
+    locale === 'ru'
+      ? entry.kind === 'person'
+        ? 'Ключевые моменты, интересные факты и события эпохи.'
+        : entry.kind === 'conflict'
+          ? 'Хронология, ключевые моменты, интересные факты и люди той эпохи.'
+          : 'Контекст, ключевые моменты, интересные факты и события эпохи.'
+      : entry.kind === 'person'
+        ? 'Key moments, interesting facts, and what happened while they lived.'
+        : entry.kind === 'conflict'
+          ? 'Timeline, key moments, interesting facts, and who was alive then.'
+          : 'Context, key moments, interesting facts, and world events of the era.';
 
   const prefix = `${entry.name} (${dateSpan})`;
-  let combined: string;
-  if (overviewOpensWithLifespan) {
-    combined = cleanOverview;
-  } else if (cleanTagline && cleanOverview) {
-    const withTagline = `${prefix} — ${cleanTagline}.`;
-    combined =
-      withTagline.length < 130
-        ? `${withTagline} ${cleanOverview}`
-        : withTagline;
-  } else if (cleanOverview) {
-    combined = `${prefix} — ${cleanOverview}`;
-  } else if (cleanTagline) {
-    combined = `${prefix} — ${cleanTagline}.`;
-  } else {
-    combined = `${prefix} — O Tempora.`;
+  if (!cleanTagline) {
+    return truncateDescription(`${prefix}. ${suffix}`, maxLength);
   }
 
-  return truncateDescription(combined, 155);
+  const full = `${prefix} — ${cleanTagline}. ${suffix}`;
+  if (full.length <= maxLength) {
+    return full;
+  }
+
+  // Keep the positioning suffix intact by shortening the tagline when needed.
+  const fixedOverhead = `${prefix} — . ${suffix}`.length;
+  const availableForTagline = maxLength - fixedOverhead;
+  if (availableForTagline >= 20) {
+    const cut = cleanTagline.slice(0, availableForTagline - 1);
+    const lastSpace = cut.lastIndexOf(' ');
+    const shortTagline = (
+      lastSpace >= 12 ? cut.slice(0, lastSpace) : cut
+    ).replace(/[,;:—–.\s-]+$/, '');
+    const shortened = `${prefix} — ${shortTagline}… ${suffix}`;
+    if (shortened.length <= maxLength) {
+      return shortened;
+    }
+  }
+
+  return truncateDescription(`${prefix}. ${suffix}`, maxLength);
 }
 
 function buildProfileJsonLd(
@@ -398,7 +461,7 @@ export function renderProfileShellHtml(
   hasRu: boolean,
   options: RenderProfileShellOptions = {},
 ): string {
-  const title = formatProfileTitle(entry.name, locale);
+  const title = formatProfileTitle(entry.name, locale, entry.kind);
   const description = formatProfileDescription(
     entry,
     locale,
