@@ -228,14 +228,7 @@ export function ProfilePage({
         <>
           <div className={styles.connectedPeerTop}>
             <span className={styles.dot} style={{ background: peer.color }} />
-            <span className={styles.peerName}>
-              {peer.person.name}
-              {peer.hasProfile && (
-                <span className={styles.profileBadge} aria-hidden="true">
-                  {m.searchProfileBadge()}
-                </span>
-              )}
-            </span>
+            <span className={styles.peerName}>{peer.person.name}</span>
           </div>
           <p className={styles.connReason}>{conn.reason}</p>
           {env.subjectType === 'person' && (
@@ -275,11 +268,6 @@ export function ProfilePage({
             }
           >
             {peer.person.name}
-            {peer.hasProfile && (
-              <span className={styles.profileBadge} aria-hidden="true">
-                {m.searchProfileBadge()}
-              </span>
-            )}
           </span>
           <span className={styles.peerMeta}>
             {stripTrailingYears(peer.person.tagline)}
@@ -335,14 +323,7 @@ export function ProfilePage({
                     className={styles.dot}
                     style={{ background: c.color }}
                   />
-                  <span className={styles.peerName}>
-                    {c.name}
-                    {c.hasProfile && (
-                      <span className={styles.profileBadge} aria-hidden="true">
-                        {m.searchProfileBadge()}
-                      </span>
-                    )}
-                  </span>
+                  <span className={styles.peerName}>{c.name}</span>
                 </div>
                 <p className={styles.connReason}>{c.reason}</p>
                 {c.occupationDomain && (
@@ -840,14 +821,6 @@ export function ProfilePage({
                           }
                         >
                           {ev.name}
-                          {ev.hasProfile && (
-                            <span
-                              className={styles.profileBadge}
-                              aria-hidden="true"
-                            >
-                              {m.searchProfileBadge()}
-                            </span>
-                          )}
                         </span>
                         {ev.connection ? (
                           <span className={styles.evReason}>

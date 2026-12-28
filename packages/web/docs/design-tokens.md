@@ -36,7 +36,7 @@ Paper depth runs **folio forward, margins recessed**: editorial reading surfaces
 | `color-seal` | `#972A28` | `oklch(0.455 0.145 26)` | Cinnabar Wax Seal: reserved strictly for the O Tempora `Logo` mark and favicon |
 | `color-seal-deep` | `#6A0D14` | `oklch(0.340 0.125 24)` | Deep Cinnabar: outer rim of the `Logo` wax seal |
 | `color-accent-tint` | `color-accent-selected` 7% over `color-bg-folio` | — | Resting highlight wash for connected peer/event cards, active filter chips, hovered Key Moment rows, era-highlight banner, and partial macro-region chips |
-| `color-accent-tint-hover` | `color-accent-selected` 12% over `color-bg-folio` | — | Hover highlight fill for connected peer/event cards and resting fill for `Profile` badges in Search and Profile Pages |
+| `color-accent-tint-hover` | `color-accent-selected` 12% over `color-bg-folio` | — | Hover highlight fill for connected peer/event cards and resting fill for `Profile` badges in Search |
 | `color-accent-border-subtle` | `color-accent-selected` 30% over `color-border-strong` | — | Resting border for connected peer/event cards and era-highlight banner |
 | `color-accent-border-hover` | `color-accent-selected` 48% over `color-border-strong` | — | Hover border for connected peer/event cards |
 | `color-selection-halo` | `#21170F` at 14% | — | Selected, cross-highlighted, or search-jumped mark halo, extending 8px beyond the mark |
