@@ -38,7 +38,7 @@
 .actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: var(--space-2);
   margin-inline-start: auto;
   flex-shrink: 0;
 }
@@ -80,10 +80,18 @@
   border-color: var(--color-accent-selected);
 }
 
-/* Sits above the Filters Panel's click-catcher so a second press closes it. */
+/* Sits above the Filters Panel's click-catcher so a second press closes it on
+   desktop. Below 960px the panel becomes a full-screen dimmed bottom sheet,
+   so the button drops back underneath the scrim. */
 .filtersAnchor .button {
   position: relative;
   z-index: 2;
+}
+
+@media (max-width: 960px) {
+  .filtersAnchor .button {
+    z-index: auto;
+  }
 }
 
 .badge {
@@ -117,6 +125,7 @@
 
   .button {
     height: var(--touch-target-min);
+    font-size: var(--text-body-sm);
   }
 
   .helpButton {
@@ -127,8 +136,8 @@
 @media (max-width: 640px) {
   .topBar {
     flex-wrap: wrap;
-    padding: 8px 12px;
-    gap: 8px;
+    padding: var(--space-2) var(--space-3);
+    gap: var(--space-2);
   }
 
   .logo {
@@ -137,7 +146,7 @@
 
   .actions {
     order: 2;
-    gap: 6px;
+    gap: var(--space-1-5);
   }
 
   .search {
@@ -147,7 +156,7 @@
   }
 
   .button {
-    padding-inline: 10px;
+    padding-inline: var(--space-2-5);
   }
 
   .languageSwitch:not(:first-child) {

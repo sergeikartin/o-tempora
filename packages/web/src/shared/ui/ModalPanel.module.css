@@ -16,9 +16,12 @@
   width: min(480px, 90vw);
   max-height: 80vh;
   overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong) transparent;
   z-index: calc(var(--z-modal) + 1);
   padding: var(--space-6);
   background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-modal);
   color: var(--color-text-primary);
@@ -37,10 +40,27 @@
   }
 }
 
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: var(--text-panel-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  min-width: 0;
+}
+
 .closeButton {
-  position: absolute;
-  top: 10px;
-  right: 10px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   width: 28px;
   height: 28px;
   border: none;
@@ -50,6 +70,11 @@
   font-size: 16px;
   line-height: 1;
   cursor: pointer;
+  transition: background-color var(--motion-duration-fast) var(--motion-easing);
+}
+
+.closeButton:hover {
+  background: var(--color-border-subtle);
 }
 
 .closeButton:focus-visible {
@@ -57,25 +82,18 @@
   outline-offset: 2px;
 }
 
-.heading {
-  font-family: var(--font-display);
-  font-size: var(--text-panel-heading);
-  font-weight: 600;
-  margin-bottom: var(--space-2);
+@media (max-width: 640px) {
+  .panel {
+    max-height: 86vh;
+    padding: var(--space-5);
+  }
 }
 
 @media (pointer: coarse) {
   .closeButton {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
     width: var(--touch-target-min);
     height: var(--touch-target-min);
     font-size: 20px;
     touch-action: manipulation;
-  }
-
-  .heading {
-    margin-inline-end: 40px;
   }
 }

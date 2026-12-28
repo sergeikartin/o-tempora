@@ -2,7 +2,7 @@
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: var(--space-1-5);
 }
 
 .group {
@@ -13,7 +13,7 @@
 .row {
   display: flex;
   align-items: stretch;
-  gap: 6px;
+  gap: var(--space-1-5);
 }
 
 .macroPill {
@@ -22,13 +22,13 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  padding: 4px 10px;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-2-5);
   border-radius: var(--radius-full);
   background: var(--color-bg-surface-raised);
   border: 1px solid var(--color-border-control);
   font: inherit;
-  font-size: 12px;
+  font-size: var(--text-control);
   color: var(--color-text-primary);
   cursor: pointer;
   text-align: left;
@@ -54,7 +54,7 @@
     var(--color-accent-selected) 6%,
     var(--color-bg-surface)
   );
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .macroPillPartial:hover {
@@ -80,7 +80,7 @@
 
 .count {
   flex: 0 0 auto;
-  font-size: 11px;
+  font-size: var(--text-caption);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   color: var(--color-accent-selected);
@@ -134,22 +134,22 @@
 }
 
 .subregions {
-  padding: 8px 0 4px 12px;
+  padding: var(--space-2) 0 var(--space-1) var(--space-3);
 }
 
 @media (pointer: coarse) {
   .list {
-    gap: 8px;
+    gap: var(--space-2);
   }
 
   .row {
-    gap: 8px;
+    gap: var(--space-2);
   }
 
   .macroPill {
     min-height: var(--touch-target-min);
-    padding: 8px 14px;
-    font-size: 13px;
+    padding: var(--space-2) 14px;
+    font-size: var(--text-body-sm);
     touch-action: manipulation;
   }
 
@@ -160,6 +160,6 @@
   }
 
   .subregions {
-    padding: 8px 0 6px 12px;
+    padding: var(--space-2) 0 var(--space-1-5) var(--space-3);
   }
 }

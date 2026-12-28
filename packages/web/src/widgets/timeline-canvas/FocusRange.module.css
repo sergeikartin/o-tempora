@@ -4,7 +4,7 @@
   display: flex;
   align-items: center;
   min-height: 60px;
-  padding: 6px 16px;
+  padding: var(--space-1-5) var(--space-4);
   background-color: var(--color-bg-base);
   font-family: var(--font-display);
   font-weight: 600;
@@ -19,8 +19,8 @@
 
 @media (max-width: 960px) {
   .focusRange {
-    min-height: 44px;
-    padding: 4px 12px;
+    min-height: var(--touch-target-min);
+    padding: var(--space-1) var(--space-3);
     font-size: clamp(18px, 5vw, 28px);
   }
 }

@@ -15,6 +15,7 @@
   flex-direction: column;
   flex: 0 0 auto;
   margin: 0 var(--minimap-inset) var(--minimap-inset);
+  overflow: hidden;
   background-color: var(--color-bg-surface);
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-lg);
@@ -78,7 +79,7 @@
 }
 
 .centuryLabel[data-align="end"] {
-  transform: translateX(-100%);
+  transform: translateX(calc(-100% - 2px));
 }
 
 .track {

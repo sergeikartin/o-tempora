@@ -2,7 +2,7 @@
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: var(--space-1-5);
 }
 
 .listWrap {
@@ -13,14 +13,15 @@
 .pill {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: var(--space-2);
   width: 100%;
-  padding: 4px 10px;
+  min-height: 28px;
+  padding: var(--space-1) var(--space-2-5);
   border-radius: var(--radius-full);
   background: var(--color-bg-surface-raised);
   border: 1px solid var(--color-border-control);
   font: inherit;
-  font-size: 12px;
+  font-size: var(--text-control);
   color: var(--color-text-primary);
   cursor: pointer;
   text-align: left;
@@ -65,13 +66,13 @@
 
 @media (pointer: coarse) {
   .list {
-    gap: 8px;
+    gap: var(--space-2);
   }
 
   .pill {
     min-height: var(--touch-target-min);
-    padding: 8px 14px;
-    font-size: 13px;
+    padding: var(--space-2) 14px;
+    font-size: var(--text-body-sm);
     touch-action: manipulation;
   }
 }

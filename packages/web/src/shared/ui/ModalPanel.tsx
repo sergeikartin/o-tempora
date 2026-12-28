@@ -47,16 +47,18 @@ export function ModalPanel({
         aria-modal="true"
         aria-label={heading}
       >
-        <button
-          ref={closeButtonRef}
-          type="button"
-          onClick={onClose}
-          aria-label={closeButtonAriaLabel}
-          className={styles.closeButton}
-        >
-          <span aria-hidden="true">×</span>
-        </button>
-        <h2 className={styles.heading}>{heading}</h2>
+        <div className={styles.header}>
+          <h2 className={styles.heading}>{heading}</h2>
+          <button
+            ref={closeButtonRef}
+            type="button"
+            onClick={onClose}
+            aria-label={closeButtonAriaLabel}
+            className={styles.closeButton}
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
         {children}
       </div>
     </>

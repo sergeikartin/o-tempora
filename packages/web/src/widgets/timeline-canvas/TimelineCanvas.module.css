@@ -13,7 +13,7 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 6px 16px;
+  gap: var(--space-1-5) var(--space-4);
   background-color: var(--color-bg-base);
 }
 
@@ -91,16 +91,25 @@
 
 @media (max-width: 960px) {
   .eraBanner {
-    margin: 0 12px 6px;
+    margin: var(--space-1-5) var(--space-3);
     border-radius: var(--radius-md);
-    font-size: 12px;
+    font-size: var(--text-control);
+  }
+}
+
+@media (max-width: 640px) {
+  .eraBanner {
+    width: calc(100% - var(--space-6));
+    max-width: none;
+    justify-content: space-between;
+    margin-top: 0;
   }
 }
 
 @media (pointer: coarse) {
   .eraBanner {
-    padding-block: 4px;
-    gap: 2px 12px;
+    padding-block: var(--space-1);
+    gap: 2px var(--space-3);
   }
 
   .eraBannerLink {
@@ -112,7 +121,8 @@
 
   .eraBannerClear {
     min-height: var(--touch-target-min);
-    padding-inline: 12px;
+    padding-inline: var(--space-3);
+    font-size: var(--text-body-sm);
     touch-action: manipulation;
   }
 }
@@ -144,6 +154,8 @@
     display: block;
     flex: 0 0 auto;
     min-height: 24px;
+    padding-bottom: var(--space-1-5);
+    border-bottom: 1px solid var(--color-border-subtle);
   }
 }
 
@@ -223,12 +235,19 @@
   min-height: 0;
   overflow-y: auto;
   overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong) transparent;
   position: sticky;
   left: 0;
 }
 
 .peopleLane,
 .conflictsMilestonesLane {
+  --caption-gutter-solid: linear-gradient(
+    to right,
+    #000 var(--lane-caption-gutter),
+    transparent var(--lane-caption-gutter)
+  );
   --fade-top: linear-gradient(#000, #000);
   --fade-bottom: linear-gradient(#000, #000);
   --fade-left: linear-gradient(#000, #000);
@@ -247,7 +266,6 @@
 .conflictsMilestonesLane[data-has-more-left="true"] {
   --fade-left: linear-gradient(
     to right,
-    #000 var(--lane-caption-gutter),
     transparent var(--lane-caption-gutter),
     #000 calc(var(--lane-caption-gutter) + var(--lane-left-fade, 16px))
   );
@@ -258,6 +276,8 @@
   --fade-right: linear-gradient(to left, transparent 0, #000 40px);
 }
 
+/* Keep the left caption strip solid even when top/bottom vertical fades are
+   active: intersect all four edge fades, then add the solid gutter on top. */
 .peopleLane:is(
   [data-has-more-above="true"],
   [data-has-more-left="true"],
@@ -269,8 +289,9 @@
   [data-has-more-right="true"]
 ) {
   mask-image:
-    var(--fade-top), var(--fade-bottom), var(--fade-left), var(--fade-right);
-  mask-composite: intersect;
+    var(--caption-gutter-solid), var(--fade-top), var(--fade-bottom),
+    var(--fade-left), var(--fade-right);
+  mask-composite: add, intersect, intersect, intersect;
 }
 
 .axisViewport {
@@ -311,6 +332,8 @@
   min-height: 0;
   overflow-y: auto;
   overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong) transparent;
   position: sticky;
   left: 0;
 }

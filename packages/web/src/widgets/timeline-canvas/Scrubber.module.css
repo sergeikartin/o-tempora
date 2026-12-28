@@ -49,7 +49,7 @@
 }
 
 .tickLabel[data-align="end"] {
-  transform: translateX(-100%);
+  transform: translateX(calc(-100% - 2px));
 }
 
 /* Left and width are written imperatively during a pinch (Scrubber.tsx's
