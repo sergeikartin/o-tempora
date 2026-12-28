@@ -136,7 +136,7 @@ test('renders Masthead, ProfileTimeline, Story Band, and honors Profile Anchors'
   expect(
     screen.getByRole('heading', { level: 1, name: 'Leonardo da Vinci' }),
   ).toBeTruthy();
-  expect(container.querySelector('img[width="176"]')).toBeTruthy();
+  expect(container.querySelector('img[width="140"]')).toBeTruthy();
   expect(
     screen
       .getByRole('link', { name: /See era on Timeline/i })
@@ -762,9 +762,9 @@ test('hides portrait figure on error', () => {
       dataset={DATASET}
     />,
   );
-  const img = container.querySelector('img[width="176"]');
+  const img = container.querySelector('img[width="140"]');
   expect(img).toBeTruthy();
   if (!img) return;
   fireEvent.error(img);
-  expect(container.querySelector('img[width="176"]')).toBeNull();
+  expect(container.querySelector('img[width="140"]')).toBeNull();
 });

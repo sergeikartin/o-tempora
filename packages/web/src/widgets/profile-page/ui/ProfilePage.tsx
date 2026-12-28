@@ -390,9 +390,15 @@ export function ProfilePage({
     env.connections.peopleAfter.length > 0 ||
     env.contemporaries.length > 0;
 
+  const hasOverview = Boolean(
+    profile?.overview ||
+      (overview &&
+        (overview.status === 'failed' || overview.details?.description)),
+  );
   const hasMoments = Boolean(profile && env.keyMoments.length > 0);
   const hasFacts = Boolean(profile && profile.interestingFacts.length > 0);
-  const hasStoryBand = hasMoments || hasFacts;
+  const hasReadingColumn = hasOverview || hasMoments;
+  const hasStoryBand = hasReadingColumn || hasFacts;
 
   const pageStyle =
     timelineHeightPx !== null
@@ -413,8 +419,8 @@ export function ProfilePage({
                 className={styles.portrait}
                 src={portraitSrc(image)}
                 alt={env.subject.name}
-                width={176}
-                height={216}
+                width={140}
+                height={172}
                 fetchPriority="high"
                 decoding="async"
                 onError={() => setFailedPortraitUrl(image)}
@@ -426,177 +432,221 @@ export function ProfilePage({
               )}
             </figure>
           )}
-          <div className={styles.mastheadCopy}>
-            <div className={styles.titleRow}>
+
+          <div className={styles.mastheadBody}>
+            <div className={styles.mastheadCopy}>
               <h1 className={styles.title}>{env.subject.name}</h1>
-              {wikipediaUrl && (
-                <div className={styles.mastheadLinks}>
-                  <a
-                    className={styles.wikiLink}
-                    href={wikipediaUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() =>
-                      trackEvent('profile_external_link', { kind: 'wikipedia' })
-                    }
-                  >
-                    {wikipediaLabel}
-                  </a>
-                </div>
-              )}
-            </div>
 
-            <div className={styles.spanLine}>
-              <span className={styles.spanDates}>{env.spanLabel}</span>
-              {!env.isPoint && env.lifespanYears > 0 && (
-                <>
-                  <span className={styles.sep} aria-hidden="true">
-                    ·
-                  </span>
-                  <span>
-                    {env.subjectType === 'person'
-                      ? env.isLiving
-                        ? m.profileAgeYearsLiving({ years: env.lifespanYears })
-                        : m.profileAgeYears({ years: env.lifespanYears })
-                      : env.isLiving
-                        ? `${m.profileAgeYears({ years: env.lifespanYears })} (${m.profileOngoing()})`
-                        : m.profileAgeYears({ years: env.lifespanYears })}
-                  </span>
-                </>
-              )}
-            </div>
-
-            {env.subject.tagline && (
-              <p className={styles.tagline}>
-                {stripTrailingYears(env.subject.tagline)}
-              </p>
-            )}
-
-            <div className={styles.metaRow}>
-              <span className={styles.domainMeta}>
-                <span
-                  className={styles.domainDot}
-                  style={{ background: env.color }}
-                  aria-hidden="true"
-                />
-                {env.categoryLabel}
-              </span>
-              {env.subject.regionTags.length > 0 && (
-                <span className={styles.regions}>
-                  {env.subject.regionTags
-                    .map((r) => REGION_LABELS[r])
-                    .join(' · ')}
+              <div className={styles.metaLine}>
+                <span className={styles.spanGroup}>
+                  <span className={styles.spanDates}>{env.spanLabel}</span>
+                  {!env.isPoint && env.lifespanYears > 0 && (
+                    <>
+                      <span className={styles.sep} aria-hidden="true">
+                        ·
+                      </span>
+                      <span>
+                        {env.subjectType === 'person'
+                          ? env.isLiving
+                            ? m.profileAgeYearsLiving({
+                                years: env.lifespanYears,
+                              })
+                            : m.profileAgeYears({ years: env.lifespanYears })
+                          : env.isLiving
+                            ? `${m.profileAgeYears({ years: env.lifespanYears })} (${m.profileOngoing()})`
+                            : m.profileAgeYears({ years: env.lifespanYears })}
+                      </span>
+                    </>
+                  )}
                 </span>
-              )}
-            </div>
-
-            {profile ? (
-              <p className={styles.overview}>
-                <RichText text={profile.overview} />
-              </p>
-            ) : overview &&
-              (overview.status === 'failed' ||
-                overview.details?.description) ? (
-              <div className={styles.overviewBlock}>
-                {overview.status === 'failed' ? (
-                  <div className={styles.overviewError}>
-                    <p className={styles.overviewErrorText}>
-                      {m.detailsLoadFailed()}
-                    </p>
-                    <button
-                      type="button"
-                      className={styles.retryBtn}
-                      onClick={overview.onRetry}
-                    >
-                      {m.detailsRetry()}
-                    </button>
-                  </div>
-                ) : (
-                  overview.details?.description && (
-                    <p className={styles.overview}>
-                      {overview.details.description}
-                    </p>
-                  )
+                <span className={styles.domainMeta}>
+                  <span
+                    className={styles.domainDot}
+                    style={{ background: env.color }}
+                    aria-hidden="true"
+                  />
+                  {env.categoryLabel}
+                </span>
+                {env.subject.regionTags.length > 0 && (
+                  <span className={styles.regions}>
+                    {env.subject.regionTags
+                      .map((r) => REGION_LABELS[r])
+                      .join(' · ')}
+                  </span>
                 )}
               </div>
-            ) : null}
+
+              {env.subject.tagline && (
+                <p className={styles.tagline}>
+                  {stripTrailingYears(env.subject.tagline)}
+                </p>
+              )}
+            </div>
+
+            <div className={styles.mastheadActions}>
+              <a
+                className={styles.timelineBtn}
+                href={timelineHref(env.subject.slug)}
+                onClick={() =>
+                  trackEvent('profile_view_on_timeline', {
+                    entityType: env.subjectType,
+                  })
+                }
+              >
+                <span>{m.profileViewOnTimeline()}</span>
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M3.5 8h9m0 0L9 4.5M12.5 8 9 11.5"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </a>
+              {wikipediaUrl && (
+                <a
+                  className={styles.wikiLink}
+                  href={wikipediaUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() =>
+                    trackEvent('profile_external_link', { kind: 'wikipedia' })
+                  }
+                >
+                  {wikipediaLabel}
+                </a>
+              )}
+            </div>
           </div>
         </div>
       </header>
 
-      {/* 2. Story Band: Key Moments + Interesting Facts (curated Profiles only) */}
-      {hasStoryBand && profile && (
+      {/* 2. Open Folio Spread: Overview + Key Moments (left) and Recessed Interesting Facts (right) */}
+      {hasStoryBand && (
         <section
-          className={`${styles.storyBand} ${hasMoments && hasFacts ? '' : styles.storyBandSingle}`}
+          className={`${styles.storyBand} ${hasReadingColumn && hasFacts ? '' : styles.storyBandSingle}`}
         >
-          {hasMoments && (
+          {hasReadingColumn && (
             <div className={styles.momentsPanel}>
-              <div className={styles.storyPanelHead}>
-                <h2 className={styles.sectionTitle}>
-                  {m.profileKeyMomentsHeading()}
-                </h2>
-              </div>
-              <ol className={styles.momentsGrid}>
-                {env.keyMoments.map((km) => {
-                  const isAnchored =
-                    anchor?.kind === 'moment' && anchor.index === km.index + 1;
-                  const isActive =
-                    activeMomentForCards === km.index || isAnchored;
-                  return (
-                    <li
-                      key={km.index}
-                      id={`moment-${km.index + 1}`}
-                      ref={(el) => {
-                        momentRefs.current[km.index] = el;
-                      }}
-                      className={`${styles.momentCard} ${isActive ? styles.momentCardActive : ''}`}
-                      data-anchored={isAnchored || undefined}
-                      onMouseEnter={() => setHoveredCardMomentIndex(km.index)}
-                      onMouseLeave={() => setHoveredCardMomentIndex(null)}
-                      onFocus={() => setHoveredCardMomentIndex(km.index)}
-                      onBlur={(e) => {
-                        if (!e.currentTarget.contains(e.relatedTarget)) {
-                          setHoveredCardMomentIndex(null);
-                        }
-                      }}
-                    >
-                      <div className={styles.momentMeta}>
-                        <span className={styles.momentDate}>{km.date}</span>
-                        {km.ageLabel && (
-                          <span className={styles.momentAge}>
-                            {km.ageLabel}
-                          </span>
-                        )}
-                      </div>
-                      <div className={styles.momentBody}>
-                        <h3 className={styles.momentTitle}>{km.title}</h3>
-                        <p className={styles.momentText}>
-                          <RichText text={km.text} />
-                        </p>
-                        {km.sourceUrl && (
-                          <a
-                            className={styles.sourceLink}
-                            href={km.sourceUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            onClick={() =>
-                              trackEvent('profile_external_link', {
-                                kind: 'source',
-                              })
+              {profile?.overview ? (
+                <div
+                  className={
+                    hasMoments ? styles.overviewWithDivider : undefined
+                  }
+                >
+                  <p className={styles.overview}>
+                    <RichText text={profile.overview} />
+                  </p>
+                </div>
+              ) : overview &&
+                (overview.status === 'failed' ||
+                  overview.details?.description) ? (
+                <div
+                  className={`${styles.overviewBlock} ${hasMoments ? styles.overviewWithDivider : ''}`}
+                >
+                  {overview.status === 'failed' ? (
+                    <div className={styles.overviewError}>
+                      <p className={styles.overviewErrorText}>
+                        {m.detailsLoadFailed()}
+                      </p>
+                      <button
+                        type="button"
+                        className={styles.retryBtn}
+                        onClick={overview.onRetry}
+                      >
+                        {m.detailsRetry()}
+                      </button>
+                    </div>
+                  ) : (
+                    overview.details?.description && (
+                      <p className={styles.overview}>
+                        {overview.details.description}
+                      </p>
+                    )
+                  )}
+                </div>
+              ) : null}
+
+              {hasMoments && (
+                <>
+                  <h2
+                    className={`${styles.momentsHeading} ${hasOverview ? '' : styles.momentsHeadingFlush}`}
+                  >
+                    {m.profileKeyMomentsHeading()}
+                  </h2>
+                  <ol className={styles.momentsGrid}>
+                    {env.keyMoments.map((km) => {
+                      const isAnchored =
+                        anchor?.kind === 'moment' &&
+                        anchor.index === km.index + 1;
+                      const isActive =
+                        activeMomentForCards === km.index || isAnchored;
+                      return (
+                        <li
+                          key={km.index}
+                          id={`moment-${km.index + 1}`}
+                          ref={(el) => {
+                            momentRefs.current[km.index] = el;
+                          }}
+                          className={`${styles.momentCard} ${isActive ? styles.momentCardActive : ''}`}
+                          data-anchored={isAnchored || undefined}
+                          onMouseEnter={() =>
+                            setHoveredCardMomentIndex(km.index)
+                          }
+                          onMouseLeave={() => setHoveredCardMomentIndex(null)}
+                          onFocus={() => setHoveredCardMomentIndex(km.index)}
+                          onBlur={(e) => {
+                            if (!e.currentTarget.contains(e.relatedTarget)) {
+                              setHoveredCardMomentIndex(null);
                             }
-                          >
-                            {m.profileSourceLink()}
-                          </a>
-                        )}
-                      </div>
-                    </li>
-                  );
-                })}
-              </ol>
+                          }}
+                        >
+                          <div className={styles.momentMeta}>
+                            <span className={styles.momentDate}>{km.date}</span>
+                            {km.ageLabel && (
+                              <span className={styles.momentAge}>
+                                {km.ageLabel}
+                              </span>
+                            )}
+                          </div>
+                          <div className={styles.momentBody}>
+                            <h3 className={styles.momentTitle}>{km.title}</h3>
+                            <p className={styles.momentText}>
+                              <RichText text={km.text} />
+                            </p>
+                            {km.sourceUrl && (
+                              <a
+                                className={styles.sourceLink}
+                                href={km.sourceUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onClick={() =>
+                                  trackEvent('profile_external_link', {
+                                    kind: 'source',
+                                  })
+                                }
+                              >
+                                {m.profileSourceLink()}
+                              </a>
+                            )}
+                          </div>
+                        </li>
+                      );
+                    })}
+                  </ol>
+                </>
+              )}
             </div>
           )}
 
-          {hasFacts && (
+          {hasFacts && profile && (
             <aside className={styles.factsPanel}>
               <div className={styles.storyPanelHead}>
                 <h2 className={styles.sectionTitle}>
@@ -655,32 +705,6 @@ export function ProfilePage({
           <h2 className={styles.worldTitle}>
             {m.profileWorldHeading({ name: env.subject.name })}
           </h2>
-          <a
-            className={styles.timelineBtn}
-            href={timelineHref(env.subject.slug)}
-            onClick={() =>
-              trackEvent('profile_view_on_timeline', {
-                entityType: env.subjectType,
-              })
-            }
-          >
-            <span>{m.profileViewOnTimeline()}</span>
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 16 16"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d="M3.5 8h9m0 0L9 4.5M12.5 8 9 11.5"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </a>
         </div>
 
         <ProfileTimeline
