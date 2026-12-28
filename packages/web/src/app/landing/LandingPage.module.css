@@ -1,9 +1,9 @@
 .page {
   --landing-gutter: clamp(16px, 3.5vw, 40px);
   --landing-measure: var(--measure-landing);
-  --landing-opening-top: clamp(28px, 4vw, 44px);
-  --landing-chapter-gap: clamp(32px, 4.5vw, 48px);
-  --landing-closing-bottom: clamp(28px, 4vw, 44px);
+  --landing-opening-top: clamp(24px, 3vw, 36px);
+  --landing-chapter-gap: clamp(28px, 3.5vw, 40px);
+  --landing-closing-bottom: clamp(24px, 3.5vw, 36px);
 
   display: flex;
   flex-direction: column;
@@ -64,8 +64,8 @@
   font-family: var(--font-display);
   font-size: clamp(2rem, 3.6vw, 2.85rem);
   font-weight: 600;
-  line-height: 1.06;
-  letter-spacing: -0.026em;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
   text-wrap: balance;
 }
 
@@ -104,7 +104,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-1);
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-3);
 }
 
 .hooksHeading {
@@ -136,8 +136,8 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  gap: var(--space-3);
-  padding: var(--space-4) var(--space-6) var(--space-4) var(--space-3);
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-6) var(--space-3) var(--space-3);
   border-right: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-sm) 0 0 var(--radius-sm);
   color: inherit;
@@ -192,19 +192,25 @@
 
 /* Proportional Mini-Timeline inside Lead Card */
 .leadChart {
-  position: relative;
-  padding: var(--space-3) var(--space-3) var(--space-2);
+  --lead-axis-height: 16px;
+  padding: var(--space-3) var(--space-3) var(--space-2-5);
   background: var(--color-bg-base);
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.leadChartPlot {
+  position: relative;
 }
 
 .leadChartMomentLine {
   position: absolute;
   z-index: 0;
-  top: 29px;
-  bottom: 22px;
-  width: 0;
+  top: calc(1.15 * var(--text-caption) + var(--space-1) + 3px);
+  bottom: var(--lead-axis-height);
+  width: 1px;
+  transform: translateX(-50%);
   border-left: 1px dashed
     color-mix(in srgb, var(--color-accent-selected) 58%, transparent);
   pointer-events: none;
@@ -215,7 +221,7 @@
   z-index: 1;
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--space-2-5);
 }
 
 .leadChartTrack {
@@ -279,8 +285,8 @@
 
 .leadChartAxis {
   position: relative;
-  height: 14px;
-  margin-top: var(--space-2);
+  height: var(--lead-axis-height);
+  margin-top: var(--space-2-5);
   border-top: 1px solid var(--color-border-subtle);
 }
 
@@ -337,6 +343,12 @@
   font-weight: 600;
   line-height: 1.2;
   color: var(--color-accent-selected);
+  transition: color var(--motion-duration-fast) var(--motion-easing);
+}
+
+.leadCard:hover .leadAction,
+.leadCard:focus-visible .leadAction {
+  color: var(--color-focus-ring);
 }
 
 /* Right column: 4 Chronological Companion Profiles */
@@ -567,6 +579,7 @@
   min-height: 46px;
   gap: var(--space-2);
   padding: var(--space-3) var(--space-5);
+  border: 1px solid var(--color-accent-selected);
   border-radius: var(--radius-md);
   background: var(--color-accent-selected);
   color: var(--color-bg-surface-raised);
@@ -577,7 +590,9 @@
   white-space: nowrap;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
-  transition: background-color var(--motion-duration-fast) var(--motion-easing);
+  transition:
+    background-color var(--motion-duration-fast) var(--motion-easing),
+    border-color var(--motion-duration-fast) var(--motion-easing);
 }
 
 .timelineBandBtn svg {
@@ -585,10 +600,12 @@
 }
 
 .timelineBandBtn:hover {
+  border-color: var(--color-focus-ring);
   background: var(--color-focus-ring);
 }
 
 .timelineBandBtn:active {
+  border-color: var(--color-focus-ring);
   background: var(--color-focus-ring);
   box-shadow: inset 0 1px 2px
     color-mix(in srgb, var(--color-text-primary) 26%, transparent);

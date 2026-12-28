@@ -10,6 +10,7 @@ import { formatYear, formatYearRange } from '../../shared/lib/date';
 import { trackEvent } from '../../shared/lib/track-event';
 import { m } from '../../shared/paraglide/messages.js';
 import { LanguageSwitch, Logo, SiteFooter } from '../../shared/ui';
+import { ArrowRight } from './ArrowRight';
 import {
   COMPANION_CURIOSITIES,
   CURIOSITIES,
@@ -21,24 +22,6 @@ import {
 import styles from './LandingPage.module.css';
 import { PanoramicAxisBand } from './PanoramicAxisBand';
 import { prefetchProfile } from './prefetch-profile';
-
-function ArrowRight({ size = 16 }: { size?: number }) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 20 20"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.75"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" />
-    </svg>
-  );
-}
 
 // Single-lane mark matching O Tempora's own timeline grammar:
 // a rounded horizontal bar for lives and conflicts, or a dot for single-year milestones.
@@ -108,69 +91,71 @@ function LeadOverlapTimeline({ curiosity }: { curiosity: Curiosity }) {
 
   return (
     <div className={styles.leadChart} aria-hidden="true">
-      {momentYear !== undefined && (
-        <div
-          className={styles.leadChartMomentLine}
-          style={{ left: pct(momentYear) }}
-        />
-      )}
-
-      <div className={styles.leadChartTracks}>
-        {tracks.map(({ mark, label, years, isLead }) => {
-          const left = pct(mark.start.year);
-          const width = widthPct(
-            mark.start.year,
-            mark.end?.year ?? mark.start.year,
-          );
-          return (
-            <div key={mark.slug} className={styles.leadChartTrack}>
-              <div
-                className={styles.leadChartLabelRow}
-                style={{ paddingLeft: left }}
-              >
-                <span className={styles.leadChartLabelGroup}>
-                  <span
-                    className={
-                      isLead
-                        ? styles.leadChartLabelStrong
-                        : styles.leadChartLabel
-                    }
-                  >
-                    {label}
-                  </span>
-                  <span className={styles.leadChartYears}>{years}</span>
-                </span>
-              </div>
-              <div className={styles.leadChartBarSlot}>
-                <span
-                  className={styles.leadChartBar}
-                  style={{
-                    left,
-                    width,
-                    backgroundColor: mark.color,
-                  }}
-                />
-              </div>
-            </div>
-          );
-        })}
-      </div>
-
-      <div className={styles.leadChartAxis}>
-        <span className={styles.leadChartTick} style={{ left: pct(1450) }}>
-          {formatYear(1450)}
-        </span>
+      <div className={styles.leadChartPlot}>
         {momentYear !== undefined && (
-          <span
-            className={styles.leadChartTickAccent}
+          <div
+            className={styles.leadChartMomentLine}
             style={{ left: pct(momentYear) }}
-          >
-            {formatYear(momentYear)}
-          </span>
+          />
         )}
-        <span className={styles.leadChartTick} style={{ left: pct(1550) }}>
-          {formatYear(1550)}
-        </span>
+
+        <div className={styles.leadChartTracks}>
+          {tracks.map(({ mark, label, years, isLead }) => {
+            const left = pct(mark.start.year);
+            const width = widthPct(
+              mark.start.year,
+              mark.end?.year ?? mark.start.year,
+            );
+            return (
+              <div key={mark.slug} className={styles.leadChartTrack}>
+                <div
+                  className={styles.leadChartLabelRow}
+                  style={{ paddingLeft: left }}
+                >
+                  <span className={styles.leadChartLabelGroup}>
+                    <span
+                      className={
+                        isLead
+                          ? styles.leadChartLabelStrong
+                          : styles.leadChartLabel
+                      }
+                    >
+                      {label}
+                    </span>
+                    <span className={styles.leadChartYears}>{years}</span>
+                  </span>
+                </div>
+                <div className={styles.leadChartBarSlot}>
+                  <span
+                    className={styles.leadChartBar}
+                    style={{
+                      left,
+                      width,
+                      backgroundColor: mark.color,
+                    }}
+                  />
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        <div className={styles.leadChartAxis}>
+          <span className={styles.leadChartTick} style={{ left: pct(1450) }}>
+            {formatYear(1450)}
+          </span>
+          {momentYear !== undefined && (
+            <span
+              className={styles.leadChartTickAccent}
+              style={{ left: pct(momentYear) }}
+            >
+              {formatYear(momentYear)}
+            </span>
+          )}
+          <span className={styles.leadChartTick} style={{ left: pct(1550) }}>
+            {formatYear(1550)}
+          </span>
+        </div>
       </div>
     </div>
   );

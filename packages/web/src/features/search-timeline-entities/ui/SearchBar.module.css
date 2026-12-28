@@ -83,7 +83,7 @@
 
 .clearButton:hover {
   color: var(--color-text-primary);
-  background: var(--color-bg-surface);
+  background: var(--color-bg-margin);
 }
 
 .clearButton:focus-visible {
@@ -102,6 +102,7 @@
 
 .input:focus,
 .input:focus:hover {
+  border-color: var(--color-accent-selected);
   background: var(--color-bg-surface-raised);
 }
 
@@ -158,12 +159,12 @@
 
 .result:hover,
 .resultActive {
-  background: var(--color-bg-surface);
+  background: var(--color-accent-tint);
 }
 
 .badge {
   flex: 0 0 auto;
-  min-width: 62px;
+  min-width: 68px;
   font-size: var(--text-xs);
   text-transform: uppercase;
   letter-spacing: 0.02em;

@@ -11,6 +11,7 @@ import { useMeasuredWidthPx } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
 import { POINT_RADIUS } from '../../shared/types';
 import { YearAxis, ZebraLayer } from '../../shared/ui';
+import { ArrowRight } from './ArrowRight';
 import { CURIOSITIES } from './curiosities';
 import styles from './LandingPage.module.css';
 
@@ -19,10 +20,11 @@ const FALLBACK_BAND_WIDTH_PX = 980;
 const PANORAMA_START_YEAR = -800;
 const PANORAMA_END_YEAR = 2025;
 const PEOPLE_LANE_HEIGHT = 50;
-const EVENTS_LANE_HEIGHT = 44;
+const EVENTS_LANE_HEIGHT = 50;
+const COMPACT_EVENTS_LANE_HEIGHT = 56;
 const PEOPLE_TRACK_YS = [37, 24, 11] as const;
-const EVENT_TRACK_YS = [10, 22, 34] as const;
-const COMPACT_EVENT_TRACK_YS = [8, 17, 26, 35] as const;
+const EVENT_TRACK_YS = [13, 25, 37] as const;
+const COMPACT_EVENT_TRACK_YS = [11, 22, 33, 44] as const;
 const MIN_BAR_WIDTH_PX = 14;
 const COMPACT_MIN_BAR_WIDTH_PX = 8;
 const COMPACT_BAND_BREAKPOINT_PX = 560;
@@ -159,24 +161,6 @@ const PANORAMA_MARKS: readonly PanoramaMark[] = (() => {
   return [...bySlug.values()];
 })();
 
-function ArrowRight() {
-  return (
-    <svg
-      width="18"
-      height="18"
-      viewBox="0 0 20 20"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.75"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" />
-    </svg>
-  );
-}
-
 export interface PanoramicAxisBandProps {
   highlightedSlugs?: ReadonlySet<string>;
 }
@@ -189,7 +173,7 @@ export function PanoramicAxisBand({
   const totalWidth = measuredWidth || FALLBACK_BAND_WIDTH_PX;
   const hasHighlight = Boolean(highlightedSlugs && highlightedSlugs.size > 0);
 
-  const { xScale, peopleBars, eventMarks } = useMemo(() => {
+  const { xScale, peopleBars, eventMarks, eventsLaneHeight } = useMemo(() => {
     const scale = createLinearScale(
       [PANORAMA_START_YEAR, PANORAMA_END_YEAR],
       [0, totalWidth],
@@ -198,6 +182,9 @@ export function PanoramicAxisBand({
     const isCompact = totalWidth < COMPACT_BAND_BREAKPOINT_PX;
     const minBarWidth = isCompact ? COMPACT_MIN_BAR_WIDTH_PX : MIN_BAR_WIDTH_PX;
     const eventTrackYs = isCompact ? COMPACT_EVENT_TRACK_YS : EVENT_TRACK_YS;
+    const eventsHeight = isCompact
+      ? COMPACT_EVENTS_LANE_HEIGHT
+      : EVENTS_LANE_HEIGHT;
     const capRadius = PERIOD_LINE_HEIGHT / 2;
     const peopleTrackEnds = PEOPLE_TRACK_YS.map(() => Number.NEGATIVE_INFINITY);
     const people = PANORAMA_MARKS.filter((item) => item.kind === 'person')
@@ -258,7 +245,12 @@ export function PanoramicAxisBand({
         };
       });
 
-    return { xScale: scale, peopleBars: people, eventMarks: events };
+    return {
+      xScale: scale,
+      peopleBars: people,
+      eventMarks: events,
+      eventsLaneHeight: eventsHeight,
+    };
   }, [totalWidth]);
 
   const markOpacityClass = (slug: string, baseClass: string | undefined) => {
@@ -327,7 +319,7 @@ export function PanoramicAxisBand({
         </div>
         <svg
           width={totalWidth}
-          height={EVENTS_LANE_HEIGHT}
+          height={eventsLaneHeight}
           className={styles.panoramaSvg}
           aria-hidden="true"
         >
@@ -402,7 +394,7 @@ export function PanoramicAxisBand({
         </div>
         <a className={styles.timelineBandBtn} href={timelineHref()}>
           {m.landingTimelineCalloutCta()}
-          <ArrowRight />
+          <ArrowRight size={18} />
         </a>
       </div>
     </aside>
