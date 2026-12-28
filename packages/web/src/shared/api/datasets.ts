@@ -11,9 +11,13 @@ type MarkTier = 'core' | 'extended';
 type DatasetModule = { default: unknown };
 type Importer = () => Promise<DatasetModule>;
 
+export interface LoadCoreOptions {
+  skipExtendedPrefetch?: boolean;
+}
+
 export interface DatasetLoader {
   getCachedCore(): LocaleDatasets | undefined;
-  loadCore(): Promise<LocaleDatasets>;
+  loadCore(options?: LoadCoreOptions): Promise<LocaleDatasets>;
   loadExtended(): Promise<LocaleDatasets>;
   requestExtended(): void;
 }
@@ -190,7 +194,7 @@ export function createViteDatasetLoader(
     getCachedCore() {
       return coreCache;
     },
-    loadCore() {
+    loadCore(loadOptions?: LoadCoreOptions) {
       if (!corePromise) {
         const pending = loadTier('core', getTargetLocale(), importers).then(
           (data) => {
@@ -203,7 +207,9 @@ export function createViteDatasetLoader(
           },
         );
         corePromise = pending;
-        scheduleIdlePrefetch();
+        if (!loadOptions?.skipExtendedPrefetch) {
+          scheduleIdlePrefetch();
+        }
       }
       return corePromise;
     },
@@ -342,6 +348,9 @@ export const defaultDatasetLoader = createViteDatasetLoader();
 export interface UseLocaleDatasetsOptions {
   // Load the extended tier immediately on mount (used by Profile & Overview Pages).
   eagerExtended?: boolean;
+  // Skip loading/prefetching `marks.extended` when the page only reads `marks.core`
+  // (e.g. curated Profiles Directory).
+  skipExtended?: boolean;
 }
 
 export interface LocaleDatasetsResult {
@@ -355,14 +364,21 @@ export function useLocaleDatasets(
   loader: DatasetLoader = defaultDatasetLoader,
   options: UseLocaleDatasetsOptions = {},
 ): LocaleDatasetsResult {
-  const { eagerExtended = false } = options;
-  const core = loader.getCachedCore() ?? use(loader.loadCore());
+  const { eagerExtended = false, skipExtended = false } = options;
+  const core =
+    loader.getCachedCore() ??
+    use(
+      loader.loadCore(
+        skipExtended ? { skipExtendedPrefetch: true } : undefined,
+      ),
+    );
   const [extendedState, setExtendedState] = useState<{
     loader: DatasetLoader;
     value: LocaleDatasets | 'failed';
   } | null>(null);
 
   useEffect(() => {
+    if (skipExtended) return;
     let cancelled = false;
     if (eagerExtended) loader.requestExtended();
     loader.loadExtended().then(
@@ -376,7 +392,7 @@ export function useLocaleDatasets(
     return () => {
       cancelled = true;
     };
-  }, [loader, eagerExtended]);
+  }, [loader, eagerExtended, skipExtended]);
 
   const requestExtended = useCallback(() => {
     loader.requestExtended();

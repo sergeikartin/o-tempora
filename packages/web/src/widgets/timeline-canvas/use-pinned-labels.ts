@@ -24,6 +24,8 @@ export function usePinnedLabels<Item extends PinnedLabelItem>({
 }: PinnedLabelsConfig<Item>) {
   const pinnedXByIdRef = useRef(new Map<string, number>());
   const itemsRef = useRef<Item[]>([]);
+  const x1ByIdRef = useRef(new Map<string, number>());
+  const labelCacheRef = useRef(new Map<string, SVGTextElement>());
   const scrollLeftRef = useRef(0);
 
   const pinLabels = useCallback(
@@ -33,8 +35,14 @@ export function usePinnedLabels<Item extends PinnedLabelItem>({
       if (!svg) return;
       const pinned = pinnedXByIdRef.current;
       const nextPinned = new Map<string, number>();
-      const labelOf = (id: string) =>
-        svg.querySelector<SVGTextElement>(labelSelector(id));
+      const labelCache = labelCacheRef.current;
+      const labelOf = (id: string) => {
+        const cached = labelCache.get(id);
+        if (cached?.isConnected) return cached;
+        const found = svg.querySelector<SVGTextElement>(labelSelector(id));
+        if (found) labelCache.set(id, found);
+        return found;
+      };
       for (const item of itemsRef.current) {
         const x = pinnedX(item, scrollLeft);
         if (x === item.x1) continue;
@@ -45,7 +53,7 @@ export function usePinnedLabels<Item extends PinnedLabelItem>({
         }
       }
       if (pinned.size > 0) {
-        const x1ById = new Map(itemsRef.current.map((i) => [i.id, i.x1]));
+        const x1ById = x1ByIdRef.current;
         for (const id of pinned.keys()) {
           const x1 = x1ById.get(id);
           if (nextPinned.has(id) || x1 === undefined) continue;
@@ -61,6 +69,8 @@ export function usePinnedLabels<Item extends PinnedLabelItem>({
   const setItems = useCallback(
     (items: Item[]) => {
       itemsRef.current = items;
+      x1ByIdRef.current = new Map(items.map((item) => [item.id, item.x1]));
+      labelCacheRef.current.clear();
       pinnedXByIdRef.current = new Map();
       pinLabels(scrollLeftRef.current);
     },

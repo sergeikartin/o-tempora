@@ -95,7 +95,7 @@ test('global Search in the hero lazily loads datasets on focus/type and routes p
   const option = await screen.findByRole('option', {
     name: /Charles Babbage/i,
   });
-  fireEvent.click(option.querySelector('button') as HTMLElement);
+  fireEvent.click(option);
   expect(navSpy).toHaveBeenCalledWith('/entry/?s=charles-babbage');
   expect(trackEvent).toHaveBeenLastCalledWith('search_jump', {
     entityType: 'person',
@@ -106,7 +106,7 @@ test('global Search in the hero lazily loads datasets on focus/type and routes p
     name: /Ada Lovelace/i,
   });
   expect(adaOption.textContent).toContain('Profile');
-  fireEvent.click(adaOption.querySelector('button') as HTMLElement);
+  fireEvent.click(adaOption);
   await waitFor(() => expect(navSpy).toHaveBeenCalledWith('/ada-lovelace/'));
 });
 

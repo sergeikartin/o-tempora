@@ -290,15 +290,21 @@ export function ProfilePageApp({
       />
 
       <div className={styles.content}>
-        <ErrorBoundary fallback={m.timelineErrorFallback()}>
+        <ErrorBoundary
+          fallback={
+            <main className={styles.statusBox}>
+              <h1 className={styles.statusText}>{m.timelineErrorFallback()}</h1>
+            </main>
+          }
+        >
           {isEntryRoute ? (
             shouldRedirectToProfile ? (
               <main className={styles.statusBox} aria-busy="true">
-                <p className={styles.statusText}>{m.profileLoading()}</p>
+                <h1 className={styles.statusText}>{m.profileLoading()}</h1>
               </main>
             ) : !slug ? (
               <main className={styles.statusBox}>
-                <p className={styles.statusText}>{m.entryMissingSlug()}</p>
+                <h1 className={styles.statusText}>{m.entryMissingSlug()}</h1>
                 <div className={styles.statusLinks}>
                   <a className={styles.statusLink} href={landingHref()}>
                     {m.backToHome()}
@@ -321,7 +327,7 @@ export function ProfilePageApp({
               />
             ) : extendedStatus === 'ready' ? (
               <main className={styles.statusBox}>
-                <p className={styles.statusText}>{m.entryNotFound()}</p>
+                <h1 className={styles.statusText}>{m.entryNotFound()}</h1>
                 <div className={styles.statusLinks}>
                   <a className={styles.statusLink} href={landingHref()}>
                     {m.backToHome()}
@@ -333,7 +339,7 @@ export function ProfilePageApp({
               </main>
             ) : (
               <main className={styles.statusBox} aria-busy="true">
-                <p className={styles.statusText}>{m.profileLoading()}</p>
+                <h1 className={styles.statusText}>{m.profileLoading()}</h1>
               </main>
             )
           ) : subject && profile ? (
@@ -346,7 +352,7 @@ export function ProfilePageApp({
             />
           ) : !slug || (extendedStatus === 'ready' && !subject) ? (
             <main className={styles.statusBox}>
-              <p className={styles.statusText}>{m.profileNotFound()}</p>
+              <h1 className={styles.statusText}>{m.profileNotFound()}</h1>
               <div className={styles.statusLinks}>
                 <a className={styles.statusLink} href={landingHref()}>
                   {m.backToHome()}
@@ -358,7 +364,7 @@ export function ProfilePageApp({
             </main>
           ) : profileFailed ? (
             <main className={styles.statusBox}>
-              <p className={styles.statusText}>{m.detailsLoadFailed()}</p>
+              <h1 className={styles.statusText}>{m.detailsLoadFailed()}</h1>
               <button
                 type="button"
                 className={styles.retryButton}
@@ -372,7 +378,7 @@ export function ProfilePageApp({
             </main>
           ) : (
             <main className={styles.statusBox} aria-busy="true">
-              <p className={styles.statusText}>{m.profileLoading()}</p>
+              <h1 className={styles.statusText}>{m.profileLoading()}</h1>
             </main>
           )}
         </ErrorBoundary>

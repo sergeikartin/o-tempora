@@ -13,7 +13,7 @@
 .layout {
   display: flex;
   flex-direction: column;
-  height: 100vh;
+  height: 100dvh;
 }
 
 /* display: contents keeps this a pure landmark wrapper — TimelineCanvas's
@@ -24,7 +24,7 @@
 }
 
 .loading {
-  height: 100vh;
+  height: 100dvh;
   background: var(--color-bg-base);
 }
 
@@ -33,7 +33,7 @@
   flex: 1 1 auto;
   align-items: center;
   justify-content: center;
-  height: 100vh;
+  height: 100dvh;
   padding-inline: 1.5rem;
   color: var(--color-text-secondary);
   text-align: center;

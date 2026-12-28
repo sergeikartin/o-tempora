@@ -151,7 +151,7 @@
 
 .subjectLabel {
   font-family: var(--font-body);
-  font-size: var(--text-caption);
+  font-size: var(--text-lane-label);
   font-weight: 700;
   fill: var(--color-text-primary);
   user-select: none;
@@ -238,7 +238,7 @@
 
 .label {
   font-family: var(--font-body);
-  font-size: var(--text-caption);
+  font-size: var(--text-lane-label);
   fill: var(--color-text-primary);
   user-select: none;
   transform-box: fill-box;
@@ -328,7 +328,7 @@
 .edgeConnPill {
   position: absolute;
   bottom: var(--space-2);
-  z-index: 4;
+  z-index: var(--z-overlay);
   display: inline-flex;
   align-items: center;
   gap: var(--space-1-5);

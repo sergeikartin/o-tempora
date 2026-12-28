@@ -1,3 +1,4 @@
+import type { ScaleLinear } from 'd3-scale';
 import {
   forwardRef,
   memo,
@@ -28,7 +29,7 @@ import { usePinnedLabels } from './use-pinned-labels';
 interface ConflictsMilestonesLaneProps {
   conflicts: Conflict[];
   milestones: Milestone[];
-  xScale: d3.ScaleLinear<number, number>;
+  xScale: ScaleLinear<number, number>;
   eventsRowFor: (ids: string[]) => Map<string, number>;
   selectedIds?: readonly string[];
 }

@@ -34,6 +34,7 @@ export function FiltersPanel({ onClose, filters }: FiltersPanelProps) {
         className={styles.backdrop}
         aria-label={m.closeAriaLabel()}
         tabIndex={-1}
+        data-modal-backdrop=""
         onClick={onClose}
       />
       <div

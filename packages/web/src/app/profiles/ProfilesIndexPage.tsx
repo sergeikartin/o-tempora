@@ -135,7 +135,7 @@ export interface ProfilesIndexPageProps {
 export function ProfilesIndexPage({
   datasetLoader = defaultDatasetLoader,
 }: ProfilesIndexPageProps = {}) {
-  const { datasets } = useLocaleDatasets(datasetLoader);
+  const { datasets } = useLocaleDatasets(datasetLoader, { skipExtended: true });
   const [kindFilter, setKindFilter] = useState<FilterKind>('all');
   const [query, setQuery] = useState('');
 

@@ -29,47 +29,47 @@ colors:
 typography:
   focus-range:
     fontFamily: "\"Brygada 1918\", Georgia, serif"
-    fontSize: "clamp(26px, 3.2vw, 44px)"
+    fontSize: "clamp(1.625rem, 3.2vw, 2.75rem)"
     fontWeight: 600
     lineHeight: 1.08
   section-heading:
     fontFamily: "\"Brygada 1918\", Georgia, serif"
-    fontSize: "24px"
+    fontSize: "1.5rem"
     fontWeight: 600
     lineHeight: 1.18
   panel-heading:
     fontFamily: "\"Brygada 1918\", Georgia, serif"
-    fontSize: "20px"
+    fontSize: "1.25rem"
     fontWeight: 600
     lineHeight: 1.2
   wordmark:
     fontFamily: "\"Brygada 1918\", Georgia, serif"
-    fontSize: "18px"
+    fontSize: "1.125rem"
     fontWeight: 600
     lineHeight: 1.2
   lead:
     fontFamily: "\"Golos Text\", sans-serif"
-    fontSize: "16px"
+    fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.48
   body:
     fontFamily: "\"Golos Text\", sans-serif"
-    fontSize: "14px"
+    fontSize: "0.875rem"
     fontWeight: 400
     lineHeight: 1.6
   body-sm:
     fontFamily: "\"Golos Text\", sans-serif"
-    fontSize: "13px"
+    fontSize: "0.8125rem"
     fontWeight: 400
     lineHeight: 1.5
   control:
     fontFamily: "\"Golos Text\", sans-serif"
-    fontSize: "12px"
+    fontSize: "0.75rem"
     fontWeight: 400
     lineHeight: 1.4
   caption:
     fontFamily: "\"Golos Text\", sans-serif"
-    fontSize: "11px"
+    fontSize: "0.6875rem"
     fontWeight: 400
     lineHeight: 1.4
   lane-label:
@@ -79,7 +79,7 @@ typography:
     lineHeight: 1
   eyebrow:
     fontFamily: "\"Golos Text\", sans-serif"
-    fontSize: "11px"
+    fontSize: "0.6875rem"
     fontWeight: 600
     lineHeight: 1.2
     letterSpacing: "0.06em"
@@ -96,6 +96,7 @@ typography:
     lineHeight: 1.2
     letterSpacing: "0.02em"
 rounded:
+  xs: "3px"
   sm: "6px"
   md: "8px"
   lg: "12px"
@@ -178,7 +179,7 @@ Name: O Tempora
 Colors: primary: oxblood #8a2a1a; secondary: conflict-red #8c2d2b; neutral: parchment #f2e9d2; primary: oxblood-deep #6e2013; secondary: domain-sports #9a5c73; secondary: domain-business-law #347830 (+18 more in the sidecar)
 Fonts: Brygada 1918 (focus-range, section-heading, panel-heading, wordmark); Golos Text (lead, body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
 Spacing: space-1 4px, space-1-5 6px, space-2 8px, space-2-5 10px, space-3 12px, space-4 16px, space-5 20px, space-6 24px
-Radius: sm 6px, md 8px, lg 12px, xl 16px, full 9999px
+Radius: xs 3px, sm 6px, md 8px, lg 12px, xl 16px, full 9999px
 Elevation:
 - Tooltip: 0 2px 6px rgba(36, 26, 16, 0.15)
 - Dropdown: 0 4px 12px rgba(36, 26, 16, 0.16)

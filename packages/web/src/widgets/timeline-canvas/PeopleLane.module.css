@@ -100,7 +100,7 @@
 
 .name {
   font-family: var(--font-body);
-  font-size: 11px;
+  font-size: var(--text-lane-label);
   /* Transform scaling avoids the baseline shift caused by changing font-size. */
   transform-box: fill-box;
   transform-origin: left center;

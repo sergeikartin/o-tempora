@@ -1,4 +1,4 @@
-import * as d3 from 'd3';
+import { type ScaleLinear, scaleLinear } from 'd3-scale';
 import {
   DEFAULT_VIEWPORT_END_YEAR,
   DEFAULT_VIEWPORT_START_YEAR,
@@ -57,14 +57,13 @@ export const REFERENCE_PIXELS_PER_YEAR =
 export function buildXScale(
   pixelsPerYear: number = REFERENCE_PIXELS_PER_YEAR,
 ): {
-  scale: d3.ScaleLinear<number, number>;
+  scale: ScaleLinear<number, number>;
   totalWidth: number;
 } {
   const maxYear = today();
   const totalYears = maxYear - PAN_MIN_YEAR;
   const totalWidth = totalYears * pixelsPerYear;
-  const scale = d3
-    .scaleLinear()
+  const scale = scaleLinear()
     .domain([PAN_MIN_YEAR, maxYear])
     .range([0, totalWidth]);
   return { scale, totalWidth };

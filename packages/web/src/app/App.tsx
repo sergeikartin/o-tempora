@@ -113,12 +113,15 @@ interface AppProps {
 
 export function App({ datasetLoader }: AppProps = {}) {
   return (
-    <>
-      <h1 className={styles.srOnly}>{m.timelinePageHeading()}</h1>
-      <Suspense fallback={<div className={styles.loading} />}>
-        <AppContent datasetLoader={datasetLoader} />
-      </Suspense>
-    </>
+    <Suspense
+      fallback={
+        <main className={styles.loading}>
+          <h1 className={styles.srOnly}>{m.timelinePageHeading()}</h1>
+        </main>
+      }
+    >
+      <AppContent datasetLoader={datasetLoader} />
+    </Suspense>
   );
 }
 
@@ -182,6 +185,7 @@ function AppContent({ datasetLoader = defaultDatasetLoader }: AppProps) {
           onOpenHelp={openHelp}
         />
         <main className={styles.main}>
+          <h1 className={styles.srOnly}>{m.timelinePageHeading()}</h1>
           <ErrorBoundary
             fallback={
               <div className={styles.timelineError}>

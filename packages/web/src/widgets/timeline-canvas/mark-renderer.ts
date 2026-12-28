@@ -1,4 +1,6 @@
-import * as d3 from 'd3';
+import { interpolateNumber } from 'd3-interpolate';
+import { type Selection, select } from 'd3-selection';
+import 'd3-transition';
 import {
   APPROX_BAR_DOTS,
   APPROX_POINT_DOTS,
@@ -9,7 +11,10 @@ import {
   SELECTED_POINT_RADIUS_PX,
   SELECTION_HALO_PX,
 } from '../../shared/config';
-import { motionDurationMs } from '../../shared/lib/motion';
+import {
+  motionDurationMs,
+  prefersReducedMotion,
+} from '../../shared/lib/motion';
 import {
   APPROX_BAR_TAIL_PX,
   APPROX_POINT_LABEL_OFFSET_PX,
@@ -508,24 +513,24 @@ function setAttributes(el: Element, attrs: Attrs): void {
 }
 
 function appendPart<Datum>(
-  g: d3.Selection<SVGGElement, Datum, SVGGElement, unknown>,
+  g: Selection<SVGGElement, Datum, SVGGElement, unknown>,
   part: MarkShapePart,
   styles: StyleMap,
-): d3.Selection<Element, Datum, SVGGElement, unknown> {
+): Selection<Element, Datum, SVGGElement, unknown> {
   const el = g.append(part.tag).attr('class', partClassAttr(part, styles));
   if (part.attrs) {
     for (const [name, value] of Object.entries(part.attrs)) {
       el.attr(name, value);
     }
   }
-  return el as unknown as d3.Selection<Element, Datum, SVGGElement, unknown>;
+  return el as unknown as Selection<Element, Datum, SVGGElement, unknown>;
 }
 
 // Seeds `__data__` on unbound prerendered/hydrating mark nodes from their
 // `.d3-hit[data-entity-id]` child so the keyed join adopts them as `update`
 // instead of tearing them down and fading in a fresh `enter`.
 function seedPrerenderedData<Datum extends { id: string }>(
-  selection: d3.Selection<SVGGElement, Datum | undefined, SVGGElement, unknown>,
+  selection: Selection<SVGGElement, Datum | undefined, SVGGElement, unknown>,
   layout: readonly Datum[],
 ): void {
   const layoutById = new Map(layout.map((item) => [item.id, item]));
@@ -538,7 +543,7 @@ function seedPrerenderedData<Datum extends { id: string }>(
 }
 
 function applyPartAttrs<Datum>(
-  groups: d3.Selection<SVGGElement, Datum, SVGGElement, unknown>,
+  groups: Selection<SVGGElement, Datum, SVGGElement, unknown>,
   markerClass: string,
   getAttrs: (d: Datum) => Attrs,
 ): void {
@@ -559,7 +564,8 @@ export function syncMarkJoin<Datum extends { id: string }>(
   layout: readonly Datum[],
   styles: StyleMap,
 ): void {
-  const svg = d3.select(svgEl);
+  const svg = select(svgEl);
+  const reducedMotion = prefersReducedMotion();
   const durationMs = motionDurationMs('--motion-duration-base');
   const { hit, halo, mark, label } = descriptor.parts;
 
@@ -572,10 +578,7 @@ export function syncMarkJoin<Datum extends { id: string }>(
     .data(layout, (d) => d?.id ?? '')
     .join(
       (enter) => {
-        const g = enter
-          .append('g')
-          .attr('class', descriptor.nodeClass)
-          .style('opacity', 0);
+        const g = enter.append('g').attr('class', descriptor.nodeClass);
         // A new mark starts at its target row: only an existing mark's row
         // change animates (the row-shift transform below); seeding centerYAttr
         // here ensures previousCenterYById matches the target so dy === 0.
@@ -584,7 +587,12 @@ export function syncMarkJoin<Datum extends { id: string }>(
         const markEl = appendPart(g, mark, styles);
         appendPart(g, label, styles);
         markEl.attr(descriptor.centerYAttr, descriptor.centerY);
-        g.transition().duration(durationMs).style('opacity', 1);
+        if (!reducedMotion) {
+          g.style('opacity', 0)
+            .transition()
+            .duration(durationMs)
+            .style('opacity', 1);
+        }
         return g;
       },
       // A datum that re-enters before its exit transition finished (e.g. a
@@ -593,15 +601,18 @@ export function syncMarkJoin<Datum extends { id: string }>(
       // transition. interrupt() cancels it so it can't remove a kept mark.
       (update) =>
         update.interrupt().style('opacity', 1).style('pointer-events', null),
-      (exit) =>
+      (exit) => {
         // pointer-events: none and no tabindex first, so a fading-out mark can't be hovered, clicked, or focused.
-        exit
+        const cleaned = exit
           .attr('tabindex', null)
-          .style('pointer-events', 'none')
+          .style('pointer-events', 'none');
+        if (reducedMotion) return cleaned.remove();
+        return cleaned
           .transition()
           .duration(durationMs)
           .style('opacity', 0)
-          .remove(),
+          .remove();
+      },
     );
 
   // Capture each mark's last committed center-y before overwriting attrs below.
@@ -648,7 +659,7 @@ export function syncMarkJoin<Datum extends { id: string }>(
         return el;
       })();
     container.setAttribute('data-entity-id', d.id);
-    d3.select(container)
+    select(container)
       .selectAll<SVGGElement, ApproxTailSpec>('g.d3-approx-tail')
       .data(tails)
       .join((enter) => {
@@ -659,7 +670,7 @@ export function syncMarkJoin<Datum extends { id: string }>(
       .attr('transform', (t) => `translate(${t.anchorX}, ${t.anchorY})`)
       .select<SVGGElement>(`g.${APPROX_SCALE_CLASS}`)
       .each(function (t) {
-        d3.select(this)
+        select(this)
           .selectAll<SVGCircleElement, ApproxDot>('circle')
           .data(t.dots)
           .join('circle')
@@ -675,11 +686,11 @@ export function syncMarkJoin<Datum extends { id: string }>(
     setAttributes(this, descriptor.labelAttrs(d));
     const content = descriptor.labelContent(d);
     if (content.kind === 'text') {
-      d3.select(this).text(content.text);
+      select(this).text(content.text);
       return;
     }
     const specs = buildTspanSpecs(content.lines);
-    d3.select(this)
+    select(this)
       .selectAll<SVGTSpanElement, TspanSpec>('tspan')
       .data(specs)
       .join('tspan')
@@ -694,11 +705,11 @@ export function syncMarkJoin<Datum extends { id: string }>(
     const targetCenterY = descriptor.centerY(d);
     const priorCenterY = previousCenterYById.get(d.id) ?? targetCenterY;
     const dy = priorCenterY - targetCenterY;
-    const group = d3.select(this);
+    const group = select(this);
     // Named so this only interrupts a prior row-shift transition, never the
     // enter branch's unnamed fade-in transition.
     group.interrupt('row-shift');
-    if (dy === 0) {
+    if (dy === 0 || reducedMotion) {
       group.attr('transform', null);
       return;
     }
@@ -709,7 +720,7 @@ export function syncMarkJoin<Datum extends { id: string }>(
       .transition('row-shift')
       .duration(durationMs)
       .attrTween('transform', () => {
-        const interpolate = d3.interpolateNumber(dy, 0);
+        const interpolate = interpolateNumber(dy, 0);
         return (t) => `translate(0, ${interpolate(t)})`;
       });
   });

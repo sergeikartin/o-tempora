@@ -95,6 +95,6 @@
   .link::before {
     content: "";
     position: absolute;
-    inset: 0 -4px;
+    inset: 0 -9px;
   }
 }

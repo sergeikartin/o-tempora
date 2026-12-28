@@ -1,4 +1,5 @@
-import * as d3 from 'd3';
+import { easeCubicInOut } from 'd3-ease';
+import { interpolateNumber } from 'd3-interpolate';
 import {
   type CSSProperties,
   type PointerEvent as ReactPointerEvent,
@@ -186,6 +187,17 @@ export function TimelineCanvas({
   } | null>(null);
   const dragSamplesRef = useRef<DragSample[]>([]);
   const suppressNextClickRef = useRef(false);
+
+  useEffect(() => {
+    if (!isDragging) return;
+    function clearDragOnBlur() {
+      dragStartRef.current = null;
+      dragSamplesRef.current = [];
+      setIsDragging(false);
+    }
+    window.addEventListener('blur', clearDragOnBlur);
+    return () => window.removeEventListener('blur', clearDragOnBlur);
+  }, [isDragging]);
 
   // Fixed ~1-century desktop scale (no zoom).
   const { scale, totalWidth } = useMemo(() => buildXScale(), []);
@@ -602,7 +614,7 @@ export function TimelineCanvas({
       syncScrollLeft(targetScrollLeft);
       return;
     }
-    const interpolateScrollLeft = d3.interpolateNumber(
+    const interpolateScrollLeft = interpolateNumber(
       startScrollLeft,
       targetScrollLeft,
     );
@@ -612,7 +624,7 @@ export function TimelineCanvas({
       if (startTimeMs === null) startTimeMs = nowMs;
       const elapsedMs = nowMs - startTimeMs;
       const t = Math.min(1, elapsedMs / durationMs);
-      syncScrollLeft(interpolateScrollLeft(d3.easeCubicInOut(t)));
+      syncScrollLeft(interpolateScrollLeft(easeCubicInOut(t)));
 
       if (t < 1) {
         panAnimationFrameRef.current = requestAnimationFrame(tick);
@@ -894,6 +906,7 @@ export function TimelineCanvas({
           onPointerMove={handlePointerMove}
           onPointerUp={endDrag}
           onPointerCancel={endDrag}
+          onLostPointerCapture={endDrag}
         >
           <div
             className={styles.scrollWidthTrack}

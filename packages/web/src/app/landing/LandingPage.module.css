@@ -458,7 +458,7 @@
 /* 3. Spacious Panoramic YearAxis Band */
 .bandWrap {
   position: relative;
-  z-index: 10;
+  z-index: var(--z-band);
   width: 100%;
   max-width: var(--landing-measure);
   margin-inline: auto;

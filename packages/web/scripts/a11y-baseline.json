@@ -1,7 +1,1 @@
-[
-  {
-    "rule": "region",
-    "target": "^h1$",
-    "reason": "The sr-only site title sits outside any landmark."
-  }
-]
+[]

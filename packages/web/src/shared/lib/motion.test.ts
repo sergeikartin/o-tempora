@@ -39,8 +39,13 @@ test('motionDurationMs caches the first read, ignoring a later value change', ()
   expect(motionDurationMs('--motion-duration-test-cache')).toBe(100);
 });
 
-test('motionDurationMs falls back to 0 for an undefined custom property', () => {
+test('motionDurationMs falls back to 0 for an undefined custom property and returns 0 under prefers-reduced-motion', () => {
   expect(motionDurationMs('--motion-duration-test-missing')).toBe(0);
+  vi.stubGlobal('matchMedia', () => ({
+    matches: true,
+    addEventListener: () => {},
+  }));
+  expect(motionDurationMs('--motion-duration-test-ms')).toBe(0);
 });
 
 test('scrollBehavior and scrollIntoViewRespectingMotion honor prefers-reduced-motion', () => {

@@ -359,6 +359,7 @@ export function SearchBar({
                 const nameSplit = splitOnMatch(result.name, query);
                 const isActive = index === clampedActiveIndex;
                 return (
+                  // biome-ignore lint/a11y/useKeyWithClickEvents: keyboard navigation and Enter selection are handled by the combobox input via aria-activedescendant.
                   <div
                     key={`${result.entityType}-${result.id}`}
                     id={`${listId}-${index}`}
@@ -367,40 +368,34 @@ export function SearchBar({
                     // Not in tab order: the input keeps focus and points at the
                     // active option via aria-activedescendant.
                     tabIndex={-1}
+                    className={[styles.result, isActive && styles.resultActive]
+                      .filter(Boolean)
+                      .join(' ')}
+                    onMouseDown={(event) => event.preventDefault()}
+                    onMouseEnter={() => setActiveIndex(index)}
+                    onClick={() => selectResult(result)}
                   >
-                    <button
-                      type="button"
-                      className={[
-                        styles.result,
-                        isActive && styles.resultActive,
-                      ]
-                        .filter(Boolean)
-                        .join(' ')}
-                      onMouseEnter={() => setActiveIndex(index)}
-                      onClick={() => selectResult(result)}
-                    >
-                      <span className={styles.badge}>
-                        {ENTITY_TYPE_LABEL[result.entityType]()}
+                    <span className={styles.badge}>
+                      {ENTITY_TYPE_LABEL[result.entityType]()}
+                    </span>
+                    <span className={styles.resultText}>
+                      <span className={styles.name}>
+                        {nameSplit ? (
+                          <>
+                            {nameSplit.before}
+                            <strong>{nameSplit.match}</strong>
+                            {nameSplit.after}
+                          </>
+                        ) : (
+                          result.name
+                        )}
                       </span>
-                      <span className={styles.resultText}>
-                        <span className={styles.name}>
-                          {nameSplit ? (
-                            <>
-                              {nameSplit.before}
-                              <strong>{nameSplit.match}</strong>
-                              {nameSplit.after}
-                            </>
-                          ) : (
-                            result.name
-                          )}
-                        </span>
+                    </span>
+                    {result.hasProfile && (
+                      <span className={styles.profileBadge}>
+                        {m.searchProfileBadge()}
                       </span>
-                      {result.hasProfile && (
-                        <span className={styles.profileBadge}>
-                          {m.searchProfileBadge()}
-                        </span>
-                      )}
-                    </button>
+                    )}
                   </div>
                 );
               })}

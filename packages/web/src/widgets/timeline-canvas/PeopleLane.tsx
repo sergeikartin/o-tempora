@@ -1,4 +1,6 @@
-import * as d3 from 'd3';
+import type { ScaleLinear } from 'd3-scale';
+import { select } from 'd3-selection';
+import 'd3-transition';
 import {
   forwardRef,
   memo,
@@ -8,12 +10,14 @@ import {
   useRef,
   useState,
 } from 'react';
-import { motionDurationMs } from '../../shared/lib/motion';
+import {
+  motionDurationMs,
+  prefersReducedMotion,
+} from '../../shared/lib/motion';
 import { m } from '../../shared/paraglide/messages.js';
 import type { Person } from '../../shared/types';
 import {
-  buildPersonLayout,
-  mapPeople,
+  buildPersonLaneLayout,
   type PersonLayout,
   pinnedLabelX,
 } from './map-to-items';
@@ -23,13 +27,13 @@ import {
   syncMarkJoin,
   syncSelectionHighlight,
 } from './mark-renderer';
-import { type LabelPinningHandle, personLaneHeight } from './options';
+import type { LabelPinningHandle } from './options';
 import styles from './PeopleLane.module.css';
 import { usePinnedLabels } from './use-pinned-labels';
 
 interface PeopleLaneProps {
   people: Person[];
-  xScale: d3.ScaleLinear<number, number>;
+  xScale: ScaleLinear<number, number>;
   personRowFor: (ids: string[]) => Map<string, number>;
   selectedIds?: readonly string[];
 }
@@ -49,20 +53,11 @@ const PeopleLaneImpl = forwardRef<LabelPinningHandle, PeopleLaneProps>(
     const svgRef = useRef<SVGSVGElement>(null);
     const hasMountedRef = useRef(false);
 
-    const items = useMemo(() => mapPeople(people), [people]);
-    const rowOfPerson = useMemo(
-      () => personRowFor(items.map((item) => item.id)),
-      [items, personRowFor],
-    );
-    const rowCount =
-      rowOfPerson.size > 0 ? Math.max(...rowOfPerson.values()) + 1 : 0;
-    const totalHeight = personLaneHeight(rowCount);
-    const totalWidth = xScale.range()[1] ?? 0;
-
-    const layout: PersonLayout[] = useMemo(
-      () => buildPersonLayout(people, xScale, personRowFor),
+    const { layout, totalHeight } = useMemo(
+      () => buildPersonLaneLayout(people, xScale, personRowFor),
       [people, xScale, personRowFor],
     );
+    const totalWidth = xScale.range()[1] ?? 0;
 
     const [initialPeopleHtmlProp] = useState(() => ({
       __html: renderMarksHtml(PERSON_MARK, layout, styles),
@@ -79,13 +74,13 @@ const PeopleLaneImpl = forwardRef<LabelPinningHandle, PeopleLaneProps>(
 
     useLayoutEffect(() => {
       if (!svgRef.current) return;
-      const svg = d3.select(svgRef.current);
+      const svg = select(svgRef.current);
       const durationMs = motionDurationMs('--motion-duration-base');
 
-      if (hasMountedRef.current) {
+      if (hasMountedRef.current && !prefersReducedMotion()) {
         svg.transition().duration(durationMs).attr('height', totalHeight);
       } else {
-        svg.attr('height', totalHeight);
+        svg.interrupt().attr('height', totalHeight);
         hasMountedRef.current = true;
       }
 

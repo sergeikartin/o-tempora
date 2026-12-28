@@ -1,4 +1,4 @@
-import type * as d3 from 'd3';
+import type { ScaleLinear } from 'd3-scale';
 import {
   CONFLICT_COLOR,
   DOMAIN_COLORS,
@@ -31,7 +31,11 @@ import {
   POINT_RADIUS,
   wrapMarkLabelLines,
 } from '../../shared/types';
-import { personLabelYForRow, personLineCenterYForRow } from './options';
+import {
+  personLabelYForRow,
+  personLaneHeight,
+  personLineCenterYForRow,
+} from './options';
 
 export interface PixelInterval {
   start: number;
@@ -111,7 +115,7 @@ export function mapPeople(people: Person[]): PersonItem[] {
 // so both pack rows the same way.
 export function personPixelInterval(
   item: PersonItem,
-  xScale: d3.ScaleLinear<number, number>,
+  xScale: ScaleLinear<number, number>,
 ): PixelInterval {
   const x1 = xScale(item.startYear);
   const x2 = xScale(item.endYear);
@@ -151,11 +155,11 @@ export interface PersonLayout {
   fill: string;
 }
 
-export function buildPersonLayout(
+export function buildPersonLaneLayout(
   people: Person[],
-  xScale: d3.ScaleLinear<number, number>,
+  xScale: ScaleLinear<number, number>,
   personRowFor: (ids: string[]) => Map<string, number>,
-): PersonLayout[] {
+): { layout: PersonLayout[]; totalHeight: number } {
   const items = mapPeople(people);
   const rowOfPerson = personRowFor(items.map((item) => item.id));
   const rowCount =
@@ -195,7 +199,15 @@ export function buildPersonLayout(
       if (next) entry.labelRoomX2 = next.x1;
     });
   }
-  return layout;
+  return { layout, totalHeight: personLaneHeight(rowCount) };
+}
+
+export function buildPersonLayout(
+  people: Person[],
+  xScale: ScaleLinear<number, number>,
+  personRowFor: (ids: string[]) => Map<string, number>,
+): PersonLayout[] {
+  return buildPersonLaneLayout(people, xScale, personRowFor).layout;
 }
 
 /**
@@ -266,7 +278,7 @@ function rangePixelInterval(
     startApproximate?: true;
     endApproximate?: true;
   },
-  xScale: d3.ScaleLinear<number, number>,
+  xScale: ScaleLinear<number, number>,
 ): PixelInterval {
   const x1 = xScale(item.startYear);
   const x2 = xScale(item.endYear);
@@ -303,7 +315,7 @@ function pointPixelInterval(
 // Scale, web/docs/adr/0004) so both pack rows the same way.
 export function conflictPixelInterval(
   item: ConflictItem,
-  xScale: d3.ScaleLinear<number, number>,
+  xScale: ScaleLinear<number, number>,
 ): PixelInterval {
   if (item.isPoint) {
     return pointPixelInterval(
@@ -367,7 +379,7 @@ export function mapMilestones(milestones: Milestone[]): MilestoneItem[] {
 // Scale, web/docs/adr/0004) so both pack rows the same way.
 export function milestonePixelInterval(
   item: MilestoneItem,
-  xScale: d3.ScaleLinear<number, number>,
+  xScale: ScaleLinear<number, number>,
 ): PixelInterval {
   if (!item.isPoint) return rangePixelInterval(item, xScale);
   return pointPixelInterval(
@@ -422,7 +434,7 @@ export interface RangeAndPointLayout {
 export function buildRangeAndPointLayout(
   conflicts: Conflict[],
   milestones: Milestone[],
-  xScale: d3.ScaleLinear<number, number>,
+  xScale: ScaleLinear<number, number>,
   eventsRowFor: (ids: string[]) => Map<string, number>,
 ): RangeAndPointLayout {
   const conflictItems = mapConflicts(conflicts);

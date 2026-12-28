@@ -50,6 +50,8 @@ export function motionDurationMs(token: string): number {
     reducedMotionQuery.addEventListener('change', invalidateDurationCache);
   }
 
+  if (prefersReducedMotion()) return 0;
+
   const cached = durationCacheMs.get(token);
   if (cached !== undefined) return cached;
 

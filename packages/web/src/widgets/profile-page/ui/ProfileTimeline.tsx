@@ -1,6 +1,7 @@
 import {
   type CSSProperties,
   useEffect,
+  useId,
   useLayoutEffect,
   useMemo,
   useRef,
@@ -45,6 +46,7 @@ const AXIS_EDGE_INSETS = {
 } as const;
 
 interface TimelineTooltip {
+  targetKey: string;
   x: number;
   y: number;
   placement: 'above' | 'below';
@@ -84,8 +86,18 @@ export function ProfileTimeline({
   const hoveringBottomLaneRef = useRef(false);
   const measuredWidth = useMeasuredWidthPx(containerRef);
   const totalWidth = measuredWidth || FALLBACK_WIDTH_PX;
+  const tooltipId = useId();
   const [markTooltip, setMarkTooltip] = useState<TimelineTooltip | null>(null);
   const [isStuck, setIsStuck] = useState(false);
+
+  useEffect(() => {
+    if (!markTooltip) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMarkTooltip(null);
+    };
+    document.addEventListener('keydown', handleKeyDown);
+    return () => document.removeEventListener('keydown', handleKeyDown);
+  }, [markTooltip]);
 
   useEffect(() => {
     const sentinel = sentinelRef.current;
@@ -136,7 +148,7 @@ export function ProfileTimeline({
   function showTooltipForMark(
     target: SVGGElement,
     fallbackX: number,
-    content: Pick<TimelineTooltip, 'title' | 'dates' | 'note'>,
+    content: Pick<TimelineTooltip, 'targetKey' | 'title' | 'dates' | 'note'>,
   ) {
     const cardEl = containerRef.current;
     if (!cardEl) return;
@@ -408,6 +420,11 @@ export function ProfileTimeline({
                     role="button"
                     tabIndex={0}
                     aria-label={`${item.moment.title} (${item.moment.date})`}
+                    aria-describedby={
+                      markTooltip?.targetKey === `moment-${item.moment.index}`
+                        ? tooltipId
+                        : undefined
+                    }
                     className={`${styles.markGroup} ${isSelected ? styles.markSelected : ''}`}
                     data-mark-selected={isSelected ? 'true' : undefined}
                     onClick={() => onClickMoment(item.moment.index)}
@@ -420,6 +437,7 @@ export function ProfileTimeline({
                     onMouseEnter={(e) => {
                       onHoverMoment(item.moment.index);
                       showTooltipForMark(e.currentTarget, item.midX, {
+                        targetKey: `moment-${item.moment.index}`,
                         title: item.moment.title,
                         dates: item.moment.ageLabel
                           ? `${item.moment.date} · ${item.moment.ageLabel}`
@@ -434,6 +452,7 @@ export function ProfileTimeline({
                     onFocus={(e) => {
                       onHoverMoment(item.moment.index);
                       showTooltipForMark(e.currentTarget, item.midX, {
+                        targetKey: `moment-${item.moment.index}`,
                         title: item.moment.title,
                         dates: item.moment.ageLabel
                           ? `${item.moment.date} · ${item.moment.ageLabel}`
@@ -644,6 +663,11 @@ export function ProfileTimeline({
                     role="button"
                     tabIndex={0}
                     aria-label={`${item.event.name} (${item.event.dateLabel})`}
+                    aria-describedby={
+                      markTooltip?.targetKey === `event-${item.event.id}`
+                        ? tooltipId
+                        : undefined
+                    }
                     className={`${styles.markGroup} ${isSelected ? styles.markSelected : ''}`}
                     data-mark-selected={isSelected ? 'true' : undefined}
                     onClick={() => onClickEvent(item.event)}
@@ -657,6 +681,7 @@ export function ProfileTimeline({
                       hoveringBottomLaneRef.current = true;
                       onHoverEvent(item.event.id);
                       showTooltipForMark(e.currentTarget, item.midX, {
+                        targetKey: `event-${item.event.id}`,
                         title: item.event.name,
                         dates: item.event.ageLabel
                           ? `${item.event.dateLabel} · ${item.event.ageLabel}`
@@ -673,6 +698,7 @@ export function ProfileTimeline({
                     onFocus={(e) => {
                       onHoverEvent(item.event.id);
                       showTooltipForMark(e.currentTarget, item.midX, {
+                        targetKey: `event-${item.event.id}`,
                         title: item.event.name,
                         dates: item.event.ageLabel
                           ? `${item.event.dateLabel} · ${item.event.ageLabel}`
@@ -809,6 +835,7 @@ export function ProfileTimeline({
             );
             return (
               <div
+                id={tooltipId}
                 className={`${styles.tooltip} ${markTooltip.placement === 'above' ? styles.tooltipAbove : styles.tooltipBelow}`}
                 role="tooltip"
                 style={{

@@ -198,7 +198,7 @@ test('clicking a result tracks search_jump, routes to Profile or Overview page, 
   fireEvent.change(input, { target: { value: 'ar' } });
   const options = await findAllByRole('option');
 
-  fireEvent.click(options[1]?.querySelector('button') as HTMLElement);
+  fireEvent.click(options[1] as HTMLElement);
   expect(trackEvent).toHaveBeenLastCalledWith('search_jump', {
     entityType: 'conflict',
   });
@@ -207,7 +207,7 @@ test('clicking a result tracks search_jump, routes to Profile or Overview page, 
 
   fireEvent.change(input, { target: { value: 'ar' } });
   const nextOptions = await findAllByRole('option');
-  fireEvent.click(nextOptions[0]?.querySelector('button') as HTMLElement);
+  fireEvent.click(nextOptions[0] as HTMLElement);
   expect(trackEvent).toHaveBeenLastCalledWith('search_jump', {
     entityType: 'person',
   });

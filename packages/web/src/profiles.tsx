@@ -12,7 +12,7 @@ initMonitoring();
 const rootElement = document.getElementById('root');
 if (!rootElement) throw new Error('profiles index.html is missing #root');
 
-defaultDatasetLoader.loadCore().then(() => {
+defaultDatasetLoader.loadCore({ skipExtendedPrefetch: true }).then(() => {
   if (rootElement.hasChildNodes()) {
     hydrateRoot(rootElement, <ProfilesIndexPage />);
   } else {

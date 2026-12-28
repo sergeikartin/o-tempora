@@ -8,7 +8,7 @@
   background-color: var(--color-bg-base);
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(26px, 3.2vw, 44px);
+  font-size: clamp(1.625rem, 3.2vw, 2.75rem);
   line-height: 1.08;
   white-space: nowrap;
   overflow: hidden;
@@ -21,6 +21,6 @@
   .focusRange {
     min-height: var(--touch-target-min);
     padding: var(--space-1) var(--space-3);
-    font-size: clamp(18px, 5vw, 28px);
+    font-size: clamp(1.125rem, 5vw, 1.75rem);
   }
 }

@@ -38,6 +38,8 @@ export function ModalPanel({
         type="button"
         className={styles.backdrop}
         aria-label={m.closeAriaLabel()}
+        tabIndex={-1}
+        data-modal-backdrop=""
         onClick={onClose}
       />
       <div

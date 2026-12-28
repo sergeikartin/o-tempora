@@ -31,7 +31,26 @@ const ENTITY_QUERY = '?e=albert-einstein';
 const ROUTES = [
   {
     path: '/',
-    checks: [{ name: 'landing' }],
+    checks: [
+      { name: 'landing' },
+      {
+        name: 'search open',
+        before: async (page, prefix) => {
+          const input = page.locator('input[role="combobox"]').first();
+          await input.click();
+          await input.fill(prefix === '/ru' ? 'Эйнштейн' : 'Einstein');
+          await page.waitForSelector('[role="listbox"] [role="option"]');
+        },
+        after: async (page) => {
+          await page.keyboard.press('Escape');
+        },
+      },
+    ],
+  },
+  {
+    path: '/profiles/',
+    ready: (page) => page.waitForSelector('main h1'),
+    checks: [{ name: 'profiles directory' }],
   },
   {
     path: '/timeline/',
@@ -79,6 +98,11 @@ const ROUTES = [
     ready: (page) => page.waitForSelector('main h1'),
     checks: [{ name: 'overview page' }],
   },
+  {
+    path: '/entry/',
+    ready: (page) => page.waitForSelector('main h1'),
+    checks: [{ name: 'overview missing slug' }],
+  },
 ];
 
 function isBaselined(ruleId, target) {
@@ -112,7 +136,7 @@ async function runRoute({ context, baseUrl, prefix, viewport, route }) {
     await page.evaluate(axeSource);
 
     for (const check of route.checks) {
-      await check.before?.(page);
+      await check.before?.(page, prefix);
       await page.waitForTimeout(400);
       const violations = await runAxe(page);
       runs += 1;

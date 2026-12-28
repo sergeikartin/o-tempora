@@ -1,4 +1,4 @@
-import * as d3 from 'd3';
+import { area, curveMonotoneX } from 'd3-shape';
 import { useMemo } from 'react';
 import { m } from '../../shared/paraglide/messages.js';
 import type { Conflict, Milestone, Person } from '../../shared/types';
@@ -77,8 +77,7 @@ export function Minimap({
   const maxEventsDepth = Math.max(1, ...profile.eventsDepth);
 
   const { peoplePath, eventsPath } = useMemo(() => {
-    const peopleArea = d3
-      .area<number>()
+    const peopleArea = area<number>()
       .x((_depth, i) => i)
       .y0(RIDGE_BASELINE)
       .y1(
@@ -86,9 +85,8 @@ export function Minimap({
           RIDGE_BASELINE -
           logScaleHeightPx(depth, maxPeopleDepth, RIDGE_BASELINE),
       )
-      .curve(d3.curveMonotoneX);
-    const eventsArea = d3
-      .area<number>()
+      .curve(curveMonotoneX);
+    const eventsArea = area<number>()
       .x((_depth, i) => i)
       .y0(RIDGE_BASELINE)
       .y1(
@@ -96,7 +94,7 @@ export function Minimap({
           RIDGE_BASELINE +
           logScaleHeightPx(depth, maxEventsDepth, RIDGE_BASELINE),
       )
-      .curve(d3.curveMonotoneX);
+      .curve(curveMonotoneX);
     return {
       peoplePath: peopleArea(profile.peopleDepth) ?? '',
       eventsPath: eventsArea(profile.eventsDepth) ?? '',

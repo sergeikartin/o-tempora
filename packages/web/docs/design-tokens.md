@@ -71,16 +71,17 @@ Two groups supply colors for the 22 Milestone categories. Both clear 3:1 against
 | Token | Value | Usage |
 |---|---|---|
 | `text-xs` | `10px` | Minimum type floor: Year Axis ticks, Minimap/Scrubber century ticks, Search lane/Profile badges, Legend badges, portrait attribution |
-| `text-caption` | `11px` | Timeline lane labels, `LaneCaption` strips, eyebrows, tooltips, source links, secondary metadata, Filters count badge |
-| `text-control` | `12px` | Filter pills, compact Search input & result rows, Top Bar buttons, language switch, Profile Masthead action buttons, era banner, site footer |
-| `text-body-sm` | `13px` | Help & About body, secondary descriptions, peer/event names, empty-state copy, coarse-pointer filter pills |
-| `text-body` | `14px` | Profile Key Moments & Interesting Facts prose, Landing timeline callout body & CTA, prominent Search result rows |
-| `text-lead` | `16px` | Landing pitch, overlap ledger headings, prominent Search input, coarse-pointer Search inputs (prevents iOS zoom) |
-| `text-wordmark` | `18px` | "O Tempora" wordmark beside the 24px seal |
-| `text-panel-heading` | `20px` | Filters Panel heading, Help & About modal heading, Profile card section headings, zero-match empty-state heading |
-| `text-section-heading` | `24px` | Profile "The World Around" section heading |
+| `text-lane-label` | `11px` | Fixed-geometry SVG timeline lane labels and `LaneCaption` strips (coupled to pixel row pitch) |
+| `text-caption` | `0.6875rem` (`11px`) | Eyebrows, tooltips, source links, secondary metadata, Filters count badge |
+| `text-control` | `0.75rem` (`12px`) | Filter pills, compact Search input & result rows, Top Bar buttons, language switch, Profile Masthead action buttons, era banner, site footer |
+| `text-body-sm` | `0.8125rem` (`13px`) | Help & About body, secondary descriptions, peer/event names, empty-state copy, coarse-pointer filter pills |
+| `text-body` | `0.875rem` (`14px`) | Profile Key Moments & Interesting Facts prose, Landing timeline callout body & CTA, prominent Search result rows |
+| `text-lead` | `1rem` (`16px`) | Landing pitch, overlap ledger headings, Profile overview & moment titles, prominent Search input, coarse-pointer Search/filter inputs (prevents iOS zoom) |
+| `text-wordmark` | `1.125rem` (`18px`) | "O Tempora" wordmark beside the 24px seal |
+| `text-panel-heading` | `1.25rem` (`20px`) | Filters Panel heading, Help & About modal heading, Profile card section headings, zero-match empty-state heading |
+| `text-section-heading` | `1.5rem` (`24px`) | Profile "The World Around" section heading |
 
-Fluid display titles (`Landing` hero `h1`, `Profile` Masthead `h1`, and Global Timeline `FocusRange` century heading `clamp(26px, 3.2vw, 44px)` desktop / `clamp(18px, 5vw, 28px)` below `960px`) scale with `clamp()` in their respective CSS Modules.
+Fluid display titles (`Landing` hero `h1`, `Profile` Masthead `h1`, `Profiles` directory `h1`, and Global Timeline `FocusRange` century heading `clamp(1.625rem, 3.2vw, 2.75rem)` desktop / `clamp(1.125rem, 5vw, 1.75rem)` below `960px`) scale with `rem`-based `clamp()` in their respective CSS Modules so browser text-size preferences scale prose and headings together.
 
 ## Spacing & Layout
 
@@ -115,6 +116,8 @@ All floating shadows are tinted with warm Ink (`--color-text-primary`, `#241A10`
 | Token | Value | Usage |
 |---|---|---|
 | `z-axis` | `2` | `YearAxis` over lane zebra wash and era-highlight overlays |
+| `z-overlay` | `4` | Zero-match empty-state card and off-timeline edge connection pills |
+| `z-band` | `10` | Landing panoramic axis band |
 | `z-sticky` | `20` | Sticky `ProfileTimeline` card; Landing hero stacking above panoramic band |
 | `z-tooltip` | `30` | Hover tooltips on Profile pages and `ProfileTimeline` |
 | `z-header` | `40` | `TopBar` and Landing top header |
@@ -129,7 +132,7 @@ All floating shadows are tinted with warm Ink (`--color-text-primary`, `#241A10`
 
 ## Motion
 
-Honors `prefers-reduced-motion: reduce`: `src/app/global.css` collapses `--motion-duration-fast` and `--motion-duration-base` to `0.01ms`, so CSS transitions collapse automatically without gating every rule on a media query. Entrance keyframes and hover arrow shifts (`ModalPanel` fade-in, Landing arrow nudge) additionally gate on `@media (prefers-reduced-motion: no-preference)`, and JS smooth scrolling/glides check `prefers-reduced-motion: reduce`.
+Honors `prefers-reduced-motion: reduce`: `src/app/global.css` collapses `--motion-duration-base` to `0ms` while keeping fast color/opacity state feedback (`--motion-duration-fast`), entrance keyframes and hover arrow shifts (`ModalPanel`, `Minimap`, Landing/Profile arrows) gate on `@media (prefers-reduced-motion: no-preference)`, and JS motion helpers (`motionDurationMs`, smooth scrolling, inertia) short-circuit to `0`/`instant` under `prefers-reduced-motion: reduce`.
 
 | Token | Value | Usage |
 |---|---|---|
@@ -142,6 +145,7 @@ Honors `prefers-reduced-motion: reduce`: `src/app/global.css` collapses `--motio
 | Token | Value | Usage |
 |---|---|---|
 | `radius-full` | `9999px` | Filter pills, search inputs, Top Bar action buttons, close buttons, era banner, color swatches, badges |
+| `radius-xs` | `3px` | Inline text links (`SiteFooter`, `HelpPanel`, `ProfilesIndexPage` era links, `ProfilePageApp` status links) focus outline radius |
 | `radius-sm` | `6px` | Search result rows, tooltips, century axis tabs, scrubber focus ring, compact hover rows |
 | `radius-md` | `8px` | Rectangular action buttons (`See era on Timeline`, `Wikipedia ↗`, `Explore the Timeline`, `Try again`), portraits, connected peer/event cards, mobile sheet top corners |
 | `radius-lg` | `12px` | Cards and panels (Minimap, desktop Filters popover, Search dropdown, Profile Story/World/Timeline cards, Landing panoramic band, empty-state card) |

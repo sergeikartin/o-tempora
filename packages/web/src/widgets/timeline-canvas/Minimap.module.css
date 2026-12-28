@@ -45,12 +45,18 @@
   height: 20px; /* MINIMAP_CENTURY_STRIP_HEIGHT_PX in options.ts */
   overflow: hidden;
   pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
   /* .wrapper's own background/border/shadow stays solid throughout (matches
      .minimapPlaceholder in TimelineCanvas.module.css pixel-for-pixel) —
      fading opacity there would flash the plain-white body background
      through it for a frame. Fading just this transparent layer instead
      reveals .wrapper's already-solid tint underneath, never white. */
-  animation: fadeIn var(--motion-duration-base) var(--motion-easing);
+  .centuryStrip,
+  .track {
+    animation: fadeIn var(--motion-duration-base) var(--motion-easing);
+  }
 }
 
 .centuryTick {
@@ -89,7 +95,6 @@
   border-radius: 0 0 calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px);
   cursor: pointer;
   touch-action: none;
-  animation: fadeIn var(--motion-duration-base) var(--motion-easing);
 }
 
 .track:focus {

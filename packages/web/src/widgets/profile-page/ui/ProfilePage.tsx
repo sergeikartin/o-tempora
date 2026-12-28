@@ -6,6 +6,7 @@ import type {
 import {
   type CSSProperties,
   useEffect,
+  useId,
   useMemo,
   useRef,
   useState,
@@ -110,8 +111,19 @@ export function ProfilePage({
     () => buildProfileEnvironment(subject, effectiveProfile, dataset),
     [subject, effectiveProfile, dataset],
   );
+  const tooltipIdPrefix = useId();
   const [hoveredConnection, setHoveredConnection] =
     useState<HoveredTimelineConnection | null>(null);
+  const [tooltipDismissed, setTooltipDismissed] = useState(false);
+
+  useEffect(() => {
+    if (!hoveredConnection || tooltipDismissed) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setTooltipDismissed(true);
+    };
+    document.addEventListener('keydown', handleKeyDown);
+    return () => document.removeEventListener('keydown', handleKeyDown);
+  }, [hoveredConnection, tooltipDismissed]);
   // Split direct timeline hover from card/row cross-highlight & pinned/anchored
   // selection: direct hover highlights the matching card below without adding a
   // halo on the timeline mark, while hovering a card below or pinning/anchoring
@@ -218,8 +230,9 @@ export function ProfilePage({
     const overlapText = peer.overlapAgeLabel
       ? `${peer.overlapAgeLabel} · ${m.profileOverlapYears({ years: peer.overlapYears })}`
       : null;
+    const tooltipId = `${tooltipIdPrefix}-peer-${peer.person.id}`;
     const tooltipContent = (
-      <span className={styles.itemTooltip} role="tooltip">
+      <span id={tooltipId} className={styles.itemTooltip} role="tooltip">
         <span className={styles.itemTooltipDate}>{peer.spanLabel}</span>
         {overlapText && (
           <span className={styles.itemTooltipSub}>{overlapText}</span>
@@ -228,10 +241,22 @@ export function ProfilePage({
     );
 
     const commonHandlers = {
-      onMouseEnter: () => setHoveredConnection(hoverPayload),
-      onMouseLeave: () => setHoveredConnection(null),
-      onFocus: () => setHoveredConnection(hoverPayload),
-      onBlur: () => setHoveredConnection(null),
+      onMouseEnter: () => {
+        setTooltipDismissed(false);
+        setHoveredConnection(hoverPayload);
+      },
+      onMouseLeave: () => {
+        setTooltipDismissed(false);
+        setHoveredConnection(null);
+      },
+      onFocus: () => {
+        setTooltipDismissed(false);
+        setHoveredConnection(hoverPayload);
+      },
+      onBlur: () => {
+        setTooltipDismissed(false);
+        setHoveredConnection(null);
+      },
     };
 
     if (conn) {
@@ -256,10 +281,15 @@ export function ProfilePage({
       );
 
       return (
-        <li key={peer.person.id} className={styles.peerItem}>
+        <li
+          key={peer.person.id}
+          className={styles.peerItem}
+          data-tooltip-dismissed={tooltipDismissed ? 'true' : undefined}
+        >
           <a
             className={styles.connectedPeerCard}
             href={entityPageHref(peer.person)}
+            aria-describedby={tooltipId}
             onClick={() =>
               trackEvent('profile_entity_click', {
                 section: 'peers',
@@ -297,10 +327,15 @@ export function ProfilePage({
     );
 
     return (
-      <li key={peer.person.id} className={styles.peerItem}>
+      <li
+        key={peer.person.id}
+        className={styles.peerItem}
+        data-tooltip-dismissed={tooltipDismissed ? 'true' : undefined}
+      >
         <a
           className={styles.peerBtn}
           href={entityPageHref(peer.person)}
+          aria-describedby={tooltipId}
           onClick={() =>
             trackEvent('profile_entity_click', {
               section: 'peers',
@@ -332,11 +367,24 @@ export function ProfilePage({
         <ul className={styles.peerList}>
           {items.map((c) => {
             const payload = connectionFromNonContemporary(c);
+            const tooltipId = `${tooltipIdPrefix}-conn-${c.slug}`;
             const handlers = {
-              onMouseEnter: () => setHoveredConnection(payload),
-              onMouseLeave: () => setHoveredConnection(null),
-              onFocus: () => setHoveredConnection(payload),
-              onBlur: () => setHoveredConnection(null),
+              onMouseEnter: () => {
+                setTooltipDismissed(false);
+                setHoveredConnection(payload);
+              },
+              onMouseLeave: () => {
+                setTooltipDismissed(false);
+                setHoveredConnection(null);
+              },
+              onFocus: () => {
+                setTooltipDismissed(false);
+                setHoveredConnection(payload);
+              },
+              onBlur: () => {
+                setTooltipDismissed(false);
+                setHoveredConnection(null);
+              },
             };
             const inner = (
               <>
@@ -362,13 +410,18 @@ export function ProfilePage({
             );
 
             return (
-              <li key={c.slug} className={styles.peerItem}>
+              <li
+                key={c.slug}
+                className={styles.peerItem}
+                data-tooltip-dismissed={tooltipDismissed ? 'true' : undefined}
+              >
                 <a
                   className={styles.connectedPeerCard}
                   href={entityPageHref({
                     slug: c.slug,
                     hasProfile: c.hasProfile ? true : undefined,
                   })}
+                  aria-describedby={tooltipId}
                   onClick={() =>
                     trackEvent('profile_entity_click', {
                       section: 'peers',
@@ -379,7 +432,11 @@ export function ProfilePage({
                 >
                   {inner}
                 </a>
-                <span className={styles.itemTooltip} role="tooltip">
+                <span
+                  id={tooltipId}
+                  className={styles.itemTooltip}
+                  role="tooltip"
+                >
                   <span className={styles.itemTooltipDate}>{c.spanLabel}</span>
                   <span className={styles.itemTooltipSub}>{temporalLabel}</span>
                 </span>
@@ -425,8 +482,10 @@ export function ProfilePage({
                 className={styles.portrait}
                 src={portraitSrc(image)}
                 alt={env.subject.name}
-                width={220}
-                height={270}
+                width={176}
+                height={216}
+                fetchPriority="high"
+                decoding="async"
                 onError={() => setFailedPortraitUrl(image)}
               />
               {imageAttribution && (
