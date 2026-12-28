@@ -1,3 +1,4 @@
+import '@fontsource/brygada-1918/400-italic.css';
 import '@fontsource/brygada-1918/600.css';
 import '@fontsource/golos-text/400.css';
 import '@fontsource/golos-text/600.css';

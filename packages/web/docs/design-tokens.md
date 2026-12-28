@@ -12,10 +12,10 @@ Marks and filter swatches share a palette per lane across the Global Timeline, P
 |---|---|---|
 | `color-bg-base` | `#F2E9D2` | Page and canvas background; close button fill (parchment) |
 | `color-bg-surface` | `#FBF6E9` | Top Bar, Filters Panel, floating cards, Profile cards, tooltips, Help & About modal, hover fill of pills and search inputs (ledger) |
-| `color-bg-surface-raised` | `#FFFFFF` | Interactive controls (filter pills, search input, search results dropdown, Top Bar buttons, Wikipedia button) and primary button label text (white sheet) |
+| `color-bg-surface-raised` | `#FFFDF7` | Interactive controls (filter pills, search input, search results dropdown, Top Bar buttons, Wikipedia button), Year Axis century tabs, and primary button label text (ivory vellum) |
 | `color-border-subtle` | `#E0D3AC` | Default borders, Top Bar/Landing header underline, dividers |
 | `color-border-strong` | `#C7B383` | Strong ledger rules, decade ticks, panel header rules, sticky timeline card border, language switch separator |
-| `color-border-control` | `#837757` | Borders of interactive controls (filter pills, search input, Top Bar buttons, Wikipedia button, expand/clear buttons) — 3.7:1 on `color-bg-base`, 4.4:1 on `color-bg-surface-raised`; hover steps to `color-text-secondary` |
+| `color-border-control` | `#837757` | Borders of interactive controls (filter pills, search input, Top Bar buttons, Wikipedia button, expand/clear buttons) — 3.7:1 on `color-bg-base`, 4.1:1 on `color-bg-surface-raised`; hover steps to `color-text-secondary` |
 | `color-border-emphasis` | `#837757` | Year Axis century ticks and century tab borders (darkest tick layer) |
 | `color-text-primary` | `#241A10` | Primary text and every timeline entry label (ink) |
 | `color-text-secondary` | `#6B6046` | Dates, captions, placeholders, eyebrows, tick labels, secondary links (faded ink) |
@@ -63,7 +63,7 @@ Two groups supply colors for the 22 Milestone categories. Both clear 3:1 against
 
 | Role | Typeface |
 |---|---|
-| Display | Brygada 1918, Georgia, serif (`--font-display`, weight 600) |
+| Display | Brygada 1918, Georgia, serif (`--font-display`, weight 600 for headings/wordmark; 400 italic for Profile taglines and directory subtitles) |
 | Body / UI / Data | Golos Text, sans-serif (`--font-body`, weights 400/600/700), with `font-variant-numeric: tabular-nums` for years and dates |
 
 ### Type Scale

@@ -10,6 +10,7 @@
   font-weight: 600;
   font-size: clamp(1.625rem, 3.2vw, 2.75rem);
   line-height: 1.08;
+  letter-spacing: -0.025em;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;

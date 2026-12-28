@@ -4,7 +4,7 @@ description: An interactive timeline of world history set as a parchment ledger 
 colors:
   parchment: "#f2e9d2"
   ledger-paper: "#fbf6e9"
-  white-sheet: "#ffffff"
+  white-sheet: "#fffdf7"
   axis-bar: "#ebddbd"
   hairline: "#e0d3ac"
   rule-strong: "#c7b383"
@@ -201,11 +201,11 @@ People use the 8-color Occupation Domain palette in its fixed color-vision-check
 ### Neutral
 - **Parchment** (`#f2e9d2`): Page and timeline canvas background; close button fill.
 - **Ledger Paper** (`#fbf6e9`): Top Bar, Filters Panel, Profile cards, floating cards, tooltips, Help & About modal, and pill/input hover fills.
-- **White Sheet** (`#ffffff`): Interactive controls (filter pills, search input, search results dropdown, Top Bar buttons, language switch, Wikipedia button) and primary button label text.
+- **White Sheet** (`#fffdf7`, ivory vellum): Interactive controls (filter pills, search input, search results dropdown, Top Bar buttons, Wikipedia button), Year Axis century tabs, and primary button label text.
 - **Axis Bar** (`#ebddbd`): Year Axis ruler background painted at 82% opacity so zebra bands show through.
 - **Ink** (`#241a10`): Primary text and every timeline label.
 - **Faded Ink** (`#6b6046`): Dates, captions, placeholders, eyebrows, tick labels, secondary links (4.6:1+ contrast).
-- **Control Border** (`#837757`): Interactive control borders and Year Axis century ticks/tabs (3.7:1 on Parchment, 4.4:1 on White Sheet). Hover steps to Faded Ink.
+- **Control Border** (`#837757`): Interactive control borders and Year Axis century ticks/tabs (3.7:1 on Parchment, 4.1:1 on White Sheet). Hover steps to Faded Ink.
 - **Hairline** (`#e0d3ac`) and **Strong Rule** (`#c7b383`): Structural dividers, Top Bar/Landing header underline, and decade ticks.
 - **Selection Halo** (`#241a10` at 14%): Translucent ink halo drawn 8px beyond a selected, pinned, or cross-highlighted mark.
 - **Scrim** (`#241a10` at 40%): Warm-ink backdrop scrim behind `ModalPanel` and the mobile Filters bottom sheet.
@@ -215,7 +215,7 @@ People use the 8-color Occupation Domain palette in its fixed color-vision-check
 
 ## Typography
 
-**Display Font:** Brygada 1918 (600, Georgia serif fallback) for screen headings, panel titles, and wordmark.
+**Display Font:** Brygada 1918 (600 for screen headings, panel titles, and wordmark; 400 italic for Profile taglines and directory subtitles; Georgia serif fallback).
 **Body / UI / Data Font:** Golos Text (400 / 600 / 700, sans-serif fallback) with `font-variant-numeric: tabular-nums` for years, lifespans, counts, and axis ticks.
 
 ### Hierarchy
@@ -234,7 +234,7 @@ People use the 8-color Occupation Domain palette in its fixed color-vision-check
 ## Layout
 
 ### Three Surfaces
-1. **Landing Page (`/`, `/ru/`):** Minimal `56px` Ledger top header (`Logo` + White Sheet language switch pill over a Hairline underline), single-column stacked hero (`980px` measure) with thesis, pitch, and prominent global Search pill, a hairline-ruled chronological ledger of five surprising historical overlaps (with two-mark SVG glyphs linking to anchored Profile passages), a full-width `PanoramicAxisBand` ("See the bigger picture") into `/timeline/`, and a compact `SiteFooter`.
+1. **Landing Page (`/`, `/ru/`):** Minimal `56px` Ledger top header (`Logo` + bare typographic `EN / RU` language switch over a Hairline underline), single-column stacked hero (`980px` measure) with thesis, pitch, and prominent global Search pill, a hairline-ruled chronological ledger of five surprising historical overlaps (with two-mark SVG glyphs linking to anchored Profile passages), a full-width `PanoramicAxisBand` ("See the bigger picture") into `/timeline/`, and a compact `SiteFooter`.
 2. **Curated Profile Pages (`/<slug>/`) & Overview Pages (`/entry/?s=<slug>`):** Shared `TopBar` (`Logo`, compact Search pill, language switch), editorial Masthead (`1280px` max width) with optional portrait, title + consistent `Wikipedia ↗` / `Read on Wikipedia ↗` button, dates/lifespan/tagline, domain & regions, and overview or Wikipedia description (with retry fallback). Curated Profiles display a two-column Story Band (Key Moments + Interesting Facts) above the `See era on Timeline` primary CTA and sticky `ProfileTimeline`; Overview Pages lead directly from Masthead into `See era on Timeline` + `ProfileTimeline`. Both conclude with the filterable "World Around" two-column grid (Generations & Connections + tabbed World Events) and `SiteFooter`.
 3. **Global Timeline (`/timeline/`, `/ru/timeline/`):** Full-viewport (`100vh`) flex column with `TopBar` (`Logo`, compact Search pill, `Filters` button with active count badge, `?` Help & About button, language switch), `FocusRange` century overview strip (paired with the dismissible Era-highlighting lens banner when `?e=<slug>` is active), fixed-scale (~1 century/screen) pannable canvas (People above `YearAxis`, Conflicts & Milestones below, over a faint 25-year zebra wash and century seams, plus an optional era-highlight band/line and zero-match empty-state card), and desktop `Minimap` card (`> 960px`) or phone `Scrubber` strip (`<= 960px`).
 
@@ -291,14 +291,14 @@ Unified pill language across compact (`TopBar`) and prominent (`Landing`) varian
 - **Text Link:** Underlined Faded Ink (`text-underline-offset: 3px`), darkening to Ink on hover (`Source ↗`, footer links, Help & About attribution links).
 
 ### Navigation, Filters & Help Modal
-- **Top Bar & Landing Header:** `56px` Ledger Paper strip with a `1px` Hairline bottom border (`--z-header`). Every surface shares the same White Sheet language switch pill.
-- **Filters Panel:** `400px` Ledger Paper popover (`12px` radius, Popover shadow) with `20px` Brygada 1918 title, conditional Oxblood `Clear all` pill, `×` close button, and scrolling eyebrow-headed sections for Occupation, Conflicts & Milestones, and expandable macro-regions (5 macro-regions expanding to 22 subregions). Becomes a bottom sheet over the warm-ink scrim at `<= 960px`.
+- **Top Bar & Landing Header:** `56px` Ledger Paper strip with a `1px` Hairline bottom border (`--z-header`). Every surface shares the same bare typographic `EN / RU` language switch with an Oxblood active underline.
+- **Filters Panel:** `420px` Ledger Paper popover (`12px` radius, Popover shadow) with a double ledger header rule (`3px double`), `20px` Brygada 1918 title, conditional Oxblood `Clear all` pill, `×` close button, and scrolling eyebrow-headed sections with wrapping Occupation and Conflicts & Milestones chips plus expandable macro-regions (5 macro-regions expanding to 22 subregions). Becomes a bottom sheet over the warm-ink scrim at `<= 960px`.
 - **Help & About Modal (`HelpPanel` / `ModalPanel`):** Single combined dialog (`16px` radius, Modal shadow, `--z-modal`) opened via `?` button or `?` key on the Global Timeline, closing on Escape or backdrop click. Covers navigation, marks, colors, profiles/search, keyboard shortcuts, and Pantheon 2.0 / Wikidata / MIT attribution.
 
 ### Timeline Marks, Year Axis, Minimap & Scrubber (Signature)
 - **Marks:** Round-cap lines (`0.8` resting opacity, `1` on hover/focus/selection, thickening to `9px` / `r: 7px`) and `11px` Ink labels scaling `1.15` on hover/focus. Keyboard-focusable (`tabIndex=0`, Enter/Space activates).
 - **Year Axis:** Axis Bar ruler at 82% opacity with Strong Rule decade ticks, Control Border century ticks, White Sheet century tabs (`6px` radius, bold Ink), and `10px` tabular tick labels.
-- **Minimap & Scrubber:** Keyboard-operable `role="slider"` controls (Arrow/Page/Home/End keys). Desktop Minimap is a floating Ledger Paper card (`12px` radius, Card shadow) with `10px` century tick strip, log-scaled People/Events density ridge, and draggable Oxblood viewport rect. Mobile Scrubber is a `24px` strip with `10px` century ticks and an Oxblood thumb with a `44px` upward touch hit area.
+- **Minimap & Scrubber:** Keyboard-operable `role="slider"` controls (Arrow/Page/Home/End keys). Desktop Minimap is a floating Ledger Paper card (`12px` radius, Card shadow) with `10px` century tick strip, log-scaled People (iron-gall ink) and Events (sepia) density ridges, and draggable Oxblood viewport rect. Mobile Scrubber is a `24px` strip with `10px` century ticks and an Oxblood thumb with a `44px` upward touch hit area.
 
 ### Motion
 Hover/focus feedback runs `120ms` (`--motion-duration-fast`) and modal/minimap fades run `200ms` (`--motion-duration-base`) on `cubic-bezier(0.4, 0, 0.2, 1)`. Under `prefers-reduced-motion: reduce`, both tokens collapse to `0.01ms` on `:root`.
@@ -307,7 +307,7 @@ Hover/focus feedback runs `120ms` (`--motion-duration-fast`) and modal/minimap f
 
 ### Do:
 - **Do** consume every color, type step, spacing value, radius, shadow, z-index, and motion duration from `src/app/global.css` custom properties.
-- **Do** use warm Ink (`#241a10`) for all shadows and scrims, and White Sheet (`#ffffff`) text on Oxblood Seal (`#8a2a1a`) primary buttons.
+- **Do** use warm Ink (`#241a10`) for all shadows and scrims, and White Sheet (`#fffdf7`) text on Oxblood Seal (`#8a2a1a`) primary buttons.
 - **Do** keep active filter and scope pills in the Ledger Paper + `1px` Oxblood border + `1px` inset Oxblood ring idiom with `600` Ink text.
 - **Do** verify `44px` coarse-pointer hit targets, `16px` mobile search inputs, and zero horizontal overflow in both English and Russian at `390×844`.
 - **Do** keep `10px` (`--text-xs`) as the strict minimum font size and `12px` (`--text-control`) as the floor for interactive chrome.

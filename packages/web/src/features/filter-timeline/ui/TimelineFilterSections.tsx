@@ -37,6 +37,7 @@ export function TimelineFilterSections({
           onToggle={toggleDomain}
           labelOf={(domain) => DOMAIN_LABELS[domain]}
           colorOf={(domain) => DOMAIN_COLORS[domain]}
+          layout="wrap"
         />
       </section>
       <section className={styles.section}>
@@ -47,6 +48,7 @@ export function TimelineFilterSections({
           onToggle={toggleConflictsMilestonesValue}
           labelOf={(value) => CONFLICTS_MILESTONES_FILTER_LABELS[value]}
           colorOf={(value) => CONFLICTS_MILESTONES_FILTER_COLORS[value]}
+          layout="wrap"
         />
       </section>
       <section className={styles.section}>

@@ -267,7 +267,9 @@ export function ProfilePage({
             <span className={styles.peerName}>
               {peer.person.name}
               {peer.hasProfile && (
-                <span className={styles.profilePip} aria-hidden="true" />
+                <span className={styles.profileBadge} aria-hidden="true">
+                  {m.searchProfileBadge()}
+                </span>
               )}
             </span>
           </div>
@@ -316,7 +318,9 @@ export function ProfilePage({
           >
             {peer.person.name}
             {peer.hasProfile && (
-              <span className={styles.profilePip} aria-hidden="true" />
+              <span className={styles.profileBadge} aria-hidden="true">
+                {m.searchProfileBadge()}
+              </span>
             )}
           </span>
           <span className={styles.peerMeta}>
@@ -396,7 +400,9 @@ export function ProfilePage({
                   <span className={styles.peerName}>
                     {c.name}
                     {c.hasProfile && (
-                      <span className={styles.profilePip} aria-hidden="true" />
+                      <span className={styles.profileBadge} aria-hidden="true">
+                        {m.searchProfileBadge()}
+                      </span>
                     )}
                   </span>
                 </div>
@@ -889,9 +895,11 @@ export function ProfilePage({
                           {ev.name}
                           {ev.hasProfile && (
                             <span
-                              className={styles.profilePip}
+                              className={styles.profileBadge}
                               aria-hidden="true"
-                            />
+                            >
+                              {m.searchProfileBadge()}
+                            </span>
                           )}
                         </span>
                         {ev.connection ? (

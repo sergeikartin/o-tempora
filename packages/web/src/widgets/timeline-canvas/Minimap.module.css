@@ -108,29 +108,27 @@
 }
 
 .baseline {
-  stroke: var(--color-border-subtle);
+  stroke: var(--color-border-strong);
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
 }
 
+/* Iron-gall ink above the horizon for People, muted sepia below for Conflicts &
+   Milestones, so Oxblood stays reserved exclusively for the active viewport window. */
 .peopleArea {
-  fill: var(--color-accent-selected);
-  fill-opacity: 0.55;
-  stroke: var(--color-accent-selected);
-  stroke-opacity: 0.85;
+  fill: var(--color-text-primary);
+  fill-opacity: 0.24;
+  stroke: var(--color-text-primary);
+  stroke-opacity: 0.45;
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
 }
 
-/* The merged Conflicts+Milestones lane's Row Depth, mirrored below the
-   baseline — reuses the Conflict Color (design-tokens.md) since Conflicts
-   already read as that lane's dominant visual identity next to Milestones'
-   own multi-color palette. */
 .eventsArea {
-  fill: var(--color-conflict);
-  fill-opacity: 0.55;
-  stroke: var(--color-conflict);
-  stroke-opacity: 0.85;
+  fill: var(--color-border-control);
+  fill-opacity: 0.34;
+  stroke: var(--color-text-secondary);
+  stroke-opacity: 0.55;
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
 }

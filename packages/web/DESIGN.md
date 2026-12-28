@@ -4,7 +4,7 @@ description: An interactive timeline of world history set as a parchment ledger 
 colors:
   parchment: "#f2e9d2"
   ledger-paper: "#fbf6e9"
-  white-sheet: "#ffffff"
+  white-sheet: "#fffdf7"
   axis-bar: "#ebddbd"
   hairline: "#e0d3ac"
   rule-strong: "#c7b383"

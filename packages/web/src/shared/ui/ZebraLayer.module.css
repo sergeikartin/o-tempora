@@ -27,8 +27,8 @@
     ),
     linear-gradient(
       to right,
-      color-mix(in srgb, var(--color-bg-surface) 25%, transparent) 0,
-      color-mix(in srgb, var(--color-bg-surface) 25%, transparent)
+      color-mix(in srgb, var(--color-bg-surface) 48%, transparent) 0,
+      color-mix(in srgb, var(--color-bg-surface) 48%, transparent)
         var(--zebra-band-px),
       transparent var(--zebra-band-px),
       transparent calc(var(--zebra-band-px) * 2)
