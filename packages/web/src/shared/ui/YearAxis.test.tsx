@@ -459,7 +459,7 @@ test('arbitrary BCE lifespan domain aligns BCE ticks to historical labels', () =
   expect(centuryOffsetPx).toBeCloseTo(60, 5);
 });
 
-test('the axis height fits the ruler bar plus the label row', () => {
+test('the axis height matches the unified engraved ruler bar', () => {
   const { container } = render(
     <YearAxis
       xScale={scaleFor(1000, 3000, 20000)}

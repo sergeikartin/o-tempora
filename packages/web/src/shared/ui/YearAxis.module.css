@@ -1,4 +1,5 @@
 .axis {
+  position: relative;
   display: block;
   transform-origin: 0 0;
 }
@@ -13,46 +14,50 @@
   box-sizing: border-box;
   border-top: 1px solid var(--color-border-strong);
   border-bottom: 1px solid var(--color-border-strong);
-  background-color: color-mix(in srgb, var(--color-bg-axis) 82%, transparent);
+  background-color: color-mix(in srgb, var(--color-bg-axis) 92%, transparent);
   background-repeat: repeat-x, repeat-x;
   background-position:
     var(--century-tick-offset-px) top,
     var(--decade-tick-offset-px) top;
   background-size:
-    var(--century-tick-px) 100%,
-    var(--decade-tick-px) 55%;
+    var(--century-tick-px) 8px,
+    var(--decade-tick-px) 5px;
   background-image:
     linear-gradient(
       to right,
       var(--color-border-emphasis) 0,
-      var(--color-border-emphasis) 2px,
-      transparent 2px
+      var(--color-border-emphasis) 1px,
+      transparent 1px
     ),
     linear-gradient(
       to right,
       var(--color-border-strong) 0,
-      var(--color-border-strong) 1.5px,
-      transparent 1.5px
+      var(--color-border-strong) 1px,
+      transparent 1px
     );
 }
 
 .labelRow {
-  position: relative;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
 }
 
 .label {
   position: absolute;
-  top: 2px;
+  top: 11px;
   transform: translateX(-50%);
   white-space: nowrap;
   font-family: var(--font-body);
   font-variant-numeric: tabular-nums;
   font-size: var(--text-xs);
+  line-height: 1;
   color: var(--color-text-secondary);
 }
 
 .centuryLabel {
-  top: 0;
+  top: 50%;
+  transform: translate(-50%, -50%);
 }
 
 .labelScale {
@@ -60,7 +65,8 @@
 }
 
 .centuryLabelScale {
-  font-weight: 700;
+  font-weight: 600;
+  line-height: 1.25;
   color: var(--color-text-primary);
   background-color: var(--color-bg-surface-raised);
   border: 1px solid var(--color-border-emphasis);

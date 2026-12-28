@@ -23,7 +23,7 @@ Paper depth runs **folio forward, margins recessed**: editorial reading surfaces
 | `color-bg-base` | `var(--color-bg-margin)` | `oklch(0.928 0.023 82)` | Alias for recessed timeline/canvas base |
 | `color-bg-surface` | `var(--color-bg-folio)` | `oklch(0.962 0.017 84)` | Alias for folio paper surface & pill/input hover fills |
 | `color-bg-surface-raised` | `#FDFAF3` | `oklch(0.985 0.010 86)` | Tipped-in vellum slips: interactive controls (filter chips, search input, Top Bar buttons, Wikipedia button), Search dropdown, Filters popover, Help & About modal, Minimap card, tooltips, Year Axis century tabs, portrait mat, primary CTA text |
-| `color-bg-axis` | `#E5DAC7` | `oklch(0.892 0.028 80)` | Year Axis ruler background (painted at 82% opacity, framed by `1px solid var(--color-border-strong)` top and bottom hairlines) |
+| `color-bg-axis` | `#E5DAC7` | `oklch(0.892 0.028 80)` | Unified `28px` engraved Year Axis ruler bar (painted at 92% opacity, framed by `1px solid var(--color-border-strong)` top and bottom hairlines with `1px` top-hung ticks and embedded century vellum slips) |
 | `color-border-subtle` | `#D3C7B4` | `oklch(0.835 0.030 80)` | Inner row dividers, Top Bar underline, lightweight directory tiles, marginalia & floating slip hairlines |
 | `color-border-strong` | `#B3A48D` | `oklch(0.725 0.036 78)` | Archival double ledger rules (`--rule-ledger`), Year Axis top/bottom framing hairlines & decade ticks, portraits, language switch separator |
 | `color-border-control` | `#7B6E5C` | `oklch(0.545 0.032 76)` | Interactive control borders (filter chips, search input, Top Bar buttons, Wikipedia button, expand/clear buttons) — 4.5:1 on Folio, 4.0:1 on Margin |
