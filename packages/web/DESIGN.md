@@ -1,31 +1,34 @@
 ---
 name: O Tempora
-description: An interactive timeline of world history set as a parchment ledger — iron-gall ink, one oxblood seal.
+description: An interactive timeline of world history set as a Prussian Codex — cotton-rag folio, iron-gall ink, Prussian Fountain Ink reader voice, Cinnabar wax seal, and calibrated mineral pigments.
 colors:
-  parchment: "#f2e9d2"
-  ledger-paper: "#fbf6e9"
-  white-sheet: "#fffdf7"
-  axis-bar: "#ebddbd"
-  hairline: "#e0d3ac"
-  rule-strong: "#c7b383"
-  control-border: "#837757"
-  ink: "#241a10"
-  faded-ink: "#6b6046"
-  oxblood: "#8a2a1a"
-  oxblood-deep: "#6e2013"
-  selection-halo: "#241a1024"
-  scrim: "#241a1066"
-  conflict-red: "#8c2d2b"
-  domain-sports: "#9a5c73"
-  domain-business-law: "#347830"
-  domain-humanities: "#4e4993"
-  domain-institutions: "#b6514c"
-  domain-exploration: "#3e70b0"
-  domain-arts: "#a85a3d"
-  domain-science-technology: "#357b5c"
-  domain-public-figure: "#8e672c"
-  milestone-science-innovation: "#008255"
-  milestone-social-culture: "#946513"
+  cotton-rag-folio: "#f8f2e6"
+  recessed-margin: "#efe6d6"
+  vellum-slip: "#fdfaf3"
+  axis-bar: "#e5dac7"
+  hairline: "#d3c7b4"
+  rule-strong: "#b3a48d"
+  control-border: "#7b6e5c"
+  ink: "#21170f"
+  faded-ink: "#5e5145"
+  marginalia-ink: "#716557"
+  prussian-ink: "#1d4a6e"
+  prussian-deep: "#0a3151"
+  cinnabar-seal: "#972a28"
+  cinnabar-deep: "#6a0d14"
+  selection-halo: "#21170f24"
+  scrim: "#21170f66"
+  conflict-madder: "#8e252c"
+  domain-sports: "#8b4655"
+  domain-business-law: "#4a6729"
+  domain-humanities: "#4b4a8e"
+  domain-institutions: "#7a3566"
+  domain-exploration: "#236481"
+  domain-arts: "#934524"
+  domain-science-technology: "#23685b"
+  domain-public-figure: "#805c1b"
+  milestone-science-innovation: "#236347"
+  milestone-social-culture: "#86531c"
 typography:
   focus-range:
     fontFamily: "\"Brygada 1918\", Georgia, serif"
@@ -47,6 +50,16 @@ typography:
     fontSize: "1.125rem"
     fontWeight: 600
     lineHeight: 1.2
+  prose:
+    fontFamily: "\"Brygada 1918\", Georgia, serif"
+    fontSize: "1.0625rem"
+    fontWeight: 400
+    lineHeight: 1.66
+  prose-sm:
+    fontFamily: "\"Brygada 1918\", Georgia, serif"
+    fontSize: "0.96875rem"
+    fontWeight: 400
+    lineHeight: 1.62
   lead:
     fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "1rem"
@@ -96,11 +109,12 @@ typography:
     lineHeight: 1.2
     letterSpacing: "0.02em"
 rounded:
-  xs: "3px"
-  sm: "4px"
-  md: "6px"
-  lg: "8px"
-  xl: "12px"
+  folio: "0px"
+  xs: "2px"
+  sm: "2px"
+  md: "3px"
+  lg: "4px"
+  xl: "4px"
   full: "9999px"
 spacing:
   space-1: "4px"
@@ -112,59 +126,59 @@ spacing:
   space-5: "20px"
   space-6: "24px"
 components:
-  pill:
-    backgroundColor: "{colors.white-sheet}"
+  chip:
+    backgroundColor: "{colors.vellum-slip}"
     textColor: "{colors.ink}"
     typography: "{typography.control}"
-    rounded: "{rounded.full}"
+    rounded: "{rounded.sm}"
     padding: "4px 10px"
-  pill-hover:
-    backgroundColor: "{colors.ledger-paper}"
-  pill-active:
-    backgroundColor: "{colors.ledger-paper}"
+  chip-hover:
+    backgroundColor: "{colors.cotton-rag-folio}"
+  chip-active:
+    backgroundColor: "{colors.cotton-rag-folio}"
     textColor: "{colors.ink}"
   search-input:
-    backgroundColor: "{colors.white-sheet}"
+    backgroundColor: "{colors.vellum-slip}"
     textColor: "{colors.ink}"
     typography: "{typography.control}"
-    rounded: "{rounded.full}"
+    rounded: "{rounded.sm}"
     padding: "6px 10px 6px 30px"
   search-input-prominent:
-    backgroundColor: "{colors.white-sheet}"
+    backgroundColor: "{colors.vellum-slip}"
     textColor: "{colors.ink}"
     typography: "{typography.lead}"
     rounded: "{rounded.lg}"
     padding: "12px 16px 12px 40px"
     height: "50px"
   button-primary:
-    backgroundColor: "{colors.oxblood}"
-    textColor: "{colors.white-sheet}"
+    backgroundColor: "{colors.prussian-ink}"
+    textColor: "{colors.vellum-slip}"
     typography: "{typography.body}"
     rounded: "{rounded.md}"
     padding: "11px 22px"
   button-primary-hover:
-    backgroundColor: "{colors.oxblood-deep}"
+    backgroundColor: "{colors.prussian-deep}"
   button-secondary:
-    backgroundColor: "{colors.white-sheet}"
+    backgroundColor: "{colors.vellum-slip}"
     textColor: "{colors.ink}"
     typography: "{typography.control}"
     rounded: "{rounded.md}"
     padding: "5px 12px"
   close-button:
-    backgroundColor: "{colors.parchment}"
+    backgroundColor: "{colors.recessed-margin}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.full}"
+    rounded: "{rounded.sm}"
     size: "28px"
-  card:
-    backgroundColor: "{colors.ledger-paper}"
+  marginalia-panel:
+    backgroundColor: "{colors.recessed-margin}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.lg}"
+    rounded: "{rounded.folio}"
     padding: "20px 24px"
   era-banner:
-    backgroundColor: "{colors.ledger-paper}"
+    backgroundColor: "{colors.cotton-rag-folio}"
     textColor: "{colors.ink}"
     typography: "{typography.control}"
-    rounded: "{rounded.full}"
+    rounded: "{rounded.sm}"
     padding: "6px 12px"
   year-axis:
     backgroundColor: "{colors.axis-bar}"
@@ -176,16 +190,16 @@ components:
 
 <!-- impeccable:design-map -->
 Name: O Tempora
-Colors: primary: oxblood #8a2a1a; secondary: conflict-red #8c2d2b; neutral: parchment #f2e9d2; primary: oxblood-deep #6e2013; secondary: domain-sports #9a5c73; secondary: domain-business-law #347830 (+18 more in the sidecar)
-Fonts: Brygada 1918 (focus-range, section-heading, panel-heading, wordmark); Golos Text (lead, body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
+Colors: primary: prussian-ink #1d4a6e; primary-deep: prussian-deep #0a3151; seal: cinnabar-seal #972a28; conflict: conflict-madder #8e252c; neutral-folio: cotton-rag-folio #f8f2e6; neutral-margin: recessed-margin #efe6d6 (+21 more in the sidecar)
+Fonts: Brygada 1918 (focus-range, section-heading, panel-heading, wordmark, prose, prose-sm); Golos Text (lead, body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
 Spacing: space-1 4px, space-1-5 6px, space-2 8px, space-2-5 10px, space-3 12px, space-4 16px, space-5 20px, space-6 24px
-Radius: xs 3px, sm 4px, md 6px, lg 8px, xl 12px, full 9999px
+Radius: folio 0px, xs 2px, sm 2px, md 3px, lg 4px, xl 4px, full 9999px (marks/dots only)
 Elevation:
-- Tooltip: 0 2px 6px rgba(36, 26, 16, 0.15)
-- Dropdown: 0 4px 12px rgba(36, 26, 16, 0.16)
-- Card: 0 4px 16px rgba(36, 26, 16, 0.12)
-- Popover: 0 8px 24px rgba(36, 26, 16, 0.18)
-- Modal: 0 8px 32px rgba(36, 26, 16, 0.24)
-- Sticky: 0 10px 24px -6px rgba(36, 26, 16, 0.18), 0 2px 6px -2px rgba(36, 26, 16, 0.10)
+- Tooltip: 0 1px 2px rgba(33, 23, 15, 0.10), 0 4px 12px -2px rgba(33, 23, 15, 0.13)
+- Dropdown: 0 1px 2px rgba(33, 23, 15, 0.10), 0 6px 18px -4px rgba(33, 23, 15, 0.15)
+- Card: 0 1px 2px rgba(33, 23, 15, 0.10), 0 6px 18px -4px rgba(33, 23, 15, 0.13)
+- Popover: 0 2px 4px rgba(33, 23, 15, 0.12), 0 12px 28px -6px rgba(33, 23, 15, 0.18)
+- Modal: 0 2px 6px rgba(33, 23, 15, 0.14), 0 16px 36px -8px rgba(33, 23, 15, 0.24)
+- Sticky: 0 8px 20px -6px rgba(33, 23, 15, 0.16), 0 2px 6px -2px rgba(33, 23, 15, 0.10)
 Map: docs/design-tokens.md
 Full: .impeccable/design-full.md (read a section when you need its detail)

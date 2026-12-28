@@ -1,32 +1,96 @@
 :root {
-  --color-bg-base: #f2e9d2;
-  --color-bg-surface: #fbf6e9;
-  --color-bg-surface-raised: #fffdf7;
-  --color-border-subtle: #e0d3ac;
-  --color-border-strong: #c7b383;
-  --color-border-control: #837757;
-  --color-border-emphasis: #837757;
-  --color-text-primary: #241a10;
-  --color-text-secondary: #6b6046;
-  --color-accent-selected: #8a2a1a;
+  /* =========================================================================
+     TIER 1 — Material Primitives (Prussian Codex, OKLCH-calibrated)
+     Raw material palette only; components consume Tier 2 & Tier 3 tokens.
+     ========================================================================= */
+
+  /* Paper Ramp */
+  --paper-vellum: #fdfaf3; /* oklch(0.985 0.010 86) */
+  --paper-folio: #f8f2e6; /* oklch(0.962 0.017 84) */
+  --paper-margin: #efe6d6; /* oklch(0.928 0.023 82) */
+  --paper-axis: #e5dac7; /* oklch(0.892 0.028 80) */
+
+  /* Ink & Rule Ramp */
+  --ink-iron-gall: #21170f; /* oklch(0.215 0.022 62) */
+  --ink-sepia: #5e5145; /* oklch(0.445 0.026 68) */
+  --ink-marginalia: #716557; /* oklch(0.515 0.026 72) */
+  --rule-hairline: #d3c7b4; /* oklch(0.835 0.030 80) */
+  --rule-ledger-tone: #b3a48d; /* oklch(0.725 0.036 78) */
+  --rule-control-tone: #7b6e5c; /* oklch(0.545 0.032 76) */
+
+  /* Signature Inks */
+  --ink-prussian: #1d4a6e; /* oklch(0.395 0.078 246) */
+  --ink-prussian-deep: #0a3151; /* oklch(0.305 0.072 248) */
+  --pigment-cinnabar: #972a28; /* oklch(0.455 0.145 26) */
+  --pigment-cinnabar-deep: #6a0d14; /* oklch(0.340 0.125 24) */
+
+  /* Mineral Data Pigments */
+  --pigment-madder: #8e252c; /* oklch(0.435 0.140 22) */
+  --pigment-tyrian: #7a3566; /* oklch(0.440 0.115 340) */
+  --pigment-sienna: #934524; /* oklch(0.485 0.115 42) */
+  --pigment-terre-verte: #4a6729; /* oklch(0.475 0.095 130) */
+  --pigment-ochre: #805c1b; /* oklch(0.500 0.092 78) */
+  --pigment-verdigris: #23685b; /* oklch(0.470 0.072 178) */
+  --pigment-azurite: #236481; /* oklch(0.475 0.080 232) */
+  --pigment-lapis: #4b4a8e; /* oklch(0.445 0.110 282) */
+  --pigment-venetian-rose: #8b4655; /* oklch(0.485 0.095 8) */
+  --pigment-malachite: #236347; /* oklch(0.450 0.080 162) */
+  --pigment-amber: #86531c; /* oklch(0.490 0.096 64) */
+
+  /* =========================================================================
+     TIER 2 — Semantic Roles (Surfaces, Inks, Accents, Type, Geometry, Elevation)
+     ========================================================================= */
+
+  /* Paper depth: Folio forward, recessed margins, tipped-in vellum slips */
+  --color-bg-folio: var(--paper-folio);
+  --color-bg-margin: var(--paper-margin);
+  --color-bg-base: var(--paper-margin);
+  --color-bg-surface: var(--paper-folio);
+  --color-bg-surface-raised: var(--paper-vellum);
+  --color-bg-axis: var(--paper-axis);
+
+  /* Rules & Borders */
+  --color-border-subtle: var(--rule-hairline);
+  --color-border-strong: var(--rule-ledger-tone);
+  --color-border-control: var(
+    --rule-control-tone
+  ); /* 4.5:1 folio / 4.0:1 margin */
+  --color-border-emphasis: var(--rule-control-tone);
+  --rule-ledger: 3px double var(--color-border-strong);
+
+  /* Iron-Gall Text Ramp */
+  --color-text-primary: var(--ink-iron-gall); /* 15.8:1 folio / 14.2:1 margin */
+  --color-text-secondary: var(--ink-sepia); /* 6.9:1 folio / 6.2:1 margin */
+  --color-text-marginalia: var(
+    --ink-marginalia
+  ); /* 5.1:1 folio / 4.6:1 margin */
+
+  /* Reader Voice & Ceremonial Seal */
+  --color-accent-selected: var(--ink-prussian); /* 8.4:1 folio / 7.5:1 margin */
+  --color-focus-ring: var(
+    --ink-prussian-deep
+  ); /* 12.0:1 folio / 10.8:1 margin */
+  --color-seal: var(--pigment-cinnabar);
+  --color-seal-deep: var(--pigment-cinnabar-deep);
+
   --color-accent-tint: color-mix(
     in srgb,
-    var(--color-accent-selected) 6%,
-    var(--color-bg-surface)
+    var(--color-accent-selected) 7%,
+    var(--color-bg-folio)
   );
   --color-accent-tint-hover: color-mix(
     in srgb,
-    var(--color-accent-selected) 11%,
-    var(--color-bg-surface)
+    var(--color-accent-selected) 12%,
+    var(--color-bg-folio)
   );
   --color-accent-border-subtle: color-mix(
     in srgb,
-    var(--color-accent-selected) 28%,
+    var(--color-accent-selected) 30%,
     var(--color-border-strong)
   );
   --color-accent-border-hover: color-mix(
     in srgb,
-    var(--color-accent-selected) 44%,
+    var(--color-accent-selected) 48%,
     var(--color-border-strong)
   );
   --color-selection-halo: color-mix(
@@ -34,25 +98,11 @@
     var(--color-text-primary) 14%,
     transparent
   );
-  --color-focus-ring: #6e2013;
   --color-scrim: color-mix(in srgb, var(--color-text-primary) 40%, transparent);
-  --color-conflict: #8c2d2b;
-  --color-bg-axis: #ebddbd;
-  --rule-ledger: 3px double var(--color-border-strong);
 
-  --color-domain-institutions: #b6514c;
-  --color-domain-arts: #a85a3d;
-  --color-domain-business-law: #347830;
-  --color-domain-public-figure: #8e672c;
-  --color-domain-science-technology: #357b5c;
-  --color-domain-exploration: #3e70b0;
-  --color-domain-humanities: #4e4993;
-  --color-domain-sports: #9a5c73;
-
-  --color-milestone-science-innovation: #008255;
-  --color-milestone-social-culture: #946513;
-
+  /* Typography Voices & Scale */
   --font-display: "Brygada 1918", Georgia, serif;
+  --font-prose: "Brygada 1918", Georgia, serif;
   --font-body: "Golos Text", sans-serif;
 
   --text-xs: 10px;
@@ -61,11 +111,14 @@
   --text-control: 0.75rem;
   --text-body-sm: 0.8125rem;
   --text-body: 0.875rem;
+  --text-prose-sm: 0.96875rem;
   --text-lead: 1rem;
+  --text-prose: 1.0625rem;
   --text-wordmark: 1.125rem;
   --text-panel-heading: 1.25rem;
   --text-section-heading: 1.5rem;
 
+  /* Spacing & Layout */
   --space-1: 4px;
   --space-1-5: 6px;
   --space-2: 8px;
@@ -78,29 +131,43 @@
   --top-bar-height: 56px;
   --touch-target-min: 44px;
 
-  --radius-xs: 3px;
-  --radius-sm: 4px;
-  --radius-md: 6px;
-  --radius-lg: 8px;
-  --radius-xl: 12px;
+  /* Cut-Sheet Bookbinder Radii (9999px reserved strictly for geometric data marks & dots) */
+  --radius-folio: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --radius-xl: 4px;
   --radius-full: 9999px;
 
-  --shadow-tooltip: 0 2px 6px
+  /* Two-Tier Warm Iron-Gall Paper-Slip Elevation */
+  --shadow-tooltip:
+    0 1px 2px color-mix(in srgb, var(--color-text-primary) 10%, transparent),
+    0 4px 12px -2px
+    color-mix(in srgb, var(--color-text-primary) 13%, transparent);
+  --shadow-dropdown:
+    0 1px 2px color-mix(in srgb, var(--color-text-primary) 10%, transparent),
+    0 6px 18px -4px
     color-mix(in srgb, var(--color-text-primary) 15%, transparent);
-  --shadow-dropdown: 0 4px 12px
-    color-mix(in srgb, var(--color-text-primary) 16%, transparent);
-  --shadow-card: 0 4px 16px
-    color-mix(in srgb, var(--color-text-primary) 12%, transparent);
-  --shadow-popover: 0 8px 24px
+  --shadow-card:
+    0 1px 2px color-mix(in srgb, var(--color-text-primary) 10%, transparent),
+    0 6px 18px -4px
+    color-mix(in srgb, var(--color-text-primary) 13%, transparent);
+  --shadow-popover:
+    0 2px 4px color-mix(in srgb, var(--color-text-primary) 12%, transparent),
+    0 12px 28px -6px
     color-mix(in srgb, var(--color-text-primary) 18%, transparent);
-  --shadow-modal: 0 8px 32px
+  --shadow-modal:
+    0 2px 6px color-mix(in srgb, var(--color-text-primary) 14%, transparent),
+    0 16px 36px -8px
     color-mix(in srgb, var(--color-text-primary) 24%, transparent);
   --shadow-sticky:
-    0 10px 24px -6px
-    color-mix(in srgb, var(--color-text-primary) 18%, transparent),
+    0 8px 20px -6px
+    color-mix(in srgb, var(--color-text-primary) 16%, transparent),
     0 2px 6px -2px
     color-mix(in srgb, var(--color-text-primary) 10%, transparent);
 
+  /* Layering Scale */
   --z-axis: 2;
   --z-overlay: 4;
   --z-band: 10;
@@ -110,11 +177,33 @@
   --z-dropdown: 50;
   --z-modal: 150;
 
-  --mark-opacity-resting: 0.8;
+  /* =========================================================================
+     TIER 3 — Domain & Timeline Contracts (Data Lanes, Measures, Marks, Motion)
+     ========================================================================= */
 
-  --motion-duration-fast: 120ms;
-  --motion-duration-base: 200ms;
-  --motion-easing: cubic-bezier(0.4, 0, 0.2, 1);
+  /* All mineral hues clear >= 3.67:1 on Margin paper at 0.85 resting opacity */
+  --color-conflict: var(--pigment-madder);
+  --color-domain-institutions: var(--pigment-tyrian);
+  --color-domain-arts: var(--pigment-sienna);
+  --color-domain-business-law: var(--pigment-terre-verte);
+  --color-domain-public-figure: var(--pigment-ochre);
+  --color-domain-science-technology: var(--pigment-verdigris);
+  --color-domain-exploration: var(--pigment-azurite);
+  --color-domain-humanities: var(--pigment-lapis);
+  --color-domain-sports: var(--pigment-venetian-rose);
+
+  --color-milestone-science-innovation: var(--pigment-malachite);
+  --color-milestone-social-culture: var(--pigment-amber);
+
+  --measure-prose: 62ch;
+  --measure-landing: 980px;
+  --measure-folio: 1280px;
+  --mark-opacity-resting: 0.85;
+
+  /* Scroll-Unfold Motion Grammar */
+  --motion-duration-fast: 110ms;
+  --motion-duration-base: 240ms;
+  --motion-easing: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -132,7 +221,7 @@
 }
 
 ::selection {
-  background: color-mix(in srgb, var(--color-accent-selected) 22%, transparent);
+  background: color-mix(in srgb, var(--color-accent-selected) 20%, transparent);
 }
 
 html,
@@ -145,12 +234,16 @@ body,
    changing how overflow-y or sticky positioning resolves. */
 html {
   overflow-x: clip;
+  scrollbar-color: var(--color-border-strong) var(--color-bg-margin);
+  scrollbar-width: thin;
 }
 
 body {
   font-family: var(--font-body);
-  /* The gutter around the minimap card shows the page behind it, so it needs the same parchment as the canvas. */
-  background-color: var(--color-bg-base);
+  /* Reading surfaces open onto the clean Cotton Rag Folio; timeline surfaces
+     paint their own recessed Margin canvas. */
+  background-color: var(--color-bg-folio);
+  color: var(--color-text-primary);
 }
 
 button,

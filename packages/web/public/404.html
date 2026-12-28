@@ -5,23 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Page not found — O Tempora · Страница не найдена</title>
     <meta name="robots" content="noindex" />
-    <meta name="theme-color" content="#f2e9d2" />
+    <meta name="theme-color" content="#f8f2e6" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <style>
-      /* Static page: no bundle, so the Ledger & Ink tokens
+      /* Static page: no bundle, so the Prussian Codex tokens
          (docs/design-tokens.md) are repeated here, and fonts fall back to
          system faces rather than the hashed @fontsource files. */
       :root {
-        --color-bg-base: #f2e9d2;
-        --color-bg-surface: #fbf6e9;
-        --color-border-subtle: #e0d3ac;
-        --color-border-strong: #c7b383;
-        --color-text-primary: #241a10;
-        --color-text-secondary: #6b6046;
-        --color-accent-selected: #8a2a1a;
-        --color-focus-ring: #6e2013;
+        --color-bg-folio: #f8f2e6;
+        --color-bg-margin: #efe6d6;
+        --color-border-subtle: #d3c7b4;
+        --color-border-strong: #b3a48d;
+        --color-text-primary: #21170f;
+        --color-text-secondary: #5e5145;
+        --color-accent-selected: #1d4a6e;
+        --color-focus-ring: #0a3151;
       }
       * {
         box-sizing: border-box;
@@ -34,7 +34,7 @@
         align-items: center;
         justify-content: center;
         padding: 24px 16px;
-        background-color: var(--color-bg-base);
+        background-color: var(--color-bg-folio);
         color: var(--color-text-primary);
         font-family: "Golos Text", ui-sans-serif, system-ui, sans-serif;
         line-height: 1.5;
@@ -45,18 +45,20 @@
       }
       .brand {
         margin-bottom: 16px;
-        font-size: 0.875rem;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--color-text-secondary);
+        font-family: "Brygada 1918", Georgia, "Times New Roman", serif;
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: var(--color-text-primary);
       }
       .panel {
         display: grid;
         grid-template-columns: 1fr;
-        background-color: var(--color-bg-surface);
-        border: 1px solid var(--color-border-strong);
-        border-radius: 8px;
+        background-color: var(--color-bg-margin);
+        border-top: 3px double var(--color-border-strong);
+        border-bottom: 3px double var(--color-border-strong);
+        border-left: 1px solid var(--color-border-subtle);
+        border-right: 1px solid var(--color-border-subtle);
+        border-radius: 0;
       }
       section {
         padding: 28px 24px;

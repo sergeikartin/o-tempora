@@ -1,6 +1,6 @@
 .page {
   width: 100%;
-  max-width: 1280px;
+  max-width: var(--measure-folio);
   margin: 0 auto;
   padding: 28px clamp(16px, 3vw, 32px) 48px;
   color: var(--color-text-primary);
@@ -33,7 +33,7 @@
   padding: 4px;
   object-fit: cover;
   object-position: center top;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-folio);
   border: 1px solid var(--color-border-strong);
   background: var(--color-bg-surface-raised);
 }
@@ -214,9 +214,10 @@
 
 .overview {
   margin-top: 14px;
-  font-size: var(--text-lead);
-  line-height: 1.56;
-  max-width: 68ch;
+  font-family: var(--font-prose);
+  font-size: var(--text-prose);
+  line-height: 1.64;
+  max-width: var(--measure-prose);
   text-wrap: pretty;
 }
 
@@ -271,12 +272,12 @@
   background: var(--color-bg-surface);
 }
 
-/* 2. Story Band: Key Moments + Interesting Facts */
+/* 2. Story Band: Open Folio Key Moments + Recessed Marginalia Facts */
 .storyBand {
   display: grid;
-  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
-  gap: var(--space-6);
-  margin-top: var(--space-6);
+  grid-template-columns: minmax(0, 1.65fr) minmax(280px, 0.95fr);
+  gap: 36px;
+  margin-top: 32px;
   align-items: start;
 }
 
@@ -284,12 +285,18 @@
   grid-template-columns: minmax(0, 1fr);
 }
 
-.momentsPanel,
+.momentsPanel {
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-folio);
+  padding: 0;
+}
+
 .factsPanel {
-  background: var(--color-bg-surface);
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-lg);
-  padding: 20px 24px;
+  background: var(--color-bg-margin);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-folio);
+  padding: 20px 24px 22px;
 }
 
 .storyPanelHead {
@@ -337,11 +344,11 @@
 
 .momentCard:hover,
 .momentCardActive {
-  background: var(--color-bg-base);
+  background: var(--color-accent-tint);
 }
 
 .momentCard[data-anchored="true"] {
-  background: var(--color-bg-base);
+  background: var(--color-accent-tint);
   box-shadow: inset 0 0 0 1px var(--color-accent-selected);
 }
 
@@ -349,22 +356,31 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 4px;
+  gap: 3px;
   padding-top: 2px;
 }
 
 .momentDate {
-  font-size: var(--text-control);
-  font-weight: 700;
-  line-height: 1.3;
-  color: var(--color-accent-selected);
+  font-family: var(--font-prose);
+  font-style: italic;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--color-text-marginalia);
   font-variant-numeric: tabular-nums;
+}
+
+.momentCardActive .momentDate,
+.momentCard[data-anchored="true"] .momentDate {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--color-accent-selected);
 }
 
 .momentAge {
   font-size: var(--text-caption);
   line-height: 1.3;
-  color: var(--color-text-secondary);
+  color: var(--color-text-marginalia);
   font-variant-numeric: tabular-nums;
 }
 
@@ -374,17 +390,18 @@
 
 .momentTitle {
   font-family: var(--font-display);
-  font-size: var(--text-lead);
+  font-size: 1.125rem;
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.28;
   margin-bottom: 6px;
   text-wrap: balance;
 }
 
 .momentText {
-  font-size: var(--text-body);
-  line-height: 1.6;
-  max-width: 65ch;
+  font-family: var(--font-prose);
+  font-size: var(--text-prose);
+  line-height: 1.66;
+  max-width: var(--measure-prose);
   color: var(--color-text-primary);
   text-wrap: pretty;
 }
@@ -410,13 +427,14 @@
 }
 
 .factItemAnchored {
-  background: var(--color-bg-base);
+  background: var(--color-accent-tint);
   box-shadow: inset 0 0 0 1px var(--color-accent-selected);
 }
 
 .factText {
-  font-size: var(--text-body);
-  line-height: 1.6;
+  font-family: var(--font-prose);
+  font-size: var(--text-prose-sm);
+  line-height: 1.62;
   text-wrap: pretty;
 }
 
@@ -424,7 +442,7 @@
   display: inline-block;
   margin-bottom: var(--space-1-5);
   padding: 2px 7px;
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   background: var(--color-accent-selected);
   color: var(--color-bg-surface-raised);
   font-size: var(--text-xs);
@@ -471,16 +489,16 @@
 .grid {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-  gap: var(--space-6);
-  margin-top: var(--space-5);
+  gap: 36px;
+  margin-top: var(--space-6);
   align-items: start;
 }
 
 .colCard {
-  background: var(--color-bg-surface);
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-lg);
-  padding: 20px 24px;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-folio);
+  padding: 0;
 }
 
 .colHead {
@@ -534,58 +552,6 @@
 .peerItem,
 .eventItem {
   position: relative;
-}
-
-.itemTooltip {
-  position: absolute;
-  left: 14px;
-  bottom: 100%;
-  margin-bottom: var(--space-1);
-  z-index: var(--z-tooltip);
-  display: none;
-  flex-direction: column;
-  gap: 1px;
-  max-width: min(280px, calc(100vw - 40px));
-  padding: 5px 9px;
-  border-radius: var(--radius-sm);
-  background: var(--color-bg-surface);
-  border: 1px solid var(--color-border-strong);
-  box-shadow: var(--shadow-tooltip);
-  font-family: var(--font-body);
-  font-variant-numeric: tabular-nums;
-  font-size: var(--text-caption);
-  line-height: 1.35;
-}
-
-.itemTooltip::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 100%;
-  height: var(--space-1);
-}
-
-.peerItem:hover > .itemTooltip,
-.peerItem:focus-within > .itemTooltip,
-.eventItem:hover > .itemTooltip,
-.eventItem:focus-within > .itemTooltip {
-  display: flex;
-}
-
-.peerItem[data-tooltip-dismissed="true"] > .itemTooltip,
-.eventItem[data-tooltip-dismissed="true"] > .itemTooltip {
-  display: none;
-}
-
-.itemTooltipDate {
-  font-weight: 600;
-  color: var(--color-accent-selected);
-  white-space: nowrap;
-}
-
-.itemTooltipSub {
-  color: var(--color-text-secondary);
 }
 
 .connectedPeerCard {
@@ -659,7 +625,7 @@
 }
 
 .peerBtn:hover {
-  background: var(--color-bg-base);
+  background: var(--color-accent-tint);
   border-color: var(--color-border-subtle);
 }
 
@@ -696,7 +662,7 @@
   display: inline-block;
   margin-inline-start: var(--space-1-5);
   padding: 1px var(--space-1-5);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   background: var(--color-accent-tint-hover);
   color: var(--color-accent-selected);
   font-size: var(--text-xs);
@@ -758,7 +724,7 @@
 }
 
 .eventRow:hover {
-  background: var(--color-bg-base);
+  background: var(--color-accent-tint);
 }
 
 .connectedEventRow {
@@ -775,7 +741,7 @@
 }
 
 .eventHighlighted {
-  background: var(--color-bg-base);
+  background: var(--color-accent-tint);
   border-color: var(--color-accent-selected);
 }
 
@@ -886,9 +852,7 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .momentsPanel,
-  .factsPanel,
-  .colCard {
+  .factsPanel {
     padding: 18px 18px;
   }
 }
@@ -950,11 +914,6 @@
 }
 
 @media (pointer: coarse) {
-  .peerItem:hover > .itemTooltip,
-  .eventItem:hover > .itemTooltip {
-    display: none;
-  }
-
   .timelineBtn,
   .wikiLink,
   .retryBtn,

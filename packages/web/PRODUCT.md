@@ -30,7 +30,7 @@ See the [visitor flow and supported locales](../../docs/product-scope.md). The s
 
 ## Brand Commitments
 
-Keep the O Tempora name and the Ledger & Ink parchment identity. [Design tokens](docs/design-tokens.md)
+Keep the O Tempora name and the Prussian Codex cotton-rag identity (iron-gall ink, Prussian Fountain Ink reader voice, Cinnabar wax seal, mineral pigments). [Design tokens](docs/design-tokens.md)
 
 ## Evidence on Hand
 

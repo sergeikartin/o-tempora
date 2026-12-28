@@ -2,7 +2,7 @@
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  background-color: var(--color-bg-base);
+  background-color: var(--color-bg-folio);
   color: var(--color-text-primary);
 }
 
@@ -10,7 +10,7 @@
   position: sticky;
   top: 0;
   z-index: var(--z-header);
-  background-color: var(--color-bg-surface);
+  background-color: var(--color-bg-margin);
   border-bottom: 1px solid var(--color-border-subtle);
 }
 
@@ -19,7 +19,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-4);
-  max-width: 1280px;
+  max-width: var(--measure-folio);
   min-height: var(--top-bar-height);
   margin-inline: auto;
   padding: var(--space-2) clamp(16px, 3vw, 32px);
@@ -69,7 +69,7 @@
 .main {
   flex: 1;
   width: 100%;
-  max-width: 1280px;
+  max-width: var(--measure-folio);
   margin-inline: auto;
   padding: var(--space-6) clamp(16px, 3vw, 32px) var(--space-6);
   box-sizing: border-box;
@@ -117,7 +117,7 @@
 .pillActive {
   min-height: 32px;
   padding: var(--space-1) var(--space-3);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   border: 1px solid var(--color-border-control);
   font-family: var(--font-body);
   font-size: var(--text-control);
@@ -134,11 +134,12 @@
 }
 
 .pill:hover {
-  background-color: var(--color-bg-surface);
+  background-color: var(--color-bg-folio);
+  border-color: var(--color-text-primary);
 }
 
 .pillActive {
-  background-color: var(--color-bg-surface);
+  background-color: var(--color-accent-tint);
   border-color: var(--color-accent-selected);
   color: var(--color-text-primary);
   box-shadow: inset 0 0 0 1px var(--color-accent-selected);
@@ -155,10 +156,11 @@
   max-width: 340px;
   min-height: 36px;
   padding: var(--space-1-5) var(--space-3);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   border: 1px solid var(--color-border-control);
   background-color: var(--color-bg-surface-raised);
   color: var(--color-text-primary);
+  caret-color: var(--color-accent-selected);
   font-family: var(--font-body);
   font-size: var(--text-body-sm);
   box-sizing: border-box;
@@ -251,7 +253,7 @@
   padding: var(--space-2-5) var(--space-3);
   border-radius: var(--radius-md);
   border: 1px solid var(--color-border-subtle);
-  background-color: var(--color-bg-surface);
+  background-color: var(--color-bg-surface-raised);
   color: inherit;
   text-decoration: none;
   box-sizing: border-box;
@@ -262,7 +264,7 @@
 
 .card:hover {
   border-color: var(--color-border-control);
-  background-color: var(--color-bg-surface-raised);
+  background-color: var(--color-accent-tint);
 }
 
 .card:focus-visible {

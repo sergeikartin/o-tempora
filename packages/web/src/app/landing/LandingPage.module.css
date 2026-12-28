@@ -1,6 +1,6 @@
 .page {
   --landing-gutter: clamp(16px, 3.5vw, 40px);
-  --landing-measure: 980px;
+  --landing-measure: var(--measure-landing);
 
   display: flex;
   flex-direction: column;
@@ -8,12 +8,12 @@
   color: var(--color-text-primary);
 }
 
-/* 1. Minimal Ledger Top Bar */
+/* 1. Recessed Chronicle Top Bar */
 .topBar {
   position: relative;
   z-index: var(--z-header);
   flex: 0 0 auto;
-  background: var(--color-bg-surface);
+  background: var(--color-bg-margin);
   border-bottom: 1px solid var(--color-border-subtle);
 }
 
@@ -119,9 +119,12 @@
 .folio {
   display: grid;
   grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.56fr);
-  background: var(--color-bg-surface);
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-lg);
+  background: var(--color-bg-folio);
+  border-top: var(--rule-ledger);
+  border-bottom: var(--rule-ledger);
+  border-left: 1px solid var(--color-border-subtle);
+  border-right: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-folio);
   overflow: hidden;
 }
 
@@ -467,15 +470,18 @@
 }
 
 .timelineBand {
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-lg);
-  background: var(--color-bg-surface);
+  border-top: var(--rule-ledger);
+  border-bottom: var(--rule-ledger);
+  border-left: 1px solid var(--color-border-subtle);
+  border-right: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-folio);
+  background: var(--color-bg-folio);
   overflow: hidden;
 }
 
 .panoramaStrip {
   position: relative;
-  background-color: var(--color-bg-base);
+  background-color: var(--color-bg-margin);
   border-bottom: 1px solid var(--color-border-subtle);
   overflow: hidden;
 }

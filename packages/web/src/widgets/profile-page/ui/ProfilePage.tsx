@@ -6,7 +6,6 @@ import type {
 import {
   type CSSProperties,
   useEffect,
-  useId,
   useMemo,
   useRef,
   useState,
@@ -111,19 +110,8 @@ export function ProfilePage({
     () => buildProfileEnvironment(subject, effectiveProfile, dataset),
     [subject, effectiveProfile, dataset],
   );
-  const tooltipIdPrefix = useId();
   const [hoveredConnection, setHoveredConnection] =
     useState<HoveredTimelineConnection | null>(null);
-  const [tooltipDismissed, setTooltipDismissed] = useState(false);
-
-  useEffect(() => {
-    if (!hoveredConnection || tooltipDismissed) return;
-    const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setTooltipDismissed(true);
-    };
-    document.addEventListener('keydown', handleKeyDown);
-    return () => document.removeEventListener('keydown', handleKeyDown);
-  }, [hoveredConnection, tooltipDismissed]);
   // Split direct timeline hover from card/row cross-highlight & pinned/anchored
   // selection: direct hover highlights the matching card below without adding a
   // halo on the timeline mark, while hovering a card below or pinning/anchoring
@@ -227,36 +215,12 @@ export function ProfilePage({
   function renderPeerRow(peer: ContemporaryPerson) {
     const conn = peer.connection;
     const hoverPayload = connectionFromPeer(peer);
-    const overlapText = peer.overlapAgeLabel
-      ? `${peer.overlapAgeLabel} · ${m.profileOverlapYears({ years: peer.overlapYears })}`
-      : null;
-    const tooltipId = `${tooltipIdPrefix}-peer-${peer.person.id}`;
-    const tooltipContent = (
-      <span id={tooltipId} className={styles.itemTooltip} role="tooltip">
-        <span className={styles.itemTooltipDate}>{peer.spanLabel}</span>
-        {overlapText && (
-          <span className={styles.itemTooltipSub}>{overlapText}</span>
-        )}
-      </span>
-    );
 
     const commonHandlers = {
-      onMouseEnter: () => {
-        setTooltipDismissed(false);
-        setHoveredConnection(hoverPayload);
-      },
-      onMouseLeave: () => {
-        setTooltipDismissed(false);
-        setHoveredConnection(null);
-      },
-      onFocus: () => {
-        setTooltipDismissed(false);
-        setHoveredConnection(hoverPayload);
-      },
-      onBlur: () => {
-        setTooltipDismissed(false);
-        setHoveredConnection(null);
-      },
+      onMouseEnter: () => setHoveredConnection(hoverPayload),
+      onMouseLeave: () => setHoveredConnection(null),
+      onFocus: () => setHoveredConnection(hoverPayload),
+      onBlur: () => setHoveredConnection(null),
     };
 
     if (conn) {
@@ -283,15 +247,10 @@ export function ProfilePage({
       );
 
       return (
-        <li
-          key={peer.person.id}
-          className={styles.peerItem}
-          data-tooltip-dismissed={tooltipDismissed ? 'true' : undefined}
-        >
+        <li key={peer.person.id} className={styles.peerItem}>
           <a
             className={styles.connectedPeerCard}
             href={entityPageHref(peer.person)}
-            aria-describedby={tooltipId}
             onClick={() =>
               trackEvent('profile_entity_click', {
                 section: 'peers',
@@ -302,7 +261,6 @@ export function ProfilePage({
           >
             {inner}
           </a>
-          {tooltipContent}
         </li>
       );
     }
@@ -331,15 +289,10 @@ export function ProfilePage({
     );
 
     return (
-      <li
-        key={peer.person.id}
-        className={styles.peerItem}
-        data-tooltip-dismissed={tooltipDismissed ? 'true' : undefined}
-      >
+      <li key={peer.person.id} className={styles.peerItem}>
         <a
           className={styles.peerBtn}
           href={entityPageHref(peer.person)}
-          aria-describedby={tooltipId}
           onClick={() =>
             trackEvent('profile_entity_click', {
               section: 'peers',
@@ -350,7 +303,6 @@ export function ProfilePage({
         >
           {rowInner}
         </a>
-        {tooltipContent}
       </li>
     );
   }
@@ -359,7 +311,6 @@ export function ProfilePage({
     title: string,
     subtitle: string,
     items: readonly ConnectedEntityItem[],
-    temporalLabel: string,
   ) {
     if (items.length === 0) return null;
     return (
@@ -371,24 +322,11 @@ export function ProfilePage({
         <ul className={styles.peerList}>
           {items.map((c) => {
             const payload = connectionFromNonContemporary(c);
-            const tooltipId = `${tooltipIdPrefix}-conn-${c.slug}`;
             const handlers = {
-              onMouseEnter: () => {
-                setTooltipDismissed(false);
-                setHoveredConnection(payload);
-              },
-              onMouseLeave: () => {
-                setTooltipDismissed(false);
-                setHoveredConnection(null);
-              },
-              onFocus: () => {
-                setTooltipDismissed(false);
-                setHoveredConnection(payload);
-              },
-              onBlur: () => {
-                setTooltipDismissed(false);
-                setHoveredConnection(null);
-              },
+              onMouseEnter: () => setHoveredConnection(payload),
+              onMouseLeave: () => setHoveredConnection(null),
+              onFocus: () => setHoveredConnection(payload),
+              onBlur: () => setHoveredConnection(null),
             };
             const inner = (
               <>
@@ -416,18 +354,13 @@ export function ProfilePage({
             );
 
             return (
-              <li
-                key={c.slug}
-                className={styles.peerItem}
-                data-tooltip-dismissed={tooltipDismissed ? 'true' : undefined}
-              >
+              <li key={c.slug} className={styles.peerItem}>
                 <a
                   className={styles.connectedPeerCard}
                   href={entityPageHref({
                     slug: c.slug,
                     hasProfile: c.hasProfile ? true : undefined,
                   })}
-                  aria-describedby={tooltipId}
                   onClick={() =>
                     trackEvent('profile_entity_click', {
                       section: 'peers',
@@ -438,14 +371,6 @@ export function ProfilePage({
                 >
                   {inner}
                 </a>
-                <span
-                  id={tooltipId}
-                  className={styles.itemTooltip}
-                  role="tooltip"
-                >
-                  <span className={styles.itemTooltipDate}>{c.spanLabel}</span>
-                  <span className={styles.itemTooltipSub}>{temporalLabel}</span>
-                </span>
               </li>
             );
           })}
@@ -790,7 +715,6 @@ export function ProfilePage({
                   m.profileGenBefore(),
                   m.profileGenBeforeSub({ name: env.subject.name }),
                   env.connections.peopleBefore,
-                  m.profileLivedBefore(),
                 )}
 
                 {env.subjectType === 'person'
@@ -831,7 +755,6 @@ export function ProfilePage({
                   m.profileGenAfter(),
                   m.profileGenAfterSub({ name: env.subject.name }),
                   env.connections.peopleAfter,
-                  m.profileBornAfter(),
                 )}
               </div>
             )}

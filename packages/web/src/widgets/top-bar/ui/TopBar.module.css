@@ -11,7 +11,7 @@
   gap: var(--space-3) var(--space-4);
   min-height: var(--top-bar-height);
   padding: var(--space-1-5) var(--space-4);
-  background: var(--color-bg-surface);
+  background: var(--color-bg-margin);
   border-bottom: 1px solid var(--color-border-subtle);
   box-sizing: border-box;
 }
@@ -55,7 +55,7 @@
   height: 32px;
   padding-inline: var(--space-3);
   border: 1px solid var(--color-border-control);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   background: var(--color-bg-surface-raised);
   color: var(--color-text-primary);
   font-size: var(--text-control);
@@ -97,7 +97,7 @@
 .badge {
   min-width: 18px;
   padding-inline: 5px;
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   background: var(--color-accent-selected);
   color: var(--color-bg-surface-raised);
   font-size: var(--text-caption);

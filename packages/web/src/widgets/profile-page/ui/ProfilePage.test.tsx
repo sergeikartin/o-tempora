@@ -179,6 +179,9 @@ test('hovering a contemporary or non-contemporary connection projects onto Profi
   expect(
     container.querySelector('[data-edge-connection="archimedes"]'),
   ).toBeTruthy();
+
+  // Generations & Connections rows project onto ProfileTimeline without floating tooltips
+  expect(screen.queryByRole('tooltip')).toBeNull();
 });
 
 test('unprofiled peers and World Events appear directly without filters and link to /entry/?s=<slug> without inline peeks', () => {

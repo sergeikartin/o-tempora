@@ -67,6 +67,12 @@ const bundle = {
   'assets/golos-text-latin-400-normal-pqr.woff': asset(
     'assets/golos-text-latin-400-normal-pqr.woff',
   ),
+  'assets/brygada-1918-latin-400-normal-st0.woff2': asset(
+    'assets/brygada-1918-latin-400-normal-st0.woff2',
+  ),
+  'assets/brygada-1918-cyrillic-400-normal-c41.woff2': asset(
+    'assets/brygada-1918-cyrillic-400-normal-c41.woff2',
+  ),
   'assets/brygada-1918-latin-600-normal-stu.woff2': asset(
     'assets/brygada-1918-latin-600-normal-stu.woff2',
   ),
@@ -176,6 +182,21 @@ test('sets font preload attributes required to avoid a double fetch', () => {
     type: 'font/woff2',
     crossorigin: '',
   });
+});
+
+test('preloads Brygada 1918 400 alongside 600 on profile entries', () => {
+  expect(
+    preloadedFontTags(bundle, '/profile/index.html')
+      .map((tag) => tag.attrs.href)
+      .sort(),
+  ).toEqual([
+    '/assets/brygada-1918-latin-400-normal-st0.woff2',
+    '/assets/brygada-1918-latin-600-normal-stu.woff2',
+    '/assets/golos-text-latin-400-normal-abc.woff2',
+    '/assets/golos-text-latin-600-normal-ghi.woff2',
+    '/assets/golos-text-latin-700-normal-def.woff2',
+    '/assets/golos-text-latin-ext-400-normal-jkl.woff2',
+  ]);
 });
 
 test('returns nothing when no bundle is present (dev server)', () => {

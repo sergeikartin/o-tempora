@@ -14,6 +14,7 @@
   display: flex;
   flex-direction: column;
   height: 100dvh;
+  background-color: var(--color-bg-margin);
 }
 
 /* display: contents keeps this a pure landmark wrapper — TimelineCanvas's

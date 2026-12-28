@@ -9,9 +9,9 @@ export function Logo() {
         aria-hidden="true"
         focusable="false"
       >
-        <circle cx="512" cy="524" r="330" fill="var(--color-focus-ring)" />
-        <circle cx="512" cy="524" r="306" fill="var(--color-accent-selected)" />
-        <g fill="var(--color-bg-base)">
+        <circle cx="512" cy="524" r="330" fill="var(--color-seal-deep)" />
+        <circle cx="512" cy="524" r="306" fill="var(--color-seal)" />
+        <g fill="var(--color-bg-surface-raised)">
           <rect x="362" y="409" width="260" height="62" rx="31" />
           <rect x="402" y="493" width="300" height="62" rx="31" />
           <rect x="362" y="577" width="170" height="62" rx="31" />
