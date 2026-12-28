@@ -83,8 +83,8 @@ function LeadOverlapTimeline({ curiosity }: { curiosity: Curiosity }) {
   const second = curiosity.marks[1];
   if (!first || !second || !first.end || !second.end) return null;
 
-  const minYear = 1445;
-  const maxYear = 1572;
+  const minYear = 1435;
+  const maxYear = 1578;
   const span = maxYear - minYear;
   const pct = (year: number) => `${((year - minYear) / span) * 100}%`;
   const widthPct = (start: number, end: number) =>
@@ -227,102 +227,100 @@ export function LandingPage({
               <p className={styles.searchHint}>{m.landingSearchHint()}</p>
             </div>
           </div>
+        </section>
 
-          <section
-            className={styles.hooksSection}
-            aria-labelledby="landing-overlaps-heading"
-          >
-            <div className={styles.hooksHeader}>
-              <h2 className={styles.hooksHeading} id="landing-overlaps-heading">
-                {m.landingOverlapsHeading()}
-              </h2>
-              <p className={styles.hooksNote}>{m.landingOverlapsNote()}</p>
-            </div>
+        <section
+          className={styles.hooksSection}
+          aria-labelledby="landing-overlaps-heading"
+        >
+          <div className={styles.hooksHeader}>
+            <h2 className={styles.hooksHeading} id="landing-overlaps-heading">
+              {m.landingOverlapsHeading()}
+            </h2>
+            <p className={styles.hooksNote}>{m.landingOverlapsNote()}</p>
+          </div>
 
-            <div className={styles.folio}>
-              <a
-                className={styles.leadCard}
-                href={`${profilePageHref(LEAD_CURIOSITY.lead)}${entityLinkHash(LEAD_CURIOSITY.anchor)}`}
-                onPointerEnter={() => activateCuriosity(LEAD_CURIOSITY)}
-                onPointerLeave={() => deactivateCuriosity(LEAD_CURIOSITY.id)}
-                onFocus={() => activateCuriosity(LEAD_CURIOSITY)}
-                onBlur={() => deactivateCuriosity(LEAD_CURIOSITY.id)}
-                onTouchStart={() => prefetchProfile(LEAD_CURIOSITY.lead)}
-                onClick={() =>
-                  trackEvent('landing_cta_click', {
-                    curiosity: LEAD_CURIOSITY.id,
-                  })
-                }
-              >
-                <div className={styles.leadHeader}>
-                  <span className={styles.leadName}>
-                    {LEAD_CURIOSITY.name()}
-                  </span>
-                  <span className={styles.leadSpan}>
-                    {formatCuriositySpan(LEAD_CURIOSITY)}
-                  </span>
-                </div>
-
-                <LeadOverlapTimeline curiosity={LEAD_CURIOSITY} />
-
-                <p className={styles.leadText}>{LEAD_CURIOSITY.lede()}</p>
-
-                <span className={styles.leadAction}>
-                  {m.landingProfileCta()}
-                  <ArrowRight size={15} />
+          <div className={styles.folio}>
+            <a
+              className={styles.leadCard}
+              href={`${profilePageHref(LEAD_CURIOSITY.lead)}${entityLinkHash(LEAD_CURIOSITY.anchor)}`}
+              onPointerEnter={() => activateCuriosity(LEAD_CURIOSITY)}
+              onPointerLeave={() => deactivateCuriosity(LEAD_CURIOSITY.id)}
+              onFocus={() => activateCuriosity(LEAD_CURIOSITY)}
+              onBlur={() => deactivateCuriosity(LEAD_CURIOSITY.id)}
+              onTouchStart={() => prefetchProfile(LEAD_CURIOSITY.lead)}
+              onClick={() =>
+                trackEvent('landing_cta_click', {
+                  curiosity: LEAD_CURIOSITY.id,
+                })
+              }
+            >
+              <div className={styles.leadHeader}>
+                <span className={styles.leadName}>{LEAD_CURIOSITY.name()}</span>
+                <span className={styles.leadSpan}>
+                  {formatCuriositySpan(LEAD_CURIOSITY)}
                 </span>
-              </a>
+              </div>
 
-              <ol className={styles.companionList}>
-                {COMPANION_CURIOSITIES.map((item) => {
-                  const leadMark =
-                    item.marks.find((mark) => mark.slug === item.lead) ??
-                    item.marks[0];
-                  return (
-                    <li key={item.id} className={styles.companionItem}>
-                      <a
-                        className={styles.companionRow}
-                        href={`${profilePageHref(item.lead)}${entityLinkHash(item.anchor)}`}
-                        onPointerEnter={() => activateCuriosity(item)}
-                        onPointerLeave={() => deactivateCuriosity(item.id)}
-                        onFocus={() => activateCuriosity(item)}
-                        onBlur={() => deactivateCuriosity(item.id)}
-                        onTouchStart={() => prefetchProfile(item.lead)}
-                        onClick={() =>
-                          trackEvent('landing_cta_click', {
-                            curiosity: item.id,
-                          })
-                        }
-                      >
-                        <span className={styles.companionBody}>
-                          <span className={styles.companionTop}>
-                            <MarkGlyph mark={leadMark} />
-                            <span className={styles.companionTitleGroup}>
-                              <span className={styles.companionName}>
-                                {item.name()}
-                              </span>
-                              <span className={styles.companionSpan}>
-                                {formatCuriositySpan(item)}
-                              </span>
+              <LeadOverlapTimeline curiosity={LEAD_CURIOSITY} />
+
+              <p className={styles.leadText}>{LEAD_CURIOSITY.lede()}</p>
+
+              <span className={styles.leadAction}>
+                {m.landingProfileCta()}
+                <ArrowRight size={15} />
+              </span>
+            </a>
+
+            <ol className={styles.companionList}>
+              {COMPANION_CURIOSITIES.map((item) => {
+                const leadMark =
+                  item.marks.find((mark) => mark.slug === item.lead) ??
+                  item.marks[0];
+                return (
+                  <li key={item.id} className={styles.companionItem}>
+                    <a
+                      className={styles.companionRow}
+                      href={`${profilePageHref(item.lead)}${entityLinkHash(item.anchor)}`}
+                      onPointerEnter={() => activateCuriosity(item)}
+                      onPointerLeave={() => deactivateCuriosity(item.id)}
+                      onFocus={() => activateCuriosity(item)}
+                      onBlur={() => deactivateCuriosity(item.id)}
+                      onTouchStart={() => prefetchProfile(item.lead)}
+                      onClick={() =>
+                        trackEvent('landing_cta_click', {
+                          curiosity: item.id,
+                        })
+                      }
+                    >
+                      <span className={styles.companionBody}>
+                        <span className={styles.companionTop}>
+                          <MarkGlyph mark={leadMark} />
+                          <span className={styles.companionTitleGroup}>
+                            <span className={styles.companionName}>
+                              {item.name()}
+                            </span>
+                            <span className={styles.companionSpan}>
+                              {formatCuriositySpan(item)}
                             </span>
                           </span>
-                          <span className={styles.companionText}>
-                            {item.lede()}
-                          </span>
                         </span>
-                        <span
-                          className={styles.companionArrow}
-                          aria-hidden="true"
-                        >
-                          <ArrowRight size={15} />
+                        <span className={styles.companionText}>
+                          {item.lede()}
                         </span>
-                      </a>
-                    </li>
-                  );
-                })}
-              </ol>
-            </div>
-          </section>
+                      </span>
+                      <span
+                        className={styles.companionArrow}
+                        aria-hidden="true"
+                      >
+                        <ArrowRight size={15} />
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
         </section>
 
         <div className={styles.bandWrap}>
