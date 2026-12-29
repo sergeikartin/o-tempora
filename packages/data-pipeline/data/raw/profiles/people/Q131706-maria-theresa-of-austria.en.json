@@ -1,0 +1,120 @@
+{
+  "overview": "Maria Theresa of Austria (1717–1780) ruled the Habsburg monarchy for 40 years, becoming the only woman to hold the realm in her own right after her father, Charles VI, paved the way with the Pragmatic Sanction of 1713. When he died in 1740, Frederick II of Prussia seized Silesia and ignited the War of the Austrian Succession, followed later by the Seven Years' War; although Maria Theresa never recovered most of Silesia, she held onto the core lands of Austria, Hungary, and Bohemia. Governing as a devout, autocratic Catholic monarch who kept real power despite official co-rulers, she overhauled the army, finances, courts, medicine, and primary schooling. Her reign reshaped a bankrupted dynastic patchwork into a centralized early modern state and opened Austria's era of enlightened absolutism.",
+  "keyMoments": [
+    {
+      "date": "1740–1741",
+      "title": "Saving the throne in Pressburg",
+      "text": "Her father died leaving an empty treasury, a weakened army, and European powers ready to break their promises under the **Pragmatic Sanction**. **Frederick II of Prussia** invaded Silesia in December 1740, while France, Bavaria, and Saxony moved to carve up her inheritance. Crowned queen of Hungary in Pressburg in June 1741, she appeared before the **Hungarian Diet** that September holding her infant son Joseph to plead for troops—a dramatic appeal that won the nobles' backing and saved her core realm.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maria_Theresa#War_of_the_Austrian_Succession",
+      "period": {
+        "start": {
+          "year": 1740
+        },
+        "end": {
+          "year": 1741
+        }
+      }
+    },
+    {
+      "date": "1748",
+      "title": "Preserving the core Habsburg realm",
+      "text": "Eight years of fighting ended with the **Treaty of Aix-la-Chapelle**, which forced her to recognize Prussia's hold on the rich province of **Silesia** and cede Parma to Spain. Even so, she emerged with Austria, Hungary, and Bohemia intact, and her husband Francis Stephen had been elected Holy Roman Emperor in 1745. That stinging territorial loss hardened her resolve, driving the military and administrative overhaul of the next two decades.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maria_Theresa#War_of_the_Austrian_Succession",
+      "at": {
+        "year": 1748
+      }
+    },
+    {
+      "date": "1756–1763",
+      "title": "The Diplomatic Revolution and Seven Years' War",
+      "text": "Determined to retake Silesia, she and her chancellor **Wenzel Anton von Kaunitz** overturned centuries of rivalry by allying Austria with Bourbon France in the First Treaty of Versailles. When Frederick II invaded Saxony in August 1756, the resulting **Seven Years' War** pulled in powers across Europe and overseas. Despite Austrian victories such as Kolín in 1757, Russia's exit in 1762 and the **Treaty of Hubertusburg** left Silesia in Prussian hands, turning her focus permanently toward domestic reform.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maria_Theresa#Seven_Years'_War",
+      "period": {
+        "start": {
+          "year": 1756
+        },
+        "end": {
+          "year": 1763
+        }
+      }
+    },
+    {
+      "date": "December 1774",
+      "title": "Compulsory primary schooling across the realm",
+      "text": "After the 1770–1771 census exposed widespread illiteracy, she wrote to her rival Frederick II asking him to let the Silesian reformer **Johann Ignaz von Felbiger** move to Vienna. His proposals became law in December 1774, creating secular **primary schools** required for boys and girls ages six to twelve, taught first in their mother tongue and then in German. Despite resistance from peasants who needed farm labor and nobles who feared unrest, teacher-training colleges pushed attendance in the Archdiocese of Vienna from 40% in 1780 to 94% by 1807.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maria_Theresa#Education",
+      "at": {
+        "year": 1774,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Between 1737 and 1756 she gave birth to sixteen children; thirteen survived infancy and ten reached adulthood, including the future French queen **Marie Antoinette**. She managed wars and state business through nearly constant pregnancies, later claiming she would have gone into battle herself had she not so often been expecting. She also treated her children as **diplomatic assets**, writing weekly letters that scolded their habits and arranging marriages across Europe to bind Bourbon and Habsburg courts.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maria_Theresa#Children"
+    },
+    {
+      "text": "After smallpox killed several family members and nearly claimed her own life in 1767, she overrode the doubts of her court physician Gerard van Swieten to back **smallpox inoculation**. Following trials on thirty-four newborn orphans and sixty-seven older orphans, she had herself and two of her children inoculated and built an inoculation center. To win over a fearful public, she hosted a dinner at **Schönbrunn Palace** for the first sixty-five inoculated children and waited on them herself.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maria_Theresa#Medicine"
+    },
+    {
+      "text": "Issued during her reign, the **Maria Theresa thaler** proved so trusted for its silver content that demand outlived the empress herself. After her death, Austria kept minting the coin with the **year 1780** frozen on its face so foreign merchants would continue accepting it as familiar tender. It became legal tender as far away as the Persian Gulf region and Southeast Asia, and the Austrian Mint still produces it today.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maria_Theresa#Memorials_and_honours"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q33550",
+      "reason": "Rival king of Prussia whose 1740 invasion of Silesia triggered three wars against Maria Theresa and defined much of her reign."
+    },
+    {
+      "qid": "Q32929",
+      "reason": "Eight-year conflict sparked by challenges to her 1740 accession in which she defended her core Habsburg domains while losing most of Silesia."
+    },
+    {
+      "qid": "Q76555",
+      "reason": "Her eldest son and co-ruler from 1765, who frequently clashed with her over religious toleration, torture, and serfdom before succeeding her in 1780."
+    },
+    {
+      "qid": "Q33143",
+      "reason": "Global conflict (1756–1763) in which she allied with France in a failed bid to recover Silesia from Prussia."
+    },
+    {
+      "qid": "Q151075",
+      "reason": "Her husband and co-ruler in Austria and Bohemia, whose 1745 election as Holy Roman Emperor restored imperial prestige to her house."
+    },
+    {
+      "qid": "Q150665",
+      "reason": "Her father, who issued the Pragmatic Sanction of 1713 so she could inherit the Habsburg lands in her own right."
+    },
+    {
+      "qid": "Q47365",
+      "reason": "Her youngest daughter, married to the future Louis XVI of France in 1770 as part of Maria Theresa's dynastic alliance policy."
+    }
+  ],
+  "meta": {
+    "qid": "Q131706",
+    "locale": "en",
+    "subjectDates": "1717–1780",
+    "approvedAt": "2026-12-29T16:57:15.966Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

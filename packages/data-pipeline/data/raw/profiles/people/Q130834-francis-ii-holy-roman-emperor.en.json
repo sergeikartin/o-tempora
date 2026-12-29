@@ -1,0 +1,125 @@
+{
+  "overview": "Francis II (1768–1835) was the last Holy Roman Emperor (1792–1806) and, as Francis I, the first Emperor of Austria (1804–1835). Born in Florence to future Emperor Leopold II, he spent much of his reign confronting Revolutionary France and Napoleon Bonaparte, enduring successive defeats that pushed him to dissolve the centuries-old Holy Roman Empire in 1806. After joining the Sixth Coalition that finally defeated Napoleon, his chancellor Klemens von Metternich led the Congress of Vienna (1814–1815), restoring most of Francis's dominions and anchoring a conservative European order that defined his final two decades.",
+  "keyMoments": [
+    {
+      "date": "March 1792",
+      "title": "Sudden accession on the brink of war",
+      "text": "When his father **Leopold II** died on 1 March 1792 at age 44, Francis took the imperial throne just past his 24th birthday, much sooner than expected. His Habsburg lands were already sliding into the **French Revolutionary Wars**, and his aunt Marie Antoinette was guillotined in 1793. After briefly commanding Allied forces in Flanders and suffering defeats against Napoleon, he signed the **Treaty of Campo Formio**, ceding the left bank of the Rhine to France in exchange for Venice and Dalmatia.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_II,_Holy_Roman_Emperor",
+      "at": {
+        "year": 1792,
+        "month": 3
+      }
+    },
+    {
+      "date": "August 1804",
+      "title": "Proclaiming the Austrian Empire",
+      "text": "After **Napoleon** crowned himself Emperor of the French in 1804, Francis responded on 11 August by declaring himself hereditary **Emperor of Austria** as Francis I. The move was technically illegal under imperial law, yet Napoleon had agreed beforehand. By attaching an imperial rank directly to his hereditary Habsburg lands, Francis ensured his dynasty would keep its highest title even if the elective Holy Roman crown fell apart.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_II,_Holy_Roman_Emperor",
+      "at": {
+        "year": 1804,
+        "month": 8
+      }
+    },
+    {
+      "date": "August 1806",
+      "title": "Dissolving the Holy Roman Empire",
+      "text": "Following Austria's crushing defeat at **Austerlitz** in 1805, 16 German states seceded to form the **Confederation of the Rhine** under Napoleon's protection. Facing a French ultimatum to step down by 10 August, Francis issued a proclamation on 6 August 1806 declaring the imperial bond dissolved and withdrawing his hereditary lands from imperial jurisdiction. Unlike earlier abdications such as Charles V's in 1556, he ended the office itself so no rival could claim the ancient crown.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dissolution_of_the_Holy_Roman_Empire",
+      "at": {
+        "year": 1806,
+        "month": 8
+      }
+    },
+    {
+      "date": "1814–1815",
+      "title": "Triumph at the Congress of Vienna",
+      "text": "Having rejoined the coalition against Napoleon in 1813, Austria played a major role in the French emperor's final defeat. Represented by **Klemens von Metternich**, Francis hosted the **Congress of Vienna**, which restored most of his former dominions and created the **German Confederation** with Francis as its first president. The settlement was a personal triumph, even though he quietly undermined his Russian and Prussian allies by negotiating a secret treaty with France's restored king Louis XVIII.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_II,_Holy_Roman_Emperor",
+      "period": {
+        "start": {
+          "year": 1814
+        },
+        "end": {
+          "year": 1815
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1797, as Revolutionary France threatened Austria, composer **Joseph Haydn** wrote \"Gott erhalte Franz den Kaiser\" (\"God save Francis the Emperor\") to rival Britain's \"God Save the King.\" First performed on Francis's birthday on 12 February 1797, it became Austria's unofficial first national anthem. In 1841, Hoffmann von Fallersleben set his poem Das Lied der Deutschen to the same tune, whose third stanza remains the **national anthem of Germany** today.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gott_erhalte_Franz_den_Kaiser"
+    },
+    {
+      "text": "Deeply wary of revolution, Francis built an extensive network of **police spies and censors** that monitored even his own brothers, Archdukes Charles and Johann. When the Habsburg-loyal playwright **Franz Grillparzer** asked a censor what was objectionable about one of his suppressed plays, the official answered, \"Oh, nothing at all. But I thought to myself, One can never tell.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_II,_Holy_Roman_Emperor"
+    },
+    {
+      "text": "After Austria attacked France in 1809 and lost again, Francis was forced to cede territory, join the Continental System, and marry his daughter **Marie Louise of Austria** to Napoleon. The dynastic tie did not save the alliance: three years later, Francis turned against his son-in-law in the **War of the Sixth Coalition** and helped force him from the French throne.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_II,_Holy_Roman_Emperor"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q517",
+      "reason": "His primary adversary for two decades, who dismantled the Holy Roman Empire in 1806 and briefly became his son-in-law in 1810."
+    },
+    {
+      "qid": "Q45662",
+      "reason": "His chancellor and chief diplomat who presided over the Congress of Vienna and shaped Austria's conservative foreign policy."
+    },
+    {
+      "qid": "Q157491",
+      "reason": "His eldest surviving daughter, whom he was forced to marry to Napoleon in 1810 after Austria's defeat."
+    },
+    {
+      "qid": "Q78994",
+      "reason": "The series of conflicts that cost Austria vast territory before ending with Francis's coalition victory over France."
+    },
+    {
+      "qid": "Q46362",
+      "reason": "The 1814–1815 diplomatic conference he hosted in Vienna to redraw Europe's map and restore Habsburg dominions."
+    },
+    {
+      "qid": "Q151321",
+      "reason": "His father, whose sudden death in March 1792 brought the 24-year-old Francis to the imperial throne."
+    },
+    {
+      "qid": "Q7349",
+      "reason": "Composed the 1797 imperial anthem \"Gott erhalte Franz den Kaiser\" in honor of Francis's birthday."
+    },
+    {
+      "qid": "Q134114",
+      "reason": "The crushing 1805 defeat that led to the Treaty of Pressburg and the collapse of the Holy Roman Empire."
+    },
+    {
+      "qid": "Q47365",
+      "reason": "His aunt, the queen consort of France whose execution during the French Revolution in 1793 overshadowed the start of his reign."
+    }
+  ],
+  "meta": {
+    "qid": "Q130834",
+    "locale": "en",
+    "subjectDates": "1768–1835",
+    "approvedAt": "2026-12-29T17:03:38.957Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

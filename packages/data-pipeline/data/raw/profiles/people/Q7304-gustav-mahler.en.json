@@ -1,0 +1,113 @@
+{
+  "overview": "Gustav Mahler (1860–1911) was an Austro-Bohemian late-Romantic composer and one of the leading conductors of his generation. Born to Jewish parents in the Bohemian village of Kaliště, he rose through European opera houses to direct the Vienna Court Opera (Hofoper) from 1897 to 1907, later leading New York's Metropolitan Opera and the New York Philharmonic. Composing largely during summer retreats while earning his living on the podium, he created vast symphonies and orchestral song cycles—including the Second, Fifth, and Eighth Symphonies and Das Lied von der Erde—that bridged 19th-century tradition and 20th-century modernism. Although his works drew mixed reviews in his lifetime and were banned across much of Europe under Nazi rule, they were widely rediscovered after 1945 and became staples of the international repertoire.",
+  "keyMoments": [
+    {
+      "date": "1895",
+      "title": "Breakthrough with the Second Symphony",
+      "text": "On 13 December 1895, Mahler conducted the premiere of his **Second Symphony** in Berlin, winning his first major success as a composer after years of mixed or hostile reviews. His conducting assistant **Bruno Walter** later wrote that Mahler's rise to fame as a composer could be dated from that day. The triumph transformed a part-time composer working from a lakeside hut at Steinbach am Attersee into a recognized voice in European symphonic music.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gustav_Mahler",
+      "at": {
+        "year": 1895,
+        "month": 12
+      }
+    },
+    {
+      "date": "1897–1907",
+      "title": "Directing the Vienna Court Opera",
+      "text": "To overcome the bar against appointing a Jew to Vienna's highest musical post, Mahler converted to Catholicism in February 1897 and became director of the **Vienna Court Opera** (Hofoper) that October. Over ten years he raised performance standards, cleared the house's debts, and collaborated with Secessionist designer **Alfred Roller** on more than 20 celebrated productions. Yet his demanding style and relentless attacks from the anti-Semitic press eventually drove him to resign in 1907, and his farewell note to the company was torn down and scattered on the floor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gustav_Mahler",
+      "period": {
+        "start": {
+          "year": 1897
+        },
+        "end": {
+          "year": 1907
+        }
+      }
+    },
+    {
+      "date": "1907",
+      "title": "A summer of grief and a heart diagnosis",
+      "text": "In July 1907, shortly after arriving at his summer villa in Maiernigg to escape the turmoil in Vienna, both of Mahler's young daughters fell ill with scarlet fever and diphtheria, and his elder daughter **Maria** died on 12 July. Almost immediately afterward, doctors diagnosed Mahler with a **defective heart**, ordering him to avoid vigorous exercise and over-fatigue. The family closed the Maiernigg villa and never returned, and Mahler's late works turned sharply toward meditations on mortality.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gustav_Mahler",
+      "at": {
+        "year": 1907,
+        "month": 7
+      }
+    },
+    {
+      "date": "1910",
+      "title": "Triumph of the Eighth Symphony",
+      "text": "On 12 September 1910, Mahler conducted the world premiere of his **Eighth Symphony** in Munich, the last of his works premiered during his lifetime. Advertised by its promoters as the **Symphony of a Thousand** for its massive choral and orchestral forces, the performance drew half an hour of applause and marked his greatest lifetime triumph. The celebration came weeks after he had discovered his wife Alma's affair with architect **Walter Gropius**, and Mahler dedicated the score to her in a gesture of reconciliation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gustav_Mahler",
+      "at": {
+        "year": 1910,
+        "month": 9
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Hoping to escape the **curse of the Ninth**—the superstition that composers like Beethoven, Schubert, and Bruckner were fated to die after a ninth symphony—Mahler refused to number Das Lied von der Erde (The Song of the Earth), even though he gave it a symphonic subtitle. He then went on to write his official **Ninth Symphony** anyway, and died in 1911 before completing his Tenth.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gustav_Mahler"
+    },
+    {
+      "text": "During the summer of 1910, distressed by his wife Alma's affair with Walter Gropius, Mahler consulted **Sigmund Freud**. Freud advised him that much damage had been done by Mahler's insistence that Alma give up her own composing to support his career. Mahler took the advice to heart, began encouraging her to write music again, and even edited, orchestrated, and promoted several of her works.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gustav_Mahler"
+    },
+    {
+      "text": "On 21 February 1911, burning with a **40 °C (104 °F) fever**, Mahler insisted on conducting his New York Philharmonic concert at Carnegie Hall, which included the world premiere of Ferruccio Busoni's Berceuse élégiaque. It proved to be his final performance; weeks later he was diagnosed with fatal **bacterial endocarditis**, and he died in Vienna less than three months afterward.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gustav_Mahler"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q154770",
+      "reason": "Leader of the Second Viennese School whom Mahler fiercely defended and who inscribed 'the holy Gustav Mahler' on his funeral wreath."
+    },
+    {
+      "qid": "Q1511",
+      "reason": "Major musical influence whose operas, including the Ring cycle and Tristan und Isolde, Mahler championed as a conductor."
+    },
+    {
+      "qid": "Q9215",
+      "reason": "Founder of psychoanalysis whom Mahler consulted in 1910 during his marital crisis with Alma."
+    },
+    {
+      "qid": "Q81752",
+      "reason": "Austrian composer whose lectures Mahler attended in Vienna and whose monumental symphonic scale shaped Mahler's own works."
+    },
+    {
+      "qid": "Q255",
+      "reason": "Symphonic predecessor whose Ninth Symphony inspired Mahler's use of voices and choir and the superstition surrounding a ninth symphony."
+    },
+    {
+      "qid": "Q152505",
+      "reason": "American conductor and composer who helped propel the postwar Mahler revival around the 1960 centenary."
+    }
+  ],
+  "meta": {
+    "qid": "Q7304",
+    "locale": "en",
+    "subjectDates": "1860–1911",
+    "approvedAt": "2026-12-29T16:59:24.896Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

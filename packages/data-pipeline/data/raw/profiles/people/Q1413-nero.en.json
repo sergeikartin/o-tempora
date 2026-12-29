@@ -1,0 +1,115 @@
+{
+  "overview": "Nero (37–68 CE) was the fifth and last Roman emperor of the Julio-Claudian dynasty, ruling from 54 CE until his suicide at age thirty. Adopted by his great-uncle and stepfather Claudius, he began under the steady guidance of Seneca and the Praetorian prefect Burrus before descending into paranoia, ordering the murder of his mother Agrippina the Younger and other perceived rivals. His reign saw a major peace with Parthia, the suppression of Boudica's revolt in Britain, the outbreak of the First Jewish–Roman War, and the devastating Great Fire of Rome in 64 CE, after which he built the opulent Domus Aurea and persecuted Christians as scapegoats. Reviled by the Senate and remembered in hostile Roman histories as a tyrant and obsessed performer, he was overthrown in 68 CE, plunging the empire into the Year of the Four Emperors.",
+  "keyMoments": [
+    {
+      "date": "54 CE",
+      "title": "Accession to the throne",
+      "text": "Nero became emperor at sixteen after **Claudius** died—widely rumored to have been poisoned by his mother, **Agrippina the Younger**—with the Praetorian Guard already steered by her allies. His tutor Seneca drafted his opening speech to the Senate, promising to respect senatorial privileges and break with the secret trials of the previous regime. For the first five years, later recalled as an era of moderate government, his advisors managed state affairs while the young ruler pursued poetry, music, and nights out incognito in Rome's taverns.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nero#Early_reign",
+      "at": {
+        "year": 54
+      }
+    },
+    {
+      "date": "59 CE",
+      "title": "Murder of his mother",
+      "text": "The power struggle between Nero and **Agrippina the Younger** ended when he ordered her killing, reportedly after an engineered shipwreck failed and she swam ashore to face his freedman Anicetus. Ancient historians linked the rupture to Nero's affair with Poppaea Sabina, though modern scholars note the exact motive remains unclear. After the **death of his advisor Burrus** in 62 CE and Seneca's forced retirement, Nero revived treason trials and abandoned his early restraint toward the Senate.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nero#Matricide",
+      "at": {
+        "year": 59
+      }
+    },
+    {
+      "date": "July 64 CE",
+      "title": "Great Fire of Rome",
+      "text": "Starting on the night of 18 July near the Circus Maximus, a wind-driven fire raged for more than a week, destroying three of Rome's fourteen districts and severely damaging seven more. Nero was in Antium when it broke out and returned to open his palaces to the homeless and organize food relief, yet rumors persisted that he had set the blaze to clear land for his **Domus Aurea** palace complex. To deflect suspicion, Tacitus reports, Nero scapegoated **Christians**, executing them by crucifixion, wild beasts, and burning alive.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nero#Great_Fire_of_Rome",
+      "at": {
+        "year": 64,
+        "month": 7
+      }
+    },
+    {
+      "date": "June 68 CE",
+      "title": "Rebellion and suicide",
+      "text": "Tax revolts in Gaul led by Gaius Julius Vindex quickly drew in **Galba**, governor of Hispania Tarraconensis, and eroded support among the legions and the Praetorian Guard. Declared a **public enemy** by the Senate and abandoned by his guards, Nero fled to a freedman's villa outside Rome on 9 June 68 CE. There he ordered a grave dug, muttered 'What an artist the world is losing,' and stabbed himself in the throat with his secretary's help, ending the Julio-Claudian dynasty.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nero#Revolt_of_Vindex_and_Galba_and_Nero's_death",
+      "at": {
+        "year": 68,
+        "month": 6
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to later tradition, Nero sat **fiddling while Rome burned** during the Great Fire of 64 CE—an image popularized centuries later, long before the violin existed. Earlier hostile accounts by Suetonius and Cassius Dio instead claimed he sang of the sack of Troy in stage costume, while Tacitus noted he was actually away in Antium when the blaze began and rushed back to lead relief efforts.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nero#Great_Fire_of_Rome"
+    },
+    {
+      "text": "In 67 CE, Nero bribed organizers to postpone the **Olympic Games** by a year and add artistic contests so he could compete in person. He won every event he entered—including a **ten-horse chariot race** from which he was thrown and never finished, with judges awarding him the crown on the grounds that he would have won had he stayed in. A year later, after his death, his name was struck from the list of victors.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nero#Pursuits"
+    },
+    {
+      "text": "Though Roman senators celebrated Nero's death, he remained popular with commoners and in the eastern provinces, where the **Nero Redivivus** legend held that he had never died and would return. Over the next two decades, at least **three impostors** claiming to be the emperor reborn—two of them playing the lyre and mimicking his likeness—led short-lived rebellions, with the last nearly sparking a war between Rome and Parthia.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nero#After_Nero"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1411",
+      "reason": "Adopted Nero as his heir in 50 CE after marrying his mother, positioning him as Rome's fifth emperor."
+    },
+    {
+      "qid": "Q154732",
+      "reason": "Nero's mother, who engineered his rise to the throne before being murdered on his orders in 59 CE."
+    },
+    {
+      "qid": "Q2054",
+      "reason": "Nero's tutor and key advisor during his moderate early years, later forced to commit suicide in 65 CE."
+    },
+    {
+      "qid": "Q215231",
+      "reason": "The devastating 64 CE blaze that destroyed much of the city, fueled rumors against Nero, and led to his persecution of Christians."
+    },
+    {
+      "qid": "Q184634",
+      "reason": "Iceni queen whose major 60–61 CE revolt in Roman Britain nearly prompted Nero to abandon the province."
+    },
+    {
+      "qid": "Q1414",
+      "reason": "Governor of Hispania Tarraconensis whose rebellion helped topple Nero and who succeeded him briefly as emperor."
+    },
+    {
+      "qid": "Q470596",
+      "reason": "The civil war sparked by Nero's death and the end of the Julio-Claudian dynasty in 68 CE."
+    },
+    {
+      "qid": "Q1419",
+      "reason": "General dispatched by Nero in 67 CE to suppress the Jewish revolt, who later founded the Flavian dynasty after the civil war."
+    }
+  ],
+  "meta": {
+    "qid": "Q1413",
+    "locale": "en",
+    "subjectDates": "37–68 CE",
+    "approvedAt": "2026-12-29T17:02:30.050Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

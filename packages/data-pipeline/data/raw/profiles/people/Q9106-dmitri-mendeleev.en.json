@@ -1,0 +1,117 @@
+{
+  "overview": "Dmitri Mendeleev was a Russian chemist born in Siberia who formulated the periodic law and created the foundational version of the periodic table of elements in 1869. Rather than forcing known elements into a rigid list, he arranged them by atomic weight and chemical properties and intentionally left gaps for elements that had not yet been discovered. His predictions of the properties of gallium, scandium, and germanium—confirmed over the following decades—transformed chemistry into a predictive science. Beyond the periodic table, he helped found the Russian Chemical Society, studied petroleum and solutions, and directed Russia's Bureau of Weights and Measures.",
+  "keyMoments": [
+    {
+      "date": "1849–1850",
+      "title": "A family journey from Siberia to Saint Petersburg",
+      "text": "After his father died and fire destroyed his mother's glass factory in Siberia, Mendeleev's mother took him across Russia to Moscow in 1849 to seek a university education. When **Moscow University** rejected him, the pair pressed on to Saint Petersburg, his father's alma mater. There Mendeleev entered the **Main Pedagogical Institute** in 1850, launching the career that would carry him to the forefront of European chemistry.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev#Early_life",
+      "period": {
+        "start": {
+          "year": 1849
+        },
+        "end": {
+          "year": 1850
+        }
+      }
+    },
+    {
+      "date": "1869",
+      "title": "Formulation of the periodic law",
+      "text": "While writing his textbook **Principles of Chemistry**, Mendeleev began organizing the known elements by atomic weight and valence to clarify patterns for his students. On 6 March 1869, he presented **The Dependence between the Properties of the Atomic Weights of the Elements** to the Russian Chemical Society. His system grouped chemically similar elements together and boldly proposed that missing entries belonged to **undiscovered elements** waiting to be found.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev#Periodic_table",
+      "at": {
+        "year": 1869,
+        "month": 3
+      }
+    },
+    {
+      "date": "1875–1886",
+      "title": "Predicted elements confirm the table",
+      "text": "Skeptics initially doubted Mendeleev's claim that empty slots in his chart represented real, unknown substances. That resistance collapsed when **gallium** was discovered in 1875 and **germanium** in 1886, matching the properties he had forecast for ekaaluminium and ekasilicon. He also challenged accepted measurements, doubling **uranium** from an atomic weight near 120 to 240—close to the modern value of 238—so it fit the logic of his periodic law.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev#Periodic_table",
+      "period": {
+        "start": {
+          "year": 1875
+        },
+        "end": {
+          "year": 1886
+        }
+      }
+    },
+    {
+      "date": "1893",
+      "title": "Standardizing Russian weights and measures",
+      "text": "After resigning from Saint Petersburg University in 1890 following a dispute with the Ministry of Education over the treatment of students, Mendeleev turned to public administration. Appointed director of Russia's **Bureau of Weights and Measures** in 1893, he standardized fundamental prototypes, built an inspection system, and guided the introduction of the **metric system** to the Russian Empire. He held the post until his death in 1907.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev#Later_life",
+      "at": {
+        "year": 1893
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A popular Russian story claims that Mendeleev decreed the **40% alcohol standard** for vodka in 1894, often citing his 1865 doctoral dissertation on alcohol and water. In reality, the Russian government had already established the 40% standard in **1843**, when Mendeleev was only nine years old, and his dissertation examined medical-strength concentrations above 70% without mentioning vodka.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev#Vodka_myth"
+    },
+    {
+      "text": "To name his predicted missing elements, Mendeleev borrowed the **Sanskrit prefixes** eka, dvi, and tri—meaning one, two, and three. He was a friend and colleague of the Sanskritist Otto von Böhtlingk, who was editing a book on the ancient Indian grammarian **Pāṇini**, and Mendeleev likely chose the prefixes to honor Pāṇini's discovery of two-dimensional patterns in speech sounds.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev#Periodic_table"
+    },
+    {
+      "text": "In 1906, the Nobel Committee for Chemistry recommended Mendeleev for the **Nobel Prize in Chemistry**, but the full Swedish Academy overturned the choice by a single vote. Opponents led by Peter Klason and **Svante Arrhenius** argued the periodic table was too old to honor—though contemporaries suspected Arrhenius held a grudge over Mendeleev's critique of his dissociation theory—and the prize went to **Henri Moissan** instead.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev#Later_life"
+    },
+    {
+      "text": "Although he never won a Nobel Prize, Mendeleev received a rarer chemical tribute when synthetic radioactive element 101 was named **mendelevium** (Md) in his honor. A large impact crater on the **far side of the Moon** also bears his name, ensuring his legacy spans both the atomic table and the lunar map.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev#Commemoration"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q10693",
+      "reason": "Formulated the periodic law and created the foundational version of the periodic table in 1869, predicting elements yet to be discovered."
+    },
+    {
+      "qid": "Q80956",
+      "reason": "Opposed Mendeleev's 1906 Nobel Prize nomination in the Swedish Academy, arguing the periodic system was too old to award."
+    },
+    {
+      "qid": "Q102804",
+      "reason": "Won the 1906 Nobel Prize in Chemistry by one vote after the Swedish Academy overturned the committee's recommendation for Mendeleev."
+    },
+    {
+      "qid": "Q71031",
+      "reason": "Worked in Heidelberg from 1859 to 1861 on capillarity and the spectroscope, the era when Bunsen and Kirchhoff developed spectroscopic analysis."
+    },
+    {
+      "qid": "Q60052",
+      "reason": "Collaborated with Bunsen in Heidelberg during the period Mendeleev studied the spectroscope there."
+    }
+  ],
+  "meta": {
+    "qid": "Q9106",
+    "locale": "en",
+    "subjectDates": "1834–1907",
+    "approvedAt": "2026-12-29T17:04:43.687Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "overview": "Francisco Goya (1746–1828) was a Spanish Romantic painter and printmaker whose career spanned from airy royal tapestry designs to some of the darkest visions in Western art. Born in Aragon, he rose to become Spain’s highest-ranking court painter, producing candid portraits such as Charles IV of Spain and His Family alongside daring works like La maja desnuda. After a severe illness left him deaf in the early 1790s—and later during the brutality of the Peninsular War—his art turned sharply satirical and haunted, yielding the Caprichos and Disasters of War etchings, The Third of May 1808, and the Black Paintings executed on the walls of his own home. Widely regarded as the last of the Old Masters and the first of the moderns, he reshaped painting and printmaking for generations of 19th- and 20th-century artists, including Pablo Picasso and Salvador Dalí.",
+  "keyMoments": [
+    {
+      "date": "1786–1799",
+      "title": "Rise to the Spanish court",
+      "text": "After years designing Rococo tapestry cartoons for the royal palaces, Goya received a salaried post as painter to **Charles III** in 1786 and continued under **Charles IV**, reaching the rank of Prime Court Painter in 1799. Commissions poured in from Spain’s nobility, yet his portraits stood out for their refusal to flatter. In **Charles IV of Spain and His Family**, he placed Queen María Luisa at the center rather than the king, turning a formal royal group portrait into a biting study of power and decay.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Goya#Court_painter",
+      "period": {
+        "start": {
+          "year": 1786
+        },
+        "end": {
+          "year": 1799
+        }
+      }
+    },
+    {
+      "date": "1792–1799",
+      "title": "Deafness and Los Caprichos",
+      "text": "Between late 1792 and early 1793, an undiagnosed illness left Goya **permanently deaf** and pushed his imagination toward darker, more private subjects. While convalescing, he painted eleven small pictures on tin—including Yard with Lunatics—to confront what he called his tormented imagination. In 1799 he published the 80 aquatinted etchings of **Los Caprichos**, satirizing superstition, ignorance, and corruption, anchored by the haunting plate **The Sleep of Reason Produces Monsters**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Goya#Middle_period_(1793%E2%80%931799)",
+      "period": {
+        "start": {
+          "year": 1792,
+          "approximate": true
+        },
+        "end": {
+          "year": 1799
+        }
+      }
+    },
+    {
+      "date": "1808–1814",
+      "title": "Witness to the Peninsular War",
+      "text": "When Napoleon’s forces invaded Spain in 1808, Goya remained in Madrid through the **Peninsular War**, recording its trauma rather than its glory. In 1814 he painted **The Second of May 1808** and **The Third of May 1808** to memorialize the uprising against French occupation. Around the same period he prepared **The Disasters of War**, a stark etching series depicting atrocities, famine, and political disillusionment so explosive that it went unpublished until 1863, 35 years after his death.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Goya#Peninsular_War_(1808%E2%80%931814)",
+      "period": {
+        "start": {
+          "year": 1808
+        },
+        "end": {
+          "year": 1814
+        }
+      }
+    },
+    {
+      "date": "1819–1823",
+      "title": "The Black Paintings",
+      "text": "Disillusioned by the reactionary rule that followed the Bourbon restoration, Goya withdrew to a farmhouse outside Madrid known as the **Quinta del Sordo**. There he painted 14 murals—the **Black Paintings**—in oil directly onto the plaster walls, including **Saturn Devouring His Son** and Witches’ Sabbath. He never intended them to be exhibited and apparently never wrote of them; around 1874 they were transferred onto canvas and later placed on permanent display at the Museo del Prado.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Goya#Quinta_del_Sordo_and_Black_Paintings_(1819%E2%80%931822)",
+      "period": {
+        "start": {
+          "year": 1819
+        },
+        "end": {
+          "year": 1823
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Goya’s grave in Bordeaux was opened in 1888 to prepare his remains for return to Spain, workers discovered that **his skull was missing**. According to the story, the Spanish consul wired Madrid for instructions and authorities reportedly telegraphed back: **“Send Goya, with or without head.”** His headless remains were transferred to Madrid in 1899 and finally reburied in the Real Ermita de San Antonio de la Florida in 1919.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Goya#Bordeaux_(October_1824_%E2%80%93_1828)"
+    },
+    {
+      "text": "**La maja desnuda**—described as the first totally profane life-size female nude in Western art without allegorical or mythological pretext—was never publicly exhibited during Goya’s lifetime. After Ferdinand VII seized Manuel Godoy’s property in 1808, the **Spanish Inquisition** confiscated the painting as “obscene” in 1813, holding it until 1836.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Goya#Middle_period_(1793%E2%80%931799)"
+    },
+    {
+      "text": "Goya’s isolated late-life farmhouse was called **La Quinta del Sordo**—“The House of the Deaf Man”—yet the nickname did not come from Goya’s own deafness. By coincidence, the nearest neighboring farmhouse had already belonged to a deaf man, giving the area its name before Goya moved in.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Goya#Quinta_del_Sordo_and_Black_Paintings_(1819%E2%80%931822)"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q183226",
+      "reason": "Appointed Goya court painter in 1789 and commissioned the candid group portrait Charles IV of Spain and His Family."
+    },
+    {
+      "qid": "Q152499",
+      "reason": "The devastating 1808–1814 conflict in Spain that inspired Goya’s May 1808 paintings and The Disasters of War etchings."
+    },
+    {
+      "qid": "Q297",
+      "reason": "Earlier Spanish court master whose royal collection works Goya studied, etched, and drew upon in paintings like La maja desnuda."
+    },
+    {
+      "qid": "Q186256",
+      "reason": "Restored Bourbon king whose rejection of the 1812 constitution alienated Goya and left relations between them strained."
+    },
+    {
+      "qid": "Q36234",
+      "reason": "First gave Goya a salaried royal appointment as court painter in 1786."
+    },
+    {
+      "qid": "Q517",
+      "reason": "Led the 1808 French invasion of Spain that plunged Goya’s homeland into the Peninsular War."
+    },
+    {
+      "qid": "Q7726",
+      "reason": "Installed as king of Spain by his brother Napoleon during the French occupation while Goya remained in Madrid."
+    }
+  ],
+  "meta": {
+    "qid": "Q5432",
+    "locale": "en",
+    "subjectDates": "1746–1828",
+    "approvedAt": "2026-12-29T16:58:59.921Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
+  }
+}

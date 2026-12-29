@@ -1,0 +1,114 @@
+{
+  "overview": "Attila was the ruler of the Huns from 434 until his death in 453 and led a sprawling empire of Huns, Ostrogoths, Alans, Gepids, and other peoples across Central and Eastern Europe. Ruling jointly with his elder brother Bleda until about 445, he repeatedly crossed the Danube to ravage the Balkans and extract heavy gold tributes from the Eastern Roman Empire. He later invaded Roman Gaul and northern Italy, earning the feared epithet Scourge of God before being checked at the Catalaunian Plains in 451 and turning back from Rome in 452. His sudden death in 453 triggered a revolt by subject peoples that shattered the Hunnic Empire, even as he endured in European legend.",
+  "keyMoments": [
+    {
+      "date": "435",
+      "title": "Treaty of Margus on horseback",
+      "text": "After inheriting leadership from their uncle Rugila in 434, Attila and his elder brother **Bleda** met envoys of Eastern Roman Emperor **Theodosius II** at Margus. Insisting on negotiating in Hunnic fashion, every delegate stayed seated on horseback while hammering out terms. The Romans agreed to return Hunnic fugitives, open border markets, pay a ransom for each captive, and double their annual tribute to **700 Roman pounds of gold**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Attila#Campaigns_against_the_Eastern_Roman_Empire",
+      "at": {
+        "year": 435
+      }
+    },
+    {
+      "date": "441–443",
+      "title": "Devastation of the Eastern Roman Balkans",
+      "text": "With Constantinople's Balkan troops diverted to fight the Vandals in North Africa, the Huns swept across the Danube using **battering rams and rolling siege towers** to capture cities including Naissus, Serdica, and Philippopolis. Stopped by the double walls of Constantinople, they forced **Theodosius II** to hand over 6,000 Roman pounds of gold and triple the yearly tribute to 2,100 pounds. Years later, the diplomat **Priscus** found the riverbanks outside Naissus still covered with the bones of the slain.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Attila#Campaigns_against_the_Eastern_Roman_Empire",
+      "period": {
+        "start": {
+          "year": 441
+        },
+        "end": {
+          "year": 443
+        }
+      }
+    },
+    {
+      "date": "451",
+      "title": "Checked at the Catalaunian Plains",
+      "text": "Treating a plea and engagement ring from Emperor Valentinian III's sister **Honoria** as a marriage proposal demanding half the Western Empire, Attila marched into Gaul and sacked Metz. Roman general **Flavius Aëtius** forged an alliance with Visigoth king **Theodoric I**, reached Orléans ahead of the invaders, and engaged them on the Catalaunian Plains. Although Theodoric fell in battle, the coalition halted Attila's advance and forced a retreat.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Attila#In_the_west",
+      "at": {
+        "year": 451
+      }
+    },
+    {
+      "date": "452",
+      "title": "Invasion of northern Italy and withdrawal",
+      "text": "Renewing his claim to Honoria, Attila invaded northern Italy and razed **Aquileia** so completely that its original site became difficult to recognize, driving refugees onto islands in the Venetian Lagoon where communities that became Venice took root. Halted at the Po River by famine, disease, and an Eastern Roman strike against Hunnic home territories, he met an embassy including **Pope Leo I** near Mantua. Attila agreed to leave Italy without ever marching on Rome.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Attila#Invasion_of_Italy_and_death",
+      "at": {
+        "year": 452
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "For a ruler remembered in Rome as the Scourge of God, the name Attila probably carried a surprisingly warm meaning. Most scholars derive it from Gothic atta (father) with the diminutive suffix -ila, yielding **little father**—a reflection of the Germanic peoples who lived under his rule. That same name softened into **King Etzel** in the medieval German Nibelungenlied, where he appears as a wealthy, generous monarch rather than a monster.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Attila#Etymology"
+    },
+    {
+      "text": "According to the contemporary diplomat Priscus, preserved by Jordanes, Attila died in early 453 not on a battlefield, but after heavy drinking at his wedding feast to a young bride named **Ildico**, choking on blood from a severe nosebleed or internal hemorrhage. His followers slashed their own faces in mourning and reportedly buried him secretly inside **three nested coffins** of gold, silver, and iron—then killed the men who dug the grave so his tomb could never be found.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Attila#Death"
+    },
+    {
+      "text": "Medieval tradition claimed Attila carried the sacred **Sword of Mars**, a blade said to grant dominion over the world. In 1063, Hungary's Queen Mother Anastasia presented a richly decorated sabre revered at the royal court as Attila's own weapon to Otto of Nordheim, Duke of Bavaria. Now housed in Vienna's Kunsthistorisches Museum, modern specialists date the ornate cavalry sabre to the 9th or 10th century—roughly **500 years after** Attila's death.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Attila#Legends_about_Attila_and_the_sword_of_Mars"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q185476",
+      "reason": "Roman general who allied with the Visigoths to halt Attila's invasion of Gaul in 451 and harassed his advance in Italy in 452."
+    },
+    {
+      "qid": "Q139808",
+      "reason": "Battle in 451 on the Catalaunian Plains where a Roman-Visigothic coalition checked Attila's westward expansion into Gaul."
+    },
+    {
+      "qid": "Q43954",
+      "reason": "Pope who joined a 452 Roman embassy near Mantua that secured Attila's withdrawal from northern Italy."
+    },
+    {
+      "qid": "Q160353",
+      "reason": "Eastern Roman Emperor who paid escalating gold tributes to Attila after devastating Hunnic raids across the Balkans."
+    },
+    {
+      "qid": "Q170026",
+      "reason": "Western Roman Emperor whose sister Honoria sent Attila a plea that he used as a pretext to invade Gaul and Italy."
+    },
+    {
+      "qid": "Q110892",
+      "reason": "Visigoth king who joined Roman general Aëtius against Attila and was killed fighting at the Catalaunian Plains in 451."
+    },
+    {
+      "qid": "Q178004",
+      "reason": "Eastern Roman Emperor who succeeded Theodosius II, halted tribute payments, and sent forces across the Danube against Attila's homeland in 452."
+    }
+  ],
+  "meta": {
+    "qid": "Q36724",
+    "locale": "en",
+    "subjectDates": "406–453",
+    "approvedAt": "2026-12-29T16:57:08.463Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

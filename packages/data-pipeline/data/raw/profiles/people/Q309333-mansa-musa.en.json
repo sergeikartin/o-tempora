@@ -1,0 +1,95 @@
+{
+  "overview": "Mansa Musa (c. 1280–c. 1337) was the ninth ruler (mansa) of the West African Mali Empire, whose reign marked the peak of its territory and prestige. Controlling and taxing key trans-Saharan trade routes in gold, salt, and copper across a realm spanning parts of modern Guinea, Senegal, Mauritania, the Gambia, and Mali, he amassed extraordinary wealth that supplied much of the Medieval Mediterranean's gold. His 1324–1325 pilgrimage (hajj) to Mecca—highlighted by a lavish three-month stay in Cairo—broadcast Mali's power across North Africa, the Middle East, and Europe. At home, he expanded the empire to include Gao and Timbuktu, recruited Islamic scholars, and sponsored building projects that helped make Timbuktu a lasting center of trade and Islamic learning.",
+  "keyMoments": [
+    {
+      "date": "Early 1300s",
+      "title": "Accession to the throne",
+      "text": "Musa told chroniclers that his predecessor, likely **Muhammad ibn Qu**, appointed him deputy before sailing off on a 2,000-ship expedition to explore the Atlantic Ocean—the second of two voyages he ordered—and never returned. That vacancy shifted the imperial line from the descendants of Mali's founder, **Sunjata**, to those of his brother Abu Bakr. Some modern historians suspect Musa fabricated the voyage to mask a coup, while others take the expedition account seriously.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Musa_I_of_Mali"
+    },
+    {
+      "date": "1324–1325",
+      "title": "Pilgrimage to Mecca",
+      "text": "Setting out across roughly 2,700 miles with his son Muhammad left in charge at home, Musa brought an enormous retinue and vast reserves of gold to fulfill the **hajj**. In Cairo, he spent three months in the Qarafa district and befriended its governor, **Ibn Amir Hajib**, who later relayed details of Mali to Arab historians. When he met the Mamluk sultan **al-Nasir Muhammad**, Musa initially refused to prostrate himself, bowing only after declaring he did so for God alone.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Musa_I_of_Mali",
+      "period": {
+        "start": {
+          "year": 1324
+        },
+        "end": {
+          "year": 1325
+        }
+      }
+    },
+    {
+      "date": "1327",
+      "title": "Building in Timbuktu",
+      "text": "After returning from Mecca, Musa helped turn **Timbuktu** into a major hub of trade, culture, and Islamic scholarship. He commissioned a portion of the **Djinguereber Mosque** in 1327 and restaffed the **University of Sankore** with jurists, astronomers, and mathematicians drawn from Africa and the Middle East. Merchants from Egypt, Hausaland, and southern Europe soon mapped the city to trade manufactured goods for Malian gold.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Musa_I_of_Mali",
+      "at": {
+        "year": 1327
+      }
+    },
+    {
+      "date": "1330",
+      "title": "Defense of Timbuktu",
+      "text": "When forces from the **kingdom of Mossi** invaded and captured Timbuktu in 1330, Musa quickly moved to reassert imperial control. Having already secured Gao through his general, he recaptured the city, fortified it with a **rampart and stone fort**, and stationed a **standing army** to deter future raids. Though his own royal palace in Timbuktu has since vanished, the mosque and university he supported remain standing.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Musa_I_of_Mali",
+      "at": {
+        "year": 1330
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Arabic chroniclers reported that Musa's lavish spending in Cairo lowered the value of gold there—from 25 silver dirhams per mithqal to under 22—for at least twelve years. Later historians note that this drop fell within normal market swings in Mamluk Egypt, and one scholar suggests it was a deliberate display of imperial power. Musa himself helped fuel the legend of inexhaustible riches by spreading rumors that **gold grew like a plant** in his kingdom.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Musa_I_of_Mali"
+    },
+    {
+      "text": "For all his famous wealth, Musa reportedly **ran out of money** on the return journey from Mecca. After lingering behind the main caravan, his party suffered cold, starvation, and bandit raids before reaching Suez, forcing Musa to resell goods he had bought earlier in Cairo and borrow heavily from local merchants at high interest. Medieval chroniclers disagree on whether those **Egyptian moneylenders** were ever fully repaid.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Musa_I_of_Mali"
+    },
+    {
+      "text": "Musa's hajj turned a West African ruler into a fixture of **European cartography** for centuries. Angelino Dulcert depicted him as Rex Melly in 1339, followed by the 1375 Catalan Atlas and later charts such as Jacopo Russo's 1525 map. A 1529 Italian map by Conte di Ottomanno Freducci even painted Musa as a **white European-style monarch**, praising his mathematicians and wealth while claiming his lands lacked only salt.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Musa_I_of_Mali"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q184536",
+      "reason": "Musa ruled as the ninth mansa of the Mali Empire, bringing it to its territorial peak and widest international renown."
+    },
+    {
+      "qid": "Q7331",
+      "reason": "The Moroccan traveler visited Mali under Musa's brother Sulayman and recorded praise for Musa's generosity alongside accounts of his hajj finances."
+    },
+    {
+      "qid": "Q9294",
+      "reason": "The North African historian preserved key Arabic accounts of Musa's reign, including his death date, justice, and patronage of al-Sahili."
+    }
+  ],
+  "meta": {
+    "qid": "Q309333",
+    "locale": "en",
+    "subjectDates": "1280–1337",
+    "approvedAt": "2026-12-29T17:01:29.715Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

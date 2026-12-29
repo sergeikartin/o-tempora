@@ -1,0 +1,125 @@
+{
+  "overview": "Igor Stravinsky was a Russian-born composer, pianist, and conductor who became a French citizen in 1934 and an American citizen in 1945, widely regarded as one of the most influential figures in 20th-century modernist music. He first achieved international fame with three pioneering ballets for the Ballets Russes in Paris—The Firebird (1910), Petrushka (1911), and The Rite of Spring (1913)—whose jagged rhythms and bold harmonies reshaped Western music. Over a six-decade career he repeatedly reinvented his style, moving from Russian folklore to neoclassicism in works such as Symphony of Psalms (1930) and The Rake's Progress (1951), and finally to twelve-tone serialism. By treating rhythm and musical form as flexibly as melody, Stravinsky changed the course of composition for generations of successors.",
+  "keyMoments": [
+    {
+      "date": "May 1913",
+      "title": "The Rite of Spring premiere",
+      "text": "When **The Rite of Spring** debuted at the Théâtre des Champs-Élysées in Paris on May 29, 1913, its depiction of pagan Slavonic rituals shocked the audience. Paired with radical choreography by **Vaslav Nijinsky**, the score piled conflicting time signatures, shifting accents, and clashing chords into a relentless pulse that triggered a **near-riot in the theater**. Though infamous overnight, the ballet redefined rhythm as a central force in modern music.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+      "at": {
+        "year": 1913,
+        "month": 5
+      }
+    },
+    {
+      "date": "May 1920",
+      "title": "Turn toward neoclassicism",
+      "text": "Commissioned by Sergei Diaghilev to adapt 18th-century Italian music, **Pulcinella** premiered in Paris with stage designs by **Pablo Picasso**. The ballet marked a sharp break from Stravinsky's folklore-driven Russian years and ushered in a three-decade **neoclassical period**. Rather than copying the past, he recast Baroque and Classical forms with crisp, modern harmonies in works ranging from the Octet (1923) to the choral Symphony of Psalms (1930).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+      "at": {
+        "year": 1920,
+        "month": 5
+      }
+    },
+    {
+      "date": "1939–1945",
+      "title": "Relocation to the United States",
+      "text": "Within a single year in France, Stravinsky lost his daughter, wife, and mother, while hostile critics and a failed bid for the Institut de France deepened his estrangement. Shortly after **World War II** began in September 1939, he left for the United States to deliver six lectures at **Harvard University** and married Vera de Bosset in 1940. Settling in Los Angeles, he became a **naturalized American citizen** in 1945.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+      "period": {
+        "start": {
+          "year": 1939
+        },
+        "end": {
+          "year": 1945
+        }
+      }
+    },
+    {
+      "date": "1954",
+      "title": "Embrace of serialism",
+      "text": "In his seventies, Stravinsky stunned followers by adopting the **twelve-tone technique** pioneered by Arnold Schoenberg and Anton Webern after his young assistant **Robert Craft** introduced him to the Second Viennese School. His 1954 setting **In Memoriam Dylan Thomas** became his first composition built entirely on serial methods. Refusing to treat the system rigidly, he repeated notes freely and reordered tone rows to forge a stark, late-career voice.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+      "at": {
+        "year": 1954
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1942, the Barnum and Bailey circus asked choreographer George Balanchine to stage a routine for elephants, and Balanchine recruited Stravinsky for the score. When Stravinsky asked how old the elephants were and heard they were young, he replied, **\"If they are very young, I will do it.\"** The result was the playful **Circus Polka**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Igor_Stravinsky"
+    },
+    {
+      "text": "Early in his career, Stravinsky studied privately with Nikolai Rimsky-Korsakov and sent his mentor the orchestral score to **Feu d'artifice** in 1908. By the time the package arrived, Rimsky-Korsakov had died, and it came back stamped **\"Not delivered on account of death of addressee.\"** Stravinsky responded by composing Funeral Song in his teacher's memory.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Igor_Stravinsky"
+    },
+    {
+      "text": "In 1962, the 80-year-old composer became an unlikely figure in Cold War diplomacy. He attended a White House dinner hosted by **President John F. Kennedy** in January, then returned to Russia in September for the **first time since 1914**, conducting six concerts in Moscow and Leningrad where his music had been formally banned under Stalin in 1948.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Igor_Stravinsky"
+    },
+    {
+      "text": "During his relentless international tours in the 1960s, Stravinsky kept working on serial compositions between concerts—even jotting down **new tone rows on airplane lavatory toilet paper**. After dying in New York in 1971, he was buried on Venice's cemetery island of **San Michele**, only a few meters from the tomb of his longtime impresario Sergei Diaghilev.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Igor_Stravinsky"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q93227",
+      "reason": "Rimsky-Korsakov personally mentored the young Stravinsky in composition and orchestration from 1902 until his death in 1908."
+    },
+    {
+      "qid": "Q194363",
+      "reason": "Nijinsky choreographed the groundbreaking 1913 premiere of The Rite of Spring for the Ballets Russes in Paris."
+    },
+    {
+      "qid": "Q4700",
+      "reason": "Debussy befriended Stravinsky after the 1910 premiere of The Firebird, and his harmonies influenced Stravinsky's early style."
+    },
+    {
+      "qid": "Q154770",
+      "reason": "Schoenberg pioneered the twelve-tone serial technique that Stravinsky surprisingly adopted in his own compositions during the 1950s."
+    },
+    {
+      "qid": "Q190933",
+      "reason": "Webern's concise serial works inspired Stravinsky to explore twelve-tone composition late in his career."
+    },
+    {
+      "qid": "Q361",
+      "reason": "World War I stranded Stravinsky in Switzerland from 1914 to 1920 and cut off his royalties, prompting smaller folk-inspired works like L'Histoire du soldat."
+    },
+    {
+      "qid": "Q8704",
+      "reason": "Disney licensed a shortened arrangement of The Rite of Spring for his 1940 animated feature Fantasia, bringing the score to a vast new audience."
+    },
+    {
+      "qid": "Q7315",
+      "reason": "Stravinsky admired Tchaikovsky's classical Russian style and borrowed themes from him directly for his 1928 ballet The Fairy's Kiss."
+    }
+  ],
+  "meta": {
+    "qid": "Q7314",
+    "locale": "en",
+    "subjectDates": "1882–1971",
+    "approvedAt": "2026-12-29T16:59:29.818Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

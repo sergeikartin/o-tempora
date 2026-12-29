@@ -1,0 +1,116 @@
+{
+  "overview": "Wilhelm Röntgen (1845–1923) was a German experimental physicist who worked across the Netherlands, Switzerland, and Germany before making his career at universities in Würzburg and Munich. In November 1895, he discovered a penetrating form of invisible radiation that he named X-rays, capable of passing through flesh and casting shadows of bone onto photographic plates. Rather than patent the discovery, he left it open to the public, transforming medical diagnosis and inspiring the research that uncovered radioactivity. In 1901, he received the inaugural Nobel Prize in Physics.",
+  "keyMoments": [
+    {
+      "date": "1865–1869",
+      "title": "From expulsion to a doctorate",
+      "text": "Unfairly expelled from Utrecht Technical School over a teacher’s caricature drawn by someone else, Röntgen lacked the high school diploma needed for regular university admission in the Netherlands. He turned to Switzerland, passed the entrance examination for the **Federal Polytechnic School** in Zurich, and graduated in mechanical engineering in 1868. A year later he earned a doctorate in physics from the **University of Zurich**, catching the attention of **August Kundt**, the mentor who brought him back into German academia.",
+      "sourceUrl": "https://www.nobelprize.org/prizes/physics/1901/rontgen/biographical/",
+      "period": {
+        "start": {
+          "year": 1865
+        },
+        "end": {
+          "year": 1869
+        }
+      }
+    },
+    {
+      "date": "November 1895",
+      "title": "An invisible glow in the dark",
+      "text": "On the evening of 8 November 1895 in Würzburg, Röntgen sealed a **Crookes–Hittorf tube** inside thick black cardboard to verify that no visible light escaped during an electrical discharge. When he energized the tube in his darkened laboratory, a distant paper screen coated with **barium platinocyanide** began to shimmer. Convinced he had encountered an unknown form of radiation, he temporarily named the phenomenon **X-rays** and spent the following weeks eating and sleeping in the lab to test its properties.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+      "at": {
+        "year": 1895,
+        "month": 11
+      }
+    },
+    {
+      "date": "December 1895",
+      "title": "The first radiograph of a hand",
+      "text": "Six weeks into his experiments, Röntgen placed his wife **Anna Bertha**’s hand in the path of the invisible rays above a photographic plate. The developed image revealed the stark shadow of her bones and wedding ring inside a faint outline of flesh, prompting her to exclaim, “I have seen my death!” On 28 December 1895, he published **On a New Kind of Rays**, and within days newspapers carried news of the discovery across Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+      "at": {
+        "year": 1895,
+        "month": 12
+      }
+    },
+    {
+      "date": "1901",
+      "title": "First Nobel Prize in Physics",
+      "text": "In 1901, the Royal Swedish Academy of Sciences awarded Röntgen the very first **Nobel Prize in Physics** for discovering the rays that had already reshaped medicine and physics. Though international honors poured in, he remained famously reticent and declined to deliver a **Nobel lecture** because he disliked public speaking. Just as notably, he refused to take out **patents** on his discovery, insisting that practical applications of X-rays should belong freely to society as a whole.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+      "at": {
+        "year": 1901
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "For roughly four decades of his life, Röntgen was effectively **stateless**. After his family moved from Prussia to the Netherlands in 1848, he lost his Prussian nationality and did not reacquire German citizenship until 1888—the same year he took the physics chair at the University of Würzburg where he later discovered X-rays.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+    },
+    {
+      "text": "In November 2004, the International Union of Pure and Applied Chemistry named synthetic **element 111 roentgenium (Rg)** in his honor, a designation formally adopted by physicists in 2011. His name also entered everyday vocabulary in German and several Central and Eastern European languages, where X-rays are still called **Röntgen rays** and medical images are known as Röntgenograms.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+    },
+    {
+      "text": "Late in life, Röntgen planned to emigrate to the United States after accepting a post at **Columbia University**, even buying transatlantic tickets before the outbreak of World War I forced him to stay in Munich. When he died in 1923, following the instructions in his will meant that most of his **personal and scientific correspondence** was destroyed.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q34777",
+      "reason": "The November 1895 discovery of X-rays was Röntgen’s defining scientific breakthrough and transformed medical imaging and modern physics."
+    },
+    {
+      "qid": "Q7191",
+      "reason": "In 1901, Röntgen became the inaugural recipient of the Nobel Prize in Physics for his discovery of X-rays."
+    },
+    {
+      "qid": "Q41269",
+      "reason": "Röntgen’s work on X-rays prompted Becquerel to investigate phosphorescence, leading directly to the discovery of spontaneous radioactivity in 1896."
+    },
+    {
+      "qid": "Q57063",
+      "reason": "Lenard’s vacuum tube experiments set the stage for Röntgen’s breakthrough, and the two physicists shared the 1896 Rumford Medal and Matteucci Medal."
+    },
+    {
+      "qid": "Q57067",
+      "reason": "Von Laue and his students later demonstrated that Röntgen’s X-rays are high-frequency electromagnetic waves of the same nature as light."
+    },
+    {
+      "qid": "Q7186",
+      "reason": "Inspired by Röntgen’s X-ray publications and Becquerel’s follow-up work, Marie and Pierre Curie identified radioactive isotopes at the atomic level."
+    },
+    {
+      "qid": "Q361",
+      "reason": "The outbreak of World War I halted Röntgen’s planned emigration to Columbia University, and postwar inflation later left him bankrupt."
+    }
+  ],
+  "meta": {
+    "qid": "Q35149",
+    "locale": "en",
+    "subjectDates": "1845–1923",
+    "approvedAt": "2026-12-29T17:03:03.810Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

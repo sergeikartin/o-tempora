@@ -1,0 +1,115 @@
+{
+  "overview": "Claudius Ptolemy was a Greco-Roman mathematician, astronomer, geographer, and astrologer who lived in Alexandria, Egypt, under Roman rule during the second century. He is best known for the Almagest, a 13-book treatise that built a mathematically detailed, Earth-centered model of the heavens, alongside the Geography, a coordinate-based guide to mapping the known world, and the Tetrabiblos, a foundational work of astrology. Preserved and studied by Byzantine, Islamic, and medieval European scholars, his astronomical system served as the standard framework for more than a thousand years until heliocentrism replaced it during the Scientific Revolution.",
+  "keyMoments": [
+    {
+      "date": "127–141",
+      "title": "Observations from Alexandria",
+      "text": "Working in Alexandria, Ptolemy recorded astronomical observations spanning fourteen years, from **26 March 127** to **2 February 141**. He combined those sightings with Greek geometric traditions and centuries of earlier Babylonian records, likely drawing on the city's rich scholarly libraries. Those dated records became the empirical backbone of his later planetary models.",
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Ptolemy/",
+      "period": {
+        "start": {
+          "year": 127
+        },
+        "end": {
+          "year": 141
+        }
+      }
+    },
+    {
+      "date": "c. 146–147",
+      "title": "Dedication at Canopus",
+      "text": "Around 146–147, Ptolemy erected a stone monument known as the **Canobic Inscription** in a temple at Canopus near Alexandria. Opening with a dedication to the \"saviour god,\" it set out a numerical catalogue governing the motions of the Sun, Moon, planets, and stars. The original stone vanished, but a sixth-century transcription preserved its text through the Middle Ages.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ptolemy",
+      "period": {
+        "start": {
+          "year": 146,
+          "approximate": true
+        },
+        "end": {
+          "year": 147,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "c. 150",
+      "title": "Completion of the Almagest",
+      "text": "Originally titled the Mathematical Treatise, Ptolemy's 13-book synthesis united **epicycles**, eccentric circles, and a geometric point called the **equant** to predict planetary positions with practical tables and a catalogue of over 1,000 stars. Arabic scholars later rendered its nickname, \"The Greatest,\" as al-majisti, giving the work its enduring name. It remained astronomy's defining textbook for over a millennium.",
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Ptolemy/",
+      "at": {
+        "year": 150,
+        "approximate": true
+      }
+    },
+    {
+      "date": "Mid-2nd century",
+      "title": "Mapping the known world",
+      "text": "In the **Geography**, Ptolemy improved on earlier map projections and compiled a gazetteer of **8,000 localities** across the Greco-Roman world, assigning coordinates to roughly 6,300 of them. His grid spanned 180 degrees of longitude from the Atlantic's Blessed Islands to central China, capturing only about a quarter of the globe. Even with its distortions, the handbook shaped European mapmaking well into the Renaissance.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ptolemy"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Because he shared his name with the Macedonian dynasty that ruled Egypt before Roman annexation, medieval writers mistakenly placed him in **royal lineage**. The ninth-century Persian astronomer Abu Ma'shar claimed the author of the Almagest descended from Pharaoh Ptolemy I Soter, and a 1508 engraving even depicted the scholar **wearing a crown**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ptolemy"
+    },
+    {
+      "text": "For centuries, critics from Tycho Brahe to **Robert R. Newton** accused Ptolemy of fabricating observations and copying Hipparchus's lost star catalogue outright. In 2022, researchers analyzing newly deciphered Greek fragments of Hipparchus's catalogue in a palimpsest confirmed it was not Ptolemy's sole source, supporting the view that he combined **multiple records** including his own observations.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ptolemy"
+    },
+    {
+      "text": "Beyond the heavens, Ptolemy turned to hands-on experiments in **music and vision**. In his Harmonics, he used a single-string instrument called a monochord to measure pitch ratios empirically, while his Optics preserves the earliest surviving **table of refraction** from air to water.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ptolemy"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q159905",
+      "reason": "Ptolemy built directly on Hipparchus's geometric models, equinox records, and earlier star catalogue when composing the Almagest."
+    },
+    {
+      "qid": "Q619",
+      "reason": "Copernicus overturned Ptolemy's Earth-centered framework with his heliocentric model in 1543, ending more than a millennium of Ptolemaic dominance."
+    },
+    {
+      "qid": "Q868",
+      "reason": "Ptolemy grounded both his geocentric cosmology in the Almagest and his astrological theory in the Tetrabiblos in Aristotelian natural philosophy."
+    },
+    {
+      "qid": "Q43182",
+      "reason": "Earlier Alexandrian geographer whose scientific approach to mapping the Earth preceded Ptolemy's coordinate-based Geography."
+    },
+    {
+      "qid": "Q36620",
+      "reason": "The Danish astronomer was the first to flag a systematic one-degree longitude error in Ptolemy's star catalogue and accuse him of borrowing Hipparchus's data."
+    },
+    {
+      "qid": "Q8963",
+      "reason": "Ptolemy's speculations on musical and planetary ratios in the Harmonics directly inspired Kepler's Renaissance treatise Harmonice Mundi."
+    }
+  ],
+  "meta": {
+    "qid": "Q34943",
+    "locale": "en",
+    "subjectDates": "100–170",
+    "approvedAt": "2026-12-29T17:03:23.256Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

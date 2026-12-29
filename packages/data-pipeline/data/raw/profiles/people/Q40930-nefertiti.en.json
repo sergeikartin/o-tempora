@@ -1,0 +1,103 @@
+{
+  "overview": "Nefertiti was an Egyptian queen of the 18th Dynasty and the Great Royal Wife of Pharaoh Akhenaten, ruling alongside him during the 14th century BCE. Together they spearheaded a radical shift to Atenism, relocating Egypt's capital from Thebes to the newly built city of Akhetaten (modern Amarna) and elevating the sun disc as the state's supreme deity. Unusually prominent for a queen, she appeared on temple reliefs performing rituals and smiting enemies normally reserved for kings, and many scholars believe she briefly ruled as the female pharaoh Neferneferuaten after Akhenaten's death. Her painted limestone bust, unearthed in 1912 in the workshop of the sculptor Thutmose, remains one of the most recognizable works of ancient Egyptian art.",
+  "keyMoments": [
+    {
+      "date": "Years 1–5 of Akhenaten's reign",
+      "title": "Rising beside a reforming king",
+      "text": "Early in the reign at Thebes, Amenhotep IV built Karnak temples including the **Mansion of the Benben**, dedicated specifically to his queen. Preserved scenes from those years depict her nearly twice as often as her husband, including **smiting Egypt's enemies**, a duty normally reserved for pharaohs. When the king changed his name to Akhenaten in his fifth year and moved the court to **Akhetaten** (modern Amarna), she adopted the added name Neferneferuaten, signaling the ascendancy of the sun disc.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nefertiti#Life"
+    },
+    {
+      "date": "Year 16 of Akhenaten's reign",
+      "title": "Active in the final years at Amarna",
+      "text": "For decades, historians assumed she had vanished or died around Akhenaten's twelfth year, leaving her absent from the end of his rule. A red-ochre quarry inscription found at **Deir Abu Hinnis** and announced in 2012 overturned that timeline, naming her alongside Akhenaten as **Great Royal Wife** in his sixteenth regnal year. The five-line text recorded ongoing building work for the **Small Aten Temple** at Amarna, proving the royal couple still held their positions near the end of his reign.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nefertiti#New_theories_about_Nefertiti's_career_as_a_Pharaoh"
+    },
+    {
+      "date": "c. 1336–1332 BCE",
+      "title": "Possible rule as a female pharaoh",
+      "text": "After Akhenaten's death, a female ruler named **Neferneferuaten** briefly held the throne before the young **Tutankhaten** took power. Because the queen had borne that name since Year 5 and the female king used the epithet 'Effective for her husband,' many Egyptologists identify her as Nefertiti. If she did reign, her brief rule bridged the twilight of Atenism and the **restoration of Amun**, before Tutankhaten moved the capital away from Amarna.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nefertiti#Possible_reign_as_a_Pharaoh",
+      "period": {
+        "start": {
+          "year": -1335,
+          "approximate": true
+        },
+        "end": {
+          "year": -1331,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "6 December 1912",
+      "title": "Rediscovery of the painted bust",
+      "text": "German archaeologist **Ludwig Borchardt** unearthed the painted limestone bust inside the buried workshop of the royal sculptor **Thutmose** at Amarna, alongside other unfinished portraits. In his excavation diary, he remarked that words could not describe it and that it simply had to be seen. Following the 1913 division of finds between Egypt and Germany, the sculpture was sent to Berlin, where it became an emblem of ancient Egyptian art and a **focus of repatriation debate**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nefertiti_Bust#Discovery_and_removal_from_Egypt",
+      "at": {
+        "year": 1912,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When the bust was discovered, its left eye socket lacked the **quartz iris** inlaid in the right eye, prompting a £1,000 reward and an intensive search that turned up nothing. Though early theories suggested the queen had lost an eye to infection, other statues of her show both irises intact. Many scholars now view the bust as a **sculptor's teaching model**, deliberately left unfinished so pupils could study the eye's internal carving.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nefertiti_Bust#Missing_left_eye"
+    },
+    {
+      "text": "A 2006 CT scan of the bust revealed that Thutmose carved a **second, older face** into the inner limestone core, complete with creases around the mouth and cheeks and a slight bump on the nose. He then applied varying layers of stucco to smooth away those lines and produce the serene outer portrait visible today. The adjustment likely brought the likeness in line with **royal aesthetic ideals** of the era.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nefertiti_Bust#CT_scans"
+    },
+    {
+      "text": "An ancient Hittite chronicle records an extraordinary letter from a widowed Egyptian queen called **Dakhamunzu**, asking King Suppiluliuma I to send a son to marry her because she had no male heir and refused to wed one of her subjects. The cautious king delayed to investigate; when he finally dispatched Prince Zannanza, the prince died en route. Some historians identify the queen as Nefertiti after Akhenaten's death, though **Ankhesenamun** remains the other leading candidate.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nefertiti#Hittite_letters"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q81794",
+      "reason": "Her husband and Pharaoh of the 18th Dynasty, alongside whom she promoted Atenism and built the new capital at Amarna."
+    },
+    {
+      "qid": "Q12154",
+      "reason": "Boy king who succeeded to the throne after the Amarna period, married her daughter Ankhesenpaaten, and reversed the religious reforms."
+    },
+    {
+      "qid": "Q158003",
+      "reason": "Brief 18th Dynasty ruler and husband of her eldest daughter Meritaten during the final years at Amarna."
+    },
+    {
+      "qid": "Q42606",
+      "reason": "Her father-in-law and predecessor to Akhenaten, who presided over the height of 18th Dynasty wealth before the Amarna shift."
+    },
+    {
+      "qid": "Q157995",
+      "reason": "Final pharaoh of the 18th Dynasty, whose rise followed the collapse of the Amarna court and the restoration of traditional cults."
+    }
+  ],
+  "meta": {
+    "qid": "Q40930",
+    "locale": "en",
+    "subjectDates": "1400–1330 BCE",
+    "approvedAt": "2026-12-29T17:00:44.366Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

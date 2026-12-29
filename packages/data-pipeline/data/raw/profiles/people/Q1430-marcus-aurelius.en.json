@@ -1,0 +1,120 @@
+{
+  "overview": "Marcus Aurelius (121–180) was a Roman emperor and Stoic philosopher who ruled from 161 until his death. Born into an aristocratic Roman family and adopted into the imperial line, he was the last of the Five Good Emperors and the final ruler of the Pax Romana. His reign was defined by near-constant crises, including war with Parthia, prolonged campaigns against Germanic tribes along the Danube, and the devastating Antonine Plague. During those later campaigns he wrote the Meditations, a private Greek journal of Stoic self-reflection that became one of the most influential works of ancient philosophy.",
+  "keyMoments": [
+    {
+      "date": "138",
+      "title": "Adoption into the imperial line",
+      "text": "After his first chosen heir died suddenly, Emperor **Hadrian** selected Marcus's uncle **Antoninus Pius** to succeed him on the condition that Antoninus adopt Marcus and the young Lucius. The move abruptly pulled a bookish seventeen-year-old off a quiet senatorial path and placed him inside the imperial household. Ancient accounts report that he greeted the news with sadness rather than joy, reluctant to trade his mother's home on the Caelian Hill for palace life.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+      "at": {
+        "year": 138
+      }
+    },
+    {
+      "date": "161",
+      "title": "Shared accession to the throne",
+      "text": "When Antoninus died in March 161, the Senate prepared to confirm Marcus alone, yet he refused to take office unless his adoptive brother **Lucius Verus** received equal imperial powers. For the first time in Roman history, **two co-emperors** ruled together, though Marcus held the senior authority and alone served as chief priest. To secure the troops' loyalty, the new pair promised the Praetorian Guard a massive cash donative—double the traditional sum, equal to several years' pay.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+      "at": {
+        "year": 161
+      }
+    },
+    {
+      "date": "166–180",
+      "title": "Frontier wars and the plague",
+      "text": "Returning from victory over Parthia, Roman soldiers carried the **Antonine Plague** into the empire, likely smallpox, which killed an estimated five to ten million people over the following years. At the same time, Germanic peoples including the **Marcomanni** and Quadi breached the Danube frontier, forcing Marcus to spend much of his remaining reign campaigning on the northern border. After Lucius died in 169, Marcus shouldered the defense alone until his own death in military quarters in 180, ending the long calm of the Pax Romana.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+      "period": {
+        "start": {
+          "year": 166
+        },
+        "end": {
+          "year": 180
+        }
+      }
+    },
+    {
+      "date": "c. 170–180",
+      "title": "Private journal on campaign",
+      "text": "While managing wars and frontier diplomacy between 170 and 180, Marcus composed his **Meditations** in Greek as a private workbook for moral self-improvement rather than for publication. Drawing heavily on **Epictetus** and earlier Stoics, he reminded himself that only virtue is good, that external events lie beyond one's control, and that rulers must resist anger and arrogance. In one candid warning to himself, he urged himself not to become 'Caesarified'—the exact opposite of the ruthless autocrat he feared turning into.",
+      "sourceUrl": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "period": {
+        "start": {
+          "year": 170,
+          "approximate": true
+        },
+        "end": {
+          "year": 180
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The book now known as **Meditations** was almost certainly never intended to be read by anyone else. Marcus left it untitled and largely unorganized, and ancient writers do not mention it at all; it surfaced in Byzantine sources around 900 as his writings 'to himself,' and the familiar English title was only added by a modern editor.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/marcus-aurelius/"
+    },
+    {
+      "text": "Of the 22 larger-than-life bronze equestrian statues recorded in late-imperial Rome, Marcus Aurelius's is the **only one to survive** intact. After standing for centuries at the Lateran, it was moved to the Capitoline Hill in 1538, where **Michelangelo** designed the entire Piazza del Campidoglio around it as a centerpiece.",
+      "isLegend": false,
+      "sourceUrl": "https://www.museicapitolini.org/en/opera/statua-equestre-di-marco-aurelio"
+    },
+    {
+      "text": "In 166, a Roman traveler reached the court of **Han China** claiming to be an envoy from 'Andun,' the ruler of Rome—a name scholars identify with either Marcus Aurelius or his predecessor Antoninus Pius. Roman gold medallions from their era have even been found in southern Vietnam, highlighting maritime trade links across the Indian Ocean.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1429",
+      "reason": "Antoninus Pius adopted Marcus Aurelius in 138 and groomed him as his heir for over two decades before dying in 161."
+    },
+    {
+      "qid": "Q1433",
+      "reason": "Lucius Verus was Marcus Aurelius's adoptive brother and co-emperor from 161 to 169, commanding the eastern campaign against Parthia."
+    },
+    {
+      "qid": "Q1434",
+      "reason": "Commodus was Marcus Aurelius's son and biological heir, succeeding him in 180 after ruling jointly with him since 177."
+    },
+    {
+      "qid": "Q599141",
+      "reason": "The Antonine Plague struck during Marcus Aurelius's reign in 165–166, devastating the empire's population and straining his military campaigns."
+    },
+    {
+      "qid": "Q1427",
+      "reason": "Hadrian engineered Marcus Aurelius's entry into the imperial succession by requiring Antoninus Pius to adopt him in 138."
+    },
+    {
+      "qid": "Q183144",
+      "reason": "Epictetus was the Stoic thinker Marcus Aurelius singled out in Book I of the Meditations as a defining influence on his philosophy."
+    },
+    {
+      "qid": "Q8778",
+      "reason": "Galen was in Rome when the Antonine Plague arrived in 166 and left the clearest contemporary medical description of its symptoms."
+    }
+  ],
+  "meta": {
+    "qid": "Q1430",
+    "locale": "en",
+    "subjectDates": "121–180",
+    "approvedAt": "2026-12-29T16:58:23.047Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

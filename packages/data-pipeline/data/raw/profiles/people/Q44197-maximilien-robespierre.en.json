@@ -1,0 +1,116 @@
+{
+  "overview": "Maximilien Robespierre was a French lawyer and statesman from Arras who became one of the most influential figures of the French Revolution. Elected to the Estates-General in 1789 and the National Convention in 1792, he championed universal manhood suffrage, opposed the Atlantic slave trade, and rose to lead the Jacobin Club. After joining the Committee of Public Safety in July 1793 amid foreign invasion and internal revolt, he became the principal voice defending exceptional measures during the Reign of Terror. Growing opposition within the Convention culminated in his arrest on 9 Thermidor (27 July 1794) and his execution without trial the following day, leaving a deeply contested legacy between democratic idealism and revolutionary repression.",
+  "keyMoments": [
+    {
+      "date": "1789",
+      "title": "Rise in the Estates-General",
+      "text": "Elected as one of 16 deputies representing French Flanders, Robespierre quickly aligned with the reformers who proclaimed the **National Assembly**. In October he broke with most colleagues by opposing property qualifications for voting and public office, grounding his case in Jean-Jacques Rousseau's concept of **popular sovereignty**. Though he repeatedly spoke for marginalized groups including Protestants, Jews, free people of color, and domestic servants, his early proposals rarely won a majority in the Assembly.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maximilien_Robespierre#1789",
+      "at": {
+        "year": 1789
+      }
+    },
+    {
+      "date": "27 July 1793",
+      "title": "Joining the Committee of Public Safety",
+      "text": "With France facing foreign armies, civil war in the Vendée, and provincial revolts, Robespierre entered the **Committee of Public Safety** and became its most recognizable voice. He helped centralize authority under the Convention and defended the **Reign of Terror** as prompt, severe, and inflexible justice. In early 1794 he backed the trials and executions of rival factions—both the ultra-left Hébertists and the indulgent Dantonists, including his former school friend **Camille Desmoulins**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maximilien_Robespierre#Reign_of_Terror",
+      "at": {
+        "year": 1793,
+        "month": 7
+      }
+    },
+    {
+      "date": "8 June 1794",
+      "title": "Festival of the Supreme Being",
+      "text": "Opposed to the aggressive dechristianization campaigns of his rivals, Robespierre persuaded the Convention to recognize the existence of God and the immortality of the soul under the deist **Cult of the Supreme Being**. On 8 June he presided over a massive public festival culminating at the **Champ de Mars**, celebrating virtue and nature without traditional religious figures. The spectacle alarmed anticlerical deputies and political opponents who accused him of aspiring to godhood, accelerating his political decline.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maximilien_Robespierre#Cult_of_the_Supreme_Being",
+      "at": {
+        "year": 1794,
+        "month": 6
+      }
+    },
+    {
+      "date": "27–28 July 1794",
+      "title": "Fall and execution on 9–10 Thermidor",
+      "text": "On **9 Thermidor** (27 July), Robespierre was shouted down in the Convention and ordered arrested alongside his brother Augustin, **Louis Antoine de Saint-Just**, and Georges Couthon. After the Paris Commune briefly rallied to their side, Convention troops stormed the Hôtel de Ville, where Robespierre suffered a shattered jaw in a disputed shooting. Declared outlaws, he and 21 others were sent to the **guillotine** without trial the next afternoon; after his execution, the crowd reportedly cheered for fifteen minutes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maximilien_Robespierre#Execution",
+      "at": {
+        "year": 1794,
+        "month": 7
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Long before defending the Reign of Terror, Robespierre resigned as a local criminal judge in 1782 out of discomfort with capital cases. On 30 May 1791 he urged the Constituent Assembly to abolish the **death penalty**, delivering a speech later praised for its fusion of logic and emotion. The Assembly rejected his motion, and within three years he became the public face of a government that sent thousands to the guillotine.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maximilien_Robespierre#1791"
+    },
+    {
+      "text": "In 1791 Madame Roland dubbed Robespierre and two allies the **\"incorruptibles\"** for their modest living and refusal to take bribes. Despite his radical politics, he never adopted the working-class trousers of the sans-culottes, instead keeping old-fashioned **knee-breeches** and a curled, powdered wig.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maximilien_Robespierre#1791"
+    },
+    {
+      "text": "When Girondin leader Jacques Pierre Brissot pushed to declare war on Austria in 1792, Robespierre warned the Jacobin Club that **\"no one loves armed missionaries.\"** He argued that exporting the Revolution by force would either provoke defeat or hand power to an ambitious **military general**—a warning that proved prescient when Napoleon Bonaparte later took control of France.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maximilien_Robespierre#Opposition_to_war_with_Austria,_1791–1792"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q6534",
+      "reason": "He was one of the Revolution's most influential leaders, rising from Estates-General deputy in 1789 to the Committee of Public Safety in 1793."
+    },
+    {
+      "qid": "Q7732",
+      "reason": "Robespierre pushed fervently for the king's trial and execution in January 1793 after the monarchy was abolished."
+    },
+    {
+      "qid": "Q184623",
+      "reason": "A former revolutionary ally whose opposition to the ongoing Terror led to his arrest and execution in April 1794."
+    },
+    {
+      "qid": "Q27764",
+      "reason": "Robespierre's closest ally on the Committee of Public Safety, arrested with him on 9 Thermidor and guillotined the next day."
+    },
+    {
+      "qid": "Q122290",
+      "reason": "Radical journalist and fellow Montagnard who supported Robespierre against the Girondins before his assassination in July 1793."
+    },
+    {
+      "qid": "Q6527",
+      "reason": "Enlightenment philosopher whose ideas on popular sovereignty and virtue shaped Robespierre's politics and the Cult of the Supreme Being."
+    },
+    {
+      "qid": "Q3062714",
+      "reason": "The January 1793 execution that Robespierre campaigned to secure, sealing the break with the French monarchy."
+    },
+    {
+      "qid": "Q47365",
+      "reason": "The former queen was tried and guillotined in October 1793 while Robespierre served on the Committee of Public Safety."
+    }
+  ],
+  "meta": {
+    "qid": "Q44197",
+    "locale": "en",
+    "subjectDates": "1758–1794",
+    "approvedAt": "2026-12-29T16:59:36.616Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

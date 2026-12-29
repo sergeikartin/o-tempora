@@ -1,0 +1,114 @@
+{
+  "overview": "Giuseppe Garibaldi (1807–1882) was an Italian general, republican revolutionary, and nationalist whose military campaigns helped unify Italy into a single kingdom. Born in Nice when it was under French rule, he spent fourteen years in exile in South America fighting in civil wars in Brazil and Uruguay before returning to Europe in 1848. Breaking with his early republican mentor Giuseppe Mazzini, he allied pragmatically with the Piedmontese monarchy under King Victor Emmanuel II and Prime Minister Camillo Benso di Cavour. His 1860 Expedition of the Thousand conquered Sicily and southern Italy, directly enabling the proclamation of the Kingdom of Italy in 1861 and earning him the nickname “Hero of the Two Worlds.”",
+  "keyMoments": [
+    {
+      "date": "1842–1848",
+      "title": "Guerrilla apprenticeship in South America",
+      "text": "After a failed 1834 uprising in Piedmont forced him to flee a death sentence, Garibaldi took command of the Uruguayan fleet and raised an **Italian Legion** of expatriate volunteers in Montevideo. Fighting in the Uruguayan Civil War alongside the Colorados against Manuel Oribe’s forces, he honed amphibious **guerrilla tactics** and won notable victories at Cerro and San Antonio del Santo in 1846. The decade abroad forged both his international reputation and the volunteer fighting style he later carried back to Italy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi#South_America",
+      "period": {
+        "start": {
+          "year": 1842
+        },
+        "end": {
+          "year": 1848
+        }
+      }
+    },
+    {
+      "date": "1849",
+      "title": "Defense of the Roman Republic",
+      "text": "Returning during the 1848 revolutions, Garibaldi rallied to Rome after revolutionaries proclaimed a **Roman Republic** in the Papal States. Urged on by Giuseppe Mazzini, he defeated a larger French force at Porta San Pancrazio on 30 April 1849 before French reinforcements laid siege and broke the city’s defenses on 29 June. Refusing to surrender, he led 4,000 troops on a grueling retreat toward Venice, losing his wife **Anita** near Comacchio and reaching San Marino with only 250 men.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi#First_Italian_War_of_Independence",
+      "at": {
+        "year": 1849
+      }
+    },
+    {
+      "date": "1860",
+      "title": "Expedition of the Thousand",
+      "text": "In May 1860 Garibaldi sailed from Genoa with roughly a thousand red-shirted volunteers to aid uprisings against Bourbon rule in Sicily. After an uphill bayonet charge won the **Battle of Calatafimi**, he captured Palermo, crossed the Strait of Messina, and entered **Naples** by train on 7 September. At Teano on 26 October, he handed his conquered southern territories to King **Victor Emmanuel II**, clearing the way for the Kingdom of Italy in March 1861 before retiring to Caprera without reward.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi#Campaign_of_1860",
+      "at": {
+        "year": 1860
+      }
+    },
+    {
+      "date": "1866",
+      "title": "Halting at Bezzecca",
+      "text": "During the Third Italian War of Independence, Garibaldi led a volunteer army of roughly 40,000 **Hunters of the Alps** into Austrian-held Trentino and defeated imperial troops at Bezzecca. When Prussia’s victories forced an armistice ceding Venetia to Italy, the Italian government ordered him to abandon his push toward Trento. From the main square of Bezzecca he replied with a single-word telegram—**“Obbedisco!”** (“I obey”)—a gesture of civic restraint that cemented his standing as a loyal patriot.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi#Final_struggle_with_Austria",
+      "at": {
+        "year": 1866
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Although contemporary sources do not mention the uniform, popular tradition claims his volunteers adopted their famous **red shirts** in Montevideo during the 1840s. According to that story, the shirts came from a local factory shipment originally intended for **Argentine slaughterhouse workers**. Whatever their exact origin, the bright crimson garments became an unmistakable political symbol across two continents.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi#South_America"
+    },
+    {
+      "text": "In July 1861, U.S. Secretary of State William H. Seward authorized an envoy to offer Garibaldi a **major general’s commission** in the Union Army during the American Civil War. Garibaldi replied that he would serve only as commander-in-chief with the contingent power to declare the **abolition of slavery**. Because President Abraham Lincoln was not yet ready to issue emancipation, the deal collapsed—though Garibaldi later praised Lincoln’s Emancipation Proclamation in an 1863 letter.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi#Aftermath"
+    },
+    {
+      "text": "Between revolutionary campaigns in 1850 and 1851, Garibaldi lived in exile on Staten Island, New York, working in a **candle factory** run by Italian inventor Antonio Meucci. Unable to raise enough money to buy a merchant ship, he spent months making candles in relative obscurity before sailing to Central America and Peru. The Staten Island cottage where he stayed is now preserved as the **Garibaldi Memorial**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi#North_America_and_the_Pacific"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q168691",
+      "reason": "As King of Sardinia and later Italy, he received the conquered southern territories from Garibaldi at Teano in 1860."
+    },
+    {
+      "qid": "Q166092",
+      "reason": "The Piedmontese prime minister whose diplomacy enabled Italian unification, though Garibaldi resented his 1860 cession of Nice to France."
+    },
+    {
+      "qid": "Q187336",
+      "reason": "The republican ideologue who first recruited Garibaldi to the Young Italy movement before the two split over allying with the monarchy."
+    },
+    {
+      "qid": "Q43720",
+      "reason": "Initially praised by Garibaldi in 1846, the pope later became the chief target of his anticlerical campaigns against papal temporal rule."
+    },
+    {
+      "qid": "Q7721",
+      "reason": "He dispatched French troops that crushed Garibaldi’s Roman Republic in 1849 and protected Rome from his volunteer marches in the 1860s."
+    },
+    {
+      "qid": "Q46083",
+      "reason": "After the fall of the Second French Empire in 1870, Garibaldi commanded the Army of the Vosges for the new French Republic."
+    },
+    {
+      "qid": "Q91",
+      "reason": "His administration offered Garibaldi a Union Army commission in 1861, and Garibaldi later hailed him as the “great emancipator.”"
+    }
+  ],
+  "meta": {
+    "qid": "Q539",
+    "locale": "en",
+    "subjectDates": "1807–1882",
+    "approvedAt": "2026-12-29T17:03:18.215Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

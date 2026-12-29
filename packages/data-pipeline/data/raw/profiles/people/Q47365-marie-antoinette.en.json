@@ -1,0 +1,120 @@
+{
+  "overview": "Marie Antoinette (1755–1793) was an Austrian-born archduchess who became the last queen of France before the monarchy was abolished during the French Revolution. Married at fourteen to the future King Louis XVI to seal the Franco-Austrian alliance, she became a lightning rod for resentment over royal spending, court scandals like the Affair of the Diamond Necklace, and France's deepening debt. As the Revolution radicalized, her attempts to enlist foreign military support and the royal family's failed flight to Varennes turned public anger into accusations of treason. Following her husband's execution, she was convicted by the Revolutionary Tribunal and guillotined in Paris, becoming an enduring symbol of the fallen Old Regime.",
+  "keyMoments": [
+    {
+      "date": "May 1770",
+      "title": "Marriage at Versailles",
+      "text": "To cement the Franco-Austrian alliance after the Seven Years' War, the fourteen-year-old archduchess renounced her Habsburg claims and married **Louis-Auguste, Dauphin of France**, first by proxy in Vienna and then in a ceremonial wedding at Versailles on 16 May 1770. Initially cheered by the public, she struggled with rigid court etiquette and faced quiet hostility from factions opposed to the Austrian alliance. It took **seven years** for the couple to consummate the marriage, a delay that drew gossip across Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+      "at": {
+        "year": 1770,
+        "month": 5
+      }
+    },
+    {
+      "date": "1785",
+      "title": "The Affair of the Diamond Necklace",
+      "text": "Members of the court, including **Cardinal de Rohan** and **Jeanne de Valois-Saint-Rémy**, orchestrated an elaborate fraud in which jewelers were tricked into handing over a hugely expensive diamond necklace supposedly ordered by the queen. Although court records did not implicate Marie Antoinette and the conspirators were tried and convicted, revolutionaries later seized on the scandal in 1789 to portray her as greedy and reckless. Combined with France's mounting financial crisis, it cemented her nickname, **Madame Déficit**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+      "at": {
+        "year": 1785
+      }
+    },
+    {
+      "date": "June 1791",
+      "title": "Flight and arrest at Varennes",
+      "text": "Trapped under house arrest in the Tuileries Palace after revolutionaries forced the royal family from Versailles, Marie Antoinette and Louis XVI attempted to escape Paris on 21 June 1791 disguised as servants of a fictional Russian baroness. The plan collapsed less than 24 hours later when the party was recognized and arrested at **Varennes**, then escorted back to the capital. Rather than jeering, the Parisian crowd greeted the returning monarchs with **stony silence**, marking the death of remaining public loyalty to the crown.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+      "at": {
+        "year": 1791,
+        "month": 6
+      }
+    },
+    {
+      "date": "October 1793",
+      "title": "Trial and execution by guillotine",
+      "text": "Stripped of her title and held in the Conciergerie as 'Prisoner nº 280', the former queen was brought before the **Revolutionary Tribunal** on 14 October 1793 with less than a day to prepare her defense. Charged with depleting the treasury, conspiracy, and high treason, she was found guilty early on 16 October and driven to the **Place de la Révolution** in an open cart. After her execution by guillotine, her body was buried in an unmarked grave in the Madeleine cemetery.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+      "at": {
+        "year": 1793,
+        "month": 10
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Marie Antoinette almost certainly never said **\"let them eat cake.\"** The French version, \"Qu'ils mangent de la brioche,\" appeared in Jean-Jacques Rousseau's autobiographical Confessions, which was finished in 1767 and attributed the remark to an unnamed \"great princess\"—years before the young Austrian archduchess even arrived in France.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Antoinette"
+    },
+    {
+      "text": "On 13 October 1762, at the imperial summer residence of Schönbrunn in Vienna, a nearly seven-year-old Marie Antoinette met **Wolfgang Amadeus Mozart**, a child prodigy two months her junior. She later became an accomplished musician herself, studying under Christoph Willibald Gluck and learning to play the harp, harpsichord, and flute.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Antoinette"
+    },
+    {
+      "text": "Unlike her husband, who was driven to the scaffold in a closed carriage, Marie Antoinette was forced to ride in an **open cart** with her hair shorn and hands bound behind her back. As she stepped onto the guillotine platform, she accidentally trod on her executioner's foot and delivered her recorded last words: **\"Pardon me, sir, I did not do it on purpose.\"**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Antoinette"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7732",
+      "reason": "Her husband, whose reign as King of France from 1774 to 1792 ended with the abolition of the monarchy and his execution."
+    },
+    {
+      "qid": "Q6534",
+      "reason": "The political upheaval that toppled the French monarchy, turned her into a symbol of royal excess, and led to her execution."
+    },
+    {
+      "qid": "Q131706",
+      "reason": "Her mother, the Habsburg empress who arranged her marriage to Louis-Auguste to secure the Franco-Austrian alliance."
+    },
+    {
+      "qid": "Q76555",
+      "reason": "Her older brother, the Holy Roman Emperor who intervened in her marriage during a 1777 visit and shaped her Austrian diplomatic ties."
+    },
+    {
+      "qid": "Q44197",
+      "reason": "The revolutionary leader who dominated the Committee of Public Safety during the period leading up to her trial and execution."
+    },
+    {
+      "qid": "Q49765",
+      "reason": "Her younger son, who was separated from her during imprisonment and pressured into testifying against her at her trial."
+    },
+    {
+      "qid": "Q3062714",
+      "reason": "The January 1793 guillotining of her husband, which left her in mourning as 'Widow Capet' before her own trial."
+    },
+    {
+      "qid": "Q6539",
+      "reason": "The July 1789 uprising in Paris that erupted after she urged the king to dismiss reformer Jacques Necker."
+    },
+    {
+      "qid": "Q6527",
+      "reason": "The philosopher whose Confessions contained the 'let them eat brioche' line later misattributed to Marie Antoinette."
+    }
+  ],
+  "meta": {
+    "qid": "Q47365",
+    "locale": "en",
+    "subjectDates": "1755–1793",
+    "approvedAt": "2026-12-29T16:57:05.365Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "overview": "Sandro Botticelli (born Alessandro di Mariano di Vanni Filipepi, c. 1445–1510) was an Italian painter of the Early Renaissance who spent nearly his entire life in a single neighborhood of Florence. Supported by the Medici family and their allies, he became famous for lyrical mythological masterpieces—most notably The Birth of Venus and Primavera—alongside dozens of graceful Madonna and Child paintings and major frescoes for the Sistine Chapel in Rome. As Florentine politics convulsed in the 1490s, his style grew markedly more austere and expressive, diverging from the emerging High Renaissance manner of younger contemporaries. His reputation faded after his death until the late 19th century, when the Pre-Raphaelites rediscovered his work and cemented his place among the defining painters of the Renaissance.",
+  "keyMoments": [
+    {
+      "date": "1469–1472",
+      "title": "Opening an independent workshop",
+      "text": "After training with **Fra Filippo Lippi**, Botticelli set up his own studio in Florence by 1469 and won his first documented public commission, **Fortitude**, to complete a series of the Seven Virtues. The panel outshone the neighboring works by Piero del Pollaiuolo with its poised figure and richer ornament. By 1472 he had joined the painters' confraternity and taken on his former master's young son, Filippino Lippi, as his first apprentice—later breaking workshop custom by finishing a painting the younger man had started.",
+      "sourceUrl": "https://www.nationalgallery.org.uk/artists/sandro-botticelli",
+      "period": {
+        "start": {
+          "year": 1469,
+          "approximate": true
+        },
+        "end": {
+          "year": 1472
+        }
+      }
+    },
+    {
+      "date": "1481–1482",
+      "title": "Frescoing the Sistine Chapel",
+      "text": "Summoned to Rome by **Pope Sixtus IV** as part of a diplomatic thaw with Florence, Botticelli joined a team of leading Tuscan and Umbrian artists to decorate the walls of the newly completed Sistine Chapel. Working in just a few months, he painted three large narrative frescoes—including the **Youth of Moses** and **Temptations of Christ**—and designed many of the imagined papal portraits above them. It was the only major commission of his career outside Tuscany, and it returned him to Florence with an unmatched reputation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sandro_Botticelli",
+      "period": {
+        "start": {
+          "year": 1481
+        },
+        "end": {
+          "year": 1482
+        }
+      }
+    },
+    {
+      "date": "c. 1482–1485",
+      "title": "Painting the great mythologies",
+      "text": "Back in Florence during his most successful decade, Botticelli completed **Primavera** and **The Birth of Venus**, large-scale classical mythologies virtually unprecedented in Western art since antiquity. Painted for patrons in the Medici circle, the works blended soft, continuous contours with humanist symbolism and pastel color. In The Birth of Venus, he even gilded the goddess's long blond hair so it caught the light as she drifted ashore on a giant scallop shell.",
+      "sourceUrl": "https://www.uffizi.it/en/artworks/birth-of-venus",
+      "period": {
+        "start": {
+          "year": 1482,
+          "approximate": true
+        },
+        "end": {
+          "year": 1485,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "1500",
+      "title": "Completing the Mystic Nativity",
+      "text": "Painted during a decade of French invasions, political upheaval, and the fall of **Girolamo Savonarola**, the **Mystic Nativity** marked a sharp break from Botticelli's earlier elegance. The Holy Family towers over the smaller surrounding figures in a deliberate return to older, less naturalistic proportions, while angels embrace humans in the foreground and tiny winged devils scuttle into cracks in the rock below. It is Botticelli's only surviving painting inscribed with a date.",
+      "sourceUrl": "https://www.nationalgallery.org.uk/paintings/sandro-botticelli-mystic-nativity",
+      "at": {
+        "year": 1500
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The name Botticelli was never a surname—it meant **\"little barrel\"** (from botticello), a nickname originally given to Sandro's older brother Giovanni because of his round build. By 1470, Sandro had adopted it himself in official records, signing his way into art history under his brother's tease.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sandro_Botticelli"
+    },
+    {
+      "text": "At the top of the **Mystic Nativity** sits a Greek inscription in which Botticelli links his painting to **\"the troubles of Italy\"**—the French invasions of Naples and Milan and civil strife in Florence—and frames them through the Book of Revelation, envisioning the devil being bound and buried upon Christ's return.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nationalgallery.org.uk/paintings/sandro-botticelli-mystic-nativity"
+    },
+    {
+      "text": "The dark meadow beneath Venus's feet in **Primavera** is a botanical archive as much as a mythic scene: scholars have identified at least **42 distinct plant species**—14 green plants and 28 flowering ones—rendered with such accuracy that Botticelli may have consulted herbaria to paint them.",
+      "isLegend": false,
+      "sourceUrl": "https://www.uffizi.it/en/artworks/botticelli-spring"
+    },
+    {
+      "text": "Botticelli repeatedly tried—and failed—to complete a full illustration cycle for Dante's **Divine Comedy**. A pioneering 1481 printed edition planned 100 engravings from his designs but produced only **19**, and a later luxury parchment manuscript survives in 93 sheets—most still unfinished underdrawings.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sandro_Botticelli"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q177854",
+      "reason": "The Medici family leader whose circle nurtured the humanist culture behind Botticelli's mythological paintings and commissioned works across his career."
+    },
+    {
+      "qid": "Q205148",
+      "reason": "Botticelli's master in the 1460s, from whom he learned lyrical contours and intimate compositions, and whose son Filippino later apprenticed under Botticelli."
+    },
+    {
+      "qid": "Q164823",
+      "reason": "The radical Dominican preacher whose apocalyptic sermons in 1490s Florence influenced the austere religious tone of Botticelli's late works, including the Mystic Nativity."
+    },
+    {
+      "qid": "Q163514",
+      "reason": "The pope who summoned Botticelli to Rome in 1481 to paint three major wall frescoes and design papal portraits for the Sistine Chapel."
+    },
+    {
+      "qid": "Q1067",
+      "reason": "The Florentine poet whose work inspired Botticelli's lifelong projects, including an early printed edition and a large unfinished parchment manuscript."
+    },
+    {
+      "qid": "Q40185",
+      "reason": "The epic poem for which Botticelli designed 19 engraved illustrations in 1481 and 93 surviving parchment drawings, most left incomplete."
+    }
+  ],
+  "meta": {
+    "qid": "Q5669",
+    "locale": "en",
+    "subjectDates": "1445–1510",
+    "approvedAt": "2026-12-29T17:01:37.839Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

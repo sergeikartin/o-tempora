@@ -1,0 +1,118 @@
+{
+  "overview": "Yuri Gagarin (1934–1968) was a Soviet pilot and cosmonaut who became the first human to travel into outer space and orbit Earth. Born to a collective-farm family in rural Russia, he trained as a foundryman and Air Force fighter pilot before launching aboard Vostok 1 on 12 April 1961 for a 108-minute flight. His mission delivered a major Cold War victory for the Soviet Union during the Space Race, turning him into an international symbol of human spaceflight before he died in a MiG-15 training crash in 1968.",
+  "keyMoments": [
+    {
+      "date": "1960",
+      "title": "Selection for the Vostok program",
+      "text": "Following the launch of Luna 3 in late 1959, Gagarin applied to join the **Soviet space program** and was approved in March 1960 among an initial group of twelve pilots. Because the **Vostok capsule** had tight weight and size limits, chief designer Sergei Korolev wanted candidates no taller than 1.70 meters, which favored the 1.57-meter-tall pilot. Peers overwhelmingly chose him in an anonymous vote for who should fly first, and an examination commission ranked him at the top of the **Vanguard Six**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yuri_Gagarin#Selection_and_training",
+      "at": {
+        "year": 1960,
+        "month": 3
+      }
+    },
+    {
+      "date": "12 April 1961",
+      "title": "First human orbital flight",
+      "text": "At 6:07 am UTC on 12 April 1961, **Vostok 1** lifted off from Baikonur Cosmodrome with Gagarin calling out the informal farewell **Poyekhali!** ('Off we go!'). Over 108 minutes he completed one orbit of Earth, experiencing weightlessness and earning an in-flight promotion to major. At roughly 7,000 meters during descent, he ejected from the capsule as planned and returned safely by parachute in Soviet Kazakhstan.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yuri_Gagarin#Vostok_1",
+      "at": {
+        "year": 1961,
+        "month": 4
+      }
+    },
+    {
+      "date": "1961–1967",
+      "title": "Global fame and the Soyuz 1 tragedy",
+      "text": "After his return, **Nikita Khrushchev** awarded him the title Hero of the Soviet Union, and Gagarin toured roughly 30 countries as an international celebrity. Hoping to keep their national icon safe, Soviet officials steered him into public duties and deputy training leadership at Star City while keeping him off spaceflights. He served as backup to his close friend **Vladimir Komarov** on **Soyuz 1** in 1967, and after Komarov died when the capsule's parachutes failed, officials permanently barred Gagarin from spaceflight.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yuri_Gagarin#After_the_Vostok_1_flight",
+      "period": {
+        "start": {
+          "year": 1961
+        },
+        "end": {
+          "year": 1967
+        }
+      }
+    },
+    {
+      "date": "27 March 1968",
+      "title": "Fatal MiG-15 training crash",
+      "text": "After completing his engineering thesis at the Zhukovsky Air Force Engineering Academy in February 1968, Gagarin regained permission to fly regular aircraft. Just five weeks later, on 27 March, he and flight instructor **Vladimir Seryogin** were killed when their **MiG-15UTI** crashed near Kirzhach during a routine training flight. Wrapped in secrecy, the crash drew competing investigations from the Air Force, government commissions, and the KGB, leaving the exact cause disputed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yuri_Gagarin#Death",
+      "at": {
+        "year": 1968,
+        "month": 3
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Because the Vostok capsule lacked a landing cushion safe enough for a pilot, Gagarin **ejected at about 7,000 meters** and parachuted separately. Soviet officials initially concealed this detail because international aviation rules then required a pilot to **land inside the spacecraft** to claim official records. After Gherman Titov's Vostok 2 flight revealed the practice four months later, the governing body revised its rules and reaffirmed Gagarin's orbital records.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yuri_Gagarin#Vostok_1"
+    },
+    {
+      "text": "Although Gagarin is often credited with saying **\"I don't see any god up here\"**, no such line appears in the verbatim transcript of his spaceflight. A close friend later explained that the remark came from a **Nikita Khrushchev** speech used in the Soviet anti-religious campaign, even though Gagarin's state-sanctioned 1961 autobiography echoed the official atheistic stance.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yuri_Gagarin#Personal_life"
+    },
+    {
+      "text": "Gagarin nearly washed out of Air Force flight school in 1956 after twice struggling to land a two-seater **MiG-15 trainer**. Rather than dismissing him, his commander gave him one more chance, and an instructor slipped a **cushion beneath his seat** to improve his view over the nose. That small fix let him land cleanly and launch a flying career.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yuri_Gagarin#Soviet_Air_Force_service"
+    },
+    {
+      "text": "At the height of the Space Race in 1969, American **Apollo 11** astronauts Neil Armstrong and Buzz Aldrin left a small memorial satchel on the lunar surface. Alongside tributes to fallen U.S. astronauts, it held **commemorative medals** honoring Gagarin and fellow cosmonaut Vladimir Komarov—a quiet gesture of mutual respect across Cold War lines.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yuri_Gagarin#Tributes"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q182524",
+      "reason": "Gagarin piloted Vostok 1 on 12 April 1961, completing one orbit of Earth in 108 minutes."
+    },
+    {
+      "qid": "Q1932",
+      "reason": "His orbital flight gave the Soviet Union a decisive early milestone over the United States in the Space Race."
+    },
+    {
+      "qid": "Q35314",
+      "reason": "Soviet leader Nikita Khrushchev championed Gagarin's mission, awarding him the title Hero of the Soviet Union."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "His flight unfolded at the height of Cold War rivalry and turned space exploration into a global prestige contest."
+    },
+    {
+      "qid": "Q43653",
+      "reason": "Eight years after Vostok 1, Apollo 11 astronauts left memorial medals honoring Gagarin and Vladimir Komarov on the Moon."
+    },
+    {
+      "qid": "Q44371",
+      "reason": "Two years after Gagarin, fellow Soviet cosmonaut Valentina Tereshkova became the first woman in space and shared honors with him."
+    }
+  ],
+  "meta": {
+    "qid": "Q7327",
+    "locale": "en",
+    "subjectDates": "1934–1968",
+    "approvedAt": "2026-12-29T17:02:25.648Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

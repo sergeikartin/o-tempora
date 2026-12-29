@@ -1,0 +1,115 @@
+{
+  "overview": "Osman I was a Turkoman chieftain who ruled a small frontier principality in northwestern Anatolia during the late 13th and early 14th centuries. Taking advantage of the collapsing Seljuk Sultanate of Rûm and a weakened Byzantine Empire, he expanded his territory in Bithynia around the town of Söğüt through raids, alliances, and the Battle of Bapheus. Although not a single written source survives from his own lifetime, the state he carved out grew into the Ottoman Empire, named after him and ruled by his descendants until 1922.",
+  "keyMoments": [
+    {
+      "date": "c. 1281",
+      "title": "Taking leadership at Söğüt",
+      "text": "Following the death of his father **Ertuğrul**, Osman became the bey (emir) of a small Turkoman principality centered on Söğüt along the Byzantine frontier. Rather than clashing with stronger Muslim rivals deeper in Anatolia, he focused his raids on vulnerable **Byzantine territories** in Bithynia. The beylik's location—far from Mongol invasions yet close to key trade routes—turned it into a magnet for Turkoman warriors and dervishes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Osman_I",
+      "at": {
+        "year": 1281,
+        "approximate": true
+      }
+    },
+    {
+      "date": "27 July 1302 (or 1299)",
+      "title": "Victory at Bapheus",
+      "text": "When **Emperor Andronikos II** dispatched a roughly 2,000-man relief force under **George Mouzalon** to lift pressure on Nicomedia, Osman's 5,000 light cavalry broke the Byzantine line on the plain of Bapheus. Historians debate whether the battle took place in 1299 or 1302, but it was the Ottomans' first major victory over an imperial field army. The defeat triggered a Christian exodus from the Bithynian countryside and drew thousands of frontier raiders to Osman's banner.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Bapheus",
+      "at": {
+        "year": 1302,
+        "approximate": true
+      }
+    },
+    {
+      "date": "c. 1308",
+      "title": "Independence after Seljuk collapse",
+      "text": "As the **Seljuk Sultanate of Rûm** disappeared from historical records around 1308, Osman emerged as an independent ruler rather than a frontier vassal. Having already captured key strongholds including **Bilecik, Yarhisar, and İnegöl**, he took Yenişehir and made it his temporary capital, ringing it with smaller forts to guard against counterattacks. From there, he tightened his grip along the Sakarya River and toward the Sea of Marmara.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Osman_I",
+      "at": {
+        "year": 1308,
+        "approximate": true
+      }
+    },
+    {
+      "date": "c. 1324–1326",
+      "title": "Siege and fall of Bursa",
+      "text": "Lacking siege engines, Osman began blockading the fortified city of Bursa by building two surrounding forts to cut off its supplies. As **severe gout** left him unable to campaign, he handed command of the six- to nine-year siege to his son **Orhan**, who entered Bursa in April 1326 and made it the new Ottoman capital. Sources disagree on whether Osman died before the surrender (possibly in 1323/4) or lived long enough to hear the news.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Osman_I",
+      "period": {
+        "start": {
+          "year": 1324,
+          "approximate": true
+        },
+        "end": {
+          "year": 1326,
+          "approximate": true
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Osman's contemporary, the Byzantine historian **George Pachymeres**, spelled his name Atouman or Atman rather than Osman. That has led some scholars to suggest he may have been born with a Turkic name and adopted the more prestigious Arabic name later, though others treat that theory cautiously. Meanwhile, the traveler Ibn Battuta referred to him as **Osmancık**—“Osman the Little”—to distinguish him from Uthman, the third Rashidun caliph.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Osman_I"
+    },
+    {
+      "text": "According to a 15th-century Ottoman chronicle written over a century after his death, Osman stayed at the home of the dervish **Sheikh Edebali** and dreamed that a moon rose from the holy man's chest and sank into his own. A vast tree then sprouted from him, shading the earth with rivers flowing from its roots. Edebali interpreted the vision as a sign that **God had granted imperial rule** to Osman's descendants and gave him his daughter in marriage.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Osman%27s_Dream"
+    },
+    {
+      "text": "Instead of placing a crown on a new sultan's head, the Ottomans enthroned their rulers by girding them with the **Sword of Osman** at the Eyüp tomb complex on the Golden Horn—signaling that the sultan was first and foremost a warrior. The ritual stayed closed to non-Muslims until 1909, and the final girding of **Mehmed VI in 1918** was the only one ever captured on film.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sword_of_Osman"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q12560",
+      "reason": "Osman founded the beylik that grew into the Ottoman Empire, which bore his name until its abolition in 1922."
+    },
+    {
+      "qid": "Q133168",
+      "reason": "Orhan, Osman's son and successor, completed the siege of Bursa and made the captured city the new Ottoman capital."
+    },
+    {
+      "qid": "Q243245",
+      "reason": "Ertuğrul was Osman's father and predecessor as frontier leader in Söğüt around 1281."
+    },
+    {
+      "qid": "Q160077",
+      "reason": "The 1453 conquest of Constantinople fulfilled the long-term expansion against Byzantium that Osman began in Bithynia."
+    },
+    {
+      "qid": "Q34503",
+      "reason": "Mehmed II, a direct descendant of Osman, captured Constantinople and built the Eyüp tomb complex used for the Sword of Osman ceremony."
+    },
+    {
+      "qid": "Q8474",
+      "reason": "Suleiman the Magnificent ruled the empire Osman founded at its territorial and cultural peak in the 16th century."
+    }
+  ],
+  "meta": {
+    "qid": "Q83100",
+    "locale": "en",
+    "subjectDates": "1254–1327",
+    "approvedAt": "2026-12-29T16:58:40.010Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

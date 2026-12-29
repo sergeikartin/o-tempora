@@ -1,0 +1,125 @@
+{
+  "overview": "Jean-Paul Sartre (1905–1980) was a French philosopher, novelist, playwright, and political activist who became the defining public face of 20th-century existentialism. In foundational works such as Being and Nothingness, the novel Nausea, and the play No Exit, he argued that humans possess no built-in purpose and must forge their own meaning through free, responsible choices. Alongside his lifelong partner Simone de Beauvoir, Sartre turned postwar Paris into a center of engaged literature, anticolonial protest, and Marxist debate. His refusal of the 1964 Nobel Prize in Literature cemented his reputation as an intellectual fiercely jealous of his independence.",
+  "keyMoments": [
+    {
+      "date": "1933–1934",
+      "title": "Discovering phenomenology in Berlin",
+      "text": "After hearing his friend Raymond Aron praise a new German method for describing everyday objects as directly experienced, Sartre spent a year studying in Berlin. There he immersed himself in **Edmund Husserl** and encountered **Martin Heidegger**, absorbing the phenomenological tools that allowed him to fuse abstract thought with concrete life. That breakthrough reshaped his early writing and paved the way for his 1938 philosophical novel, **Nausea**.",
+      "sourceUrl": "https://plato.stanford.edu/entries/sartre/",
+      "period": {
+        "start": {
+          "year": 1933
+        },
+        "end": {
+          "year": 1934
+        }
+      }
+    },
+    {
+      "date": "1940–1943",
+      "title": "Captivity and Being and Nothingness",
+      "text": "Drafted as a French army meteorologist, Sartre was captured in 1940 and spent nine months as a **German prisoner of war**, reading Heidegger's Being and Time and staging his first play in the camp. After his release in 1941, he returned to occupied Paris and completed **Being and Nothingness**, the monumental 1943 treatise arguing that human consciousness is radically free. Its central warning targeted **bad faith**—the self-deception of pretending one has no choice.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+      "period": {
+        "start": {
+          "year": 1940
+        },
+        "end": {
+          "year": 1943
+        }
+      }
+    },
+    {
+      "date": "1945–1946",
+      "title": "Existentialism becomes a public movement",
+      "text": "As World War II ended, Sartre left lycée teaching to launch the influential journal **Les Temps modernes**, redefining the writer as a politically committed actor rather than a detached observer. His packed Paris lecture **Existentialism Is a Humanism**, published in 1946, translated his dense philosophy into a memorable creed: **existence precedes essence**. Overnight, existentialism leaped from academic treatise to postwar cultural phenomenon.",
+      "sourceUrl": "https://plato.stanford.edu/entries/sartre/",
+      "period": {
+        "start": {
+          "year": 1945
+        },
+        "end": {
+          "year": 1946
+        }
+      }
+    },
+    {
+      "date": "October 1964",
+      "title": "Refusing the Nobel Prize in Literature",
+      "text": "Awarded the 1964 Nobel Prize in Literature for work filled with the spirit of freedom and the quest for truth, Sartre became the first laureate to **voluntarily decline** the honor. Having already rejected France's **Légion d'honneur** in 1945, he argued that accepting official prizes allows institutions to reshape and tame an independent writer. He sent a letter beforehand asking to be withdrawn, yet the Swedish Academy's decision remained irrevocable.",
+      "sourceUrl": "https://www.nobelprize.org/prizes/literature/1964/sartre/facts/",
+      "at": {
+        "year": 1964,
+        "month": 10
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Long before becoming a grave philosophical figure, Sartre was a notorious prankster at the **École Normale Supérieure**. In 1927, he and his friends tipped off Parisian newspapers that aviator Charles Lindbergh would receive an honorary degree there. Thousands of reporters and spectators packed the grounds only to watch a **Lindbergh look-alike** accept the bogus honor, a scandal that forced the school's director to resign.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre"
+    },
+    {
+      "text": "During the turbulent May 1968 protests in Paris, Sartre was arrested for civil disobedience, prompting calls to prosecute the aging philosopher. President **Charles de Gaulle** personally intervened to pardon him, reportedly dismissing the idea with a single line: **“you don't arrest Voltaire.”** Even his political adversaries treated his cultural standing as virtually untouchable.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/sartre/"
+    },
+    {
+      "text": "Sartre's death in Paris in April 1980 triggered an extraordinary street farewell, with an estimated **50,000 mourners** lining the procession to Montparnasse Cemetery. Decades later, visitors still leave **Paris Métro tickets** tucked onto the gravestone he shares with Simone de Beauvoir, a quiet tribute to the philosopher who spent his life writing in the city's cafés.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7197",
+      "reason": "Lifelong open partner and fellow existentialist philosopher with whom Sartre co-founded Les Temps modernes and shares a grave in Paris."
+    },
+    {
+      "qid": "Q34670",
+      "reason": "Close wartime friend and fellow writer who broke publicly with Sartre in 1951–1952 after the publication of Camus's The Rebel."
+    },
+    {
+      "qid": "Q48301",
+      "reason": "German philosopher whose Being and Time Sartre read as a prisoner of war, deeply shaping the ontology of Being and Nothingness."
+    },
+    {
+      "qid": "Q58586",
+      "reason": "Founder of phenomenology whose method Sartre studied in Berlin in 1933–1934 to bridge philosophy and lived experience."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Conflict in which Sartre served as a meteorologist and spent nine months as a prisoner of war, turning him into a politically engaged writer."
+    },
+    {
+      "qid": "Q200790",
+      "reason": "Independence conflict in which Sartre's outspoken opposition to French rule and torture made him a bombing target of the paramilitary OAS."
+    },
+    {
+      "qid": "Q6743",
+      "reason": "Nationwide student and worker uprising in France during which Sartre was arrested for civil disobedience before Charles de Gaulle pardoned him."
+    }
+  ],
+  "meta": {
+    "qid": "Q9364",
+    "locale": "en",
+    "subjectDates": "1905–1980",
+    "approvedAt": "2026-12-29T17:00:38.135Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

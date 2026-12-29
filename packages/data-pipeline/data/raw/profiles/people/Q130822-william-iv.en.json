@@ -1,0 +1,125 @@
+{
+  "overview": "William IV reigned as King of the United Kingdom and King of Hanover from 1830 to 1837, the last king and penultimate monarch of the House of Hanover. The third son of George III, he spent his youth in the Royal Navy—earning the nickname the \"Sailor King\"—and was not expected to inherit the throne until both elder brothers died without surviving legitimate heirs, leaving him to accede at age 64. His seven-year reign brought major domestic reforms, including the Reform Act 1832, the Slavery Abolition Act 1833, restrictions on child labour, and an overhauled Poor Law, even as his failed attempt to replace Lord Melbourne's government underscored the shrinking power of the Crown. Having outlived his legitimate infant daughters, he was succeeded in 1837 by his niece Victoria in Britain and his brother Ernest Augustus in Hanover, ending the 123-year personal union between the two kingdoms.",
+  "keyMoments": [
+    {
+      "date": "1778–1790",
+      "title": "Service in the Royal Navy",
+      "text": "Joining as a 13-year-old midshipman, the young prince shared routine shipboard duties and was present at the **Battle of Cape St Vincent** in 1780. He later served in New York during the American War of Independence, making him the only British royal to visit America before and during the Revolution, and briefly faced a kidnap plot approved by **George Washington**. In the West Indies he served under **Horatio Nelson**, who became a close friend before William left active sea service in 1790.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_IV_of_the_United_Kingdom",
+      "period": {
+        "start": {
+          "year": 1778
+        },
+        "end": {
+          "year": 1790
+        }
+      }
+    },
+    {
+      "date": "26 June 1830",
+      "title": "A late accession to the throne",
+      "text": "After his elder brother George IV died without surviving legitimate children, William inherited both Britain and Hanover at age 64. Until Charles III acceded in 2022, no British monarch had taken the throne older. Compared with his extravagant predecessor, the new king discouraged pomp, walked unaccompanied through London and Brighton, and trimmed royal household expenses, winning quick public affection as an approachable, conscientious **constitutional monarch**. His reign would soon test how much authority a **Hanoverian** king still held.",
+      "sourceUrl": "https://www.royal.uk/william-iv",
+      "at": {
+        "year": 1830,
+        "month": 6
+      }
+    },
+    {
+      "date": "1831–1832",
+      "title": "The Reform Act crisis",
+      "text": "Earl Grey's Whig ministry sought to abolish rotten boroughs and give growing industrial towns seats in Parliament, sparking fierce resistance from Tories in the **House of Lords**. William dissolved Parliament in 1831 and, after further defeats and violent riots, reluctantly agreed to create enough new peers to force the bill through if resistance continued. When the Duke of Wellington failed to form an alternative government, peers abstained rather than see their chamber packed. The **Reform Act 1832** became law, widening the middle-class franchise and curbing royal leverage over politics.",
+      "sourceUrl": "https://www.royal.uk/william-iv",
+      "period": {
+        "start": {
+          "year": 1831
+        },
+        "end": {
+          "year": 1832
+        }
+      }
+    },
+    {
+      "date": "1834–1835",
+      "title": "Last royal dismissal of a ministry",
+      "text": "Growing uneasy with Whig proposals to reform the Church of Ireland, William dismissed **Lord Melbourne**'s government in November 1834 and turned to the Tory leader **Sir Robert Peel**. It was the last time a British sovereign appointed a prime minister against the will of the House of Commons. Peel dissolved Parliament to seek a mandate, but the Whigs retained their majority and forced him to resign within months. Melbourne returned to office, cementing the modern rule that a ministry must hold Parliament's confidence.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_IV_of_the_United_Kingdom",
+      "period": {
+        "start": {
+          "year": 1834
+        },
+        "end": {
+          "year": 1835
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "William spent 20 years living with the Irish actress **Dorothea Jordan**, who was known as Mrs Jordan and bore him ten illegitimate children given the surname **FitzClarence**. The relationship ended in 1811 amid William's heavy debts, and when Jordan later resumed acting to help pay off family debts, he took custody of their daughters and stopped paying their maintenance allowance. She died impoverished near Paris in 1816, while William's surviving FitzClarence children later received titles and remained part of royal life.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_IV_of_the_United_Kingdom"
+    },
+    {
+      "text": "After George IV spent heavily rebuilding **Buckingham Palace**, William refused to live there and twice tried to give it away. He first offered the building to the Army as a barracks, and after fire destroyed the Houses of Parliament in 1834, he offered it to **Parliament** instead. Neither offer was accepted, leaving the palace empty as a royal residence until his niece Victoria moved in after her accession.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_IV_of_the_United_Kingdom"
+    },
+    {
+      "text": "William famously feuded with his niece Victoria's mother, the **Duchess of Kent**, fearing she would become regent if he died before Victoria turned 18. At his final birthday banquet in August 1836, he shocked guests by declaring his hope to live **nine months longer** so that the crown would pass directly to Victoria rather than to a woman he said was surrounded by evil advisers. Victoria burst into tears, and William got his wish—dying on 20 June 1837, the month after her 18th birthday.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_IV_of_the_United_Kingdom"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9439",
+      "reason": "His niece who succeeded him to the British throne in 1837, a month after turning 18."
+    },
+    {
+      "qid": "Q130586",
+      "reason": "His elder brother, whom he succeeded as King of the United Kingdom and Hanover in 1830."
+    },
+    {
+      "qid": "Q127318",
+      "reason": "His father, who created him Duke of Clarence in 1789 after William threatened to stand for the House of Commons."
+    },
+    {
+      "qid": "Q487420",
+      "reason": "Landmark act passed during William IV's reign that abolished slavery across most of the British Empire."
+    },
+    {
+      "qid": "Q162302",
+      "reason": "His younger brother, who inherited Hanover under Salic Law in 1837 and ended the 123-year personal union with Britain."
+    },
+    {
+      "qid": "Q40949",
+      "reason": "Conflict during which William served in New York as a young naval officer, making him the only British royal to visit America during the war."
+    },
+    {
+      "qid": "Q23",
+      "reason": "Approved a plot to kidnap Prince William in New York during the American Revolutionary War, though the attempt never took place."
+    }
+  ],
+  "meta": {
+    "qid": "Q130822",
+    "locale": "en",
+    "subjectDates": "1765–1837",
+    "approvedAt": "2026-12-29T17:05:05.960Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

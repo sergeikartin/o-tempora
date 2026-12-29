@@ -1,0 +1,116 @@
+{
+  "overview": "Edvard Munch was a Norwegian painter and printmaker whose raw, psychological canvases made him a central precursor to Expressionism. Shaped by a childhood marked by illness, bereavement, and fear of inherited mental illness, he broke away from traditional realism in the 1880s to paint emotional states rather than external scenes. His best-known work, The Scream (1893), became one of the most recognizable images of modern anxiety, alongside his broader cycle The Frieze of Life and hundreds of prints. Working across Kristiania (now Oslo), Paris, and Berlin, he left a vast bequest to Oslo that reshaped modern European art.",
+  "keyMoments": [
+    {
+      "date": "1886",
+      "title": "Breakthrough with soul painting",
+      "text": "Drawing on the death of his elder sister Johanne Sophie from tuberculosis, Munch exhibited **The Sick Child** in Kristiania in 1886. It marked his decisive break from Impressionism toward what he called **soul painting**, prioritizing raw feeling over polished finish. Critics and young Realists denounced the painting, with one accusing him of madness, and only his mentor **Christian Krohg** publicly defended it.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edvard_Munch",
+      "at": {
+        "year": 1886
+      }
+    },
+    {
+      "date": "1892",
+      "title": "The Berlin exhibition scandal",
+      "text": "Invited by the Union of Berlin Artists in November 1892, Munch mounted his first one-man show in Germany, only to provoke an uproar dubbed **The Munch Affair**. Traditionalists forced the exhibition to close after just one week, yet the publicity made him a fixture of Berlin's avant-garde circle alongside Swedish dramatist **August Strindberg**. During his four years in the city, he sketched out most of the motifs for **The Frieze of Life**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edvard_Munch",
+      "at": {
+        "year": 1892,
+        "month": 11
+      }
+    },
+    {
+      "date": "1893–1910",
+      "title": "Creating The Scream",
+      "text": "Recalling a sunset walk above Kristiania when he felt he heard **the enormous, infinite scream of nature**, Munch produced four original versions of **The Scream** between 1893 and 1910: two in paint and two in pastel, plus several lithographs. Broad bands of garish color and a high viewpoint reduced the central figure to an agonized, skull-like silhouette. The composition distilled his pursuit of inner turmoil into a single image widely read as the angst of modern life.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edvard_Munch",
+      "period": {
+        "start": {
+          "year": 1893
+        },
+        "end": {
+          "year": 1910
+        }
+      }
+    },
+    {
+      "date": "1908–1909",
+      "title": "Breakdown and artistic renewal",
+      "text": "Years of heavy drinking, brawling, and acute anxiety culminated in a severe mental breakdown in autumn 1908, when Munch entered **Daniel Jacobson's clinic** in Copenhagen. Eight months of diet and mild electrical therapy stabilized his health and ended his heavy drinking. Returning to Norway in 1909, he adopted a brighter, looser palette and finally won broad public acceptance, earning the **Royal Order of St. Olav** and a major commission for the University of Oslo's Aula hall.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edvard_Munch",
+      "period": {
+        "start": {
+          "year": 1908
+        },
+        "end": {
+          "year": 1909
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "After an accidental shooting during a turbulent reconciliation with his former fiancée **Tulla Larsen** injured two fingers on his left hand, Munch vented his bitterness on canvas. He later **sawed a double portrait of himself and Larsen in half**, permanently separating their images.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edvard_Munch"
+    },
+    {
+      "text": "The Scream has been stolen twice in daring Oslo heists: first from the National Gallery in **1994** and again from the Munch Museum in **2004**, though both versions were eventually recovered. The 1895 pastel—the only version outside Norwegian museums—sold at auction in 2012 for **$119.9 million**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edvard_Munch"
+    },
+    {
+      "text": "The Nazi regime labeled Munch's work **degenerate art** and confiscated **82 paintings** from German museums, yet after his death in occupied Norway in 1944, officials hijacked his funeral against his family's wishes. Swastika-draped wreaths and propaganda tributes left many Norwegians briefly wondering if the artist had been a Nazi sympathizer.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edvard_Munch"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q37693",
+      "reason": "In Paris in 1889, Gauguin's anti-realist use of color and printmaking deeply influenced Munch's move toward symbolic, expressive imagery."
+    },
+    {
+      "qid": "Q5582",
+      "reason": "Van Gogh's emotionally charged color palettes were among the key Post-Impressionist discoveries Munch absorbed during his 1889 stay in Paris."
+    },
+    {
+      "qid": "Q82445",
+      "reason": "Munch studied Toulouse-Lautrec's expressive color and graphic work in Paris, helping shape his own turn toward painting and printmaking."
+    },
+    {
+      "qid": "Q36661",
+      "reason": "In 1906, Munch painted a stage screen for a Berlin production of a Henrik Ibsen play at the Kammerspiele Theatre."
+    },
+    {
+      "qid": "Q40826",
+      "reason": "After Munch's death in 1944, the Nazi-controlled Norwegian newspaper Fritt Folk printed an obituary poem by Knut Hamsun on its front page."
+    },
+    {
+      "qid": "Q362",
+      "reason": "During World War II, the Nazis confiscated 82 of Munch's works from German museums as degenerate art and occupied Norway, where he hid his collection until his death."
+    }
+  ],
+  "meta": {
+    "qid": "Q41406",
+    "locale": "en",
+    "subjectDates": "1863–1944",
+    "approvedAt": "2026-12-29T17:02:20.603Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

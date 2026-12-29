@@ -1,0 +1,122 @@
+{
+  "overview": "Louis XV ruled as King of France from 1715 to 1774, inheriting the throne at age five after disease swept away his great-grandfather Louis XIV's direct heirs. Known early on as “the Beloved,” he presided over a brilliant age of French Enlightenment thought and royal architecture while gradually losing political initiative to factional ministers, influential mistresses like Madame de Pompadour, and rebellious aristocratic courts called parlements. His 59-year reign—the second longest in French history—brought the additions of Lorraine and Corsica, yet defeat in the Seven Years' War cost France New France and much of its overseas empire. By his death in 1774, mounting debt and eroded public trust left his grandson Louis XVI a kingdom heading toward the French Revolution of 1789.",
+  "keyMoments": [
+    {
+      "date": "1 September 1715",
+      "title": "A five-year-old survives to take the throne",
+      "text": "Smallpox and measles killed Louis's grandfather, parents, and elder brother between 1711 and 1712, abruptly making the two-year-old heir to France. While his five-year-old brother died after traditional bloodletting, his governess **Madame de Ventadour** hid Louis in a palace closet and refused doctors permission to bleed him, likely saving his life. When Louis XIV died in September 1715, the boy became king under the regency of **Philippe II, Duke of Orléans**, who traded away royal control over the Parlement of Paris to overturn the old king's will.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XV_of_France",
+      "at": {
+        "year": 1715,
+        "month": 9
+      }
+    },
+    {
+      "date": "1745–1748",
+      "title": "Military victory turns into an unpopular peace",
+      "text": "After the death of his longtime chief minister **Cardinal de Fleury** in 1743, Louis took direct charge of government and joined his armies during the **War of the Austrian Succession**. Under Marshal **Maurice de Saxe**, France won the Battle of Fontenoy in 1745 and occupied the Austrian Netherlands. Yet in the 1748 **Treaty of Aix-la-Chapelle**, Louis returned those European conquests without compensation to secure peace and maritime stability—a decision so baffling to the public that Parisians coined the phrase “stupid as the peace.”",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XV_of_France",
+      "period": {
+        "start": {
+          "year": 1745
+        },
+        "end": {
+          "year": 1748
+        }
+      }
+    },
+    {
+      "date": "5 January 1757",
+      "title": "Damiens stabs the king at Versailles",
+      "text": "In the dark of a freezing winter evening at Versailles, a 42-year-old servant named **Robert-François Damiens** slipped past the royal guards and stabbed Louis in the side with a penknife. Caught because he kept his hat on before the monarch, Damiens had absorbed bitter criticism of the king from parlement councillors; his blade struck shallowly between the fourth and fifth ribs. Although Louis recovered within days, the first attack on a French monarch since 1610 deeply rattled him, and Damiens was brutally **drawn and quartered** in Paris.",
+      "sourceUrl": "https://en.chateauversailles.fr/discover/history/key-dates/assassination-attempt-king-louis-xv-damiens-1757",
+      "at": {
+        "year": 1757,
+        "month": 1
+      }
+    },
+    {
+      "date": "10 February 1763",
+      "title": "Defeat in the Seven Years' War reshapes the empire",
+      "text": "After reversing a centuries-old rivalry to ally with Austria against Prussia and Britain, France suffered crushing defeats on land at **Rossbach** and at sea at **Quiberon Bay**. By the 1763 **Treaty of Paris**, Louis ceded Canada and much of **New France** to Britain and Spain, keeping prized Caribbean sugar islands such as Guadeloupe and Martinique. The treaty was ratified on the very day an equestrian statue of Louis was unveiled in Paris to revive sagging faith in the crown.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XV_of_France",
+      "at": {
+        "year": 1763,
+        "month": 2
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The famous quip **“Après nous, le déluge”** (“After us, the flood”) is widely attributed to Louis XV or **Madame de Pompadour**, often as a shrug of indifference toward the kingdom's mounting debts and looming disaster. Whether either actually spoke the line in that form remains uncertain, yet later generations seized on it as a chilling prophecy of the French Revolution.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XV_of_France"
+    },
+    {
+      "text": "Away from court ceremony, Louis was an avid amateur scientist who collected clocks and precision instruments, applied Linnaeus's **plant classification system** in the royal botanical gardens, and watched early electrical experiments. In 1746 at Versailles, the physicist **Abbé Nollet** staged a Leyden jar demonstration for the king, showcasing how an electric charge could be stored and released.",
+      "isLegend": false,
+      "sourceUrl": "https://en.chateauversailles.fr/discover/history/great-characters/louis-xv"
+    },
+    {
+      "text": "During a meeting at Versailles in 1717, the visiting Russian Tsar **Peter the Great** broke royal protocol by lifting the seven-year-old French king under the arms and kissing him. The shy boy quickly won over the towering visitor by identifying the **major rivers, cities, and geography of Russia**—a taste for cartography that later led him to sponsor the first complete, accurate map of France.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_XV_of_France"
+    },
+    {
+      "text": "On the evening of **10 May 1774**, as Louis finally succumbed to smallpox at age 64, courtiers who had kept their distance from his contagious sickroom rushed through the Hall of Mirrors shouting “Long live the King!” to greet his grandson, the future **Louis XVI**. So sharp was the fall in his reputation that “the Beloved” was quietly buried at night in Saint-Denis to avoid hostile crowds.",
+      "isLegend": false,
+      "sourceUrl": "https://en.chateauversailles.fr/discover/history/key-dates/death-louis-xv-1774"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7742",
+      "reason": "His great-grandfather and predecessor, whom the five-year-old Louis succeeded as King of France in 1715."
+    },
+    {
+      "qid": "Q7732",
+      "reason": "His grandson and successor, who inherited France's severe debts and unrest when Louis died in 1774."
+    },
+    {
+      "qid": "Q188965",
+      "reason": "His most influential official mistress and closest advisor for nearly twenty years, shaping both politics and royal patronage."
+    },
+    {
+      "qid": "Q33143",
+      "reason": "The global conflict whose 1763 conclusion stripped France of New France and deepened the crown's financial crisis."
+    },
+    {
+      "qid": "Q32929",
+      "reason": "The mid-century European war in which Louis took personal command before relinquishing his conquests at Aix-la-Chapelle in 1748."
+    },
+    {
+      "qid": "Q131706",
+      "reason": "The Habsburg ruler whose secret 1755 overture drew Louis into a historic alliance reversal with Austria against Prussia."
+    },
+    {
+      "qid": "Q33550",
+      "reason": "The Prussian king who shifted between ally and adversary and inflicted the decisive French defeat at Rossbach in 1757."
+    }
+  ],
+  "meta": {
+    "qid": "Q7738",
+    "locale": "en",
+    "subjectDates": "1710–1774",
+    "approvedAt": "2026-12-29T17:04:59.134Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "overview": "Max Weber was a German sociologist, jurist, historian, and political economist widely regarded as one of the founders of modern social science. Born into a prosperous Prussian family in 1864, he trained in law and taught at Freiburg, Heidelberg, Vienna, and Munich before dying suddenly of pneumonia in 1920. In works such as The Protestant Ethic and the Spirit of Capitalism and the posthumous Economy and Society, he argued that modern Western life was driven by rationalization, bureaucracy, and the “disenchantment” of the world. His concepts—including the state’s monopoly on the legitimate use of force, ideal types, and charismatic authority—still anchor sociology and political theory.",
+  "keyMoments": [
+    {
+      "date": "1897–1903",
+      "title": "Breakdown and withdrawal from teaching",
+      "text": "In June 1897, Weber had a severe quarrel with his father over how he treated his mother; two months later, his father died suddenly in Riga, leaving the conflict unresolved. Weber soon collapsed into depression, anxiety, and insomnia, spending stretches in sanatoria and traveling across Corsica and Italy to recover. He withdrew completely from teaching in 1903, becoming a **private scholar** funded later by an inheritance—an enforced pause that redirected his mind toward philosophy, **world religions**, and the foundations of social science.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Max_Weber#Marriage,_early_work,_and_breakdown",
+      "period": {
+        "start": {
+          "year": 1897
+        },
+        "end": {
+          "year": 1903
+        }
+      }
+    },
+    {
+      "date": "1904–1905",
+      "title": "The Protestant Ethic thesis",
+      "text": "After becoming associate editor of the Archiv für Sozialwissenschaft und Sozialpolitik, Weber published **The Protestant Ethic and the Spirit of Capitalism**, his most famous work. Drawing on Calvinist ideas of predestination and worldly calling, he argued that religious self-discipline helped launch rational capitalism before leaving behind its theological roots. In 1904 he also traveled across the United States for nearly three months, observing American sects and commerce firsthand; the resulting thesis warned that modern efficiency could trap society inside an **“iron cage”**.",
+      "sourceUrl": "https://plato.stanford.edu/entries/weber/",
+      "period": {
+        "start": {
+          "year": 1904
+        },
+        "end": {
+          "year": 1905
+        }
+      }
+    },
+    {
+      "date": "1917–1919",
+      "title": "The vocation lectures and Weimar politics",
+      "text": "As the First World War dragged on, Weber shifted from early support to vocal criticism of German annexationism and unrestricted submarine warfare, calling for democratic reform. Invited by the Free Student Youth in Munich, he delivered **“Science as a Vocation”** in 1917 and **“Politics as a Vocation”** in January 1919, separating conviction from responsibility and famously defining politics as a “slow, powerful drilling through hard boards.” That same winter he co-founded the German Democratic Party and advised the drafting of the **Weimar Constitution**, where his main lasting imprint was a strong, directly elected presidency.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Max_Weber#First_World_War_and_political_involvement",
+      "period": {
+        "start": {
+          "year": 1917
+        },
+        "end": {
+          "year": 1919
+        }
+      }
+    },
+    {
+      "date": "1920–1922",
+      "title": "Sudden death and Economy and Society",
+      "text": "Resuming university teaching in Vienna and Munich after losing money in war bonds, Weber spent his final months revising his massive synthesis of sociology, law, economics, and politics. On 4 June 1920 he canceled classes for a cold; ten days later he died of pneumonia in Munich at age 56, likely from the **Spanish flu**. His widow **Marianne Weber** edited the unfinished manuscript with economist Melchior Palyi, publishing **Economy and Society** in four volumes between 1921 and 1922.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Max_Weber#Last_years",
+      "period": {
+        "start": {
+          "year": 1920
+        },
+        "end": {
+          "year": 1922
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When the 1905 Russian Revolution broke out, Weber taught himself **Russian in a few months** so he could read primary sources firsthand. He subscribed to Russian newspapers, frequented Heidelberg’s Russian émigré circle, and published two major essays analyzing peasant communes and the prospects for liberal democracy in Russia.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Max_Weber#Recovery_and_reintroduction_to_academia"
+    },
+    {
+      "text": "Despite devoting much of his career to the sociology of religion—writing major studies of Protestantism, Confucianism, Hinduism, Buddhism, and ancient Judaism—Weber described himself as **“unmusical religiously.”** He added that he was neither antireligious nor irreligious, approaching faith not as a believer or scoffer but as a social force shaping how people make sense of suffering.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Max_Weber#Theodicy"
+    },
+    {
+      "text": "Before becoming an austere symbol of German scholarship, Weber joined a Heidelberg student fraternity where he drank beer heavily and took up **academic fencing**, picking up several dueling scars across the left side of his face. When he returned home after his third semester in 1883, his devout mother was so appalled by his appearance and habits that she slapped him.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Max_Weber#Early_life_and_education"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9061",
+      "reason": "Weber engaged deeply with Marx’s analysis of capitalism and social conflict, while arguing that ideas and rationalization mattered alongside material forces."
+    },
+    {
+      "qid": "Q15948",
+      "reason": "Together with Marx, Weber and Émile Durkheim are widely regarded as the three founding figures of modern sociology, though Weber focused on individual subjective meaning rather than Durkheim’s social facts."
+    },
+    {
+      "qid": "Q361",
+      "reason": "World War I pulled Weber into public life as a hospital organizer and later a vocal critic of German expansionism, pushing him toward democratic reform and his famous vocation lectures."
+    },
+    {
+      "qid": "Q9358",
+      "reason": "Nietzsche’s philosophy shaped Weber’s thinking on value fragmentation, ressentiment, and the fate of modern “last men” trapped in rationalized institutions."
+    },
+    {
+      "qid": "Q37577",
+      "reason": "In The Protestant Ethic and the Spirit of Capitalism, Weber treated Calvinism’s doctrine of predestination and worldly calling as a crucial catalyst for modern capitalist discipline."
+    },
+    {
+      "qid": "Q34969",
+      "reason": "Weber used Benjamin Franklin’s “Advice to a Young Tradesman” as his signature illustration of the secularized Protestant work ethic."
+    }
+  ],
+  "meta": {
+    "qid": "Q9387",
+    "locale": "en",
+    "subjectDates": "1864–1920",
+    "approvedAt": "2026-12-29T17:01:34.288Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

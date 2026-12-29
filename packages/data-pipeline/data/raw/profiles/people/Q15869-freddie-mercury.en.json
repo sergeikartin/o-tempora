@@ -1,0 +1,108 @@
+{
+  "overview": "Freddie Mercury (born Farrokh Bulsara; 1946–1991) was a British singer, songwriter, and pianist who rose to global fame as the lead vocalist of the rock band Queen. Born in Zanzibar to Indian Parsi parents and educated in India before fleeing to England in 1964, he co-founded Queen in 1970 and wrote many of its defining hits, including \"Bohemian Rhapsody,\" \"Killer Queen,\" \"Somebody to Love,\" and \"We Are the Champions.\" Known for his wide vocal range, genre-spanning songwriting, and theatrical stadium performances, he defied the conventions of a rock frontman and also recorded solo work, including the operatic album Barcelona with Montserrat Caballé. After being diagnosed with AIDS in 1987, he continued recording until shortly before his death at age 45, and the 1992 tribute concert in his name became a landmark moment for global AIDS awareness.",
+  "keyMoments": [
+    {
+      "date": "April 1970",
+      "title": "Forming Queen",
+      "text": "After a string of short-lived bands in London and Liverpool, Farrokh Bulsara teamed up with guitarist **Brian May** and drummer **Roger Taylor** in their group Smile, with bassist John Deacon joining the following year. Over the initial reservations of his bandmates and their management, he renamed the group **Queen** and adopted the surname Mercury. Drawing on his graphic design training at Ealing Art College, he then created the band's heraldic **Queen crest**, combining all four members' zodiac signs beneath a towering phoenix.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Freddie_Mercury#Fleeing_to_England",
+      "at": {
+        "year": 1970,
+        "month": 4
+      }
+    },
+    {
+      "date": "1975",
+      "title": "Launching \"Bohemian Rhapsody\"",
+      "text": "To promote the nearly six-minute track—an unconventional suite with no traditional chorus—Mercury handed an advance copy to his friend, Capital Radio DJ **Kenny Everett**. Though the station had not officially added the record, Everett teased it on air and repeatedly played it with the mock excuse that his finger had slipped, airing it **fourteen times** over a single weekend. The resulting flood of listener calls built huge anticipation, turning **Bohemian Rhapsody** into one of Queen's signature hits and cementing Mercury's reputation for genre-defying songwriting.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Freddie_Mercury#Friendship_with_Kenny_Everett",
+      "at": {
+        "year": 1975
+      }
+    },
+    {
+      "date": "13 July 1985",
+      "title": "Commanding Wembley at Live Aid",
+      "text": "Queen took the stage at Wembley Stadium during the global **Live Aid** benefit concert, performing before a massive stadium crowd and television audience. Mercury orchestrated the audience's clapping and call-and-response chants with theatrical precision, turning the open-air venue into a single instrument. His sustained vocal line during the a cappella segment became known as **\"The Note Heard Round the World,\"** and the set was later voted the greatest live performance in rock history by a panel of music executives.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Freddie_Mercury#Live_performer",
+      "at": {
+        "year": 1985,
+        "month": 7
+      }
+    },
+    {
+      "date": "November 1991",
+      "title": "Final recordings and public statement",
+      "text": "Diagnosed with **AIDS** in April 1987, Mercury kept his illness private while continuing to record whenever his strength allowed, telling his bandmates to write more material for him to sing while he still could. His final recorded vocal came in May 1991 on the track **\"Mother Love,\"** which he left unfinished after completing the penultimate verse, prompting Brian May to sing the ending after his death. On 23 November 1991, Mercury publicly confirmed his diagnosis in a statement; he died the next evening at his London home, aged 45, of bronchial pneumonia resulting from AIDS.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Freddie_Mercury#Illness_and_death",
+      "at": {
+        "year": 1991,
+        "month": 11
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Between the ages of nine and twelve, Mercury collected stamps from across the British Commonwealth, inheriting the hobby from his father. His surviving childhood **stamp album** is one of the rare personal possessions of his held by a museum, displayed at the **Postal Museum** in London. Long before he designed Queen's crest at art school, the young collector was already curating pages of visual memorabilia.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Freddie_Mercury#Zanzibar_and_India"
+    },
+    {
+      "text": "Although popularly credited with a four-octave range, Mercury's speaking voice fell in the **baritone** register even though he sang most of his hits as a tenor. A 2016 study led by voice scientist Christian Herbst examined 23 commercial recordings and interviews and identified two distinctive traits behind his sound: an unusually **fast vibrato** and the use of subharmonics, setting his delivery apart from opera singers.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Freddie_Mercury#Vocals"
+    },
+    {
+      "text": "Away from the spotlight, Mercury was devoted to at least ten **cats**, adopting nearly all of them from the Blue Cross rather than buying pedigree breeds. He had artist Ann Ortman paint portraits of each pet, wrote the song **\"Delilah\"** for his favorite cat, and dedicated the liner notes of his 1985 solo album Mr. Bad Guy to his cat Jerry and \"all the cat lovers across the universe.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Freddie_Mercury#Personality"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q15873",
+      "reason": "Co-founder and lead guitarist of Queen who wrote and performed alongside Mercury for over two decades, later completing the final verse of his last recorded song, \"Mother Love.\""
+    },
+    {
+      "qid": "Q15880",
+      "reason": "Co-founder and drummer of Queen who ran a Kensington Market clothes stall with Mercury before forming the band together in 1970."
+    },
+    {
+      "qid": "Q5383",
+      "reason": "Fellow rock icon who recorded the hit \"Under Pressure\" with Queen and performed at the 1992 Freddie Mercury Tribute Concert at Wembley Stadium."
+    },
+    {
+      "qid": "Q151435",
+      "reason": "Spanish operatic soprano who collaborated with Mercury on the 1988 crossover album Barcelona, whose title track became the anthem of the 1992 Summer Olympics."
+    },
+    {
+      "qid": "Q2808",
+      "reason": "Long-time friend who performed at the 1992 tribute concert and received a final Christmas gift—a Henry Scott Tuke watercolour—ordered by Mercury shortly before his death."
+    },
+    {
+      "qid": "Q2831",
+      "reason": "American pop star who recorded several unreleased demo tracks with Mercury between 1981 and 1983, including \"There Must Be More to Life Than This.\""
+    }
+  ],
+  "meta": {
+    "qid": "Q15869",
+    "locale": "en",
+    "subjectDates": "1946–1991",
+    "approvedAt": "2026-12-29T17:03:42.915Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

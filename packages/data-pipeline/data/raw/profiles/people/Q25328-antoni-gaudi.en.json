@@ -1,0 +1,103 @@
+{
+  "overview": "Antoni Gaudí (1852–1926) was a Catalan architect and designer, best known as the leading figure of Catalan Modernisme. Working mostly in Barcelona, he fused neo-Gothic revival, craft traditions, and nature-inspired geometry into undulating, sculptural buildings such as the Sagrada Família, Park Güell, Casa Batlló, Casa Milà, Palau Güell, and Casa Vicens. Rarely relying on detailed drawings, he worked with three-dimensional scale models and techniques such as trencadís—mosaics made from waste ceramic shards. Seven of his works were inscribed as UNESCO World Heritage Sites between 1984 and 2005, and his still-incomplete Sagrada Família remains Spain’s most-visited monument.",
+  "keyMoments": [
+    {
+      "date": "1878",
+      "title": "A display case wins a lifelong patron",
+      "text": "The same year he graduated in architecture from Barcelona’s Higher School of Architecture, Gaudí exhibited a wooden showcase for the glove manufacturer Comella at the **Paris World’s Fair**. Its blend of function and ornament caught the eye of Catalan industrialist **Eusebi Güell**, who soon became his principal patron. That encounter launched some of Gaudí’s defining commissions, including the **Palau Güell**, Park Güell, and the church crypt of the Colònia Güell.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD#Adulthood_and_professional_work",
+      "at": {
+        "year": 1878
+      }
+    },
+    {
+      "date": "1883",
+      "title": "Taking charge of the Sagrada Família",
+      "text": "In 1883, Gaudí was placed in charge of the recently begun **Sagrada Família** church in Barcelona. He replaced the original neo-Gothic plan with an ambitious organic design whose interior was meant to resemble a forest, complete with inclined, tree-like columns and **hyperboloid vaults** piercing the ceiling for natural light. From **1915** onward, after losing close friends and collaborators, he abandoned other work to devote himself entirely to the church, even moving into its workshop in his final months.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD#La_Sagrada_Fam%C3%ADlia",
+      "at": {
+        "year": 1883
+      }
+    },
+    {
+      "date": "1904–1910",
+      "title": "Organic forms reshape Barcelona",
+      "text": "Between 1904 and 1910, Gaudí built **Casa Batlló** and **Casa Milà**, two of the most recognizable landmarks of his mature naturalist period. Breaking away from flat planes and historicist decoration, he turned to **catenary arches** and ruled geometric surfaces borrowed from bones, reeds, and caves. The buildings demonstrated how structural engineering and surface craft—from ironwork to ceramic mosaics—could merge into a single continuous form.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD#Adulthood_and_professional_work",
+      "period": {
+        "start": {
+          "year": 1904
+        },
+        "end": {
+          "year": 1910
+        }
+      }
+    },
+    {
+      "date": "7–10 June 1926",
+      "title": "Struck down on his daily walk",
+      "text": "On 7 June 1926, while walking to his habitual prayer and confession at the **Sant Felip Neri church**, Gaudí was struck by a **number 30 tram** on the Gran Via de les Corts Catalanes. Having spent his later years dressed in worn-out suits and carrying no identification, the unconscious architect was mistaken for a beggar and did not receive immediate aid. By the time the chaplain of the Sagrada Família recognized him the next day, his injuries were too severe, and he died on **10 June** at age 73; he was buried in the church’s crypt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD#Death",
+      "at": {
+        "year": 1926,
+        "month": 6
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To design the church of the Colònia Güell without relying on complex blueprints, Gaudí built a **4-metre (13 ft) upside-down model** at 1:10 scale from strings weighted with **small bags of birdshot**. Left to hang under gravity, the weighted cords naturally formed catenary curves in tension; inverting a photograph of the model revealed the exact angles for self-supporting arches and vaults in compression.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD#Surpassing_the_Gothic"
+    },
+    {
+      "text": "Deeply attached to Catalan identity, Gaudí spoke **only Catalan** when King Alfonso XIII visited the Sagrada Família. He also refused to switch to Spanish for Prime Minister **Antonio Maura**—who, as a native of Mallorca, broke royal protocol by answering in Catalan in front of the king. Gaudí continued speaking Catalan in public even after Miguel Primo de Rivera banned it.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD#Catalan_identity"
+    },
+    {
+      "text": "Gaudí’s intensifying Catholic faith and ascetic life—strict vegetarianism, severe fasts, and wearing threadbare clothes—earned him the nickname **“God’s Architect.”** The Archdiocese of Barcelona opened his sainthood cause in 2003, and on **14 April 2025**, Pope Francis declared him Venerable after recognizing his heroic virtue.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD#Beatification_cause"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q48435",
+      "reason": "Gaudí took over the Sagrada Família in 1883, devoted himself to it exclusively from 1915, and is buried in its crypt."
+    },
+    {
+      "qid": "Q10859",
+      "reason": "In 1936, during the Spanish Civil War, Gaudí’s workshop at the Sagrada Família was ransacked and many of his plans, documents, and scale models were destroyed."
+    },
+    {
+      "qid": "Q5577",
+      "reason": "Salvador Dalí championed Gaudí’s neglected work in the 1950s, helping spark its international revival."
+    },
+    {
+      "qid": "Q18363",
+      "reason": "During King Alfonso XIII’s visit to the Sagrada Família, Gaudí insisted on speaking to the monarch only in Catalan."
+    }
+  ],
+  "meta": {
+    "qid": "Q25328",
+    "locale": "en",
+    "subjectDates": "1852–1926",
+    "approvedAt": "2026-12-29T17:05:02.223Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

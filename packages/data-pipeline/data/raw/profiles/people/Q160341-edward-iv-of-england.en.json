@@ -1,0 +1,118 @@
+{
+  "overview": "Edward IV (1442–1483) was King of England twice during the Wars of the Roses, reigning from 1461 to 1470 and again from 1471 until his death. Inheriting the Yorkist claim at eighteen after his father was killed at Wakefield, he defeated Lancastrian forces at Mortimer's Cross and Towton to depose Henry VI. A secret marriage to Elizabeth Woodville alienated his chief ally, Richard Neville, Earl of Warwick, who briefly restored Henry VI in 1470 before Edward returned from exile to crush the Lancastrians at Barnet and Tewkesbury. He spent his second reign in relative peace, bought off an invasion of France through the Treaty of Picquigny, and patronized early English printing, yet his sudden death in 1483 triggered his younger brother's seizure of the throne as Richard III.",
+  "keyMoments": [
+    {
+      "date": "1461",
+      "title": "Claiming the throne at Towton",
+      "text": "After his father, Richard, Duke of York, was killed at Wakefield in December 1460, the eighteen-year-old Edward won at **Mortimer's Cross** in February 1461 and was hastily proclaimed king in London. He then marched north and routed the Lancastrians on 29 March at the **Battle of Towton**, fought during a blinding snowstorm and remembered as the bloodiest battle on English soil, with dead estimated between 9,000 and 20,000. **Henry VI** fled toward Scotland before being captured over a year later and imprisoned in the Tower of London.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+      "at": {
+        "year": 1461,
+        "month": 3
+      }
+    },
+    {
+      "date": "1464",
+      "title": "A secret marriage breaks Warwick",
+      "text": "On 1 May 1464, Edward secretly married **Elizabeth Woodville**, a widow from a middling provincial family, even as his chief advisor, **Richard Neville, Earl of Warwick**, was negotiating a French royal marriage. When the union became public in October, the Privy Council bluntly told Edward she was no wife for a prince. The rapid rise of Elizabeth's twelve surviving siblings bred deep resentment among the old nobility, driving Warwick into alliance with Edward's brother George, Duke of Clarence.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+      "at": {
+        "year": 1464,
+        "month": 5
+      }
+    },
+    {
+      "date": "1471",
+      "title": "Return from exile and Tewkesbury",
+      "text": "Forced to flee to Flanders in 1470 after Warwick and Clarence briefly restored Henry VI, Edward landed near Hull in March 1471 with backing from Flemish merchants. He reconciled with Clarence, entered London unopposed, and destroyed his enemies in two decisive spring battles: **Barnet** on 14 April, where Warwick was killed, and **Tewkesbury** on 4 May, where **Edward of Westminster**, Henry VI's sixteen-year-old heir, died on the field. Days later, Henry VI died in the Tower of London, widely assumed to have been killed on Edward's orders.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+      "period": {
+        "start": {
+          "year": 1471,
+          "month": 3
+        },
+        "end": {
+          "year": 1471,
+          "month": 5
+        }
+      }
+    },
+    {
+      "date": "1475",
+      "title": "Buying off war at Picquigny",
+      "text": "In 1475, Edward invaded France in alliance with Burgundy, threatening to revive the Hundred Years' War. When his Burgundian ally became preoccupied with the Siege of Neuss, **Louis XI of France** seized the chance to negotiate directly. Under the **Treaty of Picquigny**, Edward withdrew his army in exchange for an immediate payment of 75,000 crowns and an annual pension of 50,000 crowns, securing a lucrative peace that formally ended the long conflict with France.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+      "at": {
+        "year": 1475
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before winning the Battle of Mortimer's Cross in February 1461, Edward's troops witnessed a **parhelion**—a rare atmospheric phenomenon creating the illusion of three suns in the sky. He adopted the omen as his personal emblem, the **Sun in splendour**. Unusually tall for the era at 6 feet 4 inches (193 cm), he deliberately paired this radiant badge with splendid clothes and armour to contrast himself with the frail Henry VI.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_IV_of_England"
+    },
+    {
+      "text": "When Edward's disloyal younger brother **George, Duke of Clarence**, was executed in the Tower of London in February 1478, rumor held that he was **drowned in a butt of Malmsey wine**. The macabre method is treated as a story rather than documented fact; it appears to have originated as a joke by Edward himself, referring to Clarence's favorite drink.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_IV_of_England"
+    },
+    {
+      "text": "Edward maintained a lavish court that drew European admiration and sponsored early English printing; in November 1477, **William Caxton** printed Sayengis of the Philosophres at Westminster, translated for the king by his brother-in-law Anthony Woodville. Yet his extravagance—including a feast for 2,000 people at Eltham Palace in December 1482—left the Crown with less than £1,200 in cash at his death and contributed to the **bankruptcy of the Medici Bank's London branch**, which was still seeking repayment in 1517.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_IV_of_England"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q127751",
+      "reason": "Edward was a central Yorkist figure throughout the dynastic civil war, winning the throne at Towton in 1461 and reclaiming it at Barnet and Tewkesbury in 1471."
+    },
+    {
+      "qid": "Q160337",
+      "reason": "Edward deposed the Lancastrian king in 1461, lost the throne to him briefly in 1470, and captured him again in 1471 shortly before Henry's death in the Tower."
+    },
+    {
+      "qid": "Q133028",
+      "reason": "Edward's youngest brother fought loyally beside him during his exile and restoration, was named Lord Protector in 1483, and then seized the throne from Edward's young sons."
+    },
+    {
+      "qid": "Q170470",
+      "reason": "Edward's eldest son briefly succeeded him as a twelve-year-old boy in April 1483 before disappearing with his younger brother as the Princes in the Tower."
+    },
+    {
+      "qid": "Q8058",
+      "reason": "After backing Warwick's 1470 invasion, the French king bought off Edward's 1475 campaign through the Treaty of Picquigny with a lump sum and annual pension."
+    },
+    {
+      "qid": "Q151120",
+      "reason": "Edward's brother-in-law as Duke of Burgundy offered minimal shelter during his 1470–1471 exile and later became preoccupied during the 1475 French campaign."
+    },
+    {
+      "qid": "Q675493",
+      "reason": "The last Lancastrian claimant remained an overseas threat during Edward's second reign and later ended the conflict by marrying Edward's eldest daughter, Elizabeth of York."
+    }
+  ],
+  "meta": {
+    "qid": "Q160341",
+    "locale": "en",
+    "subjectDates": "1442–1483",
+    "approvedAt": "2026-12-29T17:05:06.813Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "overview": "Henry VI was King of England from 1422 to 1461 and again from 1470 to 1471, and also claimed the French throne from 1422 to 1453 under the Treaty of Troyes. Inheriting the English crown at eight months old after the death of his father, Henry V, he grew up during the later stages of the Hundred Years' War and oversaw the near-total collapse of English holdings in France, leaving only Calais by 1453. Unlike his warlike father, Henry was pious and averse to conflict, and a prolonged mental breakdown in 1453 triggered factional rivalries that erupted into the Wars of the Roses. Twice deposed by his Yorkist rival Edward IV, he died imprisoned in the Tower of London in 1471, leaving an enduring legacy in education through his foundations at Eton College and King's College, Cambridge.",
+  "keyMoments": [
+    {
+      "date": "1422–1431",
+      "title": "Two crowns for a child king",
+      "text": "After Henry V died in 1422, his infant son inherited England at eight months old and, weeks later, the French claim on the death of his maternal grandfather, **Charles VI**. A regency council led by Henry V's brothers governed while the boy grew up amid the **Hundred Years' War**. In response to Charles VII's coronation at Reims, Henry was crowned in England at seven and then at Notre-Dame de Paris at ten—the only English monarch ever crowned king in both realms.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VI_of_England#Child_king",
+      "period": {
+        "start": {
+          "year": 1422
+        },
+        "end": {
+          "year": 1431
+        }
+      }
+    },
+    {
+      "date": "1453",
+      "title": "Collapse in France and a mental breakdown",
+      "text": "Following the failure of Henry's peace policy and renewed fighting in Normandy and Gascony, English forces were routed at the **Battle of Castillon** in July 1453, leaving **Calais** as England's sole continental outpost. Shortly after hearing of the defeat in August, the 31-year-old king sank into an unresponsive stupor that lasted more than a year. He failed even to react to the birth of his only son, **Edward of Westminster**, opening the door for Richard, Duke of York, to be named Protector of the Realm.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VI_of_England#Illness_and_the_ascendancy_of_York",
+      "at": {
+        "year": 1453,
+        "month": 8
+      }
+    },
+    {
+      "date": "1460–1461",
+      "title": "Capture, liberation, and deposition",
+      "text": "As factional disputes hardened into the **Wars of the Roses**, Yorkist forces captured Henry at the Battle of Northampton in July 1460 while Queen **Margaret of Anjou** fled to raise support. Her army killed the Duke of York at Wakefield and freed Henry at the **Second Battle of St Albans**, where the king reportedly laughed and sang as the fighting raged around him. The triumph lasted weeks: in March 1461, York's eldest son crushed the Lancastrians at Towton and took the throne as Edward IV.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VI_of_England#Wars_of_the_Roses",
+      "period": {
+        "start": {
+          "year": 1460
+        },
+        "end": {
+          "year": 1461
+        }
+      }
+    },
+    {
+      "date": "1470–1471",
+      "title": "Brief restoration and final imprisonment",
+      "text": "In October 1470, Richard Neville, Earl of Warwick, broke with Edward IV, allied with Margaret of Anjou, and briefly restored Henry to the throne—an event known as the **readeption**. By then weakened by years in hiding and the Tower, Henry was king largely in name as Warwick ruled for him. Within months Edward returned with Burgundian backing, killed Warwick at Barnet, and slew Henry's son at the **Battle of Tewkesbury** in May 1471. Weeks later, the deposed king was found dead in the Tower of London.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VI_of_England#Return_to_the_throne",
+      "period": {
+        "start": {
+          "year": 1470
+        },
+        "end": {
+          "year": 1471
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Henry's remains were exhumed at St George's Chapel, Windsor, in 1910, examiners found a skeleton about 5 feet 9 inches tall with a damaged, abnormally thin skull—and **a pig's foreleg bone** tucked in as a substitute for his missing right arm. Centuries of reburials and handling left historians unable to prove from the bones alone how he died, though contemporary rumor widely held that **Edward IV** ordered his murder.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VI_of_England#Imprisonment_and_death"
+    },
+    {
+      "text": "After his death, an anti-Yorkist cult treated Henry as an informal **saint and martyr**, encouraged by **Henry VII** to bolster Tudor legitimacy. Pilgrims at Windsor pressed Henry's hat onto their heads to cure migraines and bent silver coins as offerings while asking for miracles—including tales of rescuing a falsely condemned man from the gallows and curing partial blindness. Canonization proceedings were even under way before Henry VIII broke with Rome.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VI_of_England#Posthumous_cult"
+    },
+    {
+      "text": "Every year on the anniversary of Henry's death, the provosts of **Eton College** and **King's College, Cambridge** lay white lilies and white roses—their respective floral emblems—inside the **Wakefield Tower** at the Tower of London. The ritual commemorates the spot where tradition holds the deposed king was murdered while kneeling in prayer, even though modern historians doubt he died in that tower, which stored records in 1471.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_VI_of_England#Architecture_and_education"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q127751",
+      "reason": "Henry's weak rule and mental breakdown triggered the dynastic civil war between Lancaster and York."
+    },
+    {
+      "qid": "Q12551",
+      "reason": "His reign oversaw the near-total collapse of English territory in France, ending the war in 1453."
+    },
+    {
+      "qid": "Q160341",
+      "reason": "Yorkist rival who deposed Henry in 1461 and again in 1471 before Henry died in the Tower of London."
+    },
+    {
+      "qid": "Q133372",
+      "reason": "Valois rival whose armies reclaimed Normandy and Gascony and whose niece, Margaret of Anjou, Henry married."
+    },
+    {
+      "qid": "Q7226",
+      "reason": "Led the French revival in 1429 that turned the tide against Henry's regency government."
+    },
+    {
+      "qid": "Q133028",
+      "reason": "Accused in Tudor accounts of murdering Henry in 1471; later had Henry's body moved to Windsor Castle in 1484."
+    },
+    {
+      "qid": "Q675493",
+      "reason": "Henry VI's half-nephew, who promoted his posthumous cult as saint and martyr to legitimize Tudor rule."
+    }
+  ],
+  "meta": {
+    "qid": "Q160337",
+    "locale": "en",
+    "subjectDates": "1421–1471",
+    "approvedAt": "2026-12-29T17:04:23.667Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
+  }
+}

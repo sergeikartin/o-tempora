@@ -1,0 +1,102 @@
+{
+  "overview": "T. S. Eliot was an American-born British poet, playwright, and literary critic who became a central figure of English-language modernist literature in the 20th century. Born in St. Louis, Missouri, he moved to England in 1914 and became a British subject in 1927. His fragmented, allusive verse—including \"The Love Song of J. Alfred Prufrock,\" The Waste Land, and Four Quartets—broke sharply with 19th-century poetic traditions. Alongside his work as a director at Faber & Faber and editor of The Criterion, he wrote influential critical essays and verse plays such as Murder in the Cathedral, winning the 1948 Nobel Prize in Literature.",
+  "keyMoments": [
+    {
+      "date": "1915",
+      "title": "A jarring debut in print",
+      "text": "On the recommendation of **Ezra Pound**, the magazine Poetry published **\"The Love Song of J. Alfred Prufrock\"** in 1915. Written mostly when Eliot was twenty-two, the poem opened with the evening sky compared to a patient \"etherised upon a table,\" deliberately jarring readers raised on Romantic verse. When it reached London reviewers in 1917, an unsigned notice in The Times Literary Supplement dismissed it as having \"no relation to poetry.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/T._S._Eliot",
+      "at": {
+        "year": 1915
+      }
+    },
+    {
+      "date": "October 1922",
+      "title": "Reshaping verse with The Waste Land",
+      "text": "Composed during a period of acute personal strain and a failing marriage, **The Waste Land** appeared in Eliot's journal The Criterion in October 1922. **Ezra Pound** reshaped and trimmed the longer manuscript into its published form, earning Eliot's dedication as il miglior fabbro—\"the better craftsman.\" With abrupt shifts of speaker, location, and allusion, it became a **touchstone of modern literature**, widely read alongside James Joyce's Ulysses from the same year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/T._S._Eliot",
+      "at": {
+        "year": 1922,
+        "month": 10
+      }
+    },
+    {
+      "date": "1927",
+      "title": "Conversion and British citizenship",
+      "text": "After years living in England, Eliot made two decisive commitments in 1927: he **converted from Unitarianism to Anglicanism** in June and became a **British subject** in November, renouncing his American citizenship. He soon described himself as \"classicist in literature, royalist in politics, and anglo-catholic in religion.\" The shift steered his later verse, starting with \"Ash-Wednesday\" in 1930, away from irony and toward explicit spiritual and Christian themes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/T._S._Eliot",
+      "at": {
+        "year": 1927
+      }
+    },
+    {
+      "date": "1948",
+      "title": "Winning the Nobel Prize in Literature",
+      "text": "Following the completion of **Four Quartets** between 1936 and 1942, Eliot received the **1948 Nobel Prize in Literature**. The Swedish Academy cited him \"for his outstanding, pioneer contribution to present-day poetry.\" That same year he was also appointed to Britain's **Order of Merit**, marking the peak of his international reputation.",
+      "sourceUrl": "https://www.nobelprize.org/prizes/literature/1948/eliot/facts/",
+      "at": {
+        "year": 1948
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Eliot's playful 1939 collection **Old Possum's Book of Practical Cats** began as light verse tucked into letters to his godchildren, signed with Ezra Pound's nickname for him, \"Old Possum.\" Decades later, Andrew Lloyd Webber adapted those feline characters into the blockbuster musical **Cats**, which earned Eliot two posthumous Tony Awards in 1983.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Old_Possum%27s_Book_of_Practical_Cats"
+    },
+    {
+      "text": "Before becoming a towering figure in publishing, Eliot spent eight years working on foreign accounts at **Lloyds Bank** in London from 1917 to 1925. He left banking to join the firm that became **Faber & Faber**, where he remained for the rest of his career and helped publish poets including W. H. Auden and Ted Hughes.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/T._S._Eliot"
+    },
+    {
+      "text": "Eliot's longtime confidante Emily Hale donated his letters to her to **Princeton University Library**, where they were sealed for **50 years after both had died**, finally opening in 2020. Eliot destroyed Hale's letters to him, but when he learned of her donation he deposited his own written account of their relationship at Harvard to be unsealed at the same time.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/T._S._Eliot"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q163366",
+      "reason": "Mentored Eliot in London, championed the publication of \"The Love Song of J. Alfred Prufrock,\" and heavily edited The Waste Land."
+    },
+    {
+      "qid": "Q7191",
+      "reason": "Awarded Eliot the 1948 Nobel Prize in Literature for his pioneering contribution to present-day poetry."
+    },
+    {
+      "qid": "Q6882",
+      "reason": "Fellow modernist writer whose novel Ulysses appeared the same year as The Waste Land; the two met in Paris in 1920 and became friends."
+    },
+    {
+      "qid": "Q180975",
+      "reason": "Adapted Eliot's Old Possum's Book of Practical Cats into the 1981 stage musical Cats."
+    },
+    {
+      "qid": "Q33760",
+      "reason": "Hosted Eliot and his first wife, Vivienne, in his London flat during the early years of their marriage."
+    }
+  ],
+  "meta": {
+    "qid": "Q37767",
+    "locale": "en",
+    "subjectDates": "1888–1965",
+    "approvedAt": "2026-12-29T17:00:52.902Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "overview": "Diego Velázquez was a Spanish Baroque painter born in Seville who served as the leading artist at the court of King Philip IV in Madrid. Best known for portraits of the Spanish royal family, court dwarfs, and commoners, as well as works like Las Meninas, The Surrender of Breda, and Portrait of Innocent X, he evolved from tight, Caravaggio-inspired realism to loose, luminous brushwork. His unvarnished naturalism and spatial experiments made him a touchstone for later artists, shaping Francisco Goya, Édouard Manet and the Impressionists, Pablo Picasso, and Francis Bacon.",
+  "keyMoments": [
+    {
+      "date": "August 1623",
+      "title": "Summoned to Philip IV's court",
+      "text": "After earning a local reputation in Seville with realistic kitchen scenes, the young painter moved to Madrid at the invitation of the powerful minister Olivares. On 30 August 1623 he painted **King Philip IV**, who was so pleased with the likeness that Olivares promised no other artist would ever paint the monarch. Appointed to royal service with a steady salary and lodgings, the painter remained based in Madrid for the rest of his life.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+      "at": {
+        "year": 1623,
+        "month": 8
+      }
+    },
+    {
+      "date": "1629–1631",
+      "title": "First journey to Italy",
+      "text": "Encouraged by **Peter Paul Rubens** during a diplomatic visit to Madrid, he sailed to Italy with royal sponsorship and studied masterworks in Venice, Rome, and Naples. In ambitious compositions like Apollo in the Forge of Vulcan, he treated mythological figures as ordinary people. More lastingly, he switched from dark reddish-brown canvas grounds to **light-grey grounds**, giving his later paintings a cooler, silvery luminosity.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+      "period": {
+        "start": {
+          "year": 1629
+        },
+        "end": {
+          "year": 1631,
+          "month": 1
+        }
+      }
+    },
+    {
+      "date": "1649–1651",
+      "title": "Triumph in Rome",
+      "text": "Sent back to Italy to buy paintings and statuary for the royal palace, he entered his boldest, sharpest phase of brushwork. In Rome he painted both the unflinching **Portrait of Pope Innocent X** and a likeness of his enslaved assistant **Juan de Pareja**. When the latter was exhibited at the Pantheon in 1650, fellow artists reportedly declared the other pictures art and this one alone truth, helping secure his election to the Accademia di San Luca.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portrait_of_Innocent_X",
+      "period": {
+        "start": {
+          "year": 1649
+        },
+        "end": {
+          "year": 1651
+        }
+      }
+    },
+    {
+      "date": "1656",
+      "title": "Completion of Las Meninas",
+      "text": "Even while burdened with the demanding office of palace chamberlain, he completed his most enigmatic canvas four years before his death. The huge group portrait shows the young **Infanta Margaret Theresa** surrounded by attendants, a court dwarf, the painter himself at a towering easel, and **the king and queen** reflected in a back-wall mirror. By blurring who is actually being painted and where the viewer stands, the scene remains one of art history's most debated puzzles.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+      "at": {
+        "year": 1656
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Painted in Rome as a warm-up for his papal commission, the **Portrait of Juan de Pareja** depicted a Morisco assistant who was enslaved in the artist's workshop and trained by him in painting; he was later freed in the 1650s. Over three centuries later, in November 1970, that very canvas sold at auction for £2,310,000, making it the **first painting ever to sell for more than £1,000,000**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portrait_of_Juan_de_Pareja"
+    },
+    {
+      "text": "According to later tradition, **King Philip IV** personally added the red Cross of Saint James to the painter's chest in Las Meninas. In reality, the knighthood of the **Order of Santiago** was not granted until 1659—three years after the painting was finished—after an official inquiry vetted his ancestry for noble descent and purity of blood, clearing a hurdle that even royal favor could not bypass.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+    },
+    {
+      "text": "When Pope Innocent X saw his shrewd, ruddy-faced likeness in 1650, he reportedly murmured that it was too true, though scholars doubt the story; kept in his family's private gallery, the painting stayed largely hidden from the public for generations. Yet in the mid-20th century, **Francis Bacon**—who avoided viewing the original in person—made it the obsession behind more than **forty-five distorted variants** known as the Screaming Popes.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portrait_of_Innocent_X"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q691402",
+      "reason": "Primary patron who appointed Velázquez court painter in 1623 and sponsored both of his journeys to Italy."
+    },
+    {
+      "qid": "Q101266",
+      "reason": "Pope whom Velázquez depicted in his celebrated 1650 portrait during his second visit to Rome."
+    },
+    {
+      "qid": "Q5599",
+      "reason": "Flemish painter whose 1628 diplomatic visit to Madrid spurred Velázquez to study the Italian masters."
+    },
+    {
+      "qid": "Q42207",
+      "reason": "Italian painter whose dramatic chiaroscuro and naturalism shaped Velázquez's early works in Seville."
+    },
+    {
+      "qid": "Q47551",
+      "reason": "Venetian master whose loose brushwork and Habsburg royal portraits deeply informed Velázquez's mature style."
+    },
+    {
+      "qid": "Q5432",
+      "reason": "Spanish painter who etched copies after Velázquez's works in 1778 and drew on his realism throughout his career."
+    },
+    {
+      "qid": "Q40599",
+      "reason": "French painter who called Velázquez the 'painter of painters' and adapted his vivid brushwork for early modernism."
+    },
+    {
+      "qid": "Q154340",
+      "reason": "Painter who created more than forty-five distorted 'Screaming Popes' variants after Velázquez's Portrait of Innocent X."
+    }
+  ],
+  "meta": {
+    "qid": "Q297",
+    "locale": "en",
+    "subjectDates": "1599–1660",
+    "approvedAt": "2026-12-29T17:04:35.645Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}
