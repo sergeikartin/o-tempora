@@ -44,6 +44,7 @@ const HTML = `<!doctype html>
 async function processedHtml(
   html: string,
   transformBundle: Bundle | undefined,
+  path = '/index.html',
 ) {
   const plugin = criticalCssPlugin();
   const hook = plugin.transformIndexHtml;
@@ -55,8 +56,8 @@ async function processedHtml(
     ctx: IndexHtmlTransformContext,
   ) => Promise<string>;
   return handler(html, {
-    path: '/index.html',
-    filename: '/index.html',
+    path,
+    filename: path,
     bundle: transformBundle,
   } as IndexHtmlTransformContext);
 }
@@ -86,4 +87,55 @@ test('defers the original stylesheet instead of leaving it render-blocking', asy
 test('is a no-op when no bundle is present (dev server)', async () => {
   const result = await processedHtml(HTML, undefined);
   expect(result).toBe(HTML);
+});
+
+test('inlines the full timeline entry stylesheet on timeline pages so client-mounted controls never flash unstyled', async () => {
+  const timelineCss = `
+._ridge_g3jds_104{display:block;width:100%;height:100%}
+._peopleArea_g3jds_118{fill:var(--color-text-primary);fill-opacity:.24}
+._track_vaa4o_5{position:relative;height:24px}
+@keyframes _fadeIn_g3jds_1{0%{opacity:0}}
+`;
+  const topBarCss = `
+._topBar_1osix_1{display:flex}
+._panel_4n4pz_15{position:fixed;right:0}
+`;
+  const timelineBundle = {
+    'assets/top-bar-test.css': asset('assets/top-bar-test.css', topBarCss),
+    'assets/main-test.css': asset('assets/main-test.css', timelineCss),
+  } as unknown as Bundle;
+  const timelineHtml = `<!doctype html>
+<html lang="ru">
+  <head>
+    <link rel="stylesheet" crossorigin href="/assets/top-bar-test.css">
+    <link rel="stylesheet" crossorigin href="/assets/main-test.css">
+  </head>
+  <body>
+    <div id="root"><header class="_topBar_1osix_1"></header></div>
+  </body>
+</html>`;
+
+  for (const path of ['/timeline/index.html', '/ru/timeline/index.html']) {
+    const result = await processedHtml(timelineHtml, timelineBundle, path);
+    // All rules from the timeline entry chunk (Minimap, Scrubber, keyframes)
+    // are inlined without a deferred media="print" link.
+    expect(result).toContain('._ridge_g3jds_104{');
+    expect(result).toContain('._peopleArea_g3jds_118{');
+    expect(result).toContain('._track_vaa4o_5{');
+    expect(result).toContain('@keyframes _fadeIn_g3jds_1');
+    expect(result).not.toContain('href="/assets/main-test.css"');
+
+    // Shared stylesheets remain pruned and deferred by Beasties, and stay
+    // ordered before the inlined timeline stylesheet in the cascade.
+    expect(result).toContain('href="/assets/top-bar-test.css"');
+    expect(result).toContain('media="print"');
+    const inlinedStyles = [...result.matchAll(/<style>([\s\S]*?)<\/style>/g)]
+      .map((match) => match[1])
+      .join('\n');
+    expect(inlinedStyles).toContain('_topBar_1osix_1');
+    expect(inlinedStyles).not.toContain('_panel_4n4pz_15');
+    expect(result.indexOf('href="/assets/top-bar-test.css"')).toBeLessThan(
+      result.indexOf('._ridge_g3jds_104{'),
+    );
+  }
 });
