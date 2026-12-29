@@ -1,0 +1,119 @@
+{
+  "overview": "Steven Spielberg (born 1946) is an American filmmaker who emerged from the New Hollywood era to pioneer the modern summer blockbuster. Across five decades, he has directed landmark hits and historical dramas alike—including Jaws, Close Encounters of the Third Kind, E.T. the Extra-Terrestrial, the Indiana Jones trilogy, Jurassic Park, Schindler's List, and Saving Private Ryan—while co-founding Amblin Entertainment and DreamWorks Pictures. He is the highest-grossing film director of all time, with films earning nearly $11 billion worldwide, and has won three Academy Awards alongside numerous national honors.",
+  "keyMoments": [
+    {
+      "date": "1968–1969",
+      "title": "A studio contract at twenty-two",
+      "text": "On his 22nd birthday in December 1968, Spielberg released **Amblin'**, a 26-minute dialogue-free short film about two hitchhikers crossing the Mojave Desert to the Pacific coast. Shot on 35 mm under punishing desert heat, it won the Silver Phoenix Jury Prize at the Atlanta Film Festival. Universal Television vice president **Sidney Sheinberg** saw the short and offered Spielberg a seven-year directing contract, prompting him to drop out of college and become the youngest director ever signed to a long-term deal with a major Hollywood studio.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amblin%27",
+      "period": {
+        "start": {
+          "year": 1968
+        },
+        "end": {
+          "year": 1969
+        }
+      }
+    },
+    {
+      "date": "1975",
+      "title": "A malfunctioning shark launches the blockbuster",
+      "text": "After his theatrical debut, The Sugarland Express, Spielberg took on **Jaws**, the first major feature filmed on the open ocean. Production overran by 100 days as the mechanical shark repeatedly broke down, and Universal threatened to cancel the shoot. Forced to imply the predator through water, barrels, and **John Williams**'s score instead of showing it directly, Spielberg turned a troubled creature feature into a suspense sensation that broke the domestic box-office record and made him a household name.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+      "at": {
+        "year": 1975
+      }
+    },
+    {
+      "date": "1981–1982",
+      "title": "From Raiders to E.T.",
+      "text": "Teaming up with **George Lucas** for **Raiders of the Lost Ark**, Spielberg revived the spirit of 1930s adventure serials and launched the Indiana Jones franchise with Harrison Ford. The next summer he delivered **E.T. the Extra-Terrestrial**, ditching storyboards and filming roughly in sequence so the young cast could bond authentically with the alien puppet. The movie earned $700 million worldwide, won four Academy Awards, and reduced even President Ronald Reagan to tears at a private White House screening.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+      "period": {
+        "start": {
+          "year": 1981
+        },
+        "end": {
+          "year": 1982
+        }
+      }
+    },
+    {
+      "date": "1993",
+      "title": "Dinosaurs and Schindler's List in one year",
+      "text": "Spielberg balanced two wildly different productions in the same year, supervising post-production on **Jurassic Park** from Kraków, Poland, while filming **Schindler's List**. Jurassic Park fused practical animatronics with computer-generated imagery to eclipse E.T. as the highest-grossing film to date. Schindler's List, telling how industrialist **Oskar Schindler** helped save 1,100 Jews from the Holocaust, won seven Academy Awards including Best Picture and Spielberg's first Oscar for Best Director.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+      "at": {
+        "year": 1993
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Spielberg learned to count from a **Holocaust survivor's tattooed forearm**. While his grandmother taught English to survivors in the family's Cincinnati home, one man used his dinner break to point out the digits inked on his skin. He would bend and invert his arm to show Spielberg how a nine turned into a six, calling it magic—a childhood lesson whose weight Spielberg only grasped years later.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Steven_Spielberg"
+    },
+    {
+      "text": "The dark violence of **Indiana Jones and the Temple of Doom** (1984) helped reshape American film censorship. Released under a PG rating, the prequel drew complaints from parents who felt it was far too intense for young children. The backlash directly led to the creation of the **PG-13 rating**, adding a middle tier between PG and R for films containing material unsuitable for viewers under thirteen.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Steven_Spielberg"
+    },
+    {
+      "text": "After finishing Schindler's List, Spielberg used his share of the profits to launch the **Survivors of the Shoah Visual History Foundation** in 1994, recording firsthand accounts from Holocaust survivors across 56 countries and 32 languages before it was too late. Now housed at the University of Southern California, its Visual History Archive holds **60,394 searchable testimonies** covering the Holocaust and other mass atrocities—the largest collection of its kind in the world.",
+      "isLegend": false,
+      "sourceUrl": "https://sfi.usc.edu/about"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q38222",
+      "reason": "Close friend and creative partner who conceived the story for Raiders of the Lost Ark and collaborated with Spielberg on the Indiana Jones franchise."
+    },
+    {
+      "qid": "Q131285",
+      "reason": "Longtime composer whose decades-long collaboration with Spielberg began with The Sugarland Express (1974) and defined films from Jaws to Schindler's List."
+    },
+    {
+      "qid": "Q2263",
+      "reason": "Frequent leading actor who starred for Spielberg in Saving Private Ryan, Catch Me If You Can, The Terminal, Bridge of Spies, and The Post."
+    },
+    {
+      "qid": "Q81328",
+      "reason": "Starred as archaeologist Indiana Jones in Spielberg's hit adventure series beginning with Raiders of the Lost Ark (1981)."
+    },
+    {
+      "qid": "Q2001",
+      "reason": "Friend and fellow filmmaker who asked Spielberg to direct A.I. Artificial Intelligence, which Spielberg completed in 2001 after Kubrick's death."
+    },
+    {
+      "qid": "Q2763",
+      "reason": "Central historical tragedy of Spielberg's Oscar-winning Schindler's List (1993) and the impetus for his founding of the Shoah Foundation."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Shaped Spielberg's worldview through his father's wartime stories and inspired films including Empire of the Sun and Saving Private Ryan."
+    }
+  ],
+  "meta": {
+    "qid": "Q8877",
+    "locale": "en",
+    "subjectDates": "1946–present",
+    "approvedAt": "2026-12-29T16:47:58.885Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

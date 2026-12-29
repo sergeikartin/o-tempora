@@ -1,0 +1,98 @@
+{
+  "overview": "Cnut the Great (c. 995–1035) was a Danish prince who conquered England in 1016 and later united the crowns of England, Denmark, and Norway into what historians call the North Sea Empire. After winning the English throne through a fierce campaign against Edmund Ironside, he succeeded his brother as King of Denmark in 1018 and claimed Norway in 1028. Rather than ruling merely as a Viking conqueror, he upheld English law, forged ties with the Church, and won diplomatic recognition from the Holy Roman Empire and the papacy. His empire dissolved within a decade of his death, yet his reign ended decades of large-scale Viking raids on England and reshaped northern European politics.",
+  "keyMoments": [
+    {
+      "date": "1016",
+      "title": "Conquest of England",
+      "text": "Following the death of his father, Sweyn Forkbeard, in 1014, Cnut returned to England with a large Scandinavian fleet and fought a fourteen-month war against **Edmund Ironside**. At the **Battle of Assandun** in October 1016, the defection of the English nobleman Eadric Streona handed Cnut a decisive victory. A treaty divided the kingdom north and south of the Thames, with each ruler naming the other his heir. When Edmund died weeks later on 30 November, Cnut became king of all England.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cnut_the_Great#London_captured_by_treaty",
+      "at": {
+        "year": 1016,
+        "month": 10
+      }
+    },
+    {
+      "date": "1018",
+      "title": "Uniting England and Denmark",
+      "text": "To secure his new realm, Cnut levied a massive **Danegeld** of £72,000 nationwide—plus £10,500 from London—to pay off and dismiss most of his invading army, keeping only forty ships as a standing force. He married **Emma of Normandy**, the widow of King Æthelred, and reorganized England into four great earldoms modeled on older kingdoms. That same year his brother Harald died, and Cnut sailed east to claim the **Danish crown**, turning England's longtime raiders into partners of a single cross-sea monarchy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cnut_the_Great#Consolidation_and_Danegeld",
+      "at": {
+        "year": 1018
+      }
+    },
+    {
+      "date": "1027",
+      "title": "Pilgrimage to Rome",
+      "text": "Fresh from defeating a Norwegian-Swedish alliance at the Battle of the Helgeå, Cnut traveled to Rome at Easter 1027 to attend the coronation of Holy Roman Emperor **Conrad II**. He walked in the imperial procession beside the emperor and secured concessions from the pope and regional rulers to reduce **pallium fees** for English bishops and unjust tolls on pilgrims and merchants. In a famous letter sent home on his return journey, he styled himself \"king of all England and Denmark and the Norwegians and of some of the Swedes.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cnut_the_Great#Journey_to_Rome",
+      "at": {
+        "year": 1027
+      }
+    },
+    {
+      "date": "1028",
+      "title": "Claiming the Norwegian throne",
+      "text": "Having bribed discontented Norwegian nobles with gold and silver, Cnut sailed from England to **Trondheim** with fifty ships in 1028 and forced King **Olaf Haraldsson** to flee without a major battle. Crowned King of Norway, he completed the **North Sea Empire** spanning England, Denmark, and Norway. The arrangement proved fragile: after his deputy Håkon Eiriksson drowned at sea, Olaf returned and died at Stiklestad in 1030, and heavy taxation under Cnut's consort Ælfgifu later sparked a rebellion that restored Olaf's dynasty.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cnut_the_Great#King_of_Norway_and_part_of_Sweden",
+      "at": {
+        "year": 1028
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to a story first recorded a century after his death by Henry of Huntingdon, Cnut had his throne placed on the seashore and ordered the **incoming tide** not to wet his clothes. When the waves drenched his feet and shins anyway, he leaped back to prove to his flattering courtiers that **earthly kingship** is powerless beside God's laws. Though modern speech often mocks him as arrogant, the medieval tale actually celebrated his humility.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cnut_the_Great#The_story_of_Cnut_and_the_waves"
+    },
+    {
+      "text": "Despite cultivating a reputation as a generous patron of Christian churches and monasteries, Cnut openly maintained **two wives** at the same time. Alongside his first consort, Ælfgifu of Northampton—who bore him Sweyn and Harold Harefoot—he married Emma of Normandy in 1017, the widow of his defeated predecessor Æthelred. While English churchmen resented the arrangement, Cnut offset the tension with **lavish endowments**, including a massive gold and silver cross presented to Winchester.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cnut_the_Great#Relations_with_the_Church"
+    },
+    {
+      "text": "Cnut was buried in the Old Minster at Winchester, and after the Norman Conquest his remains were moved into mortuary chests inside the new **Winchester Cathedral**. During the English Civil War in the seventeenth century, plundering **Roundhead soldiers** emptied the chests and scattered the bones across the floor, mixing them with those of other monarchs such as William Rufus. When the monarchy was restored, the bones were gathered back up—though somewhat out of order.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cnut_the_Great#Bones_at_Winchester"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q181896",
+      "reason": "Cnut's father, who conquered England in 1013 and left Cnut in command of the Danish fleet before dying in early 1014."
+    },
+    {
+      "qid": "Q208331",
+      "reason": "Norwegian rival whose alliance with Sweden fought Cnut at the Helgeå in 1026 before Cnut drove him from Norway in 1028."
+    },
+    {
+      "qid": "Q152256",
+      "reason": "Holy Roman Emperor whose 1027 coronation in Rome Cnut attended, winning diplomatic prestige, toll concessions, and land in Schleswig."
+    },
+    {
+      "qid": "Q310999",
+      "reason": "Son of Olaf II who restored his dynasty in Norway after Cnut's rule faltered and later fought Cnut's heirs for control of Denmark."
+    }
+  ],
+  "meta": {
+    "qid": "Q134128",
+    "locale": "en",
+    "subjectDates": "995–1035",
+    "approvedAt": "2026-12-29T16:24:15.138Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

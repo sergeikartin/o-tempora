@@ -1,0 +1,124 @@
+{
+  "overview": "Leonhard Euler was a Swiss mathematician, physicist, astronomer, logician, and engineer who spent most of his adult life at the academies of Saint Petersburg and Berlin. He founded graph theory and topology, transformed calculus and analytic number theory, and introduced much of modern mathematical notation—including f(x) for functions, e for the base of the natural logarithm, i for the imaginary unit, and the widespread use of π. Across 866 publications—covering everything from the motion of rigid bodies and fluids to optics, astronomy, and music theory—he became the defining scientific figure of the 18th century. As Pierre-Simon Laplace later put it, he was \"the master of us all.\"",
+  "keyMoments": [
+    {
+      "date": "May 1727",
+      "title": "Joining the Saint Petersburg Academy",
+      "text": "After failing to win a physics professorship at the University of Basel, Euler accepted an offer from Russia's new **Imperial Russian Academy of Sciences** on the recommendation of **Daniel Bernoulli**. Arriving in May 1727, he soon moved from the medical department into mathematics and lodged with Bernoulli while learning Russian. To supplement his academy work, he also served as a medic in the **Russian Navy**, beginning his first major creative period.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leonhard_Euler#First_Saint_Petersburg_period_(1727–1741)",
+      "at": {
+        "year": 1727,
+        "month": 5
+      }
+    },
+    {
+      "date": "1735",
+      "title": "Solving the Basel problem",
+      "text": "Using power series, Euler cracked the famous **Basel problem**, first posed by Pietro Mengoli in 1644 and unsuccessfully attacked by leading mathematicians for decades. He found that the infinite sum of the reciprocals of the squares of all natural numbers equals **π²/6**, an unexpected link between whole numbers and the geometry of circles. The breakthrough catapulted him to **international fame** and cemented his mastery of infinite series.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leonhard_Euler#Analysis",
+      "at": {
+        "year": 1735
+      }
+    },
+    {
+      "date": "1741–1766",
+      "title": "Peak productivity at the Berlin Academy",
+      "text": "Concerned about political turmoil in Russia, Euler left for Berlin in June 1741 at the invitation of **Frederick the Great**. Over 25 years he wrote 380 works—including his landmark textbooks **Introductio in analysin infinitorum** (1748) and Institutiones calculi differentialis (1755)—while also supervising the observatory, library, and botanical garden. He even tutored Frederick's niece in over 200 letters that later became **Letters to a German Princess**, his most widely read book.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leonhard_Euler#Berlin_period_(1741–1766)",
+      "period": {
+        "start": {
+          "year": 1741
+        },
+        "end": {
+          "year": 1766
+        }
+      }
+    },
+    {
+      "date": "1766",
+      "title": "Final return to Saint Petersburg",
+      "text": "Once Russia stabilized under **Catherine the Great**, Euler accepted her invitation to return to the Saint Petersburg Academy on generous terms, including a **3,000-ruble annual salary**, a pension for his wife, and high-ranking appointments for his sons. Despite losing his home in a 1771 fire and becoming nearly blind, he remained deeply active there until his death in **1783** while discussing the orbit of the newly discovered planet Uranus.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leonhard_Euler#Second_Saint_Petersburg_period_(1766–1783)",
+      "at": {
+        "year": 1766
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1738, Euler became almost blind in his right eye, and complications from a 1766 cataract procedure left him nearly blind in his left eye as well. Rather than stopping, he **dictated to scribes** and worked from memory. His productivity actually climbed, peaking in 1775 at an average of **one mathematical paper per week**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leonhard_Euler#Eyesight_deterioration"
+    },
+    {
+      "text": "In 1735, Euler tackled a popular puzzle about **Königsberg**, a Prussian city set on the Pregel River with two islands linked by seven bridges. People wondered if a walker could cross every bridge exactly once without repeating any. By proving **no such route exists**, Euler produced the first theorem of graph theory—turning a casual riddle into a new branch of mathematics.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leonhard_Euler#Graph_theory"
+    },
+    {
+      "text": "Early in life, Euler memorized Virgil's **Aeneid**, and even in old age he could recite the Latin poem while naming the first and last sentence on every page of the edition he learned from. He also knew the first **hundred prime numbers** and their powers up to the sixth degree—a mental reserve that served him well after he lost his sight.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leonhard_Euler#Personal_life"
+    },
+    {
+      "text": "According to a later **apocryphal anecdote**, Catherine the Great asked Euler to counter the French philosopher Denis Diderot's atheism at her court. Euler supposedly approached Diderot with a meaningless algebraic equation and declared, **\"hence God exists—reply!\"**, leaving the visitor speechless. In reality, Diderot had studied mathematics himself, and the tale was embellished decades after both men died.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leonhard_Euler#Personal_philosophy_and_religious_beliefs"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q227897",
+      "reason": "Mentored Euler at the University of Basel and helped persuade his father to let him pursue mathematics instead of the ministry."
+    },
+    {
+      "qid": "Q122366",
+      "reason": "Recommended Euler for the Saint Petersburg Academy, lodged with him, and collaborated closely before Euler succeeded him as head of mathematics."
+    },
+    {
+      "qid": "Q33550",
+      "reason": "Recruited Euler to the Berlin Academy in 1741, funding 25 of his most productive years despite a strained personal relationship."
+    },
+    {
+      "qid": "Q36450",
+      "reason": "Enticed Euler back to Saint Petersburg in 1766 with a generous salary, a pension for his wife, and high-ranking appointments for his sons."
+    },
+    {
+      "qid": "Q44481",
+      "reason": "Urged fellow mathematicians to study Euler's works above all others, famously calling him \"the master of us all.\""
+    },
+    {
+      "qid": "Q6722",
+      "reason": "Built on Euler's number-theory conjectures, including quadratic reciprocity, and praised his writings as the finest school in mathematics."
+    }
+  ],
+  "meta": {
+    "qid": "Q7604",
+    "locale": "en",
+    "subjectDates": "1707–1783",
+    "approvedAt": "2026-12-29T16:49:54.388Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
+  }
+}

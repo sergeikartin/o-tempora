@@ -1,0 +1,123 @@
+{
+  "overview": "James K. Polk was the 11th president of the United States (1845–1849), a Tennessee Democrat and close protégé of Andrew Jackson who championed continental expansion. Entering office as a surprise “dark horse” nominee pledged to a single term, he achieved his four stated goals: reestablishing the Independent Treasury, lowering tariffs, splitting the disputed Oregon Country with Britain along the 49th parallel, and acquiring California and the American Southwest from Mexico through the Mexican–American War. Those gains pushed the United States to the Pacific Ocean and established most of its modern contiguous borders, though Polk—who expanded his own Mississippi cotton plantation’s enslaved workforce while in office—also deepened sectional conflict over whether slavery would spread into the new territories. True to his promise, he stepped down after one term and died in Nashville in 1849, just over three months after leaving the White House.",
+  "keyMoments": [
+    {
+      "date": "1835–1839",
+      "title": "Speaker of the House",
+      "text": "After entering Congress in 1825 as a loyal Jacksonian, Polk rose to chair the Ways and Means Committee and won election as Speaker in December 1835. He steered **Andrew Jackson**’s Bank War agenda and later backed Martin Van Buren during the Panic of 1837, while firmly enforcing the **gag rule** blocking antislavery petitions. Clashes with former president John Quincy Adams tested his grip on the floor, yet Polk became the **only U.S. president** ever to serve as Speaker of the House.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_K._Polk",
+      "period": {
+        "start": {
+          "year": 1835
+        },
+        "end": {
+          "year": 1839
+        }
+      }
+    },
+    {
+      "date": "May–November 1844",
+      "title": "Dark-horse presidential victory",
+      "text": "Seeking the vice presidency after losing two races for governor of Tennessee, Polk emerged as a **compromise nominee** at the deadlocked 1844 Democratic convention because he strongly backed annexing Texas. Whigs mocked him with the chant “Who is James K. Polk?”, and in November he narrowly defeated **Henry Clay** with 49.5% of the popular vote and 170 electoral votes. Polk became the **first president elected** despite losing both his home state of Tennessee and his birth state of North Carolina.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_K._Polk",
+      "period": {
+        "start": {
+          "year": 1844,
+          "month": 5
+        },
+        "end": {
+          "year": 1844,
+          "month": 11
+        }
+      }
+    },
+    {
+      "date": "June 1846",
+      "title": "Oregon Treaty with Britain",
+      "text": "Early in his term, Polk signaled a willingness to risk war with Britain over the jointly occupied Oregon Country, pressing Congress to end the arrangement. Rather than fight a two-front conflict while eyeing Mexico, both governments compromised along the **49th parallel**. Ratified by the Senate **41–14** in June 1846, the agreement reserved all of **Vancouver Island** for Britain and settled the Pacific Northwest boundary between the United States and Canada.",
+      "sourceUrl": "https://history.state.gov/milestones/1830-1860/oregon-territory",
+      "at": {
+        "year": 1846,
+        "month": 6
+      }
+    },
+    {
+      "date": "1846–1848",
+      "title": "Mexican–American War and Guadalupe Hidalgo",
+      "text": "After Texas joined the Union in December 1845 and a skirmish erupted north of the Rio Grande, Congress declared war on Mexico in May 1846. U.S. forces captured Mexico City in September 1847, and diplomat **Nicholas Trist** signed the **Treaty of Guadalupe Hidalgo** in February 1848. Mexico ceded **55 percent of its territory**—more than 525,000 square miles across the American Southwest—in exchange for $15 million and assumed debts, extending U.S. borders to the Pacific Ocean.",
+      "sourceUrl": "https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo",
+      "period": {
+        "start": {
+          "year": 1846
+        },
+        "end": {
+          "year": 1848
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "As a boy suffering from severe urinary stones, Polk was taken by his father toward Philadelphia to see a renowned surgeon, but pain forced them to stop in Danville, Kentucky. There **Dr. Ephraim McDowell** operated immediately using only **brandy** in place of anesthesia. Polk recovered quickly and grew far more robust, though the procedure may have left him unable to have children.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_K._Polk"
+    },
+    {
+      "text": "Frustrated by stalled peace talks during the Mexican–American War, Polk recalled envoy **Nicholas Trist** in October 1847 to shift negotiations to Washington. By the time the order arrived six weeks later, Mexico had named a commission to negotiate, and Trist chose to **defy the president** and finish the treaty himself. Furious at the insubordination, Polk nonetheless forwarded the Treaty of Guadalupe Hidalgo to the Senate to end the war.",
+      "isLegend": false,
+      "sourceUrl": "https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo"
+    },
+    {
+      "text": "Honoring his pledge to serve a single term, Polk left office exhausted on March 4, 1849, eager for retirement at his new Nashville home, Polk Place. During a celebratory tour through the Deep South, he fell ill—by most accounts with **cholera**—and died on June 15, 1849, at age 53. His **103-day post-presidency** remains the shortest of any U.S. president who did not die in office.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_K._Polk"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q11817",
+      "reason": "Political mentor whose Bank War agenda Polk led in Congress and whose backing secured Polk the 1844 Democratic presidential nomination."
+    },
+    {
+      "qid": "Q6683",
+      "reason": "Defining conflict of Polk’s presidency, ending in the 1848 Mexican Cession that brought California and the Southwest into the United States."
+    },
+    {
+      "qid": "Q319630",
+      "reason": "Whig rival whom Polk narrowly defeated in the 1844 presidential election over the annexation of Texas."
+    },
+    {
+      "qid": "Q11820",
+      "reason": "Fellow Jacksonian Democrat whom Polk backed as Speaker of the House, displaced for the 1844 nomination, and watched lead the Free Soil Party in 1848."
+    },
+    {
+      "qid": "Q11896",
+      "reason": "Whig general whose early Mexican–American War victories fueled his rise to succeed Polk as president in 1849."
+    },
+    {
+      "qid": "Q17550",
+      "reason": "Mass migration sparked after Polk’s December 1848 message to Congress confirmed the discovery of gold in newly acquired California."
+    }
+  ],
+  "meta": {
+    "qid": "Q11891",
+    "locale": "en",
+    "subjectDates": "1795–1849",
+    "approvedAt": "2026-12-29T16:29:21.913Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

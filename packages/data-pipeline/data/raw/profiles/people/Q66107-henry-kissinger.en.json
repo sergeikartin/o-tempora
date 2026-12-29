@@ -1,0 +1,119 @@
+{
+  "overview": "Henry Kissinger was an American diplomat, political scientist, and statesman who served as National Security Advisor (1969–1975) and Secretary of State (1973–1977) under Presidents Richard Nixon and Gerald Ford. A German-born Jewish refugee who fled Nazi persecution in 1938, he championed a pragmatic, power-centered approach to foreign policy known as Realpolitik. He shaped Cold War geopolitics by opening diplomatic relations with China, pursuing détente with the Soviet Union, mediating Middle East disengagement agreements after the Yom Kippur War, and negotiating the Paris Peace Accords to end U.S. involvement in Vietnam. His legacy remains sharply polarized: admirers credit him with strategic mastery, while critics accuse him of facilitating war crimes and supporting authoritarian regimes, including through the U.S. bombing of Cambodia and backing for coups in Latin America.",
+  "keyMoments": [
+    {
+      "date": "1938",
+      "title": "Fleeing Nazi Germany as a refugee",
+      "text": "On August 20, 1938, fifteen-year-old Heinz Kissinger and his Jewish family fled **Fürth, Bavaria**, to escape escalating Nazi persecution, arriving in New York City in September. He finished high school at night while working in a shaving brush factory before being drafted into the **U.S. Army** in 1943. Assigned to military intelligence for his fluency in German, he fought in the Battle of the Bulge and later helped run local denazification efforts in postwar Germany.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Kissinger",
+      "at": {
+        "year": 1938,
+        "month": 8
+      }
+    },
+    {
+      "date": "1971",
+      "title": "Secret mission to Beijing",
+      "text": "Acting through a covert channel facilitated by Pakistan, Kissinger flew secretly to **Beijing** in July 1971 to meet Premier **Zhou Enlai**, bypassing the U.S. State Department. That clandestine visit—revealed to the public only afterward by President Nixon—paved the way for Nixon’s historic February 1972 summit with Mao Zedong and the **Shanghai Communiqué**. The resulting rapprochement ended decades of diplomatic estrangement and reshaped the Cold War balance against the Soviet Union.",
+      "sourceUrl": "https://history.state.gov/milestones/1969-1976/rapprochement-china",
+      "at": {
+        "year": 1971,
+        "month": 7
+      }
+    },
+    {
+      "date": "1973",
+      "title": "Vietnam ceasefire and Nobel backlash",
+      "text": "After years of secret talks in Paris, Kissinger and North Vietnamese negotiator **Le Duc Tho** concluded a January 1973 ceasefire agreement ending direct U.S. military involvement in Vietnam. Later that year, both men were jointly awarded the **Nobel Peace Prize** for their efforts. The choice sparked intense controversy: two members of the Norwegian Nobel Committee resigned in protest, and Le Duc Tho declined the award because true peace had not yet been established in Vietnam.",
+      "sourceUrl": "https://www.nobelprize.org/prizes/peace/1973/summary/",
+      "at": {
+        "year": 1973,
+        "month": 1
+      }
+    },
+    {
+      "date": "1974–1975",
+      "title": "Middle East shuttle diplomacy",
+      "text": "Following the October 1973 war, Kissinger spent months flying back and forth between Jerusalem, Cairo, and Damascus in what the press dubbed **shuttle diplomacy**. His intensive mediation produced the January 1974 **Sinai I** disengagement agreement between Israel and Egypt, a May 1974 Syrian-Israeli agreement centered on Quneitra, and finally **Sinai II** in September 1975. The accords separated entangled armies behind U.N. buffer zones and laid groundwork for later regional diplomacy.",
+      "sourceUrl": "https://history.state.gov/milestones/1969-1976/shuttle-diplomacy",
+      "period": {
+        "start": {
+          "year": 1974,
+          "month": 1
+        },
+        "end": {
+          "year": 1975,
+          "month": 9
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Kissinger’s 1950 undergraduate senior thesis at Harvard—a philosophical study of Spengler, Toynbee, and Kant—ran **over 400 pages long**. Its sheer length prompted Harvard to impose a formal cap of **35,000 words** on future undergraduate theses.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Kissinger"
+    },
+    {
+      "text": "A lifelong fan of his hometown soccer club, **SpVgg Fürth** (later Greuther Fürth), Kissinger had the German Embassy update him on the team’s results **every Monday morning** even while he was in office. In September 2012, at age 89, he fulfilled a long-standing promise by returning to Germany to watch the newly promoted club play in the Bundesliga.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Kissinger"
+    },
+    {
+      "text": "In a November 1972 interview with Italian journalist Oriana Fallaci, Kissinger compared himself to a lone **cowboy riding ahead of the wagon train** and dismissed the Vietnam War as a “useless war.” President Nixon was so furious over the **cowboy remark** that he refused to see Kissinger for weeks and briefly considered firing him; Kissinger later called it the most disastrous press conversation of his life.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Kissinger"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9588",
+      "reason": "Appointed Kissinger as National Security Advisor and Secretary of State, forming a tightly guarded foreign-policy partnership."
+    },
+    {
+      "qid": "Q9582",
+      "reason": "Retained Kissinger as Secretary of State and National Security Advisor after Nixon’s 1974 resignation, backing his Sinai II diplomacy."
+    },
+    {
+      "qid": "Q17410",
+      "reason": "As China’s Premier, negotiated directly with Kissinger during his secret 1971 trips to Beijing to prepare the U.S.–China opening."
+    },
+    {
+      "qid": "Q5816",
+      "reason": "Approved the rapprochement with Washington that Kissinger engineered ahead of Nixon’s February 1972 summit in Beijing."
+    },
+    {
+      "qid": "Q765165",
+      "reason": "Served as Kissinger’s Soviet counterpart during détente, concluding the SALT I arms limitation treaty and Anti-Ballistic Missile Treaty."
+    },
+    {
+      "qid": "Q8740",
+      "reason": "Kissinger oversaw the U.S. diplomatic exit from the conflict via the 1973 Paris Peace Accords while also supporting the bombing of Cambodia."
+    },
+    {
+      "qid": "Q49100",
+      "reason": "The October 1973 conflict triggered Kissinger’s Middle East shuttle diplomacy and the Sinai disengagement agreements."
+    }
+  ],
+  "meta": {
+    "qid": "Q66107",
+    "locale": "en",
+    "subjectDates": "1923–2023",
+    "approvedAt": "2026-12-29T16:27:33.353Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

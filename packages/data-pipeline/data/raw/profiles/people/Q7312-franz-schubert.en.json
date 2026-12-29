@@ -1,0 +1,119 @@
+{
+  "overview": "Franz Schubert was an Austrian composer of the late Classical and early Romantic eras who lived his entire life in Vienna and died at age 31. Despite his short career, he left behind more than 1,000 compositions, including over 600 Lieder (German art songs) such as \"Gretchen am Spinnrade,\" \"Erlkönig,\" and \"Ave Maria,\" along with the song cycles Die schöne Müllerin and Winterreise, the \"Unfinished\" and \"Great\" C major symphonies, and major chamber and piano works. Largely admired only by a small circle of friends during his lifetime, his music was championed after his death by composers including Felix Mendelssohn, Robert Schumann, Franz Liszt, and Johannes Brahms. Today he is regarded as one of the central figures of Western classical music and a defining pioneer of the Romantic art song.",
+  "keyMoments": [
+    {
+      "date": "1815",
+      "title": "A torrent of songs while teaching",
+      "text": "Working reluctantly as an assistant teacher at his father’s parish school in Vienna while still studying composition with **Antonio Salieri**, the 18-year-old composer poured out music at an astonishing pace. Over the course of a single year he wrote more than **20,000 bars of music**, including nine church works, a symphony, and roughly **140 Lieder**. The output cemented his command of vocal writing, though teaching barely paid for basic clothes, paper, and ink.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Schubert",
+      "at": {
+        "year": 1815
+      }
+    },
+    {
+      "date": "1821",
+      "title": "Breakthrough in Viennese musical life",
+      "text": "After years of circulating manuscripts privately among friends, Schubert finally reached a wider public in Vienna. In March, baritone **Johann Michael Vogl** sang \"Erlkönig\" to enthusiastic applause, while publisher **Anton Diabelli** began issuing Schubert’s first opus numbers on commission. Later that year, the prestigious **Gesellschaft der Musikfreunde** accepted him as a performing member, reversing an earlier rejection and putting his works onto three major society concerts.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Schubert",
+      "at": {
+        "year": 1821
+      }
+    },
+    {
+      "date": "1822–1823",
+      "title": "Turn toward mature masterworks",
+      "text": "While struggling with repeated rejections in the opera house, Schubert suddenly began his Symphony in B minor, later known as the **Unfinished Symphony**, completing two movements and sketching a third before setting it aside without mentioning it to friends. The following year he wrote **Die schöne Müllerin**, his first large-scale song cycle on poems by Wilhelm Müller. That same year, 1823, the first symptoms of **syphilis** appeared, casting a shadow over his remaining years.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Schubert",
+      "period": {
+        "start": {
+          "year": 1822
+        },
+        "end": {
+          "year": 1823
+        }
+      }
+    },
+    {
+      "date": "26 March 1828",
+      "title": "His only public concert",
+      "text": "On the first anniversary of Beethoven’s death, Schubert staged a public concert devoted solely to his own music—the only time he ever did so. Held in Vienna, the evening drew **popular and financial success** at the height of his late creative burst, which produced the String Quintet in C major and his final three piano sonatas. Yet press attention was quickly swept aside by **Niccolò Paganini’s** first Vienna appearances shortly afterward, and Schubert died **eight months later**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Schubert",
+      "at": {
+        "year": 1828,
+        "month": 3
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Standing only 1.52 meters (5 feet) tall, Schubert was nicknamed **\"Schwammerl\"**—Austrian dialect for \"little mushroom\" or \"tubby\"—by his tight-knit circle of friends and admirers. Those friends organized informal musical evenings called **Schubertiads**, often held in Viennese apartments, where he accompanied singers and circulated songs that publishers ignored.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Schubert"
+    },
+    {
+      "text": "Because only about 100 opus numbers appeared during his lifetime, even Schubert’s close friends did not know the full scale of what he had written. In October 1867, music historian **George Grove** and composer **Arthur Sullivan** traveled to Vienna and unearthed hidden manuscripts of six symphonies, incidental music to Rosamunde, and several operas and masses from family cabinets and file boxes, sparking a major revival of his larger works.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Schubert"
+    },
+    {
+      "text": "Five days before dying at age 31, Schubert asked violinist Karl Holz and his string quartet to play **Beethoven’s String Quartet No. 14**—the last piece of music he wanted to hear. Buried at his own request near Beethoven’s grave in Währing, both composers were moved in 1888 to Vienna’s Zentralfriedhof, where they rest beside **Johannes Brahms** and Johann Strauss II.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franz_Schubert"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q255",
+      "reason": "Schubert idolized Beethoven, served as a torchbearer at his 1827 funeral, requested his String Quartet No. 14 before dying, and was buried beside him."
+    },
+    {
+      "qid": "Q51088",
+      "reason": "Vienna's leading musical authority trained Schubert privately in composition and thoroughbass from 1812 to 1817."
+    },
+    {
+      "qid": "Q5879",
+      "reason": "Schubert set Goethe’s poems more frequently than almost any other writer, including \"Gretchen am Spinnrade\" and \"Erlkönig.\""
+    },
+    {
+      "qid": "Q7351",
+      "reason": "Schumann championed Schubert’s music after his death and famously praised his Ninth Symphony as running to \"heavenly lengths.\""
+    },
+    {
+      "qid": "Q41309",
+      "reason": "Liszt transcribed and arranged many of Schubert’s songs from the 1830s through the 1870s, spreading his reputation across Europe."
+    },
+    {
+      "qid": "Q7294",
+      "reason": "Brahms championed Schubert’s music and edited the symphonies for the first critical edition of his works, published from 1884 to 1897."
+    },
+    {
+      "qid": "Q46096",
+      "reason": "Mendelssohn was among the 19th-century composers who discovered and promoted Schubert’s neglected works after his death."
+    },
+    {
+      "qid": "Q81752",
+      "reason": "Bruckner acknowledged the influence of Schubert’s Great C Major Symphony on his own orchestral style and attended the 1888 reburial."
+    }
+  ],
+  "meta": {
+    "qid": "Q7312",
+    "locale": "en",
+    "subjectDates": "1797–1828",
+    "approvedAt": "2026-12-29T16:30:46.238Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

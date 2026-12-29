@@ -1,0 +1,111 @@
+{
+  "overview": "William III of England (1650–1702), also known as William of Orange, was a Dutch prince and stadtholder who became King of England, Scotland, and Ireland in 1689. Born into the House of Orange, he rose to power during the French invasion of 1672 and spent his career leading European coalitions to contain Louis XIV of France. Invited by English Protestants to overthrow his Catholic uncle and father-in-law James II, William landed in England in 1688 in what became the Glorious Revolution and ruled jointly with his wife, Mary II, until her death in 1694. His reign reshaped British politics and finance through the Bill of Rights 1689, the founding of the Bank of England, and the Act of Settlement 1701.",
+  "keyMoments": [
+    {
+      "date": "1672",
+      "title": "Rising to power in the disaster year",
+      "text": "When France and its allies invaded the Dutch Republic in 1672, panic over the collapse of the frontier swept aside the republican leadership of Johan de Witt. Appointed **stadtholder of Holland** and commander of the army, William flooded the **Dutch Waterline** to stall the French advance. When an English envoy offered him sovereignty over a rump state in exchange for surrender, he famously replied that he could avoid witnessing the republic's ruin by dying in the last ditch.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_III_of_England",
+      "at": {
+        "year": 1672,
+        "month": 7
+      }
+    },
+    {
+      "date": "1688–1689",
+      "title": "The Glorious Revolution and Bill of Rights",
+      "text": "Invited by seven prominent English leaders after the birth of James II's Catholic son, William crossed the Channel in November 1688 with a Dutch fleet of about **463 ships** and landed at Brixham. James's army melted away, and he fled to France before the year ended. Parliament offered the crown jointly to William and Mary, and in December 1689 enacted the **Bill of Rights**, barring the monarch from suspending laws or levying taxes without parliamentary consent.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_III_of_England",
+      "period": {
+        "start": {
+          "year": 1688,
+          "month": 11
+        },
+        "end": {
+          "year": 1689,
+          "month": 12
+        }
+      }
+    },
+    {
+      "date": "1690",
+      "title": "Victory at the Boyne",
+      "text": "Much of Ireland remained loyal to the deposed James II, who landed there with French backing to reclaim his kingdoms. William crossed the Irish Sea himself and defeated James at the **Battle of the Boyne** on 1 July 1690, forcing his rival back to France. His forces completed the pacification of Ireland the following year with the **Treaty of Limerick**, ending the main Jacobite military threat there during his reign.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_III_of_England",
+      "at": {
+        "year": 1690,
+        "month": 7
+      }
+    },
+    {
+      "date": "1694",
+      "title": "Founding the Bank of England",
+      "text": "Prolonged war against France strained royal finances, pushing William's government toward a new model of public credit. On 27 July 1694, William and Mary granted a Royal Charter creating the **Bank of England**, a private institution established to act as the government's banker and help finance the war effort. The monarchs themselves were two of its original stockholders, and the bank opened five days later with just **17 clerks and two gatekeepers**.",
+      "sourceUrl": "https://www.bankofengland.co.uk/about/history",
+      "at": {
+        "year": 1694,
+        "month": 7
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "William's name left an unusual footprint across the Atlantic before he ever became king of England. When Dutch forces recaptured **New York City** from the English in 1673, they briefly renamed it **New Orange** in his honor. Although English rule returned soon after, Nassau County on Long Island and Nassau, the capital of the Bahamas, still preserve his family titles today.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_III_of_England"
+    },
+    {
+      "text": "Though remembered in Britain as a bloodless constitutional shift, William's 1688 crossing was a massive military operation. His Dutch fleet carried roughly **40,000 men**—more than twice the size of the Spanish Armada a century earlier—making him **the last person to successfully invade England** by force of arms.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_III_of_England"
+    },
+    {
+      "text": "William's final illness began with a mundane riding accident in 1702, when his horse, Sorrel, stumbled into a **mole's burrow** and broke his collarbone; he died soon after of pneumonia at Kensington Palace. Because the mole had indirectly brought down their rival, Jacobites gleefully toasted **\"the little gentleman in the black velvet waistcoat\"**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_III_of_England"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q130812",
+      "reason": "His wife, first cousin, and joint monarch who governed England, Scotland, and Ireland while he campaigned against France."
+    },
+    {
+      "qid": "Q126188",
+      "reason": "His Catholic uncle and father-in-law, whom William deposed in 1688 and defeated in Ireland at the Battle of the Boyne."
+    },
+    {
+      "qid": "Q7742",
+      "reason": "His lifelong rival, whose expansionist ambitions William opposed through decades of warfare and European coalitions."
+    },
+    {
+      "qid": "Q189508",
+      "reason": "The 1688–1689 upheaval in which William invaded England, displaced James II, and secured the English crown."
+    },
+    {
+      "qid": "Q152218",
+      "reason": "The major European conflict William waged against Louis XIV while balancing his duties as Dutch stadtholder and British king."
+    }
+  ],
+  "meta": {
+    "qid": "Q129987",
+    "locale": "en",
+    "subjectDates": "1650–1702",
+    "approvedAt": "2026-12-29T16:29:20.039Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

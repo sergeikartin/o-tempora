@@ -1,0 +1,105 @@
+{
+  "overview": "Saint George, also known as George of Lydda, was an early Christian martyr traditionally remembered as a Roman soldier of Cappadocian Greek origin who served under Emperor Diocletian. Almost no contemporary facts about his life survive, though he was apparently executed around 303 during the Diocletianic Persecution for refusing to renounce his faith. Over the centuries, his veneration spread from Palestine across both Eastern and Western Christianity, eventually absorbing the medieval tale of Saint George and the Dragon. Today he is revered as a military saint and patron of England, Georgia, Portugal, Ethiopia, and Catalonia, and is honored as well by Druze and some Muslim communities.",
+  "keyMoments": [
+    {
+      "date": "23 April 303",
+      "title": "Martyrdom under Diocletian",
+      "text": "According to Christian tradition, George served as a Roman officer of Cappadocian Greek descent before refusing to recant his faith during the **Diocletianic Persecution**. He was arrested, tortured, and executed by decapitation—traditionally on 23 April 303—and buried at **Lydda** (also called Diospolis) in Palestine. Although the exact particulars of his trial and death are disputed by historians, the site of his burial quickly became a center of early Christian pilgrimage.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_George",
+      "at": {
+        "year": 303,
+        "month": 4,
+        "approximate": true
+      }
+    },
+    {
+      "date": "494",
+      "title": "Canonization with acknowledged mystery",
+      "text": "By the late fifth century, devotion to George had traveled from the Levant into the Western Roman Empire. In 494, **Pope Gelasius I** formally canonized him while candidly noting the scarcity of reliable biography. He placed George among the saints whose names are justly reverenced among people, **whose actions are known only to God**—a rare early admission that devotion had already outgrown surviving records.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_George",
+      "at": {
+        "year": 494
+      }
+    },
+    {
+      "date": "1098–1099",
+      "title": "Apparitions during the First Crusade",
+      "text": "Belief that George miraculously appeared to aid the Franks at the **Battle of Antioch** in 1098—and again the following year at **Jerusalem**—transformed how Western Europe imagined him. Returning Crusaders carried his cult home as a protector of Christian armies rather than solely a patient martyr. In the wake of the **First Crusade**, George emerged in medieval literature and romance as an enduring ideal of knightly chivalry.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_George",
+      "period": {
+        "start": {
+          "year": 1098
+        },
+        "end": {
+          "year": 1099
+        }
+      }
+    },
+    {
+      "date": "c. 1348",
+      "title": "Adoption by England’s Order of the Garter",
+      "text": "King **Edward III of England** placed his newly founded **Order of the Garter** under George’s banner, probably in 1348, and adopted the red-on-white cross in the hoist of his Royal Standard. English troops invoked George as a battle cry during the **Hundred Years’ War**. Because he had no single local shrine or native link to England, devotion spread widely through churches and guilds across the realm.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_George",
+      "at": {
+        "year": 1348,
+        "approximate": true
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The famous dragon-slaying episode does not appear in George’s earliest surviving hagiographies. According to later tradition—first recorded in an 11th-century Georgian source and popularized in Europe by the 13th-century **Golden Legend**—George slew a dragon threatening the city of Silene in Libya to save a king’s daughter. In medieval romances, the lance he used was named **Ascalon**, a name Winston Churchill later chose for his personal aircraft during World War II.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_George"
+    },
+    {
+      "text": "Across the Levant and parts of the Muslim world, George—known in Arabic as Jirjis—is revered as a prophetic figure and often identified with **al-Khidr**, the “verdant prophet.” At **St. George’s Monastery** in the village of Al-Khader near Bethlehem, Christians and Muslims alike have long visited the shrine to pray for healing. In Mount Lebanon, the Druze also honor him alongside Saint Elias as a guardian and symbol of resilience.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_George"
+    },
+    {
+      "text": "Although Saint George is one of the patron saints of the country of **Georgia**, the nation’s English name is a back-formation rather than a derivation from him. Still, local devotion runs deep: **365 Orthodox churches** in Georgia are named after the saint, one for each day of the year, reflecting a legend that his body was cut into 365 pieces and scattered across the land.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_George"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q43107",
+      "reason": "Roman emperor under whose persecution George was traditionally martyred around 303."
+    },
+    {
+      "qid": "Q51649",
+      "reason": "Reported apparitions of George at Antioch (1098) and Jerusalem (1099) cemented his image as a military saint in Western Europe."
+    },
+    {
+      "qid": "Q129247",
+      "reason": "English king who placed the Order of the Garter under George’s banner around 1348, elevating him toward national patronage."
+    },
+    {
+      "qid": "Q8413",
+      "reason": "A titular church honoring a revered martyr—later identified with George—was built in Lydda during Constantine’s reign."
+    }
+  ],
+  "meta": {
+    "qid": "Q48438",
+    "locale": "en",
+    "subjectDates": "280–303",
+    "approvedAt": "2026-12-29T16:51:12.306Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

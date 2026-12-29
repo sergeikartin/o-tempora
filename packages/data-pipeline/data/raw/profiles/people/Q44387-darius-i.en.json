@@ -1,0 +1,110 @@
+{
+  "overview": "Darius I (550–486 BCE), often called Darius the Great, was the third King of Kings of the Achaemenid Empire, ruling from 522 BCE until his death. He expanded Persian rule to its greatest territorial extent, stretching from the Balkans and Egypt to the Indus Valley, while reorganizing the realm into satrapies with standardized taxes, Aramaic administration, a uniform coinage, and an improved Royal Road. Remembered for monumental building projects at Susa and Persepolis and the trilingual Behistun Inscription, he also launched the first Persian invasion of Greece after Athens and Eretria aided the Ionian Revolt. His reforms turned a sprawling set of conquests into a durable, centralized empire whose infrastructure and institutions endured under his successors.",
+  "keyMoments": [
+    {
+      "date": "522 BCE",
+      "title": "Seizing the throne",
+      "text": "Following the death of Cambyses II, Darius joined six other Persian nobles to kill a ruler named **Bardiya**—whom Darius later branded an impostor called **Gaumata**—at the fortress of Sikayauvati. Widespread rebellions immediately erupted across Elam, Babylonia, Media, and Persis, threatening to tear the young empire apart. Relying on a loyal army and close noble allies, he crushed the uprisings within a year and claimed to have defeated nine rival kings.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Darius_the_Great#Accession",
+      "at": {
+        "year": -521,
+        "month": 9
+      }
+    },
+    {
+      "date": "515 BCE",
+      "title": "Conquest of the Indus Valley",
+      "text": "After stabilizing his rule, Darius marched east through Central Asia into Gandhara, spending the winter preparing a push into the **Indus Valley**. By 515 BCE his forces held territory from Gandhara to the Arabian Sea, bringing the Achaemenid Empire to its easternmost reach. He then commissioned the Greek explorer **Scylax of Caryanda** to sail down the Indus and chart a sea route across the Indian Ocean to Suez.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Darius_the_Great#Invasion_of_the_Indus_Valley",
+      "at": {
+        "year": -514
+      }
+    },
+    {
+      "date": "513 BCE",
+      "title": "Campaign into European Scythia",
+      "text": "Darius crossed the Bosphorus on a **bridge of boats** and marched beyond the Danube against the nomadic Scythians north of the Black Sea. Rather than meet him in open battle, the Scythians retreated east, blocking wells, burning pastures, and harassing Persian supply lines. Forced to turn back from fatigue and sickness, he nevertheless secured Thrace and established **Macedonia** as a vassal kingdom, giving Persia its first foothold in Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Darius_the_Great#European_Scythian_campaign",
+      "at": {
+        "year": -512
+      }
+    },
+    {
+      "date": "490 BCE",
+      "title": "Defeat at Marathon",
+      "text": "In retaliation for Athenian and Eretrian support of the **Ionian Revolt**, Darius dispatched a fleet and army under Datis and Artaphernes across the Aegean. The Persians captured and burned Eretria, then landed at Marathon on the coast of Attica. There, a heavily armed force of **Athenians and Plataeans** defeated them, ending the first Persian invasion of Greece and prompting Darius to begin planning a larger return campaign.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Darius_the_Great#Persian_invasion_of_Greece",
+      "at": {
+        "year": -489
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To record his rise and victories, Darius had a massive **trilingual inscription** carved into a cliff on Mount Behistun in Old Persian, Elamite, and Babylonian. Nearly 2,400 years later, that parallel text served as a key for scholars deciphering **cuneiform**, unlocking the written records of ancient Mesopotamia and Iran.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Darius_the_Great#Primary_sources"
+    },
+    {
+      "text": "Before 500 BCE, Darius introduced the **daric**, a universal gold and silver currency that replaced patchwork local coinage and barter across much of the empire. Only the king was permitted to mint **gold darics**, which boosted long-distance trade and simplified tax collection on land, livestock, and marketplaces.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Darius_the_Great#Economy"
+    },
+    {
+      "text": "According to the Greek historian **Herodotus**, the six noble conspirators who killed Gaumata agreed to award the crown to whichever man's horse neighed first at sunrise. Darius's groom, **Oebares**, allegedly rubbed his hand on a mare that Darius's stallion favored and held it to the stallion's nostrils at dawn, winning his master the throne to a clap of thunder.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Darius_the_Great#Accession"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8423",
+      "reason": "Founder of the Achaemenid Empire whose dynasty Darius claimed to share and whose daughters Atossa and Artystone he married."
+    },
+    {
+      "qid": "Q182483",
+      "reason": "Second Achaemenid king, whom Darius served as a royal spear-bearer in Egypt before seizing the throne after his death."
+    },
+    {
+      "qid": "Q129165",
+      "reason": "Son of Darius and Atossa who succeeded him in 486 BCE and inherited his planned invasion of Greece."
+    },
+    {
+      "qid": "Q208261",
+      "reason": "Rebellion of Greek cities in Asia Minor (499–493 BCE) that drew Athens and Eretria into conflict with Darius."
+    },
+    {
+      "qid": "Q31900",
+      "reason": "Decisive 490 BCE defeat in Attica that halted Darius's first punitive expedition against mainland Greece."
+    },
+    {
+      "qid": "Q76026",
+      "reason": "Series of conflicts begun under Darius after the Ionian Revolt and continued by his son Xerxes I."
+    },
+    {
+      "qid": "Q26825",
+      "reason": "Greek historian whose Histories provide the main surviving narrative of Darius's reign, reforms, and Greek campaigns."
+    }
+  ],
+  "meta": {
+    "qid": "Q44387",
+    "locale": "en",
+    "subjectDates": "550–486 BCE",
+    "approvedAt": "2026-12-29T16:32:18.869Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

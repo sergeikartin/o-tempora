@@ -1,0 +1,129 @@
+{
+  "overview": "Nicholas II was the last Emperor of Russia, ruling from 1894 until his abdication in 1917 as the final monarch of the Romanov dynasty. Raised in a conservative court and educated primarily for military life, he resisted constitutional reform and clung to absolute autocracy even as rapid industrialization, social unrest, and military setbacks strained the empire. His reign saw defeat in the Russo-Japanese War, the 1905 Revolution, and staggering Russian losses during World War I. Forced to abdicate in March 1917, he and his family were imprisoned and then murdered by Bolsheviks in Yekaterinburg in July 1918, ending more than three centuries of Romanov rule.",
+  "keyMoments": [
+    {
+      "date": "May 1896",
+      "title": "Coronation shadowed by disaster",
+      "text": "Four days after his formal coronation in Moscow, a public festival on the uneven training ground of **Khodynka Field** turned fatal when rumors spread that free beer and souvenir cups would run out. A panicked rush left roughly 1,389 people dead and around 1,300 injured. That same evening, Nicholas attended a gala hosted by the French ambassador on his uncles' advice to avoid straining the **Franco-Russian Alliance**, leaving many grieving Russians viewing him as detached from the start.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicholas_II_of_Russia",
+      "at": {
+        "year": 1896,
+        "month": 5
+      }
+    },
+    {
+      "date": "1904–1905",
+      "title": "Defeat and the 1905 upheaval",
+      "text": "Nicholas backed an assertive Far Eastern policy that helped trigger the **Russo-Japanese War**, culminating in the near-annihilation of Russia's Baltic Fleet at Tsushima in May 1905. At home, troops fired on peaceful petitioners in St. Petersburg during **Bloody Sunday**, igniting strikes, mutinies, and a general strike that paralyzed the empire. Forced to sign the **October Manifesto**, Nicholas created the elected Duma and expanded civil liberties, yet kept veto and dissolution powers he soon used against parliament.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicholas_II_of_Russia",
+      "period": {
+        "start": {
+          "year": 1904
+        },
+        "end": {
+          "year": 1905
+        }
+      }
+    },
+    {
+      "date": "March 1917",
+      "title": "Abdication during the February Revolution",
+      "text": "Years of **World War I** attrition, acute food shortages, and collapsing railways triggered mass protests in Petrograd in early 1917, while Nicholas remained at army headquarters in Mogilev. When the capital's garrison mutinied and joined the demonstrators, his cabinet and generals urged him to step down. On 15 March 1917, he signed an abdication manifesto on behalf of himself and his hemophiliac son, Alexei, naming his brother **Grand Duke Michael**, who deferred the crown and ended 304 years of **Romanov rule**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicholas_II_of_Russia",
+      "at": {
+        "year": 1917,
+        "month": 3
+      }
+    },
+    {
+      "date": "July 1918",
+      "title": "Execution in Yekaterinburg",
+      "text": "After his abdication, the Provisional Government placed the family under house arrest before moving them to Tobolsk in Siberia; following the Bolshevik takeover, they were transferred to the **Ipatiev House** in Yekaterinburg. As anti-Bolshevik forces of the **Czechoslovak Legion** approached the city, local authorities led by **Yakov Yurovsky** woke the prisoners early on 17 July 1918 and marched them to a half-basement room under the pretext of a safety photograph. A firing squad then killed Nicholas, Alexandra, their five children, their physician, and three servants.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicholas_II_of_Russia",
+      "at": {
+        "year": 1918,
+        "month": 7
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1901, Nicholas and Russian diplomat **Friedrich Martens** were nominated for the inaugural **Nobel Peace Prize**. The nomination stemmed from his initiative to convene the 1899 Hague Peace Conference, which sought to curb the arms race and establish procedures for peaceful dispute resolution—just three years before Russia went to war with Japan.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicholas_II_of_Russia"
+    },
+    {
+      "text": "During an 1890–1891 world tour as heir to the throne, Nicholas stopped in Japan and had a large **dragon tattooed** on his right forearm by master Hori Chiyo, following the example of his British cousin, the future King George V. On the same visit in **Ōtsu**, an escorting policeman attacked him with a sabre, cutting his trip short and leaving a nine-centimeter scar on his forehead.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicholas_II_of_Russia"
+    },
+    {
+      "text": "While imprisoned in Tobolsk, the Romanovs sewed **diamonds and gems** into their corsets, belts, and undergarments to hide their wealth. During the 1918 basement execution, the concealed jewels in the four daughters' clothing briefly shielded them from the first volley of bullets and bayonets before they were killed at close range. Two missing sets of remains fueled decades of survival rumors until **DNA testing** in the 1990s and 2008 confirmed that all five children had died with their parents.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicholas_II_of_Russia"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q152094",
+      "reason": "His wife and empress consort, whose devotion to Rasputin and German background weakened public trust in the monarchy."
+    },
+    {
+      "qid": "Q43989",
+      "reason": "The Siberian mystic welcomed into the imperial circle to soothe Tsarevich Alexei's hemophilia, fueling scandals that discredited the crown."
+    },
+    {
+      "qid": "Q120180",
+      "reason": "His father and predecessor, whose sudden death in 1894 left an unprepared Nicholas to inherit an autocratic empire."
+    },
+    {
+      "qid": "Q361",
+      "reason": "His decision to order Russian general mobilization in 1914 and take personal command in 1915 tied his fate to catastrophic wartime losses."
+    },
+    {
+      "qid": "Q159950",
+      "reason": "The 1904–1905 defeat by Japan shattered the regime's prestige and helped ignite the 1905 Revolution."
+    },
+    {
+      "qid": "Q101534",
+      "reason": "The March 1917 uprising in Petrograd that forced his abdication and ended three centuries of Romanov rule."
+    },
+    {
+      "qid": "Q1356047",
+      "reason": "The July 1918 murder of Nicholas, his immediate family, and four retainers in Yekaterinburg."
+    },
+    {
+      "qid": "Q1394",
+      "reason": "The Bolshevik leader whose government took custody of the deposed imperial family after the October Revolution."
+    },
+    {
+      "qid": "Q269412",
+      "reason": "His British first cousin, whose government withdrew an offer of asylum to the Romanovs in 1917 amid domestic political fears."
+    },
+    {
+      "qid": "Q2677",
+      "reason": "The German emperor and fellow cousin with whom he exchanged the 1914 'Willy–Nicky' telegrams before World War I broke out."
+    }
+  ],
+  "meta": {
+    "qid": "Q40787",
+    "locale": "en",
+    "subjectDates": "1868–1918",
+    "approvedAt": "2026-12-29T16:26:05.202Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

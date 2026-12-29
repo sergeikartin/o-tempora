@@ -1,0 +1,110 @@
+{
+  "overview": "Jean-Baptiste Poquelin (1622–1673), known by his stage name Molière, was a French playwright, actor, and theater director whose satires of 17th-century society helped define modern French comedy. Under the patronage of King Louis XIV, he staged landmark plays including Tartuffe, The Misanthrope, The Miser, The Bourgeois Gentleman, and The Imaginary Invalid, skewering hypocrisy, vanity, and pompous authority. Although his sharp mockery drew fierce opposition from religious factions and traditionalists, his works remain central to world theater and are performed at the Comédie-Française more often than those of any other playwright.",
+  "keyMoments": [
+    {
+      "date": "1643–1645",
+      "title": "Founding a troupe and heading to the provinces",
+      "text": "Turning away from the royal upholsterer's post his father had secured, Molière joined actress Madeleine Béjart in June 1643 to launch the **Illustre Théâtre**. The venture collapsed under heavy rent debts in 1645, briefly landing him in prison before someone cleared what he owed. Soon after, he adopted the pseudonym Molière and spent roughly twelve years touring the **French provinces**, blending Italian commedia dell'arte with French farce to sharpen his comedic craft.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moli%C3%A8re#Life",
+      "period": {
+        "start": {
+          "year": 1643,
+          "month": 6
+        },
+        "end": {
+          "year": 1645
+        }
+      }
+    },
+    {
+      "date": "1658",
+      "title": "Winning royal favor in Paris",
+      "text": "After gradually building his reputation outside the capital, Molière performed before **Louis XIV** at the Louvre in Corneille's tragedy Nicomède and his own farce, The Doctor in Love. The evening secured him the patronage of the king's brother, **Philippe I, Duke of Orléans**, whose troupe shared the large hall of the **Petit-Bourbon** with an Italian company. Within a year, Molière staged The Affected Young Ladies, beginning his rise as Paris's premier comic dramatist.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moli%C3%A8re#Return_to_Paris",
+      "at": {
+        "year": 1658
+      }
+    },
+    {
+      "date": "1664–1669",
+      "title": "The five-year battle over Tartuffe",
+      "text": "Molière's comedy about a fraudulent religious devotee outraged Catholic hardliners and the **Archbishop of Paris**, who threatened excommunication for anyone who watched, performed, or read it. Even a revised version titled **L'Imposteur** was banned the day after its 1667 staging while Louis XIV was away from Paris. Only in 1669, after the king gained greater leverage over the clergy, could the final version be performed publicly.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tartuffe#Controversy",
+      "period": {
+        "start": {
+          "year": 1664,
+          "month": 5
+        },
+        "end": {
+          "year": 1669
+        }
+      }
+    },
+    {
+      "date": "February 1673",
+      "title": "Collapsing during his final play",
+      "text": "Suffering from pulmonary tuberculosis, Molière was seized by a coughing fit and hemorrhage on 17 February 1673 while playing the hypochondriac **Argan** in his final comedy, **The Imaginary Invalid**. He insisted on finishing the performance before collapsing again with a larger hemorrhage. Taken home, he died a few hours later without receiving **last rites** after two priests refused to visit and a third arrived too late.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moli%C3%A8re#Death",
+      "at": {
+        "year": 1673,
+        "month": 2
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Molière coined enduring French idioms and character types, giving the language **tartuffe** for a religious hypocrite and **harpagon** for an obsessive miser. In The Bourgeois Gentleman, Monsieur Jourdain's delight at learning he has spoken prose for forty years without knowing it spawned a phrase still used when someone realizes they were more capable than they thought.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moli%C3%A8re#Influence_on_French_culture"
+    },
+    {
+      "text": "The **comédie-ballet**, combining spoken drama with music and dance, grew out of a staffing shortage in 1661. Asked to stage both a play and a ballet for Louis XIV without enough performers, Molière wove dance interludes into Les Fâcheux so actors could catch their breath and change costumes—a format so popular he produced **twelve more**, often collaborating with composer Jean-Baptiste Lully.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moli%C3%A8re#Les_Com%C3%A9dies-Ballets"
+    },
+    {
+      "text": "According to theatrical tradition, the superstition that wearing **green on stage** brings bad luck began with the costume Molière wore during his fatal final performance of The Imaginary Invalid. Because French law barred actors from burial in sacred ground, his widow persuaded Louis XIV to grant a **night funeral**, and he was interred in the section reserved for unbaptized infants.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moli%C3%A8re#Death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7742",
+      "reason": "His royal patron, who protected Molière from religious enemies, sponsored his troupe, and eventually authorized Tartuffe."
+    },
+    {
+      "qid": "Q1192",
+      "reason": "The composer and choreographer who collaborated with Molière on comédies-ballets including Le Bourgeois gentilhomme."
+    },
+    {
+      "qid": "Q747",
+      "reason": "The tragedian whose play Nicomède Molière staged before Louis XIV in 1658 and with whom he later co-wrote Psyché."
+    },
+    {
+      "qid": "Q742",
+      "reason": "The young playwright who offered Molière his early tragedy Théagène et Chariclée and received his encouragement."
+    }
+  ],
+  "meta": {
+    "qid": "Q687",
+    "locale": "en",
+    "subjectDates": "1622–1673",
+    "approvedAt": "2026-12-29T16:27:26.888Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

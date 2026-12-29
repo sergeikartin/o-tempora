@@ -1,0 +1,116 @@
+{
+  "overview": "Born Angelo Giuseppe Roncalli to a sharecropper family in Lombardy, John XXIII served as a longtime Vatican diplomat before reigning as pope of the Catholic Church from 1958 to 1963. Expected by many cardinals to be a brief caretaker pontiff, he instead stunned the world by convening the Second Vatican Council (1962–1965) to modernize the Church and pursue ecumenism. In international affairs, he reached out to Jewish and Eastern Orthodox communities, engaged communist states through his Ostpolitik policy, and championed human rights and nuclear restraint in his encyclical Pacem in terris. Though he died of stomach cancer before the council concluded, his reforms reshaped global Catholicism and earned him the enduring nickname \"the Good Pope.\"",
+  "keyMoments": [
+    {
+      "date": "1940–1944",
+      "title": "Rescue efforts in Istanbul",
+      "text": "Serving as the Vatican's apostolic delegate in neutral Turkey during World War II, Roncalli used his diplomatic office to help thousands of European refugees, mostly Jews, escape Nazi persecution. He transmitted **immigration certificates to Palestine** by diplomatic courier, sent \"baptism of convenience\" certificates to priests across Europe, and appealed to **King Boris III of Bulgaria** to halt deportations. His wartime interventions later prompted the International Raoul Wallenberg Foundation to petition **Yad Vashem** to name him Righteous Among the Nations.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_XXIII#Efforts_during_the_Holocaust",
+      "period": {
+        "start": {
+          "year": 1940
+        },
+        "end": {
+          "year": 1944
+        }
+      }
+    },
+    {
+      "date": "1958",
+      "title": "Unexpected election to the papacy",
+      "text": "After eleven ballots following the death of Pius XII, the 76-year-old Roncalli was elected pope on 28 October 1958 with 38 votes, arriving in Rome with a return train ticket to Venice. Many assumed his advanced age would make him a brief, stopgap pontiff. Taking the name **John**—avoided for over 500 years since the antipope of the Western Schism—he soon broke tradition by visiting Rome's **Regina Coeli prison**, telling inmates, \"You could not come to me, so I came to you.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_XXIII#Papal_election",
+      "at": {
+        "year": 1958,
+        "month": 10
+      }
+    },
+    {
+      "date": "1959–1962",
+      "title": "Convening the Second Vatican Council",
+      "text": "Barely three months into his reign, on 25 January 1959, he surprised the Roman Curia by announcing an **ecumenical council** fewer than 90 years after Vatican I. His future successor, Cardinal Giovanni Battista Montini, remarked that he did not realize \"what a hornet's nest he's stirring up.\" The **Second Vatican Council** opened on 11 October 1962 with his Gaudet Mater Ecclesia address, launching sweeping changes to liturgy, ecumenism, and Church relations with the modern world; **11 October** later became his feast day.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_XXIII#Calling_the_Council",
+      "period": {
+        "start": {
+          "year": 1959,
+          "month": 1
+        },
+        "end": {
+          "year": 1962,
+          "month": 10
+        }
+      }
+    },
+    {
+      "date": "1963",
+      "title": "Final encyclical and death",
+      "text": "Diagnosed with stomach cancer in September 1962, he spent his final months advocating peace after offering to mediate between John F. Kennedy and Nikita Khrushchev during the **Cuban Missile Crisis**. In April 1963, he issued **Pacem in terris** (\"Peace on Earth\"), defending universal human rights and urging East–West dialogue. He died of **peritonitis** on 3 June 1963 at age 81, just as a Mass for him ended in St. Peter's Square below.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_XXIII#Final_months_and_death",
+      "at": {
+        "year": 1963,
+        "month": 4
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before 1958, no legitimate pope had taken the name **John** for over 500 years, since the Western Schism antipope John XXIII. Roncalli deliberately revived it to honor his father, his parish church, and a line of brief-reigning Johns, while declaring himself John XXIII rather than John XXIV to affirm his medieval namesake's **antipope status**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_XXIII#Papal_election"
+    },
+    {
+      "text": "On the evening the Second Vatican Council opened in October 1962, crowds chanted in St. Peter's Square until he appeared at his window and pointed to the moon. In what became known as the **Speech of the Moon**, he urged parents to go home, **hug their children**, and tell them the hug came from the pope.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_XXIII#Vatican_II:_The_first_session"
+    },
+    {
+      "text": "Even the largest of the three white cassocks prepared for the 1958 conclave had to be let out and held together with **safety pins** to fit the new pope. Eyeing himself in a mirror, he joked he would be a disaster on television; weeks later, when a woman loudly called him fat in the street, he replied that the conclave was not a **beauty contest**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_XXIII#Papal_election"
+    },
+    {
+      "text": "Following his peace appeals during the Cuban Missile Crisis, John XXIII became the **first pope** named Time magazine's \"Man of the Year\" in January 1963, preceding John Paul II and Francis. In December 1963, US President Lyndon B. Johnson posthumously awarded him the **Presidential Medal of Freedom**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_XXIII#Tributes"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q2604",
+      "reason": "Predecessor as pope who appointed Roncalli nuncio to France in 1944 and made him a cardinal and Patriarch of Venice in 1953."
+    },
+    {
+      "qid": "Q16975",
+      "reason": "Longtime friend and collaborator whom John XXIII created a cardinal in 1958 and who succeeded him as pope in 1963 to complete the Second Vatican Council."
+    },
+    {
+      "qid": "Q128160",
+      "reason": "October 1962 Cold War standoff in which John XXIII offered to mediate between John F. Kennedy and Nikita Khrushchev."
+    },
+    {
+      "qid": "Q989",
+      "reason": "Later pope who beatified John XXIII in 2000 and was canonized alongside him on 27 April 2014."
+    }
+  ],
+  "meta": {
+    "qid": "Q23873",
+    "locale": "en",
+    "subjectDates": "1881–1963",
+    "approvedAt": "2026-12-29T16:23:56.207Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

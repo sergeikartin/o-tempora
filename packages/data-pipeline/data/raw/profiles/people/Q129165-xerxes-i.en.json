@@ -1,0 +1,129 @@
+{
+  "overview": "Xerxes I was a king of the Achaemenid Persian Empire who succeeded his father, Darius I, in 486 BCE and ruled a vast, multi-ethnic realm stretching from Egypt to India until his assassination. Best known in Western history for leading the massive second Persian invasion of Greece in 480 BCE, he crossed the Hellespont, won at Thermopylae, and burned Athens before suffering a decisive naval defeat at Salamis that ultimately ended Persian expansion into Europe. After retreating to Asia, he turned his energy to monumental building projects at Persepolis and Susa, completing the Apadana and constructing the Gate of All Nations. Because Greek playwrights and historians cast him as the archetype of royal arrogance, his reputation in the West remained deeply shaped by his enemies' accounts.",
+  "keyMoments": [
+    {
+      "date": "486–481 BCE",
+      "title": "Securing the throne and crushing revolts",
+      "text": "Chosen over his elder half-brother because his mother, **Atossa**, was the daughter of Cyrus the Great, Xerxes inherited an empire already stirring with rebellion. He personally led an army to crush an **Egyptian revolt** by early 484 BCE, then faced two successive uprisings in **Babylon**. After a lengthy siege broke the second revolt in 481 BCE, Xerxes stripped “King of Babylon” from his royal title and broke the province into smaller administrative units, tightening Persian control before turning west.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Xerxes_I#Consolidation_of_power",
+      "period": {
+        "start": {
+          "year": -485
+        },
+        "end": {
+          "year": -480
+        }
+      }
+    },
+    {
+      "date": "480 BCE",
+      "title": "Thermopylae and the burning of Athens",
+      "text": "Leading a multi-ethnic army and fleet from Sardis, Xerxes crossed into Europe over pontoon bridges across the Hellespont and pushed down the Greek mainland. At the narrow pass of **Thermopylae**, a small force under Sparta’s **King Leonidas** held out until a local guide, Ephialtes, showed the Persians a mountain path behind the defenders. Marching onward, Xerxes captured an almost deserted Athens and **burned the city**, leaving a charred destruction layer across the Acropolis that archaeologists still excavate.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Xerxes_I#Battle_of_Thermopylae_and_destruction_of_Athens",
+      "at": {
+        "year": -479
+      }
+    },
+    {
+      "date": "September 480 BCE",
+      "title": "Naval defeat at Salamis and retreat",
+      "text": "Lured into fighting inside the narrow straits by a deceptive message from the Athenian commander **Themistocles**, the Persian fleet suffered a crushing defeat at the **Battle of Salamis** in September 480 BCE. Fearing the Greeks might destroy his Hellespont bridges and trap him in Europe—and mindful of ongoing unrest in Babylon—Xerxes withdrew to Asia with most of his army. The following year, the remaining Persian force under his cousin **Mardonius** was defeated at Plataea, ending the invasion for good.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Xerxes_I#Battles_of_Salamis_and_Plataea",
+      "at": {
+        "year": -479,
+        "month": 9
+      }
+    },
+    {
+      "date": "After 479 BCE",
+      "title": "Monumental building at Persepolis and Susa",
+      "text": "Once back in Persia, Xerxes poured imperial wealth into completing and expanding the grand architectural program begun by his father. At **Persepolis**, he oversaw the completion of the Apadana, the Tachara, and the Treasury, while building the towering **Gate of All Nations** and beginning the immense **Hall of a Hundred Columns**. He also erected a new palace of his own twice the size of Darius’s and finished the Susa Gate, shifting his legacy from battlefield conquest to imperial grandeur.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Xerxes_I#Construction_projects"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to the Greek historian Herodotus, when a violent storm smashed Xerxes’s first pontoon bridges across the Hellespont in 480 BCE, the enraged king ordered **the strait itself whipped 300 times** and had **shackles thrown into the water**. Modern historians generally treat the episode as Greek storytelling meant to illustrate royal hubris, though the second set of bridges genuinely carried his army between continents.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Xerxes_I#Invasion_of_the_Greek_mainland"
+    },
+    {
+      "text": "To spare his fleet the stormy cliffs where a previous Persian armada had wrecked, Xerxes had engineers dig a **two-kilometer canal** across the base of the Mount Athos peninsula. Skeptics doubted Herodotus’s account from antiquity onward, since sediment later buried the trench completely—until **1990s geophysical surveys** confirmed the canal truly spanned the entire isthmus.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Xerxes_Canal"
+    },
+    {
+      "text": "Only eight years after the Battle of Salamis, the Athenian playwright Aeschylus staged **The Persians**, dramatizing Xerxes’s defeat from the perspective of his devastated court in Susa. First performed in 472 BCE, it is the **oldest surviving ancient Greek play**, turning a living foreign monarch into a tragic warning about unchecked ambition.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Persians"
+    },
+    {
+      "text": "Long after antiquity, Xerxes became the title character of George Frideric Handel’s 1738 opera **Serse**, which opens with the beloved aria “Ombra mai fù.” Rather than issuing battle orders, the opera’s Persian king sings tenderly to the **shade of a plane tree**, a striking contrast to the tyrant portrayed in ancient Greek histories.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Xerxes_I#Reception"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q44387",
+      "reason": "His father and predecessor, who chose Xerxes as heir and left him the unfinished war against Greece and building projects at Persepolis."
+    },
+    {
+      "qid": "Q8423",
+      "reason": "Founder of the Achaemenid Empire and Xerxes’s maternal grandfather, whose prestige through Atossa secured Xerxes’s claim to the throne."
+    },
+    {
+      "qid": "Q131969",
+      "reason": "The 480 BCE mountain-pass battle in which Xerxes’s forces overcame Sparta’s defenders before marching on Athens."
+    },
+    {
+      "qid": "Q178850",
+      "reason": "The decisive 480 BCE naval defeat that broke Persian momentum in Greece and prompted Xerxes’s retreat to Asia."
+    },
+    {
+      "qid": "Q189689",
+      "reason": "His third son, who succeeded him on the Achaemenid throne after Xerxes’s assassination."
+    },
+    {
+      "qid": "Q44228",
+      "reason": "The Spartan king who commanded the outnumbered Greek defense against Xerxes’s army at Thermopylae."
+    },
+    {
+      "qid": "Q179552",
+      "reason": "The Athenian commander whose ruse drew Xerxes’s fleet into the narrow straits of Salamis."
+    },
+    {
+      "qid": "Q155063",
+      "reason": "His cousin and general, who urged the Greek invasion and remained behind to lead the land campaign until his defeat at Plataea."
+    },
+    {
+      "qid": "Q26825",
+      "reason": "The Greek historian whose Histories shaped much of the surviving—and often critical—narrative of Xerxes’s invasion."
+    },
+    {
+      "qid": "Q40939",
+      "reason": "The Athenian playwright who cast Xerxes as a tragic figure of hubris in The Persians, performed in 472 BCE."
+    }
+  ],
+  "meta": {
+    "qid": "Q129165",
+    "locale": "en",
+    "subjectDates": "519–475 BCE",
+    "approvedAt": "2026-12-29T16:24:21.170Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

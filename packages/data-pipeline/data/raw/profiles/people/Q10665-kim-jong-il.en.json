@@ -1,0 +1,104 @@
+{
+  "overview": "Kim Jong-il was the second supreme leader of North Korea, ruling the totalitarian state from the death of his father, Kim Il-sung, in 1994 until his own death in 2011. Having risen through the Workers' Party of Korea's propaganda apparatus, he oversaw a severe 1990s famine while enforcing his Songun (\"military-first\") policy, an expansive cult of personality, and strict political repression. Under his leadership, North Korea briefly engaged South Korea through the Sunshine Policy but withdrew from the 1994 Agreed Framework and conducted its first nuclear tests in 2006 and 2009. Before dying in 2011, he secured a third generation of family rule by positioning his youngest son, Kim Jong-un, as his successor.",
+  "keyMoments": [
+    {
+      "date": "October 1980",
+      "title": "Public emergence as heir apparent",
+      "text": "After years operating quietly behind the scenes as head of the Propaganda and Agitation Department, he gained senior posts in the **Presidium**, **Military Commission**, and party Secretariat at the 6th Congress of the Workers' Party of Korea. Previously known in foreign-facing state media only as the \"Party Centre,\" he now assumed the title **\"Dear Leader\"** and became the center of a state personality cult modeled on his father's. Within a few years he was the most powerful figure beneath Kim Il-sung, consolidating control over party, propaganda, and internal affairs.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+      "at": {
+        "year": 1980,
+        "month": 10
+      }
+    },
+    {
+      "date": "July 1994",
+      "title": "Succession amid famine and military rule",
+      "text": "When **Kim Il-sung** died of a heart attack in July 1994, he inherited a country reeling from the collapse of Soviet trade, industrial decay, and catastrophic mid-1990s floods that triggered a devastating famine. Rather than abandoning state control, he elevated the armed forces under the **Songun (\"military-first\")** policy, making the Korean People's Army the central organizer of society and concentrating power in the National Defence Commission. A 1998 constitutional amendment formally abolished the presidency to name his late father \"Eternal President,\" while leaving the son in absolute command.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+      "at": {
+        "year": 1994,
+        "month": 7
+      }
+    },
+    {
+      "date": "2000",
+      "title": "Sunshine Policy summit with South Korea",
+      "text": "In a rare diplomatic thaw, he met South Korean president **Kim Dae-jung** in Pyongyang under Seoul's **Sunshine Policy**, which encouraged inter-Korean engagement and economic projects. The opening led to the construction of the **Kaesong Industrial Region** in 2003 just north of the demilitarized zone, where South Korean firms operated inside the North. Yet mutual suspicion persisted, and naval skirmishes and the 2010 sinking of the warship ROKS Cheonan and bombardment of Yeonpyeong eventually ended the policy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+      "at": {
+        "year": 2000
+      }
+    },
+    {
+      "date": "October 2006",
+      "title": "First underground nuclear test",
+      "text": "On 9 October 2006, North Korea conducted its first **underground nuclear test**, prompting swift condemnation from Washington, London, Beijing, and Tokyo. South Korean monitors recorded a tremor of magnitude 3.6—estimated at roughly 550 tonnes of TNT, far smaller than the bombs dropped on Japan in 1945—while Russian officials expressed confidence a nuclear blast had occurred. The detonation made North Korea the world's **ninth nuclear-armed state**, drew international sanctions, and was followed by a second test in 2009.",
+      "sourceUrl": "https://www.theguardian.com/world/2006/oct/09/northkorea",
+      "at": {
+        "year": 2006,
+        "month": 10
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Although official North Korean biographies claim he was born on sacred **Mount Paektu** in Korea on 16 February 1942, historical records show he was actually born in 1941 in the **Soviet Union** while his father served with Soviet forces. Inside the family he was nicknamed \"Yura,\" and he remains the only supreme leader of North Korea not born on North Korean soil.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Jong-il"
+    },
+    {
+      "text": "A passionate cinephile dissatisfied with domestic propaganda films, he ordered the 1978 kidnapping of South Korean director **Shin Sang-ok** and his wife, actress **Choi Eun-hee**, from Hong Kong to modernize North Korean cinema. After years of captivity and reconciliation, Shin directed seven films for Pyongyang—including the 1985 Godzilla-inspired monster movie **Pulgasari**—before the couple slipped away to the U.S. embassy in Vienna in 1986.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/film/2003/apr/04/artsfeatures1"
+    },
+    {
+      "text": "Sharing his father's reported **fear of flying**, he made his rare foreign trips to China and Russia aboard a slow-moving, **armored train** reinforced with protective plates beneath the carriages. A Russian official who accompanied him across Russia's Far East later recalled lavish dining aboard the rail convoy, complete with Korean and Japanese dishes alongside Bordeaux and Burgundy wines.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/world/2023/sep/12/pink-leather-armchairs-and-bomb-proof-floors-inside-kim-jong-uns-armoured-train"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q41117",
+      "reason": "His father and predecessor, who founded North Korea in 1948 and groomed him over two decades to inherit the state."
+    },
+    {
+      "qid": "Q56226",
+      "reason": "His youngest son, whom he promoted into top Workers' Party posts in 2010 to succeed him as supreme leader after his death in 2011."
+    },
+    {
+      "qid": "Q45785",
+      "reason": "The South Korean president whose Sunshine Policy produced their landmark 2000 inter-Korean summit in Pyongyang."
+    },
+    {
+      "qid": "Q207",
+      "reason": "The U.S. president during the collapse of the 1994 nuclear agreement and North Korea's first underground nuclear test in 2006."
+    },
+    {
+      "qid": "Q1124",
+      "reason": "The U.S. president whose administration negotiated the 1994 Agreed Framework aimed at freezing North Korea's nuclear weapons program."
+    }
+  ],
+  "meta": {
+    "qid": "Q10665",
+    "locale": "en",
+    "subjectDates": "1941–2011",
+    "approvedAt": "2026-12-29T16:49:25.142Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

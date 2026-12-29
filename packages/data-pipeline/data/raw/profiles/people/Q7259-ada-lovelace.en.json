@@ -1,0 +1,114 @@
+{
+  "overview": "Ada Lovelace (1815–1852) was an English mathematician and writer, and the only legitimate child of the poet Lord Byron and reformer Anne Isabella Milbanke. She is chiefly known for translating an Italian engineer's French account of Charles Babbage's unbuilt Analytical Engine in 1843 and expanding it with seven detailed notes, including Note G's step-by-step method for calculating Bernoulli numbers—widely regarded as the first published computer program. Unlike many contemporaries who saw the engine purely as a calculator, Lovelace argued it could manipulate any symbols governed by rules, from algebraic expressions to musical composition. Her vision of general-purpose computing anticipated the modern computer age by more than a century.",
+  "keyMoments": [
+    {
+      "date": "June 1833",
+      "title": "Meeting Charles Babbage",
+      "text": "At seventeen, Ada attended one of mathematician **Charles Babbage**'s Saturday night soirées with her mother and tutor **Mary Somerville**. Later that month, Babbage invited her to inspect a small working section of his prototype **Difference Engine**, leaving her fascinated by the mechanical calculator. The encounter launched a long working relationship and friendship in which Babbage admired her analytical mind and later affectionately called her the \"Enchantress of Number.\"",
+      "sourceUrl": "https://www.computerhistory.org/babbage/adalovelace/",
+      "at": {
+        "year": 1833,
+        "month": 6
+      }
+    },
+    {
+      "date": "1842–1843",
+      "title": "Publishing the Analytical Engine notes",
+      "text": "Commissioned by Babbage's friend **Charles Wheatstone**, Lovelace spent nine months translating a French article by **Luigi Menabrea** based on Babbage's Turin lecture. She appended seven explanatory notes, labeled A through G, that ran roughly three times the length of the original text. Published in September 1843 under the initials AAL, the work clarified how the **Analytical Engine** differed from the earlier Difference Engine and drew praise from fellow scientists including Michael Faraday.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ada_Lovelace#Babbage's_lecture,_Menabrea's_French_transcription,_Lovelace's_translation_and_Notes_A-G",
+      "period": {
+        "start": {
+          "year": 1842
+        },
+        "end": {
+          "year": 1843,
+          "month": 9
+        }
+      }
+    },
+    {
+      "date": "1843",
+      "title": "Imagining general-purpose computing",
+      "text": "In the final appendix, **Note G**, Lovelace published a detailed procedure for computing a sequence of **Bernoulli numbers** on the Analytical Engine—an algorithm often called the first published computer program, though historians debate how much drew on Babbage's earlier unpublished work. Even more strikingly, she looked beyond arithmetic, comparing the machine to a **Jacquard loom** weaving patterns and suggesting it might compose complex music if sounds were expressed as symbols. That conceptual leap from number-crunching to rule-based symbol manipulation defined general-purpose computation a century before electronic computers.",
+      "sourceUrl": "https://www.computerhistory.org/babbage/adalovelace/",
+      "at": {
+        "year": 1843,
+        "month": 9
+      }
+    },
+    {
+      "date": "1953",
+      "title": "Rediscovery in the computer age",
+      "text": "More than a century after Lovelace died of cancer at thirty-six, her 1843 notes were reprinted in an appendix to **B. V. Bowden**'s symposium Faster than Thought. With electronic digital machines now real, readers recognized Babbage's unbuilt engine as an early computer model and her notes as a description of **computer software**. Her reputation grew rapidly from there, eventually inspiring the **Ada programming language** approved by the U.S. Department of Defense in 1980.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ada_Lovelace#First_published_computer_program",
+      "at": {
+        "year": 1953
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "At twelve years old in February 1828, Lovelace resolved to build wings and fly, tackling the ambition with surprising scientific rigor. She studied bird anatomy to judge wing-to-body proportions, compared materials including paper, oilsilk, wires, and feathers, and planned an illustrated book called **Flyology**. Her final step was to combine **steam power** with the art of flying—an early glimpse of the blend of imagination and engineering she later called \"poetical science.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ada_Lovelace#Childhood"
+    },
+    {
+      "text": "In Note G, Lovelace cautioned that the Analytical Engine had no pretension to originate anything and could only do whatever humans knew how to order it to perform. More than a century later, Alan Turing named this **Lady Lovelace's Objection** in his landmark 1950 paper on machine intelligence. Her single skeptical remark remains a central reference point in modern debates over whether **artificial intelligence** can truly create or reason independently.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ada_Lovelace#Insight_into_potential_of_computing_devices"
+    },
+    {
+      "text": "Mathematics could not save Lovelace from a disastrous brush with gambling in the late 1840s, when she lost more than £3,000 betting on horses. She went on to form a **gambling syndicate** with male friends and tried in 1851 to devise a **mathematical betting model** for large wagers. The system failed badly, leaving her thousands of pounds in debt and forcing her to confess the losses to her husband.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ada_Lovelace#Adult_years"
+    },
+    {
+      "text": "When the United States Department of Defense commissioned a new programming language for high-reliability systems, it named the language **Ada** in Lovelace's honor. Its reference manual received approval on **10 December 1980**, the anniversary of her birth, and its official military standard—MIL-STD-1815—took the number of the year she was born.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ada_Lovelace#Commemoration"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q46633",
+      "reason": "Collaborator who designed the Analytical Engine; Lovelace's 1843 notes on his machine included the first published computer algorithm and envisioned general-purpose computing."
+    },
+    {
+      "qid": "Q5679",
+      "reason": "Her father, the Romantic poet, who separated from her mother a month after Ada's birth and whom she never knew, though she asked to be buried beside him."
+    },
+    {
+      "qid": "Q7251",
+      "reason": "Computer science pioneer who coined \"Lady Lovelace's Objection\" in 1950, debating her 1843 argument that machines can only follow instructions rather than originate ideas."
+    },
+    {
+      "qid": "Q8750",
+      "reason": "Fellow British scientist in her circle who described himself as a supporter of her writing after the 1843 publication of her Analytical Engine notes."
+    },
+    {
+      "qid": "Q5686",
+      "reason": "English novelist in Lovelace's Victorian social and intellectual circle, reflecting the meeting of literature and science she called \"poetical science.\""
+    }
+  ],
+  "meta": {
+    "qid": "Q7259",
+    "locale": "en",
+    "subjectDates": "1815–1852",
+    "approvedAt": "2026-12-29T16:29:13.801Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

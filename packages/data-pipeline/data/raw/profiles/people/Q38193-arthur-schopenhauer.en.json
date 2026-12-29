@@ -1,0 +1,116 @@
+{
+  "overview": "Arthur Schopenhauer was a German philosopher born in Danzig who spent most of his adult life in Frankfurt, building a starkly pessimistic alternative to the optimistic rationalism of his era. In his 1818 masterwork The World as Will and Representation, he combined Immanuel Kant's distinction between appearance and reality with insights from the Upanishads and Buddhism to argue that the world is driven by a blind, insatiable force he called the will. Ignored by academic philosophy for decades, he finally won wide readership in 1851 with the essay collection Parerga and Paralipomena. His ideas about suffering, aesthetics, music, and unconscious drives deeply shaped later thinkers and artists, from Friedrich Nietzsche and Richard Wagner to Leo Tolstoy and Albert Einstein.",
+  "keyMoments": [
+    {
+      "date": "1813",
+      "title": "Fleeing war to write his dissertation",
+      "text": "As Prussia joined the war against France, he fled Berlin for the small town of Rudolstadt, lodging at an inn to hike the Thuringian Forest and work in solitude. There he completed **On the Fourfold Root of the Principle of Sufficient Reason**, earning his doctorate in absentia from the University of Jena. His mother dismissed the book as incomprehensible and predicted no one would buy it, sparking a furious quarrel in which he retorted that readers would study his work long after her bestselling novels were forgotten.",
+      "sourceUrl": "https://plato.stanford.edu/entries/schopenhauer/",
+      "at": {
+        "year": 1813
+      }
+    },
+    {
+      "date": "1818",
+      "title": "Completing The World as Will and Representation",
+      "text": "Living in Dresden after severing ties with his mother, he spent four years turning his notebooks into **The World as Will and Representation**, finished before his thirty-first birthday and published in December 1818 with an 1819 imprint. The book cast ordinary reality as representation and the hidden thing-in-itself as a blind, striving **will** that traps living beings in desire and suffering, eased only by art, compassion, or ascetic renunciation. Sales were dismal, leaving the work largely ignored for decades.",
+      "sourceUrl": "https://plato.stanford.edu/entries/schopenhauer/",
+      "at": {
+        "year": 1818,
+        "month": 12
+      }
+    },
+    {
+      "date": "1820",
+      "title": "Clashing with Hegel in Berlin",
+      "text": "Hoping to earn an income and promote his neglected book, he applied to lecture at the University of Berlin, where **Georg Wilhelm Friedrich Hegel** held the prestigious philosophy chair. Defiantly, he scheduled his classes at the exact same hour as Hegel's enormously popular lectures, dismissing his rival as a clumsy charlatan. Almost no students showed up to hear him—only five attended—and after a later failed attempt, he abandoned academia for good.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arthur_Schopenhauer",
+      "at": {
+        "year": 1820,
+        "month": 3
+      }
+    },
+    {
+      "date": "1851",
+      "title": "Winning late fame with Parerga and Paralipomena",
+      "text": "Settled in Frankfurt on a private inheritance, he published **Parerga and Paralipomena**, a lively two-volume collection of essays and aphorisms supplementary to his main system. It became his first widely read book, aided in 1853 by an anonymous, enthusiastic review in London's **Westminster Review** that introduced him to European readers. Almost overnight, the once-ignored hermit became a celebrity, visited by admirers eager to catch a glimpse of him dining at Frankfurt's Englischer Hof.",
+      "sourceUrl": "https://plato.stanford.edu/entries/schopenhauer/",
+      "at": {
+        "year": 1851
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "His merchant father, Heinrich Floris Schopenhauer, chose the first name **Arthur** specifically because it is spelled identically in German, French, and English. Grooming his son to take over the family's international trading house, he also took him on a European tour and sent him to live in France and England as a boy—an education that left the future philosopher fluent in those languages but fiercely opposed to the merchant life.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/schopenhauer/"
+    },
+    {
+      "text": "In 1840, he entered an ethics essay competition hosted by the Royal Danish Society of Sciences as the **sole contestant**—and still lost. Fresh off winning a Norwegian prize the year before, he was furious when the Danish judges rejected **On the Basis of Morality** for failing to answer the assigned question and for gravely disrespecting prominent philosophers such as Fichte and Hegel. He defiantly published both essays together in 1841, venting his anger in the preface.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/schopenhauer/"
+    },
+    {
+      "text": "Living alone in Frankfurt for the last twenty-seven years of his life, his constant companions were a succession of pet **French poodles** named Atman and Butz. The name Atman—borrowed from the Sanskrit term for the universal soul—reflected his lifelong reverence for the **Upanishads**, which he read before going to sleep and called the solace of his life and death.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arthur_Schopenhauer"
+    },
+    {
+      "text": "Though he dismissed academic philosophy, his writings deeply appealed to major physicists: **Albert Einstein** kept portraits of Michael Faraday, James Clerk Maxwell, and Schopenhauer on the wall of his Berlin study. Einstein called Schopenhauer's thought a continual consolation and described him as a genius.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arthur_Schopenhauer"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9312",
+      "reason": "Kant's distinction between phenomena and the thing-in-itself formed the epistemological foundation that Schopenhauer adapted into his theory of the world as will and representation."
+    },
+    {
+      "qid": "Q9235",
+      "reason": "Hegel was Schopenhauer's defining academic rival in Berlin, where Schopenhauer deliberately scheduled his lectures opposite Hegel's and drew only five students."
+    },
+    {
+      "qid": "Q9358",
+      "reason": "Nietzsche credited reading The World as Will and Representation with awakening his philosophical career and dedicated an essay to him in Untimely Meditations."
+    },
+    {
+      "qid": "Q1511",
+      "reason": "Wagner became an early, passionate adherent of Schopenhauer's philosophy of music and suffering, though Schopenhauer preferred Rossini and Mozart."
+    },
+    {
+      "qid": "Q5879",
+      "reason": "Goethe admired Schopenhauer's dissertation and collaborated with him on color theory before their theoretical disagreements cooled the friendship."
+    },
+    {
+      "qid": "Q7243",
+      "reason": "Tolstoy called Schopenhauer the greatest genius among men and drew on his emphasis on self-renunciation while writing about religion and morality."
+    },
+    {
+      "qid": "Q937",
+      "reason": "Einstein hung Schopenhauer's portrait beside Faraday and Maxwell in his Berlin study and read his volumes as a continual consolation."
+    }
+  ],
+  "meta": {
+    "qid": "Q38193",
+    "locale": "en",
+    "subjectDates": "1788–1860",
+    "approvedAt": "2026-12-29T16:52:26.641Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

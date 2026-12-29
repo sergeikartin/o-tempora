@@ -1,0 +1,114 @@
+{
+  "overview": "Bob Marley (1945–1981) was a Jamaican singer, songwriter, and guitarist who brought reggae music from Kingston's Trenchtown neighborhood to a global audience. Alongside Peter Tosh and Bunny Wailer in the Wailers, and later as the leader of Bob Marley and the Wailers, he recorded landmark albums including Catch a Fire, Burnin', Natty Dread, Exodus, and Uprising, with songs such as \"No Woman, No Cry,\" \"One Love,\" and \"Redemption Song.\" A devout Rastafarian and pan-Africanist, he fused spirituality with outspoken calls for social justice, leaving behind a body of work whose posthumous compilation Legend became the best-selling reggae album of all time.",
+  "keyMoments": [
+    {
+      "date": "1963–1964",
+      "title": "Forming the Wailers and first Jamaican hit",
+      "text": "In 1963, Marley joined childhood friend Bunny Wailer and Peter Tosh in Trenchtown to form a vocal harmony group that became **the Wailers**, discovered by producer Coxsone Dodd. The following February, their single **\"Simmer Down\"** reached number one in Jamaica, selling an estimated 70,000 copies. Recorded at Dodd's Studio One alongside leading Jamaican session players, the track established Marley's group at the center of the island's burgeoning ska and early reggae scene.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bob_Marley#1962–1972:_Early_years",
+      "period": {
+        "start": {
+          "year": 1963
+        },
+        "end": {
+          "year": 1964
+        }
+      }
+    },
+    {
+      "date": "1973–1974",
+      "title": "International breakthrough with Island Records",
+      "text": "After signing with Chris Blackwell's **Island Records**, the Wailers recorded **Catch a Fire** and **Burnin'** (both 1973), receiving full rock-album production and packaging for the first time. British guitarist **Eric Clapton** then covered \"I Shot the Sheriff\" from Burnin', taking it to number one on the US Billboard Hot 100 in September 1974. The crossover hit opened international rock and pop audiences to reggae just as the original trio disbanded and Marley carried on under the band's name.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bob_Marley#1972–1974:_Move_to_Island_Records",
+      "period": {
+        "start": {
+          "year": 1973
+        },
+        "end": {
+          "year": 1974
+        }
+      }
+    },
+    {
+      "date": "December 1976",
+      "title": "Surviving an assassination attempt",
+      "text": "On 3 December 1976, two days before the free **Smile Jamaica** concert meant to ease political violence, gunmen broke into Marley's Kingston home and opened fire. Marley suffered wounds to his chest and arm, while his wife Rita and manager Don Taylor were seriously injured. Defying the attack, he performed as scheduled two nights later before **80,000 people**, then left Jamaica for self-imposed exile in London, where he recorded the album **Exodus**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Attempted_assassination_of_Bob_Marley",
+      "at": {
+        "year": 1976,
+        "month": 12
+      }
+    },
+    {
+      "date": "April 1978",
+      "title": "Uniting rivals at the One Love Peace Concert",
+      "text": "Returning to Jamaica after more than a year abroad, Marley headlined the **One Love Peace Concert** on 22 April 1978 at Kingston's National Stadium during a wave of deadly partisan fighting. Near the end of his set, he invited Prime Minister **Michael Manley** and opposition leader **Edward Seaga** onto the stage together. As the crowd watched, the two political rivals joined hands above Marley's head, creating one of the most enduring images of Jamaican history.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/One_Love_Peace_Concert",
+      "at": {
+        "year": 1978,
+        "month": 4
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Contrary to a persistent urban legend, the skin cancer that killed Marley was **not caused by a football injury**. In July 1977, he was diagnosed with **acral lentiginous melanoma** under the nail of his right big toe—a pre-existing cancer often mistaken for a bruise. He declined doctors' advice to amputate the toe, citing religious beliefs and concerns over performing, and the disease eventually spread before his death in May 1981.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bob_Marley#Illness_and_death"
+    },
+    {
+      "text": "The lyrics to Marley's 1976 protest song **\"War\"** are almost entirely adapted from a real diplomatic address. They draw directly on a 4 October 1963 speech delivered before the United Nations General Assembly by Ethiopian Emperor **Haile Selassie I**, whom Rastafarians revered as a divine figure, turning Cold War anti-colonial rhetoric into a reggae anthem.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bob_Marley#Religion_and_beliefs"
+    },
+    {
+      "text": "Before achieving global fame, Marley briefly lived in **Wilmington, Delaware** in 1966 to be near his mother. During his short stay in the United States, the future reggae icon worked as a DuPont lab assistant and on the assembly line and as a forklift operator at a Chrysler plant in nearby Newark under the alias **Donald Marley**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bob_Marley#1962–1972:_Early_years"
+    },
+    {
+      "text": "Among the cars Marley owned were two **BMWs**, a 1602 and later a 2500. He chose the German marque specifically for its initials, joking that BMW stood for **\"Bob Marley and the Wailers.\"**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bob_Marley#Automobiles"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q41178",
+      "reason": "Emperor of Ethiopia revered by Marley as a central figure of Rastafari; his 1963 United Nations speech inspired the lyrics of \"War.\""
+    },
+    {
+      "qid": "Q48187",
+      "reason": "His 1974 cover of Marley's \"I Shot the Sheriff\" topped the US Billboard Hot 100 and introduced Marley to international rock audiences."
+    },
+    {
+      "qid": "Q1065",
+      "reason": "Awarded Marley the Peace Medal of the Third World in June 1978 in recognition of his efforts to promote peace in Jamaica."
+    },
+    {
+      "qid": "Q12897",
+      "reason": "The Brazilian football star whom Marley followed growing up, reflecting his lifelong passion for the sport."
+    }
+  ],
+  "meta": {
+    "qid": "Q409",
+    "locale": "en",
+    "subjectDates": "1945–1981",
+    "approvedAt": "2026-12-29T16:49:28.335Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

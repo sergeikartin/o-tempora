@@ -1,0 +1,127 @@
+{
+  "overview": "Pope Pius IX (born Giovanni Maria Mastai-Ferretti) led the Catholic Church from 1846 to 1878, the longest verified pontificate in papal history. Initially hailed as a liberal reformer, he reversed course after the Revolutions of 1848 and became a staunch opponent of secularism, liberalism, and Italian unification. Under his leadership, the Church lost the Papal States to the Kingdom of Italy in 1870 yet grew far more centralized spiritually, defining the dogmas of the Immaculate Conception and papal infallibility at the First Vatican Council.",
+  "keyMoments": [
+    {
+      "date": "1846",
+      "title": "Election of a liberal reformer",
+      "text": "When the 1846 conclave deadlocked between conservatives and moderates, cardinals turned to **Giovanni Maria Mastai-Ferretti**, electing him on the second day to block the hardline secretary of state. He quickly granted an **amnesty to political prisoners** and opened the Jewish ghetto in Rome, sparking ecstatic celebrations across Italy and admiration abroad. On the third night after the pardon, Romans even unhitched the horses from his carriage and pulled it themselves.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
+      "at": {
+        "year": 1846,
+        "month": 6
+      }
+    },
+    {
+      "date": "1848–1850",
+      "title": "Exile from Rome and conservative turn",
+      "text": "Refusing to join a nationalist war against Catholic Austria, the pope lost his Italian popularity almost overnight. After his prime minister **Pellegrino Rossi** was assassinated in November 1848, he fled Rome in disguise to **Gaeta**, and revolutionaries proclaimed a short-lived **Roman Republic**. French troops crushed the republic and restored him in 1850, but the exile hardened him permanently: he reversed his reforms, reinstituted the Roman ghetto, and moved his residence to the Vatican.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
+      "period": {
+        "start": {
+          "year": 1848,
+          "month": 11
+        },
+        "end": {
+          "year": 1850,
+          "month": 4
+        }
+      }
+    },
+    {
+      "date": "1854",
+      "title": "Dogma of the Immaculate Conception",
+      "text": "Acting on centuries of debate and petitions from bishops worldwide, Pius IX issued the apostolic constitution **Ineffabilis Deus** in December 1854. It formally defined the **Immaculate Conception**, declaring that Mary had been conceived without original sin. By resolving the question on his own authority after consulting the hierarchy, he strengthened papal teaching power and helped set the stage for the **First Vatican Council**'s later definition of papal infallibility.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
+      "at": {
+        "year": 1854,
+        "month": 12
+      }
+    },
+    {
+      "date": "1870",
+      "title": "Fall of Rome and end of the Papal States",
+      "text": "Just weeks after the First Vatican Council defined **papal infallibility**, the outbreak of the Franco-Prussian War forced France to withdraw the garrison protecting Rome. On 20 September 1870, troops of the **Kingdom of Italy** bombarded the Porta Pia, and the pope ordered his vastly outnumbered defenders to raise a white flag after token resistance. Stripped of the last Papal States, he rejected Italy's **Law of Guarantees** and shut himself inside the Vatican as a self-proclaimed prisoner.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
+      "at": {
+        "year": 1870,
+        "month": 9
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "As a young nobleman in 1815, Mastai-Ferretti joined the **Papal Noble Guard** but was swiftly dismissed after suffering an epileptic seizure. Devastated, he appealed to **Pope Pius VII**, who personally supported his theological studies and allowed his 1819 ordination—at first on condition that another priest assist him at Mass. He later chose the name Pius IX in gratitude to the pope who saved his vocation.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_IX"
+    },
+    {
+      "text": "In 1858, Papal States police seized six-year-old **Edgardo Mortara** from his Jewish family in Bologna after a former servant claimed she had secretly baptized him as a sick infant. Papal law barred Christians from being raised by Jews, and Pius IX refused international pleas and French pressure to return the boy. Raised as a Catholic under the pope's protection, Mortara later became a priest, while outrage over the **Mortara case** deepened hostility toward papal rule.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mortara_case"
+    },
+    {
+      "text": "One of the most widespread treats named after a pope is the **pionono**, named for Pius IX's Italian title, Pio Nono. In 1897, Spanish pastry chef **Ceferino Isla** created the syrup-soaked sponge roll topped with toasted cream in Santa Fe near Granada in his honor. Over time, the name traveled far beyond Spain to sweet rolled cakes across Latin America and the Philippines, and even savory plantain versions in Puerto Rico.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pionono"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q168691",
+      "reason": "His Kingdom of Italy seized the Papal States and captured Rome in 1870, ending Pius IX's temporal rule; the pope excommunicated him but absolved him on his deathbed."
+    },
+    {
+      "qid": "Q3588",
+      "reason": "The Revolutions of 1848 triggered the assassination of his prime minister, his flight to Gaeta, and his decisive turn from liberalism to conservatism."
+    },
+    {
+      "qid": "Q7721",
+      "reason": "French troops under Napoleon III crushed the Roman Republic to restore Pius IX in 1850 and protected Rome until their withdrawal in 1870."
+    },
+    {
+      "qid": "Q46083",
+      "reason": "The Franco-Prussian War pulled France's garrison out of Rome, leaving the Papal States open to Italian capture in September 1870."
+    },
+    {
+      "qid": "Q8442",
+      "reason": "As German chancellor, Bismarck waged the Kulturkampf from 1872 to 1878 to curb Catholic and papal influence during Pius IX's final years."
+    },
+    {
+      "qid": "Q43922",
+      "reason": "Pius IX made Vincenzo Pecci a cardinal, and Pecci succeeded him in 1878 as Pope Leo XIII."
+    },
+    {
+      "qid": "Q989",
+      "reason": "Pope John Paul II beatified Pius IX in 2000 despite controversy over the Mortara case and his conservative policies."
+    }
+  ],
+  "meta": {
+    "qid": "Q43720",
+    "locale": "en",
+    "subjectDates": "1792–1878",
+    "approvedAt": "2026-12-29T16:53:25.759Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
+  }
+}

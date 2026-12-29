@@ -1,0 +1,116 @@
+{
+  "overview": "James II of England and Ireland (James VII of Scotland) was the last Catholic monarch of the three kingdoms, reigning from February 1685 until he was deposed in the Glorious Revolution of 1688. The second surviving son of Charles I, he succeeded his elder brother Charles II despite earlier Whig attempts to exclude him over his faith. His efforts to expand Catholic office-holding and issue decrees of religious toleration without Parliament's consent, followed by the birth of a Catholic son, united Protestant elites against him. After his nephew and son-in-law William of Orange invaded and James fled to France, Parliament installed William and James's Protestant daughter Mary as joint monarchs, establishing parliamentary supremacy over the Crown.",
+  "keyMoments": [
+    {
+      "date": "1673",
+      "title": "Public refusal of the Test Act",
+      "text": "Having secretly converted to Roman Catholicism in 1668 or 1669, James made his faith public when Parliament passed the **Test Act of 1673**, which required civil and military officials to disavow transubstantiation and take Anglican communion. Rather than comply, he resigned as **Lord High Admiral**. Later that year he married the Catholic princess **Mary of Modena** by proxy, deepening Protestant fears of a future Catholic king.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_II_of_England#Conversion_to_Roman_Catholicism_and_second_marriage",
+      "at": {
+        "year": 1673
+      }
+    },
+    {
+      "date": "1685",
+      "title": "Accession and crushed rebellions",
+      "text": "Following Charles II's death in February 1685, James took the throne with widespread initial support, bolstered by a loyal Parliament. Within months, two coordinated Protestant uprisings—led by the Earl of Argyll in Scotland and Charles II's illegitimate son the **Duke of Monmouth** in southern England—challenged his rule. Both were swiftly defeated, ending at the **Battle of Sedgemoor**, after which the **Bloody Assizes** executed around 250 rebels and transported many others to the West Indies.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_II_of_England#Two_rebellions",
+      "at": {
+        "year": 1685,
+        "month": 2
+      }
+    },
+    {
+      "date": "1688",
+      "title": "Glorious Revolution and flight to France",
+      "text": "In June 1688, two crises broke James's authority: the birth of his Catholic son **James Francis Edward** raised the prospect of a permanent Catholic dynasty, and seven Anglican bishops were acquitted on 30 June after refusing to read his Declaration of Indulgence. That same day, leading Protestant nobles invited **William of Orange** to intervene with an army. When William landed in November, James's army deserted—including his own daughter Anne—and William let him escape to France on 23 December.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_II_of_England#Deposition_and_the_Glorious_Revolution",
+      "at": {
+        "year": 1688
+      }
+    },
+    {
+      "date": "July 1690",
+      "title": "Defeat at the Battle of the Boyne",
+      "text": "Backed by French troops, James landed in Ireland in March 1689, where the Irish Parliament still recognized him as king. William III arrived personally to campaign against him, and on 1 July 1690 O.S. decisively defeated James's forces at the **Battle of the Boyne**. James fled back to France from Kinsale and never returned to any of his former kingdoms, living out his final years as an austere exile at **Saint-Germain-en-Laye** under Louis XIV's protection.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_II_of_England#War_in_Ireland",
+      "at": {
+        "year": 1690,
+        "month": 7
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "After Charles II granted James the former Dutch colony of New Netherland in 1664, English forces captured it and renamed both its port and its territory after him: **New York** honored his English title as Duke of York, while Fort Orange upriver became **Albany** after his Scottish title as Duke of Albany.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_II_of_England#Military_and_other_offices"
+    },
+    {
+      "text": "From 1660 until after the Glorious Revolution, James served as governor of the **Royal African Company**, which transported more enslaved Africans across the Atlantic than any other single institution. In the 1680s it shipped roughly 5,000 enslaved people a year, mostly to the English Caribbean, and many were **branded on the chest with \"DY\"** for Duke of York.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_II_of_England#Military_and_other_offices"
+    },
+    {
+      "text": "During his first attempt to flee England on 11 December 1688, James threw the **Great Seal of the Realm** into the River Thames to obstruct the government. The Convention Parliament later cited both his flight and the discarded seal as proof that he had **effectively abdicated**, clearing the way for William and Mary.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_II_of_England#Deposition_and_the_Glorious_Revolution"
+    },
+    {
+      "text": "When James died in exile at Saint-Germain-en-Laye in 1701, his body was divided **against his wishes**. His heart was sealed in a silver-gilt locket for a convent at Chaillot, his brain went to the Scots College in Paris, his entrails were split between two churches, and flesh from his right arm was given to English Augustinian nuns in Paris.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_II_of_England#Return_to_exile,_death_and_legacy"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q189508",
+      "reason": "The 1688–1689 revolution deposed James from the thrones of England, Scotland, and Ireland and established parliamentary supremacy."
+    },
+    {
+      "qid": "Q129987",
+      "reason": "His Protestant nephew and son-in-law invaded England in 1688, replaced him on the throne, and defeated him at the Battle of the Boyne."
+    },
+    {
+      "qid": "Q130812",
+      "reason": "James's elder Protestant daughter was displaced as heir by her newborn half-brother in 1688 and ruled jointly with William III after James fled."
+    },
+    {
+      "qid": "Q122553",
+      "reason": "James's elder brother restored the Stuart monarchy in 1660, defended James's hereditary claim during the Exclusion Crisis, and left him the throne in 1685."
+    },
+    {
+      "qid": "Q81506",
+      "reason": "His father, executed by Parliament in 1649, shaped James's childhood in exile and his later devotion to royal authority."
+    },
+    {
+      "qid": "Q119702",
+      "reason": "James's younger Protestant daughter deserted him for William of Orange in 1688 and later succeeded William as queen in 1702."
+    },
+    {
+      "qid": "Q7742",
+      "reason": "The French king sheltered James in exile at Saint-Germain-en-Laye, backed his 1689 Irish campaign, and recognized his son as the rightful Stuart heir."
+    }
+  ],
+  "meta": {
+    "qid": "Q126188",
+    "locale": "en",
+    "subjectDates": "1633–1701",
+    "approvedAt": "2026-12-29T16:30:41.423Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

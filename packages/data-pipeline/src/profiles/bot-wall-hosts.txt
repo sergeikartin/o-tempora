@@ -1,6 +1,9 @@
 atlasobscura.com
 britannica.com
+fbi.gov
+findingada.com
 iaea.org
+loc.gov
 metmuseum.org
 nih.gov
 nytimes.com
@@ -9,5 +12,6 @@ parliament.uk
 science.org
 smarthistory.org
 smithsonianmag.com
+stjohnscocathedral.com
 whc.unesco.org
 worldhistory.org

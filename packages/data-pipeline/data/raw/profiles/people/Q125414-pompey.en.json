@@ -1,0 +1,111 @@
+{
+  "overview": "Pompey (Gnaeus Pompeius Magnus) was a Roman general and statesman who shaped the final decades of the Roman Republic. Rising to prominence as a young commander under the dictator Sulla, he bypassed the traditional ladder of public offices to celebrate three triumphs and serve as consul three times, earning renown for clearing the Mediterranean of pirates, defeating Mithridates VI of Pontus, and annexing Syria. He later joined Julius Caesar and Marcus Licinius Crassus in the informal alliance known as the First Triumvirate, before rival ambitions plunged Rome into civil war. Defeated by Caesar at the Battle of Pharsalus in 48 BCE, Pompey fled to Ptolemaic Egypt, where he was assassinated by the courtiers of Ptolemy XIII.",
+  "keyMoments": [
+    {
+      "date": "67 BCE",
+      "title": "Clearing the Mediterranean of pirates",
+      "text": "Backed by a sweeping mandate from the **lex Gabinia**, he received proconsular authority for three years across the Mediterranean coast to crush the Cilician pirates threatening Rome's grain supply. Rather than chasing raiders with a single fleet, he divided the sea among fifteen legates and drove the pirates eastward into their strongholds. He cleared the western Mediterranean in forty days and ended the entire war in three months, then resettled thousands of surrendering fighters in devastated cities such as Soli—renamed **Pompeiopolis**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pompey#Campaign_against_the_pirates",
+      "at": {
+        "year": -66
+      }
+    },
+    {
+      "date": "66–63 BCE",
+      "title": "Eastern conquests and reorganization",
+      "text": "Armed with expanded powers under the **lex Manilia**, he took command of the Third Mithridatic War and drove **Mithridates VI of Pontus** out of Asia Minor before the king was killed by rebels in 63 BCE. He went on to annex the collapsing Seleucid territory as the new Roman province of **Syria** and intervened in a Judean civil war, capturing Jerusalem after a three-month siege. His eastern settlement reshaped Roman rule from the Black Sea to Judea and sharply increased annual state revenues.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pompey#Third_Mithridatic_War",
+      "period": {
+        "start": {
+          "year": -65
+        },
+        "end": {
+          "year": -62
+        }
+      }
+    },
+    {
+      "date": "60 BCE",
+      "title": "Joining the First Triumvirate",
+      "text": "After conservative senators blocked both his eastern treaties and farmland for his veterans, he joined **Julius Caesar** and **Marcus Licinius Crassus** in an informal power-sharing pact. The alliance combined Pompey's military prestige, Crassus's wealth, and Caesar's political drive, and was sealed by Pompey's marriage to Caesar's daughter, **Julia**. With their support, Caesar won the consulship for 59 BCE and pushed through the eastern settlement and veteran land bills that the Senate had resisted.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pompey#Return_to_Rome_and_the_First_Triumvirate",
+      "at": {
+        "year": -59
+      }
+    },
+    {
+      "date": "48 BCE",
+      "title": "Defeat at Pharsalus and assassination",
+      "text": "After the deaths of Julia and Crassus severed the triumvirate, he aligned with the Senate against Caesar in the civil war that erupted in 49 BCE. On 9 August 48 BCE at **Pharsalus**, his army of about 38,000 outnumbered Caesar's 22,000, yet his cavalry failed to turn Caesar's flank and his infantry collapsed. Fleeing to Egypt to seek refuge with the young pharaoh **Ptolemy XIII**, he was lured ashore on 28 September and murdered by a former Roman officer serving in the Egyptian army.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pompey#Death",
+      "at": {
+        "year": -47,
+        "month": 8
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Because Roman law forbade permanent stone theaters, Pompey built his **Theatre of Pompey** outside the sacred city boundary and crowned the seating with a temple to Venus Victrix—claiming, likely in jest, that he had merely built a temple with steps for shows. By a grim irony, **Julius Caesar** was assassinated in 44 BCE inside the complex's meeting hall, at the base of Pompey's own statue.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Theatre_of_Pompey"
+    },
+    {
+      "text": "Admiring Alexander the Great, Pompey formally adopted the surname **Magnus** (“the Great”) after his early victories in North Africa in his twenties. His political enemies, however, remembered the ruthless executions he carried out during Sulla's civil war and branded him **adulescentulus carnifex**—the “teenage butcher.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pompey"
+    },
+    {
+      "text": "After defeating the rebel commander Perperna in Hispania in 72 BCE, his captive offered him the private correspondence of the assassinated general Sertorius, claiming it proved leading politicians in Rome had conspired with the revolt. Rather than ignite a fresh round of political purges, Pompey **burned the letters unread** and ordered Perperna executed.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pompey#Sertorian_War"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1048",
+      "reason": "Ally in the First Triumvirate and father-in-law through Julia before becoming Pompey's rival in the civil war that ended at Pharsalus."
+    },
+    {
+      "qid": "Q175121",
+      "reason": "Wealthy rival, two-time co-consul (70 and 55 BCE), and fellow member of the First Triumvirate whose death in 53 BCE helped break the balance with Caesar."
+    },
+    {
+      "qid": "Q483783",
+      "reason": "Dictator and mentor whom Pompey backed in the civil war of 83–81 BCE and who reluctantly granted the young general his first triumph."
+    },
+    {
+      "qid": "Q185126",
+      "reason": "King of Pontus whose decades-long conflict with Rome ended after Pompey drove him out of Asia Minor during the Third Mithridatic War."
+    },
+    {
+      "qid": "Q193506",
+      "reason": "Leading conservative senator who blocked Pompey's eastern settlement and veteran land bills, then joined him against Caesar in the civil war."
+    },
+    {
+      "qid": "Q39938",
+      "reason": "Young pharaoh of Ptolemaic Egypt whose courtiers assassinated Pompey in September 48 BCE to avoid conflict with Caesar."
+    }
+  ],
+  "meta": {
+    "qid": "Q125414",
+    "locale": "en",
+    "subjectDates": "106–48 BCE",
+    "approvedAt": "2026-12-29T16:32:34.712Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

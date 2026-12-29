@@ -1,0 +1,118 @@
+{
+  "overview": "Pelé (born Edson Arantes do Nascimento, 1940–2022) was a Brazilian forward who became football's first global superstar. Playing primarily for Santos and the Brazil national team, he scored 77 goals in 92 international matches and won three FIFA World Cups (1958, 1962, and 1970), remaining the only player to do so. After retiring in Brazil, he helped raise football's profile in North America with the New York Cosmos before serving as a worldwide ambassador for the sport and Brazil's Minister of Sport. Widely credited with popularizing the phrase \"the beautiful game,\" he left a scoring record of 1,279 goals in 1,363 matches including exhibitions.",
+  "keyMoments": [
+    {
+      "date": "1958",
+      "title": "Teenage breakthrough at the World Cup",
+      "text": "Arriving in Sweden with a knee injury, the 17-year-old missed Brazil's first two matches before coach Vicente Feola selected him against the USSR despite a team psychologist's warning that he was \"infantile.\" He scored the winner against Wales, netted a second-half hat-trick against France, and added two goals in the **5–2 final victory over Sweden**. At the final whistle, he fainted on the pitch and was revived by **Garrincha**, leaving Sweden as the youngest **World Cup** winner in history.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "at": {
+        "year": 1958,
+        "month": 6
+      }
+    },
+    {
+      "date": "1961–1963",
+      "title": "Declared a national treasure and Santos's golden era",
+      "text": "As wealthy European clubs tried to buy him away, Brazilian president Jânio Quadros declared Pelé an **official national treasure** in 1961 to block a foreign transfer. Keeping him at Santos ushered in the club's finest run, winning back-to-back **Copa Libertadores** and Intercontinental Cup titles in 1962 and 1963. Against Benfica in Lisbon, he scored a hat-trick in a 5–2 win, prompting goalkeeper Costa Pereira to remark he had been beaten by someone not born on the same planet.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "period": {
+        "start": {
+          "year": 1961
+        },
+        "end": {
+          "year": 1963
+        }
+      }
+    },
+    {
+      "date": "1970",
+      "title": "A third World Cup triumph in Mexico",
+      "text": "Having vowed never to play in another World Cup after being fouled out of the 1966 tournament, Pelé returned to anchor an attacking lineup alongside Jairzinho, Tostão, Rivellino, and Gérson. In the final at Mexico City's Azteca Stadium, he opened the scoring with a header—Brazil's 100th World Cup goal—and provided two assists in a **4–1 win over Italy**. His blind pass to **Carlos Alberto** capped one of the tournament's most celebrated team goals and sealed his **third World Cup title**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "at": {
+        "year": 1970,
+        "month": 6
+      }
+    },
+    {
+      "date": "1975–1977",
+      "title": "Bringing global stardom to New York",
+      "text": "Coming out of semi-retirement in 1975, he signed with the **New York Cosmos** of the North American Soccer League, triggering unprecedented American media attention. His presence drew fellow stars such as Franz Beckenbauer, Carlos Alberto, and Johan Cruyff to the league and helped pack **77,891 spectators** into a 1977 playoff match. He retired after winning the 1977 **Soccer Bowl** and playing one half for each club in a rainy Giants Stadium farewell between the Cosmos and Santos.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "period": {
+        "start": {
+          "year": 1975
+        },
+        "end": {
+          "year": 1977
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Pelé was named after American inventor **Thomas Edison**, with his parents dropping the \"i\" to call him Edson—though a clerical error left \"Edison\" on his birth certificate. The nickname **Pelé** came from childhood, likely after he mispronounced the name of his favorite Vasco da Gama goalkeeper, Bilé. In his autobiography, he admitted he had no idea what the word meant, nor did his schoolmates.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+    },
+    {
+      "text": "The iconic **number 10 shirt** became synonymous with Pelé through administrative disorganization. Because the Brazilian federation failed to assign squad numbers before the 1958 World Cup in Sweden, **FIFA chose the numbers** for them and handed 10 to the 17-year-old forward. Nearly seven decades later, the shirt he wore in the 1958 final sold at a New York auction for $4.9 million.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+    },
+    {
+      "text": "Before the 1970 World Cup, rival sportswear companies Adidas and Puma—founded by the feuding Dassler brothers—agreed to a **\"Pelé Pact\"** promising neither would pursue him to avoid a costly bidding war. **Puma broke the pact**, paying him $120,000 plus a cut of boot sales to tie his laces just before kickoff against Peru. As television cameras zoomed in, the Puma King boots reached a global audience and turned athletic endorsements into a massive industry.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+    },
+    {
+      "text": "Four months after his death, the **Michaelis Portuguese-language dictionary** added pelé as a common adjective meaning **\"exceptional, incomparable, unique\"** following a public campaign that gathered 125,000 signatures. The entry formally codified a usage Brazilians had already embraced in everyday speech—describing anyone peerless in their field as the \"Pelé\" of basketball, tennis, or medicine.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q180642",
+      "reason": "Brazilian teammate who revived Pelé after the 1958 World Cup final; Brazil never lost a match when both played together."
+    },
+    {
+      "qid": "Q17515",
+      "reason": "Argentine superstar who shared the 2000 FIFA Player of the Century honor with Pelé."
+    },
+    {
+      "qid": "Q615",
+      "reason": "Argentine forward who broke Pelé's record of 643 goals for a single club in December 2020."
+    },
+    {
+      "qid": "Q4457",
+      "reason": "West German captain who followed Pelé to the New York Cosmos and became his teammate in the NASL."
+    },
+    {
+      "qid": "Q17163",
+      "reason": "Dutch playmaker who followed Pelé's move to the North American Soccer League in the late 1970s."
+    }
+  ],
+  "meta": {
+    "qid": "Q12897",
+    "locale": "en",
+    "subjectDates": "1940–2022",
+    "approvedAt": "2026-12-29T16:25:39.309Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

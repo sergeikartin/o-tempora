@@ -1,0 +1,128 @@
+{
+  "overview": "John Locke (1632–1704) was an English philosopher and physician whose writings shaped the Enlightenment and earned him lasting recognition as a founder of modern liberalism and empiricism. Living through the English Civil War, the Restoration, and the Glorious Revolution, he spent much of his career tied to the political fortunes of his patron, the Earl of Shaftesbury, including five years in exile in the Dutch Republic. In his landmark works—An Essay Concerning Human Understanding, Two Treatises of Government, and A Letter Concerning Toleration—he argued that human knowledge grows from experience rather than innate ideas, that governments rest on the consent of the governed, and that states should not coerce religious belief. His principles influenced Voltaire, David Hume, Thomas Jefferson, and the language of the United States Declaration of Independence.",
+  "keyMoments": [
+    {
+      "date": "1652–1666",
+      "title": "Oxford medicine and experimental science",
+      "text": "Admitted to **Christ Church, Oxford**, during the Interregnum, Locke grew frustrated with its medieval Aristotelian curriculum and turned instead to medicine and the new experimental philosophy. Mentored by scientist **Robert Boyle** and introduced to anatomical study by schoolmate Richard Lower, he joined the circle that later formed the Royal Society. A chance 1666 errand delivering medicinal waters to Lord Ashley—later the Earl of Shaftesbury—drew Locke out of quiet scholarship and into the center of English politics.",
+      "sourceUrl": "https://plato.stanford.edu/entries/locke/",
+      "period": {
+        "start": {
+          "year": 1652
+        },
+        "end": {
+          "year": 1666
+        }
+      }
+    },
+    {
+      "date": "1668",
+      "title": "Saving his patron’s life",
+      "text": "Living at Exeter House in London as personal physician to **Lord Ashley**, Locke faced a medical crisis when his patron developed a life-threatening liver cyst. He consulted physicians across England, made cleanliness a strict priority, and coordinated a daring **surgical drainage operation** that became one of the most carefully documented procedures of the 17th century. Ashley survived, credited Locke with saving his life, and rewarded him with influential government posts handling trade and colonial policy.",
+      "sourceUrl": "https://plato.stanford.edu/entries/locke/",
+      "at": {
+        "year": 1668
+      }
+    },
+    {
+      "date": "1683–1688",
+      "title": "Exile in the Dutch Republic",
+      "text": "After the **Rye House Plot** to assassinate Charles II was uncovered in 1683, Locke fled to the Dutch Republic, where he spent five years moving between cities under surveillance. In 1684 the king ordered Christ Church to revoke his Oxford studentship, cutting off his secure academic home. Yet the **forced exile** proved intellectually decisive: living quietly under aliases like Dr. Van Linden, Locke finished much of An Essay Concerning Human Understanding and drafted A Letter Concerning Toleration.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Locke",
+      "period": {
+        "start": {
+          "year": 1683
+        },
+        "end": {
+          "year": 1688
+        }
+      }
+    },
+    {
+      "date": "1689–1690",
+      "title": "Return and landmark publications",
+      "text": "When the **Glorious Revolution** deposed James II and brought **William III and Mary II** to the throne, Locke sailed back to England in February 1689. In rapid succession he published A Letter Concerning Toleration, Two Treatises of Government, and An Essay Concerning Human Understanding, releasing the first two anonymously. Those books turned a former exile into a Whig intellectual hero and reshaped modern debates over religious freedom, natural rights, and the limits of human knowledge.",
+      "sourceUrl": "https://plato.stanford.edu/entries/locke/",
+      "period": {
+        "start": {
+          "year": 1689
+        },
+        "end": {
+          "year": 1690
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "While living in exile in the Dutch Republic under English surveillance, Locke used aliases such as **Dr. Van Linden** to avoid arrest or extradition. Even after returning safely to England in 1689, he remained cautious: both Two Treatises of Government and A Letter Concerning Toleration were published **anonymously**, and only An Essay Concerning Human Understanding carried his name.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Locke"
+    },
+    {
+      "text": "By his death in 1704, Locke had collected more than **3,000 books**—an unusually large private library for the 17th century—and kept meticulous commonplace books he compared to a “chest-of-drawers” for memory. To navigate his notes, he invented a **grid-based indexing system** that shortened Latin keywords to their first letter and first vowel, filing “Epistle” under “Ei.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Locke"
+    },
+    {
+      "text": "Although Locke condemned slavery in principle in his political philosophy, he briefly held shares in the slave-trading **Royal African Company** and, as secretary to the Lords Proprietors of Carolina, helped copy and revise the Fundamental Constitutions of Carolina, which gave freemen absolute power over enslaved people. Historians remain divided on his personal commitment, noting that he later sold the stock and, on the **Board of Trade**, encouraged baptizing and educating enslaved children in Virginia.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Locke"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q935",
+      "reason": "Close friend and Royal Society colleague whose Principia Mathematica Locke read in Dutch exile and later praised as a master-builder of science."
+    },
+    {
+      "qid": "Q43393",
+      "reason": "Locke's scientific mentor at Oxford, from whom he learned experimental chemistry and the language of primary and secondary qualities."
+    },
+    {
+      "qid": "Q189508",
+      "reason": "The 1688–1689 revolution that ousted James II, enabling Locke to return from five years of exile and publish his major works."
+    },
+    {
+      "qid": "Q37621",
+      "reason": "English rival in social contract theory whose defense of absolute monarchy Locke countered with government by consent and natural rights."
+    },
+    {
+      "qid": "Q9191",
+      "reason": "French philosopher whose 'way of ideas' shaped Locke's Essay, even as Locke rejected innate ideas and Descartes's view of animals as automata."
+    },
+    {
+      "qid": "Q11812",
+      "reason": "American Founding Father who drew on Two Treatises of Government in the Declaration of Independence and ranked Locke among the three greatest men ever."
+    },
+    {
+      "qid": "Q37160",
+      "reason": "Later Scottish Enlightenment philosopher who expanded Locke's empiricism and association of ideas into a broader theory of human knowledge."
+    },
+    {
+      "qid": "Q129987",
+      "reason": "Protestant monarch brought to the English throne by the Glorious Revolution, under whom Locke returned to public life on the Board of Trade."
+    }
+  ],
+  "meta": {
+    "qid": "Q9353",
+    "locale": "en",
+    "subjectDates": "1632–1704",
+    "approvedAt": "2026-12-29T16:25:51.329Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

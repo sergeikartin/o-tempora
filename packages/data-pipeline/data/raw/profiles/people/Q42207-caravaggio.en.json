@@ -1,0 +1,108 @@
+{
+  "overview": "Michelangelo Merisi da Caravaggio was an Italian painter active in Rome, Naples, Malta, and Sicily whose radical naturalism and theatrical use of light and shadow transformed European art at the turn of the 17th century. Working rapidly from live, ordinary models rather than idealized drawings, he forged the dramatic style known as tenebrism in landmark works such as The Calling of Saint Matthew, The Supper at Emmaus, and The Beheading of Saint John the Baptist. Though his turbulent life ended in exile and early death, his innovations reshaped the emerging Baroque and left a lasting imprint on artists across Europe, including Peter Paul Rubens, Rembrandt, and Diego Velázquez.",
+  "keyMoments": [
+    {
+      "date": "1599–1600",
+      "title": "Public breakthrough in Rome",
+      "text": "Through the influence of Cardinal Francesco Maria del Monte, Caravaggio won the contract to decorate the Contarelli Chapel in Rome's church of **San Luigi dei Francesi**. Delivered in 1600, his two canvases—**The Calling of Saint Matthew** and **The Martyrdom of Saint Matthew**—created an immediate sensation. By trading flying angels and idealization for a stark beam of light and gritty contemporary faces, he won a flood of public commissions.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caravaggio",
+      "period": {
+        "start": {
+          "year": 1599
+        },
+        "end": {
+          "year": 1600
+        }
+      }
+    },
+    {
+      "date": "1606",
+      "title": "A deadly brawl and exile",
+      "text": "After years of street fights and arrests, a quarrel in Rome with **Ranuccio Tomassoni** escalated into a swordfight that left Tomassoni dead. Although his patrons had previously shielded him from lesser offenses, Tomassoni's wealthy family demanded justice and a **death sentence** was decreed with an open bounty. Caravaggio fled south to Naples, beginning a four-year exile in which severed heads appeared repeatedly in his work.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caravaggio",
+      "at": {
+        "year": 1606,
+        "month": 5
+      }
+    },
+    {
+      "date": "1608",
+      "title": "Knighthood and expulsion in Malta",
+      "text": "Hoping to leverage the **Knights of Malta** for a papal pardon, Caravaggio painted **The Beheading of Saint John the Baptist** for St. John's Co-Cathedral in Valletta and was inducted into the order. At 370 by 520 centimeters, it was his largest altarpiece and the only surviving canvas he signed. Within months, he was arrested over another brawl with a knight, escaped from prison, and was expelled as a foul and rotten member.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caravaggio",
+      "at": {
+        "year": 1608
+      }
+    },
+    {
+      "date": "1610",
+      "title": "Death on the way to a pardon",
+      "text": "After working in Sicily and returning to Naples—where an ambush left his face disfigured—Caravaggio sailed north in the summer of 1610 expecting a **papal pardon**. He carried three final paintings intended as gifts for Cardinal Scipione Borghese, who had the power to mediate his return to Rome. On 18 July, he died of a fever in **Porto Ercole**, leaving the exact cause disputed for centuries.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caravaggio",
+      "at": {
+        "year": 1610,
+        "month": 7
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Caravaggio's temper was as notorious as his brushwork. Between intense bursts of painting, he swaggered through Rome with an illegal sword at his side, racking up arrests for slashing a rival's cloak, insulting city guards, and **throwing a plate of artichokes** at a tavern waiter—an episode that ended in a lawsuit.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nationalgallery.org.uk/artists/michelangelo-merisi-da-caravaggio"
+    },
+    {
+      "text": "One of Caravaggio's major Roman works, **The Taking of Christ** (c. 1602), vanished from scholarly sight for about two centuries before reappearing in an unexpected place. In the 1990s, conservator Sergio Benedetti identified the unrecognized original hanging in a **Dublin** dining room belonging to the Jesuit Community, where it had been treated as a mere copy.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caravaggio"
+    },
+    {
+      "text": "In October 1969, two thieves cut Caravaggio's **Nativity with St. Francis and St. Lawrence** straight out of its frame in Palermo, Sicily. Experts estimated its value at **$20 million**, and former mafia members later claimed the Sicilian Mafia stole, damaged, and eventually destroyed it; the painting remains missing, replaced by a reproduction.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caravaggio"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q5599",
+      "reason": "Peter Paul Rubens admired Caravaggio's work in Rome, advised the Duke of Mantua to buy the rejected Death of the Virgin, and later incorporated Caravaggesque light-and-shadow contrasts."
+    },
+    {
+      "qid": "Q212657",
+      "reason": "Artemisia Gentileschi grew artistically out of Caravaggio's Roman circle, bringing his stark naturalism and dramatic lighting into her own Baroque paintings."
+    },
+    {
+      "qid": "Q5598",
+      "reason": "Rembrandt absorbed Caravaggio's attenuated influence through the Utrecht Caravaggisti, even without ever visiting Italy."
+    },
+    {
+      "qid": "Q297",
+      "reason": "Diego Velázquez reflected Caravaggio's direct physical observation and intense chiaroscuro in the development of Spanish Baroque painting."
+    },
+    {
+      "qid": "Q132711",
+      "reason": "Pope Paul V reigned from 1605 to 1621, and Caravaggio spent his final years in exile pursuing a pardon from him for the killing of Ranuccio Tomassoni."
+    }
+  ],
+  "meta": {
+    "qid": "Q42207",
+    "locale": "en",
+    "subjectDates": "1571–1610",
+    "approvedAt": "2026-12-29T16:51:15.553Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

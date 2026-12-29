@@ -1,0 +1,121 @@
+{
+  "overview": "Eugenio Pacelli, who reigned as Pope Pius XII from 1939 to 1958, led the Catholic Church through World War II, the Holocaust, and the opening decade of the Cold War. Before his election, the Roman-born diplomat served as papal nuncio to Germany and Cardinal Secretary of State, negotiating concordats with European governments including the controversial 1933 Reichskonkordat with Nazi Germany. His wartime neutrality and reluctance to publicly name the Nazis while condemning atrocities remain fiercely debated among historians, even as defenders cite quiet Vatican diplomacy and shelter extended to Jews. Beyond the war, he ended over five centuries of Italian majority in the College of Cardinals, issued 41 encyclicals, and in 1950 invoked ex cathedra papal infallibility to define the dogma of the Assumption of Mary.",
+  "keyMoments": [
+    {
+      "date": "July 1933",
+      "title": "Signing the Reichskonkordat",
+      "text": "As Cardinal Secretary of State under **Pius XI**, Pacelli negotiated and signed a national concordat with Nazi Germany, represented by Vice-Chancellor Franz von Papen, on 20 July 1933. The treaty promised legal protections for Catholic schools, associations, and clergy, while **Adolf Hitler** hoped it would disarm domestic Catholic opposition and lend international respectability to the new regime. When the Nazis repeatedly violated its terms, Pacelli issued 55 formal protests and later drafted Pius XI's 1937 encyclical **Mit brennender Sorge**, written in German and read from pulpits across the country.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XII",
+      "at": {
+        "year": 1933,
+        "month": 7
+      }
+    },
+    {
+      "date": "March 1939",
+      "title": "Election on the eve of war",
+      "text": "On 2 March 1939—his 63rd birthday—cardinals chose Pacelli after one day and three ballots, making him the first Secretary of State elected pope since the 17th century. He took the name Pius XII in honor of **Pius XI**, who had hinted in 1937 that his chief diplomat should succeed him. Months later, after Germany and the Soviet Union invaded Poland, his inaugural encyclical **Summi Pontificatus** condemned racial persecution and the killing of noncombatants without naming either regime, setting the cautious public tone of his **wartime papacy**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XII",
+      "at": {
+        "year": 1939,
+        "month": 3
+      }
+    },
+    {
+      "date": "1942–1944",
+      "title": "Neutrality during the Holocaust",
+      "text": "In his **1942 Christmas address**, broadcast on Vatican Radio after reports of mass killings reached Rome, Pius deplored the murder of hundreds of thousands because of nationality or race without explicitly naming Jews or Nazi Germany. Allied diplomats judged the phrasing inadequate, while Nazi officials privately called it an attack on the Reich. When German troops occupied Rome in 1943, **477 Jews** hid inside the Vatican and over 4,200 in Roman monasteries and convents, though historians debate whether local clergy acted on papal orders or independently.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XII",
+      "period": {
+        "start": {
+          "year": 1942,
+          "month": 12
+        },
+        "end": {
+          "year": 1944,
+          "month": 6
+        }
+      }
+    },
+    {
+      "date": "1946–1950",
+      "title": "Globalizing the Church and defining dogma",
+      "text": "At his **1946 consistory**, Pius created 32 new cardinals—including the first from China—beginning a shift that, completed in 1953, ended more than **five centuries of Italian majority** in the College of Cardinals. On 1 November 1950, he issued the apostolic constitution Munificentissimus Deus, invoking **ex cathedra papal infallibility** to define the bodily Assumption of Mary into heaven. It was the first formal infallible definition since 1854 and remains the most recent time a pope has exercised that authority.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XII",
+      "period": {
+        "start": {
+          "year": 1946,
+          "month": 2
+        },
+        "end": {
+          "year": 1950,
+          "month": 11
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "After Pius XII died in October 1958, his wish to remain intact led his physician, **Riccardo Galeazzi-Lisi**, to attempt an experimental embalming using oils and resins inspired by ancient accounts. Intense autumn heat caused the body to decompose rapidly, reportedly turning it emerald green and forcing the public viewing to end early. Galeazzi-Lisi compounded the scandal by photographing the dying pope and **selling the images** to French magazines.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XII"
+    },
+    {
+      "text": "In his 1950 encyclical **Humani generis**, Pius XII acknowledged that evolutionary theory could explain the biological origin of the human body, provided Catholics maintained that each human **spiritual soul** is created directly by God. Nearly five decades later, Pope John Paul II upheld that exact distinction when noting that scientific evidence favored evolution.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XII"
+    },
+    {
+      "text": "For decades, historians argued over Pius XII's wartime role using an eleven-volume Vatican document collection published between 1965 and 1981. In March 2020, **Pope Francis** opened the full Vatican archives of his pontificate—**millions of pages** expected to take years to examine—which have already fueled fresh debate over secret early contacts between the Vatican and Nazi Germany.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XII"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q362",
+      "reason": "His pontificate spanned the global conflict, during which he maintained official Vatican neutrality while Rome endured Nazi occupation and Allied liberation."
+    },
+    {
+      "qid": "Q2763",
+      "reason": "His refusal to publicly name Nazi Germany during the genocide, alongside shelter extended to thousands of Roman Jews, remains the central controversy of his legacy."
+    },
+    {
+      "qid": "Q42323",
+      "reason": "As Cardinal Secretary of State under his predecessor, Pacelli negotiated the Reichskonkordat and drafted the 1937 anti-Nazi encyclical Mit brennender Sorge."
+    },
+    {
+      "qid": "Q352",
+      "reason": "Pacelli negotiated the 1933 Reichskonkordat with Hitler's government, later protested its violations, and drew lasting scrutiny over his wartime diplomacy toward the Reich."
+    },
+    {
+      "qid": "Q23873",
+      "reason": "He elevated Angelo Roncalli to the cardinalate in 1953, and Roncalli succeeded him as pope after his death in October 1958."
+    },
+    {
+      "qid": "Q8007",
+      "reason": "After Pacelli visited the United States in 1936, Roosevelt restored informal diplomatic ties with the Vatican in 1939 by sending a personal envoy."
+    }
+  ],
+  "meta": {
+    "qid": "Q2604",
+    "locale": "en",
+    "subjectDates": "1876–1958",
+    "approvedAt": "2026-12-29T16:32:25.994Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

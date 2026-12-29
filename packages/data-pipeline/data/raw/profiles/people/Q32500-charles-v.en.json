@@ -1,0 +1,120 @@
+{
+  "overview": "Charles V (1500–1558) was the Habsburg monarch who ruled Spain (as Charles I) from 1516 to 1556 and served as Holy Roman Emperor from 1519 to 1556, uniting the Low Countries, Spain and its American colonies, southern Italy, and much of Central Europe under one crown. He was the first ruler whose combined territories were described as “the empire on which the sun never sets.” Driven by the medieval ideal of a unified Catholic Christendom, he spent his reign fighting Francis I of France, the Ottoman Empire under Suleiman the Magnificent, and the spread of the Protestant Reformation, funding his campaigns with American silver and mounting debt. Exhausted by decades of war and religious division, he divided his realms between his son Philip II and his brother Ferdinand I in 1556 and retired to a Spanish monastery.",
+  "keyMoments": [
+    {
+      "date": "1519",
+      "title": "Election as Holy Roman Emperor",
+      "text": "Three years after becoming co-monarch of Castile and Aragon, Charles inherited the Austrian hereditary lands upon the death of his grandfather Maximilian I. In June 1519, the German electors chose him over **Francis I of France**, **Henry VIII of England**, and Frederick III of Saxony. Combining Habsburg Central Europe, the Burgundian Low Countries, Spain, and its American possessions, he adopted the imperial title Charles V and styled himself a new Charlemagne. Though his vast empire came to him through inheritance and election, he spent the rest of his life at war defending it.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+      "at": {
+        "year": 1519,
+        "month": 6
+      }
+    },
+    {
+      "date": "1521",
+      "title": "Outlawing Martin Luther at Worms",
+      "text": "Summoned to the **Diet of Worms** under an imperial promise of safe conduct, Martin Luther defended his Ninety-five Theses and refused to recant. Determined to preserve Catholic unity across realms held together only by his own person, Charles declared him a heretic and outlaw in the **Edict of Worms**. True to his word, however, he let Luther leave the city unharmed. On the road home, Luther was spirited away to Wartburg Castle by Frederick III of Saxony, where he began translating the Bible into German.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+      "at": {
+        "year": 1521
+      }
+    },
+    {
+      "date": "1525",
+      "title": "Capture of Francis I at Pavia",
+      "text": "Rivalry with France boiled over in northern Italy, where Francis I had invaded Lombardy and retaken Milan. Only Pavia held out until Charles’s forces crushed the French army and **captured Francis I** on 24 February 1525—the emperor’s own twenty-fifth birthday. To win his freedom, Francis signed the **Treaty of Madrid**, renouncing Burgundy and his claims in Navarre. Once released, however, he repudiated the treaty as signed under duress, restarting a cycle of Italian Wars that drained Habsburg finances for decades.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+      "at": {
+        "year": 1525,
+        "month": 2
+      }
+    },
+    {
+      "date": "1555–1556",
+      "title": "Dividing the Habsburg empire",
+      "text": "After decades of fighting France, the Ottomans, and German Protestants, Charles empowered his brother Ferdinand to sign the **Peace of Augsburg** in 1555, accepting the religious division of Germany. Between October 1555 and August 1556, he abdicated his crowns in Brussels, weeping and leaning on the shoulder of William the Silent during the public ceremony. He split his realms between the **Spanish Habsburgs** under his son Philip II and the **Austrian Habsburgs** under Ferdinand. Telling the assembly that his life had been “one long journey,” he retired to the Monastery of Yuste in Spain.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+      "period": {
+        "start": {
+          "year": 1555
+        },
+        "end": {
+          "year": 1556
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "With no fixed capital across his scattered realms, Charles made **40 journeys** and spent a quarter of his reign on the road. In his 1555 abdication speech in Brussels, he tallied ten visits to the Low Countries, nine to Germany, seven to Spain, seven to Italy, four to France, two to England, and two to North Africa—summing up his life as **one long journey**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+    },
+    {
+      "text": "Charles had a noticeably enlarged lower jaw, a congenital trait known as **mandibular prognathism** that grew even more pronounced in later generations as the **Habsburg jaw**. Repeated intermarriage among close relatives, used to keep kingdoms inside the dynasty, likely intensified the condition across the family line.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+    },
+    {
+      "text": "According to a **widely repeated legend**, Charles once quipped that he spoke Spanish (or Latin) to God, Italian to women, French to men, and German to his horse. In reality, French was his most natural language, he learned Castilian Spanish and German out of political necessity, and there is no contemporary evidence that he ever said the line—later writers also attributed variants of it to Frederick the Great.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q34417",
+      "reason": "Son and heir who received Spain, its American colonies, the Low Countries, and southern Italy when Charles divided the Habsburg realms in 1556."
+    },
+    {
+      "qid": "Q150611",
+      "reason": "Younger brother who governed the Austrian lands in Charles’s name, signed the Peace of Augsburg for him in 1555, and succeeded him as emperor."
+    },
+    {
+      "qid": "Q129857",
+      "reason": "Lifelong Valois rival whose army Charles’s forces crushed at Pavia in 1525 and who later allied with the Ottoman Empire against him."
+    },
+    {
+      "qid": "Q9554",
+      "reason": "German reformer whom Charles summoned to the Diet of Worms in 1521 and outlawed as a heretic, yet allowed to depart unharmed."
+    },
+    {
+      "qid": "Q8474",
+      "reason": "Ottoman sultan whose forces threatened Vienna and Hungary and challenged Habsburg control across the Mediterranean."
+    },
+    {
+      "qid": "Q12562",
+      "reason": "Religious upheaval that shattered the Catholic unity Charles tried to defend and ultimately led to the Peace of Augsburg in 1555."
+    },
+    {
+      "qid": "Q1496",
+      "reason": "Explorer whose expedition Charles supported, resulting in the first circumnavigation of the globe."
+    },
+    {
+      "qid": "Q7326",
+      "reason": "Conquistador whose conquest of the Aztec Empire brought New Spain and its wealth under Charles’s crown."
+    }
+  ],
+  "meta": {
+    "qid": "Q32500",
+    "locale": "en",
+    "subjectDates": "1500–1558",
+    "approvedAt": "2026-12-29T16:52:38.903Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

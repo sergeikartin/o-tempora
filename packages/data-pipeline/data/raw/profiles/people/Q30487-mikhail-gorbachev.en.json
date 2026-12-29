@@ -1,0 +1,124 @@
+{
+  "overview": "Mikhail Gorbachev (1931–2022) was the last leader of the Soviet Union, serving as General Secretary of the Communist Party from 1985 and as the country's first and only executive president from 1990 until its dissolution in 1991. Hoping to revitalize a stagnating system, he introduced glasnost (political openness) and perestroika (economic restructuring), withdrew troops from Afghanistan, and negotiated arms-control agreements with US president Ronald Reagan that helped end the Cold War. His refusal to send Soviet troops when Eastern European regimes fell in 1989 reshaped the continent peacefully, but the same reforms unleashed nationalist pressures at home that hardliners tried to halt with an August 1991 coup. Within months, the Soviet Union dissolved against his wishes, leaving him widely praised abroad and deeply divisive in Russia.",
+  "keyMoments": [
+    {
+      "date": "1985",
+      "title": "Taking charge of the Kremlin",
+      "text": "Following the deaths of Leonid Brezhnev, Yuri Andropov, and Konstantin Chernenko, the Politburo elected the 54-year-old Gorbachev as **General Secretary** on 11 March 1985. Convinced that the Soviet state needed reform to survive, he launched **glasnost** to widen freedom of speech and **perestroika** to decentralize the economy. Abroad, he moved to withdraw troops from the Soviet–Afghan War and opened summits with Ronald Reagan on curbing nuclear weapons—setting a very different tone from the aging leaders who preceded him.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+      "at": {
+        "year": 1985,
+        "month": 3
+      }
+    },
+    {
+      "date": "1989",
+      "title": "Eastern Europe breaks free",
+      "text": "As pro-democracy movements swept Central and Eastern Europe in 1989, Gorbachev broke with decades of Soviet precedent by refusing to send the military to prop up allied **Communist regimes**. That restraint opened the door to the **fall of the Berlin Wall** in November 1989 and rapid **German reunification** the next year. In October 1990, the Nobel Committee awarded him the Peace Prize for his leading role in transforming East–West relations and bringing the Cold War to a peaceful close.",
+      "sourceUrl": "https://www.nobelprize.org/prizes/peace/1990/gorbachev/facts/",
+      "at": {
+        "year": 1989
+      }
+    },
+    {
+      "date": "August 1991",
+      "title": "The failed August coup",
+      "text": "With nationalist demands threatening the union, a group of senior party hardliners known as the **Gang of Eight** placed Gorbachev under house arrest at his Crimean dacha in Foros and demanded he declare a state of emergency. When he refused, they claimed he was ill and declared his vice president in charge. Russian leader **Boris Yeltsin** rallied protesters outside Moscow's White House, collapsing the coup within days and leaving the Communist Party fatally discredited.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+      "at": {
+        "year": 1991,
+        "month": 8
+      }
+    },
+    {
+      "date": "December 1991",
+      "title": "Resignation and end of the USSR",
+      "text": "After Ukraine voted overwhelmingly for independence on 1 December, the leaders of Russia, Ukraine, and Belarus signed the **Belavezha Accords** without Gorbachev's knowledge, declaring the Soviet Union dissolved. Unable to save the federation, Gorbachev went on television inside the Kremlin on 25 December 1991 to resign as president, calling the breakup a regret while pointing to new political freedoms and the end of the **arms race**. The next day, the Soviet of the Republics voted the country out of existence.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+      "at": {
+        "year": 1991,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To raise money for a library and archive documenting perestroika, Gorbachev appeared in a **1998 Pizza Hut commercial** filmed in Moscow that aired internationally but not in Russia. During negotiations he reportedly insisted he would not eat the pizza himself, so his **granddaughter Anastasia** took the slice on camera instead while patrons debated his legacy.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev_Pizza_Hut_commercial"
+    },
+    {
+      "text": "Though he rose to lead an officially atheist state, Gorbachev was **named Viktor** at birth and secretly baptized Russian Orthodox at his mother's insistence, where his paternal grandfather christened him **Mikhail**. Decades later, after visiting the tomb of St Francis of Assisi in 2008, he publicly clarified that he was an atheist.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+    },
+    {
+      "text": "In 2004, long after leaving the Kremlin, Gorbachev won a **Grammy Award** for Best Spoken Word Album for Children. He shared the prize with former US president Bill Clinton and actress Sophia Loren for their recording of Sergei Prokofiev's **Peter and the Wolf**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9960",
+      "reason": "Met Gorbachev at a series of summits to limit nuclear weapons and end the Cold War."
+    },
+    {
+      "qid": "Q34453",
+      "reason": "Emerged as Gorbachev's main political rival in Russia, resisted the August 1991 coup, and helped dissolve the Soviet Union."
+    },
+    {
+      "qid": "Q5167679",
+      "reason": "Ended the country Gorbachev led and forced his resignation on 25 December 1991."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "Decades-long rivalry that Gorbachev's diplomacy and non-intervention policy helped bring to a peaceful close."
+    },
+    {
+      "qid": "Q69163529",
+      "reason": "Opened in November 1989 after Gorbachev declined to use Soviet force to prop up the East German regime."
+    },
+    {
+      "qid": "Q83085",
+      "reason": "Protracted conflict from which Gorbachev withdrew Soviet troops after taking power."
+    },
+    {
+      "qid": "Q7416",
+      "reason": "Met Gorbachev in 1984 before he became Soviet leader and famously declared she could do business with him."
+    },
+    {
+      "qid": "Q2518",
+      "reason": "West German chancellor who negotiated rapid German reunification with Gorbachev in 1990."
+    },
+    {
+      "qid": "Q44071",
+      "reason": "Former KGB chief and Soviet leader who mentored Gorbachev and pushed for him to succeed him."
+    },
+    {
+      "qid": "Q7747",
+      "reason": "Russian president whom Gorbachev initially welcomed before becoming a prominent critic of his rule."
+    }
+  ],
+  "meta": {
+    "qid": "Q30487",
+    "locale": "en",
+    "subjectDates": "1931–2022",
+    "approvedAt": "2026-12-29T16:43:12.065Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "overview": "Abraham Lincoln was the 16th president of the United States, serving from 1861 until his assassination in 1865. Raised on the American frontier in Kentucky and Indiana, the self-educated Illinois lawyer led the country through the American Civil War after his 1860 election triggered the secession of most Southern slave states. He preserved the Union, issued the Emancipation Proclamation, delivered the Gettysburg Address, and pushed the Thirteenth Amendment through Congress to abolish chattel slavery nationwide. Shot dead days after the main Confederate surrender, he remains one of the most consequential figures in American political history.",
+  "keyMoments": [
+    {
+      "date": "1858",
+      "title": "Seven debates forge a national voice",
+      "text": "Challenging Senator **Stephen A. Douglas** for his Illinois seat, Lincoln opened his campaign with the House Divided speech, warning that a nation half slave and half free could not permanently endure. The pair met in **seven open-air debates** that drew thousands and felt more like prizefights than Senate forums. Although Democrats won more legislative seats and sent Douglas back to Washington, Lincoln's sharp arguments against expanding slavery turned a prairie lawyer into a **national presidential contender**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+      "at": {
+        "year": 1858
+      }
+    },
+    {
+      "date": "1860–1861",
+      "title": "Election triggers secession and war",
+      "text": "Winning 39.8 percent of the vote in a four-way race without a single ballot cast for him in 10 of the 15 Southern slave states, Lincoln became the **first Republican president**. Before he took office in March 1861, seven Deep South states seceded and formed the Confederacy. When he chose to send provisions rather than surrender **Fort Sumter**, Confederate forces opened fire on April 12, starting the **American Civil War**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+      "period": {
+        "start": {
+          "year": 1860,
+          "month": 11
+        },
+        "end": {
+          "year": 1861,
+          "month": 4
+        }
+      }
+    },
+    {
+      "date": "January 1863",
+      "title": "A war for union becomes a war for freedom",
+      "text": "Following the Union victory at Antietam, Lincoln issued a preliminary warning and then signed the final **Emancipation Proclamation** on January 1, 1863. Issued as a military measure, it declared enslaved people in rebellious areas free while exempting loyal border states and Union-occupied Confederate territory. The document reshaped the conflict: every advance of federal troops expanded freedom, and **almost 200,000 Black soldiers and sailors** went on to serve in the **Union Army and Navy**.",
+      "sourceUrl": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+      "at": {
+        "year": 1863,
+        "month": 1
+      }
+    },
+    {
+      "date": "April 1865",
+      "title": "Victory followed by assassination",
+      "text": "Just five days after Robert E. Lee surrendered to Ulysses S. Grant at Appomattox Court House, Lincoln attended a play at **Ford's Theatre** in Washington, D.C., on April 14, 1865. Actor and Confederate sympathizer **John Wilkes Booth** slipped into the presidential box and shot him in the back of the head. Carried across the street to Petersen House, Lincoln died the next morning, becoming the **first U.S. president to be assassinated**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+      "at": {
+        "year": 1865,
+        "month": 4
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1849, Lincoln received a patent for a **flotation device designed to lift riverboats** over shallow water, a problem he knew from his early days hauling goods on flatboats. Although the invention was never built commercially, it made him the **only U.S. president to hold a patent**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abraham_Lincoln"
+    },
+    {
+      "text": "Lincoln's signature beard arrived late in life: he only grew it in **1860 after 11-year-old Grace Bedell** wrote suggesting whiskers would soften his thin face and help him win voters. When he grew one out, he became the **first U.S. president with a beard**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abraham_Lincoln"
+    },
+    {
+      "text": "After the **Dakota War of 1862** in Minnesota, a military trial sentenced 303 Dakota warriors to death. Lincoln pardoned all but 39, and with one execution suspended, **38 men were hanged** in the largest mass execution in U.S. history; when a congressman told him hanging all 303 would have won more votes, Lincoln replied that he could not afford to hang men for votes.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abraham_Lincoln"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8676",
+      "reason": "As commander-in-chief, Lincoln directed the Union war effort throughout the conflict that ended secession and slavery."
+    },
+    {
+      "qid": "Q391358",
+      "reason": "Lincoln's 1863 executive order transformed the Civil War into a struggle to abolish slavery in the rebellious states."
+    },
+    {
+      "qid": "Q34836",
+      "reason": "Impressed by his victories at Shiloh and Vicksburg, Lincoln promoted Grant to command all Union armies in 1864."
+    },
+    {
+      "qid": "Q165557",
+      "reason": "Lee commanded the main Confederate army against Lincoln's generals until surrendering to Grant at Appomattox in April 1865."
+    },
+    {
+      "qid": "Q180914",
+      "reason": "Booth fatally shot Lincoln at Ford's Theatre on April 14, 1865, five days after Lee's surrender."
+    },
+    {
+      "qid": "Q8612",
+      "reason": "Lincoln's second-term vice president, a War Democrat from Tennessee, succeeded him as president upon his assassination."
+    },
+    {
+      "qid": "Q33132",
+      "reason": "Lincoln delivered the Gettysburg Address while dedicating the battlefield cemetery after the pivotal Union victory there."
+    }
+  ],
+  "meta": {
+    "qid": "Q91",
+    "locale": "en",
+    "subjectDates": "1809–1865",
+    "approvedAt": "2026-12-29T16:27:41.864Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

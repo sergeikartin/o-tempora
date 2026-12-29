@@ -1,0 +1,117 @@
+{
+  "overview": "Francis of Assisi (born Giovanni di Pietro di Bernardone) was an Italian Catholic friar, deacon, mystic, and poet who lived in central Italy in the late twelfth and early thirteenth centuries. Born into a prosperous merchant family, he gave up wealth and inheritance to live in voluntary poverty, mend ruined chapels, and care for lepers before founding the Order of Friars Minor—the Franciscans—along with the Poor Clares and a lay Third Order. Known for his preaching across Italy, his 1219 meeting with Sultan Al-Kamil during the Fifth Crusade, and his Umbrian poem the Canticle of Brother Sun, he died in 1226 and was canonized less than two years later. His emphasis on simplicity, peace, and kinship with creation shaped Catholic monasticism and made him a lasting symbol of humility and care for the natural world.",
+  "keyMoments": [
+    {
+      "date": "1209–1210",
+      "title": "Papal approval of the Franciscans",
+      "text": "After gathering eleven followers in Assisi, Francis wrote a short biblical rule and traveled with them to Rome to ask **Pope Innocent III** to recognize their way of life. Securing papal permission kept the group aligned with the Church rather than risking charges of heresy like the Waldensians decades earlier. Innocent initially hesitated before granting oral approval—traditionally dated to **16 April 1210**—after a reported dream in which Francis held up the **Lateran Basilica**, formally launching the Order of Friars Minor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_of_Assisi",
+      "period": {
+        "start": {
+          "year": 1209
+        },
+        "end": {
+          "year": 1210
+        }
+      }
+    },
+    {
+      "date": "1219",
+      "title": "Crossing Crusader lines at Damietta",
+      "text": "During the **Fifth Crusade**, Francis sailed to Egypt and joined a Crusader army besieging Damietta, hoping either to convert the Muslim ruler or die a martyr. Probably during a four-week ceasefire after a bloody Christian assault in August 1219, he and Friar Illuminatus crossed enemy lines to meet **Sultan Al-Kamil**, a nephew of Saladin. The sultan received him graciously and returned him unharmed; no known Arab source mentions the visit, yet Franciscans later maintained an almost uninterrupted presence in the **Holy Land**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_of_Assisi",
+      "at": {
+        "year": 1219
+      }
+    },
+    {
+      "date": "1223",
+      "title": "A permanent rule for a growing order",
+      "text": "As the Franciscan movement expanded across Europe, Francis's earlier, informal guidelines struggled to govern thousands of friars. In November 1223, **Pope Honorius III** issued the papal bull approving the revised **Second Rule** (Regula bullata), a tighter legal text that bound the brothers to obedience, chastity, and owning nothing of their own. With the order's structure secured under Rome's authority, Francis stepped back increasingly from administrative affairs.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_of_Assisi",
+      "at": {
+        "year": 1223,
+        "month": 11
+      }
+    },
+    {
+      "date": "1224",
+      "title": "Stigmata on Mount La Verna",
+      "text": "During a forty-day fast on **Mount La Verna** ahead of Michaelmas, Francis experienced a vision on 17 September 1224 in which a six-winged seraph on a cross appeared to him. According to the account left by his companion **Brother Leo**, he afterward bore **stigmata** resembling the wounds of the crucified Christ on his hands and feet—the earliest definite recorded account of the phenomenon. Already suffering from severe eye disease, Francis spent his final two years in worsening health before dying near Assisi in 1226.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_of_Assisi",
+      "at": {
+        "year": 1224,
+        "month": 9
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Francis staged what is remembered as the first **live Nativity scene** at Greccio, he skipped painted backdrops and statues, using only a straw-filled manger set between a **real ox and donkey**. Biographers Thomas of Celano and Bonaventure recorded that the manger itself served as the altar for Christmas Mass so worshippers could experience the poverty of Christ's birth with their own senses.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_of_Assisi"
+    },
+    {
+      "text": "Rather than writing in Church Latin, Francis composed his famous **Canticle of Brother Sun** in his spoken **Umbrian vernacular**, making it one of the earliest surviving literary works in Italian. In the poem, he praises God by calling the sun, moon, wind, water, fire, and earth his brothers and sisters—a phrase that centuries later inspired Pope Francis's 2015 environmental encyclical, Laudato si'.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_of_Assisi"
+    },
+    {
+      "text": "After Francis was buried under the Lower Basilica in Assisi in 1230, Brother Elias had the **tomb hidden** to protect the relics from raiders. Its exact location remained lost for nearly six centuries until it was **rediscovered in 1818**, and in 1978 a commission appointed by Pope Paul VI confirmed the remains inside the ancient stone tomb.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_of_Assisi"
+    },
+    {
+      "text": "On 13 March 2013, Argentine Cardinal Jorge Mario Bergoglio became the **first pope in history** to choose the name Francis. He later told journalists that immediately after his election, Cardinal Cláudio Hummes embraced him and urged, **“Don't forget the poor”**—instantly bringing Francis of Assisi to mind.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francis_of_Assisi"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q191107",
+      "reason": "Clare of Assisi heard Francis preach in 1211, left her noble family the following year to join him, and founded the Second Franciscan Order (the Poor Clares)."
+    },
+    {
+      "qid": "Q128076",
+      "reason": "Pope Innocent III granted Francis and his early followers oral approval in Rome, establishing the Order of Friars Minor within the Catholic Church."
+    },
+    {
+      "qid": "Q124831",
+      "reason": "As Cardinal Ugolino di Conti, Pope Gregory IX served as Cardinal Protector of the order, helped shape its official rule, and canonized Francis in July 1228."
+    },
+    {
+      "qid": "Q43746",
+      "reason": "Franciscan theologian Bonaventure wrote an influential biography of Francis and preserved early accounts of his life and miracles."
+    },
+    {
+      "qid": "Q167477",
+      "reason": "Anthony of Padua joined the Franciscans during Francis's lifetime and received Francis's direct authorization to teach theology to the friars."
+    },
+    {
+      "qid": "Q450675",
+      "reason": "In 2013, Pope Francis became the first pontiff to take the name of Francis of Assisi, citing his concern for the poor, and later drew on his Canticle for the encyclical Laudato si'."
+    }
+  ],
+  "meta": {
+    "qid": "Q676555",
+    "locale": "en",
+    "subjectDates": "1182–1226",
+    "approvedAt": "2026-12-29T16:30:58.555Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

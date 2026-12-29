@@ -1,0 +1,109 @@
+{
+  "overview": "Miguel de Cervantes (1547–1616) was a Spanish novelist, playwright, and poet who fought as a soldier, endured five years as a captive in Algiers, and spent much of his life in poverty working as a government purchasing agent and tax collector. He is best known for the two-part Don Quixote (1605, 1615), widely regarded as the first modern novel, which satirized chivalric romances through the adventures of an aging country gentleman and his practical squire, Sancho Panza. His other major works include the short-story collection Novelas ejemplares (1613) and a posthumous novel, Los trabajos de Persiles y Sigismunda (1617). His influence on literature is so lasting that Spanish is often called the language of Cervantes.",
+  "keyMoments": [
+    {
+      "date": "October 1571",
+      "title": "Wounded at Lepanto",
+      "text": "After fleeing Madrid following a 1569 arrest warrant for wounding a man in a duel, he enlisted in a Spanish naval infantry regiment and sailed aboard the galley Marquesa at the **Battle of Lepanto**. Fighting in the Holy League fleet commanded by **John of Austria**, he took two chest wounds and a third injury that left his left hand useless. The commander approved four pay increases for him, and the disability earned him the lifelong nickname **El manco de Lepanto**, the one-handed man of Lepanto.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+      "at": {
+        "year": 1571,
+        "month": 10
+      }
+    },
+    {
+      "date": "1575–1580",
+      "title": "Captivity and ransom in Algiers",
+      "text": "While sailing home from Naples in September 1575, his galley Sol was intercepted near Barcelona by **Ottoman corsairs**, who carried him and his brother Rodrigo to Algiers to be held for ransom. Rodrigo was freed in 1577, but their family could not afford his older brother's higher price, leaving him imprisoned through **four escape attempts**. After nearly five years, the **Trinitarians**—a Catholic order devoted to redeeming captives—paid his ransom in 1580 and returned him to Madrid.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+      "period": {
+        "start": {
+          "year": 1575,
+          "month": 9
+        },
+        "end": {
+          "year": 1580
+        }
+      }
+    },
+    {
+      "date": "January 1605",
+      "title": "Don Quixote appears",
+      "text": "After two decades without a major book, Cervantes published **Part One of Don Quixote**, explicitly aiming to puncture the popularity of chivalric romances. Mixing everyday speech with comic realism, the story of **Don Quixote and Sancho Panza** broke from the elevated conventions of earlier prose and caught on immediately. By April 1605, both characters were already appearing in public masquerades celebrating the birth of the future King Philip IV.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+      "at": {
+        "year": 1605,
+        "month": 1
+      }
+    },
+    {
+      "date": "1615",
+      "title": "Answering a rival sequel",
+      "text": "Demands for a continuation grew after Part One, and in 1614 an unauthorized volume appeared under the pseudonym **Alonso Fernández de Avellaneda**. The fake sequel may have pushed Cervantes to finish his own **Part Two of Don Quixote** the next year. Widely judged deeper and more reflective than the first volume, it folds the rival book directly into the story—having Don Quixote meet characters reading it, reject its account, and change course to avoid Zaragoza.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alonso_Fern%C3%A1ndez_de_Avellaneda",
+      "at": {
+        "year": 1615
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "UNESCO's **World Book and Copyright Day** falls on 23 April in part because both Cervantes and William Shakespeare were long recorded as having died on **23 April 1616**. In reality, they died eleven days apart: Cervantes died on 22 April and was buried on the 23rd, while England still used the Julian calendar, putting Shakespeare's death on 3 May by the Gregorian calendar already used in Spain.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/World_Book_Day"
+    },
+    {
+      "text": "Cervantes was buried as a pauper in Madrid's **Convent of the Barefoot Trinitarians**, in gratitude to the order that had ransomed him in 1580, and his remains vanished after rebuilding work in 1673. In 2015, forensic investigators located caskets containing bone fragments and a board bearing the initials **M.C.**; matching the injuries from Lepanto, officials confirmed his identity and gave him a formal reburial that June.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+    },
+    {
+      "text": "**Sigmund Freud** claimed he learned Spanish simply to read Cervantes in the original, admiring especially The Dialogue of the Dogs from Novelas ejemplares. Between 1871 and 1881, the young Freud and his close friend Eduard Silberstein exchanged letters signed with the pen names **Cipión and Berganza**, the two talking dogs from that story.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q165425",
+      "reason": "Cervantes fought in this 1571 naval victory, suffering wounds that permanently disabled his left hand."
+    },
+    {
+      "qid": "Q157107",
+      "reason": "Commanded the Holy League fleet at Lepanto and approved four separate pay increases for Cervantes."
+    },
+    {
+      "qid": "Q34417",
+      "reason": "As Spain's monarch, Philip II oversaw the Lepanto campaign and the royal fleet for which Cervantes later requisitioned grain and oil."
+    },
+    {
+      "qid": "Q165257",
+      "reason": "Spain's dominant contemporary playwright, whose friends have been theorized as possible authors of the 1614 Avellaneda sequel."
+    },
+    {
+      "qid": "Q692",
+      "reason": "Cervantes's English contemporary whose 1616 death anniversary on 23 April—though eleven days later by calendar—inspired World Book Day."
+    }
+  ],
+  "meta": {
+    "qid": "Q5682",
+    "locale": "en",
+    "subjectDates": "1547–1616",
+    "approvedAt": "2026-12-29T16:43:11.251Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

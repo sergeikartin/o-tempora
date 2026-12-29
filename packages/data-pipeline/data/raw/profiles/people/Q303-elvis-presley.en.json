@@ -1,0 +1,111 @@
+{
+  "overview": "Elvis Presley was an American singer and actor who moved from Tupelo, Mississippi, to Memphis, Tennessee, as a teenager and emerged in the mid-1950s as the defining figure of rock and roll. Beginning at Sun Records with producer Sam Phillips in 1954, he fused country, gospel, and rhythm and blues into rockabilly before signing with RCA Victor and scoring number-one hits such as \"Heartbreak Hotel\" and \"Hound Dog.\" After US Army service and a 1960s stretch dominated by formulaic Hollywood films, he staged a widely watched 1968 television comeback special, launched a Las Vegas residency, and gave the 1973 satellite concert Aloha from Hawaii. His energetic, boundary-crossing performances sparked fierce generational controversy while helping bring Black musical idioms into mainstream American culture before his death at Graceland in 1977 at age 42.",
+  "keyMoments": [
+    {
+      "date": "July 1954",
+      "title": "Breakthrough session at Sun Records",
+      "text": "Late on the night of July 5, 1954, a fruitless recording session in Memphis turned around when Presley launched into Arthur Crudup's 1946 blues song **\"That's All Right.\"** Guitarist Scotty Moore and bassist Bill Black joined in, and producer **Sam Phillips** immediately began taping the loose, driving sound he had been chasing. Three days later, disc jockey Dewey Phillips played the track repeatedly on Memphis radio and interviewed Presley on air, deliberately asking what high school he attended to clarify his race for callers who assumed he was Black.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elvis_Presley",
+      "at": {
+        "year": 1954,
+        "month": 7
+      }
+    },
+    {
+      "date": "September 1956–January 1957",
+      "title": "Ed Sullivan debut and national stardom",
+      "text": "After turning down Presley earlier and then losing a Sunday ratings battle to Steve Allen, **Ed Sullivan** paid an unprecedented $50,000 for three appearances. On September 9, 1956, roughly **60 million viewers**—about 82 percent of the US television audience—watched guest host Charles Laughton introduce him from Hollywood. Contrary to popular myth, CBS filmed him head-to-toe during his first two broadcasts and restricted cameras to the **waist up** only on January 6, 1957, when he closed with \"Peace in the Valley\" and Sullivan praised him as \"a real decent, fine boy.\"",
+      "sourceUrl": "https://www.edsullivan.com/artists/elvis-presley/",
+      "period": {
+        "start": {
+          "year": 1956,
+          "month": 9
+        },
+        "end": {
+          "year": 1957,
+          "month": 1
+        }
+      }
+    },
+    {
+      "date": "December 1968",
+      "title": "Television comeback in black leather",
+      "text": "Frustrated after years of starring in critically panned Hollywood musicals with shrinking chart returns, Presley reclaimed his stage presence in NBC's **Elvis** television special, later known as the **'68 Comeback Special**. Aired on December 3, 1968, the broadcast featured his first live performances since 1961, with Presley dressed in tight black leather singing and playing guitar before a small studio audience. It captured 42 percent of the total viewing audience, NBC's highest rating of the season, and paved the way for From Elvis in Memphis and a lucrative Las Vegas residency.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elvis_Presley",
+      "at": {
+        "year": 1968,
+        "month": 12
+      }
+    },
+    {
+      "date": "January 1973",
+      "title": "First solo global satellite concert",
+      "text": "On January 14, 1973, Presley performed **Aloha from Hawaii**, the first concert by a solo artist broadcast globally via satellite. It aired live to prime-time audiences across Asia and Oceania, reached 28 European countries the next night, and drew a 57 percent US audience share when an extended cut aired in April. Clad in his white, **American Eagle–studded jumpsuit**, he raised funds for cancer research and released an accompanying double album that became his last US number-one pop LP during his lifetime.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elvis_Presley",
+      "at": {
+        "year": 1973,
+        "month": 1
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "On December 21, 1970, Presley arranged an Oval Office meeting with President Richard Nixon to volunteer his help fighting youth drug culture. Ironically for a performer whose own prescription drug abuse would soon escalate, he asked the president for a **Bureau of Narcotics and Dangerous Drugs badge** to give his anti-drug crusade official sanction.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elvis_Presley"
+    },
+    {
+      "text": "During an unscheduled visit to Sun Records on December 4, 1956, Presley jumped into an impromptu jam with Carl Perkins and Jerry Lee Lewis, while Johnny Cash briefly stopped by to pose for photos. Owner Sam Phillips quietly kept the tape rolling, capturing the **\"Million Dollar Quartet\"** session that remained a secret until bootlegs surfaced in 1980.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elvis_Presley"
+    },
+    {
+      "text": "Even behind the Iron Curtain, where his records were officially unavailable, Presley's 1957 fame sparked underground ingenuity. According to contemporary reporting, bootleg pressings of his songs etched onto **discarded X-ray plates** commanded high prices on the black market in Leningrad.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elvis_Presley"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q42775",
+      "reason": "Fellow Sun Records artist who stopped by Sam Phillips' studio and posed for photos during the December 1956 \"Million Dollar Quartet\" session."
+    },
+    {
+      "qid": "Q40912",
+      "reason": "Condemned rock and roll in 1957 as \"brutal, ugly, degenerate, vicious,\" yet paid Presley an unheard-of $125,000 for eight minutes of singing on his 1960 Welcome Home Elvis television special."
+    },
+    {
+      "qid": "Q9588",
+      "reason": "Met Presley in the Oval Office on December 21, 1970, where the singer requested a federal narcotics badge to help combat drug culture."
+    },
+    {
+      "qid": "Q234773",
+      "reason": "Met Presley in West Germany in 1959 during his Army service, married him in 1967, and had one daughter, Lisa Marie."
+    },
+    {
+      "qid": "Q202319",
+      "reason": "Early rock and roll star whose live shows Presley opened for in October 1955; Haley recognized his feel for rhythm and advised him to sing fewer ballads."
+    }
+  ],
+  "meta": {
+    "qid": "Q303",
+    "locale": "en",
+    "subjectDates": "1935–1977",
+    "approvedAt": "2026-12-29T16:51:19.844Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}
