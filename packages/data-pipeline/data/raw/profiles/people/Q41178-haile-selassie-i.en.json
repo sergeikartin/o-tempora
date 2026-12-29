@@ -1,0 +1,112 @@
+{
+  "overview": "Haile Selassie I (born Tafari Makonnen; 1892–1975) ruled Ethiopia as regent from 1916 and as emperor from 1930 to 1974, making him a defining figure of modern Ethiopian history. Seeking to centralize and modernize an ancient monarchy, he introduced Ethiopia's first written constitution in 1931, abolished slavery in 1942, and presided over the founding of the Organisation of African Unity in Addis Ababa in 1963. After Fascist Italy invaded in 1935, his exile and appeal to the League of Nations made him an international symbol of anti-fascism, while his royal titles and coronation inspired the Rastafari movement in Jamaica to revere him as a messiah. Deposed by the Marxist military junta known as the Derg in 1974 and murdered in detention the following year, he left a complex legacy praised for diplomacy and independence yet criticized for autocracy, unresolved land inequality, and the slow pace of reform.",
+  "keyMoments": [
+    {
+      "date": "1930",
+      "title": "Coronation as Emperor",
+      "text": "After serving as regent under Empress Zewditu since 1916 and defeating a rebellion by her husband at the Battle of Anchem, Tafari Makonnen took the throne on 2 November 1930 under the regnal name Haile Selassie I, meaning \"Power of the Trinity.\" Royals and envoys from across the world traveled to Addis Ababa's Cathedral of St. George for the lavish ceremony, which drew coverage in Time magazine and film footage by Burton Holmes. Reports of the spectacle also reached Jamaica, where his titles—**King of Kings** and **Conquering Lion of the Tribe of Judah**—helped spark the Rastafari movement.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Haile_Selassie#King_and_Emperor",
+      "at": {
+        "year": 1930,
+        "month": 11
+      }
+    },
+    {
+      "date": "1936",
+      "title": "Appeal to the League of Nations",
+      "text": "After Fascist Italy invaded Ethiopia in October 1935 and deployed chemical weapons against both soldiers and Red Cross field hospitals, the emperor chose exile so he could plead his country's case in Geneva. Though fluent in French, he addressed the assembly in his native **Amharic**, warning that the **League of Nations** had failed to uphold collective security. The speech brought worldwide admiration—and Italy's walkout—yet produced only partial sanctions, leaving Ethiopia under Italian occupation until **1941**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Haile_Selassie#Collective_security_and_the_League_of_Nations,_1936",
+      "at": {
+        "year": 1936
+      }
+    },
+    {
+      "date": "1963",
+      "title": "Founding of the Organisation of African Unity",
+      "text": "As decolonization reshaped the continent, the emperor positioned Ethiopia as a diplomatic bridge between newly independent states and the West. In May 1963, he presided over the creation of the **Organisation of African Unity**, the precursor to the African Union, which established its headquarters in **Addis Ababa**. Elected as the body's **first chairperson**, he steered the group toward a more moderate stance than the anti-Western rhetoric of leaders such as Kwame Nkrumah and helped mediate the border conflict between Morocco and Algeria.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Haile_Selassie#Eritrean_annexation_and_uprising",
+      "at": {
+        "year": 1963,
+        "month": 5
+      }
+    },
+    {
+      "date": "1974–1975",
+      "title": "Overthrow and secret murder",
+      "text": "Severe famine in **Wollo**—estimated to have killed 40,000 to 80,000 people between 1972 and 1974—combined with inflation and military mutinies to shatter his authority at home. On 12 September 1974, a committee of junior officers known as the **Derg** deposed the 82-year-old emperor and placed him under house arrest at the Grand Palace, ending the Solomonic dynasty's long rule. State media claimed he died of respiratory failure in August 1975, but in 1994 an Ethiopian court found former officials guilty of **strangling him** on his bed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Haile_Selassie#Murder_and_cover-up",
+      "period": {
+        "start": {
+          "year": 1974
+        },
+        "end": {
+          "year": 1975
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "While touring Jerusalem in 1924, the future emperor visited an Armenian monastery and adopted **40 Armenian orphans** who had survived the Armenian Genocide. Known in Amharic as the Arba Lijoch (\"forty children\"), they received musical training and went on to form Ethiopia's **imperial brass band**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Haile_Selassie#Travel_abroad"
+    },
+    {
+      "text": "When he flew into Kingston on 21 April 1966, roughly **100,000 Rastafari** gathered at Palisadoes Airport to greet the man they revered as the messiah, and the crowd rushed the tarmac through a haze of ganja smoke. Unable to descend, the emperor retreated inside the plane until Rastafari leader **Mortimer Planno** boarded to negotiate his exit, a day still commemorated as Grounation Day.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Haile_Selassie#Rastafari_messiah"
+    },
+    {
+      "text": "For nearly two decades after the Derg announced his death in 1975, the whereabouts of his body remained secret. After the Soviet-backed regime fell in 1991, workers uncovered his **bones under a concrete slab** on the palace grounds in 1992, and he was finally buried at Addis Ababa's **Holy Trinity Cathedral** in 2000.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Haile_Selassie#Funeral_and_veneration"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q94916",
+      "reason": "Italy's 1935 invasion forced him into exile and became the defining crisis of his reign."
+    },
+    {
+      "qid": "Q23559",
+      "reason": "Ordered the 1935 conquest of Ethiopia that drove Haile Selassie to appeal to the League of Nations."
+    },
+    {
+      "qid": "Q38130",
+      "reason": "Admitted Ethiopia in 1923 after he pledged to end slavery and heard his 1936 plea against Italian aggression."
+    },
+    {
+      "qid": "Q191703",
+      "reason": "Founded in Addis Ababa in 1963 under his presidency, with him serving as its first chairperson."
+    },
+    {
+      "qid": "Q244748",
+      "reason": "Great-uncle whose Solomonic lineage and cautious modernization policies Haile Selassie inherited and continued."
+    },
+    {
+      "qid": "Q409",
+      "reason": "Popularized the Rastafari movement worldwide, amplifying Haile Selassie's spiritual legacy after his death."
+    }
+  ],
+  "meta": {
+    "qid": "Q41178",
+    "locale": "en",
+    "subjectDates": "1892–1975",
+    "approvedAt": "2026-12-29T17:21:55.970Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

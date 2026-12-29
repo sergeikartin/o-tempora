@@ -1,0 +1,125 @@
+{
+  "overview": "Born in Pretoria, South Africa in 1971 and later naturalized as a U.S. citizen, Elon Musk is an industrialist who transformed multiple technology sectors through companies including SpaceX, Tesla, and PayPal. After making his early fortune in web software and online payments, he poured $100 million into building reusable rockets and took over an electric-car startup that grew into a trillion-dollar automaker, while also founding or acquiring Neuralink, the Boring Company, xAI, and Twitter (rebranded as X). Beyond business, he became a polarizing political figure, spending $291 million as the largest individual donor in the 2024 U.S. presidential election and briefly leading the Department of Government Efficiency in Donald Trump's second administration in 2025.",
+  "keyMoments": [
+    {
+      "date": "1995–2002",
+      "title": "Early software exits",
+      "text": "Musk dropped plans for a Stanford graduate program to co-found **Zip2**, an online city guide for newspapers that Compaq acquired for $307 million in 1999. He used his $22 million share to co-found X.com, an online bank that merged with Confinity to form **PayPal** before eBay bought the combined company for $1.5 billion in 2002. Walking away with $175.8 million as the largest shareholder gave him the capital to gamble on rockets and electric cars.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elon_Musk",
+      "period": {
+        "start": {
+          "year": 1995
+        },
+        "end": {
+          "year": 2002
+        }
+      }
+    },
+    {
+      "date": "2002–2012",
+      "title": "SpaceX reaches orbit and the station",
+      "text": "After two failed trips to Moscow to buy refurbished ballistic missiles, Musk founded **SpaceX** in May 2002 with $100 million of his own money. Three consecutive launch failures of the Falcon 1 nearly bankrupted him before a fourth flight reached orbit in 2008, securing a $1.6 billion NASA contract to resupply the **International Space Station**. Four years later, the company's **Dragon** spacecraft docked with the station, becoming the first commercial vehicle to do so.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elon_Musk",
+      "period": {
+        "start": {
+          "year": 2002
+        },
+        "end": {
+          "year": 2012
+        }
+      }
+    },
+    {
+      "date": "2004–2021",
+      "title": "Scaling Tesla into a giant",
+      "text": "Musk joined **Tesla** as its lead Series A investor in 2004, investing $6.35 million and becoming chairman, before taking over as CEO and product architect in 2008 amid the financial crisis. Starting with the lithium-ion Roadster, he pushed the company through mass-market launches including the Model S, Model 3, and Model Y alongside sprawling battery Gigafactories. In October 2021, Tesla reached a **$1 trillion market capitalization**, the sixth U.S. company ever to cross that mark.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elon_Musk",
+      "period": {
+        "start": {
+          "year": 2004
+        },
+        "end": {
+          "year": 2021
+        }
+      }
+    },
+    {
+      "date": "2022–2025",
+      "title": "Twitter takeover and Washington role",
+      "text": "In October 2022, Musk closed a **$44 billion acquisition of Twitter**, cutting staff, loosening content moderation, and rebranding the platform as X. Two years later, he threw his financial weight behind **Donald Trump**, donating $291 million to become the largest individual donor of the 2024 election. After Trump's inauguration in January 2025, Musk served as the de facto head of the **Department of Government Efficiency**, departing in May amid backlash over federal layoffs and foreign-aid cuts.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elon_Musk",
+      "period": {
+        "start": {
+          "year": 2022
+        },
+        "end": {
+          "year": 2025
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "At age ten, Musk taught himself to program using a **VIC-20 user manual**. By twelve, in 1983, he had written a BASIC-based space game called **Blastar** and sold it to PC and Office Technology magazine for roughly $500—his first commercial software deal, completed years before he moved to North America.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elon_Musk"
+    },
+    {
+      "text": "Because maiden rocket launches are risky, SpaceX opted against a concrete block on its February 2018 Falcon Heavy test flight and instead launched Musk's personal cherry-red **2010 Tesla Roadster**. A spacesuited mannequin dubbed **Starman** sat at the wheel, with Douglas Adams's The Hitchhiker's Guide to the Galaxy in the glove box and David Bowie's \"Space Oddity\" looped on the stereo, entering an orbit around the Sun that reaches beyond Mars.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elon_Musk%27s_Tesla_Roadster"
+    },
+    {
+      "text": "When SpaceX went public in June 2026, Musk briefly became the **first US-dollar trillionaire**, with his net worth hitting an intraday peak of $1.45 trillion the following week. By late July 2026, a SpaceX stock collapse had erased **$750 billion** of that paper fortune—the largest net worth loss in history.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elon_Musk"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q22686",
+      "reason": "Musk spent $291 million supporting Donald Trump's 2024 presidential campaign and served as a senior advisor leading DOGE during Trump's second term in 2025."
+    },
+    {
+      "qid": "Q25271",
+      "reason": "SpaceX's Dragon became the first commercial spacecraft to dock with the International Space Station in 2012, and its Crew Dragon launched astronauts there in 2020."
+    },
+    {
+      "qid": "Q9036",
+      "reason": "Tesla, Inc., the electric automaker Musk led as CEO from 2008, takes its name from inventor Nikola Tesla."
+    },
+    {
+      "qid": "Q115564437",
+      "reason": "Musk co-founded OpenAI in 2015 before leaving in 2018, later launching xAI and Grok to compete with OpenAI's ChatGPT."
+    },
+    {
+      "qid": "Q5284",
+      "reason": "Bill Gates publicly accused Musk in May 2025 of harming the world's poorest children through DOGE cuts to USAID, sparking a sharp public dispute."
+    },
+    {
+      "qid": "Q312556",
+      "reason": "Jeff Bezos is a fellow tech billionaire and rival in private spaceflight who preceded Musk among the world's wealthiest people."
+    }
+  ],
+  "meta": {
+    "qid": "Q317521",
+    "locale": "en",
+    "subjectDates": "1971–present",
+    "approvedAt": "2026-12-29T17:22:46.927Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

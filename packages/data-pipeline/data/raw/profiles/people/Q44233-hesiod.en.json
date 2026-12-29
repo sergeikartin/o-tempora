@@ -1,0 +1,94 @@
+{
+  "overview": "Hesiod was an ancient Greek poet from Boeotia active around 700 BCE, roughly contemporaneous with Homer. Unlike Homer’s anonymous epics of war and wandering, Hesiod stepped directly into his own verse to write the **Theogony**—a sweeping genealogy of the cosmos and the gods—and **Works and Days**, a farmer’s almanac and moral plea addressed to his brother. Ancient writers credited him and Homer with shaping Greek religion, and his surviving poems remain our earliest sources for the myths of **Pandora**, **Prometheus**, and the five **Ages of Man**.",
+  "keyMoments": [
+    {
+      "date": "c. 700 BCE",
+      "title": "Encounter with the Muses on Mount Helicon",
+      "text": "In the opening of the **Theogony**, Hesiod says he was herding sheep on the slopes of **Mount Helicon** when the **Muses** appeared and handed him a laurel staff, breathing a divine voice into him. Receiving a staff rather than a rhapsode’s lyre led ancient and modern scholars to infer he was not a professionally trained bard. Whether literal or literary, the scene made him the first named poet in the Western tradition to place himself inside his own work.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hesiod#Life"
+    },
+    {
+      "date": "c. 700 BCE",
+      "title": "Singing for a bronze tripod at Chalcis",
+      "text": "By his own account, the sea-shy poet crossed a narrow strait only once—to compete at the **funeral games for Amphidamas** in **Chalcis** on Euboea. He won a **bronze tripod** and dedicated it to the Muses back on Mount Helicon. Scholars identify Amphidamas with a hero of the Lelantine War (c. 730–705 BCE), making this brief voyage the best chronological anchor we have for Hesiod’s life and possibly an early performance of the **Theogony**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hesiod#Dating"
+    },
+    {
+      "date": "c. 700 BCE",
+      "title": "Charting the gods in the Theogony",
+      "text": "Drawing on Greek and likely Near Eastern creation traditions, the **Theogony** traces the universe from primordial **Chaos** through violent divine dynasties until **Zeus** secures cosmic order. Earlier local myths varied sharply from city to city, yet Herodotus later remarked that Hesiod and Homer gave the Greeks their shared family tree of gods. The poem also preserves the earliest surviving versions of **Prometheus**’s theft of fire and the creation of Pandora.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hesiod#Theogony"
+    },
+    {
+      "date": "c. 700 BCE",
+      "title": "Writing Works and Days to his brother",
+      "text": "After an inheritance dispute over their father’s farm in Ascra—a village Hesiod called “cruel in winter, hard in summer, never pleasant”—he composed **Works and Days** to lecture his brother **Perses** and denounce corrupt local judges. The poem moves from the myth of the **five Ages of Man** and Pandora’s jar into proverbs, honest labor, and a seasonal calendar for plowing and sailing. Rather than celebrating aristocratic warriors, it presents the daily grit of a working farmer as the truest measure of justice.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hesiod#Works_and_Days"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Later Greek legend pitted Hesiod directly against **Homer** in a poetic duel at Chalcis, expanding a line in Works and Days that never actually mentions Homer. In the **Certamen**, Homer improvises brilliantly to cheers from the crowd, yet the judge awards the prize tripod to Hesiod—arguing that verses praising **peace and farming** serve the community better than tales of war and slaughter.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Contest_of_Homer_and_Hesiod#Content"
+    },
+    {
+      "text": "A famous **Oracle of Delphi** legend claims Hesiod was warned he would die in Nemea, so he carefully avoided the town in the Peloponnese. He fled to Locris instead, only to be murdered at a local temple sacred to **Nemean Zeus**—turning his attempt to outrun fate into the classic Greek irony where the prophecy comes true anyway.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hesiod#Death"
+    },
+    {
+      "text": "One of the most striking bronze busts from **Herculaneum**—found with furrowed cheeks, unkempt hair, and a brooding gaze—was celebrated for centuries as **Seneca the Younger**. Only in 1813, when an inscribed portrait of the real Seneca surfaced, did scholars realize the mistake; many art historians now suspect the weathered face is an imagined Hellenistic portrait of **Hesiod**, the rough-hewn farmer-poet.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hesiod#Portrait_bust"
+    },
+    {
+      "text": "Centuries after his death, the travel writer **Pausanias** reported that locals in Boeotia still showed visitors an old **tablet of lead** engraved with the text of Works and Days near Mount Helicon. If Hesiod really dictated or wrote his poems down rather than relying solely on oral transmission, that early physical copy helps explain why his sharp, argumentative personality survived intact.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hesiod#Life"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q6691",
+      "reason": "Near-contemporary Greek epic poet whom ancient Greeks paired with Hesiod as a founder of shared religious myth and imagined as his rival in a legendary poetry contest."
+    },
+    {
+      "qid": "Q26825",
+      "reason": "5th-century BCE historian who credited Hesiod and Homer with establishing Greek divine genealogies and treated the two poets as near-contemporaries."
+    },
+    {
+      "qid": "Q868",
+      "reason": "Philosopher who traced the earliest inquiry into cosmic first causes back to Hesiod’s Theogony and recorded how Orchomenus honored Hesiod’s ashes."
+    },
+    {
+      "qid": "Q192931",
+      "reason": "Ancient travel writer who documented traditions surrounding Hesiod on Mount Helicon, including an old lead tablet said to carry Works and Days."
+    },
+    {
+      "qid": "Q192417",
+      "reason": "Hellenistic poet and scholar who praised Hesiodic didactic verse, comparing Aratus’s astronomical poem to the Astronomia attributed to Hesiod."
+    }
+  ],
+  "meta": {
+    "qid": "Q44233",
+    "locale": "en",
+    "subjectDates": "800–700 BCE",
+    "approvedAt": "2026-12-29T17:24:01.040Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

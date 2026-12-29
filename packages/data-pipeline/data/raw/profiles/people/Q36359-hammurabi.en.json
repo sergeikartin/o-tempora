@@ -1,0 +1,103 @@
+{
+  "overview": "Hammurabi was an Amorite king who ruled Babylon from c. 1792 to 1750 BCE, transforming it from a secondary city-state into the dominant power of Mesopotamia. Through shifting alliances and a rapid series of campaigns against rival kingdoms including Larsa, Eshnunna, and Mari, he brought nearly the entire region under Babylonian control. He is best remembered for the Code of Hammurabi, one of the oldest and longest surviving legal texts from the ancient Near East. Although his son Samsu-iluna failed to hold the empire together after his death, Hammurabi’s reputation as an ideal lawgiver endured for millennia and shaped modern views of ancient law.",
+  "keyMoments": [
+    {
+      "date": "1792 BCE",
+      "title": "Taking the throne of a modest kingdom",
+      "text": "Succeeding his father **Sin-muballit**, Hammurabi inherited a small realm hemmed in by stronger powers: Larsa to the south, Eshnunna to the northeast, and Upper Mesopotamia to the north. Early in his reign, he issued a **debt remission edict**—commemorated in his second year name as establishing law and justice in the land—while devoting his first two decades largely to public works, temple offerings, and cautious diplomacy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hammurabi#Early_years",
+      "at": {
+        "year": -1791,
+        "approximate": true
+      }
+    },
+    {
+      "date": "1763 BCE",
+      "title": "Conquest of Larsa",
+      "text": "After a coalition drove invading Elamite forces from the Mesopotamian plain, Hammurabi turned on his longtime southern rival **Rim-Sin of Larsa** with support from Mari. Babylonian troops besieged and seized the city, bringing Rim-Sin out alive and annexing the entire lower Mesopotamian plain. The victory ended two centuries of regional fragmentation and led Hammurabi to adopt the ancient title **king of Sumer and Akkad**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hammurabi#Major_conquests",
+      "at": {
+        "year": -1762
+      }
+    },
+    {
+      "date": "1761–1759 BCE",
+      "title": "Destruction of Mari",
+      "text": "Following a victory over Eshnunna, relations collapsed between Hammurabi and his former ally **Zimri-Lim of Mari**, largely over competing ambitions in the Jebel Sinjar region. Babylonian forces captured Mari and destroyed its **royal palace**, ending its independence and abruptly cutting off its diplomatic archives. Ironically, those surviving clay tablets became the richest source of evidence for Hammurabi’s rise to power.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hammurabi#Major_conquests",
+      "period": {
+        "start": {
+          "year": -1760
+        },
+        "end": {
+          "year": -1758
+        }
+      }
+    },
+    {
+      "date": "c. 1755–1750 BCE",
+      "title": "Issuing the law code",
+      "text": "Near the end of his reign, Hammurabi had a lengthy inscription—now divided into **282 legal provisions** framed by a prologue and epilogue—carved onto a monumental stone stele. Its relief depicts him standing before **Shamash**, the god of justice, presenting the king as a protector of the weak against the powerful. Whether strictly enforced in courts or composed as a royal monument and model for judges, it became the defining emblem of his rule.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hammurabi#The_Code_of_Hammurabi",
+      "period": {
+        "start": {
+          "year": -1754,
+          "approximate": true
+        },
+        "end": {
+          "year": -1749,
+          "approximate": true
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Just over **200 surviving letters** written by Hammurabi make him the Mesopotamian king with the largest known corpus of sent correspondence. The tablets found at Larsa show him personally investigating bribery, ordering field checks on small plots of land, and handling individual legal disputes—a hands-on style that historians view as an effort to bind newly conquered subjects directly to the crown.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hammurabi#Larsa_after_its_conquest"
+    },
+    {
+      "text": "The famous stele of the Code of Hammurabi did not survive in Babylon. In the mid-12th century BCE, raiders carried it off as war booty to **Susa** in present-day Iran, where French archaeologists unearthed it in fragments between **1901 and 1902**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hammurabi#The_Code_of_Hammurabi"
+    },
+    {
+      "text": "Beneath his serene public image as a just king, letters from Mari capture a sharp, **hot-tempered negotiator**. In one tense audience, Hammurabi repeatedly demanded to know who had received Babylonian troops before calling out envoys for withholding part of their report; in another, he snapped at foreign delegates angered over how garments were handed out at a banquet, declaring he would outfit whomever pleased him.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hammurabi#Personality_and_political_skills"
+    },
+    {
+      "text": "After conquering Larsa and absorbing the older traditions of Sumer, Hammurabi received **divine honors during his own lifetime**. Cuneiform texts occasionally prefixed his name with the sign for divinity, one inscription called him the god of his land, and personal names such as **Hammurabi-ili** (“Hammurabi is my god”) became common.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hammurabi#Ancient_commemorations"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q93304",
+      "reason": "The monumental collection of 282 legal provisions issued late in Hammurabi's reign that cemented his lasting reputation as a lawgiver."
+    }
+  ],
+  "meta": {
+    "qid": "Q36359",
+    "locale": "en",
+    "subjectDates": "1810–1750 BCE",
+    "approvedAt": "2026-12-29T17:21:50.650Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

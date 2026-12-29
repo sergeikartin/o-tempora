@@ -1,0 +1,120 @@
+{
+  "overview": "Ovid (Publius Ovidius Naso) was a Roman poet of the Augustan age, ranked alongside Virgil and Horace as one of the three canonical poets of Latin literature. He rose to fame with witty, erotic elegies such as the Amores and Ars Amatoria before completing his sprawling mythological epic, the Metamorphoses, around 8 CE. That same year Emperor Augustus banished him to Tomis on the Black Sea for reasons Ovid called only \"a poem and a mistake,\" and he died there about a decade later. Preserved and imitated across the Middle Ages and Renaissance, the Metamorphoses remains one of the most influential sources of classical mythology in Western art and literature.",
+  "keyMoments": [
+    {
+      "date": "c. 29–25 BCE",
+      "title": "Abandoning a legal career for poetry",
+      "text": "Educated in rhetoric in Rome alongside his brother, Ovid seemed headed for public life and briefly held minor judicial posts. After his brother died at age 20, he renounced law and resigned from office against his father's wishes, traveling to Athens, Asia Minor, and Sicily. By around **25 BCE** he had given his first poetic recitation and joined the literary circle of patron **Marcus Valerius Messalla Corvinus**, trading courtroom arguments for the playful **love elegy** that made his name.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ovid",
+      "period": {
+        "start": {
+          "year": -28,
+          "approximate": true
+        },
+        "end": {
+          "year": -24,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "c. 1 BCE–2 CE",
+      "title": "Teaching seduction in Ars Amatoria",
+      "text": "Building on the success of his early Heroides and Amores, Ovid released **Ars Amatoria** (\"The Art of Love\"), a three-book mock-textbook advising men and women on how to court, seduce, and keep lovers. The witty poem cast Ovid himself as a **praeceptor amoris**, a \"teacher of love,\" and openly parodied serious didactic verse. Its lighthearted treatment of **adultery** stood in sharp contrast to Augustus's strict moral and marriage legislation of 18 BCE.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ovid",
+      "period": {
+        "start": {
+          "year": 0,
+          "approximate": true
+        },
+        "end": {
+          "year": 2,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "8 CE",
+      "title": "Banishment to the Black Sea",
+      "text": "By 8 CE Ovid had finished his fifteen-book epic, the **Metamorphoses**, cataloging nearly 250 Greek and Roman myths of transformation from the creation of the world to Julius Caesar's deification. That same year **Augustus** banished him to Tomis (modern Constanța, Romania) without any Senate trial or court ruling. Ovid blamed his downfall on **carmen et error**—\"a poem and a mistake\"—hinting at something beyond Ars Amatoria while refusing to explain the exact offense.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ovid",
+      "at": {
+        "year": 8
+      }
+    },
+    {
+      "date": "9–16 CE",
+      "title": "Pleading for recall from exile",
+      "text": "Cut off from Rome's libraries, Ovid abandoned his calendar poem, the **Fasti**, after six books covering January through June. Instead he wrote **Tristia** (\"Sorrows\") and **Epistulae ex Ponto** (\"Letters from the Black Sea\"), emotional elegies addressed to his wife, friends, and Augustus begging to be allowed home. None of the appeals worked, and he died in Tomis in 17 or 18 CE, closing his final book with the line that no spot remained where fresh wounds could be dealt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ovid",
+      "period": {
+        "start": {
+          "year": 9
+        },
+        "end": {
+          "year": 16
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "More than fifteen centuries after his death, Ovid's love poetry still ran afoul of censors. In June 1599, the Archbishop of Canterbury and the Bishop of London issued the **Bishops' Ban**, ordering nine books confiscated and burned at **Stationers' Hall**—among them a volume pairing Sir John Davies's epigrams with Christopher Marlowe's English translation of Ovid's Amores.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bishops%27_Ban_of_1599"
+    },
+    {
+      "text": "At first Ovid described the inhabitants of Tomis as frightening barbarians, yet exile gradually drew him closer to them. He learned both **Getic and Sarmatian**, later writing in Epistulae ex Ponto that he had befriended the locals and even composed a **poem in Getic**—a lost experiment far from the polished Latin of Rome.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ovid"
+    },
+    {
+      "text": "Because no surviving Roman author aside from Ovid clearly confirmed his banishment until the fourth century, scholar J. J. Hartman argued in 1923—and Fitton Brown revisited in 1985—that the **exile never happened** and existed only in Ovid's imagination. Most classicists **reject the theory**, pointing out that he would hardly have left his ambitious Fasti unfinished without a real crisis.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ovid"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1405",
+      "reason": "The Roman emperor whose personal decree banished Ovid to Tomis in 8 CE without a trial."
+    },
+    {
+      "qid": "Q1398",
+      "reason": "An older Augustan poet whom Ovid briefly met and alongside whom he is ranked in the Latin literary canon."
+    },
+    {
+      "qid": "Q6197",
+      "reason": "A fellow canonical poet of the Augustan era whom Ovid claimed to have heard recite his verse."
+    },
+    {
+      "qid": "Q692",
+      "reason": "The Elizabethan playwright heavily influenced by Ovid's Metamorphoses through Arthur Golding's 1567 translation."
+    },
+    {
+      "qid": "Q1067",
+      "reason": "The medieval Florentine poet whose work drew on Ovid's classical mythology and legacy."
+    }
+  ],
+  "meta": {
+    "qid": "Q7198",
+    "locale": "en",
+    "subjectDates": "43 BCE–17 CE",
+    "approvedAt": "2026-12-29T17:21:08.945Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

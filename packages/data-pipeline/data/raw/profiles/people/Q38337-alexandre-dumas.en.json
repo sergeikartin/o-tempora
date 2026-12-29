@@ -1,0 +1,119 @@
+{
+  "overview": "Alexandre Dumas, also known as Dumas père, was a prolific French novelist and playwright whose adventure stories made him one of the most widely read authors in French history. Born in 1802 to a mixed-race Revolutionary general and an innkeeper's daughter, he first won acclaim on the Paris stage before pivoting to serialized historical novels in the 1830s and 1840s. Through classics such as The Three Musketeers and The Count of Monte Cristo, often shaped with collaborators like Auguste Maquet, he produced a body of work totaling roughly 100,000 published pages across fiction, drama, and travel writing. Translated into nearly 100 languages and adapted into more than 200 films, his swashbuckling narratives remain staples of global popular culture.",
+  "keyMoments": [
+    {
+      "date": "1829",
+      "title": "Breakthrough on the Paris stage",
+      "text": "Before turning to novels, Dumas made his name as a dramatist at the **Comédie-Française** with Henry III and His Court, starring Mademoiselle Mars. Preceding Victor Hugo's more famous Hernani by a year, it was the first of the great Romantic historical dramas produced on the Paris stage. The production ran for **50 performances** over the next year—an extraordinary tally for its day—and gave Dumas the income to write full-time.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandre_Dumas#Drama",
+      "at": {
+        "year": 1829
+      }
+    },
+    {
+      "date": "1844–1846",
+      "title": "Serialized fiction at peak output",
+      "text": "Working at the height of the French newspaper serial boom, Dumas released **The Three Musketeers** in 1844 and **The Count of Monte Cristo** between 1844 and 1846. He operated a busy production studio staffed by assistants and collaborators, most notably **Auguste Maquet**, whose role was not fully understood until the late twentieth century. Maquet later sued for authorial recognition and higher pay, winning more money but never a by-line.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandre_Dumas#Career",
+      "period": {
+        "start": {
+          "year": 1844
+        },
+        "end": {
+          "year": 1846
+        }
+      }
+    },
+    {
+      "date": "1851–1864",
+      "title": "Exile, travel, and Italian unification",
+      "text": "After Louis-Napoléon Bonaparte came to power and disapproved of him, Dumas fled France for **Brussels** in 1851, partly to escape creditors. He spent the next decade on the move, touring Russia and the Caucasus in 1858–1859 before settling in Italy for three years. There he founded the newspaper **L'Indépendant** in support of Italian unification and befriended **Giuseppe Garibaldi**, finally returning to Paris in 1864.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandre_Dumas#Career",
+      "period": {
+        "start": {
+          "year": 1851
+        },
+        "end": {
+          "year": 1864
+        }
+      }
+    },
+    {
+      "date": "2002",
+      "title": "Posthumous entry into the Panthéon",
+      "text": "Dumas died in December 1870 during the Franco-Prussian War, which overshadowed his passing and initial burial in Villers-Cotterêts. For the bicentenary of his birth, President **Jacques Chirac** had his remains re-interred at the **Panthéon** in Paris alongside Victor Hugo and Émile Zola. In a televised ceremony, his blue-velvet-draped coffin rode through the capital on a caisson flanked by four Republican Guards costumed as the Musketeers.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandre_Dumas#Death_and_legacy",
+      "at": {
+        "year": 2002
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "His father, **Thomas-Alexandre Dumas**, was the first soldier of Afro-Antilles origin to reach the rank of general in the French army, promoted by age 31. Captured on his return from Egypt, the general spent two years malnourished and **incommunicado in a Neapolitan castle dungeon**, emerging partially paralyzed and almost blind in one eye.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas-Alexandre_Dumas#Imprisonment_in_the_Kingdom_of_Naples"
+    },
+    {
+      "text": "One of the world's best-known holiday ballets traces its text through Dumas. His 1844 French revision of E. T. A. Hoffmann's tale, **Histoire d'un casse-noisette**, was later set to music by **Pyotr Ilyich Tchaikovsky** as The Nutcracker.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandre_Dumas#Fantasy"
+    },
+    {
+      "text": "Alongside swashbuckling fiction, Dumas was a devoted gourmet and cook who wrote a sprawling **Grand Dictionnaire de cuisine**. Published posthumously in 1873 as a hybrid **encyclopedia and cookbook**, it remained popular enough to spawn an abridged edition a decade later and still appears in print.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandre_Dumas#Non-fiction"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q169150",
+      "reason": "His son with dressmaker Marie-Laure-Catherine Labay, who followed him to become a successful French novelist and playwright."
+    },
+    {
+      "qid": "Q539",
+      "reason": "Republican leader whom Dumas befriended in Italy in the early 1860s while publishing L'Indépendant in support of Italian unification."
+    },
+    {
+      "qid": "Q7771",
+      "reason": "Dumas's former employer as Duke of Orléans, whose rise to the throne in the 1830 Revolution ushered in the era of Dumas's literary success."
+    },
+    {
+      "qid": "Q7721",
+      "reason": "Whose election as president of France prompted Dumas, already pursued by creditors, to flee into exile in Brussels in 1851."
+    },
+    {
+      "qid": "Q7315",
+      "reason": "Russian composer who set Dumas's 1844 French retelling of Hoffmann's Nutcracker story to music for his ballet."
+    },
+    {
+      "qid": "Q2105",
+      "reason": "French president who ordered Dumas's remains transferred to the Panthéon in 2002 for the bicentenary of the author's birth."
+    },
+    {
+      "qid": "Q46083",
+      "reason": "The conflict underway when Dumas died in December 1870, overshadowing his death and initial burial in Villers-Cotterêts."
+    }
+  ],
+  "meta": {
+    "qid": "Q38337",
+    "locale": "en",
+    "subjectDates": "1802–1870",
+    "approvedAt": "2026-12-29T17:21:55.066Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

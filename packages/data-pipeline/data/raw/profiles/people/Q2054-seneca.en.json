@@ -1,0 +1,119 @@
+{
+  "overview": "Lucius Annaeus Seneca (c. 4 BCE–65 CE), born in Corduba in Roman Hispania, was a Stoic philosopher, statesman, and tragic playwright who rose to become tutor and chief advisor to Emperor Nero. His prose works—including 12 moral essays and 124 Letters to Lucilius—form one of the largest surviving bodies of ancient Stoic ethics, while his dark, five-act tragedies such as Medea and Thyestes helped shape European revenge drama. Caught between philosophical ideals of restraint and the brutal realities of imperial power, he amassed a vast fortune at court before Nero ordered him to commit suicide in 65 CE. Centuries later, Renaissance writers and playwrights treated him as both a master of prose style and a model for tragedy.",
+  "keyMoments": [
+    {
+      "date": "41 CE",
+      "title": "Exile to Corsica",
+      "text": "When **Claudius** became emperor, his empress Messalina accused Seneca of adultery with **Julia Livilla**, a sister of Caligula. The Senate condemned him to death, but Claudius commuted the sentence to exile on **Corsica**, where Seneca spent eight years. From the island he sent consolation essays to his mother Helvia and to Claudius's freedman Polybius, mixing Stoic counsel on enduring loss with pointed flattery aimed at winning his recall.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Seneca_the_Younger",
+      "at": {
+        "year": 41
+      }
+    },
+    {
+      "date": "49–59 CE",
+      "title": "Tutor and imperial advisor",
+      "text": "Recalled in 49 CE through **Agrippina the Younger**, Seneca became tutor to her young son Nero and, after Nero's accession in 54 CE, served as his chief advisor alongside praetorian prefect **Sextus Afranius Burrus**. Ancient historians credited the pair with five years of competent rule, during which Seneca drafted Nero's accession speeches and wrote On Clemency. Yet their sway eroded; in 59 CE, Seneca had to compose the letter to the Senate justifying Nero's murder of his own mother.",
+      "sourceUrl": "https://plato.stanford.edu/entries/seneca/",
+      "period": {
+        "start": {
+          "year": 49
+        },
+        "end": {
+          "year": 59
+        }
+      }
+    },
+    {
+      "date": "62–64 CE",
+      "title": "Withdrawal and late masterpieces",
+      "text": "The death of **Burrus** in 62 CE broke Seneca's political power. Although Nero twice refused his formal requests to retire, Seneca withdrew from court to his country estates and turned to writing. In these final years he produced the **Naturales quaestiones**, a seven-book study of natural phenomena, and his 124 **Moral Letters to Lucilius**, offering practical Stoic guidance on grief, anger, friendship, and facing death.",
+      "sourceUrl": "https://plato.stanford.edu/entries/seneca/",
+      "period": {
+        "start": {
+          "year": 62
+        },
+        "end": {
+          "year": 64
+        }
+      }
+    },
+    {
+      "date": "65 CE",
+      "title": "Forced suicide after the Pisonian plot",
+      "text": "In the aftermath of the **Pisonian conspiracy** to assassinate Nero, Seneca was accused of complicity—though scholars doubt he took part—and ordered to kill himself. According to **Tacitus**, his wife **Pompeia Paulina** tried to die beside him before soldiers bound her wounds on Nero's orders. Weakened by age and a spare diet, Seneca bled too slowly and drank non-fatal poison before dictating his final words and suffocating in the steam of a warm bath.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Seneca_the_Younger",
+      "at": {
+        "year": 65
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Shortly after Emperor Claudius was deified in 54 CE, Seneca—or a writer closely matching his style—mocked the honor in **Apocolocyntosis**, a Greek pun on apotheosis meaning **\"gourdification\" or \"pumpkinification.\"** Denied entry to heaven, Claudius is dragged to the underworld and condemned to shake dice forever in a bottomless box, a jibe at his love of gambling.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apocolocyntosis"
+    },
+    {
+      "text": "Fourteen Latin letters claiming to show a warm friendship between Seneca and **Paul the Apostle** convinced Jerome to include Seneca in a catalogue of Christian writers and led some medieval authors to think he had secretly converted. Renaissance humanists later exposed the collection as a **4th-century forgery** filled with chronological errors and un-Senecan Latin, yet it helped preserve his standing through the Middle Ages.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Correspondence_of_Paul_and_Seneca"
+    },
+    {
+      "text": "Though he preached detachment from luxury, Seneca grew extraordinarily rich in Nero's service, owning villas and estates across Italy and Egypt. His enemy Publius Suillius Rufus charged that he amassed **300 million sesterces** in four years, and Cassius Dio even blamed **Boudica's revolt** in Britain on Seneca abruptly calling in large loans. Seneca answered such criticism in De Vita Beata, arguing that wealth is acceptable for a philosopher if gained and used wisely.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Seneca_the_Younger"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1413",
+      "reason": "Seneca tutored the young Nero, advised him during his early reign, and was forced to commit suicide on Nero's orders in 65 CE."
+    },
+    {
+      "qid": "Q1411",
+      "reason": "Claudius commuted Seneca's death sentence to eight years of exile on Corsica in 41 CE and later became the target of the satire Apocolocyntosis."
+    },
+    {
+      "qid": "Q154732",
+      "reason": "Agrippina the Younger recalled Seneca from exile in 49 CE to tutor her son Nero, though Seneca later drafted the letter justifying her murder."
+    },
+    {
+      "qid": "Q2161",
+      "reason": "The Roman historian Tacitus preserved the most famous—and notably ambivalent—account of Seneca's rise at Nero's court and his final suicide."
+    },
+    {
+      "qid": "Q1430",
+      "reason": "Like Seneca before him, Emperor Marcus Aurelius became one of the defining voices of Roman Stoicism alongside Epictetus."
+    },
+    {
+      "qid": "Q9200",
+      "reason": "A forged 4th-century correspondence between Seneca and Paul the Apostle linked the philosopher to early Christianity throughout the Middle Ages."
+    },
+    {
+      "qid": "Q692",
+      "reason": "Seneca's dark five-act tragedies heavily influenced Elizabethan drama, shaping the revenge-tragedy tradition inherited by William Shakespeare."
+    }
+  ],
+  "meta": {
+    "qid": "Q2054",
+    "locale": "en",
+    "subjectDates": "4 BCE–65 CE",
+    "approvedAt": "2026-12-29T17:22:52.090Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

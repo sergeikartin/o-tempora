@@ -1,0 +1,107 @@
+{
+  "overview": "Ibn Khaldun was a 14th-century Arab scholar, historian, and statesman from Tunis who served across North Africa, al-Andalus, and Mamluk Egypt. He is best known for the Muqaddimah (\"Introduction\"), the opening volume of his seven-book universal history Kitāb al-ʿIbar, which proposed a rational science of society centuries before modern sociology, economics, and demography. Built around the concept of ʿaṣabiyyah (social cohesion), the work explained how tight-knit tribal groups conquer settled empires, grow refined and weakened, and are eventually replaced by newer, more vigorous rivals. Although few contemporaries adopted his methods, Ottoman historians, European thinkers, and modern economists later recognized him as a foundational theorist of history and civilization.",
+  "keyMoments": [
+    {
+      "date": "1357–1358",
+      "title": "Imprisonment in Fez",
+      "text": "After leaving Tunis to follow his teacher al-Ābilī to Fez, the 25-year-old Ibn Khaldun served the Marinid sultan Abū Inan Fares I as a writer of royal proclamations. When he schemed against his employer, the sultan handed him a **22-month prison sentence**. Following Abū Inan's death in 1358, Vizier al-Hasān ibn-Umar freed Ibn Khaldun and restored him to his rank and offices, launching a restless **political career** of shifting allegiances across rival courts.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ibn_Khaldun#Political_career",
+      "period": {
+        "start": {
+          "year": 1357
+        },
+        "end": {
+          "year": 1358
+        }
+      }
+    },
+    {
+      "date": "1364",
+      "title": "Diplomatic mission to Castile",
+      "text": "Having moved to Granada after helping the Nasrid sultan **Muhammad V** regain his throne, Ibn Khaldun was sent to endorse a peace treaty with **Pedro the Cruel**, king of Castile. He carried out the negotiation successfully and politely declined Pedro's offer to stay at court with his family's ancestral Spanish estates restored—property left behind when the Banū Khaldūn fled Seville more than a century earlier.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ibn_Khaldun#Political_career",
+      "at": {
+        "year": 1364
+      }
+    },
+    {
+      "date": "1375–1378",
+      "title": "Writing the Muqaddimah in seclusion",
+      "text": "Weary of court intrigue, Ibn Khaldun took refuge with a Berber tribe in western Algeria at **Qalat Ibn Salama** and remained under their protection for over three years. In that seclusion he drafted the **Muqaddimah**, writing it in six months according to his autobiography as the introduction to his planned universal history. Lacking the reference texts needed to finish the project, he returned to Tunis in 1378 to complete the wider work.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ibn_Khaldun#Political_career",
+      "period": {
+        "start": {
+          "year": 1375
+        },
+        "end": {
+          "year": 1378
+        }
+      }
+    },
+    {
+      "date": "1401",
+      "title": "Negotiating with Timur at Damascus",
+      "text": "When the Mamluk sultan Faraj hurried back to Egypt during **Timur's** siege of Damascus, he left his army—and the elderly Ibn Khaldun—behind in Syria. Remaining at the besieged city for seven weeks, Ibn Khaldun was **lowered over the city wall by ropes** to meet the conqueror face-to-face. Timur questioned him closely about the Maghreb and commissioned a written report on the region; back in Egypt, Ibn Khaldun replied by sending the Marinid rulers in Fez a history of the Tatars and a character study of Timur.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ibn_Khaldun#Later_life",
+      "at": {
+        "year": 1401
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In Mamluk Egypt, Ibn Khaldun was appointed **Grand qadi** (chief judge) of the Maliki school six separate times, including one month before his death in 1406. Determined to reform what he viewed as abuses in the Egyptian justice system, he met stiff resistance from local elites and had to resign within a year of his first appointment. He also briefly fell from favor after joining other Cairo jurists, apparently under duress, in issuing a **fatwa against Sultan Barquq** during a revolt.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ibn_Khaldun#Later_life"
+    },
+    {
+      "text": "In 1981, U.S. President **Ronald Reagan** cited Ibn Khaldun while defending his supply-side economic policies, paraphrasing the Muqaddimah on how dynasties raise large tax revenues from small assessments at their start but small revenues from large assessments at their end. Economist **Arthur Laffer**, for whom the Laffer curve is named, likewise acknowledged that Ibn Khaldun's observation preceded his own work.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ibn_Khaldun#Public_recognition"
+    },
+    {
+      "text": "When Ibn Khaldun presented his completed universal history to Tunis's ruler, Abū l-Abbas, he **omitted the usual panegyric** praising the sultan. Already facing doubts about his loyalty, Ibn Khaldun escaped the strained court by requesting permission to make the **Hajj** to Mecca—a religious journey a Muslim ruler could not easily refuse—and sailed to Alexandria to start a new life in Egypt.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ibn_Khaldun#Political_career"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8462",
+      "reason": "Met Ibn Khaldun outside besieged Damascus in 1401, questioning him extensively about North Africa."
+    },
+    {
+      "qid": "Q42005",
+      "reason": "Devastated Tunis in Ibn Khaldun's youth, killing his parents and many teachers and shaping his views on urban life."
+    },
+    {
+      "qid": "Q9381",
+      "reason": "Later Scottish economist whose ideas on the division of labor and economic growth are frequently compared to Ibn Khaldun's."
+    },
+    {
+      "qid": "Q9960",
+      "reason": "Cited Ibn Khaldun's observations on taxation in 1981 while defending his supply-side economic policies."
+    }
+  ],
+  "meta": {
+    "qid": "Q9294",
+    "locale": "en",
+    "subjectDates": "1332–1406",
+    "approvedAt": "2026-12-29T17:23:45.253Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

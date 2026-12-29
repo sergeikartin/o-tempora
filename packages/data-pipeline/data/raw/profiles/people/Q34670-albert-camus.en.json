@@ -1,0 +1,114 @@
+{
+  "overview": "Albert Camus (1913–1960) was a French writer, journalist, and philosopher born to a poor working-class family in French Algeria. Best known for novels like The Stranger and The Plague and essays such as The Myth of Sisyphus and The Rebel, he became a defining voice of absurdism—the idea that humans seek meaning in an indifferent universe—while consistently rejecting the existentialist label. During World War II he edited the underground Resistance newspaper Combat, and after the war he broke with Jean-Paul Sartre over totalitarian communism. Awarded the 1957 Nobel Prize in Literature at 44, he left behind a lasting body of fiction, drama, and moral essays before dying in a car crash in 1960.",
+  "keyMoments": [
+    {
+      "date": "1942",
+      "title": "Breakthrough with the absurd",
+      "text": "Paper shortages during the German occupation kept Camus's Paris publisher from issuing his planned triptych in one volume, so **The Stranger** appeared in June 1942 and **The Myth of Sisyphus** followed in October. Together they framed human existence around the clash between a longing for purpose and a silent universe. Rather than treating despair as a reason for suicide, the essay closes on **Sisyphus**, condemned to roll his boulder uphill forever yet still able to face his fate defiantly.",
+      "sourceUrl": "https://plato.stanford.edu/entries/camus/",
+      "at": {
+        "year": 1942
+      }
+    },
+    {
+      "date": "1943–1947",
+      "title": "Clandestine editor of Combat",
+      "text": "Joining the French Resistance in occupied Paris, Camus wrote under pseudonyms and carried false identity cards while editing the banned newspaper **Combat**. After France's liberation, he kept composing almost daily editorials under his own name until leaving political journalism in 1947. That wartime confrontation with occupation shaped **The Plague**, published the same year as a portrait of collective resistance against an indifferent disaster.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Camus",
+      "period": {
+        "start": {
+          "year": 1943
+        },
+        "end": {
+          "year": 1947
+        }
+      }
+    },
+    {
+      "date": "1951",
+      "title": "The Rebel and the split with Sartre",
+      "text": "In **The Rebel**, Camus condemned totalitarian communism and argued that revolutions easily harden into oppressive regimes unless bounded by moral limits. The book enraged much of the French left and triggered a final rupture with **Jean-Paul Sartre**, turning former friends into rival voices of anti-Communist and pro-Communist intellectuals during the Cold War. Camus grounded that stance in a call to resist injustice without sacrificing innocent lives to abstract history.",
+      "sourceUrl": "https://plato.stanford.edu/entries/camus/",
+      "at": {
+        "year": 1951
+      }
+    },
+    {
+      "date": "1957",
+      "title": "Nobel Prize in Literature",
+      "text": "At age 44, Camus received the **1957 Nobel Prize in Literature**, becoming the second-youngest laureate in the prize's history after Rudyard Kipling and the first born in Africa. The Swedish Academy cited his work for illuminating \"the problems of the human conscience in our times.\" Surprised by the honor, he remarked that the prize should crown a more completed life's work, then used the award money to adapt and direct **Fyodor Dostoyevsky's Demons** for the Paris stage.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Camus",
+      "at": {
+        "year": 1957
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "From 1928 to 1930, Camus played **goalkeeper** for the Racing Universitaire d'Alger junior team, earning praise in match reports for his courage and passion until a tuberculosis diagnosis at 17 ended his sporting ambitions. He later drew parallels between football and morality, arguing that the straightforward ethics of the pitch stood in sharp contrast to the complicated rules imposed by state and church.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Camus"
+    },
+    {
+      "text": "After winning the 1957 Nobel Prize, Camus wrote to his former schoolteacher **Louis Germain**, telling him that after his mother, Germain was his very first thought. In middle school, Germain had tutored Camus for free so he could sit a 1924 scholarship exam—overruling his grandmother's plan to send him straight into manual labor to support the family. Germain wrote back warmly, addressing the laureate as \"my little Camus.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Camus"
+    },
+    {
+      "text": "When Camus died instantly on 4 January 1960 in a car crash into a plane tree in Villeblevin, he had chosen to ride back to Paris in his publisher Michel Gallimard's luxury Facel Vega FV2 just two days after his wife and children took the train. From the wreckage, rescuers recovered a **144-page handwritten manuscript** of his unfinished autobiographical novel, **The First Man**, which was finally published in 1994.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Camus"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9364",
+      "reason": "Close wartime ally in Paris whose friendship with Camus collapsed into a defining Cold War feud after The Rebel criticized totalitarian communism."
+    },
+    {
+      "qid": "Q200790",
+      "reason": "The war in Camus's native Algeria pushed him to advocate a civil truce and multicultural coexistence, leaving him isolated between French authorities and nationalists."
+    },
+    {
+      "qid": "Q362",
+      "reason": "The Nazi occupation drew Camus into the French Resistance as editor of the clandestine newspaper Combat and shaped his postwar moral essays and fiction."
+    },
+    {
+      "qid": "Q157309",
+      "reason": "Camus posthumously published her works at Éditions Gallimard, viewing her thought as an antidote to nihilism and calling her the only great spirit of their time."
+    },
+    {
+      "qid": "Q991",
+      "reason": "A major literary and philosophical influence whose novel Demons Camus adapted and directed for the Paris stage using his Nobel Prize money."
+    },
+    {
+      "qid": "Q9358",
+      "reason": "His critique of religious hope and conventional morality deeply shaped Camus's early essays in Nuptials and his rejection of afterlife consolations."
+    },
+    {
+      "qid": "Q38392",
+      "reason": "Camus adapted his novel Requiem for a Nun for the French stage, and Faulkner later wrote Camus's obituary after the 1960 crash."
+    }
+  ],
+  "meta": {
+    "qid": "Q34670",
+    "locale": "en",
+    "subjectDates": "1913–1960",
+    "approvedAt": "2026-12-29T17:23:51.085Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

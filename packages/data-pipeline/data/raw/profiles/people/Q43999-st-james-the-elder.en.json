@@ -1,0 +1,83 @@
+{
+  "overview": "St. James the Elder (died c. 44 CE) was a Jewish fisherman from Galilee and one of the Twelve Apostles of Jesus, styled \"the Elder\" or \"the Great\" to distinguish him from another apostle named James. Alongside his brother John and Peter, he belonged to Jesus' inner circle of disciples during key moments of his ministry. According to the Acts of the Apostles, he became the first apostle to be martyred when King Herod Agrippa I ordered him executed by the sword in Jerusalem. In later centuries, he was venerated as the patron saint of Spain, and his reputed tomb at Santiago de Compostela grew into the destination of the Way of St. James, one of medieval Europe's most enduring Christian pilgrimages.",
+  "keyMoments": [
+    {
+      "date": "Late 20s CE",
+      "title": "Called from the Sea of Galilee",
+      "text": "The Synoptic Gospels describe **James and his brother John** preparing to fish with their father, Zebedee, when Jesus called them to follow him. Alongside **Peter**, the two brothers soon formed an informal inner circle among the Twelve Apostles. Jesus brought only these three to witness the raising of Jairus' daughter, the Transfiguration, and his agony in the Garden of Gethsemane.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James,_son_of_Zebedee"
+    },
+    {
+      "date": "c. 44 CE",
+      "title": "First apostolic martyrdom",
+      "text": "According to the **Acts of the Apostles**, \"King Herod\"—usually identified with **Herod Agrippa I**—turned violently against members of the early church in Jerusalem. He ordered James killed \"with the sword,\" making him the second apostle to die after Judas Iscariot and the first to be martyred. While Peter escaped from prison in the next episode, James's death became one of the earliest turning points in the persecution of the Jerusalem community.",
+      "sourceUrl": "https://www.biblegateway.com/passage/?search=Acts+12%3A1-2&version=NRSVUE",
+      "at": {
+        "year": 44,
+        "approximate": true
+      }
+    },
+    {
+      "date": "9th century",
+      "title": "Rise of the Compostela shrine",
+      "text": "In northwestern Spain, local tradition placed the discovery of the apostle's relics in the Libredon forest during the reign of King Alfonso II. That belief sparked the growth of the **Way of St. James**, a network of pilgrimage routes crossing Western Europe to reach **Santiago de Compostela**. After a modern revival in the 20th century, the shrine remained a major global destination, with 327,378 pilgrims registering completion of the qualifying journey in 2018.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James,_son_of_Zebedee"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In the Gospel of Mark, Jesus gave James and his brother John the Aramaic nickname **Boanerges**, meaning **\"Sons of Thunder.\"** The moniker reflects the fiery temperament preserved in other Gospel scenes, from the brothers offering to call down fire on an unwelcoming Samaritan town to asking for seats at Jesus' right and left in glory.",
+      "isLegend": false,
+      "sourceUrl": "https://www.biblegateway.com/passage/?search=Mark+3%3A17&version=NRSVUE"
+    },
+    {
+      "text": "Pilgrims walking to Santiago de Compostela wore the **scallop shell** on their hats or cloaks as the emblem of St. James. That medieval association stuck so firmly in European languages that French calls the shellfish coquille St. Jacques, German calls it Jakobsmuschel, Dutch calls it Jacobsschelp, and Danish calls it Ibskal—all variants of **\"Jacob's shell.\"**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James,_son_of_Zebedee"
+    },
+    {
+      "text": "According to later medieval tradition in Spain, James miraculously appeared in battle to fight alongside Christian forces at the legendary Battle of Clavijo, earning the title **Santiago Matamoros** (\"St. James the Moor-slayer\"). The legend helped shape the traditional Spanish battle cry, \"¡Santiago, y cierra, España!\" and lent his name to the 12th-century **Order of Santiago**.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/James,_son_of_Zebedee"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q302",
+      "reason": "Jesus called James from his family's fishing boat on the Sea of Galilee and kept him in his inner circle of three apostles."
+    },
+    {
+      "qid": "Q44015",
+      "reason": "John was James's brother and fellow fisherman; together the pair earned the nickname \"Sons of Thunder\" from Jesus."
+    },
+    {
+      "qid": "Q33923",
+      "reason": "Alongside Peter, James and John formed an informal triumvirate present at the Transfiguration, Gethsemane, and the raising of Jairus' daughter."
+    },
+    {
+      "qid": "Q298636",
+      "reason": "As king of Judaea, Herod Agrippa I ordered James executed by the sword around 44 CE, making him the first apostle to be martyred."
+    }
+  ],
+  "meta": {
+    "qid": "Q43999",
+    "locale": "en",
+    "subjectDates": "1–44 CE",
+    "approvedAt": "2026-12-29T17:22:59.398Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

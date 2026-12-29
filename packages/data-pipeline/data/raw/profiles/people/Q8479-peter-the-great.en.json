@@ -1,0 +1,126 @@
+{
+  "overview": "Peter I, known as Peter the Great, ruled as tsar of all Russia from 1682 and as its first emperor from 1721 until his death in 1725. Through sweeping military, administrative, and cultural reforms, he modernized Russia's army, founded the Russian Navy, and replaced traditional institutions with bodies such as the Governing Senate and the Table of Ranks. Victory in the Great Northern War against Sweden gave Russia major territories along the eastern Baltic coastline and led to the founding of a new capital, Saint Petersburg. By the end of his reign, he had transformed Russia from an isolated tsardom into a major European power.",
+  "keyMoments": [
+    {
+      "date": "1697–1698",
+      "title": "Grand Embassy to Western Europe",
+      "text": "Hoping to build an anti-Ottoman coalition and absorb Western technology, Peter set out with a large delegation on an **18-month journey**—the first tsar to leave Russia in more than a century. Though he failed to expand the alliance, he gained hands-on experience in **shipbuilding in Amsterdam**, visited workshops and dockyards in England, and recruited hundreds of foreign specialists. He cut the trip short in September 1698 to crush a second **Streltsy uprising**, executing more than a thousand rebels and disbanding the corps.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peter_the_Great",
+      "period": {
+        "start": {
+          "year": 1697
+        },
+        "end": {
+          "year": 1698
+        }
+      }
+    },
+    {
+      "date": "1703",
+      "title": "Founding of Saint Petersburg",
+      "text": "Midway through the Great Northern War, Peter established **Saint Petersburg** on 27 May 1703 (16 May O.S.) on Hare Island along the Neva River, aiming to secure a Russian foothold on the Baltic coast. To speed its rise, he forbade stone construction elsewhere so that stonemasons would converge on the new port, living in a modest **three-room log cabin** while the city took shape. In 1712, he formally moved Russia's capital there from Moscow, a status it kept until 1918.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+      "at": {
+        "year": 1703,
+        "month": 5
+      }
+    },
+    {
+      "date": "1709",
+      "title": "Decisive victory at Poltava",
+      "text": "After King **Charles XII of Sweden** turned his invasion toward Ukraine in 1708, Peter retreated southward using scorched-earth tactics that left Swedish troops depleted through a harsh winter. On 27 June 1709, Russian forces shattered the Swedish army at the **Battle of Poltava**, ending Charles's campaign and forcing him to seek refuge in the Ottoman Empire. The victory overturned the widespread view of Russia as militarily incompetent and shifted the balance of power in northern Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peter_the_Great",
+      "at": {
+        "year": 1709,
+        "month": 6
+      }
+    },
+    {
+      "date": "1721",
+      "title": "Treaty of Nystad and imperial title",
+      "text": "The **Treaty of Nystad** ended the twenty-one-year Great Northern War, granting Russia Ingria, Estonia, Livonia, and a large portion of Karelia in exchange for two million riksdalers and most of Finland. Soon afterward, on 2 November 1721, Peter was officially proclaimed **Emperor of All Russia**, formally raising the tsardom to an empire. Some European monarchs hesitated to recognize the new title, fearing it implied supremacy over kings.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peter_the_Great",
+      "at": {
+        "year": 1721,
+        "month": 11
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Peter returned from Western Europe in 1698, he ordered Russian courtiers and officials to abandon traditional caftans for European dress and cut off their long beards. Boyars and Old Believers who refused to shave faced an annual **beard tax of one hundred rubles**, turning facial hair into a costly symbol of resistance against modernization.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peter_the_Great"
+    },
+    {
+      "text": "During the Grand Embassy, Peter traveled **\"incognito\" under a fake name** to avoid formal diplomatic ceremonies and study trades up close. The disguise fooled almost no one: contemporaries reported he stood **6 ft 8 in (2.03 m)** tall, towering over crowds like a \"second Goliath.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peter_the_Great"
+    },
+    {
+      "text": "In December 1699, Peter overhauled Russia's calendar, shifting the start of the new year from 1 September to 1 January and counting years from the birth of Christ rather than the purported creation of the world. Overnight, year **7207 of the old Russian calendar** became **1700** under the Julian calendar.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peter_the_Great"
+    },
+    {
+      "text": "According to later legend, Peter worsened his fatal bladder illness in November 1724 by wading into **icy waist-deep water** at Lakhta on the Gulf of Finland to rescue drowning soldiers. Historians remain skeptical of the episode, noting that the German chronicler Jacob von Staehlin is the **only source** for the story.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peter_the_Great"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q151616",
+      "reason": "The twenty-one-year war with Sweden that dominated Peter's reign and established Russia as a Baltic power."
+    },
+    {
+      "qid": "Q52934",
+      "reason": "King of Sweden and Peter's primary rival throughout the Great Northern War."
+    },
+    {
+      "qid": "Q152486",
+      "reason": "The 1709 battle where Peter's army decisively defeated Charles XII and reversed the war."
+    },
+    {
+      "qid": "Q656",
+      "reason": "The Baltic port city Peter founded in 1703 and made Russia's new capital in 1712."
+    },
+    {
+      "qid": "Q15208",
+      "reason": "Peter's second wife, whom he crowned Empress in 1724 and who succeeded him after his death."
+    },
+    {
+      "qid": "Q9047",
+      "reason": "German polymath who advised Peter from 1708 on law and state reform."
+    }
+  ],
+  "meta": {
+    "qid": "Q8479",
+    "locale": "en",
+    "subjectDates": "1672–1725",
+    "approvedAt": "2026-12-29T17:20:17.328Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
+  }
+}

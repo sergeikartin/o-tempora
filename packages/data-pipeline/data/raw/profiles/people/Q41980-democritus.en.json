@@ -1,0 +1,87 @@
+{
+  "overview": "Democritus was a Greek philosopher from Abdera in Thrace, active in the late 5th and early 4th centuries BCE, who developed the earliest comprehensive atomic theory of the universe. Building on the ideas of his teacher Leucippus, he argued that all matter consists of indivisible, indestructible particles called atoms moving through an infinite empty void, explaining everything from heat and color to human sensation as physical rearrangements. He also wrote widely on mathematics, ethics, perception, and the origins of human society, championing cheerfulness as the highest good. Although none of his original books survive intact, his ideas shaped Epicureanism, drew sustained debate from Aristotle, and anticipated later debates about the fundamental structure of matter.",
+  "keyMoments": [
+    {
+      "date": "5th century BCE",
+      "title": "Formulating atomism with Leucippus",
+      "text": "Responding to **Parmenides** and **Zeno**, who argued that change and motion were impossible without empty space, Democritus systematized Leucippus's physical theory into a complete account of nature. He proposed that only two things truly exist: **atoms**—solid, indivisible bodies infinite in number and shape—and the void they move through. Clusters of atoms collide, interlock like tiny hooks, and spin into temporary worlds, reducing everyday qualities like sweet, hot, and blue to mere sensory conventions.",
+      "sourceUrl": "https://plato.stanford.edu/entries/democritus/"
+    },
+    {
+      "date": "Late 5th century BCE",
+      "title": "The cone paradox and geometry",
+      "text": "Alongside his physics, Democritus tackled difficult questions in **geometry**, asking what happens when a cone is sliced parallel to its base. If the two facing cross-sections are equal in size, the figure resembles a cylinder; if they differ, the cone's surface appears **step-like rather than smooth**. He also asserted that a cone has one-third the volume of a cylinder with the same base and height, an insight that later helped **Eudoxus of Cnidus** construct a rigorous proof.",
+      "sourceUrl": "https://plato.stanford.edu/entries/democritus/"
+    },
+    {
+      "date": "Early 4th century BCE",
+      "title": "An ethics of cheerfulness",
+      "text": "In his moral writings, surviving mostly as brief maxims, Democritus placed **euthymia**—cheerfulness or tranquility of mind—at the center of a good life. Rather than tying happiness to wealth or divine favor, he urged moderation, self-knowledge, and freedom from **fear and superstition**. His focus on cultivating an untroubled inner state anticipated the more systematic ethical philosophy later developed by **Epicurus**.",
+      "sourceUrl": "https://plato.stanford.edu/entries/democritus/"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Antiquity remembered Democritus as **the laughing philosopher** (Gelasinos), portraying him as someone who mocked human vanity and folly. Yet the only surviving fragment attributed to him that mentions laughter says the exact opposite: that because we are human, we should **weep at human misfortunes** rather than laugh at them.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Democritus"
+    },
+    {
+      "text": "According to later tradition, Democritus deliberately **blinded himself** so that nothing in the visible world could distract him from pure thought. Modern scholars treat the story as an invented anecdote from a later age, suggesting it is more likely he simply suffered failing eyesight in old age.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Democritus"
+    },
+    {
+      "text": "A famous ancient story reported by Diogenes Laertius claims that **Plato** disliked Democritus so fiercely that he wanted to collect and **burn all of his books**. Although the tale is unverified, Plato never once names Democritus anywhere in his surviving dialogues—a striking omission for a major contemporary thinker.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Democritus"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q165589",
+      "reason": "Leucippus was Democritus's teacher or associate who originated ancient atomism, which Democritus expanded into a full philosophical system."
+    },
+    {
+      "qid": "Q868",
+      "reason": "Aristotle regarded Democritus as an important rival in natural philosophy and preserved many of the most reliable surviving reports of his ideas."
+    },
+    {
+      "qid": "Q43216",
+      "reason": "Epicurus adopted Democritus's atomic physics and built on his ethical focus on tranquility and freedom from fear."
+    },
+    {
+      "qid": "Q47154",
+      "reason": "Lucretius preserved and popularized the Democritean–Epicurean atomist worldview in his Latin poem De rerum natura."
+    },
+    {
+      "qid": "Q859",
+      "reason": "Plato was a younger contemporary who never named Democritus in his dialogues, fueling ancient stories of sharp philosophical rivalry."
+    },
+    {
+      "qid": "Q169243",
+      "reason": "Protagoras, a fellow native of Abdera, is traditionally described as a student of Democritus."
+    }
+  ],
+  "meta": {
+    "qid": "Q41980",
+    "locale": "en",
+    "subjectDates": "460–360 BCE",
+    "approvedAt": "2026-12-29T17:20:53.188Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

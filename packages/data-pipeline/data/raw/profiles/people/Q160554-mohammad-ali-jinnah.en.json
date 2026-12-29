@@ -1,0 +1,103 @@
+{
+  "overview": "Mohammad Ali Jinnah (1876–1948) was a British-trained barrister, politician, and the founder of Pakistan. Beginning his career in the Indian National Congress as an advocate for Hindu–Muslim unity, he later broke with Mahatma Gandhi over mass civil disobedience and reshaped the All-India Muslim League into the dominant voice of Indian Muslims. In 1940, he led the League in adopting the Lahore Resolution calling for separate Muslim-majority states, and in August 1947 he became Pakistan's first Governor-General following the partition of British India. He died of lung disease just over a year after independence, leaving a lasting and fiercely debated legacy across South Asia.",
+  "keyMoments": [
+    {
+      "date": "1916",
+      "title": "Architect of the Lucknow Pact",
+      "text": "Early in his career, Jinnah belonged to both the Indian National Congress and the All-India Muslim League, pressing them to cooperate against British rule. In 1916, as League president, he helped broker the **Lucknow Pact**, which set quotas for Hindu and Muslim representation in provincial legislatures. Though never fully implemented, the agreement ushered in a rare era of joint political action. Fellow leader Sarojini Naidu hailed him as an **ambassador of Hindu–Muslim unity**, a label that stood in stark contrast to his later role in partition.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah#Farewell_to_Congress",
+      "at": {
+        "year": 1916
+      }
+    },
+    {
+      "date": "1920",
+      "title": "Break with the Congress",
+      "text": "When **Mahatma Gandhi** gained control of Congress and launched a mass **satyagraha** campaign against British rule alongside the Khilafat movement, Jinnah objected forcefully. He viewed mass civil disobedience as political anarchy and preferred constitutional negotiation. At the 1920 Congress session in Nagpur, delegates shouted him down and endorsed Gandhi's strategy. Jinnah resigned from Congress, keeping only his place in the Muslim League.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah#Farewell_to_Congress",
+      "at": {
+        "year": 1920
+      }
+    },
+    {
+      "date": "March 1940",
+      "title": "Adopting the Lahore Resolution",
+      "text": "After the League performed poorly in the 1937 provincial elections, Jinnah rebuilt it into a mass movement and abandoned hopes of power-sharing inside a unitary India. On 23 March 1940, his party passed the **Lahore Resolution**, embracing the **two-nation theory** and demanding independent states in the Muslim-majority regions of the northwest and east. Though the document never used the word Pakistan, it became the defining platform of the independence struggle. While Congress leaders were jailed during the Second World War, the League expanded dramatically across British India.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah#Second_World_War_and_Lahore_Resolution",
+      "at": {
+        "year": 1940,
+        "month": 3
+      }
+    },
+    {
+      "date": "August 1947",
+      "title": "Founding Pakistan",
+      "text": "After British, Congress, and League leaders failed to agree on a united federal state, the **Partition of India** divided British India into two independent dominions. Addressing Pakistan's **Constituent Assembly** on 11 August 1947, Jinnah declared that citizens were free to go to temples, mosques, or any place of worship, stating that religion had nothing to do with the business of the state. Three days later, Pakistan became independent with him as its first **Governor-General**. Amid communal violence and millions of refugees, he personally oversaw early relief efforts and state-building.",
+      "sourceUrl": "https://www.pakistani.org/pakistan/legislation/constituent_address_11aug1947.html",
+      "at": {
+        "year": 1947,
+        "month": 8
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "After six months as an interim magistrate in Bombay in 1900, Jinnah declined a permanent post paying 1,500 rupees a month, declaring that he intended to earn **1,500 rupees a day**—a target he eventually reached as one of India's top barristers. Yet after Pakistan's independence, he refused a large stipend as Governor-General and fixed his salary at **1 rupee per month**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah#Barrister"
+    },
+    {
+      "text": "Jinnah later claimed he chose **Lincoln's Inn** in London over the other Inns of Court because the names of the world's great lawgivers, including the Prophet Muhammad, were inscribed above its main entrance. Biographer Stanley Wolpert noted that no such exterior inscription exists; instead, a **mural inside** depicts Muhammad alongside other lawgivers, suggesting Jinnah may have reshaped the memory to avoid mentioning a figurative image offensive to many Muslims.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah#Education_in_England"
+    },
+    {
+      "text": "From the 1930s onward, Jinnah suffered from **tuberculosis**, keeping the diagnosis hidden from everyone except his sister Fatima and a small inner circle for fear it would weaken his hand in negotiations. Decades later, the last Viceroy, **Lord Mountbatten**, said that if he had known how gravely ill Jinnah was, he would have stalled talks in hopes that Jinnah's death might avert partition.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah#Illness_and_death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1001",
+      "reason": "His chief political rival in the independence struggle, with whom he broke in 1920 over mass civil disobedience and negotiated fruitlessly over partition."
+    },
+    {
+      "qid": "Q129053",
+      "reason": "The 1947 division of British India into India and Pakistan that Jinnah championed through the Muslim League's Lahore Resolution."
+    },
+    {
+      "qid": "Q1047",
+      "reason": "The Indian National Congress leader and first Prime Minister of India who rejected the Lahore Resolution and negotiated the terms of partition with Jinnah."
+    },
+    {
+      "qid": "Q157068",
+      "reason": "The last Viceroy of India who negotiated the June 1947 partition plan with Jinnah and became India's first Governor-General while Jinnah took that role in Pakistan."
+    },
+    {
+      "qid": "Q484141",
+      "reason": "The poet-philosopher whose 1930 vision and later letters influenced Jinnah to embrace the idea of a separate Muslim homeland."
+    }
+  ],
+  "meta": {
+    "qid": "Q160554",
+    "locale": "en",
+    "subjectDates": "1876–1948",
+    "approvedAt": "2026-12-29T17:19:35.133Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

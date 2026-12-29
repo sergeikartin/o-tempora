@@ -1,0 +1,120 @@
+{
+  "overview": "Charles-Édouard Jeanneret (1887–1965), known as Le Corbusier, was a Swiss-French architect, painter, urban planner, and writer who helped define modern architecture. Working across Europe, India, Japan, and the Americas, he championed reinforced concrete, spare geometric forms, and standardized housing through landmarks such as the Villa Savoye, the Unité d'Habitation in Marseille, and the capital city of Chandigarh. His urban theories and founding role in the International Congresses of Modern Architects (CIAM) reshaped postwar cities and public housing worldwide, even as critics condemned his plans for erasing historic neighborhoods and scholars scrutinized his links to interwar fascism and antisemitism.",
+  "keyMoments": [
+    {
+      "date": "1923",
+      "title": "A manifesto for the machine age",
+      "text": "In 1923, he gathered polemical essays from the journal **L'Esprit Nouveau**—where he had adopted his pseudonym three years earlier—into **Towards an Architecture**. Rejecting historic revival styles as outdated, the book urged architects to learn from engineers, ocean liners, airplanes, and factories, declaring that **“a house is a machine to live in.”** Filled with industrial photographs instead of traditional ornament, the manifesto helped launch modern architecture and brought him commissions for sleek private homes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Le_Corbusier",
+      "at": {
+        "year": 1923
+      }
+    },
+    {
+      "date": "1928–1931",
+      "title": "Building a modernist icon in Poissy",
+      "text": "Between 1928 and 1931, he completed the **Villa Savoye**, a weekend residence outside Paris that turned his **Five Points of Architecture** into built form. Lifted on slender **pilotis** stilts, the white box featured an open floor plan, a free non-load-bearing façade, long horizontal ribbon windows, and a rooftop garden terrace linked by an interior ramp. Although its flat roof persistently leaked because of construction faults, the house became a landmark of modernism and was named a French historic monument in 1959 while its architect was still alive.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Le_Corbusier",
+      "period": {
+        "start": {
+          "year": 1928
+        },
+        "end": {
+          "year": 1931
+        }
+      }
+    },
+    {
+      "date": "1947–1952",
+      "title": "Reimagining postwar mass housing",
+      "text": "After nearly a decade without a built commission during World War II, France’s reconstruction minister funded a prototype apartment block in war-damaged Marseille. Completed in 1952, the **Unité d'Habitation** fitted 337 duplex apartments for 1,600 residents into a massive raw-concrete frame on heavy pylons, complete with an interior street of shops, a nursery school, and a rooftop running track. The project propelled an outsider to the center of the French architectural establishment, earning him the **Commander of the Légion d'Honneur** on its roof that year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Le_Corbusier",
+      "period": {
+        "start": {
+          "year": 1947
+        },
+        "end": {
+          "year": 1952
+        }
+      }
+    },
+    {
+      "date": "1951–1956",
+      "title": "Designing a monumental Indian capital",
+      "text": "Invited by Prime Minister **Jawaharlal Nehru** after Indian independence, he took charge of the master plan for **Chandigarh**, the new capital of Punjab and Haryana. Alongside British urbanists Maxwell Fry and Jane Drew and his cousin Pierre Jeanneret, he designed a vast Capitol complex of raw-concrete government buildings—including the High Court of Justice, Secretariat, and Palace of Assembly—marked by thick sunshade grills and sculptural ramps. Workers on the site had to be restrained from smoothing the rough concrete marks he insisted on keeping, turning the city into his most ambitious built statement.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Le_Corbusier",
+      "period": {
+        "start": {
+          "year": 1951
+        },
+        "end": {
+          "year": 1956
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Born Charles-Édouard Jeanneret in the Swiss watchmaking hub of La Chaux-de-Fonds, he adopted **Le Corbusier** in 1920 as an altered form of his maternal grandfather’s surname, Lecorbésier. Remarkably, he initially disliked the field—writing later that he had **“a horror of architecture and architects”**—and only committed to it at sixteen because his art teacher urged him to study it.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Le_Corbusier"
+    },
+    {
+      "text": "In his 1925 book The Decorative Art of Today, Le Corbusier mocked the ornamental styles on display at the Paris International Exhibition, declaring that “modern decorative art has no decoration.” Decades later, art historian **Bevis Hillier** adapted Le Corbusier’s shorthand phrase **“1925 Expo: Arts Deco”** for a 1966 exhibition catalogue and 1968 book, popularizing the name Art Deco itself.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Le_Corbusier"
+    },
+    {
+      "text": "During his first visit to the United States in 1935, journalists asked Le Corbusier what he thought of New York City’s skyscrapers, and he replied that they were **“much too small.”** He later turned that skepticism into the title of his American travelogue, **When Cathedrals Were White: Voyage to the Land of the Timid**, jabbing at what he saw as American architecture’s lack of boldness.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Le_Corbusier"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1047",
+      "reason": "As Prime Minister of India, Nehru invited Le Corbusier in 1950 to design Chandigarh, the architect's largest and most ambitious urban project."
+    },
+    {
+      "qid": "Q134165",
+      "reason": "Le Corbusier collaborated with the Brazilian architect on the final design for the United Nations headquarters in New York, combining elements of both men's proposals."
+    },
+    {
+      "qid": "Q1065",
+      "reason": "In 1947, Le Corbusier served on the international Board of Design Consultants that shaped the organization's East River headquarters in New York."
+    },
+    {
+      "qid": "Q41508",
+      "reason": "The two modernist pioneers worked together in Peter Behrens's Berlin office in 1910–1911 and later collaborated on the 1927 Weissenhof Estate and CIAM."
+    },
+    {
+      "qid": "Q61071",
+      "reason": "After working alongside Le Corbusier in Peter Behrens's office, Gropius joined him in founding the International Congresses of Modern Architects (CIAM) in 1928."
+    },
+    {
+      "qid": "Q38130",
+      "reason": "Le Corbusier entered the 1926 competition for its Geneva headquarters; his modernist design was widely favored by the jury before being passed over for neoclassical entries."
+    }
+  ],
+  "meta": {
+    "qid": "Q4724",
+    "locale": "en",
+    "subjectDates": "1887–1965",
+    "approvedAt": "2026-12-29T17:21:03.345Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

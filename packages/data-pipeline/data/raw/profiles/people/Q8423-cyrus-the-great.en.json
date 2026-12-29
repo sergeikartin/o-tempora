@@ -1,0 +1,115 @@
+{
+  "overview": "Cyrus II of Persia, known as Cyrus the Great, was the 6th-century BCE founder of the Achaemenid Empire, the largest empire the ancient Near East had yet seen. Rising from Persis, he overthrew the Median Empire and conquered Lydia, the Neo-Babylonian Empire, and wide territories across Central Asia, uniting lands from Asia Minor to the Indus River. Rather than imposing a single culture, he governed through regional satraps and tolerated local customs and religions, a policy that helped him win support from conquered peoples including displaced Jews in Babylon. His administrative model and reputation as a tolerant conqueror shaped Persian identity for more than a millennium and influenced later rulers from Alexander the Great to modern thinkers.",
+  "keyMoments": [
+    {
+      "date": "553–550 BCE",
+      "title": "Overthrow of the Median Empire",
+      "text": "When Cyrus inherited the throne of Anshan in 559 BCE, he was still a vassal of his grandfather, the Median king **Astyages**. After Astyages marched against him, the Median general **Harpagus** defected with much of the army and nobility, turning a rebellion into a three-year war. Cyrus captured the Median capital of **Ecbatana** in 550 BCE, spared Astyages, and united the twin kingdoms of Parsa and Anshan into a single Persian state.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+      "period": {
+        "start": {
+          "year": -552
+        },
+        "end": {
+          "year": -549
+        }
+      }
+    },
+    {
+      "date": "c. 546 BCE",
+      "title": "Conquest of Lydia",
+      "text": "Following an indecisive clash with **Croesus**, king of Lydia, Cyrus pressed the campaign into western Anatolia before Croesus's allies could assemble. On the advice of Harpagus at the **Battle of Thymbra**, he lined dromedaries in front of his troops; the unfamiliar scent panicked the Lydian horses and shattered the cavalry charge. Cyrus soon seized the capital **Sardis**, folding Lydia and its wealthy Greek-influenced coast into the growing empire.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+      "at": {
+        "year": -545,
+        "approximate": true
+      }
+    },
+    {
+      "date": "539 BCE",
+      "title": "Fall of Babylon",
+      "text": "Cyrus routed the forces of **Nabonidus** at the **Battle of Opis** north of Babylon, and within days Persian troops entered the capital without armed resistance. Nabonidus surrendered, ending the Neo-Babylonian Empire and delivering the Fertile Crescent to Persia. In the foundations of the Esagila temple, Cyrus buried the **Cyrus Cylinder**, a clay inscription denouncing Nabonidus as impious and portraying himself as the restorer of temples and displaced peoples.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+      "at": {
+        "year": -538
+      }
+    },
+    {
+      "date": "530 BCE",
+      "title": "Death on the northeastern frontier",
+      "text": "Cyrus died around December 530 BCE while campaigning in Central Asia, leaving the throne to his son **Cambyses II**. Ancient writers disagreed on how he fell: **Herodotus** claimed he was killed in a fierce battle against Queen Tomyris of the nomadic Massagetae, while Xenophon wrote that he died peacefully in his capital. His remains were likely placed in the simple limestone **tomb at Pasargadae**, which still stands in modern Iran.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+      "at": {
+        "year": -529
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In the 1970s, the **Cyrus Cylinder** was widely promoted by Iran's last shah as \"the first human rights charter in history,\" and the United Nations declared it an ancient declaration of human rights in 1971. Most historians push back on that label, noting that modern concepts of human rights did not exist in the 6th century BCE and reading the clay barrel instead as traditional **Mesopotamian royal propaganda** legitimizing a new king.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+    },
+    {
+      "text": "After conquering Babylon, Cyrus permitted displaced Jews to return to Judah and rebuild the temple destroyed by the Babylonians. In the **Book of Isaiah**, he is explicitly called **\"messiah\"**—the anointed one chosen by Yahweh—making him the only non-Jewish figure revered under that title in the Hebrew Bible.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrus_the_Great"
+    },
+    {
+      "text": "Cyrus's reputation as a model ruler reached across the Atlantic centuries after his death through Xenophon's **Cyropaedia**, a semi-fictionalized account of his education and governance. **Thomas Jefferson** owned two copies of the book, including a parallel Greek-and-Latin edition heavily marked with his personal annotations as he drafted the United States Declaration of Independence.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cyrus_the_Great"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q389688",
+      "reason": "Cyrus founded the Achaemenid Empire after overthrowing the Median king Astyages in 550 BCE."
+    },
+    {
+      "qid": "Q182483",
+      "reason": "His son and successor Cambyses II took the throne in 530 BCE and expanded Persian rule into Egypt."
+    },
+    {
+      "qid": "Q184462",
+      "reason": "Cyrus defeated King Croesus at the Battle of Thymbra and absorbed Lydia into the empire."
+    },
+    {
+      "qid": "Q405008",
+      "reason": "This Akkadian clay inscription deposited in Babylon in 539 BCE proclaimed Cyrus's restoration of temples and displaced peoples."
+    },
+    {
+      "qid": "Q175447",
+      "reason": "Following the conquest of Babylon, Cyrus ended the Jewish exile by permitting repatriation to Judah and rebuilding of the Temple."
+    },
+    {
+      "qid": "Q44387",
+      "reason": "Darius I later consolidated and expanded the Achaemenid Empire to its greatest extent, from the Balkans to the Indus Valley."
+    },
+    {
+      "qid": "Q8409",
+      "reason": "Alexander the Great admired Cyrus from reading Xenophon and ordered the restoration of his looted tomb at Pasargadae."
+    }
+  ],
+  "meta": {
+    "qid": "Q8423",
+    "locale": "en",
+    "subjectDates": "600–530 BCE",
+    "approvedAt": "2026-12-29T17:19:30.677Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}
