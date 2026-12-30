@@ -67,23 +67,25 @@ interface PointInTime {
   at: YearMonth;
 }
 
-// Keep the pipeline’s core/extended split (index 1 = Mainstream floor) and the
-// web Detail Level switch in sync. Indices run from Legendary to Deep Cut.
+// Keep the pipeline’s core/extended split and row-packing tiers in sync with
+// the Global Timeline’s L1+L2 cap (index 1 = Mainstream floor). Indices run
+// from Legendary to Deep Cut.
 export const DETAIL_LEVEL_FAME_SCORE_FLOORS = {
   people: [91, 88, 84, 80],
   conflicts: [86, 82, 78, 64],
   milestones: [87, 82, 76, 55],
 } as const;
 
-export function meetsFameScoreFloor(
+// The Global Timeline displays L1+L2 (Legendary + Mainstream) curated Profiles
+// only; Specialized and Deep Cut Profiles stay reachable via Profile Pages,
+// Search, Connections, `/profiles/`, and `?e=<slug>` era links.
+export function isGlobalTimelineEligible(
   entry: { fameScore: number; hasProfile?: true },
   lane: keyof typeof DETAIL_LEVEL_FAME_SCORE_FLOORS,
-  floor: number,
 ): boolean {
   return (
-    entry.fameScore >= floor ||
-    (entry.hasProfile === true &&
-      floor <= DETAIL_LEVEL_FAME_SCORE_FLOORS[lane][1])
+    entry.hasProfile === true &&
+    entry.fameScore >= DETAIL_LEVEL_FAME_SCORE_FLOORS[lane][1]
   );
 }
 

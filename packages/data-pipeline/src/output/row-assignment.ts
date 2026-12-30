@@ -6,7 +6,6 @@ import {
   DETAIL_LEVEL_FAME_SCORE_FLOORS,
   estimateLabelWidthPx,
   type Milestone,
-  meetsFameScoreFloor,
   type Period,
   type Person,
   POINT_LABEL_OFFSET_PX,
@@ -37,13 +36,13 @@ interface RowInterval {
 }
 
 function detailLevelIndex(
-  entry: { fameScore: number; hasProfile?: true },
+  fameScore: number,
   lane: keyof typeof DETAIL_LEVEL_FAME_SCORE_FLOORS,
 ): number {
   const floors = DETAIL_LEVEL_FAME_SCORE_FLOORS[lane];
   for (let i = 0; i < floors.length; i++) {
     const floor = floors[i];
-    if (floor !== undefined && meetsFameScoreFloor(entry, lane, floor)) {
+    if (floor !== undefined && fameScore >= floor) {
       return i;
     }
   }
@@ -60,8 +59,8 @@ export function assignRows(
   const rowOfId = new Map<string, number>();
 
   // Sort by Detail Level first (so lower-Detail-Level entries can never push
-  // Mainstream/Legendary entries—including low-fame profiled entries—onto
-  // distant rows), then by rounded Fame Score within each level.
+  // Mainstream/Legendary entries onto distant rows), then by rounded Fame Score
+  // within each level.
   const sorted = [...items].sort(
     (a, b) =>
       (a.detailLevel ?? 0) - (b.detailLevel ?? 0) ||
@@ -89,9 +88,8 @@ export function assignRows(
   return rowOfId;
 }
 
-// Reserve the widest label and shared profile priority across languages so both
-// locales can share rows.
-type AltEntries = ReadonlyMap<string, { name: string; hasProfile?: true }>;
+// Reserve the widest label across languages so both locales can share rows.
+type AltNames = ReadonlyMap<string, string>;
 
 function widestNamePx(name: string, altName: string | undefined): number {
   return Math.max(
@@ -100,27 +98,13 @@ function widestNamePx(name: string, altName: string | undefined): number {
   );
 }
 
-function altEntriesById(
-  entries: readonly { id: string; name: string; hasProfile?: true }[],
-): AltEntries {
-  return new Map(
-    entries.map((entry) => [
-      entry.id,
-      { name: entry.name, hasProfile: entry.hasProfile },
-    ]),
-  );
+function altNamesById(
+  entries: readonly { id: string; name: string }[],
+): AltNames {
+  return new Map(entries.map((entry) => [entry.id, entry.name]));
 }
 
-function effectiveHasProfile(
-  entry: { id: string; hasProfile?: true },
-  altEntries: AltEntries,
-): true | undefined {
-  return entry.hasProfile || altEntries.get(entry.id)?.hasProfile
-    ? true
-    : undefined;
-}
-
-function personInterval(person: Person, altEntries: AltEntries): RowInterval {
+function personInterval(person: Person, altNames: AltNames): RowInterval {
   const startYear = yearMonthToFractionalYear(person.lifespan.start);
   // Missing lifespan.end means still alive: draw through to today, not a
   // zero-width bar at birth. The build-time "today" is fine since Row Depth only
@@ -131,7 +115,7 @@ function personInterval(person: Person, altEntries: AltEntries): RowInterval {
   const endYear = ensureMinimumRangeWidthYears(startYear, rawEndYear);
   const x1 = startYear * REFERENCE_PIXELS_PER_YEAR;
   const x2 = endYear * REFERENCE_PIXELS_PER_YEAR;
-  const labelWidth = widestNamePx(person.name, altEntries.get(person.id)?.name);
+  const labelWidth = widestNamePx(person.name, altNames.get(person.id));
   const startTail = person.lifespan.start.approximate ? APPROX_BAR_TAIL_PX : 0;
   const endTail = person.lifespan.end?.approximate ? APPROX_BAR_TAIL_PX : 0;
   return {
@@ -139,13 +123,7 @@ function personInterval(person: Person, altEntries: AltEntries): RowInterval {
     startYear: x1 - startTail,
     endYear: Math.max(x2 + endTail, x1 + labelWidth),
     fameScore: person.fameScore,
-    detailLevel: detailLevelIndex(
-      {
-        fameScore: person.fameScore,
-        hasProfile: effectiveHasProfile(person, altEntries),
-      },
-      'people',
-    ),
+    detailLevel: detailLevelIndex(person.fameScore, 'people'),
   };
 }
 
@@ -153,9 +131,9 @@ export function assignPersonRows(
   people: Person[],
   localizedPeople: Person[] = [],
 ): Map<string, number> {
-  const altEntries = altEntriesById(localizedPeople);
+  const altNames = altNamesById(localizedPeople);
   return assignRows(
-    people.map((person) => personInterval(person, altEntries)),
+    people.map((person) => personInterval(person, altNames)),
     MIN_ROW_GAP_PX,
   );
 }
@@ -204,21 +182,15 @@ function pointInterval(
 function eventInterval(
   entry: Conflict | Milestone,
   lane: 'conflicts' | 'milestones',
-  altEntries: AltEntries,
+  altNames: AltNames,
 ): RowInterval {
   const isPeriod = 'period' in entry;
   const period: Period = isPeriod
     ? entry.period
     : { start: entry.at, end: undefined };
   const startYear = yearMonthToFractionalYear(period.start);
-  const altName = altEntries.get(entry.id)?.name;
-  const detailLevel = detailLevelIndex(
-    {
-      fameScore: entry.fameScore,
-      hasProfile: effectiveHasProfile(entry, altEntries),
-    },
-    lane,
-  );
+  const altName = altNames.get(entry.id);
+  const detailLevel = detailLevelIndex(entry.fameScore, lane);
 
   if (!isPeriod) {
     const { start, end } = pointInterval(
@@ -266,17 +238,15 @@ export function assignConflictsMilestonesRows(
   localizedConflicts: Conflict[] = [],
   localizedMilestones: Milestone[] = [],
 ): Map<string, number> {
-  const altEntries = altEntriesById([
+  const altNames = altNamesById([
     ...localizedConflicts,
     ...localizedMilestones,
   ]);
   return assignRows(
     [
-      ...conflicts.map((entry) =>
-        eventInterval(entry, 'conflicts', altEntries),
-      ),
+      ...conflicts.map((entry) => eventInterval(entry, 'conflicts', altNames)),
       ...milestones.map((entry) =>
-        eventInterval(entry, 'milestones', altEntries),
+        eventInterval(entry, 'milestones', altNames),
       ),
     ],
     MIN_ROW_GAP_PX,

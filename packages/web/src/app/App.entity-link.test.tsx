@@ -58,8 +58,20 @@ const yearWithoutASummer: Milestone = {
   tagline: '1816 volcanic winter',
 };
 
+const adaLovelace: Person = {
+  id: 'p-ada',
+  slug: 'ada-lovelace',
+  name: 'Ada Lovelace',
+  lifespan: { start: { year: 1815 }, end: { year: 1852 } },
+  occupationDomain: 'science-technology',
+  regionTags: ['northern-europe'],
+  fameScore: 86,
+  tagline: 'English mathematician and writer',
+  hasProfile: true,
+};
+
 const core: LocaleDatasets = {
-  people: [maryShelley, napoleon],
+  people: [maryShelley, napoleon, adaLovelace],
   conflicts: [],
   milestones: [],
 };
@@ -104,7 +116,7 @@ afterEach(() => {
   window.history.replaceState(null, '', '/');
 });
 
-test('renders curated Profiles only, no Detail Level switch, no zoom buttons, and clicking a mark opens its Profile Page', async () => {
+test('renders L1+L2 curated Profiles only, no Detail Level switch, no zoom buttons, and clicking a mark opens its Profile Page', async () => {
   const navSpy = vi.spyOn(routes, 'navigateTo').mockImplementation(() => {});
   const { container } = await renderApp();
   const view = within(container);
@@ -112,6 +124,7 @@ test('renders curated Profiles only, no Detail Level switch, no zoom buttons, an
   expect(view.queryByRole('button', { name: /^Detail Level/ })).toBeNull();
   expect(view.queryByLabelText('Zoom in')).toBeNull();
   expect(container.querySelector('[data-entity-id="p-shelley"]')).toBeTruthy();
+  expect(container.querySelector('[data-entity-id="p-ada"]')).toBeNull();
   expect(container.querySelector('[data-entity-id="p-babbage"]')).toBeNull();
 
   const mark = container.querySelector(
@@ -119,6 +132,30 @@ test('renders curated Profiles only, no Detail Level switch, no zoom buttons, an
   ) as Element;
   fireEvent.click(mark);
   expect(navSpy).toHaveBeenCalledWith('/mary-shelley/');
+});
+
+test('?e=<specialized-profiled-slug> pins a Specialized Profile without fetching extended data and links Back to profile', async () => {
+  window.history.replaceState(null, '', '/timeline/?e=ada-lovelace');
+  const navSpy = vi.spyOn(routes, 'navigateTo').mockImplementation(() => {});
+  const { container, requestExtended } = await renderApp();
+  const view = within(container);
+
+  await waitFor(() =>
+    expect(container.querySelector('[data-era-banner]')).toBeTruthy(),
+  );
+  expect(requestExtended).not.toHaveBeenCalled();
+  expect(
+    view.getByRole('link', { name: 'Back to profile' }).getAttribute('href'),
+  ).toBe('/ada-lovelace/');
+  const pinnedMark = container.querySelector('[data-entity-id="p-ada"]');
+  expect(pinnedMark).toBeTruthy();
+  fireEvent.click(pinnedMark as Element);
+  expect(navSpy).toHaveBeenCalledWith('/ada-lovelace/');
+
+  fireEvent.click(view.getByRole('button', { name: 'Clear' }));
+  await waitFor(() =>
+    expect(container.querySelector('[data-entity-id="p-ada"]')).toBeNull(),
+  );
 });
 
 test('Search ignores active Timeline filters, loads extended data on demand, and routes to /<slug>/ or /entry/?s=<slug>', async () => {

@@ -5,7 +5,6 @@ import { BUILT_DATA_DIR } from '@o-tempora/data-pipeline/data-dir';
 import {
   DETAIL_LEVEL_FAME_SCORE_FLOORS,
   type MarkDataset,
-  meetsFameScoreFloor,
 } from '@o-tempora/shared-types';
 import { expect, test } from 'vitest';
 import {
@@ -119,11 +118,7 @@ test.each(['', '.ru'] as const)(
           combined[lane].some(
             (entry) =>
               entry.slug === lead &&
-              meetsFameScoreFloor(
-                entry,
-                lane,
-                DETAIL_LEVEL_FAME_SCORE_FLOORS[lane][3],
-              ),
+              entry.fameScore >= DETAIL_LEVEL_FAME_SCORE_FLOORS[lane][3],
           ),
         ),
         lead,

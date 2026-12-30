@@ -1,8 +1,9 @@
 import type { ConflictsMilestonesFilterValue } from '../../config';
-import type {
-  MilestoneCategoryGroup,
-  OccupationDomain,
-  Region,
+import {
+  isGlobalTimelineEligible,
+  type MilestoneCategoryGroup,
+  type OccupationDomain,
+  type Region,
 } from '../../types';
 
 // People-only Occupation Domain filter. Multi-select OR: an item matches if
@@ -68,11 +69,11 @@ export const EMPTY_FILTER_SELECTION: TimelineFilterSelection = {
   selectedConflictsMilestonesValues: [],
 };
 
-// Every filter that narrows what the Global Timeline lanes draw: curated
-// Profiles only (`hasProfile === true`), narrowed by active Occupation,
-// Region, and Conflicts & Milestones selections, plus at most one `pinnedSlug`
-// from `/timeline/?e=<slug>` which stays visible even if unprofiled or
-// excluded by active filters.
+// Every filter that narrows what the Global Timeline lanes draw: L1+L2
+// (Legendary + Mainstream) curated Profiles only, narrowed by active
+// Occupation, Region, and Conflicts & Milestones selections, plus at most one
+// `pinnedSlug` from `/timeline/?e=<slug>` which stays visible even if
+// Specialized/Deep Cut, unprofiled, or excluded by active filters.
 export interface ActiveFilters extends TimelineFilterSelection {
   pinnedSlug?: string | null;
 }
@@ -93,72 +94,77 @@ export function buildActiveFilters(
 export function visiblePeople<
   T extends {
     slug: string;
+    fameScore: number;
     hasProfile?: true;
     occupationDomain: OccupationDomain;
     regionTags: Region[];
   },
 >(people: T[], filters: ActiveFilters): T[] {
-  const profiled = filterByRegion(
+  const eligible = filterByRegion(
     filterByOccupationDomain(
-      people.filter((person) => person.hasProfile === true),
+      people.filter((person) => isGlobalTimelineEligible(person, 'people')),
       filters.selectedDomains,
     ),
     filters.selectedRegions,
     (person) => person.regionTags,
   );
-  if (!filters.pinnedSlug) return profiled;
-  if (profiled.some((person) => person.slug === filters.pinnedSlug)) {
-    return profiled;
+  if (!filters.pinnedSlug) return eligible;
+  if (eligible.some((person) => person.slug === filters.pinnedSlug)) {
+    return eligible;
   }
   const pinned = people.find((person) => person.slug === filters.pinnedSlug);
-  return pinned ? [...profiled, pinned] : profiled;
+  return pinned ? [...eligible, pinned] : eligible;
 }
 
 export function visibleConflicts<
   T extends {
     slug: string;
+    fameScore: number;
     hasProfile?: true;
     regionTags: Region[];
   },
 >(conflicts: T[], filters: ActiveFilters): T[] {
-  const profiled = filterConflictsByFilterValues(
+  const eligible = filterConflictsByFilterValues(
     filterByRegion(
-      conflicts.filter((entry) => entry.hasProfile === true),
+      conflicts.filter((entry) => isGlobalTimelineEligible(entry, 'conflicts')),
       filters.selectedRegions,
       (entry) => entry.regionTags,
     ),
     filters.selectedConflictsMilestonesValues,
   );
-  if (!filters.pinnedSlug) return profiled;
-  if (profiled.some((entry) => entry.slug === filters.pinnedSlug)) {
-    return profiled;
+  if (!filters.pinnedSlug) return eligible;
+  if (eligible.some((entry) => entry.slug === filters.pinnedSlug)) {
+    return eligible;
   }
   const pinned = conflicts.find((entry) => entry.slug === filters.pinnedSlug);
-  return pinned ? [...profiled, pinned] : profiled;
+  return pinned ? [...eligible, pinned] : eligible;
 }
 
 export function visibleMilestones<
   T extends {
     slug: string;
+    fameScore: number;
     hasProfile?: true;
     regionTags: Region[];
     categoryGroup: MilestoneCategoryGroup;
   },
 >(milestones: T[], filters: ActiveFilters): T[] {
-  const profiled = filterByMilestoneCategoryGroup(
+  const eligible = filterByMilestoneCategoryGroup(
     filterByRegion(
-      milestones.filter((milestone) => milestone.hasProfile === true),
+      milestones.filter((milestone) =>
+        isGlobalTimelineEligible(milestone, 'milestones'),
+      ),
       filters.selectedRegions,
       (milestone) => milestone.regionTags,
     ),
     filters.selectedConflictsMilestonesValues,
   );
-  if (!filters.pinnedSlug) return profiled;
-  if (profiled.some((milestone) => milestone.slug === filters.pinnedSlug)) {
-    return profiled;
+  if (!filters.pinnedSlug) return eligible;
+  if (eligible.some((milestone) => milestone.slug === filters.pinnedSlug)) {
+    return eligible;
   }
   const pinned = milestones.find(
     (milestone) => milestone.slug === filters.pinnedSlug,
   );
-  return pinned ? [...profiled, pinned] : profiled;
+  return pinned ? [...eligible, pinned] : eligible;
 }

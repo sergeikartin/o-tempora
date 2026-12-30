@@ -161,16 +161,25 @@ test("filterConflictsByFilterValues excludes items when a non-empty selection om
   expect(filterConflictsByFilterValues(items, selectedValues)).toEqual([]);
 });
 
-test('visible* keeps curated Profiles only and always pins pinnedSlug even when unprofiled or filtered out', () => {
+test('visible* keeps L1+L2 curated Profiles only and always pins pinnedSlug even when Specialized, unprofiled, or filtered out', () => {
   const people = [
     {
       slug: 'leo',
+      fameScore: 95,
       hasProfile: true as const,
       occupationDomain: 'arts' as const,
       regionTags: ['southern-europe' as Region],
     },
     {
+      slug: 'specialized-profiled',
+      fameScore: 86,
+      hasProfile: true as const,
+      occupationDomain: 'science-technology' as const,
+      regionTags: ['northern-europe' as Region],
+    },
+    {
       slug: 'babbage',
+      fameScore: 84,
       occupationDomain: 'science-technology' as const,
       regionTags: ['northern-europe' as Region],
     },
@@ -178,23 +187,40 @@ test('visible* keeps curated Profiles only and always pins pinnedSlug even when 
   const conflicts = [
     {
       slug: 'ww1',
+      fameScore: 90,
       hasProfile: true as const,
       regionTags: ['western-europe' as Region],
     },
     {
+      slug: 'specialized-war',
+      fameScore: 80,
+      hasProfile: true as const,
+      regionTags: ['eastern-asia' as Region],
+    },
+    {
       slug: 'minor-war',
+      fameScore: 70,
       regionTags: ['eastern-asia' as Region],
     },
   ];
   const milestones = [
     {
       slug: 'printing',
+      fameScore: 90,
       hasProfile: true as const,
       categoryGroup: 'science-innovation' as const,
       regionTags: ['western-europe' as Region],
     },
     {
+      slug: 'specialized-ms',
+      fameScore: 78,
+      hasProfile: true as const,
+      categoryGroup: 'social-culture' as const,
+      regionTags: ['southern-asia' as Region],
+    },
+    {
       slug: 'unprofiled-ms',
+      fameScore: 84,
       categoryGroup: 'social-culture' as const,
       regionTags: ['southern-asia' as Region],
     },
@@ -209,6 +235,14 @@ test('visible* keeps curated Profiles only and always pins pinnedSlug even when 
   expect(
     visibleMilestones(milestones, buildActiveFilters()).map((m) => m.slug),
   ).toEqual(['printing']);
+
+  // pinnedSlug surfaces a Specialized profiled entity
+  expect(
+    visiblePeople(
+      people,
+      buildActiveFilters(EMPTY_FILTER_SELECTION, 'specialized-profiled'),
+    ).map((p) => p.slug),
+  ).toEqual(['leo', 'specialized-profiled']);
 
   // pinnedSlug surfaces an unprofiled entity even when active filters exclude it
   const pinnedFilters = buildActiveFilters(

@@ -85,7 +85,7 @@ The rule that fills a missing Russian name, **Tagline** or **Description** with 
 _Avoid_: translation fallback, default language, English fallback (as the primary term — the mechanism is per-field and general)
 
 **Detail Level**:
-The pipeline’s four-tier fame-score thresholds (`Legendary`, `Mainstream`, `Specialized`, `Deep Cut`) used to split `marks.core` (Legendary + Mainstream + all profiled entities) from `marks.extended` (~4,280 unprofiled entities). Retired as a live Timeline UI control in favor of a Profiles-only Global Timeline ([ADR 0015](docs/adr/0015-overview-pages-profiles-only-timeline-and-era-lens.md)).
+The pipeline’s four-tier fame-score thresholds (`Legendary`, `Mainstream`, `Specialized`, `Deep Cut`) used to pack permanent rows, cap the Global Timeline to `Legendary` + `Mainstream` curated **Profile**s ([ADR 0016](docs/adr/0016-cap-global-timeline-to-mainstream-profiles.md)), and split `marks.core` (Legendary + Mainstream + all profiled entities) from `marks.extended` (remaining unprofiled entities). Retired as a live Timeline UI control in [ADR 0015](docs/adr/0015-overview-pages-profiles-only-timeline-and-era-lens.md).
 _Avoid_: Data Depth, Payload Tier, Fame Tier, Fame Level
 
 **Search**:

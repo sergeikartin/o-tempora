@@ -36,8 +36,20 @@ const unprofiledScholar: Person = {
   lifespan: { start: { year: 1800 }, end: { year: 1860 } },
   occupationDomain: 'humanities',
   regionTags: ['western-europe'],
-  fameScore: 84,
+  fameScore: 90,
   tagline: 'Scholar without a profile',
+};
+
+const specializedProfiled: Person = {
+  id: 'Q998',
+  slug: 'specialized-profiled',
+  name: 'Specialized Profiled',
+  lifespan: { start: { year: 1810 }, end: { year: 1870 } },
+  occupationDomain: 'humanities',
+  regionTags: ['western-europe'],
+  fameScore: 86,
+  tagline: 'Notable figure with a Specialized profile',
+  hasProfile: true,
 };
 
 const fixturePeople: Person[] = [aristotle];
@@ -72,10 +84,10 @@ const fixtureMilestones: Milestone[] = [
 const defaultFilters = buildActiveFilters();
 const noopEntityClick = () => {};
 
-test('renders both lanes with curated Profiles only, no zoom buttons, and a century overview heading', () => {
+test('renders both lanes with L1+L2 curated Profiles only, no zoom buttons, and a century overview heading', () => {
   const { container, queryByLabelText } = render(
     <TimelineCanvas
-      people={[aristotle, unprofiledScholar]}
+      people={[aristotle, unprofiledScholar, specializedProfiled]}
       conflicts={fixtureConflicts}
       milestones={fixtureMilestones}
       filters={defaultFilters}

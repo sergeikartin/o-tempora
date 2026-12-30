@@ -21,6 +21,7 @@ export {
   AVG_CHAR_WIDTH_PX,
   detailBucketForSlug,
   estimateLabelWidthPx,
+  isGlobalTimelineEligible,
   MILESTONE_CATEGORY_GROUPS,
   OCCUPATION_DOMAINS,
   POINT_LABEL_OFFSET_PX,
