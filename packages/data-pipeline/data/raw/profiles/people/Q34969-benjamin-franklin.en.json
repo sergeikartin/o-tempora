@@ -1,0 +1,117 @@
+{
+  "overview": "Benjamin Franklin (1706–1790) was an American printer, scientist, inventor, civic reformer, and diplomat who became one of the Founding Fathers of the United States. Rising from a Boston print-shop apprentice to a wealthy publisher in Philadelphia through The Pennsylvania Gazette and Poor Richard's Almanack, he helped establish institutions including the Library Company, Pennsylvania Hospital, and the University of Pennsylvania. His studies of electricity made him an international figure of the Enlightenment and led to the lightning rod alongside inventions such as bifocals and the glass harmonica. The only person to sign the Declaration of Independence, the 1783 Treaty of Paris, and the U.S. Constitution, Franklin also secured the 1778 French alliance vital to American independence.",
+  "keyMoments": [
+    {
+      "date": "1732",
+      "title": "Poor Richard's Almanack",
+      "text": "Writing under the pseudonym Richard Saunders, Franklin began publishing **Poor Richard's Almanack** in Philadelphia, with the first issue dated for 1733. Mixing weather forecasts, calendars, and dry, self-deprecating proverbs, the annual pamphlet sold roughly 10,000 copies a year and turned him into a wealthy colonial institution. That financial independence let him retire from active printing in 1747 and devote his energy to science and public life.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+      "at": {
+        "year": 1732
+      }
+    },
+    {
+      "date": "June 1752",
+      "title": "Kite experiment and lightning rod",
+      "text": "To test his hypothesis that lightning and electricity were the same phenomenon, Franklin proposed drawing electrical charge from a storm cloud—a concept he likely tested with a **kite experiment** in Philadelphia in June 1752. Keeping dry under cover while rain soaked the twine, he showed that a metal key could throw sparks and charge a Leyden jar. The insight led directly to the **lightning rod**, with pointed iron rods installed on the Academy of Philadelphia and Pennsylvania State House that same year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+      "at": {
+        "year": 1752,
+        "month": 6,
+        "approximate": true
+      }
+    },
+    {
+      "date": "1778",
+      "title": "Securing the French alliance",
+      "text": "Dispatched to Paris in 1776, Franklin charmed the French court with a deliberately plain fur-hatted persona that contrasted with aristocratic fashion. Leveraging his scientific fame and American battlefield resolve, he negotiated the **1778 military alliance with France**, bringing essential troops, naval power, and funding to the American Revolutionary War. Five years later, he remained in Paris to sign the **1783 Treaty of Paris**, formally ending British rule over the United States.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+      "at": {
+        "year": 1778,
+        "month": 2
+      }
+    },
+    {
+      "date": "1787",
+      "title": "Signing the U.S. Constitution",
+      "text": "Serving as President of Pennsylvania, the 81-year-old Franklin hosted the **Constitutional Convention** in Philadelphia as a respected elder statesman despite poor health. Signing the final document made him the only Founding Father to endorse the **Declaration of Independence**, the Treaty of Paris, and the Constitution. When Elizabeth Willing Powel afterward asked what kind of government the delegates had created, he reportedly replied, 'A republic, madam, if you can keep it.'",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+      "at": {
+        "year": 1787
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Despite inventing the **lightning rod**, bifocals, the Franklin stove, and a flexible urinary catheter, Franklin **never patented a single invention**. In his autobiography, he argued that because everyone benefits freely from the inventions of others, inventors should gladly return the favor rather than seek monopoly profits.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+    },
+    {
+      "text": "While serving as deputy postmaster in London in 1768, Franklin learned why British mail packets took weeks longer to reach New York than merchant ships sailing to Newport. Consulting his cousin Timothy Folger, a Nantucket whaler captain, he mapped and named the **Gulf Stream**—a 3-mile-per-hour eastbound current the mail captains were fighting head-on. Once British captains finally adopted his chart, they shaved **two weeks** off the Atlantic crossing.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+    },
+    {
+      "text": "Denied permission to write for his brother James's Boston newspaper, a 16-year-old Franklin slipped essays under the print-shop door signed **'Silence Dogood'**, a fictional middle-aged widow. The letters became the talk of Boston, and James was furious when he discovered the popular correspondent was his own teenage apprentice. After fleeing his apprenticeship to Philadelphia, Franklin kept using pseudonyms for decades.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+    },
+    {
+      "text": "As a prosperous printer in the 1730s, Franklin owned at least **seven enslaved people** and ran paid newspaper ads for slave sales and runaways. Over the following decades his views reversed: he freed his remaining two slaves after returning from France and became president of the **Pennsylvania Abolition Society** in 1787, publishing essays calling slavery 'an atrocious debasement of human nature' shortly before his death.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q127912",
+      "reason": "Franklin served on the Committee of Five that edited Thomas Jefferson's draft of the Declaration of Independence and signed it in 1776."
+    },
+    {
+      "qid": "Q11698",
+      "reason": "As an 81-year-old delegate and host of the 1787 Philadelphia Convention, Franklin signed the U.S. Constitution as its elder statesman."
+    },
+    {
+      "qid": "Q40949",
+      "reason": "Franklin secured the 1778 French military alliance and signed the 1783 Treaty of Paris that ended the war."
+    },
+    {
+      "qid": "Q11812",
+      "reason": "As fellow members of the Committee of Five, Franklin made small but significant edits to Jefferson's draft of the Declaration of Independence."
+    },
+    {
+      "qid": "Q23",
+      "reason": "Franklin served alongside George Washington at the 1787 Constitutional Convention, where the two stood as the young nation's most celebrated figures."
+    },
+    {
+      "qid": "Q7732",
+      "reason": "King Louis XVI's government granted Franklin the 1778 Franco-American alliance and later appointed him to a royal commission investigating Franz Mesmer."
+    },
+    {
+      "qid": "Q9068",
+      "reason": "Franklin famously met the aging Enlightenment writer in Paris in 1778, when Voltaire blessed Franklin's grandson with the words 'God and Liberty.'"
+    }
+  ],
+  "meta": {
+    "qid": "Q34969",
+    "locale": "en",
+    "subjectDates": "1706–1790",
+    "approvedAt": "2026-12-30T15:05:46.661Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

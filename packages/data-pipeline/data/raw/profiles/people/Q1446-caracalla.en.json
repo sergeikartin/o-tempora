@@ -1,0 +1,104 @@
+{
+  "overview": "Caracalla (born Lucius Septimius Bassianus, later Marcus Aurelius Antoninus) was a Roman emperor of the Severan dynasty who served as co-emperor under his father Septimius Severus from 198 and ruled alone after having his brother Geta murdered in 211. Known to ancient historians as a harsh, soldier-focused autocrat who ordered massacres in Rome and Alexandria, he nonetheless reshaped the empire with the Constitutio Antoniniana of 212, which granted Roman citizenship to nearly all free inhabitants. He also began the monumental Baths of Caracalla, debased the silver coinage with the new antoninianus, and launched an invasion of Parthia before being assassinated by a disaffected soldier in 217.",
+  "keyMoments": [
+    {
+      "date": "28 January 198",
+      "title": "Elevated to co-emperor as a child",
+      "text": "On the day his father Septimius Severus celebrated a triumph for sacking the Parthian capital of Ctesiphon, the nine-year-old boy was proclaimed **joint Augustus** and full Roman emperor. He received tribunician power, the title of imperator, and the chief priesthood, while his younger brother **Geta** was named Caesar alongside him. Within a year, at age eleven, he was also given the honorific **pater patriae**, cementing the young Severan dynasty's grip on the throne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caracalla",
+      "at": {
+        "year": 198,
+        "month": 1
+      }
+    },
+    {
+      "date": "26 December 211",
+      "title": "Assassination of his brother Geta",
+      "text": "Less than a year after their father's death in Britain, the two feuding brothers met for a reconciliation arranged by their mother, **Julia Domna**. During the meeting, members of the **Praetorian Guard** loyal to the elder brother assassinated Geta, who died in his mother's arms. The Senate was then made to pass a **damnatio memoriae** erasing Geta from coins, statues, and records, and an estimated 20,000 of his guards, advisers, and supporters were massacred in the purge that followed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caracalla",
+      "at": {
+        "year": 211,
+        "month": 12
+      }
+    },
+    {
+      "date": "212",
+      "title": "Citizenship extended across the empire",
+      "text": "In a sweeping legal reform known as the **Constitutio Antoniniana** (or Edict of Caracalla), the emperor granted full **Roman citizenship** to all free men in the empire, excluding only the dediticii and certain freed slaves, and extended Roman women's legal rights to free women. Historians debate whether his main motive was to raise inheritance and emancipation taxes, repay the gods for surviving a conspiracy, or reflect the provinces' growing importance. Vast numbers of new citizens adopted his nomen, **Aurelius**, including seven of the eleven emperors between Gallienus and Diocletian.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constitutio_Antoniniana",
+      "at": {
+        "year": 212
+      }
+    },
+    {
+      "date": "8 April 217",
+      "title": "Murder on the road to Carrhae",
+      "text": "While preparing to renew his campaign against the **Parthian Empire**, the 29-year-old emperor traveled from Edessa toward a temple of the moon god Sin near Carrhae. When he stopped briefly to urinate, a soldier named **Justin Martialis**—reportedly angered at being denied promotion to centurion—approached and stabbed him before a bodyguard killed the attacker. Two Praetorian tribunes rushed over as if to help and finished the assassination; three days later, the Praetorian prefect **Macrinus** claimed the throne with the army's backing.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caracalla",
+      "at": {
+        "year": 217,
+        "month": 4
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "He was never officially named Caracalla: that nickname came from a **Gallic hooded tunic** he habitually wore and made fashionable, likely picking up the habit on the Rhine and Danube frontiers. His contemporary, the senator and historian Cassius Dio, preferred an even sharper insult, calling him **Tarautas** after a notoriously diminutive and violent gladiator of the day.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caracalla"
+    },
+    {
+      "text": "Although his father likely planned them, the **Baths of Caracalla** in Rome became the second-largest public bathing complex in the city's history. Covering around **50 acres** (202,000 square meters) and holding roughly 1,600 bathers at once, the walled grounds packed swimming pools, steam rooms, exercise yards, a stadium, libraries, and gardens behind marble floors and colossal statues.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caracalla"
+    },
+    {
+      "text": "After campaigning against the Alamanni, he grew obsessed with **Alexander the Great**, mimicking his personal style and reportedly arranging 16,000 Roman soldiers into Macedonian-style phalanxes for his Parthian war—though historians note the term phalangarii may refer to standard line troops. During his stay in Alexandria, that fixation even led him to **persecute Aristotelian philosophers** over a legend that Aristotle had poisoned Alexander.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caracalla"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1442",
+      "reason": "His father, who named him co-emperor in 198 and left him the Roman Empire jointly with Geta in 211."
+    },
+    {
+      "qid": "Q229246",
+      "reason": "His mother, who tried to mediate between her sons and handled much of the imperial correspondence during his sole reign."
+    },
+    {
+      "qid": "Q183089",
+      "reason": "His younger brother and brief co-emperor, whom he had murdered by the Praetorian Guard in December 211."
+    },
+    {
+      "qid": "Q1752",
+      "reason": "His Praetorian prefect, who took advantage of his assassination near Carrhae and was declared emperor three days later."
+    },
+    {
+      "qid": "Q1769",
+      "reason": "His cousin and a later Severan emperor, under whom the outer perimeter of the Baths of Caracalla was finally completed."
+    }
+  ],
+  "meta": {
+    "qid": "Q1446",
+    "locale": "en",
+    "subjectDates": "188–217",
+    "approvedAt": "2026-12-30T14:55:24.764Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

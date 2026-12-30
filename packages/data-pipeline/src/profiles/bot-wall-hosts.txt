@@ -3,8 +3,10 @@ britannica.com
 fbi.gov
 findingada.com
 iaea.org
+jfklibrary.org
 loc.gov
 metmuseum.org
+moma.org
 museodelprado.es
 nationalgalleries.org
 nih.gov
@@ -19,5 +21,6 @@ smarthistory.org
 smithsonianmag.com
 stjohnscocathedral.com
 theoi.com
+usmint.gov
 whc.unesco.org
 worldhistory.org

@@ -1,0 +1,122 @@
+{
+  "overview": "Victoria was Queen of the United Kingdom of Great Britain and Ireland from 1837 to 1901, presiding over the 63-year era that bears her name. Inheriting the throne at 18 after her father’s three elder brothers died without surviving legitimate heirs, she reigned through Britain’s industrial expansion, democratic reforms, and vast growth of the British Empire. In 1876 Parliament granted her the additional title of Empress of India, and her marriage to Prince Albert produced nine children who married into royal houses across Europe. By her death in 1901 she was the longest-reigning British monarch to that date and had helped shape the modern constitutional monarchy.",
+  "keyMoments": [
+    {
+      "date": "20 June 1837",
+      "title": "Accession to the British throne",
+      "text": "When King **William IV** died less than a month after Victoria turned 18, she avoided a regency and became queen immediately. Woken at six in the morning, she met the Archbishop of Canterbury and Lord Conyngham alone in her dressing gown to hear the news. Under Hanoverian Salic law, women could not inherit Hanover, ending the personal union held since 1714 as her uncle **Ernest Augustus** took that throne. She moved into **Buckingham Palace**, becoming the first sovereign to reside there.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Victoria#Accession_and_early_reign",
+      "at": {
+        "year": 1837,
+        "month": 6
+      }
+    },
+    {
+      "date": "10 February 1840",
+      "title": "Marriage to Prince Albert",
+      "text": "Having proposed to her maternal first cousin **Prince Albert** of Saxe-Coburg and Gotha in October 1839, she married him at St James’s Palace in London. Albert quickly became her closest companion and chief political adviser, displacing Prime Minister Lord Melbourne as the dominant influence in her early reign. Together they had **nine children** between 1840 and 1857, later earning her the nickname the “grandmother of Europe” as their descendants married into **continental royal houses**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Victoria#Marriage_and_public_life",
+      "at": {
+        "year": 1840,
+        "month": 2
+      }
+    },
+    {
+      "date": "14 December 1861",
+      "title": "Widowhood and royal seclusion",
+      "text": "Albert died at 42 after being diagnosed with **typhoid fever**, leaving her devastated. She wore black for the rest of her life, withdrew from London, and spent years mostly secluded at Windsor Castle, Osborne House, and Balmoral Castle. Her absence weakened public affection for the monarchy and fuelled a **British republican movement** that demanded her removal. Only after the Prince of Wales recovered from typhoid and appeared with her at a **1872 thanksgiving service** in St Paul’s Cathedral did republican sentiment subside.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Victoria#Widowhood_and_isolation",
+      "at": {
+        "year": 1861,
+        "month": 12
+      }
+    },
+    {
+      "date": "1876–1877",
+      "title": "Empress of India",
+      "text": "Following the dissolution of the East India Company after the 1857 rebellion, Parliament passed the **Royal Titles Act 1876**, championed by Prime Minister **Benjamin Disraeli**. The act authorized her to add **Empress of India** to her royal style from May 1876, formally proclaimed at the Delhi Durbar on 1 January 1877. The new title cemented her role as a living symbol of the expanding British Empire during the decades leading up to her Golden and Diamond Jubilees.",
+      "sourceUrl": "https://www.royal.uk/queen-victoria",
+      "period": {
+        "start": {
+          "year": 1876
+        },
+        "end": {
+          "year": 1877
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Between 1840 and 1882 she survived **seven attempts on her life**, and her composure boosted her popularity each time. After John Francis aimed a pistol that failed to fire in May 1842, she deliberately **drove the same route** the next day with a larger escort to bait him into trying again, allowing plainclothes police to seize him on the spot.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Victoria#Marriage_and_public_life"
+    },
+    {
+      "text": "In 1853 she used the new anaesthetic **chloroform** for the birth of her eighth child, Prince Leopold, and again in 1857 for her youngest daughter, Beatrice. She embraced the pain relief despite opposition from both clergy who considered it against biblical teaching and doctors who thought it dangerous, helping make obstetric anaesthesia more socially acceptable.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Victoria#Marriage_and_public_life"
+    },
+    {
+      "text": "She never appears to have uttered the famous line **“We are not amused.”** There is no direct evidence she ever said it, and she denied doing so; staff and family instead recalled her roaring with laughter on many occasions. Her real voice survives across roughly **122 diary volumes**, averaging about 2,500 words a day in adulthood.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Victoria#Reputation"
+    },
+    {
+      "text": "Her youngest son, Leopold, suffered from **haemophilia B**, and at least two of her daughters, Alice and Beatrice, were carriers of the blood-clotting disorder. Through royal marriages it spread to her great-grandsons including Tsarevich **Alexei of Russia**, Alfonso, Prince of Asturias, and Infante Gonzalo of Spain.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Victoria#Descendants_and_haemophilia"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q152245",
+      "reason": "Her husband and chief political adviser from 1840 until his death in 1861; they had nine children together."
+    },
+    {
+      "qid": "Q20875",
+      "reason": "Her eldest son and successor, who became King Edward VII upon her death in 1901."
+    },
+    {
+      "qid": "Q130822",
+      "reason": "Her uncle whose death in June 1837 brought her to the British throne at age 18."
+    },
+    {
+      "qid": "Q129864",
+      "reason": "The 1857–1858 uprising led to the end of East India Company rule and direct British Crown administration in India."
+    },
+    {
+      "qid": "Q254106",
+      "reason": "During the 1853–1856 war she reviewed troops, visited hospitals, and forged a closer alliance with France."
+    },
+    {
+      "qid": "Q2677",
+      "reason": "Her eldest grandchild, who became German Emperor in 1888 and stood at her bedside when she died."
+    },
+    {
+      "qid": "Q9682",
+      "reason": "Her great-great-granddaughter, who surpassed her record as the longest-reigning British monarch in September 2015."
+    }
+  ],
+  "meta": {
+    "qid": "Q9439",
+    "locale": "en",
+    "subjectDates": "1819–1901",
+    "approvedAt": "2026-12-30T14:50:10.513Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

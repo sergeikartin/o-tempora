@@ -1,0 +1,121 @@
+{
+  "overview": "John F. Kennedy served as the 35th president of the United States from 1961 until his assassination in 1963, becoming the youngest person elected to the office at 43 and the first Roman Catholic president. Before the White House, he commanded PT boats in the Pacific during World War II and represented Massachusetts in both houses of Congress. His brief presidency unfolded at the height of the Cold War, marked by the failed Bay of Pigs invasion, the Berlin Wall crisis, the Cuban Missile Crisis, the Partial Test Ban Treaty, the creation of the Peace Corps, and a national commitment to land a man on the Moon. Shot dead in Dallas in November 1963, he left a powerful legacy that helped propel the Civil Rights Act of 1964 and the Apollo program to completion.",
+  "keyMoments": [
+    {
+      "date": "1960",
+      "title": "Narrow victory in the television era",
+      "text": "Trailing incumbent Vice President **Richard Nixon** in the polls, Kennedy transformed the 1960 presidential race during America's first televised debates. Having prepared with producers the day before, he appeared tanned and composed in a dark blue suit, while Nixon—recovering from a knee injury—perspired under harsh studio lights. Kennedy won **303 electoral votes** to Nixon's 219, taking the national popular vote by just two-tenths of a percentage point.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+      "at": {
+        "year": 1960,
+        "month": 11
+      }
+    },
+    {
+      "date": "April 1961",
+      "title": "Defeat at the Bay of Pigs",
+      "text": "Less than three months into office, Kennedy approved a CIA-backed invasion of Cuba by roughly 1,500 U.S.-trained Cuban exiles aiming to spark an uprising against **Fidel Castro**. The bombing raid missed many Cuban aircraft, no uprising followed, and no U.S. air support arrived. Within two days the force was crushed, leaving 114 dead and 1,189 captured until a **$53 million** ransom in food and medicine freed them twenty months later.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+      "at": {
+        "year": 1961,
+        "month": 4
+      }
+    },
+    {
+      "date": "October 1962",
+      "title": "Brink of war in the Cuban Missile Crisis",
+      "text": "When U-2 spy planes photographed Soviet nuclear missile sites under construction in Cuba, Kennedy rejected an immediate air strike and instead ordered a naval **quarantine** of the island. For thirteen days the superpowers stood at the edge of nuclear conflict, with U.S. forces placed on DEFCON 2 and a reconnaissance jet shot down over Cuba. Premier **Nikita Khrushchev** agreed to withdraw the missiles after a public U.S. pledge not to invade Cuba and a secret promise to remove U.S. **Jupiter missiles** from Turkey.",
+      "sourceUrl": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+      "at": {
+        "year": 1962,
+        "month": 10
+      }
+    },
+    {
+      "date": "November 22, 1963",
+      "title": "Assassination in Dallas",
+      "text": "While riding in a motorcade through Dealey Plaza in Dallas on a trip to mend Texas Democratic Party rifts, Kennedy was struck by gunfire and pronounced dead thirty minutes later at **Parkland Hospital**. Vice President Lyndon B. Johnson was sworn in, and police arrested **Lee Harvey Oswald**, who was himself shot dead two days later by Jack Ruby. The **Warren Commission** concluded Oswald acted alone, though public debate and conspiracy theories persisted for decades.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+      "at": {
+        "year": 1963,
+        "month": 11
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "After a Japanese destroyer cut his patrol boat **PT-109** in half in the Solomon Islands in 1943, Kennedy towed a badly burned crewman to an island by clenching a life-jacket strap between his teeth. To summon help, he carved his location onto a **coconut shell** and handed it to a local scout in a canoe, leading to the crew's rescue seven days after the collision.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_F._Kennedy"
+    },
+    {
+      "text": "Behind his youthful, athletic public image, Kennedy secretly battled debilitating health problems, including **Addison's disease**, hypothyroidism, and chronic spinal pain. When a London doctor diagnosed his adrenal insufficiency in 1947, he estimated the 30-year-old congressman had less than a year to live; during his 1950s Senate convalescence, Kennedy was so critically ill that he received **Catholic last rites**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_F._Kennedy"
+    },
+    {
+      "text": "The **Camelot** label now inseparable from Kennedy's presidency was coined only after his death. In a post-assassination interview, his widow Jacqueline recalled his fondness for the Broadway musical Camelot and quoted its closing lyric about **\"one brief, shining moment\"**—an image that stuck in public memory even as historians dismissed it as a romantic myth.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_F._Kennedy"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q128160",
+      "reason": "Kennedy steered the U.S. through the 13-day October 1962 standoff over Soviet nuclear missiles in Cuba."
+    },
+    {
+      "qid": "Q9640",
+      "reason": "Johnson served as Kennedy's vice president, championed the space program, and succeeded him after the Dallas assassination."
+    },
+    {
+      "qid": "Q35314",
+      "reason": "The Soviet premier clashed with Kennedy at the 1961 Vienna Summit and during the Berlin Wall and Cuban Missile crises before negotiating the Partial Test Ban Treaty."
+    },
+    {
+      "qid": "Q9588",
+      "reason": "Kennedy narrowly defeated Vice President Nixon in the 1960 election after the nation's first televised presidential debates."
+    },
+    {
+      "qid": "Q11256",
+      "reason": "Kennedy authorized the failed 1961 Bay of Pigs invasion and covert Operation Mongoose against Castro's Cuban government."
+    },
+    {
+      "qid": "Q165421",
+      "reason": "As First Lady, Jacqueline Kennedy shaped the White House's cultural profile and coined the lasting 'Camelot' image of his presidency after his death."
+    },
+    {
+      "qid": "Q8027",
+      "reason": "Kennedy backed King's release from jail during the 1960 campaign and met with him at the White House after the 1963 March on Washington."
+    },
+    {
+      "qid": "Q43653",
+      "reason": "In May 1961, Kennedy committed the United States to landing a human on the Moon before the decade ended, fulfilled by Apollo 11 in 1969."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "Kennedy's presidency was defined by superpower rivalry, from the Berlin Wall and Vietnam escalation to nuclear arms-control talks."
+    }
+  ],
+  "meta": {
+    "qid": "Q9696",
+    "locale": "en",
+    "subjectDates": "1917–1963",
+    "approvedAt": "2026-12-30T15:00:17.889Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

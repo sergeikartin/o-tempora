@@ -1,0 +1,129 @@
+{
+  "overview": "George Washington was an American military officer, statesman, and planter from Virginia who led the Continental Army to victory over Britain in the American Revolutionary War and served as the first president of the United States from 1789 to 1797. After presiding over the 1787 Constitutional Convention, he was unanimously elected president twice, building a functional federal government, keeping the young republic neutral during Europe's Revolutionary Wars, and voluntarily stepping down after two terms. His precedents—including the title \"Mr. President,\" the cabinet system, and the peaceful transfer of power—shaped the American presidency, while his farewell address warned against political factions and entangling foreign alliances. At the same time, he owned hundreds of enslaved people at his Mount Vernon estate before providing in his will for the eventual freeing of those he held personally.",
+  "keyMoments": [
+    {
+      "date": "1754",
+      "title": "A frontier ambush sparks war",
+      "text": "In May 1754, a 22-year-old Washington led Virginia militia and Indigenous allies in an ambush on a French detachment near Great Meadows in the disputed Ohio Country, killing its commander, Joseph Coulon de Jumonville. Retreating to the hastily built Fort Necessity, he was forced to surrender on July 3 to a much larger French force. Because he could not read French, he unknowingly signed a capitulation document taking responsibility for **assassinating Jumonville**. That skirmish helped ignite the **French and Indian War**, turning Washington into both an international flashpoint and a seasoned colonial commander.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Washington#French_and_Indian_War",
+      "at": {
+        "year": 1754,
+        "month": 5
+      }
+    },
+    {
+      "date": "1776–1777",
+      "title": "Saving the revolution across the Delaware",
+      "text": "By late 1776, British forces had driven the Continental Army out of New York City and across New Jersey, leaving Washington with just over 5,000 demoralized troops facing expiring enlistments and a harsh winter. On the morning of December 26, he led a surprise crossing of the icy Delaware River to overwhelm the **Hessian garrison at Trenton**, then struck again at **Princeton** on January 3, 1777. The back-to-back victories revived Patriot morale and shattered British hopes of ending the war quickly with a show of force.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Washington#Crossing_the_Delaware,_Trenton,_and_Princeton",
+      "period": {
+        "start": {
+          "year": 1776,
+          "month": 12
+        },
+        "end": {
+          "year": 1777,
+          "month": 1
+        }
+      }
+    },
+    {
+      "date": "1781",
+      "title": "Trapping the British at Yorktown",
+      "text": "In the summer of 1781, Washington shifted his sights from New York to Virginia after French Marshal Rochambeau advised that British General Charles Cornwallis was vulnerable there. Commanding a combined force of American Continentals, militia, and **French troops under Rochambeau**, he surrounded Cornwallis by land while the **French navy** cut off escape at the Battle of the Chesapeake. After a brief siege, more than 7,000 British soldiers surrendered on October 19, 1781—the last major battle of the war, leading to British recognition of American independence in the **Treaty of Paris**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Washington#Southern_theater_and_Yorktown",
+      "at": {
+        "year": 1781,
+        "month": 10
+      }
+    },
+    {
+      "date": "1789–1797",
+      "title": "Setting the rules of the presidency",
+      "text": "Unanimously elected by the Electoral College in 1789, Washington took office with a brand-new Constitution that left the presidency largely undefined. Rejecting grand titles like \"His Highness,\" he insisted on **\"Mr. President\"**, formed an advisory cabinet that included rivals Alexander Hamilton and Thomas Jefferson, and issued a **1793 neutrality proclamation** to keep the fragile nation out of war in Europe. When he declined a third term in 1797 and published his **Farewell Address**, his voluntary exit established the peaceful transfer of power as a defining democratic norm.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Washington#First_term",
+      "period": {
+        "start": {
+          "year": 1789,
+          "month": 4
+        },
+        "end": {
+          "year": 1797,
+          "month": 3
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Contrary to one of America's most famous myths, Washington's dentures were **never made of wood**. Plagued by severe tooth decay that eventually left him with only a single natural tooth, he wore several sets of false teeth crafted from **metal, ivory, bone, animal teeth, and human teeth**—possibly including teeth obtained from enslaved people. The constant dental pain troubled him throughout his presidency, and he treated it with laudanum.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Washington#Personal_life"
+    },
+    {
+      "text": "Washington left mainland North America only once, traveling to **Barbados in 1751** with his ailing half-brother Lawrence. During the trip he contracted **smallpox**, which left his face slightly scarred but gave him lifelong immunity. That survival paid off a quarter-century later in 1777, when he ordered the mass inoculation of vulnerable Continental Army soldiers at Morristown, a measure historians regard as vital to keeping the army intact.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Washington#Early_life_(1732%E2%80%931752)"
+    },
+    {
+      "text": "According to later tradition popularized in biographer Mason Locke Weems's 1809 life of Washington, the young George damaged his father's prized **cherry tree** and confessed honestly rather than tell a lie. Historians regard the episode as an invented **moral fable** created after Washington's death to inspire patriotism and virtue in young readers, with no contemporary evidence that it ever happened.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Washington#Legacy"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q40949",
+      "reason": "Commander-in-chief of the Continental Army from 1775 to 1783, leading Patriot forces to victory over Britain."
+    },
+    {
+      "qid": "Q154697",
+      "reason": "Served as colonel of the Virginia Regiment, gaining his first major military experience in the conflict his 1754 ambush helped ignite."
+    },
+    {
+      "qid": "Q11812",
+      "reason": "Served as Washington's first Secretary of State before becoming the leading rival to Alexander Hamilton's policies in the cabinet."
+    },
+    {
+      "qid": "Q11806",
+      "reason": "Nominated Washington to lead the Continental Army in 1775, served as his vice president, and succeeded him as president in 1797."
+    },
+    {
+      "qid": "Q11813",
+      "reason": "Persuaded Washington to attend the 1787 Constitutional Convention and drafted the initial version of his 1796 Farewell Address."
+    },
+    {
+      "qid": "Q186652",
+      "reason": "Close French ally and Continental Army general who served alongside Washington and helped secure vital French military support."
+    },
+    {
+      "qid": "Q127318",
+      "reason": "British monarch during the American Revolution who declared the colonies in open rebellion in 1775."
+    },
+    {
+      "qid": "Q34969",
+      "reason": "Fellow Founding Father who nominated Washington to preside over the 1787 Constitutional Convention."
+    }
+  ],
+  "meta": {
+    "qid": "Q23",
+    "locale": "en",
+    "subjectDates": "1732–1799",
+    "approvedAt": "2026-12-30T14:58:27.209Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

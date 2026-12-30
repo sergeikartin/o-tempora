@@ -1,0 +1,113 @@
+{
+  "overview": "Giacomo della Chiesa became Pope Benedict XV in September 1914, weeks after the outbreak of World War I, which he called \"the suicide of civilized Europe.\" Throughout his seven-year pontificate he kept the Holy See strictly neutral, issued a seven-point peace proposal in 1917 that both sides rejected, and directed large-scale wartime relief for prisoners of war, wounded soldiers, and starving civilians. Beyond the war, he promulgated the Catholic Church's first comprehensive Code of Canon Law in 1917, revived global missions through his 1919 encyclical Maximum illud, and repaired strained relations with post-war France, Italy, and newly independent European states. Though sidelined at the 1919 Paris Peace Conference, his wartime humanitarian diplomacy set a model for modern popes and later inspired Benedict XVI to take his name in 2005.",
+  "keyMoments": [
+    {
+      "date": "3 September 1914",
+      "title": "Elected pope as Europe goes to war",
+      "text": "Just three months after becoming a cardinal, della Chiesa was chosen by a divided conclave seeking a diplomat to steer the Church through the escalating conflict. He took the name Benedict XV, proclaimed strict Vatican neutrality, and warned in his first encyclical that the warring powers were tearing civilization apart. Because of the unresolved **Roman Question**, he followed his predecessors in withholding the traditional **urbi et orbi** blessing from St. Peter's balcony—a quiet protest over the papacy's loss of Rome.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XV#Election_to_the_Papacy",
+      "at": {
+        "year": 1914,
+        "month": 9
+      }
+    },
+    {
+      "date": "27 May 1917",
+      "title": "Promulgation of the first Code of Canon Law",
+      "text": "Working alongside Cardinal **Pietro Gasparri** and **Eugenio Pacelli** (the future Pope Pius XII), he issued the Church's first unified **Code of Canon Law**, replacing centuries of scattered decrees with concise numbered articles. Taking effect the following year, the code streamlined ecclesiastical courts, governance, and religious life across the globe. Earlier that same month, he had personally consecrated Pacelli as an archbishop on 13 May 1917.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XV#Canon_law_reform",
+      "at": {
+        "year": 1917,
+        "month": 5
+      }
+    },
+    {
+      "date": "1 August 1917",
+      "title": "The seven-point peace proposal",
+      "text": "With trench warfare entering its fourth year, he issued a seven-point **peace plan** calling for mutual disarmament, international arbitration, freedom of the seas, evacuation of occupied territory, and a waiver of war indemnities. Both sides spurned the appeal—German Protestants dismissed a \"Papal Peace\" as insulting, French leaders branded it anti-French, and U.S. President **Woodrow Wilson** rejected it. Yet several of its principles re-emerged five months later in Wilson's **Fourteen Points**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XV#Peace_efforts",
+      "at": {
+        "year": 1917,
+        "month": 8
+      }
+    },
+    {
+      "date": "30 November 1919",
+      "title": "Reviving global missions after the war",
+      "text": "As post-war empires dissolved and European missionaries remained scattered, he issued the encyclical **Maximum illud** to rebuild Catholic missions worldwide. Rejecting colonial nationalism, he urged foreign missionaries not to promote their home countries' prestige and called for **native clergy** to lead local churches. The directive earned him the lasting sobriquet **\"Pope of Missions\"** and reshaped Catholic missionary work beyond Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XV#Maximum_illud",
+      "at": {
+        "year": 1919,
+        "month": 11
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Because of his slight, frail build, none of the three white cassocks prepared for the 1914 conclave fit the newly elected pope properly. According to a diary kept during the conclave, the smallest robe had to be shortened with **clothespins** and hidden under a gold-tasseled sash, earning him the nickname **\"Il Piccoletto\"** (\"The Little Man\"). He took his appearance in stride, joking with the tailors—\"My dear, had you forgotten me?\"—and calling himself an \"ugly gargoyle upon the buildings of Rome.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XV#Personality_and_appearance"
+    },
+    {
+      "text": "Known for answering pleas from poor Roman families with cash gifts from his own revenues, he drained the Vatican's coffers through massive **wartime charitable expenditure**. When he ran low on funds, prelates quietly asked visitors not to mention financial hardship, knowing he would feel guilty turning them away. By his death in 1922, the Vatican treasury held the equivalent in Italian lira of just **$19,000** (roughly $365,500 in 2025).",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Benedict_XV#Personality_and_appearance"
+    },
+    {
+      "text": "When Cardinal Joseph Ratzinger became pope in April 2005, he explained in his first general audience that he chose the name **Benedict XVI** to forge a spiritual bond with Benedict XV. He praised his predecessor as a **\"courageous and authentic prophet of peace\"** who strove first to avert World War I and then to limit its harmful consequences, placing his own ministry in the same service of reconciliation.",
+      "isLegend": false,
+      "sourceUrl": "https://www.vatican.va/content/benedict-xvi/en/audiences/2005/documents/hf_ben-xvi_aud_20050427.html"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q361",
+      "reason": "Dominated his entire pontificate; he declared Holy See neutrality, proposed a 1917 peace plan, and organized POW and civilian relief."
+    },
+    {
+      "qid": "Q43739",
+      "reason": "His predecessor, who consecrated him Archbishop of Bologna in 1907 and made him a cardinal in May 1914."
+    },
+    {
+      "qid": "Q2604",
+      "reason": "As Eugenio Pacelli, he helped draft the 1917 Code of Canon Law, was consecrated archbishop by Benedict XV, and delivered his 1917 peace proposal to Germany."
+    },
+    {
+      "qid": "Q34296",
+      "reason": "Rejected Benedict XV's 1917 peace plan before echoing several of its ideas in the Fourteen Points, and met the pope in Rome in January 1919."
+    },
+    {
+      "qid": "Q42323",
+      "reason": "Served as Benedict XV's papal nuncio to Poland before succeeding him as pope in 1922."
+    },
+    {
+      "qid": "Q7226",
+      "reason": "Canonized by Benedict XV in May 1920 as part of his effort to repair relations with France."
+    },
+    {
+      "qid": "Q2494",
+      "reason": "Took the papal name Benedict in 2005 specifically to honor Benedict XV as a \"courageous and authentic prophet of peace.\""
+    }
+  ],
+  "meta": {
+    "qid": "Q4448",
+    "locale": "en",
+    "subjectDates": "1854–1922",
+    "approvedAt": "2026-12-30T15:04:03.341Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

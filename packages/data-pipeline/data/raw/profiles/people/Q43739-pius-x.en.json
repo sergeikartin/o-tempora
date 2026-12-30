@@ -1,0 +1,116 @@
+{
+  "overview": "Born Giuseppe Melchiorre Sarto to a poor family in Austrian-ruled northern Italy, Pope Pius X led the Catholic Church from 1903 until his death in 1914. His pontificate paired sweeping internal reforms—restoring Gregorian chant, lowering the age of First Communion, reorganizing the Roman Curia, and commissioning the first comprehensive Code of Canon Law—with a fierce campaign against theological modernism, which he condemned as the synthesis of all heresies. He also took an uncompromising line toward secular governments, most notably during France's 1905 separation of church and state, and died weeks into World War I. Canonized by Pope Pius XII in 1954, he became the first pope to be declared a saint since Pius V in 1712.",
+  "keyMoments": [
+    {
+      "date": "August 1903",
+      "title": "Secular veto clears his path",
+      "text": "When the 1903 conclave opened, Cardinal **Mariano Rampolla** led the early voting, but Austria-Hungary's Emperor **Franz Joseph I** intervened with a royal veto delivered by Cardinal Jan Puzyna. With the frontrunner blocked, support shifted sharply to Giuseppe Sarto, who jumped from 5 votes on the first ballot to 50 on the fifth. Deeply saddened by the outside interference, Sarto initially declined before accepting on 4 August and later vowed to excommunicate anyone who delivered such a veto again.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_X#Papal_election_of_1903",
+      "at": {
+        "year": 1903,
+        "month": 8
+      }
+    },
+    {
+      "date": "January 1904",
+      "title": "Refusing to endorse Zionism",
+      "text": "On 26 January 1904, **Theodor Herzl**, the founder of modern political Zionism, met the pope at the Vatican to seek Church backing for a Jewish homeland in Palestine. According to Herzl's diary, the pope remained courteous—even remarking on his good relations with Jews in Mantua—but refused to endorse the movement because Jews had not recognized **Jesus** as the Messiah. He told Herzl the Church could not stop Jews from going to Jerusalem, though if they settled there, priests would be ready to baptize them.",
+      "sourceUrl": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/herzl1904",
+      "at": {
+        "year": 1904,
+        "month": 1
+      }
+    },
+    {
+      "date": "September 1907",
+      "title": "Condemning theological modernism",
+      "text": "In the encyclical **Pascendi Dominici gregis**, issued weeks after condemning 65 propositions in **Lamentabili sane exitu**, the pope attacked scholars applying modern historical criticism to Scripture and Church doctrine. He warned that these \"Modernists\" threatened the Church from within by reducing faith to personal sentiment and treating dogma as evolving symbols. To enforce orthodoxy, he later required clergy to take an **Anti-Modernist oath** and backed a secret informant network that even investigated the future Pope John XXIII.",
+      "sourceUrl": "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html",
+      "at": {
+        "year": 1907,
+        "month": 9
+      }
+    },
+    {
+      "date": "1910",
+      "title": "Lowering the age of First Communion",
+      "text": "Through the 1910 decree **Quam singulari**, the pope lowered the standard age for receiving First Communion from **12 to 7**, the traditional age of discretion. He hoped the change would make a lasting impression on young children and draw their parents back toward regular religious practice. Some critics worried families would pull children from Catholic schools earlier once the milestone passed, but the pope brushed aside objections by quoting Jesus: \"let the little children come to me.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_X#Liturgical_reforms_and_communion",
+      "at": {
+        "year": 1910
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Pope Leo XIII named Sarto bishop of Mantua in 1884, Sarto needed a special **papal dispensation** because he did not hold a doctorate. Rising from a village postman's family through parish work rather than elite academic ranks, he remained the last pope **without a doctorate** until Pope Francis.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_X#Early_life_and_ministry"
+    },
+    {
+      "text": "Known for his plain habits, the pope remarked that nothing about him had changed personally except his **white cassock**. Vatican aides repeatedly had to remind him not to **wipe his pen on it**, a reflex carried over from years of wearing a black priest's cassock that hid the ink stains.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_X#Pontificate"
+    },
+    {
+      "text": "Breaking with centuries of papal nepotism, Pius X refused to grant titles or favors to his relatives: his brother stayed a **postal clerk**, and his three unmarried sisters lived modestly in Rome. When Roman social leaders pressed him to make his sisters papal countesses, he replied, \"I have made them **sisters of the Pope**; what more can I do for them?\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_X#Pontificate"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q43922",
+      "reason": "Predecessor who appointed Sarto bishop of Mantua in 1884, made him a cardinal and Patriarch of Venice in 1893, and reportedly predicted Sarto would succeed him."
+    },
+    {
+      "qid": "Q51056",
+      "reason": "Austro-Hungarian emperor whose veto of Cardinal Mariano Rampolla at the 1903 conclave cleared the way for Sarto's election as pope."
+    },
+    {
+      "qid": "Q4448",
+      "reason": "Immediate successor elected in September 1914 who served on Pius X's canon law commission and promulgated the finished 1917 Code of Canon Law."
+    },
+    {
+      "qid": "Q2604",
+      "reason": "Later pope who worked on Pius X's canon law commission, beatified him in 1951, and canonized him in 1954."
+    },
+    {
+      "qid": "Q44003",
+      "reason": "Founder of modern political Zionism who met Pius X in January 1904 seeking Vatican support for a Jewish homeland in Palestine, which the pope declined."
+    },
+    {
+      "qid": "Q361",
+      "reason": "Global conflict that broke out in 1914, worsening Pius X's failing health shortly before his death on 20 August 1914."
+    },
+    {
+      "qid": "Q43720",
+      "reason": "Earlier pope whom Pius X honored with his regnal name, admiring his stand against theological liberals and defense of papal supremacy."
+    },
+    {
+      "qid": "Q7226",
+      "reason": "Medieval French heroine whom Pius X beatified in 1909 and kept represented by a statue on his Vatican desk."
+    }
+  ],
+  "meta": {
+    "qid": "Q43739",
+    "locale": "en",
+    "subjectDates": "1835–1914",
+    "approvedAt": "2026-12-30T14:58:36.149Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

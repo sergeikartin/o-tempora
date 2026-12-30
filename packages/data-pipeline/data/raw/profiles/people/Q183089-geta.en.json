@@ -1,0 +1,87 @@
+{
+  "overview": "Publius Septimius Geta (189–211) was a Roman emperor who ruled briefly alongside his father, Septimius Severus, and his older brother, Caracalla, from 209 to 211. Born to the empress Julia Domna in the founding generation of the Severan dynasty, he handled administrative duties while imperial propaganda portrayed the family as united. After their father died in February 211, Geta and Caracalla proved unable to share power, splitting the imperial palace and traveling apart in fear of assassination. In December 211, Caracalla had Geta murdered during a supposed peace meeting and ordered a sweeping damnatio memoriae that erased his younger brother's name and image across the empire.",
+  "keyMoments": [
+    {
+      "date": "28 January 198",
+      "title": "Named imperial heir",
+      "text": "As **Septimius Severus** consolidated the Severan dynasty, he elevated his younger son to the rank of **caesar** on 28 January 198, placing him in the formal line of succession behind his older brother **Caracalla**. Imperial propaganda cast the two boys as equally suitable heirs to show dynastic depth. Even so, Geta remained bareheaded on coins while Caracalla wore the laurel wreath of an augustus, and the brothers' mutual hostility grew steadily beneath the public display of family harmony.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Geta_(emperor)#Early_life",
+      "at": {
+        "year": 198,
+        "month": 1
+      }
+    },
+    {
+      "date": "4 February 211",
+      "title": "Joint rule collapses in rivalry",
+      "text": "When **Septimius Severus** died at Eboracum in Roman Britain, Geta and **Caracalla** were proclaimed joint emperors and traveled back to Rome together—yet reportedly never stayed under the same roof or shared a meal. Once home, they divided the **Imperial Palace** into two sealed halves, banned each other's servants, and met only in the presence of their mother and heavy military guards. The historian Herodian wrote that the brothers even proposed splitting the empire in two before Julia Domna blocked the plan.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Geta_(emperor)#Joint_emperor",
+      "at": {
+        "year": 211,
+        "month": 2
+      }
+    },
+    {
+      "date": "26 December 211",
+      "title": "Ambushed in his mother's arms",
+      "text": "After an unsuccessful attempt to kill Geta during the **Saturnalia** festival on 17 December, Caracalla turned to deception. He persuaded **Julia Domna** to summon both sons to her apartments for a reconciliation meeting, leaving Geta without his bodyguards. Once inside, **centurions** acting on Caracalla's orders rushed the room and cut Geta down in his mother's arms, ending ten months of fragile co-rule and leaving Caracalla sole emperor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Geta_(emperor)#Joint_emperor",
+      "at": {
+        "year": 211,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "One of the rarest surviving painted portraits from classical antiquity, the **Severan Tondo** from Roman Egypt, shows Septimius Severus, Julia Domna, and their two sons—except one boy's face has been deliberately scraped away. Most scholars identify the erased figure as Geta, defaced to satisfy his official **damnatio memoriae**, though some argue it could instead be Caracalla, erased later in retaliation for his 215 massacre in Alexandria.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Severan_Tondo#Damnatio_memoriae"
+    },
+    {
+      "text": "After their father died in February 211, coins reveal a quiet propaganda duel between the co-emperors. Caracalla's portrait stayed unchanged, but Geta appeared with a **long beard with hanging hairs** modeled on Septimius Severus—a pointed visual bid to present himself as the **true successor** to their father.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Geta_(emperor)#Portrait"
+    },
+    {
+      "text": "Erasing Geta meant more than chiseling his name off stone monuments: ancient accounts say **Caracalla** tried to secure his throne by purging everyone tied to his brother. The contemporary senator and historian **Cassius Dio** reported that around 20,000 men and women were killed or proscribed for supporting Geta.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Geta_(emperor)#Joint_emperor"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1442",
+      "reason": "Geta's father, founder of the Severan dynasty, who named him caesar in 198 and augustus in 209 to share power with his brother."
+    },
+    {
+      "qid": "Q1446",
+      "reason": "Geta's older brother and rival co-emperor, who arranged Geta's assassination in December 211 and ordered his damnatio memoriae."
+    },
+    {
+      "qid": "Q229246",
+      "reason": "Geta's mother and a key political mediator who tried to hold the co-emperors together until Geta was killed in her apartments."
+    }
+  ],
+  "meta": {
+    "qid": "Q183089",
+    "locale": "en",
+    "subjectDates": "189–211",
+    "approvedAt": "2026-12-30T14:50:26.521Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

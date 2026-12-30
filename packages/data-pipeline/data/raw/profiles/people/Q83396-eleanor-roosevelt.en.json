@@ -1,0 +1,128 @@
+{
+  "overview": "Eleanor Roosevelt was an American political figure, diplomat, and activist who transformed the role of First Lady during her husband Franklin D. Roosevelt's four terms as president (1933–1945). Breaking with the domestic expectations of her predecessors, she became a prominent advocate for civil rights, women in the workplace, and refugees through her extensive travel, regular press conferences, and daily syndicated column, \"My Day.\" After her husband's death, she served as a U.S. delegate to the United Nations and chaired the UN Commission on Human Rights, overseeing the drafting of the Universal Declaration of Human Rights in 1948. By the end of her life, President Harry S. Truman had dubbed her the \"First Lady of the World,\" and historians consistently rank her among the most influential American first ladies.",
+  "keyMoments": [
+    {
+      "date": "1921",
+      "title": "Stepping into public life",
+      "text": "When her husband fell ill with a **paralytic illness** at their summer home on Campobello Island in August 1921, she nursed him through the crisis and persuaded him to stay in politics against his mother's wishes. Acting as his public stand-in while he recovered, she joined the Women's Trade Union League and built lasting influence in the New York State Democratic Party. The setback that threatened to end her husband's career instead launched her own independent life in **American politics**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+      "at": {
+        "year": 1921,
+        "month": 8
+      }
+    },
+    {
+      "date": "1933–1945",
+      "title": "Redefining the First Lady's office",
+      "text": "Upon entering the White House in March 1933, she turned a largely ceremonial role into a platform for **social reform** and public engagement. She traveled widely to report on New Deal programs and became the first presidential spouse to hold regular press conferences, write a daily newspaper column, and speak at a national party convention. On a few occasions she even publicly disagreed with her husband's policies, establishing **a new precedent** for presidential spouses.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+      "period": {
+        "start": {
+          "year": 1933,
+          "month": 3
+        },
+        "end": {
+          "year": 1945,
+          "month": 4
+        }
+      }
+    },
+    {
+      "date": "1939",
+      "title": "Championing Marian Anderson's concert",
+      "text": "When the Daughters of the American Revolution barred Black contralto **Marian Anderson** from performing at Washington's Constitution Hall in 1939, the First Lady resigned from the organization in protest. She then helped arrange an open-air concert on the steps of the **Lincoln Memorial**, turning a local booking dispute into a defining civil rights moment. The episode signaled her willingness to challenge segregation publicly even when her husband feared losing Southern political support.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+      "at": {
+        "year": 1939
+      }
+    },
+    {
+      "date": "1945–1948",
+      "title": "Guiding the Universal Declaration of Human Rights",
+      "text": "Appointed by President Harry S. Truman as a U.S. delegate to the **United Nations** in December 1945, she became the first chair of the UN Commission on Human Rights. Working alongside René Cassin, John Peters Humphrey, and other delegates, she oversaw the drafting of the **Universal Declaration of Human Rights**. When the General Assembly adopted the document unanimously with eight abstentions in December 1948, delegates gave her a standing ovation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+      "period": {
+        "start": {
+          "year": 1945,
+          "month": 12
+        },
+        "end": {
+          "year": 1948,
+          "month": 12
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Over her twelve years in the White House, she held **348 press conferences** and banned male reporters from attending, relaxing the rule only once after her 1943 Pacific trip. The policy effectively forced newspapers to keep **female journalists** on staff just to cover the First Lady.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt"
+    },
+    {
+      "text": "During a 1941 visit to the **Tuskegee** flying school in Alabama, she climbed into a Piper J-3 Cub for a half-hour flight with Black chief instructor C. Alfred \"Chief\" Anderson. After landing, she declared, \"Well, you can fly all right,\" and later used her role as a trustee of the Julius Rosenwald Fund to help arrange a $175,000 loan to build **Moton Field**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt"
+    },
+    {
+      "text": "After she visited the New Deal resettlement community of Westmoreland Homesteads in May 1937, residents were so impressed by her interest that they renamed the town **Norvelt** in her honor. The name is a portmanteau built from the last syllables of her own name: **EleaNOR RooseVELT**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8007",
+      "reason": "Her husband and political partner, whose four-term presidency (1933–1945) gave her a global platform as First Lady."
+    },
+    {
+      "qid": "Q7813",
+      "reason": "She chaired the UN Commission on Human Rights that drafted the 1948 declaration and championed its adoption."
+    },
+    {
+      "qid": "Q1065",
+      "reason": "She served as a U.S. delegate to the General Assembly from 1945 to 1952 and again from 1961 to 1962."
+    },
+    {
+      "qid": "Q186356",
+      "reason": "She traveled nationwide to inspect and advocate for her husband's New Deal relief programs, including Arthurdale and the National Youth Administration."
+    },
+    {
+      "qid": "Q11613",
+      "reason": "As president after Franklin's death, he appointed her to the UN delegation in 1945 and called her the \"First Lady of the World.\""
+    },
+    {
+      "qid": "Q33866",
+      "reason": "Her uncle, who gave her away at her 1905 wedding to Franklin Delano Roosevelt."
+    },
+    {
+      "qid": "Q9696",
+      "reason": "He reappointed her to the UN and named her chair of the Presidential Commission on the Status of Women in 1961."
+    },
+    {
+      "qid": "Q362",
+      "reason": "During the war, she advocated for European refugees, toured troops in England and the South Pacific, and supported women and African Americans entering the war effort."
+    }
+  ],
+  "meta": {
+    "qid": "Q83396",
+    "locale": "en",
+    "subjectDates": "1884–1962",
+    "approvedAt": "2026-12-30T14:55:17.561Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

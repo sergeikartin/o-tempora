@@ -1,0 +1,128 @@
+{
+  "overview": "Chiang Kai-shek (1887–1975) was a Chinese military commander and statesman who led the Nationalist government from 1925 to 1948 and served as president of the Republic of China from 1948 to 1975. Rising from Sun Yat-sen's revolutionary movement, he unified much of China during the Northern Expedition of 1926–1928, purged his Communist allies to ignite the Chinese Civil War, and later commanded China's resistance against Japan during the Second Sino-Japanese War. Defeated by Mao Zedong's forces in 1949, he evacuated the Nationalist government to Taiwan, where he presided over both prolonged martial law and rapid land reform and economic growth. His legacy remains deeply contested on both sides of the Taiwan Strait.",
+  "keyMoments": [
+    {
+      "date": "1926–1928",
+      "title": "Unifying China through the Northern Expedition",
+      "text": "Appointed commander-in-chief of the National Revolutionary Army, he set out from Guangzhou in July 1926 to break the regional warlords dividing China. As the campaign advanced, he turned against his Communist allies in the **April 1927 Shanghai purge**, established a rival **Nationalist government in Nanjing**, and triggered the Chinese Civil War. When his coalition forces entered Beijing in July 1928, he gathered before Sun Yat-sen's coffin at the Temple of Azure Clouds to mark the end of the campaign.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+      "period": {
+        "start": {
+          "year": 1926,
+          "month": 7
+        },
+        "end": {
+          "year": 1928,
+          "month": 7
+        }
+      }
+    },
+    {
+      "date": "November 1943",
+      "title": "Allied summit diplomacy at the Cairo Conference",
+      "text": "After years of leading China's wartime resistance against Japan from the interior, he traveled to Egypt to meet **Franklin D. Roosevelt** and **Winston Churchill**. It was the peak of his wartime diplomatic standing, placing the Republic of China publicly among the major Allied powers. The resulting **Cairo Declaration** demanded Japan's unconditional surrender and pledged to return Manchuria, Taiwan, and the Pescadores to China after the war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cairo_Conference",
+      "at": {
+        "year": 1943,
+        "month": 11
+      }
+    },
+    {
+      "date": "1949",
+      "title": "Civil War defeat and retreat to Taiwan",
+      "text": "With inflation spiraling and public confidence eroded by corruption, Nationalist armies collapsed against **Mao Zedong's Communist forces** across mainland China. After Mao proclaimed the **People's Republic of China** in October 1949, the last Nationalist strongholds fell in rapid succession. On 10 December, Chiang and his son flew out of besieged **Chengdu** for Taiwan, never returning to the mainland.",
+      "sourceUrl": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+      "at": {
+        "year": 1949
+      }
+    },
+    {
+      "date": "1950–1975",
+      "title": "Martial law and economic transformation in Taiwan",
+      "text": "Resuming the presidency in Taipei in March 1950, he governed a one-party state under **martial law** and the **White Terror**, which imprisoned roughly 140,000 people for real or perceived dissent. At the same time, his administration carried out sweeping **land reform**, expanded public education, and pushed export-led industrialization that helped build Taiwan's postwar boom. Re-elected under suspended term limits until his death, he kept the Republic of China in the United Nations until its seat transferred to Beijing in 1971.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+      "period": {
+        "start": {
+          "year": 1950,
+          "month": 3
+        },
+        "end": {
+          "year": 1975,
+          "month": 4
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In June 1938, Nationalist troops deliberately breached the **Yellow River dikes** near Zhengzhou to slow Japan's advance. The resulting flood inundated millions of acres and displaced an estimated five million people; total deaths from drowning, famine, and disease remain debated, with two professional Chinese studies estimating **400,000 to 500,000** dead while a later discredited 1948 Nationalist figure put the toll at 893,303. At first, Chiang's government falsely blamed Japanese bombing for the disaster.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/1938_Yellow_River_flood"
+    },
+    {
+      "text": "Outside China, he became famous under a **Cantonese pronunciation** of a pen name. In 1912 he adopted the name Jièshí, drawn from the ancient I Ching and meaning \"firm as a rock.\" Spoken in Cantonese, it sounded like \"Chiang Kai-shek\"—the name Sun Yat-sen used for him, which stuck internationally from early 1918 onward.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chiang_Kai-shek"
+    },
+    {
+      "text": "When Chiang died in Taipei in April 1975, state newspapers in Beijing ran the terse headline \"**Chiang Kai-shek Has Died**.\" Behind the scenes, however, his longtime rival **Mao Zedong** reportedly took an entire day off in private to mourn his passing.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chiang_Kai-shek"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8573",
+      "reason": "Sun Yat-sen mentored Chiang inside the Tongmenghui and appointed him commandant of the Whampoa Military Academy before Chiang succeeded him as the Kuomintang's dominant leader."
+    },
+    {
+      "qid": "Q5816",
+      "reason": "Mao Zedong was Chiang's chief rival for control of China, defeating his Nationalist forces in 1949 and founding the People's Republic of China."
+    },
+    {
+      "qid": "Q179975",
+      "reason": "Chiang's 1927 purge of the Communists triggered the Chinese Civil War, which ultimately ended his rule on the mainland in 1949."
+    },
+    {
+      "qid": "Q170314",
+      "reason": "Chiang led China's Nationalist forces throughout the Second Sino-Japanese War (1937–1945), enduring heavy losses before emerging on the victorious Allied side."
+    },
+    {
+      "qid": "Q190517",
+      "reason": "Chiang returned from military study in Japan in 1911 to join the Xinhai Revolution, leading a detachment in the capture of Hangzhou."
+    },
+    {
+      "qid": "Q8007",
+      "reason": "U.S. President Franklin Delano Roosevelt championed China's inclusion as an Allied power and met Chiang at the 1943 Cairo Conference."
+    },
+    {
+      "qid": "Q8016",
+      "reason": "British Prime Minister Winston Churchill joined Chiang and Roosevelt at the Cairo Conference to negotiate the terms of Japan's surrender and postwar Asia."
+    },
+    {
+      "qid": "Q362",
+      "reason": "World War II elevated Chiang to Supreme Commander of Allied forces in the China theater while severely weakening his Nationalist government ahead of the postwar civil war."
+    }
+  ],
+  "meta": {
+    "qid": "Q16574",
+    "locale": "en",
+    "subjectDates": "1887–1975",
+    "approvedAt": "2026-12-30T14:53:58.535Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

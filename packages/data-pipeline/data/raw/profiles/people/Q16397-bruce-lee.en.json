@@ -1,0 +1,121 @@
+{
+  "overview": "Born in San Francisco and raised in Hong Kong, Bruce Lee (1940–1973) was a martial artist, actor, filmmaker, and philosopher who founded Jeet Kune Do, a hybrid fighting system built from Wing Chun, boxing, fencing, and philosophical adaptability. After breaking into American television as Kato in The Green Hornet (1966–1967), he returned to Hong Kong to star in a run of hit martial arts films—including The Big Boss (1971), Fist of Fury (1972), The Way of the Dragon (1972), and the Hollywood–Hong Kong co-production Enter the Dragon (1973). His realistic, high-speed fight choreography displaced fantasy-heavy wuxia films, helped spark the 1970s global kung fu craze, and defied prevailing Hollywood stereotypes of Asian men. Although he died suddenly at 32 from cerebral edema six days before Enter the Dragon premiered, his approach to cross-training and film action left a lasting mark on mixed martial arts, cinema, and popular culture.",
+  "keyMoments": [
+    {
+      "date": "1953–1958",
+      "title": "Training in Wing Chun and Hong Kong street boxing",
+      "text": "After being introduced to Wing Chun master **Ip Man** in Kowloon, Lee studied close-range techniques alongside **tai chi** and **schoolboy boxing**. When some classmates objected to training with him because of his mixed ancestry, he continued privately under Ip Man and senior students. In 1958 he knocked out reigning champion Gary Elms to win the Hong Kong schools boxing tournament—a year before his frequent street fights prompted his parents to send him to the United States.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bruce_Lee",
+      "period": {
+        "start": {
+          "year": 1953
+        },
+        "end": {
+          "year": 1958
+        }
+      }
+    },
+    {
+      "date": "August 1964",
+      "title": "Long Beach demonstration opens doors in Hollywood",
+      "text": "Invited by Kenpo master **Ed Parker** to the International Karate Championships in California, the 23-year-old stunned spectators with **two-finger push-ups** and his explosive **one-inch punch**, sending volunteer Bob Baker stumbling backward into a chair. He also openly criticized rigid classical martial arts, sparking debate within the community. The exhibition led television producer William Dozier to audition him, launching the career that cast him as **Kato** in The Green Hornet in 1966.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bruce_Lee",
+      "at": {
+        "year": 1964,
+        "month": 8
+      }
+    },
+    {
+      "date": "1967",
+      "title": "Founding the “style of no style”",
+      "text": "Following a disputed 1964 private bout with **Wong Jack-man**, Lee concluded that traditional Wing Chun forms were too rigid for unpredictable fighting. After The Green Hornet was canceled, he opened a school in Los Angeles and formalized **Jeet Kune Do**—Cantonese for “way of the intercepting fist.” Blending boxing footwork, kung fu kicks, fencing, and wrestling, he urged practitioners to discard fixed patterns and stay adaptable.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bruce_Lee",
+      "at": {
+        "year": 1967
+      }
+    },
+    {
+      "date": "1971–1973",
+      "title": "Hong Kong stardom and Enter the Dragon",
+      "text": "Frustrated by supporting roles in Hollywood, Lee signed with Hong Kong’s **Golden Harvest** studio and vaulted to stardom across Asia with The Big Boss (1971) and Fist of Fury (1972). He then wrote, directed, and choreographed The Way of the Dragon (1972), climaxing in a showdown against karate champion **Chuck Norris**. That momentum won him the lead in **Enter the Dragon** (1973), the first major Hong Kong–Hollywood co-production, though Lee died six days before its release.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bruce_Lee",
+      "period": {
+        "start": {
+          "year": 1971
+        },
+        "end": {
+          "year": 1973
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The same year he won the Hong Kong schools boxing tournament, Lee also captured Hong Kong’s **Crown Colony Cha-Cha Championship** in 1958. Already known among friends as a sharp dancer, he was able to compete at a championship level in both **boxing and Latin ballroom dance** in the very same year before leaving for the United States.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bruce_Lee"
+    },
+    {
+      "text": "A decade after the Bosnian War left **Mostar** bitterly divided along ethnic lines, the city unveiled a bronze statue of Bruce Lee in November 2005—one day before Hong Kong unveiled its own. Supporters cited him as a **unifying symbol** against ethnic divisions because he stood completely outside local Balkan conflicts.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bruce_Lee"
+    },
+    {
+      "text": "When filming The Green Hornet in 1966, Lee’s movements were so fast that the cameras struggled to capture them clearly. The show’s director initially wanted him to fight with standard American television punches, but Lee refused—instead agreeing to **slow down his strikes** so the film lens could keep up.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bruce_Lee"
+    },
+    {
+      "text": "Born in San Francisco during both the year and the hour of the Dragon in the Chinese zodiac, he took the Cantonese screen name **Lee Siu-lung**—“Little Dragon.” Raised around Cantonese opera by his father, he appeared in **20 films before turning 18**, while his English name, “Bruce,” is thought to have been given by the attending hospital physician, Dr. Mary Glover.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bruce_Lee"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q163830",
+      "reason": "Trained Lee in Wing Chun kung fu in Hong Kong during the 1950s, shaping his core martial arts foundation."
+    },
+    {
+      "qid": "Q2673",
+      "reason": "Fellow martial artist, training partner, and friend who fought Lee in the climactic showdown of The Way of the Dragon (1972)."
+    },
+    {
+      "qid": "Q36107",
+      "reason": "Heavyweight boxing champion whose footwork Lee studied and incorporated into Jeet Kune Do."
+    },
+    {
+      "qid": "Q36970",
+      "reason": "Hong Kong action actor and filmmaker who cited Lee as a formative influence on his career."
+    },
+    {
+      "qid": "Q159347",
+      "reason": "Close friend and Hollywood peer who served as one of Lee’s pallbearers in Seattle in 1973."
+    },
+    {
+      "qid": "Q51552",
+      "reason": "Filmmaker who studied martial arts with Lee and even flew him to Switzerland to train."
+    }
+  ],
+  "meta": {
+    "qid": "Q16397",
+    "locale": "en",
+    "subjectDates": "1940–1973",
+    "approvedAt": "2026-12-30T14:52:17.242Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

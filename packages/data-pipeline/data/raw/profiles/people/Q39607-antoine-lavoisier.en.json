@@ -1,0 +1,112 @@
+{
+  "overview": "Antoine Lavoisier was a French nobleman and chemist whose quantitative experiments launched the 18th-century chemical revolution. He overturned the reigning phlogiston theory by demonstrating that oxygen drives combustion and respiration, proved that water is a compound of hydrogen and oxygen, and helped establish the law of conservation of mass and modern chemical nomenclature. Alongside his wife and collaborator Marie-Anne Paulze Lavoisier, he transformed chemistry from a qualitative craft into a science of precise measurement. Wealthy from his role in the hated Ferme générale tax-farming monopoly, he was arrested during the French Revolution and guillotined in 1794.",
+  "keyMoments": [
+    {
+      "date": "1774–1778",
+      "title": "Unmasking oxygen's role in combustion",
+      "text": "When English chemist **Joseph Priestley** visited Paris in 1774, he described isolating a \"dephlogisticated air\" by heating mercury calx. Repeating the experiment, Lavoisier turned the prevailing phlogiston theory upside down: instead of absorbing phlogiston, heated metals combined with a distinct part of the atmosphere, which explained why they gained weight. In 1778 he named this gas **oxygen**, from the Greek for \"acid former.\"",
+      "sourceUrl": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/",
+      "period": {
+        "start": {
+          "year": 1774
+        },
+        "end": {
+          "year": 1778
+        }
+      }
+    },
+    {
+      "date": "1783",
+      "title": "Proving water is a compound",
+      "text": "After learning that **Henry Cavendish** had produced pure water by sparking inflammable air with oxygen, Lavoisier teamed up with **Pierre-Simon Laplace** to reproduce the reaction inside a bell jar over mercury. By carefully weighing the hydrogen and oxygen consumed, they showed that water was not a simple element as believed for over 2,000 years, but a **compound of two gases**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_Lavoisier#Dismantling_phlogiston_theory",
+      "at": {
+        "year": 1783
+      }
+    },
+    {
+      "date": "1787–1789",
+      "title": "Rewriting the language of chemistry",
+      "text": "Working with three French colleagues, Lavoisier published **Méthode de nomenclature chimique** (1787) to replace archaic terms like \"vitriol of Venus\" with systematic names such as copper sulfate. He followed it with **Traité élémentaire de chimie** (1789), widely regarded as the first modern chemistry textbook. It discarded the classical elements of earth, air, fire, and water in favor of **33 provisional elements** that resisted chemical breakdown.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_Lavoisier#Chemical_nomenclature",
+      "period": {
+        "start": {
+          "year": 1787
+        },
+        "end": {
+          "year": 1789
+        }
+      }
+    },
+    {
+      "date": "1794",
+      "title": "Execution during the Reign of Terror",
+      "text": "In November 1793 the Revolutionary Convention ordered the arrest of the former tax farmers of the **Ferme générale**, charging them with defrauding the state and watering down tobacco. Lavoisier drafted their defense, arguing that the authorized moisture kept the tobacco from spoiling, but the tribunal sought to seize the financiers' fortunes. He was **guillotined on 8 May 1794** alongside 27 co-defendants, then exonerated a year and a half later.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_Lavoisier#Final_days_and_execution",
+      "at": {
+        "year": 1794,
+        "month": 5
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Even as Lavoisier dismantled the ancient theory of elements, he kept one foot in the older chemistry of active principles. His 1789 list of 33 elements included **caloric**, a supposedly weightless fluid of heat, showing that even the architect of modern chemistry could not discard every legacy concept at once.",
+      "isLegend": false,
+      "sourceUrl": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/"
+    },
+    {
+      "text": "During the winter of 1782–1783, Lavoisier and Laplace built an **ice calorimeter** packed with snow to confine a live guinea pig. By comparing the ice the animal melted and the carbon dioxide it exhaled against burning charcoal, they concluded that **respiration is a slow combustion**, explaining how living bodies stay warm.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_Lavoisier#Physiological_work"
+    },
+    {
+      "text": "According to popular legend, when an appeal asked to spare Lavoisier so he could finish his experiments, the presiding judge, Coffinhal, declared that **\"the Republic needs neither scholars nor chemists.\"** The story lacks support in the trial's focus on tax farming, and Coffinhal himself met the **guillotine less than three months later**.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_Lavoisier#Final_days_and_execution"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q6534",
+      "reason": "The French Revolution abolished the Ferme générale and led to Lavoisier's arrest and execution in 1794, even as he helped design its new metric system."
+    },
+    {
+      "qid": "Q159636",
+      "reason": "Shared his 1774 isolation of \"dephlogisticated air\" during a visit to Paris, giving Lavoisier the crucial clue he reinterpreted as oxygen."
+    },
+    {
+      "qid": "Q44481",
+      "reason": "Collaborated closely with Lavoisier to prove water is a compound of hydrogen and oxygen and to measure animal heat with an ice calorimeter."
+    },
+    {
+      "qid": "Q80222",
+      "reason": "Foreign-born mathematician whom Lavoisier helped shield from Revolutionary decrees, and who lamented that a century might not produce another mind like his."
+    },
+    {
+      "qid": "Q131733",
+      "reason": "First produced water by sparking hydrogen and oxygen, a result Lavoisier used in 1783 to dismantle phlogiston theory."
+    }
+  ],
+  "meta": {
+    "qid": "Q39607",
+    "locale": "en",
+    "subjectDates": "1743–1794",
+    "approvedAt": "2026-12-30T14:56:39.974Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

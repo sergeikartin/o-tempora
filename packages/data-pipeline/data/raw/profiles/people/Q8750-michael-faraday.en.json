@@ -1,0 +1,104 @@
+{
+  "overview": "Michael Faraday (1791–1867) was an English chemist and physicist who, despite receiving only a basic school education and training as a bookbinder’s apprentice, became one of the most influential experimental scientists in history. At London’s Royal Institution, he discovered benzene, formulated the laws of electrolysis, and uncovered the principles of electromagnetic induction, diamagnetism, and the link between magnetism and light. His rotary devices and generators turned electricity into a practical technology, while his concept of lines of force laid the groundwork for field theory, later formalized in James Clerk Maxwell’s equations. Beyond the laboratory, he pioneered public science education through the Royal Institution’s Christmas Lectures and took on wide-ranging public service, from lighthouse optics to investigating coal-mine explosions.",
+  "keyMoments": [
+    {
+      "date": "1813",
+      "title": "From bookbinder to laboratory assistant",
+      "text": "After finishing a seven-year bookbinding apprenticeship during which he educated himself by reading scientific texts, the twenty-year-old Faraday attended **Humphry Davy**’s lectures at London’s Royal Institution. He bound 300 pages of his meticulous notes into a book and sent it to the eminent chemist. When Davy injured his eyesight in a **nitrogen trichloride** explosion and another assistant was dismissed, Faraday was hired as Chemical Assistant in March 1813—and was soon injured himself in another blast from the volatile compound.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Faraday#Adult_life",
+      "at": {
+        "year": 1813,
+        "month": 3
+      }
+    },
+    {
+      "date": "1821",
+      "title": "First electric motor",
+      "text": "Soon after Danish physicist Hans Christian Ørsted showed that electric currents produce magnetic fields, Davy and William Hyde Wollaston failed to turn the effect into continuous motion. Working at the **Royal Institution**, Faraday built a device—now known as the **homopolar motor**—in which a current-carrying wire spun endlessly around a magnet inside a pool of mercury. In his excitement, he published the breakthrough without crediting his discussions with Davy and Wollaston, sparking a **Royal Society controversy** that strained his relationship with his mentor for years.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Faraday#Electricity_and_magnetism",
+      "at": {
+        "year": 1821
+      }
+    },
+    {
+      "date": "1831",
+      "title": "Discovery of electromagnetic induction",
+      "text": "Two years after Davy’s death, Faraday returned to electromagnetism and wrapped two insulated coils of wire around opposite sides of an **iron ring**. Sending a current through one coil briefly induced a current in the other, demonstrating **mutual inductance**; moving a magnet through a loop of wire likewise generated electricity. The experiments proved that a changing magnetic field produces an electric field, yielding the **electric dynamo**—ancestor of modern generators—though practical electric lighting would take nearly fifty more years to arrive.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Faraday#Electricity_and_magnetism",
+      "at": {
+        "year": 1831,
+        "month": 10
+      }
+    },
+    {
+      "date": "1845",
+      "title": "Linking magnetism and light",
+      "text": "Returning to experiments with optical glass he had spent years perfecting, Faraday discovered that a strong magnetic field could rotate the plane of polarization of light passing through the material—the **Faraday effect**. In the same year, he found that many substances are weakly repelled by magnets, a phenomenon he named **diamagnetism**. In September 1845 he wrote excitedly in his notebook that he had succeeded in **“magnetising a ray of light”**, providing key evidence that electricity, magnetism, and light were deeply connected.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Faraday#Diamagnetism",
+      "at": {
+        "year": 1845,
+        "month": 9
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A devout **Sandemanian Christian** who believed pursuing worldly reward conflicted with the Bible, Faraday turned down a knighthood—preferring to remain **“plain Mr Faraday to the end”**—and twice declined the presidency of the Royal Society. During the Crimean War, he also refused a British government request to help develop chemical weapons, citing ethical objections. He even declined lucrative offers to publish his lectures, telling one publisher he had always loved science more than money and “cannot afford to get rich.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Faraday#Later_life"
+    },
+    {
+      "text": "To prove that an electric charge sits only on the outside of a conductor, Faraday built a wooden frame 12 feet square in January 1836, covered it in paper and wire mesh, and isolated it on four glass supports. He then **stepped inside while it was electrified** and emerged unharmed, showing that external charges cancel out inside the enclosure. The demonstration challenged the prevailing belief that electricity was an “imponderable fluid” and gave rise to the **Faraday cage**, still used to shield electronics and protect people from high-voltage discharges.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Faraday#Faraday_cage"
+    },
+    {
+      "text": "Despite reshaping physics, Faraday had virtually no formal mathematical training—his skills stopped at **basic algebra** and did not reach trigonometry. Instead, he thought in pictures and conceived magnetic **“lines of force”** extending through empty space, an idea most contemporaries dismissed. When James Clerk Maxwell later translated those visual concepts into differential equations, he concluded that Faraday had been “a mathematician of a very high order.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Faraday"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q131761",
+      "reason": "Hired Faraday as his chemical assistant at the Royal Institution in 1813 after receiving his bound lecture notes, launching his scientific career before a credit dispute strained their relationship."
+    },
+    {
+      "qid": "Q9095",
+      "reason": "Translated Faraday’s experimental discoveries and visual “lines of force” into the mathematical equations that form the basis of modern electromagnetic theory."
+    },
+    {
+      "qid": "Q988780",
+      "reason": "Faraday’s 1831 discovery that a changing magnetic field induces an electric current, laying the foundation for modern electric generators and transformers."
+    },
+    {
+      "qid": "Q937",
+      "reason": "Kept a portrait of Faraday on his study wall alongside Isaac Newton and Maxwell, and praised him as one of the great scientific minds whose work reshaped modern physics."
+    },
+    {
+      "qid": "Q254106",
+      "reason": "Conflict during which Faraday refused a British government request to advise on chemical weapons on ethical grounds."
+    }
+  ],
+  "meta": {
+    "qid": "Q8750",
+    "locale": "en",
+    "subjectDates": "1791–1867",
+    "approvedAt": "2026-12-30T14:56:52.849Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

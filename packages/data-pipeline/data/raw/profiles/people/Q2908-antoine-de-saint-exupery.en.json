@@ -1,0 +1,108 @@
+{
+  "overview": "Antoine de Saint-Exupéry was a French writer, journalist, and pioneering aviator best known as the author and illustrator of The Little Prince (1943). Before World War II, he flew airmail routes across the Sahara and South America, turning those experiences into acclaimed books such as Night Flight (1931) and the memoir Wind, Sand and Stars (1939). After flying reconnaissance in the Battle of France, he spent over two years in exile in the United States before returning to Allied combat duty in North Africa. On 31 July 1944 he disappeared over the Mediterranean during a mission from Corsica; decades later his wreckage was identified off Marseille, while The Little Prince became one of the most translated and best-selling books in the world.",
+  "keyMoments": [
+    {
+      "date": "1926–1929",
+      "title": "Pioneering Saharan airmail routes",
+      "text": "Flying for **Aéropostale** between Toulouse and Dakar, Saint-Exupéry served as station manager at **Cape Juby** in the Sahara before moving to Argentina in 1929 to direct the company's South American subsidiary. Those early flights relied on few instruments, and his duties included negotiating the release of downed pilots taken hostage by Saharan tribes. His desert work earned him his first **Légion d'honneur** in 1930 and provided the material for Southern Mail and Night Flight.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry#Youth_and_aviation",
+      "period": {
+        "start": {
+          "year": 1926
+        },
+        "end": {
+          "year": 1929
+        }
+      }
+    },
+    {
+      "date": "1935",
+      "title": "Surviving a crash in the Libyan Desert",
+      "text": "During an attempted record flight from Paris to Saigon, Saint-Exupéry and his navigator went down in the **Libyan Desert** and were stranded for four days. Dehydrated and nearing death, they encountered a **Bedouin** who gave them water and saved their lives. The ordeal became a defining episode in his 1939 memoir **Wind, Sand and Stars** and directly inspired the desert framing of The Little Prince.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry#Literary_works",
+      "at": {
+        "year": 1935
+      }
+    },
+    {
+      "date": "1942–1943",
+      "title": "Writing The Little Prince in exile",
+      "text": "After France's 1940 armistice with Germany, Saint-Exupéry moved to **New York City** and Long Island, where he urged the United States to enter the war. In mid-to-late 1942, following a stressful and illness-ridden stay in Quebec, he wrote and illustrated **The Little Prince**—partly at the urging of a publisher's wife hoping to calm his nerves and rival the Mary Poppins series. Published in English and French in the United States in 1943, the novella did not appear in France until **1946**, after his death and the liberation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry#Canadian_and_American_sojourn_and_The_Little_Prince",
+      "period": {
+        "start": {
+          "year": 1942
+        },
+        "end": {
+          "year": 1943
+        }
+      }
+    },
+    {
+      "date": "31 July 1944",
+      "title": "Vanishing over the Mediterranean",
+      "text": "Despite being eight years past the maximum age for combat pilots and suffering pain from earlier crash injuries, Saint-Exupéry secured an exemption to rejoin his old reconnaissance unit in North Africa. On 31 July 1944, flying an unarmed **Lockheed P-38 Lightning** from Corsica on his ninth mission—beyond the five he had been approved to fly—he never returned. The cause of his crash remains unknown, though fragments of his aircraft were recovered off **Marseille** in 2003 and officially identified in 2004.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry#Disappearance",
+      "at": {
+        "year": 1944,
+        "month": 7
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "During World War II, **Vichy authorities** banned Saint-Exupéry's works in occupied France after Flight to Arras (1942) praised a Jewish squadron colleague, Captain Jean Israël. At the same time, **Charles de Gaulle** implied the writer supported Germany and banned his books in North Africa—leaving his writings prohibited simultaneously by both collaborating and Free French authorities, and forcing supporters in Lyon to print 1,000 underground copies in February 1943.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry#Censorship_and_publication_bans"
+    },
+    {
+      "text": "Saint-Exupéry only added the **hyphen** to his surname after arriving in the United States in late 1940. Annoyed by Americans addressing him as \"Mr. Exupéry\", he joined the two parts together so people would use the full name—and the hyphenated spelling stuck.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry#Canadian_and_American_sojourn_and_The_Little_Prince"
+    },
+    {
+      "text": "In September 1998, a fisherman trawling off Marseille pulled up a **silver identity bracelet** snagged on a piece of fabric. Engraved with the names of Saint-Exupéry, his wife Consuelo, and his American publisher **Reynal & Hitchcock**, the find initially drew skepticism because it lay far from his planned flight path—but it guided divers to the wreckage of his P-38 two years later.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry#Discovery_at_sea"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q362",
+      "reason": "Flew reconnaissance missions for France and the Allies before vanishing over the Mediterranean ahead of the 1944 invasion of southern France."
+    },
+    {
+      "qid": "Q2042",
+      "reason": "Distrusted the Free French leader as a potential post-war dictator, prompting de Gaulle to imply he supported Germany and ban his books in North Africa."
+    },
+    {
+      "qid": "Q151340",
+      "reason": "Flew a Bloch MB.174 reconnaissance aircraft against the 1940 German invasion, later recounting the campaign in Flight to Arras."
+    },
+    {
+      "qid": "Q10859",
+      "reason": "Covered the conflict as a journalist for French newspapers in 1936 and 1937."
+    }
+  ],
+  "meta": {
+    "qid": "Q2908",
+    "locale": "en",
+    "subjectDates": "1900–1944",
+    "approvedAt": "2026-12-30T14:53:25.164Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

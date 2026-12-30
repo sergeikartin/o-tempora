@@ -1,0 +1,110 @@
+{
+  "overview": "Born in Córdoba in 1126, Ibn Rushd—known in the Latin West as Averroes—was an Andalusi polymath, jurist, and philosopher who authored more than 100 books and treatises across philosophy, law, medicine, and astronomy. Serving as a judge and court physician under the Almohad Caliphate, he set out to strip away later Neoplatonic additions and restore what he saw as the true teachings of Aristotle. His extensive line-by-line commentaries earned him the title \"The Commentator\" in medieval Europe, where his work sparked the Averroist movement, shaped Jewish and Christian Scholasticism, and ignited fierce debates over the relationship between faith and reason.",
+  "keyMoments": [
+    {
+      "date": "1169",
+      "title": "Commissioned to explain Aristotle",
+      "text": "When the philosopher Ibn Tufayl introduced him to the **Almohad caliph Abu Yaqub Yusuf**, the ruler asked whether the heavens were eternal or created—a dangerous theological trap. Sensing his hesitation, the caliph outlined Plato’s and Aristotle’s views himself, putting his guest at ease and sparking a candid discussion. Impressed, the caliph soon commissioned him to clarify Aristotle’s difficult texts, launching decades of **Aristotelian commentaries**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Averroes#Career",
+      "at": {
+        "year": 1169
+      }
+    },
+    {
+      "date": "1178–1180",
+      "title": "Defending philosophy against theology",
+      "text": "In a three-year burst of writing, he produced **The Decisive Treatise** (1178), **Exposition of the Methods of Proof** (1179), and **The Incoherence of the Incoherence** (1180). Together they answered the theologian **al-Ghazali**’s earlier attack on philosophy and argued that scripture should be read allegorically whenever it seems to clash with reasoned demonstration. His core principle was blunt: because both reveal the same reality, truth cannot oppose truth.",
+      "sourceUrl": "https://plato.stanford.edu/entries/ibn-rushd/",
+      "period": {
+        "start": {
+          "year": 1178
+        },
+        "end": {
+          "year": 1180
+        }
+      }
+    },
+    {
+      "date": "1182",
+      "title": "Appointed court physician and chief judge",
+      "text": "At the height of his public career, he succeeded his friend Ibn Tufayl as **royal physician** to the Almohad court in Marrakesh. Later that same year, he was named **chief qadi of Córdoba**, reclaiming the prestigious judgeship his grandfather had held decades earlier. Balancing court medicine, legal rulings, and relentless writing, he kept turning out treatises while traveling across the Almohad empire.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Averroes#Career",
+      "at": {
+        "year": 1182
+      }
+    },
+    {
+      "date": "1195",
+      "title": "Condemned, censored, and exiled",
+      "text": "Under Caliph Abu Yusuf Yaqub, who sought backing from conservative scholars during wars against Christian kingdoms, a **tribunal in Córdoba** reversed his fortunes. The court condemned his teachings, ordered his works burned, and banished him to nearby **Lucena** as part of a wider campaign against non-literalist scholarship. He was pardoned and recalled to Marrakesh only shortly before his death in 1198.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Averroes#Career",
+      "at": {
+        "year": 1195
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Despite admitting he had limited hands-on medical practice, his encyclopedia **al-Kulliyyāt**—known in Europe as the **Colliget**—served as a university textbook for centuries. In it and a companion commentary, he broke with Galen by pointing to the retina rather than the lens as the eye’s light-sensing organ, though modern scholars still debate how precisely he meant that claim.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Averroes#Medicine"
+    },
+    {
+      "text": "His name lives on in an unexpected corner of the natural world: the tropical plant genus **Averrhoa**, which includes the **starfruit** and the bilimbi, was named after him. Beyond botany, he also shares his name with a lunar crater and the main-belt asteroid 8318 Averroes.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Averroes#Cultural_references"
+    },
+    {
+      "text": "Even after Catholic Church condemnations of his ideas in 1270 and 1277, European artists and poets kept him in elite company. Dante placed him in the first circle of Hell in **The Divine Comedy** as the thinker \"who made the Great Commentary,\" and Raphael painted him in a green robe and turban peering over Pythagoras in **The School of Athens**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Averroes#Cultural_references"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q868",
+      "reason": "Averroes wrote extensive short, middle, and long commentaries on nearly all of Aristotle’s surviving works, earning the title \"The Commentator\" in medieval Europe."
+    },
+    {
+      "qid": "Q9546",
+      "reason": "His Incoherence of the Incoherence (1180) directly rebutted al-Ghazali’s The Incoherence of the Philosophers, which had attacked philosophy as incompatible with Islam."
+    },
+    {
+      "qid": "Q9438",
+      "reason": "Thomas Aquinas relied heavily on Averroes’s interpretations of Aristotle while writing a detailed critique against his thesis of the unity of the intellect."
+    },
+    {
+      "qid": "Q8011",
+      "reason": "Averroes criticized Avicenna’s Neoplatonic additions to Aristotle, though he also wrote a commentary on Avicenna’s medical poem."
+    },
+    {
+      "qid": "Q127398",
+      "reason": "Maimonides praised Averroes’s Aristotelian commentaries around 1190, sparking four centuries of intense Jewish engagement with his thought."
+    },
+    {
+      "qid": "Q40185",
+      "reason": "Dante’s Divine Comedy depicts Averroes in the first circle of Hell alongside classical non-Christian thinkers, calling him the one \"who made the Great Commentary.\""
+    }
+  ],
+  "meta": {
+    "qid": "Q39837",
+    "locale": "en",
+    "subjectDates": "1126–1198",
+    "approvedAt": "2026-12-30T14:57:06.349Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

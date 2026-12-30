@@ -1,0 +1,125 @@
+{
+  "overview": "Henri Matisse (1869–1954) was a French painter, draughtsman, printmaker, and sculptor who helped reshape visual art in the early twentieth century alongside Pablo Picasso. Celebrated for his bold use of color and fluid drawing, he first drew notoriety as a leader of the Fauves with fiercely vibrant works such as Woman with a Hat and The Open Window, before creating influential pieces including La Danse and L'Atelier Rouge. After relocating to Nice in 1917, his style softened into a classical phase, then returned to bold simplification in the 1930s. When cancer surgery left him largely bedridden in his final years, he reinvented his art through monumental painted-paper cut-outs, securing his place as a central figure of modern art.",
+  "keyMoments": [
+    {
+      "date": "1905",
+      "title": "Fauvism erupts at the Salon d'Automne",
+      "text": "At Paris's **Salon d'Automne**, Matisse and fellow painters including **André Derain** shocked visitors with rooms of raw, clashing colors that ignored natural likeness. Showing **The Open Window** and **Woman with a Hat**, Matisse drew fierce hostility, and critic Louis Vauxcelles branded the group wild beasts—\"fauves\"—after spotting a Renaissance-style sculpture amid the blaze of pigment. When Gertrude and Leo Stein bought the most ridiculed canvas, Woman with a Hat, the embattled artist gained both morale and vital patronage.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henri_Matisse",
+      "at": {
+        "year": 1905,
+        "month": 10
+      }
+    },
+    {
+      "date": "1906–1911",
+      "title": "Friendship, rivalry, and new influences",
+      "text": "Introduced at **Gertrude Stein**'s Paris salon around April 1906, Matisse forged a lifelong rivalry and friendship with **Pablo Picasso**, eleven years his junior. While Picasso leaned toward invention, Matisse worked closely from nature and fully realized interiors. Absorbing African art in Algeria, Islamic art in Munich, and Moorish design in Spain, he pushed toward bold, unmodulated color in works like **La Danse** for collector Sergei Shchukin and **L'Atelier Rouge**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henri_Matisse",
+      "period": {
+        "start": {
+          "year": 1906
+        },
+        "end": {
+          "year": 1911
+        }
+      }
+    },
+    {
+      "date": "1917",
+      "title": "A move south softens his style",
+      "text": "In 1917 Matisse left Paris for Cimiez, a suburb of **Nice** on the French Riviera. Over the following decade his fierce early chromatic experiments relaxed into a calmer, classical phase often linked to the post-World War I **\"return to order.\"** He painted popular orientalist odalisques that earned broad acclaim even as some critics dismissed them as merely decorative, before returning to bolder simplification in the 1930s with the **Barnes Foundation** mural **The Dance II**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henri_Matisse",
+      "at": {
+        "year": 1917
+      }
+    },
+    {
+      "date": "1941–1954",
+      "title": "Reinventing art with paper and scissors",
+      "text": "Surgery for **duodenal cancer** in 1941 left Matisse reliant on a wheelchair and frequently confined to bed, making easel painting physically exhausting. Rather than stopping, he directed assistants to coat sheets of paper in vivid gouache, then cut freehand shapes to assemble lively compositions he called a **\"second life.\"** From the book **Jazz** and room-sized wall pieces like **Oceania the Sky** to the **Chapelle du Rosaire de Vence**, the cut-outs became his primary medium until his death.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henri_Matisse",
+      "period": {
+        "start": {
+          "year": 1941
+        },
+        "end": {
+          "year": 1954
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Matisse did not set out to be an artist at all: he qualified in law and worked as a court administrator before an attack of **appendicitis** sidelined him in 1889. To pass the time during his recovery, his mother brought him art supplies, and he later recalled discovering **\"a kind of paradise\"**—prompting a career switch that deeply disappointed his father.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henri_Matisse"
+    },
+    {
+      "text": "His **1907 painting Nu bleu** sparked such outrage among American viewers that it was **burned in effigy** at the Armory Show in Chicago in 1913. By contrast, Matisse had already sold two paintings to the French state back in 1896, showing how polarizing his shift to bold color proved to audiences on both sides of the Atlantic.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henri_Matisse"
+    },
+    {
+      "text": "In 1961, the Museum of Modern Art in New York accidentally hung Matisse's gouache **Le Bateau** upside down for **47 days** before anyone caught the error. The mistake turned the minimalist composition into a lighthearted art-world embarrassment, underscoring how abstract his late cut-out aesthetic had become.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henri_Matisse"
+    },
+    {
+      "text": "Although Matisse remained isolated in southern France during World War II, his estranged wife Amélie and daughter **Marguerite** joined the French Resistance. Marguerite was tortured by the Gestapo and sentenced to Ravensbrück, surviving only after escaping from the **deportation train** when an Allied air raid forced it to halt.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henri_Matisse"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q35548",
+      "reason": "Matisse owned Cézanne's Three Bathers and drew his core sense of pictorial structure and color from Cézanne's work."
+    },
+    {
+      "qid": "Q151573",
+      "reason": "Signac's essay and a summer painting beside him in St. Tropez in 1904 pushed Matisse toward Divisionism and expressive color."
+    },
+    {
+      "qid": "Q153793",
+      "reason": "Braque exhibited alongside Matisse among the Fauves in the early years of modern painting."
+    },
+    {
+      "qid": "Q5582",
+      "reason": "Australian painter John Russell introduced Matisse to Van Gogh's work in 1896 and gave him a drawing, inspiring his break from earth tones."
+    },
+    {
+      "qid": "Q37693",
+      "reason": "Matisse collected a Gauguin painting during his formative years in Paris, absorbing its bold use of color."
+    },
+    {
+      "qid": "Q7314",
+      "reason": "Matisse designed the sets, costumes, and curtain for Stravinsky's ballet Le chant du rossignol in 1919–1920, his first recorded use of paper cut-outs."
+    },
+    {
+      "qid": "Q362",
+      "reason": "The German occupation shaped Matisse's final years, driving him to stay in Nice while his family fought in the Resistance and the Nazis looted dozens of his works."
+    }
+  ],
+  "meta": {
+    "qid": "Q5589",
+    "locale": "en",
+    "subjectDates": "1869–1954",
+    "approvedAt": "2026-12-30T14:51:41.273Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

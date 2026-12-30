@@ -1,0 +1,117 @@
+{
+  "overview": "Neil Armstrong (1930–2012) was an American astronaut, naval aviator, test pilot, and aeronautical engineer who became the first person to walk on the Moon. After flying 78 combat missions in the Korean War and testing rocket-powered aircraft such as the North American X-15, he commanded Gemini 8 in 1966 to achieve the first orbital docking of two spacecraft. In July 1969, he led Apollo 11 to the lunar surface alongside Buzz Aldrin and Michael Collins, fulfilling President John F. Kennedy's Space Race goal before returning to Earth as a reluctant global icon. He later taught aerospace engineering at the University of Cincinnati and helped investigate both the Apollo 13 accident and the Space Shuttle Challenger disaster.",
+  "keyMoments": [
+    {
+      "date": "1955–1962",
+      "title": "Test-flying rocket planes at Edwards",
+      "text": "Joining the High-Speed Flight Station at Edwards Air Force Base in California, he became a project pilot on **Century Series fighters** and flew more than 200 aircraft models over his career. Between 1960 and 1962, he piloted the **North American X-15** seven times, reaching a top speed of Mach 5.74 and climbing above 207,000 feet. Colleagues praised his analytical grasp of how machines worked, even on a flight that ballooned past the landing field and forced a long glide back to Edwards.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Neil_Armstrong#Test_pilot",
+      "period": {
+        "start": {
+          "year": 1955
+        },
+        "end": {
+          "year": 1962
+        }
+      }
+    },
+    {
+      "date": "March 16, 1966",
+      "title": "First orbital docking and emergency abort",
+      "text": "Commanding **Gemini 8** with pilot David Scott, he became NASA's first civilian astronaut to fly in space and completed the **first-ever docking** of two spacecraft, linking with an uncrewed Agena target vehicle. Soon afterward, out of radio contact, a stuck thruster sent the capsule spinning at about one revolution per second. He shut down the maneuvering system and fired the **reentry control system** to regain control, saving the crew at the cost of aborting the mission early.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Neil_Armstrong#Gemini_8",
+      "at": {
+        "year": 1966,
+        "month": 3
+      }
+    },
+    {
+      "date": "July 20–21, 1969",
+      "title": "First footsteps on the Moon",
+      "text": "During the **Apollo 11** descent, computer overflow alarms sounded while the Lunar Module Eagle drifted past its planned landing zone toward rougher terrain. Taking manual control, he steered to a safer patch and touched down with roughly 45 to 50 seconds of propellant remaining. Hours later, he stepped onto the lunar surface and delivered his **famous epigram** to an estimated 530 million television viewers worldwide, while **Michael Collins** waited in orbit above.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Neil_Armstrong#First_Moon_walk",
+      "at": {
+        "year": 1969,
+        "month": 7
+      }
+    },
+    {
+      "date": "1986",
+      "title": "Investigating the Challenger disaster",
+      "text": "After resigning from NASA in 1971 and teaching at the University of Cincinnati, he returned to public service as vice chairman of the **Rogers Commission** examining the loss of the **Space Shuttle Challenger**. Drawing on years of industry contacts, he conducted private interviews to help pinpoint the defective solid rocket booster seal behind the accident. He also pushed to keep the panel's final recommendations limited to **nine focused items**, arguing that too many would go unheeded.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Neil_Armstrong#NASA_commissions",
+      "at": {
+        "year": 1986
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Aboard Apollo 11, Armstrong carried small fragments of **wood from the propeller** and **fabric from the wing** of the 1903 Wright Flyer. The keepsakes linked the first powered flight by fellow Ohioans Wilbur and Orville Wright directly to humanity's first lunar landing just 66 years later. Decades afterward, those flown relics fetched between $112,500 and $275,000 each at auction.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Neil_Armstrong#Legacy"
+    },
+    {
+      "text": "Live broadcasts of his first words on the Moon appeared to drop the indefinite article, making the line sound like **\"one small step for man\"** rather than **\"for a man.\"** Armstrong long thought static or the voice-operated helmet microphone had clipped the short syllable, though he later conceded he might have omitted it. Later acoustic analyses have reached conflicting conclusions, so NASA's transcript continues to place the \"a\" in parentheses.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Neil_Armstrong#First_Moon_walk"
+    },
+    {
+      "text": "After completing their moonwalk and sealing the Lunar Module hatch, Armstrong and Buzz Aldrin found that their bulky spacesuits had broken off the **ignition switch** for the ascent engine. Without arming that circuit breaker, they could not launch off the lunar surface. They improvised with **part of a pen** to push the breaker in, successfully starting the sequence that carried them back to orbit.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Neil_Armstrong#Return_to_Earth"
+    },
+    {
+      "text": "Though he avoided the spotlight after Apollo 11, Armstrong fiercely guarded his **name and likeness**, once suing Hallmark Cards for using his famous quote in an ornament without permission. In 2005, he even threatened legal action after learning his **barber of 20 years** had sold clippings of his hair to a collector for $3,000. Unable to retrieve the hair, the barber donated the proceeds to a charity of Armstrong's choosing.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Neil_Armstrong#Other_activities"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q43653",
+      "reason": "Commanded the Apollo 11 mission that achieved the first human landing on the Moon in July 1969."
+    },
+    {
+      "qid": "Q2252",
+      "reason": "Flew as Apollo 11's Lunar Module pilot and joined Armstrong on the Moon's surface minutes after his first step."
+    },
+    {
+      "qid": "Q104859",
+      "reason": "Served as Apollo 11's Command Module pilot, remaining in lunar orbit while Armstrong and Aldrin descended to the surface."
+    },
+    {
+      "qid": "Q1932",
+      "reason": "Delivered a defining U.S. victory in the Cold War Space Race by leading the first crewed lunar landing."
+    },
+    {
+      "qid": "Q9696",
+      "reason": "Fulfilled President Kennedy's 1961 national goal of landing a human on the Moon and returning safely before the decade ended."
+    },
+    {
+      "qid": "Q8663",
+      "reason": "Served as a U.S. Navy fighter pilot during the Korean War, flying 78 combat missions from the carrier USS Essex."
+    }
+  ],
+  "meta": {
+    "qid": "Q1615",
+    "locale": "en",
+    "subjectDates": "1930–2012",
+    "approvedAt": "2026-12-30T15:02:01.865Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

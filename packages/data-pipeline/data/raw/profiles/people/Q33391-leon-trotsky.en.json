@@ -1,0 +1,125 @@
+{
+  "overview": "Leon Trotsky (1879–1940) was a Russian Marxist revolutionary, Soviet politician, and political theorist who played a central role in the 1905 Revolution, the October Revolution of 1917, and the creation of the Soviet Union. As People's Commissar for Military Affairs, he built the Red Army and led it to victory in the Russian Civil War, becoming the second most prominent leader of the early Soviet state after Vladimir Lenin. After Lenin's death in 1924, Trotsky lost the power struggle to Joseph Stalin, who expelled him from the Communist Party in 1927 and deported him from the Soviet Union in 1929. From exile in Turkey, France, Norway, and finally Mexico, Trotsky championed internationalist Marxism and founded the Fourth International before a Stalinist agent assassinated him in 1940.",
+  "keyMoments": [
+    {
+      "date": "October–November 1917",
+      "title": "Directing the Bolshevik seizure of power",
+      "text": "After returning to Russia in May 1917, Trotsky joined the Bolsheviks and was elected chairman of the **Petrograd Soviet** in October. Siding with Vladimir Lenin over more cautious party leaders, he directed the practical work of the **Military Revolutionary Committee** to win over the city's garrison and overthrow Alexander Kerensky's Provisional Government. Even Joseph Stalin praised Trotsky's decisive role in Pravda a year later—a passage that was later expunged from Stalin's collected works.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leon_Trotsky#World_War_I_(1914%E2%80%931917)",
+      "at": {
+        "year": 1917,
+        "month": 11
+      }
+    },
+    {
+      "date": "1918–1920",
+      "title": "Building the Red Army",
+      "text": "Appointed People's Commissar of Army and Navy Affairs in March 1918, Trotsky forged a disorganized volunteer force into the **Red Army**. Over strong opposition within the party, he introduced conscription, strict discipline, and **former Imperial officers** supervised by political commissars, expanding the army from under 300,000 troops in May 1918 to one million by October. Moving constantly between collapsing fronts aboard an armored train, he helped secure Bolshevik victory in the Russian Civil War.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leon_Trotsky#Civil_War_(1918%E2%80%931920)",
+      "period": {
+        "start": {
+          "year": 1918
+        },
+        "end": {
+          "year": 1920
+        }
+      }
+    },
+    {
+      "date": "1927–1929",
+      "title": "Expulsion and Soviet exile",
+      "text": "Outmaneuvered by Joseph Stalin after Lenin's death, Trotsky led the **Left Opposition** and later the United Opposition against Stalin's tightening control of the Communist Party. Following a street demonstration on the tenth anniversary of the October Revolution in November 1927, he was **expelled from the party** and banished to Alma Ata in Kazakhstan in January 1928. Refusing to renounce his views, he was deported from the Soviet Union to Turkey in February 1929, beginning a decade of stateless wandering.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leon_Trotsky#Defeat_and_exile_(1927%E2%80%931928)",
+      "period": {
+        "start": {
+          "year": 1927
+        },
+        "end": {
+          "year": 1929
+        }
+      }
+    },
+    {
+      "date": "August 1940",
+      "title": "Assassination in Mexico",
+      "text": "Having survived a machine-gun raid on his Coyoacán compound in May 1940, Trotsky was attacked in his study on 20 August by Spanish-born NKVD agent **Ramón Mercader**. Under the pretense of showing Trotsky an article, Mercader struck him in the head with a **mountaineering ice axe**. Trotsky fought back furiously and stopped his guards from killing the attacker so he could be questioned, before dying of blood loss and shock the next day.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leon_Trotsky#Assassination",
+      "at": {
+        "year": 1940,
+        "month": 8
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Born **Lev Davidovich Bronstein**, he adopted the surname \"Trotsky\" after escaping from Siberian exile in 1902. The pseudonym was reportedly borrowed from a **jailer at the Odessa prison** where he had previously been held—turning a symbol of his imprisonment into the revolutionary identity by which the world would remember him.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leon_Trotsky#First_emigration_and_second_marriage_(1902%E2%80%931903)"
+    },
+    {
+      "text": "During the Russian Civil War, Trotsky's mobile **armored train** traveled at least 75,000 miles across 36 front-line trips and functioned as a rolling mini-city with a printing press, library, bathhouse, and even a Rolls-Royce commandeered from Tsar Nicholas II's garage. Guarded by roughly 100 elite troops in distinctive **red leather uniforms**, the train itself was awarded the Order of the Red Banner for helping defend Petrograd in 1919.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trotsky%27s_train"
+    },
+    {
+      "text": "After arriving in Mexico in January 1937, Trotsky and his wife lived for over two years at **The Blue House**, the Coyoacán home of painters Frida Kahlo and Diego Rivera. Trotsky had a brief **affair with Kahlo**, who later presented him with Self-Portrait Dedicated to Leon Trotsky on his birthday, which fell on the 20th anniversary of the October Revolution.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leon_Trotsky#Mexico"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1394",
+      "reason": "Trotsky initially split with Lenin in 1903 but allied closely with him in 1917, serving as the Soviet state's second-most-prominent leader until Lenin's death."
+    },
+    {
+      "qid": "Q855",
+      "reason": "Stalin outmaneuvered Trotsky after 1924, deported him from the USSR in 1929, and ultimately ordered his assassination in Mexico in 1940."
+    },
+    {
+      "qid": "Q42976",
+      "reason": "As chairman of the Petrograd Soviet, Trotsky directed the Military Revolutionary Committee that organized the Bolshevik seizure of power in 1917."
+    },
+    {
+      "qid": "Q79911",
+      "reason": "As head of the Red Army, Trotsky led Bolshevik forces to victory across Russia's fronts during the Civil War."
+    },
+    {
+      "qid": "Q184928",
+      "reason": "Trotsky rose to national prominence in 1905 as chairman of the Saint Petersburg Soviet, earning him a second exile to Siberia."
+    },
+    {
+      "qid": "Q187650",
+      "reason": "Trotsky was sentenced to death in absentia at the 1936 Moscow show trials, and nearly all his remaining followers in the USSR were executed during the purge."
+    },
+    {
+      "qid": "Q5588",
+      "reason": "Kahlo hosted Trotsky at her Coyoacán home from 1937 to 1939 and had a brief affair with him during his Mexican exile."
+    },
+    {
+      "qid": "Q171128",
+      "reason": "Rivera helped arrange Trotsky's asylum in Mexico and collaborated with him on the 1938 Manifesto for an Independent Revolutionary Art before they fell out in 1939."
+    }
+  ],
+  "meta": {
+    "qid": "Q33391",
+    "locale": "en",
+    "subjectDates": "1879–1940",
+    "approvedAt": "2026-12-30T14:53:49.493Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

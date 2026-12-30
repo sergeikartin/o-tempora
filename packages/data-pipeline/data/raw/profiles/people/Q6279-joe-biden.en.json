@@ -1,0 +1,139 @@
+{
+  "overview": "Joe Biden (born 1942) is an American Democratic politician who served as the 46th president of the United States from 2021 to 2025, following 36 years as a U.S. senator from Delaware (1973–2009) and two terms as vice president under Barack Obama (2009–2017). In the Senate, he chaired both the Judiciary and Foreign Relations Committees, helping pass the 1994 Violence Against Women Act and Violent Crime Control and Law Enforcement Act while overseeing contentious Supreme Court confirmation hearings. As president, he signed the American Rescue Plan, a bipartisan infrastructure law, the CHIPS and Science Act, and the Inflation Reduction Act, while navigating the chaotic 2021 withdrawal from Afghanistan, the Russian invasion of Ukraine, NATO's expansion to Finland and Sweden, and the Gaza war. The oldest person to serve as U.S. president, he ended his 2024 reelection bid after a widely criticized debate performance heightened concerns over his age and health.",
+  "keyMoments": [
+    {
+      "date": "1972",
+      "title": "Upsetting an incumbent in Delaware",
+      "text": "In his first statewide race, the 29-year-old was the only Democrat willing to challenge Republican incumbent **J. Caleb Boggs**, trailing by nearly 30 percentage points months before Election Day. With minimal funds and a campaign staffed by family members, he won **50.5 percent** of the vote through relentless door-to-door campaigning. Weeks later, a car crash killed his wife, Neilia, and one-year-old daughter, Naomi, nearly ending his career before **Senate Majority Leader Mike Mansfield** persuaded him to take the oath at Wilmington Medical Center beside his surviving sons.",
+      "sourceUrl": "https://millercenter.org/president/biden/life-before-the-presidency",
+      "at": {
+        "year": 1972,
+        "month": 11
+      }
+    },
+    {
+      "date": "2009–2017",
+      "title": "Partnering in the Obama White House",
+      "text": "After his own 2008 presidential bid faltered in Iowa, Biden accepted Barack Obama's offer to join the ticket for his foreign-policy credentials and working-class appeal. During two terms as vice president, he oversaw recovery-package infrastructure spending, negotiated fiscal deals with **Mitch McConnell**, and broke with administration caution in May 2012 by publicly declaring himself \"absolutely comfortable\" with **same-sex marriage**. That unscripted remark pushed Obama to endorse marriage equality days later, reshaping Democratic politics ahead of their reelection.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Biden",
+      "period": {
+        "start": {
+          "year": 2009,
+          "month": 1
+        },
+        "end": {
+          "year": 2017,
+          "month": 1
+        }
+      }
+    },
+    {
+      "date": "2021–2022",
+      "title": "Enacting a landmark legislative agenda",
+      "text": "Taking office amid the COVID-19 pandemic and a fragile recovery, Biden signed the **$1.9 trillion American Rescue Plan** within his first two months, followed by a bipartisan $1 trillion infrastructure law and the **CHIPS and Science Act** to boost domestic semiconductor manufacturing. Although his broader Build Back Better bill stalled, a reworked version passed in August 2022 as the **Inflation Reduction Act** on Vice President Kamala Harris's tie-breaking Senate vote. Together, the measures committed major federal funding to clean energy, drug-price limits, and infrastructure despite narrow congressional margins.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Biden",
+      "period": {
+        "start": {
+          "year": 2021,
+          "month": 1
+        },
+        "end": {
+          "year": 2022,
+          "month": 8
+        }
+      }
+    },
+    {
+      "date": "2021–2024",
+      "title": "Overseeing global crises and stepping aside",
+      "text": "Foreign policy dominated Biden's term starting with the chaotic August 2021 **withdrawal from Afghanistan**, where the Taliban swiftly retook Kabul and a suicide bombing killed 13 U.S. service members and 169 Afghans during the evacuation of over 120,000 people. Following Russia's 2022 invasion of Ukraine, he rallied Western sanctions, directed billions in aid to Kyiv, and helped bring **Finland and Sweden** into NATO. At home, a faltering **June 2024 debate** against Donald Trump intensified Democratic alarm over his age, prompting him to withdraw from the race on July 21—the first eligible incumbent to do so since 1968.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Biden",
+      "period": {
+        "start": {
+          "year": 2021,
+          "month": 8
+        },
+        "end": {
+          "year": 2024,
+          "month": 7
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "As a boy, Biden battled a severe stutter that earned him the cruel nickname **\"Dash\"**—because, as he later put it, he talked like Morse code. To overcome it, he stood in front of his bedroom mirror watching his lips while memorizing passages by **Ralph Waldo Emerson and W. B. Yeats** so he could recite them smoothly in class. By sheer persistence he conquered the stutter, though it occasionally resurfaced when he was fatigued.",
+      "isLegend": false,
+      "sourceUrl": "https://millercenter.org/president/biden/life-before-the-presidency"
+    },
+    {
+      "text": "Despite serving two full terms as vice president—and constitutionally holding the Senate's tie-breaking gavel—Biden **never cast a single tie-breaking vote** from 2009 to 2017. That makes him the longest-serving vice president in U.S. history to go without breaking a tie. By contrast, his immediate successor, Mike Pence, cast 13 tie-breaking votes in four years, and Biden's own vice president, Kamala Harris, cast **33 votes** in a single term.",
+      "isLegend": false,
+      "sourceUrl": "https://www.senate.gov/legislative/TieVotes.htm"
+    },
+    {
+      "text": "Throughout all 36 years in the U.S. Senate, Biden commuted between Wilmington, Delaware, and Washington, D.C., by train, earning the lasting nickname **\"Amtrak Joe.\"** He chose the daily rail routine after the 1972 crash that killed his first wife and daughter so he could remain at home in Delaware with his sons. That personal commitment turned him into one of the Senate's staunchest advocates for **Amtrak funding and rail security**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Biden"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q76",
+      "reason": "Served as president during Biden's two terms as vice president (2009–2017) and later endorsed his 2020 presidential bid."
+    },
+    {
+      "qid": "Q22686",
+      "reason": "Defeated by Biden in the 2020 presidential election and faced him in the pivotal June 2024 debate that led Biden to withdraw."
+    },
+    {
+      "qid": "Q81068910",
+      "reason": "Shaped Biden's muted 2021 inauguration and prompted the $1.9 trillion American Rescue Plan Act."
+    },
+    {
+      "qid": "Q110999040",
+      "reason": "Prompted Biden to impose sanctions on Russia, authorize billions in Ukrainian aid, and back NATO enlargement."
+    },
+    {
+      "qid": "Q182865",
+      "reason": "Ended during Biden's presidency with the August 2021 U.S. withdrawal and the Taliban's return to power."
+    },
+    {
+      "qid": "Q7184",
+      "reason": "Expanded to include Finland (2023) and Sweden (2024) under Biden's diplomatic push following Russia's invasion of Ukraine."
+    },
+    {
+      "qid": "Q122962941",
+      "reason": "Tested Biden's foreign policy from October 2023 onward as he balanced military support for Israel with humanitarian aid to Gaza."
+    },
+    {
+      "qid": "Q545449",
+      "reason": "Authorized by Biden's 2002 Senate vote as Foreign Relations Committee chair, a decision he called a \"mistake\" by 2005."
+    },
+    {
+      "qid": "Q7747",
+      "reason": "Russian president whom Biden met in June 2021 and later sanctioned heavily after the 2022 invasion of Ukraine."
+    }
+  ],
+  "meta": {
+    "qid": "Q6279",
+    "locale": "en",
+    "subjectDates": "1942–present",
+    "approvedAt": "2026-12-30T15:00:31.239Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

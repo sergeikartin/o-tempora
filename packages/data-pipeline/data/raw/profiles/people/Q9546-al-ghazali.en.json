@@ -1,0 +1,113 @@
+{
+  "overview": "Al-Ghazali (c. 1058–1111) was a Persian Sunni Muslim theologian, jurist, philosopher, and mystic from Tus in northeastern Iran, later honored as Hujjat al-Islam (\"Proof of Islam\"). Trained in law and Asharite theology, he rose to the pinnacle of state-sponsored scholarship at Baghdad's Nizamiyya Madrasa before abandoning his career in 1095 for a decade of ascetic retreat. In his landmark critique The Incoherence of the Philosophers, he challenged Aristotelian-Avicennian claims to necessary causation, while his magnum opus, The Revival of the Religious Sciences, wove Sufi spirituality into mainstream Sunni law and ethics. His synthesis reshaped Islamic theology and education and, through Latin and Hebrew translations, influenced medieval European thinkers such as Thomas Aquinas.",
+  "keyMoments": [
+    {
+      "date": "July 1091",
+      "title": "Appointment to Baghdad's Nizamiyya",
+      "text": "After studying under the theologian al-Juwayni in Nishapur, he joined the court of the powerful Seljuk vizier **Nizam al-Mulk**. Impressed by his legal mastery and debating skill, the vizier appointed him to lead the **Nizamiyya Madrasa** in Baghdad, the most prestigious teaching post in the Sunni world. Still in his thirties, he moved effortlessly between the Seljuk sultan's court and the Abbasid caliph's, holding unmatched intellectual authority.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Al-Ghazali",
+      "at": {
+        "year": 1091,
+        "month": 7
+      }
+    },
+    {
+      "date": "c. 1095",
+      "title": "Critiquing the Aristotelian philosophers",
+      "text": "Confronting the rising influence of Greek-inspired philosophy (falsafa) and Isma'ili Shiite theology, he published **The Incoherence of the Philosophers**. The book dismantled twenty doctrines championed by **Avicenna** and **al-Farabi**, arguing that their proofs fell short of true logical certainty. Three claims—that the world is eternal, that God knows only universals, and that bodies are not resurrected—were condemned as unbelief in a closing legal opinion, redrawing the boundaries of Sunni orthodoxy.",
+      "sourceUrl": "https://plato.stanford.edu/entries/al-ghazali/",
+      "at": {
+        "year": 1095,
+        "approximate": true
+      }
+    },
+    {
+      "date": "1095–1096",
+      "title": "A crisis of conscience and exile",
+      "text": "At the height of his fame, he suffered a severe spiritual crisis—described in his autobiography as leaving him unable to lecture properly—and concluded that serving sultans and caliphs endangered his soul. Giving away his wealth, he left **Baghdad** on the pretext of pilgrimage and vowed at the tomb of Abraham in Hebron never to serve political authorities again. He lived quietly in Damascus and Jerusalem, performed the **Hajj in 1096**, and returned to Tus to write **The Revival of the Religious Sciences**.",
+      "sourceUrl": "https://plato.stanford.edu/entries/al-ghazali/",
+      "period": {
+        "start": {
+          "year": 1095
+        },
+        "end": {
+          "year": 1096
+        }
+      }
+    },
+    {
+      "date": "July 1106",
+      "title": "Return to public teaching",
+      "text": "Pressed by Seljuk authorities and alarmed by what he saw as growing theological confusion, he broke his vow and resumed lecturing at the **Nizamiyya Madrasa in Nishapur**. His teachings—especially those in **The Revival of the Religious Sciences**—provoked fierce opposition from rivals who accused him of leaning too heavily on philosophy. Summoned before the Seljuk governor **Ahmad Sanjar**, he was acquitted of all charges and allowed to keep teaching until he retired once more to Tus, where he died in December 1111.",
+      "sourceUrl": "https://plato.stanford.edu/entries/al-ghazali/",
+      "at": {
+        "year": 1106,
+        "month": 7
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Medieval European scholars completely misread him as a devoted Aristotelian. His neutral summary of Avicenna's thought, **Doctrines of the Philosophers**, was translated into Latin in Toledo in the late 12th century without the brief preface explaining that he was only reporting views he did not endorse. Known in Latin as **Algazel**, he was cited by Albert the Great and Thomas Aquinas as a faithful follower of Avicenna rather than his fiercest critic.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/al-ghazali/"
+    },
+    {
+      "text": "To challenge the idea of unbreakable natural laws, he used a deceptively simple example: **fire touching a ball of cotton**. In the 17th discussion of The Incoherence of the Philosophers, he argued that observation only shows the two events happening side by side, not that fire alone necessarily causes the cotton to turn to ash. By insisting that **God is the true efficient cause**, he preserved room for miracles and anticipated debates on causality that echoed centuries later in European philosophy.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/al-ghazali/"
+    },
+    {
+      "text": "Although **The Revival of the Religious Sciences** became one of the most widely read books in Sunni Islam, it was not welcomed everywhere. In **Almoravid Spain**, authorities ordered copies of the book burned in 1109 and again in 1143 because of his criticisms of politically entangled jurists and his embrace of Sufi mysticism.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Al-Ghazali"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8011",
+      "reason": "His primary philosophical target in The Incoherence of the Philosophers, whose logic and metaphysics he also adapted into Sunni theology."
+    },
+    {
+      "qid": "Q39837",
+      "reason": "Later Andalusian philosopher who wrote The Incoherence of the Incoherence as a lengthy rebuttal to his critique of Aristotelianism."
+    },
+    {
+      "qid": "Q298427",
+      "reason": "Powerful Seljuk vizier who brought him into the imperial court and appointed him to lead Baghdad's Nizamiyya Madrasa in 1091."
+    },
+    {
+      "qid": "Q160460",
+      "reason": "Earlier philosopher whose Aristotelian doctrines, alongside Avicenna's, were targeted in The Incoherence of the Philosophers."
+    },
+    {
+      "qid": "Q9438",
+      "reason": "Leading 13th-century Catholic theologian who cited him in Latin as Algazel while treating his Doctrines of the Philosophers as an Avicennian authority."
+    },
+    {
+      "qid": "Q337506",
+      "reason": "Seljuk ruler of Khorasan before whom he was summoned to defend his teachings in Nishapur and who acquitted him of the charges."
+    }
+  ],
+  "meta": {
+    "qid": "Q9546",
+    "locale": "en",
+    "subjectDates": "1058–1111",
+    "approvedAt": "2026-12-30T15:02:30.688Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

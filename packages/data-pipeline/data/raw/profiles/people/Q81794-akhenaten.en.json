@@ -1,0 +1,111 @@
+{
+  "overview": "Akhenaten was a pharaoh of Egypt’s 18th Dynasty who reigned around 1353–1336 BCE (or 1351–1334 BCE) and upended centuries of Egyptian religious, political, and artistic tradition. Born Amenhotep IV, he abandoned the state’s traditional pantheon in favor of the Aten, the solar disc, and built a new capital city, Akhetaten (modern Amarna), on previously uninhabited desert land. His reign reshaped royal art into an unusually naturalistic and intimate style centered on himself, his Great Royal Wife Nefertiti, and their daughters. After his death, successors including Tutankhamun and Horemheb dismantled his cult and monuments and struck his name from official king lists, leaving him largely forgotten until Amarna was rediscovered in the late 19th century.",
+  "keyMoments": [
+    {
+      "date": "c. 1348 BCE",
+      "title": "A new name for a new faith",
+      "text": "In the fifth year of his reign, the pharaoh formally broke with the traditional god **Amun** by changing his name from Amenhotep IV (“Amun is satisfied”) to Akhenaten (“Effective for the Aten”). He disbanded the priesthoods of rival deities and diverted their temple income toward the solar disc. Around the same time, he proclaimed himself the sole intermediary between the **Aten** and the Egyptian people, placing the god’s name inside royal cartouches as if the sun itself were king.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akhenaten#Name_change",
+      "at": {
+        "year": -1347,
+        "approximate": true
+      }
+    },
+    {
+      "date": "c. 1348–1345 BCE",
+      "title": "Founding the desert capital",
+      "text": "Seeking a break from Thebes and its powerful Amun priesthood, the king decreed a new capital called **Akhetaten** (“Horizon of the Aten”) on an uninhabited stretch of the Nile’s east bank halfway between Thebes and Memphis. Boundary stelae carved into the cliffs marked the site, where a natural dip in the hills mirrored the hieroglyph for “horizon.” Built quickly with standardized small stone blocks called **talatat**, the planned city was ready for the royal family by his eighth regnal year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akhenaten#Founding_Amarna",
+      "period": {
+        "start": {
+          "year": -1347,
+          "approximate": true
+        },
+        "end": {
+          "year": -1344,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "c. 1344 BCE",
+      "title": "Enforcing worship of the Aten alone",
+      "text": "By his ninth regnal year, Akhenaten hardened his religious revolution from supremacy into exclusivity, declaring the Aten the only deity Egyptians could worship. He ordered the names of **Amun**—and sometimes the plural word “gods”—chiseled out of temples across the land, while banning divine images other than the rayed solar disc ending in small human hands. His theology was distilled in the **Great Hymn to the Aten**, found in the tomb of his courtier Ay, praising the sun disc as the sole creator of all life.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akhenaten#Implementation_and_development",
+      "at": {
+        "year": -1343,
+        "approximate": true
+      }
+    },
+    {
+      "date": "c. 1336 BCE",
+      "title": "Collapse and erasure after death",
+      "text": "Akhenaten died in his 17th regnal year and was buried in a rock-cut tomb east of Akhetaten, but his religious experiment unraveled quickly. Within a few years, his young successor **Tutankhaten** changed his name to Tutankhamun, abandoned the new capital, and restored traditional worship of Amun. Later pharaohs, beginning with **Horemheb**, tore down Aten temples for reuse as building rubble, erased Akhenaten’s name from king lists, and referred to him in archives as “the enemy of Akhetaten.”",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akhenaten#Legacy",
+      "at": {
+        "year": -1335,
+        "approximate": true
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A cache of **382 clay tablets** recovered at Amarna—the Amarna letters—preserves diplomatic mail between Egypt, its vassal rulers, and rival powers like the Hittites. One vassal, **Rib-Hadda of Byblos**, flooded the court with 60 desperate pleas for military aid against neighboring invaders. Akhenaten eventually grew so weary of the correspondence that he wrote back remarking that Rib-Hadda wrote to him “more than all the (other) mayors”—and never sent the army Rib-Hadda begged for.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akhenaten#International_relations"
+    },
+    {
+      "text": "To erase Akhenaten’s temples at Karnak, his successors did not simply smash the stone to dust—they recycled it. Later pharaohs packed tens of thousands of the king’s lightweight **talatat blocks** face-inward as invisible infill inside new pylons for the restored god Amun. When archaeologists dismantled those later walls, some **36,000 decorated blocks** emerged, preserving vivid scenes of Akhenaten’s erased Aten temples like a massive stone jigsaw puzzle.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akhenaten#Implementation_and_development"
+    },
+    {
+      "text": "Even inside Akhenaten’s holy capital, the ban on older gods did not sweep away private habits overnight. Excavations at Amarna have uncovered an abundance of **faience amulets** honoring traditional household and childbirth deities such as Bes and Taweret, along with the Eye of Horus. Even the master sculptor behind the famous Nefertiti Bust kept the name **Thutmose** (“child of Thoth”), showing how unevenly the new faith took hold beyond official monuments.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akhenaten#Atenism_and_other_gods"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q40930",
+      "reason": "His Great Royal Wife, who stood beside him in Atenist worship and royal imagery throughout the Amarna Period."
+    },
+    {
+      "qid": "Q12154",
+      "reason": "His likely biological son and son-in-law, who abandoned Amarna and restored traditional worship of Amun after changing his name from Tutankhaten."
+    },
+    {
+      "qid": "Q42606",
+      "reason": "His father and predecessor, who had elevated the solar disc Aten as a royal epithet before Akhenaten made it Egypt’s sole state deity."
+    },
+    {
+      "qid": "Q157995",
+      "reason": "The last 18th Dynasty pharaoh, who tore down Akhenaten’s temples, erased his statues, and reused his blocks in monuments to Amun."
+    },
+    {
+      "qid": "Q158003",
+      "reason": "A short-lived royal coregent or immediate successor married to Akhenaten’s eldest daughter, Meritaten."
+    }
+  ],
+  "meta": {
+    "qid": "Q81794",
+    "locale": "en",
+    "subjectDates": "1400–1336 BCE",
+    "approvedAt": "2026-12-30T15:05:58.028Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

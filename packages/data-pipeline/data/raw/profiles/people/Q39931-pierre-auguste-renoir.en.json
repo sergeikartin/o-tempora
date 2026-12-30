@@ -1,0 +1,121 @@
+{
+  "overview": "Pierre-Auguste Renoir (1841–1919) was a leading French painter and sculptor best known as a central figure of Impressionism. Celebrated for vibrant light, saturated color, and candid depictions of people—especially women, leisure scenes, and intimate portraits—he painted iconic works such as Bal du moulin de la Galette and Luncheon of the Boating Party. After touring Italy in the early 1880s, he broke with strict Impressionism to pursue firmer drawing and classical form before returning to softer, monumental nudes and domestic scenes late in life. His warm, luminous figure painting became some of the most widely reproduced art of the modern era, and he remained productive for decades despite severe rheumatoid arthritis.",
+  "keyMoments": [
+    {
+      "date": "April 1874",
+      "title": "Helping launch Impressionism",
+      "text": "After repeated rejections by official Salon juries, Renoir joined **Claude Monet**, Alfred Sisley, and Camille Pissarro to stage the **First Impressionist Exhibition** in Paris. He contributed six canvases, including scenes painted with broken brushwork and luminous outdoor color. Critics largely panned the independent show, yet Renoir's paintings drew comparatively favorable notice—giving him an early foothold in the circle that reshaped modern painting.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+      "at": {
+        "year": 1874,
+        "month": 4
+      }
+    },
+    {
+      "date": "1876",
+      "title": "Capturing Montmartre in sunlight",
+      "text": "Renoir rented a cottage garden near the **Moulin de la Galette** windmill in Montmartre to paint **working-class Parisians** dancing, drinking, and chatting on a Sunday afternoon. Working outdoors with friends and local models—while fighting wind that threatened to blow the canvas away—he built a shimmering scene of flickering, tree-filtered light. The result, Bal du moulin de la Galette, became one of Impressionism's signature snapshots of modern urban leisure.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette",
+      "at": {
+        "year": 1876
+      }
+    },
+    {
+      "date": "1881–1882",
+      "title": "Turning back toward classical form",
+      "text": "A trip to **Italy** to study Raphael, Titian, and other Renaissance masters shook Renoir's confidence in Impressionism. Concluding that he had pushed the movement as far as he could and could neither properly paint nor draw, he spent the next several years emphasizing crisp outlines and disciplined modeling. This **severe classical phase** produced works like Blonde Bather and The Large Bathers, sharply distinct from his sunlit 1870s canvases.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+      "period": {
+        "start": {
+          "year": 1881
+        },
+        "end": {
+          "year": 1882
+        }
+      }
+    },
+    {
+      "date": "c. 1892–1919",
+      "title": "Working through severe arthritis",
+      "text": "Beginning around 1892, **rheumatoid arthritis** gradually deformed Renoir's hands and stiffened his right shoulder, prompting a 1907 move to the warmer Mediterranean village of **Cagnes-sur-Mer**. To keep working on large canvases, he relied on a **rolling picture frame** that shifted the surface within reach, and he collaborated with young sculptor Richard Guino to shape clay from his direction. Even in his final year, he visited the Louvre to see his own paintings hanging alongside the old masters.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+      "period": {
+        "start": {
+          "year": 1892,
+          "approximate": true
+        },
+        "end": {
+          "year": 1919
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "During the 1871 Paris Commune, Renoir narrowly escaped being thrown into the Seine as a suspected spy. **Communards** confronted him while he was painting by the riverbank, and he was spared only when **Raoul Rigault**, a Commune leader, recognized him as the man who had protected him on an earlier occasion.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+    },
+    {
+      "text": "On 15 January 1882, Renoir met composer **Richard Wagner** at his home in Palermo, Sicily, and painted his portrait in just **thirty-five minutes**. Working against the clock before the ailing composer grew impatient, Renoir turned the rushed sitting into one of his most famous brisk portraits.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+    },
+    {
+      "text": "Late photographs of Renoir with bandaged hands fueled a lasting myth that he painted with brushes **strapped to paralyzed fingers**. In reality, he could still grasp a brush once an **assistant placed it in his hand**, and the bandages were simply wrapped around his hands to prevent skin irritation.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q296",
+      "reason": "Close friend and fellow Impressionist founder who painted side by side with Renoir at La Grenouillère in 1869."
+    },
+    {
+      "qid": "Q134741",
+      "reason": "Older Impressionist mentor and collaborator who helped organize the First Impressionist Exhibition with Renoir in 1874."
+    },
+    {
+      "qid": "Q175130",
+      "reason": "Fellow student under Charles Gleyre in the 1860s and close colleague in the early Impressionist group."
+    },
+    {
+      "qid": "Q40599",
+      "reason": "Modernist painter whose realism and use of black strongly influenced Renoir's early style."
+    },
+    {
+      "qid": "Q46373",
+      "reason": "Fellow Impressionist whose sense of movement Renoir admired throughout his career."
+    },
+    {
+      "qid": "Q50713",
+      "reason": "Renoir's second son, who grew up to become one of France's most acclaimed film directors."
+    },
+    {
+      "qid": "Q46083",
+      "reason": "The conflict's upheaval in 1870–1871 slowed Renoir's early recognition at the Paris Salon."
+    }
+  ],
+  "meta": {
+    "qid": "Q39931",
+    "locale": "en",
+    "subjectDates": "1841–1919",
+    "approvedAt": "2026-12-30T14:58:17.640Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

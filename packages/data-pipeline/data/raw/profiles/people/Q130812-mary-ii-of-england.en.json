@@ -1,0 +1,120 @@
+{
+  "overview": "Mary II was Queen of England, Scotland, and Ireland who reigned jointly with her husband and first cousin, William III of Orange, from 1689 until her death in 1694. The eldest daughter of the Catholic James II and VII, she was raised Anglican by order of her uncle, Charles II. After the Glorious Revolution deposed her father, Parliament installed William and Mary as Britain's joint sovereigns under the Declaration of Right and the Bill of Rights, curbing royal power and securing a Protestant succession. Mary deferred to William when he was in England, yet governed decisively alone during his military campaigns abroad before dying of smallpox at age 32, leaving William as sole ruler until her sister Anne succeeded him in 1702.",
+  "keyMoments": [
+    {
+      "date": "November 1677",
+      "title": "Marriage to William of Orange",
+      "text": "At 15, Mary was betrothed to her first cousin, the Protestant Stadtholder **William III of Orange**, after Charles II bowed to parliamentary pressure and abandoned hopes of marrying her to the French Dauphin. Told of the match, she wept through the afternoon and the next day, and remained tearful at the St James's Palace ceremony. Yet the union carried her to the Dutch Republic, where her warmth won popular affection and bound her future to Britain's **Protestant succession**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+      "at": {
+        "year": 1677,
+        "month": 11
+      }
+    },
+    {
+      "date": "1688–1689",
+      "title": "Deposition of her father",
+      "text": "After James II forced Anglican clergy to read his Declaration of Indulgence and his Catholic wife bore a son, **James Francis Edward**, seven English nobles secretly invited William to invade. Torn between her father and her faith, Mary stayed in the Netherlands as William landed in November 1688 and allowed James to escape to France. In February 1689, Parliament passed the **Declaration of Right**, naming William and Mary joint sovereigns while granting William full exercise of royal power during their shared reign.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+      "period": {
+        "start": {
+          "year": 1688,
+          "month": 6
+        },
+        "end": {
+          "year": 1689,
+          "month": 2
+        }
+      }
+    },
+    {
+      "date": "1689",
+      "title": "The Bill of Rights",
+      "text": "Following their joint coronation at Westminster Abbey in April 1689—performed by Bishop **Henry Compton** after the Archbishop of Canterbury refused to accept James's removal—Parliament enacted the **Bill of Rights** in December. The statute barred monarchs from suspending laws, levying taxes, or keeping a peacetime standing army without parliamentary consent, and excluded Catholics from the throne. It also settled the succession through whichever spouse survived, followed by their children and then Mary's sister **Anne**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+      "at": {
+        "year": 1689,
+        "month": 12
+      }
+    },
+    {
+      "date": "1690–1694",
+      "title": "Governing alone during wartime",
+      "text": "From 1690 onward, William spent most springs through autumns fighting Jacobites in Ireland and French forces on the continent, leaving Mary to administer the realm with a nine-member **Cabinet Council**. Though reluctant to hold power and strictly deferential when William was home, she ruled firmly in his absence. She ordered the arrest of her own uncle, the **Earl of Clarendon**, for plotting James's restoration, and dismissed the **Earl of Marlborough** on similar charges—a rupture that permanently alienated her sister Anne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+      "period": {
+        "start": {
+          "year": 1690
+        },
+        "end": {
+          "year": 1694,
+          "month": 12
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Mary was an engaged patron of Baroque composer **Henry Purcell**, who wrote several birthday odes for her—including \"Come, ye Sons of Art\"—and later composed Music for the Funeral of Queen Mary. After she died during a winter cold enough to freeze the Thames, her March 1695 burial at Westminster Abbey became the first **royal funeral** attended by all members of both Houses of Parliament.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mary_II_of_England"
+    },
+    {
+      "text": "Beyond statecraft, Mary reshaped elite English domestic taste by collecting Dutch delftware and East Asian ceramics and influencing palace interiors and formal gardens at Het Loo and Hampton Court. She is credited with popularizing **blue-and-white porcelain** and even keeping **goldfish as pets** in Britain, alongside endowing the College of William and Mary in Virginia in 1693.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mary_II_of_England"
+    },
+    {
+      "text": "At **5 foot 11 inches (180 cm)**, Mary was remarkably tall for her era and regularly walked between Whitehall and Kensington Palace, seeming likely to outlive her chronically ill husband and sister. When she caught smallpox in late 1694, attendants briefly hoped it was measles after her rash vanished and left her skin smooth—a fatal sign that the disease had **\"turned inward,\"** killing her at age 32.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mary_II_of_England"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q129987",
+      "reason": "Her husband, first cousin, and joint sovereign from 1689 until her death in 1694, who exercised sole royal power when in England."
+    },
+    {
+      "qid": "Q126188",
+      "reason": "Her Catholic father, whose policies and newborn son triggered the Glorious Revolution that replaced him with William and Mary."
+    },
+    {
+      "qid": "Q119702",
+      "reason": "Her younger sister, raised alongside her as an Anglican, who quarreled with Mary over money and Sarah Churchill before succeeding William in 1702."
+    },
+    {
+      "qid": "Q122553",
+      "reason": "Her uncle, who ordered Mary and Anne raised as Protestants and eventually approved her marriage to William of Orange."
+    },
+    {
+      "qid": "Q189508",
+      "reason": "The 1688–1689 overthrow of James II that placed William and Mary on the thrones of England, Scotland, and Ireland as joint monarchs."
+    },
+    {
+      "qid": "Q152218",
+      "reason": "The continental war against France that kept William campaigning abroad each summer, leaving Mary to govern the realm alone from 1690 to 1694."
+    }
+  ],
+  "meta": {
+    "qid": "Q130812",
+    "locale": "en",
+    "subjectDates": "1662–1694",
+    "approvedAt": "2026-12-30T14:50:17.105Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "overview": "Édith Piaf (born Édith Giovanna Gassion, 1915–1963) was a French singer and lyricist celebrated for her chanson réaliste and torch ballads about love, loss, and sorrow. Beginning as a teenage street performer in Paris before being discovered in a nightclub in 1935, she rose to become France's most popular entertainer during and after World War II. Best known for signature songs such as \"La Vie en rose\" (1945), \"Hymne à l'amour\" (1949), and \"Non, je ne regrette rien\" (1960), she also built an international following through tours of Europe, South America, and the United States. She remained a defining touchstone of French culture long after her death at age 47.",
+  "keyMoments": [
+    {
+      "date": "1935",
+      "title": "Discovery in Paris",
+      "text": "Nightclub owner **Louis Leplée** encountered the nervous young street singer performing in Paris and hired her, dubbing the 4 ft 8 in (142 cm) performer La Môme Piaf—Paris slang for \"The Sparrow Kid.\" He shaped her stage presence and instructed her to wear the simple **black dress** that became her trademark for life. Her opening night drew celebrity guests with **Django Reinhardt** leading the band, launching her first two records that same year before Leplée was murdered in 1936.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf",
+      "at": {
+        "year": 1935
+      }
+    },
+    {
+      "date": "1944–1945",
+      "title": "Postwar breakthrough",
+      "text": "After testifying before a postwar tribunal over accusations of collaborating during the **German occupation**, Piaf was cleared with support from her secretary, French Resistance member Andrée Bigard, who testified that she had helped prisoners of war escape. Within months she was singing for Allied forces in Marseille alongside her lover **Yves Montand**. In 1945 she wrote the lyrics to **\"La Vie en rose\"**, the signature ballad that later entered the Grammy Hall of Fame in 1998.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf",
+      "period": {
+        "start": {
+          "year": 1944
+        },
+        "end": {
+          "year": 1945
+        }
+      }
+    },
+    {
+      "date": "1949–1950",
+      "title": "Loss of Marcel Cerdan",
+      "text": "In October 1949, French boxing champion **Marcel Cerdan**—the former world middleweight titleholder with whom Piaf had been having a widely publicized affair—boarded a flight from Paris to New York to meet her. The aircraft crashed into a mountain in the Azores on approach for a scheduled stopover, killing Cerdan and all 47 other people on board. Grief-stricken, Piaf recorded **\"Hymne à l'amour\"** in May 1950 and dedicated it to him, turning personal tragedy into one of her most enduring recordings.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf",
+      "period": {
+        "start": {
+          "year": 1949
+        },
+        "end": {
+          "year": 1950
+        }
+      }
+    },
+    {
+      "date": "1961",
+      "title": "The Olympia comeback",
+      "text": "To rescue the **Paris Olympia music hall** from bankruptcy, Piaf committed to a series of concerts there in 1961 despite declining health. On that stage she premiered **\"Non, je ne regrette rien\"**, whose defiant refrain resonated against a life marked by loss, accidents, and morphine dependency. Excerpts from her Olympia residencies between 1955 and 1962 were released on vinyl and CD and have never gone out of print.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf",
+      "at": {
+        "year": 1961
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Her given name honored **Edith Cavell**, the British nurse executed during World War I for helping French soldiers escape German captivity. Cavell's execution took place just two months before Piaf was born in Paris in December 1915, linking the singer's very name to a wartime emblem of defiance.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf"
+    },
+    {
+      "text": "Abandoned by her mother at birth while her father served in World War I, Piaf spent part of her early childhood in a seven-room **Normandy brothel** run by her paternal grandmother, \"Maman Tine.\" The women working there helped raise her, and she later recalled them warmly as \"about ten poor girls.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf"
+    },
+    {
+      "text": "After Piaf's death in 1963, more than 100,000 fans gathered for her funeral at Père Lachaise Cemetery, yet Cardinal Maurice Feltin **denied her a Catholic Requiem Mass** because she had remarried in the Orthodox Church after a divorce. Fifty years later, to the day on 10 October 2013, the French Catholic Church reversed course and held a Requiem Mass in the Belleville parish where she was born.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q106057",
+      "reason": "Performed with Piaf at the Moulin Rouge in 1944 and launched his singing career with her lyrics to \"What Can I Do?\""
+    },
+    {
+      "qid": "Q1785",
+      "reason": "Worked as Piaf's assistant and toured with her in the early 1950s as she helped launch his career and recorded several of his songs."
+    },
+    {
+      "qid": "Q4612",
+      "reason": "Served as matron of honor at Piaf's 1952 wedding to singer Jacques Pills."
+    },
+    {
+      "qid": "Q83158",
+      "reason": "Wrote the 1940 one-act play Le Bel Indifférent, in which Piaf co-starred."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Shaped Piaf's rise under German occupation in Paris and led to her 1944 postwar collaboration inquiry before she was cleared."
+    }
+  ],
+  "meta": {
+    "qid": "Q1631",
+    "locale": "en",
+    "subjectDates": "1915–1963",
+    "approvedAt": "2026-12-30T14:55:12.383Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

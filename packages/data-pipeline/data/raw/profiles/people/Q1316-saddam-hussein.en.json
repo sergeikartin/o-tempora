@@ -1,0 +1,132 @@
+{
+  "overview": "Saddam Hussein was an Iraqi politician and revolutionary who dominated the Arab Socialist Ba'ath Party and ruled Iraq as president from 1979 to 2003. Having risen from a rural Sunni Arab family near Tikrit through coups, security networks, and oil nationalization, he consolidated power with a brutal purge and built an extensive cult of personality. His presidency was defined by devastating regional conflicts—including the eight-year Iran–Iraq War and the 1990 invasion of Kuwait that triggered the Gulf War—as well as harsh repression of political rivals, Kurds, and Shia Muslims. Overthrown by a U.S.-led invasion in 2003, he was captured, convicted of crimes against humanity for the 1982 Dujail massacre, and executed by hanging in 2006.",
+  "keyMoments": [
+    {
+      "date": "July 1979",
+      "title": "Public purge of the Ba'ath Party",
+      "text": "Six days after forcing President Ahmed Hassan al-Bakr to resign, Saddam convened an assembly of senior Ba'ath Party leaders in Baghdad and ordered the session videotaped. Presenting a confession extracted from a party official, he had **68 alleged conspirators** named and dragged from the hall one by one while smoking a cigar on stage. **22 were sentenced to death**, and surviving party leaders were made to join the firing squad—securing complicity and absolute control across the regime.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1979_Ba%27ath_Party_Purge",
+      "at": {
+        "year": 1979,
+        "month": 7
+      }
+    },
+    {
+      "date": "1980–1988",
+      "title": "Invasion of Iran and war of attrition",
+      "text": "Fearing that Iran's 1979 Islamic Revolution would destabilize Iraq's Shia majority, Saddam ordered an invasion of neighboring Iran in September 1980. Initial Iraqi gains stalled into an **eight-year war of attrition** that cost an estimated 500,000 lives on both sides and left borders nearly unchanged. During the conflict, Iraqi forces deployed **chemical weapons** against Iranian troops and conducted the Anfal campaign against Kurds, including the 1988 attack on Halabja that killed thousands of civilians.",
+      "sourceUrl": "https://www.hrw.org/reports/1993/iraqanfal/",
+      "period": {
+        "start": {
+          "year": 1980,
+          "month": 9
+        },
+        "end": {
+          "year": 1988,
+          "month": 8
+        }
+      }
+    },
+    {
+      "date": "1990–1991",
+      "title": "Occupation of Kuwait and the Gulf War",
+      "text": "Burdened by wartime debt and accusing Kuwait of overproducing oil and slant-drilling Iraqi fields, Saddam sent troops to occupy Kuwait in August 1990 and annexed it as Iraq's **19th governorate**. A U.S.-led international coalition backed by the United Nations expelled Iraqi forces in early 1991, leaving Iraq's military crippled and the country under **sweeping economic sanctions**. In the war's immediate aftermath, Saddam ruthlessly crushed Shia and Kurdish uprisings across the country, killing an estimated 100,000 to 180,000 people.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saddam_Hussein#Gulf_War:_1990%E2%80%931991",
+      "period": {
+        "start": {
+          "year": 1990,
+          "month": 8
+        },
+        "end": {
+          "year": 1991,
+          "month": 2
+        }
+      }
+    },
+    {
+      "date": "2003–2006",
+      "title": "Overthrow, capture, and execution",
+      "text": "In March 2003, a U.S.-led coalition invaded Iraq over allegations that Saddam possessed weapons of mass destruction and ties to al-Qaeda, toppling his government within weeks. After months in hiding, American soldiers captured him in **Operation Red Dawn** in December 2003 near Tikrit, hidden in an underground hole. Tried by the Iraqi High Tribunal for the 1982 killing of 148 Shia residents in Dujail, he was convicted of crimes against humanity and **hanged in Baghdad** on 30 December 2006.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saddam_Hussein#2003_invasion_and_war",
+      "period": {
+        "start": {
+          "year": 2003,
+          "month": 3
+        },
+        "end": {
+          "year": 2006,
+          "month": 12
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In the late 1990s, Saddam commissioned the **Blood Quran**, a complete manuscript of the Islamic holy book said to be written using **27 liters of his own blood** drawn over two years to thank God for sparing him from conspiracies. After his fall in 2003, Iraqi officials locked the volume in a vault—caught between Islamic rules forbidding writing scripture in blood and rules prohibiting the destruction of a Quran.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Blood_Quran"
+    },
+    {
+      "text": "To link his rule to Iraq's ancient Mesopotamian past, Saddam cast himself as a modern heir to the Babylonian king **Nebuchadnezzar II**. When his regime reconstructed parts of ancient Babylon in the 1980s, workers imitated the ancient king's practice by laying modern bricks **stamped with Saddam's own name and titles** in Arabic.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saddam_Hussein#Political_and_cultural_image"
+    },
+    {
+      "text": "In 1980—well before the Gulf War made him a U.S. adversary—Saddam received a ceremonial **key to the city of Detroit**. The honor followed his donation of nearly half a million dollars to a local **Chaldean Catholic church** in the city.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saddam_Hussein#Honors_and_awards"
+    },
+    {
+      "text": "In a 2002 presidential referendum staged under his regime, Iraq's electoral commission announced a mathematically neat result: **100% turnout and 100% approval**. Officially, every single one of Iraq's **11,445,638 eligible voters** cast a 'Yes' ballot for Saddam.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saddam_Hussein#Political_and_cultural_image"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q82664",
+      "reason": "Saddam launched this eight-year war by invading Iran in 1980, resulting in massive casualties and crippling wartime debt for Iraq."
+    },
+    {
+      "qid": "Q37643",
+      "reason": "Saddam's 1990 invasion and annexation of Kuwait triggered this U.S.-led coalition war that expelled Iraqi forces and led to years of UN sanctions."
+    },
+    {
+      "qid": "Q545449",
+      "reason": "The 2003 U.S.-led invasion toppled Saddam's 24-year presidency, ending Ba'ath Party rule in Iraq."
+    },
+    {
+      "qid": "Q38823",
+      "reason": "Iran's Supreme Leader was Saddam's primary regional rival throughout the 1980s, after Saddam expelled him from Najaf in 1978 and invaded Iran in 1980."
+    },
+    {
+      "qid": "Q207",
+      "reason": "As U.S. president, Bush labeled Iraq part of an 'axis of evil' and ordered the 2003 invasion that overthrew Saddam."
+    },
+    {
+      "qid": "Q23505",
+      "reason": "As U.S. president, Bush assembled the multinational coalition that drove Saddam's army out of Kuwait in 1991."
+    }
+  ],
+  "meta": {
+    "qid": "Q1316",
+    "locale": "en",
+    "subjectDates": "1937–2006",
+    "approvedAt": "2026-12-30T15:04:08.539Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

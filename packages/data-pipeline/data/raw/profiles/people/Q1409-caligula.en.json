@@ -1,0 +1,124 @@
+{
+  "overview": "Caligula (born Gaius Caesar Augustus Germanicus) was the third Roman emperor, ruling from 37 to 41 CE as a member of the Julio-Claudian dynasty. The son of the popular general Germanicus and Augustus's granddaughter Agrippina the Elder, he survived the destruction of his family under Tiberius to take absolute power at age 24. His brief reign began with public generosity, major building projects such as the Aqua Claudia and Anio Novus aqueducts, and the annexation of Mauretania, but soured into bitter conflict with the Senate, heavy new taxes, and a crisis over his order to place his statue in the Temple of Jerusalem. Assassinated by Praetorian officers and courtiers in 41 CE, he was immediately succeeded by his uncle Claudius, leaving behind a notorious reputation shaped largely by hostile senatorial writers.",
+  "keyMoments": [
+    {
+      "date": "March 37 CE",
+      "title": "Sweeping accession to sole power",
+      "text": "Following the death of **Tiberius** on 16 March 37 CE, the Praetorian Guard hailed the 24-year-old Caligula as emperor, and the Senate swiftly conferred on him all imperial powers at once rather than piecemeal as his predecessors had received them. With the backing of Praetorian prefect **Macro**, Caligula annulled Tiberius's will to sideline his young co-heir **Gemellus**, doubled bonuses to the guard, and staged three months of lavish public games. Crowds hailed him as the beloved son of Germanicus, though his unchecked authority rested entirely on his own restraint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caligula#Early_reign",
+      "at": {
+        "year": 37,
+        "month": 3
+      }
+    },
+    {
+      "date": "Late 37–38 CE",
+      "title": "Illness, purges, and the death of Drusilla",
+      "text": "Between mid-October and mid-November 37 CE, a mysterious, life-threatening illness left citizens offering prayers and vows for Caligula's recovery. Once well, he turned sharply suspicious, forcing the suicides of his former father-in-law **Silanus**, his young cousin **Gemellus**, and in early 38 CE his key protector **Macro**. Months later, the death of his favorite sister Drusilla deepened the break: he declared universal mourning and had her deified as Panthea, the first mortal woman in Roman history made a state goddess.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caligula#Illness_and_recovery",
+      "period": {
+        "start": {
+          "year": 37,
+          "month": 10,
+          "approximate": true
+        },
+        "end": {
+          "year": 38
+        }
+      }
+    },
+    {
+      "date": "39–40 CE",
+      "title": "Breakdown with the Senate and frontier campaigns",
+      "text": "In 39 CE, Caligula broke openly with the Senate, reviving **treason trials** from Tiberius's supposedly burned records and introducing steep new taxes collected by the Praetorian Guard. Marching north, he suppressed a suspected conspiracy involving his legate Gaetulicus and exiled two of his sisters, then assembled legions on the Channel coast for an **invasion of Britain** that was ultimately aborted. He had better success in North Africa, annexing the client kingdom of **Mauretania** after ordering its ruler Ptolemy executed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caligula#Treason_trials",
+      "period": {
+        "start": {
+          "year": 39
+        },
+        "end": {
+          "year": 40
+        }
+      }
+    },
+    {
+      "date": "24 January 41 CE",
+      "title": "Assassination in the palace corridor",
+      "text": "On the eve of a planned departure for Alexandria, Praetorian tribunes **Cassius Chaerea** and **Cornelius Sabinus** struck as Caligula addressed a troupe of actors in a narrow passage beneath the palace during games honoring Augustus. Chaerea, whom the emperor had routinely mocked with humiliating watchwords, delivered the first blow, leaving Caligula dead before his loyal Germanic guard could intervene. Conspirators also murdered his wife Caesonia and infant daughter, yet senators' hopes of restoring the Republic collapsed when Praetorians smuggled out his uncle **Claudius** and hailed him emperor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caligula#Assassination_and_aftermath",
+      "at": {
+        "year": 41,
+        "month": 1
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The name **Caligula** was never an official title—it was a toddler's nickname meaning **\"little army boot.\"** When he accompanied his father Germanicus on campaigns in northern Germania at age two or three, soldiers dressed him in a miniature uniform with tiny military boots and treated him as a camp mascot. Although he reportedly grew to dislike the nickname as an adult, it outlived his formal regnal name.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caligula#Early_life"
+    },
+    {
+      "text": "Ancient biographers claimed Caligula planned to make his favorite racehorse, **Incitatus** (\"Swift\"), a Roman consul—a story that became a lasting byword for absurd political appointments. Rather than literal madness, modern historians often interpret it as a **biting practical joke** aimed at humiliating the Senate, suggesting the highest aristocratic office could just as easily be filled by a horse.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caligula#Incitatus"
+    },
+    {
+      "text": "To span the Bay of Naples between Baiae and Puteoli in 39 or 40 CE, Caligula lashed a double line of ships into a **floating pontoon bridge** over two miles long and paved it with earth. Wearing what was claimed to be Alexander the Great's breastplate, he rode across it over a two-day spectacle—possibly defying an astrologer's prophecy that he had **no more chance of becoming emperor** than of riding a horse across the bay.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caligula#Bridge_at_Baiae"
+    },
+    {
+      "text": "Caligula ordered the massive Egyptian granite monument now known as the **Vatican obelisk** shipped to Rome to decorate the central spine of his private racetrack, the Circus of Gaius and Nero. Because of the obelisk's enormous weight, it had to travel on a gigantic, purpose-built vessel using **120,000 modii of lentils** as ballast.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caligula#Construction"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1407",
+      "reason": "Caligula's adoptive grandfather and predecessor as Roman emperor, whose purge destroyed Caligula's family and who kept him under watch on Capri before Caligula succeeded him in 37 CE."
+    },
+    {
+      "qid": "Q1411",
+      "reason": "Caligula's paternal uncle, whom he elevated to the consulship in 37 CE and who was hailed emperor by the Praetorian Guard immediately after Caligula's assassination in 41 CE."
+    },
+    {
+      "qid": "Q191039",
+      "reason": "Caligula's father, the celebrated Roman general whose Rhine campaigns earned Caligula his \"little boot\" nickname and whose popularity helped carry him to the throne."
+    },
+    {
+      "qid": "Q298636",
+      "reason": "Personal friend and client king whom Caligula sent to Alexandria in 38 CE and rewarded with expanded territories in Judaea."
+    },
+    {
+      "qid": "Q1405",
+      "reason": "Caligula's great-grandfather on his mother's side and the founder of the Julio-Claudian dynasty, whose lineage Caligula heavily emphasized on his coinage and public monuments."
+    },
+    {
+      "qid": "Q1413",
+      "reason": "Caligula's nephew through his sister Agrippina the Younger; Caligula seized Nero's inheritance during his reign, and Nero later became the last Julio-Claudian emperor."
+    }
+  ],
+  "meta": {
+    "qid": "Q1409",
+    "locale": "en",
+    "subjectDates": "12–41 CE",
+    "approvedAt": "2026-12-30T14:52:09.888Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

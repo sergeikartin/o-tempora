@@ -1,0 +1,120 @@
+{
+  "overview": "Giovanni Boccaccio (1313–1375) was an Italian writer, poet, and early Renaissance humanist who spent his formative years between Florence and the royal court of Naples. He is best known for The Decameron, a collection of one hundred stories told by ten young Florentines fleeing the Black Death, as well as On Famous Women and major Latin reference works on classical antiquity. By writing sharp, realistic dialogue in the Tuscan vernacular, he reshaped European prose and supplied plots and framing ideas that influenced later authors from Geoffrey Chaucer to Miguel de Cervantes.",
+  "keyMoments": [
+    {
+      "date": "c. 1326–1340",
+      "title": "Literary apprenticeship in Naples",
+      "text": "Sent to Naples when his merchant father took over a bank, Boccaccio disliked both banking and the canon law he later studied at the city's university. Instead, he immersed himself in the French-influenced court of **Robert the Wise**, befriending scholars and soaking up classical myth and chivalric romance. There he composed early verse works such as **Il Filostrato** and **Teseida**, poems that later gave Geoffrey Chaucer the plots for Troilus and Criseyde and The Knight's Tale.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio",
+      "period": {
+        "start": {
+          "year": 1326,
+          "approximate": true
+        },
+        "end": {
+          "year": 1340,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "1349–1352",
+      "title": "Writing The Decameron",
+      "text": "After the **Black Death** struck Florence in 1348—killing his stepmother and perhaps three-quarters of the city's population—Boccaccio began assembling **The Decameron**. He framed one hundred stories inside the two-week retreat of seven young women and three men to a country villa, where each tells a tale a night to pass the time. Replacing formulaic medieval types with vivid portraits of merchants, clerics, and lovers, the book became his final major work in Tuscan vernacular prose.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio",
+      "period": {
+        "start": {
+          "year": 1349,
+          "approximate": true
+        },
+        "end": {
+          "year": 1352
+        }
+      }
+    },
+    {
+      "date": "1350",
+      "title": "Meeting Petrarch in Florence",
+      "text": "Assigned by Florence to greet **Petrarch** on his arrival in the city, Boccaccio hosted the older poet at his home and forged a lifelong friendship. Calling Petrarch his teacher, he pivoted toward humanism, pushed for the study of Greek, and wrote **Genealogia deorum gentilium**, a defense of pagan antiquity that remained a standard reference on classical mythology for more than four centuries.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio",
+      "at": {
+        "year": 1350,
+        "month": 10
+      }
+    },
+    {
+      "date": "1373",
+      "title": "Public lectures on Dante",
+      "text": "Building on decades of copying codices and promoting **Dante Alighieri**, Boccaccio delivered a series of public lectures on the Divine Comedy at the **Santo Stefano** church in Florence. These readings produced his final major work, **Esposizioni sopra la Commedia di Dante**, and helped establish formal literary criticism of Italian vernacular poetry.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio",
+      "at": {
+        "year": 1373
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The Greek-derived title **Decameron**—combining words for “ten” and “day”—echoes the Christian tradition of the Hexaemeron, treatises on the six days of Creation. After the devastation of the plague, Boccaccio's ten storytellers symbolically rebuild a world through ten days of tales. He also added the playful subtitle **Prencipe Galeotto**, referencing the Arthurian go-between who united Lancelot and Guinevere, signaling that his book might act as a matchmaker for young lovers.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Decameron"
+    },
+    {
+      "text": "A persistent later story claims that in 1362 Boccaccio repudiated his earlier works—including **The Decameron**—as profane after a religious turn. Modern scholarship notes that the tale is unsupported; in fact, he personally revised and rewrote the manuscript in 1370–1371, creating a copy that still survives today.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio"
+    },
+    {
+      "text": "Petrarch once offered to buy Boccaccio's personal library so the two collections could be merged, but the younger writer kept it intact. When Boccaccio died in 1375, his entire library went to the **monastery of Santo Spirito** in Florence, where the collection still resides.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio"
+    },
+    {
+      "text": "Celebrated across Italy as **“the Certaldese”** after the Tuscan town tied to his family, Boccaccio is grouped with Dante Alighieri and Petrarch as one of the **“Three Crowns”** of Italian literature. In the sixteenth century, Pietro Bembo cemented his reputation by elevating the style of The Decameron as the model for written Italian prose.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1401",
+      "reason": "His mentor, correspondent, and close friend whose encouragement steered him toward humanism and classical Latin and Greek scholarship."
+    },
+    {
+      "qid": "Q1067",
+      "reason": "The Florentine poet whose work Boccaccio championed, copied, wrote a biography of, and explained in public lectures."
+    },
+    {
+      "qid": "Q40185",
+      "reason": "The epic poem Boccaccio copied into manuscripts and lectured on at Santo Stefano church in Florence in 1373."
+    },
+    {
+      "qid": "Q42005",
+      "reason": "The pandemic that devastated Florence in 1348, killed his stepmother, and supplied the framing crisis for The Decameron."
+    },
+    {
+      "qid": "Q5683",
+      "reason": "The English poet who drew directly on Boccaccio's Il Filostrato and Teseida for Troilus and Criseyde and The Knight's Tale."
+    }
+  ],
+  "meta": {
+    "qid": "Q1402",
+    "locale": "en",
+    "subjectDates": "1313–1375",
+    "approvedAt": "2026-12-30T15:02:08.783Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

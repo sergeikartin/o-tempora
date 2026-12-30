@@ -1,0 +1,129 @@
+{
+  "overview": "Franklin Delano Roosevelt was the 32nd president of the United States, serving from 1933 until his death in 1945 as the longest-serving president in American history and the only one elected to more than two terms. Taking office during the Great Depression, he launched the New Deal—a sweeping program of relief, recovery, and financial reform that created enduring institutions including Social Security and the Securities and Exchange Commission. After the Japanese attack on Pearl Harbor in 1941, he led the United States through World War II, mobilizing its industrial economy, authorizing research into the atomic bomb, and working with Allied leaders to lay the groundwork for the United Nations. His presidency permanently expanded the role of the federal government and established American leadership on the global stage, even as later historians have criticized decisions such as the wartime internment of Japanese Americans.",
+  "keyMoments": [
+    {
+      "date": "August 1921",
+      "title": "Paralysis and political survival",
+      "text": "While vacationing at Campobello Island in Canada, Roosevelt fell ill and was diagnosed with **polio**, which left him permanently paralyzed from the waist down. Although his mother urged him to retire, his wife Eleanor and adviser Louis Howe pushed him to stay in politics. He taught himself to walk short distances using heavy **iron braces** on his hips and legs, carefully avoiding being photographed in a wheelchair, and returned to public life to become governor of New York in 1928.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+      "at": {
+        "year": 1921,
+        "month": 8
+      }
+    },
+    {
+      "date": "March 1933",
+      "title": "Launch of the New Deal",
+      "text": "Roosevelt took office at the low point of the Great Depression, when at least a quarter of the workforce was unemployed and 32 states had closed their banks. He declared a national **bank holiday**, convened Congress in special session to pass the **Emergency Banking Act**, and began addressing Americans directly through radio **fireside chats**. Over $1 billion flowed back into banks after the holiday ended, halting the panic and opening the first Hundred Days of sweeping federal reform.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+      "at": {
+        "year": 1933,
+        "month": 3
+      }
+    },
+    {
+      "date": "August 1935",
+      "title": "Creation of Social Security",
+      "text": "Until the 1930s, support for the elderly in the United States had been left mainly to families, local governments, and charities. In August 1935, Roosevelt signed the **Social Security Act**, establishing a federal system of old-age benefits, unemployment insurance, and aid for blind people, people with disabilities, and dependent mothers and children. Unlike many European welfare systems funded from general revenues, it relied on **payroll taxes** paid by workers and employers.",
+      "sourceUrl": "https://www.archives.gov/milestone-documents/social-security-act",
+      "at": {
+        "year": 1935,
+        "month": 8
+      }
+    },
+    {
+      "date": "December 1941",
+      "title": "Entry into World War II",
+      "text": "On December 7, 1941, Japanese forces attacked the American fleet at **Pearl Harbor**, killing 2,403 service members and civilians. The next day, Roosevelt addressed Congress to call December 7 a date that would live in infamy, winning a nearly unanimous **declaration of war** against Japan. Within days, Nazi Germany and Fascist Italy declared war on the United States, pulling the nation fully into a global conflict fought on a **Europe first** strategy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+      "at": {
+        "year": 1941,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "A **carefully guarded secret** shaped Roosevelt's entire public image. After losing the use of his legs in 1921, he took great care never to be seen using a wheelchair in public, and journalists largely cooperated in keeping his disability out of view. Even in 1944 and 1945, when failing heart health restricted him to working only four hours a day, aides maintained the illusion of full vigor while his doctor denied reports that he was seriously ill.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
+    },
+    {
+      "text": "Roosevelt's portrait has appeared on the **American dime** since 1946 in part because of his fight against polio. In 1938, he helped organize what became the **National Foundation for Infantile Paralysis**, better known as the March of Dimes, which funded physical therapy, research, and the eventual development of polio vaccines. Putting his likeness on the ten-cent coin turned a household fundraising slogan into a permanent tribute.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
+    },
+    {
+      "text": "For nearly 150 years, American presidents voluntarily observed George Washington's unwritten two-term limit. Roosevelt shattered that **two-term tradition** by winning reelection in 1940 and again in 1944 as war raged across Europe and the Pacific. Although he died early in his fourth term, his unprecedented tenure helped prompt Congress and the states to enshrine a formal presidential term limit in the Constitution in 1951.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q83396",
+      "reason": "His wife and political partner who encouraged his return to politics after his 1921 paralysis and championed social causes throughout his presidency."
+    },
+    {
+      "qid": "Q362",
+      "reason": "The global conflict he led the United States through from December 1941 until his death in April 1945, reshaping American power and world order."
+    },
+    {
+      "qid": "Q8698",
+      "reason": "The severe economic crisis that defined his 1932 election victory and drove the sweeping federal interventions of his first two terms."
+    },
+    {
+      "qid": "Q186356",
+      "reason": "His signature domestic program of relief, recovery, and reform, which created Social Security, financial regulators, and large-scale public works."
+    },
+    {
+      "qid": "Q8016",
+      "reason": "The British prime minister who forged a close wartime partnership with Roosevelt through the Atlantic Charter, Lend-Lease, and Allied strategy."
+    },
+    {
+      "qid": "Q855",
+      "reason": "The Soviet leader with whom Roosevelt negotiated wartime strategy and postwar arrangements at the Tehran and Yalta conferences."
+    },
+    {
+      "qid": "Q52418",
+      "reason": "The December 7, 1941 surprise attack that prompted Roosevelt's Infamy Speech and brought the United States into World War II."
+    },
+    {
+      "qid": "Q11613",
+      "reason": "His fourth-term vice president, who succeeded him on April 12, 1945 and oversaw the final months of World War II."
+    },
+    {
+      "qid": "Q35236",
+      "reason": "The incumbent Republican president Roosevelt defeated in a landslide in 1932 amid widespread discontent over the Great Depression."
+    },
+    {
+      "qid": "Q1065",
+      "reason": "The postwar international organization Roosevelt made his highest diplomatic priority, helping shape its framework before his death."
+    },
+    {
+      "qid": "Q33866",
+      "reason": "His fifth cousin and political role model, who gave Eleanor away at her 1905 wedding to Franklin."
+    }
+  ],
+  "meta": {
+    "qid": "Q8007",
+    "locale": "en",
+    "subjectDates": "1882–1945",
+    "approvedAt": "2026-12-30T15:06:07.718Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

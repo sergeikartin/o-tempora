@@ -1,0 +1,107 @@
+{
+  "overview": "Julian (331–363) was a Roman emperor, philosopher, and Greek-language author who reigned from 361 to 363 as the empire's last non-Christian ruler. A nephew of Constantine the Great who survived a family purge in his youth, he proved an unexpectedly capable commander on the Rhine frontier before his troops acclaimed him emperor in Paris. During his brief sole reign, he tried to revive traditional Greco-Roman polytheism, trim imperial bureaucracy, and curb Christian influence in public life and education—earning him the label \"the Apostate\" in Christian tradition. He died of a spear wound during an ambitious invasion of Sasanian Persia, ending the last serious attempt to reverse the Christianization of the Roman Empire.",
+  "keyMoments": [
+    {
+      "date": "357",
+      "title": "Victory over the Alamanni at Argentoratum",
+      "text": "Sent to Gaul in 355 as a young Caesar meant to act as a figurehead, Julian instead took active command of the Rhine frontier. In 357, though heavily outnumbered and abandoned by a coordinated southern force, he defeated the Alamanni confederation under **King Chnodomarius** at the **Battle of Argentoratum** (modern Strasbourg). The enemy was routed and driven into the river, and Chnodomarius was captured and sent to Constantius II. So decisive was the victory that Julian's soldiers tried to hail him as Augustus on the spot, an acclamation he rejected.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_(emperor)#Campaigns_against_Germanic_kingdoms",
+      "at": {
+        "year": 357
+      }
+    },
+    {
+      "date": "360",
+      "title": "Proclaimed emperor by his troops in Paris",
+      "text": "When **Constantius II** ordered more than half of Julian's Gallic army to march east to fight the Sasanian Empire, the order bypassed Julian and provoked an insurrection. At Lutetia (modern Paris), the soldiers of the Petulantes **proclaimed Julian Augustus**, thrusting him onto a collision course with his cousin. Julian secured Illyricum and prepared for civil war, while writing open letters to Greek cities justifying his revolt. Only **Constantius II's sudden death** in November 361 prevented the two armies from clashing.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_(emperor)#Rebellion_in_Paris",
+      "at": {
+        "year": 360,
+        "month": 2
+      }
+    },
+    {
+      "date": "362",
+      "title": "Edicts to revive state paganism",
+      "text": "Entering Constantinople as sole emperor, Julian moved quickly to restore traditional Roman religion and roll back Christian privileges. His **Tolerance Edict** reopened confiscated pagan temples and recalled exiled \"heretical\" Christian bishops, a move that also fostered divisions inside the Church. With his **School Edict**, he required imperial approval for public teachers, barring Christians from instructing students in classical Greek texts like the Iliad. He also attempted to reorganize pagan priests around charitable work, hoping to match the Christian outreach that had won over the poor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_(emperor)#Restoration_of_state_paganism",
+      "at": {
+        "year": 362
+      }
+    },
+    {
+      "date": "363",
+      "title": "Invasion of Persia and death at Samarra",
+      "text": "In March 363, Julian marched east from Antioch with one of the largest Roman armies ever assembled against Sasanian Persia, aiming to topple King Shapur II. He won a tactical victory outside **Ctesiphon**, the heavily fortified Persian capital, but declined to besiege it and burned his supply fleet to push deeper inland. Short of food and harassed by Persian skirmishers, the army was forced to retreat north. During the **Battle of Samarra** on 26 June 363, Julian rushed into combat without his coat of mail and suffered a **fatal spear wound** to his liver and intestines.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_(emperor)#Death",
+      "at": {
+        "year": 363,
+        "month": 6
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When the fashion-conscious citizens of Antioch mocked Julian's austere lifestyle and shaggy philosopher's beard, he retaliated not with executions but with literature. In early 363 he published **Misopogon** (\"Beard Hater\"), a biting satire disguised as a self-attack. By pretending to agree with his critics, he ridiculed Antioch's obsession with chariot races, luxury, and gossip—making it one of the most unusual pieces of **imperial self-deprecation** to survive from antiquity.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_(emperor)#Clash_with_the_Antiochenes"
+    },
+    {
+      "text": "In 363, Julian authorized the rebuilding of the **Jewish Third Temple** in Jerusalem, a move historians view less as devotion to Judaism than as an effort to discredit Jesus's prophecy about the temple's destruction. According to his contemporary and friend Ammianus Marcellinus, **balls of fire** erupted near the foundations and drove the workmen back whenever they tried to excavate. Modern historians often connect the abrupt halt to the **Galilee earthquake of 363**, which struck the region around the same time.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_(emperor)#Attempt_to_rebuild_the_Jewish_Temple"
+    },
+    {
+      "text": "According to later Christian tradition, Julian's dying words were **\"You have won, Galilean\"** (Vicisti, Galilaee), supposedly admitting that his death sealed Christianity's triumph over the old gods. Contemporary eyewitnesses like Ammianus Marcellinus record no such line, and historians regard it as **apocryphal**. Even so, the phrase endured in European literature, serving as the epigraph to Algernon Charles Swinburne's 1866 poem \"Hymn to Proserpine.\"",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Julian_(emperor)#Legacy"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8413",
+      "reason": "Julian's uncle, the first Christian Roman emperor, whose pro-Christian policies and administration Julian sought to reverse."
+    },
+    {
+      "qid": "Q46418",
+      "reason": "Julian's cousin, who supervised his youth after the 337 family purge, appointed him Caesar of the West in 355, and died in 361 before their civil war could begin."
+    },
+    {
+      "qid": "Q172198",
+      "reason": "A contemporary Roman soldier and historian who served under Julian in Gaul and Persia and wrote the principal surviving account of his reign."
+    },
+    {
+      "qid": "Q44011",
+      "reason": "A future bishop and theologian who studied alongside Julian in Athens and later wrote sharply against his religious policies and the failed Temple rebuilding."
+    },
+    {
+      "qid": "Q44258",
+      "reason": "Another prominent Christian bishop and theologian who was acquainted with Julian during their student days in Athens."
+    },
+    {
+      "qid": "Q180764",
+      "reason": "The 313 proclamation legalizing Christianity in the Roman Empire, whose legacy Julian tried to roll back during his brief reign."
+    }
+  ],
+  "meta": {
+    "qid": "Q33941",
+    "locale": "en",
+    "subjectDates": "331–363",
+    "approvedAt": "2026-12-30T15:04:24.377Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}
