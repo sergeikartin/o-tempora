@@ -1,0 +1,113 @@
+{
+  "overview": "Ronald Reagan was an American actor, governor of California, and the 40th president of the United States from 1981 to 1989. As president, he championed \"Reaganomics\"—income tax cuts, economic deregulation, and reductions in domestic spending—alongside a major military buildup that shifted Cold War policy away from détente. In his second term, he weathered the Iran–Contra scandal while negotiating with Soviet leader Mikhail Gorbachev to sign the Intermediate-Range Nuclear Forces Treaty. He left office with lower inflation and a prolonged economic expansion, though the national debt had nearly tripled, and his tenure realigned American politics around modern conservatism.",
+  "keyMoments": [
+    {
+      "date": "1964",
+      "title": "A national conservative debut",
+      "text": "During the 1964 presidential campaign, Reagan delivered a televised speech for Republican nominee Barry Goldwater that became known as **\"A Time for Choosing.\"** Although the address could not rescue Goldwater's faltering bid, it vaulted the former actor and General Electric spokesman onto the national stage as a leading voice of American conservatism. The momentum carried him into the **1966 California gubernatorial race**, where he defeated incumbent Pat Brown with 58 percent of the vote.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+      "at": {
+        "year": 1964
+      }
+    },
+    {
+      "date": "1981",
+      "title": "Launching Reaganomics",
+      "text": "Taking office during a period of stagflation, Reagan signed the **Economic Recovery Tax Act of 1981**, lowering federal income tax rates and indexing brackets for inflation. Pairing deregulation and domestic spending cuts with a massive defense buildup, the program drew on supply-side economics—a strategy critics dubbed **\"trickle-down economics.\"** After a sharp recession in 1981–1982, the U.S. economy entered what was then its longest peacetime expansion, though the national debt tripled over the decade.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+      "at": {
+        "year": 1981
+      }
+    },
+    {
+      "date": "November 1986–February 1987",
+      "title": "The Iran–Contra scandal",
+      "text": "In November 1986, a Lebanese magazine exposed that Reagan's administration had secretly sold **more than 2,000 missiles to Iran** in hopes of freeing American hostages in Lebanon, despite its own arms embargo. On Oliver North's initiative, proceeds from those sales were diverted to fund the **Contra rebels** in Nicaragua, bypassing congressional bans. The **Tower Commission** found no conclusive proof Reagan knew of the Contra diversion, but faulted him for creating the conditions that made the scandal possible.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+      "period": {
+        "start": {
+          "year": 1986,
+          "month": 11
+        },
+        "end": {
+          "year": 1987,
+          "month": 2
+        }
+      }
+    },
+    {
+      "date": "December 1987",
+      "title": "Signing the INF Treaty",
+      "text": "After earlier summits with Soviet leader Mikhail Gorbachev—including a near-breakthrough at Reykjavík in 1986 that stalled over the Strategic Defense Initiative—the two leaders met in Washington in December 1987. There they signed the **Intermediate-Range Nuclear Forces Treaty**, abolishing their countries' stockpiles of short-range and medium-range missiles. Backed by a groundbreaking **inspections regime**, the treaty helped restore Reagan's popularity after Iran–Contra and signaled a historic thaw in the Cold War.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+      "at": {
+        "year": 1987,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before reaching Hollywood, Reagan worked as a radio broadcaster in Iowa, recreating **Chicago Cubs** games live from bare telegraph descriptions sent to the studio. His 1936 spring training trip to California with the team led to a Warner Bros. screen test and a seven-year contract. In 1940, he broke out of B movies playing Notre Dame football player George Gipp in Knute Rockne, All American—a role that stuck when reporters later nicknamed him **\"the Gipper\"** on the campaign trail.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ronald_Reagan"
+    },
+    {
+      "text": "Decades before clashing with public-sector unions as president, Reagan twice led the **Screen Actors Guild**, serving from 1947 to 1952 and again from 1959 to 1960. In his second term, he helped secure pension and residual payments for actors whose theatrical films moved to television. That union background made his 1981 decision to fire roughly **12,000 striking air traffic controllers**—a move that sharply weakened organized labor—one of the starkest contrasts of his career.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ronald_Reagan"
+    },
+    {
+      "text": "Concerns over Reagan's age flared during the 1984 presidential race after he struggled to recall statistics in his first debate against Walter Mondale. In the second debate, he defused the issue with a single line, promising not to exploit his opponent's **\"youth and inexperience.\"** The quip drew laughter even from **Mondale**, whose campaign later felt the election was effectively over at that moment.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ronald_Reagan"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q30487",
+      "reason": "Soviet leader who held four summits with Reagan between 1985 and 1988, culminating in the Intermediate-Range Nuclear Forces Treaty."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "Global rivalry that defined Reagan's foreign policy, shifting from his military buildup and anti-Soviet rhetoric to late-term arms control diplomacy."
+    },
+    {
+      "qid": "Q7416",
+      "reason": "British prime minister and close ideological ally who backed Reagan's hard-line Soviet posture and let U.S. aircraft use British bases for the 1986 Libya bombing."
+    },
+    {
+      "qid": "Q23685",
+      "reason": "Incumbent Democratic president whom Reagan defeated in a 1980 Electoral College landslide amid inflation, the oil crisis, and the Iran hostage crisis."
+    },
+    {
+      "qid": "Q23505",
+      "reason": "Reagan's rival in the 1980 Republican primaries who became his two-term vice president and succeeded him as the 41st president."
+    },
+    {
+      "qid": "Q9588",
+      "reason": "President whose 1968 nomination blocked Reagan's first unofficial presidential bid and whose 1994 funeral marked Reagan's last major public appearance."
+    }
+  ],
+  "meta": {
+    "qid": "Q9960",
+    "locale": "en",
+    "subjectDates": "1911–2004",
+    "approvedAt": "2026-12-30T14:43:32.845Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

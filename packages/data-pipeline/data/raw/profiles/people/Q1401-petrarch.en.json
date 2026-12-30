@@ -1,0 +1,104 @@
+{
+  "overview": "Francesco Petrarch (1304–1374) was an Italian scholar and poet who stood at the dawn of the Italian Renaissance and helped found Renaissance humanism. By hunting down lost Latin manuscripts—most famously Cicero's letters in 1345—and celebrating classical literature alongside Christian faith, he reshaped European education and thought. He is best remembered for his vernacular poetry, especially the Canzoniere, whose 317 sonnets perfected the poetic form that still bears his name. In the 16th century, his style became a model for the modern Italian language and for lyric poetry across Europe.",
+  "keyMoments": [
+    {
+      "date": "6 April 1327",
+      "title": "Encountering Laura in Avignon",
+      "text": "After giving up his vocation as a priest, Petrarch caught sight of a woman named **Laura** in the church of Sainte-Claire d'Avignon. She may have been Laura de Noves, the married wife of Count Hugues de Sade, and the two had little or no personal contact after she refused him. That fleeting moment fueled decades of verse in the **Canzoniere**, turning private, unrequited longing into a lasting blueprint for European love poetry.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Petrarch#Laura_and_poetry",
+      "at": {
+        "year": 1327,
+        "month": 4
+      }
+    },
+    {
+      "date": "26 April 1336",
+      "title": "Ascending Mont Ventoux",
+      "text": "With his brother Gherardo and two servants, Petrarch scaled **Mont Ventoux** in southern France purely for the pleasure of the view rather than necessity. On the summit, he opened a pocket copy of **Saint Augustine's Confessions** and read a passage rebuking men who admire mountains and seas while neglecting themselves. Shaken, he turned his attention inward and claimed he did not speak a word all the way down.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Petrarch#Mount_Ventoux",
+      "at": {
+        "year": 1336,
+        "month": 4
+      }
+    },
+    {
+      "date": "8 April 1341",
+      "title": "Crowned poet laureate in Rome",
+      "text": "Made famous across Europe by his Latin epic **Africa** about the Roman general Scipio Africanus, Petrarch was crowned **poet laureate** on Rome's Capitoline Hill by senators Giordano Orsini and Orso dell'Anguillara. He was only the second person to receive the honor since classical antiquity. The ceremony cemented his standing as a literary celebrity whose prestige bridged the medieval Church and a revived admiration for ancient Rome.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Petrarch#Youth_and_early_career",
+      "at": {
+        "year": 1341,
+        "month": 4
+      }
+    },
+    {
+      "date": "1345",
+      "title": "Uncovering Cicero's lost letters",
+      "text": "While searching for crumbling Latin manuscripts in the Chapter Library of Verona Cathedral, Petrarch discovered **Epistulae ad Atticum**, a previously unknown collection of letters by the Roman statesman **Cicero**. The intimate correspondence inspired Petrarch to compile and publish his own letter collections, including letters addressed to long-dead figures like Cicero and Virgil. Scholars often credit this single find with sparking the 14th-century Italian Renaissance and the humanist revival of antiquity.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Petrarch#Youth_and_early_career",
+      "at": {
+        "year": 1345
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In November 2003, researchers exhumed Petrarch's body in Arquà Petrarca to check reports that he stood 1.83 meters tall and to reconstruct his face for his 700th birthday. A **DNA test** revealed that the fragmented skull in the casket was not Petrarch's at all, prompting calls for its return. Still, the skeleton itself matched injuries he wrote about, including a **kick from a donkey** when he was 42.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Petrarch#Legacy"
+    },
+    {
+      "text": "Petrarch is credited with being the earliest known enthusiast of **numismatics**, the study and collection of coins. Whenever he visited Rome, he asked local peasants to bring him ancient coins they turned up in the soil and bought them on the spot. In his writings, he described the delight of reading the names and recognizing the faces of Roman emperors on the metal.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Petrarch#Numismatics"
+    },
+    {
+      "text": "Disdaining what he saw as the ignorance of his own era compared with classical Greece and Rome, Petrarch originated the concept of the **\"Dark Ages\"**. The phrase became one of the most durable labels in Western history, even though most modern historians now consider it inaccurate and misleading.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Petrarch"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1541",
+      "reason": "Petrarch's 1345 discovery of Cicero's Epistulae ad Atticum in Verona Cathedral sparked Renaissance humanism and inspired Petrarch's own letter collections."
+    },
+    {
+      "qid": "Q1402",
+      "reason": "A close friend and correspondent who visited Petrarch in Venice and Padua and received fifty florins in his will for a warm winter dressing gown."
+    },
+    {
+      "qid": "Q8018",
+      "reason": "Petrarch's spiritual mentor, whose Confessions he read atop Mont Ventoux in 1336 and who served as his partner in the imaginary dialogue Secretum."
+    },
+    {
+      "qid": "Q1067",
+      "reason": "A friend of Petrarch's father whose early verse shaped the sonnet form Petrarch perfected, though Petrarch claimed he had never read the Divine Comedy."
+    },
+    {
+      "qid": "Q42005",
+      "reason": "The plague killed Petrarch's son Giovanni in 1361 and drove Petrarch and his daughter Francesca's family to flee to Venice the following year."
+    }
+  ],
+  "meta": {
+    "qid": "Q1401",
+    "locale": "en",
+    "subjectDates": "1304–1374",
+    "approvedAt": "2026-12-30T14:38:41.926Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

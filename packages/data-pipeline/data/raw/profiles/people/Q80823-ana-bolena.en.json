@@ -1,0 +1,117 @@
+{
+  "overview": "Anne Boleyn (c. 1501 or 1507–1536) was Queen of England from 1533 to 1536 as the second wife of King Henry VIII and the mother of Queen Elizabeth I. Educated in the Habsburg Netherlands and France, she resisted Henry's attempts to make her his mistress, pushing him to seek an annulment from Catherine of Aragon and ultimately break the Church of England away from Rome. After giving birth to a daughter rather than a surviving son, she fell from favor, was convicted of treason on charges including adultery and incest that most historians dispute, and was beheaded at the Tower of London. Her rise and fall triggered the political and religious upheaval of the English Reformation.",
+  "keyMoments": [
+    {
+      "date": "1526–1532",
+      "title": "Refusing to become a mistress",
+      "text": "Henry VIII began pursuing Anne at court in 1526, but she refused to yield as a mistress, unlike her older sister Mary before her. When Pope Clement VII declined to annul Henry's marriage to Catherine of Aragon, the king and advisers such as **Thomas Cromwell** began dismantling papal authority in England. In November 1532, Henry and Anne wed in a **secret ceremony**, followed by a second wedding in January 1533.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne_Boleyn",
+      "period": {
+        "start": {
+          "year": 1526
+        },
+        "end": {
+          "year": 1532
+        }
+      }
+    },
+    {
+      "date": "June 1533",
+      "title": "Coronation at Westminster Abbey",
+      "text": "On 23 May 1533, newly appointed Archbishop **Thomas Cranmer** declared Henry's first marriage null and void, and five days later validated the union with Anne. Crowned queen consort on 1 June with **St Edward's Crown**—previously reserved for reigning monarchs—she became the last English queen consort crowned separately from her husband. Yet London crowds gave her lavish procession a lukewarm welcome, with much of the public still loyal to Catherine.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne_Boleyn",
+      "at": {
+        "year": 1533,
+        "month": 6
+      }
+    },
+    {
+      "date": "September 1533",
+      "title": "Birth of the future Elizabeth I",
+      "text": "At Greenwich Palace on 7 September 1533, Anne delivered a daughter, **Elizabeth**, overturning the predictions of royal physicians and astrologers who had expected a son. Prepared letters announcing the birth of a prince had an 's' hastily added to read **princess**, and the traditional jousting tournament for a new heir was cancelled. Although Henry professed to love the infant, the absence of a male heir cast a long shadow over the marriage.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne_Boleyn",
+      "at": {
+        "year": 1533,
+        "month": 9
+      }
+    },
+    {
+      "date": "May 1536",
+      "title": "Downfall and execution",
+      "text": "Following Anne's miscarriage of a male fetus in January 1536, Henry began courting **Jane Seymour** and ordered an investigation into his queen for high treason. Arrested on 2 May and imprisoned in the **Tower of London**, Anne was convicted alongside her brother George on charges of adultery, incest, and plotting the king's death that most historians dispute. On 19 May, kneeling in the French fashion, she was beheaded by a single stroke from an expert swordsman summoned from France.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne_Boleyn",
+      "at": {
+        "year": 1536,
+        "month": 5
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The famous claim that Anne Boleyn had **six fingers** on her right hand first appeared roughly fifty years after her death in a 1585 polemic by Catholic writer Nicholas Sanders, who sought to demonize her for England's break with Rome. No contemporary observer ever mentioned such a deformity, and when Victorian restorers exhumed remains believed to be hers in 1876, they found no extra digits—only **delicate, tapering fingers**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne_Boleyn"
+    },
+    {
+      "text": "After Anne's execution, Henry VIII ordered her portraits destroyed to erase her from court history, leaving historians with very few contemporary likenesses. One rare survival is the 1536 **\"Moost Happi\" medal**, bearing her personal motto alongside a profile image. Another possible portrait sits inside the **Chequers Ring**, a secret locket ring taken from Queen Elizabeth I's finger when she died in 1603.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne_Boleyn"
+    },
+    {
+      "text": "On the morning of her execution, Anne surprised the Constable of the Tower, William Kingston, with her composure after learning she would not die before noon. Hearing that the French swordsman was very skilled, she clasped her hands around her throat and laughed heartily, remarking that she had **\"a little neck.\"** Kingston reported that he had never seen a condemned prisoner display such joy in facing death.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anne_Boleyn"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q38370",
+      "reason": "Her second marriage to King Henry VIII triggered England's break with Rome and ended with her execution on his orders."
+    },
+    {
+      "qid": "Q7207",
+      "reason": "Her daughter Elizabeth survived Anne's downfall to become Queen Elizabeth I, the longest-reigning Tudor monarch."
+    },
+    {
+      "qid": "Q162819",
+      "reason": "Anne replaced Henry VIII's first wife, Catherine of Aragon, whose annulment became the central crisis of the reign."
+    },
+    {
+      "qid": "Q1645505",
+      "reason": "Henry's determination to annul his first marriage and wed Anne precipitated the English Reformation and royal supremacy over the church."
+    },
+    {
+      "qid": "Q182637",
+      "reason": "Jane Seymour, Anne's former lady-in-waiting, caught Henry's eye during Anne's final months and became his third wife shortly after her execution."
+    },
+    {
+      "qid": "Q82674",
+      "reason": "Anne's marriage stripped Catherine's daughter Mary of her title as princess, creating a lasting rivalry with Elizabeth."
+    },
+    {
+      "qid": "Q42544",
+      "reason": "Former Lord Chancellor Thomas More was executed after refusing the oath recognizing Anne as queen and rejecting papal authority."
+    }
+  ],
+  "meta": {
+    "qid": "Q80823",
+    "locale": "en",
+    "subjectDates": "1501–1536",
+    "approvedAt": "2026-12-30T14:43:24.441Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

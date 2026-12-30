@@ -1,0 +1,112 @@
+{
+  "overview": "Ögedei Khan was the third son of Genghis Khan and the second ruler of the Mongol Empire, reigning from 1229 until his death in 1241. Continuing his father's conquests, he oversaw the destruction of the Jin dynasty in northern China, renewed campaigns in Persia and the Caucasus, invaded Korea, and authorized the westward drive into Eastern and Central Europe led by Batu Khan and Subutai. Alongside military expansion, he turned a nomadic confederation into a governed state by founding the capital city of Karakorum, formalizing tax administration with advisors such as Yelü Chucai, and establishing the empire-wide yam postal relay system. His sudden death in December 1241 triggered a succession crisis that coincided with the Mongol withdrawal from Europe.",
+  "keyMoments": [
+    {
+      "date": "September 1229",
+      "title": "Elected as supreme khan",
+      "text": "After his older brothers **Jochi** and **Chagatai** brawled over strategy during the Khwarazmian campaign, Genghis Khan named Ögedei as his heir. Following his father's death in 1227 and a two-year regency under his younger brother **Tolui**, Mongol nobles gathered at a kurultai on the Kherlen River. After ritually declining three times, Ögedei accepted the throne on 13 September 1229, with Chagatai backing his claim.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%96gedei_Khan",
+      "at": {
+        "year": 1229,
+        "month": 9
+      }
+    },
+    {
+      "date": "February 1234",
+      "title": "Fall of the Jin dynasty",
+      "text": "Responding to a Jin defeat of a Mongol general, Ögedei marched south with **Tolui** in 1230 and drove into northern China, besieging the Jin emperor in Kaifeng by 1232. He returned north and left the final campaign to his commanders. With belated assistance from the **Song dynasty**, Mongol forces captured Caizhou in February 1234, ending the Jin dynasty and leaving the Mongols in control of northern China.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%96gedei_Khan",
+      "at": {
+        "year": 1234,
+        "month": 2
+      }
+    },
+    {
+      "date": "1235–1238",
+      "title": "Building the capital at Karakorum",
+      "text": "To anchor his expanding administration, Ögedei built a permanent capital at **Karakorum** in central Mongolia, finishing the city walls in 1235 and adding palaces through 1238. He settled deported artisans from China and Islamic lands in competing quarters and erected houses of worship for Buddhist, Muslim, Taoist, and Christian communities. Outside the main palace stood a **giant stone tortoise** bearing an engraved pillar, modeled after East Asian imperial monuments.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%96gedei_Khan",
+      "period": {
+        "start": {
+          "year": 1235
+        },
+        "end": {
+          "year": 1238
+        }
+      }
+    },
+    {
+      "date": "December 1241",
+      "title": "Sudden death and European retreat",
+      "text": "By late 1241, armies under Ögedei's nephew **Batu Khan** and the general **Subutai** had swept across Rus' principalities and defeated Poland at Legnica and Hungary at Mohi. At dawn on 11 December 1241, Ögedei died after a late-night drinking bout with tax official Abd-ur-Rahman. Early in 1242, Mongol forces halted their advance and withdrew eastward, a retreat most historians link to Batu's need to attend the election of a new khan—though a minority cite European fortifications and logistics.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%96gedei_Khan",
+      "at": {
+        "year": 1241,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Ögedei's heavy drinking alarmed his older brother Chagatai, who appointed an official to monitor how many cups the khan consumed each day. According to a widely told account, Ögedei vowed to cut back on the **number of cups**—and then sidestepped the limit by ordering **cups twice the size** made for his personal use.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C3%96gedei_Khan"
+    },
+    {
+      "text": "The **yam** relay network that Ögedei expanded across the empire spaced stations roughly 20 to 40 miles apart so messengers could swap horses and cover 200 to 300 kilometres a day. Even after the Golden Horde broke apart in the 15th century, Russia kept the courier system alive, and the word survived in place names along old roads such as **Gavrilov-Yam** and **Yam-Tyosovo**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yam_(route)"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q720",
+      "reason": "His father and predecessor, who chose Ögedei as heir after his older brothers fell into rivalry."
+    },
+    {
+      "qid": "Q175138",
+      "reason": "His nephew who commanded the western Mongol armies driving into Rus' and Central Europe during Ögedei's reign."
+    },
+    {
+      "qid": "Q162217",
+      "reason": "The veteran strategist and general who served alongside Batu Khan in the European campaigns authorized by Ögedei."
+    },
+    {
+      "qid": "Q7517",
+      "reason": "His younger brother who served as regent from 1227 to 1229 and campaigned beside him against the Jin dynasty."
+    },
+    {
+      "qid": "Q487543",
+      "reason": "His older brother who supported his election as khan and later tried to curb his heavy drinking."
+    },
+    {
+      "qid": "Q7520",
+      "reason": "His eldest son, who eventually succeeded him as Great Khan in 1246 after a five-year regency by Töregene Khatun."
+    },
+    {
+      "qid": "Q12557",
+      "reason": "The 1206 unification of the Mongol tribes that created the empire Ögedei later ruled and institutionalized."
+    }
+  ],
+  "meta": {
+    "qid": "Q7519",
+    "locale": "en",
+    "subjectDates": "1185–1241",
+    "approvedAt": "2026-12-30T14:37:28.169Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

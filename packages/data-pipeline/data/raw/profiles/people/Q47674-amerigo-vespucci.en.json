@@ -1,0 +1,121 @@
+{
+  "overview": "Amerigo Vespucci (1454–1512) was a Florentine merchant, navigator, and explorer who sailed on at least two transatlantic voyages for Spain and Portugal between 1499 and 1502. Widely read booklets published under his name popularized the idea that the lands reached across the Atlantic were not part of Asia, as Christopher Columbus believed, but a previously unknown \"new world.\" That claim prompted cartographer Martin Waldseemüller and collaborator Matthias Ringmann to print the name \"America\" on a 1507 world map. Vespucci later became a naturalized subject of Castile and served as master navigator (piloto mayor) of Spain's Casa de Contratación in Seville until his death.",
+  "keyMoments": [
+    {
+      "date": "1499–1500",
+      "title": "Southbound along the South American coast",
+      "text": "Joining a Spanish expedition led by **Alonso de Ojeda** and navigator **Juan de la Cosa**, Vespucci helped finance two of the fleet's four ships and sailed to South America. After splitting from Ojeda near modern Suriname or French Guiana, his ships headed south hoping to round Asia into the Indian Ocean. They encountered the freshwater outflow of the **Amazon and Pará rivers**, extending 25 miles out to sea, before an adverse current forced them to turn north and return to Spain after a slave raid in the Bahamas.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amerigo_Vespucci#Voyage_of_1499–1500",
+      "period": {
+        "start": {
+          "year": 1499
+        },
+        "end": {
+          "year": 1500
+        }
+      }
+    },
+    {
+      "date": "1501–1502",
+      "title": "Charting Brazil for Portugal",
+      "text": "Hired by **King Manuel I of Portugal**, Vespucci sailed under commander **Gonçalo Coelho** to survey the western landmass recently encountered by Pedro Álvares Cabral and check how it fell relative to the Treaty of Tordesillas line. At Cape Verde the fleet met Cabral's homeward-bound ships, then crossed the Atlantic and followed the Brazilian coast south. Reaching a bay at 23° S on 1 January 1502, they named it **Rio de Janeiro** before turning back for Lisbon.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amerigo_Vespucci#Voyage_of_1501–1502",
+      "period": {
+        "start": {
+          "year": 1501
+        },
+        "end": {
+          "year": 1502
+        }
+      }
+    },
+    {
+      "date": "1503–1505",
+      "title": "Printed letters reshape European geography",
+      "text": "Two booklets published under Vespucci's name—**Mundus Novus** (1503) in Latin and the **Soderini letter** (1505) in Italian—spread rapidly across Europe. Mundus Novus went through twelve editions in its first year and at least fifty by 1550, describing the southern lands as a \"new world\" unknown to ancient geographers. Modern historians doubt that Vespucci wrote either booklet in the exact form published, yet the pamphlets made him far better known to contemporary readers than his actual command roles warranted.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amerigo_Vespucci#Vespucci_letters",
+      "period": {
+        "start": {
+          "year": 1503
+        },
+        "end": {
+          "year": 1505
+        }
+      }
+    },
+    {
+      "date": "1508",
+      "title": "Appointed master navigator of Spain",
+      "text": "After returning to Seville and becoming a naturalized subject of Castile in 1505, Vespucci was appointed **piloto mayor** (chief pilot) of the **Casa de Contratación** in March 1508. Paid 50,000 maravedis a year plus expenses, he trained and licensed pilots sailing to the New World. He was also charged with compiling the **Padrón Real**, Spain's official master map updated with findings that returning pilots were required to report after each voyage.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amerigo_Vespucci#Return_to_Seville",
+      "at": {
+        "year": 1508,
+        "month": 3
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In April 1507, German cartographer **Martin Waldseemüller** and scholar Matthias Ringmann printed 1,000 copies of a world map placing the name **America** on the southern landmass, using a feminine Latinized form of Amerigo to match Europe and Asia. By 1513, however, Waldseemüller dropped the name from a new map in favor of \"Terra Incognita\" and credited Columbus as discoverer. Most historians believe Vespucci died in 1512 without ever knowing a continent had been named after him.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amerigo_Vespucci#Naming_of_America"
+    },
+    {
+      "text": "The Soderini letter claimed Vespucci made an earlier voyage in **1497–1498**—which would have put him on the American mainland before Columbus—yet no other record confirms it. The letter describes a course from near Honduras northwest for 870 leagues, a route that would have carried his ships **across Mexico into the Pacific Ocean**. Many historians therefore treat the 1497 voyage as a fabrication or publisher's garbling of later expeditions.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amerigo_Vespucci#Alleged_voyage_of_1497–1498"
+    },
+    {
+      "text": "For centuries Vespucci's reputation suffered a sharp backlash from defenders of Columbus who accused him of stealing credit for the discovery. The hostility peaked in 1856, when American writer **Ralph Waldo Emerson** dismissed him as a \"thief\" and \"pickle dealer\" from Seville who had managed to get **\"half the world baptized with his dishonest name.\"** Modern scholarship largely rejects that caricature, attributing much of the distortion to Renaissance editors rather than Vespucci himself.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amerigo_Vespucci#Historiography"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7322",
+      "reason": "Vespucci helped provision Columbus's voyages through Gianotto Berardi's firm in Seville, and his later fame as the namesake of America sparked centuries of rivalry with Columbus's supporters."
+    },
+    {
+      "qid": "Q191231",
+      "reason": "The Portuguese king hired Vespucci for the 1501–1502 expedition to survey Brazil and determine its position relative to the Treaty of Tordesillas line."
+    },
+    {
+      "qid": "Q12860",
+      "reason": "Ferdinand II summoned Vespucci to advise on navigation, naturalized him in Castile in 1505, and kept him in royal service in Seville."
+    },
+    {
+      "qid": "Q174432",
+      "reason": "Cabral's 1500 landing in Brazil prompted Vespucci's 1501–1502 voyage, and the two fleets met by chance while anchored at Cape Verde."
+    },
+    {
+      "qid": "Q180897",
+      "reason": "Portugal sent Vespucci's 1501–1502 expedition to determine how much of the newly discovered Brazilian coast lay east of the treaty's dividing line."
+    },
+    {
+      "qid": "Q6353",
+      "reason": "Mercator's influential 1538 world map applied the name \"America\" to both the northern and southern continents, cementing the label in European cartography."
+    }
+  ],
+  "meta": {
+    "qid": "Q47674",
+    "locale": "en",
+    "subjectDates": "1454–1512",
+    "approvedAt": "2026-12-30T14:40:32.391Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "overview": "Hannibal (247–183 BCE) was a Carthaginian general and statesman who led Carthage against the Roman Republic during the Second Punic War (218–201 BCE). After sparking the conflict by besieging Saguntum in Hispania, he marched his army and war elephants across the Alps into Italy, inflicting devastating defeats on Rome at the Trebia, Lake Trasimene, and Cannae. Although he occupied much of southern Italy for 15 years, Rome avoided pitched battle through attrition and counter-invaded North Africa under Scipio Africanus, forcing Hannibal home to defeat at the Battle of Zama. Elected chief magistrate after the war, he reformed Carthage's finances to pay Rome's war indemnity before fleeing into exile, advising foreign kings against Rome, and taking his own life rather than surrendering.",
+  "keyMoments": [
+    {
+      "date": "218 BCE",
+      "title": "Crossing the Alps",
+      "text": "Leaving Iberia in the spring of 218 BCE, Hannibal marched across the Pyrenees, the Rhône, and the **Alps** to open an unexpected northern front against Rome. Polybius reports that he began the Rhône crossing with roughly 38,000 infantry, 8,000 cavalry, and **38 war elephants**, yet arrived in Italy with about half his force and only a few surviving elephants. The exact pass remains debated, though modern geoarchaeological evidence points toward the **Col de la Traversette**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hannibal#Overland_journey_to_Italy",
+      "at": {
+        "year": -217
+      }
+    },
+    {
+      "date": "216 BCE",
+      "title": "Double envelopment at Cannae",
+      "text": "At the **Battle of Cannae** in Apulia, Hannibal confronted a much larger Roman army commanded by consuls Lucius Aemilius Paullus and Gaius Terentius Varro. Placing his weaker infantry in a bowing center that gave way under pressure, he drew the legions inward while his **heavy and Numidian cavalry** routed the Roman flanks and closed the trap from behind. Between 50,000 and 70,000 Romans were killed or captured, including Paullus and roughly a quarter of the Senate, making it one of the bloodiest single-day battles in history.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hannibal#Battle_of_Cannae",
+      "at": {
+        "year": -215
+      }
+    },
+    {
+      "date": "202 BCE",
+      "title": "Defeat at Zama",
+      "text": "After nearly 15 years in Italy, Hannibal was recalled to defend Carthage against **Scipio Africanus**, who had counter-invaded North Africa. At the **Battle of Zama**, the Romans reversed Hannibal's usual advantage: allied Numidian cavalry under King Masinissa gave Scipio control of the flanks, while trumpets panicked Carthage's 80 war elephants into their own lines. When Scipio's returning cavalry struck Hannibal's rear, Carthage lost around 20,000 dead and surrendered, ending its bid for **Mediterranean supremacy**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hannibal#Battle_of_Zama_(202_BC)",
+      "at": {
+        "year": -201
+      }
+    },
+    {
+      "date": "c. 183–181 BCE",
+      "title": "Final exile and death",
+      "text": "Forced out of Carthage around 195 BCE after his anti-corruption reforms alienated both Carthaginian oligarchs and Rome, Hannibal spent his final years advising **Antiochus III** of the Seleucid Empire and King **Prusias I** of Bithynia. When Roman envoys pressured Prusias to hand him over, Hannibal refused to be captured alive. According to Livy and Cornelius Nepos, he **drank poison** at Libyssa on the Sea of Marmara, leaving a letter to relieve the Romans from their long anxiety over waiting for an old man to die.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hannibal#Death_(183%E2%80%93181_BC)",
+      "period": {
+        "start": {
+          "year": -182,
+          "approximate": true
+        },
+        "end": {
+          "year": -180,
+          "approximate": true
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "According to later tradition recorded by Polybius, Hannibal begged at age nine to accompany his father, Hamilcar Barca, to Iberia. Hamilcar agreed only after leading the boy to a sacrificial altar and making him swear **never to be a friend of Rome**. Whether strictly literal or shaped by later storytelling, the oath came to symbolize Carthage's bitter resentment after losing the First Punic War.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hannibal#Background_and_early_career"
+    },
+    {
+      "text": "Trapped in Campania by the cautious Roman dictator Quintus Fabius Maximus in 217 BCE, Hannibal escaped at night using **a herd of cattle**. His soldiers tied burning torches to the animals' horns and drove them up the nearby heights, tricking Roman guards into believing the Carthaginian army was breaking out uphill. While the defenders scrambled toward the moving lights, Hannibal marched his troops silently through an unguarded pass below.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hannibal#Battle_of_Lake_Trasimene"
+    },
+    {
+      "text": "Even centuries after the war, Romans invoked the terror of Hannibal's campaign with the Latin exclamation **\"Hannibal ad portas\"**—\"Hannibal is at the gates!\"—whenever grave danger threatened the city. The phrase outlived the Roman Republic and survives today in modern languages as shorthand for an imminent crisis.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hannibal#Ancient_world"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q6271",
+      "reason": "The conflict in which Hannibal invaded Italy and fought the Roman Republic from 218 to 201 BCE."
+    },
+    {
+      "qid": "Q2253",
+      "reason": "Roman general whose counter-invasion of North Africa forced Hannibal home and defeated him at Zama."
+    },
+    {
+      "qid": "Q179591",
+      "reason": "Hannibal's signature double-envelopment victory in 216 BCE that wiped out most of a massive Roman army."
+    },
+    {
+      "qid": "Q200056",
+      "reason": "The decisive 202 BCE defeat that ended Hannibal's campaign for Carthage and closed the Second Punic War."
+    },
+    {
+      "qid": "Q274545",
+      "reason": "Roman dictator who pioneered the Fabian strategy of attrition to wear down Hannibal's army without pitched battle."
+    }
+  ],
+  "meta": {
+    "qid": "Q36456",
+    "locale": "en",
+    "subjectDates": "247–183 BCE",
+    "approvedAt": "2026-12-30T14:37:33.535Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

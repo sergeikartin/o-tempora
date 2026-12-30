@@ -1,0 +1,102 @@
+{
+  "overview": "Jalāl al-Dīn Muḥammad Balkhī, known in English as Rumi, was a 13th-century Persian-born Muslim jurist, theologian, and Sufi mystic who spent most of his life in Konya under the Seljuk Sultanate of Rum. Forced west as a child by the advancing Mongol invasions, he was expected to follow his father as a religious scholar, until an encounter with the wandering dervish Shams-e Tabrizi transformed him into an ecstatic mystic and poet. His best-known works—the six-volume Masnavi and the lyric Divan-e Shams-e Tabrizi—explore divine love, separation, music, and spiritual longing. After his death, his son and followers founded the Mevlevi Order of Whirling Dervishes, and centuries later his poetry remains widely read across Iran, Turkey, South Asia, and in translation worldwide.",
+  "keyMoments": [
+    {
+      "date": "1228",
+      "title": "Settling in Konya",
+      "text": "Fleeing the Mongol invasion of Central Asia between 1215 and 1220, Rumi's father led his family through Nishapur, Baghdad, Mecca, and Damascus before settling in **Konya** in May 1228. Invited by the Seljuk ruler **Ala ud-Din Key-Qobad**, his father took charge of a madrassa in the westernmost territories of the **Sultanate of Rum**. When his father died, the twenty-five-year-old Rumi inherited the post and rose to become a respected Islamic jurist issuing legal rulings and sermons.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rumi#Childhood_and_emigration",
+      "at": {
+        "year": 1228,
+        "month": 5
+      }
+    },
+    {
+      "date": "1244",
+      "title": "Meeting Shams-e Tabrizi",
+      "text": "The arrival of the wandering dervish **Shams-e Tabrizi** on 15 November 1244 permanently redirected Rumi's life. Stepping away from his duties as an established teacher and jurist, Rumi grew intensely devoted to Shams and embraced **Sufi asceticism** in a master-disciple bond. When Shams vanished on the night of 5 December 1248 after being called to a back door, Rumi waited forty days before dressing in black mourning and pouring his grief into the lyric poems of the **Divan-e Shams-e Tabrizi**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rumi#Education_and_encounters_with_Shams-e_Tabrizi",
+      "at": {
+        "year": 1244,
+        "month": 11
+      }
+    },
+    {
+      "date": "c. 1261–1273",
+      "title": "Dictating the Masnavi",
+      "text": "When his scribe and favorite student **Hussam-e Chalabi** urged him to compose a book in the mystical tradition of Sanai and Attar, Rumi pulled out a sheet bearing eighteen opening lines that began by urging the reader to **listen to the reed** and its tale of separation. Over the next twelve years in Anatolia, he dictated the six volumes of the **Masnavi**, weaving fables, everyday scenes, and Qur'anic commentary across roughly 27,000 couplets. The poem later earned the nickname \"the Quran in Persian\" for its standing in Islamic literature.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rumi#Later_life_and_death",
+      "period": {
+        "start": {
+          "year": 1261,
+          "approximate": true
+        },
+        "end": {
+          "year": 1273
+        }
+      }
+    },
+    {
+      "date": "1273",
+      "title": "Death and the Mevlevi Order",
+      "text": "Rumi died in Konya on 17 December 1273, and **local Christians and Jews** joined Muslims in the procession that carried his body through the city. He was laid beside his father beneath a **Green Tomb** sponsored by his close friend, Georgian princess and Seljuk queen Tamar Gurju Khatun, which remains a major pilgrimage site. Afterward, his son Sultan Walad and followers organized the **Mevlevi Order**, turning his devotion to music and turning into the ritual dance known as Sama.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rumi#Later_life_and_death",
+      "at": {
+        "year": 1273,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Though born to Persian parents in Wakhsh in present-day Tajikistan, he is known across much of the world as Rumi—a word literally meaning **\"the Roman.\"** In the medieval Islamic world, Anatolia had only recently been conquered from the Byzantine, or Eastern Roman, Empire and was still called **Rum**, so the nickname simply tied him to the Seljuk Sultanate of Rum.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rumi#Name"
+    },
+    {
+      "text": "Initiates of the **Mevlevi Order** founded in 1273 once completed **1,001 days** of reclusive training inside dervish lodges, studying ethics, poetry, music, and the whirling Sama ritual. During the ceremony, dancers fast beforehand and pivot on their left feet with open, unfocused eyes so images blur around them. After secularization laws closed the lodges in 1925, the order practiced clandestinely until public performances resumed in the 1950s.",
+      "isLegend": false,
+      "sourceUrl": "https://ich.unesco.org/en/RL/mevlevi-sema-ceremony-00100"
+    },
+    {
+      "text": "Few medieval Islamic scholars have found a modern audience to match Rumi's in the United States. English interpretations of his poetry by **Coleman Barks** have sold **more than half a million copies** worldwide, making the 13th-century mystic one of the most widely read poets in America, while across Iran his verses still appear on city walls and in classical music.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rumi#Universality"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q796587",
+      "reason": "His arrival in Konya in 1244 transformed Rumi from a conventional jurist into a Sufi mystic and inspired the Divan-e Shams-e Tabrizi."
+    },
+    {
+      "qid": "Q2330335",
+      "reason": "The advancing Mongol armies forced Rumi's father to flee Central Asia westward with his family, eventually bringing them to Konya."
+    },
+    {
+      "qid": "Q5152",
+      "reason": "His secularizing reforms closed all dervish lodges and dissolved the Mevlevi Order in December 1925, though Rumi's mausoleum reopened as a museum in 1927."
+    }
+  ],
+  "meta": {
+    "qid": "Q43347",
+    "locale": "en",
+    "subjectDates": "1207–1273",
+    "approvedAt": "2026-12-30T14:36:34.713Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

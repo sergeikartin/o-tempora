@@ -1,0 +1,130 @@
+{
+  "overview": "Richard I of England, known as Richard the Lionheart, reigned from 1189 to 1199 while also ruling vast continental territories including Normandy, Aquitaine, and Anjou. The third son of Henry II and Eleanor of Aquitaine, he was not expected to inherit the throne, yet rose to fame as a leading Christian commander of the Third Crusade after Philip II of France withdrew, winning field victories against Saladin without recapturing Jerusalem. Following his accession he spent perhaps only six months of his ten-year reign in England, dividing the rest between crusade, captivity in Germany, and defending his French lands until a crossbow wound killed him in 1199.",
+  "keyMoments": [
+    {
+      "date": "1173–1174",
+      "title": "Rebellion against his father",
+      "text": "Still a teenager, Richard joined his brothers Henry the Young King and Geoffrey in a revolt backed by Louis VII of France against **Henry II**. After raising rebel barons in Aquitaine, Richard was forced to retreat to Château de Taillebourg when his father's troops surprised the garrison at Saintes. Excluded from the September 1174 truce between the kings, he went to **Poitiers** and begged Henry for forgiveness, weeping at his father's feet.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_I_of_England#Revolt_against_Henry_II",
+      "period": {
+        "start": {
+          "year": 1173
+        },
+        "end": {
+          "year": 1174
+        }
+      }
+    },
+    {
+      "date": "1191–1192",
+      "title": "Campaign in the Holy Land",
+      "text": "After conquering Cyprus on the way east, Richard landed at Acre in June 1191, helped force its surrender, and defeated Saladin's forces at the **Battle of Arsuf** and again at Jaffa. Though the crusaders twice marched close to Jerusalem, bad weather, disputes among the leaders, and threats from Philip II and John forced them to pull back. In September 1192 Richard concluded a **three-year truce** granting Christian pilgrims access to Jerusalem without retaking the city.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_I_of_England#In_the_Holy_Land",
+      "period": {
+        "start": {
+          "year": 1191,
+          "month": 6
+        },
+        "end": {
+          "year": 1192,
+          "month": 9
+        }
+      }
+    },
+    {
+      "date": "1192–1194",
+      "title": "Captivity and ransom",
+      "text": "Shipwrecked while returning from crusade, Richard was captured near Vienna in December 1192 by Duke **Leopold V of Austria** and later handed over to Holy Roman Emperor **Henry VI**. The emperor demanded a ransom of **150,000 marks**—two to three times the annual income of the English Crown—which Eleanor of Aquitaine helped raise through heavy taxes and church confiscations. When Richard was freed in February 1194, Philip II sent John a blunt warning: \"Look to yourself; the devil is loose.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_I_of_England#Captivity,_ransom_and_return",
+      "period": {
+        "start": {
+          "year": 1192,
+          "month": 12
+        },
+        "end": {
+          "year": 1194,
+          "month": 2
+        }
+      }
+    },
+    {
+      "date": "1196–1199",
+      "title": "War for Normandy and final siege",
+      "text": "Back in France, Richard fought to recover lands lost during his imprisonment, building the formidable **Château Gaillard** above the Seine in about two years and defeating Philip II at Fréteval and Gisors. His campaigns ended abruptly in March 1199 while he besieged the small castle of **Châlus-Chabrol** during a revolt in Limousin. Struck in the shoulder by a crossbow bolt on 26 March, he died of gangrene eleven days later.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_I_of_England#Death",
+      "period": {
+        "start": {
+          "year": 1196
+        },
+        "end": {
+          "year": 1199,
+          "month": 4
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Richard left a lasting mark on British royal symbols in a single year: his 1198 Great Seal introduced the **three lions** that became the Royal Arms of England, and at the Battle of Gisors that same year he adopted the motto **Dieu et mon Droit** (\"God and my right\"), still used by the British monarchy today.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_I_of_England#Heraldry"
+    },
+    {
+      "text": "Richard's remains were divided among three places after his death in 1199: his entrails were buried at Châlus, his body at Fontevraud Abbey beside his father, and his **heart in Rouen Cathedral**. A 2012 scientific analysis of the heart showed it had been embalmed with substances including **frankincense**, echoing the burial of Christ.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_I_of_England#Death"
+    },
+    {
+      "text": "According to a tradition that emerged in the mid-13th century, Richard's loyal minstrel **Blondel** wandered Europe singing a song known only to the two of them until he heard the king answer from a prison cell. In reality, Richard's captors never hid his whereabouts; they **publicised his imprisonment** to extract his ransom.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_I_of_England#Medieval_folklore"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q102140",
+      "reason": "Father and predecessor against whom Richard repeatedly rebelled before succeeding him as King of England in 1189."
+    },
+    {
+      "qid": "Q178525",
+      "reason": "Mother who backed Richard's rule in Aquitaine and raised the massive ransom that freed him from captivity in 1194."
+    },
+    {
+      "qid": "Q8581",
+      "reason": "Rival Ayyubid sultan whom Richard defeated at Arsuf and Jaffa before signing the 1192 truce ending the Third Crusade."
+    },
+    {
+      "qid": "Q34428",
+      "reason": "Former crusading ally who became Richard's chief rival, seizing Norman territory during his imprisonment and fighting him until 1199."
+    },
+    {
+      "qid": "Q150953",
+      "reason": "Holy Roman Emperor who held Richard captive from 1193 to 1194 until England paid a ransom of 150,000 marks."
+    },
+    {
+      "qid": "Q233568",
+      "reason": "Saladin's 1187 victory over the Crusader states that prompted Richard to take the cross and join the Third Crusade."
+    }
+  ],
+  "meta": {
+    "qid": "Q42305",
+    "locale": "en",
+    "subjectDates": "1157–1199",
+    "approvedAt": "2026-12-30T14:40:46.443Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

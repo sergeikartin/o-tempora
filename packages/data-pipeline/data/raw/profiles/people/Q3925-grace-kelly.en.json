@@ -1,0 +1,107 @@
+{
+  "overview": "Grace Kelly (1929–1982) was an American actress from Philadelphia who rose to become one of Hollywood's leading stars in the early 1950s before retiring at age 26 to become Princess of Monaco. Known for her poised, understated screen presence, she starred in classics such as High Noon, Mogambo, and three Alfred Hitchcock thrillers—Dial M for Murder, Rear Window, and To Catch a Thief—and won the Academy Award for Best Actress for The Country Girl. In 1956, she married Prince Rainier III in a televised ceremony watched by over 30 million viewers, trading film sets for royal duties, arts patronage, and children's charities until her death in a car crash at 52. Decades later, she endures as a dual icon of mid-century cinema and fashion.",
+  "keyMoments": [
+    {
+      "date": "1952",
+      "title": "Breakthrough in High Noon and MGM contract",
+      "text": "After a brief film debut in Fourteen Hours, Kelly was cast opposite **Gary Cooper** as a Quaker bride in Fred Zinnemann's western **High Noon**, shot over 28 hot days in California. Although critics were divided on her restrained performance, the movie won four Academy Awards and caught the eye of **John Ford**, who flew her to Los Angeles for an audition. MGM signed her to a seven-year contract, launching a meteoric studio run.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Grace_Kelly",
+      "at": {
+        "year": 1952
+      }
+    },
+    {
+      "date": "1954",
+      "title": "Turning down Brando for Rear Window",
+      "text": "Kelly unhesitatingly declined the chance to star opposite Marlon Brando in On the Waterfront—a part that later won Eva Marie Saint an Oscar—to play Manhattan fashion model Lisa Fremont in **Alfred Hitchcock**'s **Rear Window**. Working beside **James Stewart**, she shifted from demure wives to a sharp, independent career woman draped in Edith Head costumes. The film turned her into an archetype of cool glamour and placed her marquee billing alongside Stewart and Hitchcock.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Grace_Kelly",
+      "at": {
+        "year": 1954
+      }
+    },
+    {
+      "date": "1955",
+      "title": "Winning the Best Actress Oscar",
+      "text": "Determined to play the exhausted wife of a washed-up singer in **The Country Girl**, Kelly threatened to leave Hollywood for New York unless MGM lent her to Paramount Pictures. The studio relented, and in **March 1955** she won the **Academy Award for Best Actress**, edging out favorite Judy Garland for A Star Is Born. She accepted the statuette with just two brief sentences, capping a season in which three of her films dominated critics' awards.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Grace_Kelly",
+      "at": {
+        "year": 1955,
+        "month": 3
+      }
+    },
+    {
+      "date": "1956",
+      "title": "Marrying Prince Rainier III of Monaco",
+      "text": "Following a photo session arranged during the 1955 Cannes Film Festival, Kelly began a year-long courtship with **Prince Rainier III** of Monaco. In **April 1956**, they wed in both a 16-minute civil ceremony—where all 142 of her new official titles were recited—and a cathedral Mass watched on television by **over 30 million viewers**. Her wedding gown required six weeks of work by three dozen MGM dressmakers, and after the ceremony she retired from acting for good.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Grace_Kelly",
+      "at": {
+        "year": 1956,
+        "month": 4
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "While pregnant with her daughter Caroline in 1956, Kelly was frequently photographed holding a Hermès leather handbag, the Sac à dépêches, across her stomach to shield herself from paparazzi. The images turned the purse into a global sensation so closely identified with her that it became famous worldwide as the **Kelly bag**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Grace_Kelly"
+    },
+    {
+      "text": "In 1962, Alfred Hitchcock tried to lure Kelly out of royal retirement for the lead role in his psychological thriller **Marnie**. She was eager to return to the screen, but **public outcry in Monaco** over the prospect of its princess playing a kleptomaniac forced her to back out.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Grace_Kelly"
+    },
+    {
+      "text": "Decades after her father, Olympic champion rower John B. Kelly Sr., fell foul of the **Henley Royal Regatta**'s amateurism rules in 1920, the stewards invited Princess Grace to present the prizes at the **1981 regatta** to mend old wounds. In 2003, Henley further honored her by renaming the women's quadruple sculls trophy the Princess Grace Challenge Cup.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Grace_Kelly"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q185025",
+      "reason": "Reigning Prince of Monaco whom Kelly married in April 1956, becoming Princess consort and retiring from Hollywood."
+    },
+    {
+      "qid": "Q7374",
+      "reason": "Directed Kelly in three defining suspense thrillers—Dial M for Murder, Rear Window, and To Catch a Thief—and mentored her during the peak of her career."
+    },
+    {
+      "qid": "Q102462",
+      "reason": "Co-starred opposite Kelly in Rear Window (1954), forming one of Hitchcock's most celebrated on-screen pairings."
+    },
+    {
+      "qid": "Q83410",
+      "reason": "Starred alongside Kelly in To Catch a Thief (1955) and later attended her 1982 funeral in Monaco."
+    },
+    {
+      "qid": "Q93957",
+      "reason": "Played Kelly's marshal husband in High Noon (1952), her breakout starring role in Hollywood."
+    },
+    {
+      "qid": "Q40912",
+      "reason": "Co-starred with Kelly in her final feature film, the 1956 musical comedy High Society."
+    }
+  ],
+  "meta": {
+    "qid": "Q3925",
+    "locale": "en",
+    "subjectDates": "1929–1982",
+    "approvedAt": "2026-12-30T14:38:21.716Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

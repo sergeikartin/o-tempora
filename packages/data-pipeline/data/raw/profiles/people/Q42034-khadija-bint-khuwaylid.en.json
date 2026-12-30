@@ -1,0 +1,112 @@
+{
+  "overview": "Khadija bint Khuwaylid was a wealthy Meccan merchant from an aristocratic clan of the Quraysh tribe who became the first wife of the Islamic prophet Muhammad and, in traditional accounts, the first person to embrace Islam. Having hired Muhammad to lead a trade caravan to Syria, she proposed marriage to him around 595, giving him both financial security and a loyal household partner. When Muhammad reported his first revelation years later, Khadija reassured him, financed the nascent Muslim community during persecution and a tribal boycott, and earned the lasting honorific Mother of the Believers. Her death in November 619 left Muhammad stripped of his closest confidante and helped usher in the crisis known as the Year of Sorrow.",
+  "keyMoments": [
+    {
+      "date": "595",
+      "title": "Hiring and marrying Muhammad",
+      "text": "Rather than traveling with her own caravans, Khadija employed trusted agents on commission and hired a young Muhammad for a trading expedition to Syria, offering double her usual pay. After her servant Maysarah praised his honesty and reported twice the expected profit, Khadija sent her friend **Nafisa** to ask whether he would consider marriage. Once their uncles completed the formal agreement, **Muhammad moved into Khadija's house**, gaining the resources he lacked after the early deaths of his father and grandfather.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khadija_bint_Khuwaylid#Marriage_to_Muhammad",
+      "at": {
+        "year": 595
+      }
+    },
+    {
+      "date": "c. 610",
+      "title": "First convert after the cave of Hira",
+      "text": "According to traditional Sunni accounts, when Muhammad fled home trembling from the **cave of Hira** and asked to be covered with a blanket after his first encounter with the angel Gabriel, Khadija steadied him by affirming that God would never allow a man of kindness and reconciliation to be disgraced. She accepted his message immediately, becoming the **first believer in Islam**, and later brought in her Christian cousin **Waraqah ibn Nawfal**, who recognized the experience as prophetic revelation comparable to that of Moses.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khadija_bint_Khuwaylid#Conversion_to_Islam",
+      "at": {
+        "year": 610,
+        "approximate": true
+      }
+    },
+    {
+      "date": "616–619",
+      "title": "Sustaining the community through the boycott",
+      "text": "As opposition in Mecca hardened, the Quraysh imposed a **trade boycott against the Hashim clan** in 616, isolating and harassing early Muslims who sometimes went days without food or water. Drawing on her commercial fortune, Khadija helped ransom **enslaved Muslims** and feed followers until the embargo finally broke in late 619 or early 620. By turning her private wealth into the movement's lifeline, she enabled the fledgling community to endure its harshest early test.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khadija_bint_Khuwaylid#Conversion_to_Islam",
+      "period": {
+        "start": {
+          "year": 616
+        },
+        "end": {
+          "year": 619
+        }
+      }
+    },
+    {
+      "date": "November 619",
+      "title": "Death in the Year of Sorrow",
+      "text": "Khadija died in **November 619** (Ramadan in the tenth year of Muhammad's prophethood), around the same time as Muhammad's uncle and clan protector **Abu Talib**. Muhammad buried her himself in Mecca's **Jannat al-Mu'alla** cemetery and named the period the Year of Sorrow. Without her support or Abu Talib's protection, persecution intensified sharply, pushing Muhammad to migrate to Yathrib—later Medina—three years afterward.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khadija_bint_Khuwaylid#Death",
+      "at": {
+        "year": 619,
+        "month": 11
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Tradition remembers Khadija's commercial reach as unmatched in Mecca: when the Quraysh assembled their summer caravans to Syria or winter journeys to Yemen, **her single caravan is said to have equaled those of all other Quraysh traders combined**. She earned the titles \"Princess of Quraysh\" and \"Khadija the Great\" long before Islam, using her profits to feed the poor and fund dowries for needy relatives.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khadija_bint_Khuwaylid#Profession"
+    },
+    {
+      "text": "Even basic details of Khadija's early life remain sharply debated across Islamic traditions. **Popular Sunni accounts** hold that she had been widowed twice before proposing to Muhammad, while **many Shia scholars** argue that her marriage to him was her first—and sources likewise diverge on her wedding age, with some placing her at 40 and others near 28.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khadija_bint_Khuwaylid#Early_marriages"
+    },
+    {
+      "text": "For centuries, a **mausoleum** stood over Khadija's grave in Mecca's Jannat al-Mu'alla cemetery, drawing generations of pilgrims. In the 1920s, forces under **Ibn Saud** demolished the domed structure as part of a broader campaign against shrines, leaving the site unmarked even though pilgrims continue to visit it.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khadija_bint_Khuwaylid#Death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9458",
+      "reason": "Her husband and the founder of Islam, whom she employed, married around 595, and supported as the first believer."
+    },
+    {
+      "qid": "Q180123",
+      "reason": "Her youngest daughter with Muhammad, through whom all of the prophet's surviving descendants are traced."
+    },
+    {
+      "qid": "Q39619",
+      "reason": "Muhammad's cousin who grew up in Khadija's household, prayed beside them in early accounts, and later married her daughter Fatima."
+    },
+    {
+      "qid": "Q297913",
+      "reason": "Muhammad's uncle and clan protector, whose death in 619 alongside Khadija's marked the Year of Sorrow."
+    },
+    {
+      "qid": "Q37731",
+      "reason": "Future third Rashidun caliph who successively married two of Khadija's daughters, Ruqayyah and Umm Kulthum."
+    },
+    {
+      "qid": "Q131482",
+      "reason": "The 622 migration of Muhammad and his followers from Mecca to Medina after persecution intensified following her death."
+    }
+  ],
+  "meta": {
+    "qid": "Q42034",
+    "locale": "en",
+    "subjectDates": "556–619",
+    "approvedAt": "2026-12-30T14:40:25.190Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

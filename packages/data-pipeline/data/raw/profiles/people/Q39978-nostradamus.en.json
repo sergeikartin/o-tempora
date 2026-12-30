@@ -1,0 +1,102 @@
+{
+  "overview": "Michel de Nostredame, better known by his Latinized name Nostradamus, was a 16th-century French apothecary, healer, and astrologer from Provence. He is famous for Les Prophéties, a collection of 942 cryptic, undated poetic quatrains first published in 1555 that supporters claim foretell major world events. During his lifetime, his popular annual almanacs won him the patronage of Queen Catherine de' Medici and a royal appointment to King Charles IX. Historians and skeptics attribute his perceived accuracy to vague wording, heavy borrowing from earlier texts, and hindsight, yet his verses have remained a fixture of popular culture for nearly five centuries.",
+  "keyMoments": [
+    {
+      "date": "1529",
+      "title": "Expelled from medical school",
+      "text": "Seeking a medical doctorate, Nostradamus enrolled at the **University of Montpellier** after years of working as an apothecary and researching herbal remedies. He was expelled shortly afterward by student procurator Guillaume Rondelet once authorities discovered he had practiced a **manual trade** expressly banned by university statutes and had been slandering doctors. The original expulsion record still survives in the faculty library.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nostradamus",
+      "at": {
+        "year": 1529
+      }
+    },
+    {
+      "date": "1545–1547",
+      "title": "Plague work and a new home",
+      "text": "Returning from years of travel following the deaths of his first wife and two children, Nostradamus assisted physician **Louis Serre** against a major plague outbreak in Marseille in 1545. He then treated further outbreaks on his own in Salon-de-Provence and Aix-en-Provence before settling permanently in **Salon-de-Provence** in 1547. There he married a wealthy widow, Anne Ponsarde, and raised six children.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nostradamus",
+      "period": {
+        "start": {
+          "year": 1545
+        },
+        "end": {
+          "year": 1547
+        }
+      }
+    },
+    {
+      "date": "1550",
+      "title": "First annual almanac",
+      "text": "Moving away from medicine toward astrology, he published an **almanac for 1550**, Latinizing his name to Nostradamus in print for the first time. Its success prompted him to release one or more volumes every year until his death, totaling at least **6,338 prophecies**. Soon nobles and prominent figures across the region were requesting horoscopes and advice—even though he often asked clients to supply their own birth charts.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nostradamus",
+      "at": {
+        "year": 1550
+      }
+    },
+    {
+      "date": "1555",
+      "title": "Publication of Les Prophéties",
+      "text": "The first installment of **Les Prophéties** appeared with 353 mainly French quatrains obscured by word games, archaic syntax, and borrowed phrases from Greek, Latin, Italian, and Provençal. While critics dismissed him as a fake or madman, **Catherine de' Medici** admired his 1555 almanacs and summoned him to Paris to draw up horoscopes for her children. He arrived fearing beheading, yet by the end of his life she had secured him a royal post as counselor and physician to young King Charles IX.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nostradamus",
+      "at": {
+        "year": 1555
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "During World War II, **both Nazi Germany and the Allies** weaponized Nostradamus for propaganda. After his wife brought the verses to his attention, Joseph Goebbels recruited Swiss astrologer **Karl Ernst Krafft** to write pamphlets with spurious quatrains that German planes dropped over France and Belgium in May 1940. Goebbels even forged a passage himself predicting triumph under \"the sign of the crooked cross,\" while the Allies fired back with their own pamphlets and four MGM short films to boost American morale.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nostradamus"
+    },
+    {
+      "text": "Despite centuries of fame as a seer, Nostradamus repeatedly **rejected the title of prophet** in his own writings. In his 1555 preface to his son César, his 1558 dedicatory letter to King Henry II, and an open letter written shortly before his death in 1566, he explicitly denied claiming prophetic powers of his own—consistent with how heavily his verses paraphrased earlier prophetic books like the 1522 Mirabilis Liber and classical historians.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nostradamus"
+    },
+    {
+      "text": "According to a **legend recorded by Samuel Pepys** in 1667, Nostradamus made townspeople swear before his death never to disturb his grave. When his tomb was supposedly opened 60 years later, diggers found a **brass plaque on his chest** stating the exact date and time of the exhumation and cursing those who disturbed him—a story that later reappeared in tales of the French Revolution.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nostradamus"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q131552",
+      "reason": "His foremost royal patron, Catherine de' Medici, summoned him to Paris for horoscopes and secured his appointment as counselor and physician to her son."
+    },
+    {
+      "qid": "Q134309",
+      "reason": "Charles IX named Nostradamus his Counselor and Physician-in-Ordinary prior to the astrologer's death in 1566."
+    },
+    {
+      "qid": "Q132545",
+      "reason": "Nostradamus dedicated the 1558 letter in Les Prophéties to King Henry II, though the popular claim that quatrain I.35 foretold the king's fatal joust did not appear in print until 1614."
+    },
+    {
+      "qid": "Q41749",
+      "reason": "Nazi Propaganda Minister Joseph Goebbels commissioned and personally forged Nostradamus verses for leaflets dropped over France and Belgium in May 1940."
+    }
+  ],
+  "meta": {
+    "qid": "Q39978",
+    "locale": "en",
+    "subjectDates": "1503–1566",
+    "approvedAt": "2026-12-30T14:36:17.103Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "overview": "George IV (1762–1830) was King of the United Kingdom of Great Britain and Ireland and King of Hanover from 1820 until his death, having already ruled as Prince Regent from 1811 during the final mental illness of his father, George III. An extravagant patron of art, architecture, and fashion, he shaped the Regency era through commissions such as John Nash's Royal Pavilion in Brighton, the remodeling of Buckingham Palace, and the rebuilding of Windsor Castle. Yet his lavish spending, secret illegal marriage to Maria Fitzherbert, and public attempts to divorce his wife, Caroline of Brunswick, damaged the monarchy's standing and left him deeply unpopular. With real political power resting with Lord Liverpool's ministry during Britain's defeat of Napoleon and later forced to grant Catholic emancipation in 1829, he died without a surviving legitimate child and was succeeded by his younger brother, William IV.",
+  "keyMoments": [
+    {
+      "date": "1785",
+      "title": "Secret marriage to Maria Fitzherbert",
+      "text": "In December 1785, the 23-year-old Prince of Wales secretly married **Maria Fitzherbert**, a twice-widowed Roman Catholic commoner six years his senior, at her house in Mayfair. The ceremony violated both the Royal Marriages Act 1772, since George III had not consented, and the Act of Settlement 1701, which barred anyone married to a Catholic from the throne. Legally void from the start, the union became a political liability when allies sought parliamentary relief for his debts in 1787, prompting **Charles James Fox** to deny the marriage publicly on the prince's authority.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_IV_of_the_United_Kingdom",
+      "at": {
+        "year": 1785,
+        "month": 12
+      }
+    },
+    {
+      "date": "1811",
+      "title": "Becomes Prince Regent",
+      "text": "After King George III suffered a final breakdown in late 1810, Parliament passed the **Regency Act 1811**, installing the prince as regent on 5 February 1811. Although friends expected him to bring the Whigs into office, he kept the Tory ministry in place and, after Prime Minister Spencer Perceval's assassination in 1812, appointed **Lord Liverpool** to lead the government. Leaving day-to-day statecraft to his ministers, George presided over the end of the Napoleonic Wars while focusing on architecture, style, and seaside leisure.",
+      "sourceUrl": "https://www.royal.uk/encyclopedia/george-iv-r-1820-1830",
+      "at": {
+        "year": 1811,
+        "month": 2
+      }
+    },
+    {
+      "date": "1820–1821",
+      "title": "Accession, divorce scandal, and coronation",
+      "text": "Succeeding his father in January 1820, George immediately sought to divorce his estranged wife, **Caroline of Brunswick**, whom he had married in 1795 to clear his debts. Fearing a normal trial would expose his own infidelities, his government introduced the **Pains and Penalties Bill** to strip her title and dissolve the marriage without a court proceeding, but public outrage forced its withdrawal. Determined to keep her out, George barred Caroline from his lavish **July 1821 coronation** at Westminster Abbey, which cost roughly £243,000 compared with about £10,000 for his father's.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_IV_of_the_United_Kingdom",
+      "period": {
+        "start": {
+          "year": 1820
+        },
+        "end": {
+          "year": 1821,
+          "month": 7
+        }
+      }
+    },
+    {
+      "date": "1829",
+      "title": "Forced to sign Catholic emancipation",
+      "text": "Despite having once favored religious reform as a young prince, George spent the 1820s opposing **Catholic emancipation**, insisting his coronation oath bound him to uphold Protestantism. When Prime Minister the **Duke of Wellington** concluded that continued exclusion of Catholics was politically untenable, George reluctantly approved a relief bill in January 1829, only to retract his consent under pressure from his brother Ernest Augustus. After the Cabinet resigned in protest, the isolated king capitulated the next day and granted royal assent to the **Catholic Relief Act** on 13 April 1829.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_IV_of_the_United_Kingdom",
+      "at": {
+        "year": 1829,
+        "month": 4
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1822, George traveled to Edinburgh for what became known as \"one and twenty daft days\"—the first visit to Scotland by a reigning monarch since **Charles II's Scottish coronation in 1651**. Orchestrated by novelist Sir Walter Scott, the trip sparked a lasting vogue for Highland culture and played a decisive role in reviving **Scottish tartan dress** as it is recognized today.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_IV_of_the_United_Kingdom"
+    },
+    {
+      "text": "George's changing appearance quietly dictated Regency menswear. After political rivals taxed wig powder, he abandoned powdered wigs for natural hair; as he gained weight—reaching a **50-inch corset waist** by 1824—he turned to dark colors to look slimmer, looser trousers instead of knee breeches, and **high collars with neck cloths** to conceal his double chin.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_IV_of_the_United_Kingdom"
+    },
+    {
+      "text": "One of London's busiest transport hubs owes its name to a monument that did not last long. **King's Cross** takes its name from a short-lived memorial erected in the early 1830s in honor of George IV on the border of Camden and Islington. In Edinburgh, another landmark still bears his title: **George IV Bridge**, designed in 1829 to link the Old Town across the Cowgate ravine.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_IV_of_the_United_Kingdom"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q127318",
+      "reason": "His father, whom George served as Prince Regent from 1811 during the king's final mental illness before succeeding him in 1820."
+    },
+    {
+      "qid": "Q132440",
+      "reason": "His only legitimate child, whose death in childbirth in 1817 ended his direct line and reshaped the British succession."
+    },
+    {
+      "qid": "Q130822",
+      "reason": "His younger brother, who succeeded him in 1830 because neither George nor their brother Frederick left surviving legitimate heirs."
+    },
+    {
+      "qid": "Q78994",
+      "reason": "Britain's war against Napoleon dominated George's early regency and ended during Lord Liverpool's ministry in 1815."
+    },
+    {
+      "qid": "Q48314",
+      "reason": "Fought in 1815 during his regency; George later annoyed the Duke of Wellington by claiming he had fought there disguised as a German general."
+    },
+    {
+      "qid": "Q9439",
+      "reason": "His niece, born in 1819, who ultimately inherited the throne after William IV because George's only child had predeceased him."
+    }
+  ],
+  "meta": {
+    "qid": "Q130586",
+    "locale": "en",
+    "subjectDates": "1762–1830",
+    "approvedAt": "2026-12-30T14:39:46.368Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

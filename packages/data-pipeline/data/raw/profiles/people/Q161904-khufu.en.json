@@ -1,0 +1,89 @@
+{
+  "overview": "Khufu (known in Greek as Cheops) was the second pharaoh of Egypt's Fourth Dynasty, reigning during the 26th century BCE in the early Old Kingdom. Succeeding Sneferu, he commissioned the Great Pyramid of Giza, the largest of the Giza pyramids and one of the Seven Wonders of the Ancient World, though few other events of his reign survive in contemporary records. Despite his monumental building project, no complete life-size statue of Khufu has been found, and his later reputation split sharply: Old Kingdom Egyptians sustained an extensive mortuary cult in his honor, while ancient Greek writers like Herodotus and Diodorus Siculus cast him as a cruel tyrant.",
+  "keyMoments": [
+    {
+      "date": "26th century BCE",
+      "title": "Building the Great Pyramid at Giza",
+      "text": "Rather than building near his predecessor Sneferu at Dahshur, Khufu moved north to the high limestone plateau of Giza and raised **Akhet-Khufu** (\"Horizon of Khufu\"). The monument originally stood about 481 feet (147 m) tall and gleamed in finely polished **white limestone casing**, now stripped away to expose its stepped core. Inside, builders abandoned an unfinished subterranean chamber and constructed the corbelled **Grand Gallery** leading up to a granite burial chamber.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khufu"
+    },
+    {
+      "date": "c. 26th century BCE",
+      "title": "Expanding trade from Sinai to Byblos",
+      "text": "Beyond the pyramid plateau, Khufu dispatched expeditions to **Wadi Maghareh** in the Sinai for turquoise and copper, and to Byblos on the Levantine coast to trade copper tools for **Lebanon cedar** used in his funerary boats. On the Red Sea coast, his harbor at **Wadi al-Jarf** linked Egypt to western Sinai across the oldest archaeologically detected sailing route of ancient Egypt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khufu"
+    },
+    {
+      "date": "c. 26th–22nd centuries BCE",
+      "title": "A lasting mortuary cult",
+      "text": "Far from being universally reviled by his own people, Khufu enjoyed an extensive mortuary cult throughout the Old Kingdom. By the end of the Sixth Dynasty, at least **67 mortuary priests** and six high officials are attested serving his Giza necropolis—far more than the 18 attested for Sneferu or the 28 for Khafre. Special royal estates funded his offerings until the **Seventh Dynasty**, when those domains disappeared from the record.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khufu"
+    },
+    {
+      "date": "5th century BCE",
+      "title": "Blackened reputation in Greek histories",
+      "text": "About two millennia after Khufu's reign, the Greek historian **Herodotus** depicted him as a heretic tyrant who shut Egypt's temples, halted sacrifices, and forced **100,000 men** at a time to drag stones for twenty years. Later classical writers such as **Diodorus Siculus** repeated the image of oppressive labor, though Diodorus dismissed much of Herodotus as fiction. Modern Egyptologists largely view these accounts as hostile projections from a much later era.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khufu"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The only nearly complete three-dimensional portrait of the builder of the Great Pyramid is a tiny **ivory figurine** found at Abydos in 1903 by Flinders Petrie. It was accidentally broken headless during digging, so Petrie halted all other excavation and **offered a reward** to his workers; three weeks later, intense sifting turned up the missing head in deeper rubble.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khufu"
+    },
+    {
+      "text": "Archaeologists excavating Khufu's Red Sea port at Wadi al-Jarf in 2013 uncovered the **Diary of Merer**, the oldest inscribed papyri ever found in Egypt. Dating to late in his reign, the logbook reconstructs three months in the life of an official overseeing the shipment of **limestone blocks** from Tura directly to the Great Pyramid.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khufu"
+    },
+    {
+      "text": "According to **Herodotus**, Khufu became so desperate for funds while building the Great Pyramid that he forced his own **daughter into a brothel**. She supposedly turned the humiliation into her own monument by asking every visitor for a single stone, eventually gathering enough to build one of the smaller pyramids standing before her father's tomb.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khufu"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q37200",
+      "reason": "The colossal tomb Khufu commissioned on the Giza plateau, standing originally about 481 feet (147 m) tall."
+    },
+    {
+      "qid": "Q189371",
+      "reason": "Fourth Dynasty predecessor and likely father or stepfather who preceded Khufu on the throne."
+    },
+    {
+      "qid": "Q199861",
+      "reason": "Son of Khufu who succeeded Djedefre as pharaoh and built his own pyramid complex at Giza."
+    },
+    {
+      "qid": "Q26825",
+      "reason": "Greek historian who wrote around 2,000 years later and popularized the image of Khufu as a cruel tyrant."
+    },
+    {
+      "qid": "Q171241",
+      "reason": "Later Greek historian who claimed Khufu's priests secretly buried him in a hidden tomb to escape popular hatred."
+    }
+  ],
+  "meta": {
+    "qid": "Q161904",
+    "locale": "en",
+    "subjectDates": "2700–2570 BCE",
+    "approvedAt": "2026-12-30T14:39:33.233Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

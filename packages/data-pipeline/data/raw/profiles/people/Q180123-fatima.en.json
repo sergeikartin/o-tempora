@@ -1,0 +1,123 @@
+{
+  "overview": "Fatima bint Muhammad was the daughter of the Islamic prophet Muhammad and his first wife, Khadija, born in Mecca in the early seventh century (sources vary between 604–605 and c. 612–615). She married Muhammad's cousin Ali ibn Abi Talib in Medina and became the mother of Hasan and Husayn, the second and third Shia imams. Outliving her father by less than six months, she stood at the center of the bitter succession and inheritance disputes that helped split early Islam into Sunni and Shia traditions. Through her sons, Muhammad's family line survived to the present day, and Muslims across traditions revere her as a model of piety, generosity, and endurance.",
+  "keyMoments": [
+    {
+      "date": "c. 623–625",
+      "title": "Marriage to Ali in Medina",
+      "text": "After senior companions including Abu Bakr and Umar were reportedly turned down, Muhammad proposed that his cousin **Ali ibn Abi Talib** marry Fatima. When she remained silent at the proposal, her silence was taken as tacit agreement—a precedent later cited in **Islamic law** to require a woman's consent in marriage. Too poor to offer a lavish bridal gift, Ali sold his shield to pay it, and the couple settled next to Muhammad's quarters in Medina, sharing hard domestic labor in their early years together.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fatimah",
+      "period": {
+        "start": {
+          "year": 623,
+          "approximate": true
+        },
+        "end": {
+          "year": 625,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "631–632",
+      "title": "Named among the people of the cloak",
+      "text": "During an inconclusive debate over Jesus with a Christian delegation from Najran, both sides agreed to **mubahala**—invoking God's curse on whichever party lied. According to tradition, Muhammad brought only Ali, Fatima, and their sons Hasan and Husayn to the rite, gathering them under his cloak. Those five became known as the **Ahl al-Kisa**, the people of the cloak, elevating Fatima's standing as the sole woman representing the prophet's household.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fatimah",
+      "period": {
+        "start": {
+          "year": 631,
+          "approximate": true
+        },
+        "end": {
+          "year": 632,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "632",
+      "title": "Dispute over the estate of Fadak",
+      "text": "Soon after Muhammad's death, the first caliph, **Abu Bakr**, seized the agricultural estate of Fadak near Medina, which Fatima claimed as a gift from her father. Abu Bakr rejected both the gift claim and her demand for inheritance, citing a report that prophets leave no private estate—a ruling that forced Muhammad's kin to rely on general alms previously forbidden to them. The clash was never just about land: denying the family's inheritance also weakened **Ali's claim** to leadership.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fatimah",
+      "at": {
+        "year": 632
+      }
+    },
+    {
+      "date": "632",
+      "title": "Death and secret night burial",
+      "text": "Fatima died within six months of her father, never reconciling with Abu Bakr and Umar according to canonical reports. Sunni tradition attributes her death to grief, whereas Shia sources hold that she died from injuries suffered during an armed raid led by **Umar** on her house to compel Ali's allegiance. Following her dying wish, Ali buried her secretly at night without informing Abu Bakr, leaving her exact **Medina grave site** uncertain to this day.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fatimah",
+      "at": {
+        "year": 632
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "One of Fatima's most affectionate honorifics is **Umm Abiha**, meaning 'the mother of her father.' The title reflects how closely she cared for Muhammad from childhood in Mecca—once rushing to wash away filth thrown over him by enemies—and how she tended his wounds after the **Battle of Uhud**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fatimah"
+    },
+    {
+      "text": "When Fatima and Ali struggled with severe poverty and heavy chores in Medina, Muhammad reportedly taught them a short devotional chant known as the **Tasbih of Fatima**: repeating phrases of praise, gratitude, and God's greatness to ease the burden of daily work. Muslims still recite the **same sequence** after daily prayers more than a millennium later.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fatimah"
+    },
+    {
+      "text": "In Iran, **Mother's Day** is celebrated on Fatima's birth anniversary on 20 Jumada II in the Islamic lunar calendar. Because the lunar year is about eleven days shorter than the solar year, the holiday drifts backward across the Gregorian calendar—so much so that in **2024**, Iranians marked it twice, on January 3 and again on December 22.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fatimah"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9458",
+      "reason": "Her father, the prophet Muhammad, whose surviving family line descended exclusively through Fatima's children."
+    },
+    {
+      "qid": "Q39619",
+      "reason": "Her husband, Ali ibn Abi Talib, the fourth Rashidun caliph and first Shia imam, whom she supported during the succession crisis of 632."
+    },
+    {
+      "qid": "Q182914",
+      "reason": "Her elder son, Hasan ibn Ali, recognized as the second Shia imam and included with her in the Ahl al-Kisa."
+    },
+    {
+      "qid": "Q112128",
+      "reason": "Her younger son, Husayn ibn Ali, recognized as the third Shia imam, through whom many later Muslim descendants trace lineage to Muhammad."
+    },
+    {
+      "qid": "Q42034",
+      "reason": "Her mother, Khadija bint Khuwaylid, Muhammad's first wife, who died during Fatima's childhood in Mecca."
+    },
+    {
+      "qid": "Q334923",
+      "reason": "The first caliph, Abu Bakr, who denied Fatima's claim to the estate of Fadak and her father's inheritance in 632."
+    },
+    {
+      "qid": "Q8467",
+      "reason": "Umar ibn al-Khattab, Abu Bakr's close ally, accused in Shia sources of leading a violent raid on Fatima's house to force Ali's allegiance."
+    }
+  ],
+  "meta": {
+    "qid": "Q180123",
+    "locale": "en",
+    "subjectDates": "604–632",
+    "approvedAt": "2026-12-30T14:41:10.715Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

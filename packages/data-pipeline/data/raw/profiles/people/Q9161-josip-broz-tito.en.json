@@ -1,0 +1,125 @@
+{
+  "overview": "Josip Broz Tito (1892–1980) was a Yugoslav communist revolutionary and statesman who led Yugoslavia from World War II until his death, first as prime minister (1943–1963) and then as president (1953–1980, president for life from 1974). Having commanded the Partisan resistance against Axis occupation, he built a socialist federation that broke with Joseph Stalin in 1948, introduced worker self-management, and co-founded the Non-Aligned Movement during the Cold War. Inside the country, he combined relatively open borders and rising living standards with one-party authoritarian rule and strict suppression of nationalism and dissent. A decade after his death, the federation he held together fractured into the Yugoslav Wars.",
+  "keyMoments": [
+    {
+      "date": "1941–1945",
+      "title": "Leading the Partisan resistance",
+      "text": "After Axis forces invaded Yugoslavia in April 1941, Tito organized the **Yugoslav Partisans** from underground in Belgrade and took the field to fight both the occupiers and rival monarchist Chetniks. As the Partisans liberated territory and founded a provisional federal council in 1942 and 1943, Allied leaders—including Winston Churchill, Franklin Roosevelt, and Joseph Stalin—switched their backing to him at the **Tehran Conference**. With a 100,000-reichsmark bounty on his head, he survived a 1944 German airborne raid on his Bosnian headquarters and emerged as prime minister when the war ended.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josip_Broz_Tito#Resistance_in_Yugoslavia",
+      "period": {
+        "start": {
+          "year": 1941
+        },
+        "end": {
+          "year": 1945
+        }
+      }
+    },
+    {
+      "date": "1948",
+      "title": "Defying Stalin and breaking with Moscow",
+      "text": "Yugoslavia’s self-liberation left Tito far more independent than other Eastern European communist leaders, and his clashes with the West over Trieste and support for Greek communists alarmed Moscow. When Tito refused to subordinate his economic plans to Soviet control, the Cominform expelled Yugoslavia in June 1948 in the **Tito–Stalin split**, leaving him the only socialist leader to defy Stalin during his lifetime. Moscow massed troops on Yugoslavia’s borders and launched purges of alleged “Titoists” across the Eastern Bloc, while Tito cracked down on suspected Stalinists at home, sending thousands to the **Goli Otok** prison camp.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josip_Broz_Tito#Tito%E2%80%93Stalin_split",
+      "at": {
+        "year": 1948,
+        "month": 6
+      }
+    },
+    {
+      "date": "1961",
+      "title": "Co-founding the Non-Aligned Movement",
+      "text": "Rather than joining NATO or the Warsaw Pact after his break with Moscow, Tito turned to newly decolonized nations to build a third path between the Cold War superpowers. In September 1961, alongside **Jawaharlal Nehru** of India, **Gamal Abdel Nasser** of Egypt, Sukarno of Indonesia, and Kwame Nkrumah of Ghana, he co-founded the **Non-Aligned Movement** at its first summit in Belgrade and became its first secretary-general. That stance let Yugoslavia accept Western economic aid while maintaining ties with the Soviet bloc and developing states, giving a small Balkan republic outsized diplomatic weight.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josip_Broz_Tito#Non-Alignment",
+      "at": {
+        "year": 1961,
+        "month": 9
+      }
+    },
+    {
+      "date": "1974",
+      "title": "Decentralizing the federation",
+      "text": "After decades of balancing competing ethnic and political pressures—including suppressing the 1971 Croatian Spring—Tito backed a new constitution adopted in May 1974 that made him **president for life**. The charter shifted major authority over education, healthcare, and housing from Belgrade to Yugoslavia’s six republics and two autonomous provinces, while establishing an **annually rotating collective presidency** meant to prevent another single strongman after his death. Intended to keep ethnic tensions in check, the decentralized system also weakened federal economic coordination and struggled to contain nationalist pressures once Tito was gone.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josip_Broz_Tito#Reforms",
+      "at": {
+        "year": 1974,
+        "month": 5
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Tito died on 4 May 1980—three days before his 88th birthday—his funeral in Belgrade drew delegations from **128 of the 154 UN member states** then in existence. Four kings, 31 presidents, six princes, 22 prime ministers, and 47 foreign ministers attended from both sides of the Cold War, making it the **largest state funeral in history** at the time.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josip_Broz_Tito#Final_years_and_death"
+    },
+    {
+      "text": "Because the Communist Party was outlawed in royalist Yugoslavia, Josip Broz cycled through aliases such as “Rudi” and “Walter” before adopting **“Tito”**—a common men’s name in his native Zagorje region. The name stuck so thoroughly that even in late 1943, Allied newspapers still had no idea who he was, and rumors circulated that “Tito” was actually **several people or even a woman**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josip_Broz_Tito#Resistance_in_Yugoslavia"
+    },
+    {
+      "text": "Despite his Marxist ideology, Tito moved into former Karađorđević royal palaces, traveled the country in a luxury Blue Train, and hosted nearly 100 foreign heads of state on the **Brijuni Islands**. He even revived a Serbian royal custom by acting as **godfather to every ninth son** born to a family—showing up with cash to congratulate the parents—and later expanded the tradition to include ninth daughters after criticism that it was sexist.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josip_Broz_Tito#Aftermath"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q855",
+      "reason": "Expelled Yugoslavia from the Cominform in 1948 after Tito refused Soviet control, triggering the Tito–Stalin split."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Tito commanded the Yugoslav Partisans against Axis occupation, turning the resistance victory into postwar communist rule."
+    },
+    {
+      "qid": "Q8016",
+      "reason": "Switched Allied support to Tito's Partisans at Tehran and met him in Naples in 1944 to negotiate Yugoslavia's wartime alignment."
+    },
+    {
+      "qid": "Q1047",
+      "reason": "Partnered with Tito and Nasser to launch the Non-Aligned Movement at the 1961 Belgrade summit."
+    },
+    {
+      "qid": "Q39524",
+      "reason": "Co-founded the Non-Aligned Movement with Tito in 1961 as a neutral counterweight to the Cold War blocs."
+    },
+    {
+      "qid": "Q76127",
+      "reason": "Joined Tito, Nehru, Nasser, and Nkrumah in founding the Non-Aligned Movement in Belgrade in 1961."
+    },
+    {
+      "qid": "Q35314",
+      "reason": "Visited Belgrade in 1955 to apologize for Stalin's hostility and sign a declaration normalizing Soviet–Yugoslav relations."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "Tito navigated between East and West, accepting U.S. aid after the 1948 split while championing non-alignment."
+    },
+    {
+      "qid": "Q242352",
+      "reason": "Twelve years after Tito's death, the federation he held together fractured into interethnic wars across the former republics."
+    }
+  ],
+  "meta": {
+    "qid": "Q9161",
+    "locale": "en",
+    "subjectDates": "1892–1980",
+    "approvedAt": "2026-12-30T14:41:35.367Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "overview": "Margrethe II (born 1940) reigned as Queen of Denmark from 1972 until her abdication in 2024, completing 52 years on the throne—the second-longest reign in Danish history after Christian IV. Born into the House of Glücksburg a week after Nazi Germany occupied Denmark, she became heir presumptive in 1953 when a constitutional reform opened the succession to women. Alongside her constitutional role as head of state, she earned wide affection as an archaeologist, painter, costume designer, and illustrator of J. R. R. Tolkien's works. By the time she handed the crown to her elder son, Frederik X, public support for the Danish monarchy had risen from under half in 1972 to around 80 percent.",
+  "keyMoments": [
+    {
+      "date": "27 March 1953",
+      "title": "A constitutional reform opens the throne",
+      "text": "When Margrethe was born, Danish law allowed only men to inherit the crown, leaving her uncle Prince Knud next in line behind her father, King Frederik IX. After two successive parliaments approved a change, voters backed the new **Act of Succession** in a referendum, permitting female inheritance when a monarch had no sons. At twelve, Margrethe suddenly became **heir presumptive**, and the law was later broadened to absolute primogeniture in 2009.",
+      "sourceUrl": "https://www.kongehuset.dk/en/the-royal-family/hm-queen-margrethe/",
+      "at": {
+        "year": 1953,
+        "month": 3
+      }
+    },
+    {
+      "date": "14 January 1972",
+      "title": "Accession as Queen of Denmark",
+      "text": "Following the death of her father, Margrethe ascended the throne as the first female sovereign under the revised succession law and took her regnal name after **Margrethe I** of the Kalmar Union. The next day, Prime Minister Jens Otto Krag proclaimed her from the balcony of Christiansborg Palace, where she announced her motto: **\"God's help, the love of the people, Denmark's strength.\"** Breaking with older royal styling, she dropped all traditional titles except Queen of Denmark.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+      "at": {
+        "year": 1972,
+        "month": 1
+      }
+    },
+    {
+      "date": "14 January 2024",
+      "title": "Abdication after 52 years",
+      "text": "During her televised New Year's Eve address on 31 December 2023, Margrethe surprised Denmark by announcing she would step down on the exact **52nd anniversary** of her accession. Citing major back surgery earlier in 2023 and the toll of age, she said the moment had come to pass responsibility to the next generation. On 14 January 2024, she relinquished the throne to her elder son, who succeeded her as **Frederik X**, while she retained the title of Queen Margrethe.",
+      "sourceUrl": "https://www.kongehuset.dk/en/the-royal-family/hm-queen-margrethe/",
+      "at": {
+        "year": 2024,
+        "month": 1
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In the early 1970s, Margrethe illustrated **The Lord of the Rings** under the pseudonym **Ingahild Grathmer**—combining pieces of her middle names with an anagram of Margrethe. She sent the drawings to J. R. R. Tolkien, who was struck by how closely they resembled his own visual style, and they were later used in Danish editions of the trilogy.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark"
+    },
+    {
+      "text": "In her 1984 New Year's address, Margrethe broke with royal blandness to confront **xenophobia in Denmark**, rebuking citizens who greeted refugees and guest workers with coolness and \"cocky remarks\" (dumsmarte bemærkninger). The phrase entered everyday Danish vocabulary, though in a 2016 interview she drew notice for taking a more conservative stance on the challenges of immigrant integration.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark"
+    },
+    {
+      "text": "Long before abdicating, Margrethe carved out a parallel career in **costume design and découpage**, working on ballets for the Royal Danish Theatre and Tivoli as well as Hans Christian Andersen film adaptations. In February 2024—weeks after leaving the throne—she won a Danish **Robert Award** for Best Costume Design for Ehrengard: The Art of Seduction, contributing 51 costumes and 81 découpages to the film.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1004037",
+      "reason": "Her elder son, who succeeded her as King Frederik X when she abdicated on 14 January 2024."
+    },
+    {
+      "qid": "Q151312",
+      "reason": "Her father, King Frederik IX, whose reign saw the 1953 Act of Succession that made her heir presumptive."
+    },
+    {
+      "qid": "Q892",
+      "reason": "Author of The Lord of the Rings, who praised the illustrations Margrethe sent him under the pseudonym Ingahild Grathmer."
+    },
+    {
+      "qid": "Q153586",
+      "reason": "The 17th-century king whose reign Margrethe fell second to in total length, though the Royal House recognized her in 2023 as the longest-reigning sitting monarch."
+    },
+    {
+      "qid": "Q9682",
+      "reason": "Her third cousin; after Elizabeth II's death in September 2022, Margrethe became Europe's longest-reigning monarch and the world's only queen regnant."
+    },
+    {
+      "qid": "Q202266",
+      "reason": "The 14th-century ruler of the Kalmar Union in whose honor Margrethe II chose her regnal name upon ascending the throne."
+    },
+    {
+      "qid": "Q5673",
+      "reason": "Danish author whose fairy tales Margrethe adapted as a screenwriter, narrator, and set and costume designer for film and ballet."
+    },
+    {
+      "qid": "Q5603",
+      "reason": "The pop artist who featured Margrethe in his 1985 Reigning Queens portrait series alongside Elizabeth II, Beatrix of the Netherlands, and Ntfombi of Eswatini."
+    }
+  ],
+  "meta": {
+    "qid": "Q102139",
+    "locale": "en",
+    "subjectDates": "1940–present",
+    "approvedAt": "2026-12-30T14:34:02.945Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

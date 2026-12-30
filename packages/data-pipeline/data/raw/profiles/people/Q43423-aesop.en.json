@@ -1,0 +1,100 @@
+{
+  "overview": "Aesop (c. 620–564 BCE) was an ancient Greek storyteller and fabulist credited with the body of moral tales known as Aesop's Fables, many featuring talking animals such as foxes, lions, and tortoises. Although his historical existence remains uncertain and no writings by him survive, ancient authors including Herodotus, Aristotle, and Plutarch preserved scattered accounts describing him as a former slave who won his freedom through wit. Over the next two millennia, later Greek, Roman, and European writers repeatedly collected, translated, and expanded tales attributed to his name, turning Aesop into the defining figure of the Western fable tradition.",
+  "keyMoments": [
+    {
+      "date": "c. 620 BCE",
+      "title": "Enslavement and freedom on Samos",
+      "text": "The earliest Greek sources, including **Aristotle**, place his birth around 620 BCE in the Greek colony of Mesembria, while later Roman-era writers pointed to Phrygia. According to Aristotle and **Herodotus**, he lived as a slave on the island of **Samos**, owned first by Xanthus and then by Iadmon. He must eventually have gained his freedom, because ancient testimony records him arguing as an advocate on behalf of a wealthy Samian.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aesop#Life",
+      "at": {
+        "year": -619,
+        "approximate": true
+      }
+    },
+    {
+      "date": "c. 564 BCE",
+      "title": "Fatal mission to Delphi",
+      "text": "**Plutarch** records that he traveled to **Delphi** on a diplomatic mission for **King Croesus** of Lydia, where he insulted the local citizens. Sentenced to death on a trumped-up charge of temple theft, he was reportedly thrown from a cliff, after which pestilence and famine struck the city. Some modern scholars dismissed the episode as literary fiction, though later research found a mission for Croesus consistent with the traditional year of his death.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aesop#Life",
+      "at": {
+        "year": -563,
+        "approximate": true
+      }
+    },
+    {
+      "date": "1st century CE",
+      "title": "Roman and Greek verse collections",
+      "text": "Earlier prose compilations such as the ten books attributed to **Demetrius of Phalerum** were eventually lost, leaving the fable tradition to later adapters. In the 1st century CE, **Phaedrus**, a freedman of Augustus, rendered fables credited to the storyteller into Latin verse, while **Babrius** turned them into Greek choliambics around the same time. Together with later translations, these collections carried his name across centuries as new tales from other cultures were folded into the corpus.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aesop#Fabulist"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Even **Socrates** reportedly tried his hand at the fable tradition while awaiting execution. According to Diogenes Laërtius, the imprisoned philosopher turned some of the fables into **verse**, though only a small fragment of his effort survives.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aesop#Fabulist"
+    },
+    {
+      "text": "In the 17th century, Louis XIV's gardens at Versailles turned the fables into a grand outdoor spectacle. The famous **Labyrinth grove**, installed in 1665–1666, was enhanced in 1677 with **39 painted lead fountains** depicting lifelike animals from the stories, before the entire maze was destroyed in 1775–1776 and replaced by today's Queen's Grove.",
+      "isLegend": false,
+      "sourceUrl": "https://en.chateauversailles.fr/discover/estate/gardens/groves"
+    },
+    {
+      "text": "Portuguese missionaries introduced the fables to Japan in 1593, complete with a biography of the storyteller. Even after Europeans were expelled and Christianity was proscribed, Japanese printers kept publishing the book as **Isopo Monogatari**, helping it survive in part by showing him in **Japanese dress** in 17th-century woodcuts.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aesop#Physical_appearance_and_the_question_of_African_origin"
+    },
+    {
+      "text": "According to the fictional ancient biography **The Aesop Romance**, he began life as a strikingly ugly, mute slave on Samos. After showing kindness to a priestess of Isis, the goddess granted him both **speech** and a gift for clever storytelling, which he used to outwit his philosopher master Xanthus before winning his freedom.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aesop#The_Aesop_Romance"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q26825",
+      "reason": "One of the earliest ancient historians to mention Aesop, identifying him as a writer of fables and a slave on Samos under Iadmon."
+    },
+    {
+      "qid": "Q184462",
+      "reason": "King of Lydia whom later ancient tradition credited with sending Aesop on the diplomatic mission to Delphi where he met his death."
+    },
+    {
+      "qid": "Q868",
+      "reason": "Recorded some of the earliest Greek biographical details about Aesop, placing his birth around 620 BCE in Mesembria."
+    },
+    {
+      "qid": "Q41523",
+      "reason": "Preserved the dramatic account of Aesop's execution at Delphi and featured him prominently in The Banquet of the Seven Sages."
+    },
+    {
+      "qid": "Q913",
+      "reason": "According to Diogenes Laërtius, the Athenian philosopher occupied himself in prison by turning some of Aesop's fables into verse."
+    },
+    {
+      "qid": "Q133337",
+      "reason": "Athenian statesman whom Plutarch depicts as a friend dining beside Aesop among the Seven Sages of Greece."
+    }
+  ],
+  "meta": {
+    "qid": "Q43423",
+    "locale": "en",
+    "subjectDates": "620–564 BCE",
+    "approvedAt": "2026-12-30T14:43:39.091Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

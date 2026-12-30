@@ -1,0 +1,113 @@
+{
+  "overview": "Malcolm X (1925–1965) was an American civil rights leader, Muslim minister, and human rights activist who became one of the most influential voices of the civil rights era. Born Malcolm Little, he joined the Nation of Islam while in prison in the late 1940s, replacing his surname with \"X\" to symbolize his lost African ancestry. As the group's national spokesperson, he championed Black self-reliance and racial separation while criticizing Martin Luther King Jr.'s emphasis on nonviolent integration. After breaking with the Nation in 1964, he converted to Sunni Islam during a pilgrimage to Mecca, founded the secular Organization of Afro-American Unity, and reframed the Black American struggle as a global human rights issue before his assassination in New York City in February 1965.",
+  "keyMoments": [
+    {
+      "date": "1946–1952",
+      "title": "Prison awakening and conversion",
+      "text": "Sentenced in 1946 to eight to ten years for larceny and burglary, Malcolm transformed himself behind bars through relentless reading inspired by fellow inmate **John Bembry**. Introduced to the **Nation of Islam** by his siblings, he began corresponding with leader Elijah Muhammad and, in 1950, started signing his name Malcolm X to discard a surname imposed by enslavers. That same year, the FBI opened a file on him after he wrote to President Harry S. Truman opposing the Korean War.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Malcolm_X#Prison",
+      "period": {
+        "start": {
+          "year": 1946
+        },
+        "end": {
+          "year": 1952
+        }
+      }
+    },
+    {
+      "date": "April 26, 1957",
+      "title": "The Hinton Johnson confrontation",
+      "text": "After New York City police beat Nation of Islam member **Hinton Johnson** in Harlem, Malcolm led followers to the station house and insisted the injured man receive hospital care. By the time Johnson returned, roughly **four thousand people** had gathered outside; when police refused bail, Malcolm stepped out and dispersed the Nation members in complete silence with a single hand signal. One officer told a local newspaper that no one man should have that much power, and police soon placed him under surveillance.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Malcolm_X#Hinton_Johnson_incident",
+      "at": {
+        "year": 1957,
+        "month": 4
+      }
+    },
+    {
+      "date": "April 1964",
+      "title": "Break with the Nation and the Hajj",
+      "text": "Disillusioned by Elijah Muhammad's leadership and personal misconduct, Malcolm publicly left the Nation of Islam in March 1964 and converted to **Sunni Islam**. The following month he traveled to Mecca for the **Hajj**, where worshipping alongside Muslims of diverse backgrounds led him to rethink his earlier racial separatism. Returning as **el-Hajj Malik el-Shabazz**, he sought to link the Black American struggle with international human rights and anti-colonial movements.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Malcolm_X#Pilgrimage_to_Mecca",
+      "at": {
+        "year": 1964,
+        "month": 4
+      }
+    },
+    {
+      "date": "February 21, 1965",
+      "title": "Assassination at the Audubon Ballroom",
+      "text": "After months of death threats and a fire that destroyed his Queens home, Malcolm was shot dead in Manhattan while preparing to address the **Organization of Afro-American Unity**. Three Nation of Islam members were convicted of murder in 1966, though confessed gunman **Talmadge Hayer** insisted the other two defendants were innocent. In 2021, those two convictions were vacated after a review found that the FBI and New York police had withheld key evidence during the trial.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Malcolm_X#Assassination",
+      "at": {
+        "year": 1965,
+        "month": 2
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before becoming a national minister, Malcolm washed dishes at Jimmy's Chicken Shack in Harlem alongside a fellow red-haired aspiring comedian named John Elroy Sanford. Because of their coloring and hometowns, Malcolm went by **Detroit Red** while Sanford was called **Chicago Red**. Sanford later achieved fame as the comedian and actor Redd Foxx.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Malcolm_X#Criminal_career"
+    },
+    {
+      "text": "During his 1964 tour of Africa, Malcolm spoke at the University of Ibadan in Nigeria, where the Nigerian Muslim Students Association gave him the honorary Yoruba title **Omowale**, meaning **the son who has come home**. He later described it as his most treasured honor, reflecting how deeply his international travels reshaped his sense of identity.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Malcolm_X#Visit_to_Africa"
+    },
+    {
+      "text": "On December 3, 1964, Malcolm debated at the **Oxford Union Society** on a motion borrowed from conservative U.S. presidential candidate Barry Goldwater: \"Extremism in the defense of liberty is no vice; moderation in the pursuit of justice is no virtue.\" Interest was so high that the **BBC** televised the debate nationally, giving British viewers a rare glimpse of him arguing in the affirmative while rejecting the \"black Muslim\" label after his conversion to Sunni Islam.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Malcolm_X#France_and_United_Kingdom"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8027",
+      "reason": "Contemporary civil rights leader whose nonviolent integrationism Malcolm frequently criticized before meeting him briefly at the U.S. Capitol in March 1964."
+    },
+    {
+      "qid": "Q36107",
+      "reason": "Boxer whom Malcolm inspired to join the Nation of Islam and mentored closely until their 1964 split over Elijah Muhammad."
+    },
+    {
+      "qid": "Q11256",
+      "reason": "Cuban leader whom Malcolm met in Harlem during the 1960 United Nations General Assembly, later praising him publicly despite rejecting communism."
+    },
+    {
+      "qid": "Q9696",
+      "reason": "U.S. president whose 1963 assassination Malcolm described as \"chickens coming home to roost,\" prompting the Nation of Islam to silence him for 90 days."
+    }
+  ],
+  "meta": {
+    "qid": "Q43303",
+    "locale": "en",
+    "subjectDates": "1925–1965",
+    "approvedAt": "2026-12-30T14:42:44.201Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "overview": "Pericles was an Athenian statesman, orator, and general who dominated the city's politics from roughly 461 to 429 BCE, a span often called the Age of Pericles. He transformed the Delian League into an Athenian empire, expanded democratic institutions with state pay for jurymen, and financed the Acropolis building program—including the Parthenon—using league funds. As the Peloponnesian War opened against Sparta in 431 BCE, he guided Athens's defensive naval strategy until the Plague of Athens claimed him two years later. His leadership turned Athens into the cultural and political hub of the Greek world, though critics blamed his policies for entangling the city in a devastating war.",
+  "keyMoments": [
+    {
+      "date": "461 BCE",
+      "title": "Ostracizing Cimon and expanding democracy",
+      "text": "Alongside his mentor Ephialtes, Pericles helped curtail the aristocratic **Areopagus** council and secured the **ostracism** of his conservative rival Cimon on charges of aiding Sparta. After Ephialtes was murdered that same year, Pericles emerged as the unchallenged leader of the democratic faction. He soon introduced state **pay for jurymen** and lowered property barriers for the archonship, opening public office to poorer citizens who powered the Athenian fleet.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pericles",
+      "at": {
+        "year": -460
+      }
+    },
+    {
+      "date": "454–447 BCE",
+      "title": "Funding the Acropolis from league tribute",
+      "text": "Athens moved the **Delian League treasury** from the island of Delos to the city in 454–453 BCE, giving Pericles direct control over allied tribute. In 449 BCE he proposed using 9,000 talents to rebuild temples destroyed by Persia, launching construction of the **Parthenon**, the Propylaea, and a gold-and-ivory statue of Athena sculpted by his friend **Phidias**. Critics accused him of embezzling allied funds, but the project employed thousands of Athenians and crowned the city's skyline with enduring monuments.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pericles",
+      "period": {
+        "start": {
+          "year": -453
+        },
+        "end": {
+          "year": -446
+        }
+      }
+    },
+    {
+      "date": "431–430 BCE",
+      "title": "Leading Athens into the Peloponnesian War",
+      "text": "Refusing Spartan demands to revoke the **Megarian Decree**, a trade embargo that choked a Spartan ally, Pericles steered Athens into the **Peloponnesian War**. When King Archidamus II invaded Attica, Pericles evacuated the rural population behind Athens's walls and avoided land battle, relying instead on naval raids around the Peloponnese. That winter he delivered his famous **Funeral Oration**, immortalized by Thucydides, praising Athenian democracy even as anger over the devastated farms simmered inside the crowded city.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pericles"
+    },
+    {
+      "date": "429 BCE",
+      "title": "Fall, reinstatement, and death in the plague",
+      "text": "A devastating epidemic swept overcrowded Athens in 430 BCE, fueling public backlash that stripped Pericles of his generalship and imposed a heavy fine estimated between 15 and 50 talents. Within a year the assembly relented and **re-elected him strategos**, restoring his command of the war effort. By then the **Plague of Athens** had killed his sister and both legitimate sons, Paralus and Xanthippus; overwhelmed with grief, Pericles succumbed to the disease later in 429 BCE, leaving Athens without its steadying leader.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pericles",
+      "at": {
+        "year": -428
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Athenian comic poets nicknamed Pericles **“Squill-head”** (after the bulbous sea-onion) because of his unusually large, elongated skull. Although Plutarch claimed he was always depicted wearing a helmet to hide this deformity, modern historians note that the **Corinthian helmet** pushed back on his crown actually signified his official rank as strategos, or general.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pericles"
+    },
+    {
+      "text": "In 451 BCE Pericles pushed through a strict **citizenship law** limiting Athenian citizenship to children with Athenian parents on both sides. Years later, after the plague killed both of his legitimate sons, the assembly made a rare exception to that very law to legitimize **Pericles the Younger**, his son with his foreign-born partner Aspasia of Miletus.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pericles"
+    },
+    {
+      "text": "As Pericles lay dying, friends around his bed listed his civic triumphs and nine war trophies. According to Plutarch, the statesman interrupted to name what he considered his proudest achievement: that **“no living Athenian ever put on mourning because of me.”**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pericles"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q33745",
+      "reason": "Pericles steered Athens into this conflict against Sparta in 431 BCE and directed its defensive naval strategy until his death."
+    },
+    {
+      "qid": "Q10288",
+      "reason": "Pericles commissioned this temple to Athena as the centerpiece of his Acropolis building program funded by the Delian League treasury."
+    },
+    {
+      "qid": "Q177302",
+      "reason": "A close friend who oversaw Pericles's building program and sculpted the colossal statue of Athena inside the Parthenon."
+    },
+    {
+      "qid": "Q228564",
+      "reason": "Pericles's long-term partner from Miletus, an influential intellectual figure who bore him his son Pericles the Younger."
+    },
+    {
+      "qid": "Q41683",
+      "reason": "The contemporary historian who hailed Pericles as 'the first citizen of Athens' and recorded his Funeral Oration."
+    },
+    {
+      "qid": "Q187982",
+      "reason": "A younger kinsman whom Pericles raised as guardian after Alcibiades's father died at the Battle of Coronea in 447 BCE."
+    }
+  ],
+  "meta": {
+    "qid": "Q80398",
+    "locale": "en",
+    "subjectDates": "494–429 BCE",
+    "approvedAt": "2026-12-30T14:42:46.267Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

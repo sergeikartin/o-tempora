@@ -1,0 +1,103 @@
+{
+  "overview": "Anton Chekhov was a Russian playwright, short story writer, and physician whose restrained, psychologically acute work reshaped modern literature and theatre. Across a brief career, he wrote hundreds of stories—including \"The Steppe\" and \"The Lady with the Dog\"—and four landmark plays: The Seagull, Uncle Vanya, Three Sisters, and The Cherry Orchard. Partnering with Konstantin Stanislavski's Moscow Art Theatre, he replaced conventional theatrical melodrama with subtext, mood, and everyday speech. Alongside Henrik Ibsen and August Strindberg, he is widely regarded as a foundational figure of early modernist drama and the modern short story.",
+  "keyMoments": [
+    {
+      "date": "1884",
+      "title": "A dual life in medicine and fiction",
+      "text": "After his father's bankruptcy pushed the family into poverty, Chekhov moved to Moscow for medical school and supported them by churning out comic sketches under pseudonyms such as **Antosha Chekhonte**. In 1884 he qualified as a **physician**, treating poor patients for little or no pay while continuing to publish in weekly periodicals. Within two years, praise from veteran writer **Dmitry Grigorovich** spurred him to slow down and pursue serious literary craft, winning the Pushkin Prize in 1888 for his collection At Dusk.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton_Chekhov#Early_writings",
+      "at": {
+        "year": 1884
+      }
+    },
+    {
+      "date": "1890",
+      "title": "The Sakhalin penal-colony census",
+      "text": "Seeking purpose after his brother Nikolai died of tuberculosis, Chekhov traveled by train, carriage, and river steamer across Siberia to the **katorga penal colony** on Sakhalin Island. Over three months he interviewed thousands of convicts and settlers for a **census**, documenting floggings, embezzlement, forced prostitution, and children sleeping beside shackled prisoners. His findings appeared in 1893–1894 as **The Island of Sakhalin**, a stark work of social reporting that argued the state owed convicts humane treatment.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton_Chekhov#Sakhalin",
+      "at": {
+        "year": 1890
+      }
+    },
+    {
+      "date": "1896–1898",
+      "title": "From boos to the Moscow Art Theatre",
+      "text": "The October 1896 premiere of **The Seagull** in Saint Petersburg ended in disaster, with audiences booing the play and prompting Chekhov to renounce the theatre. Two years later, director Vladimir Nemirovich-Danchenko persuaded **Konstantin Stanislavski** to restage it at the newly founded **Moscow Art Theatre**. Stanislavski's focus on ensemble acting and psychological realism drew out the play's buried subtleties, turning failure into triumph and inspiring Chekhov to write Three Sisters and The Cherry Orchard for the troupe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton_Chekhov#Melikhovo",
+      "period": {
+        "start": {
+          "year": 1896
+        },
+        "end": {
+          "year": 1898
+        }
+      }
+    },
+    {
+      "date": "1904",
+      "title": "Final days in Badenweiler",
+      "text": "Having battled **tuberculosis** for years while living mainly in Yalta—apart from his wife, actress **Olga Knipper**, who performed in Moscow—Chekhov traveled with her to the German spa town of Badenweiler in June 1904. Weeks earlier he had completed **The Cherry Orchard** and told a friend he expected his writings to be read for only about seven years. On 15 July, at age 44, he died there after reportedly sitting up, declaring in German that he was dying, and drinking a glass of champagne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton_Chekhov#Death",
+      "at": {
+        "year": 1904,
+        "month": 7
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Chekhov famously joked that **\"medicine is my lawful wife and literature is my mistress\"**, insisting he remained a doctor first. While living at his Melikhovo estate, sick peasants walked or arrived by cart from twenty miles around to see him, often waiting outside his door from early morning. He spent heavily on medicines and long house calls that cut into his writing time, yet the work gave him firsthand access to every layer of Russian society.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton_Chekhov#Melikhovo"
+    },
+    {
+      "text": "The storytelling rule known as **Chekhov's gun** demands that every detail in a narrative be necessary and irreplaceable. As the principle is commonly paraphrased from his remarks, if you hang a rifle on the wall in the first chapter or act, it must eventually go off—otherwise it has no business being there. That ruthless **narrative economy** helped define both his tightly constructed plays and his open-ended short stories.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton_Chekhov#Turning_points"
+    },
+    {
+      "text": "Chekhov's return home after dying in Germany carried an unintentional touch of dark comedy worthy of his own fiction. His body was shipped to Moscow in a **refrigerated railway car meant for oysters**, a detail that offended his friend Maxim Gorky. To compound the confusion, some of the thousands of mourners waiting to honor him accidentally followed the **funeral procession of a General Keller** instead, marching along to a military band.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton_Chekhov#Death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q49484",
+      "reason": "Co-founder of the Moscow Art Theatre whose 1898 revival of The Seagull restored Chekhov's faith in playwriting and shaped modern acting."
+    },
+    {
+      "qid": "Q7243",
+      "reason": "Elder literary giant who visited Chekhov in Yalta and compiled personal lists of his favorite Chekhov short stories."
+    },
+    {
+      "qid": "Q12706",
+      "reason": "Close friend and fellow writer who visited Chekhov at Yalta and objected when his body was transported home in an oyster car."
+    },
+    {
+      "qid": "Q36661",
+      "reason": "Fellow playwright alongside whom Chekhov is credited with founding early modernist theatre."
+    }
+  ],
+  "meta": {
+    "qid": "Q5685",
+    "locale": "en",
+    "subjectDates": "1860–1904",
+    "approvedAt": "2026-12-30T14:35:34.054Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

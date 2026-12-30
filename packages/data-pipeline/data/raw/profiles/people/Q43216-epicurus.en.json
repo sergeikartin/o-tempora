@@ -1,0 +1,107 @@
+{
+  "overview": "Epicurus was an ancient Greek philosopher who lived in Samos, Colophon, and Athens during the early Hellenistic period and founded the school of Epicureanism. He taught that the highest good is a calm, untroubled life achieved through simple desires, close friendship, and freedom from the fear of death and the gods, while arguing that the universe consists solely of atoms moving through empty space. Although most of his roughly 300 treatises are lost, his surviving letters, the Principal Doctrines, and Lucretius's poem De rerum natura transmitted his ideas into Roman times and later modern Europe. Revived in the seventeenth century, his atomism and empiricism helped shape the Enlightenment, influencing thinkers from John Locke to Karl Marx.",
+  "keyMoments": [
+    {
+      "date": "321 BCE",
+      "title": "Joining his father in Colophon",
+      "text": "After Alexander the Great's death, Athenian settlers were expelled from Samos, and the young philosopher joined his father in Colophon on the coast of what is now Turkey. There he studied under **Nausiphanes**, a follower of **Democritus** who taught a precursor to Epicurus's ideal of inner calm. Although he later denied any debt to earlier thinkers and insisted he was self-taught, those years exposed him to the atomism and skepticism that framed his system.",
+      "sourceUrl": "https://plato.stanford.edu/entries/epicurus/",
+      "at": {
+        "year": -320
+      }
+    },
+    {
+      "date": "c. 306 BCE",
+      "title": "Founding The Garden in Athens",
+      "text": "After teaching in Mytilene and Lampsacus, he returned to Athens and bought a property halfway between the Stoa and the Academy that became known as **The Garden**. There he built a communal school where members shared their property and ate simple meals together. Breaking with the rigid hierarchies of rival academies, The Garden welcomed **women** such as Leontion and Themista alongside male citizens and celebrated monthly gatherings in memory of its founders.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Epicurus",
+      "at": {
+        "year": -305,
+        "approximate": true
+      }
+    },
+    {
+      "date": "Late 4th–early 3rd century BCE",
+      "title": "Codifying a physical and ethical system",
+      "text": "To free followers from anxiety, he compiled his teachings into the 37-book treatise **On Nature**, concise letters, and forty **Principal Doctrines** designed to be memorized. He argued that indivisible atoms move through an infinite void, occasionally swerving so that human choices are not strictly predetermined. In ethics, he redefined pleasure as the absence of bodily pain and mental disturbance—summarized in his **Tetrapharmakos**, or four-part cure.",
+      "sourceUrl": "https://plato.stanford.edu/entries/epicurus/"
+    },
+    {
+      "date": "1417",
+      "title": "Rediscovery in Renaissance Europe",
+      "text": "Nearly extinct by the fifth century, Epicureanism returned to wide circulation when humanist scholar **Poggio Bracciolini** found a copy of **Lucretius's** poem On the Nature of Things in a monastery near Lake Constance. The Latin verse gave Renaissance readers a thorough account of Epicurus's physics and view of nature. Within decades, **Lorenzo Valla** published the first scholarly treatise treating Epicurean ethics seriously, paving the way for its seventeenth-century revival.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Epicurus",
+      "at": {
+        "year": 1417
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In the second century CE, a wealthy follower named **Diogenes of Oenoanda** carved a summary of Epicurus's philosophy across roughly **260 square meters** of a portico wall in modern-day southwest Turkey. Originally about 25,000 words long, the monumental Greek inscription was intended to help future generations and \"those who are called foreigners,\" since Diogenes argued the whole Earth is a single home.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Diogenes_of_Oenoanda"
+    },
+    {
+      "text": "Much of Epicurus's lost 37-book treatise **On Nature** survives only as carbonized papyrus rolls from the **Villa of the Papyri** in Herculaneum. Buried by the eruption of Mount Vesuvius in 79 CE, the charred library likely belonged to the Epicurean philosopher Philodemus and has been painstakingly deciphered since its discovery in the eighteenth century.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/epicurus/"
+    },
+    {
+      "text": "Although **The Garden** was known for simple meals and modest desires, medieval Europe remembered Epicurus as a patron of **gluttons and drunkards**. In Dante's Inferno, he and his followers are imprisoned in flaming coffins in the Sixth Circle of Hell for teaching that the soul dies with the body—a lasting caricature that gave English the word \"epicure.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Epicurus"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q41980",
+      "reason": "Earlier Greek atomist whose theory of indivisible particles and void Epicurus adapted, adding the atomic swerve to preserve free will."
+    },
+    {
+      "qid": "Q47154",
+      "reason": "First-century BCE Roman poet whose De rerum natura preserved Epicurus's natural philosophy in Latin verse and drove its Renaissance rediscovery."
+    },
+    {
+      "qid": "Q859",
+      "reason": "Founder of the Academy whose theory of Forms and political philosophy Epicurus opposed across much of his Principal Doctrines."
+    },
+    {
+      "qid": "Q1541",
+      "reason": "Roman orator and statesman who preserved and sharply criticized Epicurean ethics in works such as On Moral Ends."
+    },
+    {
+      "qid": "Q868",
+      "reason": "Classical Greek philosopher whose critiques of Democritus's atomism shaped the physical problems Epicurus worked to resolve."
+    },
+    {
+      "qid": "Q9353",
+      "reason": "English philosopher who adapted Pierre Gassendi's modified version of Epicurean epistemology, influencing English empiricism."
+    },
+    {
+      "qid": "Q9061",
+      "reason": "German philosopher who wrote his doctoral thesis comparing the natural philosophies of Democritus and Epicurus."
+    }
+  ],
+  "meta": {
+    "qid": "Q43216",
+    "locale": "en",
+    "subjectDates": "341–269 BCE",
+    "approvedAt": "2026-12-30T14:35:54.770Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

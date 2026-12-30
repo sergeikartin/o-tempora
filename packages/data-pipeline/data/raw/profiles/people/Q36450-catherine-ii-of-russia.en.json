@@ -1,0 +1,137 @@
+{
+  "overview": "Catherine II of Russia, born a minor German princess named Sophie of Anhalt-Zerbst, overthrew her husband Emperor Peter III in 1762 and ruled the Russian Empire for 34 years until her death in 1796. Under her leadership, Russia expanded sharply across Eastern Europe and the Black Sea, absorbing Crimea and taking the largest share of the partitioned Polish–Lithuanian Commonwealth. A self-styled Enlightenment ruler, she corresponded with Voltaire and Denis Diderot, founded the Hermitage collection and the Smolny Institute for girls, and modernized provincial administration. At the same time, her reign deepened the exploitation of Russian serfs and relied on brutal force to crush internal uprisings, leaving Russia a recognized European great power.",
+  "keyMoments": [
+    {
+      "date": "July 1762",
+      "title": "Overthrowing her husband for the throne",
+      "text": "Six months after **Emperor Peter III** took power, his pro-Prussian policies alienated the Russian nobility and guards regiments that had already rallied around his wife. On 9 July 1762, alerted that a co-conspirator had been arrested, she rode to the **Izmailovsky Regiment** and persuaded the soldiers to defend her and proclaim her empress. Peter was forced to abdicate without a fight and died eight days later in custody, officially from illness though widely suspected of having been killed by her supporters.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Catherine_the_Great#Marriage_and_succession",
+      "at": {
+        "year": 1762,
+        "month": 7
+      }
+    },
+    {
+      "date": "1768–1774",
+      "title": "Winning access to the Black Sea",
+      "text": "Russia fought the Ottoman Empire to break its grip on the Black Sea coast, inflicting crushing defeats at the **Battle of Chesma** and the **Battle of Kagul** in 1770. The resulting **Treaty of Küçük Kaynarca** gave Russia ports on the Azov and Black seas, freed its naval trade, and detached Crimea from Ottoman rule as a protectorate. Catherine annexed Crimea outright in 1783 and founded new southern cities including Kherson, Nikolayev, and later Odessa.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Catherine_the_Great#Russo-Turkish_Wars",
+      "period": {
+        "start": {
+          "year": 1768
+        },
+        "end": {
+          "year": 1774
+        }
+      }
+    },
+    {
+      "date": "1773–1775",
+      "title": "Crushing a vast peasant uprising",
+      "text": "Decades of worsening serfdom, rising state demands, and epidemics exploded into **Pugachev's Rebellion**, a sweeping revolt of Cossacks, Volga peoples, and peasants led by Yemelyan Pugachev, who claimed to be the deposed Peter III. Rebel forces swept across the Ural and Volga regions before the imperial army captured Pugachev and broke the uprising. The violence hardened Catherine's stance against **serf emancipation**, leading her to strengthen noble authority and tighten restrictions on the peasantry instead.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Catherine_the_Great#Serfs",
+      "period": {
+        "start": {
+          "year": 1773
+        },
+        "end": {
+          "year": 1775
+        }
+      }
+    },
+    {
+      "date": "1772–1795",
+      "title": "Erasing Poland from the map",
+      "text": "After installing her former lover Stanisław August Poniatowski on the Polish throne in 1764, Catherine moved to crush Polish reform efforts and expand Russian control. Joining **Prussia** and **Austria** in three successive partitions in 1772, 1793, and 1795, Russia carved up the **Polish–Lithuanian Commonwealth** and defeated the Kościuszko Uprising of 1794. By the final treaty, Russia absorbed 120,000 square kilometres and 1.2 million people, and no independent Polish state remained until after World War I.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Catherine_the_Great#Partitions_of_Polish%E2%80%93Lithuanian_Commonwealth",
+      "period": {
+        "start": {
+          "year": 1772
+        },
+        "end": {
+          "year": 1795
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1768, amid widespread fear of smallpox, Catherine invited English Quaker doctor **Thomas Dimsdale** to inoculate her and her son Paul using live smallpox virus. Knowing the procedure could kill her and trigger a backlash against the physician, she secretly stationed a **relay of fast horses** to spirit Dimsdale and his son out of Russia if she died. When both survived, she paid him £10,000, granted him an annual pension and a Russian barony, and used her own recovery to promote inoculation across the empire.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Dimsdale#Careers"
+    },
+    {
+      "text": "For her 1762 coronation, Swiss-French jeweler Jérémie Pauzié crafted the **Great Imperial Crown** in a record two months. Built from two hemispheres of gold and silver symbolizing the Eastern and Western Roman Empires, it held 75 pearls, **4,936 Indian diamonds**, and a 398.62-carat ruby spinel weighing 2.3 kilograms in total. Every Romanov emperor until the monarchy fell in 1917 was crowned with it.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Catherine_the_Great#Coronation_(1762)"
+    },
+    {
+      "text": "After Catherine died of a **stroke** in November 1796, confirmed by autopsy, satirical British and French publications spread a sensational rumor that she had died while **engaging in bestiality with a horse**. The story had no basis in fact; historians trace its roots to older anti-Russian pamphlets from the 1600s and to foreign hostility toward an outspoken female ruler who took many lovers throughout her reign.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Catherine_the_Great#Final_months_and_death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q151789",
+      "reason": "Her husband and predecessor as emperor, whom she deposed in the July 1762 palace coup."
+    },
+    {
+      "qid": "Q154100",
+      "reason": "The massive 1773–1775 peasant and Cossack uprising that threatened her reign and ended her plans for serf reform."
+    },
+    {
+      "qid": "Q152006",
+      "reason": "The three treaties (1772, 1793, 1795) through which she divided the Polish–Lithuanian Commonwealth with Prussia and Austria."
+    },
+    {
+      "qid": "Q132783",
+      "reason": "The world-famous museum in Saint Petersburg that began as her private art and book collection in 1764."
+    },
+    {
+      "qid": "Q9068",
+      "reason": "The French Enlightenment philosopher with whom she corresponded for 15 years and who helped shape her European reputation."
+    },
+    {
+      "qid": "Q15189",
+      "reason": "Her son and successor, whom she considered bypassing in favor of her grandson Alexander before her death."
+    },
+    {
+      "qid": "Q33550",
+      "reason": "The Prussian king who proposed partitioning Poland and partnered with her in redrawing Eastern Europe."
+    },
+    {
+      "qid": "Q130752",
+      "reason": "The Russian empress who arranged Catherine's marriage to Peter III and groomed her for the imperial court."
+    },
+    {
+      "qid": "Q154232",
+      "reason": "One of her most successful generals, who led Russian forces against the Ottoman Empire and Polish insurgents."
+    },
+    {
+      "qid": "Q448",
+      "reason": "The French encyclopedist she offered protection to after France threatened to halt publication of his Encyclopédie."
+    }
+  ],
+  "meta": {
+    "qid": "Q36450",
+    "locale": "en",
+    "subjectDates": "1729–1796",
+    "approvedAt": "2026-12-30T14:38:49.730Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

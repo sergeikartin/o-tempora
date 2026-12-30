@@ -1,0 +1,115 @@
+{
+  "overview": "Honoré de Balzac (1799–1850) was a French novelist and playwright whose monumental sequence La Comédie humaine offered a sweeping panorama of post-Napoleonic French society. Known for his close observation of everyday detail, morally ambiguous characters, and vivid depictions of Paris, he is regarded as one of the founders of realism in European literature. Across signature novels such as Eugénie Grandet, Le Père Goriot, and Illusions perdues, he traced how class, money, and personal ambition shaped human lives. His work deeply influenced generations of novelists—including Charles Dickens, Gustave Flaubert, Émile Zola, Fyodor Dostoevsky, Marcel Proust, and Henry James—and continues to be adapted for film and television.",
+  "keyMoments": [
+    {
+      "date": "1829",
+      "title": "First novel under his own name",
+      "text": "After years of writing pseudonymous potboilers and enduring the collapse of his publishing, printing, and type-foundry businesses, Balzac stayed with friends in Brittany and drew on local royalist history. The result was **Les Chouans**, the first book released under his own name, which finally earned him literary recognition. Around the time of his father's death shortly afterward, he added the aristocratic particle **de** to his surname, treating toil and talent rather than birthright as his claim to nobility.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac",
+      "at": {
+        "year": 1829
+      }
+    },
+    {
+      "date": "1832",
+      "title": "Conceiving La Comédie humaine",
+      "text": "Having already published several novels, Balzac conceived an ambitious plan to link his fiction into a panoramic portrait of all aspects of society. He reportedly raced to his sister's apartment to declare that he was about to become a genius. Originally called Etudes des Mœurs, the project evolved into **La Comédie humaine**, uniting the fiction published under his own name through **recurring characters** such as Rastignac and Vautrin who reappear across separate stories.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac",
+      "at": {
+        "year": 1832
+      }
+    },
+    {
+      "date": "1833–1835",
+      "title": "Breakthrough bestsellers",
+      "text": "Balzac hit his stride with a pair of novels that defined his mature realism. In 1833, **Eugénie Grandet** became his first bestseller and the most critically acclaimed book of his career, portraying a young woman shaped by her father's miserliness. Two years later, **Le Père Goriot** transposed the plot of King Lear to 1820s Paris, raging at a society bereft of every affection except the love of money.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac",
+      "period": {
+        "start": {
+          "year": 1833
+        },
+        "end": {
+          "year": 1835
+        }
+      }
+    },
+    {
+      "date": "1850",
+      "title": "Marriage in Ukraine and final months",
+      "text": "After an eighteen-year romance that began with an anonymous letter from Odessa signed L'Étrangère, Balzac married Polish noblewoman **Ewelina Hańska** on 14 March 1850 at St. Barbara's Catholic Church in Berdychiv, in present-day Ukraine. His health was already failing, and the ten-hour carriage journey left him with severe heart trouble. Five months after the wedding, on 18 August 1850, he died in Paris; **Victor Hugo** served as a pallbearer and eulogized him at Père Lachaise Cemetery.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac",
+      "at": {
+        "year": 1850,
+        "month": 3
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Balzac followed a punishing nocturnal routine: he ate a light meal at five or six in the afternoon, slept until midnight, and wrote from **1 A.M. to 8 A.M.**, sometimes pushing past fifteen hours at a stretch. Fueling himself with innumerable cups of black coffee, he reportedly drank **more than 50 cups a day**, a habit some modern researchers suspect may have contributed to his death, though this remains unproven.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac"
+    },
+    {
+      "text": "At the Oratorian grammar school in Vendôme, the young Balzac struggled with rote learning and was repeatedly locked in the **alcove**, a punishment cell for disobedient students. Years later, the school janitor claimed he had escorted Honoré to the dungeon more than a hundred times. The solitary hours gave him freedom to read every book he could find, and those boyhood scenes eventually fed into his 1832 novel Louis Lambert.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac"
+    },
+    {
+      "text": "Despite being a staunch **Legitimist** who supported the deposed Bourbon monarchy, Balzac won fierce admiration from leading socialists and Marxists for his clear-eyed depiction of class and money. **Friedrich Engels** called him his favorite writer, declaring that he had learned more from Balzac than from all professional historians, economists, and statisticians combined. Leon Trotsky even read Balzac during Central Committee meetings, to the dismay of his comrades.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q504",
+      "reason": "Declared Balzac the father of the naturalist novel for treating human behavior as intrinsically linked with its environment."
+    },
+    {
+      "qid": "Q43444",
+      "reason": "Praised Balzac's unvarnished depictions of bourgeois life while criticizing his prose style, drawing on Illusions perdues for L'Éducation sentimentale."
+    },
+    {
+      "qid": "Q5686",
+      "reason": "Shared Balzac's taste for serialized urban fiction and drew on his labyrinthine literary portraits of city life."
+    },
+    {
+      "qid": "Q991",
+      "reason": "Was influenced by Balzac's realist depiction of city streets and morally complex characters."
+    },
+    {
+      "qid": "Q7199",
+      "reason": "Studied Balzac carefully and coined the term retrospective illumination for his technique of revealing a character's past long after their first appearance."
+    },
+    {
+      "qid": "Q30875",
+      "reason": "Famously called the death of Balzac's protagonist Lucien de Rubempré one of the greatest tragedies of his own life."
+    },
+    {
+      "qid": "Q6534",
+      "reason": "Its overthrow of the monarchy shaped Balzac's Legitimist politics and his panoramic depiction of post-Napoleonic French society."
+    }
+  ],
+  "meta": {
+    "qid": "Q9711",
+    "locale": "en",
+    "subjectDates": "1799–1850",
+    "approvedAt": "2026-12-30T14:42:22.610Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

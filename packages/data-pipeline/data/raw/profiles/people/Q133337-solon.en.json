@@ -1,0 +1,115 @@
+{
+  "overview": "Solon (638–558 BCE) was an Athenian statesman, lawmaker, and poet counted among the Seven Sages of Greece. Appointed archon in a city torn between wealthy nobles and indebted farmers, he canceled debts, banned debt slavery, replaced most of Draco’s harsh laws, and shifted political eligibility from noble birth to property. Although factional strife returned soon after his reforms and his relative Pisistratus seized power as tyrant, Solon’s constitutional framework laid the foundations for Athenian democracy.",
+  "keyMoments": [
+    {
+      "date": "c. 595 BCE",
+      "title": "Rallying Athens for Salamis",
+      "text": "When Athens and neighboring **Megara** fought over the island of Salamis, repeated setbacks sapped Athenian morale. Solon lifted spirits with a rousing **nationalist poem** urging citizens to fight for the island rather than endure disgrace. Supported by Pisistratus, he defeated the Megarians around 595 BCE, and Spartan arbitrators later awarded Salamis to Athens after hearing his case.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Solon#Defeat_of_Megara",
+      "at": {
+        "year": -594,
+        "approximate": true
+      }
+    },
+    {
+      "date": "594 BCE",
+      "title": "Rewriting law and canceling debt",
+      "text": "Chosen archon in 594 BCE, Solon repealed all of **Draco’s laws** except those covering homicide and inscribed his new statutes on rotating wooden slabs called axones. His most celebrated measure, the **seisachtheia** (shaking off of burdens), annulled debt contracts, freed Athenians enslaved for debt, and banned using a citizen’s person as loan security. He also divided citizens into **four property classes**, letting the poorest join the assembly and popular court.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Solon#Solon's_reforms",
+      "at": {
+        "year": -593
+      }
+    },
+    {
+      "date": "c. 594–584 BCE",
+      "title": "Leaving Athens for a decade",
+      "text": "After finishing his overhaul, Solon surrendered his extraordinary authority and **traveled abroad for ten years** so Athenians could not pressure him to repeal his own laws. Ancient accounts place him in Egypt, Cyprus—where a local king reportedly named the new capital **Soloi** in his honor—and Lydia. Within four years of his departure, however, the city’s **old social rifts** resurfaced as officials balked at stepping down.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Solon#Travels",
+      "period": {
+        "start": {
+          "year": -593,
+          "approximate": true
+        },
+        "end": {
+          "year": -583,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "c. 560 BCE",
+      "title": "Standing against tyranny",
+      "text": "By the time Solon returned to Athens, factional fighting had opened the door for his relative **Pisistratus** to seize power by force. Solon stood outside his own home in **full armor**, urging passersby to resist the would-be tyrant. His protest failed, and he rebuked his fellow citizens for letting the autocratic rule he had voluntarily surrendered be taken back by violence.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Solon#Death_and_legacy",
+      "at": {
+        "year": -559,
+        "approximate": true
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before enacting his debt cancellation, Solon confided his plans to a few friends—who promptly **borrowed money and bought land**. Suspected of profiting from the inside tip, Solon cleared his name by releasing his own debtors, losing five talents (or **fifteen**, according to some ancient sources), while his friends never repaid their loans.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Solon#Archonship"
+    },
+    {
+      "text": "According to Herodotus and Plutarch, Solon visited the immensely wealthy King **Croesus of Lydia**, who considered himself the happiest man alive. Solon warned him to **“count no man happy until he be dead,”** noting how quickly fortune turns. Croesus only appreciated the advice after losing his kingdom to Cyrus of Persia and facing execution.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Solon#Travels"
+    },
+    {
+      "text": "Solon is the unlikely link behind the **Atlantis legend**. In Plato’s dialogues Timaeus and Critias, a character claims that during his travels in Egypt, Solon visited the temple of Neith at **Sais**, where local priests gave him an ancient account of the lost island empire.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Solon#Travels"
+    },
+    {
+      "text": "A story preserved by Stobaeus captures Solon’s lifelong curiosity: at a drinking party, he heard his young nephew singing a poem by **Sappho** and asked the boy to teach it to him. When someone asked why he bothered, Solon replied, **“So that I may learn it before I die.”**",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Solon#Death_and_legacy"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q28626",
+      "reason": "Solon repealed all of Draco’s famously harsh laws except those dealing with homicide."
+    },
+    {
+      "qid": "Q242172",
+      "reason": "A relative and early ally in the fight for Salamis, Pisistratus later seized Athens as tyrant despite Solon’s public opposition."
+    },
+    {
+      "qid": "Q223767",
+      "reason": "Solon’s debt relief and expansion of assembly and court access laid the structural foundations for Athenian democracy."
+    },
+    {
+      "qid": "Q184462",
+      "reason": "In a famous legend recorded by Herodotus, Solon warned the Lydian king Croesus not to count anyone happy before death."
+    },
+    {
+      "qid": "Q859",
+      "reason": "Plato’s dialogues Timaeus and Critias credit Solon with bringing the story of Atlantis back to Greece from Egyptian priests."
+    }
+  ],
+  "meta": {
+    "qid": "Q133337",
+    "locale": "en",
+    "subjectDates": "638–558 BCE",
+    "approvedAt": "2026-12-30T14:39:25.033Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

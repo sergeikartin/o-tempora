@@ -1,0 +1,110 @@
+{
+  "overview": "Ramesses II was the third pharaoh of Egypt’s Nineteenth Dynasty, ruling from 1279 to 1213 BCE during the height of the New Kingdom. He led campaigns into the Levant, Nubia, and Libya, fought the Hittite Empire to a famous stalemate at Kadesh, and later concluded one of the oldest surviving peace treaties in history. From a new Nile Delta capital at Pi-Ramesses, he launched a building program across Egypt and Nubia, leaving monuments such as Abu Simbel and the Ramesseum and carving his name deeply into stone to endure. Reigning 66 years and living to about 90, he became the archetype of pharaonic power and was worshipped as a deity during his lifetime.",
+  "keyMoments": [
+    {
+      "date": "1279 BCE",
+      "title": "Takes the throne and builds Pi-Ramesses",
+      "text": "Ascending to the throne around age 25, Ramesses II shifted Egypt’s political center north by establishing a new capital, **Pi-Ramesses**, in the eastern Nile Delta. Formerly a summer palace site under his father **Seti I**, the city grew into a vast complex of temples, workshops, and a royal palace with its own zoo. Its delta location placed the pharaoh closer to contested territories in Canaan and Syria and turned Pi-Ramesses into the main staging ground for his northern campaigns.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ramesses_II",
+      "at": {
+        "year": -1278,
+        "month": 5,
+        "approximate": true
+      }
+    },
+    {
+      "date": "1274 BCE",
+      "title": "Ambushed at the Battle of Kadesh",
+      "text": "In his fifth regnal year, Ramesses marched into Syria to challenge **Muwatalli II** and the Hittite Empire for control of **Kadesh** on the Orontes River. Caught off guard by a Hittite ambush, his advancing troops were routed before arriving Egyptian divisions counterattacked and drove the enemy back toward the city walls. Though Ramesses returned home and plastered temple walls with boasts of a crushing victory, the battle ended in a **strategic stalemate** that left Syria in Hittite hands.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ramesses_II",
+      "at": {
+        "year": -1273,
+        "month": 5,
+        "approximate": true
+      }
+    },
+    {
+      "date": "1259 BCE",
+      "title": "Seals peace with the Hittites",
+      "text": "After years of inconclusive fighting in the Levant, Ramesses concluded a formal peace treaty with Hittite king **Ḫattušili III** in the twenty-first year of his reign. Originally inscribed on **silver tablets** given to each court, the pact established mutual non-aggression, defensive aid, and the extradition of political refugees. Both the Egyptian hieroglyphic copy carved at Karnak and the **cuneiform clay tablets** recovered at Hattusa survive, making it the oldest known peace treaty preserved by both sides.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty",
+      "at": {
+        "year": -1258,
+        "month": 11,
+        "approximate": true
+      }
+    },
+    {
+      "date": "1213 BCE",
+      "title": "Dies after a 66-year reign",
+      "text": "Ramesses died in his sixty-seventh regnal year, likely in his early nineties, leaving a realm that had not seen a comparable reign length in a millennium. He was succeeded by his son **Merneptah** and buried in tomb **KV7** in the Valley of the Kings. Later priests, fearing tomb robbers, moved and re-wrapped his remains before placing them in the **Royal Cache** (TT320), where archaeologists finally rediscovered his mummy in 1881.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ramesses_II",
+      "at": {
+        "year": -1212,
+        "month": 7,
+        "approximate": true
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Twice a year, on February 22 and October 22, the rising sun sends a beam deep into the Great Temple at **Abu Simbel** to illuminate the statues of Amun-Ra, Ra-Horakhty, and the deified Ramesses himself. The fourth seated figure in the sanctuary, **Ptah**—a god linked to the underworld and darkness—is left in shadow. When UNESCO-backed engineers relocated the temple in the 1960s to save it from Lake Nasser, they preserved the alignment, though the original ancient dates would have differed slightly.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abu_Simbel"
+    },
+    {
+      "text": "Percy Bysshe Shelley’s famous 1818 sonnet **“Ozymandias”** is about Ramesses II, using the Greek rendering of his throne name, Usermaatre. Shelley wrote the poem in a friendly competition with Horace Smith after reading the Greek historian Diodorus Siculus’s account of a colossal statue and anticipating the arrival in London of the **Younger Memnon**, a granite head-and-torso fragment of Ramesses taken from the Ramesseum. Today the poem is an emblem of how even the grandest empires crumble.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ozymandias"
+    },
+    {
+      "text": "In 1976, Egypt flew Ramesses II’s deteriorating mummy to Paris for fungal treatment, where it was received at Le Bourget Airport with **full military honors** befitting a visiting head of state. A persistent internet legend claims Egypt issued him a modern passport listing his occupation as “King (deceased),” but that story is false—it likely grew out of confusion over the French word passeport used for the extensive customs paperwork required for the trip.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ramesses_II"
+    },
+    {
+      "text": "Ramesses II ordered his temple reliefs to be **carved far more deeply** into stone than the shallow, delicate carvings of earlier pharaohs. Because shallow reliefs were easy for later rulers to chisel away and claim as their own, deep engraving protected his monuments from erasure—and threw sharper shadows in the harsh Egyptian sun, reinforcing his link to the sun god **Ra**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ramesses_II"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q203729",
+      "reason": "His 1274 BCE clash against the Hittites here ended in a stalemate, yet he celebrated it on temples across Egypt as a defining triumph."
+    },
+    {
+      "qid": "Q157918",
+      "reason": "His father, who named him prince regent around age fourteen and set the military and building precedents Ramesses expanded."
+    },
+    {
+      "qid": "Q210535",
+      "reason": "His chief queen consort, honored with the Small Temple at Abu Simbel and one of the most richly painted tombs in the Valley of the Queens."
+    },
+    {
+      "qid": "Q158043",
+      "reason": "His son and successor, who inherited the throne in 1213 BCE after Ramesses’s 66-year reign."
+    }
+  ],
+  "meta": {
+    "qid": "Q1523",
+    "locale": "en",
+    "subjectDates": "1303–1213 BCE",
+    "approvedAt": "2026-12-30T14:37:41.741Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

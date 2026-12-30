@@ -1,0 +1,119 @@
+{
+  "overview": "Charles de Gaulle (1890–1970) was a French army general and statesman who led the Free French Forces in exile during World War II after refusing to accept France's 1940 armistice with Nazi Germany. He chaired the postwar provisional government that restored the republic, then returned from retirement during the 1958 Algerian War crisis to draft a new constitution creating the French Fifth Republic with a strong presidency. Serving as president until 1969, he negotiated Algerian independence, pursued an independent nuclear deterrent and foreign policy outside NATO's integrated military command, and helped anchor postwar Franco-German reconciliation.",
+  "keyMoments": [
+    {
+      "date": "June 1940",
+      "title": "Refusal to surrender",
+      "text": "With German forces overrunning France and Marshal **Philippe Pétain** announcing he would seek an armistice, de Gaulle flew to London on 17 June 1940. The next day, he delivered the **Appeal of 18 June** over the BBC, urging French soldiers and citizens to keep fighting from abroad. Few heard the live broadcast, and Vichy France later sentenced him to death in absentia—yet that short speech became the rallying call of the Free French movement.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+      "at": {
+        "year": 1940,
+        "month": 6
+      }
+    },
+    {
+      "date": "August 1944",
+      "title": "Return to liberated Paris",
+      "text": "After building a rival French government in Algiers, de Gaulle landed in Normandy in June 1944 and established a civil administration at Bayeux before the Allies officially recognized his authority. He pressed Supreme Allied Commander **Dwight D. Eisenhower** to let French forces lead the liberation of the capital. When **Philippe Leclerc's** 2nd Armored Division entered Paris in August 1944, de Gaulle soon entered the city as head of the Provisional Government.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+      "at": {
+        "year": 1944,
+        "month": 8
+      }
+    },
+    {
+      "date": "1958",
+      "title": "Founding the Fifth Republic",
+      "text": "As the Algerian War pushed the unstable Fourth Republic to the brink of a military coup, President René Coty summoned de Gaulle back from retirement in May 1958. Appointed prime minister with emergency powers, he commissioned a new constitution that replaced weak parliamentary coalitions with a **strong seven-year presidency**. Voters approved it in the September 1958 referendum—82.6 percent in favor—creating the **French Fifth Republic**, and de Gaulle was elected its first president that December.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+      "at": {
+        "year": 1958,
+        "month": 9
+      }
+    },
+    {
+      "date": "1962–1963",
+      "title": "Ending war and reshaping Europe",
+      "text": "Facing bitter opposition from French settlers in Algeria and rogue army officers, de Gaulle negotiated the **Évian Accords** in March 1962, ending the war and leading to Algerian independence that July. Months later, he turned to reshaping Cold War Europe, signing the **Élysée Treaty** of friendship with West German Chancellor **Konrad Adenauer** in January 1963. Together, the settlement in North Africa and the reconciliation with Germany freed France to pursue an independent diplomatic course.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+      "period": {
+        "start": {
+          "year": 1962,
+          "month": 3
+        },
+        "end": {
+          "year": 1963,
+          "month": 1
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Captured at the **Battle of Verdun** in March 1916 after being wounded and knocked unconscious by poison gas, de Gaulle spent 32 months as a German prisoner of war. Towering at 196 cm (6 ft 5 in) and relentlessly defiant, he earned the nickname **“The Constable”** among fellow captives and launched five failed escape attempts—including hiding in a laundry basket, digging tunnels, and posing as a nurse. He shared the Ingolstadt fortress with Mikhail Tukhachevsky, a future Soviet marshal whose ideas on mechanized warfare mirrored his own.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+    },
+    {
+      "text": "Furious over his decision to grant Algeria independence, the militant group OAS tried to kill de Gaulle repeatedly, most famously in the **Petit-Clamart ambush** of August 1962. Gunmen opened fire on the president's Citroën DS as he rode with his wife, puncturing its tires—yet both escaped unharmed as the car sped away. The attack, organized by Colonel Jean-Marie Bastien-Thiry, became one of the closest calls in modern French politics.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+    },
+    {
+      "text": "After dying suddenly in November 1970, de Gaulle received the austere farewell he had insisted on: a burial at **Colombey-les-Deux-Églises** with no presidents or ministers present, only his wartime Companions of the Liberation. While foreign leaders—including Richard Nixon and Willy Brandt—attended a separate memorial service in Paris, the general's body was carried to his village grave beside his daughter Anne on a turretless armored car. His tombstone bears only his name and the years **1890–1970**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q362",
+      "reason": "Led the Free French Forces in exile after refusing France's 1940 armistice with Nazi Germany."
+    },
+    {
+      "qid": "Q8016",
+      "reason": "Backed de Gaulle's June 1940 BBC broadcast and funded the Free French movement in wartime London."
+    },
+    {
+      "qid": "Q5721",
+      "reason": "De Gaulle's former WWI regiment commander who later led Vichy France and sentenced him to death in absentia."
+    },
+    {
+      "qid": "Q200790",
+      "reason": "The conflict whose crisis brought de Gaulle back to power in 1958 and ended under the 1962 Évian Accords."
+    },
+    {
+      "qid": "Q2492",
+      "reason": "West German chancellor who signed the 1963 Élysée Treaty with de Gaulle to anchor Franco-German reconciliation."
+    },
+    {
+      "qid": "Q9916",
+      "reason": "Allied supreme commander who agreed to let French troops lead the liberation of Paris in August 1944."
+    },
+    {
+      "qid": "Q2185",
+      "reason": "De Gaulle's longtime prime minister who succeeded him as president after his 1969 resignation."
+    }
+  ],
+  "meta": {
+    "qid": "Q2042",
+    "locale": "en",
+    "subjectDates": "1890–1970",
+    "approvedAt": "2026-12-30T14:33:47.680Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

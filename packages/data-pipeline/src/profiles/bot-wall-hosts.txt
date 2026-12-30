@@ -6,10 +6,12 @@ iaea.org
 loc.gov
 metmuseum.org
 museodelprado.es
+nationalgalleries.org
 nih.gov
 nytimes.com
 ox.ac.uk
 parliament.uk
+rct.uk
 rsc.org
 science.org
 sec.gov

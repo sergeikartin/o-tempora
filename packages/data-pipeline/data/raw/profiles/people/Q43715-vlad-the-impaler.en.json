@@ -1,0 +1,127 @@
+{
+  "overview": "Vlad III, known as Vlad the Impaler or Vlad Dracula, ruled the principality of Wallachia (in modern Romania) across three separate reigns between 1448 and late 1476. Son of Vlad II Dracul, he spent much of his life struggling to curb rival boyar nobles and keep Wallachia free of Ottoman control. His 1462 campaign against Sultan Mehmed II—including a daring night attack at Târgoviște—and his mass use of impalement turned him into a symbol of ruthless statecraft across Europe. While German printed pamphlets cast him as a sadistic tyrant, Romanian tradition later remembered him as a harsh defender of order, and his patronymic eventually lent its name to Bram Stoker’s 1897 vampire novel Dracula.",
+  "keyMoments": [
+    {
+      "date": "1442–1448",
+      "title": "Hostage years and first throne",
+      "text": "In 1442, **Sultan Murad II** held Vlad and his younger brother Radu as hostages in the Ottoman Empire to guarantee their father’s loyalty. Their lives hung in the balance when Vlad II joined the Crusade of Varna in 1444, yet both boys survived unharmed. After **John Hunyadi** invaded Wallachia in 1447 and Vlad’s father and older brother were murdered, Ottoman troops installed Vlad on the throne in October 1448. His first reign collapsed before year’s end when Hunyadi’s ally Vladislav II returned.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vlad_the_Impaler#Early_life",
+      "period": {
+        "start": {
+          "year": 1442
+        },
+        "end": {
+          "year": 1448
+        }
+      }
+    },
+    {
+      "date": "1456–1460",
+      "title": "Purges and conflict with the Saxons",
+      "text": "Returning with Hungarian backing in 1456, Vlad killed Vladislav II and launched a sweeping purge of the **Wallachian boyars** he blamed for his family’s murder or suspected of plotting against him. Only two members of the princely council kept their seats between 1457 and 1461 as Vlad redistributed confiscated estates to loyal retainers. He also clashed fiercely with the **Transylvanian Saxons**, who backed rival claimants to his throne. Raids around Brașov and Sibiu ended with captured men, women, and children impaled in Wallachia before peace was restored in 1460.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vlad_the_Impaler#Second_rule",
+      "period": {
+        "start": {
+          "year": 1456
+        },
+        "end": {
+          "year": 1460
+        }
+      }
+    },
+    {
+      "date": "June 1462",
+      "title": "Night attack at Târgoviște",
+      "text": "After Vlad executed Ottoman envoys and raided villages along the Danube in early 1462, **Mehmed II** marched into Wallachia with a vast army to replace him with his brother Radu. Outnumbered, Vlad used scorched-earth tactics and, on the night of 16–17 June, slipped into the Ottoman camp hoping to capture or kill the sultan. His men missed Mehmed’s own tent and struck those of his viziers instead, slipping away at dawn. When the Ottomans later entered deserted Târgoviște, chroniclers reported they found a **forest of the impaled**—thousands of stakes displaying executed victims outside the city.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vlad_the_Impaler#Ottoman_war",
+      "at": {
+        "year": 1462,
+        "month": 6
+      }
+    },
+    {
+      "date": "1462–1476",
+      "title": "Captivity, return, and death",
+      "text": "Seeking aid in late 1462, Vlad was instead arrested by **Matthias Corvinus**, King of Hungary, who presented likely forged letters accusing him of conspiring with the Ottomans. Vlad remained imprisoned at Visegrád until **Stephen III of Moldavia** secured his release in 1475. After fighting for Hungary in Bosnia and Moldavia, Vlad reclaimed Wallachia in November 1476 with Hungarian and Moldavian support. Within weeks—in late December 1476 or early January 1477—he was killed fighting Ottoman-backed rival Basarab Laiotă, and his severed head was sent to Constantinople as proof.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vlad_the_Impaler#Imprisonment_in_Hungary",
+      "period": {
+        "start": {
+          "year": 1462
+        },
+        "end": {
+          "year": 1476,
+          "approximate": true
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The name **Dracula** originally had nothing to do with vampires. It began as the patronymic of Vlad II, who earned the sobriquet Dracul—meaning \"the dragon\" in medieval Romanian—after joining the **Order of the Dragon**, a chivalric brotherhood dedicated to halting Ottoman expansion. Dracula simply meant \"son of the dragon,\" though in modern Romanian the word dracul came to mean \"the devil,\" darkening the name’s reputation over time.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vlad_the_Impaler#Name"
+    },
+    {
+      "text": "The rise of movable-type printing turned stories of Vlad’s cruelty into some of **Europe’s first bestsellers**. Low German pamphlets printed before 1480—many rooted in Transylvanian Saxon accounts—probably exaggerated his atrocities, comparing him unfavorably to Nero and Caligula. Editions printed in Nuremberg in 1499 and Strasbourg in 1500 boosted sales with gruesome woodcuts on their title pages showing Vlad **dining at a table surrounded by impaled victims**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vlad_the_Impaler#German_stories"
+    },
+    {
+      "text": "Although **Bram Stoker’s 1897 novel** made Dracula synonymous with Vlad III, Stoker actually knew very little about the medieval ruler. His working notes never mention Vlad by name and called his vampire **Count Wampyr** until late drafts. Stoker appears to have borrowed the name and scraps of Wallachian history from an 1820 English book by William Wilkinson, which noted a fifteenth-century \"Voivode Dracula\" who crossed the Danube to fight Ottoman troops.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vlad_the_Impaler#Vampire_mythology"
+    },
+    {
+      "text": "According to popular tradition first recorded in the late nineteenth century, Vlad’s body was recovered from the marshes after his death and buried beneath an unmarked stone at **Snagov Monastery**. When archaeologists excavated the spot in 1933, however, they found **no human tomb at all**—only scattered bones and jaws of horses. His actual burial place remains unknown.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vlad_the_Impaler#Third_rule_and_death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q34503",
+      "reason": "The Ottoman sultan who invaded Wallachia in 1462 to unseat Vlad and later received his severed head as proof of his death."
+    },
+    {
+      "qid": "Q188634",
+      "reason": "The Hungarian king who imprisoned Vlad at Visegrád from 1462 to 1475 before later backing his brief return to Wallachia."
+    },
+    {
+      "qid": "Q242688",
+      "reason": "The Hungarian regent-governor whose 1447 invasion of Wallachia led to the murder of Vlad’s father and older brother, yet who later helped Vlad prepare his 1456 comeback."
+    },
+    {
+      "qid": "Q131394",
+      "reason": "The Ottoman sultan who held young Vlad and his brother Radu hostage in the 1440s and backed Vlad’s brief first reign in 1448."
+    },
+    {
+      "qid": "Q36184",
+      "reason": "The Irish novelist who borrowed Vlad’s patronymic and fragments of Wallachian history for his 1897 Gothic novel Dracula."
+    },
+    {
+      "qid": "Q160077",
+      "reason": "Mehmed II’s 1453 capture of the Byzantine capital set the stage for the Ottoman push across the Danube that dominated Vlad’s reigns."
+    }
+  ],
+  "meta": {
+    "qid": "Q43715",
+    "locale": "en",
+    "subjectDates": "1431–1476",
+    "approvedAt": "2026-12-30T14:42:37.715Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

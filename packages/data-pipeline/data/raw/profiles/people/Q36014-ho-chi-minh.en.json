@@ -1,0 +1,124 @@
+{
+  "overview": "Ho Chi Minh (1890–1969) was a Vietnamese communist revolutionary and statesman who founded the Democratic Republic of Vietnam in 1945 and served as its president until his death. After spending three decades abroad working and organizing in France, the Soviet Union, and China, he returned to Vietnam to lead the Việt Minh independence movement against Japanese occupation and French colonial rule. His forces defeated France at Dien Bien Phu in 1954 and later fought the United States and South Vietnam during the Vietnam War, using the vast supply network known as the Ho Chi Minh trail. Although he died six years before the war ended, North Vietnam reunified the country in 1976 and renamed Saigon Ho Chi Minh City in his honor.",
+  "keyMoments": [
+    {
+      "date": "1919–1920",
+      "title": "Rejection at Versailles and turn to communism",
+      "text": "In 1919, using the pseudonym **Nguyễn Ái Quốc**, he joined fellow Vietnamese nationalists in petitioning Allied leaders at the **Paris Peace Conference** for civil rights under French rule. Ignored by Western powers, he moved further into radical politics and became a founding member of the **French Communist Party** in December 1920. That break set the course for his decades-long alignment with Moscow and the Soviet Comintern.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ho_Chi_Minh#Political_activities_in_France",
+      "period": {
+        "start": {
+          "year": 1919
+        },
+        "end": {
+          "year": 1920
+        }
+      }
+    },
+    {
+      "date": "2 September 1945",
+      "title": "Proclamation of independence in Hanoi",
+      "text": "After returning to Vietnam in 1941 to lead the **Việt Minh** against Japanese occupation, he seized the power vacuum at the end of World War II to launch the August Revolution. Standing before thousands at Ba Đình Square, he declared the birth of the **Democratic Republic of Vietnam**, opening by quoting the American Declaration of Independence and the French Declaration of the Rights of Man. No foreign government recognized the new republic, and fighting with returning French forces began the following year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Declaration_of_Independence_of_the_Democratic_Republic_of_Vietnam",
+      "at": {
+        "year": 1945,
+        "month": 9
+      }
+    },
+    {
+      "date": "1954",
+      "title": "Victory at Dien Bien Phu and partition",
+      "text": "Eight years of guerrilla war against France culminated in the **Battle of Dien Bien Phu**, where more than 10,000 French soldiers surrendered to the Việt Minh. The subsequent **Geneva Accords** ended French colonial rule and temporarily divided Vietnam along the 17th parallel into a communist North under his government and an anti-communist South. Nationwide reunification elections scheduled for 1956 never took place, hardening the split into two rival states.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ho_Chi_Minh#Leadership_of_North_Vietnam",
+      "at": {
+        "year": 1954
+      }
+    },
+    {
+      "date": "1959–1969",
+      "title": "The Vietnam War and his final years",
+      "text": "Beginning in 1959, Hanoi expanded its backing for the **Việt Cộng** insurgency in South Vietnam, building the **Ho Chi Minh trail** through Laos and Cambodia to move troops and supplies. Though he stepped down as party secretary in 1960 and **Lê Duẩn** assumed much of the day-to-day leadership, he remained the movement’s towering public symbol of defiance during heavy American bombing. He died of heart failure in September 1969, six years before his forces took Saigon.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ho_Chi_Minh#Vietnam_War",
+      "period": {
+        "start": {
+          "year": 1959
+        },
+        "end": {
+          "year": 1969
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In his written will, he asked to be **cremated** and have his ashes scattered across northern, central, and southern Vietnam to symbolize national unity. Instead, party leaders overrode his wish and preserved his body in a granite mausoleum on Ba Đình Square, modeled on **Lenin’s Mausoleum** in Moscow. Even inside the glass case, he is displayed wearing a faded khaki outfit with a pair of rubber sandals at his feet.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_Mausoleum"
+    },
+    {
+      "text": "Because of his decades underground evading colonial police, he is estimated to have used **between 50 and 200 pseudonyms**, and even official Vietnamese biographies disagree on details of his early life. The name he eventually kept, **Hồ Chí Minh** (meaning \"Bright spirit\" or \"Clear will\"), was adopted in the 1940s as a tribute to General Hou Zhiming, who helped secure his release from a Chinese Nationalist prison in 1943.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ho_Chi_Minh#Viet_Minh_movement"
+    },
+    {
+      "text": "He died of heart failure at **9:47 a.m. on 2 September 1969**, the exact anniversary of the day he had proclaimed Vietnam’s independence at Ba Đình Square in 1945. Because the date was North Vietnam’s **Independence Day**, the government delayed announcing his death until the following day, 3 September, before declaring a week of national mourning.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ho_Chi_Minh#Death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8740",
+      "reason": "As president of North Vietnam, he was the central symbol and founding leader of the communist side in the Vietnam War until his death in 1969."
+    },
+    {
+      "qid": "Q604897",
+      "reason": "His Việt Minh forces defeated the French army at the Battle of Dien Bien Phu in 1954, ending the First Indochina War and French rule."
+    },
+    {
+      "qid": "Q179910",
+      "reason": "Võ Nguyên Giáp was his closest military lieutenant, commanding the Việt Minh and North Vietnamese forces from World War II through the Vietnam War."
+    },
+    {
+      "qid": "Q192502",
+      "reason": "Ngô Đình Diệm served as president of rival South Vietnam from 1955 to 1963, opposing reunification under Ho Chi Minh’s government."
+    },
+    {
+      "qid": "Q5816",
+      "reason": "Mao Zedong’s China provided vital training, weapons, and support troops to Ho Chi Minh’s forces against both France and the United States."
+    },
+    {
+      "qid": "Q855",
+      "reason": "Joseph Stalin recognized the Democratic Republic of Vietnam in 1950 and met with Ho Chi Minh in Moscow to coordinate communist aid."
+    },
+    {
+      "qid": "Q9640",
+      "reason": "U.S. President Lyndon B. Johnson escalated American ground involvement and bombing of North Vietnam against Ho Chi Minh’s government."
+    },
+    {
+      "qid": "Q185682",
+      "reason": "He spent his early political career fighting to end French Indochina’s colonial rule over Vietnam."
+    }
+  ],
+  "meta": {
+    "qid": "Q36014",
+    "locale": "en",
+    "subjectDates": "1890–1969",
+    "approvedAt": "2026-12-30T14:36:47.975Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

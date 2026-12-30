@@ -1,0 +1,105 @@
+{
+  "overview": "Pius XI (born Achille Ratti, 1857–1939) was pope of the Catholic Church from 1922 to 1939, guiding it through the turbulent interwar years between World War I and World War II. A former manuscript scholar and Vatican librarian, he ended the nearly sixty-year standoff with the Italian state by signing the 1929 Lateran Treaties, creating the independent sovereign state of Vatican City. To protect the Church in an age of rising dictatorships, he concluded eighteen concordats—including the 1933 Reichskonkordat with Nazi Germany—while issuing landmark encyclicals on social justice (Quadragesimo anno) and condemning Italian Fascism, Nazism (Mit brennender Sorge), and Soviet Communism. By modernizing papal diplomacy and communications, including the launch of Vatican Radio, he shaped the public role of the modern papacy.",
+  "keyMoments": [
+    {
+      "date": "6 February 1922",
+      "title": "Election and first balcony blessing",
+      "text": "Following the death of Benedict XV, the longest **conclave of the 20th century** deadlocked between rival factions in the College of Cardinals. Elected as a compromise candidate on the **14th ballot**, Achille Ratti chose the name Pius XI as a \"name of peace.\" As his very first act, he revived the public **Urbi et Orbi** blessing from St. Peter's balcony—abandoned since the Italian state seized Rome in 1870—signaling a new openness to reconciliation with Italy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XI#Elevation_to_the_papacy",
+      "at": {
+        "year": 1922,
+        "month": 2
+      }
+    },
+    {
+      "date": "11 February 1929",
+      "title": "Lateran Treaties create Vatican City",
+      "text": "After years of negotiation with **Benito Mussolini**'s government, the **Lateran Treaties** resolved the longstanding \"Roman Question\" between Italy and the papacy. In exchange for relinquishing claims to the former Papal States, Pius XI became the first sovereign of an independent **Vatican City**, the smallest state in the world. The accompanying settlement paid the Vatican 1.75 billion lira for seized property, which helped fund the upkeep of its historic buildings.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XI#Relations_with_Italy_and_the_Lateran_Treaties",
+      "at": {
+        "year": 1929,
+        "month": 2
+      }
+    },
+    {
+      "date": "20 July 1933",
+      "title": "Signing of the Reichskonkordat",
+      "text": "Seeking to protect German Catholics after Adolf Hitler's rise to power, Cardinal Secretary of State **Eugenio Pacelli** signed the **Reichskonkordat** with German Vice-Chancellor Franz von Papen. The treaty promised liberty for the Church, Catholic schools, and clergy, yet it was quickly undermined as the Nazi regime dissolved the **Catholic Youth League** and began arresting priests, nuns, and lay leaders. One historian later likened the agreement to a surrender because it coincided with the collapse of Germany's Catholic Centre Party.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XI#Relations_with_Germany_and_Austria",
+      "at": {
+        "year": 1933,
+        "month": 7
+      }
+    },
+    {
+      "date": "March 1937",
+      "title": "Smuggled encyclical against Nazism",
+      "text": "With Church-state relations in Germany thoroughly broken down, Pius XI issued **Mit brennender Sorge** (\"With Deep Concern\"), the only papal encyclical ever written in German. Copies were secretly **smuggled into Germany** without advance announcement so they could be read aloud from Catholic pulpits across the country. Denouncing Nazi treaty violations and the idolizing of race and the state, the letter provoked a harsh crackdown featuring mass arrests of clergy and the seizure of church presses.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XI#Mit_brennender_Sorge",
+      "at": {
+        "year": 1937,
+        "month": 3
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Before leading the Catholic Church, Achille Ratti was a formidable Alpine climber who tackled over twenty major tours, including **Mont Blanc**, the Matterhorn, and the perilous east face of the Dufourspitze—spending a night on its 4,634-meter summit in 1889. The Italian normal route up Mont Blanc and **Pío XI Glacier**, the largest glacier in Patagonia, still bear his name.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XI#Early_life_and_career"
+    },
+    {
+      "text": "Despite his reputation as a blunt, old-school pontiff who insisted on dining alone, Pius XI was captivated by modern technology and founded **Vatican Radio** in 1931. He became the **first pope to broadcast on radio**, harnessing the new medium to speak directly to listeners far beyond Rome.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XI#Social_teachings"
+    },
+    {
+      "text": "In June 1938, Pius XI secretly asked American Jesuit John LaFarge to draft an encyclical, **Humani generis unitas**, condemning racism, antisemitism, and colonialism. Jesuit Superior-General **Wlodimir Ledóchowski** delayed the manuscript until 21 January 1939, and Pius XI died just weeks later on 10 February before he could publish it.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Pius_XI#Humani_generis_unitas"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q23559",
+      "reason": "As prime minister of Italy, he concluded the 1929 Lateran Treaties with Pius XI's papacy before clashing with him over Fascist youth policies and Italy's 1938 racial laws."
+    },
+    {
+      "qid": "Q352",
+      "reason": "His Nazi regime repeatedly broke the 1933 Reichskonkordat, prompting Pius XI's 1937 encyclical Mit brennender Sorge condemning racial supremacy and state idolatry."
+    },
+    {
+      "qid": "Q2604",
+      "reason": "As Cardinal Secretary of State Eugenio Pacelli, he negotiated the Reichskonkordat, helped draft Mit brennender Sorge, and succeeded Pius XI as pope in 1939."
+    },
+    {
+      "qid": "Q4448",
+      "reason": "He appointed Achille Ratti as papal representative in Poland and made him a cardinal in 1921, shortly before his own death triggered the 1922 conclave."
+    },
+    {
+      "qid": "Q186284",
+      "reason": "During the Red Army's advance on Warsaw in August 1920, Ratti was the only foreign diplomat who refused to flee the city."
+    }
+  ],
+  "meta": {
+    "qid": "Q42323",
+    "locale": "en",
+    "subjectDates": "1857–1939",
+    "approvedAt": "2026-12-30T14:35:25.917Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

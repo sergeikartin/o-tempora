@@ -1,0 +1,116 @@
+{
+  "overview": "Omar Khayyám was a Persian mathematician, astronomer, philosopher, and poet who lived during the Seljuk era in Nishapur, Isfahan, and Marv. As a scientist, he produced the first systematic classification and geometric solution of cubic equations using intersecting conic sections, advanced the study of Euclid's parallel postulate, and led the reform that created the highly accurate Jalali solar calendar. Though celebrated in his own lifetime primarily for mathematics and astronomy, he became world-famous centuries later through Edward FitzGerald's 1859 English translation of quatrains attributed to him, the Rubáiyát of Omar Khayyám.",
+  "keyMoments": [
+    {
+      "date": "c. 1070",
+      "title": "Classifying cubic equations with conic sections",
+      "text": "Working in Samarkand under the patronage of chief judge Abu Tahir, Khayyám wrote his landmark Treatise on Algebra, classifying **fourteen irreducible types of cubic equations**. Because ruler-and-compass methods could not solve them, he found positive roots geometrically as the **intersection points of two conic sections**, such as parabolas, circles, and hyperbolas. He candidly noted that an arithmetic formula remained out of reach—a problem left unsolved until **16th-century Italian mathematicians** cracked it.",
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/",
+      "at": {
+        "year": 1070,
+        "approximate": true
+      }
+    },
+    {
+      "date": "December 1077",
+      "title": "Critiquing Euclid's parallel postulate",
+      "text": "In his Commentary on the Difficulties Concerning the Postulates of Euclid's Elements, Khayyám rejected earlier attempts to prove Euclid's fifth postulate as circular reasoning. Examining what is now called the **Khayyám–Saccheri quadrilateral**, he systematically tested acute, obtuse, and right summit angles, inadvertently laying early groundwork for **non-Euclidean geometry**. Centuries later, Nasir al-Din al-Tusi's commentary on Khayyám's treatise reached Oxford and influenced European geometers such as Girolamo Saccheri.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Omar_Khayyam#Theory_of_parallels",
+      "at": {
+        "year": 1077,
+        "month": 12
+      }
+    },
+    {
+      "date": "1074–1079",
+      "title": "Reforming the Persian calendar",
+      "text": "Invited by Seljuk Sultan Malik-Shah I and Grand Vizier Nizam al-Mulk, Khayyám led a team of scholars at an observatory in Isfahan to recalibrate the calendar. Inaugurated on 15 March 1079, the **Jalali calendar** fixed the new year at the vernal equinox and used a 33-year cycle of 25 ordinary and 8 leap years. That cycle averaged approximately **365.2424 days**, slightly more accurate than the later Gregorian calendar's 365.2425-day average.",
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/",
+      "period": {
+        "start": {
+          "year": 1074
+        },
+        "end": {
+          "year": 1079
+        }
+      }
+    },
+    {
+      "date": "1092",
+      "title": "Collapse of royal patronage",
+      "text": "Eighteen years of stable scholarship in Isfahan ended abruptly when **Nizam al-Mulk** was murdered—thought to be by the Ismaili Assassins—and Sultan Malik-Shah I died a month later. Funding for the **Isfahan observatory** ceased, the calendar reform stalled, and hostile orthodox clerics accused Khayyám of religious skepticism. He soon set out on a pilgrimage to Mecca, which some medieval chroniclers viewed as a public defense of his orthodoxy.",
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/",
+      "at": {
+        "year": 1092
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The Arabic epithet Khayyám literally means **\"tent-maker\"**, a trade his father or forebears may have followed, which later inspired Victorian writers to dub him \"Omar the Tentmaker.\" A quatrain attributed to him plays on the image, lamenting that the man who **\"stitched the tents of science\"** had been burned by grief, with the shears of fate cutting the tent ropes of his life.",
+      "isLegend": false,
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/"
+    },
+    {
+      "text": "According to his disciple Nizami Aruzi, Khayyám once predicted in Balkh that his tomb would sit where **\"the north wind may scatter roses over it.\"** Four years after his death in Nishapur, Aruzi found the grave beneath a garden wall where overhanging **pear and apricot trees** had dropped so many flowers that the tombstone lay hidden beneath them.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Omar_Khayyam#Life"
+    },
+    {
+      "text": "One quatrain from Edward FitzGerald's loose 1859 English translation—**\"The Moving Finger writes; and, having writ, Moves on\"**—became a fixture of modern English rhetoric. It inspired the title of Agatha Christie's 1942 mystery novel The Moving Finger and was quoted by both **Martin Luther King Jr.** in his \"Beyond Vietnam\" speech and President Bill Clinton.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Omar_Khayyam#The_Moving_Finger_quatrain"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q311482",
+      "reason": "Seljuk sultan who commissioned Khayyám to build the Isfahan observatory and lead the Jalali calendar reform."
+    },
+    {
+      "qid": "Q298427",
+      "reason": "Seljuk grand vizier who invited Khayyám into Malik-Shah I's service and supported his scientific work until his 1092 assassination."
+    },
+    {
+      "qid": "Q8011",
+      "reason": "Persian polymath whose philosophical tradition shaped Khayyám, who reportedly read Avicenna's Book of Healing before dying."
+    },
+    {
+      "qid": "Q8747",
+      "reason": "Ancient Greek mathematician whose parallel postulate Khayyám analyzed in his 1077 commentary on the Elements."
+    },
+    {
+      "qid": "Q302835",
+      "reason": "Persian astronomer whose commentary on Khayyám's theory of parallels helped transmit his geometric work to Europe."
+    }
+  ],
+  "meta": {
+    "qid": "Q35900",
+    "locale": "en",
+    "subjectDates": "1048–1131",
+    "approvedAt": "2026-12-30T14:34:59.932Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
+  }
+}
