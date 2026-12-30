@@ -1,0 +1,112 @@
+{
+  "overview": "John Forbes Nash Jr. (1928–2015) was an American mathematician whose work transformed game theory, differential geometry, and the study of partial differential equations. As a graduate student at Princeton University, he introduced the Nash equilibrium and related concepts for non-cooperative games, and in the 1950s he proved the Nash embedding theorems and helped resolve Hilbert's nineteenth problem. Diagnosed with schizophrenia in 1959, he spent decades largely away from academic life before gradually recovering and returning to mathematics. Awarded both the 1994 Nobel Memorial Prize in Economic Sciences and the 2015 Abel Prize, he remains the only person to receive both honors.",
+  "keyMoments": [
+    {
+      "date": "1950",
+      "title": "A short thesis reshapes game theory",
+      "text": "As a graduate student at Princeton University, Nash earned his doctorate with a 28-page dissertation on **noncooperative games** supervised by Albert W. Tucker. Published in the Annals of Mathematics the following year, the work introduced the **Nash equilibrium**, a way to analyze strategic situations where no player gains by unilaterally changing course. His approach deviated from the prevailing framework of John von Neumann and Oskar Morgenstern and became foundational across economics and the social sciences.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr.",
+      "at": {
+        "year": 1950
+      }
+    },
+    {
+      "date": "1953–1958",
+      "title": "Breakthroughs in geometry and equations",
+      "text": "While at MIT and on sabbatical at the Institute for Advanced Study, Nash tackled a series of deep, long-standing mathematical problems. He proved the **Nash embedding theorems** by solving systems of nonlinear partial differential equations, introducing a novel technique to overcome the loss of regularity that later became the **Nash–Moser theorem**. Independently of **Ennio De Giorgi**, he also established regularity results for elliptic and parabolic equations, resolving Hilbert's nineteenth problem after nearly six decades.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr.",
+      "period": {
+        "start": {
+          "year": 1953
+        },
+        "end": {
+          "year": 1958
+        }
+      }
+    },
+    {
+      "date": "1959–1970",
+      "title": "Mental illness interrupts a brilliant career",
+      "text": "In early 1959, Nash began experiencing severe paranoid delusions, resigning from MIT after an incoherent lecture at Columbia University and being diagnosed with **schizophrenia** at McLean Hospital. Over the next decade, he was repeatedly hospitalized involuntarily in New Jersey, where he received antipsychotic medication and insulin shock therapy. After his final discharge in 1970, he stopped taking medication and lived at the home of his former wife, **Alicia Lardé**, gradually recovering in a supportive environment near Princeton's mathematics department.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr.",
+      "period": {
+        "start": {
+          "year": 1959
+        },
+        "end": {
+          "year": 1970
+        }
+      }
+    },
+    {
+      "date": "1994–2015",
+      "title": "Global recognition and a sudden end",
+      "text": "Following his gradual recovery, Nash won the 1994 **Nobel Memorial Prize in Economic Sciences** alongside John Harsanyi and Reinhard Selten for his graduate-school work on non-cooperative games. His life later reached a wide audience through Sylvia Nasar's 1998 biography and the 2001 film A Beautiful Mind. In May 2015, he received the **Abel Prize** in Oslo with Louis Nirenberg—only to be killed alongside his wife four days later in a New Jersey Turnpike taxi crash on the ride home from the airport.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr.",
+      "period": {
+        "start": {
+          "year": 1994
+        },
+        "end": {
+          "year": 2015
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When Nash applied to graduate school in 1948, his former Carnegie Tech professor Richard Duffin wrote a recommendation letter consisting of a single line: **“He is a mathematical genius.”** Despite offers from Harvard, Chicago, and Michigan, Nash chose **Princeton**, partly because department chair Solomon Lefschetz offered him a more generous fellowship that convinced him he was valued more.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr."
+    },
+    {
+      "text": "In 2015, Nash became the **only person** to have won both the Nobel Memorial Prize in Economic Sciences and the Abel Prize in mathematics. The two honors recognized completely different halves of his career: the 1994 prize honored his **game theory** thesis from 1950, while the 2015 prize celebrated his later work on nonlinear partial differential equations.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1994/nash/facts/"
+    },
+    {
+      "text": "In 2011, the National Security Agency declassified letters Nash had written in the 1950s proposing a new **encryption–decryption machine**. The documents revealed that he had anticipated core ideas of **modern cryptography**, including security grounded in computational hardness, decades before they became standard practice.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr."
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q17455",
+      "reason": "Co-author of the dominant game-theory framework that Nash's equilibrium theory extended and challenged at Princeton."
+    },
+    {
+      "qid": "Q41585",
+      "reason": "German mathematician whose nineteenth problem on regularity in the calculus of variations was resolved by the De Giorgi–Nash theorem."
+    },
+    {
+      "qid": "Q7191",
+      "reason": "International award whose Economic Sciences prize Nash shared in 1994 for his pioneering analysis of non-cooperative games."
+    },
+    {
+      "qid": "Q1325",
+      "reason": "Economist whose views on money and monetary authority Nash cited as parallel to his own proposal for \"Ideal Money.\""
+    }
+  ],
+  "meta": {
+    "qid": "Q128736",
+    "locale": "en",
+    "subjectDates": "1928–2015",
+    "approvedAt": "2026-12-30T15:16:14.277Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

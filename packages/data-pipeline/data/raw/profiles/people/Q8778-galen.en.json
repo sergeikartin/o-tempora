@@ -1,0 +1,129 @@
+{
+  "overview": "Galen of Pergamon was a 2nd-century Greek physician, surgeon, and philosopher who became Rome's most influential medical authority, serving emperors including Marcus Aurelius, Commodus, and Septimius Severus. Working under Roman prohibitions against human dissection, he built a comprehensive system of anatomy, physiology, and humoral medicine from animal dissections, clinical observation, and treatises such as On the Usefulness of the Parts of the Body. His surviving Greek texts form one of the largest bodies of work from antiquity, and his theories dominated Western and Islamic medicine for more than 1,300 years until later scholars such as Ibn al-Nafis and Andreas Vesalius overturned key anatomical errors.",
+  "keyMoments": [
+    {
+      "date": "157",
+      "title": "Surgeon to the gladiators",
+      "text": "After years of medical study and travel ending in Alexandria, he returned to **Pergamon** at age 28 to serve as physician to the **gladiators of the High Priest of Asia**. He claimed he won the appointment after eviscerating an ape, challenging rival doctors to repair it, and performing the surgery himself when they refused. Over four years treating fractures and severe trauma, he studied living anatomy through wounds he called windows into the body, and only **five gladiators died** during his tenure compared with sixty under his predecessor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Galen#Medical_education",
+      "at": {
+        "year": 157
+      }
+    },
+    {
+      "date": "162–169",
+      "title": "Imperial court and the Antonine Plague",
+      "text": "Moving to **Rome** in 162, he built a prominent practice through public demonstrations and sharp disputes with local physicians, then fled briefly after being warned that rivals might poison him. Emperor **Marcus Aurelius** summoned him back during the **Antonine Plague**, an epidemic widely identified as smallpox that killed millions across the empire. Released from campaigning in Germany after reporting that the healing god Asclepius opposed the trip, he remained in Rome as personal physician to the young heir Commodus and wrote extensively at court.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Galen#Rome",
+      "period": {
+        "start": {
+          "year": 162
+        },
+        "end": {
+          "year": 169
+        }
+      }
+    },
+    {
+      "date": "c. 162–190",
+      "title": "Public dissections and the squealing pig",
+      "text": "Because Roman law barred the dissection of human cadavers, he relied on living and dead animals—especially **Barbary apes and pigs**—to map the nervous, circulatory, and respiratory systems. In one celebrated public demonstration, he cut open a **squealing pig** and tied off its **recurrent laryngeal nerve**, instantly silencing the animal while it continued to struggle. That experiment refuted Stoic claims that the heart controlled speech and established the brain's role in generating the voice.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Galen#Anatomy",
+      "period": {
+        "start": {
+          "year": 162,
+          "approximate": true
+        },
+        "end": {
+          "year": 190,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "192",
+      "title": "Loss in the Temple of Peace fire",
+      "text": "A fire in Rome's **Temple of Peace** in 192 destroyed a large share of his stored writings, particularly his **treatises on philosophy**. The catastrophe left historians with only a fraction of his output, though he continued writing compendiums on drugs, diagnostics, and therapeutics in his final years. Even after the fire, his surviving works total roughly **three million words**, thought to represent less than a third of the complete library he once produced.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Galen#Published_works",
+      "at": {
+        "year": 192
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To keep pace with his output, he reportedly employed **twenty scribes** to take down his words, producing as many as **500 treatises** totaling around 10 million words. Even with most of that library lost, his surviving writings still make up one of the **largest single-author bodies of text** from antiquity.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Galen#Published_works"
+    },
+    {
+      "text": "His Greek name comes from the adjective meaning **calm**—a sharp irony for a physician famous in Rome for **fierce public disputes** and impatience with rivals who relied on mysticism rather than observation.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Galen#Biography"
+    },
+    {
+      "text": "Even during his lifetime, **forgeries and pirated editions** circulated under his name, prompting him to write On His Own Books to catalog which works were genuinely his. Spurious treatises in Latin, Arabic, and Greek kept appearing all the way through the Renaissance.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Galen#Published_works"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q5264",
+      "reason": "His medical system built directly on Hippocrates' four-humors theory and synthesized the Hippocratic tradition for later centuries."
+    },
+    {
+      "qid": "Q1430",
+      "reason": "He served Marcus Aurelius as court physician during the Antonine Plague, and the emperor praised him as first among doctors and unique among philosophers."
+    },
+    {
+      "qid": "Q599141",
+      "reason": "He witnessed and documented the symptoms of the Antonine Plague—later nicknamed the Plague of Galen—in Rome and among troops at Aquileia."
+    },
+    {
+      "qid": "Q1434",
+      "reason": "He acted as personal physician to Commodus from childhood through much of the emperor's reign."
+    },
+    {
+      "qid": "Q170267",
+      "reason": "Using human cadaver dissections in the 16th century, Vesalius overturned key anatomical errors derived from Galen's reliance on monkeys and other animals."
+    },
+    {
+      "qid": "Q8011",
+      "reason": "Avicenna elaborated on Galen's medical writings in The Canon of Medicine, carrying Galenic theory through the Islamic world and medieval Europe."
+    },
+    {
+      "qid": "Q859",
+      "reason": "He adapted Plato's tripartite soul into a physiological model linking reason, spirit, and appetite to the brain, heart, and liver."
+    }
+  ],
+  "meta": {
+    "qid": "Q8778",
+    "locale": "en",
+    "subjectDates": "129–215",
+    "approvedAt": "2026-12-30T15:20:31.385Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
+  }
+}

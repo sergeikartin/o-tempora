@@ -1,0 +1,121 @@
+{
+  "overview": "Kahlil Gibran (1883–1931) was a Lebanese-American writer, poet, and visual artist born in Bsharri in Ottoman-ruled Mount Lebanon who spent much of his life in Boston and New York City. Writing first in Arabic and later primarily in English, he helped reshape modern Arabic literature through his romantic, spiritual prose and leadership of the New York Pen League, while also creating more than 700 drawings and paintings. He is best known for The Prophet (1923), a cycle of poetic essays that has never gone out of print and has been translated into more than 100 languages. Though coolly received by critics at first, it became one of the best-selling books of all time and cemented his reputation as a cross-cultural literary icon.",
+  "keyMoments": [
+    {
+      "date": "June 1895",
+      "title": "Immigration to Boston",
+      "text": "After Gibran’s father was imprisoned for embezzlement and the family’s property was confiscated, his mother Kamila emigrated to the United States with her four children. They settled in **Boston’s South End**, then the second-largest Syrian-Lebanese-American community in the country, where she peddled lace and linens door-to-door. At the Josiah Quincy School, officials anglicized his name to “Kahlil Gibran” and placed him in an immigrant English class. Through a settlement-house art school, teachers soon introduced him to photographer and publisher **F. Holland Day**, who championed his early drawings and made his face a fixture of Boston gallery exhibitions.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khalil_Gibran",
+      "at": {
+        "year": 1895,
+        "month": 6
+      }
+    },
+    {
+      "date": "1904–1910",
+      "title": "Artistic debut and patronage",
+      "text": "Following a brief return to Beirut to study Arabic literature and a devastating pair of years in which he lost his sister, half-brother, and mother, Gibran held his **first art exhibition** in January 1904 at Day’s Boston studio. There he met **Mary Haskell**, a school headmistress nine years his senior who became his lifelong patron, confidante, and editor of his English writings. With her financial backing, he moved to Paris in 1908 to study painting, drifting toward Symbolism and meeting Syrian political dissidents. That same year, his Arabic novel Spirits Rebellious attacked secular and religious authority so fiercely that, according to later accounts, priestly zealots burned copies in a Beirut marketplace.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khalil_Gibran",
+      "period": {
+        "start": {
+          "year": 1904
+        },
+        "end": {
+          "year": 1910
+        }
+      }
+    },
+    {
+      "date": "1918–1920",
+      "title": "Switching to English and the Pen League",
+      "text": "Settled in a Manhattan studio he called “The Hermitage,” Gibran pivoted from Arabic to English prose in 1918 with **The Madman**, his first book published by Alfred A. Knopf. Two years later, he helped re-found the **New York Pen League** alongside fellow émigré writers including Mikhail Naimy, Nasib Arida, and Abd al-Masih Haddad. By pairing colloquial directness with biblical rhythms, the circle pushed Arabic poetry away from rigid classical conventions. That blend of immigrant restlessness and spiritual inquiry helped make him the leading voice of the Mahjar literary movement.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khalil_Gibran",
+      "period": {
+        "start": {
+          "year": 1918
+        },
+        "end": {
+          "year": 1920
+        }
+      }
+    },
+    {
+      "date": "1923",
+      "title": "Publication of The Prophet",
+      "text": "In 1923, Knopf published **The Prophet** in New York, gathering poetic reflections on love, work, sorrow, and death into a single slender volume. Initial critical reaction was cool, yet readers embraced the book immediately, keeping it continuously in print ever since. Within Gibran’s lifetime, it was already translated into German and French, carrying his fame to both sides of the Atlantic. Decades later, the 1960s American counterculture and New Age movement propelled it into **more than 100 languages**, turning a quiet debut into one of the most translated books in history.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khalil_Gibran",
+      "at": {
+        "year": 1923
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In his 1925 essay The New Frontier, Gibran asked whether readers were politicians wondering what their country could do for them, or zealous citizens asking what they could do for their country. Nearly four decades later, President **John F. Kennedy** may have echoed that phrasing in his 1961 inaugural address with his famous line, “Ask not what your country can do for you – ask what you can do for your country.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khalil_Gibran"
+    },
+    {
+      "text": "After Gibran died in 1931 and willed his studio contents to his patron Mary Haskell, she and his secretary **Barbara Young** discovered he had saved all of Haskell’s love letters. Stunned by a devotion she had barely known existed, Young begged Haskell to burn them. Haskell initially agreed, then **changed her mind**, preserving the correspondence that was later published as Beloved Prophet.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khalil_Gibran"
+    },
+    {
+      "text": "Few twentieth-century poets migrated so easily into rock and pop culture. **Elvis Presley** cherished a marked-up copy of The Prophet given to him in 1956 for the rest of his life, while David Bowie dropped Gibran’s name into “The Width of a Circle” on his 1970 album. Even more directly, **John Lennon** adapted a line from Gibran’s 1926 book Sand and Foam for the Beatles’ 1968 song “Julia.”",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khalil_Gibran"
+    },
+    {
+      "text": "In 2009, astronomers named a **pit-floor crater on Mercury** in Gibran’s honor, located in the east of the planet’s Shakespeare quadrangle. First discovered by the Mariner 10 spacecraft in 1974, the crater contains a nearly circular, rimless volcanic pit roughly 29 kilometers across—thought to have formed when retreating magma caused the surface to collapse like a caldera on Earth.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gibran_(crater)"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q41513",
+      "reason": "William Blake’s visionary poetry and art strongly shaped Gibran’s spiritual imagery and commitment to combining writing with painting."
+    },
+    {
+      "qid": "Q30755",
+      "reason": "Auguste Rodin met Gibran in Paris and helped reintroduce him to the poetry and drawings of William Blake."
+    },
+    {
+      "qid": "Q9696",
+      "reason": "John F. Kennedy’s famous 1961 inaugural exhortation may have drawn on a closely similar passage in Gibran’s 1925 essay The New Frontier."
+    },
+    {
+      "qid": "Q1203",
+      "reason": "John Lennon adapted a line from Gibran’s 1926 book Sand and Foam for the Beatles’ 1968 song “Julia.”"
+    },
+    {
+      "qid": "Q303",
+      "reason": "Elvis Presley kept and annotated a copy of The Prophet for the rest of his life after receiving it as a gift in 1956."
+    },
+    {
+      "qid": "Q361",
+      "reason": "World War I and the accompanying famine in Mount Lebanon spurred Gibran’s relief work in New York and deeply shaped his political writing."
+    }
+  ],
+  "meta": {
+    "qid": "Q47737",
+    "locale": "en",
+    "subjectDates": "1883–1931",
+    "approvedAt": "2026-12-30T15:26:53.880Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

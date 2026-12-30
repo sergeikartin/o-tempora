@@ -1,0 +1,125 @@
+{
+  "overview": "Friedrich Engels (1820–1895) was a German philosopher, social theorist, and revolutionary socialist best known for his lifelong collaboration with Karl Marx. Born into a prosperous cotton-mill family in Prussia, he broke with his devoutly Pietist upbringing and used his firsthand view of industrial poverty in Manchester to write The Condition of the Working Class in England (1845). Alongside Marx, he co-authored The Communist Manifesto (1848), developed the framework of Marxism, and later spent two decades as a Manchester businessman financing Marx's research. After Marx died in 1883, Engels edited and published the second and third volumes of Das Kapital, becoming the leading interpreter of Marxist theory for Europe's growing socialist parties.",
+  "keyMoments": [
+    {
+      "date": "1842–1845",
+      "title": "Documenting Manchester's industrial poor",
+      "text": "In 1842, Engels's father sent him to Manchester to clerk at the family's Ermen & Engels cotton mill, hoping commerce would cure his radicalism. Guided through the slums of Salford by Irish factory worker **Mary Burns**, he saw the human toll of early industrial capitalism up close and blended his observations with parliamentary reports in **The Condition of the Working Class in England** (1845). Instead of reforming him, the city convinced him that economic forces shaped modern history and made the **industrial working class** the agent of its own emancipation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Engels",
+      "period": {
+        "start": {
+          "year": 1842
+        },
+        "end": {
+          "year": 1845
+        }
+      }
+    },
+    {
+      "date": "1844–1848",
+      "title": "Co-founding Marxism and the Manifesto",
+      "text": "A ten-day meeting in Paris in August 1844 sealed a permanent partnership between Engels and **Karl Marx**, replacing their frosty first encounter in Cologne two years earlier. Together in Brussels, they drafted **The German Ideology**, arguing that material life and class relations shape politics and ideas rather than abstract philosophy. When the Communist League commissioned a program, Marx reshaped Engels's catechism drafts into **The Communist Manifesto** (1848), published just as revolutions erupted across Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Engels",
+      "period": {
+        "start": {
+          "year": 1844
+        },
+        "end": {
+          "year": 1848
+        }
+      }
+    },
+    {
+      "date": "1850–1870",
+      "title": "A double life funding Marx",
+      "text": "After the defeat of the 1848 revolutions, Engels returned to **Ermen & Engels** in Manchester in November 1850 so he could support Marx's impoverished family in London. Though he loathed what he called \"accursed commerce,\" he navigated office politics, became a firm partner in 1864, and sent Marx between **£3,000 and £4,000** over twenty years. That steady cotton-mill income effectively bankrolled **Das Kapital**, turning a respectable Manchester merchant into the hidden patron of revolutionary communism.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Engels",
+      "period": {
+        "start": {
+          "year": 1850
+        },
+        "end": {
+          "year": 1870
+        }
+      }
+    },
+    {
+      "date": "1883–1894",
+      "title": "Preserving Marx's unfinished capital",
+      "text": "When Karl Marx died in March 1883, Engels stepped out from his longtime supporting role to guard their shared legacy and advise Europe's socialist parties. He spent more than a decade deciphering Marx's near-illegible notes and tangled drafts, calling the effort a Sisyphean task before bringing out **Volume II** of Das Kapital in 1885 and **Volume III** in 1894. Although later scholars questioned where he smoothed over Marx's doubts, his editing ensured **the centerpiece of Marxist economics** reached print.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Engels",
+      "period": {
+        "start": {
+          "year": 1883
+        },
+        "end": {
+          "year": 1894
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "While secretly financing revolutionary socialism, Engels rode with the **Cheshire Hounds**, one of England's most aristocratic fox hunts, and belonged to exclusive Manchester gentlemen's clubs. Marx's family affectionately nicknamed him **\"The General\"** for his military journalism on the Crimean and American Civil Wars, and Engels half-seriously treated fox hunting as practical training for cavalry service.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Engels"
+    },
+    {
+      "text": "For decades, Engels condemned bourgeois marriage as a form of property relation and lived outside wedlock first with **Mary Burns** and, after her death in 1863, with her sister **Lizzy Burns**. Yet on 11 September 1878, respecting what he presumed was Lizzy's deathbed wish as a devout Catholic, he married her the evening before she died.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Engels"
+    },
+    {
+      "text": "A jovial conversationalist who balanced heavy drinking with a strict work ethic, Engels was also an extraordinary **polyglot** who corresponded with socialists across Europe in their own tongues. He even boasted to his sister that he could converse in **25 languages**, a playful exaggeration that reflected the rare linguistic reach he later used inside the International Working Men's Association.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Engels"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9061",
+      "reason": "Collaborated with Engels for forty years to create Marxism, co-authored The Communist Manifesto, and relied on Engels's financial support to write Das Kapital."
+    },
+    {
+      "qid": "Q40591",
+      "reason": "Co-authored with Marx in 1848 from Engels's earlier drafts, becoming the defining manifesto of modern socialism."
+    },
+    {
+      "qid": "Q3588",
+      "reason": "Engels edited the Neue Rheinische Zeitung in Cologne and fought in armed uprisings in 1849 before being forced into exile in England."
+    },
+    {
+      "qid": "Q9235",
+      "reason": "Hegel's dialectical philosophy shaped Engels's intellectual break from Pietism and became the foundation he and Marx recast in materialist terms."
+    },
+    {
+      "qid": "Q2269",
+      "reason": "Manchester's cotton mills and slums supplied the empirical basis for Engels's The Condition of the Working Class in England."
+    },
+    {
+      "qid": "Q1394",
+      "reason": "Drew on Engels's popularizations of Marxism and his tactical debates as a key influence on Bolshevik ideology."
+    }
+  ],
+  "meta": {
+    "qid": "Q34787",
+    "locale": "en",
+    "subjectDates": "1820–1895",
+    "approvedAt": "2026-12-30T15:21:46.225Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

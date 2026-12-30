@@ -1,0 +1,124 @@
+{
+  "overview": "Francisco Franco was a Spanish general who led the Nationalist coalition to victory in the Spanish Civil War (1936–1939) and ruled Spain as a dictator from 1939 until his death in 1975. Born into a naval family in Galicia, he rose rapidly through colonial warfare in Morocco before turning against the Second Spanish Republic in the July 1936 coup. His regime combined severe repression—tens of thousands executed and hundreds of thousands imprisoned or exiled—with late-1950s economic liberalization that produced the rapid growth of the Spanish miracle. By keeping Spain out of World War II, aligning with the United States during the Cold War, and designating Prince Juan Carlos as his heir, Franco shaped four decades of Spanish history before his death opened the path to democracy.",
+  "keyMoments": [
+    {
+      "date": "1926",
+      "title": "Rapid rise in Morocco",
+      "text": "After earning a reputation for ruthless efficiency in North Africa and rising to command the **Spanish Foreign Legion**, Franco led the first wave of troops ashore at Al Hoceima in 1925. Combined with a French advance from the south, the landing broke the Republic of the Rif and ended the long colonial rebellion. In February 1926, at age 33, he was promoted to **brigadier general**, widely described at the time as the youngest general in Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Franco#Rif_War_and_advancement_through_the_ranks",
+      "at": {
+        "year": 1926,
+        "month": 2
+      }
+    },
+    {
+      "date": "1936–1939",
+      "title": "Victory in the Spanish Civil War",
+      "text": "Joining the July 1936 military coup, Franco flew to Spanish Morocco to command the **Army of Africa** and airlifted troops across the Strait of Gibraltar with aircraft supplied by Adolf Hitler and Benito Mussolini. After the deaths of rival rebel commanders, he was proclaimed head of state on 1 October 1936 and forcibly merged competing right-wing factions into a single party, the FET y de las JONS. Three years of bitter fighting ended on 1 April 1939 with the surrender of the **Second Spanish Republic**, launching the postwar White Terror that historians estimate claimed between 100,000 and 200,000 lives overall.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Franco#Rise_to_power",
+      "period": {
+        "start": {
+          "year": 1936,
+          "month": 7
+        },
+        "end": {
+          "year": 1939,
+          "month": 4
+        }
+      }
+    },
+    {
+      "date": "October 1940",
+      "title": "Meeting Hitler at Hendaye",
+      "text": "When Adolf Hitler met him on the French-Spanish border to press for Spain's entry into World War II, Franco presented sweeping demands for food, fuel, Gibraltar, and French North Africa. Hitler refused to risk alienating Vichy France, and the talks ended without a binding commitment—Hitler later remarked he would rather have teeth pulled than negotiate with Franco again. Though Franco sent the volunteer **Blue Division** to fight the Soviet Union on the Eastern Front, Spain remained formally **non-belligerent** and shifted back toward neutrality by late 1943.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Franco#World_War_II",
+      "at": {
+        "year": 1940,
+        "month": 10
+      }
+    },
+    {
+      "date": "1959–1975",
+      "title": "Economic opening and succession",
+      "text": "After years of postwar stagnation under autarky pushed Spain near bankruptcy, Franco replaced ideological loyalists with technocrats who launched the **1959 Stabilisation and Liberalisation Plan**. Opening the economy to foreign capital, trade, and tourism sparked the **Spanish miracle**, making Spain the world's second-fastest growing economy between 1959 and 1973. In 1969, Franco designated **Prince Juan Carlos** as his heir; following his death in November 1975, the restored monarchy oversaw Spain's transition to democracy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Franco#Economic_policy",
+      "period": {
+        "start": {
+          "year": 1959
+        },
+        "end": {
+          "year": 1975,
+          "month": 11
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Years after becoming head of state, Franco published a brief novel called Raza under the pseudonym **Jaime de Andrade**. Historians note that its idealized protagonist reads like the father Franco wished he had—his own father, a naval officer, had abandoned the family when Franco was fourteen to marry another woman, a rift Franco never repaired.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Franco#Early_life"
+    },
+    {
+      "text": "During a 1916 assault at El Biutz in Morocco, a 23-year-old Franco was shot in the abdomen—the only wound he suffered in ten years of fighting—and was not expected to live. His survival convinced the Moroccan colonial troops under his command that he carried **baraka**, a spiritual blessing of divine protection.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Franco#Rif_War_and_advancement_through_the_ranks"
+    },
+    {
+      "text": "After dying in 1975, Franco was buried at the **Valley of the Fallen**, a monumental basilica built using the forced labor of political prisoners—making him the only person interred there who did not die in the Spanish Civil War. In October 2019, after a Supreme Court ruling cleared legal appeals, Spain's government **exhumed his remains** and reburied them privately beside his wife at Mingorrubio Cemetery.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_Franco#Exhumation_and_reburial"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q10859",
+      "reason": "Led the Nationalist rebellion that began in July 1936 and defeated the Second Spanish Republic in April 1939."
+    },
+    {
+      "qid": "Q19943",
+      "reason": "Nominated by Franco in 1969 as his heir to the restored monarchy, succeeding him after his death in November 1975."
+    },
+    {
+      "qid": "Q352",
+      "reason": "Supplied aircraft and the Condor Legion to Franco's Nationalists and met him at Hendaye in 1940 over Spain's possible entry into World War II."
+    },
+    {
+      "qid": "Q23559",
+      "reason": "Backed Franco's Civil War campaign with Italian troops and aircraft and met him in Bordighera in 1941."
+    },
+    {
+      "qid": "Q766437",
+      "reason": "Proved himself as a Spanish Foreign Legion commander in Morocco, rising to brigadier general in 1926 at age 33."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Kept Spain formally non-belligerent throughout the conflict while leaning toward the Axis early on and sending the Blue Division to the Eastern Front."
+    },
+    {
+      "qid": "Q18363",
+      "reason": "Presented Franco at court and overruled officials to grant his early promotion; Franco later regretted the king's 1931 exile."
+    }
+  ],
+  "meta": {
+    "qid": "Q29179",
+    "locale": "en",
+    "subjectDates": "1892–1975",
+    "approvedAt": "2026-12-30T15:22:03.698Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

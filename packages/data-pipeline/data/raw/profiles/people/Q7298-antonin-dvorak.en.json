@@ -1,0 +1,126 @@
+{
+  "overview": "Antonín Dvořák was a Czech Romantic composer who blended the folk rhythms and melodies of Bohemia and Moravia with the classical symphonic tradition. Rising from poverty as a Prague church organist, he achieved international fame in 1878 with his Slavonic Dances after Johannes Brahms championed his work. During a landmark tenure directing the National Conservatory of Music in New York (1892–1895), he composed his Symphony No. 9, From the New World, and his Cello Concerto in B minor. Returning to Bohemia, he cemented his national legacy with the opera Rusalka (1901) and left a lasting imprint on both Czech and American classical music.",
+  "keyMoments": [
+    {
+      "date": "1874–1878",
+      "title": "Austrian State Prize and Brahms",
+      "text": "Still struggling as a little-known Prague church organist, Dvořák submitted 15 compositions to the Austrian State Prize competition in 1874, impressing a jury that included **Johannes Brahms**. After his third win in 1877, Brahms recommended him to his Berlin publisher, Fritz Simrock, who commissioned a set of folk-inspired piano duets modeled on Brahms's Hungarian Dances. The resulting **Slavonic Dances** (Op. 46), published in 1878, sparked an immediate rush on German music shops and launched Dvořák's international career.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k#International_reputation",
+      "period": {
+        "start": {
+          "year": 1874
+        },
+        "end": {
+          "year": 1878
+        }
+      }
+    },
+    {
+      "date": "1883–1885",
+      "title": "Breakthrough in Britain",
+      "text": "A London performance of Dvořák's sacred choral work **Stabat Mater** at the Royal Albert Hall in 1883 ignited enthusiastic demand across Britain and the United States, a year before Vienna and Germany embraced him. Invited to conduct in London, he wrote his **Symphony No. 7** for the Philharmonic Society and led its premiere in 1885. That summer he returned to conduct his cantata The Spectre's Bride with a chorus of 500 voices and an orchestra of 150, marking the greatest triumph of his career to that point.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k#Reception_in_Britain",
+      "period": {
+        "start": {
+          "year": 1883
+        },
+        "end": {
+          "year": 1885
+        }
+      }
+    },
+    {
+      "date": "1892–1893",
+      "title": "Directing New York's National Conservatory",
+      "text": "Lured by a lavish annual salary of $15,000, Dvořák became director of the **National Conservatory of Music** in New York City in 1892. Urging Americans to build a national style from African-American spirituals—introduced to him by student **Harry Burleigh**—and Native American melodies, he wrote his Symphony No. 9, **From the New World**, premiered by the New York Philharmonic in 1893 to tumultuous applause. During a summer stay in the Czech-speaking village of Spillville, Iowa, he also composed his famous American String Quartet.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k#United_States",
+      "period": {
+        "start": {
+          "year": 1892
+        },
+        "end": {
+          "year": 1893
+        }
+      }
+    },
+    {
+      "date": "1895–1901",
+      "title": "Return to Bohemia and Rusalka",
+      "text": "Severe pay cuts following the Panic of 1893 and growing homesickness drove Dvořák back to Bohemia in 1895, shortly after he finished his celebrated **Cello Concerto in B minor**. Turning away from symphonies in his final years, he focused on symphonic poems and Czech-language operas. In 1901 his fairy-tale opera **Rusalka** premiered to become by far the most successful of his ten operas, the same year the emperor appointed him to the Austrian House of Lords.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k#Return_to_Europe_and_last_years",
+      "period": {
+        "start": {
+          "year": 1895
+        },
+        "end": {
+          "year": 1901
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "When astronaut Neil Armstrong flew to the Moon during the **Apollo 11 mission** in 1969, he carried a recording of Dvořák's Symphony No. 9, **From the New World**. Written in New York more than seven decades earlier, the work became a fitting soundtrack for humanity's first journey to another world.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k#Symphonies"
+    },
+    {
+      "text": "While Dvořák worked in New York, **Johannes Brahms** volunteered to proofread his German scores for publisher Fritz Simrock. Dvořák marveled at the gesture, remarking that no other musician of Brahms's stature in the world would take on such a tedious chore. Later, in 1896, Brahms even offered his personal fortune to persuade Dvořák to move to Vienna, moving both Dvořák and his wife to tears before he politely declined to leave Bohemia.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k#United_States"
+    },
+    {
+      "text": "Because Dvořák's first four symphonies were lost or left unpublished during his lifetime and the remaining five appeared out of order, the numbering of his symphonies shifted for decades. His **New World Symphony** was originally published as **No. 5**, later became known as No. 8, and was only fixed as No. 9 in critical editions during the 1950s.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k#Numbering"
+    },
+    {
+      "text": "Growing up in Nelahozeves near a newly built railway station sparked a **lifelong passion for trains** in Dvořák, an enthusiasm that stayed with him long after he became a celebrated international composer.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k#Early_life"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7294",
+      "reason": "Mentor and Austrian State Prize juror who recommended Dvořák to publisher Fritz Simrock and proofread his scores during his American stay."
+    },
+    {
+      "qid": "Q48173",
+      "reason": "Chief conductor of Prague's Provisional Theatre whose Czech musical nationalism shaped Dvořák's style and who premiered his Third and Fourth Symphonies."
+    },
+    {
+      "qid": "Q7315",
+      "reason": "Contemporary composer who influenced Dvořák to visit Russia in 1890 to conduct performances of his works in Moscow and St. Petersburg."
+    },
+    {
+      "qid": "Q7312",
+      "reason": "Composer Dvořák cited in 1894 as a foremost classical model, whose lyrical tradition deeply informed his symphonies."
+    },
+    {
+      "qid": "Q1511",
+      "reason": "Composer Dvořák admired from 1857 and played under in Prague in 1863, strongly influencing his operas and early orchestral writing."
+    }
+  ],
+  "meta": {
+    "qid": "Q7298",
+    "locale": "en",
+    "subjectDates": "1841–1904",
+    "approvedAt": "2026-12-30T15:25:17.080Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

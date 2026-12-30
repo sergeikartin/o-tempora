@@ -1,0 +1,132 @@
+{
+  "overview": "Frederick II of Prussia (1712–1786), known as Frederick the Great, ruled Prussia from 1740 until his death and transformed it from a scattered regional state into a major European power. He seized the wealthy province of Silesia from Habsburg Austria, survived a crushing coalition in the Seven Years' War, and gained Royal Prussia in the First Partition of Poland. At home he embodied enlightened absolutism, reforming the courts and civil service, draining marshland, and welcoming French philosophers such as Voltaire to his court. A gifted flutist and influential military theorist, he built the disciplined army and administrative foundations that shaped German history for the next two centuries.",
+  "keyMoments": [
+    {
+      "date": "1730",
+      "title": "A failed escape ends in execution",
+      "text": "As a teenager, Frederick clashed fiercely with his authoritarian father, **Frederick William I**, who despised his son's love of music and French literature. In August 1730, the 18-year-old prince plotted to flee to Britain with his close friend, officer **Hans Hermann von Katte**. Betrayed and imprisoned in Küstrin, Frederick was forced to watch Katte's beheading on 6 November 1730 and fainted just before the blade fell. Pardoned afterward, he submitted to years of strict administrative training that hardened him for kingship.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_the_Great#Katte_affair",
+      "at": {
+        "year": 1730,
+        "month": 11
+      }
+    },
+    {
+      "date": "1740–1745",
+      "title": "Seizing Silesia from Austria",
+      "text": "Months after taking the throne in 1740, Frederick rejected the Pragmatic Sanction and invaded the Habsburg province of **Silesia**, occupying most of it within seven weeks. At his first battle, **Mollwitz**, he fled when his cavalry broke, leaving Prussian infantry to win without him—a humiliation he later called his school. Two Silesian wars ended with the 1745 **Treaty of Dresden**, which confirmed Prussian control, nearly doubled its population, and first earned the 33-year-old king the title \"the Great.\"",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_the_Great#War_of_the_Austrian_Succession",
+      "period": {
+        "start": {
+          "year": 1740,
+          "month": 12
+        },
+        "end": {
+          "year": 1745,
+          "month": 12
+        }
+      }
+    },
+    {
+      "date": "1756–1763",
+      "title": "Surviving the Seven Years' War",
+      "text": "Facing a coalition of Austria, France, Russia, and Sweden, Frederick preemptively invaded Saxony in 1756, igniting the **Seven Years' War**. Brilliant victories at Rossbach and Leuthen were offset by devastating defeats like Kunersdorf, where nearly half his army was destroyed and a bullet smashed a snuffbox in his coat. By January 1762, Prussia stood on the brink of collapse until the sudden death of Empress Elizabeth brought her Prussophile nephew **Peter III** to the Russian throne. Russia's abrupt withdrawal broke the coalition and let Frederick keep Silesia under the **Treaty of Hubertusburg**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_the_Great#Seven_Years'_War",
+      "period": {
+        "start": {
+          "year": 1756,
+          "month": 8
+        },
+        "end": {
+          "year": 1763
+        }
+      }
+    },
+    {
+      "date": "1772",
+      "title": "Connecting the realm through partition",
+      "text": "Seeking a land bridge between Brandenburg, Pomerania, and East Prussia, Frederick joined Russia and Austria in the **First Partition of Poland** without firing a shot. His share—most of Royal Prussia, renamed **West Prussia**—was the smallest geographically but cut off Poland's access to the sea and carried immense strategic value. After the annexation, he replaced his older title \"King in Prussia\" with **King of Prussia** and began heavy-handed efforts to Germanise the new province.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_the_Great#First_Partition_of_Poland",
+      "at": {
+        "year": 1772
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Frederick was not just a patron of music; he was a prolific composer who wrote **121 flute sonatas** and four concertos. When **Johann Sebastian Bach** visited Potsdam in 1747, the king famously tested the master composer by asking him to improvise on a complex theme he had written. Bach responded by composing The Musical Offering and dedicating it to Frederick.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_the_Great#Arts_and_education"
+    },
+    {
+      "text": "Although he mocked the French court's extravagance, Frederick made French his preferred language for speaking, reading, and writing—even keeping proofreaders to fix his spelling—while dismissing German literature as awkward and unharmonious. Yet he sponsored the **Royal German Society** and ordered Prussian laws drafted in German rather than Latin so ordinary subjects could read them. The same paradox marked his politics: in 1739 he finished **Anti-Machiavel**, an idealistic critique of ruthless power politics, then invaded Silesia the year it was published.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_the_Great#Arts_and_education"
+    },
+    {
+      "text": "In 1781, Frederick turned coffee into a royal monopoly and deployed disabled soldiers—popularly called **coffee sniffers**—to patrol streets and catch citizens roasting beans illegally. The king himself had a taste for it: in his late 60s and 70s, battling asthma and gout, he rose before dawn and drank six to eight cups of coffee a day **laced with mustard and peppercorns**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_the_Great#Later_years_and_death"
+    },
+    {
+      "text": "Frederick asked to be buried quietly beside his beloved **Italian greyhounds** on the vineyard terrace of his palace, Sanssouci, rather than in a royal vault. His nephew ignored the wish, and wars later drove his coffin into a salt mine, Marburg, and Hohenzollern Castle before it was finally interred at Sanssouci **205 years after his death**, on 17 August 1991. Today, visitors leave potatoes on the gravestone to honour the \"Potato King\" who championed the crop across Prussia.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_the_Great#Later_years_and_death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q131706",
+      "reason": "His primary lifelong rival, whose province of Silesia he seized and defended through three wars."
+    },
+    {
+      "qid": "Q105013",
+      "reason": "His authoritarian father, the 'Soldier King', who beat and imprisoned him but built the army and treasury Frederick inherited."
+    },
+    {
+      "qid": "Q33143",
+      "reason": "The global conflict in which Frederick barely held off a coalition of Austria, France, Russia, and Sweden to keep Silesia."
+    },
+    {
+      "qid": "Q32929",
+      "reason": "The conflict triggered by Frederick's 1740 invasion of Silesia, establishing Prussia as a European power."
+    },
+    {
+      "qid": "Q9068",
+      "reason": "The French Enlightenment philosopher who corresponded with Frederick for decades, distributed his Anti-Machiavel, and lived at his court."
+    },
+    {
+      "qid": "Q151789",
+      "reason": "The Prussophile Russian emperor whose 1762 accession and sudden peace deal saved Prussia from likely defeat."
+    },
+    {
+      "qid": "Q36450",
+      "reason": "The Russian empress who allied with Frederick in 1764 and joined him in the 1772 First Partition of Poland."
+    },
+    {
+      "qid": "Q1339",
+      "reason": "The Baroque composer who visited Frederick in Potsdam in 1747 and built The Musical Offering around the king's theme."
+    }
+  ],
+  "meta": {
+    "qid": "Q33550",
+    "locale": "en",
+    "subjectDates": "1712–1786",
+    "approvedAt": "2026-12-30T15:14:28.688Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

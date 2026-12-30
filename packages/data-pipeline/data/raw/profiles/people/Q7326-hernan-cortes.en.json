@@ -1,0 +1,105 @@
+{
+  "overview": "Hernán Cortés (c. 1485–1547) was a Spanish conquistador who led the 1519–1521 expedition that toppled the Aztec Empire and brought central Mexico under the rule of Castile. Sailing from Cuba against the orders of its governor, Diego Velázquez de Cuéllar, he allied with Indigenous nations hostile to the Mexica and relied on the enslaved Nahua interpreter Malintzin (La Malinche). After capturing Tenochtitlán and its ruler Cuauhtémoc in 1521, he rebuilt the ruins as Mexico City and helped launch the Spanish colonization of mainland America. Rewarded with the title Marquis of the Valley of Oaxaca, he was nonetheless kept from long-term control of New Spain and died in Spain in 1547.",
+  "keyMoments": [
+    {
+      "date": "1519",
+      "title": "Defying Cuba and scuttling the fleet",
+      "text": "When Governor Diego Velázquez de Cuéllar revoked his charter to lead a mainland expedition, Cortés sailed anyway in February 1519 with about 11 ships and 500 men. After landing in Maya territory and later defeating resistance in Tabasco, he received **Malintzin** (La Malinche), whose knowledge of Nahuatl and Chontal Maya became vital to his diplomacy. In July, his men took over Veracruz to place themselves directly under **King Charles**, and Cortés **scuttled his ships** to cut off any chance of retreat.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
+      "at": {
+        "year": 1519,
+        "month": 7
+      }
+    },
+    {
+      "date": "1519",
+      "title": "Entering Tenochtitlán and seizing Moctezuma",
+      "text": "Marching inland from Veracruz, Cortés forged alliances with **Totonacs and Tlaxcaltecs** opposed to Aztec rule and led a bloody massacre of unarmed nobles at Cholula in October 1519. On 8 November, **Moctezuma II** received the Spaniards peacefully in Tenochtitlán, hoping to learn their weaknesses before crushing them. Instead, learning that Spaniards had been killed on the coast, Cortés took the ruler **hostage in his own palace** and ruled indirectly through him until a rebellion forced the Spaniards to flee in July 1520.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
+      "at": {
+        "year": 1519,
+        "month": 11
+      }
+    },
+    {
+      "date": "1521",
+      "title": "Fall of Tenochtitlán",
+      "text": "After escaping Tenochtitlán during the **Noche Triste** with the loss of hundreds of men and his artillery, Cortés regrouped in Tlaxcala and returned with reinforcements. He launched a siege of attrition, cutting off supplies and building **brigantines on the lake** to destroy the island city block by block. On 13 August 1521, the capture of the ruler **Cuauhtémoc** ended Aztec resistance, and Cortés claimed the ruined capital for Spain, renaming it Mexico City.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
+      "at": {
+        "year": 1521,
+        "month": 8
+      }
+    },
+    {
+      "date": "1528–1535",
+      "title": "Title without a governorship",
+      "text": "Stripped of uncontested authority by royal investigators and rivals in New Spain, Cortés sailed to Spain in 1528 to plead his case directly before **Charles V**. The emperor decorated him with the Order of Santiago and created him **Marquis of the Valley of Oaxaca** in 1529, granting him vast lands and 23,000 vassals. Yet Charles refused to restore him as governor, and in 1535 appointed **Antonio de Mendoza** as viceroy to run civil affairs, confining Cortés to his estates and Pacific exploration.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
+      "period": {
+        "start": {
+          "year": 1528
+        },
+        "end": {
+          "year": 1535
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In his own surviving writings, Cortés never called himself \"Hernán\"—he always signed as **Hernando Cortés**. Until the 20th century, most writers used \"Hernando\" or \"Fernando,\" including William H. Prescott in his 1843 history Conquest of Mexico. Only in the last century did modern biographies and encyclopedias gradually settle on the shortened form **Hernán** that is standard today.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s"
+    },
+    {
+      "text": "After his death in Spain in 1547, Cortés’s body was **moved more than eight times** across two continents over four centuries. Following Mexican independence in 1823, fears that his tomb would be desecrated led supporters to hide his bones behind a wall inside the **Hospital de Jesús Nazareno**, the Mexico City hospital he himself had founded. Their hiding place stayed secret until 24 November 1946, when a discovered document allowed researchers to breach the masonry and reinter him inside.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s"
+    },
+    {
+      "text": "Spain’s two most famous mainland conquests were loosely connected by blood: through his mother, Catalina Pizarro, Cortés was a **distant relative of Francisco Pizarro**, the conquistador who later brought down the Inca Empire. Both men left poor backgrounds in **Extremadura**, a harsh province of Castile, to seek wealth and rank in the Americas.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q828435",
+      "reason": "Cortés led the 1519–1521 expedition that defeated the Aztec Empire and established Spanish rule over central Mexico."
+    },
+    {
+      "qid": "Q141791",
+      "reason": "As ruler of Tenochtitlán, Moctezuma welcomed Cortés in November 1519 before being taken hostage in his own palace."
+    },
+    {
+      "qid": "Q32500",
+      "reason": "Cortés bypassed the governor of Cuba to place himself under Charles V, who later made him Marquis of the Valley of Oaxaca but withheld the governorship of New Spain."
+    },
+    {
+      "qid": "Q44741",
+      "reason": "Through his mother Catalina Pizarro, Cortés was a distant relative of the conquistador who later conquered the Inca Empire."
+    }
+  ],
+  "meta": {
+    "qid": "Q7326",
+    "locale": "en",
+    "subjectDates": "1485–1547",
+    "approvedAt": "2026-12-30T15:26:59.296Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "overview": "Carl Jung was a Swiss psychiatrist and psychotherapist (1875–1961) who founded the school of analytical psychology. After early research at Zurich's Burghölzli psychiatric hospital, he became a close collaborator and intended heir of Sigmund Freud before breaking with him in 1913 over the nature of the unconscious and libido. Jung went on to develop influential concepts including the collective unconscious, archetypes, introversion and extraversion, the shadow, and individuation. His work reached far beyond clinical psychiatry, shaping literature, religious studies, art, and popular culture, and indirectly inspiring both Alcoholics Anonymous and the Myers–Briggs Type Indicator.",
+  "keyMoments": [
+    {
+      "date": "1907–1913",
+      "title": "Collaboration and break with Freud",
+      "text": "Following a lively correspondence, Jung met **Sigmund Freud** in Vienna in March 1907 for a conversation that reportedly lasted thirteen uninterrupted hours. Freud championed Jung as his successor, helping him become president of the International Psychoanalytical Association in 1910 after their joint 1909 lecture trip to Clark University. Yet disagreements over Freud's focus on sexuality and the unconscious hardened into a bitter split after Jung published **Psychology of the Unconscious** in 1912, leading to their final meeting in September 1913.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Jung#Relationship_with_Freud",
+      "period": {
+        "start": {
+          "year": 1907,
+          "month": 3
+        },
+        "end": {
+          "year": 1913,
+          "month": 9
+        }
+      }
+    },
+    {
+      "date": "1913–1917",
+      "title": "Confrontation with the unconscious",
+      "text": "After his break with Freud, Jung entered a turbulent period of isolation intensified by the outbreak of World War I, experiencing visions and voices he feared verged on psychosis. Rather than retreat, he used **active imagination** to induce and record these encounters in small journals known as his **Black Books**. Around 1915 he began transcribing and painting them into a large red leather-bound folio, **The Red Book** (Liber Novus), working intermittently for sixteen years on material that remained unpublished until 2009.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Jung#Midlife_isolation",
+      "period": {
+        "start": {
+          "year": 1913
+        },
+        "end": {
+          "year": 1917
+        }
+      }
+    },
+    {
+      "date": "1921",
+      "title": "Defining psychological types",
+      "text": "Emerging from his years of self-experimentation, Jung published **Psychological Types**, one of his most widely read books. In it he moved beyond social traits to present **introversion and extraversion** as fundamental directions of psychic energy, pairing them with four functions of consciousness: thinking, feeling, sensation, and intuition. The eight-type model later formed the conceptual basis for the Myers–Briggs Type Indicator, even though modern academic researchers largely reject the test itself as pseudoscience.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Jung#Psychological_types",
+      "at": {
+        "year": 1921
+      }
+    },
+    {
+      "date": "1944",
+      "title": "Linking alchemy to the psyche",
+      "text": "Introduced to the Chinese text The Secret of the Golden Flower around 1928–1930, Jung spent the following decade reinterpreting European **alchemy** as a symbolic language of psychological change. His 1944 book **Psychology and Alchemy** argued that the alchemists' quest to turn lead into gold mirrored **individuation**—the lifelong integration of conscious and unconscious elements. The work cemented his late-career shift toward viewing therapy as a path of personal transformation rather than merely treating illness.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Jung#Alchemy",
+      "at": {
+        "year": 1944
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "As a boy, Jung carved a tiny **wooden mannequin** into the end of a ruler, tucked it inside a pencil case with a painted stone, and hid it in the attic, returning periodically to leave secret coded messages. Years later he noticed striking similarities between that solitary boyhood rite and Indigenous totemic traditions such as Australian tjurungas, which he had never heard of as a child—an early clue behind his theory of the **collective unconscious**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Jung#Memories_of_childhood"
+    },
+    {
+      "text": "Jung is considered an indirect godparent of **Alcoholics Anonymous** after telling his chronically alcoholic patient Rowland Hazard III that ordinary treatment had failed and only a spiritual experience might save him. Hazard passed that message through the Oxford Group to Ebby Thacher, who carried it to AA co-founder Bill Wilson. When Wilson thanked Jung by letter in 1961, Jung noted that Latin **spiritus** means both alcohol and spirit, summarizing recovery as spiritus contra spiritum.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Jung#Alcoholics_Anonymous"
+    },
+    {
+      "text": "During World War II, Jung served Allied intelligence as **Agent 488** for Allen Dulles of the U.S. Office of Strategic Services, the precursor to the CIA. Drawing on contacts connected to the Axis side, he supplied psychological assessments of **Adolf Hitler** that remained classified after the war. Dulles later remarked that few would ever know how much Jung contributed to the Allied cause.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Jung#Service_to_the_Allies_during_World_War_II"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q9215",
+      "reason": "Collaborated closely with Jung from 1907 until their 1913 break over libido and the unconscious, which prompted Jung to establish analytical psychology."
+    },
+    {
+      "qid": "Q125249",
+      "reason": "Met Jung at Clark University in 1909 and shared interests in mysticism and spiritual experience that later shaped both Jung's thought and Alcoholics Anonymous."
+    },
+    {
+      "qid": "Q65989",
+      "reason": "Corresponded with Jung on synchronicity and the concept of unus mundus in relation to quantum physics."
+    },
+    {
+      "qid": "Q25973",
+      "reason": "Underwent analysis with Jung's student Joseph Lang and developed a personal acquaintance with Jung that informed his fiction."
+    },
+    {
+      "qid": "Q361",
+      "reason": "During the war Jung served as a Swiss army doctor commanding an internment camp for British soldiers, where he began drawing mandalas."
+    }
+  ],
+  "meta": {
+    "qid": "Q41532",
+    "locale": "en",
+    "subjectDates": "1875–1961",
+    "approvedAt": "2026-12-30T15:25:24.984Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

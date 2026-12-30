@@ -1,0 +1,129 @@
+{
+  "overview": "Justinian I was Eastern Roman emperor from 527 to 565, ruling from Constantinople after rising from a Balkan peasant family through adoption by his uncle, Justin I. He pursued an ambitious restoration of the empire, sending generals such as Belisarius and Narses to reclaim North Africa, Italy, and parts of southern Hispania while fighting repeated wars with Sasanian Persia. At home he commissioned the Corpus Juris Civilis—a sweeping codification of Roman law—and rebuilt the cathedral of Hagia Sophia. Though his reign was strained by religious divisions, costly campaigns, and the plague of the early 540s, his legal reforms shaped European civil law for centuries.",
+  "keyMoments": [
+    {
+      "date": "529–534",
+      "title": "Codifying Roman law",
+      "text": "Early in his reign, Justinian appointed the jurist **Tribonian** to overhaul centuries of scattered imperial decrees and legal opinions. The first version of the **Codex Justinianeus** appeared in April 529, followed in 533 by the Digest and Institutes, and a revised code in 534. Issued alongside new Greek laws called the Novellae, the resulting **Corpus Juris Civilis** preserved classical Roman jurisprudence and later became the foundation of civil law across continental Europe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Justinian_I#Legislative_activities",
+      "period": {
+        "start": {
+          "year": 529
+        },
+        "end": {
+          "year": 534
+        }
+      }
+    },
+    {
+      "date": "January 532",
+      "title": "Surviving the Nika riots",
+      "text": "Rival chariot-racing factions in Constantinople united against Justinian's administration, torching public buildings and proclaiming a rival emperor, **Hypatius**. As flames spread through the capital, Justinian considered fleeing by sea until **Theodora** urged him to stay and fight. Generals **Belisarius** and Mundus then crushed the uprising inside the Hippodrome, where contemporary historian Procopius reported that 30,000 unarmed civilians were killed, leaving the ruined city open for massive reconstruction.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Justinian_I#Nika_riots",
+      "at": {
+        "year": 532,
+        "month": 1
+      }
+    },
+    {
+      "date": "533–534",
+      "title": "Reconquering Vandal North Africa",
+      "text": "After securing an \"Eternal Peace\" with Sasanian Persia, Justinian dispatched **Belisarius** with about 15,000 troops and a large transport fleet to topple the **Vandal Kingdom** in North Africa. Catching the Vandals off guard, Belisarius won decisive victories at **Ad Decimum** and Tricamarum and captured Carthage within months. King Gelimer surrendered the following spring and was paraded through Constantinople in a triumph, restoring the western Mediterranean coast to Roman rule.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Justinian_I#Conquest_of_North_Africa,_533%E2%80%93534",
+      "period": {
+        "start": {
+          "year": 533
+        },
+        "end": {
+          "year": 534
+        }
+      }
+    },
+    {
+      "date": "26 December 537",
+      "title": "Inaugurating the rebuilt Hagia Sophia",
+      "text": "When the original church burned down during the Nika riots, Justinian commissioned mathematicians **Isidore of Miletus** and **Anthemius of Tralles** to build a radical new cathedral. Completed in 537 at a cost of 20,000 pounds of gold, the **Hagia Sophia** crowned the capital with an innovative, mosaic-lined dome that stood as the centerpiece of Eastern Christianity for centuries. According to later tradition recorded by Pseudo-Codinus, Justinian declared at the dedication that he had outdone Solomon.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Justinian_I#Architecture,_learning,_art_and_literature",
+      "at": {
+        "year": 537,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In the early 550s, **two monks smuggled silkworm eggs** from Central Asia into Constantinople, bypassing the Persian land routes that had long supplied the empire's luxury market. Once hatched, the worms allowed the Eastern Roman Empire to establish its own domestic silk industry.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Justinian_I#Economy_and_administration"
+    },
+    {
+      "text": "Our sharpest portrait of Justinian comes from **Procopius**, the same contemporary historian who praised the emperor's building program in Buildings and gave a measured account of his campaigns in Wars. In a hostile, unpublished tract known as the **Secret History**, however, Procopius reversed course completely, portraying Justinian as cruel, corrupt, and even demonic.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Justinian_I#Historical_sources"
+    },
+    {
+      "text": "Known as \"**the emperor who never sleeps**\" for his relentless work habits, Justinian still faced strict Roman class barriers before taking the throne. Around 525 he was able to marry his mistress **Theodora**—a former actress about twenty years his junior—only after his uncle, Emperor Justin I, lifted the legal ban on such marriages.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Justinian_I#Life"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q204843",
+      "reason": "His wife and empress, who influenced court politics and urged him to stay during the Nika riots."
+    },
+    {
+      "qid": "Q174943",
+      "reason": "His foremost general, who reconquered Vandal North Africa, led early campaigns in Italy, and suppressed the Nika riots."
+    },
+    {
+      "qid": "Q187719",
+      "reason": "The sweeping codification of Roman law commissioned by Justinian between 529 and 534."
+    },
+    {
+      "qid": "Q12506",
+      "reason": "The monumental domed cathedral Justinian rebuilt in Constantinople after the Nika riots."
+    },
+    {
+      "qid": "Q162665",
+      "reason": "The 532 Constantinople uprising that nearly cost him his throne and cleared the way for his building program."
+    },
+    {
+      "qid": "Q821711",
+      "reason": "The pandemic of the early 540s that struck Justinian himself, drained imperial manpower, and strained tax revenues."
+    },
+    {
+      "qid": "Q183445",
+      "reason": "His uncle and predecessor, who adopted him, lifted restrictions on marrying ex-actresses, and made him co-emperor in 527."
+    },
+    {
+      "qid": "Q186153",
+      "reason": "The contemporary historian whose Wars, Buildings, and hostile Secret History form the main record of Justinian's reign."
+    },
+    {
+      "qid": "Q207381",
+      "reason": "The Sasanian shah who broke the Eternal Peace in 540 and fought prolonged wars against Justinian on the eastern frontier."
+    }
+  ],
+  "meta": {
+    "qid": "Q41866",
+    "locale": "en",
+    "subjectDates": "482–565",
+    "approvedAt": "2026-12-30T15:23:41.991Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

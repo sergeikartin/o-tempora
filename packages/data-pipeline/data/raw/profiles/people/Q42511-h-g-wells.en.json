@@ -1,0 +1,123 @@
+{
+  "overview": "Herbert George Wells (1866–1946) was an English writer whose prolific output spanned more than forty novels, dozens of short stories, and bestselling works of history, politics, and popular science. Trained in biology, he helped define modern science fiction through groundbreaking \"scientific romances\" including The Time Machine (1895), The Island of Doctor Moreau (1896), The Invisible Man (1897), and The War of the Worlds (1898), introducing time travel, alien invasion, invisibility, and biological engineering to a wide readership. Alongside acclaimed realistic novels such as Kipps (1905) and Tono-Bungay (1909), he became a prominent socialist critic and futurist who anticipated aircraft, tanks, nuclear weapons, and global information networks. His later work shifted toward public education and human rights, leaving a lasting mark on both twentieth-century literature and popular ideas about the future.",
+  "keyMoments": [
+    {
+      "date": "1895",
+      "title": "Breakthrough with The Time Machine",
+      "text": "After studying biology under **Thomas Henry Huxley** and working as a teacher and journalist, Wells published his first novel, expanding a story he had drafted in a student magazine. Rather than relying on fantasy, he anchored the impossible premise in ordinary, comfortable Victorian surroundings and popularized the term **time machine** for a vehicle that travels deliberately through time. That blend of everyday detail and a single scientific leap quickly became his signature method.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/H._G._Wells#Writer",
+      "at": {
+        "year": 1895
+      }
+    },
+    {
+      "date": "1896–1898",
+      "title": "Scientific romances written in Woking",
+      "text": "During an extraordinarily productive stretch in Woking, Surrey, Wells published **The Island of Doctor Moreau**, **The Invisible Man**, and **The War of the Worlds**. Drawing on Darwinian biology and his memories of iron-foundry furnaces lighting the night sky, he placed hybrid creatures, a violent scientist, and Martian tripods against familiar English settings. Those books established alien invasion and biological experimentation as enduring staples of modern science fiction.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/H._G._Wells#Personal_life",
+      "period": {
+        "start": {
+          "year": 1896
+        },
+        "end": {
+          "year": 1898
+        }
+      }
+    },
+    {
+      "date": "1920",
+      "title": "World history bestseller",
+      "text": "Turning from fiction toward mass education, Wells released the two-volume survey **The Outline of History**, aiming to make the entire human past accessible to ordinary readers. Although professional historians gave it a mixed reception, the book became a massive commercial success that made him wealthy. Its popularity sparked a publishing trend of similar \"Outlines\" across other subjects, some of which remained in print decades later.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/H._G._Wells#Writer",
+      "at": {
+        "year": 1920
+      }
+    },
+    {
+      "date": "1934",
+      "title": "Confronting Nazi censorship and Stalin",
+      "text": "As president of **PEN International**, Wells oversaw the expulsion of the German PEN club after it refused to admit non-Aryan writers, drawing Nazi retaliation that had already seen his books burned in Berlin. That July he traveled to Moscow and interviewed **Joseph Stalin** for three hours for the New Statesman, hoping to argue for free expression and reform. He criticized state violence and censorship directly, but left convinced that no reform would come soon.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/H._G._Wells#Travels_to_Russia_and_the_Soviet_Union",
+      "at": {
+        "year": 1934
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In his 1914 novel **The World Set Free**, Wells described **\"atomic bombs\"** powered by accelerated radioactive decay that kept exploding for days. Reading the book in 1932 left a deep impression on Hungarian physicist Leó Szilárd, who later recalled that Wells's vision influenced his decision to keep his 1934 nuclear chain-reaction patent out of public view by assigning it to the British Admiralty.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/H._G._Wells#Writer"
+    },
+    {
+      "text": "Before World War I, the pacifist Wells wrote **Floor Games** (1911) and **Little Wars** (1913), publishing formal rules for fighting tabletop battles with toy soldiers and noting how much better miniature war was than the real thing. Yet immediately after war broke out in August 1914, he published **The War That Will End War**, coining the idealistic catchphrase that later became one of the conflict's most ironic slogans.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/H._G._Wells#Wartime_works"
+    },
+    {
+      "text": "Living with diabetes himself, Wells stepped beyond literature in 1934 to co-found the **Diabetic Association**. The organization went on to become **Diabetes UK**, the leading charity for people with diabetes in the United Kingdom.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/H._G._Wells#Final_years"
+    },
+    {
+      "text": "In 1940, Wells joined **Orson Welles** for a radio interview two years after Welles's famous broadcast adaptation of The War of the Worlds, admitting surprise at the uproar while thanking him for boosting sales of the novel. The following year, in a preface to The War in the Air, Wells proposed his own blunt epitaph: **\"I told you so. You damned fools.\"**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/H._G._Wells#Death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q184366",
+      "reason": "Wells studied biology under Huxley in London in the 1880s, shaping the Darwinian framework behind his fiction."
+    },
+    {
+      "qid": "Q153238",
+      "reason": "Szilárd read Wells's 1914 novel The World Set Free in 1932 and later cited it as a major influence on his nuclear chain-reaction secrecy."
+    },
+    {
+      "qid": "Q8016",
+      "reason": "Churchill read Wells avidly after they met in 1902, borrowing ideas and the phrase \"the gathering storm\" for his speeches."
+    },
+    {
+      "qid": "Q3335",
+      "reason": "Orwell acknowledged Wells's immense influence on modern thought while criticizing his later shift from fiction to polemics."
+    },
+    {
+      "qid": "Q855",
+      "reason": "Wells interviewed Stalin for three hours in Moscow in 1934 as president of PEN International, criticizing state violence and censorship."
+    },
+    {
+      "qid": "Q24829",
+      "reason": "Welles directed the famous 1938 radio adaptation of The War of the Worlds and discussed the sensation with Wells on air in 1940."
+    },
+    {
+      "qid": "Q361",
+      "reason": "Wells coined the phrase \"the war that will end war\" in 1914 and worked for the British War Propaganda Bureau in 1918."
+    },
+    {
+      "qid": "Q362",
+      "reason": "Wells predicted a global war starting in January 1940 in The Shape of Things to Come and was listed for arrest in the SS \"Black Book\"."
+    }
+  ],
+  "meta": {
+    "qid": "Q42511",
+    "locale": "en",
+    "subjectDates": "1866–1946",
+    "approvedAt": "2026-12-30T15:17:26.394Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

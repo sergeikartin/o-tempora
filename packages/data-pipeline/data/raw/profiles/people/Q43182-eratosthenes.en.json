@@ -1,0 +1,126 @@
+{
+  "overview": "Eratosthenes of Cyrene was a 3rd-century BCE Greek polymath—mathematician, geographer, poet, astronomer, and chief librarian of the Library of Alexandria. He is best remembered for calculating Earth's circumference from shadow angles between Alexandria and Syene, coining the term geography, and mapping the known world on a grid of parallels and meridians. He also gave his name to the sieve of Eratosthenes for identifying prime numbers and laid the foundations of scientific chronology by dating historical events through the Olympiads. His work bridged mathematics, astronomy, and geography into frameworks that shaped ancient science and still underpin modern methods.",
+  "keyMoments": [
+    {
+      "date": "Late 260s BCE",
+      "title": "Philosophical training in Athens",
+      "text": "Leaving his hometown of Cyrene, Eratosthenes spent roughly two decades studying and writing in Athens. He trained under varied thinkers, including the Stoic founder **Zeno of Citium**, the cynic Aristo of Chios, and **Arcesilaus of Pitane** at the Platonic Academy. There he wrote works spanning philosophy, poetry, and history, including **Platonikos** and his early chronological studies. That broad footing later drew Strabo's complaint that he never committed fully to philosophy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eratosthenes#Life"
+    },
+    {
+      "date": "c. 245–240 BCE",
+      "title": "Summoned to the Library of Alexandria",
+      "text": "Ptolemy III Euergetes recalled Eratosthenes from Athens to serve as royal tutor to his son, the future **Ptolemy IV Philopator**. Soon afterward, he took charge as chief librarian of the **Library of Alexandria**, the most prestigious scholarly post in the Hellenistic world. Its vast collection of papyrus and vellum scrolls gave him access to travel logs, records, and observations from across the Mediterranean. There he also corresponded with **Archimedes**, who addressed The Method of Mechanical Theorems to him.",
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/",
+      "period": {
+        "start": {
+          "year": -244,
+          "approximate": true
+        },
+        "end": {
+          "year": -239,
+          "approximate": true
+        }
+      }
+    },
+    {
+      "date": "3rd century BCE",
+      "title": "Calculating Earth's circumference",
+      "text": "Using reports that the noon summer solstice sun shone straight down into a well at **Syene**, Eratosthenes measured the shadow cast by a vertical rod at **Alexandria**. Assuming the Sun's rays arrived parallel, he took the roughly 7.2-degree shadow angle—one fiftieth of a circle—to match the arc between the two cities. Multiplying the estimated 5,000-stadia distance by 50 yielded about **250,000 stadia**, remarkably close to Earth's true size because minor errors in Syene's latitude and longitude partly cancelled out.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eratosthenes#Measurement_of_Earth's_circumference"
+    },
+    {
+      "date": "c. 204–194 BCE",
+      "title": "Final years in Alexandria",
+      "text": "In old age, Eratosthenes served as advisor and companion to Queen **Arsinoe III**, whose murder in 204 BCE prompted his final datable work, a memoir in her honor. According to the **Suda**, failing eyesight later left him unable to read or observe nature, plunging him into depression. He is said to have died by voluntary starvation in Alexandria around age eighty, buried far from his native Cyrene. His pupil **Aristophanes of Byzantium** succeeded him at the library.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eratosthenes#Life",
+      "period": {
+        "start": {
+          "year": -203,
+          "approximate": true
+        },
+        "end": {
+          "year": -193,
+          "approximate": true
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Admirers nicknamed him **Pentathlos** after Olympic multi-event athletes, praising his command of many fields. Critics, recorded in the 10th-century Suda, turned the compliment into a jab, calling him **Beta**—the second letter of the Greek alphabet—to imply he always came in second rather than leading any single discipline. Both labels stuck, capturing the rare hazard of being a polymath in an age of specialists.",
+      "isLegend": false,
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/"
+    },
+    {
+      "text": "He gave his name to the **Sieve of Eratosthenes**, a simple ancient algorithm for isolating prime numbers by systematically crossing out multiples of each prime. Historians note he likely coined the term \"sieve\" for a method already in use rather than inventing it from scratch. Even so, modified versions of the technique remain a working tool in modern number theory.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eratosthenes#Mathematics,_music_theory_and_metaphysics"
+    },
+    {
+      "text": "For centuries, Greek thinkers struggled to explain why the Nile flooded during Egypt's dry summer. Eratosthenes correctly deduced that heavy **seasonal rains** near the river's distant sources caused the surge downstream. He also sketched the Nile's course accurately as far as Khartoum and identified its two Ethiopian tributaries.",
+      "isLegend": false,
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/"
+    },
+    {
+      "text": "Before modern calendars, Eratosthenes helped invent **scientific chronology** by anchoring Greek history to the four-year cycle of the Olympic Games. Using earlier records, he dated the fall of Troy to 1184/1183 BCE, the first Olympiad to 777/776 BCE, and the outbreak of the Peloponnesian War to 432/431 BCE—estimates still treated as authoritative in ancient studies.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eratosthenes#Alexandrian_period"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q435",
+      "reason": "Served as chief librarian of the Library of Alexandria, using its vast collection of scrolls to produce his landmark geographical and astronomical works."
+    },
+    {
+      "qid": "Q8739",
+      "reason": "Corresponded closely with Archimedes, who addressed The Method of Mechanical Theorems to him and sent him the Cattle Problem for Alexandria's mathematicians."
+    },
+    {
+      "qid": "Q39602",
+      "reason": "Ptolemy III Euergetes summoned Eratosthenes from Athens to Alexandria to tutor his son and appointed him to the kingdom's highest scholarly post."
+    },
+    {
+      "qid": "Q39595",
+      "reason": "Tutored the future Ptolemy IV Philopator and later served as an advisor to his sister-wife, Queen Arsinoe III."
+    },
+    {
+      "qid": "Q192417",
+      "reason": "Fellow Cyrenaean poet and librarian Callimachus overlapped with Eratosthenes in scholarly circles and likely influenced his appointment to Alexandria."
+    },
+    {
+      "qid": "Q159905",
+      "reason": "Hipparchus credited him with inventing the armillary sphere while critiquing his map for relying too little on astronomical data."
+    },
+    {
+      "qid": "Q45936",
+      "reason": "Strabo preserved 105 fragments of the lost Geographica, making him the primary surviving source for Eratosthenes' geographical writings."
+    },
+    {
+      "qid": "Q171303",
+      "reason": "Studied Stoicism briefly under Zeno of Citium after arriving in Athens, shortly before Zeno's death."
+    }
+  ],
+  "meta": {
+    "qid": "Q43182",
+    "locale": "en",
+    "subjectDates": "276–194 BCE",
+    "approvedAt": "2026-12-30T15:14:20.991Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

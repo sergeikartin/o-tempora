@@ -1,0 +1,137 @@
+{
+  "overview": "Selim II (1524–1574), also known as Selim the Blond or Selim the Drunkard, was the 11th Sultan of the Ottoman Empire, reigning from 1566 until his death. The son of Suleiman the Magnificent and Hürrem Sultan, he largely withdrew from leading armies in person and left day-to-day government to his grand vizier, Sokollu Mehmed Pasha. His reign saw the empire conquer Cyprus and recover Tunis, though the Ottoman fleet suffered a major defeat at the Battle of Lepanto in 1571. He also left an enduring architectural legacy through Mimar Sinan’s Selimiye Mosque in Edirne and the restoration of the Hagia Sophia.",
+  "keyMoments": [
+    {
+      "date": "1559–1561",
+      "title": "Winning the war for the succession",
+      "text": "After his older half-brother Mustafa was executed in 1553 and his mother Hürrem died in 1558, rivalry with his younger brother **Şehzade Bayezid** boiled over into civil war. When Bayezid marched against him in May 1559, Selim held a defensive line near **Konya** with reinforcements sent by his father and drove Bayezid east into Safavid Persia. Over the next two years, Ottoman envoys negotiated with Shah Tahmasp I and paid **400,000 gold coins** for Bayezid and his four sons, who were executed near Qazvin in September 1561.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Selim_II",
+      "period": {
+        "start": {
+          "year": 1559
+        },
+        "end": {
+          "year": 1561
+        }
+      }
+    },
+    {
+      "date": "September 1566",
+      "title": "A contested accession in Belgrade",
+      "text": "When **Suleiman the Magnificent** died during the Siege of Szigetvár on 6 September 1566, grand vizier **Sokollu Mehmed Pasha** kept the news secret until Selim could reach the army in Belgrade. Selim’s first enthronement ceremony in Istanbul went unrecognized, and after he failed to offer the customary accession bonus in Belgrade, the Janissaries revolted upon returning to the capital. Only after his sister **Mihrimah Sultan** paid the troops from her personal fortune did the mutiny subside.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Selim_II",
+      "at": {
+        "year": 1566,
+        "month": 9
+      }
+    },
+    {
+      "date": "1570–1573",
+      "title": "Conquest of Cyprus and Lepanto",
+      "text": "Against Sokollu’s advice, Selim ordered the invasion of Venetian-held **Cyprus** in July 1570; Nicosia fell in September, and Famagusta capitulated in August 1571 after a year-long siege. Two months later, the Holy League crushed the Ottoman navy at the **Battle of Lepanto**. Yet under Sokollu’s direction, the empire rebuilt its fleet within a year, forcing Venice to sign a separate peace in March 1573 that ceded Cyprus and promised an indemnity of **300,000 ducats**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Selim_II",
+      "period": {
+        "start": {
+          "year": 1570
+        },
+        "end": {
+          "year": 1573
+        }
+      }
+    },
+    {
+      "date": "1569–1575",
+      "title": "Commissioning the Selimiye Mosque",
+      "text": "Favoring the former Ottoman capital of **Edirne** for hunting and court life, Selim tasked chief architect **Mimar Sinan** with building the **Selimiye Mosque** there starting in 1569. Completed shortly after the sultan’s death in 1575, it became Sinan’s crowning masterpiece, celebrated for its monumental central dome. During the same years, Selim also oversaw a major renovation of the Hagia Sophia in Istanbul, repairing its buttresses and adding two new minarets.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Selim_II",
+      "period": {
+        "start": {
+          "year": 1569
+        },
+        "end": {
+          "year": 1575
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "After the **Battle of Lepanto** destroyed the Ottoman fleet in 1571, grand vizier Sokollu Mehmed Pasha reportedly brushed off the setback to the Venetian ambassador with a sharp metaphor. By seizing Cyprus, he said, the Ottomans had cut off **Venice’s arm**, which would never grow back—whereas Lepanto had only shaved the Ottoman beard, which would return thicker than before.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Selim_II"
+    },
+    {
+      "text": "Selim’s death on 15 December 1574 followed a fall on a **marble floor while drunk**, at age fifty. To prevent rival claims before her son Murad could reach Istanbul, his wife Nurbanu Sultan kept the death secret for several days by preserving his body in a **harem icebox**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Selim_II"
+    },
+    {
+      "text": "A patron of poets who wrote verse himself under the pen name **Selimi**, he surprised observers after taking the throne with his generosity toward **Mahidevran**, the mother of his executed half-brother Mustafa. Left in severe poverty by Suleiman, she had her debts cleared, received a royal stipend, and saw Mustafa’s imperial tomb completed at Selim’s expense.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Selim_II"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8474",
+      "reason": "Father and predecessor who backed Selim in the succession war against Bayezid and whose 1566 death brought Selim to the throne."
+    },
+    {
+      "qid": "Q298419",
+      "reason": "Grand vizier throughout Selim’s reign who effectively ran the empire, negotiated peace with the Habsburgs, and rebuilt the fleet after Lepanto."
+    },
+    {
+      "qid": "Q238091",
+      "reason": "Legal wife and influential consort who concealed Selim’s death in 1574 to secure the accession of their son Murad III."
+    },
+    {
+      "qid": "Q165425",
+      "reason": "Major 1571 naval defeat inflicted by the Holy League two months after the Ottoman capture of Famagusta on Cyprus."
+    },
+    {
+      "qid": "Q5600",
+      "reason": "Chief Ottoman architect whom Selim commissioned to design the Selimiye Mosque in Edirne and renovate the Hagia Sophia."
+    },
+    {
+      "qid": "Q159934",
+      "reason": "Son and successor who ascended the throne in December 1574 after Nurbanu kept Selim’s death hidden until his arrival."
+    },
+    {
+      "qid": "Q2606870",
+      "reason": "Younger brother and chief rival defeated at Konya in 1559 and executed in Persia in 1561 during the struggle for the throne."
+    },
+    {
+      "qid": "Q12506",
+      "reason": "Imperial mosque in Istanbul that Selim had Mimar Sinan renovate from 1572 to 1574 and where Selim is buried."
+    }
+  ],
+  "meta": {
+    "qid": "Q161872",
+    "locale": "en",
+    "subjectDates": "1524–1574",
+    "approvedAt": "2026-12-30T15:13:04.294Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "overview": "Frederick Barbarossa (Frederick I) was King of Germany from 1152 and Holy Roman Emperor from 1155 until his death in 1190. Descending from both the rival Hohenstaufen and Welf dynasties, he worked to reassert imperial authority across Germany’s fractured principalities while waging six campaigns into northern Italy against defiant city-states and the papacy. Although defeated by the Lombard League at Legnano in 1176, he later consolidated power in Germany by toppling his cousin Henry the Lion and used revived Roman law to counterbalance papal claims. In his final years he led the largest overland army of the Third Crusade, only to drown in southern Anatolia before reaching the Holy Land, leaving a complex legacy later mythologized by German nationalists.",
+  "keyMoments": [
+    {
+      "date": "1152–1155",
+      "title": "Imperial election and Roman coronation",
+      "text": "Following the death of his uncle **Conrad III**, German princes elected the young duke of Swabia king in March 1152, hoping his mixed Hohenstaufen and Welf bloodline would end decades of civil feud. He marched south to Rome and was crowned emperor by **Pope Adrian IV** on 18 June 1155 after suppressing a republican uprising led by Arnold of Brescia. The day ended in bloodshed as Roman citizens rioted against the German troops, leaving over 1,000 dead.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_I,_Holy_Roman_Emperor#First_Italian_Campaign:_1154–55",
+      "period": {
+        "start": {
+          "year": 1152
+        },
+        "end": {
+          "year": 1155
+        }
+      }
+    },
+    {
+      "date": "1176–1177",
+      "title": "Defeat at Legnano and peace with Rome",
+      "text": "After years of warfare against northern Italian cities and a bitter schism with **Pope Alexander III**, Frederick led a fifth Italian campaign without reinforcements from his cousin Henry the Lion. On 29 May 1176 the **Lombard League** shattered his army at the Battle of Legnano, wounding the emperor so badly that he was briefly rumored dead. Forced to negotiate, he formally reconciled with Alexander III at the **Peace of Venice** in 1177 and later conceded municipal self-rule in the Peace of Constance.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_I,_Holy_Roman_Emperor#Later_years",
+      "period": {
+        "start": {
+          "year": 1176
+        },
+        "end": {
+          "year": 1177
+        }
+      }
+    },
+    {
+      "date": "1180–1181",
+      "title": "Toppling Henry the Lion",
+      "text": "Bitter over Henry the Lion’s refusal to send troops to Italy, Frederick rallied rival German princes against the powerful duke of Saxony and Bavaria. In 1180 an imperial court tried Henry in absentia, stripped him of his duchies, and declared him an outlaw. Abandoned by his allies, **Henry the Lion** submitted at the Diet of Erfurt in November 1181 and spent three years in exile in Normandy, sharply reducing Welf dominance inside Germany.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_I,_Holy_Roman_Emperor#Later_years",
+      "period": {
+        "start": {
+          "year": 1180
+        },
+        "end": {
+          "year": 1181
+        }
+      }
+    },
+    {
+      "date": "1189–1190",
+      "title": "Third Crusade and death in Anatolia",
+      "text": "Answering calls to aid the Crusader states after Saladin’s victories, Frederick took the cross in 1188 and led an estimated 12,000 to 15,000 German soldiers overland across Hungary, Byzantium, and Anatolia. His disciplined march defeated Seljuk forces at Iconium and alarmed **Saladin** enough to pull troops away from the Siege of Acre. On 10 June 1190 the emperor drowned in the **Saleph River** in present-day southern Turkey, causing most of his army to turn back before reaching Acre.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_I,_Holy_Roman_Emperor#Third_Crusade",
+      "period": {
+        "start": {
+          "year": 1189
+        },
+        "end": {
+          "year": 1190
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Despite being famous as **Barbarossa** (Italian for “Red Beard”), the nickname was never used during his lifetime or in medieval Germany, where he was later called Kaiser Rotbart. It was first recorded by Florentine writers in **1298** simply to tell him apart from his grandson, Emperor Frederick II—even though contemporaries described his hair as blond and only his beard as reddish.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_I,_Holy_Roman_Emperor"
+    },
+    {
+      "text": "Two years after Frederick’s coronation, the word **sacrum** (“holy”) first appeared in an official document describing his empire in 1157. Paired with jurists trained in Justinian’s **Corpus Juris Civilis**, the title gave the emperor an ideological counterweight to the papacy’s claim to spiritual supremacy over Western Christendom.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_I,_Holy_Roman_Emperor#Frederick_and_the_Corpus_iuris_civilis"
+    },
+    {
+      "text": "After Frederick drowned in June 1190, his son hoped to bury him in Jerusalem and tried to **preserve the body in vinegar** during the summer march. When that failed, the emperor’s remains were divided among **three separate churches**: his flesh was buried in Antioch, his bones in Tyre, and his heart and inner organs in Tarsus.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_I,_Holy_Roman_Emperor#Death_and_burials"
+    },
+    {
+      "text": "According to the **Kyffhäuser legend**, Frederick never truly died in Anatolia but sits asleep with his knights inside a cave beneath the Kyffhäuser mountains in Thuringia. His red beard is said to have grown through the stone table at which he waits, occasionally sending a boy outside to check whether the ravens still circle the peak—a sign that it is not yet time to wake and restore Germany.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_I,_Holy_Roman_Emperor#Legend"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q160116",
+      "reason": "Longtime papal rival who excommunicated Frederick in 1160 before reconciling with him at the Peace of Venice in 1177."
+    },
+    {
+      "qid": "Q150953",
+      "reason": "Frederick’s eldest surviving son, who ruled Germany as regent during the Third Crusade and succeeded him as Holy Roman Emperor."
+    },
+    {
+      "qid": "Q130221",
+      "reason": "Frederick’s grandson and namesake, whom 13th-century Italian writers sought to distinguish from him by coining the nickname Barbarossa."
+    },
+    {
+      "qid": "Q8581",
+      "reason": "Muslim sultan against whom Frederick marched in the Third Crusade, forcing Saladin to divert troops north before the emperor’s death."
+    },
+    {
+      "qid": "Q157133",
+      "reason": "Frederick’s uncle and predecessor as King of Germany, whom he accompanied on the Second Crusade before inheriting the crown in 1152."
+    },
+    {
+      "qid": "Q42305",
+      "reason": "English king and fellow Third Crusade leader who took over operations in the Holy Land after Frederick’s army fragmented."
+    },
+    {
+      "qid": "Q3044",
+      "reason": "Carolingian founder whom Frederick revered as a model emperor, arranging his canonization in Aachen and donating the Barbarossa Chandelier."
+    }
+  ],
+  "meta": {
+    "qid": "Q79789",
+    "locale": "en",
+    "subjectDates": "1122–1190",
+    "approvedAt": "2026-12-30T15:12:44.315Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

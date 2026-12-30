@@ -1,0 +1,110 @@
+{
+  "overview": "Agatha Christie (1890–1976) was an English author born in Torquay, Devon, whose 66 detective novels and 14 short-story collections defined the Golden Age of Detective Fiction. She created enduring sleuths such as Belgian detective Hercule Poirot and village amateur Miss Marple in classics including The Murder of Roger Ackroyd, Murder on the Orient Express, and And Then There Were None, alongside the West End play The Mousetrap. According to Guinness World Records and UNESCO's Index Translationum, she is the best-selling novelist of all time—with more than two billion copies sold—and the most-translated individual author. Made a Dame in 1971, she reshaped popular mystery writing around tightly plotted puzzles and surprise endings that remain widely adapted worldwide.",
+  "keyMoments": [
+    {
+      "date": "1916–1920",
+      "title": "Poirot's debut after wartime service",
+      "text": "While working as a Red Cross nurse and hospital dispenser in Torquay during **World War I**, Christie qualified as an apothecary's assistant and gained the knowledge of poisons that would permeate her fiction. Inspired by Belgian refugees she helped care for, she drafted **The Mysterious Affair at Styles** in 1916 to introduce the meticulous detective **Hercule Poirot**. After earlier rejections, The Bodley Head published the novel in 1920 on condition that she revise how the solution was revealed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_Christie",
+      "period": {
+        "start": {
+          "year": 1916
+        },
+        "end": {
+          "year": 1920
+        }
+      }
+    },
+    {
+      "date": "December 1926",
+      "title": "Eleven-day disappearance",
+      "text": "Reeling from her mother's death and her husband Archie's request for a divorce after he fell in love with **Nancy Neele**, Christie vanished from her Sunningdale home on 3 December 1926. Her abandoned car sparked an international news sensation and a massive hunt involving **over 1,000 police officers**, 15,000 volunteers, and search aircraft—the first civilian search to use planes. Eleven days later she was found safe at a Harrogate hotel, registered under the surname of her husband's lover.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_Christie",
+      "at": {
+        "year": 1926,
+        "month": 12
+      }
+    },
+    {
+      "date": "1930–1934",
+      "title": "Archaeology and Middle East mysteries",
+      "text": "In 1930 Christie married **Max Mallowan**, an archaeologist 13 years her junior whom she had met on a dig in Iraq, and began joining his annual expeditions in Iraq and Syria. She photographed, cleaned, and restored excavated ceramics alongside her writing, funding parts of the work and absorbing the atmosphere of remote sites. Those travels directly shaped several of her best-known novels, including **Murder on the Orient Express** (1934) and **Death on the Nile**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_Christie",
+      "period": {
+        "start": {
+          "year": 1930
+        },
+        "end": {
+          "year": 1934
+        }
+      }
+    },
+    {
+      "date": "November 1952",
+      "title": "The Mousetrap opens in London",
+      "text": "Christie adapted a short radio play into the stage thriller **The Mousetrap**, which opened at London's Ambassadors Theatre on 25 November 1952 with **Richard Attenborough** in the original cast. She expected it to close within about eight months, yet it transferred next door to **St Martin's Theatre** in 1974 without breaking its initial run. Aside from a 14-month pandemic closure, it has played continuously ever since and passed its 30,000th performance in March 2025.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Mousetrap",
+      "at": {
+        "year": 1952,
+        "month": 11
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "During World War II, **MI5** briefly investigated Christie after she named a character **Major Bletchley** in her 1941 spy thriller N or M?. Intelligence officials feared a leak from Britain's top-secret codebreaking centre at Bletchley Park, until Christie explained to codebreaker Dilly Knox that she had simply been stuck at Bletchley railway station and took revenge on one of her least lovable characters.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/N_or_M%3F"
+    },
+    {
+      "text": "Her 1961 novel The Pale Horse described **thallium poisoning** so accurately that readers helped crack real-life cases. In 1977 a nurse reading the book correctly identified thallium poisoning in a seriously ill 19-month-old infant flown to London from Qatar, and in 1971 a doctor consulting with Scotland Yard recognized the same symptoms in the factory deaths linked to serial killer **Graham Young**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Pale_Horse"
+    },
+    {
+      "text": "On a 10-month round-the-world promotional tour for the British Empire Exhibition in 1922, Christie and her first husband learned to surf prone in South Africa before becoming among the **first Britons to surf standing up** in Waikiki, Hawaii. They even extended their stay by three months to practise, with Christie later calling surfing one of the most perfect physical pleasures she had ever known.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_Christie"
+    },
+    {
+      "text": "Shortly before the 1975 publication of Curtain—written during World War II and kept in a bank vault for decades—**Hercule Poirot** became the first fictional character to receive an obituary on the **front page of The New York Times**, printed on 6 August 1975. Though Christie had sometimes grown tired of her Belgian sleuth in private diaries, she had resisted killing him off while he remained popular.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_Christie"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q361",
+      "reason": "Her World War I service as a Red Cross nurse and hospital dispenser taught her the pharmacology of poisons and introduced her to the Belgian refugees who inspired Hercule Poirot."
+    },
+    {
+      "qid": "Q362",
+      "reason": "During World War II she worked in a London hospital pharmacy, wrote the vault-sealed final Poirot and Marple novels, and was briefly investigated by MI5 over a character named Major Bletchley."
+    },
+    {
+      "qid": "Q35610",
+      "reason": "Arthur Conan Doyle's Sherlock Holmes stories inspired Christie's early detective fiction, and during her 1926 disappearance he gave one of her gloves to a spirit medium to help locate her."
+    }
+  ],
+  "meta": {
+    "qid": "Q35064",
+    "locale": "en",
+    "subjectDates": "1890–1976",
+    "approvedAt": "2026-12-30T15:14:43.272Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

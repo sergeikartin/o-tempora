@@ -1,0 +1,95 @@
+{
+  "overview": "Mumtaz Mahal, born Arjumand Banu Begum into a prominent Persian noble family in Agra, was the empress consort of the fifth Mughal emperor, Shah Jahan, from 1628 until her death in 1631. A niece of the powerful empress Nur Jahan, she became Shah Jahan's inseparable companion and most trusted political adviser, holding the imperial seal required to validate royal decrees. She died at 38 in Burhanpur while giving birth to their fourteenth child. In grief, Shah Jahan commissioned the Taj Mahal in Agra as her mausoleum, turning her memory into one of the most recognizable monuments in world architecture.",
+  "keyMoments": [
+    {
+      "date": "1612",
+      "title": "Marriage to Prince Khurram",
+      "text": "Betrothed since 1607, nineteen-year-old Arjumand Banu married **Prince Khurram**—the future Shah Jahan—in Agra in May or June 1612. He bestowed the title **Mumtaz Mahal**, meaning 'Exalted One of the Palace,' and though he entered two other marriages for political alliances, court chroniclers noted his affection centered overwhelmingly on her. Over nineteen years together, she accompanied him even on military campaigns and bore **fourteen children**, seven of whom died at birth or in early childhood.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mumtaz_Mahal#Marriage",
+      "at": {
+        "year": 1612
+      }
+    },
+    {
+      "date": "1628",
+      "title": "Chief empress and imperial seal",
+      "text": "When Shah Jahan took the throne in 1628, he elevated her as chief empress with the title **Padshah Begum**, granting her an allowance of one million rupees a year and housing her in the gold- and jewel-inlaid Khas Mahal inside Agra Fort. Beyond wealth, he entrusted her with the **Mehr Uzaz**, the imperial seal needed to validate state decrees. Sitting beside him behind a curtain in the audience halls, she quietly signaled disagreement by pressing her hand against his back.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mumtaz_Mahal#Mughal_empress",
+      "at": {
+        "year": 1628
+      }
+    },
+    {
+      "date": "1631",
+      "title": "Death in Burhanpur",
+      "text": "On 17 June 1631, while accompanying Shah Jahan on a military campaign in the Deccan, she died of postpartum hemorrhage in **Burhanpur** after roughly thirty hours of labor delivering her fourteenth child, **Gauhar Ara Begum**. Her body was laid temporarily in the walled **Zainabad** pleasure garden along the Tapti River. Court chroniclers recorded that Shah Jahan retreated into secluded mourning for a year, emerging with white hair and a bent back.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mumtaz_Mahal#Death_and_aftermath",
+      "at": {
+        "year": 1631,
+        "month": 6
+      }
+    },
+    {
+      "date": "1631",
+      "title": "Transfer to Agra and the Taj Mahal",
+      "text": "Burhanpur was never meant to be her permanent grave, so in December 1631 her remains were disinterred and carried north to Agra in a **golden casket**, escorted by her son **Shah Shuja**, her head lady-in-waiting, and courtier Wazir Khan. She was reburied in a small riverside building along the Yamuna while Shah Jahan remained in the Deccan to finish his campaign. There he began planning a grander resting place—the **Taj Mahal**, a mausoleum and garden complex that took twenty-two years to complete.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mumtaz_Mahal#Death_and_aftermath",
+      "at": {
+        "year": 1631,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "The Taj Mahal was never meant to hold two bodies, so Mumtaz Mahal's grave sits at the exact center of the inner chamber. After Shah Jahan died, his son **Aurangzeb** chose not to build a separate mausoleum and had him buried beside his wife instead, creating the **one asymmetrical placement** in an otherwise meticulously balanced monument.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mumtaz_Mahal#Taj_Mahal"
+    },
+    {
+      "text": "The monument's famous name may actually be a shortened form of **her own title**. European travelers such as **François Bernier**, who witnessed its construction, were among the first to call it the Taj Mahal, likely adopting the phrase from Agra locals who referred to the empress herself by that name.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mumtaz_Mahal#Taj_Mahal"
+    },
+    {
+      "text": "In 1921, French perfumer Jacques Guerlain created **Shalimar**—later relaunched in 1925 after a trademark dispute—as a tribute to Mumtaz Mahal and Shah Jahan, naming it after the **Shalimar Gardens** in Lahore. Its Baccarat crystal bottle was modeled on eastern garden basins, turning a seventeenth-century Mughal romance into one of Guerlain's enduring flagship fragrances.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shalimar_(perfume)#History"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q83672",
+      "reason": "Her husband, the fifth Mughal emperor, who entrusted her with the imperial seal and built the Taj Mahal as her tomb."
+    },
+    {
+      "qid": "Q9141",
+      "reason": "The white marble mausoleum in Agra commissioned by Shah Jahan to serve as Mumtaz Mahal's final resting place."
+    },
+    {
+      "qid": "Q8597",
+      "reason": "The Mughal emperor who brought her grandfather Mirza Ghiyas Beg into imperial service in Agra, launching her family's rise at court."
+    }
+  ],
+  "meta": {
+    "qid": "Q231693",
+    "locale": "en",
+    "subjectDates": "1593–1631",
+    "approvedAt": "2026-12-30T15:12:38.469Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

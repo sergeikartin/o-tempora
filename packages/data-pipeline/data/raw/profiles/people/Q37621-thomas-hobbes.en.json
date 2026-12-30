@@ -1,0 +1,115 @@
+{
+  "overview": "Thomas Hobbes (1588–1679) was an English philosopher and political theorist best known for his 1651 treatise Leviathan, written in the shadow of the English Civil War. In it, he laid out an influential version of social contract theory, arguing that without an absolute sovereign to keep order, human life in a \"state of nature\" descends into violent chaos. Beyond politics, he wrote the philosophical trilogy De Cive, De Corpore, and De Homine and worked across history, translation, optics, and mathematics. His secular, mechanistic approach to human nature and authority helped establish modern political philosophy.",
+  "keyMoments": [
+    {
+      "date": "1629",
+      "title": "Translating Thucydides into English",
+      "text": "Before turning to philosophy, Hobbes published an English translation of **Thucydides's History of the Peloponnesian War**, the first rendered directly from a Greek manuscript. Working under the patronage of the Cavendish family, he praised Thucydides as the most politic historian ever to write. The project sharpened his bleak, unsentimental view of human ambition and civil strife, laying groundwork for the political theories he would formulate a decade later.",
+      "sourceUrl": "https://plato.stanford.edu/entries/hobbes/",
+      "at": {
+        "year": 1629
+      }
+    },
+    {
+      "date": "1640–1642",
+      "title": "Flight to Paris and De Cive",
+      "text": "As tensions mounted between Charles I and Parliament, Hobbes circulated his manuscript treatise The Elements of Law in 1640 and fled to Paris when the **Long Parliament** convened, beginning an 11-year exile. Rejoining Marin Mersenne's intellectual circle, he wrote published objections to **René Descartes's Meditations** and finished **De Cive** in late 1641, releasing it in print in 1642. That book became his first published work of political philosophy, sketching arguments he would soon expand on a grander scale.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Hobbes",
+      "period": {
+        "start": {
+          "year": 1640
+        },
+        "end": {
+          "year": 1642
+        }
+      }
+    },
+    {
+      "date": "1651",
+      "title": "Publication of Leviathan",
+      "text": "After recovering from a near-fatal illness in Paris, Hobbes published **Leviathan**, his landmark defense of an **absolute sovereign** as the only remedy for civil war. Its famous frontispiece showed a crowned giant composed of tiny human figures, gripping both a sword and a crozier above the countryside. The book's secular tone enraged exiled royalists, Anglicans, and French Catholics alike, forcing Hobbes to flee back to London that winter and submit to the revolutionary Council of State.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Hobbes",
+      "at": {
+        "year": 1651
+      }
+    },
+    {
+      "date": "1666–1668",
+      "title": "Parliamentary heresy scare",
+      "text": "In October 1666, the **House of Commons** ordered a committee investigating atheism and profaneness to examine Leviathan. Terrified of being condemned as a heretic, Hobbes burned some of his compromising papers while studying English heresy law to prepare a defense. **Charles II**, his former mathematics pupil, helped shield him from prosecution, yet Hobbes was effectively barred from publishing on human conduct in England and had to print his **1668 Latin edition** of Leviathan in Amsterdam.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Hobbes",
+      "period": {
+        "start": {
+          "year": 1666
+        },
+        "end": {
+          "year": 1668
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Hobbes was born prematurely on 5 April 1588 when his mother heard rumors of the approaching **Spanish Armada**. Looking back in his Latin verse autobiography, he claimed that his mother had given birth to twins: **\"myself and fear.\"** It became a striking emblem for a thinker who argued that fear of violent death compels people to trade freedom for security.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+    },
+    {
+      "text": "In De Corpore (1655), Hobbes boldly claimed to have solved the ancient geometric problem of **squaring the circle**—a feat later proven impossible with compass and straightedge. Oxford mathematician **John Wallis** swiftly dismantled his proof, igniting a bitter pamphlet feud of insults and counter-proofs that dragged on for nearly a quarter of a century, with Hobbes refusing to concede his error before dying.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+    },
+    {
+      "text": "Even in his eighties, Hobbes refused to step away from classical literature. In 1673 he published four books of Homer's Odyssey in what contemporaries described as **\"rugged\" English rhymes**, and by 1675 he had completed full English verse translations of both the **Iliad and the Odyssey**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q80330",
+      "reason": "The brutality and political breakdown of the English Civil War drove Hobbes into exile in Paris and shaped his case in Leviathan for an absolute sovereign."
+    },
+    {
+      "qid": "Q122553",
+      "reason": "Hobbes tutored the exiled young prince in mathematics in Paris (1647–1648), and after the Restoration the king granted him a £100 pension and helped protect him during heresy inquiries."
+    },
+    {
+      "qid": "Q9191",
+      "reason": "Hobbes authored the third set of published objections to Descartes's Meditations in 1641, beginning a frosty rivalry between two leading figures of early modern philosophy."
+    },
+    {
+      "qid": "Q41683",
+      "reason": "Hobbes published the first English translation of Thucydides's History of the Peloponnesian War directly from Greek in 1629, drawing deeply on its stark view of power and human nature."
+    },
+    {
+      "qid": "Q307",
+      "reason": "Biographer John Aubrey reports that Hobbes visited Galileo in Florence in 1636, though Hobbes's own autobiographical writings do not mention the meeting."
+    },
+    {
+      "qid": "Q37388",
+      "reason": "Around 1620, Hobbes briefly worked as secretary to Bacon and translated several of his Essays into Latin before turning to philosophy himself."
+    }
+  ],
+  "meta": {
+    "qid": "Q37621",
+    "locale": "en",
+    "subjectDates": "1588–1679",
+    "approvedAt": "2026-12-30T15:19:48.534Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

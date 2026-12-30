@@ -1,0 +1,107 @@
+{
+  "overview": "Born Madonna Louise Ciccone in Michigan in 1958, Madonna moved to New York City in 1978 to pursue dance before reinventing herself as a singer, songwriter, record producer, and actress. Across four decades of constant sonic and visual shifts, she produced defining pop, dance, and electronic albums including Like a Virgin, True Blue, Like a Prayer, Ray of Light, and Confessions on a Dance Floor, alongside singles such as \"Vogue\" and \"Hung Up,\" and won a Golden Globe for portraying Eva Perón in Evita. The best-selling female music artist of all time and the first woman to gross more than $1 billion from concert tours, she broke gender barriers in the music industry, turned music videos into a primary storytelling medium, and reshaped mainstream pop culture.",
+  "keyMoments": [
+    {
+      "date": "1984",
+      "title": "Breakthrough with Like a Virgin",
+      "text": "Following her 1983 debut album, she took tighter creative control over her second record, selecting every track and co-writing five of them. Released in November, **Like a Virgin** became her first number-one album in the US and UK, while its title track topped the US Billboard Hot 100 for six straight weeks. Two months earlier, she had cemented the song's image at the inaugural **MTV Video Music Awards** by rolling across the stage in a wedding gown atop a giant cake, drawing protests from conservative groups and launching a wave of young \"Madonna wannabe\" imitators.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Madonna_(entertainer)",
+      "at": {
+        "year": 1984
+      }
+    },
+    {
+      "date": "1989",
+      "title": "Religious backlash over Like a Prayer",
+      "text": "After signing an endorsement deal with Pepsi, she premiered the song **Like a Prayer** in a television commercial, only to release a far more provocative music video featuring stigmata, burning crosses, and a dream sequence involving a Black saint. Religious groups called for boycotts and **the Vatican** condemned the imagery, prompting Pepsi to pull the ad and terminate her sponsorship contract. The controversy fueled the release instead: the single topped the US chart for three weeks, and its parent album spent six weeks at number one—the longest run of her career.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Madonna_(entertainer)",
+      "at": {
+        "year": 1989
+      }
+    },
+    {
+      "date": "1998",
+      "title": "Electronic reinvention on Ray of Light",
+      "text": "Following the birth of her daughter Lourdes and a growing interest in Kabbalah and Eastern mysticism, she partnered with electronic producer **William Orbit** to blend dance, pop, and British rock into a lush, introspective album. Released in February 1998, **Ray of Light** debuted at number two in the US with the highest first-week sales for a woman at the time and topped charts in 17 countries. Critics widely hailed it as her finest work, crediting her with bringing electronica into mainstream pop as the record swept four **Grammy Awards**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Madonna_(entertainer)",
+      "at": {
+        "year": 1998,
+        "month": 2
+      }
+    },
+    {
+      "date": "May 2024",
+      "title": "Copacabana Beach finale",
+      "text": "After surviving a serious bacterial infection that briefly delayed the start of her Celebration Tour in 2023, she closed the run with a free concert on **Copacabana Beach** in Rio de Janeiro. City officials estimated that **1.6 million people** packed the sand, nearby apartments, and offshore boats—supported by 18 sound towers, 170 extra flights, and over 3,000 police officers. The more than two-hour show capped a career-spanning tour that grossed over $225 million and set a record for the largest standalone concert audience.",
+      "sourceUrl": "https://www.theguardian.com/music/article/2024/may/05/free-madonna-concert-draws-crowd-of-16m-to-brazils-copacabana-beach",
+      "at": {
+        "year": 2024,
+        "month": 5
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Long before her commercial peak, she lived and rehearsed inside an **abandoned synagogue** in Corona, Queens. After leaving college and arriving in New York City in 1978 with **$35 in her pocket**, she slept in the basement alongside musicians Dan and Ed Gilroy and used the former sanctuary to play drums and guitar for their rock band, Breakfast Club.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Madonna_(entertainer)"
+    },
+    {
+      "text": "During the \"Weimar Cabaret\" segment of her 1993 Girlie Show world tour, she performed \"Like a Virgin\" in top hat and tails inspired by Marlene Dietrich and the film Cabaret, pronouncing \"virgin\" as **\"wirgin\"** as a wink to the German star. Designers **Dolce & Gabbana** created 1,500 costumes for that single tour.",
+      "isLegend": false,
+      "sourceUrl": "https://rockhall.com/inductees/madonna/"
+    },
+    {
+      "text": "Her cultural footprint grew so pervasive that sociologists, historians, and media critics turned her into a formal academic subfield known as **Madonna studies**. Universities published books and courses analyzing her music videos, business model, and use of gender and religious symbolism—a level of scholarly scrutiny rarely applied to a living pop entertainer.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Madonna_(entertainer)"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q40933",
+      "reason": "She portrayed the Argentine political leader in the 1996 musical film Evita, winning a Golden Globe Award for Best Actress."
+    },
+    {
+      "qid": "Q5383",
+      "reason": "Attending Bowie's Diamond Dogs Tour concert in Detroit was the first live show she ever saw, and she cited him as a primary musical inspiration."
+    },
+    {
+      "qid": "Q4616",
+      "reason": "Monroe inspired her visual persona, most famously in the \"Material Girl\" music video recreating Monroe's performance from Gentlemen Prefer Blondes."
+    },
+    {
+      "qid": "Q2831",
+      "reason": "Fellow 1958-born pop superstar; she delivered the tribute to Jackson at the 2009 MTV Video Music Awards following his death."
+    },
+    {
+      "qid": "Q303",
+      "reason": "Her 2008 single \"4 Minutes\" gave her 37 top-ten US Billboard Hot 100 hits, breaking Presley's longtime record."
+    },
+    {
+      "qid": "Q5588",
+      "reason": "She drew visual inspiration from Kahlo's paintings, incorporating Kahlo-influenced imagery into her 1995 music video for \"Bedtime Story.\""
+    }
+  ],
+  "meta": {
+    "qid": "Q1744",
+    "locale": "en",
+    "subjectDates": "1958–present",
+    "approvedAt": "2026-12-30T15:19:43.611Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "overview": "Born Cheryl Sarkisian in California in 1946, Cher is an American singer, actress, and television personality who has sustained a pop-culture career spanning more than six decades through continual reinvention. She first broke through in 1965 alongside Sonny Bono with the folk-rock hit \"I Got You Babe,\" then moved across solo pop hits such as \"Gypsys, Tramps & Thieves,\" 1970s variety television, rock, and dance-pop, including the 1998 global hit \"Believe.\" In film, she earned critical acclaim in Silkwood and Mask and won the Academy Award for Best Actress for Moonstruck (1987). Having sold more than 100 million records as a solo artist, she is the only solo performer with US Billboard number-one singles in seven consecutive decades and the only Academy Award-winning actor inducted into the Rock and Roll Hall of Fame.",
+  "keyMoments": [
+    {
+      "date": "1965",
+      "title": "Breakthrough with Sonny & Cher",
+      "text": "After recording together under the alias Caesar & Cleo, Cher and Sonny Bono achieved sudden international stardom in July 1965 with **I Got You Babe**. Released while they were promoting themselves in England, the duet topped both the US **Billboard Hot 100** and the UK singles chart, displacing the Beatles in Britain. Its blend of folk-rock melody and bohemian fashion—striped pants, bell-bottoms, and fur vests—turned the pair into emblems of mid-1960s counterculture.",
+      "sourceUrl": "https://rockhall.com/inductees/cher/",
+      "at": {
+        "year": 1965
+      }
+    },
+    {
+      "date": "1971–1975",
+      "title": "Conquering prime-time television",
+      "text": "After their pop hits dried up and a pair of films failed, Cher and Sonny rebuilt their careers as a nightclub act whose deadpan insults caught the eye of CBS. **The Sonny & Cher Comedy Hour** launched in 1971 and drew more than 30 million viewers a week, showcasing Cher's comedic timing and Bob Mackie costumes. Following their split, she debuted her solo variety show **Cher** in 1975 and became the first woman to deliberately show her navel on American network television.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cher#1971%E2%80%931974:_Television_stardom_and_first_musical_comeback",
+      "period": {
+        "start": {
+          "year": 1971
+        },
+        "end": {
+          "year": 1975
+        }
+      }
+    },
+    {
+      "date": "1988",
+      "title": "Winning the Best Actress Oscar",
+      "text": "Having pivoted to acting after declining record sales, Cher overcame early skepticism from Hollywood with acclaimed turns in Silkwood (1983) and Mask (1985), which won her Best Actress at Cannes. In 1987 she starred as an Italian widow who falls for her fiancé's younger brother in Norman Jewison's romantic comedy **Moonstruck**. The role earned her the **Academy Award for Best Actress** at the 60th Oscars in April 1988, establishing her as one of the decade's most bankable leading actors.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cher#1987%E2%80%931992:_Hollywood_stardom_and_third_musical_comeback",
+      "at": {
+        "year": 1988,
+        "month": 4
+      }
+    },
+    {
+      "date": "1998",
+      "title": "Reinventing pop with Auto-Tune",
+      "text": "At 52, after years away from the top of the charts, Cher returned to dance-pop with the album **Believe** and its title single. The track was the first commercial recording to push **Auto-Tune**—a studio tool meant to subtly fix off-key singing—to an extreme setting that produced a sharp, robotic warble. Known ever since as the **Cher effect**, the technique reshaped modern pop production while driving the single to number one in 23 countries.",
+      "sourceUrl": "https://rockhall.com/inductees/cher/",
+      "at": {
+        "year": 1998
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Cher's very first solo single, the 1964 Beatlemania tribute \"Ringo, I Love You,\" was produced by Phil Spector under the pseudonym **Bonnie Jo Mason**. Many radio programmers refused to play it because they mistook her unusually deep contralto for a male voice singing to the Beatles' drummer. Five decades later, she revived the same alias for a guest appearance on Wu-Tang Clan's single-copy album **Once Upon a Time in Shaolin**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cher#1962%E2%80%931965:_Solo_breakthrough"
+    },
+    {
+      "text": "At the height of her 1970s television fame, Mego Toys launched a line of Sonny & Cher dolls in 1976. The **Cher doll** proved so popular with fans drawn to her Bob Mackie wardrobe that it outsold **Barbie**, becoming the best-selling doll in the United States that year.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cher#1974%E2%80%931979:_Divorce,_marriage_to_Gregg_Allman_and_media_scrutiny"
+    },
+    {
+      "text": "The 1989 music video for \"If I Could Turn Back Time,\" filmed aboard the battleship **USS Missouri**, sparked major controversy over Cher's performance straddling a cannon in a revealing leather outfit surrounded by sailors. Facing backlash, **MTV** pulled the clip from daytime rotation and restricted it to late-night broadcast after 9 p.m.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cher#Music_videos_and_performances"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q5383",
+      "reason": "Made his American television debut performing on Cher's solo CBS variety show in 1975."
+    },
+    {
+      "qid": "Q392",
+      "reason": "Wrote \"All I Really Want to Do,\" whose 1965 cover gave Cher her first solo US top-20 single."
+    },
+    {
+      "qid": "Q2632",
+      "reason": "Inspired Cher's first solo single, the 1964 tribute \"Ringo, I Love You,\" released as Bonnie Jo Mason."
+    },
+    {
+      "qid": "Q2808",
+      "reason": "Appeared as a musical guest on Cher's solo CBS variety show during the mid-1970s."
+    }
+  ],
+  "meta": {
+    "qid": "Q12003",
+    "locale": "en",
+    "subjectDates": "1946–present",
+    "approvedAt": "2026-12-30T15:18:19.771Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
+  }
+}

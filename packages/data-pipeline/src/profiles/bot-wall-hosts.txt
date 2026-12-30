@@ -1,5 +1,6 @@
 atlasobscura.com
 britannica.com
+criterion.com
 fbi.gov
 findingada.com
 iaea.org
@@ -13,6 +14,7 @@ nih.gov
 nytimes.com
 ox.ac.uk
 parliament.uk
+poetryfoundation.org
 rct.uk
 rsc.org
 science.org

@@ -1,0 +1,118 @@
+{
+  "overview": "Giacomo Puccini (1858–1924) was an Italian composer descended from a five-generation dynasty of church musicians in Lucca, widely regarded as the most successful proponent of Italian opera after Giuseppe Verdi. Bridging late-Romantic tradition and the realistic verismo style, he wrote scores celebrated for their sweeping melodies, vivid theatrical pacing, and bold orchestration. His signature operas—La bohème (1896), Tosca (1900), Madama Butterfly (1904), and the unfinished Turandot (1926)—remain staples of the global operatic repertoire, among the most frequently performed and recorded stage works in history.",
+  "keyMoments": [
+    {
+      "date": "February 1893",
+      "title": "Breakthrough with Manon Lescaut",
+      "text": "After the lukewarm reception of his second opera, Edgar, the board of publisher Casa Ricordi considered dropping Puccini’s financial support. **Manon Lescaut** saved his career at Turin’s Teatro Regio, becoming an uncontested critical and popular triumph. By coincidence, it opened just one week before Giuseppe Verdi’s final opera, Falstaff. After the London premiere the following year, **George Bernard Shaw** declared Puccini looked more like Verdi’s true heir than any rival.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giacomo_Puccini#Manon_Lescaut",
+      "at": {
+        "year": 1893,
+        "month": 2
+      }
+    },
+    {
+      "date": "1896–1900",
+      "title": "La bohème and Tosca triumph",
+      "text": "Working with librettists Luigi Illica and Giuseppe Giacosa, Puccini premiered **La bohème** in Turin in 1896 under conductor Arturo Toscanini, drawing on memories of his own impoverished student days in Milan. Four years later, **Tosca** premiered in Rome, plunging his lush melodic writing into violent political thriller territory. The two back-to-back hits cemented his command of **verismo** realism and quickly swept Europe’s leading opera houses and the United States.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giacomo_Puccini#Middle_career",
+      "period": {
+        "start": {
+          "year": 1896
+        },
+        "end": {
+          "year": 1900
+        }
+      }
+    },
+    {
+      "date": "February 1904",
+      "title": "Madama Butterfly’s hostile premiere",
+      "text": "The original two-act staging of **Madama Butterfly** opened at Milan’s La Scala with inadequate rehearsals and ran into an unusually hostile audience. When soprano Rosina Storchio’s kimono accidentally lifted, hecklers jeered about her publicized affair with Toscanini. Puccini promptly withdrew the score, reshaped it for a **second premiere in Brescia** that May to great acclaim, and completed further revisions through 1907 to produce the standard version performed worldwide.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giacomo_Puccini#Madama_Butterfly",
+      "at": {
+        "year": 1904,
+        "month": 2
+      }
+    },
+    {
+      "date": "December 1910",
+      "title": "First Metropolitan Opera world premiere",
+      "text": "Puccini’s **La fanciulla del West**, set during the California Gold Rush, debuted in New York on 10 December 1910 with stars **Enrico Caruso** and Emmy Destinn under Toscanini’s baton. It marked the first world premiere of an opera ever staged by the Metropolitan Opera. Though some critics complained it lacked stand-alone arias or an authentic American tone, the score was widely praised for its **advanced harmonic language** and rhythmic complexity.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giacomo_Puccini#La_fanciulla_del_West",
+      "at": {
+        "year": 1910,
+        "month": 12
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Puccini’s very first opera, **Le Villi**, was disqualified from Casa Musicale Sonzogno’s 1883 composition competition simply because the judges found his **manuscript illegible**. Despite losing out, fellow students staged it in Milan the following year, impressing rival publisher Giulio Ricordi enough to buy the score and launch Puccini’s career.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giacomo_Puccini#Le_Villi"
+    },
+    {
+      "text": "During a feud with conductor Arturo Toscanini, Puccini realized he had accidentally included him on his holiday list for traditional Milanese **panettone**. Remembering they were not on speaking terms, the composer wired: **\"PANETTONE SENT BY MISTAKE. PUCCINI.\"** Toscanini dryly telegraphed back: \"PANETTONE EATEN BY MISTAKE. TOSCANINI.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giacomo_Puccini#Later_works"
+    },
+    {
+      "text": "At the **25 April 1926** world premiere of Turandot at La Scala—seventeen months after Puccini died—Toscanini **stopped the orchestra** in the middle of Act III, right where the composer’s own manuscript broke off. Lowering his baton, he turned to the audience and announced that the opera ended there because at that point the maestro had died; Franco Alfano’s completion was only heard in subsequent performances.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Turandot#Performance_history"
+    },
+    {
+      "text": "When news of Puccini’s death in Brussels reached Rome on 29 November 1924, a live performance of **La bohème** was halted on the spot. In the darkened theater, the orchestra immediately launched into **Chopin’s Funeral March** for the stunned audience.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Giacomo_Puccini#Death"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7317",
+      "reason": "His great predecessor in Italian opera, whose final opera Falstaff premiered one week after Puccini’s breakthrough Manon Lescaut in 1893."
+    },
+    {
+      "qid": "Q189015",
+      "reason": "Fellow Italian composer who briefly served as librettist for Manon Lescaut before publicly clashing with Puccini when both wrote operas based on Henri Murger’s La Vie de Bohème."
+    },
+    {
+      "qid": "Q181894",
+      "reason": "His Milan Conservatory roommate and fellow verismo opera composer, who won the 1889 Sonzogno competition with Cavalleria rusticana."
+    },
+    {
+      "qid": "Q170726",
+      "reason": "Star tenor for whom Puccini created the leading role of Dick Johnson in the 1910 Metropolitan Opera world premiere of La fanciulla del West."
+    },
+    {
+      "qid": "Q154770",
+      "reason": "Austrian modernist composer who deeply admired Puccini’s craft and was moved when the ailing Italian made a six-hour journey to hear Pierrot Lunaire."
+    },
+    {
+      "qid": "Q361",
+      "reason": "The war interrupted Puccini’s friendship with Toscanini over a 1914 argument and forced the cancellation of La rondine’s original Vienna premiere."
+    }
+  ],
+  "meta": {
+    "qid": "Q7311",
+    "locale": "en",
+    "subjectDates": "1858–1924",
+    "approvedAt": "2026-12-30T15:21:56.049Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

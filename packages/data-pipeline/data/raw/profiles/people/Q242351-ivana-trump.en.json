@@ -1,0 +1,101 @@
+{
+  "overview": "Ivana Trump (born Ivana Zelníčková, 1949–2022) was a Czech-American businesswoman, model, and socialite who rose from communist Czechoslovakia to become one of New York's most visible figures of the 1980s. After emigrating to Canada and then the United States, she married Donald Trump in 1977 and held senior executive roles in the Trump Organization, shaping the interior design and management of Trump Tower, Trump's Castle casino, and the Plaza Hotel. Following their heavily publicized 1990 divorce, she built an independent career selling fashion and beauty lines on television shopping networks and publishing novels, self-help guides, and a memoir.",
+  "keyMoments": [
+    {
+      "date": "1971–1973",
+      "title": "A passport marriage out of Czechoslovakia",
+      "text": "To leave communist Czechoslovakia without defecting, she married Austrian ski instructor **Alfred Winklmayr**, a platonic friend, gaining an Austrian passport in March 1972 while preserving her right to visit her parents. The arrangement allowed her to travel freely across the Iron Curtain before she obtained an absentee divorce in Los Angeles in 1973. Soon afterward she moved to **Montreal**, working as a ski instructor and model and taking night classes in English at McGill University.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ivana_Trump",
+      "period": {
+        "start": {
+          "year": 1971
+        },
+        "end": {
+          "year": 1973
+        }
+      }
+    },
+    {
+      "date": "1977–1988",
+      "title": "Building the Trump Organization's aesthetic",
+      "text": "After marrying Donald Trump in April 1977, she became **vice president of interior design** at the Trump Organization, turning his real-estate projects into spectacles of brass, mirrors, and excess. She oversaw the renovation of the Grand Hyatt Hotel and filled **Trump Tower** with its signature pink marble and gold leaf, summarizing her motto as leafing or upholstering anything she could. She went on to run Atlantic City's Trump's Castle casino as president and CEO before taking over management of Manhattan's landmark **Plaza Hotel** in 1988.",
+      "sourceUrl": "https://www.theguardian.com/us-news/2022/jul/15/ivana-trump-obituary",
+      "period": {
+        "start": {
+          "year": 1977
+        },
+        "end": {
+          "year": 1988
+        }
+      }
+    },
+    {
+      "date": "1990",
+      "title": "A tabloid divorce reshapes her public life",
+      "text": "A public confrontation at an Aspen ski resort over Donald Trump's affair with **Marla Maples** sparked a breakup that dominated New York newspapers for months. Donald locked her out of her Plaza Hotel office, and the ensuing court battle over four successive prenuptial agreements ended in December 1990 with a divorce granted for cruel and inhumane treatment. The final split left her with a confidential settlement that included millions of dollars, a **45-room Connecticut mansion**, and an apartment in Trump Plaza.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ivana_Trump",
+      "at": {
+        "year": 1990,
+        "month": 12
+      }
+    },
+    {
+      "date": "1992–2017",
+      "title": "Reinventing herself as a solo brand",
+      "text": "Freed from the marriage, she turned her name into a commercial enterprise, selling clothing, jewelry, and beauty products through the **Home Shopping Network** and QVC to tens of millions of dollars in annual sales. She also published two novels inspired by her marriage, a divorce guide, and an advice column for Globe that ran from 1995 to 2010. In 2017 she revisited her family story in the memoir **Raising Trump**, documenting her upbringing in Czechoslovakia and raising her three children in New York.",
+      "sourceUrl": "https://www.theguardian.com/us-news/2022/jul/15/ivana-trump-obituary",
+      "period": {
+        "start": {
+          "year": 1992
+        },
+        "end": {
+          "year": 2017
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Declassified archives revealed that Czechoslovakia's communist secret police, the **StB**, monitored Ivana and Donald Trump for more than a decade after their 1977 marriage, using her own father, Miloš Zelníček, as an informer in Zlín. During a visit home in October 1988, she predicted that George H. W. Bush would win the upcoming U.S. presidential election, and her father passed the forecast to StB officers who treated it as intelligence from the **highest echelons of U.S. power**.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/us-news/2018/oct/29/trump-czechoslovakia-communism-spying"
+    },
+    {
+      "text": "For years, both Ivana and Donald Trump claimed she had been an alternate on the Czechoslovak ski team for the **1972 Winter Olympics** in Sapporo, Japan. Yet Czechoslovakia sent no female alpine skiers to those Games, and when Spy magazine called the Czechoslovak Olympic Committee in 1989, its secretary-general insisted there was **no record of her** under any of her names.",
+      "isLegend": false,
+      "sourceUrl": "https://www.snopes.com/fact-check/ivana-trump-czech-1972-olympics/"
+    },
+    {
+      "text": "Despite their famously acrimonious 1990 divorce, Donald Trump hosted her fourth wedding in April 2008 at **Mar-a-Lago**, throwing a $3 million ceremony for 400 guests when she married Italian actor Rossano Rubicondi. Their daughter Ivanka served as maid of honor, and the ceremony was officiated by her former sister-in-law, federal judge **Maryanne Trump Barry**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ivana_Trump"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q22686",
+      "reason": "Her second husband (1977–1990), father of her three children, and business partner at the Trump Organization."
+    }
+  ],
+  "meta": {
+    "qid": "Q242351",
+    "locale": "en",
+    "subjectDates": "1949–2022",
+    "approvedAt": "2026-12-30T15:23:35.392Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

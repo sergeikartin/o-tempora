@@ -1,0 +1,111 @@
+{
+  "overview": "Johannes Brahms (1833–1897) was a German composer, pianist, and conductor of the mid-Romantic era who built his reputation in Hamburg and Vienna. Blending expressive counterpoint, flexible rhythms, and traditional Classical forms, he produced four symphonies, four concertos, A German Requiem, major chamber works, and hundreds of songs and folk-song arrangements. Championed by Robert and Clara Schumann and later cast as a conservative rival to Richard Wagner, Brahms nonetheless reshaped harmony and motivic development in ways that influenced Antonín Dvořák, Arnold Schoenberg, and later modernists. His music remains a cornerstone of the concert repertoire.",
+  "keyMoments": [
+    {
+      "date": "October 1853",
+      "title": "Schumann hails a new musical voice",
+      "text": "With a letter of introduction from violinist Joseph Joachim, the 20-year-old pianist arrived at the Düsseldorf home of **Robert and Clara Schumann**. Days later, Robert published his famous essay **\"New Paths\"** in the Neue Zeitschrift für Musik, predicting the newcomer was fated to give the era its highest expression. That endorsement launched his first publications under his own name, though it also weighed on him: he told Robert the praise would raise expectations he feared he could never meet.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Brahms",
+      "at": {
+        "year": 1853,
+        "month": 10
+      }
+    },
+    {
+      "date": "1868",
+      "title": "Triumph of the German Requiem",
+      "text": "After his mother's death in 1865, he turned to a large choral work built not on the traditional Latin liturgy, but on German passages he selected from the **Luther Bible**. The acclaimed six-movement premiere of **A German Requiem** in Bremen marked his breakthrough onto the international stage, and a seventh movement followed for Leipzig the next year. Asked to add more explicitly Christian text, the agnostic composer reportedly replied that he would gladly replace \"German\" with **\"Human.\"**",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Brahms",
+      "at": {
+        "year": 1868
+      }
+    },
+    {
+      "date": "1876",
+      "title": "Completing the First Symphony",
+      "text": "Intimidated by the symphonic legacy of Ludwig van Beethoven, he wrestled with his **First Symphony** in C minor for roughly fifteen years before its premiere in 1876. Its finale recalled the theme of Beethoven's Ninth—a resemblance he shrugged off by remarking that any dunce could see it—and conductor Hans von Bülow promptly dubbed it **\"Beethoven's Tenth.\"** Still dissatisfied after the warm reception, the composer extensively revised the slow movement before releasing the published score.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Brahms",
+      "at": {
+        "year": 1876
+      }
+    },
+    {
+      "date": "1891–1894",
+      "title": "Clarinet works delay retirement",
+      "text": "Following the Vienna premiere of his Second String Quintet in 1890, the 57-year-old composer thought he had achieved enough and resolved to retire. Hearing clarinetist **Richard Mühlfeld** with the Meiningen orchestra changed his mind, inspiring a concentrated late burst of chamber music. Out of that admiration came the **Clarinet Trio**, the **Clarinet Quintet**, and two Clarinet Sonatas, before his final piano cycles, songs, and organ chorale preludes closed his career.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Brahms",
+      "period": {
+        "start": {
+          "year": 1891
+        },
+        "end": {
+          "year": 1894
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1889, a representative of **Thomas Edison** visited Vienna to capture the composer on an experimental **phonograph cylinder**. The recording opens with a clear spoken introduction before he plays an abbreviated excerpt of his first Hungarian Dance and Josef Strauss's Die Libelle, though heavy surface noise renders most of the piano playing nearly inaudible.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Brahms"
+    },
+    {
+      "text": "Despite his reputation for austere seriousness, the composer deeply admired the waltz king **Johann Strauss II** and championed him to his own publisher. When autographing a fan for Strauss's wife, Adele, he scribbled the opening notes of **The Blue Danube** and added the playful caption: \"unfortunately not by Johannes Brahms.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Brahms"
+    },
+    {
+      "text": "A ferocious perfectionist, he systematically hunted down and destroyed early manuscripts—even writing to a friend in 1880 to ask for old choral scores back so they could be **destroyed**. He once claimed to have discarded **20 string quartets** before finally publishing his official first in 1873.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Johannes_Brahms"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q7351",
+      "reason": "Championed Brahms in the 1853 essay \"New Paths,\" launching his career and mentoring him before his own death in 1856."
+    },
+    {
+      "qid": "Q132232",
+      "reason": "Remained Brahms's closest lifelong friend and musical confidante after Robert Schumann's confinement, frequently premiering his works."
+    },
+    {
+      "qid": "Q255",
+      "reason": "Served as Brahms's towering Classical model, whose symphonic legacy kept Brahms revising his own First Symphony for roughly fifteen years."
+    },
+    {
+      "qid": "Q1511",
+      "reason": "Stood as Brahms's aesthetic foil in the War of the Romantics, though Brahms privately respected his music and avoided public polemics after 1860."
+    },
+    {
+      "qid": "Q7298",
+      "reason": "Won Brahms's enthusiastic patronage through Vienna State Prize juries and a recommendation to Brahms's publisher, Simrock."
+    },
+    {
+      "qid": "Q154770",
+      "reason": "Later championed \"Brahms the Progressive\" in a landmark 1933 essay and orchestrated Brahms's Piano Quartet No. 1."
+    }
+  ],
+  "meta": {
+    "qid": "Q7294",
+    "locale": "en",
+    "subjectDates": "1833–1897",
+    "approvedAt": "2026-12-30T15:15:55.509Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

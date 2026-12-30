@@ -1,0 +1,127 @@
+{
+  "overview": "Fidel Castro was a Cuban revolutionary and politician who ruled Cuba from 1959 to 2008, first as prime minister and later as president, while leading the Communist Party of Cuba until 2011. After toppling the U.S.-backed dictator Fulgencio Batista through guerrilla warfare, he transformed the island into the Western Hemisphere’s first one-party socialist state and aligned it with the Soviet Union during the Cold War. His government expanded free healthcare and education and backed revolutionary movements abroad, while imposing state censorship, suppressing political dissent, and presiding over waves of emigration and economic hardship. The longest-serving non-royal head of state of the 20th and 21st centuries, he remained one of the era’s most polarizing figures—celebrated by supporters as a champion of anti-imperialism and condemned by critics as an authoritarian dictator.",
+  "keyMoments": [
+    {
+      "date": "26 July 1953",
+      "title": "Failed raid on Moncada",
+      "text": "On 26 July 1953, Castro led 165 revolutionaries against the **Moncada Barracks** near Santiago de Cuba, hoping to seize weapons and spark an uprising against Fulgencio Batista. The attack quickly collapsed under machine-gun fire; dozens of captured rebels were tortured and executed without trial, while Castro fled into the mountains before being arrested. Acting as his own lawyer at his trial, he embarrassed the army by exposing its abuses and received a **15-year prison sentence**, closing his defense with the defiance later printed as **History Will Absolve Me**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fidel_Castro",
+      "at": {
+        "year": 1953,
+        "month": 7
+      }
+    },
+    {
+      "date": "1956–1959",
+      "title": "Guerrilla war and victory",
+      "text": "Released under a 1955 amnesty, Castro regrouped in Mexico with his brother Raúl and Ernesto “Che” Guevara before sailing back to Cuba aboard the decrepit yacht **Granma** with 81 fighters in November 1956. After running aground in a mangrove swamp and enduring relentless attacks, only **19 survivors** reached the forested Sierra Maestra mountains to launch a guerrilla campaign. Using ambushes, land mines, and foreign press coverage to win sympathy, the rebels halted Batista’s major offensive in 1958, prompting the dictator to flee into exile on 31 December with more than **$300 million**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fidel_Castro",
+      "period": {
+        "start": {
+          "year": 1956,
+          "month": 11
+        },
+        "end": {
+          "year": 1959,
+          "month": 1
+        }
+      }
+    },
+    {
+      "date": "April 1961",
+      "title": "Repelling the Bay of Pigs",
+      "text": "In April 1961, a CIA-backed force of about 1,400 Cuban exiles known as **Brigade 2506** landed at the Bay of Pigs to overthrow Castro’s government. After air strikes bombed Cuban airfields on 15 April, he publicly declared that his administration had made a **socialist revolution** under Washington’s nose and took personal command of the counter-offensive. Within three days of the landing, Cuban forces forced the brigade to surrender, capturing **1,189 rebels** who were later returned to the United States in exchange for food and medicine worth $25 million.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fidel_Castro",
+      "at": {
+        "year": 1961,
+        "month": 4
+      }
+    },
+    {
+      "date": "October 1962",
+      "title": "Sidestepped in the missile crisis",
+      "text": "Seeking to deter another American invasion after the Bay of Pigs, Castro secretly agreed in July 1962 to let Soviet premier Nikita Khrushchev install nuclear ballistic missiles on Cuban soil. When U.S. U-2 reconnaissance flights photographed the launch sites in October, President John F. Kennedy imposed a **naval quarantine** around the island, bringing the superpowers to the brink of nuclear war. Khrushchev ultimately agreed to withdraw the missiles in exchange for a **U.S. pledge not to invade Cuba** and a secret promise to remove American missiles from Turkey—negotiating the deal directly with Washington while leaving Castro out of the talks.",
+      "sourceUrl": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+      "at": {
+        "year": 1962,
+        "month": 10
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "During his September 1960 trip to New York for the United Nations General Assembly, Castro delivered the **longest speech ever held before the Assembly**, speaking for four and a half hours to denounce U.S. policy toward Latin America. On the same visit, he chose to stay at the **Hotel Theresa in Harlem** in solidarity with African Americans, drawing world leaders such as Nikita Khrushchev, Gamal Abdel Nasser, and Jawaharlal Nehru uptown to meet him.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fidel_Castro"
+    },
+    {
+      "text": "Long photographed with a cigar in hand, Castro abruptly **stopped regularly smoking Cuban cigars** in October 1985 after receiving medical advice. He framed the decision not only as a matter of personal health, but as an effort to set a public example for other Cubans.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fidel_Castro"
+    },
+    {
+      "text": "After Castro died in Havana in November 2016 at age 90, his ashes were carried across the island in a **900-kilometre funeral procession** to Santiago de Cuba. The route deliberately traced in reverse the path of the victorious **Freedom Caravan** that had brought him to Havana in January 1959.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fidel_Castro"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q5809",
+      "reason": "Argentine Marxist revolutionary who joined Castro in Mexico and became a key commander in the Cuban Revolution and early government."
+    },
+    {
+      "qid": "Q11264",
+      "reason": "Armed uprising led by Castro from 1953 to 1959 that overthrew Fulgencio Batista and brought the 26th of July Movement to power."
+    },
+    {
+      "qid": "Q46809",
+      "reason": "Castro’s younger brother, fellow revolutionary, and eventual successor who took over presidential duties in 2006 and led Cuba from 2008."
+    },
+    {
+      "qid": "Q11270",
+      "reason": "Cuban president who seized power in a 1952 military coup and was overthrown by Castro’s guerrilla forces on 31 December 1958."
+    },
+    {
+      "qid": "Q128160",
+      "reason": "October 1962 nuclear confrontation triggered by the secret deployment of Soviet missiles in Cuba under Castro and Khrushchev."
+    },
+    {
+      "qid": "Q35314",
+      "reason": "Soviet premier who allied with Castro, installed nuclear missiles in Cuba in 1962, and later negotiated their removal with Washington without him."
+    },
+    {
+      "qid": "Q9696",
+      "reason": "U.S. president who backed the 1961 Bay of Pigs Invasion and imposed the 1962 naval quarantine during the Cuban Missile Crisis."
+    },
+    {
+      "qid": "Q8023",
+      "reason": "South African leader who thanked Castro personally for Cuba’s military role against apartheid South Africa in Angola and awarded him the Order of Good Hope."
+    },
+    {
+      "qid": "Q8440",
+      "reason": "Venezuelan president who formed a close alliance with Castro in the 2000s, trading subsidized oil for tens of thousands of Cuban medics."
+    }
+  ],
+  "meta": {
+    "qid": "Q11256",
+    "locale": "en",
+    "subjectDates": "1926–2016",
+    "approvedAt": "2026-12-30T15:11:09.243Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "overview": "Flavia Julia Helena (c. 246/249–330) rose from humble origins in the Roman Empire to become the mother of Emperor Constantine the Great and one of the most influential women in early Christian history. Set aside early by Constantine’s father, Constantius Chlorus, she returned to imperial life after her son took power and was elevated to the title of Augusta in 324. Late in life, she toured Palestine and the eastern provinces, sponsoring major Christian churches including the Church of the Nativity in Bethlehem and the Church of Eleona on the Mount of Olives. Although later tradition credited her with discovering the True Cross, her historical legacy rests on her imperial patronage and enduring veneration as a saint across Catholic, Orthodox, Anglican, and Lutheran traditions.",
+  "keyMoments": [
+    {
+      "date": "c. 272",
+      "title": "Birth of Constantine in Naissus",
+      "text": "Around 272, Helena gave birth to her only son, **Constantine**, in Naissus (modern Niš, Serbia) while paired with Roman officer **Constantius Chlorus**. Ancient accounts disagree on whether the two were legally married or living in concubinage, and sometime before 289 Constantius set her aside to marry Theodora, daughter of Emperor Maximian, to advance his career. Sent with her son to Diocletian’s court at Nicomedia, Helena spent years in relative obscurity while remaining close to the boy who would one day make her empress.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Helena_(empress)#Marriage_to_Constantius",
+      "at": {
+        "year": 272,
+        "approximate": true
+      }
+    },
+    {
+      "date": "324",
+      "title": "Elevated to Augusta",
+      "text": "After Constantine defeated his rival **Licinius** in 324, he conferred the title of **Augusta** on Helena, placing her at the pinnacle of the Roman Empire. Having already brought her back into public life in 312, he granted her lavish residences in Rome—most famously the Horti Spei Veteris—and, according to Eusebius of Caesarea, unlimited access to the imperial treasury. The woman whom hostile pagan writers mocked as a former stable-maid now minted coins in her own name across the empire.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Helena_(empress)#After_Constantine's_ascension_to_the_throne",
+      "at": {
+        "year": 324
+      }
+    },
+    {
+      "date": "326–328",
+      "title": "Pilgrimage to Palestine",
+      "text": "Roughly eighty years old, Helena embarked on an extraordinary journey through Palestine and the eastern provinces between 326 and 328, combining personal devotion with imperial outreach. Contemporary accounts credit her with sponsoring the **Church of the Nativity** in Bethlehem and the **Church of Eleona** on the Mount of Olives, anchoring Christian worship to sites tied to Jesus’s life. Her tour laid the groundwork for the later legend that she uncovered the **True Cross** beneath a Roman temple in Jerusalem.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Helena_(empress)#Pilgrimage_and_relic_discoveries",
+      "period": {
+        "start": {
+          "year": 326
+        },
+        "end": {
+          "year": 328
+        }
+      }
+    },
+    {
+      "date": "c. 330",
+      "title": "Death and contested resting place",
+      "text": "Helena died around 330 with **Constantine** at her side and was laid in a grand mausoleum on the Via Labicana outside Rome. Her monumental red porphyry **sarcophagus** survived the centuries and now stands in the Pio-Clementine Museum at the Vatican—though in 1154 her remains were removed so the tomb could hold **Pope Anastasius IV** instead. Rival traditions later claimed her body had been carried to Constantinople, Paris, or Venice, where churches still display relics attributed to her.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Helena_(empress)#Death_and_burial",
+      "at": {
+        "year": 330,
+        "approximate": true
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Late-fourth-century Bishop Ambrose of Milan was the first writer to call Helena a **stabularia**—a Latin word meaning “stable-maid” or “inn-keeper.” In Roman society, the label carried connotations of low status and sexual laxness, and hostile pagan writers suggested she had worked in her father’s tavern. Ambrose flipped the sneer into praise, calling her a **“good stable-maid”** whose humble origins mirrored the Christian story of salvation beginning in a stable.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Helena_(empress)#Early_life"
+    },
+    {
+      "text": "According to a late-fourth-century legend recorded by Rufinus, Helena unearthed three crosses in Jerusalem and refused to guess which belonged to Jesus. With help from Bishop Macarius, she brought a **woman near death** to touch each beam in turn. The first two crosses left the woman unchanged, but at the touch of the third she **suddenly recovered**, convincing Helena she had found the True Cross.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Helena_(empress)#The_True_Cross_and_the_Church_of_the_Holy_Sepulchre"
+    },
+    {
+      "text": "Helena’s legend powers **Meskel**, one of Ethiopia’s largest annual festivals, which UNESCO added to its Intangible Cultural Heritage list in 2013. On 26 September, hundreds of thousands gather at **Meskel Square** in Addis Ababa around a towering conical bonfire called the Demera, decorated with yellow Abyssinian daisies. The blaze honors the Ethiopian Orthodox tradition that Helena dreamed frankincense smoke from a massive fire would drift down and reveal where the True Cross lay buried.",
+      "isLegend": false,
+      "sourceUrl": "https://ich.unesco.org/en/RL/commemoration-feast-of-the-finding-of-the-true-holy-cross-of-christ-00858"
+    },
+    {
+      "text": "Medieval English chroniclers including Geoffrey of Monmouth claimed Helena was actually a **British princess**, the daughter of **“Old King Cole”** of Colchester. The story has no historical foundation and may have stemmed from a misread Latin panegyric or confusion with a Welsh princess named Saint Elen. Even so, it left a lasting mark on England: 135 churches were dedicated to Helena, and Colchester’s coat of arms still bears the True Cross and three crowned nails.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Helena_(empress)#In_British_folklore"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q8413",
+      "reason": "Her only son, who restored her to public life in 312, named her Augusta in 324, and funded her pilgrimage to Palestine."
+    },
+    {
+      "qid": "Q131195",
+      "reason": "Roman officer and future emperor who fathered Constantine with Helena before setting her aside prior to 289 for a politically advantageous marriage."
+    },
+    {
+      "qid": "Q184549",
+      "reason": "Constantine’s eastern rival whose defeat in 324 cleared the way for Helena’s elevation to Augusta."
+    },
+    {
+      "qid": "Q142999",
+      "reason": "Bishop and historian whose contemporary account recorded Helena’s age, imperial treasury access, and pilgrimage to Palestine."
+    },
+    {
+      "qid": "Q43689",
+      "reason": "Bishop of Milan whose late-fourth-century writing introduced the term stabularia for Helena and helped circulate the legend of the True Cross."
+    },
+    {
+      "qid": "Q43107",
+      "reason": "Emperor whose court at Nicomedia hosted Constantine and Helena after Constantius divorced her."
+    }
+  ],
+  "meta": {
+    "qid": "Q170164",
+    "locale": "en",
+    "subjectDates": "250–330",
+    "approvedAt": "2026-12-30T15:17:38.770Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

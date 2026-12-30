@@ -1,0 +1,112 @@
+{
+  "overview": "Gregor Mendel (1822–1884) was an Austrian Augustinian friar, abbot, and scientist who lived and worked at St. Thomas's Abbey in Brno, Moravia. Between 1856 and 1863, he crossbred garden peas in the monastery yard and discovered that traits pass between generations as distinct dominant and recessive units rather than blending together. Published in 1866, his paper on plant hybridization was largely ignored for more than three decades. When researchers independently confirmed his findings in 1900, Mendel's laws of inheritance became the foundation of modern genetics.",
+  "keyMoments": [
+    {
+      "date": "1843",
+      "title": "Entering the abbey",
+      "text": "Born Johann Mendel to a German-speaking farming family in Silesia, he struggled with illness and poverty while paying for school, even accepting his younger sister Theresia's dowry to stay enrolled. On the recommendation of his physics teacher, he entered **St. Thomas's Abbey in Brno** and took the name Gregor. Monastic life, he later wrote, spared him the perpetual anxiety about earning a livelihood and funded his studies in **Vienna under Christian Doppler**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+      "at": {
+        "year": 1843
+      }
+    },
+    {
+      "date": "1856–1863",
+      "title": "Eight years with garden peas",
+      "text": "In the monastery's 2-hectare garden, Mendel cultivated roughly **28,000 plants**, mostly garden peas, tracking seven clear traits such as seed shape and flower color. When he crossed purebred yellow and green peas, the first generation came out entirely yellow, yet green peas reappeared in the next generation at a **3-to-1 ratio**. Challenging the reigning idea of blending inheritance, he described invisible factors—now called genes—governed by what became the **laws of segregation and independent assortment**.",
+      "sourceUrl": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
+      "period": {
+        "start": {
+          "year": 1856
+        },
+        "end": {
+          "year": 1863
+        }
+      }
+    },
+    {
+      "date": "1865–1866",
+      "title": "A paper met with silence",
+      "text": "Mendel delivered two lectures on his pea findings to the **Natural History Society of Brno** in early 1865, drawing polite local notice and little comprehension. When his paper, **Experiments on Plant Hybridization**, appeared in 1866, readers treated it as a niche study of hybrids rather than a universal theory of heredity. It was cited only about three times over the next thirty-five years, and **Charles Darwin** never learned of its existence.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+      "period": {
+        "start": {
+          "year": 1865
+        },
+        "end": {
+          "year": 1866
+        }
+      }
+    },
+    {
+      "date": "1900",
+      "title": "Posthumous rediscovery",
+      "text": "Sixteen years after Mendel's death, botanists **Hugo de Vries and Carl Correns** independently duplicated his results and credited his long-forgotten paper in the spring of 1900. Erich von Tschermak published around the same time, though later historians questioned whether he grasped the underlying laws. Biologists quickly replicated the ratios, and **modern genetics** emerged around the ideas a friar had sketched decades earlier.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+      "at": {
+        "year": 1900
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Mendel **failed the oral exam twice**—in 1850 and again in 1856—to become a certified high school teacher. Even without formal certification, he spent years teaching physics as a substitute at the Brno Realschule while conducting the breeding trials that reshaped biology.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+    },
+    {
+      "text": "During his lifetime, Mendel published more on weather than on heredity and helped found the **Austrian Meteorological Society** in 1865. He also kept custom-designed hives of aggressive Cyprian and Carniolan honeybees, which annoyed fellow monks and visitors until he was asked to remove them, even though he called them \"my dearest little animals.\"",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+    },
+    {
+      "text": "After Mendel died in 1884—with Czech composer Leoš Janáček playing the organ at his funeral—the new abbot **burned all of Mendel's collected papers** to close a bitter dispute over government taxes on religious institutions. Only scattered letters and documents survived in the monastery archives.",
+      "isLegend": false,
+      "sourceUrl": "https://www.dnaftb.org/1/bio.html"
+    },
+    {
+      "text": "In 1936, statistician **Ronald Fisher** analyzed Mendel's published pea counts and argued they matched the expected 3-to-1 ratio implausibly closely, even calling the data \"cooked.\" Later researchers, including Daniel Hartl and Daniel Fairbanks, rejected the claim of deliberate fraud, leaving the **Mendelian paradox** one of science's longest-running statistical debates.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q20124",
+      "reason": "Published in 1859 while Mendel was running his pea experiments, Darwin's treatise lacked a mechanism for inheritance; the two theories were later united in the modern synthesis."
+    },
+    {
+      "qid": "Q84284",
+      "reason": "Doppler taught Mendel physics at the University of Vienna between 1851 and 1853, shaping the mathematical rigor he applied to plant breeding."
+    },
+    {
+      "qid": "Q177681",
+      "reason": "Morgan built directly on Mendel's rediscovered laws in the early 20th century, using fruit flies to show that genes sit on chromosomes."
+    },
+    {
+      "qid": "Q184933",
+      "reason": "The Czech composer played the organ at Mendel's funeral in Brno in January 1884."
+    }
+  ],
+  "meta": {
+    "qid": "Q37970",
+    "locale": "en",
+    "subjectDates": "1822–1884",
+    "approvedAt": "2026-12-30T15:25:07.069Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

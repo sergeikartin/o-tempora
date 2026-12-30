@@ -1,0 +1,122 @@
+{
+  "overview": "Trajan was the Roman emperor from 98 to 117 CE, remembered as the second of the Five Good Emperors of the Nerva–Antonine dynasty. Born into an Italic family in the southern Spanish town of Italica, he rose through the army before Emperor Nerva adopted him as heir to secure military support. During his reign, the Roman Empire reached its greatest territorial extent through the conquests of Dacia and Nabataea and a sweeping campaign against the Parthian Empire. Honored by the Senate as optimus princeps (“the best ruler”), he also funded vast public works—including Trajan's Forum and Trajan's Column—alongside the alimenta welfare program for poor children.",
+  "keyMoments": [
+    {
+      "date": "97–98 CE",
+      "title": "Adoption by Nerva and rise to power",
+      "text": "When the elderly Emperor **Nerva** faced growing unrest from the army after Domitian's assassination, he adopted Trajan—then governor of Upper Germany—as his heir in the summer of 97 CE. Some ancient hints suggest the choice was effectively forced on Nerva to prevent a coup. When Nerva died in January 98 CE, Trajan did not rush to Rome; he spent months inspecting the **Rhine and Danube frontiers** and had the rebellious Praetorian Prefect **Casperius Aelianus** executed before making an understated entry into the capital.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trajan#Rise_to_power",
+      "period": {
+        "start": {
+          "year": 97
+        },
+        "end": {
+          "year": 98
+        }
+      }
+    },
+    {
+      "date": "101–106",
+      "title": "Conquest of Dacia",
+      "text": "Unwilling to maintain Rome's humiliating tribute treaty with King **Decebalus**, Trajan launched two major invasions across the Danube into Dacia. After a hard-fought first war ended in a brief client-kingdom peace, Decebalus rearmed and triggered a second campaign that concentrated roughly half of the Roman army along the Danube. Roman forces destroyed the capital of **Sarmizegetusa Regia**, Decebalus killed himself to avoid capture, and Trajan annexed Dacia along with its **gold mines**, flooding Rome's treasury with immense booty.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trajan#Conquest_of_Dacia",
+      "period": {
+        "start": {
+          "year": 101
+        },
+        "end": {
+          "year": 106
+        }
+      }
+    },
+    {
+      "date": "107–113",
+      "title": "Dedication of Trajan's Forum and Column",
+      "text": "Financed largely by spoils from the Dacian Wars, the architect **Apollodorus of Damascus** built Rome's largest forum between the Capitoline and Quirinal hills. Dedicated on 1 January 112, **Trajan's Forum** housed a vast basilica, libraries, and an adjacent brick market, remaining in use for at least five centuries. In 113, **Trajan's Column** rose beside it, its carved spiral reliefs narrating the Dacian campaigns—and, according to historical tradition, its base later served as the tomb holding the emperor's ashes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trajan#Building_projects",
+      "period": {
+        "start": {
+          "year": 107
+        },
+        "end": {
+          "year": 113
+        }
+      }
+    },
+    {
+      "date": "113–117",
+      "title": "Parthian campaign and the empire's peak",
+      "text": "Provoked by a dispute over the throne of Armenia, Trajan marched east in 113 and annexed Armenia and northern Mesopotamia before sailing down the Euphrates toward the **Persian Gulf**. He captured the Parthian capital of **Ctesiphon** and stood at the gulf lamenting that he was too old to repeat the conquests of Alexander the Great. Rebellions in Mesopotamia and the **Diaspora Revolt** soon forced him to pull back, and he died of a stroke in Cilicia in August 117 while sailing home; his successor, Hadrian, promptly abandoned Mesopotamia.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trajan#Parthian_campaign",
+      "period": {
+        "start": {
+          "year": 113
+        },
+        "end": {
+          "year": 117
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "To celebrate his Dacian triumph in 108 or 109, Trajan staged **123 days of public games** in Rome—more than four months of continuous spectacle. According to Cassius Dio, the festivities featured around 10,000 gladiators and the slaughter of thousands, possibly tens of thousands, of wild and domestic animals. The orator Fronto later praised the balance, noting that neglecting serious statecraft causes greater damage, but neglecting public amusements causes greater discontent.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trajan#Games"
+    },
+    {
+      "text": "Trajan formalized the **alimenta**, an early state-backed welfare program that provided cash, food, and subsidized education to orphans and poor children across Italy. Funded in part by Dacian War booty, estate taxes, and private philanthropy, it also operated through an ingenious agricultural credit loop: Italian landowners borrowed lump sums from the imperial treasury, secured against their farms, and repaid annual interest directly into the local children's fund.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trajan#Currency_and_welfare"
+    },
+    {
+      "text": "Centuries after his death, Trajan remained the Senate's gold standard for imperial rule. Late Roman emperors in the fourth century were formally hailed with the acclamation **“may you be more fortunate than Augustus and better than Trajan”** (felicior Augusto, melior Traiano). Even his omnipresent building inscriptions drew a wry nickname from Constantine I, who reportedly called him a **“plant upon every wall.”**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trajan#Legacy"
+    },
+    {
+      "text": "According to a popular medieval legend, **Pope Gregory I** was so moved by a story of Trajan halting a military march to grant justice to a grieving widow that he wept and prayed for the pagan emperor's soul. God supposedly granted the prayer, rescuing Trajan from Hell—a tale that theologians debated for centuries and that **Dante** immortalized by placing Trajan in Heaven in Paradiso.",
+      "isLegend": true,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trajan#In_connection_with_Pope_Gregory_I"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q1424",
+      "reason": "Adopted Trajan as his heir in 97 CE to secure the loyalty of the Roman army, making Trajan emperor upon his death the next year."
+    },
+    {
+      "qid": "Q1427",
+      "reason": "Trajan's cousin, former ward, and successor as emperor in 117 CE, who promptly abandoned Trajan's costly new conquests in Mesopotamia."
+    },
+    {
+      "qid": "Q1423",
+      "reason": "Trajan rose to prominence under Domitian—helping crush a Rhine revolt in 89 CE—before overturning Domitian's unstable tribute treaty with Dacia."
+    },
+    {
+      "qid": "Q168707",
+      "reason": "Served as Trajan's imperial governor in Bithynia and Pontus; their surviving letters form the only preserved correspondence between a Roman governor and an emperor."
+    }
+  ],
+  "meta": {
+    "qid": "Q1425",
+    "locale": "en",
+    "subjectDates": "53–117 CE",
+    "approvedAt": "2026-12-30T15:11:15.591Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

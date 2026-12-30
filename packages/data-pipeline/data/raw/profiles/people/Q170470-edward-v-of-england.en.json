@@ -1,0 +1,123 @@
+{
+  "overview": "Edward V was King of England for less than three months in 1483, inheriting the throne at age twelve after the sudden death of his father, Edward IV, during the Wars of the Roses. Never crowned, he was sidelined and deposed by his uncle and Lord Protector, Richard, Duke of Gloucester, after Parliament declared Edward IV's marriage invalid and his children illegitimate so Gloucester could reign as Richard III. Edward and his younger brother, Richard of Shrewsbury, Duke of York, were lodged in the Tower of London and disappeared from public view by autumn 1483, becoming known as the Princes in the Tower. Although no conclusive proof survives, responsibility for their presumed deaths is widely attributed to Richard III, and the resulting dynastic crisis ended when Henry VII took the throne and married Edward's sister, Elizabeth of York.",
+  "keyMoments": [
+    {
+      "date": "November 1470",
+      "title": "Birth in Westminster sanctuary",
+      "text": "While his father Edward IV was temporarily deposed during the Wars of the Roses, Elizabeth Woodville took refuge at Cheyneygates, the abbot's house beside **Westminster Abbey**, delivering her son on 2 November 1470. Once Edward IV regained the throne, the infant was created **Prince of Wales** in June 1471 and established at Ludlow Castle in 1473 under the scholar Anthony Woodville, Earl Rivers. His father's household rules mandated matins, Mass, virtuous learning, and dinner at ten, while barring swearers, brawlers, and adulterers from the boy's company.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+      "at": {
+        "year": 1470,
+        "month": 11
+      }
+    },
+    {
+      "date": "April–May 1483",
+      "title": "Seizure on the road to London",
+      "text": "News of his father's sudden death reached the twelve-year-old king at Ludlow on 14 April 1483, and he set out for London under Earl Rivers's escort. At Northampton on 29 April, his uncle **Richard, Duke of Gloucester**, dined with Rivers and Edward's half-brother Richard Grey, then arrested both men and chamberlain Thomas Vaughan the next morning; all three were later executed. Despite the boy's protests, Richard dismissed the rest of his entourage and escorted him into the **Tower of London** on 19 May.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+      "period": {
+        "start": {
+          "year": 1483,
+          "month": 4
+        },
+        "end": {
+          "year": 1483,
+          "month": 5
+        }
+      }
+    },
+    {
+      "date": "June 1483",
+      "title": "Deposition by Parliament",
+      "text": "Rather than proceeding to a speedy coronation that would have ended the protectorate, Richard repeatedly postponed the ceremony and had Edward's younger brother **Richard of Shrewsbury** join him in the Tower on 16 June. Six days later, Ralph Shaa preached a sermon claiming Edward IV had already been contracted to marry Lady Eleanor Butler, invalidating his marriage to Elizabeth Woodville and delegitimizing their children. On 25 June, Lords and Commons declared Gloucester lawful king as **Richard III**, later confirmed by the act Titulus Regius.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+      "at": {
+        "year": 1483,
+        "month": 6
+      }
+    },
+    {
+      "date": "Summer–autumn 1483",
+      "title": "Disappearance in the Tower",
+      "text": "After Richard III took the throne, the two boys were moved into the **inner apartments of the Tower** and seen less and less until they vanished from public view altogether. The Italian visitor Dominic Mancini recorded that a physician regularly attended the deposed boy, who sought daily confession and penance because he believed death was facing him. Without a body or definitive record, historians still debate who ordered their deaths, though suspicion falls most heavily on **Richard III**, who controlled access to them.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+      "period": {
+        "start": {
+          "year": 1483,
+          "month": 7,
+          "approximate": true
+        },
+        "end": {
+          "year": 1483,
+          "month": 10,
+          "approximate": true
+        }
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In 1674, workmen rebuilding a staircase in the Tower of London unearthed the bones of two children, which Charles II had placed in a white marble urn designed by **Sir Christopher Wren** in **Westminster Abbey**—the very place Edward was born. The Latin inscription blames Richard for stifling the boys with pillows, yet a **1933 re-examination** found the skeletons were incomplete and mixed with animal bones, leaving their identity unproven.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_V_of_England"
+    },
+    {
+      "text": "Dominic Mancini wrote that Edward was visited by Argentinus medicus, long translated as a doctor from Strasbourg because of the city's Latin name, Argentoratum. Historian D. E. Rhodes later argued it likely referred instead to **John Argentine**, an English physician who became provost of **King's College, Cambridge**, and served Arthur, Prince of Wales, eldest son of Henry VII.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_V_of_England"
+    },
+    {
+      "text": "Almost no personal belongings of the Princes in the Tower are known to survive, making a **1516 bequest** stand out: Dame Margaret Capel left her son Giles a **chain that had belonged to Edward V**. By then, Edward's eldest sister Elizabeth of York had married Henry VII, uniting the Houses of York and Lancaster and repealing the act that had declared her brothers illegitimate.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edward_V_of_England"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q133028",
+      "reason": "His uncle and Lord Protector, who deposed him in June 1483 and is widely suspected of responsibility for his disappearance."
+    },
+    {
+      "qid": "Q160341",
+      "reason": "His father, whose sudden death on 9 April 1483 left the twelve-year-old prince to inherit a fragile crown."
+    },
+    {
+      "qid": "Q675493",
+      "reason": "Defeated Richard III in 1485, repealed the Titulus Regius, and married Edward's sister Elizabeth of York."
+    },
+    {
+      "qid": "Q207953",
+      "reason": "His eldest sister, whose 1486 marriage to Henry VII united the Houses of York and Lancaster."
+    },
+    {
+      "qid": "Q127751",
+      "reason": "The dynastic civil war that shaped his birth in sanctuary, his brief reign, and his deposition."
+    },
+    {
+      "qid": "Q692",
+      "reason": "Dramatized Edward V and his brother as precocious victims in Richard III, cementing their popular image."
+    }
+  ],
+  "meta": {
+    "qid": "Q170470",
+    "locale": "en",
+    "subjectDates": "1470–1483",
+    "approvedAt": "2026-12-30T15:10:41.710Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

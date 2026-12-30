@@ -1,0 +1,89 @@
+{
+  "overview": "Elijah was a 9th-century BCE Hebrew prophet in the northern Kingdom of Israel during the reigns of Kings Ahab and Ahaziah, best known from the Books of Kings for leading resistance against the worship of the Canaanite storm god Baal. Portrayed as a solitary, uncompromising miracle worker, he challenged royal authority over both idolatry and injustice, called down fire on Mount Carmel, and was said to have been carried alive into heaven in a whirlwind rather than dying. Though scholars regard the biblical stories as heavily shaped by legend and theology, they agree that a historical prophet likely stood behind them. His promised return before the end of days made him an enduring figure across Judaism, Christianity, and Islam.",
+  "keyMoments": [
+    {
+      "date": "9th century BCE",
+      "title": "Drought and the widow of Zarephath",
+      "text": "Introduced abruptly as Elijah the Tishbite, the prophet confronted King **Ahab** and declared a severe drought over Israel—a direct challenge to Baal, the Canaanite deity of rain and dew. Driven into hiding east of the Jordan River, he survived by drinking from a brook until it dried up, then traveled north to **Zarephath** in Phoenicia. There a starving widow shared her last flour and oil with him, and according to the narrative her jars never ran dry and Elijah later **revived her dead son**, the first resurrection recorded in Scripture.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elijah"
+    },
+    {
+      "date": "9th century BCE",
+      "title": "The contest on Mount Carmel",
+      "text": "After more than three years of famine, Elijah challenged **450 prophets of Baal** to a public test on Mount Carmel to prove whose god would send fire to consume a sacrificial bull. When hours of frantic prayer and self-mutilation brought no answer, Elijah mocked his rivals by suggesting Baal might be traveling or asleep. He then drenched his own altar with twelve jars of water before calling down **fire from the sky**, winning the crowd’s allegiance and having Baal’s prophets **slain at the River Kishon** as the rains returned.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elijah"
+    },
+    {
+      "date": "9th century BCE",
+      "title": "Flight to Mount Horeb",
+      "text": "Furious over the slaughter of Baal’s prophets, Queen **Jezebel** vowed to kill him, sending Elijah fleeing south into the wilderness where he collapsed under a shrub and prayed for death. Strengthened by food brought by an angel, he walked forty days and forty nights to **Mount Horeb**, the sacred peak where Moses had received the Ten Commandments. Sheltering in a cave, he witnessed wind, an earthquake, and fire—yet God spoke not through spectacle, but in a **still, small voice**, ordering him to anoint his successor, Elisha.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elijah"
+    },
+    {
+      "date": "9th century BCE",
+      "title": "Ascension across the Jordan",
+      "text": "Knowing his time had come, Elijah walked with his devoted assistant **Elisha** to the Jordan River, rolled up his cloak, and struck the water until it parted so they could cross on dry ground. Elisha asked for a double portion of his master’s spirit, and Elijah replied that the request would be granted if Elisha witnessed him being taken away. Suddenly a **chariot and horses of fire** separated them, carrying Elijah upward in a **whirlwind** while his fallen mantle passed his prophetic authority to Elisha.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elijah"
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "Every Passover, Jewish households leave an untouched **fifth cup of wine** on the Seder table and open the front door to invite Elijah inside. The custom grew out of a rabbinic deadlock over whether Exodus calls for four or five cups—rather than ruling definitively, scholars shelved the dispute **“until Elijah comes”** to resolve all unanswered questions before the messianic age.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elijah"
+    },
+    {
+      "text": "When Christianity spread across Eastern Europe, the prophet’s fiery chariot made him a natural stand-in for older pagan storm gods. Among Slavic peoples he became **“Elijah the Thunderer”** (Ilija Gromovnik), taking over the rain-and-lightning role of **Perun**, while in Greece mountaintop shrines once linked to Zeus were rededicated to Prophet Elias.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elijah"
+    },
+    {
+      "text": "In 1752 Pope Benedict XIV approved Elijah as the **patron saint of Bosnia and Herzegovina**, replacing George of Lydda at a local bishop’s request. One explanation is his rare shared reverence among the region’s Catholics, Orthodox Christians, and Muslims; according to anecdote, the pope joked that a **“wild nation deserved a wild patron.”**",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elijah"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q235901",
+      "reason": "Elijah spent much of his ministry clashing with King Ahab over Baal worship and the murder of Naboth for his vineyard."
+    },
+    {
+      "qid": "Q206238",
+      "reason": "Elisha served as Elijah’s devoted assistant and inherited his prophetic mantle after Elijah’s ascension at the Jordan River."
+    },
+    {
+      "qid": "Q40662",
+      "reason": "The New Testament identifies John the Baptist as fulfilling the prophecy of Elijah’s return before the Messiah."
+    },
+    {
+      "qid": "Q302",
+      "reason": "In the Synoptic Gospels, Elijah appeared alongside Moses to speak with Jesus during the Transfiguration."
+    },
+    {
+      "qid": "Q9077",
+      "reason": "Elijah retraced Moses’s path to Mount Horeb and later appeared beside him at the Transfiguration of Jesus."
+    }
+  ],
+  "meta": {
+    "qid": "Q133507",
+    "locale": "en",
+    "subjectDates": "1000–900 BCE",
+    "approvedAt": "2026-12-30T15:23:23.339Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}

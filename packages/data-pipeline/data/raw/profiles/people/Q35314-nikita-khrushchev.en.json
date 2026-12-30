@@ -1,0 +1,125 @@
+{
+  "overview": "Nikita Khrushchev led the Soviet Union from 1953 to 1964, rising from a peasant village and coal-mining Donbas workshops to succeed Joseph Stalin. As First Secretary and later Premier, he stunned the communist world by denouncing Stalin’s purges in 1956, launching a partial thaw at home, and overseeing a massive housing drive alongside early Soviet triumphs in space such as Sputnik 1. His tenure also brought the tensest confrontations of the Cold War—including the Berlin Wall, the 1960 U-2 incident, and the 1962 Cuban Missile Crisis—and a bitter rift with Mao Zedong’s China. Ousted by Party rivals led by Leonid Brezhnev in 1964, he spent his retirement dictating memoirs that were smuggled to the West before his death in 1971.",
+  "keyMoments": [
+    {
+      "date": "June 1953",
+      "title": "Arresting Beria and seizing the Party",
+      "text": "After Stalin’s death in March 1953, Khrushchev was initially ranked low among the collective leadership, yet he quickly took charge of the Communist Party Secretariat while **Lavrentiy Beria** consolidated the security agencies. Fearing Beria planned a coup, Khrushchev allied with **Georgy Malenkov** and secretly persuaded two of Beria’s own deputy ministers to turn against him. On 26 June 1953, stripped of control over Kremlin guards and interior troops, Beria was arrested at a Presidium meeting, later tried in secret, and executed—clearing the way for Khrushchev to sideline Malenkov by 1955.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+      "at": {
+        "year": 1953,
+        "month": 6
+      }
+    },
+    {
+      "date": "February 1956",
+      "title": "The Secret Speech against Stalin",
+      "text": "During a closed session of the **20th Party Congress** on 25 February 1956, Khrushchev spent four hours attacking **Joseph Stalin**’s cult of personality and purges of loyal communists, though he avoided condemning repression against non-communists in which he had played a part. Intended strictly for Soviet delegates, the address leaked rapidly across the Eastern Bloc and reached Western intelligence, eventually appearing in the press. It launched **de-Stalinization** at home while helping ignite unrest in Poland and the Hungarian Revolution later that year.",
+      "sourceUrl": "https://history.state.gov/milestones/1953-1960/khrushchev-20th-congress",
+      "at": {
+        "year": 1956,
+        "month": 2
+      }
+    },
+    {
+      "date": "October 1962",
+      "title": "Brinkmanship in the Cuban Missile Crisis",
+      "text": "Seeking leverage over the United States, Khrushchev deployed medium-range nuclear missiles in Cuba, sparking a perilous standoff after American spy planes spotted the sites. When **John F. Kennedy** announced a naval blockade of the island on 22 October 1962, fears of nuclear war peaked across the globe. Khrushchev agreed to withdraw the missiles in exchange for a public U.S. pledge not to invade Cuba and a secret promise to remove American missiles from **Turkey**—a hidden concession that made the outcome look like a Soviet defeat at home.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+      "at": {
+        "year": 1962,
+        "month": 10
+      }
+    },
+    {
+      "date": "October 1964",
+      "title": "A quiet coup in the Kremlin",
+      "text": "Weakened by agricultural setbacks, the rift with China, and irritation among Party officials over his constant reorganizations, Khrushchev left Moscow for five months in 1964, giving plotters led by **Leonid Brezhnev** and KGB chief **Vladimir Semichastny** time to rally the Central Committee. Summoned back from vacation on 12 October, he was met at the airport by KGB guards and escorted to the Kremlin to accept voluntary retirement for health reasons. That night, he remarked that his real legacy was making it possible to remove a leader without fear—unlike under Stalin.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+      "at": {
+        "year": 1964,
+        "month": 10
+      }
+    }
+  ],
+  "interestingFacts": [
+    {
+      "text": "In October 1960, Khrushchev famously grew enraged during a United Nations General Assembly debate after a Philippine delegate accused the Soviet Union of dominating Eastern Europe. Widely circulated photographs showing him waving a shoe at the podium are actually **composites**, as no photo or film captured the exact moment. Still, eyewitnesses—including his interpreter and a former UN staffer—and Khrushchev’s own memoirs indicate he did **pound a shoe on his delegate desk** in protest, amidst chaos so loud that the Assembly president snapped his gavel.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shoe-banging_incident"
+    },
+    {
+      "text": "To ease a severe post-war housing shortage, Khrushchev championed prefabricated, five-story concrete apartment blocks known as **khrushchyovkas**—capped at that height specifically to avoid the cost of installing elevators. Built at triple the previous pace in Moscow, they moved tens of millions of families out of crowded communal flats into private apartments for the first time. Critics mocked their thin walls and tiny kitchens as Khrushchoba, a pun blending his name with the Russian word for slum, yet **nearly 60 million** former Soviet residents still lived in them in 1995.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nikita_Khrushchev"
+    },
+    {
+      "text": "After his ouster turned him into a Soviet non-person—even omitted from lists of World War II commissars in the Great Soviet Encyclopedia—Khrushchev began dictating his memoirs onto tape outdoors to avoid **KGB eavesdropping**, before background noise forced him inside. When the KGB demanded the tapes in 1970, his son Sergei surrendered the originals, but copies had already been **smuggled to the West** and published as Khrushchev Remembers. Soviet state radio denounced the book as a fraud, marking the first time in six years his name was mentioned on air.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nikita_Khrushchev"
+    }
+  ],
+  "connections": [
+    {
+      "qid": "Q855",
+      "reason": "Khrushchev rose under Stalin’s rule, approved arrests during the Great Purge, and later stunned the world by denouncing his predecessor’s crimes in 1956."
+    },
+    {
+      "qid": "Q141829",
+      "reason": "A dangerous rival after Stalin’s death in 1953, Beria was arrested in a Kremlin plot led by Khrushchev and executed that December."
+    },
+    {
+      "qid": "Q8683",
+      "reason": "Khrushchev led the Soviet Union through the Cold War’s tensest decade, overseeing both early space triumphs and nuclear brinkmanship."
+    },
+    {
+      "qid": "Q128160",
+      "reason": "Khrushchev’s secret deployment of nuclear missiles to Cuba in 1962 triggered a superpower standoff that pushed the world toward nuclear war."
+    },
+    {
+      "qid": "Q9696",
+      "reason": "The U.S. president who confronted Khrushchev at the 1961 Vienna summit, blockaded Cuba in 1962, and later negotiated the 1963 test ban treaty with him."
+    },
+    {
+      "qid": "Q765165",
+      "reason": "Once Khrushchev’s protégé, Brezhnev organized the 1964 Kremlin plot that forced him into retirement and succeeded him as Party leader."
+    },
+    {
+      "qid": "Q5816",
+      "reason": "Chinese leader who clashed with Khrushchev over de-Stalinization and détente with the West, widening the Sino-Soviet split."
+    },
+    {
+      "qid": "Q5086",
+      "reason": "In August 1961, Khrushchev authorized East Germany to seal West Berlin’s border, ending a years-long brain drain at a steep propaganda cost."
+    },
+    {
+      "qid": "Q164348",
+      "reason": "Sparked partly by Khrushchev’s Secret Speech, the uprising was crushed by Soviet troops on his orders in November 1956."
+    },
+    {
+      "qid": "Q9916",
+      "reason": "Hosted Khrushchev’s 1959 U.S. tour before the 1960 U-2 spy plane shootdown derailed their planned Paris summit."
+    }
+  ],
+  "meta": {
+    "qid": "Q35314",
+    "locale": "en",
+    "subjectDates": "1894–1971",
+    "approvedAt": "2026-12-30T15:27:07.418Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
+  }
+}
