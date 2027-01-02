@@ -2293,6 +2293,11 @@
       "displayName": {
         "en": "Launch of Facebook",
         "ru": "Запуск Facebook"
+      },
+      "fameSource": "Q3679366",
+      "date": {
+        "year": 2004,
+        "month": 2
       }
     },
     {
@@ -3975,6 +3980,11 @@
       "displayName": {
         "en": "Founding of Nintendo",
         "ru": "Основание Nintendo"
+      },
+      "fameSource": "Q5865678",
+      "date": {
+        "year": 1889,
+        "month": 9
       }
     },
     {
@@ -3995,6 +4005,7 @@
         "en": "Introduction of the Euro",
         "ru": "Введение евро"
       },
+      "fameSource": "Q2293337",
       "date": {
         "year": 2002,
         "month": 1
@@ -5003,6 +5014,7 @@
         "en": "Founding of Baghdad",
         "ru": "Основание Багдада"
       },
+      "fameSource": "Q1191316",
       "date": {
         "year": 762
       }
@@ -5247,6 +5259,7 @@
         "en": "Founding of Saint Petersburg",
         "ru": "Основание Санкт-Петербурга"
       },
+      "fameSource": "Q38646",
       "date": {
         "year": 1703,
         "month": 5
@@ -6463,6 +6476,7 @@
         "en": "Founding of Google",
         "ru": "Основание Google"
       },
+      "fameSource": "Q1145634",
       "date": {
         "year": 1998,
         "month": 9
@@ -6476,6 +6490,7 @@
         "en": "Launch of Wikipedia",
         "ru": "Запуск Википедии"
       },
+      "fameSource": "Q6731",
       "date": {
         "year": 2001,
         "month": 1
@@ -6511,6 +6526,7 @@
         "en": "Launch of YouTube",
         "ru": "Запуск YouTube"
       },
+      "fameSource": "Q5867307",
       "date": {
         "year": 2005,
         "month": 2
@@ -6532,7 +6548,8 @@
       "displayName": {
         "en": "Launch of Bitcoin",
         "ru": "Запуск Биткоина"
-      }
+      },
+      "fameSource": "Q15854247"
     },
     {
       "id": "Q171178",

@@ -4,6 +4,7 @@
 export const IMAGE_DENYLIST: ReadonlySet<string> = new Set([
   '18934', // Muhammad: a depiction of the Prophet
   'Q110999040', // 2022 Russo-Ukrainian conflict: missile strike aftermath photo
+  'Q79897', // Morse code: wide SOS.svg graphic crops poorly in the masthead
 ]);
 
 const FILE_PATH_PREFIX =

@@ -10056,12 +10056,13 @@
     {
       "id": "Q355",
       "name": "Launch of Facebook",
+      "nameRu": "Запуск Facebook",
       "category": "media-culture",
       "year": 2004,
       "month": 2,
       "tagline": "American online social media and social networking service",
       "taglineRu": "американская социальная сеть",
-      "sitelinks": 263,
+      "sitelinks": 266,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Facebook",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Facebook",
@@ -10072,9 +10073,14 @@
         "ar": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83",
         "ru": "https://ru.wikipedia.org/wiki/Facebook"
       },
+      "fameSitelinks": 10,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/History_of_Facebook",
+        "es": "https://es.wikipedia.org/wiki/Historia_de_Facebook",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83"
+      },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Screen%20of%20Facebook%20%282%29.PNG",
-      "nameRu": "Запуск Facebook"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Screen%20of%20Facebook%20%282%29.PNG"
     },
     {
       "id": "Q11762476",
@@ -16805,12 +16811,13 @@
     {
       "id": "Q8093",
       "name": "Founding of Nintendo",
+      "nameRu": "Основание Nintendo",
       "category": "sports-entertainment",
       "year": 1889,
       "month": 9,
       "tagline": "Japanese multinational video game and consumer electronics company",
       "taglineRu": "японская компания",
-      "sitelinks": 131,
+      "sitelinks": 133,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nintendo",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Nintendo",
@@ -16821,11 +16828,14 @@
         "ar": "https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%86%D8%AA%D9%86%D8%AF%D9%88",
         "ru": "https://ru.wikipedia.org/wiki/Nintendo"
       },
+      "fameSitelinks": 4,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/History_of_Nintendo"
+      },
       "countries": [
         "Q17"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Headquarters%20of%20Nintendo%20Co.%2C%20Ltd.jpg",
-      "nameRu": "Основание Nintendo"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Headquarters%20of%20Nintendo%20Co.%2C%20Ltd.jpg"
     },
     {
       "id": "Q58767",
@@ -16895,6 +16905,13 @@
         "de": "https://de.wikipedia.org/wiki/Euro",
         "ar": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D9%88",
         "ru": "https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%BE"
+      },
+      "fameSitelinks": 14,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/History_of_the_euro",
+        "fr": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Union_%C3%A9conomique_et_mon%C3%A9taire_europ%C3%A9enne",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D9%8A%D9%88%D8%B1%D9%88",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%B5%D0%B2%D1%80%D0%BE"
       },
       "countries": [
         "Q1246",
@@ -19643,7 +19660,7 @@
       "year": 762,
       "tagline": "capital city of Iraq",
       "taglineRu": "столица Ирака",
-      "sitelinks": 251,
+      "sitelinks": 252,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baghdad",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Baghdad",
@@ -19653,6 +19670,16 @@
         "de": "https://de.wikipedia.org/wiki/Bagdad",
         "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
         "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B3%D0%B4%D0%B0%D0%B4"
+      },
+      "fameSitelinks": 35,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Round_City_of_Baghdad",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E6%A0%BC%E8%BE%BE%E5%9C%86%E5%9F%8E",
+        "es": "https://es.wikipedia.org/wiki/Ciudad_redonda_de_Bagdad",
+        "fr": "https://fr.wikipedia.org/wiki/Ville_ronde_de_Bagdad",
+        "de": "https://de.wikipedia.org/wiki/Runde_Stadt_Bagdad",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF_%D8%A7%D9%84%D9%85%D8%AF%D9%88%D8%B1%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D0%B3%D0%BB%D1%8B%D0%B9_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4"
       },
       "countries": [
         "Q796"
@@ -20254,6 +20281,15 @@
         "de": "https://de.wikipedia.org/wiki/Sankt_Petersburg",
         "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%86%D8%AA_%D8%A8%D8%B7%D8%B1%D8%B3%D8%A8%D8%B1%D8%BA",
         "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3"
+      },
+      "fameSitelinks": 53,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Peter_and_Paul_Fortress",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%E4%BF%9D%E7%BD%97%E8%A6%81%E5%A1%9E",
+        "es": "https://es.wikipedia.org/wiki/Fortaleza_de_San_Pedro_y_San_Pablo",
+        "fr": "https://fr.wikipedia.org/wiki/Forteresse_Pierre-et-Paul",
+        "de": "https://de.wikipedia.org/wiki/Peter-und-Paul-Festung",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C"
       },
       "countries": [
         "Q159"
@@ -23610,6 +23646,13 @@
         "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84",
         "ru": "https://ru.wikipedia.org/wiki/Google_(%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F)"
       },
+      "fameSitelinks": 14,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/History_of_Google",
+        "zh": "https://zh.wikipedia.org/wiki/Google%E6%AD%B7%E5%8F%B2",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%AC%D9%88%D8%AC%D9%84",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_Google"
+      },
       "countries": [
         "Q30"
       ],
@@ -23634,6 +23677,16 @@
         "de": "https://de.wikipedia.org/wiki/Wikipedia",
         "ar": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7",
         "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
+      },
+      "fameSitelinks": 50,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/History_of_Wikipedia",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%E5%8E%86%E5%8F%B2",
+        "es": "https://es.wikipedia.org/wiki/Historia_de_Wikipedia",
+        "fr": "https://fr.wikipedia.org/wiki/Histoire_de_Wikip%C3%A9dia",
+        "de": "https://de.wikipedia.org/wiki/Geschichte_der_Wikipedia",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D0%B8"
       },
       "countries": [
         "Q30"
@@ -23702,6 +23755,13 @@
         "ar": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%AA%D9%8A%D9%88%D8%A8",
         "ru": "https://ru.wikipedia.org/wiki/YouTube"
       },
+      "fameSitelinks": 15,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/History_of_YouTube",
+        "zh": "https://zh.wikipedia.org/wiki/YouTube%E6%AD%B7%E5%8F%B2",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D9%8A%D9%88%D8%AA%D9%8A%D9%88%D8%A8",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_YouTube"
+      },
       "countries": [
         "Q30"
       ],
@@ -23752,6 +23812,13 @@
         "de": "https://de.wikipedia.org/wiki/Bitcoin",
         "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA%D9%83%D9%88%D9%8A%D9%86",
         "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%BE%D0%B8%D0%BD"
+      },
+      "fameSitelinks": 11,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/History_of_bitcoin",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%AF%94%E7%89%B9%E5%B9%A3%E6%AD%B7%E5%8F%B2",
+        "es": "https://es.wikipedia.org/wiki/Historia_de_bitcoin",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A8%D9%8A%D8%AA%D9%83%D9%88%D9%8A%D9%86"
       },
       "countries": [
         "Q929",
