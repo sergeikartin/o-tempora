@@ -20,6 +20,8 @@ import { useMeasuredWidthPx } from '../../../shared/lib/viewport';
 import { m } from '../../../shared/paraglide/messages.js';
 import { POINT_RADIUS } from '../../../shared/types';
 import {
+  ArrowLeftIcon,
+  ArrowRightIcon,
   BarApproxDots,
   LaneCaption,
   PointApproxDots,
@@ -609,7 +611,7 @@ export function ProfileTimeline({
                 data-edge-connection={hoveredConnection.id}
               >
                 {hoveredConnection.relationToLife === 'before' && (
-                  <span aria-hidden="true">←</span>
+                  <ArrowLeftIcon size={12} />
                 )}
                 <span
                   className={styles.edgeConnDot}
@@ -620,7 +622,7 @@ export function ProfileTimeline({
                   {hoveredConnection.spanLabel}
                 </span>
                 {hoveredConnection.relationToLife === 'after' && (
-                  <span aria-hidden="true">→</span>
+                  <ArrowRightIcon size={12} />
                 )}
               </div>
             )}
@@ -808,7 +810,7 @@ export function ProfileTimeline({
               data-edge-event={offTimelineEvent.ev.id}
             >
               {offTimelineEvent.direction === 'before' && (
-                <span aria-hidden="true">←</span>
+                <ArrowLeftIcon size={12} />
               )}
               <span
                 className={styles.edgeConnDot}
@@ -819,7 +821,7 @@ export function ProfileTimeline({
                 {offTimelineEvent.ev.dateLabel}
               </span>
               {offTimelineEvent.direction === 'after' && (
-                <span aria-hidden="true">→</span>
+                <ArrowRightIcon size={12} />
               )}
             </div>
           )}

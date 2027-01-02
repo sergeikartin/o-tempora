@@ -15,6 +15,7 @@
 - Consume colors, typography, motion, and radii via CSS custom properties from `src/app/global.css` ([Design tokens](design-tokens.md)) rather than hardcoded values.
 - Share each lane's palette (Occupation Domain, Event Category Group) across its marks and matching filter pills from a single source of truth.
 - Query elements in JS and tests by role, text, or a dedicated `data-*` attribute (and use literal marker classes for D3 joins), treating CSS Module classes as styling-only.
+- Keep UI icons in `src/shared/ui/Icons.tsx` (re-exported via `src/shared/ui`), copying `regular`-weight SVG paths verbatim from Phosphor Icons (`@phosphor-icons/core`, 256×256 `viewBox`, `fill="currentColor"`) rather than adding an icon-library dependency while the set stays small.
 
 ## Timeline Rendering (D3)
 

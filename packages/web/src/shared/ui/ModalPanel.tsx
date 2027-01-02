@@ -1,6 +1,7 @@
 import { type ReactNode, useRef } from 'react';
 import { useModalFocus } from '../lib/useModalFocus';
 import { m } from '../paraglide/messages.js';
+import { XIcon } from './Icons';
 import styles from './ModalPanel.module.css';
 
 interface ModalPanelProps {
@@ -58,7 +59,7 @@ export function ModalPanel({
             aria-label={closeButtonAriaLabel}
             className={styles.closeButton}
           >
-            <span aria-hidden="true">×</span>
+            <XIcon size={16} />
           </button>
         </div>
         {children}

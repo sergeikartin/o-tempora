@@ -5,6 +5,7 @@ import {
 } from '../../../features/filter-timeline';
 import { useModalFocus } from '../../../shared/lib/useModalFocus';
 import { m } from '../../../shared/paraglide/messages.js';
+import { XIcon } from '../../../shared/ui';
 import styles from './FiltersPanel.module.css';
 
 interface FiltersPanelProps {
@@ -63,7 +64,7 @@ export function FiltersPanel({ onClose, filters }: FiltersPanelProps) {
               aria-label={m.closeFiltersAriaLabel()}
               onClick={onClose}
             >
-              <span aria-hidden="true">×</span>
+              <XIcon size={16} />
             </button>
           </div>
         </div>

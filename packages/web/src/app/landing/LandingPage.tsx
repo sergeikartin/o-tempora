@@ -9,8 +9,12 @@ import {
 import { formatYear, formatYearRange } from '../../shared/lib/date';
 import { trackEvent } from '../../shared/lib/track-event';
 import { m } from '../../shared/paraglide/messages.js';
-import { LanguageSwitch, Logo, SiteFooter } from '../../shared/ui';
-import { ArrowRight } from './ArrowRight';
+import {
+  ArrowRightIcon,
+  LanguageSwitch,
+  Logo,
+  SiteFooter,
+} from '../../shared/ui';
 import {
   COMPANION_CURIOSITIES,
   CURIOSITIES,
@@ -253,7 +257,7 @@ export function LandingPage({
 
               <span className={styles.leadAction}>
                 {m.landingProfileCta()}
-                <ArrowRight size={15} />
+                <ArrowRightIcon size={15} />
               </span>
             </a>
 
@@ -298,7 +302,7 @@ export function LandingPage({
                         className={styles.companionArrow}
                         aria-hidden="true"
                       >
-                        <ArrowRight size={15} />
+                        <ArrowRightIcon size={15} />
                       </span>
                     </a>
                   </li>

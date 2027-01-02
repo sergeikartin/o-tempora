@@ -264,9 +264,7 @@ test('the Help button and Filters close button hide decorative glyphs from assis
 
   openFilters(view);
   const closeButton = view.getByLabelText('Close filters');
-  expect(closeButton.querySelector('[aria-hidden="true"]')?.textContent).toBe(
-    '×',
-  );
+  expect(closeButton.querySelector('svg[aria-hidden="true"]')).toBeTruthy();
 });
 
 test('the close button and the backdrop each close the panel', () => {

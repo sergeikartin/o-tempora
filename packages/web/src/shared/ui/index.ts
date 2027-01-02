@@ -1,5 +1,13 @@
 export { BarApproxDots, PointApproxDots } from './ApproxDots';
 export { ErrorBoundary } from './ErrorBoundary';
+export {
+  ArrowLeftIcon,
+  ArrowRightIcon,
+  CaretRightIcon,
+  type IconProps,
+  MagnifyingGlassIcon,
+  XIcon,
+} from './Icons';
 export { LaneCaption } from './LaneCaption';
 export { LanguageSwitch } from './LanguageSwitch';
 export { Logo } from './Logo';

@@ -9,6 +9,7 @@ import { entityPageHref, navigateTo } from '../../../shared/config';
 import type { EntityType } from '../../../shared/lib/entity';
 import { trackEvent } from '../../../shared/lib/track-event';
 import { m } from '../../../shared/paraglide/messages.js';
+import { MagnifyingGlassIcon, XIcon } from '../../../shared/ui';
 import { splitOnMatch } from '../lib/highlight-match';
 import {
   type SearchResult,
@@ -254,25 +255,14 @@ export function SearchBar({
       }
     >
       <div className={styles.inputWrapper}>
-        <svg
+        <MagnifyingGlassIcon
           className={
             isProminent
               ? `${styles.searchIcon} ${styles.searchIconProminent}`
               : styles.searchIcon
           }
-          width={isProminent ? 18 : 14}
-          height={isProminent ? 18 : 14}
-          viewBox="0 0 20 20"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.75"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-        >
-          <circle cx="9" cy="9" r="5.5" />
-          <path d="m13.2 13.2 3.3 3.3" />
-        </svg>
+          size={isProminent ? 18 : 14}
+        />
         <input
           ref={inputRef}
           type="text"
@@ -324,19 +314,7 @@ export function SearchBar({
             aria-label={m.searchClearAriaLabel()}
             onClick={handleClear}
           >
-            <svg
-              width={isProminent ? 16 : 14}
-              height={isProminent ? 16 : 14}
-              viewBox="0 0 20 20"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.75"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M5.5 5.5 14.5 14.5M14.5 5.5 5.5 14.5" />
-            </svg>
+            <XIcon size={isProminent ? 16 : 14} />
           </button>
         )}
       </div>

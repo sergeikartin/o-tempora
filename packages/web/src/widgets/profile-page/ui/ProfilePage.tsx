@@ -22,7 +22,7 @@ import type { TimelineEntity } from '../../../shared/lib/entity';
 import { scrollIntoViewRespectingMotion } from '../../../shared/lib/motion';
 import { trackEvent } from '../../../shared/lib/track-event';
 import { m } from '../../../shared/paraglide/messages.js';
-import { RichText } from '../../../shared/ui';
+import { ArrowRightIcon, RichText } from '../../../shared/ui';
 import {
   buildProfileEnvironment,
   type ConnectedEntityItem,
@@ -476,21 +476,7 @@ export function ProfilePage({
                 }
               >
                 <span>{m.profileViewOnTimeline()}</span>
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M3.5 8h9m0 0L9 4.5M12.5 8 9 11.5"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
+                <ArrowRightIcon size={15} />
               </a>
               {wikipediaUrl && (
                 <a

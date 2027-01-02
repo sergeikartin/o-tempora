@@ -8,6 +8,7 @@ import {
 } from '../../../shared/config';
 import { m } from '../../../shared/paraglide/messages.js';
 import type { Region } from '../../../shared/types';
+import { CaretRightIcon } from '../../../shared/ui';
 import { FilterPillList } from './FilterPillList';
 import styles from './RegionFilterGroups.module.css';
 
@@ -104,22 +105,7 @@ export function RegionFilterGroups({
                 onClick={() => toggleExpanded(macroRegion)}
               >
                 <span className={styles.chevron} aria-hidden="true">
-                  <svg
-                    width="12"
-                    height="12"
-                    viewBox="0 0 12 12"
-                    fill="none"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <path
-                      d="M4.5 2.5L8 6L4.5 9.5"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
+                  <CaretRightIcon size={12} />
                 </span>
               </button>
             </div>

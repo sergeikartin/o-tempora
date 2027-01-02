@@ -9,8 +9,7 @@ import {
 import { useMeasuredWidthPx } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
 import { POINT_RADIUS } from '../../shared/types';
-import { YearAxis, ZebraLayer } from '../../shared/ui';
-import { ArrowRight } from './ArrowRight';
+import { ArrowRightIcon, YearAxis, ZebraLayer } from '../../shared/ui';
 import { CURIOSITIES } from './curiosities';
 import styles from './LandingPage.module.css';
 
@@ -393,7 +392,7 @@ export function PanoramicAxisBand({
         </div>
         <a className={styles.timelineBandBtn} href={timelineHref()}>
           {m.landingTimelineCalloutCta()}
-          <ArrowRight size={18} />
+          <ArrowRightIcon size={18} />
         </a>
       </div>
     </aside>
