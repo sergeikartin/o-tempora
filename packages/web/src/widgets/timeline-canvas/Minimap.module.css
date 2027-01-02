@@ -4,11 +4,10 @@
    for the century-tick strip. A floating card inset from the canvas edges with
    the same card surface as the Filters Panel, so it reads as an overview control, not a
    second years axis. */
-/* Also the positioning root for .viewportRect: .track needs overflow: hidden
-   to bound the ridge, which would stop .viewportRect spanning into
-   .centuryStrip. Sized to content via flex: 0 0 auto; flex-direction: column
-   stacks .centuryStrip above .track, and the absolutely positioned
-   .viewportRect leaves that flow. */
+/* Also the positioning root for .viewportRect: .track wraps both .ridgeArea
+   and .centuryStrip so clicking anywhere on the card (including a year label)
+   jumps there, while .viewportRect stays a sibling positioned over the full
+   height of .wrapper. */
 .wrapper {
   position: relative;
   display: flex;
@@ -34,8 +33,27 @@
   }
 }
 
-/* Top-edge century-tick strip — thin, non-interactive (pointer-events: none
-   so it never intercepts .track/.viewportRect's own click/drag handling),
+.track {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.track:focus {
+  outline: none;
+}
+
+.ridgeArea {
+  position: relative;
+  height: 56px;
+  overflow: hidden;
+  border-radius: calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px) 0 0;
+}
+
+/* Bottom-edge century-tick strip — thin, non-interactive (pointer-events: none
+   so clicks fall straight through to .track and never intercept .viewportRect),
    ticks always shown but labels thinned once they'd collide (see
    Minimap.tsx's centuryTicks memo). Left transparent so .wrapper's surface
    shows through behind the ticks. */
@@ -43,6 +61,7 @@
   position: relative;
   flex: 0 0 auto;
   height: 20px; /* MINIMAP_CENTURY_STRIP_HEIGHT_PX in options.ts */
+  border-top: 1px solid var(--color-border-subtle);
   overflow: hidden;
   pointer-events: none;
 }
@@ -53,7 +72,6 @@
      fading opacity there would flash the plain-white body background
      through it for a frame. Fading just this transparent layer instead
      reveals .wrapper's already-solid tint underneath, never white. */
-  .centuryStrip,
   .track {
     animation: fadeIn var(--motion-duration-base) var(--motion-easing);
   }
@@ -62,20 +80,21 @@
 .centuryTick {
   position: absolute;
   top: 0;
-  height: 5px;
+  height: 4px;
   width: 1px;
   background-color: var(--color-border-strong);
 }
 
 .centuryLabel {
   position: absolute;
-  top: 7px;
+  top: 6px;
   left: 0;
   transform: translateX(-50%);
   white-space: nowrap;
   font-family: var(--font-body);
   font-variant-numeric: tabular-nums;
   font-size: var(--text-xs);
+  line-height: 1;
   color: var(--color-text-secondary);
 }
 
@@ -86,19 +105,6 @@
 
 .centuryLabel[data-align="end"] {
   transform: translateX(calc(-100% - 2px));
-}
-
-.track {
-  position: relative;
-  height: 56px;
-  overflow: hidden;
-  border-radius: 0 0 calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px);
-  cursor: pointer;
-  touch-action: none;
-}
-
-.track:focus {
-  outline: none;
 }
 
 .ridge {
@@ -136,7 +142,7 @@
 /* Draggable viewport indicator: ratio-based left/width, full height, and
    translucent so the density shape stays legible. A direct child of .wrapper
    (not .track), positioned against .wrapper, so it also spans the century-tick
-   strip above the ridge. */
+   strip below the ridge. */
 .viewportRect {
   position: absolute;
   top: 0;

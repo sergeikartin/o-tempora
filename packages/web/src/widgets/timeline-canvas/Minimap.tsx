@@ -101,58 +101,60 @@ export function Minimap({
   return (
     <div className={styles.wrapper}>
       <div
-        className={styles.centuryStrip}
-        data-testid="minimap-century-strip"
-        aria-hidden="true"
-      >
-        {centuryTicks.map((tick) => (
-          <div
-            key={tick.startYear}
-            className={styles.centuryTick}
-            style={{ left: `${tick.leftPercent}%` }}
-          >
-            {tick.showLabel && (
-              <span
-                className={styles.centuryLabel}
-                data-align={tick.labelAlign}
-              >
-                {tick.label}
-              </span>
-            )}
-          </div>
-        ))}
-      </div>
-      <div
         ref={trackRef}
         className={styles.track}
         data-testid="minimap-track"
         {...trackProps}
       >
-        <svg
-          className={styles.ridge}
-          data-testid="minimap-ridge"
-          viewBox={`0 0 ${bucketCount - 1} ${RIDGE_VIEWBOX_HEIGHT}`}
-          preserveAspectRatio="none"
+        <div className={styles.ridgeArea}>
+          <svg
+            className={styles.ridge}
+            data-testid="minimap-ridge"
+            viewBox={`0 0 ${bucketCount - 1} ${RIDGE_VIEWBOX_HEIGHT}`}
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <line
+              className={styles.baseline}
+              x1={0}
+              x2={bucketCount - 1}
+              y1={RIDGE_BASELINE}
+              y2={RIDGE_BASELINE}
+            />
+            <path
+              className={styles.peopleArea}
+              data-testid="minimap-people-area"
+              d={peoplePath}
+            />
+            <path
+              className={styles.eventsArea}
+              data-testid="minimap-events-area"
+              d={eventsPath}
+            />
+          </svg>
+        </div>
+        <div
+          className={styles.centuryStrip}
+          data-testid="minimap-century-strip"
           aria-hidden="true"
         >
-          <line
-            className={styles.baseline}
-            x1={0}
-            x2={bucketCount - 1}
-            y1={RIDGE_BASELINE}
-            y2={RIDGE_BASELINE}
-          />
-          <path
-            className={styles.peopleArea}
-            data-testid="minimap-people-area"
-            d={peoplePath}
-          />
-          <path
-            className={styles.eventsArea}
-            data-testid="minimap-events-area"
-            d={eventsPath}
-          />
-        </svg>
+          {centuryTicks.map((tick) => (
+            <div
+              key={tick.startYear}
+              className={styles.centuryTick}
+              style={{ left: `${tick.leftPercent}%` }}
+            >
+              {tick.showLabel && (
+                <span
+                  className={styles.centuryLabel}
+                  data-align={tick.labelAlign}
+                >
+                  {tick.label}
+                </span>
+              )}
+            </div>
+          ))}
+        </div>
       </div>
       <div
         className={

@@ -151,9 +151,13 @@ test("a press on the viewport rect does not also trigger the track's own click-t
   expect(onJumpCenterYear).not.toHaveBeenCalled();
 });
 
-test('renders century tick marks spanning the pannable domain, with uniformly spaced labels', () => {
+test('renders century tick marks below the ridge spanning the pannable domain, with uniformly spaced labels', () => {
   const { getByTestId } = render(<Minimap {...defaultProps} people={[]} />);
+  const ridge = getByTestId('minimap-ridge');
   const strip = getByTestId('minimap-century-strip');
+  expect(
+    ridge.compareDocumentPosition(strip) & Node.DOCUMENT_POSITION_FOLLOWING,
+  ).toBeTruthy();
   const ticks = strip.querySelectorAll('[class*="centuryTick"]');
   // Dozens of centuries across the real PAN_MIN_YEAR-to-today domain — not
   // asserting an exact count, since PAN_MIN_YEAR and "today" both drift.
