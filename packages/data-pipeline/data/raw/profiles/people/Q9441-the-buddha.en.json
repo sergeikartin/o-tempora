@@ -1,62 +1,98 @@
 {
-  "overview": "Siddhartha Gautama taught in the Ganges plain of northern India, where he founded a monastic community that helped carry his teachings from place to place. Known as the **Buddha**, or Awakened One, he taught that suffering could end through a practice that brought together ethical conduct, meditation, and insight. The dates of his life are uncertain, and many of its best-known episodes come from Buddhist tradition.",
+  "overview": "Siddhartha Gautama, known as the Buddha (\"the awakened one\"), was a wandering ascetic and religious teacher who lived in the eastern Ganges plain—spanning modern northern India and southern Nepal—during the 6th or 5th century BCE and founded Buddhism. Rejecting both sensual indulgence and extreme self-mortification, he taught a Middle Way of ethical conduct, mindfulness, and meditation—later summarized in the Four Noble Truths and the Noble Eightfold Path—aimed at ending craving, suffering, and the cycle of rebirth, while building a monastic community open across caste lines. Because no written records survive from his lifetime, his exact dates remain debated and much of his familiar biography—born into the Shakya clan, renouncing household life, awakening at Bodh Gaya, and teaching for roughly four decades—comes from oral traditions written down centuries later. Through later imperial patronage and Asian trade routes, the movement he founded branched into Theravada, Mahayana, and Vajrayana traditions that reshaped philosophy, art, and religious life across Asia and the modern world.",
   "keyMoments": [
     {
-      "date": "6th–5th centuries BCE",
-      "title": "Awakening at Bodh Gaya",
-      "text": "In an early Buddhist discourse, Gautama recalls eating so little that his bones began to show. He remembered meditating under a tree as a child while his father worked, and returned to meditation once he had eaten enough to regain his strength. Buddhist tradition places his **awakening** beneath a sacred fig tree at Bodh Gaya.",
+      "date": "6th or 5th century BCE",
+      "title": "Renouncing household life",
+      "text": "According to early Buddhist texts, Gautama left his privileged home in the **Shakya clan**—likely a small oligarchy in the Himalayan foothills—troubled by aging, illness, and death. Shaving his head and donning simple robes while his parents wept, he left his wife, Yashodhara, and son, Rahula, to join the **shramana** movement of wandering seekers questioning Vedic ritual. Later biographies recast this departure as a midnight palace escape triggered by the **Four Sights**: an old man, a sick man, a corpse, and an ascetic.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Gautama_Buddha"
     },
     {
-      "date": "6th–5th centuries BCE",
-      "title": "The first sermon",
-      "text": "Buddhist tradition has Gautama address five former companions at a deer park near Varanasi. He sets out the **Four Noble Truths**, identifying craving as a cause of suffering and describing a path to its end that includes such everyday choices as how to speak and earn a living.",
-      "sourceUrl": "https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html"
+      "date": "After years of asceticism",
+      "title": "Awakening beneath the Bodhi tree",
+      "text": "After mastering meditation under two teachers, Alara Kalama and Uddaka Ramaputta, Gautama turned to **extreme asceticism**, starving himself until his bones showed through his skin. Concluding that self-mortification brought no release, he accepted milk and rice pudding—causing his five companions to abandon him as undisciplined. Seated beneath a fig tree at **Bodh Gaya** in modern Bihar, he entered deep meditation and, according to Buddhist tradition, attained **nirvana**, awakening to the causes of suffering and the Middle Way between indulgence and austerity.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gautama_Buddha#Ascetic_life_and_awakening"
     },
     {
-      "date": "6th–5th centuries BCE",
-      "title": "An order of nuns",
-      "text": "An early Buddhist discourse tells how **Mahāpajāpati Gotamī**, Gautama’s foster mother, asked him to admit women to monastic life. When he refused, she cut her hair and followed him with other women, arriving dusty and footsore. Gautama agreed to admit her under a set of rules after his disciple Ānanda pleaded her case.",
-      "sourceUrl": "https://www.dhammatalks.org/suttas/AN/AN8_51.html"
+      "date": "Start of his teaching career",
+      "title": "First sermon and founding the sangha",
+      "text": "Early discourses recount that Gautama initially hesitated to teach, and the first wanderer he addressed on the road left unconvinced and took another path. Reaching the Deer Park at **Sarnath**, near Varanasi, he persuaded the five ascetics who had deserted him by setting out the Middle Way, the **Four Noble Truths**, and the Noble Eightfold Path. Starting with the ascetic Kaundinya, their conversion launched the **sangha**, a mendicant community open across caste lines that later expanded to include an order of nuns.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gautama_Buddha"
     },
     {
-      "date": "5th–early 4th century BCE",
-      "title": "The last days at Kushinagar",
-      "text": "The traditional account of the Buddha’s death has his attendant Ānanda make him a bed between two trees near **Kushinagar**. There the Buddha tells him that after his death the community should take its teachings and rules of conduct as its guide.",
+      "date": "Final days (traditionally age 80)",
+      "title": "Dying without a named successor",
+      "text": "According to the Maha-parinibbana Sutta, after forty-five years of teaching, a frail eighty-year-old Gautama lay down between twin sal trees near **Kusinara** (modern Kushinagar). Refusing to leave a personal leader over the order, he told his attendant **Ananda** that the teachings and monastic discipline alone should serve as their master, urging followers to strive earnestly because all compounded things vanish. After his passing into **parinirvana** and cremation, rival rulers and clans disputed custody of his remains until a mediator divided them into eight portions for memorial stupas.",
       "sourceUrl": "https://accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html"
     }
   ],
   "interestingFacts": [
     {
-      "text": "Some of the oldest surviving Buddhist manuscripts are fragments of **birch-bark scrolls** from around the first century CE. The British Library’s fragments were buried in a clay pot whose inscription dedicates it to the teachers of an early Buddhist school.",
+      "text": "Medieval Christians unknowingly venerated the Buddha as a saint through the wildly popular tale of **Barlaam and Josaphat**, which recast his life as an Indian prince who abandons his throne to become a Christian hermit. Even the prince's name betrays its origin: Sanskrit **bodhisattva** morphed through Middle Persian Budasif and Greek Joasaph into Latin Josaphat. Translated across Europe, the disguised Buddha was commemorated in both the Roman Martyrology on 27 November and the Greek calendar on 26 August.",
       "isLegend": false,
-      "sourceUrl": "https://asian.washington.edu/british-library-kharosthi-fragments"
+      "sourceUrl": "https://www.newadvent.org/cathen/02297a.htm"
     },
     {
-      "text": "On a medieval Cambodian bronze, the Buddha reaches down to touch the earth. Under his seat, the **earth goddess** wrings water from her hair to sweep away the demon Mara’s army, a scene from the legend of Gautama’s awakening.",
-      "isLegend": true,
-      "sourceUrl": "https://www.clevelandart.org/art/1964.93.a"
+      "text": "Around 249 BCE, twenty years after his coronation, the Mauryan emperor Ashoka made a pilgrimage to Lumbini and erected a **stone pillar** declaring that \"here the Buddha, the sage of the Sakyans, was born.\" Part of India's earliest decipherable corpus of written documents, the inscription did more than mark a sacred spot. In honor of the birthplace, Ashoka exempted the village from regular tax and lowered its required share to just **one-eighth of its produce**.",
+      "isLegend": false,
+      "sourceUrl": "https://accesstoinsight.org/lib/authors/dhammika/wheel386.html"
+    },
+    {
+      "text": "Scholars and Buddhist commentators still debate what the Buddha ate for his final meal—a dish early Pali texts call **sukara-maddava**, offered by a metalworker named Cunda shortly before the sage fell fatally ill. Because the compound pairs \"pig\" with \"tender,\" interpreters have argued for centuries over whether it meant **tender pork** or a mushroom, truffle, or bamboo shoot favored by pigs. Ordering the leftovers buried, he told Ananda to spare Cunda any remorse, ranking the meal equal in merit to his pre-enlightenment offering.",
+      "isLegend": false,
+      "sourceUrl": "https://accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html"
+    },
+    {
+      "text": "Pressed to settle grand metaphysical riddles—whether rebirth has a beginning, or whether an awakened person exists after death—the Buddha **refused to answer**, calling such debates distractions from ending suffering. He compared a seeker demanding those answers to someone **wounded by an arrow** who refuses treatment until told who shot it and what wood the arrow is made of. Asking where an awakened person goes after death, he explained, was like asking which direction an extinguished fire has gone.",
+      "isLegend": false,
+      "sourceUrl": "https://plato.stanford.edu/entries/buddha/"
     }
   ],
   "connections": [
     {
       "qid": "Q28988",
-      "reason": "The Buddha’s disciple and attendant appears at his side in the early account of his final journey to Kushinagar."
+      "reason": "Cousin and devoted personal attendant during the Buddha's later decades; Buddhist tradition credits him with advocating the ordination of nuns and reciting the discourses from memory after the Buddha's death."
     },
     {
       "qid": "Q317765",
-      "reason": "Early Buddhist texts describe the king of Magadha giving a bamboo grove to the Buddha’s monastic community."
+      "reason": "King of Magadha and an early royal patron who, according to Pali texts, donated the Bamboo Grove park at Rajagaha to support the fledgling monastic community."
+    },
+    {
+      "qid": "Q9422",
+      "reason": "Contemporary Jain teacher (24th Tirthankara) in the same eastern Ganges shramana movement; the Buddha's Middle Way and emphasis on karma as mental intention diverged sharply from Jain asceticism."
     },
     {
       "qid": "Q8589",
-      "reason": "The Mauryan emperor visited Lumbini long after Gautama’s death and left a pillar inscription identifying it as the Buddha’s birthplace."
+      "reason": "Mauryan emperor whose 3rd-century BCE patronage, missionary outreach, and pilgrimage to Lumbini helped transform the Buddha's regional movement into a pan-Asian religion."
+    },
+    {
+      "qid": "Q779933",
+      "reason": "Third-century BCE stone inscriptions containing the earliest surviving written records of the Buddha, including the Lumbini pillar marking his traditional birthplace."
+    },
+    {
+      "qid": "Q171195",
+      "reason": "Influential Indian Buddhist philosopher whose Madhyamaka school systematically developed the Buddha's teaching of dependent origination, shaping Mahayana Buddhism."
     }
   ],
   "meta": {
     "qid": "Q9441",
     "locale": "en",
     "subjectDates": "566–452 BCE",
-    "approvedAt": "2026-11-26T11:21:12.184Z",
-    "promptVersion": 2
+    "approvedAt": "2027-01-02T13:31:16.419Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
   }
 }

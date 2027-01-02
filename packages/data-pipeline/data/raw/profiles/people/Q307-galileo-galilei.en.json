@@ -1,8 +1,11 @@
 {
-  "overview": "Galileo Galilei taught mathematics in Padua and worked at the Medici court in Florence. He used the telescope to investigate how the heavens were arranged, and he described the motion of falling bodies in mathematical terms.",
+  "overview": "Galileo Galilei (1564–1642) was an Italian astronomer, physicist, and engineer from Pisa whose observations and experiments helped launch the Scientific Revolution. Turning an improved refracting telescope toward the sky in 1609, he revealed lunar mountains, four moons orbiting Jupiter, and the phases of Venus in works such as Sidereus Nuncius, shattering ancient assumptions of an unchanging, Earth-centered cosmos. His vocal defense of Copernican heliocentrism in Dialogue Concerning the Two Chief World Systems led the Roman Inquisition to convict him of vehement suspicion of heresy in 1633 and place him under lifelong house arrest. Even in confinement he produced Two New Sciences, combining experiment with mathematical law to lay the foundations of classical mechanics and modern observational astronomy.",
   "keyMoments": [
     {
       "date": "1609–1610",
+      "title": "Turning the telescope to the heavens",
+      "text": "After hearing in Venice of Dutch spyglasses magnifying only two- or threefold, Galileo built a twentyfold instrument of his own and aimed it at the night sky. He revealed lunar mountains, resolved hazy nebulae into discrete stars, and discovered **four moons orbiting Jupiter**, rushing the news into print in **Sidereus Nuncius** in March 1610. Naming those satellites the Medicean stars won him a Tuscan court post, and his sighting of the **phases of Venus** months later broke the Aristotelian divide between Earth and the heavens.",
+      "sourceUrl": "https://plato.stanford.edu/entries/galileo/",
       "period": {
         "start": {
           "year": 1609
@@ -10,92 +13,112 @@
         "end": {
           "year": 1610
         }
-      },
-      "title": "A telescope turns skyward",
-      "text": "After hearing about a spyglass, Galileo built a more powerful telescope and trained it on the sky. In **Starry Messenger**, he reported mountains and valleys on the Moon. He also identified **four moons circling Jupiter** itself.",
-      "sourceUrl": "https://catalogue.museogalileo.it/multimedia/GalileosAstronomyBis.html"
+      }
     },
     {
-      "date": "1615–1616",
-      "period": {
-        "start": {
-          "year": 1615
-        },
-        "end": {
-          "year": 1616
-        }
-      },
-      "title": "A warning in Rome",
-      "text": "Galileo went to **Rome** to argue against condemning the theory that Earth moves around the Sun. Cardinal Robert Bellarmine warned him against holding or defending that theory. The **Congregation of the Index** suspended Nicolaus Copernicus’s book pending corrections.",
-      "sourceUrl": "https://plato.stanford.edu/entries/galileo/"
+      "date": "1616",
+      "title": "Silenced on the Sun-centered cosmos",
+      "text": "Having publicly backed heliocentrism in 1613, Galileo circulated letters arguing that Scripture guided faith rather than astronomy and traveled to Rome to lobby against its condemnation. Instead, Church authorities suspended Copernicus's **On the Revolutions of the Heavenly Orbs** pending correction, and **Cardinal Robert Bellarmine** summoned Galileo to warn him not to hold or defend the Sun-centered model. Though he walked away uncharged, a disputed minute from that meeting later became the prosecution's key weapon against him in 1633.",
+      "sourceUrl": "https://plato.stanford.edu/entries/galileo/",
+      "at": {
+        "year": 1616
+      }
     },
     {
-      "date": "1632–1633",
-      "period": {
-        "start": {
-          "year": 1632
-        },
-        "end": {
-          "year": 1633
-        }
-      },
-      "title": "The Inquisition puts Galileo on trial",
-      "text": "Galileo’s **Dialogue Concerning the Two Chief World Systems** favored the view that Earth moves around the Sun. The Roman Inquisition ordered him to Rome, judged him vehemently suspect of heresy, and made him recant. His prison sentence was commuted to **house arrest**, which he eventually served at his villa in Arcetri.",
-      "sourceUrl": "https://plato.stanford.edu/entries/galileo/"
+      "date": "June 1633",
+      "title": "Convicted by the Roman Inquisition",
+      "text": "Empowered by his friend Maffeo Barberini's election as **Pope Urban VIII**, Galileo published **Dialogue Concerning the Two Chief World Systems** in 1632, a debate that ostensibly weighed both models yet plainly favored Copernicus. Authorities swiftly halted sales and summoned the ailing astronomer to Rome for four hearings. On June 22, 1633, forced to kneel at Santa Maria sopra Minerva, he was declared **\"vehemently suspect of heresy\"**, made to formally abjure Earth's motion, and sentenced to perpetual house arrest.",
+      "sourceUrl": "https://plato.stanford.edu/entries/galileo/",
+      "at": {
+        "year": 1633,
+        "month": 6
+      }
     },
     {
       "date": "1638",
+      "title": "Smuggling Two New Sciences into print",
+      "text": "Barred from astronomy under house arrest in Arcetri and grieving his eldest daughter's death, Galileo returned to the mechanics he had worked out decades earlier in Padua. Though the treatise avoided cosmology entirely, its manuscript had to be smuggled out of Italy to the **Elzevier press** in Holland, appearing as **Two New Sciences**. By reducing beam fractures, the **law of free fall**, and parabolic projectile paths to geometry and time, his final book launched modern mathematical physics.",
+      "sourceUrl": "https://plato.stanford.edu/entries/galileo/",
       "at": {
         "year": 1638
-      },
-      "title": "Weighing time",
-      "text": "Galileo’s **Two New Sciences** appeared in Leiden. In the book’s account, a ball took half as long to roll a quarter of the way down a sloping board as it took to roll the whole length. The account describes collecting water as the ball rolled and **weighing it after each run** to compare the times.",
-      "sourceUrl": "https://galileoandeinstein.phys.virginia.edu/tns_draft/tns_160to243.html"
+      }
     }
   ],
   "interestingFacts": [
     {
-      "text": "Galileo’s **geometric and military compass** was a calculating tool with scales along two legs. The same instrument could help calculate a cube root or measure the tilt of a cannon. Galileo sold the compasses and taught people how to use them.",
+      "text": "Ninety-five years after his death, when Galileo's remains were moved on March 12, 1737, from his original grave to a monumental tomb in Florence, Anton Francesco Gori detached the **middle finger of his right hand**. Mounted in a marble-and-glass case with a commemorative inscription, the bone was treated like a relic to celebrate him as a **hero and martyr of science**. Long exhibited in Florence's Laurentian Library, the preserved finger still survives on public view.",
       "isLegend": false,
-      "sourceUrl": "https://brunelleschi.imss.fi.it/esplora/compasso/dswmedia/storia/estoria1_st.html"
+      "sourceUrl": "https://catalogue.museogalileo.it/object/MiddleFingerGalileosRightHand.html"
     },
     {
-      "text": "Galileo wanted sailors to use **Jupiter’s moons as a clock**. In his proposal, sailors would compare the local time when a moon vanished into Jupiter’s shadow with the time predicted for a reference location to find their longitude. Galileo designed a helmet with a small telescope to help keep Jupiter in sight on a moving deck. The Rice University Galileo Project describes trials aboard ships at anchor and reports that the helmet worked only at lower magnification than the moons required.",
+      "text": "While tracking Jupiter's moons with his handmade telescope in December 1612, Galileo logged a faint neighboring speck as a fixed star—unknowingly recording **Neptune**. Over a month later, in January 1613, he noted that the dot had shifted relative to other stars, yet he never followed up to recognize it as a planet. Had he pursued that slight drift, he would have beaten **Johann Gottfried Galle**, who officially identified the distant giant planet in 1846, by over two centuries.",
       "isLegend": false,
-      "sourceUrl": "https://catalogue.museogalileo.it/indepth/Celatone.html"
+      "sourceUrl": "https://science.nasa.gov/asset/hubble/neptunes-anniversary-portraits/"
+    },
+    {
+      "text": "Realizing that eclipses of Jupiter's moons could serve as a sky-clock for **determining longitude**, Galileo repeatedly pitched eclipse tables and telescopes to the King of Spain and the Dutch States General. To prove sailors could spot Jupiter from an unstable deck, he designed the **celatone**, a helmet carrying a small telescope on a hinged mount. Neither power adopted his scheme, though his Dutch pitch also championed applying the pendulum to clocks.",
+      "isLegend": false,
+      "sourceUrl": "https://catalogue.museogalileo.it/object/Jovilabe.html"
+    },
+    {
+      "text": "According to his pupil Vincenzo Viviani's biography, Galileo proved that different-sized objects fall at the same rate by dropping them from the **Leaning Tower of Pisa**. Historians regard the tower scene as Viviani's embellishment, since Galileo's real gravity experiments rolled spheres down inclined planes. In 1971, however, **Apollo 15** astronaut Dave Scott staged the drop in the Moon's vacuum with a hammer and a feather; when both landed simultaneously, he remarked on camera, \"Mr Galileo was correct.\"",
+      "isLegend": true,
+      "sourceUrl": "https://sci.esa.int/web/lisa-pathfinder/-/56945-lisa-pathfinder-in-the-context-of-great-physics-experiments"
     }
   ],
   "connections": [
     {
-      "qid": "Q3984081",
-      "reason": "Galileo openly backed this model in his 1613 Letters on Sunspots."
-    },
-    {
-      "qid": "Q8963",
-      "reason": "He welcomed Galileo’s telescopic findings in a published response to Starry Messenger."
+      "qid": "Q619",
+      "reason": "Galileo championed Copernicus's Sun-centered model using telescopic observations of Jupiter's moons and the phases of Venus, sparking his confrontation with the Roman Inquisition."
     },
     {
       "qid": "Q131579",
-      "reason": "Galileo came away from meetings with Urban VIII believing he could discuss Copernicus’s theory as a hypothesis, and the pope later ordered the Holy Office to question him."
+      "reason": "Once Galileo's friend and admirer as Cardinal Maffeo Barberini, Pope Urban VIII encouraged him to write about world systems before presiding over the backlash that brought Galileo before the Inquisition in 1633."
     },
     {
-      "qid": "Q102490",
-      "reason": "He extended Galileo’s work on the paths of projectiles and later joined him as an assistant at Arcetri."
+      "qid": "Q868",
+      "reason": "Galileo dismantled Aristotle's physics and cosmology by showing that the heavens change, unequal weights fall at equal rates, and moving bodies persist in motion without a continuous push."
+    },
+    {
+      "qid": "Q935",
+      "reason": "Born shortly after Galileo's death, Newton built his laws of motion and universal gravitation on Galileo's law of free fall, inertia principle, and mathematical mechanics."
+    },
+    {
+      "qid": "Q8963",
+      "reason": "Kepler enthusiastically endorsed Galileo's Sidereus Nuncius and corresponded with him over telescopic discoveries, though the two disagreed sharply on the cause of ocean tides."
+    },
+    {
+      "qid": "Q34943",
+      "reason": "Galileo's 1610 observation of the complete phases of Venus refuted Ptolemy's Earth-centered planetary model, which could not account for Venus passing behind the Sun."
+    },
+    {
+      "qid": "Q39599",
+      "reason": "Huygens solved the puzzle of Saturn's changing appearance that baffled Galileo by identifying its rings in 1655, and turned Galileo's pendulum studies into working pendulum clocks."
+    },
+    {
+      "qid": "Q214078",
+      "reason": "Galileo's fusion of controlled experiment, telescopic observation, and mathematical law made him a defining catalyst of Europe's Scientific Revolution."
     }
   ],
   "meta": {
     "qid": "Q307",
     "locale": "en",
     "subjectDates": "1564–1642",
-    "approvedAt": "2026-11-24T05:07:41.446Z",
+    "approvedAt": "2027-01-02T13:31:04.569Z",
     "roles": {
       "writer": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       },
       "checker": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       }
     },
-    "promptVersion": 1
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
   }
 }

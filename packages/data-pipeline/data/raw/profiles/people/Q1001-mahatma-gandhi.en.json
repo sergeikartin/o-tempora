@@ -1,26 +1,41 @@
 {
-  "overview": "Mohandas K. Gandhi was a lawyer who organized Indians against discriminatory laws in South Africa before becoming a leader of India's independence movement. His method of **nonviolent resistance** turned everyday acts such as making salt into public challenges to British colonial rule. India gained independence in 1947, and Gandhi was assassinated the following year.",
+  "overview": "Mohandas Karamchand Gandhi (1869–1948)—widely known by the honorific Mahatma, meaning \"great-souled\"—was an Indian lawyer, anti-colonial leader, and political ethicist who pioneered mass nonviolent resistance against British rule. After spending twenty-one years in South Africa fighting discriminatory laws through his method of satyagraha (\"truth force\"), he returned to India in 1915 and transformed the Indian National Congress into a nationwide movement through boycotts of British goods, the 1930 Salt March, and the 1942 Quit India campaign. When Britain ended colonial rule in August 1947, the subcontinent was partitioned into India and Pakistan against Gandhi's wishes, and he spent his final months fasting to halt communal bloodshed before a Hindu nationalist assassinated him in New Delhi in January 1948. His strategy of disciplined civil disobedience reshaped modern protest and inspired movements led by figures including Martin Luther King Jr. and Nelson Mandela.",
   "keyMoments": [
     {
-      "date": "1906",
-      "at": {
-        "year": 1906
-      },
-      "title": "A pledge in Johannesburg",
-      "text": "Gandhi spoke at the **Empire Theatre** against a proposal to make Indians in the Transvaal register again. At the end of the debate, the meeting stood to approve a pledge to refuse registration even if it meant going to jail. The campaign helped shape the method of nonviolent resistance Gandhi would call satyagraha.",
-      "sourceUrl": "https://sahistory.org.za/archive/45-mass-meeting-empire-theatre-johannesburg-1906"
+      "date": "1906–1908",
+      "title": "Vowing defiance in Johannesburg",
+      "text": "When Transvaal authorities ordered every Indian and Chinese resident over age eight to register fingerprints and carry passes on demand, Gandhi organized a collective refusal. On 11 September 1906, thousands packed Johannesburg's **Empire Theatre** and swore never to submit, launching the eight-year campaign of nonviolent civil disobedience later known as **satyagraha**. Only 511 of more than 13,000 Indians registered by the deadline. When talks broke down in August 1908, protesters gathered outside the **Hamidia Mosque** and burned over 2,000 passes in a three-legged pot.",
+      "sourceUrl": "https://sahistory.org.za/article/gandhi-and-burning-passes",
+      "period": {
+        "start": {
+          "year": 1906,
+          "month": 9
+        },
+        "end": {
+          "year": 1908,
+          "month": 8
+        }
+      }
     },
     {
-      "date": "1917",
-      "at": {
-        "year": 1917
-      },
-      "title": "The indigo growers' case",
-      "text": "Gandhi went to **Champaran** to investigate tenant farmers' grievances against indigo planters. He recalled in his autobiography that he was riding an elephant to visit one tenant when a police messenger intercepted him with an order to leave the district. Gandhi refused to go before finishing his inquiry, and crowds gathered at the courthouse when he was summoned for disobeying the order.",
-      "sourceUrl": "https://www.mkgandhi-sarvodaya.org/autobio/chap138.htm"
+      "date": "1920–1922",
+      "title": "Mass boycotts and a sudden halt",
+      "text": "Under Gandhi's leadership, the **Indian National Congress** launched a nationwide campaign for swaraj, or self-rule, with supporters burning British cloth in voluntary bonfires and switching to locally made garments. On 4 February 1922, after police attacked marchers in the northern village of **Chauri Chaura**, protesters torched the police station, killing 22 officers. Over the objections of senior colleagues who thought independence was within reach, Gandhi abruptly suspended the **Non-Cooperation Movement**. Calling the bloodshed a warning, he insisted that freedom won through violence would betray its own purpose.",
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2001/aug/11/facetofaith.religion",
+      "period": {
+        "start": {
+          "year": 1920
+        },
+        "end": {
+          "year": 1922
+        }
+      }
     },
     {
       "date": "March–April 1930",
+      "title": "Marching to the sea for salt",
+      "text": "Targeting a colonial tax on a basic necessity, Gandhi left Ahmedabad on 12 March 1930 with volunteers on a 388-kilometer (241-mile) trek to the Gujarat coast. Watched by huge crowds, his **Salt March** reached **Dandi** on 6 April, where he publicly defied the law by making salt himself. Nationwide civil disobedience erupted, and British authorities interned Gandhi in May while imprisoning at least 60,000 people. Unrest forced Viceroy **Lord Irwin** into a 1931 pact freeing political prisoners and inviting Gandhi to London as Congress's sole representative.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
       "period": {
         "start": {
           "year": 1930,
@@ -30,60 +45,104 @@
           "year": 1930,
           "month": 4
         }
-      },
-      "title": "The Salt March",
-      "text": "To challenge the British **salt laws**, Gandhi led volunteers from his ashram to the coastal village of Dandi. The morning after they reached the coast, he bent down and picked up a piece of the salt crust on the beach, breaking the law in front of the crowd that had gathered there.",
-      "sourceUrl": "https://www.mkgandhi.org/articles/the%20story%20of%20Salt.php"
+      }
     },
     {
-      "date": "1947",
-      "at": {
-        "year": 1947
-      },
-      "title": "A fast in Calcutta",
-      "text": "As India became independent, Gandhi was in **Calcutta**, working with Bengali politician Huseyn Shaheed Suhrawardy to quell violence between Hindus and Muslims. When rioting resumed in September, Gandhi began a fast. He ended it after local leaders gave him a written pledge to prevent further violence.",
-      "sourceUrl": "https://gandhiheritageportal.org/gandhi_heritage_site/writeup/MjA%3D"
+      "date": "1947–1948",
+      "title": "A fractured independence and assassination",
+      "text": "Independence in August 1947 arrived with **Partition**, dividing British India into India and Pakistan against Gandhi's wishes as religious riots killed an estimated half a million or more people and displaced 10 to 12 million. Skipping official celebrations, Gandhi fasted in Calcutta and Delhi to stop the bloodshed, drawing bitter opposition from militant Hindu nationalists who resented his nonviolence and conciliation toward Muslims. On 30 January 1948, as he walked to a prayer meeting at **Birla House** in New Delhi, **Nathuram Godse** shot him three times in the chest at close range.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+      "period": {
+        "start": {
+          "year": 1947,
+          "month": 8
+        },
+        "end": {
+          "year": 1948,
+          "month": 1
+        }
+      }
     }
   ],
   "interestingFacts": [
     {
-      "text": "In 1904 Gandhi moved the press that printed **Indian Opinion** from Durban to the Phoenix Settlement. The people who lived there grew food as well as printing the newspaper, and families of people taking part in the resistance campaigns could find meals and a place to stay.",
+      "text": "Despite defining 20th-century nonviolence, Gandhi never won the **Nobel Peace Prize**. Nominated five times—in 1937, 1938, 1939, 1947, and days before his murder in January 1948—he had been passed over amid committee doubts about his nationalist politics and India–Pakistan tensions. After his death, the Norwegian Nobel Committee weighed a posthumous honor before declining on formal grounds and leaving the **1948 prize unawarded**; decades later, its chair called the 1989 award to the Dalai Lama \"in part a tribute to the memory of Mahatma Gandhi.\"",
       "isLegend": false,
-      "sourceUrl": "https://www.phoenixsettlement.co.za/word/about/"
+      "sourceUrl": "https://www.nobelprize.org/prizes/themes/mahatma-gandhi-the-missing-laureate/"
     },
     {
-      "text": "After Henry Ford wrote to Gandhi in 1941, Gandhi sent the carmaker a **folding spinning wheel** he had used himself. Gandhi made spinning thread by hand a symbol of Indian self-reliance, and he signed the wheel in both Hindi and English.",
+      "text": "Long before he addressed crowds of millions, Gandhi was paralyzed by **stage fright**. Rising to cross-examine a witness in his debut trial at Bombay's Small Causes Court—a simple case for a 30-rupee fee—he recalled that his \"heart sank into my boots\" and his head reeled until he could think of no question to ask. Ashamed, he sat down in silence, **refunded the fee** so another lawyer could take over, and avoided stepping into a courtroom again until his move to South Africa.",
       "isLegend": false,
-      "sourceUrl": "https://www.thehenryford.org/collections/explore/artifact/16348"
+      "sourceUrl": "https://www.mkgandhi.org/autobio/chap28.php"
+    },
+    {
+      "text": "Decades before demanding that Britain leave India, Gandhi was a decorated servant of the **British Empire**. In South Africa he organized volunteer Indian stretcher-bearer corps during both the 1899–1900 Boer War and the 1906 Zulu Rebellion, earning two war medals and the **Kaisar-i-Hind gold medal** for humanitarian service. That loyalty broke in August 1920: launching his Non-Cooperation campaign, Gandhi sent all three honors back to the Viceroy, writing that he retained \"neither respect nor affection for such a Government.\"",
+      "isLegend": false,
+      "sourceUrl": "https://www.mkgandhi.org/short/ev6.php"
+    },
+    {
+      "text": "Attending London's 1931 constitutional talks, Gandhi lived in a tiny top-floor cell-bedroom at **Kingsley Hall**, a community center in the working-class East End. Walking the streets in his dhoti, he drew enthusiastic crowds, met Charlie Chaplin, and visited Lancashire cotton mills battered by his boycott of British cloth. Though the talks failed, he captured the British public's imagination—and in 1954 London waived its 20-year post-death waiting rule to mark his stay with the scheme's first **Blue Plaque** honoring an Indian figure.",
+      "isLegend": false,
+      "sourceUrl": "https://www.english-heritage.org.uk/visit/blue-plaques/mahatma-gandhi-kingsley-hall/"
     }
   ],
   "connections": [
     {
       "qid": "Q1047",
-      "reason": "Gandhi named Nehru as his political successor in 1942, five years before Nehru became independent India's first prime minister."
+      "reason": "Designated political heir who worked beside Gandhi in the Indian National Congress and became independent India's first prime minister."
     },
     {
       "qid": "Q160554",
-      "reason": "Gandhi and the Muslim League leader met repeatedly in 1944 but failed to agree on whether British India should be partitioned."
+      "reason": "Leader of the All-India Muslim League whose demand for a separate Muslim homeland clashed with Gandhi's vision of a united India."
+    },
+    {
+      "qid": "Q239344",
+      "reason": "Signature 1930 campaign in which Gandhi walked 388 kilometers to Dandi to defy Britain's salt monopoly and spark nationwide civil disobedience."
+    },
+    {
+      "qid": "Q129053",
+      "reason": "1947 division of British India into India and Pakistan that Gandhi opposed and spent his final months trying to calm through fasts."
     },
     {
       "qid": "Q231690",
-      "reason": "Gandhi's opposition to separate electorates for Dalits led to negotiations with Ambedkar and the Poona Pact, which reserved seats within a joint electorate."
-    },
-    {
-      "qid": "Q7243",
-      "reason": "Gandhi corresponded with Tolstoy about nonviolent resistance and helped found a community near Johannesburg that bore the writer's name."
+      "reason": "Representative of India's untouchables who debated Gandhi over separate electorates, leading to the 1932 Poona Pact."
     },
     {
       "qid": "Q8027",
-      "reason": "King drew on Gandhi's example of nonviolent resistance during the Montgomery bus boycott and traveled to India in 1959 to learn more about his work."
+      "reason": "American civil rights leader who adopted Gandhi's philosophy of nonviolent resistance and \"soul force\" against racial segregation."
+    },
+    {
+      "qid": "Q8023",
+      "reason": "Anti-apartheid leader who admired Gandhi's South African civil rights activism and drew on his nonviolent legacy."
+    },
+    {
+      "qid": "Q7243",
+      "reason": "Russian novelist whose writings on nonviolence and correspondence with Gandhi inspired the founding of Tolstoy Farm in South Africa in 1910."
     }
   ],
   "meta": {
     "qid": "Q1001",
     "locale": "en",
     "subjectDates": "1869–1948",
-    "approvedAt": "2026-11-26T11:57:16.415Z",
-    "promptVersion": 2
+    "approvedAt": "2027-01-02T13:31:12.249Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "polisher": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
   }
 }

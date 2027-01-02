@@ -1,17 +1,25 @@
 {
-  "overview": "Vincent van Gogh was a Dutch painter who went from painting farm workers in dark earth colours in the Netherlands to experimenting with bright colours and short brushstrokes in France. He used colour to convey how he felt about what he saw, an approach that made his work a touchstone for later painters.",
+  "overview": "Vincent van Gogh was a Dutch Post-Impressionist painter who created roughly 2,100 artworks—including around 860 oil paintings—in just over a decade. Working across the Netherlands and France during the 1880s, he moved from dark depictions of rural laborers in The Potato Eaters to the swirling skies, glowing Sunflowers, and bold brushwork of The Starry Night. Largely dismissed during his lifetime and troubled by severe mental illness, he died at 37 after shooting himself. Within a generation, his vivid color and emotional intensity helped lay the foundations for Fauvism, German Expressionism, and modern art.",
   "keyMoments": [
     {
-      "date": "1885",
-      "at": {
-        "year": 1885
-      },
-      "title": "The Potato Eaters",
-      "text": "In Nuenen, in the Netherlands, Van Gogh set himself a test as a figure painter. In **The Potato Eaters**, he used dark earth colours and gave the farm workers bony hands. He wanted the hands reaching toward the dish to show that these people had worked the soil for the food they were about to eat.",
-      "sourceUrl": "https://www.vangoghmuseum.nl/en/collection/s0005V1962"
+      "date": "1881–1885",
+      "title": "Turning to painting in the Netherlands",
+      "text": "After failed stints as an art dealer, teacher, and missionary in Belgium's coal-mining Borinage, he committed to art with financial backing from his younger brother **Theo van Gogh**. Living with his parents in Nuenen, he painted nearly 200 oils of weavers and rural laborers in somber earth tones. The period culminated in **The Potato Eaters**, his first major canvas, whose dark palette Theo warned would struggle against bright Parisian fashions.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vincent_van_Gogh#Emerging_artist",
+      "period": {
+        "start": {
+          "year": 1881
+        },
+        "end": {
+          "year": 1885
+        }
+      }
     },
     {
       "date": "1886–1888",
+      "title": "A brighter palette in Paris",
+      "text": "Moving in with Theo in Montmartre brought him into the orbit of **Henri de Toulouse-Lautrec**, **Paul Gauguin**, and the **Impressionists**. Studying Pointillism and collecting hundreds of Japanese ukiyo-e woodblock prints transformed his style, replacing muddy browns with complementary colors and rhythmic brushwork. By the time he left the capital in early 1888, he had completed more than 200 paintings and forged a distinctly modern voice.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vincent_van_Gogh#Paris_(1886–1888)",
       "period": {
         "start": {
           "year": 1886
@@ -19,22 +27,23 @@
         "end": {
           "year": 1888
         }
-      },
-      "title": "A brighter palette in Paris",
-      "text": "His brother Theo introduced him to modern painters’ work, including **Claude Monet’s**. Van Gogh began using brighter colours and short strokes, taking up subjects such as cafés and boulevards. He and Theo also collected Japanese woodcuts, whose bold outlines and abrupt cropping gave him more ways to compose a picture.",
-      "sourceUrl": "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/from-dark-to-light"
+      }
     },
     {
       "date": "1888",
+      "title": "The Yellow House and the ear crisis",
+      "text": "Settling in **Arles** in southern France, he rented four rooms he called **the Yellow House** and painted vibrant series of orchards, wheat fields, and Sunflowers to welcome Gauguin. Their dream of an artists' colony quickly unraveled amid tense arguments over painting from life versus imagination. On **23 December 1888**, during an acute mental breakdown, he severed part of his left ear with a razor and delivered it to a young woman at a local brothel, ending the partnership for good.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vincent_van_Gogh#Hospital_in_Arles_(December_1888)",
       "at": {
-        "year": 1888
-      },
-      "title": "The Yellow House",
-      "text": "Van Gogh rented rooms in Arles for a painters’ colony he called the **Studio of the South**. Paul Gauguin came to live and work with him. In December, Van Gogh was hospitalised after injuring his ear, and Gauguin left, ending the experiment. The project gave Van Gogh a reason to paint the flowers now so closely associated with him. In August 1888, he painted a series of **Sunflowers** to decorate the house for Gauguin’s arrival.",
-      "sourceUrl": "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/south-of-france"
+        "year": 1888,
+        "month": 12
+      }
     },
     {
       "date": "1889–1890",
+      "title": "Asylum years and final summer",
+      "text": "Voluntarily entering the asylum at **Saint-Rémy-de-Provence** in May 1889, he painted cypresses, olive groves, and **The Starry Night** between recurring psychotic episodes. The following spring he moved to **Auvers-sur-Oise** near Paris under the care of Dr. Paul Gachet, turning out roughly 70 oil paintings in as many days. On 27 July 1890 he shot himself in the chest with a revolver and died two days later, leaving Theo's family to preserve his work.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vincent_van_Gogh#Death",
       "period": {
         "start": {
           "year": 1889
@@ -42,68 +51,72 @@
         "end": {
           "year": 1890
         }
-      },
-      "title": "From Saint-Rémy to Auvers",
-      "text": "Van Gogh admitted himself to the psychiatric hospital at Saint-Rémy and soon returned to painting. There he made **The Starry Night**, setting a cypress and a village he imagined beneath a sky alive with stars. He left the clinic for **Auvers-sur-Oise**, where he painted in the surrounding countryside until shortly before his death in July 1890.",
-      "sourceUrl": "https://www.musee-estrine.fr/en/vincent-van-gogh-en/"
+      }
     }
   ],
   "interestingFacts": [
     {
-      "text": "A pipe and tobacco sit on a plain wooden chair in daylight. A candle and novels rest on a carved armchair at night. Van Gogh painted the chairs as a pair. The objects and the light make the paintings a double portrait of himself and Paul Gauguin without showing either man.",
+      "text": "The famous claim that he sold only a single canvas—The Red Vineyard—is a myth. While Anna Boch did buy that 1888 painting, he also received a commission for **19 cityscapes of The Hague** from his uncle Cor, sold a work to Parisian dealer Julien Tanguy, and saw Theo place another with a London gallery. Even more often, he **bartered artwork** with fellow artists for food or supplies.",
       "isLegend": false,
-      "sourceUrl": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-van-gogh-s-chair"
+      "sourceUrl": "https://www.vangoghmuseum.nl/en/art-and-stories/vincent-van-gogh-faq/how-many-paintings-did-vincent-sell-during-his-lifetime"
     },
     {
-      "text": "Van Gogh sometimes reused a canvas by painting straight over an earlier picture. X-rays can reveal the hidden picture. Beneath Ravine, the Museum of Fine Arts in Boston found a composition that researchers linked to a drawing Van Gogh had sent his brother Theo. Beneath a basket of apples, a different study found a pot of flowers.",
+      "text": "When Theo died just six months after Vincent in January 1891, his 28-year-old widow **Johanna van Gogh-Bonger** inherited hundreds of unsold canvases and an infant son. She refused to let the estate vanish into obscurity, placing paintings in major exhibitions and arranging the **1914 publication of the brothers' letters**. Those intimate writings reshaped public perception, turning an overlooked outsider into the enduring archetype of the misunderstood genius.",
       "isLegend": false,
-      "sourceUrl": "https://www.mfa.org/collections/europe/missing-van-gogh-discovered"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vincent_van_Gogh#Reputation_and_legacy"
     },
     {
-      "text": "Van Gogh had an audience during his lifetime. In early 1890, a group exhibition in Brussels showed several of his canvases, and the critic Albert Aurier published a favourable article about his work. The Red Vineyard, one of the paintings on display, also found a buyer.",
+      "text": "After young medical intern Félix Rey treated his severed ear in Arles, Van Gogh painted an 1889 portrait of him in gratitude. Unimpressed by the likeness, Rey reportedly used the canvas to **repair a chicken coop** before giving it away. By 2016, that same makeshift patch carried an estimated value exceeding **$50 million**.",
       "isLegend": false,
-      "sourceUrl": "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/hospitalization"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vincent_van_Gogh#Hospital_in_Arles_(December_1888)"
+    },
+    {
+      "text": "More than **600 letters** from Vincent to Theo survive, written in Dutch, French, and English and often illustrated with quick pen sketches of works in progress. Because Theo saved everything he received while Vincent kept only a few replies, the correspondence reads like a diary-like studio log of his color theories and daily struggles. Few painters in history left behind such an **intimate record of how they thought and worked**.",
+      "isLegend": false,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vincent_van_Gogh#Letters"
     }
   ],
   "connections": [
     {
       "qid": "Q37693",
-      "reason": "Lived and painted with Van Gogh in the Yellow House in Arles."
+      "reason": "Lived and painted with Van Gogh at the Yellow House in Arles in late 1888 until their tense partnership ended the night Van Gogh severed part of his ear."
     },
     {
-      "qid": "Q45585",
-      "reason": "Van Gogh painted this night landscape while staying at the clinic in Saint-Rémy."
-    },
-    {
-      "qid": "Q148458",
-      "reason": "Van Gogh used a wood engraving after Millet’s work as the model for his own painting The Thresher."
-    },
-    {
-      "qid": "Q296",
-      "reason": "His paintings were among the modern works Theo van Gogh introduced to Vincent in Paris."
+      "qid": "Q134741",
+      "reason": "Helped steer Van Gogh toward brighter colors in Paris and later recommended Dr. Paul Gachet to look after him in Auvers-sur-Oise."
     },
     {
       "qid": "Q82445",
-      "reason": "Met Van Gogh at Fernand Cormon’s studio and made a pastel portrait of him with a glass of absinthe on the table."
+      "reason": "Studied alongside Van Gogh at Fernand Cormon's Paris studio, painted his portrait in pastel, and defended his work after it was insulted in Brussels in 1890."
     },
     {
-      "qid": "Q33477",
-      "reason": "Van Gogh made his own colour version of Delacroix’s The Good Samaritan from a black-and-white reproduction."
+      "qid": "Q34013",
+      "reason": "Pioneered the Pointillist technique and complementary color theory that Van Gogh absorbed during his pivotal two years in Paris."
+    },
+    {
+      "qid": "Q296",
+      "reason": "Praised Van Gogh's paintings as the best in the 1890 Société des Artistes Indépendants exhibition in Paris, months before Van Gogh's death."
     }
   ],
   "meta": {
     "qid": "Q5582",
     "locale": "en",
     "subjectDates": "1853–1890",
-    "approvedAt": "2026-11-24T04:05:58.181Z",
+    "approvedAt": "2027-01-02T13:32:02.792Z",
     "roles": {
       "writer": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       },
       "checker": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       }
     },
-    "promptVersion": 1
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
   }
 }
