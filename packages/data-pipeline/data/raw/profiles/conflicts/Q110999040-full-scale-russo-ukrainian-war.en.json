@@ -1,45 +1,51 @@
 {
-  "overview": "Russia launched a full-scale invasion of Ukraine on 24 February 2022, widening a war that began in 2014 with Russia’s annexation of Crimea and fighting in the Donbas. Ukraine held its capital, Kyiv, but Russia seized territory in the south and east, where much of the subsequent fighting has taken place. Millions of people were driven from their homes, and Russian strikes on Ukraine’s power system brought the war into homes far from the front. The war continues, with many countries providing aid to Ukraine and imposing sanctions on Russia.",
+  "overview": "On 24 February 2022, large-scale hostilities began between Russia and Ukraine after President Vladimir Putin announced a special military operation, sharply escalating a conflict that had been centered in the Donbas since 2014. Fighting initially spread across northern, eastern, and southern fronts before concentrating mainly in the east and south, where prolonged positional battles have continued. Millions of people left their homes for safer regions of Ukraine and neighboring European countries, while Western governments introduced broad economic sanctions on Russia and expanded military and financial support for Kyiv. Early diplomatic negotiations failed to produce a settlement, and the ongoing conflict has reshaped European security and global trade.",
   "keyMoments": [
     {
       "date": "24 February 2022",
+      "title": "Start of large-scale hostilities",
+      "text": "Before dawn, Russian president Vladimir Putin announced the start of a **special military operation**, and Russian units advanced along northern, eastern, and southern fronts. That same day, Ukrainian president Volodymyr Zelenskyy declared **martial law** and ordered a general mobilization of men aged 18 to 60. Within hours, hostilities that had remained centered in the east since 2014 expanded to regions near Kyiv and major cities across the country.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
       "at": {
         "year": 2022,
         "month": 2
-      },
-      "title": "Russia widens the war",
-      "text": "Russian president Vladimir Putin announced a military operation before dawn. Within minutes, **Russian forces invaded Ukraine** from several directions as missiles struck across the country. Ukrainian president Volodymyr Zelenskyy declared **martial law** and ordered a general mobilisation that evening. A war previously concentrated in the east had reached the capital and cities across the country in a single day.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+      }
     },
     {
-      "date": "April 2022",
-      "at": {
-        "year": 2022,
-        "month": 4
-      },
-      "title": "Kyiv holds",
-      "text": "Ukraine’s defenders stopped Russian forces outside the capital, and Russia **withdrew from northern Ukraine** by early April. Its troops shifted their focus to the Donbas in the east, leaving the Ukrainian government in control of Kyiv. When Ukrainian troops reentered **Bucha**, a town just outside the capital, they uncovered evidence of killings that had taken place during the occupation.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+      "date": "March–April 2022",
+      "title": "Istanbul talks and northern redeployment",
+      "text": "After earlier rounds in Belarus, Russian and Ukrainian delegations met in **Istanbul** on 29 March 2022 for direct peace talks that ultimately ended without an agreement. Around the same time, following fierce fighting outside the Ukrainian capital, Russia **withdrew its forces from northern Ukraine** by early April, leaving Kyiv, Chernihiv, and Sumy under Ukrainian control. Both sides then shifted their main military focus to **eastern and southern Ukraine**, setting the stage for a protracted campaign in the Donbas.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
+      "period": {
+        "start": {
+          "year": 2022,
+          "month": 3
+        },
+        "end": {
+          "year": 2022,
+          "month": 4
+        }
+      }
     },
     {
       "date": "May 2022",
+      "title": "End of fighting in Mariupol",
+      "text": "After weeks of intense urban combat in the southern port city, remaining Ukrainian troops and civilians sheltered inside the **Azovstal steelworks**. Following diplomatic efforts involving the **United Nations**, civilians were evacuated from the plant in early May. In mid-May, the Ukrainian garrison left the complex and entered Russian custody, ending the battle and leaving **Mariupol under Russian control**.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
       "at": {
         "year": 2022,
         "month": 5
-      },
-      "title": "The fall of Mariupol",
-      "text": "After weeks of siege, some of the last civilians and Ukrainian defenders in the port city took refuge in the **Azovstal steelworks**. The United Nations helped arrange civilian evacuations from the plant. In mid-May, Ukrainian troops began to leave the works and pass into Russian custody, bringing the siege to an end and giving Russia and its allies **full control of Mariupol**.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+      }
     },
     {
       "date": "11 November 2022",
+      "title": "Redeployment across the Dnipro",
+      "text": "On 9 November 2022, Russian defense minister Sergei Shoigu ordered forces to leave part of Kherson Oblast, including the city of **Kherson**, and move to the eastern bank of the **Dnipro River**. Two days later, **Ukrainian troops entered the city** as Russia completed its withdrawal. The redeployment ended the Russian military presence on the river’s western bank and shifted the southern front line to the Dnipro.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
       "at": {
         "year": 2022,
         "month": 11
-      },
-      "title": "Ukraine retakes Kherson",
-      "text": "Ukrainian troops entered the southern city after Russian forces withdrew to the opposite bank of the **Dnipro River**. Only weeks earlier, Moscow had announced the annexation of Kherson and three other Ukrainian regions, a move condemned by the United Nations. Russia’s withdrawal meant it had **lost its foothold on the river’s western bank** even as it claimed the region as its own.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+      }
     }
   ],
   "interestingFacts": [
@@ -49,48 +55,44 @@
       "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52022DC0740"
     },
     {
-      "text": "The freighter **Razoni** left Odesa on 1 August 2022 carrying more than 26,000 tonnes of Ukrainian corn. When it reached Istanbul, officials from Ukraine, Russia, Türkiye and the United Nations inspected the ship together. It was the first commercial grain shipment under a deal reopening three Ukrainian ports to food exports, at a time when the war had disrupted supplies far beyond the Black Sea.",
+      "text": "The freighter **Razoni** left Odesa on 1 August 2022 carrying more than 26,000 tonnes of Ukrainian corn. When it reached Istanbul, officials from Ukraine, Russia, Türkiye and the United Nations inspected the ship together. It was the first commercial grain shipment under a deal reopening three Ukrainian ports to food exports, at a time when the conflict had disrupted supplies far beyond the Black Sea.",
       "isLegend": false,
       "sourceUrl": "https://ukraine.un.org/en/193210-inspection-first-commercial-vessel-under-black-sea-grain-initiative-completed"
     }
   ],
   "connections": [
     {
-      "qid": "Q15920546",
-      "reason": "Russia’s annexation of Crimea in 2014 began the wider conflict, and Russian forces entered southern Ukraine from the occupied peninsula in 2022."
-    },
-    {
       "qid": "Q7747",
-      "reason": "Russia’s president announced the invasion on 24 February 2022 and claimed four more Ukrainian regions for Russia that September."
+      "reason": "Russia’s president announced the start of the special military operation on 24 February 2022 and later ordered a partial mobilization in September 2022."
     },
     {
       "qid": "Q3874799",
-      "reason": "Ukraine’s president declared martial law and ordered a general mobilisation on the first day of the full-scale invasion."
+      "reason": "Ukraine’s president declared martial law and ordered a general mobilization on 24 February 2022, leading Ukraine’s military and diplomatic response."
+    },
+    {
+      "qid": "Q7184",
+      "reason": "Disputes over NATO’s eastward enlargement were central to the diplomatic crisis preceding 2022, and the conflict was followed by Finland joining the alliance in 2023 and Sweden in 2024."
     },
     {
       "qid": "Q1065",
-      "reason": "The UN General Assembly called for Russia’s withdrawal, and the United Nations later helped broker a deal to resume Ukrainian grain exports."
+      "reason": "The United Nations helped coordinate civilian evacuations from Azovstal and brokered the 2022 agreement that resumed Ukrainian grain exports through Black Sea ports."
     }
   ],
   "meta": {
     "qid": "Q110999040",
     "locale": "en",
     "subjectDates": "2022",
-    "approvedAt": "2026-12-06T08:04:48.206Z",
+    "approvedAt": "2027-01-02T08:33:00.343Z",
     "roles": {
       "writer": {
-        "model": "gpt-6.2-sol",
-        "thinkingLevel": "high"
-      },
-      "checker": {
-        "model": "gemini-4-hydrogen",
+        "model": "gemini-4-neon",
         "thinkingLevel": "high"
       }
     },
     "harness": "agy",
-    "promptVersion": 4,
-    "promptHash": "5900996525de0953",
-    "approval": "checker",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "human",
     "revised": false
   }
 }
