@@ -108,6 +108,7 @@ export function visibleEvents<
     slug: string;
     fameScore: number;
     hasProfile?: true;
+    isBackdrop?: true;
     regionTags: Region[];
     categoryGroup: EventCategoryGroup;
   },

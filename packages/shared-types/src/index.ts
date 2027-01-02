@@ -77,14 +77,16 @@ export const DETAIL_LEVEL_FAME_SCORE_FLOORS = {
 } as const;
 
 // The Global Timeline displays L1+L2 (Legendary + Mainstream) curated Profiles
-// only; Specialized and Deep Cut Profiles stay reachable via Profile Pages,
-// Search, Connections, `/profiles/`, and `?e=<slug>` era links.
+// only (excluding backdrop polities/eras); Specialized, Deep Cut, and backdrop
+// entities stay reachable via Profile/Overview Pages, Search, Connections,
+// `/profiles/`, and `?e=<slug>` era links.
 export function isGlobalTimelineEligible(
-  entry: { fameScore: number; hasProfile?: true },
+  entry: { fameScore: number; hasProfile?: true; isBackdrop?: true },
   lane: keyof typeof DETAIL_LEVEL_FAME_SCORE_FLOORS,
 ): boolean {
   return (
     entry.hasProfile === true &&
+    entry.isBackdrop !== true &&
     entry.fameScore >= DETAIL_LEVEL_FAME_SCORE_FLOORS[lane][1]
   );
 }
@@ -220,15 +222,20 @@ export interface Person extends TimelineEntry {
 
 // Date claims determine whether an Event occupies a period or a point.
 // Curated leaf categories fold into `categoryGroup` at dataset build time.
+// `isBackdrop` marks multi-century polities and cultural eras that stay
+// searchable and have full-span pages without cluttering the default Global
+// Timeline or auto-populated Profile World Events.
 interface HistoricalEventPeriod extends TimelineEntry {
   categoryGroup: EventCategoryGroup;
   regionTags: Region[];
   period: Period;
+  isBackdrop?: true;
 }
 
 interface HistoricalEventPoint extends TimelineEntry, PointInTime {
   categoryGroup: EventCategoryGroup;
   regionTags: Region[];
+  isBackdrop?: true;
 }
 
 export type HistoricalEvent = HistoricalEventPeriod | HistoricalEventPoint;

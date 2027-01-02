@@ -271,6 +271,7 @@ export function buildEvents(
       fameScore: row.fameScore,
       tagline: resolveField(validated.tagline, row.taglineRu, lang),
       wikipediaUrl: validated.article,
+      ...(row.isBackdrop ? { isBackdrop: true as const } : {}),
       ...imageFields(row.id, row.image, row.imageAttribution),
       ...(description ? { description } : {}),
     };

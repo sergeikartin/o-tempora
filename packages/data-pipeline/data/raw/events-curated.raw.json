@@ -3507,7 +3507,8 @@
     {
       "id": "Q11761",
       "name": "Bronze Age",
-      "category": "archaeology-anthropology"
+      "category": "archaeology-anthropology",
+      "backdrop": true
     },
     {
       "id": "Q11764",
@@ -3528,10 +3529,12 @@
       "id": "Q1739282",
       "name": "Kerma kingdom",
       "category": "archaeology-anthropology",
-      "displayName": {
-        "en": "Founding of the Kerma kingdom",
-        "ru": "Основание царства Керма"
-      }
+      "date": {
+        "year": -2499,
+        "endYear": -1499,
+        "approximate": true
+      },
+      "backdrop": true
     },
     {
       "id": "Q1144693",
@@ -3581,7 +3584,11 @@
     {
       "id": "Q43473",
       "name": "Angkor Wat",
-      "category": "landmarks"
+      "category": "landmarks",
+      "date": {
+        "year": 1113,
+        "endYear": 1150
+      }
     },
     {
       "id": "Q676203",
@@ -4084,7 +4091,8 @@
     {
       "id": "Q204023",
       "name": "Sengoku period",
-      "category": "society-administration"
+      "category": "society-administration",
+      "backdrop": true
     },
     {
       "id": "Q55264655",
@@ -4606,10 +4614,12 @@
       "id": "Q4461035",
       "name": "Akkadian Empire",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Akkadian Empire",
-        "ru": "Основание Аккадской империи"
-      }
+      "date": {
+        "year": -2333,
+        "endYear": -2153,
+        "approximate": true
+      },
+      "backdrop": true
     },
     {
       "id": "Q26752",
@@ -4646,13 +4656,11 @@
       "id": "Q389688",
       "name": "Achaemenid Empire",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Achaemenid Empire",
-        "ru": "Основание державы Ахеменидов"
-      },
       "date": {
-        "year": -550
-      }
+        "year": -549,
+        "endYear": -329
+      },
+      "backdrop": true
     },
     {
       "id": "Q405008",
@@ -4667,8 +4675,10 @@
       "name": "Roman Republic",
       "category": "society-administration",
       "date": {
-        "year": -509
-      }
+        "year": -508,
+        "endYear": -26
+      },
+      "backdrop": true
     },
     {
       "id": "Q203686",
@@ -4700,37 +4710,31 @@
       "id": "Q7183",
       "name": "Qin dynasty",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Qin dynasty",
-        "ru": "Основание династии Цинь"
-      },
       "date": {
-        "year": -221
-      }
+        "year": -220,
+        "endYear": -205
+      },
+      "backdrop": true
     },
     {
       "id": "Q7209",
       "name": "Han dynasty",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Han dynasty",
-        "ru": "Основание династии Хань"
-      },
       "date": {
-        "year": -202
-      }
+        "year": -201,
+        "endYear": 220
+      },
+      "backdrop": true
     },
     {
       "id": "Q2277",
       "name": "Roman Empire",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Roman Empire",
-        "ru": "Основание Римской империи"
-      },
       "date": {
-        "year": -26
-      }
+        "year": -26,
+        "endYear": 476
+      },
+      "backdrop": true
     },
     {
       "id": "Q57357",
@@ -4773,13 +4777,11 @@
       "id": "Q9683",
       "name": "Tang dynasty",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Tang dynasty",
-        "ru": "Основание династии Тан"
-      },
       "date": {
-        "year": 618
-      }
+        "year": 618,
+        "endYear": 907
+      },
+      "backdrop": true
     },
     {
       "id": "Q1530",
@@ -4806,37 +4808,31 @@
       "id": "Q31929",
       "name": "Carolingian Empire",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Carolingian Empire",
-        "ru": "Основание Каролингской империи"
-      },
       "date": {
-        "year": 800
-      }
+        "year": 800,
+        "endYear": 888
+      },
+      "backdrop": true
     },
     {
       "id": "Q7462",
       "name": "Song dynasty",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Song dynasty",
-        "ru": "Основание династии Сун"
-      },
       "date": {
-        "year": 960
-      }
+        "year": 960,
+        "endYear": 1279
+      },
+      "backdrop": true
     },
     {
       "id": "Q12548",
       "name": "Holy Roman Empire",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Holy Roman Empire",
-        "ru": "Основание Священной Римской империи"
-      },
       "date": {
-        "year": 962
-      }
+        "year": 962,
+        "endYear": 1806
+      },
+      "backdrop": true
     },
     {
       "id": "Q312342",
@@ -4858,26 +4854,22 @@
       "id": "Q12557",
       "name": "Mongol Empire",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Mongol Empire",
-        "ru": "Основание Монгольской империи"
-      },
       "date": {
-        "year": 1206
-      }
+        "year": 1206,
+        "endYear": 1368
+      },
+      "backdrop": true
     },
     {
       "id": "Q184536",
       "name": "Mali Empire",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Mali Empire",
-        "ru": "Основание империи Мали"
-      },
       "date": {
         "year": 1235,
+        "endYear": 1670,
         "approximate": true
-      }
+      },
+      "backdrop": true
     },
     {
       "id": "Q209217",
@@ -4892,13 +4884,11 @@
       "id": "Q12560",
       "name": "Ottoman Empire",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Ottoman Empire",
-        "ru": "Основание Османской империи"
-      },
       "date": {
-        "year": 1299
-      }
+        "year": 1299,
+        "endYear": 1922
+      },
+      "backdrop": true
     },
     {
       "id": "Q40185",
@@ -4926,26 +4916,22 @@
       "id": "Q9903",
       "name": "Ming dynasty",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Ming dynasty",
-        "ru": "Основание династии Мин"
-      },
       "date": {
-        "year": 1368
-      }
+        "year": 1368,
+        "endYear": 1644
+      },
+      "backdrop": true
     },
     {
       "id": "Q28573",
       "name": "Inca Empire",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Inca Empire",
-        "ru": "Основание империи инков"
-      },
       "date": {
         "year": 1438,
+        "endYear": 1533,
         "approximate": true
-      }
+      },
+      "backdrop": true
     },
     {
       "id": "Q184725",
@@ -4977,13 +4963,11 @@
       "id": "Q33296",
       "name": "Mughal Empire",
       "category": "society-administration",
-      "displayName": {
-        "en": "Founding of the Mughal Empire",
-        "ru": "Основание империи Великих Моголов"
-      },
       "date": {
-        "year": 1526
-      }
+        "year": 1526,
+        "endYear": 1857
+      },
+      "backdrop": true
     },
     {
       "id": "Q1233009",
@@ -5015,8 +4999,10 @@
       "name": "Tokugawa shogunate",
       "category": "society-administration",
       "date": {
-        "year": 1603
-      }
+        "year": 1603,
+        "endYear": 1868
+      },
+      "backdrop": true
     },
     {
       "id": "Q2517983",
@@ -5243,6 +5229,1222 @@
       "id": "Q1348910",
       "name": "1908 Messina earthquake",
       "category": "environment-geology"
+    },
+    {
+      "id": "Q4692",
+      "name": "Renaissance",
+      "category": "culture-arts",
+      "date": {
+        "year": 1300,
+        "endYear": 1600,
+        "approximate": true
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q12539",
+      "name": "Age of Enlightenment",
+      "category": "philosophy-education",
+      "date": {
+        "year": 1685,
+        "endYear": 1815,
+        "approximate": true
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q8216",
+      "name": "Greek alphabet",
+      "category": "communication",
+      "date": {
+        "year": -799,
+        "approximate": true
+      }
+    },
+    {
+      "id": "Q10914393",
+      "name": "Neo-Assyrian Empire",
+      "category": "society-administration",
+      "date": {
+        "year": -910,
+        "endYear": -608
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q13341477",
+      "name": "Chavín culture",
+      "category": "archaeology-anthropology",
+      "date": {
+        "year": -899,
+        "endYear": -199,
+        "approximate": true
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q185047",
+      "name": "Spring and Autumn period",
+      "category": "society-administration",
+      "date": {
+        "year": -770,
+        "endYear": -475
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q737648",
+      "name": "Twenty-fifth Dynasty of Egypt",
+      "category": "society-administration",
+      "date": {
+        "year": -746,
+        "endYear": -655,
+        "approximate": true
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q16980440",
+      "name": "Draconian constitution",
+      "category": "law-jurisprudence",
+      "date": {
+        "year": -620,
+        "approximate": true
+      }
+    },
+    {
+      "id": "Q9601",
+      "name": "Zoroastrianism",
+      "category": "religion-mythology",
+      "date": {
+        "year": -599,
+        "approximate": true
+      }
+    },
+    {
+      "id": "Q191359",
+      "name": "Pythagoreanism",
+      "category": "philosophy-education",
+      "date": {
+        "year": -529,
+        "approximate": true
+      }
+    },
+    {
+      "id": "Q927291",
+      "name": "Nok culture",
+      "category": "archaeology-anthropology",
+      "date": {
+        "year": -499,
+        "endYear": 200,
+        "approximate": true
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q134425",
+      "name": "Tao Te Ching",
+      "category": "philosophy-education",
+      "date": {
+        "year": -499,
+        "approximate": true
+      }
+    },
+    {
+      "id": "Q185063",
+      "name": "Warring States period",
+      "category": "society-administration",
+      "date": {
+        "year": -474,
+        "endYear": -220
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q746583",
+      "name": "Histories",
+      "category": "culture-arts",
+      "displayName": {
+        "en": "The Histories (Herodotus)",
+        "ru": "«История» Геродота"
+      },
+      "date": {
+        "year": -439,
+        "approximate": true
+      }
+    },
+    {
+      "id": "Q3110066",
+      "name": "trial of Socrates",
+      "category": "philosophy-education",
+      "date": {
+        "year": -398
+      }
+    },
+    {
+      "id": "Q1160664",
+      "name": "Lyceum",
+      "category": "philosophy-education",
+      "displayName": {
+        "en": "Lyceum of Aristotle",
+        "ru": "Ликей Аристотеля"
+      },
+      "date": {
+        "year": -334
+      }
+    },
+    {
+      "id": "Q62943",
+      "name": "Maurya empire",
+      "category": "society-administration",
+      "date": {
+        "year": -321,
+        "endYear": -184
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q1337302",
+      "name": "Hannibal's crossing of the Alps",
+      "category": "military-operation",
+      "date": {
+        "year": -217,
+        "month": 5,
+        "endYear": -217,
+        "endMonth": 10
+      }
+    },
+    {
+      "id": "Q172613",
+      "name": "Teotihuacan",
+      "category": "archaeology-anthropology",
+      "date": {
+        "year": -99,
+        "endYear": 550,
+        "approximate": true
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q139377",
+      "name": "Kingdom of Aksum",
+      "category": "society-administration",
+      "date": {
+        "year": 100,
+        "endYear": 940,
+        "approximate": true
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q185043",
+      "name": "Three Kingdoms",
+      "category": "society-administration",
+      "date": {
+        "year": 220,
+        "endYear": 280
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q83891",
+      "name": "Sasanian Empire",
+      "category": "society-administration",
+      "date": {
+        "year": 224,
+        "endYear": 651
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q28567",
+      "name": "Maya civilization",
+      "category": "archaeology-anthropology",
+      "date": {
+        "year": 250,
+        "endYear": 900,
+        "approximate": true
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q11774",
+      "name": "Gupta Empire",
+      "category": "society-administration",
+      "date": {
+        "year": 320,
+        "endYear": 550
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q42834",
+      "name": "Western Roman Empire",
+      "category": "society-administration",
+      "displayName": {
+        "en": "Division of the Roman Empire",
+        "ru": "Разделение Римской империи"
+      },
+      "date": {
+        "year": 395,
+        "month": 1
+      }
+    },
+    {
+      "id": "Q581103",
+      "name": "Volcanic winter of 536",
+      "category": "environment-geology",
+      "date": {
+        "year": 535,
+        "endYear": 536
+      }
+    },
+    {
+      "id": "Q7405",
+      "name": "Sui dynasty",
+      "category": "society-administration",
+      "date": {
+        "year": 581,
+        "endYear": 618
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q12490507",
+      "name": "Rashidun Caliphate",
+      "category": "society-administration",
+      "date": {
+        "year": 632,
+        "endYear": 661
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q8575586",
+      "name": "Umayyad Caliphate",
+      "category": "society-administration",
+      "date": {
+        "year": 661,
+        "endYear": 750
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q12536",
+      "name": "Abbasid Caliphate",
+      "category": "society-administration",
+      "date": {
+        "year": 750,
+        "endYear": 1258
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q193292",
+      "name": "Heian period",
+      "category": "society-administration",
+      "date": {
+        "year": 794,
+        "endYear": 1185
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q201705",
+      "name": "Khmer Empire",
+      "category": "society-administration",
+      "date": {
+        "year": 802,
+        "endYear": 1431
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q8369",
+      "name": "Al-Jabr",
+      "category": "science-theory",
+      "date": {
+        "year": 820,
+        "approximate": true
+      }
+    },
+    {
+      "id": "Q1108445",
+      "name": "Kievan Rus'",
+      "category": "society-administration",
+      "date": {
+        "year": 882,
+        "endYear": 1240
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q160307",
+      "name": "Fatimid Caliphate",
+      "category": "society-administration",
+      "date": {
+        "year": 909,
+        "endYear": 1171
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q151148",
+      "name": "Chola dynasty",
+      "category": "society-administration",
+      "date": {
+        "year": 848,
+        "endYear": 1279,
+        "approximate": true
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q264562",
+      "name": "Book of Optics",
+      "category": "science-theory",
+      "displayName": {
+        "en": "Book of Optics",
+        "ru": "Книга оптики"
+      },
+      "date": {
+        "year": 1021
+      }
+    },
+    {
+      "id": "Q736839",
+      "name": "Kamakura shogunate",
+      "category": "society-administration",
+      "date": {
+        "year": 1185,
+        "endYear": 1333
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q229411",
+      "name": "Delhi Sultanate",
+      "category": "society-administration",
+      "date": {
+        "year": 1206,
+        "endYear": 1526
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q815162",
+      "name": "Siege of Kyiv",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q7313",
+      "name": "Yuan dynasty",
+      "category": "society-administration",
+      "date": {
+        "year": 1271,
+        "endYear": 1368
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q653871",
+      "name": "Summa Theologica",
+      "category": "philosophy-education",
+      "date": {
+        "year": 1274
+      }
+    },
+    {
+      "id": "Q37501",
+      "name": "glasses",
+      "category": "everyday-technology",
+      "displayName": {
+        "en": "Invention of eyeglasses",
+        "ru": "Изобретение очков"
+      },
+      "date": {
+        "year": 1286,
+        "approximate": true
+      }
+    },
+    {
+      "id": "Q6122670",
+      "name": "Māori",
+      "category": "expedition",
+      "displayName": {
+        "en": "Polynesian settlement of New Zealand",
+        "ru": "Заселение Новой Зеландии полинезийцами"
+      },
+      "date": {
+        "year": 1300,
+        "approximate": true
+      }
+    },
+    {
+      "id": "Q484195",
+      "name": "Timurid Empire",
+      "category": "society-administration",
+      "date": {
+        "year": 1370,
+        "endYear": 1507
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q1259616",
+      "name": "Muqaddimah",
+      "category": "philosophy-education",
+      "date": {
+        "year": 1377
+      }
+    },
+    {
+      "id": "Q28179",
+      "name": "Joseon",
+      "category": "society-administration",
+      "date": {
+        "year": 1392,
+        "endYear": 1897
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q392213",
+      "name": "Siege of Orléans",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q202687",
+      "name": "Songhai Empire",
+      "category": "society-administration",
+      "date": {
+        "year": 1464,
+        "endYear": 1591
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q186851",
+      "name": "Catholic Monarchs",
+      "category": "society-administration",
+      "displayName": {
+        "en": "Union of Castile and Aragon",
+        "ru": "Уния Кастилии и Арагона"
+      },
+      "date": {
+        "year": 1469,
+        "month": 10
+      }
+    },
+    {
+      "id": "Q767253",
+      "name": "Columbian Exchange",
+      "category": "food-agriculture",
+      "date": {
+        "year": 1492,
+        "endYear": 1650,
+        "approximate": true
+      }
+    },
+    {
+      "id": "Q18234383",
+      "name": "Safavid Iran",
+      "category": "society-administration",
+      "date": {
+        "year": 1501,
+        "endYear": 1736
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q131719",
+      "name": "The Prince",
+      "category": "philosophy-education",
+      "date": {
+        "year": 1513
+      }
+    },
+    {
+      "id": "Q10701282",
+      "name": "Atlantic slave trade",
+      "category": "commerce-finance",
+      "date": {
+        "year": 1526,
+        "endYear": 1867
+      }
+    },
+    {
+      "id": "Q36380",
+      "name": "Society of Jesus",
+      "category": "religion-mythology",
+      "date": {
+        "year": 1540,
+        "month": 9
+      }
+    },
+    {
+      "id": "Q154577",
+      "name": "Peace of Augsburg",
+      "category": "law-jurisprudence"
+    },
+    {
+      "id": "Q179684",
+      "name": "Spanish Armada",
+      "category": "military-operation",
+      "date": {
+        "year": 1588,
+        "month": 7,
+        "endYear": 1588,
+        "endMonth": 8
+      }
+    },
+    {
+      "id": "Q480",
+      "name": "Don Quixote",
+      "category": "culture-arts",
+      "date": {
+        "year": 1605
+      }
+    },
+    {
+      "id": "Q83219",
+      "name": "Kepler's laws of planetary motion",
+      "category": "science-theory",
+      "date": {
+        "year": 1609,
+        "endYear": 1619
+      }
+    },
+    {
+      "id": "Q112707",
+      "name": "House of Romanov",
+      "category": "society-administration",
+      "date": {
+        "year": 1613,
+        "endYear": 1917
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q585046",
+      "name": "Novum Organum",
+      "category": "science-theory",
+      "date": {
+        "year": 1620
+      }
+    },
+    {
+      "id": "Q5232968",
+      "name": "Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus",
+      "category": "medicine-health",
+      "displayName": {
+        "en": "De Motu Cordis",
+        "ru": "О движении сердца и крови"
+      },
+      "date": {
+        "year": 1628
+      }
+    },
+    {
+      "id": "Q731224",
+      "name": "Discourse on the Method",
+      "category": "philosophy-education",
+      "date": {
+        "year": 1637
+      }
+    },
+    {
+      "id": "Q193034",
+      "name": "Leviathan",
+      "category": "philosophy-education",
+      "date": {
+        "year": 1651
+      }
+    },
+    {
+      "id": "Q123885",
+      "name": "Royal Society of London",
+      "category": "science-theory",
+      "date": {
+        "year": 1660,
+        "month": 11
+      }
+    },
+    {
+      "id": "Q219447",
+      "name": "Bill of Rights 1689",
+      "category": "law-jurisprudence"
+    },
+    {
+      "id": "Q231949",
+      "name": "Two Treatises of Government",
+      "category": "philosophy-education",
+      "date": {
+        "year": 1689
+      }
+    },
+    {
+      "id": "Q183231",
+      "name": "Bank of England",
+      "category": "commerce-finance",
+      "date": {
+        "year": 1694,
+        "month": 7
+      }
+    },
+    {
+      "id": "Q1510976",
+      "name": "Grand Embassy of Peter the Great",
+      "category": "society-administration"
+    },
+    {
+      "id": "Q29270",
+      "name": "Systema Naturae",
+      "category": "science-theory",
+      "date": {
+        "year": 1735
+      }
+    },
+    {
+      "id": "Q514727",
+      "name": "The Spirit of the Laws",
+      "category": "law-jurisprudence",
+      "date": {
+        "year": 1748
+      }
+    },
+    {
+      "id": "Q190126",
+      "name": "The Social Contract",
+      "category": "philosophy-education",
+      "date": {
+        "year": 1762
+      }
+    },
+    {
+      "id": "Q220002",
+      "name": "Critique of Pure Reason",
+      "category": "philosophy-education",
+      "date": {
+        "year": 1781
+      }
+    },
+    {
+      "id": "Q2163561",
+      "name": "Traité Élémentaire de Chimie",
+      "category": "science-theory",
+      "displayName": {
+        "en": "Traité Élémentaire de Chimie",
+        "ru": "Начальный учебник химии"
+      },
+      "date": {
+        "year": 1789
+      }
+    },
+    {
+      "id": "Q770832",
+      "name": "Slave Trade Act 1807",
+      "category": "law-jurisprudence",
+      "date": {
+        "year": 1807,
+        "month": 3
+      }
+    },
+    {
+      "id": "Q729768",
+      "name": "Zulu Kingdom",
+      "category": "society-administration",
+      "date": {
+        "year": 1816,
+        "endYear": 1897
+      },
+      "backdrop": true
+    },
+    {
+      "id": "Q181026",
+      "name": "Monroe Doctrine",
+      "category": "society-administration",
+      "date": {
+        "year": 1823,
+        "month": 12
+      }
+    },
+    {
+      "id": "Q5987345",
+      "name": "International Committee of the Red Cross",
+      "category": "social-movements",
+      "date": {
+        "year": 1863,
+        "month": 2
+      }
+    },
+    {
+      "id": "Q1425837",
+      "name": "germ theory of disease",
+      "category": "medicine-health",
+      "date": {
+        "year": 1864
+      }
+    },
+    {
+      "id": "Q51501",
+      "name": "Maxwell's equations",
+      "category": "science-theory",
+      "date": {
+        "year": 1865
+      }
+    },
+    {
+      "id": "Q185055",
+      "name": "Mendelian inheritance",
+      "category": "science-theory",
+      "date": {
+        "year": 1866
+      }
+    },
+    {
+      "id": "Q2395922",
+      "name": "transatlantic telegraph cable",
+      "category": "communication",
+      "date": {
+        "year": 1866,
+        "month": 7
+      }
+    },
+    {
+      "id": "Q212986",
+      "name": "Planck's law",
+      "category": "science-theory",
+      "date": {
+        "year": 1900,
+        "month": 12
+      }
+    },
+    {
+      "id": "Q187152",
+      "name": "Balfour Declaration",
+      "category": "society-administration"
+    },
+    {
+      "id": "Q50265665",
+      "name": "insulin",
+      "category": "medicine-health",
+      "displayName": {
+        "en": "Discovery of insulin",
+        "ru": "Открытие инсулина"
+      },
+      "date": {
+        "year": 1921
+      }
+    },
+    {
+      "id": "Q944",
+      "name": "quantum mechanics",
+      "category": "science-theory",
+      "date": {
+        "year": 1925,
+        "endYear": 1927
+      }
+    },
+    {
+      "id": "Q939784",
+      "name": "Spirit of St. Louis",
+      "category": "transportation",
+      "displayName": {
+        "en": "First solo transatlantic flight",
+        "ru": "Первый одиночный перелёт через Атлантику"
+      },
+      "date": {
+        "year": 1927,
+        "month": 5
+      }
+    },
+    {
+      "id": "Q179916",
+      "name": "Hubble–Lemaître law",
+      "category": "science-theory",
+      "date": {
+        "year": 1929
+      }
+    },
+    {
+      "id": "Q201684",
+      "name": "Wall Street crash of 1929",
+      "category": "commerce-finance",
+      "date": {
+        "year": 1929,
+        "month": 10
+      }
+    },
+    {
+      "id": "Q165058",
+      "name": "Holodomor",
+      "category": "public-health",
+      "date": {
+        "year": 1932,
+        "endYear": 1933
+      }
+    },
+    {
+      "id": "Q1344449",
+      "name": "discovery of nuclear fission",
+      "category": "science-theory",
+      "displayName": {
+        "en": "Discovery of nuclear fission",
+        "ru": "Открытие деления ядра"
+      },
+      "fameSource": "Q11429",
+      "date": {
+        "year": 1938,
+        "month": 12
+      }
+    },
+    {
+      "id": "Q80130",
+      "name": "Nuremberg trials",
+      "category": "law-jurisprudence"
+    },
+    {
+      "id": "Q4576",
+      "name": "Marshall Plan",
+      "category": "commerce-finance"
+    },
+    {
+      "id": "Q586755",
+      "name": "RDS-1",
+      "category": "energy-industry",
+      "displayName": {
+        "en": "First Soviet atomic bomb test (RDS-1)",
+        "ru": "Испытание первой советской атомной бомбы (РДС-1)"
+      }
+    },
+    {
+      "id": "Q428072",
+      "name": "containerization",
+      "category": "transportation",
+      "date": {
+        "year": 1956,
+        "month": 4
+      }
+    },
+    {
+      "id": "Q80831",
+      "name": "integrated circuit",
+      "category": "everyday-technology",
+      "date": {
+        "year": 1958,
+        "month": 9
+      }
+    },
+    {
+      "id": "Q58715",
+      "name": "Great Leap Forward",
+      "category": "society-administration"
+    },
+    {
+      "id": "Q591623",
+      "name": "Silent Spring",
+      "category": "environment-geology"
+    },
+    {
+      "id": "Q585962",
+      "name": "Civil Rights Act of 1964",
+      "category": "law-jurisprudence"
+    },
+    {
+      "id": "Q186444",
+      "name": "Treaty on the Non-Proliferation of Nuclear Weapons",
+      "category": "law-jurisprudence"
+    },
+    {
+      "id": "Q257758",
+      "name": "protests of 1968",
+      "category": "social-movements"
+    },
+    {
+      "id": "Q1420512",
+      "name": "Nixon Shock",
+      "category": "commerce-finance"
+    },
+    {
+      "id": "Q316817",
+      "name": "1973 oil crisis",
+      "category": "energy-industry"
+    },
+    {
+      "id": "Q5868867",
+      "name": "history of smallpox",
+      "category": "public-health",
+      "displayName": {
+        "en": "Eradication of smallpox",
+        "ru": "Ликвидация оспы"
+      },
+      "tagline": {
+        "en": "Global eradication of smallpox certified by the World Health Organization in 1980",
+        "ru": "Всемирная ликвидация оспы, официально подтверждённая ВОЗ в 1980 году"
+      },
+      "fameSource": "Q12214",
+      "date": {
+        "year": 1980,
+        "month": 5
+      }
+    },
+    {
+      "id": "Q12199",
+      "name": "HIV/AIDS",
+      "category": "public-health",
+      "date": {
+        "year": 1981,
+        "month": 6
+      }
+    },
+    {
+      "id": "Q219438",
+      "name": "Montreal Protocol",
+      "category": "environment-geology"
+    },
+    {
+      "id": "Q7825",
+      "name": "World Trade Organization",
+      "category": "commerce-finance",
+      "date": {
+        "year": 1995,
+        "month": 1
+      }
+    },
+    {
+      "id": "Q95",
+      "name": "Google",
+      "category": "communication",
+      "displayName": {
+        "en": "Founding of Google",
+        "ru": "Основание Google"
+      },
+      "date": {
+        "year": 1998,
+        "month": 9
+      }
+    },
+    {
+      "id": "Q52",
+      "name": "Wikipedia",
+      "category": "communication",
+      "displayName": {
+        "en": "Launch of Wikipedia",
+        "ru": "Запуск Википедии"
+      },
+      "date": {
+        "year": 2001,
+        "month": 1
+      }
+    },
+    {
+      "id": "Q5099981",
+      "name": "China and the World Trade Organization",
+      "category": "commerce-finance",
+      "displayName": {
+        "en": "China joins the WTO",
+        "ru": "Вступление Китая в ВТО"
+      },
+      "date": {
+        "year": 2001,
+        "month": 12
+      }
+    },
+    {
+      "id": "Q47488",
+      "name": "International Criminal Court",
+      "category": "law-jurisprudence",
+      "date": {
+        "year": 2002,
+        "month": 7
+      }
+    },
+    {
+      "id": "Q866",
+      "name": "YouTube",
+      "category": "media-culture",
+      "displayName": {
+        "en": "Launch of YouTube",
+        "ru": "Запуск YouTube"
+      },
+      "date": {
+        "year": 2005,
+        "month": 2
+      }
+    },
+    {
+      "id": "Q45578",
+      "name": "2008 United States presidential election",
+      "category": "society-administration"
+    },
+    {
+      "id": "Q131723",
+      "name": "Bitcoin",
+      "category": "commerce-finance",
+      "date": {
+        "year": 2009,
+        "month": 1
+      }
+    },
+    {
+      "id": "Q171178",
+      "name": "Fukushima Daiichi nuclear disaster",
+      "category": "environment-geology"
+    },
+    {
+      "id": "Q17310682",
+      "name": "CRISPR-Cas method",
+      "category": "medicine-health",
+      "displayName": {
+        "en": "CRISPR-Cas9 gene editing",
+        "ru": "Редактирование генов CRISPR-Cas9"
+      },
+      "date": {
+        "year": 2012,
+        "month": 6
+      }
+    },
+    {
+      "id": "Q13644106",
+      "name": "global surveillance disclosures (2013–present)",
+      "category": "society-administration",
+      "displayName": {
+        "en": "Edward Snowden surveillance disclosures",
+        "ru": "Разоблачения массовой слежки Эдварда Сноудена"
+      },
+      "date": {
+        "year": 2013,
+        "month": 6
+      }
+    },
+    {
+      "id": "Q21707860",
+      "name": "Paris Agreement",
+      "category": "environment-geology"
+    },
+    {
+      "id": "Q21738197",
+      "name": "Falcon 9 Flight 20",
+      "category": "transportation",
+      "displayName": {
+        "en": "First Falcon 9 booster landing",
+        "ru": "Первая посадка первой ступени Falcon 9"
+      },
+      "fameSource": "Q249091",
+      "date": {
+        "year": 2015,
+        "month": 12
+      }
+    },
+    {
+      "id": "Q85810444",
+      "name": "Transformer (deep learning architecture)",
+      "category": "science-theory",
+      "displayName": {
+        "en": "Transformer (Attention Is All You Need)",
+        "ru": "Трансформер (Attention Is All You Need)"
+      },
+      "date": {
+        "year": 2017,
+        "month": 6
+      }
+    },
+    {
+      "id": "Q42133786",
+      "name": "MeToo movement",
+      "category": "social-movements",
+      "date": {
+        "year": 2017,
+        "month": 10
+      }
+    },
+    {
+      "id": "Q3944788",
+      "name": "Event Horizon Telescope",
+      "category": "science-theory",
+      "displayName": {
+        "en": "First image of a black hole",
+        "ru": "Первый снимок чёрной дыры"
+      },
+      "date": {
+        "year": 2019,
+        "month": 4
+      }
+    },
+    {
+      "id": "Q60827595",
+      "name": "AlphaFold",
+      "category": "science-theory",
+      "date": {
+        "year": 2020,
+        "month": 11
+      }
+    },
+    {
+      "id": "Q87719492",
+      "name": "COVID-19 vaccine",
+      "category": "medicine-health",
+      "date": {
+        "year": 2020,
+        "month": 12
+      }
+    },
+    {
+      "id": "Q186447",
+      "name": "James Webb Space Telescope",
+      "category": "expedition",
+      "date": {
+        "year": 2021,
+        "month": 12
+      }
+    },
+    {
+      "id": "Q114496074",
+      "name": "Day of Eight Billion",
+      "category": "society-administration"
+    },
+    {
+      "id": "Q5510277",
+      "name": "Fusion ignition",
+      "category": "energy-industry",
+      "displayName": {
+        "en": "First controlled fusion ignition",
+        "ru": "Первое управляемое термоядерное зажигание"
+      },
+      "fameSource": "Q1431014",
+      "date": {
+        "year": 2022,
+        "month": 12
+      }
+    },
+    {
+      "id": "Q18346001",
+      "name": "Chang'e 6",
+      "category": "expedition",
+      "date": {
+        "year": 2024,
+        "month": 5
+      }
+    },
+    {
+      "id": "Q108456694",
+      "name": "Artificial Intelligence Act",
+      "category": "law-jurisprudence"
+    },
+    {
+      "id": "Q131404510",
+      "name": "Fall of the Assad regime",
+      "category": "revolution"
+    },
+    {
+      "id": "Q16947045",
+      "name": "Artemis II",
+      "category": "expedition",
+      "date": {
+        "year": 2026,
+        "month": 4
+      }
     }
   ]
 }

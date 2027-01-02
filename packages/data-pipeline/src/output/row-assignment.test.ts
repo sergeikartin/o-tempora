@@ -349,3 +349,26 @@ test('assignEventRows packs strictly by Detail Level fame floors regardless of h
   assert.equal(rows.get('Q-spec'), 2);
   assert.equal(rows.get('Q-yws'), 3);
 });
+
+test('assignEventRows packs backdrop polities/eras after all regular events regardless of fameScore', () => {
+  const empire: HistoricalEvent = {
+    id: 'Q-empire',
+    slug: 'roman-empire',
+    name: 'Roman Empire',
+    period: { start: { year: -26 }, end: { year: 476 } },
+    categoryGroup: 'social-culture',
+    regionTags: [],
+    fameScore: 99,
+    tagline: 'Ancient Mediterranean empire',
+    isBackdrop: true,
+  };
+  const deepCut = scienceEvent({
+    id: 'Q-deep',
+    fameScore: 55,
+    at: { year: 100 },
+  });
+
+  const rows = assignEventRows([empire, deepCut]);
+  assert.equal(rows.get('Q-deep'), 0);
+  assert.equal(rows.get('Q-empire'), 1);
+});

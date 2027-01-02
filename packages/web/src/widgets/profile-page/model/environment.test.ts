@@ -574,3 +574,69 @@ test('buildProfileEnvironment preserves out-of-lifespan connected events for Peo
   expect(wallEnv.timelineStartYear).toBeLessThanOrEqual(1961);
   expect(wallEnv.timelineEndYear).toBeGreaterThanOrEqual(1989);
 });
+
+test('buildProfileEnvironment omits backdrop polities/eras from World Events unless explicitly connected', () => {
+  const ottoman: HistoricalEvent = {
+    id: 'e-ottoman',
+    slug: 'ottoman-empire',
+    name: 'Ottoman Empire',
+    fameScore: 96,
+    tagline: 'Transcontinental empire',
+    categoryGroup: 'social-culture',
+    regionTags: ['western-asia'],
+    period: { start: { year: 1299 }, end: { year: 1922 } },
+    isBackdrop: true,
+  };
+  const renaissance: HistoricalEvent = {
+    id: 'e-renaissance',
+    slug: 'renaissance',
+    name: 'Renaissance',
+    fameScore: 98,
+    tagline: 'European cultural movement',
+    categoryGroup: 'social-culture',
+    regionTags: ['southern-europe'],
+    period: { start: { year: 1300 }, end: { year: 1600 } },
+    isBackdrop: true,
+  };
+  const ds: MarkDataset = {
+    people: DATASET.people,
+    events: [...DATASET.events, ottoman, renaissance],
+  };
+
+  // Unlinked Ottoman Empire is omitted, while explicitly connected Renaissance is kept
+  const env = buildProfileEnvironment(
+    LEONARDO_ENTITY,
+    {
+      ...PROFILE,
+      connections: [
+        ...PROFILE.connections,
+        {
+          slug: 'renaissance',
+          name: 'Renaissance',
+          lane: 'events',
+          reason: 'Defining polymath of the Italian High Renaissance.',
+        },
+      ],
+    },
+    ds,
+  );
+  expect(env.events.some((e) => e.slug === 'ottoman-empire')).toBe(false);
+  expect(env.events.some((e) => e.slug === 'renaissance')).toBe(true);
+
+  // When a backdrop polity itself is the subject, discrete overlapping events appear normally
+  const ottomanEnv = buildProfileEnvironment(
+    { entityType: 'event', entity: ottoman },
+    {
+      overview: 'Transcontinental empire.',
+      keyMoments: [],
+      interestingFacts: [],
+      connections: [],
+      wikipediaUrl: 'https://en.wikipedia.org/wiki/Ottoman_Empire',
+    },
+    ds,
+  );
+  expect(ottomanEnv.events.some((e) => e.slug === 'gutenberg-bible')).toBe(
+    true,
+  );
+  expect(ottomanEnv.events.some((e) => e.slug === 'renaissance')).toBe(false);
+});

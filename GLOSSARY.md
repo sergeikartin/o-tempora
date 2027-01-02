@@ -12,6 +12,10 @@ _Avoid_: Category (bare — ambiguous with **Occupation Domain**), Conflict Cate
 One of three groupings of **Event Category** values — Conflicts, Science & Innovation, and Society & Culture — used for the Events palette, Profile/Overview Masthead labels, and Events filter pills.
 _Avoid_: Category Group (bare), Milestone Category Group, Milestone Group
 
+**Backdrop Event**:
+A multi-century polity (empire, dynasty, caliphate, shogunate, kingdom) or cultural/archaeological era marked `backdrop: true` in `events-curated.raw.json` (`isBackdrop: true` on `HistoricalEvent`). Stays searchable and renders its full historical span on its own page and when pinned via `/timeline/?e=<slug>`, but is omitted from the default Global Timeline and from auto-populated Profile/Overview **World Events** unless explicitly linked in **Connections** ([ADR 0018](docs/adr/0018-backdrop-polities-and-eras.md)).
+_Avoid_: hidden event, era-only entity, polity lane
+
 **Tagline**:
 A short Wikidata description shown below an entity’s name, such as “American physicist”.
 _Avoid_: Description (a different field), subtitle, blurb

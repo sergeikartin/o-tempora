@@ -65,6 +65,10 @@ export interface CuratedEvent {
   // The override replaces the whole date. Omitting endYear yields a point even
   // if Wikidata supplies an end date.
   date?: DateOverride;
+  // Marks long-lived polities and cultural eras that stay searchable and render
+  // full spans on their own page (or when pinned via `?e=<slug>`) without
+  // cluttering the default Global Timeline or Profile World Events.
+  backdrop?: true;
 }
 
 interface CuratedEventsFile {
@@ -99,6 +103,7 @@ export interface EnrichedEvent {
   // With only one resolved date, Output builds a point-shaped entity.
   endYear?: number;
   endMonth?: number;
+  backdrop?: true;
 }
 
 type EnrichmentFields = Omit<
@@ -174,7 +179,8 @@ function isCuratedEvent(value: unknown): value is CuratedEvent {
     (candidate.tagline === undefined || isLocalizedText(candidate.tagline)) &&
     (candidate.fameSource === undefined ||
       typeof candidate.fameSource === 'string') &&
-    (candidate.date === undefined || isDateOverride(candidate.date))
+    (candidate.date === undefined || isDateOverride(candidate.date)) &&
+    (candidate.backdrop === undefined || candidate.backdrop === true)
   );
 }
 
@@ -219,7 +225,9 @@ function isEnrichedEvent(value: unknown): value is EnrichedEvent {
     (candidate.month === undefined || typeof candidate.month === 'number') &&
     (candidate.endYear === undefined ||
       typeof candidate.endYear === 'number') &&
-    (candidate.endMonth === undefined || typeof candidate.endMonth === 'number')
+    (candidate.endMonth === undefined ||
+      typeof candidate.endMonth === 'number') &&
+    (candidate.backdrop === undefined || candidate.backdrop === true)
   );
 }
 
@@ -334,6 +342,7 @@ function buildEnrichedEvent(
       : {}),
     countries: enrichment?.countries ?? [],
     image: enrichment?.image,
+    ...(event.backdrop ? { backdrop: true as const } : {}),
   };
 }
 

@@ -54,6 +54,7 @@ export interface TaggedEvent {
   fameScore: number;
   category: EventCategory;
   regionTags: Region[];
+  isBackdrop?: true;
   image?: string;
   imageAttribution?: string;
 }
@@ -206,6 +207,7 @@ export function transformEvents(rawDir = RAW_DIR): TaggedEvent[] {
       pageviews: pageviews[event.id] ?? 0,
       category: event.category,
       regionTags,
+      ...(event.backdrop ? { isBackdrop: true as const } : {}),
       image: event.image,
       imageAttribution: imageAttribution[event.id],
     };

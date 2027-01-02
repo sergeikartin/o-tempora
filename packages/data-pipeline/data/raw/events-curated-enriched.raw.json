@@ -15877,9 +15877,10 @@
       "category": "archaeology-anthropology",
       "year": -3299,
       "endYear": -1199,
+      "approximateDate": true,
       "tagline": "prehistoric period and age studied in archaeology, part of the Holocene Epoch",
       "taglineRu": "эпоха человеческой истории после медного века и перед железным веком",
-      "sitelinks": 157,
+      "sitelinks": 158,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bronze_Age",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Bronze_Age",
@@ -15891,7 +15892,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D0%BD%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B2%D0%B5%D0%BA"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Minoan%20copper%20ingot%20from%20Zakros%2C%20Crete.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Minoan%20copper%20ingot%20from%20Zakros%2C%20Crete.jpg",
+      "backdrop": true
     },
     {
       "id": "Q11764",
@@ -15967,11 +15969,14 @@
     },
     {
       "id": "Q1739282",
-      "name": "Founding of the Kerma kingdom",
-      "nameRu": "Основание царства Керма",
+      "name": "Kerma kingdom",
+      "nameRu": "Керма (царство)",
       "category": "archaeology-anthropology",
-      "year": -3499,
+      "year": -2499,
+      "endYear": -1499,
+      "approximateDate": true,
       "tagline": "Ancient Sudanese kingdom",
+      "taglineRu": "царство",
       "sitelinks": 22,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kerma_culture",
       "articleUrls": {
@@ -15983,7 +15988,8 @@
       "countries": [
         "Q1049"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kerma%20city.JPG"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kerma%20city.JPG",
+      "backdrop": true
     },
     {
       "id": "Q1144693",
@@ -16206,10 +16212,11 @@
       "name": "Angkor Wat",
       "nameRu": "Ангкор-Ват",
       "category": "landmarks",
-      "year": 802,
+      "year": 1113,
+      "endYear": 1150,
       "tagline": "Hindu-Buddhist temple complex in Cambodia",
       "taglineRu": "буддийский храмовый комплекс на севере Камбоджи",
-      "sitelinks": 137,
+      "sitelinks": 140,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Angkor_Wat",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Angkor_Wat",
@@ -18247,9 +18254,10 @@
       "category": "society-administration",
       "year": 1467,
       "endYear": 1590,
+      "approximateDate": true,
       "tagline": "period of Japanese history from 1467 to 1615",
       "taglineRu": "период в японской истории",
-      "sitelinks": 55,
+      "sitelinks": 57,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sengoku_period",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Sengoku_period",
@@ -18262,7 +18270,8 @@
       },
       "countries": [
         "Q17"
-      ]
+      ],
+      "backdrop": true
     },
     {
       "id": "Q55264655",
@@ -19683,13 +19692,15 @@
     },
     {
       "id": "Q4461035",
-      "name": "Founding of the Akkadian Empire",
-      "nameRu": "Основание Аккадской империи",
+      "name": "Akkadian Empire",
+      "nameRu": "Аккад",
       "category": "society-administration",
       "year": -2333,
+      "endYear": -2153,
+      "approximateDate": true,
       "tagline": "ancient empire in the Mesopotamia (2334–2154 BC)",
       "taglineRu": "древнее государство в Месопотамии",
-      "sitelinks": 91,
+      "sitelinks": 92,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Akkadian_Empire",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Akkadian_Empire",
@@ -19701,7 +19712,7 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%BA%D0%B0%D0%B4"
       },
       "countries": [],
-      "approximateDate": true
+      "backdrop": true
     },
     {
       "id": "Q26752",
@@ -19779,17 +19790,18 @@
     },
     {
       "id": "Q389688",
-      "name": "Founding of the Achaemenid Empire",
-      "nameRu": "Основание державы Ахеменидов",
+      "name": "Achaemenid Empire",
+      "nameRu": "Держава Ахеменидов",
       "category": "society-administration",
-      "year": -550,
+      "year": -549,
+      "endYear": -329,
       "tagline": "Iranian (Persian) empire (550–330 BC)",
       "taglineRu": "древнее государство на Ближнем Востоке",
-      "sitelinks": 112,
+      "sitelinks": 114,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
-        "zh": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%A5%91%E7%BE%8E%E5%B0%BC%E5%BE%B7%E7%8E%8B%E6%9C%9D",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%A5%91%E7%BE%8E%E5%B0%BC%E5%BE%B7%E5%B8%9D%E5%9B%BD",
         "es": "https://es.wikipedia.org/wiki/Imperio_aquem%C3%A9nida",
         "fr": "https://fr.wikipedia.org/wiki/Ach%C3%A9m%C3%A9nides",
         "de": "https://de.wikipedia.org/wiki/Ach%C3%A4menidenreich",
@@ -19798,7 +19810,8 @@
       },
       "countries": [
         "Q124003554"
-      ]
+      ],
+      "backdrop": true
     },
     {
       "id": "Q405008",
@@ -19829,10 +19842,11 @@
       "name": "Roman Republic",
       "nameRu": "Римская республика",
       "category": "society-administration",
-      "year": -509,
+      "year": -508,
+      "endYear": -26,
       "tagline": "period of ancient Roman civilization (509 BC–27 BC)",
       "taglineRu": "историческая эпоха Древнего Рима (509—27 года до н. э.)",
-      "sitelinks": 123,
+      "sitelinks": 125,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Republic",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Roman_Republic",
@@ -19843,7 +19857,8 @@
         "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A9",
         "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%BC%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0"
       },
-      "countries": []
+      "countries": [],
+      "backdrop": true
     },
     {
       "id": "Q203686",
@@ -19915,13 +19930,14 @@
     },
     {
       "id": "Q7183",
-      "name": "Founding of the Qin dynasty",
-      "nameRu": "Основание династии Цинь",
+      "name": "Qin dynasty",
+      "nameRu": "Цинь",
       "category": "society-administration",
-      "year": -221,
+      "year": -220,
+      "endYear": -205,
       "tagline": "dynasty that ruled in China from 221 to 206 BC",
       "taglineRu": "первая империя Китая",
-      "sitelinks": 100,
+      "sitelinks": 103,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qin_dynasty",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Qin_dynasty",
@@ -19933,17 +19949,19 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D0%BD%D1%8C_(%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F)"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Qin%20empire%20210%20BCE.png"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Qin%20empire%20210%20BCE.png",
+      "backdrop": true
     },
     {
       "id": "Q7209",
-      "name": "Founding of the Han dynasty",
-      "nameRu": "Основание династии Хань",
+      "name": "Han dynasty",
+      "nameRu": "империя Хань",
       "category": "society-administration",
-      "year": -202,
+      "year": -201,
+      "endYear": 220,
       "tagline": "imperial dynasty in China from 202 BC to 220 AD",
       "taglineRu": "империя в истории Китая (206 г. до н.э. - 220 г. н.э.)",
-      "sitelinks": 132,
+      "sitelinks": 134,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Han_dynasty",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Han_dynasty",
@@ -19957,17 +19975,19 @@
       "countries": [
         "Q12060881"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Summer%20Vacation%202007%2C%20263%2C%20Watchtower%20In%20The%20Morning%20Light%2C%20Dunhuang%2C%20Gansu%20Province.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Summer%20Vacation%202007%2C%20263%2C%20Watchtower%20In%20The%20Morning%20Light%2C%20Dunhuang%2C%20Gansu%20Province.jpg",
+      "backdrop": true
     },
     {
       "id": "Q2277",
-      "name": "Founding of the Roman Empire",
-      "nameRu": "Основание Римской империи",
+      "name": "Roman Empire",
+      "nameRu": "Римская империя",
       "category": "society-administration",
       "year": -26,
+      "endYear": 476,
       "tagline": "period of Ancient Rome following the Republic",
       "taglineRu": "период в древнеримской истории после Римской республики",
-      "sitelinks": 207,
+      "sitelinks": 210,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Empire",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Roman_Empire",
@@ -19979,7 +19999,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%BC%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Inscription%20Theatre%20Leptis%20Magna%20Libya.JPG"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Inscription%20Theatre%20Leptis%20Magna%20Libya.JPG",
+      "backdrop": true
     },
     {
       "id": "Q57357",
@@ -20079,13 +20100,14 @@
     },
     {
       "id": "Q9683",
-      "name": "Founding of the Tang dynasty",
-      "nameRu": "Основание династии Тан",
+      "name": "Tang dynasty",
+      "nameRu": "империя Тан",
       "category": "society-administration",
       "year": 618,
+      "endYear": 907,
       "tagline": "empire in the China proper between 618 and 907 AD",
       "taglineRu": "китайская империя (618-907)",
-      "sitelinks": 128,
+      "sitelinks": 129,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tang_dynasty",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Tang_dynasty",
@@ -20097,7 +20119,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F_%D0%A2%D0%B0%D0%BD"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tang%20Dynasty%20circa%20700%20CE.png"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tang%20Dynasty%20circa%20700%20CE.png",
+      "backdrop": true
     },
     {
       "id": "Q1530",
@@ -20147,10 +20170,11 @@
     },
     {
       "id": "Q31929",
-      "name": "Founding of the Carolingian Empire",
-      "nameRu": "Основание Каролингской империи",
+      "name": "Carolingian Empire",
+      "nameRu": "Каролингская империя",
       "category": "society-administration",
       "year": 800,
+      "endYear": 888,
       "tagline": "800–843 final stage in the history of the early medieval realm of the Franks, ruled by the Carolingian dynasty",
       "taglineRu": "империя франков после коронации правителя Папой Римским",
       "sitelinks": 67,
@@ -20167,17 +20191,19 @@
       "countries": [
         "Q31929"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Francia%20814.svg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Francia%20814.svg",
+      "backdrop": true
     },
     {
       "id": "Q7462",
-      "name": "Founding of the Song dynasty",
-      "nameRu": "Основание династии Сун",
+      "name": "Song dynasty",
+      "nameRu": "империя Сун",
       "category": "society-administration",
       "year": 960,
+      "endYear": 1279,
       "tagline": "former imperial dynasty of China (960–1279)",
       "taglineRu": "средневековое китайское государство (960—1279)",
-      "sitelinks": 96,
+      "sitelinks": 99,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Song_dynasty",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Song_dynasty",
@@ -20189,17 +20215,19 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F_%D0%A1%D1%83%D0%BD"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/China%20-%20Song%20Dynasty-fr.svg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/China%20-%20Song%20Dynasty-fr.svg",
+      "backdrop": true
     },
     {
       "id": "Q12548",
-      "name": "Founding of the Holy Roman Empire",
-      "nameRu": "Основание Священной Римской империи",
+      "name": "Holy Roman Empire",
+      "nameRu": "Священная Римская империя",
       "category": "society-administration",
       "year": 962,
+      "endYear": 1806,
       "tagline": "multi-ethnic complex of territories in Western and Central Europe (800/962–1806)",
       "taglineRu": "межгосударственное образование, существовавшее с 962 по 1806 годы",
-      "sitelinks": 180,
+      "sitelinks": 182,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
@@ -20212,7 +20240,8 @@
       },
       "countries": [
         "Q12548"
-      ]
+      ],
+      "backdrop": true
     },
     {
       "id": "Q312342",
@@ -20262,13 +20291,14 @@
     },
     {
       "id": "Q12557",
-      "name": "Founding of the Mongol Empire",
-      "nameRu": "Основание Монгольской империи",
+      "name": "Mongol Empire",
+      "nameRu": "Монгольская империя",
       "category": "society-administration",
       "year": 1206,
+      "endYear": 1368,
       "tagline": "13th- and 14th-century empire originating in Mongolia",
       "taglineRu": "крупнейшее по площади континентальное государство в истории человечества",
-      "sitelinks": 143,
+      "sitelinks": 145,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mongol_Empire",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Mongol_Empire",
@@ -20279,18 +20309,20 @@
         "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%BA%D9%88%D9%84",
         "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BD%D0%B3%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F"
       },
-      "countries": []
+      "countries": [],
+      "backdrop": true
     },
     {
       "id": "Q184536",
-      "name": "Founding of the Mali Empire",
-      "nameRu": "Основание империи Мали",
+      "name": "Mali Empire",
+      "nameRu": "Империя Мали",
       "category": "society-administration",
       "year": 1235,
+      "endYear": 1670,
       "approximateDate": true,
       "tagline": "empire in West Africa from c.1230 to 1670",
       "taglineRu": "империя на западе Африки",
-      "sitelinks": 100,
+      "sitelinks": 105,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mali_Empire",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Mali_Empire",
@@ -20302,7 +20334,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F_%D0%9C%D0%B0%D0%BB%D0%B8"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Catalan%20Atlas%20BNF%20Sheet%206%20Western%20Sahara.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Catalan%20Atlas%20BNF%20Sheet%206%20Western%20Sahara.jpg",
+      "backdrop": true
     },
     {
       "id": "Q209217",
@@ -20331,13 +20364,14 @@
     },
     {
       "id": "Q12560",
-      "name": "Founding of the Ottoman Empire",
-      "nameRu": "Основание Османской империи",
+      "name": "Ottoman Empire",
+      "nameRu": "Османская империя",
       "category": "society-administration",
       "year": 1299,
+      "endYear": 1922,
       "tagline": "empire with the monarchs from the Ottoman dynasty (1299–1922)",
       "taglineRu": "турецкое историческое государство на Ближнем Востоке и Балканах",
-      "sitelinks": 211,
+      "sitelinks": 214,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ottoman_Empire",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Ottoman_Empire",
@@ -20351,7 +20385,8 @@
       "countries": [
         "Q12560"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rise%20of%20Ottoman%20empire.png"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rise%20of%20Ottoman%20empire.png",
+      "backdrop": true
     },
     {
       "id": "Q40185",
@@ -20403,13 +20438,14 @@
     },
     {
       "id": "Q9903",
-      "name": "Founding of the Ming dynasty",
-      "nameRu": "Основание династии Мин",
+      "name": "Ming dynasty",
+      "nameRu": "империя Мин",
       "category": "society-administration",
       "year": 1368,
+      "endYear": 1644,
       "tagline": "imperial dynasty of China from 1368 to 1644",
       "taglineRu": "государство в истории Китая",
-      "sitelinks": 136,
+      "sitelinks": 139,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ming_dynasty",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Ming_dynasty",
@@ -20420,19 +20456,23 @@
         "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D8%A7%D9%84%D8%A9_%D9%85%D9%8A%D9%86%D8%BA_%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85%D8%A9",
         "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F_%D0%9C%D0%B8%D0%BD"
       },
-      "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ming%20Empire%20cca%201580%20%28en%29.svg"
+      "countries": [
+        "Q148"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ming%20Empire%20cca%201580%20%28en%29.svg",
+      "backdrop": true
     },
     {
       "id": "Q28573",
-      "name": "Founding of the Inca Empire",
-      "nameRu": "Основание империи инков",
+      "name": "Inca Empire",
+      "nameRu": "Империя инков",
       "category": "society-administration",
       "year": 1438,
+      "endYear": 1533,
       "approximateDate": true,
       "tagline": "1438–1533 empire in South America",
       "taglineRu": "индейское раннеклассовое государство в Южной Америке в XI—XVI веках",
-      "sitelinks": 135,
+      "sitelinks": 137,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Inca_Empire",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Inca_Empire",
@@ -20444,7 +20484,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F_%D0%B8%D0%BD%D0%BA%D0%BE%D0%B2"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/80%20-%20Machu%20Picchu%20-%20Juin%202009%20-%20edit.2.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/80%20-%20Machu%20Picchu%20-%20Juin%202009%20-%20edit.2.jpg",
+      "backdrop": true
     },
     {
       "id": "Q184725",
@@ -20520,10 +20561,11 @@
     },
     {
       "id": "Q33296",
-      "name": "Founding of the Mughal Empire",
-      "nameRu": "Основание империи Великих Моголов",
+      "name": "Mughal Empire",
+      "nameRu": "Империя Великих Моголов",
       "category": "society-administration",
       "year": 1526,
+      "endYear": 1857,
       "tagline": "great Turkic descent empire ruling India (1526–1857)",
       "taglineRu": "государство, существовавшее на территории современных Индии, Пакистана, Бангладеш и юго-восточного Афганистана в XVI—XIX веках",
       "sitelinks": 125,
@@ -20538,7 +20580,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D1%85_%D0%9C%D0%BE%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mughal%20Empire%20%281700%29.png"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mughal%20Empire%20%281700%29.png",
+      "backdrop": true
     },
     {
       "id": "Q1233009",
@@ -20610,9 +20653,10 @@
       "nameRu": "Сёгунат Токугава",
       "category": "society-administration",
       "year": 1603,
+      "endYear": 1868,
       "tagline": "1603–1868 Japanese military government",
       "taglineRu": "феодальное правительство Японии в 1600—1868 годах",
-      "sitelinks": 73,
+      "sitelinks": 74,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokugawa_shogunate",
       "articleUrls": {
         "en": "https://en.wikipedia.org/wiki/Tokugawa_shogunate",
@@ -20625,7 +20669,8 @@
       },
       "countries": [
         "Q17"
-      ]
+      ],
+      "backdrop": true
     },
     {
       "id": "Q2517983",
@@ -21486,6 +21531,3121 @@
         "Q38"
       ],
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Comerio%2C%20Luca%20%281878-1940%29%20-%20Vittime%20del%20terremoto%20di%20Messina%20%28dicembre%201908%29.jpg"
+    },
+    {
+      "id": "Q4692",
+      "name": "Renaissance",
+      "nameRu": "Возрождение",
+      "category": "culture-arts",
+      "year": 1300,
+      "endYear": 1600,
+      "approximateDate": true,
+      "tagline": "cultural movement that spanned the period roughly from the 14th to the 17th century",
+      "taglineRu": "эпоха в истории культуры Европы",
+      "sitelinks": 192,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Renaissance",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Renaissance",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%96%87%E8%89%BA%E5%A4%8D%E5%85%B4",
+        "es": "https://es.wikipedia.org/wiki/Renacimiento",
+        "fr": "https://fr.wikipedia.org/wiki/Renaissance",
+        "de": "https://de.wikipedia.org/wiki/Renaissance",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D9%86%D9%87%D8%B6%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Da%20Vinci%20Vitruve%20Luc%20Viatour.jpg",
+      "backdrop": true
+    },
+    {
+      "id": "Q12539",
+      "name": "Age of Enlightenment",
+      "nameRu": "Эпоха Просвещения",
+      "category": "philosophy-education",
+      "year": 1685,
+      "endYear": 1815,
+      "approximateDate": true,
+      "tagline": "period of European history and cultural movement of the 17th and 18th centuries",
+      "taglineRu": "период в истории Европы",
+      "sitelinks": 163,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%95%9F%E8%92%99%E6%99%82%E4%BB%A3",
+        "es": "https://es.wikipedia.org/wiki/Ilustraci%C3%B3n",
+        "fr": "https://fr.wikipedia.org/wiki/Si%C3%A8cle_des_Lumi%C3%A8res",
+        "de": "https://de.wikipedia.org/wiki/Aufkl%C3%A4rung",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AA%D9%86%D9%88%D9%8A%D8%B1",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%BE%D1%85%D0%B0_%D0%9F%D1%80%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F"
+      },
+      "countries": [],
+      "backdrop": true
+    },
+    {
+      "id": "Q8216",
+      "name": "Greek alphabet",
+      "nameRu": "греческий алфавит",
+      "category": "communication",
+      "year": -799,
+      "approximateDate": true,
+      "tagline": "alphabet used to write the ancient or modern Greek language",
+      "taglineRu": "совокупность букв греческого языка",
+      "sitelinks": 174,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Greek_alphabet",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Greek_alphabet",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E8%85%8A%E5%AD%97%E6%AF%8D",
+        "es": "https://es.wikipedia.org/wiki/Alfabeto_griego",
+        "fr": "https://fr.wikipedia.org/wiki/Alphabet_grec",
+        "de": "https://de.wikipedia.org/wiki/Griechisches_Alphabet",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9_%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B5%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B0%D0%BB%D1%84%D0%B0%D0%B2%D0%B8%D1%82"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Richtungsschild%20auf%20der%20Insel%20Ikaria%2C%202005.jpg"
+    },
+    {
+      "id": "Q10914393",
+      "name": "Neo-Assyrian Empire",
+      "nameRu": "Новоассирийское царство",
+      "category": "society-administration",
+      "year": -910,
+      "endYear": -608,
+      "tagline": "historical state in Mesopotamia",
+      "sitelinks": 62,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neo-Assyrian_Empire",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Neo-Assyrian_Empire",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%96%B0%E4%BA%9A%E8%BF%B0%E5%B8%9D%E5%9B%BD",
+        "es": "https://es.wikipedia.org/wiki/Imperio_neoasirio",
+        "fr": "https://fr.wikipedia.org/wiki/Empire_n%C3%A9o-assyrien",
+        "de": "https://de.wikipedia.org/wiki/Neuassyrisches_Reich",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A2%D8%B4%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D0%B0%D1%81%D1%81%D0%B8%D1%80%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B5_%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE"
+      },
+      "countries": [],
+      "backdrop": true
+    },
+    {
+      "id": "Q13341477",
+      "name": "Chavín culture",
+      "nameRu": "Чавинская культура",
+      "category": "archaeology-anthropology",
+      "year": -899,
+      "endYear": -199,
+      "approximateDate": true,
+      "tagline": "pre-Columbian civilisation from Peru",
+      "taglineRu": "доколумбова цивилизация",
+      "sitelinks": 41,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chav%C3%ADn_culture",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Chav%C3%ADn_culture",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E6%96%87%E6%96%87%E5%8C%96",
+        "es": "https://es.wikipedia.org/wiki/Cultura_chav%C3%ADn",
+        "fr": "https://fr.wikipedia.org/wiki/Chav%C3%ADn_(culture)",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D0%B2%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chav%C3%ADn%20de%20Hu%C3%A1ntar.JPG",
+      "backdrop": true
+    },
+    {
+      "id": "Q185047",
+      "name": "Spring and Autumn period",
+      "nameRu": "Период Чуньцю",
+      "category": "society-administration",
+      "year": -770,
+      "endYear": -475,
+      "tagline": "period in Chinese history from approximately 770 to 476 BCE",
+      "taglineRu": "период древней китайской истории с 771 г. н.э. по 476 г.н.э.",
+      "sitelinks": 69,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spring_and_Autumn_period",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Spring_and_Autumn_period",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%98%A5%E7%A7%8B%E6%97%B6%E6%9C%9F",
+        "es": "https://es.wikipedia.org/wiki/Primaveras_y_oto%C3%B1os",
+        "fr": "https://fr.wikipedia.org/wiki/P%C3%A9riode_des_Printemps_et_Automnes",
+        "de": "https://de.wikipedia.org/wiki/Zeit_der_Fr%C3%BChlings-_und_Herbstannalen",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9_%D9%88%D8%A7%D9%84%D8%AE%D8%B1%D9%8A%D9%81",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B8%D0%BE%D0%B4_%D0%92%D1%91%D1%81%D0%B5%D0%BD_%D0%B8_%D0%9E%D1%81%D0%B5%D0%BD%D0%B5%D0%B9"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/China%202b.jpg",
+      "backdrop": true
+    },
+    {
+      "id": "Q737648",
+      "name": "Twenty-fifth Dynasty of Egypt",
+      "nameRu": "XXV династия",
+      "category": "society-administration",
+      "year": -746,
+      "endYear": -655,
+      "approximateDate": true,
+      "tagline": "Kushite rule in Egypt during the third intermediate period",
+      "taglineRu": "династия правителей Древнего Египта",
+      "sitelinks": 43,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%94%E7%8E%8B%E6%9C%9D",
+        "es": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_XXV_de_Egipto",
+        "fr": "https://fr.wikipedia.org/wiki/XXVe_dynastie_%C3%A9gyptienne",
+        "de": "https://de.wikipedia.org/wiki/25._Dynastie",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%A9_%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/XXV_%D0%B4%D0%B8%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%8F"
+      },
+      "countries": [
+        "Q11768"
+      ],
+      "backdrop": true
+    },
+    {
+      "id": "Q16980440",
+      "name": "Draconian constitution",
+      "nameRu": "Законы Дракона",
+      "category": "law-jurisprudence",
+      "year": -620,
+      "approximateDate": true,
+      "tagline": "law code created by Draco in the late 7th century BCE in response to the abuse of oral law by Athenian aristocrats",
+      "sitelinks": 13,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Draconian_constitution",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Draconian_constitution",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%8B%89%E5%8F%A4%E6%B3%95%E5%85%B8",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1_%D8%AF%D8%B1%D8%A7%D9%83%D9%88",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%D1%8B_%D0%94%D1%80%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q9601",
+      "name": "Zoroastrianism",
+      "nameRu": "зороастризм",
+      "category": "religion-mythology",
+      "year": -599,
+      "approximateDate": true,
+      "tagline": "Iranian religion founded by Zoroaster",
+      "taglineRu": "одна из древнейших религий, берущая начало в откровении пророка Заратуштры",
+      "sitelinks": 165,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zoroastrianism",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Zoroastrianism",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%A5%86%E6%95%99",
+        "es": "https://es.wikipedia.org/wiki/Zoroastrismo",
+        "fr": "https://fr.wikipedia.org/wiki/Zoroastrisme",
+        "de": "https://de.wikipedia.org/wiki/Zoroastrismus",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%AF%D8%B4%D8%AA%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D1%80%D0%BE%D0%B0%D1%81%D1%82%D1%80%D0%B8%D0%B7%D0%BC"
+      },
+      "countries": [
+        "Q205047",
+        "Q863",
+        "Q794",
+        "Q668",
+        "Q265",
+        "Q30",
+        "Q16"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Faravahar.png"
+    },
+    {
+      "id": "Q191359",
+      "name": "Pythagoreanism",
+      "nameRu": "пифагореизм",
+      "category": "philosophy-education",
+      "year": -529,
+      "approximateDate": true,
+      "tagline": "system of esoteric and metaphysical beliefs held by Pythagoras and his followers",
+      "sitelinks": 58,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pythagoreanism",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Pythagoreanism",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%AF%95%E8%BE%BE%E5%93%A5%E6%8B%89%E6%96%AF%E4%B8%BB%E4%B9%89",
+        "es": "https://es.wikipedia.org/wiki/Pitag%C3%B3ricos",
+        "fr": "https://fr.wikipedia.org/wiki/%C3%89cole_pythagoricienne",
+        "de": "https://de.wikipedia.org/wiki/Pythagoreer",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%AB%D8%A7%D8%BA%D9%88%D8%B1%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D1%84%D0%B0%D0%B3%D0%BE%D1%80%D0%B5%D0%B8%D0%B7%D0%BC"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q927291",
+      "name": "Nok culture",
+      "nameRu": "Нок",
+      "category": "archaeology-anthropology",
+      "year": -499,
+      "endYear": 200,
+      "approximateDate": true,
+      "tagline": "archaeological culture",
+      "taglineRu": "Африканская археологическая культура",
+      "sitelinks": 50,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nok_culture",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Nok_culture",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%AF%BA%E5%85%8B%E6%96%87%E5%8C%96",
+        "es": "https://es.wikipedia.org/wiki/Cultura_Nok",
+        "fr": "https://fr.wikipedia.org/wiki/Nok_(culture)",
+        "de": "https://de.wikipedia.org/wiki/Nok-Kultur",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%86%D9%88%D9%82",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BA_(%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0)"
+      },
+      "countries": [
+        "Q1033"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nok%20Kultur%2C%20Nigeria.%20Fragment%20eines%20Gef%C3%A4%C3%9Fes%20mit%20mehreren%20Figuren%20im%20Halbrelief..jpg",
+      "backdrop": true
+    },
+    {
+      "id": "Q134425",
+      "name": "Tao Te Ching",
+      "nameRu": "Дао дэ цзин",
+      "category": "philosophy-education",
+      "year": -499,
+      "approximateDate": true,
+      "tagline": "Chinese classic text",
+      "taglineRu": "письменный памятник истории Китая",
+      "sitelinks": 96,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tao_Te_Ching",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Tao_Te_Ching",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%80%81%E5%AD%90_(%E6%9B%B8)",
+        "es": "https://es.wikipedia.org/wiki/D%C3%A0od%C3%A9_j%C4%ABng",
+        "fr": "https://fr.wikipedia.org/wiki/Dao_de_jing",
+        "de": "https://de.wikipedia.org/wiki/Daodejing",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D9%88%D8%AF%D9%8A%D8%AC%D9%86%D8%BA",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BE_%D0%B4%D1%8D_%D1%86%D0%B7%D0%B8%D0%BD"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mawangdui%20LaoTsu%20Ms2.JPG"
+    },
+    {
+      "id": "Q185063",
+      "name": "Warring States period",
+      "nameRu": "Период Сражающихся царств",
+      "category": "society-administration",
+      "year": -474,
+      "endYear": -220,
+      "tagline": "period in Chinese history from approximately 475 to 221 BCE",
+      "taglineRu": "период феодальной раздробленности в Китае в V–III веках до нашей эры",
+      "sitelinks": 75,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Warring_States_period",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Warring_States_period",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%88%98%E5%9B%BD%E6%97%B6%E6%9C%9F",
+        "es": "https://es.wikipedia.org/wiki/Reinos_combatientes",
+        "fr": "https://fr.wikipedia.org/wiki/P%C3%A9riode_des_Royaumes_combattants",
+        "de": "https://de.wikipedia.org/wiki/Zeit_der_Streitenden_Reiche",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D9%82%D8%A8%D8%A9_%D8%A7%D9%84%D9%85%D9%85%D8%A7%D9%84%D9%83_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%A7%D8%B1%D8%A8%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B8%D0%BE%D0%B4_%D0%A1%D1%80%D0%B0%D0%B6%D0%B0%D1%8E%D1%89%D0%B8%D1%85%D1%81%D1%8F_%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/De%20stridande%20staterna%20animering.gif",
+      "backdrop": true
+    },
+    {
+      "id": "Q746583",
+      "name": "The Histories (Herodotus)",
+      "nameRu": "«История» Геродота",
+      "category": "culture-arts",
+      "year": -439,
+      "approximateDate": true,
+      "tagline": "work by Herodotus, c. 440 BC",
+      "taglineRu": "книга Геродота",
+      "sitelinks": 58,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Histories_(Herodotus)",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Histories_(Herodotus)",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%AD%B7%E5%8F%B2_(%E5%B8%8C%E7%BE%85%E5%A4%9A%E5%BE%B7)",
+        "es": "https://es.wikipedia.org/wiki/Historias_(Her%C3%B3doto)",
+        "fr": "https://fr.wikipedia.org/wiki/Histoires",
+        "de": "https://de.wikipedia.org/wiki/Historien_des_Herodot",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D9%87%D9%8A%D8%B1%D9%88%D8%AF%D9%88%D8%AA%D8%B3",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_(%D0%93%D0%B5%D1%80%D0%BE%D0%B4%D0%BE%D1%82)"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/POxy%20v0017%20n2099%20a%2001%20hires.jpg"
+    },
+    {
+      "id": "Q3110066",
+      "name": "trial of Socrates",
+      "nameRu": "Суд над Сократом",
+      "category": "philosophy-education",
+      "year": -398,
+      "tagline": "399 BCE legal case against Socrates",
+      "sitelinks": 18,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trial_of_Socrates",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Trial_of_Socrates",
+        "es": "https://es.wikipedia.org/wiki/Juicio_de_S%C3%B3crates",
+        "fr": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Socrate",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9_%D8%B3%D9%82%D8%B1%D8%A7%D8%B7",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%B4_%D0%BD%D0%B0%D0%B4_%D0%A1%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%BE%D0%BC"
+      },
+      "countries": [
+        "Q844930"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Socrates%20Address%20by%20Belgian%20artist%20Louis%20Joseph%20Lebrun%2C%201867.jpg"
+    },
+    {
+      "id": "Q1160664",
+      "name": "Lyceum of Aristotle",
+      "nameRu": "Ликей Аристотеля",
+      "category": "philosophy-education",
+      "year": -334,
+      "tagline": "public meeting place in Classical Athens",
+      "taglineRu": "название одной из гимнасий в древних Афинах возле храма Аполлона Ликийского, где учил Сократ",
+      "sitelinks": 43,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lyceum_(classical)",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Lyceum_(classical)",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%90%95%E5%88%BB%E6%98%82",
+        "es": "https://es.wikipedia.org/wiki/Liceo_(Antigua_Grecia)",
+        "fr": "https://fr.wikipedia.org/wiki/Lyc%C3%A9e_(%C3%A9cole_philosophique)",
+        "de": "https://de.wikipedia.org/wiki/Lykeion",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D9%82%D9%8A%D9%88%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BA%D0%B5%D0%B9"
+      },
+      "countries": [
+        "Q41"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Athens%20Lyceum%20Archaeological%20Site%202.jpg"
+    },
+    {
+      "id": "Q62943",
+      "name": "Maurya empire",
+      "nameRu": "Империя Маурьев",
+      "category": "society-administration",
+      "year": -321,
+      "endYear": -184,
+      "tagline": "ancient Indian empire (322–184 BCE)",
+      "taglineRu": "древнеиндийское государство, существовавшее в IV—II веках до н. э.",
+      "sitelinks": 96,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maurya_Empire",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Maurya_Empire",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%AD%94%E9%9B%80%E7%8E%8B%E6%9C%9D",
+        "es": "https://es.wikipedia.org/wiki/Imperio_Maurya",
+        "fr": "https://fr.wikipedia.org/wiki/Empire_maurya",
+        "de": "https://de.wikipedia.org/wiki/Maurya-Reich",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%88%D8%B1%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F_%D0%9C%D0%B0%D1%83%D1%80%D1%8C%D0%B5%D0%B2"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ashoka%20Maurya%20Empire.png",
+      "backdrop": true
+    },
+    {
+      "id": "Q1337302",
+      "name": "Hannibal's crossing of the Alps",
+      "nameRu": "Переход Ганнибала через Альпы",
+      "category": "military-operation",
+      "year": -217,
+      "month": 5,
+      "endYear": -217,
+      "endMonth": 10,
+      "tagline": "Carthaginian attack on the Roman Republic through the Alps",
+      "taglineRu": "одно из событий ,произошедших во время Второй Пунической войны",
+      "sitelinks": 18,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hannibal%27s_crossing_of_the_Alps",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Hannibal%27s_crossing_of_the_Alps",
+        "es": "https://es.wikipedia.org/wiki/Cruce_de_los_Alpes",
+        "fr": "https://fr.wikipedia.org/wiki/Passage_des_Alpes_par_Hannibal",
+        "de": "https://de.wikipedia.org/wiki/Hannibals_Alpen%C3%BCberquerung",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D9%88%D8%B1_%D8%AD%D9%86%D8%A8%D8%B9%D9%84_%D9%84%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D9%84%D8%A8",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4_%D0%93%D0%B0%D0%BD%D0%BD%D0%B8%D0%B1%D0%B0%D0%BB%D0%B0_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%90%D0%BB%D1%8C%D0%BF%D1%8B"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hannibal%20route%20of%20invasion-en.svg"
+    },
+    {
+      "id": "Q172613",
+      "name": "Teotihuacan",
+      "nameRu": "Теотиуакан",
+      "category": "archaeology-anthropology",
+      "year": -99,
+      "endYear": 550,
+      "approximateDate": true,
+      "tagline": "ancient Mesoamerican city",
+      "taglineRu": "древний город, расположенный на северо-востоке от центра Мехико",
+      "sitelinks": 80,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teotihuacan",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Teotihuacan",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%89%B9%E5%A5%A7%E8%92%82%E7%93%A6%E5%9D%8E",
+        "es": "https://es.wikipedia.org/wiki/Teotihuac%C3%A1n",
+        "fr": "https://fr.wikipedia.org/wiki/Teotihuacan",
+        "de": "https://de.wikipedia.org/wiki/Teotihuac%C3%A1n",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D9%88%D8%AA%D9%8A%D9%87%D9%88%D8%A7%D9%83%D8%A7%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%82%D0%B8%D1%83%D0%B0%D0%BA%D0%B0%D0%BD"
+      },
+      "countries": [
+        "Q96"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ZA77%20Teotihuac%C3%A1n%20edo%20de%20mex%20Herberto%20de%20la%20rosa.jpg",
+      "backdrop": true
+    },
+    {
+      "id": "Q139377",
+      "name": "Kingdom of Aksum",
+      "nameRu": "Аксумское царство",
+      "category": "society-administration",
+      "year": 100,
+      "endYear": 940,
+      "approximateDate": true,
+      "tagline": "trading nation in the area of Eritrea and Northern Ethiopia",
+      "taglineRu": "древнеэфиопское государство, существовавшее в II—XI веках на территории современных Эфиопии, Эритреи, Судана, Йемена и Аравии",
+      "sitelinks": 77,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%85%8B%E8%8B%8F%E5%A7%86%E7%8E%8B%E5%9B%BD",
+        "es": "https://es.wikipedia.org/wiki/Reino_de_Axum",
+        "fr": "https://fr.wikipedia.org/wiki/Royaume_d%27Aksoum",
+        "de": "https://de.wikipedia.org/wiki/Aksumitisches_Reich",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%85%D9%84%D9%83%D8%A9_%D8%A3%D9%83%D8%B3%D9%88%D9%85",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D1%81%D1%83%D0%BC%D1%81%D0%BA%D0%BE%D0%B5_%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ET%20Axum%20asv2018-01%20img48%20Dungur.jpg",
+      "backdrop": true
+    },
+    {
+      "id": "Q185043",
+      "name": "Three Kingdoms",
+      "nameRu": "эпоха Троецарствия",
+      "category": "society-administration",
+      "year": 220,
+      "endYear": 280,
+      "tagline": "Period of Chinese history (220–280) from Cao Pi’s replacement of the Eastern Han dynasty by Cao Wei, marked by the rivalry of Wei, Shu Han and Eastern Wu, ending with the conquest of Wu and reunification of China by the Western Jin dynasty",
+      "taglineRu": "период истории древнего Китая",
+      "sitelinks": 83,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Three_Kingdoms",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Three_Kingdoms",
+        "zh": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9B%BD",
+        "es": "https://es.wikipedia.org/wiki/Tres_Reinos",
+        "fr": "https://fr.wikipedia.org/wiki/Trois_Royaumes_de_Chine",
+        "de": "https://de.wikipedia.org/wiki/Zeit_der_Drei_Reiche",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D9%82%D8%A8%D8%A9_%D8%A7%D9%84%D9%85%D9%85%D8%A7%D9%84%D9%83_%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%BE%D1%85%D0%B0_%D0%A2%D1%80%D0%BE%D0%B5%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B8%D1%8F"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Saam%20Gwok%20262%20CE.png",
+      "backdrop": true
+    },
+    {
+      "id": "Q83891",
+      "name": "Sasanian Empire",
+      "nameRu": "Государство Сасанидов",
+      "category": "society-administration",
+      "year": 224,
+      "endYear": 651,
+      "tagline": "last pre-Islamic Iranian empire (224–651 AD)",
+      "taglineRu": "вторая персидская империя",
+      "sitelinks": 108,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sasanian_Empire",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Sasanian_Empire",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%96%A9%E7%8F%8A%E5%B8%9D%E5%9C%8B",
+        "es": "https://es.wikipedia.org/wiki/Imperio_sas%C3%A1nida",
+        "fr": "https://fr.wikipedia.org/wiki/Sassanides",
+        "de": "https://de.wikipedia.org/wiki/Sassanidenreich",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%B3%D8%A7%D8%B3%D8%A7%D9%86%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE_%D0%A1%D0%B0%D1%81%D0%B0%D0%BD%D0%B8%D0%B4%D0%BE%D0%B2"
+      },
+      "countries": [
+        "Q83891"
+      ],
+      "backdrop": true
+    },
+    {
+      "id": "Q28567",
+      "name": "Maya civilization",
+      "nameRu": "Майя",
+      "category": "archaeology-anthropology",
+      "year": 250,
+      "endYear": 900,
+      "approximateDate": true,
+      "tagline": "Mesoamerican former civilization",
+      "taglineRu": "бывшая мезоамериканская цивилизация",
+      "sitelinks": 142,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maya_civilization",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Maya_civilization",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%91%AA%E9%9B%85%E6%96%87%E6%98%8E",
+        "es": "https://es.wikipedia.org/wiki/Cultura_maya",
+        "fr": "https://fr.wikipedia.org/wiki/Civilisation_maya",
+        "de": "https://de.wikipedia.org/wiki/Maya-Zivilisation",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%8A%D8%A7",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B9%D1%8F_(%D1%86%D0%B8%D0%B2%D0%B8%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F)"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Castillo%2C%20Chich%C3%A9n%20Itz%C3%A1.jpg",
+      "backdrop": true
+    },
+    {
+      "id": "Q11774",
+      "name": "Gupta Empire",
+      "nameRu": "Государство Гуптов",
+      "category": "society-administration",
+      "year": 320,
+      "endYear": 550,
+      "tagline": "ancient Indian empire (c. 3rd century CE–575 CE)",
+      "taglineRu": "государство в Индии под началом династии Гупта, существовавшее в IV—VI веках",
+      "sitelinks": 120,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gupta_Empire",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Gupta_Empire",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%AC%88%E5%A4%9A%E7%8E%8B%E6%9C%9D",
+        "es": "https://es.wikipedia.org/wiki/Imperio_gupta",
+        "fr": "https://fr.wikipedia.org/wiki/Empire_Gupta",
+        "de": "https://de.wikipedia.org/wiki/Gupta-Reich",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%AC%D9%88%D8%A8%D8%AA%D8%A7",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE_%D0%93%D1%83%D0%BF%D1%82%D0%BE%D0%B2"
+      },
+      "countries": [],
+      "backdrop": true
+    },
+    {
+      "id": "Q42834",
+      "name": "Division of the Roman Empire",
+      "nameRu": "Разделение Римской империи",
+      "category": "society-administration",
+      "year": 395,
+      "month": 1,
+      "tagline": "independently administered western provinces of the Roman Empire",
+      "taglineRu": "западная часть Римской империи в конце (или середине) IV — конце V вв.",
+      "sitelinks": 98,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_Roman_Empire",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Western_Roman_Empire",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+        "es": "https://es.wikipedia.org/wiki/Imperio_romano_de_Occidente",
+        "fr": "https://fr.wikipedia.org/wiki/Empire_romain_d%27Occident",
+        "de": "https://de.wikipedia.org/wiki/Westr%C3%B6misches_Reich",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A9_%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F_%D0%A0%D0%B8%D0%BC%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F"
+      },
+      "countries": [
+        "Q2277"
+      ]
+    },
+    {
+      "id": "Q581103",
+      "name": "Volcanic winter of 536",
+      "nameRu": "Похолодание 535—536 годов",
+      "category": "environment-geology",
+      "year": 535,
+      "endYear": 536,
+      "tagline": "historical period of unusually severe weather",
+      "sitelinks": 37,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volcanic_winter_of_536",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Volcanic_winter_of_536",
+        "zh": "https://zh.wikipedia.org/wiki/535%E5%B9%B4%E8%87%B3536%E5%B9%B4%E5%85%A8%E7%90%83%E6%A5%B5%E7%AB%AF%E5%A4%A9%E6%B0%A3%E4%BA%8B%E4%BB%B6",
+        "es": "https://es.wikipedia.org/wiki/Fen%C3%B3menos_meteorol%C3%B3gicos_extremos_de_535-536",
+        "fr": "https://fr.wikipedia.org/wiki/%C3%89v%C3%A9nement_climatique_de_535-536",
+        "de": "https://de.wikipedia.org/wiki/Klimaanomalie_536%E2%80%93550",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B4%D8%AA%D8%A7%D8%A1_%D8%A8%D8%B1%D9%83%D8%A7%D9%86%D9%8A_536",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_535%E2%80%94536_%D0%B3%D0%BE%D0%B4%D0%BE%D0%B2"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Temp%20anomalies%202000yrs%20pages2k%20with%20536-550%20marked-de.svg"
+    },
+    {
+      "id": "Q7405",
+      "name": "Sui dynasty",
+      "nameRu": "Суй",
+      "category": "society-administration",
+      "year": 581,
+      "endYear": 618,
+      "tagline": "dynasty that ruled over China from 581 to 618",
+      "sitelinks": 83,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sui_dynasty",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Sui_dynasty",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%9A%8B%E6%9C%9D",
+        "es": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Sui",
+        "fr": "https://fr.wikipedia.org/wiki/Dynastie_Sui",
+        "de": "https://de.wikipedia.org/wiki/Sui-Dynastie",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D8%A7%D9%84%D8%A9_%D8%B3%D9%88%D9%8A_%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%B9"
+      },
+      "countries": [],
+      "backdrop": true
+    },
+    {
+      "id": "Q12490507",
+      "name": "Rashidun Caliphate",
+      "nameRu": "Праведный халифат",
+      "category": "society-administration",
+      "year": 632,
+      "endYear": 661,
+      "tagline": "first caliphate established after the death of the Islamic prophet Muhammad (632–661)",
+      "taglineRu": "государство, созданное после смерти основателя ислама пророка Мухаммеда; первый халифат",
+      "sitelinks": 77,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rashidun_Caliphate",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Rashidun_Caliphate",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E7%BB%9F%E5%93%88%E9%87%8C%E5%8F%91%E6%97%B6%E6%9C%9F",
+        "es": "https://es.wikipedia.org/wiki/Califato_ortodoxo",
+        "fr": "https://fr.wikipedia.org/wiki/Califes_bien_guid%C3%A9s",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81%D8%A9_%D8%A7%D9%84%D8%B1%D8%A7%D8%B4%D8%AF%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D1%85%D0%B0%D0%BB%D0%B8%D1%84%D0%B0%D1%82"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/RashidunCaliphateEng.png",
+      "backdrop": true
+    },
+    {
+      "id": "Q8575586",
+      "name": "Umayyad Caliphate",
+      "nameRu": "Омейядский халифат",
+      "category": "society-administration",
+      "year": 661,
+      "endYear": 750,
+      "tagline": "second Islamic caliphate (661–750 CE)",
+      "taglineRu": "феодальное государство (661–750), располагавшееся в Африке, Иберии и на Ближнем Востоке",
+      "sitelinks": 91,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Umayyad_Caliphate",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Umayyad_Caliphate",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E7%91%AA%E4%BA%9E%E5%93%88%E9%87%8C%E7%99%BC%E5%9C%8B",
+        "es": "https://es.wikipedia.org/wiki/Califato_omeya",
+        "fr": "https://fr.wikipedia.org/wiki/Califat_omeyyade",
+        "de": "https://de.wikipedia.org/wiki/Umayyaden-Kalifat",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%88%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BC%D0%B5%D0%B9%D1%8F%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D1%85%D0%B0%D0%BB%D0%B8%D1%84%D0%B0%D1%82"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Caliphate%20740-ar.svg",
+      "backdrop": true
+    },
+    {
+      "id": "Q12536",
+      "name": "Abbasid Caliphate",
+      "nameRu": "Аббасидский халифат",
+      "category": "society-administration",
+      "year": 750,
+      "endYear": 1258,
+      "tagline": "third Islamic caliphate (750–1517)",
+      "taglineRu": "государство в Азии и Африке, возглавляемое Аббасидами (750—1258)",
+      "sitelinks": 128,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%94%E6%96%AF%E7%8E%8B%E6%9C%9D",
+        "es": "https://es.wikipedia.org/wiki/Califato_abas%C3%AD",
+        "fr": "https://fr.wikipedia.org/wiki/Califat_abbasside",
+        "de": "https://de.wikipedia.org/wiki/Abbasiden-Kalifat",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B1%D0%B0%D1%81%D0%B8%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D1%85%D0%B0%D0%BB%D0%B8%D1%84%D0%B0%D1%82"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Abbasid%20Caliphate-ar.png",
+      "backdrop": true
+    },
+    {
+      "id": "Q193292",
+      "name": "Heian period",
+      "nameRu": "Период Хэйан",
+      "category": "society-administration",
+      "year": 794,
+      "endYear": 1185,
+      "tagline": "last major division of classical Japanese history (794 to 1185), named after the capital city of Heian-kyō, or modern Kyōto",
+      "taglineRu": "период в истории Японии с 794 по 1185 год",
+      "sitelinks": 67,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heian_period",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Heian_period",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%AE%89%E6%97%B6%E4%BB%A3",
+        "es": "https://es.wikipedia.org/wiki/Per%C3%ADodo_Heian",
+        "fr": "https://fr.wikipedia.org/wiki/%C3%89poque_de_Heian",
+        "de": "https://de.wikipedia.org/wiki/Heian-Zeit",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%B1%D8%A9_%D9%87%D9%8A%D9%8A%D8%A2%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B8%D0%BE%D0%B4_%D0%A5%D1%8D%D0%B9%D0%B0%D0%BD"
+      },
+      "countries": [
+        "Q17"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E8%A5%BF%E5%AF%BA%E5%BE%A9%E5%85%83%E6%A8%A1%E5%9E%8B.jpg",
+      "backdrop": true
+    },
+    {
+      "id": "Q201705",
+      "name": "Khmer Empire",
+      "nameRu": "Камбуджадеша",
+      "category": "society-administration",
+      "year": 802,
+      "endYear": 1431,
+      "tagline": "802–1431 empire in Southeast Asia",
+      "taglineRu": "историческое кхмерское государство (IX—XIII века)",
+      "sitelinks": 83,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khmer_Empire",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Khmer_Empire",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%A3%89%E5%B8%9D%E5%9B%BD",
+        "es": "https://es.wikipedia.org/wiki/Imperio_jemer",
+        "fr": "https://fr.wikipedia.org/wiki/Empire_khmer",
+        "de": "https://de.wikipedia.org/wiki/Khmer-Reich",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B1",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B1%D1%83%D0%B4%D0%B6%D0%B0%D0%B4%D0%B5%D1%88%D0%B0"
+      },
+      "countries": [],
+      "backdrop": true
+    },
+    {
+      "id": "Q8369",
+      "name": "Al-Jabr",
+      "nameRu": "Китаб аль-джебр ва-ль-мукабала",
+      "category": "science-theory",
+      "year": 820,
+      "approximateDate": true,
+      "tagline": "Arabic mathematical treatise of algebra",
+      "taglineRu": "книга арабского учёного Мухаммеда ибн Мусы аль-Хорезми",
+      "sitelinks": 28,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Jabr",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Al-Jabr",
+        "zh": "https://zh.wikipedia.org/wiki/%E4%BB%A3%E6%95%B0%E5%AD%A6_(%E8%8A%B1%E6%8B%89%E5%AD%90%E7%B1%B3)",
+        "es": "https://es.wikipedia.org/wiki/Compendio_de_c%C3%A1lculo_por_reintegraci%C3%B3n_y_comparaci%C3%B3n",
+        "fr": "https://fr.wikipedia.org/wiki/Abr%C3%A9g%C3%A9_du_calcul_par_la_restauration_et_la_comparaison",
+        "de": "https://de.wikipedia.org/wiki/Hisab_al-dschabr_wa-l-muqabala",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%B1_%D9%81%D9%8A_%D8%AD%D8%B3%D8%A7%D8%A8_%D8%A7%D9%84%D8%AC%D8%A8%D8%B1_%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D9%84%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%82%D0%B0%D0%B1_%D0%B0%D0%BB%D1%8C-%D0%B4%D0%B6%D0%B5%D0%B1%D1%80_%D0%B2%D0%B0-%D0%BB%D1%8C-%D0%BC%D1%83%D0%BA%D0%B0%D0%B1%D0%B0%D0%BB%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Image-Al-Kit%C4%81b%20al-mu%E1%B8%ABta%E1%B9%A3ar%20f%C4%AB%20%E1%B8%A5is%C4%81b%20al-%C4%9Fabr%20wa-l-muq%C4%81bala.jpg"
+    },
+    {
+      "id": "Q1108445",
+      "name": "Kievan Rus'",
+      "nameRu": "Киевская Русь",
+      "category": "society-administration",
+      "year": 882,
+      "endYear": 1240,
+      "tagline": "former federation of East Slavic tribes",
+      "taglineRu": "средневековое государство в Восточной Европе, возникшее в IX веке",
+      "sitelinks": 98,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kievan_Rus%27",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Kievan_Rus%27",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E8%BE%85%E7%BD%97%E6%96%AF",
+        "es": "https://es.wikipedia.org/wiki/Rus_de_Kiev",
+        "fr": "https://fr.wikipedia.org/wiki/Rus%27_de_Kiev",
+        "de": "https://de.wikipedia.org/wiki/Kiewer_Rus",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7_%D8%A7%D9%84%D9%83%D9%8A%D9%8A%D9%81%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%A0%D1%83%D1%81%D1%8C"
+      },
+      "countries": [
+        "Q1108445"
+      ],
+      "backdrop": true
+    },
+    {
+      "id": "Q160307",
+      "name": "Fatimid Caliphate",
+      "nameRu": "Фатимидский халифат",
+      "category": "society-administration",
+      "year": 909,
+      "endYear": 1171,
+      "tagline": "Egyptian Shia Islamic caliphate (909–1171)",
+      "taglineRu": "государство в Северной Африке во главе с шиитами-исмаилитами из династии Фатимидов",
+      "sitelinks": 83,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fatimid_Caliphate",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Fatimid_Caliphate",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%92%82%E7%8E%9B%E5%93%88%E9%87%8C%E5%8F%91%E5%9B%BD",
+        "es": "https://es.wikipedia.org/wiki/Califato_fatim%C3%AD",
+        "fr": "https://fr.wikipedia.org/wiki/Califat_fatimide",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D1%82%D0%B8%D0%BC%D0%B8%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D1%85%D0%B0%D0%BB%D0%B8%D1%84%D0%B0%D1%82"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fatimid%20Islamic%20Caliphate-ar.png",
+      "backdrop": true
+    },
+    {
+      "id": "Q151148",
+      "name": "Chola dynasty",
+      "nameRu": "Чола",
+      "category": "society-administration",
+      "year": 848,
+      "endYear": 1279,
+      "approximateDate": true,
+      "tagline": "dynasty of southern India",
+      "taglineRu": "династия в Южной Индии",
+      "sitelinks": 71,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chola_dynasty",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Chola_dynasty",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E7%BD%97%E7%8E%8B%E6%9C%9D",
+        "es": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Chola",
+        "fr": "https://fr.wikipedia.org/wiki/Dynastie_Chola",
+        "de": "https://de.wikipedia.org/wiki/Chola",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D8%A7%D9%84%D8%A9_%D8%AA%D8%B4%D9%88%D9%84%D8%A7_%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BE%D0%BB%D0%B0"
+      },
+      "countries": [
+        "Q668"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/NatarajaMET.JPG",
+      "backdrop": true
+    },
+    {
+      "id": "Q264562",
+      "name": "Book of Optics",
+      "nameRu": "Книга оптики",
+      "category": "science-theory",
+      "year": 1021,
+      "tagline": "11th century treatise on optics by Ibn al-Haytham",
+      "sitelinks": 20,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Book_of_Optics",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Book_of_Optics",
+        "es": "https://es.wikipedia.org/wiki/Libro_de_%C3%93ptica",
+        "fr": "https://fr.wikipedia.org/wiki/Trait%C3%A9_d%27optique",
+        "de": "https://de.wikipedia.org/wiki/Schatz_der_Optik",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B8%D8%B1"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thesaurus%20opticus%20Titelblatt.jpg"
+    },
+    {
+      "id": "Q736839",
+      "name": "Kamakura shogunate",
+      "nameRu": "Сёгунат Камакура",
+      "category": "society-administration",
+      "year": 1185,
+      "endYear": 1333,
+      "tagline": "feudal military government of Japan",
+      "taglineRu": "японское военное правительство (1192–1333)",
+      "sitelinks": 36,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamakura_shogunate",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Kamakura_shogunate",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%95%B0%E4%BB%93%E5%B9%95%E5%BA%9C",
+        "es": "https://es.wikipedia.org/wiki/Shogunato_Kamakura",
+        "fr": "https://fr.wikipedia.org/wiki/Shogunat_de_Kamakura",
+        "de": "https://de.wikipedia.org/wiki/Kamakura-Sh%C5%8Dgunat",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D1%91%D0%B3%D1%83%D0%BD%D0%B0%D1%82_%D0%9A%D0%B0%D0%BC%D0%B0%D0%BA%D1%83%D1%80%D0%B0"
+      },
+      "countries": [
+        "Q17"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kongorikishi%20statue%20from%2014th%20century%20Japan.jpg",
+      "backdrop": true
+    },
+    {
+      "id": "Q229411",
+      "name": "Delhi Sultanate",
+      "nameRu": "Делийский султанат",
+      "category": "society-administration",
+      "year": 1206,
+      "endYear": 1526,
+      "tagline": "1206–1526 empire in the Indian subcontinent",
+      "taglineRu": "историческое государство с центром в Дели",
+      "sitelinks": 80,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E9%87%8C%E8%98%87%E4%B8%B9%E5%9C%8B",
+        "es": "https://es.wikipedia.org/wiki/Sultanato_de_Delhi",
+        "fr": "https://fr.wikipedia.org/wiki/Sultanat_de_Delhi",
+        "de": "https://de.wikipedia.org/wiki/Sultanat_von_Delhi",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D8%B7%D9%86%D8%A9_%D8%AF%D9%87%D9%84%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%B0%D1%82"
+      },
+      "countries": [
+        "Q229411"
+      ],
+      "backdrop": true
+    },
+    {
+      "id": "Q815162",
+      "name": "Siege of Kyiv",
+      "nameRu": "Осада Киева (1240)",
+      "category": "military-operation",
+      "year": 1240,
+      "month": 12,
+      "endYear": 1240,
+      "endMonth": 12,
+      "approximateDate": true,
+      "tagline": "1240 Mongol siege of a Rus' city",
+      "taglineRu": "одно из центральных событий западного похода монголов 1236—1242 годов и монгольского нашествия на Русь 1237—1240 годов",
+      "sitelinks": 18,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)",
+        "zh": "https://zh.wikipedia.org/wiki/%E4%B9%9E%E7%93%A6%E4%B9%8B%E6%88%98",
+        "es": "https://es.wikipedia.org/wiki/Asedio_de_Kiev_(1240)",
+        "fr": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Kiev_(1240)",
+        "de": "https://de.wikipedia.org/wiki/Belagerung_von_Kiew_(1240)",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B0%D0%B4%D0%B0_%D0%9A%D0%B8%D0%B5%D0%B2%D0%B0_(1240)"
+      },
+      "countries": [
+        "Q212"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Siege%20of%20Kiev%20%281240%29.png"
+    },
+    {
+      "id": "Q7313",
+      "name": "Yuan dynasty",
+      "nameRu": "империя Юань",
+      "category": "society-administration",
+      "year": 1271,
+      "endYear": 1368,
+      "tagline": "Mongol-led imperial dynasty of China (1271–1368)",
+      "taglineRu": "монгольское государство, основной частью территории которого был Китай",
+      "sitelinks": 105,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yuan_dynasty",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Yuan_dynasty",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%85%83%E6%9C%9D",
+        "es": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Yuan",
+        "fr": "https://fr.wikipedia.org/wiki/Dynastie_Yuan",
+        "de": "https://de.wikipedia.org/wiki/Yuan-Dynastie",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D8%A7%D9%84%D8%A9_%D9%8A%D9%88%D8%A7%D9%86_%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%AE%D0%B0%D0%BD%D1%8C_(%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F)"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Yuan%20Provinces.png",
+      "backdrop": true
+    },
+    {
+      "id": "Q653871",
+      "name": "Summa Theologica",
+      "nameRu": "Сумма теологии",
+      "category": "philosophy-education",
+      "year": 1274,
+      "tagline": "theological treatise by Thomas Aquinas",
+      "taglineRu": "философско-богословский трактат Фомы Аквинского (XIII век)",
+      "sitelinks": 39,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Summa_Theologica",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Summa_Theologica",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%AD%A6%E5%A4%A7%E5%85%A8",
+        "es": "https://es.wikipedia.org/wiki/Suma_teol%C3%B3gica",
+        "fr": "https://fr.wikipedia.org/wiki/Somme_th%C3%A9ologique",
+        "de": "https://de.wikipedia.org/wiki/Summa_theologica",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D8%B5%D8%A9_%D8%A7%D9%84%D9%84%D8%A7%D9%87%D9%88%D8%AA%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BC%D0%BC%D0%B0_%D1%82%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tommaso%20-%20Summa%20theologica%2C%201596%20-%204593718.tif"
+    },
+    {
+      "id": "Q37501",
+      "name": "Invention of eyeglasses",
+      "nameRu": "Изобретение очков",
+      "category": "everyday-technology",
+      "year": 1286,
+      "approximateDate": true,
+      "tagline": "accessories that improve human vision",
+      "taglineRu": "оптический прибор, предназначенный для коррекции зрения",
+      "sitelinks": 146,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glasses",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Glasses",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%9C%BC%E9%8F%A1",
+        "es": "https://es.wikipedia.org/wiki/Gafas",
+        "fr": "https://fr.wikipedia.org/wiki/Lunettes",
+        "de": "https://de.wikipedia.org/wiki/Brille",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%A7%D8%B1%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9E%D1%87%D0%BA%D0%B8"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Okulary%20korekcyjne.jpg"
+    },
+    {
+      "id": "Q6122670",
+      "name": "Polynesian settlement of New Zealand",
+      "nameRu": "Заселение Новой Зеландии полинезийцами",
+      "category": "expedition",
+      "year": 1300,
+      "approximateDate": true,
+      "tagline": "indigenous Polynesian people of New Zealand",
+      "taglineRu": "полинезийский народ, коренное население Новой Зеландии",
+      "sitelinks": 104,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/M%C4%81ori_people",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/M%C4%81ori_people",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E5%88%A9%E4%BA%BA",
+        "es": "https://es.wikipedia.org/wiki/Pueblo_maor%C3%AD",
+        "fr": "https://fr.wikipedia.org/wiki/Maoris_(Nouvelle-Z%C3%A9lande)",
+        "de": "https://de.wikipedia.org/wiki/Maori",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%88%D8%B1%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BE%D1%80%D0%B8"
+      },
+      "countries": [
+        "Q664"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maori%20welkom.JPG"
+    },
+    {
+      "id": "Q484195",
+      "name": "Timurid Empire",
+      "nameRu": "Империя Тимуридов",
+      "category": "society-administration",
+      "year": 1370,
+      "endYear": 1507,
+      "tagline": "Central Asian Persianate Turco-Mongol empire (1370–1507)",
+      "taglineRu": "империя, существовавшая в 14-16 веках",
+      "sitelinks": 83,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Timurid_Empire",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Timurid_Empire",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%B8%96%E6%9C%A8%E5%84%BF%E5%B8%9D%E5%9B%BD",
+        "es": "https://es.wikipedia.org/wiki/Imperio_tim%C3%BArida",
+        "fr": "https://fr.wikipedia.org/wiki/Empire_timouride",
+        "de": "https://de.wikipedia.org/wiki/Timuridenreich",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%8A%D9%85%D9%88%D8%B1%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F_%D0%A2%D0%B8%D0%BC%D1%83%D1%80%D0%B8%D0%B4%D0%BE%D0%B2"
+      },
+      "countries": [],
+      "backdrop": true
+    },
+    {
+      "id": "Q1259616",
+      "name": "Muqaddimah",
+      "nameRu": "Мукаддима",
+      "category": "philosophy-education",
+      "year": 1377,
+      "tagline": "book by Ibn Khaldun",
+      "sitelinks": 41,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Muqaddimah",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Muqaddimah",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%AD%B7%E5%8F%B2%E7%B7%92%E8%AB%96",
+        "es": "https://es.wikipedia.org/wiki/Muqaddima",
+        "fr": "https://fr.wikipedia.org/wiki/Muqaddima",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D8%A7%D8%A8%D9%86_%D8%AE%D9%84%D8%AF%D9%88%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%BA%D0%B0%D0%B4%D0%B4%D0%B8%D0%BC%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20Muqaddima%20d%27Ibn%20Khaldoun.jpg"
+    },
+    {
+      "id": "Q28179",
+      "name": "Joseon",
+      "nameRu": "Чосон",
+      "category": "society-administration",
+      "year": 1392,
+      "endYear": 1897,
+      "tagline": "Korean dynasty / kingdom (1392–1897)",
+      "taglineRu": "корейская монархия (1392—1897)",
+      "sitelinks": 85,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseon",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Joseon",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E7%8E%8B%E6%9C%9D",
+        "es": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Joseon",
+        "fr": "https://fr.wikipedia.org/wiki/P%C3%A9riode_Joseon",
+        "de": "https://de.wikipedia.org/wiki/Joseon",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%85%D9%84%D9%83%D8%A9_%D8%AC%D9%88%D8%B3%D9%88%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BE%D1%81%D0%BE%D0%BD"
+      },
+      "countries": [
+        "Q28179"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/1894JoseonSeoul.jpg",
+      "backdrop": true
+    },
+    {
+      "id": "Q392213",
+      "name": "Siege of Orléans",
+      "nameRu": "Осада Орлеана",
+      "category": "military-operation",
+      "year": 1428,
+      "month": 10,
+      "endYear": 1429,
+      "endMonth": 5,
+      "approximateDate": true,
+      "tagline": "siege in 1428-29",
+      "taglineRu": "осада французского города англичанами во время Столетней войны (1428—1429)",
+      "sitelinks": 39,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans_(1428%E2%80%931429)",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans_(1428%E2%80%931429)",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%B0%94%E8%89%AF%E4%B9%8B%E5%9B%B4",
+        "es": "https://es.wikipedia.org/wiki/Sitio_de_Orleans",
+        "fr": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Orl%C3%A9ans_(1428-1429)",
+        "de": "https://de.wikipedia.org/wiki/Belagerung_von_Orl%C3%A9ans",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%A3%D9%88%D8%B1%D9%84%D9%8A%D8%A7%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B0%D0%B4%D0%B0_%D0%9E%D1%80%D0%BB%D0%B5%D0%B0%D0%BD%D0%B0"
+      },
+      "countries": [
+        "Q70972",
+        "Q142"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/100%20Years%20War%20France%201435.svg"
+    },
+    {
+      "id": "Q202687",
+      "name": "Songhai Empire",
+      "nameRu": "Сонгай",
+      "category": "society-administration",
+      "year": 1464,
+      "endYear": 1591,
+      "tagline": "former state located in western Africa",
+      "taglineRu": "историческое государство в Западной Африке",
+      "sitelinks": 65,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Songhai_Empire",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Songhai_Empire",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%A1%91%E6%B5%B7%E5%B8%9D%E5%9B%BD",
+        "es": "https://es.wikipedia.org/wiki/Imperio_songhai",
+        "fr": "https://fr.wikipedia.org/wiki/Empire_songha%C3%AF",
+        "de": "https://de.wikipedia.org/wiki/Songhaireich",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D8%B7%D9%86%D8%A9_%D8%B5%D9%86%D8%BA%D8%A7%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BD%D0%B3%D0%B0%D0%B9_(%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE)"
+      },
+      "countries": [],
+      "backdrop": true
+    },
+    {
+      "id": "Q186851",
+      "name": "Union of Castile and Aragon",
+      "nameRu": "Уния Кастилии и Арагона",
+      "category": "society-administration",
+      "year": 1469,
+      "month": 10,
+      "tagline": "title for Queen Isabella I of Castile and King Ferdinand II of Aragon",
+      "taglineRu": "Изабелла Кастильская I и Фердинанд Арагонский II",
+      "sitelinks": 60,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Catholic_Monarchs_of_Spain",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Catholic_Monarchs_of_Spain",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E5%8F%8C%E7%8E%8B",
+        "es": "https://es.wikipedia.org/wiki/Reyes_Cat%C3%B3licos",
+        "fr": "https://fr.wikipedia.org/wiki/Rois_catholiques_d%27Espagne",
+        "de": "https://de.wikipedia.org/wiki/Katholische_K%C3%B6nige",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A7%D9%86_%D8%A7%D9%84%D9%83%D8%A7%D8%AB%D9%88%D9%84%D9%8A%D9%83%D9%8A%D8%A7%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B8"
+      },
+      "countries": [
+        "Q217196",
+        "Q204920"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20of%20Aragon%2C%20Isabella%20of%20Castile.jpg"
+    },
+    {
+      "id": "Q767253",
+      "name": "Columbian Exchange",
+      "nameRu": "Колумбов обмен",
+      "category": "food-agriculture",
+      "year": 1492,
+      "endYear": 1650,
+      "approximateDate": true,
+      "tagline": "biological exchange across Atlantic Ocean",
+      "taglineRu": "Обмен цивилизаций Нового и Старого света",
+      "sitelinks": 44,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Columbian_exchange",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Columbian_exchange",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%93%A5%E5%80%AB%E5%B8%83%E5%A4%A7%E4%BA%A4%E6%8F%9B",
+        "es": "https://es.wikipedia.org/wiki/Intercambio_colombino",
+        "fr": "https://fr.wikipedia.org/wiki/%C3%89change_colombien",
+        "de": "https://de.wikipedia.org/wiki/Columbian_Exchange",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84_%D8%A7%D9%84%D9%83%D9%88%D9%84%D9%88%D9%85%D8%A8%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D1%83%D0%BC%D0%B1%D0%BE%D0%B2_%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/New%20World%20Domesticated%20plants.JPG"
+    },
+    {
+      "id": "Q18234383",
+      "name": "Safavid Iran",
+      "nameRu": "Сефевидское государство",
+      "category": "society-administration",
+      "year": 1501,
+      "endYear": 1736,
+      "tagline": "historical empire that existed between 1501 and 1736",
+      "taglineRu": "феодальное государство, существовавшее с 1501 по 1722",
+      "sitelinks": 63,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Safavid_Iran",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Safavid_Iran",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%96%A9%E9%9D%9E%E5%B8%9D%E5%9C%8B",
+        "es": "https://es.wikipedia.org/wiki/Imperio_saf%C3%A1vida",
+        "fr": "https://fr.wikipedia.org/wiki/Empire_s%C3%A9f%C3%A9vide",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B5%D9%81%D9%88%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%84%D0%B5%D0%B2%D0%B8%D0%B4%D1%81%D0%BA%D0%BE%D0%B5_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE"
+      },
+      "countries": [
+        "Q18234383"
+      ],
+      "backdrop": true
+    },
+    {
+      "id": "Q131719",
+      "name": "The Prince",
+      "nameRu": "Государь",
+      "category": "philosophy-education",
+      "year": 1513,
+      "tagline": "political treatise by Niccolò Machiavelli",
+      "taglineRu": "книга Никколо Макиавелли",
+      "sitelinks": 102,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Prince",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/The_Prince",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%90%9B%E4%B8%BB%E8%AE%BA",
+        "es": "https://es.wikipedia.org/wiki/El_pr%C3%ADncipe",
+        "fr": "https://fr.wikipedia.org/wiki/Le_Prince",
+        "de": "https://de.wikipedia.org/wiki/Der_F%C3%BCrst",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_(%D9%83%D8%AA%D8%A7%D8%A8)",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%8C_(%D0%9C%D0%B0%D0%BA%D0%B8%D0%B0%D0%B2%D0%B5%D0%BB%D0%BB%D0%B8)"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nicolo%20Machiavelli%2C%20Il%20Principe%2C%201550%2C%20title%20page.jpg"
+    },
+    {
+      "id": "Q10701282",
+      "name": "Atlantic slave trade",
+      "nameRu": "трансатлантическая работорговля",
+      "category": "commerce-finance",
+      "year": 1526,
+      "endYear": 1867,
+      "tagline": "slave trade across the Atlantic Ocean during the early modern period (late 15th century to the early 19th century)",
+      "taglineRu": "процесс вывоза рабов из Африки",
+      "sitelinks": 61,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atlantic_slave_trade",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Atlantic_slave_trade",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%A5%BF%E6%B4%8B%E5%A5%B4%E9%9A%B8%E8%B2%BF%E6%98%93",
+        "es": "https://es.wikipedia.org/wiki/Comercio_atl%C3%A1ntico_de_esclavos",
+        "fr": "https://fr.wikipedia.org/wiki/Traite_n%C3%A9gri%C3%A8re_occidentale",
+        "de": "https://de.wikipedia.org/wiki/Atlantischer_Sklavenhandel",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D9%8A%D8%AF_%D8%B9%D8%A8%D8%B1_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%B0%D1%82%D0%BB%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D0%BB%D1%8F"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Slaveshipposter.jpg"
+    },
+    {
+      "id": "Q36380",
+      "name": "Society of Jesus",
+      "nameRu": "иезуиты",
+      "category": "religion-mythology",
+      "year": 1540,
+      "month": 9,
+      "tagline": "Catholic order of priests and brothers founded by Ignatius of Loyola and his companions, approved by Pope Paul III in 1540 and active worldwide in education and missionary work",
+      "taglineRu": "католический орден священников и братьев, основанный Игнатием Лойолой и его сподвижниками, утверждённый папой Павлом III в 1540 году и ведущий просветительскую и миссионерскую деятельность по всему миру",
+      "sitelinks": 117,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jesuits",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Jesuits",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%80%B6%E7%A8%A3%E4%BC%9A",
+        "es": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Jes%C3%BAs",
+        "fr": "https://fr.wikipedia.org/wiki/Compagnie_de_J%C3%A9sus",
+        "de": "https://de.wikipedia.org/wiki/Jesuiten",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%8A%D8%B3%D9%88%D8%B9%D9%8A%D9%88%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%B5%D0%B7%D1%83%D0%B8%D1%82%D1%8B"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q154577",
+      "name": "Peace of Augsburg",
+      "nameRu": "Аугсбургский религиозный мир",
+      "category": "law-jurisprudence",
+      "year": 1555,
+      "month": 9,
+      "approximateDate": true,
+      "tagline": "1555 peace treaty",
+      "taglineRu": "Соглашение",
+      "sitelinks": 53,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peace_of_Augsburg",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Peace_of_Augsburg",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%A0%BC%E6%96%AF%E5%A0%A1%E5%92%8C%E7%B4%84",
+        "es": "https://es.wikipedia.org/wiki/Paz_de_Augsburgo",
+        "fr": "https://fr.wikipedia.org/wiki/Paix_d%27Augsbourg",
+        "de": "https://de.wikipedia.org/wiki/Augsburger_Reichs-_und_Religionsfrieden",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%AD_%D8%A3%D9%88%D8%BA%D8%B3%D8%A8%D9%88%D8%B1%D8%BA",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%90%D1%83%D0%B3%D1%81%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B5%D0%BB%D0%B8%D0%B3%D0%B8%D0%BE%D0%B7%D0%BD%D1%8B%D0%B9_%D0%BC%D0%B8%D1%80"
+      },
+      "countries": [
+        "Q12548"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Druck%20Augsburger%20Reichsfrieden.jpg"
+    },
+    {
+      "id": "Q179684",
+      "name": "Spanish Armada",
+      "nameRu": "Непобедимая армада",
+      "category": "military-operation",
+      "year": 1588,
+      "month": 7,
+      "endYear": 1588,
+      "endMonth": 8,
+      "tagline": "fleet of Spanish ships, intended to attack England in 1588",
+      "taglineRu": "флот, собранный Испанией в 1586−1588 годах для вторжения в Англию",
+      "sitelinks": 72,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spanish_Armada",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Spanish_Armada",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%84%A1%E6%95%B5%E8%89%A6%E9%9A%8A",
+        "es": "https://es.wikipedia.org/wiki/Armada_Invencible",
+        "fr": "https://fr.wikipedia.org/wiki/Invincible_Armada",
+        "de": "https://de.wikipedia.org/wiki/Spanische_Armada",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D9%85%D8%A7%D8%AF%D8%A7_%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D0%B8%D0%BC%D0%B0%D1%8F_%D0%B0%D1%80%D0%BC%D0%B0%D0%B4%D0%B0"
+      },
+      "countries": [
+        "Q766543"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/English%20Ships%20and%20the%20Spanish%20Armada%2C%20August%201588%20RMG%20BHC0262.jpg"
+    },
+    {
+      "id": "Q480",
+      "name": "Don Quixote",
+      "nameRu": "Дон Кихот",
+      "category": "culture-arts",
+      "year": 1605,
+      "tagline": "1605 and 1615 novel by Miguel de Cervantes",
+      "taglineRu": "роман Мигеля де Сервантеса Сааведры (1605)",
+      "sitelinks": 147,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Don_Quixote",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Don_Quixote",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%A0%82%E5%90%89%E8%AF%83%E5%BE%B7",
+        "es": "https://es.wikipedia.org/wiki/Don_Quijote_de_la_Mancha",
+        "fr": "https://fr.wikipedia.org/wiki/Don_Quichotte",
+        "de": "https://de.wikipedia.org/wiki/Don_Quijote",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%86_%D9%83%D9%8A%D8%AE%D9%88%D8%AA%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BD_%D0%9A%D0%B8%D1%85%D0%BE%D1%82_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Miguel%20de%20Cervantes%20%281605%29%20El%20ingenioso%20hidalgo%20Don%20Quixote%20de%20la%20Mancha.png"
+    },
+    {
+      "id": "Q83219",
+      "name": "Kepler's laws of planetary motion",
+      "nameRu": "Законы Кеплера",
+      "category": "science-theory",
+      "year": 1609,
+      "endYear": 1619,
+      "tagline": "scientific laws describing motion of planets around the Sun",
+      "taglineRu": "законы небесной механики, описывающие движение планет вокруг Солнца",
+      "sitelinks": 91,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%BC%80%E6%99%AE%E5%8B%92%E5%AE%9A%E5%BE%8B",
+        "es": "https://es.wikipedia.org/wiki/Leyes_de_Kepler",
+        "fr": "https://fr.wikipedia.org/wiki/Lois_de_Kepler",
+        "de": "https://de.wikipedia.org/wiki/Keplersche_Gesetze",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86_%D9%83%D8%A8%D9%84%D8%B1_%D9%84%D9%84%D8%AD%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D9%83%D9%88%D9%83%D8%A8%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%D1%8B_%D0%9A%D0%B5%D0%BF%D0%BB%D0%B5%D1%80%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kepler%20laws%20diagram.svg"
+    },
+    {
+      "id": "Q112707",
+      "name": "House of Romanov",
+      "nameRu": "Романовы",
+      "category": "society-administration",
+      "year": 1613,
+      "endYear": 1917,
+      "tagline": "imperial dynasty of Russia from 1613 to 1762",
+      "taglineRu": "русский боярский род, затем царская и императорская династия",
+      "sitelinks": 75,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_Romanov",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/House_of_Romanov",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%9B%BC%E8%AF%BA%E5%A4%AB%E7%8E%8B%E6%9C%9D",
+        "es": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Rom%C3%A1nov",
+        "fr": "https://fr.wikipedia.org/wiki/Maison_Romanov",
+        "de": "https://de.wikipedia.org/wiki/Romanow",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D8%A6%D9%84%D8%A9_%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%88%D9%81",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D1%8B"
+      },
+      "countries": [
+        "Q186096",
+        "Q34266"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Coat%20of%20arms%20of%20the%20House%20Holstein-Gottorp-Romanov.svg",
+      "backdrop": true
+    },
+    {
+      "id": "Q585046",
+      "name": "Novum Organum",
+      "nameRu": "Новый органон",
+      "category": "science-theory",
+      "year": 1620,
+      "tagline": "book by Francis Bacon",
+      "taglineRu": "трактат Фрэнсиса Бэкона",
+      "sitelinks": 33,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Novum_Organum",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Novum_Organum",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%B7%A5%E5%85%B7%E8%AE%BA%EF%BC%9A%E6%88%96%E8%A7%A3%E9%87%8A%E8%87%AA%E7%84%B6%E7%9A%84%E4%B8%80%E4%BA%9B%E6%8C%87%E5%AF%BC",
+        "es": "https://es.wikipedia.org/wiki/Novum_organum",
+        "fr": "https://fr.wikipedia.org/wiki/Novum_organum",
+        "de": "https://de.wikipedia.org/wiki/Novum_Organum",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%AC%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%BE%D0%BD"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Houghton%20EC.B1328.620ib%20-%20Novum%20organum%20scientiarum.jpg"
+    },
+    {
+      "id": "Q5232968",
+      "name": "De Motu Cordis",
+      "nameRu": "О движении сердца и крови",
+      "category": "medicine-health",
+      "year": 1628,
+      "tagline": "written work by William Harvey",
+      "sitelinks": 11,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Exercitatio_Anatomica_de_Motu_Cordis_et_Sanguinis_in_Animalibus",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Exercitatio_Anatomica_de_Motu_Cordis_et_Sanguinis_in_Animalibus",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%BF%83%E8%A1%80%E8%BF%90%E5%8A%A8%E8%AE%BA",
+        "fr": "https://fr.wikipedia.org/wiki/Exercitatio_Anatomica_de_Motu_Cordis_et_Sanguinis_in_Animalibus",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%A7%D8%B1%D9%8A%D9%86_%D8%AA%D8%B4%D8%B1%D9%8A%D8%AD%D9%8A%D8%A9_%D8%B9%D9%84%D9%89_%D8%AD%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D9%82%D9%84%D8%A8_%D9%88%D8%A7%D9%84%D8%AF%D9%85_%D9%81%D9%8A_%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D8%A7%D8%AA"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q731224",
+      "name": "Discourse on the Method",
+      "nameRu": "Рассуждение о методе",
+      "category": "philosophy-education",
+      "year": 1637,
+      "tagline": "work by Descartes",
+      "taglineRu": "философский трактат Рене Декарта 1637 года",
+      "sitelinks": 43,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Discourse_on_the_Method",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Discourse_on_the_Method",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%AB%87%E8%AB%87%E6%96%B9%E6%B3%95",
+        "es": "https://es.wikipedia.org/wiki/Discurso_del_m%C3%A9todo",
+        "fr": "https://fr.wikipedia.org/wiki/Discours_de_la_m%C3%A9thode",
+        "de": "https://de.wikipedia.org/wiki/Discours_de_la_m%C3%A9thode",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86_%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%81%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BE_%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B5"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Descartes%20Discours%20de%20la%20Methode.jpg"
+    },
+    {
+      "id": "Q193034",
+      "name": "Leviathan",
+      "nameRu": "Левиафан",
+      "category": "philosophy-education",
+      "year": 1651,
+      "tagline": "book by Thomas Hobbes",
+      "taglineRu": "сочинение английского философа Томаса Гоббса, посвящённое проблемам государства",
+      "sitelinks": 59,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%88%A9%E7%BB%B4%E5%9D%A6_(%E9%9C%8D%E5%B8%83%E6%96%AF)",
+        "es": "https://es.wikipedia.org/wiki/Leviat%C3%A1n_(Thomas_Hobbes)",
+        "fr": "https://fr.wikipedia.org/wiki/L%C3%A9viathan_(Thomas_Hobbes)",
+        "de": "https://de.wikipedia.org/wiki/Leviathan_(Thomas_Hobbes)",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D9%81%D9%8A%D8%A7%D8%AB%D8%A7%D9%86_(%D9%83%D8%AA%D8%A7%D8%A8_%D9%87%D9%88%D8%A8%D8%B2)",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B2%D0%B8%D0%B0%D1%84%D0%B0%D0%BD_(%D0%93%D0%BE%D0%B1%D0%B1%D1%81)"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leviathan%20frontispiece%20cropped%20British%20Library.jpg"
+    },
+    {
+      "id": "Q123885",
+      "name": "Royal Society of London",
+      "nameRu": "Лондонское королевское общество",
+      "category": "science-theory",
+      "year": 1660,
+      "month": 11,
+      "tagline": "English learned society for science",
+      "taglineRu": "научное общество Великобритании",
+      "sitelinks": 91,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Society",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Royal_Society",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%AD%A6%E4%BC%9A",
+        "es": "https://es.wikipedia.org/wiki/Royal_Society",
+        "fr": "https://fr.wikipedia.org/wiki/Royal_Society",
+        "de": "https://de.wikipedia.org/wiki/Royal_Society",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%BD%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE"
+      },
+      "countries": [
+        "Q145"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Royal%20Society%2020040420.jpg"
+    },
+    {
+      "id": "Q219447",
+      "name": "Bill of Rights 1689",
+      "nameRu": "Билль о правах 1689 года",
+      "category": "law-jurisprudence",
+      "year": 1689,
+      "approximateDate": true,
+      "tagline": "act of the English Parliament guaranteeing certain rights",
+      "sitelinks": 54,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bill_of_Rights_1689",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Bill_of_Rights_1689",
+        "zh": "https://zh.wikipedia.org/wiki/1689%E5%B9%B4%E6%9D%83%E5%88%A9%E6%B3%95%E6%A1%88",
+        "es": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_Derechos_de_1689",
+        "fr": "https://fr.wikipedia.org/wiki/Charte_des_droits_de_1689",
+        "de": "https://de.wikipedia.org/wiki/Bill_of_Rights_(England)",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%88%D8%AB%D9%8A%D9%82%D8%A9_%D8%AD%D9%82%D9%88%D9%82_1689",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BB%D0%BB%D1%8C_%D0%BE_%D0%BF%D1%80%D0%B0%D0%B2%D0%B0%D1%85_1689_%D0%B3%D0%BE%D0%B4%D0%B0"
+      },
+      "countries": [
+        "Q145"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/English%20Bill%20of%20Rights%20of%201689.jpg"
+    },
+    {
+      "id": "Q231949",
+      "name": "Two Treatises of Government",
+      "nameRu": "Два трактата о правлении",
+      "category": "philosophy-education",
+      "year": 1689,
+      "tagline": "work of political philosophy by John Locke",
+      "sitelinks": 34,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Two_Treatises_of_Government",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Two_Treatises_of_Government",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%94%BF%E5%BA%9C%E8%AB%96",
+        "es": "https://es.wikipedia.org/wiki/Dos_tratados_sobre_el_gobierno_civil",
+        "fr": "https://fr.wikipedia.org/wiki/Trait%C3%A9_du_gouvernement_civil",
+        "de": "https://de.wikipedia.org/wiki/Zwei_Abhandlungen_%C3%BCber_die_Regierung",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B1%D8%B3%D8%A7%D9%84%D8%AA%D8%A7%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D8%AD%D9%83%D9%85_%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%B0_%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%B0%D1%82%D0%B0_%D0%BE_%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Locke%20treatises%20of%20government%20page.jpg"
+    },
+    {
+      "id": "Q183231",
+      "name": "Bank of England",
+      "nameRu": "Банк Англии",
+      "category": "commerce-finance",
+      "year": 1694,
+      "month": 7,
+      "tagline": "central bank of the United Kingdom",
+      "taglineRu": "центральный банк Соединённого королевства Великобритании и Северной Ирландии",
+      "sitelinks": 75,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bank_of_England",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Bank_of_England",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E5%85%B0%E9%93%B6%E8%A1%8C",
+        "es": "https://es.wikipedia.org/wiki/Banco_de_Inglaterra",
+        "fr": "https://fr.wikipedia.org/wiki/Banque_d%27Angleterre",
+        "de": "https://de.wikipedia.org/wiki/Bank_of_England",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%83_%D8%A5%D9%86%D8%AC%D9%84%D8%AA%D8%B1%D8%A7",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D0%BA_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B8"
+      },
+      "countries": [
+        "Q145"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bank%20of%20England%20Building%2C%20London%2C%20UK%20-%20Diliff.jpg"
+    },
+    {
+      "id": "Q1510976",
+      "name": "Grand Embassy of Peter the Great",
+      "nameRu": "Великое посольство",
+      "category": "society-administration",
+      "year": 1697,
+      "month": 3,
+      "endYear": 1698,
+      "approximateDate": true,
+      "tagline": "Russian diplomatic mission to Western Europe in 1697–98 led by Peter the Great",
+      "taglineRu": "российская дипломатическая миссия 1697–98",
+      "sitelinks": 21,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Embassy_of_Peter_the_Great",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Grand_Embassy_of_Peter_the_Great",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%87%BA%E4%BD%BF",
+        "es": "https://es.wikipedia.org/wiki/Gran_Embajada",
+        "fr": "https://fr.wikipedia.org/wiki/Grande_Ambassade",
+        "de": "https://de.wikipedia.org/wiki/Gro%C3%9Fe_Gesandtschaft",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B5_%D0%BF%D0%BE%D1%81%D0%BE%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20I%20in%201697-98.jpg"
+    },
+    {
+      "id": "Q29270",
+      "name": "Systema Naturae",
+      "nameRu": "Система природы",
+      "category": "science-theory",
+      "year": 1735,
+      "tagline": "major work by Carolus Linnaeus",
+      "taglineRu": "одно из наиболее известных произведений шведского врача и натуралиста Карла Линнея",
+      "sitelinks": 50,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Systema_Naturae",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Systema_Naturae",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%84%B6%E7%B3%BB%E7%B5%B1",
+        "es": "https://es.wikipedia.org/wiki/Systema_natur%C3%A6",
+        "fr": "https://fr.wikipedia.org/wiki/Systema_naturae",
+        "de": "https://de.wikipedia.org/wiki/Systema_Natur%C3%A6",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9_(%D9%83%D8%AA%D8%A7%D8%A8)",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D1%8B"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Systema%20naturae.jpg"
+    },
+    {
+      "id": "Q514727",
+      "name": "The Spirit of the Laws",
+      "nameRu": "О духе законов",
+      "category": "law-jurisprudence",
+      "year": 1748,
+      "tagline": "1748 treatise on political theory first published anonymously by Charles-Louis de Secondat, baron de Montesquieu",
+      "sitelinks": 42,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Spirit_of_Law",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/The_Spirit_of_Law",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%AB%96%E6%B3%95%E7%9A%84%E7%B2%BE%E7%A5%9E",
+        "es": "https://es.wikipedia.org/wiki/El_esp%C3%ADritu_de_las_leyes",
+        "fr": "https://fr.wikipedia.org/wiki/De_l%27esprit_des_lois",
+        "de": "https://de.wikipedia.org/wiki/Vom_Geist_der_Gesetze",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%AD_%D8%A7%D9%84%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9E_%D0%B4%D1%83%D1%85%D0%B5_%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Montesquieu%2C%20De%20l%27Esprit%20des%20loix%20%281st%20ed%2C%201748%2C%20vol%201%2C%20title%20page%29.jpg"
+    },
+    {
+      "id": "Q190126",
+      "name": "The Social Contract",
+      "nameRu": "Об общественном договоре",
+      "category": "philosophy-education",
+      "year": 1762,
+      "tagline": "essay by Jean-Jacques Rousseau",
+      "sitelinks": 45,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Social_Contract",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/The_Social_Contract",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E5%A5%91%E7%BA%A6%E8%AE%BA",
+        "es": "https://es.wikipedia.org/wiki/El_contrato_social",
+        "fr": "https://fr.wikipedia.org/wiki/Du_contrat_social",
+        "de": "https://de.wikipedia.org/wiki/Vom_Gesellschaftsvertrag_oder_Prinzipien_des_Staatsrechtes",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%82%D8%AF_%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A_(%D9%83%D8%AA%D8%A7%D8%A8)",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1_%D0%9E%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC_%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B5"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Social%20contract%20rousseau%20page.jpg"
+    },
+    {
+      "id": "Q220002",
+      "name": "Critique of Pure Reason",
+      "nameRu": "Критика чистого разума",
+      "category": "philosophy-education",
+      "year": 1781,
+      "tagline": "1781 philosophical work by Immanuel Kant",
+      "taglineRu": "философский труд Иммануила Канта",
+      "sitelinks": 60,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Critique_of_Pure_Reason",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Critique_of_Pure_Reason",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%BA%AF%E7%B2%B9%E7%90%86%E6%80%A7%E6%89%B9%E5%88%A4",
+        "es": "https://es.wikipedia.org/wiki/Cr%C3%ADtica_de_la_raz%C3%B3n_pura",
+        "fr": "https://fr.wikipedia.org/wiki/Critique_de_la_raison_pure",
+        "de": "https://de.wikipedia.org/wiki/Kritik_der_reinen_Vernunft",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%86%D9%82%D8%AF_%D8%A7%D9%84%D8%B9%D9%82%D9%84_%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D8%B5",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D1%87%D0%B8%D1%81%D1%82%D0%BE%D0%B3%D0%BE_%D1%80%D0%B0%D0%B7%D1%83%D0%BC%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kant-KdrV-1781.png"
+    },
+    {
+      "id": "Q2163561",
+      "name": "Traité Élémentaire de Chimie",
+      "nameRu": "Начальный учебник химии",
+      "category": "science-theory",
+      "year": 1789,
+      "tagline": "book by Antoine Lavoisier",
+      "sitelinks": 15,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trait%C3%A9_%C3%89l%C3%A9mentaire_de_Chimie",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Trait%C3%A9_%C3%89l%C3%A9mentaire_de_Chimie",
+        "es": "https://es.wikipedia.org/wiki/Tratado_elemental_de_qu%C3%ADmica",
+        "fr": "https://fr.wikipedia.org/wiki/Trait%C3%A9_%C3%A9l%C3%A9mentaire_de_chimie",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA_%D8%A3%D9%88%D9%84%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lavoisier-7.jpg"
+    },
+    {
+      "id": "Q770832",
+      "name": "Slave Trade Act 1807",
+      "nameRu": "Акт о запрете работорговли (1807)",
+      "category": "law-jurisprudence",
+      "year": 1807,
+      "month": 3,
+      "tagline": "1807 United Kingdom of Great Britain and Ireland Act of Parliament 47 Geo. 3 session 1 c. 36",
+      "sitelinks": 24,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Slave_Trade_Act_1807",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Slave_Trade_Act_1807",
+        "zh": "https://zh.wikipedia.org/wiki/1807%E5%B9%B4%E5%A5%B4%E9%9A%B8%E8%B2%BF%E6%98%93%E6%B3%95%E4%BB%A4",
+        "es": "https://es.wikipedia.org/wiki/Acta_del_Comercio_de_Esclavos_(1807)",
+        "fr": "https://fr.wikipedia.org/wiki/Slave_Trade_Act_1807",
+        "de": "https://de.wikipedia.org/wiki/Slave_Trade_Act_1807",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D9%82%D9%8A%D9%82_1807",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D1%82_%D0%BE_%D0%B7%D0%B0%D0%BF%D1%80%D0%B5%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D0%BB%D0%B8_(1807)"
+      },
+      "countries": [
+        "Q174193"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Coat%20of%20arms%20of%20Great%20Britain%20%281714%E2%80%931801%29.svg"
+    },
+    {
+      "id": "Q729768",
+      "name": "Zulu Kingdom",
+      "nameRu": "Страна зулусов",
+      "category": "society-administration",
+      "year": 1816,
+      "endYear": 1897,
+      "tagline": "former monarchy in Southern Africa",
+      "taglineRu": "историческое государство",
+      "sitelinks": 42,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zulu_Kingdom",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Zulu_Kingdom",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%A5%96%E9%B2%81%E7%8E%8B%E5%9B%BD",
+        "es": "https://es.wikipedia.org/wiki/Reino_zul%C3%BA",
+        "fr": "https://fr.wikipedia.org/wiki/Royaume_zoulou",
+        "de": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Zululand",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%85%D9%84%D9%83%D8%A9_%D8%A7%D9%84%D8%B2%D9%88%D9%84%D9%88",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B0_%D0%B7%D1%83%D0%BB%D1%83%D1%81%D0%BE%D0%B2"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gees%20van%20eMakhosini-monument%2C%20eMakhosini.jpg",
+      "backdrop": true
+    },
+    {
+      "id": "Q181026",
+      "name": "Monroe Doctrine",
+      "nameRu": "Доктрина Монро",
+      "category": "society-administration",
+      "year": 1823,
+      "month": 12,
+      "tagline": "US foreign policy regarding Latin American countries in 1823",
+      "sitelinks": 71,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monroe_Doctrine",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Monroe_Doctrine",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%97%A8%E7%BD%97%E4%B8%BB%E4%B9%89",
+        "es": "https://es.wikipedia.org/wiki/Doctrina_Monroe",
+        "fr": "https://fr.wikipedia.org/wiki/Doctrine_Monroe",
+        "de": "https://de.wikipedia.org/wiki/Monroe-Doktrin",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D8%AF%D8%A3_%D9%85%D9%88%D9%86%D8%B1%D9%88",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BA%D1%82%D1%80%D0%B8%D0%BD%D0%B0_%D0%9C%D0%BE%D0%BD%D1%80%D0%BE"
+      },
+      "countries": [
+        "Q30"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Twist-British-Tail.jpg"
+    },
+    {
+      "id": "Q5987345",
+      "name": "International Committee of the Red Cross",
+      "nameRu": "Международный комитет Красного Креста",
+      "category": "social-movements",
+      "year": 1863,
+      "month": 2,
+      "tagline": "humanitarian institution based in Geneva, Switzerland, and a three-time Nobel Prize Laureate",
+      "taglineRu": "международная гуманитарная организация",
+      "sitelinks": 79,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E5%8D%81%E5%AD%97%E5%9B%BD%E9%99%85%E5%A7%94%E5%91%98%E4%BC%9A",
+        "es": "https://es.wikipedia.org/wiki/Comit%C3%A9_Internacional_de_la_Cruz_Roja",
+        "fr": "https://fr.wikipedia.org/wiki/Comit%C3%A9_international_de_la_Croix-Rouge",
+        "de": "https://de.wikipedia.org/wiki/Internationales_Komitee_vom_Roten_Kreuz",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9_%D9%84%D9%84%D8%B5%D9%84%D9%8A%D8%A8_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9A%D1%80%D0%B5%D1%81%D1%82%D0%B0"
+      },
+      "countries": [
+        "Q39"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/International%20Committee%20of%20the%20Red%20Cross%2C%20Geneva%20%2846907115094%29.jpg"
+    },
+    {
+      "id": "Q1425837",
+      "name": "germ theory of disease",
+      "nameRu": "микробная теория",
+      "category": "medicine-health",
+      "year": 1864,
+      "tagline": "prevailing theory about the cause of infectious diseases",
+      "sitelinks": 33,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Germ_theory_of_disease",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Germ_theory_of_disease",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%96%BE%E7%97%85%E7%BB%86%E8%8F%8C%E8%AF%B4",
+        "es": "https://es.wikipedia.org/wiki/Teor%C3%ADa_microbiana_de_la_enfermedad",
+        "fr": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_microbienne",
+        "de": "https://de.wikipedia.org/wiki/Keimtheorie",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D8%AC%D8%B1%D8%AB%D9%88%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%B1%D8%B6",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F_%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%B5%D0%B9"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q51501",
+      "name": "Maxwell's equations",
+      "nameRu": "уравнения Максвелла",
+      "category": "science-theory",
+      "year": 1865,
+      "tagline": "set of partial differential equations that describe how electric and magnetic fields are generated and altered by each other and by charges and currents",
+      "taglineRu": "Система уравнений, описывающих электромагнитное поле и его связь с электрическими зарядами",
+      "sitelinks": 89,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maxwell%27s_equations",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Maxwell%27s_equations",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E5%85%8B%E5%A3%AB%E5%A8%81%E6%96%B9%E7%A8%8B%E7%B5%84",
+        "es": "https://es.wikipedia.org/wiki/Ecuaciones_de_Maxwell",
+        "fr": "https://fr.wikipedia.org/wiki/%C3%89quations_de_Maxwell",
+        "de": "https://de.wikipedia.org/wiki/Maxwell-Gleichungen",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D8%AA_%D9%85%D8%A7%D9%83%D8%B3%D9%88%D9%8A%D9%84",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9C%D0%B0%D0%BA%D1%81%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maxwell%27sEquations.svg"
+    },
+    {
+      "id": "Q185055",
+      "name": "Mendelian inheritance",
+      "nameRu": "законы Менделя",
+      "category": "science-theory",
+      "year": 1866,
+      "tagline": "type of biological inheritance",
+      "taglineRu": "законы передачи наследственных признаков, вытекающие из экспериментов Грегора Менделя",
+      "sitelinks": 58,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mendelian_inheritance",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Mendelian_inheritance",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%BE%B7%E5%B0%94%E5%AE%9A%E5%BE%8B",
+        "es": "https://es.wikipedia.org/wiki/Leyes_de_Mendel",
+        "fr": "https://fr.wikipedia.org/wiki/Lois_de_Mendel",
+        "de": "https://de.wikipedia.org/wiki/Mendelsche_Regeln",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D8%A7%D8%AB%D8%A9_%D9%85%D9%86%D8%AF%D9%84%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%D1%8B_%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5%D0%BB%D1%8F"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mendel-flowers.jpg"
+    },
+    {
+      "id": "Q2395922",
+      "name": "transatlantic telegraph cable",
+      "nameRu": "Трансатлантический телеграфный кабель",
+      "category": "communication",
+      "year": 1866,
+      "month": 7,
+      "tagline": "undersea cable",
+      "sitelinks": 29,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%B7%A8%E5%A4%A7%E8%A5%BF%E6%B4%8B%E7%94%B5%E6%8A%A5%E7%94%B5%E7%BC%86",
+        "es": "https://es.wikipedia.org/wiki/Cable_telegr%C3%A1fico_transatl%C3%A1ntico",
+        "fr": "https://fr.wikipedia.org/wiki/C%C3%A2bles_t%C3%A9l%C3%A9graphiques_transatlantiques",
+        "de": "https://de.wikipedia.org/wiki/Transatlantisches_Telegrafenkabel",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%83%D8%A8%D9%84_%D8%A7%D9%84%D8%A5%D8%A8%D8%B1%D8%A7%D9%82_%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%B1_%D9%84%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%B0%D1%82%D0%BB%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D1%84%D0%BD%D1%8B%D0%B9_%D0%BA%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Deep-water%20and%20shore-end%20specimens%20of%20the%201865%20Atlantic%20telegraph%20cable%20%28Museums%20Victoria%20ST%205685%29.jpg"
+    },
+    {
+      "id": "Q212986",
+      "name": "Planck's law",
+      "nameRu": "формула Планка",
+      "category": "science-theory",
+      "year": 1900,
+      "month": 12,
+      "tagline": "physical law that describes the amount of spectral radiance at a certain wavelength radiated by a black body cavity in thermal equilibrium",
+      "taglineRu": "выражение для спектральной плотности мощности излучения абсолютно чёрного тела",
+      "sitelinks": 48,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Planck%27s_law",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Planck%27s_law",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9C%97%E5%85%8B%E9%BB%91%E4%BD%93%E8%BE%90%E5%B0%84%E5%AE%9A%E5%BE%8B",
+        "es": "https://es.wikipedia.org/wiki/Ley_de_Planck",
+        "fr": "https://fr.wikipedia.org/wiki/Loi_de_Planck",
+        "de": "https://de.wikipedia.org/wiki/Plancksches_Strahlungsgesetz",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D9%84%D8%A7%D9%86%D9%83",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D0%B0_%D0%9F%D0%BB%D0%B0%D0%BD%D0%BA%D0%B0"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q187152",
+      "name": "Balfour Declaration",
+      "nameRu": "Декларация Бальфура 1917 года",
+      "category": "society-administration",
+      "year": 1917,
+      "month": 11,
+      "approximateDate": true,
+      "tagline": "public statement written by Arthur Balfour issued by the British government in 1917 in support of a \"national home for the Jewish people\" in Palestine then an Ottoman region",
+      "taglineRu": "дипломатический документ",
+      "sitelinks": 88,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balfour_Declaration",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Balfour_Declaration",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%B0%94%E7%A6%8F%E5%AE%A3%E8%A8%80",
+        "es": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_Balfour",
+        "fr": "https://fr.wikipedia.org/wiki/D%C3%A9claration_Balfour_de_1917",
+        "de": "https://de.wikipedia.org/wiki/Balfour-Deklaration",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%88%D8%B9%D8%AF_%D8%A8%D9%84%D9%81%D9%88%D8%B1",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%91%D0%B0%D0%BB%D1%8C%D1%84%D1%83%D1%80%D0%B0_(1917)"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Balfour%20declaration%20unmarked.jpg"
+    },
+    {
+      "id": "Q50265665",
+      "name": "Discovery of insulin",
+      "nameRu": "Открытие инсулина",
+      "category": "medicine-health",
+      "year": 1921,
+      "tagline": "pancreas hormone",
+      "taglineRu": "гормон",
+      "sitelinks": 103,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Insulin",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Insulin",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%83%B0%E5%B2%9B%E7%B4%A0",
+        "es": "https://es.wikipedia.org/wiki/Insulina",
+        "fr": "https://fr.wikipedia.org/wiki/Insuline",
+        "de": "https://de.wikipedia.org/wiki/Insulin",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%B3%D9%88%D9%84%D9%8A%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%81%D1%83%D0%BB%D0%B8%D0%BD"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Insulin.jpg"
+    },
+    {
+      "id": "Q944",
+      "name": "quantum mechanics",
+      "nameRu": "квантовая механика",
+      "category": "science-theory",
+      "year": 1925,
+      "endYear": 1927,
+      "tagline": "fundamental theory in physics describing the properties of nature on an atomic scale",
+      "taglineRu": "раздел теоретической физики, описывающий физические явления, в которых действие сравнимо по величине с постоянной Планка",
+      "sitelinks": 176,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Quantum_mechanics",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Quantum_mechanics",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6",
+        "es": "https://es.wikipedia.org/wiki/Filosof%C3%ADa_de_la_mec%C3%A1nica_cu%C3%A1ntica",
+        "fr": "https://fr.wikipedia.org/wiki/M%C3%A9canique_quantique",
+        "de": "https://de.wikipedia.org/wiki/Quantenmechanik",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83%D8%A7_%D8%A7%D9%84%D9%83%D9%85",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ondaparticula.JPG"
+    },
+    {
+      "id": "Q939784",
+      "name": "First solo transatlantic flight",
+      "nameRu": "Первый одиночный перелёт через Атлантику",
+      "category": "transportation",
+      "year": 1927,
+      "month": 5,
+      "tagline": "monoplane flown solo by Charles Lindbergh",
+      "taglineRu": "самолёт",
+      "sitelinks": 28,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spirit_of_St._Louis",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Spirit_of_St._Louis",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%81%96%E8%B7%AF%E6%98%93%E7%B2%BE%E7%A5%9E%E8%99%9F",
+        "es": "https://es.wikipedia.org/wiki/Spirit_of_St._Louis",
+        "fr": "https://fr.wikipedia.org/wiki/Spirit_of_St._Louis",
+        "de": "https://de.wikipedia.org/wiki/Spirit_of_St._Louis",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%AD_%D8%B3%D8%A7%D9%86%D8%AA_%D9%84%D9%88%D9%8A%D8%B3",
+        "ru": "https://ru.wikipedia.org/wiki/Spirit_of_St._Louis"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Spirit%20of%20St.%20Louis1.jpg"
+    },
+    {
+      "id": "Q179916",
+      "name": "Hubble–Lemaître law",
+      "nameRu": "закон Хаббла",
+      "category": "science-theory",
+      "year": 1929,
+      "tagline": "observation in physical cosmology",
+      "taglineRu": "закон, описывающий расширение Вселенной",
+      "sitelinks": 68,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hubble%27s_law",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Hubble%27s_law",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%8B%83%E2%80%93%E5%8B%92%E6%A2%85%E7%89%B9%E5%AE%9A%E5%BE%8B",
+        "es": "https://es.wikipedia.org/wiki/Ley_de_Hubble-Lema%C3%AEtre",
+        "fr": "https://fr.wikipedia.org/wiki/Loi_de_Hubble-Lema%C3%AEtre",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D9%87%D8%A7%D8%A8%D9%84",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD_%D0%A5%D0%B0%D0%B1%D0%B1%D0%BB%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hubble%20constant.JPG"
+    },
+    {
+      "id": "Q201684",
+      "name": "Wall Street crash of 1929",
+      "nameRu": "Биржевой крах 1929 года",
+      "category": "commerce-finance",
+      "year": 1929,
+      "month": 10,
+      "tagline": "major American stock market crash",
+      "sitelinks": 68,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+        "zh": "https://zh.wikipedia.org/wiki/1929%E5%B9%B4%E8%8F%AF%E7%88%BE%E8%A1%97%E8%82%A1%E7%81%BD",
+        "es": "https://es.wikipedia.org/wiki/Crac_del_29",
+        "fr": "https://fr.wikipedia.org/wiki/Krach_de_1929",
+        "de": "https://de.wikipedia.org/wiki/Schwarzer_Donnerstag",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1_%D9%88%D9%88%D9%84_%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA_(1929)",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D1%80%D0%B6%D0%B5%D0%B2%D0%BE%D0%B9_%D0%BA%D1%80%D0%B0%D1%85_1929_%D0%B3%D0%BE%D0%B4%D0%B0"
+      },
+      "countries": [
+        "Q30"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Crowd%20outside%20nyse.jpg"
+    },
+    {
+      "id": "Q165058",
+      "name": "Holodomor",
+      "nameRu": "Голодомор",
+      "category": "public-health",
+      "year": 1932,
+      "endYear": 1933,
+      "tagline": "man-made famine in Soviet Ukraine in 1932–33 that killed as many as seven million Ukrainians",
+      "taglineRu": "часть общесоюзного рукотворного голода 1932—1933 годов в советской Украине",
+      "sitelinks": 93,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holodomor",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Holodomor",
+        "zh": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%85%8B%E5%85%B0%E5%A4%A7%E9%A5%A5%E8%8D%92",
+        "es": "https://es.wikipedia.org/wiki/Holodomor",
+        "fr": "https://fr.wikipedia.org/wiki/Holodomor",
+        "de": "https://de.wikipedia.org/wiki/Holodomor",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%87%D9%88%D9%84%D9%88%D8%AF%D9%88%D9%85%D9%88%D8%B1",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B4%D0%BE%D0%BC%D0%BE%D1%80"
+      },
+      "countries": [
+        "Q15180"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/HolodomorKharkiv%201933%20Wienerberger.jpg"
+    },
+    {
+      "id": "Q1344449",
+      "name": "Discovery of nuclear fission",
+      "nameRu": "Открытие деления ядра",
+      "category": "science-theory",
+      "year": 1938,
+      "month": 12,
+      "tagline": "Discovery of nuclear fission in December 1938 by Fritz Strassmann, Otto Hahn, and Lise Meitner",
+      "sitelinks": 14,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Discovery_of_nuclear_fission",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Discovery_of_nuclear_fission",
+        "es": "https://es.wikipedia.org/wiki/Descubrimiento_de_la_fisi%C3%B3n_nuclear",
+        "fr": "https://fr.wikipedia.org/wiki/D%C3%A9couverte_de_la_fission_nucl%C3%A9aire",
+        "de": "https://de.wikipedia.org/wiki/Entdeckung_der_Kernspaltung",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81_%D8%A7%D9%84%D8%A7%D9%86%D8%B4%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A"
+      },
+      "fameSitelinks": 116,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Nuclear_fission",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E8%A3%82%E5%8F%98",
+        "es": "https://es.wikipedia.org/wiki/Fisi%C3%B3n_nuclear",
+        "fr": "https://fr.wikipedia.org/wiki/Fission_nucl%C3%A9aire",
+        "de": "https://de.wikipedia.org/wiki/Kernspaltung",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%86%D8%B4%D8%B7%D8%A7%D8%B1_%D9%86%D9%88%D9%88%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D1%8F%D0%B4%D1%80%D0%B0"
+      },
+      "countries": [
+        "Q183"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nuclear%20Fission%20Experimental%20Apparatus%201938%20-%20Deutsches%20Museum%20-%20Munich.jpg"
+    },
+    {
+      "id": "Q80130",
+      "name": "Nuremberg trials",
+      "nameRu": "Нюрнбергский процесс",
+      "category": "law-jurisprudence",
+      "year": 1945,
+      "month": 11,
+      "endYear": 1946,
+      "endMonth": 10,
+      "approximateDate": true,
+      "tagline": "series of military tribunals after World War II, held 1945-1946",
+      "taglineRu": "судебный процесс стран-победительниц над отдельными функционерами Третьего Рейха",
+      "sitelinks": 89,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuremberg_trials",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Nuremberg_trials",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4",
+        "es": "https://es.wikipedia.org/wiki/Juicios_de_N%C3%BAremberg",
+        "fr": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Nuremberg",
+        "de": "https://de.wikipedia.org/wiki/N%C3%BCrnberger_Prozess_gegen_die_Hauptkriegsverbrecher",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A7%D8%AA_%D9%86%D9%88%D8%B1%D9%86%D8%A8%D9%8A%D8%B1%D8%BA",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D1%8E%D1%80%D0%BD%D0%B1%D0%B5%D1%80%D0%B3%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81"
+      },
+      "countries": [
+        "Q183"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Defendants%20in%20the%20dock%20at%20nuremberg%20trials.jpg"
+    },
+    {
+      "id": "Q4576",
+      "name": "Marshall Plan",
+      "nameRu": "план Маршалла",
+      "category": "commerce-finance",
+      "year": 1948,
+      "month": 4,
+      "endYear": 1951,
+      "endMonth": 12,
+      "approximateDate": true,
+      "tagline": "American initiative for foreign aid to Western Europe following World War II",
+      "taglineRu": "американская программа помощи Европе после Второй мировой войны",
+      "sitelinks": 89,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marshall_Plan",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Marshall_Plan",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%AD%87%E5%B0%94%E8%AE%A1%E5%88%92",
+        "es": "https://es.wikipedia.org/wiki/Plan_Marshall",
+        "fr": "https://fr.wikipedia.org/wiki/Plan_Marshall",
+        "de": "https://de.wikipedia.org/wiki/Marshallplan",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D9%88%D8%B9_%D9%85%D8%A7%D8%B1%D8%B4%D8%A7%D9%84",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B0%D0%BD_%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB%D0%BB%D0%B0"
+      },
+      "countries": [
+        "Q30"
+      ]
+    },
+    {
+      "id": "Q586755",
+      "name": "First Soviet atomic bomb test (RDS-1)",
+      "nameRu": "Испытание первой советской атомной бомбы (РДС-1)",
+      "category": "energy-industry",
+      "year": 1949,
+      "month": 8,
+      "approximateDate": true,
+      "tagline": "type of nuclear weapon",
+      "taglineRu": "советская атомная бомба",
+      "sitelinks": 32,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/RDS-1",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/RDS-1",
+        "zh": "https://zh.wikipedia.org/wiki/RDS-1%E5%8E%9F%E5%AD%90%E5%BD%88",
+        "es": "https://es.wikipedia.org/wiki/RDS-1",
+        "fr": "https://fr.wikipedia.org/wiki/RDS-1",
+        "de": "https://de.wikipedia.org/wiki/RDS-1",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B1_%D8%AF%D9%87_%D8%A5%D8%B3_-_1",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%94%D0%A1-1"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/A-bomb%20%28RDS-1%29.jpg"
+    },
+    {
+      "id": "Q428072",
+      "name": "containerization",
+      "nameRu": "контейнерные перевозки",
+      "category": "transportation",
+      "year": 1956,
+      "month": 4,
+      "tagline": "shipping system",
+      "sitelinks": 26,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Containerization",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Containerization",
+        "es": "https://es.wikipedia.org/wiki/Contenedorizaci%C3%B3n",
+        "fr": "https://fr.wikipedia.org/wiki/Conteneurisation",
+        "de": "https://de.wikipedia.org/wiki/Containertransport",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D9%82%D9%84_%D8%A8%D8%A7%D9%84%D8%AD%D8%A7%D9%88%D9%8A%D8%A7%D8%AA",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q80831",
+      "name": "integrated circuit",
+      "nameRu": "интегральная схема",
+      "category": "everyday-technology",
+      "year": 1958,
+      "month": 9,
+      "tagline": "electronic circuit formed on a small, flat piece of semiconductor material",
+      "taglineRu": "микроэлектронное устройство на кристалле кремния",
+      "sitelinks": 99,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Integrated_circuit",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Integrated_circuit",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF",
+        "es": "https://es.wikipedia.org/wiki/Circuito_integrado",
+        "fr": "https://fr.wikipedia.org/wiki/Circuit_int%C3%A9gr%C3%A9",
+        "de": "https://de.wikipedia.org/wiki/Integrierter_Schaltkreis",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%D8%A9_%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%81%D1%85%D0%B5%D0%BC%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/NXP%20PCF8577C%20LCD%20driver%20with%20I%C2%B2C%20%28Colour%20Corrected%29.jpg"
+    },
+    {
+      "id": "Q58715",
+      "name": "Great Leap Forward",
+      "nameRu": "Большой скачок",
+      "category": "society-administration",
+      "year": 1958,
+      "month": 2,
+      "endYear": 1962,
+      "approximateDate": true,
+      "tagline": "1958–1962 Chinese socioeconomic campaign",
+      "taglineRu": "Экономико-политическая программа Мао Цзэдуна",
+      "sitelinks": 73,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Leap_Forward",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Great_Leap_Forward",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%B7%83%E8%BF%9B",
+        "es": "https://es.wikipedia.org/wiki/Gran_Salto_Adelante",
+        "fr": "https://fr.wikipedia.org/wiki/Grand_Bond_en_avant",
+        "de": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Sprung_nach_vorn",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%81%D8%B2%D8%A9_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85%D8%A9_%D9%84%D9%84%D8%A3%D9%85%D8%A7%D9%85",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D1%81%D0%BA%D0%B0%D1%87%D0%BE%D0%BA"
+      },
+      "countries": [
+        "Q148"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/People%27s%20commone%20canteen3.jpg"
+    },
+    {
+      "id": "Q591623",
+      "name": "Silent Spring",
+      "nameRu": "Безмолвная весна",
+      "category": "environment-geology",
+      "year": 1962,
+      "month": 9,
+      "approximateDate": true,
+      "tagline": "essay by Rachel Carson",
+      "taglineRu": "книга Рейчел Карсон",
+      "sitelinks": 41,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Silent_Spring",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Silent_Spring",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%AF%82%E9%9D%99%E7%9A%84%E6%98%A5%E5%A4%A9",
+        "es": "https://es.wikipedia.org/wiki/Primavera_silenciosa",
+        "fr": "https://fr.wikipedia.org/wiki/Printemps_silencieux",
+        "de": "https://de.wikipedia.org/wiki/Der_stumme_Fr%C3%BChling",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9_%D8%A7%D9%84%D8%B5%D8%A7%D9%85%D8%AA_(%D9%83%D8%AA%D8%A7%D8%A8)",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B7%D0%BC%D0%BE%D0%BB%D0%B2%D0%BD%D0%B0%D1%8F_%D0%B2%D0%B5%D1%81%D0%BD%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Udaberri%20isila.jpg"
+    },
+    {
+      "id": "Q585962",
+      "name": "Civil Rights Act of 1964",
+      "nameRu": "Закон о гражданских правах (1964)",
+      "category": "law-jurisprudence",
+      "year": 1964,
+      "month": 7,
+      "approximateDate": true,
+      "tagline": "landmark U.S. civil rights and labor law",
+      "taglineRu": "историческое законодательство",
+      "sitelinks": 43,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964",
+        "zh": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4%E6%B0%91%E6%AC%8A%E6%B3%95%E6%A1%88",
+        "es": "https://es.wikipedia.org/wiki/Ley_de_Derechos_Civiles_de_1964",
+        "fr": "https://fr.wikipedia.org/wiki/Civil_Rights_Act_de_1964",
+        "de": "https://de.wikipedia.org/wiki/Civil_Rights_Act_of_1964",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82_%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9_%D9%84%D8%B9%D8%A7%D9%85_1964",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD_%D0%BE_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D1%85_%D0%BF%D1%80%D0%B0%D0%B2%D0%B0%D1%85_(1964)"
+      },
+      "countries": [
+        "Q30"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Civilrightsact1964.jpg"
+    },
+    {
+      "id": "Q186444",
+      "name": "Treaty on the Non-Proliferation of Nuclear Weapons",
+      "nameRu": "Договор о нераспространении ядерного оружия",
+      "category": "law-jurisprudence",
+      "year": 1968,
+      "month": 7,
+      "approximateDate": true,
+      "tagline": "international treaty limiting the spread of nuclear weapons",
+      "taglineRu": "многосторонний международный акт 1968 года",
+      "sitelinks": 79,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Treaty_on_the_Non-Proliferation_of_Nuclear_Weapons",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Treaty_on_the_Non-Proliferation_of_Nuclear_Weapons",
+        "zh": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E6%89%A9%E6%95%A3%E6%A0%B8%E6%AD%A6%E5%99%A8%E6%9D%A1%E7%BA%A6",
+        "es": "https://es.wikipedia.org/wiki/Tratado_de_No_Proliferaci%C3%B3n_Nuclear",
+        "fr": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_la_non-prolif%C3%A9ration_des_armes_nucl%C3%A9aires",
+        "de": "https://de.wikipedia.org/wiki/Atomwaffensperrvertrag",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D9%87%D8%AF%D8%A9_%D8%A7%D9%84%D8%AD%D8%AF_%D9%85%D9%86_%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1_%D8%A7%D9%84%D8%A3%D8%B3%D9%84%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80_%D0%BE_%D0%BD%D0%B5%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8_%D1%8F%D0%B4%D0%B5%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D1%8F"
+      },
+      "countries": [
+        "Q237",
+        "Q183"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/NPT%20parties.svg"
+    },
+    {
+      "id": "Q257758",
+      "name": "protests of 1968",
+      "nameRu": "Протесты 1968 года",
+      "category": "social-movements",
+      "year": 1968,
+      "approximateDate": true,
+      "tagline": "protest",
+      "taglineRu": "Протестные выступления против участия США в войне во Вьетнаме",
+      "sitelinks": 30,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Protests_of_1968",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Protests_of_1968",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%85%AD%E5%85%AB%E8%BF%90%E5%8A%A8",
+        "es": "https://es.wikipedia.org/wiki/Movimientos_sociales_de_1968",
+        "fr": "https://fr.wikipedia.org/wiki/Mouvements_sociaux_de_1968_dans_le_monde",
+        "de": "https://de.wikipedia.org/wiki/68er-Bewegung",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA_1968",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82%D1%8B_1968_%D0%B3%D0%BE%D0%B4%D0%B0"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q1420512",
+      "name": "Nixon Shock",
+      "nameRu": "Никсоновский шок",
+      "category": "commerce-finance",
+      "year": 1971,
+      "month": 8,
+      "approximateDate": true,
+      "tagline": "1971 decoupling of the US dollar from gold",
+      "sitelinks": 23,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nixon_shock",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Nixon_shock",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%85%8B%E6%A3%AE%E8%A1%9D%E6%93%8A",
+        "es": "https://es.wikipedia.org/wiki/Nixon_shock",
+        "de": "https://de.wikipedia.org/wiki/Nixon-Schock",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B5%D8%AF%D9%85%D8%A9_%D9%86%D9%8A%D9%83%D8%B3%D9%88%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D1%81%D0%BE%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%88%D0%BE%D0%BA"
+      },
+      "countries": [
+        "Q30"
+      ]
+    },
+    {
+      "id": "Q316817",
+      "name": "1973 oil crisis",
+      "nameRu": "Нефтяной кризис 1973 года",
+      "category": "energy-industry",
+      "year": 1973,
+      "month": 10,
+      "endYear": 1974,
+      "endMonth": 3,
+      "approximateDate": true,
+      "tagline": "1973 petroleum shortage",
+      "taglineRu": "период Холодной войны 1973—1974 годов",
+      "sitelinks": 63,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/1973_oil_crisis",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/1973_oil_crisis",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9F%B3%E6%B2%B9%E5%8D%B1%E6%9C%BA",
+        "es": "https://es.wikipedia.org/wiki/Crisis_del_petr%C3%B3leo_de_1973",
+        "fr": "https://fr.wikipedia.org/wiki/Premier_choc_p%C3%A9trolier",
+        "de": "https://de.wikipedia.org/wiki/%C3%96lkrise_1973",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B8%D8%B1_%D8%A7%D9%84%D9%86%D9%81%D8%B7_1973",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%BE%D0%B9_%D0%BA%D1%80%D0%B8%D0%B7%D0%B8%D1%81_1973_%D0%B3%D0%BE%D0%B4%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/U.S.%20gas%20rationing%20stamps%201974.jpg"
+    },
+    {
+      "id": "Q5868867",
+      "name": "Eradication of smallpox",
+      "nameRu": "Ликвидация оспы",
+      "category": "public-health",
+      "year": 1980,
+      "month": 5,
+      "tagline": "Global eradication of smallpox certified by the World Health Organization in 1980",
+      "taglineRu": "Всемирная ликвидация оспы, официально подтверждённая ВОЗ в 1980 году",
+      "sitelinks": 6,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/History_of_smallpox",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/History_of_smallpox",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%AC%D8%AF%D8%B1%D9%8A"
+      },
+      "fameSitelinks": 152,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Smallpox",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E8%8A%B1",
+        "es": "https://es.wikipedia.org/wiki/Viruela",
+        "fr": "https://fr.wikipedia.org/wiki/Variole",
+        "de": "https://de.wikipedia.org/wiki/Pocken",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%AF%D8%B1%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BE%D1%81%D0%BF%D0%B0"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q12199",
+      "name": "HIV/AIDS",
+      "nameRu": "синдром приобретённого иммунного дефицита",
+      "category": "public-health",
+      "year": 1981,
+      "month": 6,
+      "tagline": "spectrum of conditions caused by HIV infection",
+      "taglineRu": "заболевание человека",
+      "sitelinks": 213,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/HIV/AIDS",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/HIV/AIDS",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%89%BE%E6%BB%8B%E7%97%85",
+        "es": "https://es.wikipedia.org/wiki/VIH/sida",
+        "fr": "https://fr.wikipedia.org/wiki/Syndrome_d%27immunod%C3%A9ficience_acquise",
+        "de": "https://de.wikipedia.org/wiki/AIDS",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%AF%D8%B2",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC_%D0%BF%D1%80%D0%B8%D0%BE%D0%B1%D1%80%D0%B5%D1%82%D1%91%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D0%BC%D0%BC%D1%83%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B4%D0%B5%D1%84%D0%B8%D1%86%D0%B8%D1%82%D0%B0"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Human%20Immunodeficency%20Virus%20-%20stylized%20rendering.jpg"
+    },
+    {
+      "id": "Q219438",
+      "name": "Montreal Protocol",
+      "nameRu": "Монреальский протокол",
+      "category": "environment-geology",
+      "year": 1987,
+      "month": 9,
+      "approximateDate": true,
+      "tagline": "environmental protocol designed to protect the ozone layer",
+      "taglineRu": "международный протокол к Венской конвенции об охране озонового слоя 1985 года",
+      "sitelinks": 47,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montreal_Protocol",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Montreal_Protocol",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E5%88%A9%E5%B0%94%E8%AE%AE%E5%AE%9A%E4%B9%A6",
+        "es": "https://es.wikipedia.org/wiki/Protocolo_de_Montreal",
+        "fr": "https://fr.wikipedia.org/wiki/Protocole_de_Montr%C3%A9al",
+        "de": "https://de.wikipedia.org/wiki/Montreal-Protokoll",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84_%D9%85%D9%88%D9%86%D8%AA%D8%B1%D9%8A%D8%A7%D9%84",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BD%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB"
+      },
+      "countries": [
+        "Q16"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20Kerry%20Delivers%20Remarks%20About%20the%20Montreal%20Protocol%20in%20Kigali%20%2830319892895%29.jpg"
+    },
+    {
+      "id": "Q7825",
+      "name": "World Trade Organization",
+      "nameRu": "Всемирная торговая организация",
+      "category": "commerce-finance",
+      "year": 1995,
+      "month": 1,
+      "tagline": "intergovernmental organization that intends to supervise and liberalize international trade",
+      "taglineRu": "международная организация",
+      "sitelinks": 154,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+        "zh": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E8%B4%B8%E6%98%93%E7%BB%84%E7%BB%87",
+        "es": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Mundial_del_Comercio",
+        "fr": "https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce",
+        "de": "https://de.wikipedia.org/wiki/Welthandelsorganisation",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%92%D1%81%D0%B5%D0%BC%D0%B8%D1%80%D0%BD%D0%B0%D1%8F_%D1%82%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F"
+      },
+      "countries": [
+        "Q39"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fourth%20Global%20Review%20of%20Aid%20for%20Trade%201691%20%289237986689%29.jpg"
+    },
+    {
+      "id": "Q95",
+      "name": "Founding of Google",
+      "nameRu": "Основание Google",
+      "category": "communication",
+      "year": 1998,
+      "month": 9,
+      "tagline": "American multinational technology company, a subsidiary of Alphabet Inc.",
+      "taglineRu": "американская транснациональная корпорация",
+      "sitelinks": 212,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Google",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Google",
+        "zh": "https://zh.wikipedia.org/wiki/Google",
+        "es": "https://es.wikipedia.org/wiki/Google",
+        "fr": "https://fr.wikipedia.org/wiki/Google",
+        "de": "https://de.wikipedia.org/wiki/Google_LLC",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84",
+        "ru": "https://ru.wikipedia.org/wiki/Google_(%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F)"
+      },
+      "countries": [
+        "Q30"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Googleplex%20HQ%20%28cropped%29.jpg"
+    },
+    {
+      "id": "Q52",
+      "name": "Launch of Wikipedia",
+      "nameRu": "Запуск Википедии",
+      "category": "communication",
+      "year": 2001,
+      "month": 1,
+      "tagline": "free multilingual online encyclopedia",
+      "taglineRu": "многоязычная интернет-энциклопедия со свободным контентом",
+      "sitelinks": 382,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wikipedia",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Wikipedia",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91",
+        "es": "https://es.wikipedia.org/wiki/Wikipedia",
+        "fr": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia",
+        "de": "https://de.wikipedia.org/wiki/Wikipedia",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
+      },
+      "countries": [
+        "Q30"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wikipedia%20Portal%20Screenshot%20%282022%29.svg"
+    },
+    {
+      "id": "Q5099981",
+      "name": "China joins the WTO",
+      "nameRu": "Вступление Китая в ВТО",
+      "category": "commerce-finance",
+      "year": 2001,
+      "month": 12,
+      "tagline": "Chinese participation in the WTO",
+      "sitelinks": 6,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/China_and_the_World_Trade_Organization",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/China_and_the_World_Trade_Organization",
+        "zh": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%B8%8E%E4%B8%96%E7%95%8C%E8%B4%B8%E6%98%93%E7%BB%84%E7%BB%87",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D9%88%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q47488",
+      "name": "International Criminal Court",
+      "nameRu": "Международный уголовный суд",
+      "category": "law-jurisprudence",
+      "year": 2002,
+      "month": 7,
+      "tagline": "intergovernmental organization and international tribunal",
+      "taglineRu": "международный орган уголовной юстиции",
+      "sitelinks": 116,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Criminal_Court",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/International_Criminal_Court",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E5%88%91%E4%BA%8B%E6%B3%95%E9%99%A2",
+        "es": "https://es.wikipedia.org/wiki/Corte_Penal_Internacional",
+        "fr": "https://fr.wikipedia.org/wiki/Cour_p%C3%A9nale_internationale",
+        "de": "https://de.wikipedia.org/wiki/Internationaler_Strafgerichtshof",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D1%83%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%B4"
+      },
+      "countries": [
+        "Q55"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Internationaler%20Strafgerichtshof%20Den%20Haag.jpg"
+    },
+    {
+      "id": "Q866",
+      "name": "Launch of YouTube",
+      "nameRu": "Запуск YouTube",
+      "category": "media-culture",
+      "year": 2005,
+      "month": 2,
+      "tagline": "American video-sharing platform owned by Alphabet Inc.",
+      "taglineRu": "сервис видеохостинга от Google LLC",
+      "sitelinks": 248,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/YouTube",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/YouTube",
+        "zh": "https://zh.wikipedia.org/wiki/YouTube",
+        "es": "https://es.wikipedia.org/wiki/YouTube",
+        "fr": "https://fr.wikipedia.org/wiki/YouTube",
+        "de": "https://de.wikipedia.org/wiki/YouTube",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%AA%D9%8A%D9%88%D8%A8",
+        "ru": "https://ru.wikipedia.org/wiki/YouTube"
+      },
+      "countries": [
+        "Q30"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/YouTube%20results%20screenshot.jpg"
+    },
+    {
+      "id": "Q45578",
+      "name": "2008 United States presidential election",
+      "nameRu": "Президентские выборы в США в 2008 году",
+      "category": "society-administration",
+      "year": 2008,
+      "month": 11,
+      "approximateDate": true,
+      "tagline": "56th quadrennial U.S. presidential election",
+      "taglineRu": "56-е последовательные выборы президента и вице-президента США",
+      "sitelinks": 80,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/2008_United_States_presidential_election",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/2008_United_States_presidential_election",
+        "zh": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE",
+        "es": "https://es.wikipedia.org/wiki/Elecciones_presidenciales_de_Estados_Unidos_de_2008",
+        "fr": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_2008",
+        "de": "https://de.wikipedia.org/wiki/Pr%C3%A4sidentschaftswahl_in_den_Vereinigten_Staaten_2008",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9_2008",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D1%8B_%D0%B2_%D0%A1%D0%A8%D0%90_(2008)"
+      },
+      "countries": [
+        "Q30"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ElectoralCollege2008.svg"
+    },
+    {
+      "id": "Q131723",
+      "name": "Bitcoin",
+      "nameRu": "Биткоин",
+      "category": "commerce-finance",
+      "year": 2009,
+      "month": 1,
+      "tagline": "digital cash system and associated currency",
+      "taglineRu": "система электронной наличности и используемая ей валютная единица",
+      "sitelinks": 155,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bitcoin",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Bitcoin",
+        "zh": "https://zh.wikipedia.org/wiki/%E6%AF%94%E7%89%B9%E5%B8%81",
+        "es": "https://es.wikipedia.org/wiki/Bitcoin",
+        "fr": "https://fr.wikipedia.org/wiki/Bitcoin",
+        "de": "https://de.wikipedia.org/wiki/Bitcoin",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA%D9%83%D9%88%D9%8A%D9%86",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%BE%D0%B8%D0%BD"
+      },
+      "countries": [
+        "Q929",
+        "Q792"
+      ]
+    },
+    {
+      "id": "Q171178",
+      "name": "Fukushima Daiichi nuclear disaster",
+      "nameRu": "Авария на АЭС Фукусима-1",
+      "category": "environment-geology",
+      "year": 2011,
+      "month": 3,
+      "approximateDate": true,
+      "tagline": "2011 nuclear disaster in Japan",
+      "taglineRu": "радиационная авария в Японии 11 марта  2011 года",
+      "sitelinks": 74,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B2%9B%E7%AC%AC%E4%B8%80%E6%A0%B8%E7%94%B5%E7%AB%99%E4%BA%8B%E6%95%85",
+        "es": "https://es.wikipedia.org/wiki/Accidente_nuclear_de_Fukushima_I",
+        "fr": "https://fr.wikipedia.org/wiki/Accident_nucl%C3%A9aire_de_Fukushima",
+        "de": "https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Fukushima",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%B1%D8%AB%D8%A9_%D9%81%D9%88%D9%83%D9%88%D8%B4%D9%8A%D9%85%D8%A7",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D0%B0%D1%80%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%90%D0%AD%D0%A1_%D0%A4%D1%83%D0%BA%D1%83%D1%81%D0%B8%D0%BC%D0%B0-1"
+      },
+      "countries": [
+        "Q17"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Appearance%20of%20Fukushima%20I%20Nuclear%20Power%20Plant%20Unit%203%20after%20the%20explosion%2020110315.jpg"
+    },
+    {
+      "id": "Q17310682",
+      "name": "CRISPR-Cas9 gene editing",
+      "nameRu": "Редактирование генов CRISPR-Cas9",
+      "category": "medicine-health",
+      "year": 2012,
+      "month": 6,
+      "tagline": "biochemical method to cut and edit DNA",
+      "taglineRu": "биохимический метод редактирования ДНК",
+      "sitelinks": 34,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
+        "zh": "https://zh.wikipedia.org/wiki/CRISPR/Cas9%E5%9F%BA%E5%9B%A0%E7%B7%A8%E8%BC%AF%E6%8A%80%E8%A1%93",
+        "es": "https://es.wikipedia.org/wiki/CRISPR/Cas",
+        "fr": "https://fr.wikipedia.org/wiki/Ciseaux_%C3%A0_ADN",
+        "de": "https://de.wikipedia.org/wiki/CRISPR/Cas-Methode",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D8%AF%D9%8A%D9%84_%D9%83%D8%B1%D9%8A%D8%B3%D8%A8%D8%B1"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/NHGRI-97218.jpg"
+    },
+    {
+      "id": "Q13644106",
+      "name": "Edward Snowden surveillance disclosures",
+      "nameRu": "Разоблачения массовой слежки Эдварда Сноудена",
+      "category": "society-administration",
+      "year": 2013,
+      "month": 6,
+      "tagline": "disclosures of NSA and related global espionage",
+      "sitelinks": 22,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Snowden_disclosures",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Snowden_disclosures",
+        "es": "https://es.wikipedia.org/wiki/Revelaciones_sobre_la_red_de_vigilancia_mundial_(2013-2015)",
+        "fr": "https://fr.wikipedia.org/wiki/R%C3%A9v%C3%A9lations_d%27Edward_Snowden",
+        "de": "https://de.wikipedia.org/wiki/Globale_%C3%9Cberwachungs-_und_Spionageaff%C3%A4re",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%83%D8%B4%D9%81_%D8%A7%D9%84%D8%AA%D9%86%D8%B5%D8%AA_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B7%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE%D0%B9_%D1%81%D0%BB%D0%B5%D0%B6%D0%BA%D0%B8_%D0%B2_2013_%D0%B3%D0%BE%D0%B4%D1%83"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q21707860",
+      "name": "Paris Agreement",
+      "nameRu": "Парижское соглашение по климату",
+      "category": "environment-geology",
+      "year": 2015,
+      "month": 12,
+      "approximateDate": true,
+      "tagline": "2015 international treaty regarding climate change",
+      "taglineRu": "соглашение в рамках Рамочной конвенции ООН об изменении климата",
+      "sitelinks": 90,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paris_Agreement",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Paris_Agreement",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%8D%94%E5%AE%9A",
+        "es": "https://es.wikipedia.org/wiki/Acuerdo_de_Par%C3%ADs",
+        "fr": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat",
+        "de": "https://de.wikipedia.org/wiki/%C3%9Cbereinkommen_von_Paris",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D8%AA%D9%81%D8%A7%D9%82_%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3_%D9%84%D9%84%D9%85%D9%86%D8%A7%D8%AE",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B8%D0%B6%D1%81%D0%BA%D0%BE%D0%B5_%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%B5_(2015)"
+      },
+      "countries": [
+        "Q142"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ParisAgreement.svg"
+    },
+    {
+      "id": "Q21738197",
+      "name": "First Falcon 9 booster landing",
+      "nameRu": "Первая посадка первой ступени Falcon 9",
+      "category": "transportation",
+      "year": 2015,
+      "month": 12,
+      "tagline": "20th launch of the Falcon 9 rocket, carrying 11 Orbcomm-OG2 satellites; first landing of an orbital rocket first stage",
+      "sitelinks": 6,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Falcon_9_flight_20",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Falcon_9_flight_20",
+        "es": "https://es.wikipedia.org/wiki/Falcon_9_Vuelo_20",
+        "de": "https://de.wikipedia.org/wiki/Falcon-9-Flug_20"
+      },
+      "fameSitelinks": 63,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Falcon_9",
+        "zh": "https://zh.wikipedia.org/wiki/%E7%8D%B5%E9%B7%B99%E8%99%9F%E9%81%8B%E8%BC%89%E7%81%AB%E7%AE%AD",
+        "es": "https://es.wikipedia.org/wiki/Falcon_9",
+        "fr": "https://fr.wikipedia.org/wiki/Falcon_9",
+        "de": "https://de.wikipedia.org/wiki/Falcon_9",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D9%84%D9%83%D9%88%D9%86_9",
+        "ru": "https://ru.wikipedia.org/wiki/Falcon_9"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ORBCOMM-2%20%2823833499336%29.jpg"
+    },
+    {
+      "id": "Q85810444",
+      "name": "Transformer (Attention Is All You Need)",
+      "nameRu": "Трансформер (Attention Is All You Need)",
+      "category": "science-theory",
+      "year": 2017,
+      "month": 6,
+      "tagline": "machine-learning model architecture first developed by Google Brain",
+      "sitelinks": 42,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+        "zh": "https://zh.wikipedia.org/wiki/Transformer%E6%9E%B6%E6%9E%84",
+        "es": "https://es.wikipedia.org/wiki/Transformador_(modelo_de_aprendizaje_autom%C3%A1tico)",
+        "fr": "https://fr.wikipedia.org/wiki/Transformeur",
+        "de": "https://de.wikipedia.org/wiki/Transformer_(Maschinelles_Lernen)",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%88%D9%84_(%D8%AA%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A2%D9%84%D8%A9)",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B5%D1%80_(%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F)"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q42133786",
+      "name": "MeToo movement",
+      "nameRu": "Me Too",
+      "category": "social-movements",
+      "year": 2017,
+      "month": 10,
+      "tagline": "movement denouncing sexual assault and harassment",
+      "taglineRu": "хэштег против сексуальных домогательств и харассмента",
+      "sitelinks": 72,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/MeToo_movement",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/MeToo_movement",
+        "zh": "https://zh.wikipedia.org/wiki/%EF%BC%83MeToo",
+        "es": "https://es.wikipedia.org/wiki/Me_Too_(movimiento)",
+        "fr": "https://fr.wikipedia.org/wiki/Mouvement_MeToo",
+        "de": "https://de.wikipedia.org/wiki/MeToo",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%A7_%D8%A3%D9%8A%D8%B6%D8%A7_(%D9%87%D8%A7%D8%B4%D8%AA%D8%A7%D8%AC)",
+        "ru": "https://ru.wikipedia.org/wiki/Me_Too_(%D1%85%D0%B5%D1%88%D1%82%D0%B5%D0%B3)"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MeToo%20hashtag%20digital%20text%20on%20RGB%20screen%202017-12-09%20version%2014%20%28pattern%29.jpg"
+    },
+    {
+      "id": "Q3944788",
+      "name": "First image of a black hole",
+      "nameRu": "Первый снимок чёрной дыры",
+      "category": "science-theory",
+      "year": 2019,
+      "month": 4,
+      "tagline": "project to create a global interferometric telescope array",
+      "taglineRu": "проект по созданию большого массива телескопов",
+      "sitelinks": 41,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope",
+        "zh": "https://zh.wikipedia.org/wiki/%E4%BA%8B%E4%BB%B6%E8%A6%96%E7%95%8C%E6%9C%9B%E9%81%A0%E9%8F%A1",
+        "es": "https://es.wikipedia.org/wiki/Telescopio_del_Horizonte_de_Sucesos",
+        "fr": "https://fr.wikipedia.org/wiki/Event_Horizon_Telescope",
+        "de": "https://de.wikipedia.org/wiki/Event_Horizon_Telescope",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%A3%D9%81%D9%82_%D8%A7%D9%84%D8%AD%D8%AF%D8%AB",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D1%81%D0%BA%D0%BE%D0%BF_%D0%B3%D0%BE%D1%80%D0%B8%D0%B7%D0%BE%D0%BD%D1%82%D0%B0_%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Event%20Horizon%20Telescope%20Collaboration%20%28testing-general-relativity-with-the-event-horizon%29.jpg"
+    },
+    {
+      "id": "Q60827595",
+      "name": "AlphaFold",
+      "nameRu": "AlphaFold",
+      "category": "science-theory",
+      "year": 2020,
+      "month": 11,
+      "tagline": "software by DeepMind that has predicated how every protein folds",
+      "taglineRu": "программное обеспечение для предсказания структур белков",
+      "sitelinks": 29,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/AlphaFold",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/AlphaFold",
+        "zh": "https://zh.wikipedia.org/wiki/AlphaFold",
+        "es": "https://es.wikipedia.org/wiki/AlphaFold",
+        "fr": "https://fr.wikipedia.org/wiki/AlphaFold",
+        "de": "https://de.wikipedia.org/wiki/AlphaFold",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81%D8%A7%D9%81%D9%88%D9%84%D8%AF",
+        "ru": "https://ru.wikipedia.org/wiki/AlphaFold"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Protein%20folding%20figure.png"
+    },
+    {
+      "id": "Q87719492",
+      "name": "COVID-19 vaccine",
+      "nameRu": "вакцина против COVID-19",
+      "category": "medicine-health",
+      "year": 2020,
+      "month": 12,
+      "tagline": "vaccine against SARS-CoV-2 coronavirus",
+      "taglineRu": "Тип вакцин против COVID-19",
+      "sitelinks": 84,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/COVID-19_vaccine",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/COVID-19_vaccine",
+        "zh": "https://zh.wikipedia.org/wiki/2019%E5%86%A0%E7%8A%B6%E7%97%85%E6%AF%92%E7%97%85%E7%96%AB%E8%8B%97",
+        "es": "https://es.wikipedia.org/wiki/Vacuna_contra_la_COVID-19",
+        "fr": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_Covid-19",
+        "de": "https://de.wikipedia.org/wiki/COVID-19-Impfstoff",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%84%D9%82%D8%A7%D8%AD_%D9%83%D9%88%D9%81%D9%8A%D8%AF-19",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BA%D1%86%D0%B8%D0%BD%D0%B0_%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2_COVID-19"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2020%2012%2027%20mas%20vacunados%20en%20la%20residencia%20mixta%201.jpg"
+    },
+    {
+      "id": "Q186447",
+      "name": "James Webb Space Telescope",
+      "nameRu": "Космический телескоп «Джеймс Уэбб»",
+      "category": "expedition",
+      "year": 2021,
+      "month": 12,
+      "tagline": "NASA/ESA/CSA space infrared telescope launched in 2021",
+      "taglineRu": "орбитальная обсерватория",
+      "sitelinks": 105,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+        "zh": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E9%9F%A6%E4%BC%AF%E5%A4%AA%E7%A9%BA%E6%9C%9B%E8%BF%9C%E9%95%9C",
+        "es": "https://es.wikipedia.org/wiki/Telescopio_espacial_James_Webb",
+        "fr": "https://fr.wikipedia.org/wiki/James_Webb_(t%C3%A9lescope_spatial)",
+        "de": "https://de.wikipedia.org/wiki/James-Webb-Weltraumteleskop",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%AC%D9%8A%D9%85%D8%B3_%D9%88%D9%8A%D8%A8_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81_%D0%A3%D1%8D%D0%B1%D0%B1_(%D1%82%D0%B5%D0%BB%D0%B5%D1%81%D0%BA%D0%BE%D0%BF)"
+      },
+      "countries": [],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/JWST%20spacecraft%20model%202.png"
+    },
+    {
+      "id": "Q114496074",
+      "name": "Day of Eight Billion",
+      "nameRu": "День восьми миллиардов",
+      "category": "society-administration",
+      "year": 2022,
+      "month": 11,
+      "approximateDate": true,
+      "tagline": "day when the world's population reached 8 billion",
+      "taglineRu": "день, когда население Земли достигло 8 миллиардов",
+      "sitelinks": 10,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Day_of_Eight_Billion",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Day_of_Eight_Billion",
+        "es": "https://es.wikipedia.org/wiki/D%C3%ADa_de_los_8000_millones",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9_%D9%85%D9%84%D9%8A%D8%A7%D8%B1",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BD%D1%8C_%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B8_%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%B0%D1%80%D0%B4%D0%BE%D0%B2"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q5510277",
+      "name": "First controlled fusion ignition",
+      "nameRu": "Первое управляемое термоядерное зажигание",
+      "category": "energy-industry",
+      "year": 2022,
+      "month": 12,
+      "tagline": "the point at which a nuclear fusion reaction becomes self-sustaining",
+      "sitelinks": 8,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fusion_ignition",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Fusion_ignition",
+        "fr": "https://fr.wikipedia.org/wiki/Seuil_d%27ignition_(fusion_nucl%C3%A9aire)",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B4%D8%AA%D8%B9%D8%A7%D9%84_%D8%A7%D9%86%D8%AF%D9%85%D8%A7%D8%AC%D9%8A"
+      },
+      "fameSitelinks": 27,
+      "fameArticleUrls": {
+        "en": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AE%B6%E9%BB%9E%E7%81%AB%E8%A8%AD%E6%96%BD",
+        "es": "https://es.wikipedia.org/wiki/National_Ignition_Facility",
+        "fr": "https://fr.wikipedia.org/wiki/National_Ignition_Facility",
+        "de": "https://de.wikipedia.org/wiki/National_Ignition_Facility",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B4%D8%A3%D8%A9_%D8%A7%D9%84%D8%A5%D8%B4%D8%B9%D8%A7%D9%84_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+        "ru": "https://ru.wikipedia.org/wiki/National_Ignition_Facility"
+      },
+      "countries": []
+    },
+    {
+      "id": "Q18346001",
+      "name": "Chang'e 6",
+      "nameRu": "Чанъэ-6",
+      "category": "expedition",
+      "year": 2024,
+      "month": 5,
+      "tagline": "Chinese uncrewed lunar expedition",
+      "sitelinks": 33,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chang%27e_6",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Chang%27e_6",
+        "zh": "https://zh.wikipedia.org/wiki/%E5%AB%A6%E5%A8%A5%E5%85%AD%E5%8F%B7",
+        "es": "https://es.wikipedia.org/wiki/Chang%27e_6",
+        "fr": "https://fr.wikipedia.org/wiki/Chang%27e_6",
+        "de": "https://de.wikipedia.org/wiki/Chang%E2%80%99e_6",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D8%A7%D9%86%D8%AC_%D8%A2%D9%87_6",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D0%BD%D1%8A%D1%8D-6"
+      },
+      "countries": [
+        "Q148"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chang%27e%206%20mockup%20at%20IAC%202024%2002.jpg"
+    },
+    {
+      "id": "Q108456694",
+      "name": "Artificial Intelligence Act",
+      "nameRu": "Закон Евросоюза об ИИ",
+      "category": "law-jurisprudence",
+      "year": 2024,
+      "month": 7,
+      "approximateDate": true,
+      "tagline": "European Union regulation on artificial intelligence",
+      "taglineRu": "нормативный акт Европейского союза об искусственном интеллекте",
+      "sitelinks": 39,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Artificial_Intelligence_Act",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Artificial_Intelligence_Act",
+        "zh": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95",
+        "es": "https://es.wikipedia.org/wiki/Ley_de_Inteligencia_Artificial",
+        "fr": "https://fr.wikipedia.org/wiki/R%C3%A8glement_sur_l%27intelligence_artificielle",
+        "de": "https://de.wikipedia.org/wiki/Verordnung_%C3%BCber_k%C3%BCnstliche_Intelligenz",
+        "ar": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD_%D0%95%D0%B2%D1%80%D0%BE%D1%81%D0%BE%D1%8E%D0%B7%D0%B0_%D0%BE%D0%B1_%D0%98%D0%98"
+      },
+      "countries": [
+        "Q458"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/EKO%20-%20AI%20ACT%20-%20Strasbourg%20Parliament%20-%2052886760084.jpg"
+    },
+    {
+      "id": "Q131404510",
+      "name": "Fall of the Assad regime",
+      "nameRu": "Падение режима Асада",
+      "category": "revolution",
+      "year": 2024,
+      "month": 12,
+      "approximateDate": true,
+      "tagline": "End of Assadist rule in Syria",
+      "taglineRu": "завершение правления Асадов в Сирии",
+      "sitelinks": 33,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fall_of_the_Assad_regime",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Fall_of_the_Assad_regime",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%96%A9%E5%BE%B7%E6%94%BF%E6%AC%8A%E5%9E%AE%E5%8F%B0",
+        "es": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_la_dinast%C3%ADa_%C3%81sad",
+        "fr": "https://fr.wikipedia.org/wiki/Chute_du_r%C3%A9gime_Assad",
+        "de": "https://de.wikipedia.org/wiki/Sturz_des_Assad-Regimes",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D9%88%D8%B7_%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D8%A3%D8%B3%D8%AF",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B0_%D0%90%D1%81%D0%B0%D0%B4%D0%B0"
+      },
+      "countries": [
+        "Q131404661"
+      ]
+    },
+    {
+      "id": "Q16947045",
+      "name": "Artemis II",
+      "nameRu": "Артемида-2",
+      "category": "expedition",
+      "year": 2026,
+      "month": 4,
+      "tagline": "NASA's first crewed mission aboard the Orion spacecraft using the Space Launch System",
+      "taglineRu": "первая миссия по пилотируемому облёту Луны в рамках программы NASA «Артемида»",
+      "sitelinks": 72,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Artemis_II",
+      "articleUrls": {
+        "en": "https://en.wikipedia.org/wiki/Artemis_II",
+        "zh": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8F%90%E7%B1%B3%E7%B5%B22%E8%99%9F",
+        "es": "https://es.wikipedia.org/wiki/Artemis_II",
+        "fr": "https://fr.wikipedia.org/wiki/Artemis_II",
+        "de": "https://de.wikipedia.org/wiki/Artemis_2",
+        "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%AA%D9%8A%D9%85%D8%B3_2",
+        "ru": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D1%82%D0%B5%D0%BC%D0%B8%D0%B4%D0%B0-2"
+      },
+      "countries": [
+        "Q30"
+      ],
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Artemis%20II%20Launch%20%28NHQ202604010307%29.jpg"
     }
   ]
 }

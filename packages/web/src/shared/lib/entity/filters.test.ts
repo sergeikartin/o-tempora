@@ -166,6 +166,14 @@ test('visible* keeps L1+L2 curated Profiles only and always pins pinnedSlug even
       categoryGroup: 'social-culture' as const,
       regionTags: ['southern-asia' as Region],
     },
+    {
+      slug: 'roman-empire',
+      fameScore: 95,
+      hasProfile: true as const,
+      isBackdrop: true as const,
+      categoryGroup: 'social-culture' as const,
+      regionTags: ['southern-europe' as Region],
+    },
   ];
 
   expect(
@@ -174,6 +182,14 @@ test('visible* keeps L1+L2 curated Profiles only and always pins pinnedSlug even
   expect(
     visibleEvents(events, buildActiveFilters()).map((e) => e.slug),
   ).toEqual(['ww1', 'printing']);
+
+  // pinnedSlug surfaces a backdrop polity/era excluded from the default view
+  expect(
+    visibleEvents(
+      events,
+      buildActiveFilters(EMPTY_FILTER_SELECTION, 'roman-empire'),
+    ).map((e) => e.slug),
+  ).toEqual(['ww1', 'printing', 'roman-empire']);
 
   // pinnedSlug surfaces a Specialized profiled entity
   expect(

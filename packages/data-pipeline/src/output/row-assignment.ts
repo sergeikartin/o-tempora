@@ -188,7 +188,11 @@ function eventInterval(
     : { start: entry.at, end: undefined };
   const startYear = yearMonthToFractionalYear(period.start);
   const altName = altNames.get(entry.id);
-  const detailLevel = detailLevelIndex(entry.fameScore, 'events');
+  // Pack backdrop polities/eras after all regular Detail Levels so a pinned
+  // backdrop never pushes regular events onto deeper rows.
+  const detailLevel = entry.isBackdrop
+    ? DETAIL_LEVEL_FAME_SCORE_FLOORS.events.length + 1
+    : detailLevelIndex(entry.fameScore, 'events');
 
   if (!isPeriod) {
     const { start, end } = pointInterval(

@@ -353,8 +353,14 @@ export function buildProfileEnvironment(
   const events: LifetimeEvent[] = [];
   for (const event of dataset.events) {
     if (event.id === subject.id || event.slug === subject.slug) continue;
-    const bounds = entitySpan(event, currentYear);
     const connection = connMap.get(event.slug);
+    // Multi-century polities and eras stay out of auto-populated World Events
+    // so they don't crowd out discrete lifetime events; show them only when
+    // explicitly linked in connections.
+    if (event.isBackdrop && !connection) {
+      continue;
+    }
+    const bounds = entitySpan(event, currentYear);
     const overlapsWindow =
       bounds.end.year >= eventsWindowStart &&
       bounds.start.year <= eventsWindowEnd;
