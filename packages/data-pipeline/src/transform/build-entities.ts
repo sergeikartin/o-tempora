@@ -34,9 +34,10 @@ export type Lang = 'en' | 'ru';
 // Wikidata labels and taglines frequently start with a lowercase letter (e.g.
 // "general relativity", "город федерального значения Российской Федерации").
 // Sentence-case the leading letter at output time while preserving brand/camelCase
-// tokens ("iPhone", "mRNA") and nobiliary/Arabic particles ("al-Maʾmun",
-// "аз-Зубайр", "д’Артаньян") where an uppercase letter follows the prefix.
-const PRESERVE_LEADING_LOWERCASE = /^\p{Ll}+(?:\p{Lu}|[-'’]\p{Lu})/u;
+// tokens ("iPhone", "mRNA") and short nobiliary/Arabic particles ("al-Maʾmun",
+// "аз-Зубайр", "д’Артаньян") where an uppercase letter follows a 1–3 letter prefix.
+const PRESERVE_LEADING_LOWERCASE =
+  /^\p{Ll}+(?=\p{Lu})|^\p{Ll}{1,3}[-'’]\p{Lu}/u;
 
 export function capitalizeInitial(text: string): string {
   if (text.length === 0) return text;

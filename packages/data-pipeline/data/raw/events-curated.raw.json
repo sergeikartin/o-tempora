@@ -40,7 +40,7 @@
       "fameSource": "optional bare Wikidata QID — borrow sitelinks and pageviews for fame scoring",
       "date": "optional {year, month?, endYear?, endMonth?, approximate?} — replaces Wikidata-resolved date"
     },
-    "count": 878
+    "count": 987
   },
   "events": [
     {
@@ -179,7 +179,11 @@
     {
       "id": "Q170314",
       "name": "Second Sino-Japanese War",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "Second Sino-Japanese War",
+        "ru": "Вторая японо-китайская война"
+      }
     },
     {
       "id": "Q189266",
@@ -229,7 +233,11 @@
     {
       "id": "Q129864",
       "name": "Indian Mutiny of 1857",
-      "category": "rebellion"
+      "category": "rebellion",
+      "displayName": {
+        "en": "Indian Rebellion of 1857",
+        "ru": "Восстание сипаев"
+      }
     },
     {
       "id": "Q164348",
@@ -239,7 +247,11 @@
     {
       "id": "Q151616",
       "name": "Great Northern War",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "Great Northern War",
+        "ru": "Великая Северная война"
+      }
     },
     {
       "id": "Q179250",
@@ -269,7 +281,11 @@
     {
       "id": "Q178687",
       "name": "First Sino-Japanese War",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "First Sino-Japanese War",
+        "ru": "Первая японо-китайская война"
+      }
     },
     {
       "id": "Q6683",
@@ -489,7 +505,11 @@
     {
       "id": "Q654006",
       "name": "First Northern War",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "Second Northern War",
+        "ru": "Вторая Северная война (1655—1660)"
+      }
     },
     {
       "id": "Q25857",
@@ -507,11 +527,6 @@
       "category": "war"
     },
     {
-      "id": "Q1070342",
-      "name": "King William’s War",
-      "category": "war"
-    },
-    {
       "id": "Q150701",
       "name": "War of the Spanish Succession",
       "category": "war"
@@ -519,16 +534,15 @@
     {
       "id": "Q3052957",
       "name": "War of the Emboabas",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "Emboabas' War",
+        "ru": "Война эмбоабас"
+      }
     },
     {
       "id": "Q976827",
       "name": "Carnatic Wars",
-      "category": "war"
-    },
-    {
-      "id": "Q869045",
-      "name": "Queen Anne’s War",
       "category": "war"
     },
     {
@@ -552,16 +566,6 @@
       "category": "war"
     },
     {
-      "id": "Q517578",
-      "name": "King George’s War",
-      "category": "war"
-    },
-    {
-      "id": "Q154697",
-      "name": "French and Indian War",
-      "category": "war"
-    },
-    {
       "id": "Q699849",
       "name": "Silesian Wars",
       "category": "war"
@@ -574,7 +578,11 @@
     {
       "id": "Q5453768",
       "name": "Rohilla War",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "First Rohilla War",
+        "ru": "Первая рохилльская война"
+      }
     },
     {
       "id": "Q1362209",
@@ -589,7 +597,11 @@
     {
       "id": "Q582594",
       "name": "Cape Frontier Wars",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "Xhosa Wars",
+        "ru": "Войны с коса"
+      }
     },
     {
       "id": "Q207318",
@@ -639,12 +651,20 @@
     {
       "id": "Q2725993",
       "name": "Padri War",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "Padri War",
+        "ru": "Война Падри"
+      }
     },
     {
       "id": "Q22936451",
       "name": "Naning War",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "Naning War",
+        "ru": "Война в Нанинге"
+      }
     },
     {
       "id": "Q856168",
@@ -674,7 +694,11 @@
     {
       "id": "Q4209365",
       "name": "Selangor Civil War",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "Klang War",
+        "ru": "Война в Кланге"
+      }
     },
     {
       "id": "Q277450",
@@ -923,12 +947,20 @@
     {
       "id": "Q139808",
       "name": "Battle of the Maureaco Fields",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Battle of the Catalaunian Plains",
+        "ru": "Битва на Каталаунских полях"
+      }
     },
     {
       "id": "Q1463845",
       "name": "410 sack of Rome",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Sack of Rome (410)",
+        "ru": "Захват Рима готами (410)"
+      }
     },
     {
       "id": "Q14689",
@@ -1013,7 +1045,11 @@
     {
       "id": "Q25628",
       "name": "Great stand on the Ugra river",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Great Stand on the Ugra River",
+        "ru": "Стояние на Угре"
+      }
     },
     {
       "id": "Q2670327",
@@ -1058,12 +1094,20 @@
     {
       "id": "Q4200795",
       "name": "Indian campaign of Alexander the Great",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Indian campaign of Alexander the Great",
+        "ru": "Индийский поход Александра Македонского"
+      }
     },
     {
       "id": "Q456993",
       "name": "Siege of Jerusalem",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Siege of Jerusalem (1099)",
+        "ru": "Осада Иерусалима (1099)"
+      }
     },
     {
       "id": "Q492415",
@@ -1113,12 +1157,11 @@
     {
       "id": "Q844886",
       "name": "Siege of Jerusalem",
-      "category": "military-operation"
-    },
-    {
-      "id": "Q8641370",
-      "name": "Operation Overlord",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Siege of Jerusalem (70 CE)",
+        "ru": "Осада Иерусалима (70)"
+      }
     },
     {
       "id": "Q87779",
@@ -1223,7 +1266,11 @@
     {
       "id": "Q112182472",
       "name": "Umayyad conquest of Sindh",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "Umayyad conquest of Sindh",
+        "ru": "Арабское завоевание Синда"
+      }
     },
     {
       "id": "Q4817850",
@@ -1233,17 +1280,29 @@
     {
       "id": "Q133850450",
       "name": "Sack of Lindisfarne",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Sack of Lindisfarne",
+        "ru": "Набег на Линдисфарн"
+      }
     },
     {
       "id": "Q122942662",
       "name": "Ghaznavid campaigns in India",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Ghaznavid campaigns in India",
+        "ru": "Походы Газневидов в Индию"
+      }
     },
     {
       "id": "Q16957926",
       "name": "Chola invasion of Srivijaya",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Chola invasion of Srivijaya",
+        "ru": "Вторжение Чола в Шривиджаю"
+      }
     },
     {
       "id": "Q1078359",
@@ -1263,7 +1322,11 @@
     {
       "id": "Q24945556",
       "name": "Siege of Angkor",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Siege of Angkor",
+        "ru": "Осада Ангкора"
+      }
     },
     {
       "id": "Q828435",
@@ -1283,7 +1346,11 @@
     {
       "id": "Q589285",
       "name": "Battle of Tondibi",
-      "category": "military-operation"
+      "category": "military-operation",
+      "displayName": {
+        "en": "Battle of Tondibi",
+        "ru": "Битва при Тондиби"
+      }
     },
     {
       "id": "Q2736986",
@@ -1516,11 +1583,6 @@
       "category": "revolution"
     },
     {
-      "id": "Q242099",
-      "name": "Mukden incident",
-      "category": "war"
-    },
-    {
       "id": "Q51658",
       "name": "Children's Crusade",
       "category": "war"
@@ -1653,7 +1715,11 @@
     {
       "id": "Q162665",
       "name": "Nika Riots",
-      "category": "rebellion"
+      "category": "rebellion",
+      "displayName": {
+        "en": "Nika Riots",
+        "ru": "Восстание «Ника»"
+      }
     },
     {
       "id": "Q205887",
@@ -1833,7 +1899,11 @@
     {
       "id": "Q677316",
       "name": "Social War of 91-87 BCE",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "Social War (91–87 BCE)",
+        "ru": "Союзническая война (91—87 до н. э.)"
+      }
     },
     {
       "id": "Q1259218",
@@ -1898,7 +1968,11 @@
     {
       "id": "Q171433",
       "name": "Dolly the sheep",
-      "category": "science-theory"
+      "category": "science-theory",
+      "displayName": {
+        "en": "Cloning of Dolly the Sheep",
+        "ru": "Клонирование овечки Долли"
+      }
     },
     {
       "id": "Q190035",
@@ -1917,6 +1991,10 @@
       "date": {
         "year": 1687,
         "month": 7
+      },
+      "displayName": {
+        "en": "Principia Mathematica (Newton)",
+        "ru": "Математические начала натуральной философии"
       }
     },
     {
@@ -1927,12 +2005,20 @@
     {
       "id": "Q3518429",
       "name": "Aryabhatiya",
-      "category": "science-theory"
+      "category": "science-theory",
+      "displayName": {
+        "en": "Aryabhatiya",
+        "ru": "Ариабхатия"
+      }
     },
     {
       "id": "Q1290001",
       "name": "Brahmasphutasiddhanta",
-      "category": "science-theory"
+      "category": "science-theory",
+      "displayName": {
+        "en": "Brahmasphutasiddhanta",
+        "ru": "Брахмаспхутасиддханта"
+      }
     },
     {
       "id": "Q60535862",
@@ -1973,17 +2059,11 @@
     {
       "id": "Q3984081",
       "name": "Copernican heliocentrism",
-      "category": "science-theory"
-    },
-    {
-      "id": "Q166543",
-      "name": "General anaesthesia",
-      "category": "medicine-health"
-    },
-    {
-      "id": "Q162297",
-      "name": "Hygiene",
-      "category": "public-health"
+      "category": "science-theory",
+      "displayName": {
+        "en": "Copernican heliocentrism",
+        "ru": "Гелиоцентрическая система Коперника"
+      }
     },
     {
       "id": "Q310301",
@@ -2018,12 +2098,20 @@
     {
       "id": "Q204711",
       "name": "US Food and Drug Administration",
-      "category": "public-health"
+      "category": "public-health",
+      "displayName": {
+        "en": "Founding of the FDA",
+        "ru": "Основание FDA"
+      }
     },
     {
       "id": "Q178275",
       "name": "1918–1920 flu pandemic (Spanish flu)",
-      "category": "public-health"
+      "category": "public-health",
+      "displayName": {
+        "en": "1918–1920 flu pandemic (Spanish flu)",
+        "ru": "Испанский грипп"
+      }
     },
     {
       "id": "Q3042914",
@@ -2047,7 +2135,11 @@
     {
       "id": "Q234027",
       "name": "Louise Brown",
-      "category": "medicine-health"
+      "category": "medicine-health",
+      "displayName": {
+        "en": "First IVF birth",
+        "ru": "Первое рождение после ЭКО"
+      }
     },
     {
       "id": "Q81068910",
@@ -2095,7 +2187,11 @@
     {
       "id": "Q13443401",
       "name": "Invention of telephone",
-      "category": "communication"
+      "category": "communication",
+      "displayName": {
+        "en": "Invention of the telephone",
+        "ru": "Изобретение телефона"
+      }
     },
     {
       "id": "Q116434",
@@ -2129,7 +2225,11 @@
     {
       "id": "Q191472",
       "name": "BBC Television Service launch",
-      "category": "media-culture"
+      "category": "media-culture",
+      "displayName": {
+        "en": "Launch of BBC Television",
+        "ru": "Запуск телевидения BBC"
+      }
     },
     {
       "id": "Q177524",
@@ -2161,7 +2261,11 @@
     {
       "id": "Q46904",
       "name": "GSM",
-      "category": "communication"
+      "category": "communication",
+      "displayName": {
+        "en": "GSM mobile standard",
+        "ru": "Стандарт связи GSM"
+      }
     },
     {
       "id": "Q1264871",
@@ -2176,12 +2280,20 @@
     {
       "id": "Q1261053",
       "name": "Woodblock printing",
-      "category": "communication"
+      "category": "communication",
+      "displayName": {
+        "en": "Woodblock printing",
+        "ru": "Ксилография"
+      }
     },
     {
       "id": "Q355",
       "name": "Facebook",
-      "category": "media-culture"
+      "category": "media-culture",
+      "displayName": {
+        "en": "Launch of Facebook",
+        "ru": "Запуск Facebook"
+      }
     },
     {
       "id": "Q11762476",
@@ -2265,7 +2377,11 @@
     {
       "id": "Q688605",
       "name": "Flyer I",
-      "category": "transportation"
+      "category": "transportation",
+      "displayName": {
+        "en": "First powered flight",
+        "ru": "Первый полёт на самолёте"
+      }
     },
     {
       "id": "Q13581620",
@@ -2280,7 +2396,11 @@
     {
       "id": "Q182323",
       "name": "Ford Model T",
-      "category": "transportation"
+      "category": "transportation",
+      "displayName": {
+        "en": "Launch of the Ford Model T",
+        "ru": "Выпуск Ford Model T"
+      }
     },
     {
       "id": "Q208708",
@@ -2313,11 +2433,6 @@
         "year": 1964,
         "month": 10
       }
-    },
-    {
-      "id": "Q164338",
-      "name": "Shinkansen",
-      "category": "transportation"
     },
     {
       "id": "Q99200",
@@ -2370,7 +2485,11 @@
     {
       "id": "Q160464",
       "name": "Button",
-      "category": "everyday-technology"
+      "category": "everyday-technology",
+      "displayName": {
+        "en": "Invention of the button",
+        "ru": "Изобретение пуговицы"
+      }
     },
     {
       "id": "Q79757",
@@ -2425,7 +2544,11 @@
     {
       "id": "Q15003",
       "name": "Escalator",
-      "category": "landmarks"
+      "category": "landmarks",
+      "displayName": {
+        "en": "Invention of the escalator",
+        "ru": "Изобретение эскалатора"
+      }
     },
     {
       "id": "Q146578",
@@ -2506,8 +2629,8 @@
       "name": "iPhone (1st generation)",
       "category": "everyday-technology",
       "displayName": {
-        "en": "iPhone",
-        "ru": "iPhone"
+        "en": "First iPhone",
+        "ru": "Первый iPhone"
       },
       "fameSource": "Q2766",
       "date": {
@@ -2516,14 +2639,13 @@
       }
     },
     {
-      "id": "Q2631085",
-      "name": "Deep Blue versus Kasparov, 1997, Game 6",
-      "category": "sports-entertainment"
-    },
-    {
       "id": "Q115564437",
       "name": "ChatGPT",
-      "category": "everyday-technology"
+      "category": "everyday-technology",
+      "displayName": {
+        "en": "Launch of ChatGPT",
+        "ru": "Запуск ChatGPT"
+      }
     },
     {
       "id": "Q1136790",
@@ -2533,7 +2655,11 @@
     {
       "id": "Q843389",
       "name": "Canning",
-      "category": "food-agriculture"
+      "category": "food-agriculture",
+      "displayName": {
+        "en": "Invention of food canning",
+        "ru": "Изобретение консервирования"
+      }
     },
     {
       "id": "Q58148",
@@ -2546,11 +2672,6 @@
       "category": "food-agriculture"
     },
     {
-      "id": "Q180548",
-      "name": "Neolithic Revolution",
-      "category": "food-agriculture"
-    },
-    {
       "id": "Q188371",
       "name": "Great Irish Famine",
       "category": "public-health"
@@ -2558,7 +2679,11 @@
     {
       "id": "Q221474",
       "name": "First arrival of Christopher Columbus to America",
-      "category": "expedition"
+      "category": "expedition",
+      "displayName": {
+        "en": "Columbus reaches the Americas",
+        "ru": "Открытие Америки Колумбом"
+      }
     },
     {
       "id": "Q1225170",
@@ -2578,7 +2703,11 @@
     {
       "id": "Q1932",
       "name": "Space race",
-      "category": "expedition"
+      "category": "expedition",
+      "displayName": {
+        "en": "Space Race",
+        "ru": "Космическая гонка"
+      }
     },
     {
       "id": "Q43653",
@@ -2618,7 +2747,11 @@
     {
       "id": "Q699127",
       "name": "Voyages of Zheng He",
-      "category": "expedition"
+      "category": "expedition",
+      "displayName": {
+        "en": "Voyages of Zheng He",
+        "ru": "Путешествия Чжэн Хэ"
+      }
     },
     {
       "id": "Q48469",
@@ -2633,7 +2766,11 @@
     {
       "id": "Q951383",
       "name": "The Portuguese discovery of the sea route to India",
-      "category": "expedition"
+      "category": "expedition",
+      "displayName": {
+        "en": "Portuguese sea route to India",
+        "ru": "Открытие морского пути в Индию"
+      }
     },
     {
       "id": "Q3178839",
@@ -2658,7 +2795,11 @@
     {
       "id": "Q1162294",
       "name": "Expedition Endurance",
-      "category": "expedition"
+      "category": "expedition",
+      "displayName": {
+        "en": "Endurance Expedition",
+        "ru": "Имперская трансантарктическая экспедиция"
+      }
     },
     {
       "id": "Q973919",
@@ -2668,7 +2809,11 @@
     {
       "id": "Q1964751",
       "name": "Nansen's Fram expedition (1893–1896)",
-      "category": "expedition"
+      "category": "expedition",
+      "displayName": {
+        "en": "Nansen's Fram Expedition",
+        "ru": "Норвежская полярная экспедиция Нансена"
+      }
     },
     {
       "id": "Q644521",
@@ -2693,7 +2838,11 @@
     {
       "id": "Q101017",
       "name": "Distillation",
-      "category": "energy-industry"
+      "category": "energy-industry",
+      "displayName": {
+        "en": "Invention of distillation",
+        "ru": "Изобретение дистилляции"
+      }
     },
     {
       "id": "Q2224989",
@@ -2795,7 +2944,11 @@
     {
       "id": "Q284681",
       "name": "Chicago Pile-1",
-      "category": "energy-industry"
+      "category": "energy-industry",
+      "displayName": {
+        "en": "First nuclear reactor (Chicago Pile-1)",
+        "ru": "Первый ядерный реактор (Чикагская поленница-1)"
+      }
     },
     {
       "id": "Q1739453",
@@ -2980,7 +3133,11 @@
     {
       "id": "Q207875",
       "name": "Mozart's Requiem",
-      "category": "culture-arts"
+      "category": "culture-arts",
+      "displayName": {
+        "en": "Mozart's Requiem",
+        "ru": "Реквием Моцарта"
+      }
     },
     {
       "id": "Q25169",
@@ -3040,12 +3197,20 @@
     {
       "id": "Q55816",
       "name": "Chicxulub crater",
-      "category": "environment-geology"
+      "category": "environment-geology",
+      "displayName": {
+        "en": "Discovery of Chicxulub crater",
+        "ru": "Открытие кратера Чиксулуб"
+      }
     },
     {
       "id": "Q478720",
       "name": "Amsterdam Stock Exchange",
-      "category": "commerce-finance"
+      "category": "commerce-finance",
+      "displayName": {
+        "en": "Amsterdam Stock Exchange",
+        "ru": "Амстердамская фондовая биржа"
+      }
     },
     {
       "id": "Q83164",
@@ -3179,7 +3344,11 @@
     {
       "id": "Q151060",
       "name": "Napoleonic Code",
-      "category": "law-jurisprudence"
+      "category": "law-jurisprudence",
+      "displayName": {
+        "en": "Napoleonic Code",
+        "ru": "Кодекс Наполеона"
+      }
     },
     {
       "id": "Q1061030",
@@ -3194,12 +3363,20 @@
     {
       "id": "Q47672",
       "name": "Terracotta Army",
-      "category": "archaeology-anthropology"
+      "category": "archaeology-anthropology",
+      "date": {
+        "year": -209,
+        "approximate": true
+      }
     },
     {
       "id": "Q245388",
       "name": "Lucy (Australopithecus)",
-      "category": "archaeology-anthropology"
+      "category": "archaeology-anthropology",
+      "displayName": {
+        "en": "Discovery of Lucy (Australopithecus)",
+        "ru": "Открытие австралопитека Люси"
+      }
     },
     {
       "id": "Q37200",
@@ -3272,6 +3449,10 @@
       "date": {
         "year": 1938,
         "month": 9
+      },
+      "displayName": {
+        "en": "Munich Agreement",
+        "ru": "Мюнхенское соглашение"
       }
     },
     {
@@ -3362,7 +3543,12 @@
     {
       "id": "Q462252",
       "name": "history of the Soviet Union",
-      "category": "society-administration"
+      "category": "society-administration",
+      "displayName": {
+        "en": "Soviet Union",
+        "ru": "Советский Союз"
+      },
+      "backdrop": true
     },
     {
       "id": "Q5086",
@@ -3427,7 +3613,11 @@
     {
       "id": "Q608613",
       "name": "fall of the western Roman Empire",
-      "category": "society-administration"
+      "category": "society-administration",
+      "displayName": {
+        "en": "Fall of the Western Roman Empire",
+        "ru": "Падение Западной Римской империи"
+      }
     },
     {
       "id": "Q215231",
@@ -3437,11 +3627,6 @@
     {
       "id": "Q239344",
       "name": "Salt March",
-      "category": "social-movements"
-    },
-    {
-      "id": "Q6743",
-      "name": "May 68",
       "category": "social-movements"
     },
     {
@@ -3505,17 +3690,6 @@
       "category": "religion-mythology"
     },
     {
-      "id": "Q11761",
-      "name": "Bronze Age",
-      "category": "archaeology-anthropology",
-      "backdrop": true
-    },
-    {
-      "id": "Q11764",
-      "name": "Iron Age",
-      "category": "archaeology-anthropology"
-    },
-    {
       "id": "Q5725",
       "name": "Mohenjo-daro",
       "category": "archaeology-anthropology"
@@ -3526,24 +3700,8 @@
       "category": "archaeology-anthropology"
     },
     {
-      "id": "Q1739282",
-      "name": "Kerma kingdom",
-      "category": "archaeology-anthropology",
-      "date": {
-        "year": -2499,
-        "endYear": -1499,
-        "approximate": true
-      },
-      "backdrop": true
-    },
-    {
       "id": "Q1144693",
       "name": "Minoan eruption",
-      "category": "environment-geology"
-    },
-    {
-      "id": "Q3699044",
-      "name": "Woolly Mammoth",
       "category": "environment-geology"
     },
     {
@@ -3579,7 +3737,11 @@
     {
       "id": "Q42798",
       "name": "Borobudur Temple",
-      "category": "landmarks"
+      "category": "landmarks",
+      "date": {
+        "year": 800,
+        "approximate": true
+      }
     },
     {
       "id": "Q43473",
@@ -3603,7 +3765,11 @@
     {
       "id": "Q916943",
       "name": "Prahadisvarar Temple",
-      "category": "landmarks"
+      "category": "landmarks",
+      "displayName": {
+        "en": "Brihadisvara Temple",
+        "ru": "Храм Брахадисвара"
+      }
     },
     {
       "id": "Q99309",
@@ -3618,7 +3784,11 @@
     {
       "id": "Q48435",
       "name": "Basilica and Expiatory Church of the Holy Family",
-      "category": "landmarks"
+      "category": "landmarks",
+      "displayName": {
+        "en": "Sagrada Família",
+        "ru": "Храм Святого Семейства"
+      }
     },
     {
       "id": "Q129846",
@@ -3681,11 +3851,6 @@
       "category": "landmarks"
     },
     {
-      "id": "Q318181",
-      "name": "Gobustan State Historical and Cultural Reserve",
-      "category": "landmarks"
-    },
-    {
       "id": "Q435",
       "name": "Library of Alexandria",
       "category": "landmarks"
@@ -3718,7 +3883,11 @@
     {
       "id": "Q172891",
       "name": "Elements",
-      "category": "science-theory"
+      "category": "science-theory",
+      "displayName": {
+        "en": "Euclid's Elements",
+        "ru": "«Начала» Евклида"
+      }
     },
     {
       "id": "Q163310",
@@ -3743,7 +3912,11 @@
     {
       "id": "Q205509",
       "name": "Intel 4004",
-      "category": "everyday-technology"
+      "category": "everyday-technology",
+      "displayName": {
+        "en": "First microprocessor (Intel 4004)",
+        "ru": "Первый микропроцессор (Intel 4004)"
+      }
     },
     {
       "id": "Q11932",
@@ -3798,7 +3971,11 @@
     {
       "id": "Q8093",
       "name": "Nintendo",
-      "category": "sports-entertainment"
+      "category": "sports-entertainment",
+      "displayName": {
+        "en": "Founding of Nintendo",
+        "ru": "Основание Nintendo"
+      }
     },
     {
       "id": "Q58767",
@@ -3815,8 +3992,8 @@
       "name": "Euro",
       "category": "commerce-finance",
       "displayName": {
-        "en": "Euro",
-        "ru": "Евро"
+        "en": "Introduction of the Euro",
+        "ru": "Введение евро"
       },
       "date": {
         "year": 2002,
@@ -3846,12 +4023,11 @@
     {
       "id": "Q5305631",
       "name": "Drake Well",
-      "category": "energy-industry"
-    },
-    {
-      "id": "Q51497",
-      "name": "Annus Mirabilis papers",
-      "category": "science-theory"
+      "category": "energy-industry",
+      "displayName": {
+        "en": "First commercial oil well",
+        "ru": "Первая коммерческая нефтяная скважина"
+      }
     },
     {
       "id": "Q23016184",
@@ -3880,7 +4056,11 @@
     {
       "id": "Q2469465",
       "name": "Micrographia",
-      "category": "science-theory"
+      "category": "science-theory",
+      "displayName": {
+        "en": "Micrographia",
+        "ru": "Микрография"
+      }
     },
     {
       "id": "Q161540",
@@ -4046,7 +4226,11 @@
     {
       "id": "Q856544",
       "name": "Library of Ashurbanipal",
-      "category": "philosophy-education"
+      "category": "philosophy-education",
+      "date": {
+        "year": -649,
+        "approximate": true
+      }
     },
     {
       "id": "Q51628",
@@ -4106,6 +4290,10 @@
       "date": {
         "year": 1500,
         "month": 4
+      },
+      "displayName": {
+        "en": "Discovery of Brazil",
+        "ru": "Открытие Бразилии"
       }
     },
     {
@@ -4116,7 +4304,11 @@
     {
       "id": "Q1457297",
       "name": "Sidereus Nuncius",
-      "category": "science-theory"
+      "category": "science-theory",
+      "displayName": {
+        "en": "Sidereus Nuncius",
+        "ru": "Звёздный вестник"
+      }
     },
     {
       "id": "Q3427966",
@@ -4131,7 +4323,11 @@
     {
       "id": "Q6541120",
       "name": "Liberian Declaration of Independence",
-      "category": "society-administration"
+      "category": "society-administration",
+      "displayName": {
+        "en": "Liberian Declaration of Independence",
+        "ru": "Декларация независимости Либерии"
+      }
     },
     {
       "id": "Q1359529",
@@ -4141,12 +4337,22 @@
     {
       "id": "Q185682",
       "name": "French Indochina",
-      "category": "society-administration"
+      "category": "society-administration",
+      "date": {
+        "year": 1887,
+        "endYear": 1954
+      },
+      "backdrop": true
     },
     {
       "id": "Q503585",
       "name": "Korea under Japanese rule",
-      "category": "society-administration"
+      "category": "society-administration",
+      "date": {
+        "year": 1910,
+        "endYear": 1945
+      },
+      "backdrop": true
     },
     {
       "id": "Q330756",
@@ -4156,7 +4362,11 @@
     {
       "id": "Q31187690",
       "name": "proclamation of the Republic of Turkey",
-      "category": "society-administration"
+      "category": "society-administration",
+      "displayName": {
+        "en": "Proclamation of the Republic of Turkey",
+        "ru": "Провозглашение Турецкой Республики"
+      }
     },
     {
       "id": "Q251600",
@@ -4186,12 +4396,20 @@
     {
       "id": "Q96379430",
       "name": "Ghana Independence Act 1957",
-      "category": "law-jurisprudence"
+      "category": "law-jurisprudence",
+      "displayName": {
+        "en": "Ghana Independence Act 1957",
+        "ru": "Акт о независимости Ганы (1957)"
+      }
     },
     {
       "id": "Q387647",
       "name": "Year of Africa",
-      "category": "society-administration"
+      "category": "society-administration",
+      "displayName": {
+        "en": "Year of Africa",
+        "ru": "Год Африки"
+      }
     },
     {
       "id": "Q192341",
@@ -4204,14 +4422,13 @@
       "category": "commerce-finance"
     },
     {
-      "id": "Q12214",
-      "name": "smallpox",
-      "category": "public-health"
-    },
-    {
       "id": "Q5333520",
       "name": "Economic liberalisation in India",
-      "category": "commerce-finance"
+      "category": "commerce-finance",
+      "displayName": {
+        "en": "Economic liberalisation in India",
+        "ru": "Экономическая либерализация в Индии"
+      }
     },
     {
       "id": "Q957012",
@@ -4327,6 +4544,10 @@
       "date": {
         "year": 500,
         "approximate": true
+      },
+      "displayName": {
+        "en": "Hindu–Arabic numeral system",
+        "ru": "Индо-арабская система счисления"
       }
     },
     {
@@ -4366,15 +4587,10 @@
       "date": {
         "year": 1040,
         "approximate": true
-      }
-    },
-    {
-      "id": "Q3286250",
-      "name": "Portuguese India Armadas",
-      "category": "expedition",
-      "date": {
-        "year": 1498,
-        "month": 5
+      },
+      "displayName": {
+        "en": "Movable type",
+        "ru": "Подвижный шрифт"
       }
     },
     {
@@ -4414,6 +4630,10 @@
       "category": "religion-mythology",
       "date": {
         "year": 1666
+      },
+      "displayName": {
+        "en": "Schism of the Russian Church",
+        "ru": "Раскол Русской церкви"
       }
     },
     {
@@ -4449,6 +4669,10 @@
       "date": {
         "year": 1853,
         "month": 7
+      },
+      "displayName": {
+        "en": "Perry Expedition",
+        "ru": "Экспедиция Перри в Японию"
       }
     },
     {
@@ -4554,7 +4778,11 @@
     {
       "id": "Q777026",
       "name": "Stephenson's Rocket",
-      "category": "transportation"
+      "category": "transportation",
+      "displayName": {
+        "en": "Stephenson's Rocket",
+        "ru": "Паровоз «Ракета»"
+      }
     },
     {
       "id": "Q1785439",
@@ -4563,6 +4791,10 @@
       "date": {
         "year": 1807,
         "month": 8
+      },
+      "displayName": {
+        "en": "First commercial steamboat",
+        "ru": "Первый коммерческий пароход"
       }
     },
     {
@@ -4571,15 +4803,6 @@
       "category": "archaeology-anthropology",
       "date": {
         "year": -9500,
-        "approximate": true
-      }
-    },
-    {
-      "id": "Q446",
-      "name": "wheel",
-      "category": "everyday-technology",
-      "date": {
-        "year": -3500,
         "approximate": true
       }
     },
@@ -4609,17 +4832,6 @@
         "year": -2670,
         "approximate": true
       }
-    },
-    {
-      "id": "Q4461035",
-      "name": "Akkadian Empire",
-      "category": "society-administration",
-      "date": {
-        "year": -2333,
-        "endYear": -2153,
-        "approximate": true
-      },
-      "backdrop": true
     },
     {
       "id": "Q26752",
@@ -4802,7 +5014,8 @@
       "date": {
         "year": 793,
         "endYear": 1066
-      }
+      },
+      "backdrop": true
     },
     {
       "id": "Q31929",
@@ -4878,6 +5091,10 @@
       "date": {
         "year": 1250,
         "approximate": true
+      },
+      "displayName": {
+        "en": "Great Zimbabwe",
+        "ru": "Большой Зимбабве"
       }
     },
     {
@@ -4991,8 +5208,10 @@
       "name": "Tsardom of Russia",
       "category": "society-administration",
       "date": {
-        "year": 1547
-      }
+        "year": 1547,
+        "endYear": 1721
+      },
+      "backdrop": true
     },
     {
       "id": "Q205662",
@@ -5101,6 +5320,10 @@
       "date": {
         "year": 1933,
         "month": 1
+      },
+      "displayName": {
+        "en": "Hitler becomes Chancellor",
+        "ru": "Приход Гитлера к власти"
       }
     },
     {
@@ -5129,7 +5352,11 @@
     {
       "id": "Q131297",
       "name": "1994 Genocide against Tutsi",
-      "category": "society-administration"
+      "category": "society-administration",
+      "displayName": {
+        "en": "Rwandan genocide",
+        "ru": "Геноцид в Руанде"
+      }
     },
     {
       "id": "Q130754",
@@ -5301,7 +5528,11 @@
         "endYear": -655,
         "approximate": true
       },
-      "backdrop": true
+      "backdrop": true,
+      "displayName": {
+        "en": "Twenty-fifth Dynasty of Egypt",
+        "ru": "XXV династия Египта"
+      }
     },
     {
       "id": "Q16980440",
@@ -5339,7 +5570,11 @@
         "endYear": 200,
         "approximate": true
       },
-      "backdrop": true
+      "backdrop": true,
+      "displayName": {
+        "en": "Nok culture",
+        "ru": "Культура Нок"
+      }
     },
     {
       "id": "Q134425",
@@ -5401,7 +5636,11 @@
         "year": -321,
         "endYear": -184
       },
-      "backdrop": true
+      "backdrop": true,
+      "displayName": {
+        "en": "Maurya Empire",
+        "ru": "Империя Маурьев"
+      }
     },
     {
       "id": "Q1337302",
@@ -6196,6 +6435,10 @@
       "date": {
         "year": 1981,
         "month": 6
+      },
+      "displayName": {
+        "en": "First HIV/AIDS cases reported",
+        "ru": "Первые случаи ВИЧ/СПИД"
       }
     },
     {
@@ -6285,6 +6528,10 @@
       "date": {
         "year": 2009,
         "month": 1
+      },
+      "displayName": {
+        "en": "Launch of Bitcoin",
+        "ru": "Запуск Биткоина"
       }
     },
     {

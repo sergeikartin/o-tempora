@@ -651,7 +651,7 @@
     {
       "id": "Q170314",
       "name": "Second Sino-Japanese War",
-      "nameRu": "японо-китайская война",
+      "nameRu": "Вторая японо-китайская война",
       "category": "war",
       "sitelinks": 90,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
@@ -913,7 +913,7 @@
     },
     {
       "id": "Q129864",
-      "name": "Indian Mutiny of 1857",
+      "name": "Indian Rebellion of 1857",
       "nameRu": "Восстание сипаев",
       "category": "rebellion",
       "sitelinks": 82,
@@ -968,7 +968,7 @@
     {
       "id": "Q151616",
       "name": "Great Northern War",
-      "nameRu": "Северная война",
+      "nameRu": "Великая Северная война",
       "category": "war",
       "sitelinks": 79,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Northern_War",
@@ -1124,7 +1124,7 @@
     {
       "id": "Q178687",
       "name": "First Sino-Japanese War",
-      "nameRu": "Японо-китайская война",
+      "nameRu": "Первая японо-китайская война",
       "category": "war",
       "sitelinks": 77,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Sino-Japanese_War",
@@ -2204,7 +2204,7 @@
     {
       "id": "Q654006",
       "name": "Second Northern War",
-      "nameRu": "Северная война",
+      "nameRu": "Вторая Северная война (1655—1660)",
       "category": "war",
       "sitelinks": 42,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Northern_War_of_1655%E2%80%931660",
@@ -2303,32 +2303,6 @@
       "endMonth": 9
     },
     {
-      "id": "Q1070342",
-      "name": "King William's War",
-      "nameRu": "Война короля Вильгельма",
-      "category": "war",
-      "sitelinks": 24,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/King_William%27s_War",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/King_William%27s_War",
-        "zh": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%E7%8E%8B%E4%B9%8B%E6%88%B0",
-        "es": "https://es.wikipedia.org/wiki/Guerra_del_rey_Guillermo",
-        "fr": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_guerre_intercoloniale",
-        "de": "https://de.wikipedia.org/wiki/King_William%E2%80%99s_War",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%88%D9%84%D9%8A%D9%85",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B9%D0%BD%D0%B0_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D1%8F_%D0%92%D0%B8%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC%D0%B0"
-      },
-      "countries": [
-        "Q30"
-      ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Frontenac%20receiving%20the%20envoy%20of%20Sir%20William%20Phipps%20demanding%20the%20surrender%20of%20Quebec%2C%201690.jpg",
-      "tagline": "North American theater of the Nine Years' War",
-      "year": 1688,
-      "month": 4,
-      "endYear": 1697,
-      "endMonth": 9
-    },
-    {
       "id": "Q150701",
       "name": "War of the Spanish Succession",
       "nameRu": "Война за испанское наследство",
@@ -2371,7 +2345,8 @@
       ],
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Guerra%20dos%20Emboabas.jpg",
       "tagline": "conflict in colonial-era Brazil",
-      "year": 1707
+      "year": 1707,
+      "nameRu": "Война эмбоабас"
     },
     {
       "id": "Q976827",
@@ -2397,33 +2372,6 @@
       "taglineRu": "серия военных конфликтов в Индии в середине XVIII века",
       "year": 1746,
       "endYear": 1763
-    },
-    {
-      "id": "Q869045",
-      "name": "Queen Anne's War",
-      "nameRu": "Война королевы Анны",
-      "category": "war",
-      "sitelinks": 29,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen_Anne%27s_War",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Queen_Anne%27s_War",
-        "zh": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%A6%AE%E5%A5%B3%E7%8E%8B%E6%88%98%E4%BA%89",
-        "es": "https://es.wikipedia.org/wiki/Guerra_de_la_reina_Ana",
-        "fr": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_guerre_intercoloniale",
-        "de": "https://de.wikipedia.org/wiki/Queen_Anne%E2%80%99s_War",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9_%D8%A2%D9%86",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B9%D0%BD%D0%B0_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B_%D0%90%D0%BD%D0%BD%D1%8B"
-      },
-      "countries": [
-        "Q30"
-      ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/QueenAnnesWarBefore.svg",
-      "tagline": "North American theater of the War of the Spanish Succession",
-      "taglineRu": "война между Францией и Англией (1702—1713)",
-      "year": 1702,
-      "month": 3,
-      "endYear": 1713,
-      "endMonth": 7
     },
     {
       "id": "Q1520241",
@@ -2524,56 +2472,6 @@
       "endMonth": 10
     },
     {
-      "id": "Q517578",
-      "name": "King George's War",
-      "nameRu": "Война короля Георга",
-      "category": "war",
-      "sitelinks": 24,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/King_George%27s_War",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/King_George%27s_War",
-        "es": "https://es.wikipedia.org/wiki/Guerra_del_rey_Jorge",
-        "fr": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_guerre_intercoloniale",
-        "de": "https://de.wikipedia.org/wiki/King_George%E2%80%99s_War",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%AC%D9%88%D8%B1%D8%AC",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B9%D0%BD%D0%B0_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D1%8F_%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B0"
-      },
-      "countries": [
-        "Q16"
-      ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Louisbourg03.jpg",
-      "tagline": "North American theater of the War of the Austrian Succession",
-      "year": 1744,
-      "endYear": 1748
-    },
-    {
-      "id": "Q154697",
-      "name": "French and Indian War",
-      "nameRu": "Война с французами и индейцами",
-      "category": "war",
-      "sitelinks": 56,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/French_and_Indian_War",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/French_and_Indian_War",
-        "zh": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%B3%95%E5%8C%97%E7%BE%8E%E6%88%98%E4%BA%89",
-        "es": "https://es.wikipedia.org/wiki/Guerra_franco-india",
-        "fr": "https://fr.wikipedia.org/wiki/Guerre_de_la_Conqu%C3%AAte",
-        "de": "https://de.wikipedia.org/wiki/Siebenj%C3%A4hriger_Krieg_in_Nordamerika",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A%D8%A9",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BE%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%A1%D0%B5%D0%BC%D0%B8%D0%BB%D0%B5%D1%82%D0%BD%D0%B5%D0%B9_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B"
-      },
-      "countries": [
-        "Q30"
-      ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/French%20and%20indian%20war%20map.svg",
-      "tagline": "North American theatre of the worldwide Seven Years' War",
-      "taglineRu": "являвшийся особым театром Семилетней войны",
-      "year": 1754,
-      "month": 5,
-      "endYear": 1763,
-      "endMonth": 10
-    },
-    {
       "id": "Q699849",
       "name": "Silesian Wars",
       "nameRu": "Силезские войны",
@@ -2631,7 +2529,8 @@
       "countries": [],
       "tagline": "Military campaign in 1773–1774",
       "year": 1773,
-      "endYear": 1774
+      "endYear": 1774,
+      "nameRu": "Первая рохилльская война"
     },
     {
       "id": "Q1362209",
@@ -2683,7 +2582,7 @@
     {
       "id": "Q582594",
       "name": "Xhosa Wars",
-      "nameRu": "Кафрские войны",
+      "nameRu": "Войны с коса",
       "category": "war",
       "sitelinks": 20,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xhosa_Wars",
@@ -2934,7 +2833,8 @@
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Aftocht-van-de-bezetting-va.jpg",
       "tagline": "1803–1837 armed conflict in Sumatra, Indonesia",
       "year": 1803,
-      "endYear": 1837
+      "endYear": 1837,
+      "nameRu": "Война Падри"
     },
     {
       "id": "Q22936451",
@@ -2952,7 +2852,8 @@
       "year": 1831,
       "month": 8,
       "endYear": 1832,
-      "endMonth": 6
+      "endMonth": 6,
+      "nameRu": "Война в Нанинге"
     },
     {
       "id": "Q856168",
@@ -3094,7 +2995,8 @@
       },
       "countries": [],
       "tagline": "1867–1874 conflicts in the Malay state of Selangor",
-      "year": 1867
+      "year": 1867,
+      "nameRu": "Война в Кланге"
     },
     {
       "id": "Q277450",
@@ -4259,8 +4161,8 @@
     },
     {
       "id": "Q139808",
-      "name": "Battle of the Maureaco Fields",
-      "nameRu": "битва на Каталаунских полях",
+      "name": "Battle of the Catalaunian Plains",
+      "nameRu": "Битва на Каталаунских полях",
       "category": "military-operation",
       "sitelinks": 59,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_the_Catalaunian_Plains",
@@ -4285,8 +4187,8 @@
     },
     {
       "id": "Q1463845",
-      "name": "410 sack of Rome",
-      "nameRu": "Захват Рима готами",
+      "name": "Sack of Rome (410)",
+      "nameRu": "Захват Рима готами (410)",
       "category": "military-operation",
       "sitelinks": 39,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)",
@@ -4700,7 +4602,7 @@
     },
     {
       "id": "Q25628",
-      "name": "Great stand on the Ugra river",
+      "name": "Great Stand on the Ugra River",
       "nameRu": "Стояние на Угре",
       "category": "military-operation",
       "sitelinks": 29,
@@ -4918,7 +4820,7 @@
     {
       "id": "Q4200795",
       "name": "Indian campaign of Alexander the Great",
-      "nameRu": "Индийский поход (327 до н.э.)",
+      "nameRu": "Индийский поход Александра Македонского",
       "category": "military-operation",
       "sitelinks": 18,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great",
@@ -4938,8 +4840,8 @@
     },
     {
       "id": "Q456993",
-      "name": "Siege of Jerusalem",
-      "nameRu": "Осада Иерусалима",
+      "name": "Siege of Jerusalem (1099)",
+      "nameRu": "Осада Иерусалима (1099)",
       "category": "military-operation",
       "sitelinks": 49,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
@@ -5182,8 +5084,8 @@
     },
     {
       "id": "Q844886",
-      "name": "Siege of Jerusalem",
-      "nameRu": "Осада Иерусалима",
+      "name": "Siege of Jerusalem (70 CE)",
+      "nameRu": "Осада Иерусалима (70)",
       "category": "military-operation",
       "sitelinks": 41,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)",
@@ -5203,33 +5105,6 @@
       "month": 2,
       "endYear": 70,
       "endMonth": 9
-    },
-    {
-      "id": "Q8641370",
-      "name": "Operation Overlord",
-      "nameRu": "Нормандская операция",
-      "category": "military-operation",
-      "sitelinks": 63,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Operation_Overlord",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Operation_Overlord",
-        "zh": "https://zh.wikipedia.org/wiki/%E9%9C%B8%E7%8E%8B%E8%A1%8C%E5%8A%A8",
-        "es": "https://es.wikipedia.org/wiki/Batalla_de_Normand%C3%ADa",
-        "fr": "https://fr.wikipedia.org/wiki/Bataille_de_Normandie",
-        "de": "https://de.wikipedia.org/wiki/Operation_Overlord",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D9%84%D9%8A%D8%A9_%D8%A3%D9%88%D9%81%D8%B1%D9%84%D9%88%D8%B1%D8%AF",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D0%BC%D0%B0%D0%BD%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F"
-      },
-      "countries": [
-        "Q7318"
-      ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/NormandySupply%20edit.jpg",
-      "tagline": "1944 Allied liberation of German-occupied France during World War II",
-      "taglineRu": "стратегическая операция по высадке войск в Нормандии",
-      "year": 1944,
-      "month": 6,
-      "endYear": 1944,
-      "endMonth": 8
     },
     {
       "id": "Q87779",
@@ -5751,7 +5626,8 @@
       ],
       "tagline": "Umayyad conquest of Sindh in 711",
       "year": 711,
-      "endYear": 713
+      "endYear": 713,
+      "nameRu": "Арабское завоевание Синда"
     },
     {
       "id": "Q4817850",
@@ -5789,7 +5665,8 @@
         "Q107299"
       ],
       "tagline": "793 sack",
-      "year": 793
+      "year": 793,
+      "nameRu": "Набег на Линдисфарн"
     },
     {
       "id": "Q122942662",
@@ -5803,7 +5680,8 @@
       "countries": [],
       "tagline": "1000 invasion of India by the Ghaznavid rulers",
       "year": 1000,
-      "endYear": 1100
+      "endYear": 1100,
+      "nameRu": "Походы Газневидов в Индию"
     },
     {
       "id": "Q16957926",
@@ -5821,7 +5699,8 @@
       ],
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajendra%20map%20new.svg",
       "tagline": "medieval naval raids",
-      "year": 1025
+      "year": 1025,
+      "nameRu": "Вторжение Чола в Шривиджаю"
     },
     {
       "id": "Q1078359",
@@ -5905,7 +5784,8 @@
         "Q424"
       ],
       "tagline": "1431 fall of the Khmer Empire to the Kingdom of Ayutthaya",
-      "year": 1431
+      "year": 1431,
+      "nameRu": "Осада Ангкора"
     },
     {
       "id": "Q828435",
@@ -6001,7 +5881,8 @@
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/SONGHAI%20empire%20map.PNG",
       "tagline": "1591 battle",
       "year": 1591,
-      "month": 3
+      "month": 3,
+      "nameRu": "Битва при Тондиби"
     },
     {
       "id": "Q2736986",
@@ -7196,30 +7077,6 @@
       "endMonth": 7
     },
     {
-      "id": "Q242099",
-      "name": "Mukden incident",
-      "nameRu": "Мукденский инцидент",
-      "category": "war",
-      "sitelinks": 55,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mukden_incident",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Mukden_incident",
-        "zh": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E4%B8%80%E5%85%AB%E4%BA%8B%E8%AE%8A",
-        "es": "https://es.wikipedia.org/wiki/Incidente_de_Mukden",
-        "fr": "https://fr.wikipedia.org/wiki/Incident_de_Mukden",
-        "de": "https://de.wikipedia.org/wiki/Mukden-Zwischenfall",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9_%D9%85%D9%88%D9%83%D8%AF%D9%8A%D9%86",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%BA%D0%B4%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B8%D0%BD%D1%86%D0%B8%D0%B4%D0%B5%D0%BD%D1%82"
-      },
-      "countries": [
-        "Q13426199"
-      ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/193109%20mukden%20incident%20railway%20sabotage.jpg",
-      "tagline": "dynamite explosion on railway line near Mukden (Shenyang) in 1931",
-      "year": 1931,
-      "month": 9
-    },
-    {
       "id": "Q51658",
       "name": "Children's Crusade",
       "nameRu": "Крестовый поход детей",
@@ -7877,7 +7734,7 @@
     {
       "id": "Q162665",
       "name": "Nika Riots",
-      "nameRu": "Ника",
+      "nameRu": "Восстание «Ника»",
       "category": "rebellion",
       "sitelinks": 49,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nika_riots",
@@ -8791,8 +8648,8 @@
     },
     {
       "id": "Q677316",
-      "name": "Social War of 91-87 BCE",
-      "nameRu": "Союзническая война",
+      "name": "Social War (91–87 BCE)",
+      "nameRu": "Союзническая война (91—87 до н. э.)",
       "category": "war",
       "sitelinks": 41,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Social_War_(91%E2%80%9387_BC)",
@@ -9104,8 +8961,8 @@
     },
     {
       "id": "Q171433",
-      "name": "Dolly the Sheep",
-      "nameRu": "Долли",
+      "name": "Cloning of Dolly the Sheep",
+      "nameRu": "Клонирование овечки Долли",
       "category": "science-theory",
       "year": 1996,
       "month": 7,
@@ -9173,7 +9030,7 @@
     },
     {
       "id": "Q205921",
-      "name": "Philosophiæ Naturalis Principia Mathematica",
+      "name": "Principia Mathematica (Newton)",
       "nameRu": "Математические начала натуральной философии",
       "category": "science-theory",
       "year": 1687,
@@ -9218,7 +9075,7 @@
     },
     {
       "id": "Q3518429",
-      "name": "Āryabhaṭīya",
+      "name": "Aryabhatiya",
       "category": "science-theory",
       "year": 510,
       "tagline": "Sanskrit astronomical treatise by the 5th century Indian mathematician Aryabhata",
@@ -9232,11 +9089,12 @@
         "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D9%8A%D8%A7%D8%A8%D9%87%D8%A7%D8%AA%D9%8A%D8%A9"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Description%20of%20Kuttaka%20in%20Aryabhatiya.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Description%20of%20Kuttaka%20in%20Aryabhatiya.jpg",
+      "nameRu": "Ариабхатия"
     },
     {
       "id": "Q1290001",
-      "name": "Brāhmasphuṭasiddhānta",
+      "name": "Brahmasphutasiddhanta",
       "category": "science-theory",
       "year": 628,
       "tagline": "Indian mathematics treatise",
@@ -9250,7 +9108,8 @@
         "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%86%D8%AF%D9%87%D8%A7%D9%86%D8%AA%D8%A7"
       },
       "countries": [],
-      "approximateDate": true
+      "approximateDate": true,
+      "nameRu": "Брахмаспхутасиддханта"
     },
     {
       "id": "Q60535862",
@@ -9366,51 +9225,8 @@
         "ar": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D9%85%D8%B3"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Complete%20wildfowler%20%281912%29%20%2814775413253%29.jpg"
-    },
-    {
-      "id": "Q166543",
-      "name": "general anaesthesia",
-      "nameRu": "наркоз",
-      "category": "medicine-health",
-      "year": -3499,
-      "tagline": "medically induced coma with loss of protective reflexes, resulting from the administration of one or more general anaesthetic agents",
-      "taglineRu": "искусственное торможение ЦНС, ввергающее в сон",
-      "sitelinks": 42,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/General_anaesthesia",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/General_anaesthesia",
-        "zh": "https://zh.wikipedia.org/wiki/%E5%85%A8%E8%BA%AB%E9%BA%BB%E9%86%89",
-        "es": "https://es.wikipedia.org/wiki/Anestesia_general",
-        "fr": "https://fr.wikipedia.org/wiki/Anesth%C3%A9sie_g%C3%A9n%C3%A9rale",
-        "de": "https://de.wikipedia.org/wiki/Narkose",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AE%D8%AF%D9%8A%D8%B1_%D8%B9%D8%A7%D9%85",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%BA%D0%BE%D0%B7"
-      },
-      "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Remus%20after%20anesthesia.jpg"
-    },
-    {
-      "id": "Q162297",
-      "name": "hygiene",
-      "nameRu": "гигиена",
-      "category": "public-health",
-      "year": -2999,
-      "tagline": "set of practices performed for the preservation of health",
-      "taglineRu": "регулярный уход за телом ради здоровья",
-      "sitelinks": 106,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hygiene",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Hygiene",
-        "zh": "https://zh.wikipedia.org/wiki/%E5%8D%AB%E7%94%9F%E5%AD%A6",
-        "es": "https://es.wikipedia.org/wiki/Higiene",
-        "fr": "https://fr.wikipedia.org/wiki/Hygi%C3%A8ne",
-        "de": "https://de.wikipedia.org/wiki/Hygiene",
-        "ar": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%A7%D9%81%D8%A9",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B3%D0%B8%D0%B5%D0%BD%D0%B0"
-      },
-      "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/OCD%20handwash.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Complete%20wildfowler%20%281912%29%20%2814775413253%29.jpg",
+      "nameRu": "Гелиоцентрическая система Коперника"
     },
     {
       "id": "Q310301",
@@ -9554,8 +9370,8 @@
     },
     {
       "id": "Q204711",
-      "name": "United States Food and Drug Administration",
-      "nameRu": "Управление по санитарному надзору за качеством пищевых продуктов и медикаментов",
+      "name": "Founding of the FDA",
+      "nameRu": "Основание FDA",
       "category": "public-health",
       "year": 1906,
       "month": 6,
@@ -9579,8 +9395,8 @@
     },
     {
       "id": "Q178275",
-      "name": "1918–1920 flu pandemic",
-      "nameRu": "испанский грипп",
+      "name": "1918–1920 flu pandemic (Spanish flu)",
+      "nameRu": "Испанский грипп",
       "category": "public-health",
       "year": 1918,
       "month": 1,
@@ -9653,8 +9469,8 @@
     },
     {
       "id": "Q234027",
-      "name": "Louise Brown",
-      "nameRu": "Луиза Джой Браун",
+      "name": "First IVF birth",
+      "nameRu": "Первое рождение после ЭКО",
       "category": "medicine-health",
       "year": 1978,
       "month": 7,
@@ -9957,8 +9773,8 @@
     },
     {
       "id": "Q13443401",
-      "name": "invention of telephone",
-      "nameRu": "изобретение телефона",
+      "name": "Invention of the telephone",
+      "nameRu": "Изобретение телефона",
       "category": "communication",
       "year": 1876,
       "tagline": "overview about the invention of the telephone",
@@ -10074,8 +9890,8 @@
     },
     {
       "id": "Q191472",
-      "name": "BBC One",
-      "nameRu": "BBC One",
+      "name": "Launch of BBC Television",
+      "nameRu": "Запуск телевидения BBC",
       "category": "media-culture",
       "year": 1936,
       "month": 11,
@@ -10167,8 +9983,8 @@
     },
     {
       "id": "Q46904",
-      "name": "Global System for Mobile Communications",
-      "nameRu": "GSM",
+      "name": "GSM mobile standard",
+      "nameRu": "Стандарт связи GSM",
       "category": "communication",
       "year": 1990,
       "tagline": "standard to describe protocols for second generation digital cellular networks used by mobile phones",
@@ -10219,7 +10035,7 @@
     },
     {
       "id": "Q1261053",
-      "name": "woodblock printing",
+      "name": "Woodblock printing",
       "category": "communication",
       "year": 800,
       "tagline": "early printing technique",
@@ -10234,11 +10050,12 @@
         "ar": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9_%D8%AE%D8%B4%D8%A8%D9%8A%D8%A9"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jingangjing.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jingangjing.jpg",
+      "nameRu": "Ксилография"
     },
     {
       "id": "Q355",
-      "name": "Facebook",
+      "name": "Launch of Facebook",
       "category": "media-culture",
       "year": 2004,
       "month": 2,
@@ -10256,7 +10073,8 @@
         "ru": "https://ru.wikipedia.org/wiki/Facebook"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Screen%20of%20Facebook%20%282%29.PNG"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Screen%20of%20Facebook%20%282%29.PNG",
+      "nameRu": "Запуск Facebook"
     },
     {
       "id": "Q11762476",
@@ -10541,8 +10359,8 @@
     },
     {
       "id": "Q688605",
-      "name": "Flyer I",
-      "nameRu": "Флайер 1",
+      "name": "First powered flight",
+      "nameRu": "Первый полёт на самолёте",
       "category": "transportation",
       "year": 1903,
       "month": 12,
@@ -10591,8 +10409,8 @@
     },
     {
       "id": "Q182323",
-      "name": "Ford Model T",
-      "nameRu": "Ford Model T",
+      "name": "Launch of the Ford Model T",
+      "nameRu": "Выпуск Ford Model T",
       "category": "transportation",
       "year": 1908,
       "month": 9,
@@ -10695,31 +10513,6 @@
         "Q17"
       ],
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Series-N700a-Mt.Fuji.jpg"
-    },
-    {
-      "id": "Q164338",
-      "name": "Shinkansen",
-      "nameRu": "Синкансэн",
-      "category": "transportation",
-      "year": 1964,
-      "month": 10,
-      "tagline": "Japanese high-speed rail system",
-      "taglineRu": "высокоскоростная сеть железных дорог в Японии",
-      "sitelinks": 74,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shinkansen",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Shinkansen",
-        "zh": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%B9%B9%E7%B7%9A",
-        "es": "https://es.wikipedia.org/wiki/Shinkansen",
-        "fr": "https://fr.wikipedia.org/wiki/Shinkansen",
-        "de": "https://de.wikipedia.org/wiki/Shinkansen",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%B4%D9%8A%D9%86%D9%83%D8%A7%D9%86%D8%B3%D9%86",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%BA%D0%B0%D0%BD%D1%81%D1%8D%D0%BD"
-      },
-      "countries": [
-        "Q17"
-      ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/JR%20East%20Shinkansen%20lineup%20at%20Niigata%20Depot%20201210.jpg"
     },
     {
       "id": "Q99200",
@@ -10918,8 +10711,8 @@
     },
     {
       "id": "Q160464",
-      "name": "button",
-      "nameRu": "пуговица",
+      "name": "Invention of the button",
+      "nameRu": "Изобретение пуговицы",
       "category": "everyday-technology",
       "year": 1200,
       "tagline": "small fastener used in clothing",
@@ -11140,8 +10933,8 @@
     },
     {
       "id": "Q15003",
-      "name": "escalator",
-      "nameRu": "эскалатор",
+      "name": "Invention of the escalator",
+      "nameRu": "Изобретение эскалатора",
       "category": "landmarks",
       "year": 1891,
       "tagline": "moving staircase",
@@ -11415,8 +11208,8 @@
     },
     {
       "id": "Q621427",
-      "name": "iPhone",
-      "nameRu": "iPhone",
+      "name": "First iPhone",
+      "nameRu": "Первый iPhone",
       "category": "everyday-technology",
       "year": 2007,
       "month": 6,
@@ -11447,28 +11240,8 @@
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/IPhone%201st%20Gen.svg"
     },
     {
-      "id": "Q2631085",
-      "name": "Deep Blue versus Kasparov, 1997, Game 6",
-      "nameRu": "Deep Blue — Каспаров (1997, партия 6)",
-      "category": "sports-entertainment",
-      "year": 1997,
-      "month": 5,
-      "tagline": "chess game between human and computer",
-      "taglineRu": "партия №6 матча между компьютером и человеком",
-      "sitelinks": 8,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deep_Blue_versus_Kasparov,_1997,_Game_6",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Deep_Blue_versus_Kasparov,_1997,_Game_6",
-        "fr": "https://fr.wikipedia.org/wiki/Sixi%C3%A8me_partie_du_match_Deep_Blue_-_Kasparov_de_1997",
-        "ru": "https://ru.wikipedia.org/wiki/Deep_Blue_%E2%80%94_%D0%9A%D0%B0%D1%81%D0%BF%D0%B0%D1%80%D0%BE%D0%B2_(1997,_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_6)"
-      },
-      "countries": [
-        "Q30"
-      ]
-    },
-    {
       "id": "Q115564437",
-      "name": "ChatGPT",
+      "name": "Launch of ChatGPT",
       "category": "everyday-technology",
       "year": 2022,
       "month": 11,
@@ -11486,7 +11259,8 @@
         "ru": "https://ru.wikipedia.org/wiki/ChatGPT"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ChatGPT%205.2%20Thinking%20Wikipedia%20historia%20PDF%20screenshot.png"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ChatGPT%205.2%20Thinking%20Wikipedia%20historia%20PDF%20screenshot.png",
+      "nameRu": "Запуск ChatGPT"
     },
     {
       "id": "Q1136790",
@@ -11511,8 +11285,8 @@
     },
     {
       "id": "Q843389",
-      "name": "canning",
-      "nameRu": "консервы",
+      "name": "Invention of food canning",
+      "nameRu": "Изобретение консервирования",
       "category": "food-agriculture",
       "year": 1810,
       "tagline": "method of preserving food",
@@ -11577,30 +11351,6 @@
       ]
     },
     {
-      "id": "Q180548",
-      "name": "neolithic revolution",
-      "nameRu": "неолитическая революция",
-      "category": "food-agriculture",
-      "year": -9000,
-      "endYear": -3000,
-      "tagline": "transition from hunter gatherer to settled peoples",
-      "taglineRu": "социально-экономический переход",
-      "sitelinks": 80,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
-        "zh": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%9F%B3%E5%99%A8%E9%9D%A9%E5%91%BD",
-        "es": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_neol%C3%ADtica",
-        "fr": "https://fr.wikipedia.org/wiki/R%C3%A9volution_n%C3%A9olithique",
-        "de": "https://de.wikipedia.org/wiki/Neolithische_Revolution",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%AB%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%D9%8A_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D1%8F"
-      },
-      "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Knapp%20of%20Howar%202.jpg",
-      "approximateDate": true
-    },
-    {
       "id": "Q188371",
       "name": "Great Irish Famine",
       "nameRu": "Голод в Ирландии",
@@ -11625,8 +11375,8 @@
     },
     {
       "id": "Q221474",
-      "name": "first arrival of Christopher Columbus to America",
-      "nameRu": "открытие Америки",
+      "name": "Columbus reaches the Americas",
+      "nameRu": "Открытие Америки Колумбом",
       "category": "expedition",
       "year": 1492,
       "month": 10,
@@ -11718,8 +11468,8 @@
     },
     {
       "id": "Q1932",
-      "name": "space race",
-      "nameRu": "космическая гонка",
+      "name": "Space Race",
+      "nameRu": "Космическая гонка",
       "category": "expedition",
       "year": 1957,
       "month": 10,
@@ -11886,7 +11636,7 @@
     },
     {
       "id": "Q699127",
-      "name": "Treasure Voyages",
+      "name": "Voyages of Zheng He",
       "nameRu": "Путешествия Чжэн Хэ",
       "category": "expedition",
       "year": 1405,
@@ -11957,7 +11707,7 @@
     },
     {
       "id": "Q951383",
-      "name": "The Portuguese discovery of the sea route to India",
+      "name": "Portuguese sea route to India",
       "category": "expedition",
       "year": 1498,
       "tagline": "sea route to India was the first recorded trip made directly from Europe to India via the Cape of Good Hope, in the Atlantic Ocean",
@@ -11973,7 +11723,8 @@
       "countries": [
         "Q668",
         "Q45"
-      ]
+      ],
+      "nameRu": "Открытие морского пути в Индию"
     },
     {
       "id": "Q3178839",
@@ -12071,7 +11822,7 @@
     },
     {
       "id": "Q1162294",
-      "name": "Expedition Endurance",
+      "name": "Endurance Expedition",
       "nameRu": "Имперская трансантарктическая экспедиция",
       "category": "expedition",
       "year": 1914,
@@ -12120,8 +11871,8 @@
     },
     {
       "id": "Q1964751",
-      "name": "Nansen's Fram expedition (1893–1896)",
-      "nameRu": "Норвежская полярная экспедиция (1893—1896)",
+      "name": "Nansen's Fram Expedition",
+      "nameRu": "Норвежская полярная экспедиция Нансена",
       "category": "expedition",
       "year": 1893,
       "endYear": 1896,
@@ -12237,8 +11988,8 @@
     },
     {
       "id": "Q101017",
-      "name": "distillation",
-      "nameRu": "дистилляция",
+      "name": "Invention of distillation",
+      "nameRu": "Изобретение дистилляции",
       "category": "energy-industry",
       "year": 300,
       "tagline": "method of separating mixtures based on differences in volatility of components in a boiling liquid mixture",
@@ -12607,8 +12358,8 @@
     },
     {
       "id": "Q284681",
-      "name": "Chicago Pile-1",
-      "nameRu": "Чикагская поленница-1",
+      "name": "First nuclear reactor (Chicago Pile-1)",
+      "nameRu": "Первый ядерный реактор (Чикагская поленница-1)",
       "category": "energy-industry",
       "year": 1942,
       "month": 12,
@@ -13400,8 +13151,8 @@
     },
     {
       "id": "Q207875",
-      "name": "Requiem",
-      "nameRu": "реквием",
+      "name": "Mozart's Requiem",
+      "nameRu": "Реквием Моцарта",
       "category": "culture-arts",
       "year": 1791,
       "tagline": "mass composed by Wolfgang Amadeus Mozart in Vienna in 1791",
@@ -13682,8 +13433,8 @@
     },
     {
       "id": "Q55816",
-      "name": "Chicxulub crater",
-      "nameRu": "Чиксулуб",
+      "name": "Discovery of Chicxulub crater",
+      "nameRu": "Открытие кратера Чиксулуб",
       "category": "environment-geology",
       "year": 1981,
       "tagline": "prehistoric impact crater buried underneath the Yucatán Peninsula in Mexico",
@@ -13707,7 +13458,7 @@
     {
       "id": "Q478720",
       "name": "Amsterdam Stock Exchange",
-      "nameRu": "Euronext Amsterdam",
+      "nameRu": "Амстердамская фондовая биржа",
       "category": "commerce-finance",
       "year": 1700,
       "tagline": "stock exchange located in Amsterdam, Netherlands",
@@ -14340,7 +14091,7 @@
     },
     {
       "id": "Q151060",
-      "name": "Civil Code of the French",
+      "name": "Napoleonic Code",
       "nameRu": "Кодекс Наполеона",
       "category": "law-jurisprudence",
       "year": 1804,
@@ -14415,8 +14166,7 @@
       "name": "Terracotta Army",
       "nameRu": "Терракотовая армия",
       "category": "archaeology-anthropology",
-      "year": 1974,
-      "month": 3,
+      "year": -209,
       "tagline": "collection of ancient Chinese military statues",
       "taglineRu": "захоронение статуй у мавзолея Цинь Шихуанди",
       "sitelinks": 90,
@@ -14433,12 +14183,13 @@
       "countries": [
         "Q148"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/51714-Terracota-Army.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/51714-Terracota-Army.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q245388",
-      "name": "Lucy",
-      "nameRu": "Люси",
+      "name": "Discovery of Lucy (Australopithecus)",
+      "nameRu": "Открытие австралопитека Люси",
       "category": "archaeology-anthropology",
       "year": 1974,
       "month": 11,
@@ -14751,7 +14502,7 @@
     },
     {
       "id": "Q154255",
-      "name": "Munich agreement",
+      "name": "Munich Agreement",
       "nameRu": "Мюнхенское соглашение",
       "category": "society-administration",
       "year": 1938,
@@ -15175,8 +14926,8 @@
     },
     {
       "id": "Q462252",
-      "name": "history of the Soviet Union",
-      "nameRu": "история СССР",
+      "name": "Soviet Union",
+      "nameRu": "Советский Союз",
       "category": "society-administration",
       "year": 1922,
       "month": 12,
@@ -15197,7 +14948,8 @@
       },
       "countries": [
         "Q15180"
-      ]
+      ],
+      "backdrop": true
     },
     {
       "id": "Q5086",
@@ -15493,8 +15245,8 @@
     },
     {
       "id": "Q608613",
-      "name": "fall of the western Roman Empire",
-      "nameRu": "падение Западной Римской империи",
+      "name": "Fall of the Western Roman Empire",
+      "nameRu": "Падение Западной Римской империи",
       "category": "society-administration",
       "year": 476,
       "endYear": 476,
@@ -15568,33 +15320,6 @@
         "Q112660052"
       ],
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%20at%20Dandi%2C%205%20April%201930.jpg"
-    },
-    {
-      "id": "Q6743",
-      "name": "May 68",
-      "nameRu": "Майские события во Франции 1968 года",
-      "category": "social-movements",
-      "year": 1968,
-      "month": 5,
-      "endYear": 1968,
-      "endMonth": 6,
-      "tagline": "May 1968 civil unrest in France",
-      "taglineRu": "Французский социальный кризис",
-      "sitelinks": 72,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/May_68",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/May_68",
-        "zh": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E9%A3%8E%E6%9A%B4",
-        "es": "https://es.wikipedia.org/wiki/Mayo_de_1968_en_Francia",
-        "fr": "https://fr.wikipedia.org/wiki/Mai_68",
-        "de": "https://de.wikipedia.org/wiki/Mai_1968_in_Frankreich",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB_%D9%85%D8%A7%D9%8A%D9%88_1968_%D9%81%D9%8A_%D9%81%D8%B1%D9%86%D8%B3%D8%A7",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F_1968_%D0%B3%D0%BE%D0%B4%D0%B0_%D0%B2%D0%BE_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8"
-      },
-      "countries": [
-        "Q142"
-      ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Paris%20July%201968.jpg"
     },
     {
       "id": "Q131482",
@@ -15871,53 +15596,6 @@
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tissot%20The%20Flight%20of%20the%20Prisoners.jpg"
     },
     {
-      "id": "Q11761",
-      "name": "Bronze Age",
-      "nameRu": "бронзовый век",
-      "category": "archaeology-anthropology",
-      "year": -3299,
-      "endYear": -1199,
-      "approximateDate": true,
-      "tagline": "prehistoric period and age studied in archaeology, part of the Holocene Epoch",
-      "taglineRu": "эпоха человеческой истории после медного века и перед железным веком",
-      "sitelinks": 158,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bronze_Age",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Bronze_Age",
-        "zh": "https://zh.wikipedia.org/wiki/%E9%9D%92%E9%93%9C%E6%97%B6%E4%BB%A3",
-        "es": "https://es.wikipedia.org/wiki/Edad_del_Bronce",
-        "fr": "https://fr.wikipedia.org/wiki/%C3%82ge_du_bronze",
-        "de": "https://de.wikipedia.org/wiki/Bronzezeit",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%86%D8%B2%D9%8A",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D0%BD%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B2%D0%B5%D0%BA"
-      },
-      "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Minoan%20copper%20ingot%20from%20Zakros%2C%20Crete.jpg",
-      "backdrop": true
-    },
-    {
-      "id": "Q11764",
-      "name": "Iron Age",
-      "nameRu": "железный век",
-      "category": "archaeology-anthropology",
-      "year": -1199,
-      "tagline": "archaeological period",
-      "taglineRu": "эпоха в первобытной и раннеклассовой истории человечества",
-      "sitelinks": 155,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iron_Age",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Iron_Age",
-        "zh": "https://zh.wikipedia.org/wiki/%E9%93%81%E5%99%A8%E6%97%B6%E4%BB%A3",
-        "es": "https://es.wikipedia.org/wiki/Edad_del_Hierro",
-        "fr": "https://fr.wikipedia.org/wiki/%C3%82ge_du_fer",
-        "de": "https://de.wikipedia.org/wiki/Eisenzeit",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B9_%D0%B2%D0%B5%D0%BA"
-      },
-      "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/HMB%20Keltengrab%20M%C3%BCnsingen-Rain%20Grab%2091.jpg"
-    },
-    {
       "id": "Q5725",
       "name": "Mohenjo-daro",
       "nameRu": "Мохенджо-Даро",
@@ -15968,30 +15646,6 @@
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cahokia%20Mounds%20--%20UNESCO%20reconstruction.jpg"
     },
     {
-      "id": "Q1739282",
-      "name": "Kerma kingdom",
-      "nameRu": "Керма (царство)",
-      "category": "archaeology-anthropology",
-      "year": -2499,
-      "endYear": -1499,
-      "approximateDate": true,
-      "tagline": "Ancient Sudanese kingdom",
-      "taglineRu": "царство",
-      "sitelinks": 22,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kerma_culture",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Kerma_culture",
-        "de": "https://de.wikipedia.org/wiki/Kerma-Kultur",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D9%83%D8%B1%D9%85%D8%A9",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%80%D0%BC%D0%B0_(%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE)"
-      },
-      "countries": [
-        "Q1049"
-      ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kerma%20city.JPG",
-      "backdrop": true
-    },
-    {
       "id": "Q1144693",
       "name": "Minoan eruption",
       "nameRu": "Минойское извержение",
@@ -16013,30 +15667,6 @@
         "Q41"
       ],
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Minoan%20Ash.png",
-      "approximateDate": true
-    },
-    {
-      "id": "Q3699044",
-      "name": "Woolly Mammoth",
-      "nameRu": "Шерстистый мамонт",
-      "category": "environment-geology",
-      "year": -400000,
-      "endYear": -4000,
-      "tagline": "extinct species of mammoth (Mammuthus)",
-      "taglineRu": "ископаемое млекопитающее",
-      "sitelinks": 63,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Woolly_mammoth",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Woolly_mammoth",
-        "zh": "https://zh.wikipedia.org/wiki/%E7%9C%9F%E7%8C%9B%E7%8D%81%E8%B1%A1",
-        "es": "https://es.wikipedia.org/wiki/Mammuthus_primigenius",
-        "fr": "https://fr.wikipedia.org/wiki/Mammouth_laineux",
-        "de": "https://de.wikipedia.org/wiki/Wollhaarmammut",
-        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%85%D9%88%D8%AB_%D8%B5%D9%88%D9%81%D9%8A",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%80%D1%81%D1%82%D0%B8%D1%81%D1%82%D1%8B%D0%B9_%D0%BC%D0%B0%D0%BC%D0%BE%D0%BD%D1%82"
-      },
-      "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Woolly%20mammoth%20model%20Royal%20BC%20Museum%20in%20Victoria.jpg",
       "approximateDate": true
     },
     {
@@ -16188,7 +15818,7 @@
       "name": "Borobudur Temple",
       "nameRu": "Боробудур",
       "category": "landmarks",
-      "year": 1814,
+      "year": 800,
       "tagline": "Buddhist temple in Java, Indonesia",
       "taglineRu": "буддийская ступа и связанный с ней храмовый комплекс",
       "sitelinks": 99,
@@ -16205,7 +15835,8 @@
       "countries": [
         "Q252"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pradaksina.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pradaksina.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q43473",
@@ -16283,8 +15914,8 @@
     },
     {
       "id": "Q916943",
-      "name": "Prahadisvarar Temple",
-      "nameRu": "Брахадисвара",
+      "name": "Brihadisvara Temple",
+      "nameRu": "Храм Брахадисвара",
       "category": "landmarks",
       "year": 1010,
       "tagline": "11th century Tamil Chola Dynasty Temple and UNESCO World Heritage Site",
@@ -16355,7 +15986,7 @@
     },
     {
       "id": "Q48435",
-      "name": "Basilica and Expiatory Church of the Holy Family",
+      "name": "Sagrada Família",
       "nameRu": "Храм Святого Семейства",
       "category": "landmarks",
       "year": 1882,
@@ -16670,29 +16301,6 @@
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/L%C3%ADneas%20de%20Nazca%2C%20Nazca%2C%20Per%C3%BA%2C%202015-07-29%2C%20DD%2058.JPG"
     },
     {
-      "id": "Q318181",
-      "name": "Gobustan State Historical and Cultural Reserve",
-      "nameRu": "Гобустан",
-      "category": "landmarks",
-      "year": 1966,
-      "tagline": "Protected site in Azerbaijan",
-      "sitelinks": 50,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gobustan_State_Historical_and_Cultural_Reserve",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Gobustan_State_Historical_and_Cultural_Reserve",
-        "zh": "https://zh.wikipedia.org/wiki/%E6%88%88%E5%B8%83%E6%96%AF%E5%9D%A6%E5%B2%A9%E7%9F%B3%E8%89%BA%E6%9C%AF%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%82",
-        "es": "https://es.wikipedia.org/wiki/Parque_nacional_de_Gobust%C3%A1n",
-        "fr": "https://fr.wikipedia.org/wiki/R%C3%A9serve_nationale_historico-artistique_de_Goboustan",
-        "de": "https://de.wikipedia.org/wiki/Staatliches_historisch-k%C3%BCnstlerisches_Schutzgebiet_Gobustan",
-        "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D9%86%D8%B2%D9%87_%D8%AC%D9%88%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%D9%86_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%B1%D1%83%D1%81%D1%82%D0%B0%D0%BD_(%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA)"
-      },
-      "countries": [
-        "Q227"
-      ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Qobustan%20giri%C5%9F%20qayas%C4%B1%202026%20%281%29.jpg"
-    },
-    {
       "id": "Q435",
       "name": "Library of Alexandria",
       "nameRu": "Александрийская библиотека",
@@ -16840,8 +16448,8 @@
     },
     {
       "id": "Q172891",
-      "name": "Elements",
-      "nameRu": "Начала",
+      "name": "Euclid's Elements",
+      "nameRu": "«Начала» Евклида",
       "category": "science-theory",
       "year": -300,
       "tagline": "mathematical treatise by Euclid",
@@ -16951,8 +16559,8 @@
     },
     {
       "id": "Q205509",
-      "name": "Intel 4004",
-      "nameRu": "4004",
+      "name": "First microprocessor (Intel 4004)",
+      "nameRu": "Первый микропроцессор (Intel 4004)",
       "category": "everyday-technology",
       "year": 1971,
       "month": 11,
@@ -17196,7 +16804,7 @@
     },
     {
       "id": "Q8093",
-      "name": "Nintendo",
+      "name": "Founding of Nintendo",
       "category": "sports-entertainment",
       "year": 1889,
       "month": 9,
@@ -17216,7 +16824,8 @@
       "countries": [
         "Q17"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Headquarters%20of%20Nintendo%20Co.%2C%20Ltd.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Headquarters%20of%20Nintendo%20Co.%2C%20Ltd.jpg",
+      "nameRu": "Основание Nintendo"
     },
     {
       "id": "Q58767",
@@ -17269,8 +16878,8 @@
     },
     {
       "id": "Q4916",
-      "name": "Euro",
-      "nameRu": "Евро",
+      "name": "Introduction of the Euro",
+      "nameRu": "Введение евро",
       "category": "commerce-finance",
       "year": 2002,
       "month": 1,
@@ -17408,7 +17017,7 @@
     },
     {
       "id": "Q5305631",
-      "name": "Drake Well",
+      "name": "First commercial oil well",
       "category": "energy-industry",
       "year": 1859,
       "tagline": "historic oil well in Pennsylvania, first one in United States",
@@ -17420,26 +17029,8 @@
       "countries": [
         "Q30"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/First%20U.S.%20oil%20rig%20with%20Edwin%20Drake%2C%20crop.jpg"
-    },
-    {
-      "id": "Q51497",
-      "name": "Annus Mirabilis papers",
-      "nameRu": "Статьи Annus mirabilis",
-      "category": "science-theory",
-      "year": 1905,
-      "tagline": "papers of Albert Einstein published in the Annalen der Physik scientific journal in 1905",
-      "sitelinks": 20,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers",
-        "zh": "https://zh.wikipedia.org/wiki/%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%AB%96%E6%96%87",
-        "es": "https://es.wikipedia.org/wiki/Art%C3%ADculos_del_Annus_mirabilis_de_Einstein",
-        "fr": "https://fr.wikipedia.org/wiki/Annus_mirabilis_d%27Albert_Einstein",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB_%D8%A7%D9%84%D8%B3%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D8%B2%D8%A9",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D0%B8_%C2%AB%D1%87%D1%83%D0%B4%D0%B5%D1%81%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B3%D0%BE%D0%B4%D0%B0%C2%BB"
-      },
-      "countries": []
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/First%20U.S.%20oil%20rig%20with%20Edwin%20Drake%2C%20crop.jpg",
+      "nameRu": "Первая коммерческая нефтяная скважина"
     },
     {
       "id": "Q23016184",
@@ -17541,7 +17132,7 @@
     {
       "id": "Q2469465",
       "name": "Micrographia",
-      "nameRu": "Micrographia",
+      "nameRu": "Микрография",
       "category": "science-theory",
       "year": 1665,
       "month": 1,
@@ -18051,7 +17642,7 @@
       "name": "Library of Ashurbanipal",
       "nameRu": "Библиотека Ашшурбанипала",
       "category": "philosophy-education",
-      "year": 1849,
+      "year": -649,
       "tagline": "library",
       "taglineRu": "крупнейшая сохранившаяся библиотека древнего мира и древнейшая из всех известных библиотек",
       "sitelinks": 51,
@@ -18068,7 +17659,8 @@
       "countries": [
         "Q796"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Der%20Palast%20von%20Sennacherib.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Der%20Palast%20von%20Sennacherib.jpg",
+      "approximateDate": true
     },
     {
       "id": "Q51628",
@@ -18298,7 +17890,7 @@
     },
     {
       "id": "Q3042917",
-      "name": "discovery of Brazil",
+      "name": "Discovery of Brazil",
       "category": "expedition",
       "year": 1500,
       "month": 4,
@@ -18314,7 +17906,8 @@
       "countries": [
         "Q142"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Museu%20do%20Forte%20de%20Copacabana%20-%20Rio%20de%20Janeiro%20%2836406560346%29.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Museu%20do%20Forte%20de%20Copacabana%20-%20Rio%20de%20Janeiro%20%2836406560346%29.jpg",
+      "nameRu": "Открытие Бразилии"
     },
     {
       "id": "Q1122859",
@@ -18358,7 +17951,8 @@
       "countries": [
         "Q38"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Houghton%20IC6.G1333.610sa%20-%20Sidereus%20nuncius.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Houghton%20IC6.G1333.610sa%20-%20Sidereus%20nuncius.jpg",
+      "nameRu": "Звёздный вестник"
     },
     {
       "id": "Q3427966",
@@ -18421,7 +18015,8 @@
       },
       "countries": [
         "Q1014"
-      ]
+      ],
+      "nameRu": "Декларация независимости Либерии"
     },
     {
       "id": "Q1359529",
@@ -18465,7 +18060,9 @@
       "countries": [
         "Q142"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sa%20Majest%C3%A9%20Bao-Da%C3%AF%20fit%20le%20p%C3%A8lerinage%20aux%20Tombeaux%20des%20anc%C3%AAtres%20de%20la%20Dynastie%20%C3%A0%20Thanh-H%C3%B3a%2C%201932.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sa%20Majest%C3%A9%20Bao-Da%C3%AF%20fit%20le%20p%C3%A8lerinage%20aux%20Tombeaux%20des%20anc%C3%AAtres%20de%20la%20Dynastie%20%C3%A0%20Thanh-H%C3%B3a%2C%201932.jpg",
+      "endYear": 1954,
+      "backdrop": true
     },
     {
       "id": "Q503585",
@@ -18473,7 +18070,6 @@
       "nameRu": "Генерал-губернаторство Корея",
       "category": "society-administration",
       "year": 1910,
-      "month": 8,
       "tagline": "Japanese colonial period in Chōsen (Korea), 1910–1945",
       "taglineRu": "период истории Кореи (1910—1945)",
       "sitelinks": 54,
@@ -18490,7 +18086,9 @@
       "countries": [
         "Q188712"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/First%20Street%20of%20Honmachi%20Keijo%20Korea%201930s.png"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/First%20Street%20of%20Honmachi%20Keijo%20Korea%201930s.png",
+      "endYear": 1945,
+      "backdrop": true
     },
     {
       "id": "Q330756",
@@ -18517,7 +18115,7 @@
     },
     {
       "id": "Q31187690",
-      "name": "proclamation of the Republic of Turkey",
+      "name": "Proclamation of the Republic of Turkey",
       "category": "society-administration",
       "year": 1923,
       "month": 10,
@@ -18533,7 +18131,8 @@
       "countries": [
         "Q43"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Anavatan%201927.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Anavatan%201927.jpg",
+      "nameRu": "Провозглашение Турецкой Республики"
     },
     {
       "id": "Q251600",
@@ -18670,12 +18269,13 @@
       },
       "countries": [
         "Q145"
-      ]
+      ],
+      "nameRu": "Акт о независимости Ганы (1957)"
     },
     {
       "id": "Q387647",
       "name": "Year of Africa",
-      "nameRu": "Список стран, освободившихся в Год Африки",
+      "nameRu": "Год Африки",
       "category": "society-administration",
       "year": 1960,
       "tagline": "1960, year of the independence of 17 African countries",
@@ -18737,29 +18337,6 @@
       ]
     },
     {
-      "id": "Q12214",
-      "name": "smallpox",
-      "nameRu": "натуральная оспа",
-      "category": "public-health",
-      "year": -10000,
-      "tagline": "eradicated human disease",
-      "taglineRu": "высокозаразная инфекционная болезнь",
-      "sitelinks": 147,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Smallpox",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Smallpox",
-        "zh": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E8%8A%B1",
-        "es": "https://es.wikipedia.org/wiki/Viruela",
-        "fr": "https://fr.wikipedia.org/wiki/Variole",
-        "de": "https://de.wikipedia.org/wiki/Pocken",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%AF%D8%B1%D9%8A",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BE%D1%81%D0%BF%D0%B0"
-      },
-      "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Child%20with%20Smallpox%20Bangladesh.jpg",
-      "approximateDate": true
-    },
-    {
       "id": "Q5333520",
       "name": "Economic liberalisation in India",
       "category": "commerce-finance",
@@ -18773,7 +18350,8 @@
         "zh": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E7%9A%84%E7%B6%93%E6%BF%9F%E8%87%AA%E7%94%B1%E5%8C%96",
         "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D9%87%D9%86%D8%AF"
       },
-      "countries": []
+      "countries": [],
+      "nameRu": "Экономическая либерализация в Индии"
     },
     {
       "id": "Q957012",
@@ -19060,7 +18638,7 @@
     },
     {
       "id": "Q5869513",
-      "name": "history of the Hindu–Arabic numeral system",
+      "name": "Hindu–Arabic numeral system",
       "category": "science-theory",
       "year": 500,
       "approximateDate": true,
@@ -19071,7 +18649,8 @@
         "en": "https://en.wikipedia.org/wiki/History_of_the_Hindu%E2%80%93Arabic_numeral_system",
         "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D8%B9%D8%AF_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A"
       },
-      "countries": []
+      "countries": [],
+      "nameRu": "Индо-арабская система счисления"
     },
     {
       "id": "Q769743",
@@ -19142,8 +18721,8 @@
     },
     {
       "id": "Q426853",
-      "name": "movable type",
-      "nameRu": "Ручной набор",
+      "name": "Movable type",
+      "nameRu": "Подвижный шрифт",
       "category": "communication",
       "year": 1040,
       "approximateDate": true,
@@ -19160,27 +18739,6 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D1%87%D0%BD%D0%BE%D0%B9_%D0%BD%D0%B0%D0%B1%D0%BE%D1%80"
       },
       "countries": []
-    },
-    {
-      "id": "Q3286250",
-      "name": "Portuguese India Armadas",
-      "nameRu": "Индийские армады",
-      "category": "expedition",
-      "year": 1498,
-      "month": 5,
-      "tagline": "fleets used to trade with India",
-      "taglineRu": "Флоты использованные в Индии",
-      "sitelinks": 11,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Portuguese_India_Armadas",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Portuguese_India_Armadas",
-        "es": "https://es.wikipedia.org/wiki/Armadas_de_la_India",
-        "de": "https://de.wikipedia.org/wiki/Portugiesische_Indien-Armadas",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_%D0%B0%D1%80%D0%BC%D0%B0%D0%B4%D1%8B"
-      },
-      "countries": [
-        "Q45670"
-      ]
     },
     {
       "id": "Q1645505",
@@ -19249,7 +18807,7 @@
     },
     {
       "id": "Q6964481",
-      "name": "Raskol",
+      "name": "Schism of the Russian Church",
       "nameRu": "Раскол Русской церкви",
       "category": "religion-mythology",
       "year": 1666,
@@ -19327,7 +18885,8 @@
         "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B9%D8%AB%D8%A9_%D8%A8%D9%8A%D8%B1%D9%8A"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Japanese%201854%20print%20Commodore%20Perry.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Japanese%201854%20print%20Commodore%20Perry.jpg",
+      "nameRu": "Экспедиция Перри в Японию"
     },
     {
       "id": "Q3447247",
@@ -19530,7 +19089,7 @@
     {
       "id": "Q777026",
       "name": "Stephenson's Rocket",
-      "nameRu": "Ракета",
+      "nameRu": "Паровоз «Ракета»",
       "category": "transportation",
       "year": 1829,
       "tagline": "early steam locomotive",
@@ -19553,7 +19112,7 @@
     },
     {
       "id": "Q1785439",
-      "name": "North River Steamboat",
+      "name": "First commercial steamboat",
       "category": "transportation",
       "year": 1807,
       "month": 8,
@@ -19569,7 +19128,8 @@
       "countries": [
         "Q30"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Clermont%20replica.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Clermont%20replica.jpg",
+      "nameRu": "Первый коммерческий пароход"
     },
     {
       "id": "Q214944",
@@ -19595,29 +19155,6 @@
         "Q43"
       ],
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6bekli%20Tepe%2C%20Urfa.jpg"
-    },
-    {
-      "id": "Q446",
-      "name": "wheel",
-      "nameRu": "колесо",
-      "category": "everyday-technology",
-      "year": -3500,
-      "approximateDate": true,
-      "tagline": "circular item that rotates about an axial bearing; one of the six simple machines",
-      "taglineRu": "движитель, круглый, свободно вращающийся или закреплённый на оси диск, позволяющий поставленному на него телу катиться, а не скользить",
-      "sitelinks": 181,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wheel",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Wheel",
-        "zh": "https://zh.wikipedia.org/wiki/%E8%BC%AA",
-        "es": "https://es.wikipedia.org/wiki/Rueda",
-        "fr": "https://fr.wikipedia.org/wiki/Roue",
-        "de": "https://de.wikipedia.org/wiki/Rad",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D8%AC%D9%84%D8%A9",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE"
-      },
-      "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tekerlek.jpg"
     },
     {
       "id": "Q401",
@@ -19689,30 +19226,6 @@
         "Q79"
       ],
       "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sakkara%2001.jpg"
-    },
-    {
-      "id": "Q4461035",
-      "name": "Akkadian Empire",
-      "nameRu": "Аккад",
-      "category": "society-administration",
-      "year": -2333,
-      "endYear": -2153,
-      "approximateDate": true,
-      "tagline": "ancient empire in the Mesopotamia (2334–2154 BC)",
-      "taglineRu": "древнее государство в Месопотамии",
-      "sitelinks": 92,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akkadian_Empire",
-      "articleUrls": {
-        "en": "https://en.wikipedia.org/wiki/Akkadian_Empire",
-        "zh": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8D%A1%E5%BE%B7%E5%B8%9D%E5%9B%BD",
-        "es": "https://es.wikipedia.org/wiki/Imperio_acadio",
-        "fr": "https://fr.wikipedia.org/wiki/Empire_d%27Akkad",
-        "de": "https://de.wikipedia.org/wiki/Reich_von_Akkad",
-        "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%83%D8%AF%D9%8A%D8%A9",
-        "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%BA%D0%B0%D0%B4"
-      },
-      "countries": [],
-      "backdrop": true
     },
     {
       "id": "Q26752",
@@ -20166,7 +19679,8 @@
         "ru": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%BE%D1%85%D0%B0_%D0%B2%D0%B8%D0%BA%D0%B8%D0%BD%D0%B3%D0%BE%D0%B2"
       },
       "countries": [],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nicholas%20Roerich%2C%20Guests%20from%20Overseas.jpg"
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nicholas%20Roerich%2C%20Guests%20from%20Overseas.jpg",
+      "backdrop": true
     },
     {
       "id": "Q31929",
@@ -20340,7 +19854,7 @@
     {
       "id": "Q209217",
       "name": "Great Zimbabwe",
-      "nameRu": "Зимбабве",
+      "nameRu": "Большой Зимбабве",
       "category": "landmarks",
       "year": 1250,
       "approximateDate": true,
@@ -20645,7 +20159,9 @@
         "ar": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7_%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9",
         "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE"
       },
-      "countries": []
+      "countries": [],
+      "endYear": 1721,
+      "backdrop": true
     },
     {
       "id": "Q205662",
@@ -20916,8 +20432,8 @@
     },
     {
       "id": "Q328271",
-      "name": "Machtergreifung",
-      "nameRu": "Приход национал-социалистов к власти в Германии",
+      "name": "Hitler becomes Chancellor",
+      "nameRu": "Приход Гитлера к власти",
       "category": "society-administration",
       "year": 1933,
       "month": 1,
@@ -21017,8 +20533,8 @@
     },
     {
       "id": "Q131297",
-      "name": "1994 Genocide against Tutsi",
-      "nameRu": "геноцид в Руанде",
+      "name": "Rwandan genocide",
+      "nameRu": "Геноцид в Руанде",
       "category": "society-administration",
       "year": 1994,
       "month": 4,
@@ -21676,7 +21192,7 @@
     {
       "id": "Q737648",
       "name": "Twenty-fifth Dynasty of Egypt",
-      "nameRu": "XXV династия",
+      "nameRu": "XXV династия Египта",
       "category": "society-administration",
       "year": -746,
       "endYear": -655,
@@ -21772,7 +21288,7 @@
     {
       "id": "Q927291",
       "name": "Nok culture",
-      "nameRu": "Нок",
+      "nameRu": "Культура Нок",
       "category": "archaeology-anthropology",
       "year": -499,
       "endYear": 200,
@@ -21913,7 +21429,7 @@
     },
     {
       "id": "Q62943",
-      "name": "Maurya empire",
+      "name": "Maurya Empire",
       "nameRu": "Империя Маурьев",
       "category": "society-administration",
       "year": -321,
@@ -24002,8 +23518,8 @@
     },
     {
       "id": "Q12199",
-      "name": "HIV/AIDS",
-      "nameRu": "синдром приобретённого иммунного дефицита",
+      "name": "First HIV/AIDS cases reported",
+      "nameRu": "Первые случаи ВИЧ/СПИД",
       "category": "public-health",
       "year": 1981,
       "month": 6,
@@ -24219,8 +23735,8 @@
     },
     {
       "id": "Q131723",
-      "name": "Bitcoin",
-      "nameRu": "Биткоин",
+      "name": "Launch of Bitcoin",
+      "nameRu": "Запуск Биткоина",
       "category": "commerce-finance",
       "year": 2009,
       "month": 1,

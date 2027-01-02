@@ -375,6 +375,7 @@ test('capitalizeInitial sentence-cases Latin and Cyrillic text while preserving 
   assert.equal(capitalizeInitial('iPhone'), 'iPhone');
   assert.equal(capitalizeInitial('mRNA vaccine'), 'mRNA vaccine');
   assert.equal(capitalizeInitial('al-Maʾmun'), 'al-Maʾmun');
+  assert.equal(capitalizeInitial('trans-Saharan trade'), 'Trans-Saharan trade');
   assert.equal(
     capitalizeInitial('аз-Зубайр ибн аль-Аввам'),
     'аз-Зубайр ибн аль-Аввам',
