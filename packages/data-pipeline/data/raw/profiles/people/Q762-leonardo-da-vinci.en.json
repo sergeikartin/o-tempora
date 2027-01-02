@@ -1,8 +1,11 @@
 {
-  "overview": "Leonardo da Vinci was an Italian Renaissance painter and engineer who worked in Florence and Milan and spent his last years in France. He painted the **Mona Lisa** and **The Last Supper**, and filled notebooks with studies of subjects as different as the valves of the heart and the flight of birds.",
+  "overview": "Born near Florence as the illegitimate son of a Tuscan notary, Leonardo da Vinci became the defining polymath of the Italian High Renaissance, moving fluidly between painting, sculpture, architecture, engineering, and natural science. Fewer than twenty-five attributed major paintings survive and several commissions went unfinished, yet works such as the Mona Lisa, The Last Supper, and his proportional study Vitruvian Man reshaped European art through lifelike anatomy, smoky shading, and psychological tension. Working for patrons in Florence, Milan, Rome, and France, he also filled thousands of notebook pages with mechanical designs, anatomical dissections, and studies of optics, geology, and water. Most of his scientific findings went unpublished for centuries, but his fusion of close empirical observation with artistic craft established him as the enduring archetype of the Renaissance man.",
   "keyMoments": [
     {
       "date": "c. 1470–1475",
+      "title": "Outshining a Florentine master",
+      "text": "Growing up in Tuscany with only an informal education, Leonardo apprenticed under sculptor and painter **Andrea del Verrocchio**, learning metalwork, drafting, and mechanics alongside brushwork. Assisting on his master’s panel **The Baptism of Christ**, he painted the kneeling left-hand angel along with parts of the golden river landscape and Christ’s figure. Working in **oil paint** rather than crisp tempera alone, he gave the turning angel such soft light and fluid drapery that later tradition claimed Verrocchio put down his brush for good.",
+      "sourceUrl": "https://www.uffizi.it/en/artworks/verrocchio-leonardo-baptism-of-christ",
       "period": {
         "start": {
           "year": 1470,
@@ -12,99 +15,123 @@
           "year": 1475,
           "approximate": true
         }
-      },
-      "title": "An angel in The Baptism of Christ",
-      "text": "Leonardo trained in the Florence workshop of **Andrea del Verrocchio**. Both artists worked on The Baptism of Christ, a panel with two angels kneeling by the river. The Uffizi identifies one angel as Leonardo’s and suggests that he also painted parts of the river landscape.",
-      "sourceUrl": "https://www.uffizi.it/en/artworks/verrocchio-leonardo-baptism-of-christ"
+      }
     },
     {
-      "date": "c. 1494–1498",
+      "date": "c. 1495–1498",
+      "title": "Redefining mural art in Milan",
+      "text": "Working for Duke **Ludovico Sforza** in the refectory of Santa Maria delle Grazie, Leonardo painted **The Last Supper** as a rippling chain reaction of shock at the moment Christ announces a betrayer. Unwilling to rush a traditional wet fresco, he worked slowly with **tempera on dry plaster** so he could build layered shadows and revise gestures over years. The composition revolutionized European narrative painting, yet because the pigments never fused into damp lime, visitors noted the mural beginning to decay before Leonardo died.",
+      "sourceUrl": "https://cenacolovinciano.org/en/museum/backstage/",
       "period": {
         "start": {
-          "year": 1494,
+          "year": 1495,
           "approximate": true
         },
         "end": {
-          "year": 1498,
-          "approximate": true
+          "year": 1498
         }
-      },
-      "title": "The Last Supper in Milan",
-      "text": "For **Ludovico Sforza**, Leonardo painted the wall of a dining hall at Santa Maria delle Grazie in Milan. The painted room seems to extend the real one. Working on dry plaster gave Leonardo time to revise the scene, but the same technique contributed to early paint loss.",
-      "sourceUrl": "https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/"
+      }
     },
     {
-      "date": "By October 1503",
+      "date": "c. 1503",
+      "title": "Starting an elusive portrait",
+      "text": "Returning to Florence after French troops took Milan, Leonardo began painting **Lisa Gherardini**, wife of silk merchant Francesco del Giocondo, on a poplar panel. In the resulting **Mona Lisa**, he turned his sitter naturally toward the viewer against a distant landscape and erased sharp outlines with **sfumato**, layering smoky glazes around her eyes and mouth. Rather than delivering the portrait, he kept refining its elusive smile for years and carried the panel across the Alps to France.",
+      "sourceUrl": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
       "at": {
         "year": 1503,
-        "month": 10
-      },
-      "title": "The Mona Lisa takes shape",
-      "text": "The Louvre cites an October 1503 note as evidence that Leonardo had already begun the portrait of **Lisa Gherardini**, the wife of a Florentine silk merchant. He painted her turning toward the viewer and used glazes to soften the edges of her features. He kept the portrait for years, continuing to work on it.",
-      "sourceUrl": "https://collections.louvre.fr/en/ark%3A/53355/cl010062370"
+        "approximate": true
+      }
     },
     {
-      "date": "1516",
-      "at": {
-        "year": 1516
-      },
-      "title": "A new patron in France",
-      "text": "At the invitation of **Francis I**, Leonardo moved to France in 1516. He settled at the Clos Lucé in Amboise and served the king as a painter, architect and engineer. Leonardo studied the region’s waterways and envisioned a royal palace and drew up plans for a town at Romorantin.",
-      "sourceUrl": "https://www.vinci-closluce.com/en/leonardo-da-vinci/"
+      "date": "1516–1519",
+      "title": "Spending his final years in France",
+      "text": "Invited by King **Francis I**, the sixty-four-year-old Leonardo crossed the Alps in autumn 1516 to settle at the manor of **Clos Lucé** near Amboise. Named First Painter, Engineer, and Architect to the King with a royal pension, he arrived carrying three prized panels—including the Mona Lisa—alongside his notebooks. He staged court feasts and drafted plans for an ideal city at Romorantin before dying in May 1519, leaving his manuscripts to his loyal pupil **Francesco Melzi**.",
+      "sourceUrl": "https://www.vinci-closluce.com/en/leonardo-da-vinci/",
+      "period": {
+        "start": {
+          "year": 1516
+        },
+        "end": {
+          "year": 1519
+        }
+      }
     }
   ],
   "interestingFacts": [
     {
-      "text": "While surveying strongholds for Cesare Borgia in 1502, Leonardo drew **a map of Imola** that set the town’s streets inside a circle. Around the rim he wrote the names of winds at the eight points of the compass.",
+      "text": "When Leonardo pitched himself to Milan’s ruler Ludovico Sforza in the early 1480s, he led as a **weapons and siege engineer**. Across nine numbered points, he boasted of portable bridges, silent tunnels, moat-draining devices, and **armored vehicles** built to smash through enemy ranks. Only in the tenth section—reserved for \"time of peace\"—did history’s most celebrated painter add almost as an afterthought that in painting he could \"do everything possible as well as any other.\"",
       "isLegend": false,
-      "sourceUrl": "https://artsandculture.google.com/asset/plan-of-imola-leonardo-da-vinci/hgEpMgZ5mn6R4A"
+      "sourceUrl": "https://news.lettersofnote.com/p/i-will-make-an-infinite-number-of"
     },
     {
-      "text": "Leonardo studied the hearts of oxen. In his notes, he linked the closing of the aortic valve to eddies in the blood. The Royal Collection identifies a sketch in those notes as a design for a mould for a **glass model** of a heart valve. The collection describes him using the model. A 2002 study cited laboratory flow images as evidence that he may have built it, leaving the question open.",
+      "text": "A **colossal bronze horse** consumed more than a decade of Leonardo’s work in Milan, where he planned to pour the monument in one daring cast and raised a 25-foot clay model in the castle grounds. When French armies invaded northern Italy, however, the **72 tons of bronze** stockpiled for the statue were diverted to forge cannons instead. After Milan fell in 1499, Gascon archers reportedly riddled the abandoned clay horse for target practice, leaving weather to finish it off.",
       "isLegend": false,
-      "sourceUrl": "https://artsandculture.google.com/asset/the-aortic-valve-leonardo-da-vinci/KgGIZu6kH0C1rg?hl=en"
+      "sourceUrl": "https://www.theguardian.com/theobserver/1999/jul/25/featuresreview.review2"
     },
     {
-      "text": "Leonardo’s **Codex on the Flight of Birds** puts notes on birds and flying machines into his right-to-left mirror script. The codex was assembled from partly used sheets, some of them already marked with reddish sketches of plants.",
+      "text": "Running backwards from right to left, Leonardo’s **mirror writing** fueled centuries of speculation that he hid his ideas in code. Yet his reversed script was no secret cipher: Renaissance writing masters routinely demonstrated mirror writing, and Leonardo used the ordinary **notarial hand** of his father’s legal profession, legible once the eye adjusts. Historians widely suspect the habit was simply practical—as a left-hander, he likely found it easier to pull his pen from right to left.",
       "isLegend": false,
-      "sourceUrl": "https://artsandculture.google.com/story/inside-the-codex-on-the-flight-of-birds-musei-reali-di-torino/eQWxnDCLPR-qLg?hl=en"
+      "sourceUrl": "https://www.vam.ac.uk/articles/leonardo-da-vincis-notebooks"
+    },
+    {
+      "text": "To learn how heart valves close, Leonardo cast a bull’s aortic chamber in wax, built a gypsum mold, and blew a **glass replica** of the vessel. Pumping water with **grass seeds** through it, he watched swirling eddies form past the valve and correctly deduced that those vortices shut its leaflets after each heartbeat. Because his anatomical papers went unpublished, the mechanism was only proposed again in the early twentieth century and confirmed by computer modeling in the 1980s.",
+      "isLegend": false,
+      "sourceUrl": "https://www.sciencefocus.com/science/leonardo-da-vincis-forgotten-legacy"
     }
   ],
   "connections": [
     {
+      "qid": "Q5592",
+      "reason": "Younger Florentine rival commissioned alongside Leonardo to paint opposing battle murals in the Palazzo Vecchio after Leonardo served on the 1504 committee siting Michelangelo’s David."
+    },
+    {
       "qid": "Q183458",
-      "reason": "Trained Leonardo in Florence and shares credit with him for The Baptism of Christ."
+      "reason": "Florentine master whose workshop trained Leonardo in painting, metalwork, and mechanics, and with whom he collaborated on The Baptism of Christ."
     },
     {
       "qid": "Q129857",
-      "reason": "At his invitation, Leonardo moved to France in 1516 and served him as painter, architect and engineer."
+      "reason": "French monarch who invited Leonardo to Clos Lucé in 1516 with a royal pension and title, hosting his final years and acquiring paintings including the Mona Lisa."
     },
     {
       "qid": "Q187998",
-      "reason": "Employed Leonardo as an architect and engineer while Leonardo was surveying strongholds and mapping Imola."
+      "reason": "Papal military commander who employed Leonardo as chief military engineer in 1502–1503, for whom Leonardo drew a pioneering town plan of Imola."
+    },
+    {
+      "qid": "Q87620",
+      "reason": "Mathematician and friend who taught Leonardo geometry in Milan, fled the city with him after the French takeover, and published Leonardo’s geometric illustrations in Divina proportione."
     },
     {
       "qid": "Q5597",
-      "reason": "The Uffizi notes a close resemblance between his portraits of Agnolo and Maddalena Doni and the Mona Lisa."
+      "reason": "Younger High Renaissance painter whose compositions drew on Leonardo’s works such as The Virgin and Child with Saint Anne, and who was active alongside him at the papal court in Rome."
     },
     {
-      "qid": "Q47163",
-      "reason": "Leonardo cited Vitruvius’s writing on human proportions in the notes to Vitruvian Man."
+      "qid": "Q177854",
+      "reason": "Florentine statesman whose humanist circle Leonardo frequented and who sent him as an emissary to Ludovico Sforza’s court in Milan in 1482."
+    },
+    {
+      "qid": "Q128027",
+      "reason": "Sixteenth-century biographer whose Lives of the Artists cemented Leonardo’s reputation and popularized iconic—if sometimes apocryphal—tales of his career and death."
     }
   ],
   "meta": {
     "qid": "Q762",
     "locale": "en",
     "subjectDates": "1452–1519",
-    "approvedAt": "2026-11-23T11:07:32.575Z",
+    "approvedAt": "2027-01-02T09:30:00.773Z",
     "roles": {
       "writer": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       },
       "checker": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       }
     },
-    "promptVersion": 1
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": false
   }
 }

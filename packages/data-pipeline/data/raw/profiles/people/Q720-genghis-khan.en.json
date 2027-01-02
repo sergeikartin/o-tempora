@@ -1,17 +1,20 @@
 {
-  "overview": "Genghis Khan, born Temüjin around 1162, united rival peoples of the Mongolian steppe and founded the **Mongol Empire** in 1206. His campaigns reached northern China and Central Asia, devastating cities and bringing distant territories under Mongol rule. His successors expanded the empire across much of Eurasia.",
+  "overview": "Genghis Khan, born Temüjin around 1162 on the Mongolian steppe, united the fractured nomadic tribes of northern Asia to found the Mongol Empire in 1206. Over two decades of rapid campaigns, he broke the Jin dynasty's hold on northern China, dismantled the Khwarazmian Empire across Central Asia and Persia, and laid the foundation for the largest contiguous land empire in history. Rather than governing through traditional clan hierarchies, he reorganized steppe society into decimal military units, promoted commanders on merit, adopted a written script for Mongolian, and safeguarded long-distance trade across his domain. His conquests leveled major cities and caused death tolls historians estimate in the millions, yet the transcontinental empire his heirs expanded permanently linked East Asia, the Islamic world, and Europe.",
   "keyMoments": [
     {
       "date": "1206",
+      "title": "Proclaimed universal ruler of the steppe",
+      "text": "After two decades of steppe warfare against rival clans—including his former blood brother Jamukha and the Naimans—Temüjin convened a **kurultai** near the Onon River and assumed the title Genghis Khan. To erase old clan loyalties, he dispersed defeated warriors into a **decimal military system** of tens, hundreds, and thousands, elevating commanders such as blacksmiths' sons Jelme and Subutai by merit. Expanding his elite 10,000-man **keshig** guard into an administrative corps ensured that even when the empire later split, it never fractured along tribal lines.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan",
       "at": {
         "year": 1206
-      },
-      "title": "The assembly on the Onon",
-      "text": "After defeating his rivals on the steppe, Temüjin convened an assembly near the source of the Onon River. There he was recognized as **Genghis Khan**, ruler of the united Mongols. The Secret History of the Mongols records that the gathering raised a white banner with nine tails.",
-      "sourceUrl": "https://mongolia-unspun.mn/history"
+      }
     },
     {
       "date": "1211–1215",
+      "title": "Invasion of northern China and fall of Zhongdu",
+      "text": "Refusing tribute to the Jurchen **Jin dynasty**, Mongol armies passed border fortifications in May 1211 with Ongud allies and routed vastly larger forces. After an arrow wound stalled a siege at Xijing in 1212, he organized a corps of **siege engineers**, recruiting 500 Jin specialists to crack walled cities. When a 1214 truce broke down after the Jin court retreated south to Kaifeng, Mongol troops returned to besiege the northern capital, **Zhongdu**—modern Beijing—which surrendered and was sacked in May 1215.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan",
       "period": {
         "start": {
           "year": 1211
@@ -19,13 +22,13 @@
         "end": {
           "year": 1215
         }
-      },
-      "title": "The fall of Zhongdu",
-      "text": "Genghis Khan invaded northern China, then ruled by the Jin dynasty. The Jin paid tribute to end a siege and moved their court south to Kaifeng. The Mongols renewed the siege, and in 1215 they sacked **Zhongdu**, the former capital on the site of present-day Beijing.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan"
+      }
     },
     {
       "date": "1219–1221",
+      "title": "Dismantling the Khwarazmian Empire",
+      "text": "When the governor of **Otrar** massacred a Mongol caravan in 1218 and Shah Muhammad II executed an envoy sent in protest, Mongol forces invaded Central Asia on multiple axes. Crossing the Kyzylkum Desert, he captured **Bukhara and Samarkand** in early 1220, while **Jebe and Subutai** chased the shah to his death on a Caspian island during a 7,500-kilometer raid reaching Kievan Rus'. Resistant cities such as Merv, Nishapur, and Herat were razed; even discounting inflated medieval accounts, modern estimates put the toll above a million.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan",
       "period": {
         "start": {
           "year": 1219
@@ -33,61 +36,106 @@
         "end": {
           "year": 1221
         }
-      },
-      "title": "War with Khwarazm",
-      "text": "After the governor of Otrar had merchants from a Mongol caravan killed and the shah killed a Mongol envoy, Genghis Khan invaded the **Khwarazmian Empire**. His armies took Bukhara and Samarkand. The shah fled and died on an island in the Caspian Sea.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan"
+      }
     },
     {
-      "date": "1226–1227",
-      "period": {
-        "start": {
-          "year": 1226
-        },
-        "end": {
-          "year": 1227
-        }
-      },
-      "title": "The final campaign",
-      "text": "Genghis Khan returned to war against **Western Xia**, a kingdom in what is now northwestern China. He died in 1227 of uncertain causes while the campaign was still underway. The Mongols kept his death secret, and the Xia capital fell soon afterward.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan"
+      "date": "August 1227",
+      "title": "Death on campaign and imperial succession",
+      "text": "Returning east to punish the rebellious **Western Xia** kingdom, he fell from his horse while hunting in the winter of 1226–1227 and grew steadily sicker as his troops closed in on the capital, **Zhongxing**. Refusing pleas to retreat, he died in August 1227—likely of illness—after ordering his death concealed so the siege would not falter. Unaware, the city fell the next month and was devastated, while his chosen third son, **Ögedei**, acceded in 1229—picked over his quarreling elder brothers for his willingness to compromise.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan",
+      "at": {
+        "year": 1227,
+        "month": 8
+      }
     }
   ],
   "interestingFacts": [
     {
-      "text": "The Daoist master **Qiu Chuji** crossed Central Asia to meet Genghis Khan at his camp in 1222. According to the travel account written by a disciple who made the journey, the khan asked him for a medicine that could confer immortality. Qiu told him there were ways to preserve life, but no such medicine.",
+      "text": "Eight centuries after his death, his burial site remains undiscovered, with many experts placing it on **Burkhan Khaldun**, the sacred Mongolian mountain where he once hid from Merkit raiders. Protected by law and custom as a restricted forbidden zone, the peak is closed to excavation. A 21st-century non-invasive survey using drones, satellites, and ground-penetrating radar detected a **mountaintop shrine** and 13th-century artifacts—yet out of respect for Mongolian tradition, the ground remains undisturbed.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nationalgeographic.com/history/article/genghis-khan-tomb-location"
+    },
+    {
+      "text": "Much of what historians know about his early life comes from the **Secret History of the Mongols**, an anonymous 13th-century chronicle that survived only in Chinese versions and lay hidden until the 19th century. Far from royal flattery, the native Mongol account openly records his blunders—including killing a brother and nearly courting military disaster—and reveals a surprisingly human quirk: the conqueror had a **fear of dogs**, a caution biographers note was sensible around fierce Mongolian camp dogs.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/books/2004/mar/20/biography.history"
+    },
+    {
+      "text": "Hoping to learn the secret of longevity, the conqueror summoned the elderly Chinese Daoist master **Changchun** across thousands of miles, meeting him near the Hindu Kush in 1222. Asked for an elixir, the sage replied bluntly that there were ways to preserve life, but **no medicine for immortality**. Praising his candor, the khan exempted Daoist teachers from taxes—while the travel diary kept by Changchun's disciple Li Zhichang became a rare eyewitness portrait of the Mongol ruler.",
       "isLegend": false,
       "sourceUrl": "https://depts.washington.edu/silkroad/texts/changchun.html"
     },
     {
-      "text": "The **Secret History of the Mongols** preserves stories of Temüjin’s childhood and rise to power. The Mongolian text survived because scribes used Chinese characters to record how its words sounded.",
+      "text": "Under Mongolia's Soviet-aligned communist regime, official ideology in his own homeland branded him a tyrannical feudal oppressor. When scholars and officials celebrated his **800th birth anniversary** in 1962 with stamps and a stone monument at Dadal, a rebuke in the Soviet newspaper Pravda triggered a **political purge**. Authorities barred the stamps at home, canceled a documentary, and ordered the monument demolished—saved only when a local administrator warned it would damage a nearby inn—until Mongolia's transition from communism restored public veneration.",
       "isLegend": false,
-      "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan"
+      "sourceUrl": "https://en.wikipedia.org/wiki/1962_Genghis_Khan_controversy"
     }
   ],
   "connections": [
     {
-      "qid": "Q12557",
-      "reason": "The assembly that recognized Temüjin as Genghis Khan in 1206 marks the founding of the empire he ruled until his death."
-    },
-    {
       "qid": "Q7519",
-      "reason": "Genghis chose his son Ögedei as his heir, and a Mongol assembly confirmed Ögedei as khan in 1229."
-    },
-    {
-      "qid": "Q162217",
-      "reason": "Subutai and fellow general Jebe pursued the fleeing ruler of Khwarazm and went on to campaign around the Caspian Sea."
+      "reason": "His third son and chosen successor, confirmed as Great Khan in 1229, who held the empire together and continued its expansion across Eurasia."
     },
     {
       "qid": "Q7523",
-      "reason": "His grandson Kublai founded the Yuan dynasty and honored Genghis as its ancestral emperor."
+      "reason": "His grandson, who founded China's Yuan dynasty in 1271 and granted Genghis Khan the posthumous temple name Taizu."
+    },
+    {
+      "qid": "Q162217",
+      "reason": "A blacksmith's son promoted through the imperial guard who became his foremost strategist and co-led the 7,500-kilometer raid around the Caspian Sea."
+    },
+    {
+      "qid": "Q7517",
+      "reason": "His youngest son, who commanded the devastating Khorasan campaign against the Khwarazmian Empire and served as imperial regent after 1227."
+    },
+    {
+      "qid": "Q186581",
+      "reason": "His eldest son, who subdued the Siberian forest tribes and received the western appanage that evolved into the Golden Horde."
+    },
+    {
+      "qid": "Q2330335",
+      "reason": "His western campaigns annexed Qara Khitai and dismantled the Khwarazmian Empire, extending Mongol control across Transoxiana and Khorasan."
+    },
+    {
+      "qid": "Q2092093",
+      "reason": "He launched this multi-generational wave of expansion in 1206, setting in motion the conquests that forged the largest contiguous land empire in history."
+    },
+    {
+      "qid": "Q8462",
+      "reason": "The 14th-century Central Asian conqueror who, lacking Chinggisid descent, ruled from behind puppet khans of Genghis Khan's bloodline."
+    },
+    {
+      "qid": "Q797848",
+      "reason": "The founder of India's Mughal Empire, who grounded his royal legitimacy in descent from both Timur and Genghis Khan."
     }
   ],
   "meta": {
     "qid": "Q720",
     "locale": "en",
     "subjectDates": "1162–1227",
-    "approvedAt": "2026-11-26T11:58:57.023Z",
-    "promptVersion": 2
+    "approvedAt": "2027-01-02T09:33:30.572Z",
+    "roles": {
+      "writer": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "checker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      }
+    },
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
   }
 }

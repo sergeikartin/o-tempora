@@ -1,90 +1,134 @@
 {
-  "overview": "Ludwig van Beethoven was a composer and pianist from Bonn who made his career in Vienna, where he earned an early reputation as a pianist and improviser. As his hearing deteriorated, he kept composing, writing piano sonatas, string quartets and symphonies that stretched the musical forms he had inherited.",
+  "overview": "Ludwig van Beethoven was a German composer and pianist who spent his adult career in Vienna and propelled European music from the poise of the Classical era into the emotional drama of Romanticism. Expanding the symphony, piano sonata, and string quartet far beyond earlier limits, he wrote landmarks including the Eroica, Fifth, and Ninth Symphonies, the Moonlight Sonata, and his sole opera, Fidelio. Even as progressive hearing loss ended his career as a piano virtuoso and isolated him from ordinary conversation, he kept composing increasingly daring scores from inner hearing. Working largely outside traditional court employment while pushing orchestras and piano makers to new physical limits, he helped forge the modern concert repertoire and the Romantic ideal of the independent artist.",
   "keyMoments": [
     {
-      "date": "1792",
+      "date": "November 1792",
+      "title": "Moving to Vienna",
+      "text": "At 21, the young Bonn court organist set off for the Habsburg capital to study counterpoint under **Joseph Haydn**, then Europe's foremost composer. His patron Count Ferdinand von Waldstein bade him farewell with the prediction that he would receive \"Mozart's spirit from Haydn's hands.\" When French forces overran Bonn in 1794 and ended his stipend, he stayed on as a **freelance virtuoso**, dazzling noble salons and publishing his **Piano Trios, Op. 1** in 1795 for nearly a year's living expenses.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
       "at": {
-        "year": 1792
-      },
-      "title": "From Bonn to Vienna",
-      "text": "Beethoven moved from Bonn to Vienna, where he studied composition with **Joseph Haydn**. He gained an early reputation there for playing and improvising at the piano.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+        "year": 1792,
+        "month": 11
+      }
     },
     {
-      "date": "1802",
+      "date": "October 1802",
+      "title": "The Heiligenstadt Testament",
+      "text": "Retreating on his doctor's advice to a quiet village outside Vienna, the composer confronted the progressive **hearing loss** that had worsened since his late twenties. In an anguished letter to his brothers, he confessed that social isolation had pushed him toward suicide and that only his **artistic mission** stayed his hand. Returning to the city resolved to take a **new creative path**, he locked the unsent confession away among his private papers, where friends found it only after his death.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
       "at": {
-        "year": 1802
-      },
-      "title": "A letter kept private",
-      "text": "At **Heiligenstadt** outside Vienna, Beethoven wrote a letter intended for his brothers. In it he described his despair over his worsening hearing. He described suicidal thoughts and a renewed resolve to keep composing. The letter stayed among his papers and was discovered after his death.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Heiligenstadt_Testament"
+        "year": 1802,
+        "month": 10
+      }
     },
     {
-      "date": "1805",
-      "at": {
-        "year": 1805
-      },
-      "title": "The Eroica at the Theater an der Wien",
-      "text": "Vienna's **Theater an der Wien** hosted a public performance of Beethoven's **Third Symphony**. The work was unusually long for a symphony of its time. Its second movement is a funeral march, and the symphony is known as the Eroica, or heroic symphony.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Symphony_No._3_(Beethoven)"
+      "date": "1804–1805",
+      "title": "Unveiling the Eroica",
+      "text": "Premiered privately at Prince Lobkowitz's Vienna home in 1804 and publicly at the Theater an der Wien in April 1805, the **Third Symphony** shattered Classical expectations at roughly 47 minutes long. Opening with two thunderous E-flat chords and unprecedented brass fanfare, it carried orchestral music beyond abstract form into intense personal drama. Beethoven had originally inscribed the score to **Napoleon Bonaparte** out of Enlightenment admiration, but withdrew the tribute in disgust after Napoleon crowned himself emperor, renaming it **Sinfonia Eroica**.",
+      "sourceUrl": "https://www.laphil.com/works/symphony-no-3-in-e-flat-major-op-55-eroica",
+      "period": {
+        "start": {
+          "year": 1804
+        },
+        "end": {
+          "year": 1805
+        }
+      }
     },
     {
-      "date": "1824",
+      "date": "May 1824",
+      "title": "Adding voices to the orchestra",
+      "text": "At Vienna's Kärntnertortheater on 7 May 1824, the composer unveiled his **Ninth Symphony**, breaking symphonic convention by bringing soloists and a full chorus into its closing movement. Nearly deaf, he stood beside conductor **Michael Umlauf** beating time, even though the musicians had been quietly warned to ignore him and follow Umlauf alone. When applause erupted, contralto **Caroline Unger** turned him around to face the hall so he could see the ovation he could not hear.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
       "at": {
-        "year": 1824
-      },
-      "title": "Voices enter the Ninth",
-      "text": "An orchestra performed Beethoven's **Ninth Symphony** in Vienna. The first three movements were entirely instrumental. Then solo singers and a choir joined the orchestra for the finale, singing words from **Friedrich Schiller's** poem Ode to Joy.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
+        "year": 1824,
+        "month": 5
+      }
     }
   ],
   "interestingFacts": [
     {
-      "text": "As Beethoven's hearing declined, visitors could talk to him by writing their remarks in notebooks. Some of these conversation books survive.",
+      "text": "Genomic sequencing of five authenticated locks of his hair revealed genetic risk factors for liver disease and a **hepatitis B infection** that likely combined with regular drinking to drive his fatal cirrhosis. The same DNA tests invalidated a celebrated forensic clue: the famous **Hiller lock**, long cited as evidence that lead poisoning caused his ailments, actually came from a woman. Comparing his Y-chromosome with living Belgian men sharing his surname also uncovered an unexpected paternity break in his male line.",
       "isLegend": false,
-      "sourceUrl": "https://www.beethoven.de/en/media/view/5119968429473792/"
+      "sourceUrl": "https://www.cam.ac.uk/stories/beethovens-dna-reveals-health-and-family-history-clues"
     },
     {
-      "text": "Beethoven wrote 33 piano variations on a single waltz by the publisher Anton Diabelli. The complete set is known as the **Diabelli Variations**.",
+      "text": "During World War II, the Allies turned a German masterwork into a rallying cry against Nazi Germany. Because the four-note opening of the Fifth Symphony—three short notes followed by one long—matches the **Morse code for V** (dot-dot-dot-dash), it became an acoustic emblem for the **V for Victory** resistance campaign. Before wartime news broadcasts to occupied Europe, the BBC pounded those opening bars on timpani as a defiant signal of hope for clandestine listeners.",
       "isLegend": false,
-      "sourceUrl": "https://www.beethoven.de/en/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICAnMbgrQoM/33%20Ver%C3%A4nderungen%20%C3%BCber%20einen%20Walzer%20von%20Anton%20Diabelli%20%26%2340%3BC-Dur%26%2341%3B%20f%C3%BCr%20Klavier%20op.%20120"
+      "sourceUrl": "https://chicagosymphony.org/inside-the-music/article/925670/beethovens-fifth-intro-served-as-allied-code"
+    },
+    {
+      "text": "Long after his death, the finale of his Ninth Symphony became a continental political emblem. The Council of Europe adopted his **Ode to Joy** melody as its anthem in 1972, and leaders of the European Community, forerunner of the European Union, followed suit in 1985. Although Beethoven originally set Friedrich von Schiller's 1785 poem envisioning human brotherhood, the official **European anthem** has no words, relying on music alone to express shared ideals of freedom, peace, and solidarity.",
+      "isLegend": false,
+      "sourceUrl": "https://european-union.europa.eu/principles-countries-history/symbols/european-anthem_en"
+    },
+    {
+      "text": "Two of Beethoven's compositions were placed aboard the Voyager 1 and 2 spacecraft on the **Voyager Golden Record**, a curated portrait of sounds and music from Earth. Sharing the playlist with Bach, Chuck Berry, Louis Armstrong, and traditional recordings from around the world, it pairs the opening movement of his Fifth Symphony with the **Cavatina** from his late String Quartet No. 13, which closes the entire record.",
+      "isLegend": false,
+      "sourceUrl": "https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/"
     }
   ],
   "connections": [
     {
       "qid": "Q7349",
-      "reason": "Taught Beethoven composition after Beethoven moved to Vienna in 1792."
-    },
-    {
-      "qid": "Q22670",
-      "reason": "Wrote Ode to Joy, whose words Beethoven used in the finale of his Ninth Symphony."
+      "reason": "Taught Beethoven counterpoint after his 1792 move to Vienna, mentoring the young composer who expanded the Classical symphonic and quartet forms Haydn had pioneered."
     },
     {
       "qid": "Q517",
-      "reason": "Beethoven originally associated the Eroica symphony with Napoleon Bonaparte."
+      "reason": "Inspired Beethoven's Third Symphony until Napoleon declared himself emperor in 1804, prompting the disillusioned composer to strip his name from the score."
+    },
+    {
+      "qid": "Q22670",
+      "reason": "Wrote the 1785 poem \"Ode to Joy,\" which Beethoven set for chorus and vocal soloists in the groundbreaking finale of his Ninth Symphony."
     },
     {
       "qid": "Q5879",
-      "reason": "Wrote Egmont, for which Beethoven composed incidental music."
+      "reason": "Inspired Beethoven's 1810 incidental music for the play Egmont and met him at Teplitz in 1812, where each admired the other's talent despite clashing temperaments."
     },
     {
-      "qid": "Q46362",
-      "reason": "Beethoven's cantata Der glorreiche Augenblick was performed during the congress."
+      "qid": "Q1339",
+      "reason": "Beethoven mastered Bach's Well-Tempered Clavier as a child in Bonn and returned to his dense polyphony and fugal craft in his late sonatas and string quartets."
+    },
+    {
+      "qid": "Q78994",
+      "reason": "Disrupted Beethoven's Viennese career during the 1805 and 1809 French occupations and inspired his lucrative 1813 orchestral battle piece, Wellington's Victory."
+    },
+    {
+      "qid": "Q7312",
+      "reason": "Younger Viennese composer who served as a torchbearer at Beethoven's 1827 funeral and was later reburied beside him in Vienna's Zentralfriedhof."
+    },
+    {
+      "qid": "Q7294",
+      "reason": "Shaped deeply by Beethoven's symphonic shadow, quoting the \"Ode to Joy\" theme in his First Symphony, which conductor Hans von Bülow dubbed \"Beethoven's Tenth.\""
     }
   ],
   "meta": {
     "qid": "Q255",
     "locale": "en",
     "subjectDates": "1770–1827",
-    "approvedAt": "2026-11-23T09:27:23.900Z",
+    "approvedAt": "2027-01-02T09:12:22.367Z",
     "roles": {
       "writer": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       },
       "checker": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
       }
     },
-    "promptVersion": 1
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
   }
 }

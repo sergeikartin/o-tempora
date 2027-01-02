@@ -1,85 +1,136 @@
 {
-  "overview": "Elizabeth I inherited the English throne from her half-sister Mary and restored the Protestant Church of England. During her reign, a rival queen was executed and the English navy beat back a Spanish invasion fleet. Elizabeth never married, and when she died in 1603 the English crown passed to James VI of Scotland.",
+  "overview": "Elizabeth I (1533–1603) ruled England and Ireland from 1558 until her death, becoming the last and longest-reigning monarch of the Tudor dynasty. The daughter of Henry VIII and the executed Anne Boleyn, she took the throne after the brief, turbulent reigns of her half-siblings Edward VI and Mary I, establishing a Protestant Church of England and ruling unmarried as the \"Virgin Queen.\" Guided by chief minister William Cecil and spymaster Francis Walsingham, she survived Catholic conspiracies centered on Mary, Queen of Scots, oversaw the defeat of Philip II's Spanish Armada in 1588, and chartered overseas ventures including the East India Company. Her 44-year reign coincided with the rise of playwrights William Shakespeare and Christopher Marlowe, forged a lasting English Protestant identity, and ended peacefully when James VI of Scotland succeeded her to unite the English and Scottish crowns.",
   "keyMoments": [
     {
-      "date": "1558",
+      "date": "May 1559",
+      "title": "Forging the Church of England",
+      "text": "Inheriting a kingdom shaken by abrupt religious reversals under her half-siblings, Elizabeth steered two defining statutes through Parliament to chart a middle way. The **Act of Supremacy** ended papal authority, repealed Mary I's heresy laws, and styled Elizabeth **Supreme Governor** rather than \"Supreme Head\" to soften resistance to a female ruler. A companion **Act of Uniformity** mandated the English Book of Common Prayer while retaining traditional vestments and ritual, creating a durable Protestant compromise that outlasted every challenge to her throne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
       "at": {
-        "year": 1558
-      },
-      "title": "Elizabeth takes the throne",
-      "text": "Elizabeth was at **Hatfield House** when word came that her half-sister **Mary I** had died. Soon afterward she made **William Cecil** her principal secretary. She asked him to give her the advice he thought best, even when it went against her own wishes.",
-      "sourceUrl": "https://www.nationalarchives.gov.uk/education/teaching-resources/elizabeth-i-monarchy-part-one/#teaching-resource-source-3"
+        "year": 1559,
+        "month": 5
+      }
     },
     {
-      "date": "1559",
+      "date": "February 1587",
+      "title": "Execution of Mary, Queen of Scots",
+      "text": "After fleeing Scotland in 1568, Elizabeth's Catholic cousin spent nineteen years detained in England, drawing conspiracies after the pope excommunicated Elizabeth in 1570. Spymaster **Francis Walsingham** finally sealed her fate during the **Babington Plot** of 1586, using intercepted letters to convict her of treason. Elizabeth signed the death warrant reluctantly—and later blamed secretary William Davison for sending it—yet the beheading of **Mary, Queen of Scots** at Fotheringhay Castle removed the gravest domestic threat to her throne.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
       "at": {
-        "year": 1559
-      },
-      "title": "A new settlement for the Church",
-      "text": "With the **Act of Uniformity**, Parliament restored a revised version of the earlier prayer book. Under Mary I, Parliament had repealed the law that authorized the book. Ministers had to follow the **Book of Common Prayer** in public worship. The Act prescribed imprisonment for a minister convicted of refusing to use the required prayers.",
-      "sourceUrl": "https://history.hanover.edu/texts/engref/er80.html"
-    },
-    {
-      "date": "1587",
-      "at": {
-        "year": 1587
-      },
-      "title": "Mary, Queen of Scots, is executed",
-      "text": "Elizabeth signed Mary’s death warrant. The warrant instructed the commissioners to go to **Fotheringhay Castle** and have Mary executed there. Robert Beale, the **Privy Council’s** principal clerk, delivered a copy to the Earl of Kent with a covering letter from the Council ordering the execution. Elizabeth later said she had given no instruction to carry out the warrant.",
-      "sourceUrl": "https://www.memorialfund.org.uk/news/mary-queen-scots-execution-warrant-saved-nation"
+        "year": 1587,
+        "month": 2
+      }
     },
     {
       "date": "1588",
+      "title": "Defeat of the Spanish Armada",
+      "text": "When Spain's invasion fleet threatened England, English fireships scattered the attack before storms wrecked Spanish vessels along the coasts of Scotland and Ireland. Visiting the army under **Robert Dudley** at **Tilbury** on 9 August, Elizabeth delivered her reported vow that she possessed \"the heart and stomach of a king, and of a king of England too.\" Though war with Spain continued until 1604, the survival stunned Europe and inspired the **Armada Portrait**, her hand hovering over America on a globe.",
+      "sourceUrl": "https://www.rmg.co.uk/stories/royal-history/queen-elizabeth-speech-troops-tilbury",
       "at": {
         "year": 1588
-      },
-      "title": "England turns back the Armada",
-      "text": "English ships fought **Philip II’s Armada**, and bad weather helped scatter the Spanish fleet. In a letter to the queen, **Francis Drake** wrote that the Spanish ships, their sails, ropes and masts needed major repairs. He attributed their condition to the queen’s forces.",
-      "sourceUrl": "https://www.nationalarchives.gov.uk/education/teaching-resources/elizabeth-i-monarchy-part-two/#teaching-resource-source-8"
+      }
+    },
+    {
+      "date": "1600",
+      "title": "Chartering the East India Company",
+      "text": "Near the close of her reign, Elizabeth granted London merchants a monopoly on English trade east of the **Cape of Good Hope**. Launched to break into Asian spice markets, the venture expanded into Indian textiles and Chinese tea, reshaping British commerce. Over the next two and a half centuries, that merchant syndicate grew into a territorial power collecting taxes and ruling vast areas of **India**, until the **British Crown** took over its rule in 1858 and the company was formally dissolved in 1874.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/East_India_Company",
+      "at": {
+        "year": 1600
+      }
     }
   ],
   "interestingFacts": [
     {
-      "text": "At Windsor in 1593, Elizabeth translated **Boethius’s The Consolation of Philosophy** into English. Her secretary Thomas Windebank took down prose from her dictation. The surviving draft still has verse in the queen’s own handwriting, including a passage in which Orpheus’s song leaves a hare unafraid of a dog.",
+      "text": "An anonymous Tudor translation of the Roman historian Tacitus sat unrecognized in Lambeth Palace Library from the 17th century until 2019, when **notoriously messy handwriting** revealed its royal author. While a scribe copied the text neatly, the margins held disjointed edits matching the aging queen's script—so illegible that aides sometimes attached a \"fair copy\" to her letters. Fittingly, the passage she rendered into English depicts **Agrippina rallying unruly Roman soldiers**, echoing Elizabeth's own performance at Tilbury.",
       "isLegend": false,
-      "sourceUrl": "https://www.nationalarchives.gov.uk/education/teaching-resources/elizabeth-i-monarchy-part-two/#teaching-resource-source-10"
+      "sourceUrl": "https://www.theguardian.com/books/2019/nov/29/handwriting-identifies-elizabeth-i-tacitus-translation"
+    },
+    {
+      "text": "When succession anxiety mounted around an aging, childless queen, Elizabeth's government adopted a standardized portrait template in 1594 known as the **\"Mask of Youth\"** and prohibited likenesses that gave \"great offence.\" Court miniaturist **Nicholas Hilliard** and his peers froze the sixty-something monarch in ageless majesty—sometimes wearing a crescent moon jewel evoking the Greek moon goddess Cynthia—while courtiers pinned her miniatures as jeweled pendants to signal both personal devotion and the crown's permanence.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nationaltrust.org.uk/discover/history/art-collections/queen-elizabeth-and-the-mask-of-youth"
+    },
+    {
+      "text": "Excommunicated by the pope in 1570 and isolated in Catholic Europe, Elizabeth courted **the Ottoman Empire and Morocco** as commercial and strategic partners against Spain. Writing to the Ottoman sultan, she cast Protestantism and Islam as natural allies, styling herself \"most mighty defender of the Christian faith against all kind of idolatries.\" She even gifted Sultan Mehmet III a **16-foot clockwork organ** topped with singing mechanical birds—while news of the Armada's defeat sparked fireworks in Marrakech.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/books/2016/apr/13/this-orient-isle-elizabethan-england-and-the-islamic-world-by-jerry-brotton-review"
+    },
+    {
+      "text": "Beneath her marble monument in Westminster Abbey, Elizabeth's coffin lies directly atop **her Catholic half-sister Mary I**, whose religious restoration she overturned upon taking the throne. Placed together in 1606 by **King James I**, the rival queens share a Latin epitaph: \"Partners in throne and grave, here we sleep Elizabeth and Mary, sisters in hope of the Resurrection.\" Across the same chapel, James later built an even taller tomb for his own mother—Mary, Queen of Scots, whom Elizabeth had executed.",
+      "isLegend": false,
+      "sourceUrl": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i"
     }
   ],
   "connections": [
     {
+      "qid": "Q38370",
+      "reason": "Her father, who broke with Rome to marry her mother and declared Elizabeth illegitimate before later restoring her to the line of succession."
+    },
+    {
+      "qid": "Q80823",
+      "reason": "Her mother, executed on treason charges when Elizabeth was two years old, leaving a lasting imprint on Elizabeth's disputed legitimacy."
+    },
+    {
       "qid": "Q82674",
-      "reason": "Elizabeth succeeded her half-sister Mary I in 1558 and restored Protestant worship."
+      "reason": "Her Catholic half-sister and predecessor, who imprisoned Elizabeth in the Tower of London in 1554 before naming her heir shortly before dying."
     },
     {
       "qid": "Q131412",
-      "reason": "Elizabeth signed the execution warrant for her cousin, a rival claimant to the English throne."
+      "reason": "Her Catholic cousin and chief dynastic rival, detained in England for nineteen years until Elizabeth authorized her execution after the Babington Plot."
     },
     {
       "qid": "Q34417",
-      "reason": "His Armada failed to invade Elizabeth’s kingdom in 1588."
+      "reason": "Her former brother-in-law and rejected suitor who became her chief foreign adversary, dispatching the Spanish Armada in 1588 to overthrow her."
     },
     {
       "qid": "Q79972",
-      "reason": "Already king of Scotland, he succeeded Elizabeth as James I of England."
+      "reason": "Son of Mary, Queen of Scots, who succeeded the childless Elizabeth in 1603, ending the Tudor dynasty and uniting the English and Scottish crowns."
     },
     {
       "qid": "Q36517",
-      "reason": "He wrote to Elizabeth about the condition of the Spanish fleet as it retreated in 1588."
+      "reason": "English navigator and privateer whom Elizabeth knighted after his 1577–1580 circumnavigation and relied upon to raid Spanish shipping and fight the Armada."
+    },
+    {
+      "qid": "Q83164",
+      "reason": "London trading corporation granted a royal monopoly by Elizabeth on 31 December 1600 to trade east of the Cape of Good Hope, laying foundations for British rule in India."
+    },
+    {
+      "qid": "Q692",
+      "reason": "Foremost playwright of the Elizabethan era, whose theatre flourished during her reign and helped cement its enduring cultural legacy."
+    },
+    {
+      "qid": "Q1645505",
+      "reason": "The break with papal authority begun under Henry VIII that Elizabeth consolidated into the lasting Church of England through her 1559 settlement."
     }
   ],
   "meta": {
     "qid": "Q7207",
     "locale": "en",
     "subjectDates": "1533–1603",
-    "approvedAt": "2026-11-24T14:23:01.239Z",
+    "approvedAt": "2027-01-02T09:13:21.546Z",
     "roles": {
       "writer": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       },
       "checker": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
       }
     },
-    "promptVersion": 1
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
   }
 }

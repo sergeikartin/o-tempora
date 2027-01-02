@@ -1,17 +1,20 @@
 {
-  "overview": "Albert Einstein changed how physicists understood **space, time and light**. Born in Germany, he worked out special relativity while employed at a Swiss patent office, published his new equations for gravity while working in Berlin, and later settled in Princeton, New Jersey.",
+  "overview": "Albert Einstein (1879–1955) was a German-born theoretical physicist who overturned Isaac Newton's framework of absolute space, time, and gravity with his special and general theories of relativity while helping launch quantum theory. Beginning with four landmark papers written in 1905 while working as a Bern patent clerk—including the mass–energy equation E = mc² and an explanation of the photoelectric effect—he reshaped how science pictures light, atoms, and the cosmos. Driven from Berlin by the Nazi regime in 1933, he settled at the Institute for Advanced Study in Princeton, where he challenged the probabilistic mainstream of quantum mechanics, warned President Franklin D. Roosevelt of possible German atomic research on the eve of World War II, and later campaigned for nuclear disarmament and civil rights. His ideas underpin modern cosmology, black holes, gravitational waves, and lasers, and his name became global shorthand for scientific genius.",
   "keyMoments": [
     {
       "date": "1905",
+      "title": "Four papers from a Bern patent desk",
+      "text": "Working full-time as a Swiss civil servant while finishing his doctorate, Einstein published a rapid sequence of studies in Annalen der Physik that rebuilt physics. Within months he explained the **photoelectric effect** using discrete light quanta, showed how Brownian motion offered measurable evidence for atoms, formulated **special relativity**, and linked mass to energy in **E = mc²**. Examining inventions involving clock synchronization by day and overturning classical mechanics after hours, he later won the 1921 Nobel Prize primarily for the photoelectric law while relativity remained contentious.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Einstein",
       "at": {
         "year": 1905
-      },
-      "title": "Special relativity from Bern",
-      "text": "While working at the patent office, Einstein published a paper on **special relativity** in which light travels at a fixed speed in empty space. In a separate paper he treated light as packets of energy to explain how it can knock electrons out of a material. It was his work on this effect that the **1921 Nobel Prize** citation singled out.",
-      "sourceUrl": "https://library.ethz.ch/en/collections-and-archives/platforms/einstein-online/beamter-im-patentamt-1900-1909.html"
+      }
     },
     {
       "date": "1915–1919",
+      "title": "Starlight confirms general relativity",
+      "text": "In 1915 Einstein unveiled a new theory of gravitation in Berlin, replacing Newton's invisible force with **curved spacetime** warped by mass. To test his prediction that the Sun bends light, British expeditions photographed the **1919 solar eclipse** from Sobral in Brazil and the African island of Príncipe. Despite clouds and a heat-warped telescope mirror, observations organized by Frank Dyson and **Arthur Eddington** corroborated his equations. Announced in London that November as the most important result on gravity since Newton, the verdict made front-page news and turned Einstein into a household name.",
+      "sourceUrl": "https://royalsociety.org/blog/2024/08/observing-relativity/",
       "period": {
         "start": {
           "year": 1915
@@ -19,86 +22,111 @@
         "end": {
           "year": 1919
         }
-      },
-      "title": "An eclipse tests general relativity",
-      "text": "Einstein’s **new theory of gravity** predicted that the Sun would bend the light from distant stars. During the eclipse, astronomers could photograph stars near the darkened Sun and see whether their apparent positions shifted. Two sets of measurements agreed with his prediction, and news of the result made him internationally famous.",
-      "sourceUrl": "https://arxiv.org/abs/2010.13744"
+      }
     },
     {
       "date": "1933",
+      "title": "Exile from Nazi Germany",
+      "text": "Visiting California when Adolf Hitler took power in early 1933, Einstein refused to return to Berlin as the regime purged Jewish scholars and raided his home. Docking in Antwerp that March, he walked into the German consulate to **renounce his citizenship**; authorities soon burned his books and seized his sailboat. After sheltering under armed guard in England and lobbying leaders to rescue displaced academics, he settled at the **Institute for Advanced Study** in **Princeton**, where he spent his final two decades.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Einstein",
       "at": {
         "year": 1933
-      },
-      "title": "Exile in Princeton",
-      "text": "Einstein had accepted a post at the **Institute for Advanced Study** the year before, intending to divide his time between Princeton and Berlin. After the Nazis took power, he gave up his German citizenship in March. He arrived in the United States in October and made Princeton his home.",
-      "sourceUrl": "https://history.aip.org/exhibits/einstein/chron.htm"
+      }
     },
     {
       "date": "1939",
+      "title": "Warning Roosevelt about the atomic bomb",
+      "text": "After German chemists discovered nuclear fission, Hungarian émigré physicists led by **Leó Szilárd** visited Einstein on Long Island in July 1939, fearing Berlin might weaponize uranium first. Einstein signed their August 1939 letter urging **Franklin D. Roosevelt** to back American atomic research, sparking the federal committee that grew into the **Manhattan Project**. Denied a security clearance in 1940 over his pacifism, he never worked on the weapon and later lamented that had he known Germany would fail, he \"would have done nothing for the bomb.\"",
+      "sourceUrl": "https://ahf.nuclearmuseum.org/ahf/history/einstein-szilard-letter-1939/",
       "at": {
-        "year": 1939
-      },
-      "title": "A warning for Roosevelt",
-      "text": "Einstein signed a letter warning **Franklin D. Roosevelt** that Germany might develop an atomic bomb. It urged the administration to move quickly on nuclear research. The letter was dated in August. The economist **Alexander Sachs** met with Roosevelt in October to discuss it.",
-      "sourceUrl": "https://docsteach.org/document/letter-from-albert-einstein-to-president-franklin-d-roosevelt/"
+        "year": 1939,
+        "month": 8
+      }
     }
   ],
   "interestingFacts": [
     {
-      "text": "A refrigerator can run on heat. Einstein and **Leó Szilárd** devised a cooling system that used a source such as a gas flame to drive the process. A U.S. patent granted in 1930 for one of their designs named them as inventors, though their refrigerators never reached customers.",
+      "text": "Years before winning Sweden's highest scientific honor, Einstein was so certain of taking it that he wrote the **future Nobel Prize money** into his 1919 divorce decree with Mileva Marić. When the delayed 1921 physics award came through in 1922—more than twelve times his annual income—he transferred the windfall in 1923 to support her and their sons. Marić bought a **Zurich apartment building** with part of the sum, which Einstein fondly admired as the \"visible result of my musings.\"",
+      "isLegend": false,
+      "sourceUrl": "https://einstein-website.de/en/what-happened-to-the-nobel-prize-money/"
+    },
+    {
+      "text": "After reading in 1926 about a Berlin family killed in their sleep by toxic refrigerant leaking from a broken seal, Einstein teamed up with Leó Szilárd to invent a safer **home refrigerator**. They filed over 45 patent applications—winning a US patent in 1930—for designs including a gas-heated cooling system with **no moving parts** and a liquid-metal electromagnetic pump. Non-toxic Freon kept their appliance out of kitchens, yet the pump later found an unexpected second life cooling nuclear breeder reactors.",
       "isLegend": false,
       "sourceUrl": "https://www.aps.org/apsnews/2010/11/patent-granted-einstein-szilard-refrigerator"
     },
     {
-      "text": "In **1946**, Einstein accepted an honorary doctorate at **Lincoln University** in Pennsylvania, a university founded to educate Black students. He gave a lecture during the visit.",
+      "text": "When Israel's first president Chaim Weizmann died in 1952, founding Prime Minister David Ben-Gurion appealed to Einstein to become the state's **second president**. Though he had long backed a Jewish refuge in Palestine, he remained wary of nationalism, having warned in 1938 against a state with borders, an army, and temporal power. Turning down the offer, he replied that he was unsuited for office and feared having to **assume moral responsibility** for political decisions conflicting with his conscience.",
       "isLegend": false,
-      "sourceUrl": "https://einstein-virtuell.mpiwg-berlin.mpg.de/VEA/SC516287227_MOD-1744214250_SEQ1202484_SL1107404848_en.html"
+      "sourceUrl": "https://www.theguardian.com/world/2005/feb/16/israel.india"
     },
     {
-      "text": "After **Chaim Weizmann** died in 1952, Einstein was offered the presidency of Israel. He turned it down. He also wrote separately to **Azriel Carlebach**, the newspaper editor who had publicly backed the idea.",
+      "text": "Determined not to become a relic, Einstein asked to be cremated \"so people don't come to worship at my bones.\" Yet hours after he died in April 1955, Princeton pathologist Thomas Harvey **removed his brain** without prior family consent, only later winning reluctant permission for study. Weighed at 1,230 grams—lighter than the male average—the organ was carved into **240 numbered pieces**, with remaining sections kept in jars until 1998, while neuroscientists still debate whether its anatomy explains anything about genius.",
       "isLegend": false,
-      "sourceUrl": "https://einstein-virtuell.mpiwg-berlin.mpg.de/VEA/SC516287227_MOD-1744214250_SEQ1202484_SL-2100835515_en.html"
+      "sourceUrl": "https://www.theguardian.com/science/2004/apr/08/science.research1"
     }
   ],
   "connections": [
     {
+      "qid": "Q11455",
+      "reason": "Einstein formulated this theory in Bern in 1905, discarding absolute time and space before deriving E = mc² in a follow-up paper months later."
+    },
+    {
       "qid": "Q11452",
-      "reason": "Einstein published the equations for his theory of gravity in 1915 and set out the theory in a longer exposition the following year."
+      "reason": "Completed in 1915 and published in 1916, his theory recast gravity as curved spacetime and launched modern cosmology."
+    },
+    {
+      "qid": "Q935",
+      "reason": "Einstein replaced Newton's two-century-old model of absolute space, time, and gravitation, a shift confirmed when the 1919 eclipse revealed starlight bending around the Sun."
     },
     {
       "qid": "Q9021",
-      "reason": "Planck and Walther Nernst persuaded Einstein to move from Zurich to Berlin."
-    },
-    {
-      "qid": "Q8007",
-      "reason": "Roosevelt wrote back to Einstein in 1939 to say he had set up a committee to study uranium."
+      "reason": "The quantum pioneer championed Einstein's 1905 relativity work, helped recruit him to Berlin in 1914, and played chamber music with him there."
     },
     {
       "qid": "Q153238",
-      "reason": "Szilárd helped prepare the 1939 warning that Einstein signed for President Roosevelt."
+      "reason": "His former student co-invented a zero-moving-parts refrigerator with him in Berlin and drafted the August 1939 letter warning Roosevelt of German atomic research."
     },
     {
-      "qid": "Q33760",
-      "reason": "Russell asked Einstein to sign a statement warning about nuclear war and presented it in London in 1955."
+      "qid": "Q76346",
+      "reason": "A fellow Zurich physics student and his first wife from 1903 to 1919, she served as an early sounding board and received his future Nobel Prize money in their divorce settlement."
     },
     {
-      "qid": "Q7186",
-      "reason": "Einstein wrote to Curie in 1911 to offer support while she was under attack in the French press."
+      "qid": "Q8007",
+      "reason": "As US president, Roosevelt responded to the 1939 Einstein–Szilárd letter by authorizing the federal uranium committee that evolved into the Manhattan Project."
+    },
+    {
+      "qid": "Q41390",
+      "reason": "The Austrian-born logician became Einstein's close friend at Princeton's Institute for Advanced Study, where the two took long walks together discussing their work."
     }
   ],
   "meta": {
     "qid": "Q937",
     "locale": "en",
     "subjectDates": "1879–1955",
-    "approvedAt": "2026-11-24T12:35:46.003Z",
+    "approvedAt": "2027-01-02T09:23:10.108Z",
     "roles": {
       "writer": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       },
       "checker": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
       }
     },
-    "promptVersion": 1
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
   }
 }

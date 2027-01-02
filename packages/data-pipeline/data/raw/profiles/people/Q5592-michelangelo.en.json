@@ -1,22 +1,11 @@
 {
-  "overview": "Michelangelo was an Italian sculptor, painter, architect and poet who worked chiefly in Florence and Rome. He drew from living models and studied dissected bodies to understand how muscles change the outline of a figure in motion.",
+  "overview": "Born in the Republic of Florence and active mostly in Florence and Rome, Michelangelo Buonarroti (1475–1564) was an Italian sculptor, painter, architect, and poet of the High Renaissance. Before turning thirty he carved the marble Pietà and David, and though he insisted he was a sculptor rather than a painter, he went on to paint the Book of Genesis scenes on the Sistine Chapel ceiling and The Last Judgment across its altar wall. Later in life he pioneered expressive architectural forms in Florence's Laurentian Library and, in his seventies, redesigned St. Peter's Basilica and conceived its monumental dome. Revered in his own lifetime—becoming the first Western artist to have a biography published while still alive—his anatomical intensity and structural daring sparked the Mannerist movement and shaped centuries of Western sculpture, painting, and architecture.",
   "keyMoments": [
     {
-      "date": "Late 1490s",
-      "period": {
-        "start": {
-          "year": 1490
-        },
-        "end": {
-          "year": 1499
-        }
-      },
-      "title": "A Pietà for a cardinal’s tomb",
-      "text": "In Rome, a French cardinal commissioned a sculpture for his tomb in the old St Peter’s Basilica. From **a single block of Carrara marble**, Michelangelo carved the Virgin Mary holding the dead Christ in her arms.",
-      "sourceUrl": "https://www.basilicasanpietro.va/en/san-pietro/the-pieta-of-saint-peter-s"
-    },
-    {
       "date": "1501–1504",
+      "title": "Carving David from an abandoned block",
+      "text": "Back in Florence at twenty-six, Michelangelo claimed a five-meter Carrara marble slab that **Agostino di Duccio** and Antonio Rossellino had both abandoned over the previous four decades. Promising to add no extra stone, he spent three years freeing the colossal **David**—a feat made harder by mediocre marble laced with microscopic flaws. Rather than hoisting the statue onto a cathedral buttress as planned, a committee including **Leonardo da Vinci** placed it outside the Palazzo Vecchio as an emblem of the Florentine Republic.",
+      "sourceUrl": "https://www.theguardian.com/world/2005/aug/29/arts.research",
       "period": {
         "start": {
           "year": 1501
@@ -24,87 +13,140 @@
         "end": {
           "year": 1504
         }
-      },
-      "title": "David by the town hall",
-      "text": "Michelangelo carved **David** from a block of marble that another sculptor had already begun to shape. According to the Victoria and Albert Museum, the statue was originally intended for the roof of Florence Cathedral. The city later chose a site outside its town hall, in the Piazza della Signoria.",
-      "sourceUrl": "https://www.vam.ac.uk/articles/the-story-of-michelangelos-david"
+      }
     },
     {
       "date": "1508–1512",
+      "title": "Painting the Sistine Chapel ceiling",
+      "text": "In May 1508, **Pope Julius II** diverted Michelangelo from sculpting the papal tomb to redecorate a cracked Vatican vault. Dismissing the brief for twelve apostles and ornament as a \"poor thing\", Michelangelo won a free hand to design his own sweeping theological cycle. Over four years he populated more than 500 square meters with over 300 figures—centered on nine **Book of Genesis** scenes including **The Creation of Adam**—before Julius unveiled the ceiling at Mass on 1 November 1512 to immediate wonder.",
+      "sourceUrl": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html",
       "period": {
         "start": {
-          "year": 1508
+          "year": 1508,
+          "month": 5
         },
         "end": {
-          "year": 1512
+          "year": 1512,
+          "month": 10
         }
-      },
-      "title": "A new plan for the Sistine ceiling",
-      "text": "The contract with Pope Julius II called for twelve apostles and ornamental painting. Michelangelo asked for a different commission, and Julius let him plan the ceiling. Down its center, **nine scenes from Genesis** unfold inside a framework of painted architecture.",
-      "sourceUrl": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html"
+      }
     },
     {
-      "date": "1564",
-      "at": {
-        "year": 1564
-      },
-      "title": "An unfinished dome",
-      "text": "Pope Paul III had put Michelangelo in charge of building the new **St Peter’s Basilica**. He tested ideas for its dome with drawings and models. By the time he died, construction had reached the drum on which the dome would stand.",
-      "sourceUrl": "https://www.getty.edu/art/exhibitions/michelangelo_drawings/explore.html"
+      "date": "1536–1541",
+      "title": "Unveiling The Last Judgment",
+      "text": "Commissioned by Pope Clement VII and realized under **Pope Paul III**, Michelangelo covered the Sistine Chapel altar wall with a churning Second Coming, pairing a muscular Christ with Saint Bartholomew holding a flayed skin widely seen as the artist's self-portrait. Its sprawling nudity outraged conservative clergy, with one papal official sneering it belonged in bathhouses and taverns. In 1564, shortly before Michelangelo died, officials implementing the **Council of Trent** ordered **Daniele da Volterra** to paint covering draperies—earning him the enduring taunt Il Braghettone, the breeches-painter.",
+      "sourceUrl": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/giudizio-universale.html",
+      "period": {
+        "start": {
+          "year": 1536
+        },
+        "end": {
+          "year": 1541
+        }
+      }
+    },
+    {
+      "date": "1546–1564",
+      "title": "Redesigning St. Peter's Basilica",
+      "text": "At seventy-one, Michelangelo took charge of the stalled Vatican reconstruction after forty years of halting work by earlier architects. Reviving **Donato Bramante**'s centralized plan, he simplified and strengthened the structure and conceived a monumental double-shelled **dome**, building it up to its supporting drum before he died. **Giacomo della Porta** and Domenico Fontana closed the vault in 1590 with a slightly steeper profile, crowning Rome with a silhouette echoed by churches and civic domes across Europe and the United States.",
+      "sourceUrl": "https://www.basilicasanpietro.va/en/san-pietro/the-dome",
+      "period": {
+        "start": {
+          "year": 1546
+        },
+        "end": {
+          "year": 1564
+        }
+      }
     }
   ],
   "interestingFacts": [
     {
-      "text": "A sheet at the Casa Buonarroti in Florence preserves one of Michelangelo’s shopping lists. He illustrated the groceries as well as naming them. Among the items on the page are bread, herring and wine.",
+      "text": "Far from suffering in silent solemnity on the Sistine Chapel scaffolding, Michelangelo vented his agony in a **comic sonnet** sent to his friend Giovanni da Pistoia around 1509. Craning upward for hours on end, he complained of growing a goiter, having his beard point to heaven, his spine bent like a Syrian bow, and paint dripping onto his face like a patterned floor. He closed the poem with a blunt plea to defend his honor: **\"I am not in the right place—I am not a painter.\"**",
       "isLegend": false,
-      "sourceUrl": "https://courtauld.ac.uk/research/research-resources/publications/immeditations-postgraduate-journal/immediations-online/2018-2/peter-crack-a-renaissance-menu-word-and-image-in-a-sixteenth-century-italian-drawing/"
+      "sourceUrl": "https://agnionline.bu.edu/poetry/to-giovanni-da-pistoia-when-the-author-was-painting-the-vault-of-the-sistine-chapel/"
     },
     {
-      "text": "In Florence, Michelangelo designed a chapel to hold the Medici family’s tombs. He also served the Florentine republic after the Medici lost power. The hand that sketched a figure for one of the tombs drew plans for the city’s defenses.",
+      "text": "The flattened nose conspicuous in portraits of Michelangelo came from a teenage fistfight in Florence's Carmine church, where rival pupil **Pietro Torrigiano** struck him while both copied Masaccio's frescoes. Torrigiano later boasted to goldsmith Benvenuto Cellini that Michelangelo's relentless teasing provoked him to hit so hard he felt the bone and cartilage **\"crumble under my fist like a wafer.\"** Forced to flee Florence afterward, Torrigiano eventually carried Renaissance sculpture to Tudor England—where he carved King Henry VII's tomb in Westminster Abbey.",
       "isLegend": false,
-      "sourceUrl": "https://www.casabuonarroti.it/en/museum/collections/michelangelos-drawings/study-of-fortification-for-the-porta-al-prato-of-ognissanti/"
+      "sourceUrl": "https://www.theguardian.com/culture/2003/oct/04/art"
     },
     {
-      "text": "In 1503 Florence commissioned **Leonardo da Vinci** to paint the Battle of Anghiari in its council hall. A year later it asked Michelangelo to paint the **Battle of Cascina** in the same room. Both artists made full-scale drawings for their murals, and neither finished the painting.",
+      "text": "Across a career spanning more than seven decades, the Vatican's Pietà—carved from a single block of Carrara marble when Michelangelo was in his early twenties—remains the **only work he ever signed**. Engraved across the **Virgin Mary's sash**, the Latin inscription identifies him as Michelangelo Buonarroti, Florentine, asserting his hometown pride in Rome. According to his contemporary Giorgio Vasari, he made this sole exception because he was unusually pleased with a work that displayed the full power of his art.",
       "isLegend": false,
-      "sourceUrl": "https://www.getty.edu/art/exhibitions/michelangelo_drawings/explore.html"
+      "sourceUrl": "https://www.basilicasanpietro.va/en/san-pietro/the-pieta-of-saint-peter-s"
+    },
+    {
+      "text": "Beyond marble and fresco, Michelangelo wrote over **300 sonnets and madrigals**, including his longest love-poem sequence for **Tommaso dei Cavalieri**, a young Roman nobleman he met in 1532 at fifty-seven. Alongside his verses, he gifted Cavalieri finished drawings—even writing on an early draft of The Fall of Phaeton that the youth should say if the sketch displeased him. Uneasy with their homoerotic devotion, Michelangelo's grandnephew changed the poems' pronouns when publishing them in 1623, hiding their true recipient for over two centuries.",
+      "isLegend": false,
+      "sourceUrl": "https://www.theguardian.com/artanddesign/2010/feb/16/michelangelo-exhibition-courtauld-london"
     }
   ],
   "connections": [
     {
       "qid": "Q80516",
-      "reason": "Julius commissioned his own tomb from Michelangelo, a project that produced the statue of Moses."
-    },
-    {
-      "qid": "Q177854",
-      "reason": "Lorenzo took the young sculptor into his household in Florence."
+      "reason": "Pope who summoned Michelangelo to Rome in 1505 for a monumental tomb and compelled him to paint the Sistine Chapel ceiling."
     },
     {
       "qid": "Q844675",
-      "reason": "Michelangelo returned to the chapel years after painting its ceiling to paint the Last Judgment above the altar."
+      "reason": "Four-year Vatican fresco cycle of over 300 figures that cemented Michelangelo's stature as a defining master of the High Renaissance."
     },
     {
       "qid": "Q762",
-      "reason": "Florence commissioned Leonardo and Michelangelo to paint battle scenes in the same council hall."
+      "reason": "Older Florentine rival who served on the committee placing David and competed with Michelangelo on twin battle murals for the Palazzo Vecchio."
     },
     {
-      "qid": "Q191423",
-      "reason": "Michelangelo trained in Florence under the painter Domenico Ghirlandaio."
+      "qid": "Q5597",
+      "reason": "Younger High Renaissance rival in papal Rome whose monumental frescoes absorbed Michelangelo's influence despite bitter personal friction."
+    },
+    {
+      "qid": "Q177854",
+      "reason": "De facto ruler of Florence who welcomed the teenage Michelangelo into his household and sculpture garden, shaping his classical education."
+    },
+    {
+      "qid": "Q128027",
+      "reason": "Artist and biographer who made Michelangelo the sole living subject in his 1550 Lives and later designed Michelangelo's tomb in Florence."
+    },
+    {
+      "qid": "Q7793",
+      "reason": "Rival papal architect whose 1506 central-plan design for St. Peter's Basilica Michelangelo revived and fortified four decades later."
+    },
+    {
+      "qid": "Q133001",
+      "reason": "Pope who saw The Last Judgment to completion, commissioned the Pauline Chapel frescoes, and named Michelangelo chief architect of St. Peter's Basilica."
+    },
+    {
+      "qid": "Q172991",
+      "reason": "Counter-Reformation council whose congregation ordered draperies painted over nude figures in The Last Judgment shortly before Michelangelo's death."
     }
   ],
   "meta": {
     "qid": "Q5592",
     "locale": "en",
     "subjectDates": "1475–1564",
-    "approvedAt": "2026-11-25T04:00:27.242Z",
+    "approvedAt": "2027-01-02T09:12:33.367Z",
     "roles": {
       "writer": {
-        "model": "gpt-6.2-astra"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       },
       "checker": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
       }
     },
-    "promptVersion": 1
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
   }
 }

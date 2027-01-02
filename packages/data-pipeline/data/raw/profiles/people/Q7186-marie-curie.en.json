@@ -1,99 +1,133 @@
 {
-  "overview": "Born in Warsaw, Marie Skłodowska Curie built her scientific career in Paris. Her research on radioactivity brought two previously unknown elements to light and earned her Nobel Prizes in physics and chemistry.",
+  "overview": "Born Maria Skłodowska in Russian-ruled Warsaw, Marie Curie (1867–1934) was a Polish-born French physicist and chemist whose research reshaped modern science and medicine. Investigating the mysterious rays emitted by uranium, she coined the term radioactivity, realized the emissions came from within the atom itself, and with her husband Pierre discovered two new elements, polonium and radium. She became the first woman to win a Nobel Prize when she shared the 1903 Nobel Prize in Physics, and remains the only person to win in two different sciences after receiving the 1911 Nobel Prize in Chemistry alone for discovering those elements and isolating pure radium. Her breakthroughs overturned the classical picture of indivisible atoms, laid foundations for nuclear physics and cancer radiotherapy, and brought mobile X-ray units to World War I battlefields.",
   "keyMoments": [
     {
-      "date": "1891",
-      "at": {
-        "year": 1891
-      },
-      "title": "A place to study in Paris",
-      "text": "Marie Skłodowska went to **the Sorbonne** to continue her studies. She earned degrees in physics and mathematics, and in Paris met the physicist **Pierre Curie**, whom she married in 1895.",
-      "sourceUrl": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
-    },
-    {
       "date": "1898",
+      "title": "Uncovering two new elements",
+      "text": "Measuring uranium minerals with a sensitive electrometer, Curie realized that pitchblende radiated far more intensely than its uranium content allowed, drawing **Pierre Curie** away from crystal physics to join her. By year's end, the pair had coined **radioactivity** and announced **polonium and radium**, naming the first after her partitioned homeland of Poland. Proving their claim took years of stirring boiling vats of waste ore in a leaky courtyard shed, where faint glowing vials lit the shelves after dark.",
+      "sourceUrl": "https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/",
       "at": {
         "year": 1898
-      },
-      "title": "Two elements in one ore",
-      "text": "Marie Curie found that **pitchblende**, an ore containing uranium, gave off more radiation than its uranium and thorium could account for. She and Pierre Curie separated samples and measured their radioactivity to decide which fractions to investigate next. The search pointed to **polonium and radium**, and the Curies named polonium after Marie’s native Poland.",
-      "sourceUrl": "https://history.aip.org/exhibits/curie/brief/03_radium/radium_7.html"
+      }
     },
     {
-      "date": "1903",
+      "date": "December 1903",
+      "title": "First woman awarded a Nobel Prize",
+      "text": "When French academicians nominated **Henri Becquerel** and Pierre for the physics award, they omitted Marie's name entirely. Only after Swedish mathematician **Gösta Mittag-Leffler** privately warned Pierre, who insisted his wife's central role be recognized, did she share the **1903 Nobel Prize in Physics**. The prize money paid for their first laboratory assistant, yet sudden international fame shattered their quiet routine—journalists hounded even their six-year-old daughter, and Pierre lamented losing an entire year of research.",
+      "sourceUrl": "https://history.aip.org/exhibits/curie/recdis2.htm",
       "at": {
-        "year": 1903
-      },
-      "title": "The physics prize",
-      "text": "Marie Curie earned a doctorate for her research on radioactive substances. That year the **Nobel Prize in Physics** recognized two stages of the work. Henri Becquerel received half for discovering spontaneous radioactivity, and Marie and Pierre Curie shared the other half for investigating it.",
-      "sourceUrl": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+        "year": 1903,
+        "month": 12
+      }
     },
     {
-      "date": "1911",
+      "date": "December 1911",
+      "title": "Claiming a second Nobel amid scandal",
+      "text": "Following Pierre's fatal 1906 street accident, Curie took over his Sorbonne post—becoming the university's **first female professor**—and isolated pure metallic radium in 1910. The next year, nationalist tabloids exposed her relationship with physicist **Paul Langevin**, sparking a mob outside her house just as she won the **1911 Nobel Prize in Chemistry**. When Nobel committee member Svante Arrhenius urged her to stay away, she refused to let personal slander judge her science and traveled to Stockholm as the first double Nobel laureate.",
+      "sourceUrl": "https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/",
       "at": {
-        "year": 1911
-      },
-      "title": "A chemistry prize of her own",
-      "text": "After Pierre Curie’s death, Marie Curie kept investigating the elements they had discovered. Working with **André Debierne**, she isolated radium as a metal in 1910. The next year the **Nobel Prize in Chemistry** recognized the discovery of radium and polonium and her work isolating and studying radium. This time she was the sole recipient.",
-      "sourceUrl": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+        "year": 1911,
+        "month": 12
+      }
+    },
+    {
+      "date": "1914–1918",
+      "title": "Bringing X-rays to the Western Front",
+      "text": "When **World War I** emptied her new institute, Curie ferried France's lone gram of research radium to a Bordeaux vault and returned to Paris to aid battlefield surgeons. Learning to drive and service engines herself, she outfitted 20 mobile vans—dubbed **petites Curies** by French troops—to pinpoint shrapnel near the front. Alongside her 17-year-old daughter **Irène**, she operated unshielded X-ray gear amid horrific casualties, yet France awarded Irène a military medal while giving Marie no official wartime honor.",
+      "sourceUrl": "https://history.aip.org/exhibits/curie/war1.htm",
+      "period": {
+        "start": {
+          "year": 1914
+        },
+        "end": {
+          "year": 1918
+        }
+      }
     }
   ],
   "interestingFacts": [
     {
-      "text": "During World War I, Curie brought X-ray equipment to hospitals in a converted touring car. The machine could help doctors find shrapnel in wounded soldiers. The supply of electricity traveled with it: a **dynamo driven by the car’s engine** powered the X-ray apparatus.",
+      "text": "Unaware of the hazard, Curie kept a vial of glowing radium salt by her bedside while Pierre carried samples in his waistcoat pocket, leaving pronounced radiation across the pages they handled. Today, researchers wishing to consult their **still-radioactive laboratory notebooks** in Paris must sign a waiver accepting the risk. Because radium-226 has a **half-life of roughly 1,600 years**, those notes will remain contaminated for millennia.",
       "isLegend": false,
-      "sourceUrl": "https://history.aip.org/exhibits/curie/brief/06_quotes/quotes_12.html"
+      "sourceUrl": "https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/"
     },
     {
-      "text": "At a White House ceremony in 1921, President Warren G. Harding handed Curie a **golden key**. The key belonged to the box for an unusual gift, a gram of radium that American donors had bought for her research in Paris.",
+      "text": "By 1920, radium sold for over $100,000 a gram—so expensive that **its own discoverer** could no longer afford enough for her laboratory. Journalist Marie Meloney rallied American housewives and schoolgirls to send in dimes and dollars, raising over $156,000 to buy her a single gram. At the White House in 1921, President Warren Harding presented Curie with a gold key and a **130-pound lead-lined case**—though for security, the actual gram stayed locked in a nearby government lab.",
       "isLegend": false,
-      "sourceUrl": "https://www.nist.gov/pml/marie-curie-and-nbs-radium-standards/1921-marie-curie-visits-us"
+      "sourceUrl": "https://www.sciencehistory.org/stories/magazine/marie-curie-marie-meloney-and-the-significance-of-a-gram-of-radium/"
     },
     {
-      "text": "A study of one of Curie’s notebooks at **Meisei University** in Japan found radioactive traces concentrated where hands would grasp the cover. France’s national library also found contamination in the Curies’ research papers and uses protective covers where needed.",
+      "text": "Dissatisfied with rigid French schooling after Pierre's death, Curie enlisted a circle of eminent Paris professors—including future Nobel laureate Jean Perrin and physicist Paul Langevin—to run a **cooperative homeschool** for about ten of their children. For two years, the youngsters rotated between scholars' homes for hands-on science, sculpture, and outdoor games. The experiment helped shape her elder daughter **Irène Joliot-Curie**, who later won the 1935 Nobel Prize in Chemistry with her husband for discovering artificial radioactivity.",
       "isLegend": false,
-      "sourceUrl": "https://www.jstage.jst.go.jp/article/radioisotopes1952/54/10/54_10_437/_article"
+      "sourceUrl": "https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/"
+    },
+    {
+      "text": "More than sixty years after her death, France reinterred Marie and Pierre beneath the dome of the **Paris Panthéon** in April 1995. The ceremony made her the **first woman honored there on her own merits**—the only woman previously entombed inside, Sophie Berthelot, lay beside her chemist husband. It was a striking reversal for a Polish-born immigrant whom the French Academy of Sciences had narrowly rejected by two votes in 1911 amid xenophobic press attacks.",
+      "isLegend": false,
+      "sourceUrl": "https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/"
     }
   ],
   "connections": [
     {
       "qid": "Q37463",
-      "reason": "Her husband and research partner shared the Nobel physics award with her for their work on radiation."
+      "reason": "Husband and scientific partner who set aside his crystal research to join her search for radioactive elements, insisted she share the 1903 Nobel Prize in Physics, and co-discovered polonium and radium with her."
     },
     {
       "qid": "Q41269",
-      "reason": "His discovery of radiation from uranium inspired the Curies to investigate radioactive substances."
-    },
-    {
-      "qid": "Q361",
-      "reason": "She equipped cars with X-ray machines to help doctors examine the wounded."
-    },
-    {
-      "qid": "Q7191",
-      "reason": "She shared the physics prize in 1903 and received the chemistry prize alone in 1911."
+      "reason": "French physicist whose 1896 discovery of spontaneous uranium rays inspired Curie's doctoral research and earned him a share of the 1903 Nobel Prize in Physics alongside Marie and Pierre."
     },
     {
       "qid": "Q7504",
-      "reason": "Her daughter assisted her with X-ray work during World War I."
+      "reason": "Elder daughter who operated battlefield X-ray units with her mother during World War I and carried on her institute's work, winning the 1935 Nobel Prize in Chemistry for artificial radioactivity."
     },
     {
-      "qid": "Q35286",
-      "reason": "As U.S. president, he ceremonially presented the 1921 gift of a gram of radium for her research."
+      "qid": "Q361",
+      "reason": "Conflict that paused research at her new Radium Institute and led her to outfit 20 mobile X-ray vans for frontline field hospitals."
+    },
+    {
+      "qid": "Q9123",
+      "reason": "Experimental physicist who visited the Curies in Paris, relied on a radioactive preparation they supplied for early magnetic-deflection experiments, and used radium's alpha radiation to probe atomic structure and propose the nuclear atom."
+    },
+    {
+      "qid": "Q937",
+      "reason": "Fellow physicist who debated the new atomic physics alongside Curie at the 1911 Solvay Conference and later served with her on the League of Nations' International Committee on Intellectual Cooperation."
+    },
+    {
+      "qid": "Q34777",
+      "reason": "Wilhelm Röntgen's 1895 breakthrough that helped spark Curie's investigation of invisible radiation and later provided the imaging technology for her wartime mobile radiography units."
+    },
+    {
+      "qid": "Q230068",
+      "reason": "Younger daughter who accompanied her mother on the 1921 American radium tour and shaped her public legacy through the widely read biography Madame Curie."
     }
   ],
   "meta": {
     "qid": "Q7186",
     "locale": "en",
     "subjectDates": "1867–1934",
-    "approvedAt": "2026-11-23T13:58:11.385Z",
+    "approvedAt": "2027-01-02T09:22:04.961Z",
     "roles": {
       "writer": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
       },
       "checker": {
-        "model": "gpt-6.2-sol"
+        "model": "gemini-4-neon",
+        "thinkingLevel": "high"
+      },
+      "revisor": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
+      },
+      "rechecker": {
+        "model": "gemini-4-neon",
+        "thinkingLevel": "medium"
       }
     },
-    "promptVersion": 1
+    "harness": "agy",
+    "promptVersion": 7,
+    "promptHash": "169ff4c7fce4b192",
+    "approval": "checker",
+    "revised": true
   }
 }
