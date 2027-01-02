@@ -44,7 +44,10 @@ interface ShippedProfile {
 
 // Pin a distinctive phrase in both editions so a reordered passage fails here.
 const EXPECTED_ANCHOR_TARGETS: Record<string, Record<'en' | 'ru', string>> = {
-  'michelangelo-leonardo': { en: 'Battle of Cascina', ru: 'битвы при Кашине' },
+  'michelangelo-leonardo': {
+    en: 'Leonardo da Vinci',
+    ru: 'Леонардо да Винчи',
+  },
   'caesar-calendar': { en: '445 days', ru: '445 дней' },
   'hagia-sophia-runes': { en: 'Halfdan', ru: 'Хальвдан' },
   'prague-defenestration': {

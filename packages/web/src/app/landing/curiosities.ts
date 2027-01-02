@@ -78,7 +78,7 @@ export const LEAD_CURIOSITY: Curiosity = {
   lede: m['landingCase.michelangelo-leonardo.lede'],
   momentYear: 1504,
   lead: 'michelangelo',
-  anchor: { kind: 'fact', index: 3 },
+  anchor: { kind: 'moment', index: 1 },
   marks: [
     person(
       'leonardo-da-vinci',
