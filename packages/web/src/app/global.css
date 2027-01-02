@@ -101,8 +101,8 @@
   --color-scrim: color-mix(in srgb, var(--color-text-primary) 40%, transparent);
 
   /* Typography Voices & Scale */
-  --font-display: "Brygada 1918", Georgia, serif;
-  --font-prose: "Brygada 1918", Georgia, serif;
+  --font-display: "Literata", Georgia, serif;
+  --font-prose: "Literata", Georgia, serif;
   --font-body: "Golos Text", sans-serif;
 
   --text-xs: 10px;
@@ -111,9 +111,9 @@
   --text-control: 0.75rem;
   --text-body-sm: 0.8125rem;
   --text-body: 0.875rem;
-  --text-prose-sm: 0.96875rem;
+  --text-prose-sm: 0.9375rem;
   --text-lead: 1rem;
-  --text-prose: 1.0625rem;
+  --text-prose: 1.03125rem;
   --text-wordmark: 1.125rem;
   --text-panel-heading: 1.25rem;
   --text-section-heading: 1.5rem;

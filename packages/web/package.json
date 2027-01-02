@@ -22,8 +22,8 @@
     "paraglide:compile": "NODE_USE_ENV_PROXY=1 paraglide-js compile --project ./project.inlang --outdir ./src/shared/paraglide --strategy url baseLocale --emit-ts-declarations"
   },
   "dependencies": {
-    "@fontsource/brygada-1918": "^6.0.1",
     "@fontsource/golos-text": "^6.0.0",
+    "@fontsource/literata": "^6.0.4",
     "@o-tempora/shared-types": "^0.1.0",
     "@sentry/react": "^10.70.0",
     "d3": "^7.9.0",

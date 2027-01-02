@@ -6,22 +6,22 @@ type Asset = Extract<BundleOutput, { type: 'asset' }>;
 
 // Preload only the font variants used in the prerendered first viewport.
 const CRITICAL_TIMELINE_FONT_PATTERN_EN =
-  /^assets\/(?:golos-text-latin-(?:400|600|700)|golos-text-latin-ext-400|brygada-1918-latin-600)-normal-.*\.woff2$/;
+  /^assets\/(?:golos-text-latin-(?:400|600|700)|golos-text-latin-ext-400|literata-latin-600)-normal-.*\.woff2$/;
 
 const CRITICAL_PROFILE_FONT_PATTERN_EN =
-  /^assets\/(?:golos-text-latin-(?:400|600|700)|golos-text-latin-ext-400|brygada-1918-latin-(?:400|600))-normal-.*\.woff2$/;
+  /^assets\/(?:golos-text-latin-(?:400|600|700)|golos-text-latin-ext-400|literata-latin-(?:400|600))-normal-.*\.woff2$/;
 
 const CRITICAL_LANDING_FONT_PATTERN_EN =
-  /^assets\/(?:golos-text-latin-(?:400|600)|brygada-1918-latin-600)-normal-.*\.woff2$/;
+  /^assets\/(?:golos-text-latin-(?:400|600)|literata-latin-600)-normal-.*\.woff2$/;
 
 const CRITICAL_TIMELINE_FONT_PATTERN_RU =
-  /^assets\/(?:golos-text-(?:latin|cyrillic)-(?:400|600|700)|brygada-1918-(?:latin|cyrillic)-600)-normal-.*\.woff2$/;
+  /^assets\/(?:golos-text-(?:latin|cyrillic)-(?:400|600|700)|literata-(?:latin|cyrillic)-600)-normal-.*\.woff2$/;
 
 const CRITICAL_PROFILE_FONT_PATTERN_RU =
-  /^assets\/(?:golos-text-(?:latin|cyrillic)-(?:400|600|700)|brygada-1918-(?:latin|cyrillic)-(?:400|600))-normal-.*\.woff2$/;
+  /^assets\/(?:golos-text-(?:latin|cyrillic)-(?:400|600|700)|literata-(?:latin|cyrillic)-(?:400|600))-normal-.*\.woff2$/;
 
 const CRITICAL_LANDING_FONT_PATTERN_RU =
-  /^assets\/(?:golos-text-(?:latin|cyrillic)-(?:400|600)|brygada-1918-(?:latin|cyrillic)-600)-normal-.*\.woff2$/;
+  /^assets\/(?:golos-text-(?:latin|cyrillic)-(?:400|600)|literata-(?:latin|cyrillic)-600)-normal-.*\.woff2$/;
 
 const CRITICAL_FONT_PATTERN_BY_LOCALE: Record<
   EntryLocale,

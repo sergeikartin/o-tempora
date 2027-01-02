@@ -61,6 +61,9 @@
 
 .title {
   font-family: var(--font-display);
+  font-feature-settings:
+    "kern" 1,
+    "liga" 1;
   font-size: clamp(2.1rem, 3.6vw, 3.05rem);
   font-weight: 600;
   line-height: 1.06;
@@ -216,8 +219,11 @@
 
 .overview {
   font-family: var(--font-prose);
-  font-size: calc(var(--text-prose) * 1.07);
-  line-height: 1.62;
+  font-feature-settings:
+    "kern" 1,
+    "liga" 1;
+  font-size: 1.09375rem;
+  line-height: 1.64;
   max-width: var(--measure-prose);
   color: var(--color-text-primary);
   text-wrap: pretty;
@@ -417,8 +423,11 @@
 
 .momentText {
   font-family: var(--font-prose);
+  font-feature-settings:
+    "kern" 1,
+    "liga" 1;
   font-size: var(--text-prose);
-  line-height: 1.66;
+  line-height: 1.68;
   max-width: var(--measure-prose);
   color: var(--color-text-primary);
   text-wrap: pretty;
@@ -451,8 +460,11 @@
 
 .factText {
   font-family: var(--font-prose);
+  font-feature-settings:
+    "kern" 1,
+    "liga" 1;
   font-size: var(--text-prose-sm);
-  line-height: 1.62;
+  line-height: 1.64;
   text-wrap: pretty;
 }
 

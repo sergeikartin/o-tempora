@@ -1,0 +1,14 @@
+{
+  "files": [
+    "index.html",
+    "timeline/index.html",
+    "profiles/index.html",
+    "profile/index.html",
+    "entry/index.html",
+    "ru/**/*.html"
+  ],
+  "exclude": ["dist/**", "public/404.html"],
+  "insertBefore": "</body>",
+  "commentSyntax": "html",
+  "cspChecked": true
+}

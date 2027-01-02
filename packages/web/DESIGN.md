@@ -31,35 +31,35 @@ colors:
   event-social-culture: "#86531c"
 typography:
   focus-range:
-    fontFamily: "\"Brygada 1918\", Georgia, serif"
+    fontFamily: "\"Literata\", Georgia, serif"
     fontSize: "clamp(1.625rem, 3.2vw, 2.75rem)"
     fontWeight: 600
     lineHeight: 1.08
   section-heading:
-    fontFamily: "\"Brygada 1918\", Georgia, serif"
+    fontFamily: "\"Literata\", Georgia, serif"
     fontSize: "1.5rem"
     fontWeight: 600
     lineHeight: 1.18
   panel-heading:
-    fontFamily: "\"Brygada 1918\", Georgia, serif"
+    fontFamily: "\"Literata\", Georgia, serif"
     fontSize: "1.25rem"
     fontWeight: 600
     lineHeight: 1.2
   wordmark:
-    fontFamily: "\"Brygada 1918\", Georgia, serif"
+    fontFamily: "\"Literata\", Georgia, serif"
     fontSize: "1.125rem"
     fontWeight: 600
     lineHeight: 1.2
   prose:
-    fontFamily: "\"Brygada 1918\", Georgia, serif"
-    fontSize: "1.0625rem"
+    fontFamily: "\"Literata\", Georgia, serif"
+    fontSize: "1.03125rem"
     fontWeight: 400
-    lineHeight: 1.66
+    lineHeight: 1.68
   prose-sm:
-    fontFamily: "\"Brygada 1918\", Georgia, serif"
-    fontSize: "0.96875rem"
+    fontFamily: "\"Literata\", Georgia, serif"
+    fontSize: "0.9375rem"
     fontWeight: 400
-    lineHeight: 1.62
+    lineHeight: 1.64
   lead:
     fontFamily: "\"Golos Text\", sans-serif"
     fontSize: "1rem"
@@ -191,7 +191,7 @@ components:
 <!-- impeccable:design-map -->
 Name: O Tempora
 Colors: primary: prussian-ink #1d4a6e; primary-deep: prussian-deep #0a3151; seal: cinnabar-seal #972a28; conflicts: event-conflicts #8e252c; neutral-folio: cotton-rag-folio #f8f2e6; neutral-margin: recessed-margin #efe6d6 (+21 more in the sidecar)
-Fonts: Brygada 1918 (focus-range, section-heading, panel-heading, wordmark, prose, prose-sm); Golos Text (lead, body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
+Fonts: Literata (focus-range, section-heading, panel-heading, wordmark, prose, prose-sm); Golos Text (lead, body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
 Spacing: space-1 4px, space-1-5 6px, space-2 8px, space-2-5 10px, space-3 12px, space-4 16px, space-5 20px, space-6 24px
 Radius: folio 0px, xs 2px, sm 2px, md 3px, lg 4px, xl 4px, full 9999px (marks/dots only)
 Elevation:

@@ -1,9 +1,9 @@
-import '@fontsource/brygada-1918/400.css';
-import '@fontsource/brygada-1918/400-italic.css';
-import '@fontsource/brygada-1918/600.css';
 import '@fontsource/golos-text/400.css';
 import '@fontsource/golos-text/600.css';
 import '@fontsource/golos-text/700.css';
+import '@fontsource/literata/400.css';
+import '@fontsource/literata/400-italic.css';
+import '@fontsource/literata/600.css';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { ProfilePageApp } from './app/profile';
 import { defaultDatasetLoader, defaultEntityContentStore } from './shared/api';

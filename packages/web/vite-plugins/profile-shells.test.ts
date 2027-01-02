@@ -259,7 +259,7 @@ test('renderProfileShellHtml injects prerendered bodyHtml verbatim and swaps RU 
       bodyHtml:
         '<main><h1>Леонардо да Винчи</h1><p>Cost $100 and $&amp;</p></main>',
       fontPreloadHrefs: [
-        '/assets/brygada-1918-cyrillic-600-normal-c61.woff2',
+        '/assets/literata-cyrillic-600-normal-lc6.woff2',
         '/assets/golos-text-cyrillic-400-normal-c40.woff2',
       ],
     },
@@ -270,7 +270,7 @@ test('renderProfileShellHtml injects prerendered bodyHtml verbatim and swaps RU 
   );
   expect(ruHtml).not.toContain('golos-text-latin-400-normal-abc.woff2');
   expect(ruHtml).toContain(
-    '<link rel="preload" href="/assets/brygada-1918-cyrillic-600-normal-c61.woff2" as="font" type="font/woff2" crossorigin="">',
+    '<link rel="preload" href="/assets/literata-cyrillic-600-normal-lc6.woff2" as="font" type="font/woff2" crossorigin="">',
   );
   expect(ruHtml).toContain(
     '<link rel="preload" href="/assets/golos-text-cyrillic-400-normal-c40.woff2" as="font" type="font/woff2" crossorigin="">',

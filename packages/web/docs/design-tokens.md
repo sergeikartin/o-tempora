@@ -83,8 +83,8 @@ Two families, three voices (full Latin + Cyrillic parity):
 
 | Role | Typeface |
 |---|---|
-| Display | Brygada 1918, Georgia, serif (`--font-display`, weight 600 for headings/wordmark; 400 italic for Profile taglines, directory subtitles, and Key Moment margin dates) |
-| Book Prose | Brygada 1918, Georgia, serif (`--font-prose`, weight 400 regular / 600 strong; Profile overview, Key Moments narrative at `17px`, Interesting Facts marginalia at `15.5px`, `62ch` max measure) |
+| Display | Literata, Georgia, serif (`--font-display`, weight 600 for headings/wordmark; 400 italic for Profile taglines and directory subtitles) |
+| Book Prose | Literata, Georgia, serif (`--font-prose`, weights 400 regular / 400 italic / 600 strong; Profile overview at `17.5px`, Key Moments narrative at `16.5px`, Interesting Facts marginalia at `15px`, Key Moment margin dates, `62ch` max measure) |
 | Apparatus / UI / Data | Golos Text, sans-serif (`--font-body`, weights 400/600/700), with `font-variant-numeric: tabular-nums` for years, dates, axis ticks, search, and timeline controls |
 
 ### Type Scale
@@ -97,9 +97,9 @@ Two families, three voices (full Latin + Cyrillic parity):
 | `text-control` | `0.75rem` (`12px`) | Filter chips, compact Search input & result rows, Top Bar buttons, language switch, Profile Masthead action buttons, era banner, site footer |
 | `text-body-sm` | `0.8125rem` (`13px`) | Help & About body, secondary descriptions, peer/event names, empty-state copy, coarse-pointer filter chips |
 | `text-body` | `0.875rem` (`14px`) | Landing timeline callout body & CTA, prominent Search result rows |
-| `text-prose-sm` | `0.96875rem` (`15.5px`) | Profile Interesting Facts marginalia prose (`Brygada 1918` 400, `1.62` leading) |
+| `text-prose-sm` | `0.9375rem` (`15px`) | Profile Interesting Facts marginalia prose (`Literata` 400, `1.64` leading) |
 | `text-lead` | `1rem` (`16px`) | Landing pitch, prominent Search input, coarse-pointer Search/filter inputs (prevents iOS zoom) |
-| `text-prose` | `1.0625rem` (`17px`) | Profile Overview and Key Moments narrative prose (`Brygada 1918` 400, `1.64–1.66` leading, `62ch` measure) |
+| `text-prose` | `1.03125rem` (`16.5px`) | Profile Key Moments narrative prose (`Literata` 400, `1.68` leading, `62ch` measure; Overview steps up to `1.09375rem` / `17.5px` at `1.64` leading) |
 | `text-wordmark` | `1.125rem` (`18px`) | "O Tempora" wordmark beside the 24px Cinnabar wax seal |
 | `text-panel-heading` | `1.25rem` (`20px`) | Filters Panel heading, Help & About modal heading, Profile section headings, Landing lead card name, zero-match empty-state heading |
 | `text-section-heading` | `1.5rem` (`24px`) | Profile "The World Around" and Profiles Directory era section headings |
