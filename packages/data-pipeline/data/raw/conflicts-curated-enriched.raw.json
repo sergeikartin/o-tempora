@@ -30,7 +30,7 @@
     {
       "id": "Q110999040",
       "name": "full-scale Russo-Ukrainian war",
-      "nameRu": "вторжение России на Украину (с 2022)",
+      "nameRu": "Российско-украинский конфликт (с 2022)",
       "category": "war",
       "sitelinks": 176,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
@@ -52,9 +52,8 @@
         "Q184",
         "Q159"
       ],
-      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D1%8F%20%D1%83%D0%B4%D0%B0%D1%80%D0%B0%20%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%93%D0%BE%D0%BB%D0%BE%D1%81%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%BC%D1%83%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D1%83%20%D0%9A%D0%B8%D0%B5%D0%B2%D0%B0%20%286%29.jpg",
-      "tagline": "full-scale invasion of Ukraine by Russia starting on 24 February 2022, part of Russo-Ukrainian War",
-      "taglineRu": "нападение российских войск на Украину, начавшееся 24 февраля 2022 года",
+      "tagline": "armed conflict between Russia and Ukraine that escalated on 24 February 2022",
+      "taglineRu": "вооружённый конфликт между Россией и Украиной, резко расширившийся 24 февраля 2022 года",
       "year": 2022,
       "month": 2
     },

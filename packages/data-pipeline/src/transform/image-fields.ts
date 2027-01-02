@@ -3,6 +3,7 @@
 // are dropped.
 export const IMAGE_DENYLIST: ReadonlySet<string> = new Set([
   '18934', // Muhammad: a depiction of the Prophet
+  'Q110999040', // 2022 Russo-Ukrainian conflict: missile strike aftermath photo
 ]);
 
 const FILE_PATH_PREFIX =

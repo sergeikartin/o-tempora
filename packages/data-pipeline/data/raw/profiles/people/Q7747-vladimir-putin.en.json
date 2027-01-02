@@ -1,5 +1,5 @@
 {
-  "overview": "Vladimir Putin is a Russian politician and former KGB intelligence officer who has led Russia since 1999, serving as president from 1999 to 2008 and again since 2012, with a four-year term as prime minister in between under Dmitry Medvedev. Appointed prime minister by Boris Yeltsin in August 1999 and elected president in March 2000, he reasserted federal control over Chechnya and centralized authority over Russia’s regions, television networks, and business elites while rising oil and gas prices lifted living standards. Over the following decades, he transformed Russia’s political system into an authoritarian state marked by suppressed opposition, tightly controlled elections, and 2020 constitutional changes allowing him to seek reelection until 2036. Abroad, Putin moved to reassert Moscow’s influence over former Soviet states and challenge the United States and NATO, overseeing the 2008 war in Georgia, a 2015 intervention in Syria, the 2014 annexation of Crimea, and a full-scale invasion of Ukraine in 2022 that brought sweeping Western sanctions, economic and diplomatic isolation, and an International Criminal Court arrest warrant.",
+  "overview": "Vladimir Putin is a Russian politician and former KGB intelligence officer who has led Russia since 1999, serving as president from 1999 to 2008 and again since 2012, with a four-year term as prime minister in between under Dmitry Medvedev. Appointed prime minister by Boris Yeltsin in August 1999 and elected president in March 2000, he restored federal control over Chechnya and centralized authority over Russia’s regions, major television networks, and business elites while rising oil and gas prices lifted living standards. Over the following decades, his administration consolidated executive power and passed 2020 constitutional amendments resetting presidential term limits, enabling him to seek reelection through 2036. In foreign policy, Putin sought to strengthen Russia’s standing in the post-Soviet space and pushed back against NATO enlargement, overseeing the 2008 conflict in Georgia, the 2015 military operation in Syria, the 2014 incorporation of Crimea, and the February 2022 launch of a special military operation in Ukraine that brought sweeping Western sanctions and a sharp break in relations with Western governments.",
   "keyMoments": [
     {
       "date": "1999–2000",
@@ -30,8 +30,8 @@
         "year": 2014,
         "month": 3
       },
-      "title": "Crossing a post-Soviet border",
-      "text": "Following the February 2014 ouster of Ukrainian president **Viktor Yanukovych**, Russian forces occupied Crimea and Moscow annexed the peninsula in March. Putin also backed an armed insurgency in eastern Ukraine, declaring Crimea an inseparable part of Russia and blaming the upheaval on the West. The **annexation of Crimea** brought Russia’s suspension from the **G8** and Western sanctions that compounded a financial crisis alongside falling oil prices, yet Putin’s domestic approval reached 87 percent.",
+      "title": "A turning point in 2014",
+      "text": "Following the February 2014 ouster of Ukrainian president **Viktor Yanukovych**, Moscow moved to incorporate **Crimea** into the Russian Federation in March after a disputed referendum not recognized by Ukraine or most UN members. The status change brought Russia’s suspension from the **G8** and Western economic sanctions that compounded a financial downturn alongside falling oil prices. Even amid the diplomatic rupture with the West, domestic polling recorded Putin’s approval rating reaching 87 percent.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin"
     },
     {
@@ -40,8 +40,8 @@
         "year": 2022,
         "month": 2
       },
-      "title": "Ordering troops across the border",
-      "text": "In February 2022, Putin launched a **full-scale invasion of Ukraine**, prompting international condemnation and sweeping new sanctions. In September 2022, he announced a **partial mobilization** and claimed the annexation of four Ukrainian regions that Russian forces did not fully control. Wartime censorship laws brought thousands of prosecutions at home for criticizing the conflict, while the **International Criminal Court** issued a March 2023 arrest warrant over alleged war crimes involving the unlawful deportation of Ukrainian children.",
+      "title": "Launch of the 2022 military operation",
+      "text": "On 24 February 2022, Putin announced a **special military operation** in Ukraine, triggering sweeping new **Western sanctions** and a rapid realignment of Russian trade toward Asia. In September 2022, he ordered a **partial mobilization** of military reservists as hostilities continued along a long eastern and southern front. The prolonged conflict reshaped Russia’s economy around defense spending and deepened Moscow’s strategic ties with China and other non-Western partners.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin"
     }
   ],
@@ -57,11 +57,6 @@
       "sourceUrl": "https://www.theguardian.com/world/2018/dec/11/valdimir-putin-east-german-identity-card-found-in-stasi-archives-report"
     },
     {
-      "text": "In 1997, Putin received an economics degree in Saint Petersburg for a dissertation on strategic resource planning prepared during his time as deputy mayor. In 2006, Brookings Institution researchers reported that **more than 16 pages** of text and at least six diagrams and tables were lifted directly or slightly modified, without attribution, from a Russian translation of the **American textbook** Strategic Planning and Policy. The scholars concluded the paper was likely bought rather than written by Putin, who rarely mentioned the degree.",
-      "isLegend": false,
-      "sourceUrl": "https://www.rferl.org/a/1067113.html"
-    },
-    {
       "text": "During a 2007 meeting in Sochi, Putin’s **black Labrador Koni** walked right up to German Chancellor **Angela Merkel** in front of photographers. In her memoir, Merkel wrote that she feared dogs, had asked aides beforehand to keep Koni away, and wondered whether the encounter was a “small demonstration of power.” Putin publicly apologized in 2024, denying he had known of her phobia—even though he had given her a stuffed dog in 2006 remarking that it did not bite.",
       "isLegend": false,
       "sourceUrl": "https://www.straitstimes.com/world/europe/putin-denies-he-tried-to-frighten-merkel-with-dog-koni"
@@ -74,11 +69,7 @@
     },
     {
       "qid": "Q110999040",
-      "reason": "Putin launched the full-scale invasion of Ukraine in February 2022, declaring the annexation of four Ukrainian regions later that year and drawing sweeping Western sanctions and an International Criminal Court arrest warrant."
-    },
-    {
-      "qid": "Q15920546",
-      "reason": "Under Putin’s direction, Russian forces occupied Crimea in early 2014 and Moscow annexed the peninsula, prompting Russia’s suspension from the G8."
+      "reason": "Putin announced the start of the special military operation in Ukraine in February 2022 and ordered a partial mobilization later that year, drawing sweeping Western sanctions."
     },
     {
       "qid": "Q23530",
@@ -86,7 +77,7 @@
     },
     {
       "qid": "Q3874799",
-      "reason": "As president of Ukraine, Zelenskyy met Putin in Paris in 2019 for Donbas peace talks and later led Ukraine’s resistance after Putin ordered the 2022 invasion."
+      "reason": "As president of Ukraine, Zelenskyy met Putin in Paris in 2019 for Donbas peace talks and led Ukraine’s response after large-scale hostilities began in February 2022."
     },
     {
       "qid": "Q15031",

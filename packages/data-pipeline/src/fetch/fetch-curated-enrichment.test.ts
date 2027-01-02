@@ -468,3 +468,67 @@ test('fetchConflictsEnrichment supports date overrides and marks precision < 9 a
     },
   ]);
 });
+
+test('fetchConflictsEnrichment applies displayName and tagline overrides over Wikidata values', async (t) => {
+  t.mock.method(console, 'log', () => {});
+  const rawDir = await createTempRawDir(t);
+  await writeFile(
+    path.join(rawDir, 'conflicts-curated.raw.json'),
+    JSON.stringify({
+      conflicts: [
+        {
+          id: 'Q100',
+          name: 'Example conflict',
+          category: 'war',
+          displayName: {
+            en: 'Example conflict',
+            ru: 'Примерный конфликт',
+          },
+          tagline: {
+            en: 'curated English tagline',
+            ru: 'кураторский русский теглайн',
+          },
+        },
+      ],
+    }),
+  );
+
+  const client = createSparqlClient([
+    {
+      event: { type: 'uri', value: 'http://www.wikidata.org/entity/Q100' },
+      nameEn: { type: 'literal', value: 'Wikidata English Label' },
+      nameRu: { type: 'literal', value: 'Викиданные русское название' },
+      tagline: { type: 'literal', value: 'Wikidata English tagline' },
+      taglineRu: { type: 'literal', value: 'Викиданные русский теглайн' },
+      sitelinks: { type: 'literal', value: '50' },
+      date: { type: 'literal', value: '2022-02-24T00:00:00Z' },
+      datePrecision: { type: 'literal', value: '11' },
+    },
+  ]);
+
+  await fetchConflictsEnrichment(undefined, { rawDir, client });
+
+  const written = validateEnrichedConflictsFile(
+    JSON.parse(
+      await readFile(
+        path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
+        'utf8',
+      ),
+    ),
+  );
+  assert.deepEqual(written.conflicts, [
+    {
+      id: 'Q100',
+      name: 'Example conflict',
+      nameRu: 'Примерный конфликт',
+      category: 'war',
+      sitelinks: 50,
+      articleUrls: {},
+      countries: [],
+      tagline: 'curated English tagline',
+      taglineRu: 'кураторский русский теглайн',
+      year: 2022,
+      month: 2,
+    },
+  ]);
+});

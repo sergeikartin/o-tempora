@@ -40,11 +40,20 @@ import {
 
 export type CuratedLane = Exclude<Lane, 'people'>;
 
+export interface LocalizedText {
+  en: string;
+  ru: string;
+}
+
 export interface CuratedConflict {
   id: string;
-  // For curator reference. Display names come from Wikidata.
+  // For curator reference. Display names come from Wikidata unless overridden.
   name: string;
   category: ConflictCategory;
+  // Optional English/Russian label override replacing Wikidata labels.
+  displayName?: LocalizedText;
+  // Optional English/Russian tagline override replacing Wikidata descriptions.
+  tagline?: LocalizedText;
   // Optional date override replacing all resolved Wikidata date fields together
   // (mirrors CuratedMilestone.date).
   date?: DateOverride;
@@ -70,7 +79,7 @@ export interface CuratedMilestone {
   name: string;
   category: MilestoneCategory;
   // Use when Wikidata names the artifact rather than the Milestone it represents.
-  displayName?: { en: string; ru: string };
+  displayName?: LocalizedText;
   // Borrow Fame Score inputs from the concept a Milestone introduced.
   fameSource?: string;
   // The override replaces the whole date. Omitting endYear yields a point even
@@ -170,7 +179,7 @@ function isDateOverride(value: unknown): value is DateOverride {
   );
 }
 
-function isDisplayName(value: unknown): value is { en: string; ru: string } {
+function isLocalizedText(value: unknown): value is LocalizedText {
   if (typeof value !== 'object' || value === null) return false;
   const candidate = value as Record<string, unknown>;
   return typeof candidate.en === 'string' && typeof candidate.ru === 'string';
@@ -184,6 +193,9 @@ function isCuratedConflict(value: unknown): value is CuratedConflict {
     typeof candidate.name === 'string' &&
     typeof candidate.category === 'string' &&
     (CONFLICT_CATEGORIES as readonly string[]).includes(candidate.category) &&
+    (candidate.displayName === undefined ||
+      isLocalizedText(candidate.displayName)) &&
+    (candidate.tagline === undefined || isLocalizedText(candidate.tagline)) &&
     (candidate.date === undefined || isDateOverride(candidate.date))
   );
 }
@@ -209,7 +221,7 @@ function isCuratedMilestone(value: unknown): value is CuratedMilestone {
     typeof candidate.category === 'string' &&
     (MILESTONE_CATEGORIES as readonly string[]).includes(candidate.category) &&
     (candidate.displayName === undefined ||
-      isDisplayName(candidate.displayName)) &&
+      isLocalizedText(candidate.displayName)) &&
     (candidate.fameSource === undefined ||
       typeof candidate.fameSource === 'string') &&
     (candidate.date === undefined || isDateOverride(candidate.date))
@@ -398,16 +410,16 @@ const CONFLICTS_CONFIG: CuratedLaneConfig<CuratedConflict, EnrichedConflict> = {
     const date = resolveDate(conflict.date, enrichment);
     return {
       id: conflict.id,
-      name: enrichment?.name,
-      nameRu: enrichment?.nameRu,
+      name: conflict.displayName?.en ?? enrichment?.name,
+      nameRu: conflict.displayName?.ru ?? enrichment?.nameRu,
       category: conflict.category,
       sitelinks: enrichment?.sitelinks,
       wikipediaUrl: enrichment?.wikipediaUrl,
       articleUrls: enrichment?.articleUrls ?? {},
       countries: enrichment?.countries ?? [],
       image: enrichment?.image,
-      tagline: enrichment?.tagline,
-      taglineRu: enrichment?.taglineRu,
+      tagline: conflict.tagline?.en ?? enrichment?.tagline,
+      taglineRu: conflict.tagline?.ru ?? enrichment?.taglineRu,
       ...date,
     };
   },

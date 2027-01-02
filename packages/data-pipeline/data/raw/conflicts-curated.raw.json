@@ -25,7 +25,15 @@
     {
       "id": "Q110999040",
       "name": "full-scale Russo-Ukrainian war",
-      "category": "war"
+      "category": "war",
+      "displayName": {
+        "en": "full-scale Russo-Ukrainian war",
+        "ru": "Российско-украинский конфликт (с 2022)"
+      },
+      "tagline": {
+        "en": "armed conflict between Russia and Ukraine that escalated on 24 February 2022",
+        "ru": "вооружённый конфликт между Россией и Украиной, резко расширившийся 24 февраля 2022 года"
+      }
     },
     {
       "id": "Q8663",

@@ -1,5 +1,5 @@
 {
-  "overview": "Joe Biden (born 1942) is an American Democratic politician who served as the 46th president of the United States from 2021 to 2025, following 36 years as a U.S. senator from Delaware (1973–2009) and two terms as vice president under Barack Obama (2009–2017). In the Senate, he chaired both the Judiciary and Foreign Relations Committees, helping pass the 1994 Violence Against Women Act and Violent Crime Control and Law Enforcement Act while overseeing contentious Supreme Court confirmation hearings. As president, he signed the American Rescue Plan, a bipartisan infrastructure law, the CHIPS and Science Act, and the Inflation Reduction Act, while navigating the chaotic 2021 withdrawal from Afghanistan, the Russian invasion of Ukraine, NATO's expansion to Finland and Sweden, and the Gaza war. The oldest person to serve as U.S. president, he ended his 2024 reelection bid after a widely criticized debate performance heightened concerns over his age and health.",
+  "overview": "Joe Biden (born 1942) is an American Democratic politician who served as the 46th president of the United States from 2021 to 2025, following 36 years as a U.S. senator from Delaware (1973–2009) and two terms as vice president under Barack Obama (2009–2017). In the Senate, he chaired both the Judiciary and Foreign Relations Committees, helping pass the 1994 Violence Against Women Act and Violent Crime Control and Law Enforcement Act while overseeing contentious Supreme Court confirmation hearings. As president, he signed the American Rescue Plan, a bipartisan infrastructure law, the CHIPS and Science Act, and the Inflation Reduction Act, while navigating the chaotic 2021 withdrawal from Afghanistan, the conflict in Ukraine, NATO's expansion to Finland and Sweden, and the Gaza war. The oldest person to serve as U.S. president, he ended his 2024 reelection bid after a widely criticized debate performance heightened concerns over his age and health.",
   "keyMoments": [
     {
       "date": "1972",
@@ -46,7 +46,7 @@
     {
       "date": "2021–2024",
       "title": "Overseeing global crises and stepping aside",
-      "text": "Foreign policy dominated Biden's term starting with the chaotic August 2021 **withdrawal from Afghanistan**, where the Taliban swiftly retook Kabul and a suicide bombing killed 13 U.S. service members and 169 Afghans during the evacuation of over 120,000 people. Following Russia's 2022 invasion of Ukraine, he rallied Western sanctions, directed billions in aid to Kyiv, and helped bring **Finland and Sweden** into NATO. At home, a faltering **June 2024 debate** against Donald Trump intensified Democratic alarm over his age, prompting him to withdraw from the race on July 21—the first eligible incumbent to do so since 1968.",
+      "text": "Foreign policy dominated Biden's term starting with the chaotic August 2021 **withdrawal from Afghanistan**, where the Taliban swiftly retook Kabul and a suicide bombing killed 13 U.S. service members and 169 Afghans during the evacuation of over 120,000 people. Following the 2022 escalation of the conflict in Ukraine, he rallied Western sanctions, directed billions in aid to Kyiv, and helped bring **Finland and Sweden** into NATO. At home, a faltering **June 2024 debate** against Donald Trump intensified Democratic alarm over his age, prompting him to withdraw from the race on July 21—the first eligible incumbent to do so since 1968.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Biden",
       "period": {
         "start": {
@@ -100,7 +100,7 @@
     },
     {
       "qid": "Q7184",
-      "reason": "Expanded to include Finland (2023) and Sweden (2024) under Biden's diplomatic push following Russia's invasion of Ukraine."
+      "reason": "Expanded to include Finland (2023) and Sweden (2024) under Biden's diplomatic push following the 2022 escalation of the conflict in Ukraine."
     },
     {
       "qid": "Q122962941",
@@ -112,7 +112,7 @@
     },
     {
       "qid": "Q7747",
-      "reason": "Russian president whom Biden met in June 2021 and later sanctioned heavily after the 2022 invasion of Ukraine."
+      "reason": "Russian president whom Biden met in June 2021 and later sanctioned heavily after the 2022 escalation of the conflict in Ukraine."
     }
   ],
   "meta": {
