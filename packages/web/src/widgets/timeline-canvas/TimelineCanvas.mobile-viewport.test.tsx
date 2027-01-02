@@ -46,8 +46,7 @@ test('below the mobile breakpoint, Minimap does not render and Scrubber renders'
   const { queryByTestId } = render(
     <TimelineCanvas
       people={[aristotle]}
-      conflicts={[]}
-      milestones={[]}
+      events={[]}
       filters={defaultFilters}
       onEntityClick={() => {}}
     />,
@@ -63,8 +62,7 @@ test('above the mobile breakpoint, Minimap renders and Scrubber does not', async
   const { findByTestId, queryByTestId } = render(
     <TimelineCanvas
       people={[aristotle]}
-      conflicts={[]}
-      milestones={[]}
+      events={[]}
       filters={defaultFilters}
       onEntityClick={() => {}}
     />,

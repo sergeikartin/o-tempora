@@ -1,5 +1,6 @@
 ---
-status: accepted
+status: superseded
+superseded-by: 0017-unify-conflicts-and-milestones-into-events.md
 ---
 
 # Formalize Milestone Category Group; Conflicts filtered as a single toggle, not per-category

@@ -1,7 +1,6 @@
-import type { ConflictsMilestonesFilterValue } from '../../config';
 import {
+  type EventCategoryGroup,
   isGlobalTimelineEligible,
-  type MilestoneCategoryGroup,
   type OccupationDomain,
   type Region,
 } from '../../types';
@@ -18,11 +17,11 @@ export function filterByOccupationDomain<
   );
 }
 
-// Region filter shared by all three lanes, applied to the raw per-lane
-// datasets rather than the mapped *Item render shapes. `regionsOf` keeps it
-// agnostic to the lanes' entity types. Multi-select OR, empty selection
-// means unfiltered; an item with no region tags is excluded whenever any
-// region is selected (GLOSSARY.md's Region).
+// Region filter shared by both lanes, applied to the raw per-lane datasets
+// rather than the mapped *Item render shapes. `regionsOf` keeps it agnostic to
+// the lanes' entity types. Multi-select OR, empty selection means unfiltered;
+// an item with no region tags is excluded whenever any region is selected
+// (GLOSSARY.md's Region).
 export function filterByRegion<T>(
   items: T[],
   selectedRegions: Region[],
@@ -34,25 +33,14 @@ export function filterByRegion<T>(
   );
 }
 
-// Milestones-only: filters at the group level. 'conflicts' never equals a
-// group, so it has no effect here.
-export function filterByMilestoneCategoryGroup<
-  T extends { categoryGroup: MilestoneCategoryGroup },
->(items: T[], selectedValues: ConflictsMilestonesFilterValue[]): T[] {
-  if (selectedValues.length === 0) return items;
-  return items.filter((item) => selectedValues.includes(item.categoryGroup));
-}
-
-// Conflicts-only: Conflicts have no grouping of their own
-// (docs/adr/0002-milestone-category-group-conflicts-blanket-toggle.md), so
-// this is an all-or-nothing gate on the 'conflicts' value, not a per-item
-// predicate.
-export function filterConflictsByFilterValues<T>(
-  items: T[],
-  selectedValues: ConflictsMilestonesFilterValue[],
-): T[] {
-  if (selectedValues.length === 0) return items;
-  return selectedValues.includes('conflicts') ? items : [];
+// Events-only: filters at the EventCategoryGroup level (Conflicts, Science &
+// Innovation, Society & Culture). Multi-select OR; empty selection means
+// unfiltered.
+export function filterByEventCategoryGroup<
+  T extends { categoryGroup: EventCategoryGroup },
+>(items: T[], selectedGroups: EventCategoryGroup[]): T[] {
+  if (selectedGroups.length === 0) return items;
+  return items.filter((item) => selectedGroups.includes(item.categoryGroup));
 }
 
 // Multi-select filter choices shared between the Filters Panel and
@@ -60,20 +48,20 @@ export function filterConflictsByFilterValues<T>(
 export interface TimelineFilterSelection {
   selectedDomains: OccupationDomain[];
   selectedRegions: Region[];
-  selectedConflictsMilestonesValues: ConflictsMilestonesFilterValue[];
+  selectedEventGroups: EventCategoryGroup[];
 }
 
 export const EMPTY_FILTER_SELECTION: TimelineFilterSelection = {
   selectedDomains: [],
   selectedRegions: [],
-  selectedConflictsMilestonesValues: [],
+  selectedEventGroups: [],
 };
 
 // Every filter that narrows what the Global Timeline lanes draw: L1+L2
 // (Legendary + Mainstream) curated Profiles only, narrowed by active
-// Occupation, Region, and Conflicts & Milestones selections, plus at most one
-// `pinnedSlug` from `/timeline/?e=<slug>` which stays visible even if
-// Specialized/Deep Cut, unprofiled, or excluded by active filters.
+// Occupation, Region, and Events selections, plus at most one `pinnedSlug`
+// from `/timeline/?e=<slug>` which stays visible even if Specialized/Deep Cut,
+// unprofiled, or excluded by active filters.
 export interface ActiveFilters extends TimelineFilterSelection {
   pinnedSlug?: string | null;
 }
@@ -85,8 +73,7 @@ export function buildActiveFilters(
   return {
     selectedDomains: selection.selectedDomains,
     selectedRegions: selection.selectedRegions,
-    selectedConflictsMilestonesValues:
-      selection.selectedConflictsMilestonesValues,
+    selectedEventGroups: selection.selectedEventGroups,
     ...(pinnedSlug ? { pinnedSlug } : {}),
   };
 }
@@ -116,55 +103,27 @@ export function visiblePeople<
   return pinned ? [...eligible, pinned] : eligible;
 }
 
-export function visibleConflicts<
+export function visibleEvents<
   T extends {
     slug: string;
     fameScore: number;
     hasProfile?: true;
     regionTags: Region[];
+    categoryGroup: EventCategoryGroup;
   },
->(conflicts: T[], filters: ActiveFilters): T[] {
-  const eligible = filterConflictsByFilterValues(
+>(events: T[], filters: ActiveFilters): T[] {
+  const eligible = filterByEventCategoryGroup(
     filterByRegion(
-      conflicts.filter((entry) => isGlobalTimelineEligible(entry, 'conflicts')),
+      events.filter((event) => isGlobalTimelineEligible(event, 'events')),
       filters.selectedRegions,
-      (entry) => entry.regionTags,
+      (event) => event.regionTags,
     ),
-    filters.selectedConflictsMilestonesValues,
+    filters.selectedEventGroups,
   );
   if (!filters.pinnedSlug) return eligible;
-  if (eligible.some((entry) => entry.slug === filters.pinnedSlug)) {
+  if (eligible.some((event) => event.slug === filters.pinnedSlug)) {
     return eligible;
   }
-  const pinned = conflicts.find((entry) => entry.slug === filters.pinnedSlug);
-  return pinned ? [...eligible, pinned] : eligible;
-}
-
-export function visibleMilestones<
-  T extends {
-    slug: string;
-    fameScore: number;
-    hasProfile?: true;
-    regionTags: Region[];
-    categoryGroup: MilestoneCategoryGroup;
-  },
->(milestones: T[], filters: ActiveFilters): T[] {
-  const eligible = filterByMilestoneCategoryGroup(
-    filterByRegion(
-      milestones.filter((milestone) =>
-        isGlobalTimelineEligible(milestone, 'milestones'),
-      ),
-      filters.selectedRegions,
-      (milestone) => milestone.regionTags,
-    ),
-    filters.selectedConflictsMilestonesValues,
-  );
-  if (!filters.pinnedSlug) return eligible;
-  if (eligible.some((milestone) => milestone.slug === filters.pinnedSlug)) {
-    return eligible;
-  }
-  const pinned = milestones.find(
-    (milestone) => milestone.slug === filters.pinnedSlug,
-  );
+  const pinned = events.find((event) => event.slug === filters.pinnedSlug);
   return pinned ? [...eligible, pinned] : eligible;
 }

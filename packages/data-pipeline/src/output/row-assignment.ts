@@ -2,10 +2,9 @@ import {
   APPROX_BAR_TAIL_PX,
   APPROX_POINT_LABEL_OFFSET_PX,
   APPROX_POINT_TAIL_PX,
-  type Conflict,
   DETAIL_LEVEL_FAME_SCORE_FLOORS,
   estimateLabelWidthPx,
-  type Milestone,
+  type HistoricalEvent,
   type Period,
   type Person,
   POINT_LABEL_OFFSET_PX,
@@ -180,8 +179,7 @@ function pointInterval(
 }
 
 function eventInterval(
-  entry: Conflict | Milestone,
-  lane: 'conflicts' | 'milestones',
+  entry: HistoricalEvent,
   altNames: AltNames,
 ): RowInterval {
   const isPeriod = 'period' in entry;
@@ -190,7 +188,7 @@ function eventInterval(
     : { start: entry.at, end: undefined };
   const startYear = yearMonthToFractionalYear(period.start);
   const altName = altNames.get(entry.id);
-  const detailLevel = detailLevelIndex(entry.fameScore, lane);
+  const detailLevel = detailLevelIndex(entry.fameScore, 'events');
 
   if (!isPeriod) {
     const { start, end } = pointInterval(
@@ -229,26 +227,13 @@ function eventInterval(
   };
 }
 
-// Conflicts and Milestones share one row-packing pass: packages/web's merged
-// ConflictsMilestonesLane renders both in one row space, so their permanent
-// rows are assigned together, not per lane.
-export function assignConflictsMilestonesRows(
-  conflicts: Conflict[],
-  milestones: Milestone[],
-  localizedConflicts: Conflict[] = [],
-  localizedMilestones: Milestone[] = [],
+export function assignEventRows(
+  events: HistoricalEvent[],
+  localizedEvents: HistoricalEvent[] = [],
 ): Map<string, number> {
-  const altNames = altNamesById([
-    ...localizedConflicts,
-    ...localizedMilestones,
-  ]);
+  const altNames = altNamesById(localizedEvents);
   return assignRows(
-    [
-      ...conflicts.map((entry) => eventInterval(entry, 'conflicts', altNames)),
-      ...milestones.map((entry) =>
-        eventInterval(entry, 'milestones', altNames),
-      ),
-    ],
+    events.map((entry) => eventInterval(entry, altNames)),
     MIN_ROW_GAP_PX,
   );
 }

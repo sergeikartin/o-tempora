@@ -9,10 +9,9 @@ import {
 import { resolve } from 'node:path';
 import { BUILT_DATA_DIR } from '@o-tempora/data-pipeline/data-dir';
 import {
-  type Conflict,
+  type HistoricalEvent,
   isReservedRootSlug,
   type MarkDataset,
-  type Milestone,
   type Person,
   type Profile,
 } from '@o-tempora/shared-types';
@@ -32,7 +31,7 @@ const DEV_EXCLUDED_SEGMENTS = new Set([
 
 export interface ProfileShellEntry {
   slug: string;
-  kind: 'person' | 'conflict' | 'milestone';
+  kind: 'person' | 'event';
   name: string;
   tagline: string;
   startYear: number;
@@ -70,19 +69,12 @@ export function formatProfileTitle(
             `${name}: хронология | O Tempora`,
             `${name} — O Tempora`,
           ]
-        : kind === 'conflict'
-          ? [
-              `${name}: хронология, факты и эпоха | O Tempora`,
-              `${name}: хронология и факты | O Tempora`,
-              `${name}: хронология | O Tempora`,
-              `${name} — O Tempora`,
-            ]
-          : [
-              `${name}: факты, хронология и эпоха | O Tempora`,
-              `${name}: хронология и факты | O Tempora`,
-              `${name}: хронология | O Tempora`,
-              `${name} — O Tempora`,
-            ]
+        : [
+            `${name}: хронология, факты и эпоха | O Tempora`,
+            `${name}: хронология и факты | O Tempora`,
+            `${name}: хронология | O Tempora`,
+            `${name} — O Tempora`,
+          ]
       : kind === 'person'
         ? [
             `${name}: Facts, Timeline & Contemporaries | O Tempora`,
@@ -90,19 +82,12 @@ export function formatProfileTitle(
             `${name} Timeline | O Tempora`,
             `${name} — O Tempora`,
           ]
-        : kind === 'conflict'
-          ? [
-              `${name}: Timeline, Facts & Era | O Tempora`,
-              `${name}: Timeline & Facts | O Tempora`,
-              `${name} Timeline | O Tempora`,
-              `${name} — O Tempora`,
-            ]
-          : [
-              `${name}: Facts, Timeline & Era | O Tempora`,
-              `${name}: Timeline & Facts | O Tempora`,
-              `${name} Timeline | O Tempora`,
-              `${name} — O Tempora`,
-            ];
+        : [
+            `${name}: Timeline, Facts & Era | O Tempora`,
+            `${name}: Timeline & Facts | O Tempora`,
+            `${name} Timeline | O Tempora`,
+            `${name} — O Tempora`,
+          ];
   for (const candidate of candidates) {
     if (candidate.length <= 60) return candidate;
   }
@@ -165,14 +150,10 @@ export function formatProfileDescription(
     locale === 'ru'
       ? entry.kind === 'person'
         ? 'Ключевые моменты, интересные факты и события эпохи.'
-        : entry.kind === 'conflict'
-          ? 'Хронология, ключевые моменты, интересные факты и люди той эпохи.'
-          : 'Контекст, ключевые моменты, интересные факты и события эпохи.'
+        : 'Хронология, ключевые моменты, интересные факты и люди той эпохи.'
       : entry.kind === 'person'
         ? 'Key moments, interesting facts, and what happened while they lived.'
-        : entry.kind === 'conflict'
-          ? 'Timeline, key moments, interesting facts, and who was alive then.'
-          : 'Context, key moments, interesting facts, and world events of the era.';
+        : 'Timeline, key moments, interesting facts, and who was alive then.';
 
   const prefix = `${entry.name} (${dateSpan})`;
   if (!cleanTagline) {
@@ -229,12 +210,7 @@ function buildProfileJsonLd(
 
   const subjectNode: Record<string, unknown> = {
     '@id': entityId,
-    '@type':
-      entry.kind === 'person'
-        ? 'Person'
-        : entry.kind === 'conflict'
-          ? 'Event'
-          : 'Thing',
+    '@type': entry.kind === 'person' ? 'Person' : 'Event',
     name: entry.name,
     description: entityDescription,
   };
@@ -244,7 +220,7 @@ function buildProfileJsonLd(
     if (entry.endYear !== undefined) {
       subjectNode.deathDate = formatIsoYear(entry.endYear);
     }
-  } else if (entry.kind === 'conflict') {
+  } else {
     subjectNode.startDate = formatIsoYear(entry.startYear);
     if (entry.endYear !== undefined) {
       subjectNode.endDate = formatIsoYear(entry.endYear);
@@ -356,7 +332,7 @@ export function parseProfilePath(
   return { locale, slug };
 }
 
-function extractShellYears(entry: Person | Conflict | Milestone): {
+function extractShellYears(entry: Person | HistoricalEvent): {
   startYear: number;
   endYear?: number;
 } {
@@ -387,11 +363,10 @@ export function loadProfiledEntities(
     const dataset = JSON.parse(readFileSync(file, 'utf8')) as MarkDataset;
     const typedGroups: Array<{
       kind: ProfileShellEntry['kind'];
-      entries: Array<Person | Conflict | Milestone>;
+      entries: Array<Person | HistoricalEvent>;
     }> = [
       { kind: 'person', entries: dataset.people },
-      { kind: 'conflict', entries: dataset.conflicts },
-      { kind: 'milestone', entries: dataset.milestones },
+      { kind: 'event', entries: dataset.events },
     ];
     for (const { kind, entries } of typedGroups) {
       for (const entry of entries) {

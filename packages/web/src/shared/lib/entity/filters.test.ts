@@ -1,15 +1,12 @@
 import { expect, test } from 'vitest';
-import type { ConflictsMilestonesFilterValue } from '../../config';
-import type { MilestoneCategoryGroup, Region } from '../../types';
+import type { EventCategoryGroup, Region } from '../../types';
 import {
   buildActiveFilters,
   EMPTY_FILTER_SELECTION,
-  filterByMilestoneCategoryGroup,
+  filterByEventCategoryGroup,
   filterByOccupationDomain,
   filterByRegion,
-  filterConflictsByFilterValues,
-  visibleConflicts,
-  visibleMilestones,
+  visibleEvents,
   visiblePeople,
 } from './filters';
 
@@ -43,10 +40,6 @@ test('filterByOccupationDomain unions multiple selected domains (OR)', () => {
   ).toEqual(['a', 'b']);
 });
 
-// filterByRegion — one shared filter across all three lanes. Takes a
-// regionsOf accessor rather than requiring `regionTags: Region[]` directly
-// on the item type, so it stays shape-agnostic across the three lanes'
-// entity types — these tests fix the accessor to a plain `regionTags` field.
 interface RegionFixture {
   id: string;
   regionTags: Region[];
@@ -92,73 +85,34 @@ test('filterByRegion excludes an item with no region tags once a filter is activ
   expect(filterByRegion(items, ['western-europe'], regionsOf)).toHaveLength(0);
 });
 
-// filterByMilestoneCategoryGroup / filterConflictsByFilterValues — the
-// sidebar's "Conflicts & Milestones" section is one shared multi-select
-// (ConflictsMilestonesFilterValue[]: 'conflicts' + the 2 MilestoneCategoryGroup
-// values), applied differently per lane.
-interface MilestoneGroupFixture {
+interface EventGroupFixture {
   id: string;
-  categoryGroup: MilestoneCategoryGroup;
+  categoryGroup: EventCategoryGroup;
 }
 
-test('filterByMilestoneCategoryGroup returns items unchanged when no values are selected', () => {
-  const items: MilestoneGroupFixture[] = [
-    { id: 'a', categoryGroup: 'science-innovation' },
+test('filterByEventCategoryGroup returns items unchanged when no groups are selected', () => {
+  const items: EventGroupFixture[] = [
+    { id: 'a', categoryGroup: 'conflicts' },
+    { id: 'b', categoryGroup: 'science-innovation' },
   ];
-  expect(filterByMilestoneCategoryGroup(items, [])).toEqual(items);
+  expect(filterByEventCategoryGroup(items, [])).toEqual(items);
 });
 
-test('filterByMilestoneCategoryGroup excludes items from a non-selected group', () => {
-  const items: MilestoneGroupFixture[] = [
-    { id: 'a', categoryGroup: 'science-innovation' },
-    { id: 'b', categoryGroup: 'social-culture' },
-  ];
-  expect(
-    filterByMilestoneCategoryGroup(items, ['science-innovation']).map(
-      (item) => item.id,
-    ),
-  ).toEqual(['a']);
-});
-
-test('filterByMilestoneCategoryGroup unions multiple selected groups (OR)', () => {
-  const items: MilestoneGroupFixture[] = [
-    { id: 'a', categoryGroup: 'science-innovation' },
-    { id: 'b', categoryGroup: 'social-culture' },
+test('filterByEventCategoryGroup keeps only items in selected groups (OR)', () => {
+  const items: EventGroupFixture[] = [
+    { id: 'a', categoryGroup: 'conflicts' },
+    { id: 'b', categoryGroup: 'science-innovation' },
     { id: 'c', categoryGroup: 'social-culture' },
   ];
   expect(
-    filterByMilestoneCategoryGroup(items, [
+    filterByEventCategoryGroup(items, ['conflicts']).map((item) => item.id),
+  ).toEqual(['a']);
+  expect(
+    filterByEventCategoryGroup(items, [
       'science-innovation',
       'social-culture',
     ]).map((item) => item.id),
-  ).toEqual(['a', 'b', 'c']);
-});
-
-test("filterByMilestoneCategoryGroup ignores a selected 'conflicts' sentinel — never matches a MilestoneCategoryGroup", () => {
-  const items: MilestoneGroupFixture[] = [
-    { id: 'a', categoryGroup: 'science-innovation' },
-  ];
-  const selectedValues: ConflictsMilestonesFilterValue[] = ['conflicts'];
-  expect(filterByMilestoneCategoryGroup(items, selectedValues)).toEqual([]);
-});
-
-test('filterConflictsByFilterValues returns items unchanged when no values are selected', () => {
-  const items = [{ id: 'a' }, { id: 'b' }];
-  expect(filterConflictsByFilterValues(items, [])).toEqual(items);
-});
-
-test("filterConflictsByFilterValues keeps items when 'conflicts' is selected", () => {
-  const items = [{ id: 'a' }, { id: 'b' }];
-  const selectedValues: ConflictsMilestonesFilterValue[] = ['conflicts'];
-  expect(filterConflictsByFilterValues(items, selectedValues)).toEqual(items);
-});
-
-test("filterConflictsByFilterValues excludes items when a non-empty selection omits 'conflicts'", () => {
-  const items = [{ id: 'a' }, { id: 'b' }];
-  const selectedValues: ConflictsMilestonesFilterValue[] = [
-    'science-innovation',
-  ];
-  expect(filterConflictsByFilterValues(items, selectedValues)).toEqual([]);
+  ).toEqual(['b', 'c']);
 });
 
 test('visible* keeps L1+L2 curated Profiles only and always pins pinnedSlug even when Specialized, unprofiled, or filtered out', () => {
@@ -184,26 +138,14 @@ test('visible* keeps L1+L2 curated Profiles only and always pins pinnedSlug even
       regionTags: ['northern-europe' as Region],
     },
   ];
-  const conflicts = [
+  const events = [
     {
       slug: 'ww1',
       fameScore: 90,
       hasProfile: true as const,
+      categoryGroup: 'conflicts' as const,
       regionTags: ['western-europe' as Region],
     },
-    {
-      slug: 'specialized-war',
-      fameScore: 80,
-      hasProfile: true as const,
-      regionTags: ['eastern-asia' as Region],
-    },
-    {
-      slug: 'minor-war',
-      fameScore: 70,
-      regionTags: ['eastern-asia' as Region],
-    },
-  ];
-  const milestones = [
     {
       slug: 'printing',
       fameScore: 90,
@@ -212,14 +154,14 @@ test('visible* keeps L1+L2 curated Profiles only and always pins pinnedSlug even
       regionTags: ['western-europe' as Region],
     },
     {
-      slug: 'specialized-ms',
-      fameScore: 78,
+      slug: 'specialized-war',
+      fameScore: 80,
       hasProfile: true as const,
-      categoryGroup: 'social-culture' as const,
-      regionTags: ['southern-asia' as Region],
+      categoryGroup: 'conflicts' as const,
+      regionTags: ['eastern-asia' as Region],
     },
     {
-      slug: 'unprofiled-ms',
+      slug: 'unprofiled-event',
       fameScore: 84,
       categoryGroup: 'social-culture' as const,
       regionTags: ['southern-asia' as Region],
@@ -230,11 +172,8 @@ test('visible* keeps L1+L2 curated Profiles only and always pins pinnedSlug even
     visiblePeople(people, buildActiveFilters()).map((p) => p.slug),
   ).toEqual(['leo']);
   expect(
-    visibleConflicts(conflicts, buildActiveFilters()).map((c) => c.slug),
-  ).toEqual(['ww1']);
-  expect(
-    visibleMilestones(milestones, buildActiveFilters()).map((m) => m.slug),
-  ).toEqual(['printing']);
+    visibleEvents(events, buildActiveFilters()).map((e) => e.slug),
+  ).toEqual(['ww1', 'printing']);
 
   // pinnedSlug surfaces a Specialized profiled entity
   expect(
@@ -250,7 +189,7 @@ test('visible* keeps L1+L2 curated Profiles only and always pins pinnedSlug even
       ...EMPTY_FILTER_SELECTION,
       selectedDomains: ['arts'],
       selectedRegions: ['southern-europe'],
-      selectedConflictsMilestonesValues: ['conflicts'],
+      selectedEventGroups: ['conflicts'],
     },
     'babbage',
   );
@@ -259,15 +198,16 @@ test('visible* keeps L1+L2 curated Profiles only and always pins pinnedSlug even
     'babbage',
   ]);
 
-  // pinnedSlug also surfaces a filtered-out unprofiled milestone
-  const pinnedMsFilters = buildActiveFilters(
+  // pinnedSlug also surfaces a filtered-out unprofiled event
+  const pinnedEventFilters = buildActiveFilters(
     {
       ...EMPTY_FILTER_SELECTION,
-      selectedConflictsMilestonesValues: ['conflicts'],
+      selectedEventGroups: ['conflicts'],
     },
-    'unprofiled-ms',
+    'unprofiled-event',
   );
-  expect(
-    visibleMilestones(milestones, pinnedMsFilters).map((m) => m.slug),
-  ).toEqual(['unprofiled-ms']);
+  expect(visibleEvents(events, pinnedEventFilters).map((e) => e.slug)).toEqual([
+    'ww1',
+    'unprofiled-event',
+  ]);
 });

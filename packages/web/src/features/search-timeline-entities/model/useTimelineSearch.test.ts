@@ -1,9 +1,8 @@
 import { renderHook } from '@testing-library/react';
 import { expect, test } from 'vitest';
 import type {
-  Conflict,
+  HistoricalEvent,
   MarkDataset,
-  Milestone,
   Person,
 } from '../../../shared/types';
 import { useTimelineSearch } from './useTimelineSearch';
@@ -31,27 +30,29 @@ const unprofiledPolymath: Person = {
   tagline: 'Iranian polymath and scholar',
 };
 
-const conflict: Conflict = {
+const conflict: HistoricalEvent = {
   id: 'Q8214',
   slug: 'korean-war',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
+  categoryGroup: 'conflicts',
   regionTags: ['eastern-asia'],
   fameScore: 85,
   tagline: 'war on the Korean peninsula',
 };
 
-const battle: Conflict = {
+const battle: HistoricalEvent = {
   id: 'Q217799',
   slug: 'battle-of-megiddo',
   name: 'Battle of Megiddo',
   at: { year: -1457 },
+  categoryGroup: 'conflicts',
   regionTags: ['western-asia'],
   fameScore: 52,
   tagline: 'ancient battle',
 };
 
-const milestone: Milestone = {
+const milestone: HistoricalEvent = {
   id: 'Q11042',
   slug: 'printing-press',
   name: 'Printing press',
@@ -65,8 +66,7 @@ const milestone: Milestone = {
 
 const index: MarkDataset = {
   people: [person, unprofiledPolymath],
-  conflicts: [conflict, battle],
-  milestones: [milestone],
+  events: [conflict, battle, milestone],
 };
 
 function search(query: string, customIndex: MarkDataset | null = index) {
@@ -129,8 +129,7 @@ test('exact name match on an unprofiled entity still beats a profiled tagline ma
         tagline: 'English inventor',
       },
     ],
-    conflicts: [],
-    milestones: [],
+    events: [],
   };
   expect(search('Charles Babbage', customIndex).map((r) => r.slug)).toEqual([
     'charles-babbage',
@@ -149,8 +148,7 @@ test('caps results at 8, ordering curated Profiles first then Fame Score descend
   }));
   const results = search('scholar', {
     people: manyPeople,
-    conflicts: [],
-    milestones: [],
+    events: [],
   });
 
   expect(results).toHaveLength(8);

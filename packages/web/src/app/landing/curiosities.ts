@@ -1,18 +1,17 @@
 import type { ProfileAnchor } from '../../shared/config';
 import {
-  CONFLICT_COLOR,
   DOMAIN_COLORS,
-  MILESTONE_CATEGORY_GROUP_COLORS,
+  EVENT_CATEGORY_GROUP_COLORS,
 } from '../../shared/config';
 import { formatYear, formatYearRange } from '../../shared/lib/date';
 import { m } from '../../shared/paraglide/messages.js';
-import type { MilestoneCategoryGroup, YearMonth } from '../../shared/types';
+import type { EventCategoryGroup, YearMonth } from '../../shared/types';
 
 // Each featured profile links to a documented historical passage verified
 // against the published dataset (curiosities.test.ts checks every mark,
 // dataset eligibility, and anchored passage in both EN and RU).
 
-export type MarkKind = 'person' | 'conflict' | 'milestone';
+export type MarkKind = 'person' | 'event';
 
 export interface CuriosityMark {
   slug: string;
@@ -56,32 +55,22 @@ const person = (
   end,
 });
 
-const conflict = (
+const event = (
   slug: string,
+  categoryGroup: EventCategoryGroup,
   start: YearMonth,
-  end: YearMonth,
+  end?: YearMonth,
 ): CuriosityMark => ({
   slug,
-  kind: 'conflict',
-  color: CONFLICT_COLOR,
+  kind: 'event',
+  color: EVENT_CATEGORY_GROUP_COLORS[categoryGroup],
   start,
-  end,
-});
-
-const milestone = (
-  slug: string,
-  categoryGroup: MilestoneCategoryGroup,
-  start: YearMonth,
-): CuriosityMark => ({
-  slug,
-  kind: 'milestone',
-  start,
-  color: MILESTONE_CATEGORY_GROUP_COLORS[categoryGroup],
+  ...(end ? { end } : {}),
 });
 
 // Five curated featured profiles spanning antiquity to the 21st century across
-// all three lanes (People, Milestones, Conflicts): one lead two-life overlap
-// paired with four chronological profile hooks.
+// both lanes (People and Events): one lead two-life overlap paired with four
+// chronological profile hooks.
 export const LEAD_CURIOSITY: Curiosity = {
   id: 'michelangelo-leonardo',
   name: m['landingCase.michelangelo-leonardo.name'],
@@ -128,9 +117,7 @@ export const COMPANION_CURIOSITIES: readonly Curiosity[] = [
     lede: m['landingCase.hagia-sophia-runes.lede'],
     lead: 'hagia-sophia',
     anchor: { kind: 'fact', index: 2 },
-    marks: [
-      milestone('hagia-sophia', 'social-culture', { year: 532, month: 2 }),
-    ],
+    marks: [event('hagia-sophia', 'social-culture', { year: 532, month: 2 })],
   },
   {
     id: 'prague-defenestration',
@@ -138,7 +125,9 @@ export const COMPANION_CURIOSITIES: readonly Curiosity[] = [
     lede: m['landingCase.prague-defenestration.lede'],
     lead: 'thirty-years-war',
     anchor: { kind: 'fact', index: 1 },
-    marks: [conflict('thirty-years-war', { year: 1618 }, { year: 1648 })],
+    marks: [
+      event('thirty-years-war', 'conflicts', { year: 1618 }, { year: 1648 }),
+    ],
   },
   {
     id: 'hawking-time-travelers',

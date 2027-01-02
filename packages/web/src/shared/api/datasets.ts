@@ -1,7 +1,7 @@
 import { use, useCallback, useEffect, useMemo, useState } from 'react';
 import { logError } from '../lib/log-error';
 import { getLocale } from '../paraglide/runtime.js';
-import type { Conflict, MarkDataset, Milestone, Person } from '../types';
+import type { HistoricalEvent, MarkDataset, Person } from '../types';
 
 export type LocaleDatasets = MarkDataset;
 export type ExtendedDatasetStatus = 'loading' | 'ready' | 'failed';
@@ -25,13 +25,13 @@ export interface DatasetLoader {
 // A tripwire for schema drift between the pipeline's output and the frontend:
 // a missing id or non-finite year would otherwise crash deep inside D3
 // rendering with no clear cause.
-function primaryYear(entry: Person | Conflict | Milestone): unknown {
+function primaryYear(entry: Person | HistoricalEvent): unknown {
   if ('lifespan' in entry) return entry.lifespan.start.year;
   if ('period' in entry) return entry.period.start.year;
   return entry.at.year;
 }
 
-export function validateEntries<T extends Person | Conflict | Milestone>(
+export function validateEntries<T extends Person | HistoricalEvent>(
   entries: T[],
   entityType: string,
 ): T[] {
@@ -63,8 +63,7 @@ export function mergeDatasets(
   if (!extra) return base;
   return {
     people: base.people.concat(extra.people),
-    conflicts: base.conflicts.concat(extra.conflicts),
-    milestones: base.milestones.concat(extra.milestones),
+    events: base.events.concat(extra.events),
   };
 }
 
@@ -89,8 +88,7 @@ async function loadTier(
   const data = module.default as MarkDataset;
   return {
     people: validateEntries(data.people, 'person'),
-    conflicts: validateEntries(data.conflicts, 'conflict'),
-    milestones: validateEntries(data.milestones, 'milestone'),
+    events: validateEntries(data.events, 'event'),
   };
 }
 
@@ -239,8 +237,7 @@ export interface MemoryDatasetLoaderOptions {
 
 const EMPTY_DATASETS: LocaleDatasets = {
   people: [],
-  conflicts: [],
-  milestones: [],
+  events: [],
 };
 
 function isPromiseLike<T>(value: unknown): value is Promise<T> {

@@ -1,10 +1,11 @@
-// These groups drive the Milestones palette and the Filters Panel. See docs/adr/0002-milestone-category-group-conflicts-blanket-toggle.md.
-export const MILESTONE_CATEGORY_GROUPS = [
+// These groups drive the Events palette and the Filters Panel. See docs/adr/0017-unify-conflicts-and-milestones-into-events.md.
+export const EVENT_CATEGORY_GROUPS = [
+  'conflicts',
   'science-innovation',
   'social-culture',
 ] as const;
 
-export type MilestoneCategoryGroup = (typeof MILESTONE_CATEGORY_GROUPS)[number];
+export type EventCategoryGroup = (typeof EVENT_CATEGORY_GROUPS)[number];
 
 // UN M49 subregions. Map historical polities to present-day territory, and tag
 // People by the present-day location of their birth and death.
@@ -72,8 +73,7 @@ interface PointInTime {
 // from Legendary to Deep Cut.
 export const DETAIL_LEVEL_FAME_SCORE_FLOORS = {
   people: [91, 88, 84, 80],
-  conflicts: [86, 82, 78, 64],
-  milestones: [87, 82, 76, 55],
+  events: [87, 82, 76, 55],
 } as const;
 
 // The Global Timeline displays L1+L2 (Legendary + Mainstream) curated Profiles
@@ -154,8 +154,7 @@ export type DetailBucket = Record<string, EntityDetails>;
 
 export interface MarkDataset {
   people: Person[];
-  conflicts: Conflict[];
-  milestones: Milestone[];
+  events: HistoricalEvent[];
 }
 
 // Allow only bold runs so the panel can render markup as elements without injecting HTML.
@@ -168,7 +167,7 @@ interface ProfileKeyMomentBase {
 
 // Structured astronomical date (`at` for a single point, `period` for a
 // multi-year span, or neither for century-only / undated moments), reusing
-// the same YearMonth/Period primitives as Conflicts and Milestones.
+// the same YearMonth/Period primitives as HistoricalEvents.
 export type ProfileKeyMoment =
   | (ProfileKeyMomentBase & { at?: undefined; period?: undefined })
   | (ProfileKeyMomentBase & { at: YearMonth; period?: undefined })
@@ -183,7 +182,7 @@ interface ProfileInterestingFact {
   sourceUrl?: string;
 }
 
-export const PROFILE_LANES = ['people', 'conflicts', 'milestones'] as const;
+export const PROFILE_LANES = ['people', 'events'] as const;
 
 export type ProfileLane = (typeof PROFILE_LANES)[number];
 
@@ -219,32 +218,20 @@ export interface Person extends TimelineEntry {
   lifespan: Period;
 }
 
-// Date claims determine whether a Conflict occupies a period or a point.
-interface ConflictPeriod extends TimelineEntry {
-  regionTags: Region[];
-  period: Period;
-}
-
-interface ConflictPoint extends TimelineEntry, PointInTime {
-  regionTags: Region[];
-}
-
-export type Conflict = ConflictPeriod | ConflictPoint;
-
-// Date claims determine whether a Milestone occupies a period or a point.
+// Date claims determine whether an Event occupies a period or a point.
 // Curated leaf categories fold into `categoryGroup` at dataset build time.
-interface MilestonePeriod extends TimelineEntry {
-  categoryGroup: MilestoneCategoryGroup;
+interface HistoricalEventPeriod extends TimelineEntry {
+  categoryGroup: EventCategoryGroup;
   regionTags: Region[];
   period: Period;
 }
 
-interface MilestonePoint extends TimelineEntry, PointInTime {
-  categoryGroup: MilestoneCategoryGroup;
+interface HistoricalEventPoint extends TimelineEntry, PointInTime {
+  categoryGroup: EventCategoryGroup;
   regionTags: Region[];
 }
 
-export type Milestone = MilestonePeriod | MilestonePoint;
+export type HistoricalEvent = HistoricalEventPeriod | HistoricalEventPoint;
 
 // Use the year’s start when the month is unknown. The pipeline and web share
 // this projection so packed rows match the rendered marks.

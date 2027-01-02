@@ -13,7 +13,7 @@ import {
 import * as routes from '../../../shared/config';
 import * as trackEventModule from '../../../shared/lib/track-event';
 import { overwriteGetLocale } from '../../../shared/paraglide/runtime.js';
-import type { Conflict, Person } from '../../../shared/types';
+import type { HistoricalEvent, Person } from '../../../shared/types';
 import { SearchBar } from './SearchBar';
 
 let navigateTo: ReturnType<typeof vi.spyOn>;
@@ -31,11 +31,12 @@ const aristotle: Person = {
   hasProfile: true,
 };
 
-const koreanWar: Conflict = {
+const koreanWar: HistoricalEvent = {
   id: 'Q8214',
   slug: 'korean-war',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
+  categoryGroup: 'conflicts',
   regionTags: ['eastern-asia'],
   fameScore: 85,
   tagline: 'Armed conflict on the Korean Peninsula',
@@ -43,14 +44,12 @@ const koreanWar: Conflict = {
 
 const coreData: LocaleDatasets = {
   people: [aristotle],
-  conflicts: [],
-  milestones: [],
+  events: [],
 };
 
 const extendedData: LocaleDatasets = {
   people: [],
-  conflicts: [koreanWar],
-  milestones: [],
+  events: [koreanWar],
 };
 
 function makeLoader() {
@@ -200,7 +199,7 @@ test('clicking a result tracks search_jump, routes to Profile or Overview page, 
 
   fireEvent.click(options[1] as HTMLElement);
   expect(trackEvent).toHaveBeenLastCalledWith('search_jump', {
-    entityType: 'conflict',
+    entityType: 'event',
   });
   expect(navigateTo).toHaveBeenLastCalledWith('/entry/?s=korean-war');
   expect(input.value).toBe('');

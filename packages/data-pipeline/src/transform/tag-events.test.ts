@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { regionTagsFor } from './tag-milestones.ts';
+import { regionTagsFor } from './tag-events.ts';
 
 test('regionTagsFor maps country QIDs to unique regionTags', () => {
   assert.deepEqual(regionTagsFor(['Q142']), ['western-europe']);

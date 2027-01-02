@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import type { Conflict, Milestone, Person } from '@o-tempora/shared-types';
+import type { HistoricalEvent, Person } from '@o-tempora/shared-types';
 import {
-  assignConflictsMilestonesRows,
+  assignEventRows,
   assignPersonRows,
   assignRows,
 } from './row-assignment.ts';
@@ -21,20 +21,25 @@ function person(overrides: Partial<Person> = {}): Person {
   };
 }
 
-function conflict(overrides: Partial<Conflict> = {}): Conflict {
+function conflictEvent(
+  overrides: Partial<HistoricalEvent> = {},
+): HistoricalEvent {
   return {
     id: 'Q8214',
     slug: 'Q8214',
     name: 'Korean War',
     period: { start: { year: 1950 }, end: { year: 1953 } },
+    categoryGroup: 'conflicts',
     regionTags: [],
     fameScore: 80,
     tagline: 'war on the Korean peninsula',
     ...overrides,
-  } as Conflict;
+  } as HistoricalEvent;
 }
 
-function milestone(overrides: Partial<Milestone> = {}): Milestone {
+function scienceEvent(
+  overrides: Partial<HistoricalEvent> = {},
+): HistoricalEvent {
   return {
     id: 'Q11042',
     slug: 'Q11042',
@@ -45,7 +50,7 @@ function milestone(overrides: Partial<Milestone> = {}): Milestone {
     fameScore: 80,
     tagline: 'device for applying pressure to transfer ink onto paper',
     ...overrides,
-  } as Milestone;
+  } as HistoricalEvent;
 }
 
 test('assignRows places two non-overlapping intervals in the same row', () => {
@@ -231,53 +236,51 @@ test('assignPersonRows gives two non-overlapping people the same row', () => {
   assert.equal(rows.get('Q-early'), rows.get('Q-late'));
 });
 
-test('assignConflictsMilestonesRows packs a non-overlapping Conflict and Milestone into the same row', () => {
-  const rows = assignConflictsMilestonesRows([conflict()], [milestone()]);
-  assert.equal(rows.get(conflict().id), rows.get(milestone().id));
+test('assignEventRows packs two non-overlapping events into the same row', () => {
+  const rows = assignEventRows([conflictEvent(), scienceEvent()]);
+  assert.equal(rows.get(conflictEvent().id), rows.get(scienceEvent().id));
 });
 
-test('assignConflictsMilestonesRows gives an overlapping, more-famous point Conflict priority over a Milestone', () => {
-  const battle: Conflict = {
+test('assignEventRows gives an overlapping, more-famous point event priority over another event', () => {
+  const battle: HistoricalEvent = {
     id: 'Q-battle',
     slug: 'Q-battle',
     name: 'Battle',
     at: { year: 1440 },
+    categoryGroup: 'conflicts',
     regionTags: [],
     fameScore: 95,
     tagline: 'a battle',
   };
-  const rows = assignConflictsMilestonesRows(
-    [battle],
-    [milestone({ id: 'Q-overlap', at: { year: 1440 } })],
-  );
+  const rows = assignEventRows([
+    battle,
+    scienceEvent({ id: 'Q-overlap', at: { year: 1440 } }),
+  ]);
   assert.equal(rows.get('Q-battle'), 0);
   assert.notEqual(rows.get('Q-overlap'), 0);
 });
 
-test('assignConflictsMilestonesRows packs against the widest label across languages', () => {
-  const a = milestone({
+test('assignEventRows packs against the widest label across languages', () => {
+  const a = scienceEvent({
     id: 'Q-a',
     name: 'Printing',
     at: { year: 1440 },
     fameScore: 90,
   });
-  const b = milestone({
+  const b = scienceEvent({
     id: 'Q-b',
     name: 'Gunpowder',
     at: { year: 1450 },
     fameScore: 10,
   });
-  const longRu = milestone({
+  const longRu = scienceEvent({
     id: 'Q-a',
     name: 'Изобретение книгопечатания',
     at: { year: 1440 },
     fameScore: 90,
   });
-  assert.equal(assignConflictsMilestonesRows([], [a, b]).get('Q-b'), 0);
-  assert.equal(
-    assignConflictsMilestonesRows([], [a, b], [], [longRu]).get('Q-b'),
-    1,
-  );
+  assert.equal(assignEventRows([a, b]).get('Q-b'), 0);
+  assert.equal(assignEventRows([a, b], [longRu]).get('Q-b'), 1);
 });
 
 test('assignPersonRows packs strictly by Detail Level fame floors so L3/L4 profiles never shift L1/L2 rows', () => {
@@ -312,33 +315,35 @@ test('assignPersonRows packs strictly by Detail Level fame floors so L3/L4 profi
   assert.equal(rows.get('Q-shelley'), 4);
 });
 
-test('assignConflictsMilestonesRows packs strictly by Detail Level fame floors regardless of hasProfile', () => {
-  const legendary = conflict({
+test('assignEventRows packs strictly by Detail Level fame floors regardless of hasProfile', () => {
+  const legendary = conflictEvent({
     id: 'Q-leg',
     fameScore: 90,
     period: { start: { year: 1810 }, end: { year: 1820 } },
   });
-  const mainstream = milestone({
+  const mainstream = scienceEvent({
     id: 'Q-main',
     fameScore: 84,
     at: { year: 1816 },
   });
-  const specialized = milestone({
+  const specialized = scienceEvent({
     id: 'Q-spec',
     fameScore: 80,
     at: { year: 1816 },
   });
-  const profiledDeepCut = milestone({
+  const profiledDeepCut = scienceEvent({
     id: 'Q-yws',
     fameScore: 72,
     hasProfile: true,
     at: { year: 1816 },
   });
 
-  const rows = assignConflictsMilestonesRows(
-    [legendary],
-    [specialized, profiledDeepCut, mainstream],
-  );
+  const rows = assignEventRows([
+    legendary,
+    specialized,
+    profiledDeepCut,
+    mainstream,
+  ]);
   assert.equal(rows.get('Q-leg'), 0);
   assert.equal(rows.get('Q-main'), 1);
   assert.equal(rows.get('Q-spec'), 2);

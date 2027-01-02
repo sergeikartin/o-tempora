@@ -11,7 +11,7 @@ import {
   type LocaleDatasets,
 } from '../../shared/api';
 import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
-import type { Conflict, Milestone, Person } from '../../shared/types';
+import type { HistoricalEvent, Person } from '../../shared/types';
 import { ProfilesIndexPage } from './ProfilesIndexPage';
 
 const caesar: Person = {
@@ -37,18 +37,19 @@ const unprofiled: Person = {
   tagline: 'Should not appear',
 };
 
-const wwi: Conflict = {
+const wwi: HistoricalEvent = {
   id: 'c-wwi',
   slug: 'world-war-i',
   name: 'World War I',
   period: { start: { year: 1914 }, end: { year: 1918 } },
+  categoryGroup: 'conflicts',
   regionTags: ['western-europe'],
   fameScore: 98,
   tagline: 'Global conflict centered in Europe',
   hasProfile: true,
 };
 
-const printingPress: Milestone = {
+const printingPress: HistoricalEvent = {
   id: 'm-press',
   slug: 'printing-press',
   name: 'Printing Press',
@@ -62,8 +63,7 @@ const printingPress: Milestone = {
 
 const dataset: LocaleDatasets = {
   people: [caesar, unprofiled],
-  conflicts: [wwi],
-  milestones: [printingPress],
+  events: [wwi, printingPress],
 };
 
 afterEach(() => {
@@ -108,8 +108,11 @@ test('filters profiles by entity kind and text query', () => {
   render(<ProfilesIndexPage datasetLoader={loader} />);
 
   const main = screen.getByRole('main');
-  fireEvent.click(within(main).getByRole('button', { name: 'Conflicts (1)' }));
+  fireEvent.click(within(main).getByRole('button', { name: 'Events (2)' }));
   expect(within(main).getByRole('link', { name: /World War I/i })).toBeTruthy();
+  expect(
+    within(main).getByRole('link', { name: /Printing Press/i }),
+  ).toBeTruthy();
   expect(
     within(main).queryByRole('link', { name: /Julius Caesar/i }),
   ).toBeNull();

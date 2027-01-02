@@ -1,17 +1,15 @@
 import type {
-  Conflict,
   EntityDetails,
-  Milestone,
+  HistoricalEvent,
   Person,
   YearMonth,
 } from '@o-tempora/shared-types';
 import {
-  type ConflictCategory,
-  MILESTONE_CATEGORY_TO_GROUP,
-  type MilestoneCategory,
+  EVENT_CATEGORY_TO_GROUP,
+  type EventCategory,
 } from '../curated-categories.ts';
 import { imageFields } from './image-fields.ts';
-import type { TaggedConflict, TaggedMilestone, TaggedPerson } from './index.ts';
+import type { TaggedEvent, TaggedPerson } from './index.ts';
 
 // Full entity record inside the pipeline before marks and lazy details are split.
 export type BuiltEntity<T> = T extends unknown ? T & EntityDetails : never;
@@ -27,10 +25,10 @@ export interface DropReport {
 }
 
 // The two languages a dataset file is built for. Row inclusion (sitelinks,
-// tagline presence, date resolution) is decided once from each row's English fields regardless of `lang` (see buildConflicts); only the
-// per-field text (name/tagline/description) varies, falling back to English
-// where the Russian value didn't resolve. Both files therefore share the same
-// entity set.
+// tagline presence, date resolution) is decided once from each row's English
+// fields regardless of `lang`; only the per-field text (name/tagline/description)
+// varies, falling back to English where the Russian value didn't resolve. Both
+// files therefore share the same entity set.
 export type Lang = 'en' | 'ru';
 
 // Wikidata labels and taglines frequently start with a lowercase letter (e.g.
@@ -76,30 +74,26 @@ function yearMonth(
   };
 }
 
-interface ValidatedEventRow<C> {
+interface ValidatedEventRow {
   name: string;
   article: string;
   tagline: string;
   year: number;
   month?: number;
-  category: C;
+  category: EventCategory;
 }
 
-// Shared by buildConflicts/buildMilestones: both require the same five fields
-// before keeping an entry; only what is built from a validated row (the
-// Period/PointInTime split) differs, and each lane has its own category type
-// (hence the type param).
-function validateEventRow<C>(
+function validateEventRow(
   row: {
     label?: string;
     article?: string;
     tagline?: string;
     year?: number;
     month?: number;
-    category?: C;
+    category?: EventCategory;
   },
   reasons: Record<string, number>,
-): ValidatedEventRow<C> | undefined {
+): ValidatedEventRow | undefined {
   if (!row.label) {
     record(reasons, 'missing name');
     return undefined;
@@ -229,95 +223,22 @@ export function buildPeople(
   return { people, report: { dropped: rows.length - people.length, reasons } };
 }
 
-// Shape follows what enrichment resolved, not `category`: both a start and an
-// end date make a period-shaped Conflict, one makes a point-shaped Conflict,
-// neither drops the row as an enrichment failure.
-export function buildConflicts(
-  rows: TaggedConflict[],
-  lang: Lang = 'en',
-): { entries: Unslugged<BuiltEntity<Conflict>>[]; report: DropReport } {
-  const entries: Unslugged<BuiltEntity<Conflict>>[] = [];
-  const reasons: Record<string, number> = {};
-
-  for (const row of rows) {
-    const validated = validateEventRow<ConflictCategory>(row, reasons);
-    if (!validated) continue;
-    if (row.sitelinks <= 0) {
-      record(reasons, 'missing sitelinks (enrichment failed)');
-      continue;
-    }
-
-    if (
-      row.endYear !== undefined &&
-      isReversedPeriod(
-        validated.year,
-        validated.month,
-        row.endYear,
-        row.endMonth,
-      )
-    ) {
-      record(reasons, 'implausible date range');
-      continue;
-    }
-
-    const description = resolveOptionalField(
-      row.description,
-      row.descriptionRu,
-      lang,
-    );
-    const shared = {
-      id: row.id,
-      name: resolveField(validated.name, row.labelRu, lang),
-      regionTags: row.regionTags,
-      fameScore: row.fameScore,
-      tagline: resolveField(validated.tagline, row.taglineRu, lang),
-      wikipediaUrl: validated.article,
-      ...imageFields(row.id, row.image, row.imageAttribution),
-      ...(description ? { description } : {}),
-    };
-
-    if (row.endYear !== undefined) {
-      entries.push({
-        ...shared,
-        period: {
-          start: yearMonth(
-            validated.year,
-            validated.month,
-            row.approximateDate,
-          ),
-          end: yearMonth(row.endYear, row.endMonth, row.endApproximateDate),
-        },
-      });
-    } else {
-      entries.push({
-        ...shared,
-        at: yearMonth(validated.year, validated.month, row.approximateDate),
-      });
-    }
-  }
-
-  return {
-    entries,
-    report: { dropped: rows.length - entries.length, reasons },
-  };
-}
-
 // sitelinks<=0 means fetch-curated-enrichment.ts couldn't resolve this QID
-// (transformMilestones's `?? 0`), so the row is dropped rather than treated as
+// (transformEvents's `?? 0`), so the row is dropped rather than treated as
 // a zero-sitelink item.
 //
-// Shape follows what enrichment resolved, not `category` (as in buildConflicts):
-// a resolved endYear (P582) makes a period-shaped Milestone (e.g. the Black
-// Death, 1346-1353), otherwise a point (shared-types's Milestone).
-export function buildMilestones(
-  rows: TaggedMilestone[],
+// Shape follows what enrichment resolved, not `category`: a resolved endYear
+// (P582) makes a period-shaped HistoricalEvent (e.g. World War II, Black
+// Death), otherwise a point.
+export function buildEvents(
+  rows: TaggedEvent[],
   lang: Lang = 'en',
-): { milestones: Unslugged<BuiltEntity<Milestone>>[]; report: DropReport } {
-  const milestones: Unslugged<BuiltEntity<Milestone>>[] = [];
+): { events: Unslugged<BuiltEntity<HistoricalEvent>>[]; report: DropReport } {
+  const events: Unslugged<BuiltEntity<HistoricalEvent>>[] = [];
   const reasons: Record<string, number> = {};
 
   for (const row of rows) {
-    const validated = validateEventRow<MilestoneCategory>(row, reasons);
+    const validated = validateEventRow(row, reasons);
     if (!validated) continue;
     if (row.sitelinks <= 0) {
       record(reasons, 'missing sitelinks (enrichment failed)');
@@ -345,7 +266,7 @@ export function buildMilestones(
     const shared = {
       id: row.id,
       name: resolveField(validated.name, row.labelRu, lang),
-      categoryGroup: MILESTONE_CATEGORY_TO_GROUP[validated.category],
+      categoryGroup: EVENT_CATEGORY_TO_GROUP[validated.category],
       regionTags: row.regionTags,
       fameScore: row.fameScore,
       tagline: resolveField(validated.tagline, row.taglineRu, lang),
@@ -355,7 +276,7 @@ export function buildMilestones(
     };
 
     if (row.endYear !== undefined) {
-      milestones.push({
+      events.push({
         ...shared,
         period: {
           start: yearMonth(
@@ -367,7 +288,7 @@ export function buildMilestones(
         },
       });
     } else {
-      milestones.push({
+      events.push({
         ...shared,
         at: yearMonth(validated.year, validated.month, row.approximateDate),
       });
@@ -375,8 +296,8 @@ export function buildMilestones(
   }
 
   return {
-    milestones,
-    report: { dropped: rows.length - milestones.length, reasons },
+    events,
+    report: { dropped: rows.length - events.length, reasons },
   };
 }
 

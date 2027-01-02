@@ -1,7 +1,13 @@
 {
   "meta": {
-    "description": "Hand-curated, significance-based candidate list for the Milestones lane. Not a SPARQL dump like the sibling events-*.raw.json files — this lane's selection and categorization is curated by hand and verified against live Wikidata per item. Originally 121 entries across the first 10 categories; merged with a second AI-sourced candidate list whose QIDs were almost entirely wrong (83 of 94 candidate ids resolved to an unrelated Wikidata item) — every new entry was re-resolved to its correct QID by name, and any candidate with no matching Wikidata item or no live Wikidata date-property claim was dropped rather than guessed. That second list also introduced 10 new categories, folded into meta.categories below since the per-category color-legend cost was negligible. A third batch of 16 entries (of 20 candidates — 4 dropped for no live date-property claim: Germ theory of disease, CRISPR-Cas method, Discovery of nuclear fission, X-ray) was added the same way, this time hand-searched against Wikidata directly rather than AI-recalled. year/month are no longer curator-authored here — fetchMilestonesEnrichment resolves them live per QID (see queries/milestones-enrichment.ts's DATE_PROPERTIES), same sourcing Conflicts already uses for its dates. A 2026-08-13 recategorization pass: reassigned several items to a better-fitting existing category (e.g. railway/transit infrastructure moved from transportation to infrastructure, engines moved from transportation to energy-industry), dropped 10 lower-signal computing items from everyday-technology as noise, and split 5 pandemic/public-health items (Black Death, 1918 Spanish flu, COVID-19, US FDA, Hygiene) out of medicine-health into a new public-health category — the split was needed so the new 2-value MilestoneCategoryGroup grouping (science-innovation/social-culture, replacing the old 3-value one) could place them correctly (see shared-types). A same-day follow-up pass: moved archaeology-anthropology wholesale to social-culture; folded Great Irish Famine into public-health; split media-culture (Penny Black postage stamp, BBC Television Service launch, Facebook, Workers Leaving the Lumière Factory) out of communication; and merged architecture-design with infrastructure's single-structure items (Aqua Appia, Brooklyn Bridge, Channel Tunnel, Hoover Dam, Panama Canal, Suez Canal, The Iron Bridge, plus Escalator) into a new landmarks category — architecture-design retired, infrastructure now holds only its 5 transit-network items (First Transcontinental Railroad, High-speed rail, Interstate Highway System, London Underground, Stockton and Darlington Railway). A further same-day pass: renamed exploration to expedition, keeping its 7 journey/expedition items and adding The Travels of Marco Polo; moved Sextant to everyday-technology and Sputnik 1/Vostok 1/Voyager 1/International Space Station to transportation; moved View from the Window at Le Gras to media-culture and added Photography to communication; added Liverpool and Manchester Railway to infrastructure; and reassigned infrastructure's group from science-innovation to social-culture in its entirety, dropping the transit-vs-landmark distinction from the prior pass. A final same-day pass: added Vulcanization (energy-industry), Hand with Rings (media-culture), First solo nonstop transatlantic flight and 10 more expedition-category items (all hand-verified against live Wikidata after an initial candidate batch's QIDs turned out almost entirely wrong, the same failure mode as the second AI-sourced batch noted above); removed Green Revolution; and reassigned Voyager 1 and International Space Station out of transportation — Voyager 1 to expedition (alongside Voyager 2), International Space Station to landmarks (a structure/habitat, not a vehicle or journey). Removed Hand with Rings and First solo, nonstop transatlantic flight after the live fetch — both are correctly-identified Wikidata items but neither has an English Wikipedia article, so build-data would drop them regardless; left out entirely rather than kept as inert unpublishable entries.",
+    "description": "Hand-curated Events ground truth (unified from the former Conflicts and Milestones lists; see docs/adr/0017-unify-conflicts-and-milestones-into-events.md). Identity, leaf category, and optional overrides are curator-authored here; dates, descriptions, fame scores, images, and region tags are backfilled by Wikidata enrichment.",
     "categories": [
+      "war",
+      "war-of-independence",
+      "revolution",
+      "rebellion",
+      "coup-d-etat",
+      "military-operation",
       "science-theory",
       "medicine-health",
       "public-health",
@@ -27,13 +33,1838 @@
     ],
     "fields": {
       "id": "bare Wikidata QID, no URI/prefix",
-      "name": "milestone label",
-      "category": "one of meta.categories",
-      "date": "optional {year, month?, endYear?, endMonth?} — replaces the Wikidata-resolved date"
+      "name": "event label",
+      "category": "one of meta.categories (maps to EventCategoryGroup: conflicts, science-innovation, or social-culture)",
+      "displayName": "optional {en?, ru?} — overrides Wikidata label",
+      "tagline": "optional {en?, ru?} — overrides Wikidata description",
+      "fameSource": "optional bare Wikidata QID — borrow sitelinks and pageviews for fame scoring",
+      "date": "optional {year, month?, endYear?, endMonth?, approximate?} — replaces Wikidata-resolved date"
     },
-    "count": 518
+    "count": 878
   },
-  "milestones": [
+  "events": [
+    {
+      "id": "Q6534",
+      "name": "French Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q110999040",
+      "name": "full-scale Russo-Ukrainian war",
+      "category": "war",
+      "displayName": {
+        "en": "full-scale Russo-Ukrainian war",
+        "ru": "Российско-украинский конфликт (с 2022)"
+      },
+      "tagline": {
+        "en": "armed conflict between Russia and Ukraine that escalated on 24 February 2022",
+        "ru": "вооружённый конфликт между Россией и Украиной, резко расширившийся 24 февраля 2022 года"
+      }
+    },
+    {
+      "id": "Q8663",
+      "name": "Korean War",
+      "category": "war"
+    },
+    {
+      "id": "Q8729",
+      "name": "Russian Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q12551",
+      "name": "Hundred Years' War",
+      "category": "war"
+    },
+    {
+      "id": "Q8690",
+      "name": "Cultural Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q122962941",
+      "name": "Gaza War",
+      "category": "war"
+    },
+    {
+      "id": "Q42976",
+      "name": "October Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q37643",
+      "name": "Gulf War",
+      "category": "war"
+    },
+    {
+      "id": "Q40949",
+      "name": "American Revolutionary War",
+      "category": "war-of-independence"
+    },
+    {
+      "id": "Q33761",
+      "name": "Arab Spring",
+      "category": "revolution"
+    },
+    {
+      "id": "Q49077",
+      "name": "Six-Day War",
+      "category": "war"
+    },
+    {
+      "id": "Q42937",
+      "name": "Trojan War",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q138503695",
+      "name": "2026 Iran War",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q83085",
+      "name": "Soviet-Afghan War",
+      "category": "war"
+    },
+    {
+      "id": "Q126065",
+      "name": "Iranian Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q254106",
+      "name": "Crimean War",
+      "category": "war"
+    },
+    {
+      "id": "Q80330",
+      "name": "English Civil War",
+      "category": "war"
+    },
+    {
+      "id": "Q33143",
+      "name": "Seven Years' War",
+      "category": "war"
+    },
+    {
+      "id": "Q46083",
+      "name": "Franco-Prussian War",
+      "category": "war"
+    },
+    {
+      "id": "Q82664",
+      "name": "Iran–Iraq War",
+      "category": "war"
+    },
+    {
+      "id": "Q134949",
+      "name": "Winter War",
+      "category": "war"
+    },
+    {
+      "id": "Q49100",
+      "name": "Yom Kippur War",
+      "category": "war"
+    },
+    {
+      "id": "Q159950",
+      "name": "Russo-Japanese War",
+      "category": "war"
+    },
+    {
+      "id": "Q192769",
+      "name": "American Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q170314",
+      "name": "Second Sino-Japanese War",
+      "category": "war"
+    },
+    {
+      "id": "Q189266",
+      "name": "Eastern Front",
+      "category": "war"
+    },
+    {
+      "id": "Q11264",
+      "name": "Cuban Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q26013",
+      "name": "War of 1812",
+      "category": "war"
+    },
+    {
+      "id": "Q12583",
+      "name": "Spanish–American War",
+      "category": "war"
+    },
+    {
+      "id": "Q101534",
+      "name": "February Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q182865",
+      "name": "War in Afghanistan (2001–2021)",
+      "category": "war"
+    },
+    {
+      "id": "Q620735",
+      "name": "Russo-Georgian War",
+      "category": "war"
+    },
+    {
+      "id": "Q33745",
+      "name": "Peloponnesian War",
+      "category": "war"
+    },
+    {
+      "id": "Q127751",
+      "name": "Wars of the Roses",
+      "category": "war"
+    },
+    {
+      "id": "Q129864",
+      "name": "Indian Mutiny of 1857",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q164348",
+      "name": "Hungarian Revolution of 1956",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q151616",
+      "name": "Great Northern War",
+      "category": "war"
+    },
+    {
+      "id": "Q179250",
+      "name": "French invasion of Russia",
+      "category": "war"
+    },
+    {
+      "id": "Q150812",
+      "name": "1939 Invasion of Poland",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q177918",
+      "name": "First Balkan War",
+      "category": "war"
+    },
+    {
+      "id": "Q29269",
+      "name": "First Chechen War",
+      "category": "war"
+    },
+    {
+      "id": "Q150229",
+      "name": "Boxer Rebellion",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q178687",
+      "name": "First Sino-Japanese War",
+      "category": "war"
+    },
+    {
+      "id": "Q6683",
+      "name": "Mexican-American War",
+      "category": "war"
+    },
+    {
+      "id": "Q191282",
+      "name": "First Opium War",
+      "category": "war"
+    },
+    {
+      "id": "Q134900605",
+      "name": "Twelve-Day War",
+      "category": "war"
+    },
+    {
+      "id": "Q15224558",
+      "name": "Euromaidan",
+      "category": "coup-d-etat"
+    },
+    {
+      "id": "Q6271",
+      "name": "Second Punic War",
+      "category": "war"
+    },
+    {
+      "id": "Q104705419",
+      "name": "January 6 United States Capitol attack",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q49104",
+      "name": "2006 Lebanon War",
+      "category": "war"
+    },
+    {
+      "id": "Q15920546",
+      "name": "Russian annexation of Crimea",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q190029",
+      "name": "Kosovo War",
+      "category": "war"
+    },
+    {
+      "id": "Q185729",
+      "name": "War on Terrorism",
+      "category": "war"
+    },
+    {
+      "id": "Q99659280",
+      "name": "Second Nagorno-Karabakh War",
+      "category": "war"
+    },
+    {
+      "id": "Q182062",
+      "name": "Greek War of Independence",
+      "category": "war-of-independence"
+    },
+    {
+      "id": "Q200790",
+      "name": "Algerian War",
+      "category": "war-of-independence"
+    },
+    {
+      "id": "Q186284",
+      "name": "Polish–Soviet War",
+      "category": "war"
+    },
+    {
+      "id": "Q184928",
+      "name": "Russian Revolution of 1905",
+      "category": "revolution"
+    },
+    {
+      "id": "Q689128",
+      "name": "Haitian Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q184183",
+      "name": "Second Balkan War",
+      "category": "war"
+    },
+    {
+      "id": "Q5555632",
+      "name": "First Messenian War",
+      "category": "war"
+    },
+    {
+      "id": "Q738787",
+      "name": "Lelantine War",
+      "category": "war"
+    },
+    {
+      "id": "Q2075775",
+      "name": "Second Messenian War",
+      "category": "war"
+    },
+    {
+      "id": "Q76026",
+      "name": "Greco-Persian Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q28365",
+      "name": "Lamian War",
+      "category": "war"
+    },
+    {
+      "id": "Q6286",
+      "name": "First Punic War",
+      "category": "war"
+    },
+    {
+      "id": "Q6334",
+      "name": "Third Punic War",
+      "category": "war"
+    },
+    {
+      "id": "Q202161",
+      "name": "Gallic Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q2378252",
+      "name": "Jinshin-no-ran",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q200485",
+      "name": "Norman Conquest",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q2092093",
+      "name": "Mongol invasions and conquests",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q12546",
+      "name": "Crusades",
+      "category": "war"
+    },
+    {
+      "id": "Q737542",
+      "name": "Gempei War",
+      "category": "war"
+    },
+    {
+      "id": "Q657967",
+      "name": "Barons’ War",
+      "category": "war"
+    },
+    {
+      "id": "Q2288424",
+      "name": "War of the Eight Saints",
+      "category": "war"
+    },
+    {
+      "id": "Q315921",
+      "name": "Thirteen Years’ War",
+      "category": "war"
+    },
+    {
+      "id": "Q385676",
+      "name": "Ōnin War",
+      "category": "war"
+    },
+    {
+      "id": "Q707364",
+      "name": "Count’s War",
+      "category": "war"
+    },
+    {
+      "id": "Q431806",
+      "name": "Araucanian Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q246863",
+      "name": "Livonian War",
+      "category": "war"
+    },
+    {
+      "id": "Q164432",
+      "name": "Eighty Years’ War",
+      "category": "war-of-independence"
+    },
+    {
+      "id": "Q3778623",
+      "name": "War of the Three Henrys",
+      "category": "war"
+    },
+    {
+      "id": "Q631795",
+      "name": "Kalmar War",
+      "category": "war"
+    },
+    {
+      "id": "Q2487",
+      "name": "Thirty Years’ War",
+      "category": "war"
+    },
+    {
+      "id": "Q1342672",
+      "name": "Powhatan War",
+      "category": "war"
+    },
+    {
+      "id": "Q807843",
+      "name": "Bishops’ Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q654006",
+      "name": "First Northern War",
+      "category": "war"
+    },
+    {
+      "id": "Q25857",
+      "name": "War of Devolution",
+      "category": "war"
+    },
+    {
+      "id": "Q862257",
+      "name": "King Philip’s War",
+      "category": "war"
+    },
+    {
+      "id": "Q152218",
+      "name": "War of the Grand Alliance",
+      "category": "war"
+    },
+    {
+      "id": "Q1070342",
+      "name": "King William’s War",
+      "category": "war"
+    },
+    {
+      "id": "Q150701",
+      "name": "War of the Spanish Succession",
+      "category": "war"
+    },
+    {
+      "id": "Q3052957",
+      "name": "War of the Emboabas",
+      "category": "war"
+    },
+    {
+      "id": "Q976827",
+      "name": "Carnatic Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q869045",
+      "name": "Queen Anne’s War",
+      "category": "war"
+    },
+    {
+      "id": "Q1520241",
+      "name": "Yamasee War",
+      "category": "war"
+    },
+    {
+      "id": "Q212658",
+      "name": "War of the Polish Succession",
+      "category": "war"
+    },
+    {
+      "id": "Q54434",
+      "name": "War of Jenkins’ Ear",
+      "category": "war"
+    },
+    {
+      "id": "Q32929",
+      "name": "War of the Austrian Succession",
+      "category": "war"
+    },
+    {
+      "id": "Q517578",
+      "name": "King George’s War",
+      "category": "war"
+    },
+    {
+      "id": "Q154697",
+      "name": "French and Indian War",
+      "category": "war"
+    },
+    {
+      "id": "Q699849",
+      "name": "Silesian Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q2632175",
+      "name": "Lord Dunmore’s War",
+      "category": "war"
+    },
+    {
+      "id": "Q5453768",
+      "name": "Rohilla War",
+      "category": "war"
+    },
+    {
+      "id": "Q1362209",
+      "name": "First Maratha War",
+      "category": "war"
+    },
+    {
+      "id": "Q157548",
+      "name": "War of the Bavarian Succession",
+      "category": "war"
+    },
+    {
+      "id": "Q582594",
+      "name": "Cape Frontier Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q207318",
+      "name": "French revolutionary wars",
+      "category": "war"
+    },
+    {
+      "id": "Q1190696",
+      "name": "War of the Oranges",
+      "category": "war"
+    },
+    {
+      "id": "Q468293",
+      "name": "Tripolitan War",
+      "category": "war"
+    },
+    {
+      "id": "Q233642",
+      "name": "Second Maratha War",
+      "category": "war"
+    },
+    {
+      "id": "Q617210",
+      "name": "Third Maratha War",
+      "category": "war"
+    },
+    {
+      "id": "Q78994",
+      "name": "Napoleonic Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q880629",
+      "name": "Black War",
+      "category": "war"
+    },
+    {
+      "id": "Q152499",
+      "name": "Peninsular War",
+      "category": "war"
+    },
+    {
+      "id": "Q1186260",
+      "name": "Creek War",
+      "category": "war"
+    },
+    {
+      "id": "Q2725993",
+      "name": "Padri War",
+      "category": "war"
+    },
+    {
+      "id": "Q22936451",
+      "name": "Naning War",
+      "category": "war"
+    },
+    {
+      "id": "Q856168",
+      "name": "Pastry War",
+      "category": "war"
+    },
+    {
+      "id": "Q331377",
+      "name": "Bleeding Kansas",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q8676",
+      "name": "American Civil War",
+      "category": "war"
+    },
+    {
+      "id": "Q58947",
+      "name": "War of the Triple Alliance",
+      "category": "war"
+    },
+    {
+      "id": "Q153650",
+      "name": "Seven Weeks’ War",
+      "category": "war"
+    },
+    {
+      "id": "Q4209365",
+      "name": "Selangor Civil War",
+      "category": "war"
+    },
+    {
+      "id": "Q277450",
+      "name": "Acehnese War",
+      "category": "war"
+    },
+    {
+      "id": "Q3119025",
+      "name": "Red River Indian War",
+      "category": "war"
+    },
+    {
+      "id": "Q4416705",
+      "name": "Serbo-Turkish War",
+      "category": "war"
+    },
+    {
+      "id": "Q228911",
+      "name": "Anglo-Zulu War",
+      "category": "war"
+    },
+    {
+      "id": "Q152004",
+      "name": "War of the Pacific",
+      "category": "war"
+    },
+    {
+      "id": "Q1348785",
+      "name": "Gun War",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q706183",
+      "name": "Sino-French War",
+      "category": "war"
+    },
+    {
+      "id": "Q740791",
+      "name": "Serbo-Bulgarian War",
+      "category": "war"
+    },
+    {
+      "id": "Q214456",
+      "name": "Philippine-American War",
+      "category": "war-of-independence"
+    },
+    {
+      "id": "Q215112",
+      "name": "South African War",
+      "category": "war"
+    },
+    {
+      "id": "Q43378",
+      "name": "The War of a Thousand Days",
+      "category": "war"
+    },
+    {
+      "id": "Q6355746",
+      "name": "Spanish–Moro conflict",
+      "category": "war"
+    },
+    {
+      "id": "Q214426",
+      "name": "Mexican Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q203824",
+      "name": "Italo-Turkish War",
+      "category": "war"
+    },
+    {
+      "id": "Q361",
+      "name": "World War I",
+      "category": "war"
+    },
+    {
+      "id": "Q766437",
+      "name": "Rif War",
+      "category": "war",
+      "date": {
+        "year": 1921,
+        "endYear": 1926
+      }
+    },
+    {
+      "id": "Q223126",
+      "name": "Chaco War",
+      "category": "war"
+    },
+    {
+      "id": "Q94916",
+      "name": "Italo-Ethiopian War",
+      "category": "war"
+    },
+    {
+      "id": "Q10859",
+      "name": "Spanish Civil War",
+      "category": "war"
+    },
+    {
+      "id": "Q190882",
+      "name": "Phony War",
+      "category": "military-operation",
+      "date": {
+        "year": 1939,
+        "month": 9,
+        "endYear": 1940,
+        "endMonth": 5
+      }
+    },
+    {
+      "id": "Q362",
+      "name": "World War II",
+      "category": "war"
+    },
+    {
+      "id": "Q188972",
+      "name": "Greek Civil War",
+      "category": "war"
+    },
+    {
+      "id": "Q8740",
+      "name": "Vietnam War",
+      "category": "war"
+    },
+    {
+      "id": "Q322607",
+      "name": "War of Attrition",
+      "category": "war"
+    },
+    {
+      "id": "Q75984",
+      "name": "Dirty War",
+      "category": "military-operation",
+      "date": {
+        "year": 1974,
+        "endYear": 1983
+      }
+    },
+    {
+      "id": "Q48249",
+      "name": "Falkland Islands War",
+      "category": "war"
+    },
+    {
+      "id": "Q181533",
+      "name": "Bosnian conflict",
+      "category": "war"
+    },
+    {
+      "id": "Q178810",
+      "name": "Syrian Civil War",
+      "category": "war"
+    },
+    {
+      "id": "Q160077",
+      "name": "Fall of Constantinople",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q1552718",
+      "name": "Granada War",
+      "category": "war"
+    },
+    {
+      "id": "Q203233",
+      "name": "Battle of Plassey",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q112524",
+      "name": "Red Turban Rebellion",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q1123201",
+      "name": "Spanish American wars of independence",
+      "category": "war-of-independence"
+    },
+    {
+      "id": "Q192408",
+      "name": "Taiping Rebellion",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q302519",
+      "name": "Battle of Adwa",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q1551794",
+      "name": "Japanese invasion of Manchuria",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q52418",
+      "name": "Attack on Pearl Harbor",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q488",
+      "name": "Atomic bombings of Hiroshima and Nagasaki",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q179975",
+      "name": "Chinese Civil War",
+      "category": "war"
+    },
+    {
+      "id": "Q856670",
+      "name": "1973 Chilean coup d'état",
+      "category": "coup-d-etat"
+    },
+    {
+      "id": "Q8683",
+      "name": "Cold War",
+      "category": "war"
+    },
+    {
+      "id": "Q189508",
+      "name": "Glorious Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q275918",
+      "name": "Muslim conquests",
+      "category": "war"
+    },
+    {
+      "id": "Q1134220",
+      "name": "Mongol invasion of Kievan Rus'",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q1192616",
+      "name": "Battle of Didgori",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q131969",
+      "name": "Battle of Thermopylae",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q139808",
+      "name": "Battle of the Maureaco Fields",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q1463845",
+      "name": "410 sack of Rome",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q14689",
+      "name": "Battle of the Ice",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q152486",
+      "name": "Battle of Poltava",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q160387",
+      "name": "Battle of Actium",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q173077",
+      "name": "Battle of Tours",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q179288",
+      "name": "Battle of Kosovo",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q179670",
+      "name": "Battle of Gaugamela",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q200032",
+      "name": "Battle of Manzikert",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q200855",
+      "name": "Battle of Vienna",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q203729",
+      "name": "Battle of Kadesh",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q20717681",
+      "name": "European Scythian campaign of Darius I",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q208156",
+      "name": "Mongol invasions of Japan",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q209387",
+      "name": "Battle of Ankara",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q210354",
+      "name": "Battle of Kulikovo",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q2330335",
+      "name": "Mongol invasion of Central Asia",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q2448644",
+      "name": "Mongol invasions of Vietnam",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q253684",
+      "name": "French invasion of Egypt and Syria",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q25628",
+      "name": "Great stand on the Ugra river",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q2670327",
+      "name": "Siege of Kazan",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q2890128",
+      "name": "Second Battle of Tarain",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q31900",
+      "name": "Battle of Marathon",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q317519",
+      "name": "Arab conquest of Egypt",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q325985",
+      "name": "Siege of Acre",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q33570",
+      "name": "Battle of Grunwald",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q369560",
+      "name": "Siege of Baghdad",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q38789",
+      "name": "Battle of Stalingrad",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q4200795",
+      "name": "Indian campaign of Alexander the Great",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q456993",
+      "name": "Siege of Jerusalem",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q492415",
+      "name": "Battle of Talas",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q51649",
+      "name": "First Crusade",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q51656",
+      "name": "Fourth Crusade",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q521799",
+      "name": "Battle of the Neva",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q551888",
+      "name": "Wars of Alexander the Great",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q570204",
+      "name": "Battle of the Kalka River",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q605321",
+      "name": "Battle of Panipat",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q626058",
+      "name": "Battle of Karbala",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q734700",
+      "name": "Battle of Avarayr",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q844886",
+      "name": "Siege of Jerusalem",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q8641370",
+      "name": "Operation Overlord",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q87779",
+      "name": "Battle of the Teutoburg Forest",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q124988",
+      "name": "Punic Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q165725",
+      "name": "Balkan Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q220984",
+      "name": "Opium Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q4338038",
+      "name": "Ottoman–Mamluk War of 1516–17",
+      "category": "war"
+    },
+    {
+      "id": "Q576338",
+      "name": "Japanese invasions of Korea",
+      "category": "war"
+    },
+    {
+      "id": "Q126306",
+      "name": "Decembrist revolt",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q154100",
+      "name": "Pugachev's Rebellion",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q194378",
+      "name": "Third Servile War",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q253774",
+      "name": "An Lushan Rebellion",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q368689",
+      "name": "First Serbian Uprising",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q751743",
+      "name": "Yellow Turban Rebellion",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q133132",
+      "name": "Paris Commune",
+      "category": "revolution"
+    },
+    {
+      "id": "Q190517",
+      "name": "Xinhai Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q214028",
+      "name": "July Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q3588",
+      "name": "European Revolutions of 1848",
+      "category": "revolution"
+    },
+    {
+      "id": "Q382861",
+      "name": "Revolutions of 1989",
+      "category": "revolution"
+    },
+    {
+      "id": "Q1025466",
+      "name": "assassination of Julius Caesar",
+      "category": "coup-d-etat"
+    },
+    {
+      "id": "Q612286",
+      "name": "Fall of Nineveh",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q1455917",
+      "name": "Umayyad conquest of Hispania",
+      "category": "war"
+    },
+    {
+      "id": "Q112182472",
+      "name": "Umayyad conquest of Sindh",
+      "category": "war"
+    },
+    {
+      "id": "Q4817850",
+      "name": "Muslim conquest of Transoxiana",
+      "category": "war"
+    },
+    {
+      "id": "Q133850450",
+      "name": "Sack of Lindisfarne",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q122942662",
+      "name": "Ghaznavid campaigns in India",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q16957926",
+      "name": "Chola invasion of Srivijaya",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q1078359",
+      "name": "Battle of Yamen",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q123179707",
+      "name": "Sack of Delhi",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q2888296",
+      "name": "Conquest of Ceuta",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q24945556",
+      "name": "Siege of Angkor",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q828435",
+      "name": "Spanish conquest of the Aztec Empire",
+      "category": "war"
+    },
+    {
+      "id": "Q636771",
+      "name": "Spanish conquest of the Inca Empire",
+      "category": "war"
+    },
+    {
+      "id": "Q163891",
+      "name": "St. Bartholomew's Day massacre",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q589285",
+      "name": "Battle of Tondibi",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q2736986",
+      "name": "Battle of Karnal",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q371394",
+      "name": "Bangladesh Liberation War",
+      "category": "war-of-independence"
+    },
+    {
+      "id": "Q48314",
+      "name": "Battle of Waterloo",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q83055",
+      "name": "Operation Barbarossa",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q49101",
+      "name": "Suez Crisis",
+      "category": "war"
+    },
+    {
+      "id": "Q83224",
+      "name": "Battle of Hastings",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q171416",
+      "name": "Battle of Trafalgar",
+      "category": "war"
+    },
+    {
+      "id": "Q154720",
+      "name": "Battle of Britain",
+      "category": "war"
+    },
+    {
+      "id": "Q174205",
+      "name": "Tenth Russo-Turkish War",
+      "category": "war"
+    },
+    {
+      "id": "Q151340",
+      "name": "Battle of France",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q134114",
+      "name": "Battle of Austerlitz",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q164983",
+      "name": "Gallipoli Campaign",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q130861",
+      "name": "Battle of Kursk",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q16470",
+      "name": "Normandy landings",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q170850",
+      "name": "Anglo-Zanzibar War",
+      "category": "war"
+    },
+    {
+      "id": "Q151860",
+      "name": "Siege of Leningrad",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q165425",
+      "name": "Battle of Lepanto",
+      "category": "war"
+    },
+    {
+      "id": "Q130847",
+      "name": "Battle of Verdun",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q132568",
+      "name": "Battle of the Somme",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q178510",
+      "name": "Battle of Mohács",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q179591",
+      "name": "Battle of Cannae",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q178850",
+      "name": "Battle of Salamis",
+      "category": "war"
+    },
+    {
+      "id": "Q173034",
+      "name": "Battle of Midway",
+      "category": "war"
+    },
+    {
+      "id": "Q418151",
+      "name": "Second Opium War",
+      "category": "war"
+    },
+    {
+      "id": "Q1402078",
+      "name": "Warsaw Uprising",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q151290",
+      "name": "Battle of Moscow",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q151005",
+      "name": "Battle of Leipzig",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q193245",
+      "name": "Carnation Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q46333",
+      "name": "Long March",
+      "category": "war"
+    },
+    {
+      "id": "Q184320",
+      "name": "Battle of Borodino",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q208484",
+      "name": "Lebanese Civil War",
+      "category": "war"
+    },
+    {
+      "id": "Q242352",
+      "name": "Yugoslav Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q188495",
+      "name": "Battle of Agincourt",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q233568",
+      "name": "Battle of Hattin",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q221382",
+      "name": "1991 Soviet coup d'état attempt",
+      "category": "coup-d-etat"
+    },
+    {
+      "id": "Q470596",
+      "name": "Year of the Four Emperors",
+      "category": "war"
+    },
+    {
+      "id": "Q6539",
+      "name": "Storming of the Bastille",
+      "category": "war"
+    },
+    {
+      "id": "Q194226",
+      "name": "Battle of Yarmouk",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q604897",
+      "name": "Battle of Dien Bien Phu",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q33132",
+      "name": "Battle of Gettysburg",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q51657",
+      "name": "Albigensian Crusade",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q200056",
+      "name": "Battle of Zama",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q887684",
+      "name": "Muslim conquest of Persia",
+      "category": "war"
+    },
+    {
+      "id": "Q239060",
+      "name": "Arab Revolt",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q207327",
+      "name": "Sicilian Vespers",
+      "category": "war"
+    },
+    {
+      "id": "Q223933",
+      "name": "Belgian Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q242099",
+      "name": "Mukden incident",
+      "category": "war"
+    },
+    {
+      "id": "Q51658",
+      "name": "Children's Crusade",
+      "category": "war"
+    },
+    {
+      "id": "Q58732",
+      "name": "Siege of Malta",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q87138",
+      "name": "Greco-Turkish War",
+      "category": "war"
+    },
+    {
+      "id": "Q201526",
+      "name": "Battle of Issus",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q478301",
+      "name": "Hussite Wars",
+      "category": "war"
+    },
+    {
+      "id": "Q51660",
+      "name": "Sixth Crusade",
+      "category": "war"
+    },
+    {
+      "id": "Q829875",
+      "name": "Nigerian Civil War",
+      "category": "war"
+    },
+    {
+      "id": "Q14665",
+      "name": "Emu War",
+      "category": "war"
+    },
+    {
+      "id": "Q329203",
+      "name": "First Boer War",
+      "category": "war"
+    },
+    {
+      "id": "Q334502",
+      "name": "Bar Kokhba revolt",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q200716",
+      "name": "Battle of Chaeronea",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q192473",
+      "name": "Battle of Adrianople",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q244356",
+      "name": "Battle of Ain Jalut",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q222520",
+      "name": "Battle of Bannockburn",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q27759",
+      "name": "Battle of Crécy",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q422082",
+      "name": "Philippine Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q4373",
+      "name": "Battle of White Mountain",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q593774",
+      "name": "1953 Iranian coup d'état",
+      "category": "coup-d-etat"
+    },
+    {
+      "id": "Q75756",
+      "name": "Second Congo War",
+      "category": "war"
+    },
+    {
+      "id": "Q1780431",
+      "name": "1952 Egyptian revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q213074",
+      "name": "Battle of the Hydaspes",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q462964",
+      "name": "November Uprising",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q49092",
+      "name": "1948 Arab–Israeli War",
+      "category": "war"
+    },
+    {
+      "id": "Q620965",
+      "name": "coup of 18 Brumaire",
+      "category": "coup-d-etat"
+    },
+    {
+      "id": "Q989092",
+      "name": "First Anglo-Afghan War",
+      "category": "war"
+    },
+    {
+      "id": "Q154031",
+      "name": "German Peasants' War",
+      "category": "war"
+    },
+    {
+      "id": "Q162665",
+      "name": "Nika Riots",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q205887",
+      "name": "Battle of Carrhae",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q205422",
+      "name": "Battle of the Little Bighorn",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q188925",
+      "name": "Battles of Khalkhin Gol",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q207576",
+      "name": "First Turkish Siege of Vienna",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q212220",
+      "name": "Battle of Nicopolis",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q32832",
+      "name": "Battle of Varna",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q468823",
+      "name": "March on Rome",
+      "category": "coup-d-etat"
+    },
+    {
+      "id": "Q153376",
+      "name": "Second Battle of El Alamein",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q234188",
+      "name": "Battle of Sekigahara",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q219697",
+      "name": "Battle of Las Navas de Tolosa",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q27900",
+      "name": "Siege of Constantinople",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q749811",
+      "name": "Mutiny on the Bounty",
+      "category": "war"
+    },
+    {
+      "id": "Q821283",
+      "name": "Battle of Warsaw",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q222013",
+      "name": "Battle of Bosworth Field",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q217145",
+      "name": "Guadalcanal campaign",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q498871",
+      "name": "Peasants' Revolt of 1381",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q4298662",
+      "name": "Young Turk Revolution of 1908",
+      "category": "revolution"
+    },
+    {
+      "id": "Q736268",
+      "name": "Finnish War",
+      "category": "war"
+    },
+    {
+      "id": "Q296754",
+      "name": "Battle of Singapore",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q339321",
+      "name": "Battle of the Milvian Bridge",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q332543",
+      "name": "Battle of the Pyramids",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q459447",
+      "name": "Siege of Yorktown",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q244980",
+      "name": "Siege of Belgrade",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q541369",
+      "name": "Anglo-Soviet invasion of Iran",
+      "category": "war"
+    },
+    {
+      "id": "Q745110",
+      "name": "Battle of Chaldiran",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q957186",
+      "name": "Battle of Covadonga",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q838980",
+      "name": "May Revolution",
+      "category": "revolution"
+    },
+    {
+      "id": "Q208261",
+      "name": "Ionian Revolt",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q7930888",
+      "name": "Maccabean Revolt",
+      "category": "rebellion"
+    },
+    {
+      "id": "Q220602",
+      "name": "Soviet–Japanese War",
+      "category": "war"
+    },
+    {
+      "id": "Q2092033",
+      "name": "Conquest of Mecca",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q221967",
+      "name": "Brusilov Offensive",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q273069",
+      "name": "Battle of Lechfeld",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q461599",
+      "name": "Battle of Leuctra",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q476855",
+      "name": "Mau Mau rebellion",
+      "category": "war"
+    },
+    {
+      "id": "Q677316",
+      "name": "Social War of 91-87 BCE",
+      "category": "war"
+    },
+    {
+      "id": "Q1259218",
+      "name": "Third Battle of Panipat",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q44732",
+      "name": "Battle of the Golden Spurs",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q735349",
+      "name": "Colonization of Siberia",
+      "category": "military-operation"
+    },
+    {
+      "id": "Q545449",
+      "name": "Iraq War",
+      "category": "war"
+    },
+    {
+      "id": "Q79911",
+      "name": "Russian Civil War",
+      "category": "war"
+    },
+    {
+      "id": "Q1133574",
+      "name": "Battle of the Camel",
+      "category": "military-operation"
+    },
     {
       "id": "Q988780",
       "name": "Electromagnetic induction",

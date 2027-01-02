@@ -99,13 +99,13 @@ test('buildAttributionDisplayString returns undefined when attribution is requir
   assert.equal(display, undefined);
 });
 
-test('fetchImageAttribution("conflicts") writes only conflicts-image-attribution.raw.json, filtering attribution-required and deduping shared files', async (t) => {
+test('fetchImageAttribution("events") writes only events-image-attribution.raw.json, filtering attribution-required and deduping shared files', async (t) => {
   t.mock.method(console, 'log', () => {});
   const rawDir = await createTempRawDir(t);
   await writeFile(
-    path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
+    path.join(rawDir, 'events-curated-enriched.raw.json'),
     JSON.stringify({
-      conflicts: [
+      events: [
         {
           id: 'Q1',
           name: 'Public Domain War',
@@ -138,18 +138,18 @@ test('fetchImageAttribution("conflicts") writes only conflicts-image-attribution
   const batches: string[][] = [];
   const client = createCommonsClient({ 'File:War.jpg': 'Jane Doe' }, batches);
 
-  await fetchImageAttribution('conflicts', undefined, { rawDir, client });
+  await fetchImageAttribution('events', undefined, { rawDir, client });
 
   const files = await readdir(rawDir);
   assert.deepEqual(
     files.filter((f) => f.endsWith('-image-attribution.raw.json')),
-    ['conflicts-image-attribution.raw.json'],
+    ['events-image-attribution.raw.json'],
   );
   assert.deepEqual(batches, [['File:PublicDomain.jpg', 'File:War.jpg']]);
   assert.deepEqual(
     JSON.parse(
       await readFile(
-        path.join(rawDir, 'conflicts-image-attribution.raw.json'),
+        path.join(rawDir, 'events-image-attribution.raw.json'),
         'utf8',
       ),
     ),
@@ -160,7 +160,7 @@ test('fetchImageAttribution("conflicts") writes only conflicts-image-attribution
   );
 });
 
-test("fetchImageAttribution() with no lane writes all three lanes' files", async (t) => {
+test("fetchImageAttribution() with no lane writes both lanes' files", async (t) => {
   t.mock.method(console, 'log', () => {});
   const rawDir = await createTempRawDir(t);
   await writeFile(
@@ -185,12 +185,8 @@ test("fetchImageAttribution() with no lane writes all three lanes' files", async
     }),
   );
   await writeFile(
-    path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
-    JSON.stringify({ conflicts: [] }),
-  );
-  await writeFile(
-    path.join(rawDir, 'milestones-curated-enriched.raw.json'),
-    JSON.stringify({ milestones: [] }),
+    path.join(rawDir, 'events-curated-enriched.raw.json'),
+    JSON.stringify({ events: [] }),
   );
 
   const client = createCommonsClient({ 'File:Newton.jpg': 'Godfrey Kneller' });
@@ -202,8 +198,7 @@ test("fetchImageAttribution() with no lane writes all three lanes' files", async
     new Set(files.filter((f) => f.endsWith('-image-attribution.raw.json'))),
     new Set([
       'people-image-attribution.raw.json',
-      'conflicts-image-attribution.raw.json',
-      'milestones-image-attribution.raw.json',
+      'events-image-attribution.raw.json',
     ]),
   );
   assert.deepEqual(

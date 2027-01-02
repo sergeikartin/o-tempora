@@ -6,11 +6,11 @@ This doc is the source of truth for token values ("Prussian Codex"). `packages/w
 
 1. **Tier 1 — Material Primitives** (`--paper-*`, `--ink-*`, `--rule-*`, `--pigment-*`): OKLCH-calibrated raw material values; components never reference Tier 1 directly.
 2. **Tier 2 — Semantic Roles** (`--color-bg-*`, `--color-text-*`, `--color-border-*`, `--color-accent-*`, `--color-seal*`, typography, spacing, radii, shadows, z-index): bind material primitives to UI roles.
-3. **Tier 3 — Domain & Timeline Contracts** (`--color-conflict`, `--color-domain-*`, `--color-milestone-*`, `--measure-*`, `--mark-opacity-resting`, `--motion-*`): bind data encoding, reading measures, and scroll-unfold motion.
+3. **Tier 3 — Domain & Timeline Contracts** (`--color-domain-*`, `--color-event-*`, `--measure-*`, `--mark-opacity-resting`, `--motion-*`): bind data encoding, reading measures, and scroll-unfold motion.
 
 Change a value here first, then sync `global.css`, `DESIGN.md`, and `.impeccable/design-full.md`.
 
-Marks and filter swatches share an OKLCH-calibrated mineral pigment palette per lane across the Global Timeline, Profile & Overview Pages, Profiles Directory, and Landing Page ledger/panorama. Color identifies People’s Occupation Domain and the Milestones group. Conflicts share Madder Crimson. Labels stay Iron-Gall Ink (`11px` Golos Text), above People periods, below Conflict and Milestone periods, and to the right of points. [Component rules](../DESIGN.md)
+Marks and filter swatches share an OKLCH-calibrated mineral pigment palette per lane across the Global Timeline, Profile & Overview Pages, Profiles Directory, and Landing Page ledger/panorama. Color identifies People’s Occupation Domain and Events’ Category Group (Conflicts, Science & Innovation, Society & Culture). Labels stay Iron-Gall Ink (`11px` Golos Text), above People periods, below Event periods, and to the right of points. [Component rules](../DESIGN.md)
 
 ## Color Palette
 
@@ -52,14 +52,6 @@ Text selection (`::selection` in `global.css`) uses `color-mix(in srgb, var(--co
 | Recessed marginalia panel | `background: var(--color-bg-margin)` + `1px solid var(--color-border-subtle)` (`0px` radius) | Profile Page Interesting Facts marginalia column beside the open folio Key Moments column |
 | Portrait mat | `4px` padding of `color-bg-surface-raised` + `1px solid var(--color-border-strong)` (`0px` radius) | Square-cut archival frame around Profile Page portraits |
 
-## Conflict Color
-
-All Conflict lines and dots use **Madder Crimson** (`#8E252C`), cleanly separated from the Prussian Fountain Ink reader accent and from Politics & Religion (Tyrian Plum). `CONFLICT_COLOR` in `src/shared/config/conflict-color.ts` references `var(--color-conflict)` from `global.css`, shared by D3 marks, Landing panorama, Profile pages, Filters swatches, and the Profiles Directory.
-
-| Token | Hex | OKLCH |
-|---|---|---|
-| `color-conflict` | `#8E252C` | `oklch(0.435 0.140 22)` |
-
 ## Occupation Domain Palette
 
 Calibrated mineral pigments at uniform perceptual lightness (`L ≈ 0.44–0.50`) and earthy chroma (`C ≈ 0.07–0.11`). Every hue clears at least **3.67:1** against Margin paper (`#EFE6D6`) at `0.85` resting opacity (and `≥ 4.9:1` at `1.0`). Adjacent pairs preserve color-vision separation; rerun CVD checks if the order changes. `DOMAIN_COLORS` references each token via `var(...)`.
@@ -75,14 +67,15 @@ Calibrated mineral pigments at uniform perceptual lightness (`L ≈ 0.44–0.50`
 | Science & Technology | Verdigris Teal | `color-domain-science-technology` | `#23685B` | `oklch(0.470 0.072 178)` |
 | Public Figures | Raw Ochre | `color-domain-public-figure` | `#805C1B` | `oklch(0.500 0.092 78)` |
 
-## Milestone Category Palette
+## Event Category Group Palette
 
-Two mineral pigments supply colors for the 22 Milestone categories. Both clear `3.88:1+` against Margin paper at `0.85` resting opacity (`≥ 5.19:1` at `1.0`). `MILESTONE_CATEGORY_GROUP_COLORS` references both tokens via `var(...)`. [Category grouping](../../../docs/adr/0002-milestone-category-group-conflicts-blanket-toggle.md)
+Three mineral pigments supply colors for the 28 curated Event categories across `EventCategoryGroup`. All three clear `3.88:1+` against Margin paper at `0.85` resting opacity (`≥ 5.19:1` at `1.0`), cleanly separated from Prussian Fountain Ink and Politics & Religion (Tyrian Plum). `EVENT_CATEGORY_GROUP_COLORS` in `src/shared/config/event-category-group.ts` references each token via `var(...)`, shared by D3 marks, Landing panorama, Profile/Overview pages, Filters swatches, and the Profiles Directory. [Unify Events lane](../../../docs/adr/0017-unify-conflicts-and-milestones-into-events.md)
 
-| Group | Pigment | Token | Hex | OKLCH | `MilestoneCategory` values |
+| Group | Pigment | Token | Hex | OKLCH | `EventCategory` values |
 |---|---|---|---|---|---|
-| Science & Innovation | Malachite | `color-milestone-science-innovation` | `#236347` | `oklch(0.450 0.080 162)` | `science-theory`, `medicine-health`, `communication`, `transportation`, `everyday-technology`, `food-agriculture`, `energy-industry` |
-| Society & Culture | Antique Amber | `color-milestone-social-culture` | `#86531C` | `oklch(0.490 0.096 64)` | `public-health`, `media-culture`, `landmarks`, `infrastructure`, `expedition`, `society-administration`, `culture-arts`, `religion-mythology`, `environment-geology`, `commerce-finance`, `social-movements`, `sports-entertainment`, `philosophy-education`, `law-jurisprudence`, `archaeology-anthropology` |
+| Conflicts | Madder Crimson | `color-event-conflicts` | `#8E252C` | `oklch(0.435 0.140 22)` | `war`, `battle`, `rebellion`, `coup-detat`, `conquest`, `terrorist-attack` |
+| Science & Innovation | Malachite | `color-event-science-innovation` | `#236347` | `oklch(0.450 0.080 162)` | `science-theory`, `medicine-health`, `communication`, `transportation`, `everyday-technology`, `food-agriculture`, `energy-industry` |
+| Society & Culture | Antique Amber | `color-event-social-culture` | `#86531C` | `oklch(0.490 0.096 64)` | `public-health`, `media-culture`, `landmarks`, `infrastructure`, `expedition`, `society-administration`, `culture-arts`, `religion-mythology`, `environment-geology`, `commerce-finance`, `social-movements`, `sports-entertainment`, `philosophy-education`, `law-jurisprudence`, `archaeology-anthropology` |
 
 ## Typography
 
@@ -168,7 +161,7 @@ Two-tier crisp warm iron-gall (`--color-text-primary`, `#21170F`) paper-slip sha
 
 | Token | Value | Usage |
 |---|---|---|
-| `mark-opacity-resting` | `0.85` | Resting opacity of every lane line and dot; hover, keyboard focus, and selection restore `1`. Labels are unaffected. Every domain, group, and Conflict color holds at least 3.67:1 against Margin paper at this opacity. |
+| `mark-opacity-resting` | `0.85` | Resting opacity of every lane line and dot; hover, keyboard focus, and selection restore `1`. Labels are unaffected. Every domain and Event Category Group color holds at least 3.67:1 against Margin paper at this opacity. |
 
 ## Motion
 

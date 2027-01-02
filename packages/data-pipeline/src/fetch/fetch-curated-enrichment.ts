@@ -2,17 +2,15 @@ import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  CONFLICT_CATEGORIES,
-  type ConflictCategory,
-  MILESTONE_CATEGORIES,
-  type MilestoneCategory,
+  EVENT_CATEGORIES,
+  EVENT_CATEGORY_TO_GROUP,
+  type EventCategory,
 } from '../curated-categories.ts';
 import {
   isApproximatePrecision,
   parseIsoYear,
   parseMonthIfKnown,
 } from '../transform/wikidata-date.ts';
-import { type Lane, parseLaneFlag } from './lane.ts';
 import {
   articleVar,
   isArticleUrlsRecord,
@@ -29,7 +27,7 @@ import {
 import {
   buildCuratedEnrichmentQuery,
   CONFLICT_DATE_PROPERTIES,
-  MILESTONE_DATE_PROPERTIES,
+  EVENT_DATE_PROPERTIES,
 } from './queries/curated-enrichment.ts';
 import type { SparqlBinding } from './sparql-result-shape.ts';
 import {
@@ -38,29 +36,9 @@ import {
   type FetchStageOptions,
 } from './wikimedia-client.ts';
 
-export type CuratedLane = Exclude<Lane, 'people'>;
-
 export interface LocalizedText {
   en: string;
   ru: string;
-}
-
-export interface CuratedConflict {
-  id: string;
-  // For curator reference. Display names come from Wikidata unless overridden.
-  name: string;
-  category: ConflictCategory;
-  // Optional English/Russian label override replacing Wikidata labels.
-  displayName?: LocalizedText;
-  // Optional English/Russian tagline override replacing Wikidata descriptions.
-  tagline?: LocalizedText;
-  // Optional date override replacing all resolved Wikidata date fields together
-  // (mirrors CuratedMilestone.date).
-  date?: DateOverride;
-}
-
-interface CuratedConflictsFile {
-  conflicts: CuratedConflict[];
 }
 
 export interface DateOverride {
@@ -69,32 +47,35 @@ export interface DateOverride {
   endYear?: number;
   endMonth?: number;
   // Marks the overridden date as a scholarly estimate; the UI prefixes it
-  // with "ca.".
+  // with "~".
   approximate?: boolean;
 }
 
-export interface CuratedMilestone {
+export interface CuratedEvent {
   id: string;
-  // For curator reference. Output uses the Wikidata label or displayName.
+  // For curator reference. Display names come from Wikidata unless overridden.
   name: string;
-  category: MilestoneCategory;
-  // Use when Wikidata names the artifact rather than the Milestone it represents.
+  category: EventCategory;
+  // Optional English/Russian label override replacing Wikidata labels.
   displayName?: LocalizedText;
-  // Borrow Fame Score inputs from the concept a Milestone introduced.
+  // Optional English/Russian tagline override replacing Wikidata descriptions.
+  tagline?: LocalizedText;
+  // Borrow Fame Score inputs from the concept an Event introduced.
   fameSource?: string;
   // The override replaces the whole date. Omitting endYear yields a point even
   // if Wikidata supplies an end date.
   date?: DateOverride;
 }
 
-interface CuratedMilestonesFile {
-  milestones: CuratedMilestone[];
+interface CuratedEventsFile {
+  events: CuratedEvent[];
 }
 
-interface EnrichedBase {
+export interface EnrichedEvent {
   id: string;
   name?: string;
   nameRu?: string;
+  category: EventCategory;
   sitelinks?: number;
   wikipediaUrl?: string;
   // Wikipedia article URL per pageviews-basket language, stored verbatim (like
@@ -102,6 +83,8 @@ interface EnrichedBase {
   // key means no sitelink in that language: fetch-pageviews.ts counts 0
   // pageviews, with no redirect resolution (docs/adr/0010).
   articleUrls: Partial<Record<PageviewsLanguage, string>>;
+  fameSitelinks?: number;
+  fameArticleUrls?: Partial<Record<PageviewsLanguage, string>>;
   countries: string[];
   // Raw Wikidata P18 Commons Special:FilePath URI, stored verbatim.
   image?: string;
@@ -118,20 +101,13 @@ interface EnrichedBase {
   endMonth?: number;
 }
 
-export interface EnrichedConflict extends EnrichedBase {
-  category: ConflictCategory;
-}
-
-export interface EnrichedMilestone extends EnrichedBase {
-  category: MilestoneCategory;
-  fameSitelinks?: number;
-  fameArticleUrls?: Partial<Record<PageviewsLanguage, string>>;
-}
-
-type EnrichmentFields = Omit<EnrichedBase, 'id'>;
+type EnrichmentFields = Omit<
+  EnrichedEvent,
+  'id' | 'category' | 'fameSitelinks' | 'fameArticleUrls'
+>;
 
 type EnrichedDate = Pick<
-  EnrichedBase,
+  EnrichedEvent,
   | 'year'
   | 'month'
   | 'endYear'
@@ -185,62 +161,38 @@ function isLocalizedText(value: unknown): value is LocalizedText {
   return typeof candidate.en === 'string' && typeof candidate.ru === 'string';
 }
 
-function isCuratedConflict(value: unknown): value is CuratedConflict {
+function isCuratedEvent(value: unknown): value is CuratedEvent {
   if (typeof value !== 'object' || value === null) return false;
   const candidate = value as Record<string, unknown>;
   return (
     typeof candidate.id === 'string' &&
     typeof candidate.name === 'string' &&
     typeof candidate.category === 'string' &&
-    (CONFLICT_CATEGORIES as readonly string[]).includes(candidate.category) &&
+    (EVENT_CATEGORIES as readonly string[]).includes(candidate.category) &&
     (candidate.displayName === undefined ||
       isLocalizedText(candidate.displayName)) &&
     (candidate.tagline === undefined || isLocalizedText(candidate.tagline)) &&
-    (candidate.date === undefined || isDateOverride(candidate.date))
-  );
-}
-
-export function validateCuratedConflictsFile(
-  data: unknown,
-): CuratedConflictsFile {
-  const conflicts = (data as Record<string, unknown> | null)?.conflicts;
-  if (!Array.isArray(conflicts) || !conflicts.every(isCuratedConflict)) {
-    throw new Error(
-      'conflicts-curated.raw.json is missing a valid conflicts array.',
-    );
-  }
-  return { conflicts };
-}
-
-function isCuratedMilestone(value: unknown): value is CuratedMilestone {
-  if (typeof value !== 'object' || value === null) return false;
-  const candidate = value as Record<string, unknown>;
-  return (
-    typeof candidate.id === 'string' &&
-    typeof candidate.name === 'string' &&
-    typeof candidate.category === 'string' &&
-    (MILESTONE_CATEGORIES as readonly string[]).includes(candidate.category) &&
-    (candidate.displayName === undefined ||
-      isLocalizedText(candidate.displayName)) &&
     (candidate.fameSource === undefined ||
       typeof candidate.fameSource === 'string') &&
     (candidate.date === undefined || isDateOverride(candidate.date))
   );
 }
 
-function validateCuratedMilestonesFile(data: unknown): CuratedMilestonesFile {
-  const milestones = (data as Record<string, unknown> | null)?.milestones;
-  if (!Array.isArray(milestones) || !milestones.every(isCuratedMilestone)) {
-    throw new Error(
-      'milestones-curated.raw.json is missing a valid milestones array.',
-    );
+export function validateCuratedEventsFile(data: unknown): CuratedEventsFile {
+  const events = (data as Record<string, unknown> | null)?.events;
+  if (!Array.isArray(events) || !events.every(isCuratedEvent)) {
+    throw new Error('events-curated.raw.json is missing a valid events array.');
   }
-  return { milestones };
+  return { events };
 }
 
-function isEnrichedBase(candidate: Record<string, unknown>): boolean {
+function isEnrichedEvent(value: unknown): value is EnrichedEvent {
+  if (typeof value !== 'object' || value === null) return false;
+  const candidate = value as Record<string, unknown>;
   return (
     typeof candidate.id === 'string' &&
+    typeof candidate.category === 'string' &&
+    (EVENT_CATEGORIES as readonly string[]).includes(candidate.category) &&
     (candidate.name === undefined || typeof candidate.name === 'string') &&
     (candidate.nameRu === undefined || typeof candidate.nameRu === 'string') &&
     (candidate.sitelinks === undefined ||
@@ -248,6 +200,10 @@ function isEnrichedBase(candidate: Record<string, unknown>): boolean {
     (candidate.wikipediaUrl === undefined ||
       typeof candidate.wikipediaUrl === 'string') &&
     isArticleUrlsRecord(candidate.articleUrls) &&
+    (candidate.fameSitelinks === undefined ||
+      typeof candidate.fameSitelinks === 'number') &&
+    (candidate.fameArticleUrls === undefined ||
+      isArticleUrlsRecord(candidate.fameArticleUrls)) &&
     Array.isArray(candidate.countries) &&
     candidate.countries.every((country) => typeof country === 'string') &&
     (candidate.image === undefined || typeof candidate.image === 'string') &&
@@ -267,52 +223,16 @@ function isEnrichedBase(candidate: Record<string, unknown>): boolean {
   );
 }
 
-function isEnrichedConflict(value: unknown): value is EnrichedConflict {
-  if (typeof value !== 'object' || value === null) return false;
-  const candidate = value as Record<string, unknown>;
-  return (
-    isEnrichedBase(candidate) &&
-    typeof candidate.category === 'string' &&
-    (CONFLICT_CATEGORIES as readonly string[]).includes(candidate.category)
-  );
-}
-
-export function validateEnrichedConflictsFile(data: unknown): {
-  conflicts: EnrichedConflict[];
+export function validateEnrichedEventsFile(data: unknown): {
+  events: EnrichedEvent[];
 } {
-  const conflicts = (data as Record<string, unknown> | null)?.conflicts;
-  if (!Array.isArray(conflicts) || !conflicts.every(isEnrichedConflict)) {
+  const events = (data as Record<string, unknown> | null)?.events;
+  if (!Array.isArray(events) || !events.every(isEnrichedEvent)) {
     throw new Error(
-      'conflicts-curated-enriched.raw.json is missing a valid conflicts array.',
+      'events-curated-enriched.raw.json is missing a valid events array.',
     );
   }
-  return { conflicts };
-}
-
-function isEnrichedMilestone(value: unknown): value is EnrichedMilestone {
-  if (typeof value !== 'object' || value === null) return false;
-  const candidate = value as Record<string, unknown>;
-  return (
-    isEnrichedBase(candidate) &&
-    typeof candidate.category === 'string' &&
-    (MILESTONE_CATEGORIES as readonly string[]).includes(candidate.category) &&
-    (candidate.fameSitelinks === undefined ||
-      typeof candidate.fameSitelinks === 'number') &&
-    (candidate.fameArticleUrls === undefined ||
-      isArticleUrlsRecord(candidate.fameArticleUrls))
-  );
-}
-
-export function validateEnrichedMilestonesFile(data: unknown): {
-  milestones: EnrichedMilestone[];
-} {
-  const milestones = (data as Record<string, unknown> | null)?.milestones;
-  if (!Array.isArray(milestones) || !milestones.every(isEnrichedMilestone)) {
-    throw new Error(
-      'milestones-curated-enriched.raw.json is missing a valid milestones array.',
-    );
-  }
-  return { milestones };
+  return { events };
 }
 
 function reduceCuratedEnrichmentBindings(
@@ -386,181 +306,128 @@ function reduceCuratedEnrichmentBindings(
   return enrichmentById;
 }
 
-interface CuratedLaneConfig<
-  TCurated extends { id: string },
-  TEnriched extends { id: string },
-> {
-  lane: CuratedLane;
-  dateProperties: readonly string[];
-  validateCurated: (data: unknown) => TCurated[];
-  collectQueryIds: (selected: readonly TCurated[]) => string[];
-  buildEnriched: (
-    item: TCurated,
-    enrichmentById: ReadonlyMap<string, EnrichmentFields>,
-  ) => TEnriched;
+function buildEnrichedEvent(
+  event: CuratedEvent,
+  enrichmentById: ReadonlyMap<string, EnrichmentFields>,
+): EnrichedEvent {
+  const enrichment = enrichmentById.get(event.id);
+  const fameSource = event.fameSource
+    ? enrichmentById.get(event.fameSource)
+    : undefined;
+  const date = resolveDate(event.date, enrichment);
+  return {
+    id: event.id,
+    name: event.displayName?.en ?? enrichment?.name,
+    nameRu: event.displayName?.ru ?? enrichment?.nameRu,
+    category: event.category,
+    ...date,
+    tagline: event.tagline?.en ?? enrichment?.tagline,
+    taglineRu: event.tagline?.ru ?? enrichment?.taglineRu,
+    sitelinks: enrichment?.sitelinks,
+    wikipediaUrl: enrichment?.wikipediaUrl,
+    articleUrls: enrichment?.articleUrls ?? {},
+    ...(fameSource?.sitelinks !== undefined
+      ? { fameSitelinks: fameSource.sitelinks }
+      : {}),
+    ...(fameSource?.articleUrls !== undefined
+      ? { fameArticleUrls: fameSource.articleUrls }
+      : {}),
+    countries: enrichment?.countries ?? [],
+    image: enrichment?.image,
+  };
 }
 
-const CONFLICTS_CONFIG: CuratedLaneConfig<CuratedConflict, EnrichedConflict> = {
-  lane: 'conflicts',
-  dateProperties: CONFLICT_DATE_PROPERTIES,
-  validateCurated: (data) => validateCuratedConflictsFile(data).conflicts,
-  collectQueryIds: (selected) => selected.map((conflict) => conflict.id),
-  buildEnriched: (conflict, enrichmentById) => {
-    const enrichment = enrichmentById.get(conflict.id);
-    const date = resolveDate(conflict.date, enrichment);
-    return {
-      id: conflict.id,
-      name: conflict.displayName?.en ?? enrichment?.name,
-      nameRu: conflict.displayName?.ru ?? enrichment?.nameRu,
-      category: conflict.category,
-      sitelinks: enrichment?.sitelinks,
-      wikipediaUrl: enrichment?.wikipediaUrl,
-      articleUrls: enrichment?.articleUrls ?? {},
-      countries: enrichment?.countries ?? [],
-      image: enrichment?.image,
-      tagline: conflict.tagline?.en ?? enrichment?.tagline,
-      taglineRu: conflict.tagline?.ru ?? enrichment?.taglineRu,
-      ...date,
-    };
-  },
-};
-
-const MILESTONES_CONFIG: CuratedLaneConfig<
-  CuratedMilestone,
-  EnrichedMilestone
-> = {
-  lane: 'milestones',
-  dateProperties: MILESTONE_DATE_PROPERTIES,
-  validateCurated: (data) => validateCuratedMilestonesFile(data).milestones,
-  collectQueryIds: (selected) => [
-    ...new Set([
-      ...selected.map((milestone) => milestone.id),
-      ...selected.flatMap((milestone) =>
-        milestone.fameSource ? [milestone.fameSource] : [],
-      ),
-    ]),
-  ],
-  buildEnriched: (milestone, enrichmentById) => {
-    const enrichment = enrichmentById.get(milestone.id);
-    const fameSource = milestone.fameSource
-      ? enrichmentById.get(milestone.fameSource)
-      : undefined;
-    const date = resolveDate(milestone.date, enrichment);
-    return {
-      id: milestone.id,
-      name: milestone.displayName?.en ?? enrichment?.name,
-      nameRu: milestone.displayName?.ru ?? enrichment?.nameRu,
-      category: milestone.category,
-      ...date,
-      tagline: enrichment?.tagline,
-      taglineRu: enrichment?.taglineRu,
-      sitelinks: enrichment?.sitelinks,
-      wikipediaUrl: enrichment?.wikipediaUrl,
-      articleUrls: enrichment?.articleUrls ?? {},
-      fameSitelinks: fameSource?.sitelinks,
-      fameArticleUrls: fameSource?.articleUrls,
-      countries: enrichment?.countries ?? [],
-      image: enrichment?.image,
-    };
-  },
-};
-
-async function runCuratedEnrichment<
-  TCurated extends { id: string },
-  TEnriched extends { id: string },
->(
-  config: CuratedLaneConfig<TCurated, TEnriched>,
+export async function fetchEventsEnrichment(
   qids?: QidFilter,
   options: FetchStageOptions = {},
 ): Promise<void> {
   const rawDir = options.rawDir ?? DEFAULT_RAW_DIR;
   const client = options.client ?? createWikimediaClient();
 
-  const curatedPath = path.join(rawDir, `${config.lane}-curated.raw.json`);
-  const curatedItems = config.validateCurated(
+  const curatedPath = path.join(rawDir, 'events-curated.raw.json');
+  const curatedItems = validateCuratedEventsFile(
     JSON.parse(await readFile(curatedPath, 'utf8')),
-  );
+  ).events;
   const selected = filterByQids(curatedItems, qids);
-  const ids = config.collectQueryIds(selected);
 
+  // Conflict-group events use the stricter P580/P585 date priority so looser
+  // P571/P575 claims cannot shift war start dates; other events use the
+  // 10-property COALESCE list. Any fameSource QID not already in either set
+  // piggybacks on the non-conflict batch (only sitelinks/articleUrls are read).
+  const conflictIds = new Set<string>();
+  const nonConflictIds = new Set<string>();
+  for (const item of selected) {
+    if (EVENT_CATEGORY_TO_GROUP[item.category] === 'conflicts') {
+      conflictIds.add(item.id);
+    } else {
+      nonConflictIds.add(item.id);
+    }
+  }
+  for (const item of selected) {
+    if (
+      item.fameSource &&
+      !conflictIds.has(item.fameSource) &&
+      !nonConflictIds.has(item.fameSource)
+    ) {
+      nonConflictIds.add(item.fameSource);
+    }
+  }
+
+  const totalQueryIds = conflictIds.size + nonConflictIds.size;
   console.log(
-    `Fetching sitelinks/article/country/image/name/tagline/date enrichment for ${ids.length} curated ${config.lane}...`,
+    `Fetching sitelinks/article/country/image/name/tagline/date enrichment for ${totalQueryIds} curated events...`,
   );
-  if (qids && ids.length === 0) return;
+  if (qids && totalQueryIds === 0) return;
 
-  const result = await client.runBatchedSparqlQuery(ids, (batch) =>
-    buildCuratedEnrichmentQuery(batch, config.dateProperties),
-  );
-  const enrichmentById = reduceCuratedEnrichmentBindings(
-    result.results.bindings,
-  );
+  const enrichmentById = new Map<string, EnrichmentFields>();
+
+  if (conflictIds.size > 0) {
+    const result = await client.runBatchedSparqlQuery(
+      [...conflictIds],
+      (batch) => buildCuratedEnrichmentQuery(batch, CONFLICT_DATE_PROPERTIES),
+    );
+    for (const [id, fields] of reduceCuratedEnrichmentBindings(
+      result.results.bindings,
+    )) {
+      enrichmentById.set(id, fields);
+    }
+  }
+
+  if (nonConflictIds.size > 0) {
+    const result = await client.runBatchedSparqlQuery(
+      [...nonConflictIds],
+      (batch) => buildCuratedEnrichmentQuery(batch, EVENT_DATE_PROPERTIES),
+    );
+    for (const [id, fields] of reduceCuratedEnrichmentBindings(
+      result.results.bindings,
+    )) {
+      enrichmentById.set(id, fields);
+    }
+  }
+
   const enriched = selected.map((item) =>
-    config.buildEnriched(item, enrichmentById),
+    buildEnrichedEvent(item, enrichmentById),
   );
 
-  const outputPath = path.join(
-    rawDir,
-    `${config.lane}-curated-enriched.raw.json`,
-  );
+  const outputPath = path.join(rawDir, 'events-curated-enriched.raw.json');
   const merged = await mergeEnriched(
     outputPath,
-    config.lane,
+    'events',
     curatedItems.map((item) => item.id),
     enriched,
     qids,
   );
-  await writeFile(
-    outputPath,
-    JSON.stringify({ [config.lane]: merged }, null, 2),
-  );
-  console.log(
-    `Wrote ${merged.length} enriched ${config.lane} to ${outputPath}`,
-  );
-}
-
-export async function fetchCuratedEnrichment(
-  lane: CuratedLane,
-  qids?: QidFilter,
-  options?: FetchStageOptions,
-): Promise<void> {
-  if (lane === 'conflicts') {
-    await runCuratedEnrichment(CONFLICTS_CONFIG, qids, options);
-  } else {
-    await runCuratedEnrichment(MILESTONES_CONFIG, qids, options);
-  }
-}
-
-export function fetchConflictsEnrichment(
-  qids?: QidFilter,
-  options?: FetchStageOptions,
-): Promise<void> {
-  return fetchCuratedEnrichment('conflicts', qids, options);
-}
-
-export function fetchMilestonesEnrichment(
-  qids?: QidFilter,
-  options?: FetchStageOptions,
-): Promise<void> {
-  return fetchCuratedEnrichment('milestones', qids, options);
+  await writeFile(outputPath, JSON.stringify({ events: merged }, null, 2));
+  console.log(`Wrote ${merged.length} enriched events to ${outputPath}`);
 }
 
 if (fileURLToPath(import.meta.url) === process.argv[1]) {
   const argv = process.argv.slice(2);
-  const lane = parseLaneFlag(argv);
   const qids = parseQidsFlag(argv);
-  if (lane === 'people') {
-    console.error('Curated enrichment supports only conflicts or milestones.');
-    process.exitCode = 1;
-  } else {
-    const lanes: CuratedLane[] = lane ? [lane] : ['conflicts', 'milestones'];
-    (async () => {
-      const client = createWikimediaClient();
-      for (const l of lanes) {
-        await fetchCuratedEnrichment(l, qids, { client });
-      }
-    })().catch((error: unknown) => {
+  fetchEventsEnrichment(qids, { client: createWikimediaClient() }).catch(
+    (error: unknown) => {
       console.error(error);
       process.exitCode = 1;
-    });
-  }
+    },
+  );
 }

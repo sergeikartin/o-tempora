@@ -2,7 +2,7 @@ import { afterEach, expect, test } from 'vitest';
 import { PAN_MIN_YEAR } from '../../shared/config';
 import { centuryBoundariesInRange, today } from '../../shared/lib/date';
 import { overwriteGetLocale } from '../../shared/paraglide/runtime.js';
-import type { Conflict, Milestone, Person } from '../../shared/types';
+import type { HistoricalEvent, Person } from '../../shared/types';
 import { computeRowAssignment } from './map-to-items';
 import {
   centuryStripTicks,
@@ -21,20 +21,11 @@ const REFERENCE_PIXELS_PER_YEAR = 8;
 // the same Row Depth resolvers the real lanes render with — since none of
 // these tests filter their input, that's a row assignment computed over
 // the entire, unfiltered set every time.
-function profileFor(
-  people: Person[],
-  conflicts: Conflict[],
-  milestones: Milestone[],
-) {
-  const { personRowFor, eventsRowFor } = computeRowAssignment(
-    people,
-    conflicts,
-    milestones,
-  );
+function profileFor(people: Person[], events: HistoricalEvent[]) {
+  const { personRowFor, eventsRowFor } = computeRowAssignment(people, events);
   return computeDensityProfile(
     people,
-    conflicts,
-    milestones,
+    events,
     REFERENCE_PIXELS_PER_YEAR,
     personRowFor,
     eventsRowFor,
@@ -62,7 +53,7 @@ function person(
 }
 
 test('computeDensityProfile returns an all-zero profile spanning the pannable domain when given no entities', () => {
-  const profile = profileFor([], [], []);
+  const profile = profileFor([], []);
   expect(profile.peopleDepth.every((depth) => depth === 0)).toBe(true);
   expect(profile.eventsDepth.every((depth) => depth === 0)).toBe(true);
   // Each bucket's reported year is its midpoint, not its left edge, so the
@@ -78,7 +69,7 @@ test('computeDensityProfile returns an all-zero profile spanning the pannable do
 });
 
 test("computeDensityProfile marks depth 1 across a single person's full lifespan bucket range", () => {
-  const profile = profileFor([person('a', 1000, 1050)], [], []);
+  const profile = profileFor([person('a', 1000, 1050)], []);
   const withinLifespan = profile.years
     .map((year, i) => ({ year, depth: profile.peopleDepth[i] ?? 0 }))
     .filter((entry) => entry.year > 1000 && entry.year < 1050);
@@ -96,7 +87,7 @@ test('computeDensityProfile ignores entities wholly before PAN_MIN_YEAR instead 
     90,
     0,
   );
-  const profile = profileFor([ancient], [], []);
+  const profile = profileFor([ancient], []);
   expect(profile.peopleDepth.every((depth) => depth === 0)).toBe(true);
 });
 
@@ -105,7 +96,7 @@ test('computeDensityProfile raises People depth to 2 where two lifespans overlap
     person('a', 1000, 1100, 90, 0),
     person('b', 1050, 1150, 90, 1),
   ];
-  const profile = profileFor(overlapping, [], []);
+  const profile = profileFor(overlapping, []);
   const depthAtYear = (year: number) => {
     const bucket = profile.years.reduce((closest, candidate, i) => {
       const closestYear = profile.years[closest] ?? 0;
@@ -119,18 +110,19 @@ test('computeDensityProfile raises People depth to 2 where two lifespans overlap
   expect(depthAtYear(1020)).toBe(1);
 });
 
-test("computeDensityProfile's eventsDepth reflects the merged Conflicts+Milestones row packing, not two independent series", () => {
-  const conflict: Conflict = {
+test("computeDensityProfile's eventsDepth reflects Events row packing across category groups", () => {
+  const conflict: HistoricalEvent = {
     id: 'c1',
     slug: 'c1',
     name: 'War',
     period: { start: { year: 1500 }, end: { year: 1510 } },
+    categoryGroup: 'conflicts',
     regionTags: [],
     fameScore: 90,
     tagline: '',
     row: 0,
   };
-  const milestone: Milestone = {
+  const invention: HistoricalEvent = {
     id: 'm1',
     slug: 'm1',
     name: 'Invention',
@@ -141,7 +133,7 @@ test("computeDensityProfile's eventsDepth reflects the merged Conflicts+Mileston
     tagline: '',
     row: 1,
   };
-  const profile = profileFor([], [conflict], [milestone]);
+  const profile = profileFor([], [conflict, invention]);
   expect(Math.max(...profile.eventsDepth)).toBe(2); // they collide and stack into two rows
 });
 
@@ -154,7 +146,7 @@ test("computeDensityProfile's People depth reflects each person's compacted stat
     person('b', 1005, 1015, 90, 1),
     person('c', 1030, 1040, 80, 0),
   ];
-  const { personRowFor, eventsRowFor } = computeRowAssignment(all, [], []);
+  const { personRowFor, eventsRowFor } = computeRowAssignment(all, []);
   // Now filter 'a' out, as e.g. a fame-score filter would. A fresh
   // assignRows call over just [b, c] would give both row 0 (they never
   // overlap each other) — the bug this guards against. The real PeopleLane
@@ -164,7 +156,6 @@ test("computeDensityProfile's People depth reflects each person's compacted stat
   const filtered = [all[1] as Person, all[2] as Person];
   const profile = computeDensityProfile(
     filtered,
-    [],
     [],
     REFERENCE_PIXELS_PER_YEAR,
     personRowFor,

@@ -13,7 +13,7 @@
 
 - Use CSS Modules co-located with each component; `src/app/global.css` is the sole global stylesheet.
 - Consume colors, typography, motion, and radii via CSS custom properties from `src/app/global.css` ([Design tokens](design-tokens.md)) rather than hardcoded values.
-- Share each lane's palette (Occupation Domain, Milestone Category Group, Conflict Color) across its marks and matching filter pills from a single source of truth.
+- Share each lane's palette (Occupation Domain, Event Category Group) across its marks and matching filter pills from a single source of truth.
 - Query elements in JS and tests by role, text, or a dedicated `data-*` attribute (and use literal marker classes for D3 joins), treating CSS Module classes as styling-only.
 
 ## Timeline Rendering (D3)

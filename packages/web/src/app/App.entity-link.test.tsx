@@ -9,7 +9,7 @@ import {
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import { createMemoryDatasetLoader, type LocaleDatasets } from '../shared/api';
 import * as routes from '../shared/config';
-import type { Milestone, Person } from '../shared/types';
+import type { HistoricalEvent, Person } from '../shared/types';
 import { App } from './App';
 
 const maryShelley: Person = {
@@ -47,7 +47,7 @@ const babbage: Person = {
   tagline: 'English polymath and inventor',
 };
 
-const yearWithoutASummer: Milestone = {
+const yearWithoutASummer: HistoricalEvent = {
   id: 'm-ywas',
   slug: 'year-without-a-summer',
   name: 'Year Without a Summer',
@@ -72,14 +72,12 @@ const adaLovelace: Person = {
 
 const core: LocaleDatasets = {
   people: [maryShelley, napoleon, adaLovelace],
-  conflicts: [],
-  milestones: [],
+  events: [],
 };
 
 const extended: LocaleDatasets = {
   people: [babbage],
-  conflicts: [],
-  milestones: [yearWithoutASummer],
+  events: [yearWithoutASummer],
 };
 
 async function renderApp({

@@ -1,11 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import {
-  validateEnrichedConflictsFile,
-  validateEnrichedMilestonesFile,
-} from './fetch-curated-enrichment.ts';
-import type { Lane } from './lane.ts';
+import { validateEnrichedEventsFile } from './fetch-curated-enrichment.ts';
 import {
   PAGEVIEWS_LANGUAGES,
   type PageviewsLanguage,
@@ -26,11 +22,6 @@ import {
 // The Pageviews API takes one article per request, so pace groups of requests.
 const BATCH_SIZE = 50;
 const BATCH_DELAY_MS = 500;
-
-// People has no pageviews stage: Score's People path uses Pantheon HPI directly
-// (docs/adr/0010).
-export type PageviewsLane = Exclude<Lane, 'people'>;
-const PAGEVIEWS_LANES: readonly PageviewsLane[] = ['conflicts', 'milestones'];
 
 export interface PageviewsWindow {
   startYYYYMM01: string;
@@ -118,79 +109,45 @@ async function fetchPageviewsForEntries(
   return totals;
 }
 
-async function loadConflictsPageviewsEntries(
+async function loadEventsPageviewsEntries(
   rawDir: string,
 ): Promise<PageviewsEntry[]> {
-  const enrichedConflicts = validateEnrichedConflictsFile(
+  const enrichedEvents = validateEnrichedEventsFile(
     JSON.parse(
       await readFile(
-        path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
+        path.join(rawDir, 'events-curated-enriched.raw.json'),
         'utf8',
       ),
     ),
   );
-  return enrichedConflicts.conflicts.map((conflict) => ({
-    id: conflict.id,
-    articleUrls: conflict.articleUrls,
+  return enrichedEvents.events.map((event) => ({
+    id: event.id,
+    articleUrls: event.fameArticleUrls ?? event.articleUrls,
   }));
 }
 
-async function loadMilestonesPageviewsEntries(
-  rawDir: string,
-): Promise<PageviewsEntry[]> {
-  const enrichedMilestones = validateEnrichedMilestonesFile(
-    JSON.parse(
-      await readFile(
-        path.join(rawDir, 'milestones-curated-enriched.raw.json'),
-        'utf8',
-      ),
-    ),
-  );
-  return enrichedMilestones.milestones.map((milestone) => ({
-    id: milestone.id,
-    articleUrls: milestone.fameArticleUrls ?? milestone.articleUrls,
-  }));
-}
-
-const LOAD_PAGEVIEWS_ENTRIES: Record<
-  PageviewsLane,
-  (rawDir: string) => Promise<PageviewsEntry[]>
-> = {
-  conflicts: loadConflictsPageviewsEntries,
-  milestones: loadMilestonesPageviewsEntries,
-};
-
-// Reads the enriched Conflicts/Milestones raw files and, for every curated
-// entity, sums trailing-4-year monthly Wikimedia pageviews across the fixed
-// 7-language basket: the data-acquisition half of the fameScore blend
-// (docs/adr/0010). Runs after curated enrichment in fetch/index.ts.
+// Reads the enriched Events raw file and, for every curated event, sums
+// trailing-4-year monthly Wikimedia pageviews across the fixed 7-language
+// basket: the data-acquisition half of the fameScore blend (docs/adr/0010).
+// People has no pageviews stage (Pantheon HPI is used directly).
 export async function fetchPageviews(
-  lane?: PageviewsLane,
   qids?: QidFilter,
   options: FetchPageviewsOptions = {},
 ): Promise<void> {
   const rawDir = options.rawDir ?? DEFAULT_RAW_DIR;
   const client = options.client ?? createWikimediaClient();
   const window = options.window ?? trailingFourYearWindow();
-  const lanes = lane ? [lane] : PAGEVIEWS_LANES;
 
-  await Promise.all(
-    lanes.map(async (l) => {
-      const entries = filterByQids(
-        await LOAD_PAGEVIEWS_ENTRIES[l](rawDir),
-        qids,
-      );
-      if (qids && entries.length === 0) return;
-      console.log(
-        `Fetching trailing-4-year pageviews for ${entries.length} curated ${l}...`,
-      );
-      const pageviews = await fetchPageviewsForEntries(entries, window, client);
-      const outputPath = path.join(rawDir, `${l}-pageviews.raw.json`);
-      await writeRecordFile(outputPath, pageviews, qids);
-      console.log(
-        `Wrote ${pageviews.size} ${l} pageview totals to ${outputPath}`,
-      );
-    }),
+  const entries = filterByQids(await loadEventsPageviewsEntries(rawDir), qids);
+  if (qids && entries.length === 0) return;
+  console.log(
+    `Fetching trailing-4-year pageviews for ${entries.length} curated events...`,
+  );
+  const pageviews = await fetchPageviewsForEntries(entries, window, client);
+  const outputPath = path.join(rawDir, 'events-pageviews.raw.json');
+  await writeRecordFile(outputPath, pageviews, qids);
+  console.log(
+    `Wrote ${pageviews.size} events pageview totals to ${outputPath}`,
   );
 }
 

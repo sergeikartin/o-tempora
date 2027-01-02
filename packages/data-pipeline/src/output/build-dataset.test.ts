@@ -83,7 +83,7 @@ async function seedRawFixture(root: string): Promise<{
     'profile-subjects.cache.json',
   );
   await mkdir(path.join(rawProfilesDir, 'people'), { recursive: true });
-  await mkdir(path.join(rawProfilesDir, 'milestones'), { recursive: true });
+  await mkdir(path.join(rawProfilesDir, 'events'), { recursive: true });
 
   // Use synthetic QIDs so person-date-corrections.ts passes them through cleanly.
   await writeFile(
@@ -144,9 +144,9 @@ async function seedRawFixture(root: string): Promise<{
   );
 
   await writeFile(
-    path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
+    path.join(rawDir, 'events-curated-enriched.raw.json'),
     JSON.stringify({
-      conflicts: [
+      events: [
         {
           id: 'Q990010',
           name: 'Sample War',
@@ -161,14 +161,6 @@ async function seedRawFixture(root: string): Promise<{
           year: 1848,
           endYear: 1849,
         },
-      ],
-    }),
-  );
-
-  await writeFile(
-    path.join(rawDir, 'milestones-curated-enriched.raw.json'),
-    JSON.stringify({
-      milestones: [
         {
           id: 'Q990020',
           name: 'Analytical Engine',
@@ -188,7 +180,7 @@ async function seedRawFixture(root: string): Promise<{
     }),
   );
 
-  for (const lane of ['people', 'conflicts', 'milestones']) {
+  for (const lane of ['people', 'events']) {
     await writeFile(
       path.join(rawDir, `${lane}-image-attribution.raw.json`),
       JSON.stringify(lane === 'people' ? { Q990001: 'Public domain' } : {}),
@@ -210,12 +202,8 @@ async function seedRawFixture(root: string): Promise<{
     );
   }
   await writeFile(
-    path.join(rawDir, 'conflicts-pageviews.raw.json'),
-    JSON.stringify({ Q990010: 50000 }),
-  );
-  await writeFile(
-    path.join(rawDir, 'milestones-pageviews.raw.json'),
-    JSON.stringify({ Q990020: 90000 }),
+    path.join(rawDir, 'events-pageviews.raw.json'),
+    JSON.stringify({ Q990010: 50000, Q990020: 90000 }),
   );
 
   // Committed Profiles: Ada (EN + RU) connected to Analytical Engine (EN + RU),
@@ -323,19 +311,11 @@ async function seedRawFixture(root: string): Promise<{
     JSON.stringify(charlesStale),
   );
   await writeFile(
-    path.join(
-      rawProfilesDir,
-      'milestones',
-      'Q990020-analytical-engine.en.json',
-    ),
+    path.join(rawProfilesDir, 'events', 'Q990020-analytical-engine.en.json'),
     JSON.stringify(engineEn),
   );
   await writeFile(
-    path.join(
-      rawProfilesDir,
-      'milestones',
-      'Q990020-analytical-engine.ru.json',
-    ),
+    path.join(rawProfilesDir, 'events', 'Q990020-analytical-engine.ru.json'),
     JSON.stringify(engineRu),
   );
 
@@ -357,8 +337,7 @@ test('buildDataset assembles Marks, Detail buckets, Profiles, backlinks, and sub
   assert.equal(result.skipped, false);
   assert.deepEqual(result.counts, {
     people: 2,
-    conflicts: 1,
-    milestones: 1,
+    events: 2,
     profilesEn: 2,
     profilesRu: 2,
   });
@@ -461,8 +440,8 @@ test('buildDataset assembles Marks, Detail buckets, Profiles, backlinks, and sub
   assert.deepEqual(skipped, { skipped: true });
 
   await writeFile(
-    path.join(dirs.rawDir, 'conflicts-pageviews.raw.json'),
-    JSON.stringify({ Q990010: 55000 }),
+    path.join(dirs.rawDir, 'events-pageviews.raw.json'),
+    JSON.stringify({ Q990010: 55000, Q990020: 90000 }),
   );
   const rebuilt = await buildDataset({
     ...dirs,

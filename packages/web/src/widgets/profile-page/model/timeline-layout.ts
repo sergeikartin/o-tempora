@@ -1,9 +1,9 @@
 import {
   createLinearScale,
+  EVENTS_MARKER_LABEL_GAP,
   LABEL_TEXT_HEIGHT_PX,
   LANE_CAPTION_GUTTER_PX,
   LANE_PADDING_Y,
-  MILESTONES_MARKER_LABEL_GAP,
   PERIOD_LINE_HEIGHT,
   PERSON_LABEL_GAP,
   PERSON_ROW_PITCH,
@@ -30,7 +30,7 @@ export const FALLBACK_WIDTH_PX = 1100;
 export const TOP_ROW_PITCH = PERSON_ROW_PITCH;
 export const EVENT_ROW_PITCH =
   POINT_RADIUS +
-  MILESTONES_MARKER_LABEL_GAP +
+  EVENTS_MARKER_LABEL_GAP +
   LABEL_TEXT_HEIGHT_PX +
   ROW_GAP +
   POINT_RADIUS;
@@ -270,8 +270,7 @@ export function layoutProfileTimeline(
 
     const row = packIntervalIntoRows(eventRows, placed.occStart, placed.occEnd);
     const markerY = LANE_PADDING_Y + POINT_RADIUS + row * EVENT_ROW_PITCH;
-    const labelY =
-      markerY + PERIOD_LINE_HEIGHT / 2 + MILESTONES_MARKER_LABEL_GAP;
+    const labelY = markerY + PERIOD_LINE_HEIGHT / 2 + EVENTS_MARKER_LABEL_GAP;
     eventMarks.push({
       event,
       isPeriod: placed.isPeriod,

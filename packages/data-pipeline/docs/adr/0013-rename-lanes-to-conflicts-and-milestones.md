@@ -1,5 +1,6 @@
 ---
-status: accepted
+status: superseded
+superseded-by: ../../../docs/adr/0017-unify-conflicts-and-milestones-into-events.md
 ---
 
 # Rename lanes to People, Conflicts, and Milestones — one canonical name per lane, everywhere

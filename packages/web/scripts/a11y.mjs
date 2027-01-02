@@ -91,7 +91,7 @@ const ROUTES = [
   {
     path: '/periodic-table/',
     ready: (page) => page.waitForSelector('main h1'),
-    checks: [{ name: 'profile page (milestone)' }],
+    checks: [{ name: 'profile page (event)' }],
   },
   {
     path: '/entry/?s=charles-babbage',

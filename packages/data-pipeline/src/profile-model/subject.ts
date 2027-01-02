@@ -1,4 +1,4 @@
-import type { ProfileLane } from '@o-tempora/shared-types';
+import type { EventCategoryGroup, ProfileLane } from '@o-tempora/shared-types';
 
 export interface ProfileSubjectRu {
   name?: string;
@@ -21,6 +21,7 @@ export interface ProfileSubject {
   slug: string;
   name: string;
   tagline?: string;
+  categoryGroup?: EventCategoryGroup;
   dateSpan: DateSpan;
   wikipediaUrl: string;
   fameScore: number;
@@ -30,8 +31,7 @@ export interface ProfileSubject {
 
 export const SUBJECT_TYPE: Record<ProfileLane, string> = {
   people: 'person',
-  conflicts: 'conflict',
-  milestones: 'milestone',
+  events: 'event',
 };
 
 // Years are astronomical (docs/adr/0001-astronomical-year-numbering.md); the

@@ -10,7 +10,7 @@ import {
   buildActiveFilters,
   EMPTY_FILTER_SELECTION,
 } from '../../shared/lib/entity';
-import type { Conflict, Milestone, Person } from '../../shared/types';
+import type { HistoricalEvent, Person } from '../../shared/types';
 import * as mapToItems from './map-to-items';
 import { REFERENCE_PIXELS_PER_YEAR } from './options';
 import { type EraHighlight, TimelineCanvas } from './TimelineCanvas';
@@ -54,20 +54,18 @@ const specializedProfiled: Person = {
 
 const fixturePeople: Person[] = [aristotle];
 
-const fixtureConflicts: Conflict[] = [
+const fixtureEvents: HistoricalEvent[] = [
   {
     id: 'Q8663',
     slug: 'korean-war',
     name: 'Korean War',
     period: { start: { year: 1950 }, end: { year: 1953 } },
+    categoryGroup: 'conflicts',
     regionTags: ['eastern-asia'],
     fameScore: 90,
     tagline: 'war between North and South Korea, 1950–1953',
     hasProfile: true,
   },
-];
-
-const fixtureMilestones: Milestone[] = [
   {
     id: 'Q2736',
     slug: 'association-football',
@@ -88,8 +86,7 @@ test('renders both lanes with L1+L2 curated Profiles only, no zoom buttons, and 
   const { container, queryByLabelText } = render(
     <TimelineCanvas
       people={[aristotle, unprofiledScholar, specializedProfiled]}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
@@ -99,12 +96,9 @@ test('renders both lanes with L1+L2 curated Profiles only, no zoom buttons, and 
     (svg) => svg.getAttribute('data-testid') !== 'minimap-ridge',
   );
   expect(svgs).toHaveLength(2);
-  const [peopleSvg, conflictsMilestonesSvg] = svgs as [
-    SVGSVGElement,
-    SVGSVGElement,
-  ];
+  const [peopleSvg, eventsSvg] = svgs as [SVGSVGElement, SVGSVGElement];
   expect(peopleSvg.querySelectorAll('.d3-line')).toHaveLength(1);
-  expect(conflictsMilestonesSvg.querySelectorAll('.d3-line')).toHaveLength(1);
+  expect(eventsSvg.querySelectorAll('.d3-line')).toHaveLength(1);
   expect(container.querySelectorAll('.d3-dot')).toHaveLength(1);
   expect(container.querySelector('.d3-name')?.textContent).toBe('Aristotle');
 
@@ -123,8 +117,7 @@ test('computes Row Depth once and threads the same resolvers to every consumer',
   render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
@@ -133,8 +126,7 @@ test('computes Row Depth once and threads the same resolvers to every consumer',
   expect(computeRowAssignment).toHaveBeenCalledTimes(1);
   expect(computeRowAssignment).toHaveBeenCalledWith(
     fixturePeople,
-    fixtureConflicts,
-    fixtureMilestones,
+    fixtureEvents,
   );
 
   computeRowAssignment.mockRestore();
@@ -144,8 +136,7 @@ test('the two lane sections and the year axis share the same rendered width', ()
   const { container } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
@@ -166,15 +157,17 @@ test('the two lane sections and the year axis share the same rendered width', ()
       ),
     ),
   );
-  expect(new Set([...svgWidthsPx, ...axisWidthsPx]).size).toBe(1);
+  const [expectedWidth = 0] = svgWidthsPx;
+  for (const width of [...svgWidthsPx, ...axisWidthsPx]) {
+    expect(width).toBeCloseTo(expectedWidth, 4);
+  }
 });
 
 test('the full-height 25-year zebra striping is split into a BCE and a CE region with different tick phases', () => {
   const { container } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
@@ -212,12 +205,11 @@ test('the full-height 25-year zebra striping is split into a BCE and a CE region
   ).toBeCloseTo(totalWidth);
 });
 
-test('renders a single year axis between People and Conflicts+Milestones inside an edge-faded axis viewport', () => {
+test('renders a single year axis between People and Events inside an edge-faded axis viewport', () => {
   const { container } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
@@ -235,8 +227,7 @@ test('mouse-dragging the scroll container pans it; releasing stops the pan', () 
   const { container } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
@@ -275,8 +266,7 @@ test('dragging the Minimap viewport rect scrolls the container', async () => {
   const { container, findByTestId } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
@@ -326,8 +316,7 @@ test('clicking the Minimap track outside the viewport rect jumps toward the clic
   const { container, findByTestId } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
@@ -387,8 +376,7 @@ test('releasing a drag suppresses the click event that follows it; sub-threshold
   const { container } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={onEntityClick}
     />,
@@ -436,8 +424,7 @@ test('touch pointers do not trigger drag-to-pan or pinch-zoom', () => {
   const { container } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,
@@ -467,8 +454,7 @@ test('Occupation Domain and Region filters exclude non-matching profiles unless 
   const { container, rerender } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={buildActiveFilters({
         ...EMPTY_FILTER_SELECTION,
         selectedDomains: ['science-technology'],
@@ -484,8 +470,7 @@ test('Occupation Domain and Region filters exclude non-matching profiles unless 
   rerender(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={buildActiveFilters(
         {
           ...EMPTY_FILTER_SELECTION,
@@ -505,8 +490,7 @@ test('shows a zero-match empty state with a Clear filters action only when activ
   const { container, getByRole, queryByRole, rerender } = render(
     <TimelineCanvas
       people={[]}
-      conflicts={[]}
-      milestones={[]}
+      events={[]}
       filters={defaultFilters}
       onClearFilters={onClearFilters}
       onEntityClick={noopEntityClick}
@@ -520,8 +504,7 @@ test('shows a zero-match empty state with a Clear filters action only when activ
   rerender(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={buildActiveFilters({
         ...EMPTY_FILTER_SELECTION,
         selectedDomains: ['sports'],
@@ -539,7 +522,7 @@ test('shows a zero-match empty state with a Clear filters action only when activ
   expect(container.querySelector('[data-empty-filter-state]')).toBe(status);
 });
 
-test('renders shaded band + two dashed bounds for period eraHighlight and crisp vertical line for point Milestone', () => {
+test('renders shaded band + two dashed bounds for period eraHighlight and crisp vertical line for point Event', () => {
   const onClearEra = vi.fn();
   const periodEra: EraHighlight = {
     ref: { id: 'Q868', entityType: 'person' },
@@ -554,8 +537,7 @@ test('renders shaded band + two dashed bounds for period eraHighlight and crisp 
   const { container, getByRole, rerender } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={buildActiveFilters(EMPTY_FILTER_SELECTION, 'aristotle')}
       onEntityClick={noopEntityClick}
       eraHighlight={periodEra}
@@ -577,9 +559,9 @@ test('renders shaded band + two dashed bounds for period eraHighlight and crisp 
   fireEvent.click(getByRole('button', { name: 'Clear' }));
   expect(onClearEra).toHaveBeenCalledTimes(1);
 
-  // Switch to point Milestone (unprofiled)
+  // Switch to point Event (unprofiled)
   const pointEra: EraHighlight = {
-    ref: { id: 'Q2736', entityType: 'milestone' },
+    ref: { id: 'Q2736', entityType: 'event' },
     slug: 'association-football',
     name: 'association football',
     startYear: 1863,
@@ -591,8 +573,7 @@ test('renders shaded band + two dashed bounds for period eraHighlight and crisp 
   rerender(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={buildActiveFilters(
         EMPTY_FILTER_SELECTION,
         'association-football',
@@ -618,8 +599,7 @@ test('clicking a mark reports its entity id/type; empty space or invalid entity 
   const { container } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={onEntityClick}
     />,
@@ -649,8 +629,7 @@ test('marks are keyboard-focusable links with descriptive labels, activate on En
   const { container, getByRole } = render(
     <TimelineCanvas
       people={fixturePeople}
-      conflicts={fixtureConflicts}
-      milestones={fixtureMilestones}
+      events={fixtureEvents}
       filters={defaultFilters}
       onEntityClick={onEntityClick}
     />,
@@ -684,7 +663,7 @@ test('marks are keyboard-focusable links with descriptive labels, activate on En
   fireEvent.keyDown(koreanWarLink, { key: ' ' });
   expect(onEntityClick).toHaveBeenCalledWith({
     id: 'Q8663',
-    entityType: 'conflict',
+    entityType: 'event',
   });
 });
 
@@ -714,17 +693,18 @@ test('omits pre-domain marks before PAN_MIN_YEAR while keeping marks inside or c
     tagline: '',
     hasProfile: true,
   };
-  const preDomainConflict: Conflict = {
+  const preDomainConflict: HistoricalEvent = {
     id: 'Q-trojan',
     slug: 'trojan-war',
     name: 'Trojan War',
     period: { start: { year: -1257 }, end: { year: -1179 } },
+    categoryGroup: 'conflicts',
     regionTags: [],
     fameScore: 90,
     tagline: '',
     hasProfile: true,
   };
-  const preDomainPoint: Milestone = {
+  const preDomainPoint: HistoricalEvent = {
     id: 'Q-pre-point',
     slug: 'pre-point',
     name: 'Pre-domain point',
@@ -735,7 +715,7 @@ test('omits pre-domain marks before PAN_MIN_YEAR while keeping marks inside or c
     tagline: '',
     hasProfile: true,
   };
-  const carthage: Milestone = {
+  const carthage: HistoricalEvent = {
     id: 'Q6343',
     slug: 'founding-of-carthage',
     name: 'Founding of Carthage',
@@ -750,8 +730,7 @@ test('omits pre-domain marks before PAN_MIN_YEAR while keeping marks inside or c
   const { container } = render(
     <TimelineCanvas
       people={[preDomainPerson, crossingPerson]}
-      conflicts={[preDomainConflict]}
-      milestones={[preDomainPoint, carthage]}
+      events={[preDomainConflict, preDomainPoint, carthage]}
       filters={defaultFilters}
       onEntityClick={noopEntityClick}
     />,

@@ -1,6 +1,6 @@
 import type {
+  HistoricalEvent,
   MarkDataset,
-  Milestone,
   Person,
   Profile,
 } from '@o-tempora/shared-types';
@@ -99,13 +99,14 @@ const DATASET: MarkDataset = {
       hasProfile: true,
     },
   ],
-  conflicts: [
+  events: [
     {
       id: 'c-it-wars',
       slug: 'italian-wars',
       name: 'Italian Wars',
       fameScore: 88,
       tagline: 'Series of conflicts in Italy',
+      categoryGroup: 'conflicts',
       regionTags: ['southern-europe'],
       period: { start: { year: 1494 }, end: { year: 1559 } },
     },
@@ -115,11 +116,10 @@ const DATASET: MarkDataset = {
       name: 'Battle of Marignano',
       fameScore: 76,
       tagline: 'Battle of the Italian Wars',
+      categoryGroup: 'conflicts',
       regionTags: ['southern-europe'],
       at: { year: 1515 },
     },
-  ],
-  milestones: [
     {
       id: 'm-print',
       slug: 'gutenberg-bible',
@@ -169,7 +169,7 @@ const PROFILE: Profile = {
     {
       slug: 'italian-wars',
       name: 'Italian Wars',
-      lane: 'conflicts',
+      lane: 'events',
       reason: 'Drove him out of Milan.',
     },
   ],
@@ -269,8 +269,8 @@ test('stripTrailingYears removes parenthesized lifespan years from taglines', ()
   );
 });
 
-test('buildProfileEnvironment frames point-in-time Milestones with a 30-year contextual window and omits age labels', () => {
-  const gutenberg = DATASET.milestones[0];
+test('buildProfileEnvironment frames point-in-time Events with a 30-year contextual window and omits age labels', () => {
+  const gutenberg = DATASET.events[2];
   expect(gutenberg).toBeDefined();
   if (!gutenberg) return;
   const msProfile: Profile = {
@@ -289,11 +289,11 @@ test('buildProfileEnvironment frames point-in-time Milestones with a 30-year con
   };
 
   const env = buildProfileEnvironment(
-    { entityType: 'milestone', entity: gutenberg },
+    { entityType: 'event', entity: gutenberg },
     msProfile,
     DATASET,
   );
-  expect(env.subjectType).toBe('milestone');
+  expect(env.subjectType).toBe('event');
   expect(env.isPoint).toBe(true);
   expect(env.timelineEndYear - env.timelineStartYear).toBeGreaterThanOrEqual(
     30,
@@ -307,8 +307,8 @@ test('buildProfileEnvironment frames point-in-time Milestones with a 30-year con
   expect(env.events.some((e) => e.slug === 'gutenberg-bible')).toBe(false);
 });
 
-test('buildProfileEnvironment includes overlapping conflicts for Conflict subjects and groups people by field', () => {
-  const italianWars = DATASET.conflicts[0];
+test('buildProfileEnvironment includes overlapping events for conflict-group Event subjects and groups people by field', () => {
+  const italianWars = DATASET.events[0];
   expect(italianWars).toBeDefined();
   if (!italianWars) return;
   const conflictProfile: Profile = {
@@ -327,11 +327,11 @@ test('buildProfileEnvironment includes overlapping conflicts for Conflict subjec
   };
 
   const env = buildProfileEnvironment(
-    { entityType: 'conflict', entity: italianWars },
+    { entityType: 'event', entity: italianWars },
     conflictProfile,
     DATASET,
   );
-  expect(env.subjectType).toBe('conflict');
+  expect(env.subjectType).toBe('event');
 
   const relevant = selectCuratedEvents(env.events, 12);
   expect(relevant.some((e) => e.slug === 'battle-of-marignano')).toBe(true);
@@ -381,8 +381,8 @@ test('buildProfileEnvironment omits age labels for posthumous moments and ignore
   expect(env.keyMoments[2]?.ageLabel).toBeNull();
 });
 
-test('buildProfileEnvironment caps far-removed legacy Key Moments on Milestones so unrelated centuries do not flood World Events', () => {
-  const mahabharata: Milestone = {
+test('buildProfileEnvironment caps far-removed legacy Key Moments on Events so unrelated centuries do not flood World Events', () => {
+  const mahabharata: HistoricalEvent = {
     id: 'm-maha',
     slug: 'mahabharata',
     name: 'Mahabharata',
@@ -395,13 +395,14 @@ test('buildProfileEnvironment caps far-removed legacy Key Moments on Milestones 
   };
   const datasetWithEras: MarkDataset = {
     people: [],
-    conflicts: [
+    events: [
       {
         id: 'c-rome-410',
         slug: '410-sack-of-rome',
         name: '410 sack of Rome',
         fameScore: 68,
         tagline: 'Visigothic sack of Rome',
+        categoryGroup: 'conflicts',
         regionTags: ['southern-europe'],
         at: { year: 410 },
       },
@@ -411,11 +412,10 @@ test('buildProfileEnvironment caps far-removed legacy Key Moments on Milestones 
         name: 'World War II',
         fameScore: 97,
         tagline: 'Global conflict',
+        categoryGroup: 'conflicts',
         regionTags: [],
         period: { start: { year: 1939 }, end: { year: 1945 } },
       },
-    ],
-    milestones: [
       mahabharata,
       {
         id: 'm-armenian',
@@ -467,7 +467,7 @@ test('buildProfileEnvironment caps far-removed legacy Key Moments on Milestones 
   };
 
   const env = buildProfileEnvironment(
-    { entityType: 'milestone', entity: mahabharata },
+    { entityType: 'event', entity: mahabharata },
     mahaProfile,
     datasetWithEras,
   );
@@ -482,14 +482,14 @@ test('buildProfileEnvironment caps far-removed legacy Key Moments on Milestones 
 
   // Directly connected off-window events are still preserved (without letting unrelated events in)
   const connectedEnv = buildProfileEnvironment(
-    { entityType: 'milestone', entity: mahabharata },
+    { entityType: 'event', entity: mahabharata },
     {
       ...mahaProfile,
       connections: [
         {
           slug: 'first-nuclear-weapon',
           name: 'First nuclear weapon',
-          lane: 'milestones',
+          lane: 'events',
           reason: 'Oppenheimer recalled the Bhagavad Gita after Trinity.',
         },
       ],
@@ -505,15 +505,15 @@ test('buildProfileEnvironment caps far-removed legacy Key Moments on Milestones 
   ]);
 });
 
-test('buildProfileEnvironment preserves out-of-lifespan connected events for People with null ageLabel and keeps near-era moments on Milestones', () => {
+test('buildProfileEnvironment preserves out-of-lifespan connected events for People with null ageLabel and keeps near-era moments on Events', () => {
   const datasetWithPosthumousEvent: MarkDataset = {
     ...DATASET,
-    milestones: [
-      ...DATASET.milestones,
+    events: [
+      ...DATASET.events,
       {
         id: 'm-future',
-        slug: 'posthumous-milestone',
-        name: 'Posthumous Milestone',
+        slug: 'posthumous-event',
+        name: 'Posthumous Event',
         fameScore: 80,
         tagline: 'Happened long after death',
         categoryGroup: 'social-culture',
@@ -530,9 +530,9 @@ test('buildProfileEnvironment preserves out-of-lifespan connected events for Peo
       connections: [
         ...PROFILE.connections,
         {
-          slug: 'posthumous-milestone',
-          name: 'Posthumous Milestone',
-          lane: 'milestones',
+          slug: 'posthumous-event',
+          name: 'Posthumous Event',
+          lane: 'events',
           reason: 'Later legacy event.',
         },
       ],
@@ -540,14 +540,14 @@ test('buildProfileEnvironment preserves out-of-lifespan connected events for Peo
     datasetWithPosthumousEvent,
   );
   const posthumous = personEnv.events.find(
-    (e) => e.slug === 'posthumous-milestone',
+    (e) => e.slug === 'posthumous-event',
   );
   expect(posthumous).toBeDefined();
   expect(posthumous?.ageLabel).toBeNull();
   expect(posthumous?.connection?.reason).toBe('Later legacy event.');
 
-  // Near-era Milestone Key Moments within ±30y (e.g. Berlin Wall 1961 -> 1989) still frame the window
-  const wall: Milestone = {
+  // Near-era Event Key Moments within ±30y (e.g. Berlin Wall 1961 -> 1989) still frame the window
+  const wall: HistoricalEvent = {
     id: 'm-wall',
     slug: 'berlin-wall',
     name: 'Berlin Wall',
@@ -558,7 +558,7 @@ test('buildProfileEnvironment preserves out-of-lifespan connected events for Peo
     at: { year: 1961 },
   };
   const wallEnv = buildProfileEnvironment(
-    { entityType: 'milestone', entity: wall },
+    { entityType: 'event', entity: wall },
     {
       overview: 'Divided Berlin.',
       keyMoments: [
@@ -569,7 +569,7 @@ test('buildProfileEnvironment preserves out-of-lifespan connected events for Peo
       connections: [],
       wikipediaUrl: 'https://en.wikipedia.org/wiki/Berlin_Wall',
     },
-    { people: [], conflicts: [], milestones: [wall] },
+    { people: [], events: [wall] },
   );
   expect(wallEnv.timelineStartYear).toBeLessThanOrEqual(1961);
   expect(wallEnv.timelineEndYear).toBeGreaterThanOrEqual(1989);

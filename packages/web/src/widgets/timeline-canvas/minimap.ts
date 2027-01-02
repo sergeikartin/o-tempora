@@ -4,13 +4,11 @@ import {
   centuryBoundariesInRange,
   formatYear,
 } from '../../shared/lib/date';
-import type { Conflict, Milestone, Person } from '../../shared/types';
+import type { HistoricalEvent, Person } from '../../shared/types';
 import {
-  conflictPixelInterval,
-  mapConflicts,
-  mapMilestones,
+  eventPixelInterval,
+  mapEvents,
   mapPeople,
-  milestonePixelInterval,
   personPixelInterval,
 } from './map-to-items';
 import { buildXScale } from './options';
@@ -63,18 +61,16 @@ function bucketDepths(
 }
 
 /**
- * Row Depth across the full pannable domain (People, and the merged
- * Conflicts+Milestones lane), computed once at a fixed Reference Scale
- * rather than the caller's live zoom (web/docs/adr/0004). `personRowFor`/
- * `eventsRowFor` must be the live lanes' resolvers (map-to-items.ts's
- * computeRowAssignment), fed this profile's own ids; a fresh assignRows pass
- * on the filtered subset would disagree with the canvas whenever a filter
- * narrows the dataset (web/docs/adr/0007's addendum).
+ * Row Depth across the full pannable domain (People and Events), computed once
+ * at a fixed Reference Scale rather than the caller's live zoom
+ * (web/docs/adr/0004). `personRowFor`/`eventsRowFor` must be the live lanes'
+ * resolvers (map-to-items.ts's computeRowAssignment), fed this profile's own
+ * ids; a fresh assignRows pass on the filtered subset would disagree with the
+ * canvas whenever a filter narrows the dataset (web/docs/adr/0007's addendum).
  */
 export function computeDensityProfile(
   people: Person[],
-  conflicts: Conflict[],
-  milestones: Milestone[],
+  events: HistoricalEvent[],
   referencePixelsPerYear: number,
   personRowFor: (ids: string[]) => Map<string, number>,
   eventsRowFor: (ids: string[]) => Map<string, number>,
@@ -91,22 +87,12 @@ export function computeDensityProfile(
   });
   const peopleRowOf = personRowFor(peopleItems.map((item) => item.id));
 
-  const conflictItems = mapConflicts(conflicts);
-  const milestoneItems = mapMilestones(milestones);
-  const eventIntervals: DepthInterval[] = [
-    ...conflictItems.map((item) => {
-      const { start, end } = conflictPixelInterval(item, refScale);
-      return { id: item.id, startYear: start, endYear: end };
-    }),
-    ...milestoneItems.map((item) => {
-      const { start, end } = milestonePixelInterval(item, refScale);
-      return { id: item.id, startYear: start, endYear: end };
-    }),
-  ];
-  const eventsRowOf = eventsRowFor([
-    ...conflictItems.map((item) => item.id),
-    ...milestoneItems.map((item) => item.id),
-  ]);
+  const eventItems = mapEvents(events);
+  const eventIntervals: DepthInterval[] = eventItems.map((item) => {
+    const { start, end } = eventPixelInterval(item, refScale);
+    return { id: item.id, startYear: start, endYear: end };
+  });
+  const eventsRowOf = eventsRowFor(eventItems.map((item) => item.id));
 
   const years = Array.from({ length: bucketCount }, (_, bucket) =>
     refScale.invert(((bucket + 0.5) / bucketCount) * refTotalWidth),

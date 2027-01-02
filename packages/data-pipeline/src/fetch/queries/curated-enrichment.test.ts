@@ -4,7 +4,7 @@ import { PAGEVIEWS_LANGUAGES } from '../pageviews-languages.ts';
 import {
   buildCuratedEnrichmentQuery,
   CONFLICT_DATE_PROPERTIES,
-  MILESTONE_DATE_PROPERTIES,
+  EVENT_DATE_PROPERTIES,
 } from './curated-enrichment.ts';
 
 test('batches ids into a single VALUES clause of wd:-prefixed QIDs without corpus-scan filters', () => {
@@ -21,7 +21,7 @@ test('batches ids into a single VALUES clause of wd:-prefixed QIDs without corpu
 });
 
 test('selects sitelinks, all 7 pageviews-basket articles, country, image, en/ru names and taglines, and dates with precision/circa', () => {
-  const query = buildCuratedEnrichmentQuery(['Q1'], MILESTONE_DATE_PROPERTIES);
+  const query = buildCuratedEnrichmentQuery(['Q1'], EVENT_DATE_PROPERTIES);
   assert.equal(PAGEVIEWS_LANGUAGES.length, 7);
   const articleVars = PAGEVIEWS_LANGUAGES.map(
     (lang) => `\\?article${lang.charAt(0).toUpperCase()}${lang.slice(1)}`,
@@ -89,12 +89,12 @@ test('keeps P580 before P585 in Conflicts COALESCE and uses BestRank statement v
   );
 });
 
-test('COALESCEs all 10 Milestone date properties in curator-priority order', () => {
-  const query = buildCuratedEnrichmentQuery(['Q1'], MILESTONE_DATE_PROPERTIES);
-  const timeVars = MILESTONE_DATE_PROPERTIES.map(
+test('COALESCEs all 10 Event date properties in curator-priority order', () => {
+  const query = buildCuratedEnrichmentQuery(['Q1'], EVENT_DATE_PROPERTIES);
+  const timeVars = EVENT_DATE_PROPERTIES.map(
     (p) => `\\?${p.toLowerCase()}Time`,
   ).join(', ');
-  const precisionVars = MILESTONE_DATE_PROPERTIES.map(
+  const precisionVars = EVENT_DATE_PROPERTIES.map(
     (p) => `\\?${p.toLowerCase()}Precision`,
   ).join(', ');
   assert.match(

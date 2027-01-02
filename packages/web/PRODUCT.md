@@ -16,7 +16,7 @@ O Tempora (otempora.info) pairs curated **Profile Pages** (and auto-generated **
 
 ## Positioning
 
-People, conflicts and milestones on one shared, pannable ~1-century-per-screen axis displaying curated Profiles, paired with dedicated Profile Pages (`/<slug>/`), auto-generated Overview Pages (`/entry/?s=<slug>`), global Search across all ~4,600 entities backed by real Pantheon 2.0 / Wikidata / Wikipedia data, and an era-highlighting lens (`/timeline/?e=<slug>`). The site serves static datasets and loads published Profiles and Detail buckets on demand. Visitors can browse without an account.
+People and historical events (conflicts, science & innovation, society & culture) on one shared, pannable ~1-century-per-screen axis displaying curated Profiles, paired with dedicated Profile Pages (`/<slug>/`), auto-generated Overview Pages (`/entry/?s=<slug>`), global Search across all ~4,600 entities backed by real Pantheon 2.0 / Wikidata / Wikipedia data, and an era-highlighting lens (`/timeline/?e=<slug>`). The site serves static datasets and loads published Profiles and Detail buckets on demand. Visitors can browse without an account.
 
 ## Operating Context
 

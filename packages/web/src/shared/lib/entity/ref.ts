@@ -6,7 +6,7 @@
 // features/search-timeline-entities (search results). Lives in shared/lib,
 // not owned by any one of those features, since FSD forbids same-layer
 // features importing from each other.
-export const ENTITY_TYPES = ['person', 'conflict', 'milestone'] as const;
+export const ENTITY_TYPES = ['person', 'event'] as const;
 export type EntityType = (typeof ENTITY_TYPES)[number];
 
 // Identifies an entity without its full data — TimelineCanvas's delegated

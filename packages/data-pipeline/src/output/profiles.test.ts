@@ -47,7 +47,8 @@ const SUBJECTS: ProfileSubject[] = [
     slug: 'world-war-ii',
     name: 'World War II',
     ru: { name: 'Вторая мировая война' },
-    lane: 'conflicts',
+    lane: 'events',
+    categoryGroup: 'conflicts',
     dateSpan: { startYear: 1939, endYear: 1945 },
     wikipediaUrl: 'https://en.wikipedia.org/wiki/World_War_II',
     fameScore: 97,
@@ -57,7 +58,8 @@ const SUBJECTS: ProfileSubject[] = [
     qid: 'Q900',
     slug: 'obscure-treaty',
     name: 'Obscure Treaty',
-    lane: 'conflicts',
+    lane: 'events',
+    categoryGroup: 'social-culture',
     dateSpan: { startYear: 1939, endYear: 1945 },
     wikipediaUrl: 'https://en.wikipedia.org/wiki/Obscure_Treaty',
     fameScore: 70,
@@ -272,7 +274,7 @@ test('Connections resolve to slug, name, lane and skip unknown/self/dupes', () =
       slug: 'obscure-treaty',
       reason: 'Signed it.',
       name: 'Obscure Treaty',
-      lane: 'conflicts',
+      lane: 'events',
     },
     {
       slug: 'gottfried-wilhelm-leibniz',
@@ -284,7 +286,7 @@ test('Connections resolve to slug, name, lane and skip unknown/self/dupes', () =
       slug: 'world-war-ii',
       reason: 'Far later.',
       name: 'World War II',
-      lane: 'conflicts',
+      lane: 'events',
     },
   ]);
 });
@@ -340,7 +342,7 @@ test('writeProfiles clears old files and verifyBuiltProfiles enforces parity', a
     connections: [
       {
         slug: 'target',
-        lane: 'milestones' as const,
+        lane: 'events' as const,
         name: 'Target',
         reason: 'Connected',
       },
@@ -352,13 +354,12 @@ test('writeProfiles clears old files and verifyBuiltProfiles enforces parity', a
       path.join(directory, `marks.core${localeSuffix}.json`),
       JSON.stringify({
         people: [{ slug: 'source', hasProfile: true }],
-        conflicts: [],
-        milestones: [{ slug: 'target' }],
+        events: [{ slug: 'target' }],
       }),
     );
     await writeFile(
       path.join(directory, `marks.extended${localeSuffix}.json`),
-      JSON.stringify({ people: [], conflicts: [], milestones: [] }),
+      JSON.stringify({ people: [], events: [] }),
     );
   }
   const profiles = new Map([['source', profile]]);
@@ -410,7 +411,7 @@ test('shipProfiles computes deterministic incoming backlinks in both locales', (
     [
       rawRecord(newtonEn, 'people/Q935-isaac-newton.en.json'),
       rawRecord(leibnizEn, 'people/Q9047-leibniz.en.json'),
-      rawRecord(ww2En, 'conflicts/Q362-ww2.en.json'),
+      rawRecord(ww2En, 'events/Q362-ww2.en.json'),
     ],
     SUBJECTS,
     'en',
@@ -422,7 +423,7 @@ test('shipProfiles computes deterministic incoming backlinks in both locales', (
       slug: 'world-war-ii',
       reason: 'Computing lineage.',
       name: 'World War II',
-      lane: 'conflicts',
+      lane: 'events',
     },
     {
       slug: 'isaac-newton',

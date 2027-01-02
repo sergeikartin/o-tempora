@@ -1,17 +1,17 @@
 import { articleVar, PAGEVIEWS_LANGUAGES } from '../pageviews-languages.ts';
 
-// Conflicts prefer P580 (start time) over P585 (point in time): some items
-// (e.g. Q127751 Wars of the Roses) carry a looser P585 that would clobber the
-// real start.
+// Conflict-group events prefer P580 (start time) over P585 (point in time):
+// some items (e.g. Q127751 Wars of the Roses) carry a looser P585 or P571
+// claim that would clobber the real start.
 export const CONFLICT_DATE_PROPERTIES = ['P580', 'P585'] as const;
 
-// Milestones span many entity shapes (inventions, discoveries, publications,
-// institutions, launches, structures...), so no single property reliably holds
-// the date. Priority order: P575 (discovery/invention), P571 (inception),
-// P577 (publication), P580 (start time), P585 (point in time), then narrow
-// fallbacks (P569 birth, P606 first flight, P619 spacecraft launch,
+// Non-conflict events span many entity shapes (inventions, discoveries,
+// publications, institutions, launches, structures...), so no single property
+// reliably holds the date. Priority order: P575 (discovery/invention),
+// P571 (inception), P577 (publication), P580 (start time), P585 (point in time),
+// then narrow fallbacks (P569 birth, P606 first flight, P619 spacecraft launch,
 // P729 service entry, P1619 official opening).
-export const MILESTONE_DATE_PROPERTIES = [
+export const EVENT_DATE_PROPERTIES = [
   'P575',
   'P571',
   'P577',
@@ -53,11 +53,11 @@ function dateOptionalBlocks(dateProperties: readonly string[]): string {
     .join('\n');
 }
 
-// Parameterized VALUES-clause SPARQL enrichment query shared by Conflicts and
-// Milestones. Backfills sitelinks (-> fameScore), per-language article URLs
-// across the 7-language pageviews basket, country QIDs (-> regionTags), P18
-// image URI, English and Russian names/taglines, priority-ordered start date
-// with precision and circa qualifier, and optional P582 end date. ORDER BY
+// Parameterized VALUES-clause SPARQL enrichment query for curated Events.
+// Backfills sitelinks (-> fameScore), per-language article URLs across the
+// 7-language pageviews basket, country QIDs (-> regionTags), P18 image URI,
+// English and Russian names/taglines, priority-ordered start date with
+// precision and circa qualifier, and optional P582 end date. ORDER BY
 // ?event ?date ?endDate makes the earliest claim win ties among equally ranked
 // statements.
 export function buildCuratedEnrichmentQuery(

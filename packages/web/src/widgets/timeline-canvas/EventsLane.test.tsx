@@ -1,38 +1,37 @@
 import { act, cleanup, render } from '@testing-library/react';
 import { createRef } from 'react';
 import { afterEach, expect, test } from 'vitest';
-import {
-  CONFLICT_COLOR,
-  MILESTONE_CATEGORY_GROUP_COLORS,
-} from '../../shared/config';
-import type { Conflict, Milestone } from '../../shared/types';
-import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
+import { EVENT_CATEGORY_GROUP_COLORS } from '../../shared/config';
+import type { HistoricalEvent } from '../../shared/types';
+import { EventsLane } from './EventsLane';
 import { computeRowAssignment } from './map-to-items';
 import { buildXScale, type LabelPinningHandle } from './options';
 
 afterEach(cleanup);
 
-const koreanWar: Conflict = {
+const koreanWar: HistoricalEvent = {
   id: 'Q8214',
   slug: 'Q8214',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
+  categoryGroup: 'conflicts',
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
 };
 
-const battleOfMegiddo: Conflict = {
+const battleOfMegiddo: HistoricalEvent = {
   id: 'Q217799',
   slug: 'Q217799',
   name: 'Battle of Megiddo',
   at: { year: -1457 },
+  categoryGroup: 'conflicts',
   regionTags: ['western-asia'],
   fameScore: 120,
   tagline: 'ancient battle',
 };
 
-const football: Milestone = {
+const football: HistoricalEvent = {
   id: 'Q2736',
   slug: 'Q2736',
   name: 'association football',
@@ -43,7 +42,7 @@ const football: Milestone = {
   tagline: 'sport that is practiced between two teams of eleven players',
 };
 
-const blackDeath: Milestone = {
+const blackDeath: HistoricalEvent = {
   id: 'Q42005',
   slug: 'Q42005',
   name: 'Black Death',
@@ -54,7 +53,7 @@ const blackDeath: Milestone = {
   tagline: '1346-1353 pandemic in Eurasia and North Africa',
 };
 
-const brazil: Milestone = {
+const brazil: HistoricalEvent = {
   id: 'Q155',
   slug: 'Q155',
   name: 'Brazil',
@@ -65,15 +64,14 @@ const brazil: Milestone = {
   tagline: 'country in South America',
 };
 
-test('renders a range line for a Conflict (a Period)', () => {
+test('renders a range line for a period-shaped conflict Event', () => {
   const { scale } = buildXScale(2);
-  const conflicts = [koreanWar];
+  const events = [koreanWar];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={conflicts}
-      milestones={[]}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], conflicts, []).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
@@ -84,15 +82,14 @@ test('renders a range line for a Conflict (a Period)', () => {
   );
 });
 
-test('renders a point marker for a ConflictEvent (a PointInTime)', () => {
+test('renders a point marker for a point-shaped conflict Event', () => {
   const { scale } = buildXScale(2);
-  const conflicts = [battleOfMegiddo];
+  const events = [battleOfMegiddo];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={conflicts}
-      milestones={[]}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], conflicts, []).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
@@ -103,15 +100,14 @@ test('renders a point marker for a ConflictEvent (a PointInTime)', () => {
   );
 });
 
-test('renders a point marker for a Milestone', () => {
+test('renders a point marker for a point Event', () => {
   const { scale } = buildXScale(2);
-  const milestones = [football];
+  const events = [football];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={milestones}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], [], milestones).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
@@ -121,15 +117,14 @@ test('renders a point marker for a Milestone', () => {
   );
 });
 
-test('renders a range line, not a point marker, for a period-shaped Milestone', () => {
+test('renders a range line, not a point marker, for a period-shaped science-innovation Event', () => {
   const { scale } = buildXScale(2);
-  const milestones = [blackDeath];
+  const events = [blackDeath];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={milestones}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], [], milestones).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
@@ -140,146 +135,138 @@ test('renders a range line, not a point marker, for a period-shaped Milestone', 
   );
 });
 
-test("a period-shaped Milestone's range line keeps its own category color and data-entity-type, unlike a Conflict range", () => {
+test("a period-shaped Event's range line keeps its categoryGroup color and data-entity-type='event'", () => {
   const { scale } = buildXScale(2);
-  const milestones = [blackDeath];
+  const events = [blackDeath];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={milestones}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], [], milestones).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
   const line = container.querySelector('.d3-line');
   expect(line?.getAttribute('stroke')).toBe(
-    MILESTONE_CATEGORY_GROUP_COLORS[blackDeath.categoryGroup],
+    EVENT_CATEGORY_GROUP_COLORS[blackDeath.categoryGroup],
   );
   expect(line?.getAttribute('data-entity-id')).toBe('Q42005');
-  expect(line?.getAttribute('data-entity-type')).toBe('milestone');
+  expect(line?.getAttribute('data-entity-type')).toBe('event');
 });
 
-test('renders an empty svg when both conflicts and milestones are empty', () => {
+test('renders an empty svg when events are empty', () => {
   const { scale } = buildXScale(2);
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={[]}
+    <EventsLane
+      events={[]}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], [], []).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], []).eventsRowFor}
     />,
   );
 
   expect(container.querySelectorAll('.d3-line, .d3-dot')).toHaveLength(0);
 });
 
-test('a Conflict range line and a ConflictEvent dot both carry data-entity-id/data-entity-type="conflict"', () => {
+test('range lines and point dots carry data-entity-id and data-entity-type="event"', () => {
   const { scale } = buildXScale(2);
-  const conflicts = [koreanWar, battleOfMegiddo];
+  const events = [koreanWar, battleOfMegiddo];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={conflicts}
-      milestones={[]}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], conflicts, []).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
   const line = container.querySelector('.d3-line');
   expect(line?.getAttribute('data-entity-id')).toBe('Q8214');
-  expect(line?.getAttribute('data-entity-type')).toBe('conflict');
+  expect(line?.getAttribute('data-entity-type')).toBe('event');
 
   const dot = container.querySelector('.d3-dot');
   expect(dot?.getAttribute('data-entity-id')).toBe('Q217799');
-  expect(dot?.getAttribute('data-entity-type')).toBe('conflict');
+  expect(dot?.getAttribute('data-entity-type')).toBe('event');
 });
 
-test('a Milestone dot carries data-entity-id/data-entity-type="milestone"', () => {
+test('a non-conflict Event dot carries data-entity-id/data-entity-type="event"', () => {
   const { scale } = buildXScale(2);
-  const milestones = [football];
+  const events = [football];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={milestones}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], [], milestones).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
   const dot = container.querySelector('.d3-dot');
   expect(dot?.getAttribute('data-entity-id')).toBe('Q2736');
-  expect(dot?.getAttribute('data-entity-type')).toBe('milestone');
+  expect(dot?.getAttribute('data-entity-type')).toBe('event');
 });
 
 test('no longer renders a native <title> tooltip element — replaced by the click-to-open drawer', () => {
   const { scale } = buildXScale(2);
-  const conflicts = [koreanWar, battleOfMegiddo];
-  const milestones = [football];
+  const events = [koreanWar, battleOfMegiddo, football];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={conflicts}
-      milestones={milestones}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={
-        computeRowAssignment([], conflicts, milestones).eventsRowFor
-      }
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
   expect(container.querySelector('title')).toBeNull();
 });
 
-test('every Conflict marker (range or point) renders in the flat CONFLICT_COLOR, regardless of category', () => {
+test('every conflicts-group marker (range or point) renders in the conflicts category color', () => {
   const { scale } = buildXScale(2);
-  const conflicts = [koreanWar, battleOfMegiddo];
+  const events = [koreanWar, battleOfMegiddo];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={conflicts}
-      milestones={[]}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], conflicts, []).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
   const line = container.querySelector('.d3-line');
   const dot = container.querySelector('.d3-dot');
-  expect(line?.getAttribute('stroke')).toBe(CONFLICT_COLOR);
-  expect(dot?.getAttribute('fill')).toBe(CONFLICT_COLOR);
+  expect(line?.getAttribute('stroke')).toBe(
+    EVENT_CATEGORY_GROUP_COLORS.conflicts,
+  );
+  expect(dot?.getAttribute('fill')).toBe(EVENT_CATEGORY_GROUP_COLORS.conflicts);
 });
 
-test('a Milestone marker keeps its own category color, distinct from CONFLICT_COLOR', () => {
+test('a science-innovation Event marker keeps its own category color, distinct from conflicts', () => {
   const { scale } = buildXScale(2);
-  const milestones = [football];
+  const events = [football];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={milestones}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], [], milestones).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
   const dot = container.querySelector('.d3-dot');
   expect(dot?.getAttribute('fill')).toBe(
-    MILESTONE_CATEGORY_GROUP_COLORS[football.categoryGroup],
+    EVENT_CATEGORY_GROUP_COLORS[football.categoryGroup],
   );
-  expect(dot?.getAttribute('fill')).not.toBe(CONFLICT_COLOR);
+  expect(dot?.getAttribute('fill')).not.toBe(
+    EVENT_CATEGORY_GROUP_COLORS.conflicts,
+  );
 });
 
 test('places two non-overlapping entries in the same row, two overlapping entries in different rows', () => {
   const { scale } = buildXScale(2);
-  const sameRowConflicts = [{ ...koreanWar, row: 0 }];
-  const sameRowMilestones = [{ ...football, row: 0 }];
+  const sameRowEvents = [
+    { ...koreanWar, row: 0 },
+    { ...football, row: 0 },
+  ];
   const { container: sameRow } = render(
-    <ConflictsMilestonesLane
-      conflicts={sameRowConflicts}
-      milestones={sameRowMilestones}
+    <EventsLane
+      events={sameRowEvents}
       xScale={scale}
-      eventsRowFor={
-        computeRowAssignment([], sameRowConflicts, sameRowMilestones)
-          .eventsRowFor
-      }
+      eventsRowFor={computeRowAssignment([], sameRowEvents).eventsRowFor}
     />,
   );
   const samePositions = Array.from(
@@ -287,23 +274,18 @@ test('places two non-overlapping entries in the same row, two overlapping entrie
   ).map((el) => el.getAttribute('data-row'));
   expect(new Set(samePositions).size).toBe(1);
 
-  const overlappingMilestone: Milestone = {
+  const overlappingEvent: HistoricalEvent = {
     ...football,
     id: 'Q-overlap',
     at: { year: 1951 },
     row: 1,
   };
-  const overlappingConflicts = [{ ...koreanWar, row: 0 }];
-  const overlappingMilestones = [overlappingMilestone];
+  const overlappingEvents = [{ ...koreanWar, row: 0 }, overlappingEvent];
   const { container: differentRows } = render(
-    <ConflictsMilestonesLane
-      conflicts={overlappingConflicts}
-      milestones={overlappingMilestones}
+    <EventsLane
+      events={overlappingEvents}
       xScale={scale}
-      eventsRowFor={
-        computeRowAssignment([], overlappingConflicts, overlappingMilestones)
-          .eventsRowFor
-      }
+      eventsRowFor={computeRowAssignment([], overlappingEvents).eventsRowFor}
     />,
   );
   const overlappingPositions = Array.from(
@@ -312,32 +294,28 @@ test('places two non-overlapping entries in the same row, two overlapping entrie
   expect(new Set(overlappingPositions).size).toBe(2);
 });
 
-test('a Conflict and a Milestone compete for the same rows by fameScore — the more famous of two time-overlapping items lands in row 0', () => {
+test('events from different category groups compete for the same rows by fameScore — the more famous of two time-overlapping items lands in row 0', () => {
   const { scale } = buildXScale(2);
-  const famousConflict: Conflict = {
+  const famousConflict: HistoricalEvent = {
     ...koreanWar,
     id: 'Q-famous-conflict',
     fameScore: 999,
     row: 0,
   };
-  const obscureMilestone: Milestone = {
+  const obscureEvent: HistoricalEvent = {
     ...football,
-    id: 'Q-obscure-milestone',
+    id: 'Q-obscure-event',
     at: { year: 1951 },
     fameScore: 1,
     row: 1,
   };
-  const conflicts = [famousConflict];
-  const milestones = [obscureMilestone];
+  const events = [famousConflict, obscureEvent];
 
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={conflicts}
-      milestones={milestones}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={
-        computeRowAssignment([], conflicts, milestones).eventsRowFor
-      }
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
@@ -345,27 +323,26 @@ test('a Conflict and a Milestone compete for the same rows by fameScore — the 
   const obscurePoint = Array.from(
     container.querySelectorAll('.d3-point-group'),
   ).find(
-    (el) => el.querySelector('[data-entity-id="Q-obscure-milestone"]') !== null,
+    (el) => el.querySelector('[data-entity-id="Q-obscure-event"]') !== null,
   );
   expect(famousRange?.getAttribute('data-row')).toBe('0');
   expect(obscurePoint?.getAttribute('data-row')).not.toBe('0');
 });
 
-test("stacks two milestones in the same year onto different rows, moving each row's dot and label down together", () => {
+test("stacks two events in the same year onto different rows, moving each row's dot and label down together", () => {
   const { scale } = buildXScale(2);
-  const sameYear: Milestone = {
+  const sameYear: HistoricalEvent = {
     ...brazil,
     id: 'Q999',
     at: { year: football.at.year },
     row: 1,
   };
-  const milestones = [{ ...football, row: 0 }, sameYear];
+  const events = [{ ...football, row: 0 }, sameYear];
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={milestones}
+    <EventsLane
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], [], milestones).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
 
@@ -382,46 +359,28 @@ test("stacks two milestones in the same year onto different rows, moving each ro
 
 test('adopts a prerendered, unbound .d3-point-group node instead of destroying and recreating it', async () => {
   const { scale } = buildXScale(2);
-  const milestones = [football];
-  const { eventsRowFor } = computeRowAssignment([], [], milestones);
+  const events = [football];
+  const { eventsRowFor } = computeRowAssignment([], events);
 
-  // What a normal fresh mount computes for this exact input — the values
-  // the adopted fixture below should end up corrected to.
   const reference = render(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={milestones}
-      xScale={scale}
-      eventsRowFor={eventsRowFor}
-    />,
+    <EventsLane events={events} xScale={scale} eventsRowFor={eventsRowFor} />,
   );
   const referenceDot = reference.container.querySelector('.d3-dot');
   const expectedCx = referenceDot?.getAttribute('cx');
   const expectedCy = referenceDot?.getAttribute('cy');
   reference.unmount();
 
-  // Mount with nothing first, so `g.points` exists but is empty, then
-  // hand-inject a fixture matching mark-renderer.ts's POINT_MARK
-  // directly into it — simulating the DOM a prerendered page would already
-  // have before hydration's first real join runs. React never manages
-  // g.points's children (D3 does, imperatively), so this bypasses React
-  // entirely rather than fighting a second render's fresh DOM tree.
   const { container, rerender } = render(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={[]}
-      xScale={scale}
-      eventsRowFor={eventsRowFor}
-    />,
+    <EventsLane events={[]} xScale={scale} eventsRowFor={eventsRowFor} />,
   );
   const pointsGroup = container.querySelector('g.points') as SVGGElement;
   pointsGroup.insertAdjacentHTML(
     'beforeend',
     `<g class="d3-point-group" style="opacity: 1">
-      <rect class="d3-hit" data-entity-id="${football.id}" data-entity-type="milestone"></rect>
+      <rect class="d3-hit" data-entity-id="${football.id}" data-entity-type="event"></rect>
       <circle class="d3-dot-halo"></circle>
-      <circle class="d3-dot" cx="-999" cy="-999" data-entity-id="${football.id}" data-entity-type="milestone"></circle>
-      <text class="d3-point-name" x="-999" y="-999" data-entity-id="${football.id}" data-entity-type="milestone">${football.name}</text>
+      <circle class="d3-dot" cx="-999" cy="-999" data-entity-id="${football.id}" data-entity-type="event"></circle>
+      <text class="d3-point-name" x="-999" y="-999" data-entity-id="${football.id}" data-entity-type="event">${football.name}</text>
     </g>`,
   );
   const prerenderedNode = pointsGroup.querySelector(
@@ -430,20 +389,13 @@ test('adopts a prerendered, unbound .d3-point-group node instead of destroying a
   prerenderedNode.setAttribute('data-test-marker', 'prerendered');
 
   rerender(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={milestones}
-      xScale={scale}
-      eventsRowFor={eventsRowFor}
-    />,
+    <EventsLane events={events} xScale={scale} eventsRowFor={eventsRowFor} />,
   );
 
   expect(container.querySelector('[data-test-marker="prerendered"]')).toBe(
     prerenderedNode,
   );
   expect(container.querySelectorAll('.d3-point-group')).toHaveLength(1);
-  // enter is what sets opacity:0 to fade in from — update never touches
-  // opacity, so an adopted node never flashes invisible.
   expect(prerenderedNode.style.opacity).not.toBe('0');
 
   const dot = prerenderedNode.querySelector('.d3-dot') as SVGCircleElement;
@@ -453,42 +405,36 @@ test('adopts a prerendered, unbound .d3-point-group node instead of destroying a
   expect(dot.getAttribute('cy')).toBe(expectedCy);
 });
 
-test('relative row order between a Conflict and a Milestone is preserved when a third, more-famous, overlapping item is filtered out', () => {
+test('relative row order between events is preserved when a third, more-famous, overlapping item is filtered out', () => {
   const { scale } = buildXScale(2);
-  const famousConflict: Conflict = {
+  const famousConflict: HistoricalEvent = {
     ...koreanWar,
     id: 'Q-famous',
     fameScore: 999,
     row: 0,
   };
-  const midMilestone: Milestone = {
+  const midEvent: HistoricalEvent = {
     ...football,
     id: 'Q-mid',
     at: { year: 1951 },
     fameScore: 500,
     row: 1,
   };
-  const obscureMilestone: Milestone = {
+  const obscureEvent: HistoricalEvent = {
     ...football,
     id: 'Q-obscure',
     at: { year: 1952 },
     fameScore: 1,
     row: 2,
   };
-  // Row assignment (data-pipeline's precomputed TimelineEntry.row, docs/adr/
-  // 0005) computed against the full universe (mirrors TimelineCanvas
-  // deriving it from the unfiltered dataset); only mid/obscure are rendered,
-  // same as a filter hiding the famous conflict.
   const { eventsRowFor } = computeRowAssignment(
     [],
-    [famousConflict],
-    [midMilestone, obscureMilestone],
+    [famousConflict, midEvent, obscureEvent],
   );
 
   const { container } = render(
-    <ConflictsMilestonesLane
-      conflicts={[]}
-      milestones={[midMilestone, obscureMilestone]}
+    <EventsLane
+      events={[midEvent, obscureEvent]}
       xScale={scale}
       eventsRowFor={eventsRowFor}
     />,
@@ -507,21 +453,20 @@ test('relative row order between a Conflict and a Milestone is preserved when a 
 
 test('a range label whose bar began left of the viewport is pinned to the viewport edge, then restored', () => {
   const { scale } = buildXScale(2);
-  const longWar: Conflict = {
+  const longWar: HistoricalEvent = {
     ...koreanWar,
     id: 'Q-long',
     name: 'Hundred Years War of Succession',
     period: { start: { year: 1000 }, end: { year: 1900 } },
   };
-  const conflicts = [longWar];
+  const events = [longWar];
   const ref = createRef<LabelPinningHandle>();
   const { container } = render(
-    <ConflictsMilestonesLane
+    <EventsLane
       ref={ref}
-      conflicts={conflicts}
-      milestones={[]}
+      events={events}
       xScale={scale}
-      eventsRowFor={computeRowAssignment([], conflicts, []).eventsRowFor}
+      eventsRowFor={computeRowAssignment([], events).eventsRowFor}
     />,
   );
   const label = container.querySelector('.d3-range-name');

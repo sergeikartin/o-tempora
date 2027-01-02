@@ -78,8 +78,8 @@ test('global Search in the hero lazily loads datasets on focus/type and routes p
     tagline: 'English polymath and inventor',
   };
   const loader = createMemoryDatasetLoader({
-    core: { people: [ada], conflicts: [], milestones: [] },
-    extended: { people: [babbage], conflicts: [], milestones: [] },
+    core: { people: [ada], events: [] },
+    extended: { people: [babbage], events: [] },
     waitForRequest: true,
   });
   const loadCoreSpy = vi.spyOn(loader, 'loadCore');

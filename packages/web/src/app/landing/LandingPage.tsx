@@ -24,7 +24,7 @@ import { PanoramicAxisBand } from './PanoramicAxisBand';
 import { prefetchProfile } from './prefetch-profile';
 
 // Single-lane mark matching O Tempora's own timeline grammar:
-// a rounded horizontal bar for lives and conflicts, or a dot for single-year milestones.
+// a rounded horizontal bar for lives and periods, or a dot for single-year events.
 function MarkGlyph({ mark }: { mark: CuriosityMark }) {
   const isPoint = mark.end === undefined;
   return (

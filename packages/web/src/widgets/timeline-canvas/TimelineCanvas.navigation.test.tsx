@@ -28,8 +28,7 @@ function renderCanvas(startScrollLeft = 2000) {
   const result = render(
     <TimelineCanvas
       people={[aristotle]}
-      conflicts={[]}
-      milestones={[]}
+      events={[]}
       filters={buildActiveFilters()}
       onEntityClick={() => {}}
     />,

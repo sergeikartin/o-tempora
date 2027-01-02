@@ -1,6 +1,5 @@
 import type {
-  Conflict,
-  Milestone,
+  HistoricalEvent,
   Person,
   ProfileKeyMoment,
   YearMonth,
@@ -9,7 +8,7 @@ import { today, yearMonthToFractionalYear } from '../date';
 
 // What the entity occupies on the time axis, to the precision the data has. A
 // PointInTime has equal ends; any Period without an end (a living person or an
-// ongoing conflict/milestone) runs through to the present.
+// ongoing event) runs through to the present.
 export interface EntitySpan {
   start: YearMonth;
   end: YearMonth;
@@ -18,7 +17,7 @@ export interface EntitySpan {
   isOngoing: boolean;
 }
 
-export type SpannedEntity = Person | Conflict | Milestone;
+export type SpannedEntity = Person | HistoricalEvent;
 
 export function entitySpan(
   entity: SpannedEntity,

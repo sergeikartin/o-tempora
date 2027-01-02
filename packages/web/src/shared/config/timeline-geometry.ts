@@ -103,7 +103,7 @@ export const ROW_GAP = 8;
 export const LANE_PADDING_Y = 12;
 export const LABEL_TEXT_HEIGHT_PX = 13;
 export const PERSON_LABEL_GAP = 2;
-export const MILESTONES_MARKER_LABEL_GAP = 4;
+export const EVENTS_MARKER_LABEL_GAP = 4;
 export const PERSON_ROW_PITCH =
   LABEL_TEXT_HEIGHT_PX + PERSON_LABEL_GAP + PERIOD_LINE_HEIGHT + ROW_GAP;
 

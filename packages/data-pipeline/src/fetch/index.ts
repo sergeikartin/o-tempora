@@ -1,7 +1,4 @@
-import {
-  fetchConflictsEnrichment,
-  fetchMilestonesEnrichment,
-} from './fetch-curated-enrichment.ts';
+import { fetchEventsEnrichment } from './fetch-curated-enrichment.ts';
 import { fetchImageAttribution } from './fetch-image-attribution.ts';
 import { fetchPageviews } from './fetch-pageviews.ts';
 import { fetchPantheon } from './fetch-pantheon.ts';
@@ -22,24 +19,16 @@ async function fetchPeopleLane(qids: QidFilter): Promise<void> {
   await fetchWikipediaExtracts('people', qids, { client });
 }
 
-async function fetchConflictsLane(qids: QidFilter): Promise<void> {
-  await fetchConflictsEnrichment(qids, { client });
-  await fetchImageAttribution('conflicts', qids, { client });
-  await fetchPageviews('conflicts', qids, { client });
-  await fetchWikipediaExtracts('conflicts', qids, { client });
-}
-
-async function fetchMilestonesLane(qids: QidFilter): Promise<void> {
-  await fetchMilestonesEnrichment(qids, { client });
-  await fetchImageAttribution('milestones', qids, { client });
-  await fetchPageviews('milestones', qids, { client });
-  await fetchWikipediaExtracts('milestones', qids, { client });
+async function fetchEventsLane(qids: QidFilter): Promise<void> {
+  await fetchEventsEnrichment(qids, { client });
+  await fetchImageAttribution('events', qids, { client });
+  await fetchPageviews(qids, { client });
+  await fetchWikipediaExtracts('events', qids, { client });
 }
 
 const LANE_RUNNERS: Record<Lane, (qids: QidFilter) => Promise<void>> = {
   people: fetchPeopleLane,
-  conflicts: fetchConflictsLane,
-  milestones: fetchMilestonesLane,
+  events: fetchEventsLane,
 };
 
 // Run each stage once across all lanes so each stage can manage request concurrency and pacing.
@@ -48,12 +37,11 @@ async function fetchAllLanes(qids: QidFilter): Promise<void> {
   // Depends on people-pantheon.raw.csv (reads the HPI-filtered wd_id candidates);
   // must run after fetchPantheon().
   await fetchTaglines(qids, { client });
-  await fetchMilestonesEnrichment(qids, { client });
-  await fetchConflictsEnrichment(qids, { client });
+  await fetchEventsEnrichment(qids, { client });
   // Image attribution needs the P18 image URLs written by enrichment.
   await fetchImageAttribution(undefined, qids, { client });
-  // Pageviews needs the article URLs written by Conflicts and Milestones enrichment.
-  await fetchPageviews(undefined, qids, { client });
+  // Pageviews needs the article URLs written by Events enrichment.
+  await fetchPageviews(qids, { client });
   // Extracts need Pantheon’s English slugs and the article URLs written by enrichment.
   await fetchWikipediaExtracts(undefined, qids, { client });
 }

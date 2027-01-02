@@ -66,7 +66,7 @@ const SUBJECTS: ProfileSubject[] = [
   },
   {
     qid: 'Q11452',
-    lane: 'milestones',
+    lane: 'events',
     slug: 'general-relativity',
     name: 'general relativity',
     tagline: 'theory of gravitation',

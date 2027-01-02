@@ -1,16 +1,18 @@
 import { act, cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import {
-  CONFLICTS_MILESTONES_FILTER_LABELS,
-  CONFLICTS_MILESTONES_FILTER_VALUES,
   DOMAIN_LABELS,
+  EVENT_CATEGORY_GROUP_LABELS,
   MACRO_REGION_LABELS,
   MACRO_REGION_SUBREGIONS,
   MACRO_REGIONS,
   REGION_LABELS,
 } from '../../../shared/config';
 import * as trackEventModule from '../../../shared/lib/track-event';
-import { OCCUPATION_DOMAINS } from '../../../shared/types';
+import {
+  EVENT_CATEGORY_GROUPS,
+  OCCUPATION_DOMAINS,
+} from '../../../shared/types';
 import {
   TimelineFilterSections,
   type TimelineFilters,
@@ -44,10 +46,10 @@ test('renders all three filter groups with 5 collapsed macro-regions unpressed b
       ),
     ).toBe('false');
   }
-  for (const value of CONFLICTS_MILESTONES_FILTER_VALUES) {
+  for (const group of EVENT_CATEGORY_GROUPS) {
     expect(
       getByLabelText(
-        `Filter by ${CONFLICTS_MILESTONES_FILTER_LABELS[value]}`,
+        `Filter by ${EVENT_CATEGORY_GROUP_LABELS[group]}`,
       ).getAttribute('aria-pressed'),
     ).toBe('false');
   }
@@ -165,14 +167,14 @@ test('toggling pills across all three groups updates selection, activeCount, ari
   expect(getFilters().selection).toEqual({
     selectedDomains: ['arts', 'science-technology'],
     selectedRegions: ['western-europe'],
-    selectedConflictsMilestonesValues: ['conflicts', 'social-culture'],
+    selectedEventGroups: ['conflicts', 'social-culture'],
   });
   expect(trackEvent).toHaveBeenCalledWith('filter_toggle', {
     filter: 'occupation_domain',
     value: 'arts',
   });
   expect(trackEvent).toHaveBeenCalledWith('filter_toggle', {
-    filter: 'conflicts_milestones',
+    filter: 'event_category',
     value: 'conflicts',
   });
   expect(trackEvent).toHaveBeenCalledWith('filter_toggle', {
@@ -194,7 +196,7 @@ test('toggling pills across all three groups updates selection, activeCount, ari
   expect(getFilters().selection).toEqual({
     selectedDomains: ['science-technology'],
     selectedRegions: ['western-europe'],
-    selectedConflictsMilestonesValues: ['social-culture'],
+    selectedEventGroups: ['social-culture'],
   });
 
   // clearAll empties all three filter selections.
@@ -205,7 +207,7 @@ test('toggling pills across all three groups updates selection, activeCount, ari
   expect(getFilters().selection).toEqual({
     selectedDomains: [],
     selectedRegions: [],
-    selectedConflictsMilestonesValues: [],
+    selectedEventGroups: [],
   });
   expect(trackEvent).toHaveBeenCalledWith('filter_toggle', {
     filter: 'all',
@@ -224,7 +226,7 @@ test('toActiveFilters combines the current selection with an optional pinnedSlug
   expect(getFilters().toActiveFilters('aristotle')).toEqual({
     selectedDomains: ['arts'],
     selectedRegions: ['eastern-asia'],
-    selectedConflictsMilestonesValues: ['science-innovation'],
+    selectedEventGroups: ['science-innovation'],
     pinnedSlug: 'aristotle',
   });
 });

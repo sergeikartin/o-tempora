@@ -23,8 +23,7 @@ import {
   entitySpan,
   type SelectedEntityRef,
   spanYears,
-  visibleConflicts,
-  visibleMilestones,
+  visibleEvents,
   visiblePeople,
 } from '../../shared/lib/entity';
 import {
@@ -34,9 +33,9 @@ import {
 import { trackEvent } from '../../shared/lib/track-event';
 import { useIsMobileViewport } from '../../shared/lib/viewport';
 import { m } from '../../shared/paraglide/messages.js';
-import type { Conflict, Milestone, Person } from '../../shared/types';
+import type { HistoricalEvent, Person } from '../../shared/types';
 import { LaneCaption, YearAxis, ZebraLayer } from '../../shared/ui';
-import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
+import { EventsLane } from './EventsLane';
 import { FocusRange } from './FocusRange';
 import { Minimap } from './Minimap';
 import { computeRowAssignment, LANE_LEFT_FADE_PX } from './map-to-items';
@@ -97,9 +96,7 @@ function periodBucket(year: number): string {
 
 // Omits marks whose span ends before the pannable domain starts so off-canvas
 // labels (e.g. a point just left of MIN_YEAR) cannot bleed past x = 0.
-function isWithinTimelineDomain(
-  entity: Person | Conflict | Milestone,
-): boolean {
+function isWithinTimelineDomain(entity: Person | HistoricalEvent): boolean {
   const span = entitySpan(entity);
   const { startYear, endYear } = spanYears(span);
   return span.isPoint
@@ -120,8 +117,7 @@ export interface EraHighlight {
 
 interface TimelineCanvasProps {
   people: Person[];
-  conflicts: Conflict[];
-  milestones: Milestone[];
+  events: HistoricalEvent[];
   filters: ActiveFilters;
   onClearFilters?: () => void;
   onEntityClick: (ref: SelectedEntityRef) => void;
@@ -133,8 +129,7 @@ const NO_IDS: readonly string[] = [];
 
 export function TimelineCanvas({
   people,
-  conflicts,
-  milestones,
+  events,
   filters,
   onClearFilters,
   onEntityClick,
@@ -157,9 +152,9 @@ export function TimelineCanvas({
   const peopleLaneRef = useRef<HTMLElement>(null);
   const yearAxisViewportRef = useRef<HTMLDivElement>(null);
   const peopleLaneJumpIdRef = useRef<string | null>(null);
-  const conflictsMilestonesLaneRef = useRef<HTMLElement>(null);
+  const eventsLaneRef = useRef<HTMLElement>(null);
   const peopleLanePinRef = useRef<LabelPinningHandle>(null);
-  const conflictsMilestonesLanePinRef = useRef<LabelPinningHandle>(null);
+  const eventsLanePinRef = useRef<LabelPinningHandle>(null);
 
   const panAnimationFrameRef = useRef<number | null>(null);
   const panAnimationTargetRef = useRef<number | null>(null);
@@ -221,7 +216,7 @@ export function TimelineCanvas({
     for (const lane of [
       peopleLaneRef.current,
       yearAxisViewportRef.current,
-      conflictsMilestonesLaneRef.current,
+      eventsLaneRef.current,
     ]) {
       if (!lane) continue;
       if (lane.dataset.hasMoreLeft !== hasMoreLeft)
@@ -239,9 +234,9 @@ export function TimelineCanvas({
       if (yearAxisViewportRef.current)
         yearAxisViewportRef.current.scrollLeft = newScrollLeft;
       peopleLanePinRef.current?.pinLabelsToViewport(newScrollLeft);
-      conflictsMilestonesLanePinRef.current?.pinLabelsToViewport(newScrollLeft);
-      if (conflictsMilestonesLaneRef.current)
-        conflictsMilestonesLaneRef.current.scrollLeft = newScrollLeft;
+      eventsLanePinRef.current?.pinLabelsToViewport(newScrollLeft);
+      if (eventsLaneRef.current)
+        eventsLaneRef.current.scrollLeft = newScrollLeft;
     },
     [updateHorizontalFades],
   );
@@ -333,23 +328,18 @@ export function TimelineCanvas({
     () => visiblePeople(people, filters).filter(isWithinTimelineDomain),
     [people, filters],
   );
-  const filteredConflicts = useMemo(
-    () => visibleConflicts(conflicts, filters).filter(isWithinTimelineDomain),
-    [conflicts, filters],
-  );
-  const filteredMilestones = useMemo(
-    () => visibleMilestones(milestones, filters).filter(isWithinTimelineDomain),
-    [milestones, filters],
+  const filteredEvents = useMemo(
+    () => visibleEvents(events, filters).filter(isWithinTimelineDomain),
+    [events, filters],
   );
   const hasActiveFilters =
     filters.selectedDomains.length > 0 ||
     filters.selectedRegions.length > 0 ||
-    filters.selectedConflictsMilestonesValues.length > 0;
+    filters.selectedEventGroups.length > 0;
   const showEmptyFilterState =
     hasActiveFilters &&
     filteredPeople.length === 0 &&
-    filteredConflicts.length === 0 &&
-    filteredMilestones.length === 0;
+    filteredEvents.length === 0;
 
   const highlightedPersonIds = useMemo(
     () =>
@@ -367,15 +357,15 @@ export function TimelineCanvas({
   );
 
   const { personRowFor, eventsRowFor } = useMemo(
-    () => computeRowAssignment(people, conflicts, milestones),
-    [people, conflicts, milestones],
+    () => computeRowAssignment(people, events),
+    [people, events],
   );
 
   const scrollMarkToLaneCenter = useCallback((ref: SelectedEntityRef) => {
     const laneEl =
       ref.entityType === 'person'
         ? peopleLaneRef.current
-        : conflictsMilestonesLaneRef.current;
+        : eventsLaneRef.current;
     const mark = laneEl?.querySelector(`[data-entity-id="${ref.id}"]`);
     if (!laneEl || !mark) return;
     if (ref.entityType === 'person') peopleLaneJumpIdRef.current = ref.id;
@@ -436,9 +426,9 @@ export function TimelineCanvas({
     };
   }, [filteredPeople, scrollMarkToLaneCenter]);
 
-  // biome-ignore lint/correctness/useExhaustiveDependencies: filteredConflicts/filteredMilestones trigger resetting scroll whenever the visible item set changes
+  // biome-ignore lint/correctness/useExhaustiveDependencies: filteredEvents triggers resetting scroll whenever the visible item set changes
   useLayoutEffect(() => {
-    const el = conflictsMilestonesLaneRef.current;
+    const el = eventsLaneRef.current;
     if (!el) return;
     el.scrollTop = 0;
     const updateScrollAffordance = () => {
@@ -459,7 +449,7 @@ export function TimelineCanvas({
       observer?.disconnect();
       el.removeEventListener('scroll', updateScrollAffordance);
     };
-  }, [filteredConflicts, filteredMilestones]);
+  }, [filteredEvents]);
 
   // Initial mount positioning (~1740–1860).
   const hasMarkedInitialRenderRef = useRef(false);
@@ -976,20 +966,16 @@ export function TimelineCanvas({
             </div>
           </div>
           <section
-            ref={conflictsMilestonesLaneRef}
-            className={styles.conflictsMilestonesLane}
+            ref={eventsLaneRef}
+            className={styles.eventsLane}
             // biome-ignore lint/a11y/noNoninteractiveTabindex: a scrollable region must be keyboard-focusable so its rows can be scrolled without a pointer
             tabIndex={0}
-            aria-label={m.conflictsMilestonesHeading()}
+            aria-label={m.eventsHeading()}
           >
-            <LaneCaption
-              label={m.conflictsMilestonesHeading()}
-              positioning="sticky"
-            />
-            <ConflictsMilestonesLane
-              ref={conflictsMilestonesLanePinRef}
-              conflicts={filteredConflicts}
-              milestones={filteredMilestones}
+            <LaneCaption label={m.eventsHeading()} positioning="sticky" />
+            <EventsLane
+              ref={eventsLanePinRef}
+              events={filteredEvents}
               xScale={scale}
               eventsRowFor={eventsRowFor}
               selectedIds={highlightedEventIds}
@@ -1024,8 +1010,7 @@ export function TimelineCanvas({
         (isMinimapIdle ? (
           <Minimap
             people={filteredPeople}
-            conflicts={filteredConflicts}
-            milestones={filteredMilestones}
+            events={filteredEvents}
             personRowFor={personRowFor}
             eventsRowFor={eventsRowFor}
             viewportRange={viewportRange}

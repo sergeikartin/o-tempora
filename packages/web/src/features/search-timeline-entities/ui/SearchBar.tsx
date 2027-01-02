@@ -31,8 +31,7 @@ interface SearchLoadState {
 
 const ENTITY_TYPE_LABEL: Record<EntityType, () => string> = {
   person: m.searchEntityTypePerson,
-  conflict: m.searchEntityTypeConflict,
-  milestone: m.searchEntityTypeMilestone,
+  event: m.searchEntityTypeEvent,
 };
 
 const STATUS_MESSAGE = {

@@ -1,10 +1,6 @@
 import { expect, test } from 'vitest';
-import {
-  CONFLICT_COLOR,
-  DOMAIN_COLORS,
-  MILESTONE_CATEGORY_GROUP_COLORS,
-} from '../../config';
-import type { Conflict, MarkDataset, Milestone, Person } from '../../types';
+import { DOMAIN_COLORS, EVENT_CATEGORY_GROUP_COLORS } from '../../config';
+import type { HistoricalEvent, MarkDataset, Person } from '../../types';
 import { entityColor, findEntity, type TimelineEntity } from './entity';
 
 const person: Person = {
@@ -18,17 +14,18 @@ const person: Person = {
   tagline: 'English mathematician',
 };
 
-const conflict: Conflict = {
+const conflictEvent: HistoricalEvent = {
   id: 'c1',
   slug: 'korean-war',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
+  categoryGroup: 'conflicts',
   regionTags: ['eastern-asia'],
   fameScore: 90,
   tagline: 'War on the Korean peninsula',
 };
 
-const milestone: Milestone = {
+const scienceEvent: HistoricalEvent = {
   id: 'm1',
   slug: 'printing-press',
   name: 'Printing press',
@@ -41,30 +38,29 @@ const milestone: Milestone = {
 
 const dataset: MarkDataset = {
   people: [person],
-  conflicts: [conflict],
-  milestones: [milestone],
+  events: [conflictEvent, scienceEvent],
 };
 
-test('findEntity resolves by slug across all lanes and returns null when absent', () => {
+test('findEntity resolves by slug across both lanes and returns null when absent', () => {
   expect(findEntity(dataset, { slug: 'ada-lovelace' })).toEqual({
     entityType: 'person',
     entity: person,
   });
   expect(findEntity(dataset, { slug: 'korean-war' })).toEqual({
-    entityType: 'conflict',
-    entity: conflict,
+    entityType: 'event',
+    entity: conflictEvent,
   });
   expect(findEntity(dataset, { slug: 'printing-press' })).toEqual({
-    entityType: 'milestone',
-    entity: milestone,
+    entityType: 'event',
+    entity: scienceEvent,
   });
   expect(findEntity(dataset, { slug: 'unknown' })).toBeNull();
 });
 
 test('findEntity resolves by SelectedEntityRef within the named lane only', () => {
-  expect(findEntity(dataset, { id: 'c1', entityType: 'conflict' })).toEqual({
-    entityType: 'conflict',
-    entity: conflict,
+  expect(findEntity(dataset, { id: 'c1', entityType: 'event' })).toEqual({
+    entityType: 'event',
+    entity: conflictEvent,
   });
   expect(findEntity(dataset, { id: 'c1', entityType: 'person' })).toBeNull();
 });
@@ -72,12 +68,12 @@ test('findEntity resolves by SelectedEntityRef within the named lane only', () =
 test('entityColor derives the canonical lane/group color for each TimelineEntity', () => {
   const entities: TimelineEntity[] = [
     { entityType: 'person', entity: person },
-    { entityType: 'conflict', entity: conflict },
-    { entityType: 'milestone', entity: milestone },
+    { entityType: 'event', entity: conflictEvent },
+    { entityType: 'event', entity: scienceEvent },
   ];
   expect(entities.map(entityColor)).toEqual([
     DOMAIN_COLORS['science-technology'],
-    CONFLICT_COLOR,
-    MILESTONE_CATEGORY_GROUP_COLORS['science-innovation'],
+    EVENT_CATEGORY_GROUP_COLORS.conflicts,
+    EVENT_CATEGORY_GROUP_COLORS['science-innovation'],
   ]);
 });

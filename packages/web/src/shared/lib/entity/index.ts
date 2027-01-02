@@ -4,8 +4,7 @@ export {
   buildActiveFilters,
   EMPTY_FILTER_SELECTION,
   type TimelineFilterSelection,
-  visibleConflicts,
-  visibleMilestones,
+  visibleEvents,
   visiblePeople,
 } from './filters';
 export type { EntityType, SelectedEntityRef } from './ref';

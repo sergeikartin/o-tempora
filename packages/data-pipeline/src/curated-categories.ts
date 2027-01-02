@@ -1,20 +1,15 @@
-import type { MilestoneCategoryGroup } from '@o-tempora/shared-types';
+import type { EventCategoryGroup } from '@o-tempora/shared-types';
 
-export const CONFLICT_CATEGORIES = [
+// Events lane's curation taxonomy, matching `data/raw/events-curated.raw.json`
+// (`meta.categories`). Simplified to `EventCategoryGroup` when building the
+// shipped web dataset.
+export const EVENT_CATEGORIES = [
   'war',
   'military-operation',
   'revolution',
   'rebellion',
   'coup-d-etat',
   'war-of-independence',
-] as const;
-
-export type ConflictCategory = (typeof CONFLICT_CATEGORIES)[number];
-
-// Milestones lane's curation taxonomy, taken verbatim from the hand-curated
-// source's `meta.categories` (`data/raw/milestones-curated.raw.json`).
-// Simplified to `MilestoneCategoryGroup` when building the shipped web dataset.
-export const MILESTONE_CATEGORIES = [
   'science-theory',
   'medicine-health',
   'public-health',
@@ -39,12 +34,19 @@ export const MILESTONE_CATEGORIES = [
   'archaeology-anthropology',
 ] as const;
 
-export type MilestoneCategory = (typeof MILESTONE_CATEGORIES)[number];
+export type EventCategory = (typeof EVENT_CATEGORIES)[number];
 
-export const MILESTONE_CATEGORY_TO_GROUP: Record<
-  MilestoneCategory,
-  MilestoneCategoryGroup
+export const EVENT_CATEGORY_TO_GROUP: Record<
+  EventCategory,
+  EventCategoryGroup
 > = {
+  war: 'conflicts',
+  'military-operation': 'conflicts',
+  revolution: 'conflicts',
+  rebellion: 'conflicts',
+  'coup-d-etat': 'conflicts',
+  'war-of-independence': 'conflicts',
+
   'science-theory': 'science-innovation',
   'medicine-health': 'science-innovation',
   communication: 'science-innovation',

@@ -33,10 +33,7 @@ import {
   withProfileFlags,
   writeProfiles,
 } from './profiles.ts';
-import {
-  assignConflictsMilestonesRows,
-  assignPersonRows,
-} from './row-assignment.ts';
+import { assignEventRows, assignPersonRows } from './row-assignment.ts';
 import {
   buildDetailBuckets,
   splitCoreAndExtended,
@@ -69,8 +66,7 @@ export interface BuildDatasetResult {
   skipped: boolean;
   counts?: {
     people: number;
-    conflicts: number;
-    milestones: number;
+    events: number;
     profilesEn: number;
     profilesRu: number;
   };
@@ -154,29 +150,23 @@ async function writeMarkDatasets(
     datasets.people,
     DETAIL_LEVEL_FAME_SCORE_FLOORS.people[1],
   );
-  const conflicts = splitCoreAndExtended(
-    datasets.conflicts,
-    DETAIL_LEVEL_FAME_SCORE_FLOORS.conflicts[1],
-  );
-  const milestones = splitCoreAndExtended(
-    datasets.milestones,
-    DETAIL_LEVEL_FAME_SCORE_FLOORS.milestones[1],
+  const events = splitCoreAndExtended(
+    datasets.events,
+    DETAIL_LEVEL_FAME_SCORE_FLOORS.events[1],
   );
   const core: MarkDataset = {
     people: people.core,
-    conflicts: conflicts.core,
-    milestones: milestones.core,
+    events: events.core,
   };
   const extended: MarkDataset = {
     people: people.extended,
-    conflicts: conflicts.extended,
-    milestones: milestones.extended,
+    events: events.extended,
   };
   await writeDataset(outputDir, `marks.core${suffix}.json`, core);
   await writeDataset(outputDir, `marks.extended${suffix}.json`, extended);
   log(
-    `  -> marks.core${suffix}.json: ${core.people.length}p/${core.conflicts.length}c/${core.milestones.length}m, ` +
-      `marks.extended${suffix}.json: ${extended.people.length}p/${extended.conflicts.length}c/${extended.milestones.length}m`,
+    `  -> marks.core${suffix}.json: ${core.people.length}p/${core.events.length}e, ` +
+      `marks.extended${suffix}.json: ${extended.people.length}p/${extended.events.length}e`,
   );
 }
 
@@ -212,23 +202,13 @@ export async function buildDataset({
   }
 
   const subjectInputs = statSubjectInputs(rawDir);
-  const {
-    people,
-    peopleRu,
-    conflicts,
-    conflictsRu,
-    milestones,
-    milestonesRu,
-    reports,
-    subjects,
-  } = assembleEntities({ rawDir });
+  const { people, peopleRu, events, eventsRu, reports, subjects } =
+    assembleEntities({ rawDir });
 
   logReport(log, 'people (en)', people.length, reports.people);
   logReport(log, 'people (ru)', peopleRu.length, reports.peopleRu);
-  logReport(log, 'conflicts (en)', conflicts.length, reports.conflicts);
-  logReport(log, 'conflicts (ru)', conflictsRu.length, reports.conflictsRu);
-  logReport(log, 'milestones (en)', milestones.length, reports.milestones);
-  logReport(log, 'milestones (ru)', milestonesRu.length, reports.milestonesRu);
+  logReport(log, 'events (en)', events.length, reports.events);
+  logReport(log, 'events (ru)', eventsRu.length, reports.eventsRu);
 
   writeSubjectsCache(
     subjects,
@@ -246,35 +226,17 @@ export async function buildDataset({
   const peopleWithRows = withRows(peopleFlagged, personRowOf);
   const peopleRuWithRows = withRows(peopleRuFlagged, personRowOf);
 
-  // Conflicts and Milestones share the same row space. Reserve room for the widest
-  // label across locales so row identities can stay shared.
-  const conflictsFlagged = withProfileFlags(conflicts, profiles);
-  const conflictsRuFlagged = withProfileFlags(conflictsRu, profilesRu);
-  const milestonesFlagged = withProfileFlags(milestones, profiles);
-  const milestonesRuFlagged = withProfileFlags(milestonesRu, profilesRu);
-  const eventsRowOf = assignConflictsMilestonesRows(
-    conflictsFlagged,
-    milestonesFlagged,
-    conflictsRuFlagged,
-    milestonesRuFlagged,
-  );
-  const conflictsWithRows = withRows(conflictsFlagged, eventsRowOf);
-  const conflictsRuWithRows = withRows(conflictsRuFlagged, eventsRowOf);
-  const milestonesWithRows = withRows(milestonesFlagged, eventsRowOf);
-  const milestonesRuWithRows = withRows(milestonesRuFlagged, eventsRowOf);
+  // Reserve room for the widest label across locales so row identities can stay shared.
+  const eventsFlagged = withProfileFlags(events, profiles);
+  const eventsRuFlagged = withProfileFlags(eventsRu, profilesRu);
+  const eventsRowOf = assignEventRows(eventsFlagged, eventsRuFlagged);
+  const eventsWithRows = withRows(eventsFlagged, eventsRowOf);
+  const eventsRuWithRows = withRows(eventsRuFlagged, eventsRowOf);
 
   await cleanStaleTopLevelDatasets(outputDir);
 
-  const allEn = [
-    ...peopleWithRows,
-    ...conflictsWithRows,
-    ...milestonesWithRows,
-  ];
-  const allRu = [
-    ...peopleRuWithRows,
-    ...conflictsRuWithRows,
-    ...milestonesRuWithRows,
-  ];
+  const allEn = [...peopleWithRows, ...eventsWithRows];
+  const allRu = [...peopleRuWithRows, ...eventsRuWithRows];
 
   const enrichedProfiles = enrichProfilesWithDetails(profiles, allEn);
   const enrichedProfilesRu = enrichProfilesWithDetails(profilesRu, allRu);
@@ -302,8 +264,7 @@ export async function buildDataset({
     '',
     {
       people: peopleWithRows.map(stripDetailFields),
-      conflicts: conflictsWithRows.map(stripDetailFields),
-      milestones: milestonesWithRows.map(stripDetailFields),
+      events: eventsWithRows.map(stripDetailFields),
     },
     log,
   );
@@ -312,8 +273,7 @@ export async function buildDataset({
     '.ru',
     {
       people: peopleRuWithRows.map(stripDetailFields),
-      conflicts: conflictsRuWithRows.map(stripDetailFields),
-      milestones: milestonesRuWithRows.map(stripDetailFields),
+      events: eventsRuWithRows.map(stripDetailFields),
     },
     log,
   );
@@ -328,8 +288,7 @@ export async function buildDataset({
     skipped: false,
     counts: {
       people: people.length,
-      conflicts: conflicts.length,
-      milestones: milestones.length,
+      events: events.length,
       profilesEn: enrichedProfiles.size,
       profilesRu: enrichedProfilesRu.size,
     },

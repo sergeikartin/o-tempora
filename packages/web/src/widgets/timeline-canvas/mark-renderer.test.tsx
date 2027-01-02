@@ -1,9 +1,9 @@
 import { cleanup, render } from '@testing-library/react';
 import { afterEach, describe, expect, test } from 'vitest';
 import { HIT_AREA_PADDING_PX } from '../../shared/config';
-import type { Conflict, Person } from '../../shared/types';
-import { ConflictsMilestonesLane } from './ConflictsMilestonesLane';
-import cmStyles from './ConflictsMilestonesLane.module.css';
+import type { HistoricalEvent, Person } from '../../shared/types';
+import { EventsLane } from './EventsLane';
+import eventsStyles from './EventsLane.module.css';
 import {
   buildPersonLayout,
   buildRangeAndPointLayout,
@@ -53,21 +53,23 @@ const aristotle: Person = {
   tagline: '4th-century BCE Classical Greek philosopher and polymath',
 };
 
-const koreanWar: Conflict = {
+const koreanWar: HistoricalEvent = {
   id: 'Q8214',
   slug: 'Q8214',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
+  categoryGroup: 'conflicts',
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
 };
 
-const battleOfMegiddo: Conflict = {
+const battleOfMegiddo: HistoricalEvent = {
   id: 'Q217799',
   slug: 'Q217799',
   name: 'Battle of Megiddo',
   at: { year: -1457 },
+  categoryGroup: 'conflicts',
   regionTags: ['western-asia'],
   fameScore: 120,
   tagline: 'ancient battle',
@@ -88,7 +90,6 @@ const samplePerson: PersonLayout = {
 
 const sampleRange: RangeLayout = {
   id: 'r1',
-  kind: 'conflict',
   name: 'Hundred Years War',
   lines: ['Hundred', 'Years War'],
   x1: 20,
@@ -105,7 +106,6 @@ const sampleRange: RangeLayout = {
 
 const samplePoint: PointLayout = {
   id: 'pt1',
-  kind: 'milestone',
   lines: ['Printing', 'Press'],
   x: 100,
   hitX1: 95,
@@ -327,7 +327,7 @@ describe('approximate date outward tapering dots', () => {
       },
     };
     const { scale } = buildXScale(2);
-    const { personRowFor } = computeRowAssignment([buddha], [], []);
+    const { personRowFor } = computeRowAssignment([buddha], []);
     const layout = buildPersonLayout([buddha], scale, personRowFor);
 
     const templated = parseFragment(
@@ -366,12 +366,10 @@ describe('renderMarksHtml structural equivalence with live lane joins', () => {
     const { personRowFor, eventsRowFor } = computeRowAssignment(
       [aristotle],
       [koreanWar],
-      [],
     );
     const personLayout = buildPersonLayout([aristotle], scale, personRowFor);
     const { rangeLayout } = buildRangeAndPointLayout(
       [koreanWar],
-      [],
       scale,
       eventsRowFor,
     );
@@ -379,7 +377,7 @@ describe('renderMarksHtml structural equivalence with live lane joins', () => {
     expect(renderMarksHtml(PERSON_MARK, personLayout, peopleStyles)).toContain(
       'Aristotle',
     );
-    expect(renderMarksHtml(RANGE_MARK, rangeLayout, cmStyles)).toContain(
+    expect(renderMarksHtml(RANGE_MARK, rangeLayout, eventsStyles)).toContain(
       'Korean War',
     );
   });
@@ -387,7 +385,7 @@ describe('renderMarksHtml structural equivalence with live lane joins', () => {
   test('a person mark matches PeopleLane', () => {
     const people = [aristotle];
     const { scale } = buildXScale(2);
-    const { personRowFor } = computeRowAssignment(people, [], []);
+    const { personRowFor } = computeRowAssignment(people, []);
     const layout = buildPersonLayout(people, scale, personRowFor);
 
     const templated = parseFragment(
@@ -407,29 +405,23 @@ describe('renderMarksHtml structural equivalence with live lane joins', () => {
     );
   });
 
-  test('a range mark (a Conflict period) matches ConflictsMilestonesLane', () => {
-    const conflicts = [koreanWar];
+  test('a range mark (a period Event) matches EventsLane', () => {
+    const events = [koreanWar];
     const { scale } = buildXScale(2);
-    const { eventsRowFor } = computeRowAssignment([], conflicts, []);
+    const { eventsRowFor } = computeRowAssignment([], events);
     const { rangeLayout } = buildRangeAndPointLayout(
-      conflicts,
-      [],
+      events,
       scale,
       eventsRowFor,
     );
 
     const templated = parseFragment(
-      renderMarksHtml(RANGE_MARK, rangeLayout, cmStyles),
+      renderMarksHtml(RANGE_MARK, rangeLayout, eventsStyles),
     ).querySelector('.d3-range');
     expect(templated).toBeTruthy();
 
     const { container } = render(
-      <ConflictsMilestonesLane
-        conflicts={conflicts}
-        milestones={[]}
-        xScale={scale}
-        eventsRowFor={eventsRowFor}
-      />,
+      <EventsLane events={events} xScale={scale} eventsRowFor={eventsRowFor} />,
     );
     const live = container.querySelector('.d3-range');
     expect(live).toBeTruthy();
@@ -440,29 +432,23 @@ describe('renderMarksHtml structural equivalence with live lane joins', () => {
     );
   });
 
-  test('a point mark (a ConflictEvent) matches ConflictsMilestonesLane', () => {
-    const conflicts = [battleOfMegiddo];
+  test('a point mark (a point Event) matches EventsLane', () => {
+    const events = [battleOfMegiddo];
     const { scale } = buildXScale(2);
-    const { eventsRowFor } = computeRowAssignment([], conflicts, []);
+    const { eventsRowFor } = computeRowAssignment([], events);
     const { pointLayout } = buildRangeAndPointLayout(
-      conflicts,
-      [],
+      events,
       scale,
       eventsRowFor,
     );
 
     const templated = parseFragment(
-      renderMarksHtml(POINT_MARK, pointLayout, cmStyles),
+      renderMarksHtml(POINT_MARK, pointLayout, eventsStyles),
     ).querySelector('.d3-point-group');
     expect(templated).toBeTruthy();
 
     const { container } = render(
-      <ConflictsMilestonesLane
-        conflicts={conflicts}
-        milestones={[]}
-        xScale={scale}
-        eventsRowFor={eventsRowFor}
-      />,
+      <EventsLane events={events} xScale={scale} eventsRowFor={eventsRowFor} />,
     );
     const live = container.querySelector('.d3-point-group');
     expect(live).toBeTruthy();

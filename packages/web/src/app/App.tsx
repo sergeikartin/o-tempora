@@ -195,8 +195,7 @@ function AppContent({ datasetLoader = defaultDatasetLoader }: AppProps) {
           >
             <TimelineCanvas
               people={datasets.people}
-              conflicts={datasets.conflicts}
-              milestones={datasets.milestones}
+              events={datasets.events}
               filters={activeFilters}
               onClearFilters={timelineFilters.clearAll}
               onEntityClick={openMark}

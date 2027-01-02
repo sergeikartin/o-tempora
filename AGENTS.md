@@ -4,7 +4,7 @@
 Provide concise, focused responses. Skip non-essential context, and keep examples minimal.
 
 ## Project Overview
-Read-only interactive timeline of world history with People, Conflicts, and Milestones lanes built from a static dataset.
+Read-only interactive timeline of world history with People and Events lanes built from a static dataset.
 
 ## Packages
 

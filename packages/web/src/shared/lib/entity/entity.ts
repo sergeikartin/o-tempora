@@ -1,15 +1,10 @@
-import {
-  CONFLICT_COLOR,
-  DOMAIN_COLORS,
-  MILESTONE_CATEGORY_GROUP_COLORS,
-} from '../../config';
-import type { Conflict, MarkDataset, Milestone, Person } from '../../types';
+import { DOMAIN_COLORS, EVENT_CATEGORY_GROUP_COLORS } from '../../config';
+import type { HistoricalEvent, MarkDataset, Person } from '../../types';
 import type { SelectedEntityRef } from './ref';
 
 export type TimelineEntity =
   | { entityType: 'person'; entity: Person }
-  | { entityType: 'conflict'; entity: Conflict }
-  | { entityType: 'milestone'; entity: Milestone };
+  | { entityType: 'event'; entity: HistoricalEvent };
 
 export function findEntity(
   datasets: MarkDataset,
@@ -22,13 +17,9 @@ export function findEntity(
     const entity = datasets.people.find(matches);
     if (entity) return { entityType: 'person', entity };
   }
-  if (!entityType || entityType === 'conflict') {
-    const entity = datasets.conflicts.find(matches);
-    if (entity) return { entityType: 'conflict', entity };
-  }
-  if (!entityType || entityType === 'milestone') {
-    const entity = datasets.milestones.find(matches);
-    if (entity) return { entityType: 'milestone', entity };
+  if (!entityType || entityType === 'event') {
+    const entity = datasets.events.find(matches);
+    if (entity) return { entityType: 'event', entity };
   }
   return null;
 }
@@ -37,9 +28,7 @@ export function entityColor(target: TimelineEntity): string {
   switch (target.entityType) {
     case 'person':
       return DOMAIN_COLORS[target.entity.occupationDomain];
-    case 'conflict':
-      return CONFLICT_COLOR;
-    case 'milestone':
-      return MILESTONE_CATEGORY_GROUP_COLORS[target.entity.categoryGroup];
+    case 'event':
+      return EVENT_CATEGORY_GROUP_COLORS[target.entity.categoryGroup];
   }
 }

@@ -1,12 +1,16 @@
 # O Tempora
 
-An interactive timeline of world history — People, Conflicts, and Milestones lanes, built as a static dataset.
+An interactive timeline of world history — People and Events lanes, built as a static dataset.
 
 ## Language
 
-**Conflict Category**:
-A curator-assigned classification for an entry in the Conflicts lane, such as war, rebellion or coup d’état.
-_Avoid_: Category (bare — ambiguous with Milestone Category), occupation domain, tag, type (for this specific field)
+**Event Category**:
+A curator-assigned leaf classification for an entry in the **Events** lane (e.g., `war`, `battle`, `medicine-health`, `commerce-finance`), validated in the pipeline. Each belongs to one **Event Category Group**.
+_Avoid_: Category (bare — ambiguous with **Occupation Domain**), Conflict Category, Milestone Category, Discovery Category
+
+**Event Category Group**:
+One of three groupings of **Event Category** values — Conflicts, Science & Innovation, and Society & Culture — used for the Events palette, Profile/Overview Masthead labels, and Events filter pills.
+_Avoid_: Category Group (bare), Milestone Category Group, Milestone Group
 
 **Tagline**:
 A short Wikidata description shown below an entity’s name, such as “American physicist”.
@@ -16,20 +20,12 @@ _Avoid_: Description (a different field), subtitle, blurb
 The Wikipedia lead paragraph shown on an **Overview Page** when an entity has no **Profile** in the visitor’s **Locale**.
 _Avoid_: Summary, extract, blurb (bare — ambiguous with Tagline)
 
-**Milestone Category**:
-A curator-assigned classification for a Milestone, such as medicine and health or commerce and finance. Each belongs to one **Milestone Category Group**.
-_Avoid_: Category (bare), conflict category (for this specific field), Discovery Category
-
-**Milestone Category Group**:
-One of two groupings of **Milestone Category** values, Science & Innovation and Society & Culture, used for the Milestones palette and filters.
-_Avoid_: Category Group (bare — Milestones-only), Milestone Group
-
 **Occupation Domain**:
 A Pantheon occupation grouping for People, such as Arts or Sports, used for mark colors and the Occupation filter.
-_Avoid_: Category, occupation category, conflict category, milestone category (for this specific field), Legend (the pills are a filter, not a color key)
+_Avoid_: Category, occupation category, event category (for this specific field), Legend (the pills are a filter, not a color key)
 
 **Region** (filter):
-A UN M49 subregion used to tag and filter entities across all three **Lane**s. People are tagged by birthplace and place of death, while Conflicts and Milestones are tagged by the present-day regions associated with their countries.
+A UN M49 subregion used to tag and filter entities across both **Lane**s. People are tagged by birthplace and place of death, while Events are tagged by the present-day regions associated with their countries.
 _Avoid_: geography filter, area filter, macro-region/sub-region
 
 **Mark**:
@@ -37,15 +33,15 @@ One entity’s visual representation on the timeline. A rounded line represents 
 _Avoid_: Lifespan (that is `Person.lifespan`'s field name, not the rendered shape), marker, item (too generic)
 
 **Fame Score**:
-A numeric measure that determines pipeline tiering (`marks.core` vs `marks.extended`), Search ranking tie-breaks, and places higher-scoring marks nearer the Year Axis. People use Pantheon HPI, and Conflicts and Milestones share a score based on Wikidata sitelinks and Wikimedia pageviews.
+A numeric measure that determines pipeline tiering (`marks.core` vs `marks.extended`), Search ranking tie-breaks, and places higher-scoring marks nearer the Year Axis. People use Pantheon HPI, and Events use a score based on Wikidata sitelinks and Wikimedia pageviews.
 _Avoid_: Importance score, significance score, popularity score
 
 **Lane**:
-One of the three content divisions, People, Conflicts or Milestones. Conflicts and Milestones share a visual band on the timeline.
-_Avoid_: track, Wars & Conflicts, Events & Inventions, wars, discoveries, events (as a lane name)
+One of the two content divisions, People or Events. Events span three **Event Category Group**s (Conflicts, Science & Innovation, Society & Culture).
+_Avoid_: track, Conflicts lane, Milestones lane, Wars & Conflicts, Events & Inventions, wars, discoveries
 
 **Minimap**:
-The overview and navigation control for the full pannable timeline. It shows **Row Depth** for People above the center line and Conflicts and Milestones below it, with a rectangle for the **Viewport Range**.
+The overview and navigation control for the full pannable timeline. It shows **Row Depth** for People above the center line and Events below it, with a rectangle for the **Viewport Range**.
 _Avoid_: Mountain Profile, density chart, sparkline (bare)
 
 **Scrubber**:
@@ -57,7 +53,7 @@ The strip above the Global Timeline, **Profile Page**s, and **Overview Page**s. 
 _Avoid_: header, toolbar, navbar, sidebar
 
 **Filters Panel**:
-The panel for applying Occupation, Region, and Conflicts & Milestones filters. It opens from the **Top Bar** as a popover on desktop and a bottom sheet on phones.
+The panel for applying Occupation, Region, and Events filters. It opens from the **Top Bar** as a popover on desktop and a bottom sheet on phones.
 _Avoid_: filter drawer, sidebar, filter menu
 
 **Row Depth**:
@@ -89,7 +85,7 @@ The pipeline’s four-tier fame-score thresholds (`Legendary`, `Mainstream`, `Sp
 _Avoid_: Data Depth, Payload Tier, Fame Tier, Fame Level
 
 **Search**:
-A global case-insensitive substring search of entity names and **Tagline**s across all ~4,600 entities (`marks.core` + `marks.extended`) and all three **Lane**s in the active **Locale**, independent of active Timeline filters. Curated **Profile**s rank ahead of unprofiled entries of comparable match quality and carry a subtle Profile badge; selecting a result navigates directly to its **Profile Page** (`/<slug>/`) or **Overview Page** (`/entry/?s=<slug>`).
+A global case-insensitive substring search of entity names and **Tagline**s across all ~4,600 entities (`marks.core` + `marks.extended`) and both **Lane**s in the active **Locale**, independent of active Timeline filters. Curated **Profile**s rank ahead of unprofiled entries of comparable match quality and carry a subtle Profile badge; selecting a result navigates directly to its **Profile Page** (`/<slug>/`) or **Overview Page** (`/entry/?s=<slug>`).
 _Avoid_: filter, lookup, autocomplete
 
 **Landing Page**:
@@ -97,11 +93,11 @@ The introductory page at the root of each **Locale** (`/`, `/ru/`). Its header h
 _Avoid_: home page (ambiguous with the language switcher), splash, intro, onboarding
 
 **Slug**:
-The readable entity identifier in a **Profile Page** URL, **Overview Page** query (`?s=<slug>`), or timeline **Entity Link** (`?e=<slug>`), such as `cnut-the-great`. It is unique across all three **Lane**s and shared across **Locale**s.
+The readable entity identifier in a **Profile Page** URL, **Overview Page** query (`?s=<slug>`), or timeline **Entity Link** (`?e=<slug>`), such as `cnut-the-great`. It is unique across both **Lane**s and shared across **Locale**s.
 _Avoid_: permalink, handle, key (bare — ambiguous with `id`)
 
 **Entity Link**:
-A timeline URL (`/timeline/?e=<slug>` or `/ru/timeline/?e=<slug>`) that activates the era-highlighting lens for any entity (profiled or unprofiled): centering the timeline on `<slug>`, drawing a shaded vertical band with two dashed boundary lines across all lanes for periods (or a crisp vertical line for single-year Milestones), pinning `<slug>`’s mark visible, and showing a dismissible era banner with a link back to the entity’s page.
+A timeline URL (`/timeline/?e=<slug>` or `/ru/timeline/?e=<slug>`) that activates the era-highlighting lens for any entity (profiled or unprofiled): centering the timeline on `<slug>`, drawing a shaded vertical band with two dashed boundary lines across all lanes for periods (or a crisp vertical line for single-year Events), pinning `<slug>`’s mark visible, and showing a dismissible era banner with a link back to the entity’s page.
 _Avoid_: deep link, permalink, share link, shareable state
 
 **Profile Anchor**:
@@ -113,11 +109,11 @@ A documented historical connection shown on the **Landing Page** as a sentence a
 _Avoid_: starting point, example, demo, tour (curated narrated tours are out of scope), fun fact
 
 **Profile**:
-A curated editorial piece about one Person, Conflict, or Milestone, with an overview, **Key Moments**, **Interesting Facts** and **Connections** (plus precomputed incoming backlinks). Presented on a dedicated **Profile Page**.
+A curated editorial piece about one Person or Event, with an overview, **Key Moments**, **Interesting Facts** and **Connections** (plus precomputed incoming backlinks). Presented on a dedicated **Profile Page**.
 _Avoid_: Description (a different field — Wikipedia's lead paragraph), bio, extract, summary, page
 
 **Profile Page**:
-The dedicated canonical reading view for any curated entity (Person, Conflict, or Milestone) at `/<slug>/` (English) or `/ru/<slug>/` (Russian). It pairs a Masthead, **Key Moments**, **Interesting Facts**, a sticky contextual timeline (`ProfileTimeline`), contemporaries and **Connections** (5-band Generational Arc for People; People Alive Then grouped by Occupation Domain for Conflicts/Milestones), filtered World Events, and a compact attribution footer.
+The dedicated canonical reading view for any curated entity (Person or Event) at `/<slug>/` (English) or `/ru/<slug>/` (Russian). It pairs a Masthead, **Key Moments**, **Interesting Facts**, a sticky contextual timeline (`ProfileTimeline`), contemporaries and **Connections** (5-band Generational Arc for People; People Alive Then grouped by Occupation Domain for Events), filtered World Events, and a compact attribution footer.
 _Avoid_: bio page, person drawer, detail view
 
 **Overview Page**:
@@ -126,7 +122,7 @@ _Avoid_: detail panel, sidebar drawer, stub page
 
 **Key Moment**:
 A dated episode in a **Profile**, presented with a short title and paragraph.
-_Avoid_: milestone (bare — a lane), highlight, chapter
+_Avoid_: milestone (bare), highlight, chapter
 
 **Interesting Fact**:
 A documented, fascinating, memorable detail (well-known or little-known) in a **Profile** that helps visitors remember the subject. Legends carry a label.

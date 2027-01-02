@@ -2,16 +2,16 @@
 
 ## Conflict starts in the wrong year
 
-Check `period.start.year` in the published Conflicts dataset against the Description and end date. Wikidata’s P585 (point in time) can describe the end or an entire century. For example, it places the American Civil War in 1865 while P580 gives its 1861 start.
+Check `period.start.year` in the published Events dataset against the Description and end date. Wikidata’s P585 (point in time) can describe the end or an entire century. For example, it places the American Civil War in 1865 while P580 gives its 1861 start.
 
-In `packages/data-pipeline/src/fetch/queries/curated-enrichment.ts`, keep P580 before P585 in `CONFLICT_DATE_PROPERTIES` (which drives both the date and precision `COALESCE`). From the repo root, refresh the Conflicts lane, then rebuild the data.
+In `packages/data-pipeline/src/fetch/queries/curated-enrichment.ts`, keep P580 before P585 in `CONFLICT_DATE_PROPERTIES` (used whenever `categoryGroup === 'conflicts'`, driving both the date and precision `COALESCE`). From the repo root, refresh the Events lane, then rebuild the data.
 
 ```sh
-npm run fetch --workspace packages/data-pipeline -- --lane=conflicts
+npm run fetch --workspace packages/data-pipeline -- --lane=events
 npm run build-data --workspace packages/data-pipeline
 ```
 
-To refresh only enrichment, run `NODE_USE_ENV_PROXY=1 node src/fetch/fetch-curated-enrichment.ts --lane=conflicts` from `packages/data-pipeline` before building. Spot-check dates for newly curated conflicts.
+To refresh only enrichment, run `NODE_USE_ENV_PROXY=1 node src/fetch/fetch-curated-enrichment.ts --lane=events` from `packages/data-pipeline` before building. Spot-check dates for newly curated conflicts.
 
 ## Hydration mismatch in dev
 

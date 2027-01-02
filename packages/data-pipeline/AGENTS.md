@@ -6,7 +6,7 @@ Offline Node.js/TypeScript pipeline: `Fetch → Score and Tag → Output`. Commi
 
 Scripts live in `package.json`; run from the repo root with `npm run <script> --workspace packages/data-pipeline`. Not obvious from `package.json`:
 
-- `fetch` — accepts `-- --lane=<people|conflicts|milestones>` and/or `-- --qids=Q1,Q2`. Run one fetch at a time to respect Wikipedia rate limits.
+- `fetch` — accepts `-- --lane=<people|events>` and/or `-- --qids=Q1,Q2`. Run one fetch at a time to respect Wikipedia rate limits.
 - `build-data` / `ensure-data` — builds datasets, Detail buckets, and approved Profiles into `dist/data/`; `ensure-data` skips when fresh against `data/raw/`, `src/`, and `shared-types`.
 - `profiles` — Profile authoring/translation CLI (`-- --help` lists subcommands); read [docs/profiles.md](docs/profiles.md) before running.
 - `lint` / `lint:fix` — runs package-root Biome config.

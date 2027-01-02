@@ -1,9 +1,8 @@
 import { Fragment, useMemo, useRef } from 'react';
 import {
-  CONFLICT_COLOR,
   createLinearScale,
   DOMAIN_COLORS,
-  MILESTONE_CATEGORY_GROUP_COLORS,
+  EVENT_CATEGORY_GROUP_COLORS,
   PERIOD_LINE_HEIGHT,
   timelineHref,
 } from '../../shared/config';
@@ -56,14 +55,14 @@ function pickTrackY(
 
 interface PanoramaMark {
   slug: string;
-  kind: 'person' | 'conflict' | 'milestone';
+  kind: 'person' | 'event';
   startYear: number;
   endYear?: number;
   color: string;
 }
 
 // Sparse landmark specimen marks anchoring antiquity through the 20th century
-// across all three lanes, combined with the 5 featured profiles below.
+// across both lanes, combined with the 5 featured profiles below.
 const LANDMARK_PANORAMA_MARKS: readonly PanoramaMark[] = [
   {
     slug: 'cleopatra',
@@ -81,9 +80,9 @@ const LANDMARK_PANORAMA_MARKS: readonly PanoramaMark[] = [
   },
   {
     slug: 'founding-of-baghdad',
-    kind: 'milestone',
+    kind: 'event',
     startYear: 762,
-    color: MILESTONE_CATEGORY_GROUP_COLORS['social-culture'],
+    color: EVENT_CATEGORY_GROUP_COLORS['social-culture'],
   },
   {
     slug: 'leonardo-da-vinci',
@@ -101,16 +100,16 @@ const LANDMARK_PANORAMA_MARKS: readonly PanoramaMark[] = [
   },
   {
     slug: 'french-revolution',
-    kind: 'conflict',
+    kind: 'event',
     startYear: 1789,
     endYear: 1799,
-    color: CONFLICT_COLOR,
+    color: EVENT_CATEGORY_GROUP_COLORS.conflicts,
   },
   {
     slug: 'periodic-table',
-    kind: 'milestone',
+    kind: 'event',
     startYear: 1869,
-    color: MILESTONE_CATEGORY_GROUP_COLORS['science-innovation'],
+    color: EVENT_CATEGORY_GROUP_COLORS['science-innovation'],
   },
   {
     slug: 'marie-curie',
@@ -121,23 +120,23 @@ const LANDMARK_PANORAMA_MARKS: readonly PanoramaMark[] = [
   },
   {
     slug: 'discovery-of-x-rays',
-    kind: 'milestone',
+    kind: 'event',
     startYear: 1895,
-    color: MILESTONE_CATEGORY_GROUP_COLORS['science-innovation'],
+    color: EVENT_CATEGORY_GROUP_COLORS['science-innovation'],
   },
   {
     slug: 'world-war-i',
-    kind: 'conflict',
+    kind: 'event',
     startYear: 1914,
     endYear: 1918,
-    color: CONFLICT_COLOR,
+    color: EVENT_CATEGORY_GROUP_COLORS.conflicts,
   },
   {
     slug: 'world-war-ii',
-    kind: 'conflict',
+    kind: 'event',
     startYear: 1939,
     endYear: 1945,
-    color: CONFLICT_COLOR,
+    color: EVENT_CATEGORY_GROUP_COLORS.conflicts,
   },
 ];
 

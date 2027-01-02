@@ -1,14 +1,13 @@
 import { expect, test } from 'vitest';
 import { LANE_CAPTION_GUTTER_PX } from '../../shared/config';
 import { today } from '../../shared/lib/date';
-import type { Conflict, Milestone, Person } from '../../shared/types';
+import type { HistoricalEvent, Person } from '../../shared/types';
 import {
   buildPersonLayout,
   compactRows,
   computeRowAssignment,
   LANE_LEFT_FADE_PX,
-  mapConflicts,
-  mapMilestones,
+  mapEvents,
   mapPeople,
   PINNED_LABEL_INSET_PX,
   pinnedLabelX,
@@ -61,82 +60,85 @@ test('mapPeople offsets startYear/endYear within their year when lifespan dates 
   expect(item?.endYear).toBe(1980);
 });
 
-const conflictWithEndYear: Conflict = {
+const conflictWithEndYear: HistoricalEvent = {
   id: 'Q8214',
   slug: 'Q8214',
   name: 'Korean War',
   period: { start: { year: 1950 }, end: { year: 1953 } },
+  categoryGroup: 'conflicts',
   regionTags: ['eastern-asia'],
   fameScore: 350,
   tagline: 'war on the Korean peninsula',
 };
 
-const conflictZeroWidth: Conflict = {
+const conflictZeroWidth: HistoricalEvent = {
   ...conflictWithEndYear,
   id: 'Q166376',
   name: 'Six-Day War',
   period: { start: { year: 1967 }, end: { year: 1967 } },
 };
 
-const battle: Conflict = {
+const battle: HistoricalEvent = {
   id: 'Q217799',
   slug: 'Q217799',
   name: 'Battle of Megiddo',
   at: { year: -1457 },
+  categoryGroup: 'conflicts',
   regionTags: ['northern-america'],
   fameScore: 250,
   tagline: 'ancient battle',
 };
 
-test('mapConflicts maps a Conflict to a range item (isPoint: false)', () => {
-  const [item] = mapConflicts([conflictWithEndYear]);
+test('mapEvents maps a period Event to a range item (isPoint: false)', () => {
+  const [item] = mapEvents([conflictWithEndYear]);
   expect(item?.isPoint).toBe(false);
   expect(item?.startYear).toBe(1950);
   expect(item?.endYear).toBe(1953);
+  expect(item?.categoryGroup).toBe('conflicts');
   expect(item?.fameScore).toBe(350);
 });
 
-test('mapConflicts widens a zero-width conflict range (start === end) by one year', () => {
-  const [item] = mapConflicts([conflictZeroWidth]);
+test('mapEvents widens a zero-width range Event (start === end) by one year', () => {
+  const [item] = mapEvents([conflictZeroWidth]);
   expect(item?.isPoint).toBe(false);
   expect(item?.startYear).toBe(1967);
   expect(item?.endYear).toBe(1968);
 });
 
-test('mapConflicts maps a ConflictEvent to a point item', () => {
-  const [item] = mapConflicts([battle]);
+test('mapEvents maps a point-in-time conflict Event to a point item', () => {
+  const [item] = mapEvents([battle]);
   expect(item?.isPoint).toBe(true);
   expect(item?.startYear).toBe(-1457);
   expect(item?.endYear).toBe(-1457);
 });
 
-const conflictWithMonths: Conflict = {
+const conflictWithMonths: HistoricalEvent = {
   ...conflictWithEndYear,
   id: 'Q9000',
   name: 'Conflict with known months',
   period: { start: { year: 1950, month: 6 }, end: { year: 1953, month: 7 } },
 };
 
-test('mapConflicts offsets startYear/endYear within their year when period dates carry a month', () => {
-  const [item] = mapConflicts([conflictWithMonths]);
+test('mapEvents offsets startYear/endYear within their year when period dates carry a month', () => {
+  const [item] = mapEvents([conflictWithMonths]);
   expect(item?.startYear).toBeCloseTo(1950 + 5 / 12);
   expect(item?.endYear).toBeCloseTo(1953 + 6 / 12);
 });
 
-const battleWithMonth: Conflict = {
+const battleWithMonth: HistoricalEvent = {
   ...battle,
   id: 'Q9001',
   name: 'Battle with known month',
   at: { year: 1457, month: 4 },
 };
 
-test('mapConflicts offsets a point Conflict within its year when at carries a month', () => {
-  const [item] = mapConflicts([battleWithMonth]);
+test('mapEvents offsets a point Event within its year when at carries a month', () => {
+  const [item] = mapEvents([battleWithMonth]);
   expect(item?.startYear).toBeCloseTo(1457 + 3 / 12);
   expect(item?.endYear).toBe(item?.startYear);
 });
 
-const milestone: Milestone = {
+const printingPress: HistoricalEvent = {
   id: 'Q11042',
   slug: 'Q11042',
   name: 'Printing press',
@@ -147,28 +149,28 @@ const milestone: Milestone = {
   tagline: 'device for applying pressure to transfer ink onto paper',
 };
 
-test('mapMilestones maps a milestone to a point item at its at.year', () => {
-  const [item] = mapMilestones([milestone]);
-  expect(item?.id).toBe(milestone.id);
+test('mapEvents maps a science-innovation point Event to a point item at its at.year', () => {
+  const [item] = mapEvents([printingPress]);
+  expect(item?.id).toBe(printingPress.id);
   expect(item?.name).toBe('Printing press');
   expect(item?.startYear).toBe(1440);
   expect(item?.categoryGroup).toBe('science-innovation');
   expect(item?.fameScore).toBe(386);
 });
 
-const milestoneWithMonth: Milestone = {
-  ...milestone,
+const eventWithMonth: HistoricalEvent = {
+  ...printingPress,
   id: 'Q9002',
-  name: 'Milestone with known month',
+  name: 'Event with known month',
   at: { year: 1440, month: 10 },
 };
 
-test('mapMilestones offsets startYear within its year when at carries a month', () => {
-  const [item] = mapMilestones([milestoneWithMonth]);
+test('mapEvents offsets startYear within its year when at carries a month', () => {
+  const [item] = mapEvents([eventWithMonth]);
   expect(item?.startYear).toBeCloseTo(1440 + 9 / 12);
 });
 
-const blackDeath: Milestone = {
+const blackDeath: HistoricalEvent = {
   id: 'Q42005',
   slug: 'Q42005',
   name: 'Black Death',
@@ -179,20 +181,20 @@ const blackDeath: Milestone = {
   tagline: '1346-1353 pandemic in Eurasia and North Africa',
 };
 
-test('mapMilestones maps a period-shaped milestone to a range item (isPoint: false)', () => {
-  const [item] = mapMilestones([blackDeath]);
+test('mapEvents maps a period-shaped science-innovation Event to a range item (isPoint: false)', () => {
+  const [item] = mapEvents([blackDeath]);
   expect(item?.isPoint).toBe(false);
   expect(item?.startYear).toBe(1346);
   expect(item?.endYear).toBe(1353);
 });
 
-test('mapMilestones widens a zero-width milestone range (start === end) by one year', () => {
-  const zeroWidth: Milestone = {
+test('mapEvents widens a zero-width science-innovation range Event (start === end) by one year', () => {
+  const zeroWidth: HistoricalEvent = {
     ...blackDeath,
     id: 'Q9003',
     period: { start: { year: 1346 }, end: { year: 1346 } },
   };
-  const [item] = mapMilestones([zeroWidth]);
+  const [item] = mapEvents([zeroWidth]);
   expect(item?.isPoint).toBe(false);
   expect(item?.startYear).toBe(1346);
   expect(item?.endYear).toBe(1347);
@@ -201,7 +203,7 @@ test('mapMilestones widens a zero-width milestone range (start === end) by one y
 test('computeRowAssignment gives two time-overlapping people different rows, the more famous one row 0', () => {
   const famous: Person = { ...person, id: 'Q-famous', fameScore: 999, row: 0 };
   const obscure: Person = { ...person, id: 'Q-obscure', fameScore: 1, row: 1 };
-  const rows = computeRowAssignment([famous, obscure], [], []).personRowFor([
+  const rows = computeRowAssignment([famous, obscure], []).personRowFor([
     'Q-famous',
     'Q-obscure',
   ]);
@@ -210,14 +212,13 @@ test('computeRowAssignment gives two time-overlapping people different rows, the
 });
 
 test('computeRowAssignment reads each entry off its own precomputed row, unaffected by fameScore or overlap', () => {
-  const rowedConflict: Conflict = { ...conflictWithEndYear, row: 3 };
-  const rowedMilestone: Milestone = { ...milestone, row: 3 };
+  const rowedConflict: HistoricalEvent = { ...conflictWithEndYear, row: 3 };
+  const rowedPress: HistoricalEvent = { ...printingPress, row: 3 };
   const rows = computeRowAssignment(
     [],
-    [rowedConflict],
-    [rowedMilestone],
-  ).eventsRowFor([rowedConflict.id, rowedMilestone.id]);
-  expect(rows.get(rowedConflict.id)).toBe(rows.get(rowedMilestone.id));
+    [rowedConflict, rowedPress],
+  ).eventsRowFor([rowedConflict.id, rowedPress.id]);
+  expect(rows.get(rowedConflict.id)).toBe(rows.get(rowedPress.id));
 });
 
 test('compactRows re-indexes to consecutive integers starting at 0, in the same relative order as the static rows', () => {

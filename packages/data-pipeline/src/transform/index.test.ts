@@ -2,11 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { type TestContext, test } from 'node:test';
-import {
-  transformConflicts,
-  transformMilestones,
-  transformPeople,
-} from './index.ts';
+import { transformEvents, transformPeople } from './index.ts';
 import { computeFameScore } from './score.ts';
 
 function stubRawFiles(
@@ -106,10 +102,10 @@ function pantheonCsv(...rows: string[]): string {
   return [PANTHEON_HEADER, ...rows].join('\n');
 }
 
-test("transformConflicts computes fameScore via the blend function from the row's sitelinks and the pageviews raw file", (t) => {
+test("transformEvents computes fameScore via the blend function from the row's sitelinks and the pageviews raw file", (t) => {
   stubRawFiles(t, {
-    'conflicts-curated-enriched.raw.json': {
-      conflicts: [
+    'events-curated-enriched.raw.json': {
+      events: [
         {
           id: 'Q2',
           name: 'Peloponnesian War',
@@ -123,24 +119,24 @@ test("transformConflicts computes fameScore via the blend function from the row'
         },
       ],
     },
-    'conflicts-image-attribution.raw.json': {},
-    'conflicts-pageviews.raw.json': { Q2: 4_000_000 },
-    'conflicts-wikipedia-extracts.raw.json': {},
-    'conflicts-wikipedia-extracts.ru.raw.json': {},
+    'events-image-attribution.raw.json': {},
+    'events-pageviews.raw.json': { Q2: 4_000_000 },
+    'events-wikipedia-extracts.raw.json': {},
+    'events-wikipedia-extracts.ru.raw.json': {},
   });
 
-  const [conflict] = transformConflicts();
+  const [event] = transformEvents();
 
   assert.equal(
-    conflict?.fameScore,
+    event?.fameScore,
     computeFameScore({ sitelinks: 80, pageviews: 4_000_000 }),
   );
 });
 
-test('transformConflicts degrades to a sitelinks-only score when the id is absent from the pageviews raw file', (t) => {
+test('transformEvents degrades to a sitelinks-only score when the id is absent from the pageviews raw file', (t) => {
   stubRawFiles(t, {
-    'conflicts-curated-enriched.raw.json': {
-      conflicts: [
+    'events-curated-enriched.raw.json': {
+      events: [
         {
           id: 'Q2',
           name: 'Peloponnesian War',
@@ -154,24 +150,24 @@ test('transformConflicts degrades to a sitelinks-only score when the id is absen
         },
       ],
     },
-    'conflicts-image-attribution.raw.json': {},
-    'conflicts-pageviews.raw.json': {},
-    'conflicts-wikipedia-extracts.raw.json': {},
-    'conflicts-wikipedia-extracts.ru.raw.json': {},
+    'events-image-attribution.raw.json': {},
+    'events-pageviews.raw.json': {},
+    'events-wikipedia-extracts.raw.json': {},
+    'events-wikipedia-extracts.ru.raw.json': {},
   });
 
-  const [conflict] = transformConflicts();
+  const [event] = transformEvents();
 
   assert.equal(
-    conflict?.fameScore,
+    event?.fameScore,
     computeFameScore({ sitelinks: 80, pageviews: 0 }),
   );
 });
 
-test("transformConflicts passes through the Wikipedia extract keyed by the conflict's own id, when present", (t) => {
+test("transformEvents passes through the Wikipedia extract keyed by the event's own id, when present", (t) => {
   stubRawFiles(t, {
-    'conflicts-curated-enriched.raw.json': {
-      conflicts: [
+    'events-curated-enriched.raw.json': {
+      events: [
         {
           id: 'Q2',
           name: 'Peloponnesian War',
@@ -185,26 +181,26 @@ test("transformConflicts passes through the Wikipedia extract keyed by the confl
         },
       ],
     },
-    'conflicts-image-attribution.raw.json': {},
-    'conflicts-pageviews.raw.json': {},
-    'conflicts-wikipedia-extracts.raw.json': {
+    'events-image-attribution.raw.json': {},
+    'events-pageviews.raw.json': {},
+    'events-wikipedia-extracts.raw.json': {
       Q2: 'A war fought between Athens and Sparta for dominance of Greece.',
     },
-    'conflicts-wikipedia-extracts.ru.raw.json': {},
+    'events-wikipedia-extracts.ru.raw.json': {},
   });
 
-  const [conflict] = transformConflicts();
+  const [event] = transformEvents();
 
   assert.equal(
-    conflict?.description,
+    event?.description,
     'A war fought between Athens and Sparta for dominance of Greece.',
   );
 });
 
-test('transformConflicts leaves description undefined when no Wikipedia extract resolved for this id', (t) => {
+test('transformEvents leaves description undefined when no Wikipedia extract resolved for this id', (t) => {
   stubRawFiles(t, {
-    'conflicts-curated-enriched.raw.json': {
-      conflicts: [
+    'events-curated-enriched.raw.json': {
+      events: [
         {
           id: 'Q2',
           name: 'Peloponnesian War',
@@ -218,21 +214,21 @@ test('transformConflicts leaves description undefined when no Wikipedia extract 
         },
       ],
     },
-    'conflicts-image-attribution.raw.json': {},
-    'conflicts-pageviews.raw.json': {},
-    'conflicts-wikipedia-extracts.raw.json': {},
-    'conflicts-wikipedia-extracts.ru.raw.json': {},
+    'events-image-attribution.raw.json': {},
+    'events-pageviews.raw.json': {},
+    'events-wikipedia-extracts.raw.json': {},
+    'events-wikipedia-extracts.ru.raw.json': {},
   });
 
-  const [conflict] = transformConflicts();
+  const [event] = transformEvents();
 
-  assert.equal(conflict?.description, undefined);
+  assert.equal(event?.description, undefined);
 });
 
-test("transformConflicts passes through descriptionRu keyed by the conflict's own id, when the Russian Wikipedia extract pass resolved one", (t) => {
+test("transformEvents passes through descriptionRu keyed by the event's own id, when the Russian Wikipedia extract pass resolved one", (t) => {
   stubRawFiles(t, {
-    'conflicts-curated-enriched.raw.json': {
-      conflicts: [
+    'events-curated-enriched.raw.json': {
+      events: [
         {
           id: 'Q2',
           name: 'Peloponnesian War',
@@ -246,23 +242,23 @@ test("transformConflicts passes through descriptionRu keyed by the conflict's ow
         },
       ],
     },
-    'conflicts-image-attribution.raw.json': {},
-    'conflicts-pageviews.raw.json': {},
-    'conflicts-wikipedia-extracts.raw.json': {},
-    'conflicts-wikipedia-extracts.ru.raw.json': {
+    'events-image-attribution.raw.json': {},
+    'events-pageviews.raw.json': {},
+    'events-wikipedia-extracts.raw.json': {},
+    'events-wikipedia-extracts.ru.raw.json': {
       Q2: 'Война между Афинами и Спартой.',
     },
   });
 
-  const [conflict] = transformConflicts();
+  const [event] = transformEvents();
 
-  assert.equal(conflict?.descriptionRu, 'Война между Афинами и Спартой.');
+  assert.equal(event?.descriptionRu, 'Война между Афинами и Спартой.');
 });
 
-test('transformConflicts passes through nameRu/taglineRu when the enrichment file resolved them', (t) => {
+test('transformEvents passes through nameRu/taglineRu when the enrichment file resolved them', (t) => {
   stubRawFiles(t, {
-    'conflicts-curated-enriched.raw.json': {
-      conflicts: [
+    'events-curated-enriched.raw.json': {
+      events: [
         {
           id: 'Q6534',
           name: 'French Revolution',
@@ -279,25 +275,25 @@ test('transformConflicts passes through nameRu/taglineRu when the enrichment fil
         },
       ],
     },
-    'conflicts-image-attribution.raw.json': {},
-    'conflicts-pageviews.raw.json': {},
-    'conflicts-wikipedia-extracts.raw.json': {},
-    'conflicts-wikipedia-extracts.ru.raw.json': {},
+    'events-image-attribution.raw.json': {},
+    'events-pageviews.raw.json': {},
+    'events-wikipedia-extracts.raw.json': {},
+    'events-wikipedia-extracts.ru.raw.json': {},
   });
 
-  const [conflict] = transformConflicts();
+  const [event] = transformEvents();
 
-  assert.equal(conflict?.labelRu, 'Великая французская революция');
+  assert.equal(event?.labelRu, 'Великая французская революция');
   assert.equal(
-    conflict?.taglineRu,
+    event?.taglineRu,
     'период политических и социальных потрясений во Франции',
   );
 });
 
-test("transformConflicts leaves labelRu/taglineRu undefined when the enrichment pass didn't resolve a Russian value", (t) => {
+test("transformEvents leaves labelRu/taglineRu undefined when the enrichment pass didn't resolve a Russian value", (t) => {
   stubRawFiles(t, {
-    'conflicts-curated-enriched.raw.json': {
-      conflicts: [
+    'events-curated-enriched.raw.json': {
+      events: [
         {
           id: 'Q2',
           name: 'Peloponnesian War',
@@ -311,202 +307,48 @@ test("transformConflicts leaves labelRu/taglineRu undefined when the enrichment 
         },
       ],
     },
-    'conflicts-image-attribution.raw.json': {},
-    'conflicts-pageviews.raw.json': {},
-    'conflicts-wikipedia-extracts.raw.json': {},
-    'conflicts-wikipedia-extracts.ru.raw.json': {},
+    'events-image-attribution.raw.json': {},
+    'events-pageviews.raw.json': {},
+    'events-wikipedia-extracts.raw.json': {},
+    'events-wikipedia-extracts.ru.raw.json': {},
   });
 
-  const [conflict] = transformConflicts();
+  const [event] = transformEvents();
 
-  assert.equal(conflict?.labelRu, undefined);
-  assert.equal(conflict?.taglineRu, undefined);
+  assert.equal(event?.labelRu, undefined);
+  assert.equal(event?.taglineRu, undefined);
 });
 
-test('transformMilestones passes through nameRu/taglineRu when the enrichment file resolved them', (t) => {
+test('transformEvents uses fameSitelinks over sitelinks when present and leaves missing tagline undefined for Output to drop', (t) => {
   stubRawFiles(t, {
-    'milestones-curated-enriched.raw.json': {
-      milestones: [
-        {
-          id: 'Q988780',
-          name: 'Electromagnetic induction',
-          nameRu: 'Электромагнитная индукция',
-          year: 1831,
-          category: 'science-theory',
-          tagline: 'production of voltage by a varying magnetic field',
-          taglineRu: 'возникновение электрического тока в замкнутом контуре',
-          sitelinks: 81,
-          wikipediaUrl:
-            'https://en.wikipedia.org/wiki/Electromagnetic_induction',
-          articleUrls: {},
-          countries: [],
-        },
-      ],
-    },
-    'milestones-image-attribution.raw.json': {},
-    'milestones-pageviews.raw.json': {},
-    'milestones-wikipedia-extracts.raw.json': {},
-    'milestones-wikipedia-extracts.ru.raw.json': {},
-  });
-
-  const [milestone] = transformMilestones();
-
-  assert.equal(milestone?.labelRu, 'Электромагнитная индукция');
-  assert.equal(
-    milestone?.taglineRu,
-    'возникновение электрического тока в замкнутом контуре',
-  );
-});
-
-test("transformMilestones computes fameScore via the blend function from the row's sitelinks and the pageviews raw file", (t) => {
-  stubRawFiles(t, {
-    'milestones-curated-enriched.raw.json': {
-      milestones: [
-        {
-          id: 'Q5',
-          name: 'Penicillin',
-          year: 1928,
-          category: 'medicine-health',
-          tagline: '1928 discovery of the antibiotic',
-          sitelinks: 80,
-          wikipediaUrl: 'https://en.wikipedia.org/wiki/Penicillin',
-          articleUrls: {},
-          countries: [],
-        },
-      ],
-    },
-    'milestones-image-attribution.raw.json': {},
-    'milestones-pageviews.raw.json': { Q5: 9_000_000 },
-    'milestones-wikipedia-extracts.raw.json': {},
-    'milestones-wikipedia-extracts.ru.raw.json': {},
-  });
-
-  const [milestone] = transformMilestones();
-
-  assert.equal(
-    milestone?.fameScore,
-    computeFameScore({ sitelinks: 80, pageviews: 9_000_000 }),
-  );
-});
-
-test("transformMilestones passes through the enrichment file's live-fetched tagline (not any curated fallback)", (t) => {
-  stubRawFiles(t, {
-    'milestones-curated-enriched.raw.json': {
-      milestones: [
-        {
-          id: 'Q5',
-          name: 'Penicillin',
-          year: 1928,
-          category: 'medicine-health',
-          tagline:
-            '1928 discovery of an antibiotic produced by Penicillium mould',
-          sitelinks: 80,
-          wikipediaUrl: 'https://en.wikipedia.org/wiki/Penicillin',
-          articleUrls: {},
-          countries: [],
-        },
-      ],
-    },
-    'milestones-image-attribution.raw.json': {},
-    'milestones-pageviews.raw.json': {},
-    'milestones-wikipedia-extracts.raw.json': {},
-    'milestones-wikipedia-extracts.ru.raw.json': {},
-  });
-
-  const [milestone] = transformMilestones();
-
-  assert.equal(
-    milestone?.tagline,
-    '1928 discovery of an antibiotic produced by Penicillium mould',
-  );
-});
-
-test("transformMilestones leaves tagline undefined when the enrichment pass couldn't resolve one (Output drops it, not Transform)", (t) => {
-  stubRawFiles(t, {
-    'milestones-curated-enriched.raw.json': {
-      milestones: [
+    'events-curated-enriched.raw.json': {
+      events: [
         {
           id: 'Q6',
           name: 'Some Obscure Invention',
           year: 1900,
           category: 'science-theory',
           sitelinks: 40,
+          fameSitelinks: 120,
           wikipediaUrl: 'https://en.wikipedia.org/wiki/Some_Obscure_Invention',
           articleUrls: {},
           countries: [],
         },
       ],
     },
-    'milestones-image-attribution.raw.json': {},
-    'milestones-pageviews.raw.json': {},
-    'milestones-wikipedia-extracts.raw.json': {},
-    'milestones-wikipedia-extracts.ru.raw.json': {},
+    'events-image-attribution.raw.json': {},
+    'events-pageviews.raw.json': { Q6: 9_000_000 },
+    'events-wikipedia-extracts.raw.json': {},
+    'events-wikipedia-extracts.ru.raw.json': {},
   });
 
-  const [milestone] = transformMilestones();
+  const [event] = transformEvents();
 
-  assert.equal(milestone?.tagline, undefined);
-});
-
-test("transformMilestones passes through the Wikipedia extract keyed by the milestone's own id, when present", (t) => {
-  stubRawFiles(t, {
-    'milestones-curated-enriched.raw.json': {
-      milestones: [
-        {
-          id: 'Q5',
-          name: 'Penicillin',
-          year: 1928,
-          category: 'medicine-health',
-          tagline: '1928 discovery of the antibiotic',
-          sitelinks: 80,
-          wikipediaUrl: 'https://en.wikipedia.org/wiki/Penicillin',
-          articleUrls: {},
-          countries: [],
-        },
-      ],
-    },
-    'milestones-image-attribution.raw.json': {},
-    'milestones-pageviews.raw.json': {},
-    'milestones-wikipedia-extracts.raw.json': {
-      Q5: 'Penicillin is a group of antibiotics derived from Penicillium moulds.',
-    },
-    'milestones-wikipedia-extracts.ru.raw.json': {},
-  });
-
-  const [milestone] = transformMilestones();
-
+  assert.equal(event?.tagline, undefined);
   assert.equal(
-    milestone?.description,
-    'Penicillin is a group of antibiotics derived from Penicillium moulds.',
+    event?.fameScore,
+    computeFameScore({ sitelinks: 120, pageviews: 9_000_000 }),
   );
-});
-
-test('transformMilestones leaves description undefined when no Wikipedia extract resolved for this id', (t) => {
-  stubRawFiles(t, {
-    'milestones-curated-enriched.raw.json': {
-      milestones: [
-        {
-          id: 'Q5',
-          name: 'Penicillin',
-          year: 1928,
-          category: 'medicine-health',
-          tagline: '1928 discovery of the antibiotic',
-          sitelinks: 80,
-          wikipediaUrl: 'https://en.wikipedia.org/wiki/Penicillin',
-          articleUrls: {},
-          countries: [],
-        },
-      ],
-    },
-    'milestones-image-attribution.raw.json': {},
-    'milestones-pageviews.raw.json': {},
-    'milestones-wikipedia-extracts.raw.json': {},
-    'milestones-wikipedia-extracts.ru.raw.json': {},
-  });
-
-  const [milestone] = transformMilestones();
-
-  assert.equal(milestone?.description, undefined);
 });
 
 test("transformPeople passes through tagline and description, keyed by the person's Wikidata QID (wd_id)", (t) => {

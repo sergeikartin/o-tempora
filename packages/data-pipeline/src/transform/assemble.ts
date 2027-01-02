@@ -1,12 +1,14 @@
 import { readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import {
-  type Conflict,
   DETAIL_LEVEL_FAME_SCORE_FLOORS,
-  type Milestone,
+  EVENT_CATEGORY_GROUPS,
+  type EventCategoryGroup,
+  type HistoricalEvent,
   type Person,
   type ProfileLane,
 } from '@o-tempora/shared-types';
+import { EVENT_CATEGORY_TO_GROUP } from '../curated-categories.ts';
 import {
   type DateSpan,
   PACKAGE_DIR,
@@ -18,8 +20,7 @@ import {
 } from '../profile-model/index.ts';
 import {
   type BuiltEntity,
-  buildConflicts,
-  buildMilestones,
+  buildEvents,
   buildPeople,
   capitalizeInitial,
   type DropReport,
@@ -27,11 +28,9 @@ import {
 } from './build-entities.ts';
 import {
   RAW_DIR,
-  type TaggedConflict,
-  type TaggedMilestone,
+  type TaggedEvent,
   type TaggedPerson,
-  transformConflicts,
-  transformMilestones,
+  transformEvents,
   transformPeople,
 } from './index.ts';
 import { assertNoReservedSlugs, assignSlugs } from './slugs.ts';
@@ -41,12 +40,13 @@ interface ProfileSource {
   dateSpan?: DateSpan;
   wikipediaUrl?: string;
   tagline?: string;
+  categoryGroup?: EventCategoryGroup;
   ru?: ProfileSubjectRu;
 }
 
 function russianMetadata(
   name: string | undefined,
-  { taglineRu, descriptionRu }: TaggedPerson | TaggedConflict | TaggedMilestone,
+  { taglineRu, descriptionRu }: TaggedPerson | TaggedEvent,
 ): ProfileSubjectRu | undefined {
   const normalizedName = name ? capitalizeInitial(name) : undefined;
   if (!normalizedName && !taglineRu && !descriptionRu) return;
@@ -58,7 +58,7 @@ function russianMetadata(
 }
 
 function indexEventSources(
-  rows: readonly (TaggedConflict | TaggedMilestone)[],
+  rows: readonly TaggedEvent[],
 ): Map<string, ProfileSource> {
   return new Map<string, ProfileSource>(
     rows.map((row) => [
@@ -67,6 +67,7 @@ function indexEventSources(
         qid: row.id,
         wikipediaUrl: row.article,
         tagline: row.tagline,
+        categoryGroup: EVENT_CATEGORY_TO_GROUP[row.category],
         ru: russianMetadata(row.labelRu, row),
         dateSpan:
           row.year === undefined
@@ -84,8 +85,7 @@ function indexEventSources(
 
 function indexProfileSources(
   people: readonly TaggedPerson[],
-  conflicts: readonly TaggedConflict[],
-  milestones: readonly TaggedMilestone[],
+  events: readonly TaggedEvent[],
 ): Record<ProfileLane, ReadonlyMap<string, ProfileSource>> {
   return {
     people: new Map(
@@ -109,8 +109,7 @@ function indexProfileSources(
         },
       ]),
     ),
-    conflicts: indexEventSources(conflicts),
-    milestones: indexEventSources(milestones),
+    events: indexEventSources(events),
   };
 }
 
@@ -127,17 +126,13 @@ function withSlugs<T extends { id: string }>(
 export interface AssembledEntities {
   people: BuiltEntity<Person>[];
   peopleRu: BuiltEntity<Person>[];
-  conflicts: BuiltEntity<Conflict>[];
-  conflictsRu: BuiltEntity<Conflict>[];
-  milestones: BuiltEntity<Milestone>[];
-  milestonesRu: BuiltEntity<Milestone>[];
+  events: BuiltEntity<HistoricalEvent>[];
+  eventsRu: BuiltEntity<HistoricalEvent>[];
   reports: {
     people: DropReport;
     peopleRu: DropReport;
-    conflicts: DropReport;
-    conflictsRu: DropReport;
-    milestones: DropReport;
-    milestonesRu: DropReport;
+    events: DropReport;
+    eventsRu: DropReport;
   };
   subjects: ProfileSubject[];
 }
@@ -160,78 +155,69 @@ export function assembleEntities({
     'ru',
   );
 
-  const conflictRows = transformConflicts(rawDir);
-  const { entries: conflictsEn, report: conflictsReport } = buildConflicts(
-    conflictRows,
+  const eventRows = transformEvents(rawDir);
+  const { events: eventsEn, report: eventsReport } = buildEvents(
+    eventRows,
     'en',
   );
-  const { entries: conflictsRuBuilt, report: conflictsRuReport } =
-    buildConflicts(conflictRows, 'ru');
+  const { events: eventsRuBuilt, report: eventsRuReport } = buildEvents(
+    eventRows,
+    'ru',
+  );
 
-  const milestoneRows = transformMilestones(rawDir);
-  const { milestones: milestonesEn, report: milestonesReport } =
-    buildMilestones(milestoneRows, 'en');
-  const { milestones: milestonesRuBuilt, report: milestonesRuReport } =
-    buildMilestones(milestoneRows, 'ru');
-
-  const slugOf = assignSlugs([...peopleEn, ...conflictsEn, ...milestonesEn]);
+  const slugOf = assignSlugs([...peopleEn, ...eventsEn]);
   assertNoReservedSlugs(slugOf);
 
   const people = withSlugs(peopleEn, slugOf);
   const peopleRu = withSlugs(peopleRuBuilt, slugOf);
-  const conflicts = withSlugs(conflictsEn, slugOf);
-  const conflictsRu = withSlugs(conflictsRuBuilt, slugOf);
-  const milestones = withSlugs(milestonesEn, slugOf);
-  const milestonesRu = withSlugs(milestonesRuBuilt, slugOf);
+  const events = withSlugs(eventsEn, slugOf);
+  const eventsRu = withSlugs(eventsRuBuilt, slugOf);
 
-  const sources = indexProfileSources(peopleRows, conflictRows, milestoneRows);
+  const sources = indexProfileSources(peopleRows, eventRows);
   const entriesByLane: Record<
     ProfileLane,
     readonly { id: string; slug: string; name: string; fameScore: number }[]
-  > = { people, conflicts, milestones };
+  > = { people, events };
 
-  const subjects = (['people', 'conflicts', 'milestones'] as const).flatMap(
-    (lane) =>
-      entriesByLane[lane].flatMap(
-        ({ id, slug, name, fameScore }): ProfileSubject[] => {
-          const source = sources[lane].get(id);
-          if (!source?.dateSpan || !source.wikipediaUrl) return [];
-          const { qid, dateSpan, wikipediaUrl, tagline, ru } = source;
-          return [
-            {
-              qid,
-              lane,
-              slug,
-              name,
-              ...(tagline ? { tagline } : {}),
-              dateSpan,
-              wikipediaUrl,
+  const subjects = (['people', 'events'] as const).flatMap((lane) =>
+    entriesByLane[lane].flatMap(
+      ({ id, slug, name, fameScore }): ProfileSubject[] => {
+        const source = sources[lane].get(id);
+        if (!source?.dateSpan || !source.wikipediaUrl) return [];
+        const { qid, dateSpan, wikipediaUrl, tagline, categoryGroup, ru } =
+          source;
+        return [
+          {
+            qid,
+            lane,
+            slug,
+            name,
+            ...(tagline ? { tagline } : {}),
+            ...(categoryGroup ? { categoryGroup } : {}),
+            dateSpan,
+            wikipediaUrl,
+            fameScore,
+            detailLevel: detailLevelOf(
               fameScore,
-              detailLevel: detailLevelOf(
-                fameScore,
-                DETAIL_LEVEL_FAME_SCORE_FLOORS[lane],
-              ),
-              ...(ru ? { ru } : {}),
-            },
-          ];
-        },
-      ),
+              DETAIL_LEVEL_FAME_SCORE_FLOORS[lane],
+            ),
+            ...(ru ? { ru } : {}),
+          },
+        ];
+      },
+    ),
   );
 
   return {
     people,
     peopleRu,
-    conflicts,
-    conflictsRu,
-    milestones,
-    milestonesRu,
+    events,
+    eventsRu,
     reports: {
       people: peopleReport,
       peopleRu: peopleRuReport,
-      conflicts: conflictsReport,
-      conflictsRu: conflictsRuReport,
-      milestones: milestonesReport,
-      milestonesRu: milestonesRuReport,
+      events: eventsReport,
+      eventsRu: eventsRuReport,
     },
     subjects,
   };
@@ -245,17 +231,15 @@ export interface SubjectsCacheOptions {
   statInputs?: () => InputStats;
 }
 
-const CACHE_VERSION = 4;
+const CACHE_VERSION = 5;
 
 export function statSubjectInputs(rawDir = RAW_DIR): InputStats {
   const rawFiles = [
     'people-pantheon.raw.csv',
     'people-taglines.raw.json',
-    ...['conflicts', 'milestones'].flatMap((lane) => [
-      `${lane}-curated-enriched.raw.json`,
-      `${lane}-pageviews.raw.json`,
-    ]),
-    ...['people', 'conflicts', 'milestones'].flatMap((lane) => [
+    'events-curated-enriched.raw.json',
+    'events-pageviews.raw.json',
+    ...['people', 'events'].flatMap((lane) => [
       `${lane}-image-attribution.raw.json`,
       `${lane}-wikipedia-extracts.raw.json`,
       `${lane}-wikipedia-extracts.ru.raw.json`,
@@ -320,6 +304,10 @@ function isCachedSubject(subject: ProfileSubject | null): boolean {
     typeof subject.name === 'string' &&
     typeof subject.wikipediaUrl === 'string' &&
     typeof subject.fameScore === 'number' &&
+    (subject.categoryGroup === undefined ||
+      (EVENT_CATEGORY_GROUPS as readonly string[]).includes(
+        subject.categoryGroup,
+      )) &&
     (subject.detailLevel === 1 ||
       subject.detailLevel === 2 ||
       subject.detailLevel === 3 ||

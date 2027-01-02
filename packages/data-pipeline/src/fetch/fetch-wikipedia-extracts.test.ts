@@ -74,14 +74,14 @@ test('cleanExtract treats a disambiguation page, missing/empty extract, or undef
   assert.equal(cleanExtract(undefined), undefined);
 });
 
-test('fetchWikipediaExtracts("milestones") writes only milestones en/ru files, dedupes titles, skips failures, and omits disambiguation pages', async (t) => {
+test('fetchWikipediaExtracts("events") writes only events en/ru files, dedupes titles, skips failures, and omits disambiguation pages', async (t) => {
   t.mock.method(console, 'log', () => {});
   t.mock.method(console, 'warn', () => {});
   const rawDir = await createTempRawDir(t);
   await writeFile(
-    path.join(rawDir, 'milestones-curated-enriched.raw.json'),
+    path.join(rawDir, 'events-curated-enriched.raw.json'),
     JSON.stringify({
-      milestones: [
+      events: [
         {
           id: 'Q5',
           name: 'Penicillin',
@@ -133,14 +133,14 @@ test('fetchWikipediaExtracts("milestones") writes only milestones en/ru files, d
     requested,
   );
 
-  await fetchWikipediaExtracts('milestones', undefined, { rawDir, client });
+  await fetchWikipediaExtracts('events', undefined, { rawDir, client });
 
   const files = await readdir(rawDir);
   assert.deepEqual(
     new Set(files.filter((f) => f.includes('-wikipedia-extracts'))),
     new Set([
-      'milestones-wikipedia-extracts.raw.json',
-      'milestones-wikipedia-extracts.ru.raw.json',
+      'events-wikipedia-extracts.raw.json',
+      'events-wikipedia-extracts.ru.raw.json',
     ]),
   );
   // Penicillin shared by Q5 and Q6 is fetched once.
@@ -149,7 +149,7 @@ test('fetchWikipediaExtracts("milestones") writes only milestones en/ru files, d
   assert.deepEqual(
     JSON.parse(
       await readFile(
-        path.join(rawDir, 'milestones-wikipedia-extracts.raw.json'),
+        path.join(rawDir, 'events-wikipedia-extracts.raw.json'),
         'utf8',
       ),
     ),
@@ -158,7 +158,7 @@ test('fetchWikipediaExtracts("milestones") writes only milestones en/ru files, d
   assert.deepEqual(
     JSON.parse(
       await readFile(
-        path.join(rawDir, 'milestones-wikipedia-extracts.ru.raw.json'),
+        path.join(rawDir, 'events-wikipedia-extracts.ru.raw.json'),
         'utf8',
       ),
     ),
@@ -166,7 +166,7 @@ test('fetchWikipediaExtracts("milestones") writes only milestones en/ru files, d
   );
 });
 
-test("fetchWikipediaExtracts() with no lane writes all three lanes' en/ru files and sources person Russian titles from people-taglines.raw.json", async (t) => {
+test("fetchWikipediaExtracts() with no lane writes both lanes' en/ru files and sources person Russian titles from people-taglines.raw.json", async (t) => {
   t.mock.method(console, 'log', () => {});
   const rawDir = await createTempRawDir(t);
   await writeFile(
@@ -194,12 +194,8 @@ test("fetchWikipediaExtracts() with no lane writes all three lanes' en/ru files 
     }),
   );
   await writeFile(
-    path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
-    JSON.stringify({ conflicts: [] }),
-  );
-  await writeFile(
-    path.join(rawDir, 'milestones-curated-enriched.raw.json'),
-    JSON.stringify({ milestones: [] }),
+    path.join(rawDir, 'events-curated-enriched.raw.json'),
+    JSON.stringify({ events: [] }),
   );
 
   const client = createWikipediaClient({
@@ -214,10 +210,8 @@ test("fetchWikipediaExtracts() with no lane writes all three lanes' en/ru files 
     new Set([
       'people-wikipedia-extracts.raw.json',
       'people-wikipedia-extracts.ru.raw.json',
-      'conflicts-wikipedia-extracts.raw.json',
-      'conflicts-wikipedia-extracts.ru.raw.json',
-      'milestones-wikipedia-extracts.raw.json',
-      'milestones-wikipedia-extracts.ru.raw.json',
+      'events-wikipedia-extracts.raw.json',
+      'events-wikipedia-extracts.ru.raw.json',
     ]),
   );
   assert.deepEqual(

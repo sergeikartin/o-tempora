@@ -160,30 +160,30 @@ test('formatProfileTitle and formatProfileDescription vary by kind and stay conc
   expect(formatProfileTitle('Aristotle', 'en', 'person')).toBe(
     'Aristotle: Facts, Timeline & Contemporaries | O Tempora',
   );
-  expect(formatProfileTitle('World War II', 'en', 'conflict')).toBe(
+  expect(formatProfileTitle('World War II', 'en', 'event')).toBe(
     'World War II: Timeline, Facts & Era | O Tempora',
   );
-  expect(formatProfileTitle('Hagia Sophia', 'en', 'milestone')).toBe(
-    'Hagia Sophia: Facts, Timeline & Era | O Tempora',
+  expect(formatProfileTitle('Hagia Sophia', 'en', 'event')).toBe(
+    'Hagia Sophia: Timeline, Facts & Era | O Tempora',
   );
   expect(
     formatProfileTitle(
       'Basilica and Expiatory Church of the Holy Family',
       'en',
-      'milestone',
+      'event',
     ),
   ).toBe('Basilica and Expiatory Church of the Holy Family — O Tempora');
   expect(formatProfileTitle('Аристотель', 'ru', 'person')).toBe(
     'Аристотель: факты, хронология и современники | O Tempora',
   );
-  expect(formatProfileTitle('Первая мировая война', 'ru', 'conflict')).toBe(
+  expect(formatProfileTitle('Первая мировая война', 'ru', 'event')).toBe(
     'Первая мировая война: хронология, факты и эпоха | O Tempora',
   );
 
   const genericDesc = formatProfileDescription(
     {
       slug: 'first-paper',
-      kind: 'milestone',
+      kind: 'event',
       name: 'First paper',
       tagline: 'Aspect of history',
       startYear: -140,

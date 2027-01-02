@@ -32,7 +32,7 @@ const enTiers = (['core', 'extended'] as const).map((tier) =>
 );
 const dataset = new Map<string, DatasetEntry>(
   enTiers
-    .flatMap((tier) => [...tier.people, ...tier.conflicts, ...tier.milestones])
+    .flatMap((tier) => [...tier.people, ...tier.events])
     .map((entry) => [entry.slug, entry]),
 );
 
@@ -108,10 +108,9 @@ test.each(['', '.ru'] as const)(
     );
     const combined = {
       people: [...core.people, ...extended.people],
-      conflicts: [...core.conflicts, ...extended.conflicts],
-      milestones: [...core.milestones, ...extended.milestones],
+      events: [...core.events, ...extended.events],
     };
-    const lanes = ['people', 'conflicts', 'milestones'] as const;
+    const lanes = ['people', 'events'] as const;
     for (const { lead } of CURIOSITIES) {
       expect(
         lanes.some((lane) =>

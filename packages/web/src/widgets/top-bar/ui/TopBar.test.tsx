@@ -1,16 +1,16 @@
 import { cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import type { TimelineFilters } from '../../../features/filter-timeline';
-import {
-  CONFLICTS_MILESTONES_FILTER_VALUES,
-  MACRO_REGIONS,
-} from '../../../shared/config';
+import { MACRO_REGIONS } from '../../../shared/config';
 import {
   buildActiveFilters,
   EMPTY_FILTER_SELECTION,
   type TimelineFilterSelection,
 } from '../../../shared/lib/entity';
-import { OCCUPATION_DOMAINS } from '../../../shared/types';
+import {
+  EVENT_CATEGORY_GROUPS,
+  OCCUPATION_DOMAINS,
+} from '../../../shared/types';
 import { TopBar } from './TopBar';
 
 afterEach(cleanup);
@@ -23,7 +23,7 @@ function makeFilters(
     toggleDomain?: TimelineFilters['toggleDomain'];
     toggleRegion?: TimelineFilters['toggleRegion'];
     toggleMacroRegion?: TimelineFilters['toggleMacroRegion'];
-    toggleConflictsMilestonesValue?: TimelineFilters['toggleConflictsMilestonesValue'];
+    toggleEventGroup?: TimelineFilters['toggleEventGroup'];
     clearAll?: TimelineFilters['clearAll'];
   } = {},
 ): TimelineFilters {
@@ -36,12 +36,11 @@ function makeFilters(
     activeCount:
       selection.selectedDomains.length +
       selection.selectedRegions.length +
-      selection.selectedConflictsMilestonesValues.length,
+      selection.selectedEventGroups.length,
     toggleDomain: overrides.toggleDomain ?? vi.fn(),
     toggleRegion: overrides.toggleRegion ?? vi.fn(),
     toggleMacroRegion: overrides.toggleMacroRegion ?? vi.fn(),
-    toggleConflictsMilestonesValue:
-      overrides.toggleConflictsMilestonesValue ?? vi.fn(),
+    toggleEventGroup: overrides.toggleEventGroup ?? vi.fn(),
     clearAll: overrides.clearAll ?? vi.fn(),
     toActiveFilters: (pinnedSlug) => buildActiveFilters(selection, pinnedSlug),
   };
@@ -122,7 +121,7 @@ test('the Filters button shows the number of active filters across all three gro
       selection: {
         selectedDomains: ['arts', 'sports'],
         selectedRegions: ['western-asia'],
-        selectedConflictsMilestonesValues: ['conflicts'],
+        selectedEventGroups: ['conflicts'],
       },
     }),
   });
@@ -184,15 +183,15 @@ test('Clear all appears in the Filters header only when filters are active and c
   );
 });
 
-test('the panel renders Conflicts & Milestones with one pill per filter value, none pressed by default', () => {
+test('the panel renders Events with one pill per category group, none pressed by default', () => {
   const view = renderTopBar();
   openFilters(view);
 
   const section = view
-    .getByRole('heading', { name: 'Conflicts & Milestones' })
+    .getByRole('heading', { name: 'Events' })
     .closest('section');
   expect(section?.querySelectorAll('li')).toHaveLength(
-    CONFLICTS_MILESTONES_FILTER_VALUES.length,
+    EVENT_CATEGORY_GROUPS.length,
   );
   expect(
     view.getByLabelText('Filter by Conflicts').getAttribute('aria-pressed'),
@@ -203,13 +202,13 @@ test('pills in the panel call their toggle handlers', () => {
   const toggleDomain = vi.fn();
   const toggleRegion = vi.fn();
   const toggleMacroRegion = vi.fn();
-  const toggleConflictsMilestonesValue = vi.fn();
+  const toggleEventGroup = vi.fn();
   const view = renderTopBar({
     filters: makeFilters({
       toggleDomain,
       toggleRegion,
       toggleMacroRegion,
-      toggleConflictsMilestonesValue,
+      toggleEventGroup,
     }),
   });
   openFilters(view);
@@ -224,14 +223,8 @@ test('pills in the panel call their toggle handlers', () => {
   expect(toggleDomain).toHaveBeenCalledWith('arts');
   expect(toggleMacroRegion).toHaveBeenCalledWith('europe');
   expect(toggleRegion).toHaveBeenCalledWith('western-asia');
-  expect(toggleConflictsMilestonesValue).toHaveBeenNthCalledWith(
-    1,
-    'social-culture',
-  );
-  expect(toggleConflictsMilestonesValue).toHaveBeenNthCalledWith(
-    2,
-    'conflicts',
-  );
+  expect(toggleEventGroup).toHaveBeenNthCalledWith(1, 'social-culture');
+  expect(toggleEventGroup).toHaveBeenNthCalledWith(2, 'conflicts');
 });
 
 test('opening the panel moves focus inside and Escape closes it', () => {

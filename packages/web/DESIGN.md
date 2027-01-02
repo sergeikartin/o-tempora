@@ -18,7 +18,7 @@ colors:
   cinnabar-deep: "#6a0d14"
   selection-halo: "#21170f24"
   scrim: "#21170f66"
-  conflict-madder: "#8e252c"
+  event-conflicts: "#8e252c"
   domain-sports: "#8b4655"
   domain-business-law: "#4a6729"
   domain-humanities: "#4b4a8e"
@@ -27,8 +27,8 @@ colors:
   domain-arts: "#934524"
   domain-science-technology: "#23685b"
   domain-public-figure: "#805c1b"
-  milestone-science-innovation: "#236347"
-  milestone-social-culture: "#86531c"
+  event-science-innovation: "#236347"
+  event-social-culture: "#86531c"
 typography:
   focus-range:
     fontFamily: "\"Brygada 1918\", Georgia, serif"
@@ -190,7 +190,7 @@ components:
 
 <!-- impeccable:design-map -->
 Name: O Tempora
-Colors: primary: prussian-ink #1d4a6e; primary-deep: prussian-deep #0a3151; seal: cinnabar-seal #972a28; conflict: conflict-madder #8e252c; neutral-folio: cotton-rag-folio #f8f2e6; neutral-margin: recessed-margin #efe6d6 (+21 more in the sidecar)
+Colors: primary: prussian-ink #1d4a6e; primary-deep: prussian-deep #0a3151; seal: cinnabar-seal #972a28; conflicts: event-conflicts #8e252c; neutral-folio: cotton-rag-folio #f8f2e6; neutral-margin: recessed-margin #efe6d6 (+21 more in the sidecar)
 Fonts: Brygada 1918 (focus-range, section-heading, panel-heading, wordmark, prose, prose-sm); Golos Text (lead, body, body-sm, control, caption, lane-label, eyebrow, axis-label, badge)
 Spacing: space-1 4px, space-1-5 6px, space-2 8px, space-2-5 10px, space-3 12px, space-4 16px, space-5 20px, space-6 24px
 Radius: folio 0px, xs 2px, sm 2px, md 3px, lg 4px, xl 4px, full 9999px (marks/dots only)

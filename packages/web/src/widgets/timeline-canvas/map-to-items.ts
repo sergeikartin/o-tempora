@@ -1,12 +1,11 @@
 import type { ScaleLinear } from 'd3-scale';
 import {
-  CONFLICT_COLOR,
   DOMAIN_COLORS,
+  EVENT_CATEGORY_GROUP_COLORS,
+  EVENTS_MARKER_LABEL_GAP,
   LABEL_TEXT_HEIGHT_PX,
   LANE_CAPTION_GUTTER_PX,
   LANE_PADDING_Y,
-  MILESTONE_CATEGORY_GROUP_COLORS,
-  MILESTONES_MARKER_LABEL_GAP,
   ROW_GAP,
 } from '../../shared/config';
 import {
@@ -20,10 +19,9 @@ import {
   APPROX_BAR_TAIL_PX,
   APPROX_POINT_LABEL_OFFSET_PX,
   APPROX_POINT_TAIL_PX,
-  type Conflict,
+  type EventCategoryGroup,
   estimateLabelWidthPx,
-  type Milestone,
-  type MilestoneCategoryGroup,
+  type HistoricalEvent,
   type OccupationDomain,
   type Period,
   type Person,
@@ -224,52 +222,6 @@ export function pinnedLabelX(
   return Math.max(item.x1, Math.min(scrollLeft + PINNED_LABEL_INSET_PX, lastX));
 }
 
-export interface ConflictItem {
-  id: string;
-  name: string;
-  ariaLabel: string;
-  startYear: number;
-  endYear: number;
-  startApproximate?: true;
-  endApproximate?: true;
-  isPoint: boolean;
-  fameScore: number;
-}
-
-export function mapConflicts(conflicts: Conflict[]): ConflictItem[] {
-  return conflicts.map((entry) => {
-    const isConflict = 'period' in entry;
-    const period: Period = isConflict
-      ? entry.period
-      : { start: entry.at, end: undefined };
-    const isPoint = !isConflict;
-    const startYear = yearMonthToFractionalYear(period.start);
-    const dateLabel = isPoint
-      ? formatYearMonth({
-          year: period.start.year,
-          approximate: period.start.approximate,
-        })
-      : formatSpanDateLabel(period, true);
-    return {
-      id: entry.id,
-      name: entry.name,
-      ariaLabel: `${entry.name} (${dateLabel})`,
-      startYear,
-      endYear: isPoint
-        ? startYear
-        : ensureMinimumRangeWidthYears(
-            startYear,
-            period.end ? yearMonthToFractionalYear(period.end) : startYear,
-          ),
-      ...(period.start.approximate && { startApproximate: true as const }),
-      ...(!isPoint &&
-        period.end?.approximate && { endApproximate: true as const }),
-      isPoint,
-      fameScore: entry.fameScore,
-    };
-  });
-}
-
 function rangePixelInterval(
   item: {
     name: string;
@@ -311,23 +263,7 @@ function pointPixelInterval(
   };
 }
 
-// Shared by ConflictsMilestonesLane (live scale) and the Minimap (Reference
-// Scale, web/docs/adr/0004) so both pack rows the same way.
-export function conflictPixelInterval(
-  item: ConflictItem,
-  xScale: ScaleLinear<number, number>,
-): PixelInterval {
-  if (item.isPoint) {
-    return pointPixelInterval(
-      item.name,
-      xScale(item.startYear),
-      item.startApproximate,
-    );
-  }
-  return rangePixelInterval(item, xScale);
-}
-
-export interface MilestoneItem {
+export interface EventItem {
   id: string;
   name: string;
   ariaLabel: string;
@@ -336,16 +272,16 @@ export interface MilestoneItem {
   startApproximate?: true;
   endApproximate?: true;
   isPoint: boolean;
-  categoryGroup: MilestoneCategoryGroup;
+  categoryGroup: EventCategoryGroup;
   fameScore: number;
 }
 
-export function mapMilestones(milestones: Milestone[]): MilestoneItem[] {
-  return milestones.map((milestone) => {
-    const isPeriodShaped = 'period' in milestone;
+export function mapEvents(events: HistoricalEvent[]): EventItem[] {
+  return events.map((event) => {
+    const isPeriodShaped = 'period' in event;
     const period: Period = isPeriodShaped
-      ? milestone.period
-      : { start: milestone.at, end: undefined };
+      ? event.period
+      : { start: event.at, end: undefined };
     const isPoint = !isPeriodShaped;
     const startYear = yearMonthToFractionalYear(period.start);
     const dateLabel = isPoint
@@ -355,9 +291,9 @@ export function mapMilestones(milestones: Milestone[]): MilestoneItem[] {
         })
       : formatSpanDateLabel(period, true);
     return {
-      id: milestone.id,
-      name: milestone.name,
-      ariaLabel: `${milestone.name} (${dateLabel})`,
+      id: event.id,
+      name: event.name,
+      ariaLabel: `${event.name} (${dateLabel})`,
       startYear,
       endYear: isPoint
         ? startYear
@@ -369,16 +305,16 @@ export function mapMilestones(milestones: Milestone[]): MilestoneItem[] {
       ...(!isPoint &&
         period.end?.approximate && { endApproximate: true as const }),
       isPoint,
-      categoryGroup: milestone.categoryGroup,
-      fameScore: milestone.fameScore,
+      categoryGroup: event.categoryGroup,
+      fameScore: event.fameScore,
     };
   });
 }
 
-// Shared by ConflictsMilestonesLane (live scale) and the Minimap (Reference
-// Scale, web/docs/adr/0004) so both pack rows the same way.
-export function milestonePixelInterval(
-  item: MilestoneItem,
+// Shared by EventsLane (live scale) and the Minimap (Reference Scale,
+// web/docs/adr/0004) so both pack rows the same way.
+export function eventPixelInterval(
+  item: EventItem,
   xScale: ScaleLinear<number, number>,
 ): PixelInterval {
   if (!item.isPoint) return rangePixelInterval(item, xScale);
@@ -408,7 +344,6 @@ export interface RangeLayout {
   markerY: number;
   labelY: number;
   fill: string;
-  kind: 'conflict' | 'milestone';
 }
 
 export interface PointLayout {
@@ -422,7 +357,6 @@ export interface PointLayout {
   row: number;
   markerY: number;
   fill: string;
-  kind: 'conflict' | 'milestone';
 }
 
 export interface RangeAndPointLayout {
@@ -432,24 +366,18 @@ export interface RangeAndPointLayout {
 }
 
 export function buildRangeAndPointLayout(
-  conflicts: Conflict[],
-  milestones: Milestone[],
+  events: HistoricalEvent[],
   xScale: ScaleLinear<number, number>,
   eventsRowFor: (ids: string[]) => Map<string, number>,
 ): RangeAndPointLayout {
-  const conflictItems = mapConflicts(conflicts);
-  const milestoneItems = mapMilestones(milestones);
-
-  const rowOfId = eventsRowFor([
-    ...conflictItems.map((item) => item.id),
-    ...milestoneItems.map((item) => item.id),
-  ]);
+  const eventItems = mapEvents(events);
+  const rowOfId = eventsRowFor(eventItems.map((item) => item.id));
 
   // Row height is dynamic: the tallest label in a row (a period's label wraps to
   // up to two lines; point labels sit beside their dot) sets its pitch, so a
   // two-line label never bleeds into the next row.
   const maxLinesByRow: number[] = [];
-  for (const item of [...conflictItems, ...milestoneItems]) {
+  for (const item of eventItems) {
     const row = rowOfId.get(item.id) ?? 0;
     const lineCount = item.isPoint ? 1 : wrapMarkLabelLines(item.name).length;
     maxLinesByRow[row] = Math.max(maxLinesByRow[row] ?? 0, lineCount);
@@ -459,7 +387,7 @@ export function buildRangeAndPointLayout(
   let y = LANE_PADDING_Y + POINT_RADIUS; // marker center for row 0
   for (let row = 0; row < maxLinesByRow.length; row += 1) {
     markerYs[row] = y;
-    const labelY = y + POINT_RADIUS + MILESTONES_MARKER_LABEL_GAP;
+    const labelY = y + POINT_RADIUS + EVENTS_MARKER_LABEL_GAP;
     labelStarts[row] = labelY;
     y =
       labelY +
@@ -471,13 +399,13 @@ export function buildRangeAndPointLayout(
 
   const fallbackMarkerY = LANE_PADDING_Y + POINT_RADIUS;
   const fallbackLabelY =
-    fallbackMarkerY + POINT_RADIUS + MILESTONES_MARKER_LABEL_GAP;
+    fallbackMarkerY + POINT_RADIUS + EVENTS_MARKER_LABEL_GAP;
 
-  const conflictRanges: RangeLayout[] = conflictItems
+  const rangeLayout: RangeLayout[] = eventItems
     .filter((item) => !item.isPoint)
     .map((item) => {
       const row = rowOfId.get(item.id) ?? 0;
-      const { start: hitX1, end: hitX2 } = conflictPixelInterval(item, xScale);
+      const { start: hitX1, end: hitX2 } = eventPixelInterval(item, xScale);
       return {
         id: item.id,
         name: item.name,
@@ -494,42 +422,15 @@ export function buildRangeAndPointLayout(
         row,
         markerY: markerYs[row] ?? fallbackMarkerY,
         labelY: labelStarts[row] ?? fallbackLabelY,
-        fill: CONFLICT_COLOR,
-        kind: 'conflict' as const,
+        fill: EVENT_CATEGORY_GROUP_COLORS[item.categoryGroup],
       };
     });
-  const milestoneRanges: RangeLayout[] = milestoneItems
-    .filter((item) => !item.isPoint)
-    .map((item) => {
-      const row = rowOfId.get(item.id) ?? 0;
-      const { start: hitX1, end: hitX2 } = milestonePixelInterval(item, xScale);
-      return {
-        id: item.id,
-        name: item.name,
-        ariaLabel: item.ariaLabel,
-        lines: wrapMarkLabelLines(item.name),
-        x1: xScale(item.startYear),
-        x2: xScale(item.endYear),
-        ...(item.startApproximate && { startApproximate: true as const }),
-        ...(item.endApproximate && { endApproximate: true as const }),
-        hitX1,
-        hitX2,
-        labelWidthPx: rangeLabelWidthPx(item.name),
-        labelRoomX2: Number.POSITIVE_INFINITY,
-        row,
-        markerY: markerYs[row] ?? fallbackMarkerY,
-        labelY: labelStarts[row] ?? fallbackLabelY,
-        fill: MILESTONE_CATEGORY_GROUP_COLORS[item.categoryGroup],
-        kind: 'milestone' as const,
-      };
-    });
-  const rangeLayout = [...conflictRanges, ...milestoneRanges];
 
-  const conflictPoints: PointLayout[] = conflictItems
+  const pointLayout: PointLayout[] = eventItems
     .filter((item) => item.isPoint)
     .map((item) => {
       const row = rowOfId.get(item.id) ?? 0;
-      const { start: hitX1, end: hitX2 } = conflictPixelInterval(item, xScale);
+      const { start: hitX1, end: hitX2 } = eventPixelInterval(item, xScale);
       return {
         id: item.id,
         ariaLabel: item.ariaLabel,
@@ -540,32 +441,11 @@ export function buildRangeAndPointLayout(
         hitX2,
         row,
         markerY: markerYs[row] ?? fallbackMarkerY,
-        fill: CONFLICT_COLOR,
-        kind: 'conflict' as const,
+        fill: EVENT_CATEGORY_GROUP_COLORS[item.categoryGroup],
       };
     });
-  const milestonePoints: PointLayout[] = milestoneItems
-    .filter((item) => item.isPoint)
-    .map((item) => {
-      const row = rowOfId.get(item.id) ?? 0;
-      const { start: hitX1, end: hitX2 } = milestonePixelInterval(item, xScale);
-      return {
-        id: item.id,
-        ariaLabel: item.ariaLabel,
-        lines: wrapMarkLabelLines(item.name),
-        x: xScale(item.startYear),
-        ...(item.startApproximate && { approximate: true as const }),
-        hitX1,
-        hitX2,
-        row,
-        markerY: markerYs[row] ?? fallbackMarkerY,
-        fill: MILESTONE_CATEGORY_GROUP_COLORS[item.categoryGroup],
-        kind: 'milestone' as const,
-      };
-    });
-  const pointLayout = [...conflictPoints, ...milestonePoints];
 
-  // A range label may extend up to the next mark of either kind in its row.
+  // A range label may extend up to the next mark in its row.
   const rowMarkStarts = new Map<number, number[]>();
   for (const { row, hitX1 } of [...rangeLayout, ...pointLayout]) {
     const starts = rowMarkStarts.get(row) ?? [];
@@ -617,22 +497,17 @@ export interface RowAssignment {
 // The one seam a lane or the Minimap needs for Row Depth: give it the ids
 // being rendered, get each one's row. It hides the two steps (read each
 // entry's pipeline-computed TimelineEntry.row, then compactRows) so no caller
-// can narrow a filtered set another way (docs/adr/0005's addendum). A plain
-// lookup, not a packing pass, so it is safe to recompute every render, even as
-// the datasets grow when deeper Detail Levels load: an already-visible entry's
-// row can't shift.
+// can narrow a filtered set another way (docs/adr/0005's addendum).
 export function computeRowAssignment(
   people: Person[],
-  conflicts: Conflict[],
-  milestones: Milestone[],
+  events: HistoricalEvent[],
 ): RowAssignment {
   const staticPersonRowOf = new Map(
     people.map((person) => [person.id, person.row ?? 0]),
   );
-  const staticEventsRowOf = new Map<string, number>([
-    ...conflicts.map((entry): [string, number] => [entry.id, entry.row ?? 0]),
-    ...milestones.map((entry): [string, number] => [entry.id, entry.row ?? 0]),
-  ]);
+  const staticEventsRowOf = new Map<string, number>(
+    events.map((entry): [string, number] => [entry.id, entry.row ?? 0]),
+  );
   return {
     personRowFor: (ids) => compactRows(ids, staticPersonRowOf),
     eventsRowFor: (ids) => compactRows(ids, staticEventsRowOf),

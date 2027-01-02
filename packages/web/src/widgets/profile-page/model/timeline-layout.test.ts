@@ -24,13 +24,14 @@ const LEONARDO: Person = {
 
 const DATASET: MarkDataset = {
   people: [LEONARDO],
-  conflicts: [
+  events: [
     {
       id: 'c-hundred',
       slug: 'hundred-years-war',
       name: 'Hundred Years War',
       fameScore: 96,
       tagline: 'Long war before and into early life',
+      categoryGroup: 'conflicts',
       regionTags: ['western-europe'],
       period: { start: { year: 1337 }, end: { year: 1453 } },
     },
@@ -40,6 +41,7 @@ const DATASET: MarkDataset = {
       name: 'Italian Wars',
       fameScore: 92,
       tagline: 'Long war extending past death',
+      categoryGroup: 'conflicts',
       regionTags: ['southern-europe'],
       period: { start: { year: 1494 }, end: { year: 1559 } },
     },
@@ -49,11 +51,10 @@ const DATASET: MarkDataset = {
       name: 'Pazzi Conspiracy',
       fameScore: 80,
       tagline: 'Florentine plot',
+      categoryGroup: 'conflicts',
       regionTags: ['southern-europe'],
       at: { year: 1478 },
     },
-  ],
-  milestones: [
     {
       id: 'm-print',
       slug: 'gutenberg-bible',
@@ -316,8 +317,8 @@ test('layoutProfileTimeline preserves approximate flags on Key Moment points and
 test('layoutProfileTimeline omits off-domain connected World Events from SVG marks', () => {
   const datasetWithFarEvent: MarkDataset = {
     ...DATASET,
-    milestones: [
-      ...DATASET.milestones,
+    events: [
+      ...DATASET.events,
       {
         id: 'm-far',
         slug: 'far-legacy',
@@ -338,7 +339,7 @@ test('layoutProfileTimeline omits off-domain connected World Events from SVG mar
         {
           slug: 'far-legacy',
           name: 'Far Legacy Event',
-          lane: 'milestones',
+          lane: 'events',
           reason: 'Later commemoration.',
         },
       ],

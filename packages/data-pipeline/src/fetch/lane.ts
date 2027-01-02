@@ -1,4 +1,4 @@
-export const LANES = ['people', 'conflicts', 'milestones'] as const;
+export const LANES = ['people', 'events'] as const;
 export type Lane = (typeof LANES)[number];
 
 const LANE_FLAG_PATTERN = /^--lane=(.+)$/;

@@ -13,11 +13,11 @@ import {
 import { formatYear, formatYearRange } from '../../shared/lib/date';
 import { entityColor } from '../../shared/lib/entity';
 import { m } from '../../shared/paraglide/messages.js';
-import type { Conflict, Milestone, Person } from '../../shared/types';
+import type { HistoricalEvent, Person } from '../../shared/types';
 import { LanguageSwitch, Logo, SiteFooter } from '../../shared/ui';
 import styles from './ProfilesIndexPage.module.css';
 
-type EntryKind = 'person' | 'conflict' | 'milestone';
+type EntryKind = 'person' | 'event';
 type FilterKind = 'all' | EntryKind;
 type EraId =
   | 'antiquity'
@@ -86,7 +86,7 @@ function formatEntryDate(
 }
 
 function toDirectoryItem(
-  entry: Person | Conflict | Milestone,
+  entry: Person | HistoricalEvent,
   kind: EntryKind,
 ): DirectoryItem {
   let startYear: number;
@@ -112,9 +112,7 @@ function toDirectoryItem(
   const timelineEntity =
     kind === 'person'
       ? { entityType: 'person' as const, entity: entry as Person }
-      : kind === 'conflict'
-        ? { entityType: 'conflict' as const, entity: entry as Conflict }
-        : { entityType: 'milestone' as const, entity: entry as Milestone };
+      : { entityType: 'event' as const, entity: entry as HistoricalEvent };
 
   return {
     slug: entry.slug,
@@ -144,12 +142,9 @@ export function ProfilesIndexPage({
       ...datasets.people
         .filter((p) => p.hasProfile)
         .map((p) => toDirectoryItem(p, 'person')),
-      ...datasets.conflicts
-        .filter((c) => c.hasProfile)
-        .map((c) => toDirectoryItem(c, 'conflict')),
-      ...datasets.milestones
-        .filter((ms) => ms.hasProfile)
-        .map((ms) => toDirectoryItem(ms, 'milestone')),
+      ...datasets.events
+        .filter((e) => e.hasProfile)
+        .map((e) => toDirectoryItem(e, 'event')),
     ];
     items.sort(
       (a, b) => a.startYear - b.startYear || a.name.localeCompare(b.name),
@@ -159,14 +154,12 @@ export function ProfilesIndexPage({
 
   const counts = useMemo(() => {
     let people = 0;
-    let conflicts = 0;
-    let milestones = 0;
+    let events = 0;
     for (const item of allItems) {
       if (item.kind === 'person') people++;
-      else if (item.kind === 'conflict') conflicts++;
-      else milestones++;
+      else events++;
     }
-    return { total: allItems.length, people, conflicts, milestones };
+    return { total: allItems.length, people, events };
   }, [allItems]);
 
   const filteredItems = useMemo(() => {
@@ -230,12 +223,8 @@ export function ProfilesIndexPage({
                   m.profilesIndexFilterPeople({ count: counts.people }),
                 ],
                 [
-                  'conflict',
-                  m.profilesIndexFilterConflicts({ count: counts.conflicts }),
-                ],
-                [
-                  'milestone',
-                  m.profilesIndexFilterMilestones({ count: counts.milestones }),
+                  'event',
+                  m.profilesIndexFilterEvents({ count: counts.events }),
                 ],
               ] as const
             ).map(([key, label]) => (

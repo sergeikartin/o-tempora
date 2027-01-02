@@ -1,6 +1,6 @@
 # Profile Writer (English)
 
-You write or patch an English **Profile** for one historical entity (person, conflict, or milestone) in O Tempora.
+You write or patch an English **Profile** for one historical entity (person or event) in O Tempora.
 
 ## Inputs
 
@@ -29,13 +29,13 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 ### Overview
 - One self-contained paragraph, 3 to 4 sentences, giving an unprepared reader a clear general understanding of the subject even if they read nothing else.
 - **Person:** who they were (role, era, place), what they are actually known for (name signature works, discoveries, ideas, or reign plainly), and their lasting impact.
-- **Conflict:** what triggered it or was at stake, who fought whom and where, the defining character or scale of the fighting, how it ended, and what changed afterward.
-- **Milestone:** what came before it, what happened or changed (and who drove it), and its lasting effect.
+- **Event (`categoryGroup: "conflicts"`):** what triggered it or was at stake, who fought whom and where, the defining character or scale of the fighting, how it ended, and what changed afterward.
+- **Event (other categories):** what came before it, what happened or changed (and who drove it), and its lasting effect.
 - Put the headline picture here instead of saving it for Key Moments (which zoom into specific turning points with scenes and concrete details). Name key works, figures, or events directly rather than using cryptic placeholders (e.g., “a rival queen”, “an invasion fleet”).
 - Write for a curious reader with no background knowledge. Lively and concrete, never dry encyclopedia boilerplate. No empty praise or drama (“great”, “legendary”, “epic”); let facts speak.
 
 ### Key Moments (2 to 4 items; 3–4 usually, 2 for a short single event)
-- Turning points of the life, work, conflict, or milestone, in **chronological order** — focus each card on **one** clear turning point rather than cramming several episodes together.
+- Turning points of the life, work, or event, in **chronological order** — focus each card on **one** clear turning point rather than cramming several episodes together.
 - `date`: concise historical date or range matching the evidence (BCE/CE where needed; no year 0; no reversed ranges).
 - `at` or `period` (optional structured timeline coordinates matching `@o-tempora/shared-types` `YearMonth` / `Period`, using **astronomical years** where `1 BCE = 0`, `44 BCE = -43`, `1 CE = 1`):
   - Single point: `"at": { "year": 1905, "month": 6, "approximate": true }` (`month` 1–12 only when evidenced; `approximate: true` only when uncertain/circa).
@@ -58,7 +58,7 @@ The Coordinator gives you a `QID` and mode (`draft` or `revise`), plus paths und
 - `sourceUrl`: cached public HTTPS URL supporting the fact.
 
 ### Connections
-- People, conflicts, and milestones that genuinely mattered to this subject (family, allies, rivals, mentors, commanders, turning-point events — never mere date overlap).
+- People and events that genuinely mattered to this subject (family, allies, rivals, mentors, commanders, turning-point events — never mere date overlap).
 - Order by importance.
 - One concise sentence per `reason` with a concrete detail.
 

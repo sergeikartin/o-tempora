@@ -37,7 +37,7 @@ test('renders one lifespan line per person, with the name labeled above it', () 
     <PeopleLane
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
 
@@ -56,7 +56,7 @@ test("a person's name label sits above their lifespan line", () => {
     <PeopleLane
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
 
@@ -74,7 +74,7 @@ test("a person's name label takes its fill from CSS, not the lifespan line's col
     <PeopleLane
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
 
@@ -91,7 +91,7 @@ test('renders no stems', () => {
     <PeopleLane
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
 
@@ -110,7 +110,7 @@ test('two overlapping lifespans render at different y positions (separate rows)'
     <PeopleLane
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
 
@@ -126,7 +126,7 @@ test('two non-overlapping lifespans render at the same y position (same row)', (
     <PeopleLane
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
 
@@ -155,7 +155,7 @@ test('the more famous of two overlapping people renders closer to the bottom of 
     <PeopleLane
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
 
@@ -178,7 +178,7 @@ test('renders an empty svg for an empty people list', () => {
     <PeopleLane
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
 
@@ -192,7 +192,7 @@ test("a lifespan line carries data-entity-id/data-entity-type so TimelineCanvas'
     <PeopleLane
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
 
@@ -208,7 +208,7 @@ test('no longer renders a native <title> tooltip element — replaced by the cli
     <PeopleLane
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
 
@@ -243,11 +243,7 @@ test('relative row order between two people is preserved when a third, different
   // 0005) is computed against the full 3-person universe — mirrors how
   // TimelineCanvas derives it from the unfiltered dataset — but only
   // famous/obscure are actually rendered, same as a filter hiding `middle`.
-  const { personRowFor } = computeRowAssignment(
-    [famous, middle, obscure],
-    [],
-    [],
-  );
+  const { personRowFor } = computeRowAssignment([famous, middle, obscure], []);
 
   const { container } = render(
     <PeopleLane
@@ -278,7 +274,7 @@ test('a label whose bar began left of the viewport is pinned to the viewport edg
       ref={ref}
       people={people}
       xScale={scale}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
   const label = container.querySelector('.d3-name');

@@ -4,11 +4,9 @@ import os from 'node:os';
 import path from 'node:path';
 import { type TestContext, test } from 'node:test';
 import {
-  fetchConflictsEnrichment,
-  fetchMilestonesEnrichment,
+  fetchEventsEnrichment,
   resolveDate,
-  validateEnrichedConflictsFile,
-  validateEnrichedMilestonesFile,
+  validateEnrichedEventsFile,
 } from './fetch-curated-enrichment.ts';
 import type { SparqlBinding } from './sparql-result-shape.ts';
 import { createWikimediaClient } from './wikimedia-client.ts';
@@ -84,13 +82,13 @@ test('uses the selected Wikidata endpoint qualifiers unless a curator replaces t
   );
 });
 
-test('fetchConflictsEnrichment reduces multi-row SPARQL bindings into conflicts-curated-enriched.raw.json', async (t) => {
+test('fetchEventsEnrichment reduces multi-row SPARQL bindings into events-curated-enriched.raw.json', async (t) => {
   t.mock.method(console, 'log', () => {});
   const rawDir = await createTempRawDir(t);
   await writeFile(
-    path.join(rawDir, 'conflicts-curated.raw.json'),
+    path.join(rawDir, 'events-curated.raw.json'),
     JSON.stringify({
-      conflicts: [
+      events: [
         { id: 'Q362', name: 'WWII', category: 'war' },
         {
           id: 'Q189266',
@@ -157,20 +155,24 @@ test('fetchConflictsEnrichment reduces multi-row SPARQL bindings into conflicts-
     queries,
   );
 
-  await fetchConflictsEnrichment(undefined, { rawDir, client });
+  await fetchEventsEnrichment(undefined, { rawDir, client });
 
   assert.equal(queries.length, 1);
   assert.match(queries[0] ?? '', /VALUES \?event \{ wd:Q362 wd:Q189266 \}/);
+  assert.match(
+    queries[0] ?? '',
+    /BIND\(COALESCE\(\?p580Time, \?p585Time\) AS \?date\)/,
+  );
 
-  const written = validateEnrichedConflictsFile(
+  const written = validateEnrichedEventsFile(
     JSON.parse(
       await readFile(
-        path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
+        path.join(rawDir, 'events-curated-enriched.raw.json'),
         'utf8',
       ),
     ),
   );
-  assert.deepEqual(written.conflicts, [
+  assert.deepEqual(written.events, [
     {
       id: 'Q362',
       name: 'World War II',
@@ -205,22 +207,22 @@ test('fetchConflictsEnrichment reduces multi-row SPARQL bindings into conflicts-
   ]);
 });
 
-test('fetchConflictsEnrichment with QID filter merges only requested ids in curated order and skips when unmatched', async (t) => {
+test('fetchEventsEnrichment with QID filter merges only requested ids in curated order and skips when unmatched', async (t) => {
   t.mock.method(console, 'log', () => {});
   const rawDir = await createTempRawDir(t);
   await writeFile(
-    path.join(rawDir, 'conflicts-curated.raw.json'),
+    path.join(rawDir, 'events-curated.raw.json'),
     JSON.stringify({
-      conflicts: [
+      events: [
         { id: 'Q1', name: 'First', category: 'war' },
         { id: 'Q2', name: 'Second', category: 'military-operation' },
       ],
     }),
   );
   await writeFile(
-    path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
+    path.join(rawDir, 'events-curated-enriched.raw.json'),
     JSON.stringify({
-      conflicts: [
+      events: [
         {
           id: 'Q1',
           name: 'Existing First',
@@ -251,20 +253,20 @@ test('fetchConflictsEnrichment with QID filter merges only requested ids in cura
     queries,
   );
 
-  await fetchConflictsEnrichment(new Set(['Q2']), { rawDir, client });
+  await fetchEventsEnrichment(new Set(['Q2']), { rawDir, client });
   assert.equal(queries.length, 1);
   assert.match(queries[0] ?? '', /VALUES \?event \{ wd:Q2 \}/);
 
-  const written = validateEnrichedConflictsFile(
+  const written = validateEnrichedEventsFile(
     JSON.parse(
       await readFile(
-        path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
+        path.join(rawDir, 'events-curated-enriched.raw.json'),
         'utf8',
       ),
     ),
   );
   assert.deepEqual(
-    written.conflicts.map((c) => ({ id: c.id, name: c.name })),
+    written.events.map((e) => ({ id: e.id, name: e.name })),
     [
       { id: 'Q1', name: 'Existing First' },
       { id: 'Q2', name: 'Fresh Second' },
@@ -272,17 +274,28 @@ test('fetchConflictsEnrichment with QID filter merges only requested ids in cura
   );
 
   // Unmatched QID filter makes no SPARQL call.
-  await fetchConflictsEnrichment(new Set(['Q999']), { rawDir, client });
+  await fetchEventsEnrichment(new Set(['Q999']), { rawDir, client });
   assert.equal(queries.length, 1);
 });
 
-test('fetchMilestonesEnrichment applies displayName, date overrides, and fameSource borrowing', async (t) => {
+test('fetchEventsEnrichment splits conflict vs non-conflict date queries and applies displayName, tagline, date, and fameSource overrides', async (t) => {
   t.mock.method(console, 'log', () => {});
   const rawDir = await createTempRawDir(t);
   await writeFile(
-    path.join(rawDir, 'milestones-curated.raw.json'),
+    path.join(rawDir, 'events-curated.raw.json'),
     JSON.stringify({
-      milestones: [
+      events: [
+        {
+          id: 'Q50',
+          name: 'Example War',
+          category: 'war',
+          displayName: { en: 'Example War', ru: 'Примерная война' },
+          tagline: {
+            en: 'curated English tagline',
+            ru: 'кураторский русский теглайн',
+          },
+          fameSource: 'Q200',
+        },
         {
           id: 'Q100',
           name: 'Printing press',
@@ -303,6 +316,16 @@ test('fetchMilestonesEnrichment applies displayName, date overrides, and fameSou
   const queries: string[] = [];
   const client = createSparqlClient(
     [
+      {
+        event: { type: 'uri', value: 'http://www.wikidata.org/entity/Q50' },
+        nameEn: { type: 'literal', value: 'Wikidata War' },
+        nameRu: { type: 'literal', value: 'Викиданные война' },
+        tagline: { type: 'literal', value: 'Wikidata tagline' },
+        taglineRu: { type: 'literal', value: 'Викиданные теглайн' },
+        sitelinks: { type: 'literal', value: '50' },
+        date: { type: 'literal', value: '2022-02-24T00:00:00Z' },
+        datePrecision: { type: 'literal', value: '11' },
+      },
       {
         event: { type: 'uri', value: 'http://www.wikidata.org/entity/Q100' },
         nameEn: { type: 'literal', value: 'Gutenberg Press' },
@@ -341,23 +364,44 @@ test('fetchMilestonesEnrichment applies displayName, date overrides, and fameSou
     queries,
   );
 
-  await fetchMilestonesEnrichment(undefined, { rawDir, client });
+  await fetchEventsEnrichment(undefined, { rawDir, client });
 
-  assert.equal(queries.length, 1);
+  assert.equal(queries.length, 2);
+  assert.match(queries[0] ?? '', /VALUES \?event \{ wd:Q50 \}/);
   assert.match(
     queries[0] ?? '',
+    /BIND\(COALESCE\(\?p580Time, \?p585Time\) AS \?date\)/,
+  );
+  assert.match(
+    queries[1] ?? '',
     /VALUES \?event \{ wd:Q100 wd:Q300 wd:Q200 \}/,
   );
+  assert.match(queries[1] ?? '', /\?p575Time/);
 
-  const written = validateEnrichedMilestonesFile(
+  const written = validateEnrichedEventsFile(
     JSON.parse(
       await readFile(
-        path.join(rawDir, 'milestones-curated-enriched.raw.json'),
+        path.join(rawDir, 'events-curated-enriched.raw.json'),
         'utf8',
       ),
     ),
   );
-  assert.deepEqual(written.milestones, [
+  assert.deepEqual(written.events, [
+    {
+      id: 'Q50',
+      name: 'Example War',
+      nameRu: 'Примерная война',
+      category: 'war',
+      year: 2022,
+      month: 2,
+      tagline: 'curated English tagline',
+      taglineRu: 'кураторский русский теглайн',
+      sitelinks: 50,
+      articleUrls: {},
+      fameSitelinks: 180,
+      fameArticleUrls: { en: 'https://en.wikipedia.org/wiki/Printing' },
+      countries: [],
+    },
     {
       id: 'Q100',
       name: 'Movable-Type Printing',
@@ -386,13 +430,13 @@ test('fetchMilestonesEnrichment applies displayName, date overrides, and fameSou
   ]);
 });
 
-test('fetchConflictsEnrichment supports date overrides and marks precision < 9 as approximate', async (t) => {
+test('fetchEventsEnrichment supports date overrides and marks precision < 9 as approximate', async (t) => {
   t.mock.method(console, 'log', () => {});
   const rawDir = await createTempRawDir(t);
   await writeFile(
-    path.join(rawDir, 'conflicts-curated.raw.json'),
+    path.join(rawDir, 'events-curated.raw.json'),
     JSON.stringify({
-      conflicts: [
+      events: [
         {
           id: 'Q190882',
           name: 'Phoney War',
@@ -431,17 +475,17 @@ test('fetchConflictsEnrichment supports date overrides and marks precision < 9 a
     },
   ]);
 
-  await fetchConflictsEnrichment(undefined, { rawDir, client });
+  await fetchEventsEnrichment(undefined, { rawDir, client });
 
-  const written = validateEnrichedConflictsFile(
+  const written = validateEnrichedEventsFile(
     JSON.parse(
       await readFile(
-        path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
+        path.join(rawDir, 'events-curated-enriched.raw.json'),
         'utf8',
       ),
     ),
   );
-  assert.deepEqual(written.conflicts, [
+  assert.deepEqual(written.events, [
     {
       id: 'Q190882',
       name: 'Phoney War',
@@ -465,70 +509,6 @@ test('fetchConflictsEnrichment supports date overrides and marks precision < 9 a
       endApproximateDate: true,
       year: -800,
       endYear: -750,
-    },
-  ]);
-});
-
-test('fetchConflictsEnrichment applies displayName and tagline overrides over Wikidata values', async (t) => {
-  t.mock.method(console, 'log', () => {});
-  const rawDir = await createTempRawDir(t);
-  await writeFile(
-    path.join(rawDir, 'conflicts-curated.raw.json'),
-    JSON.stringify({
-      conflicts: [
-        {
-          id: 'Q100',
-          name: 'Example conflict',
-          category: 'war',
-          displayName: {
-            en: 'Example conflict',
-            ru: 'Примерный конфликт',
-          },
-          tagline: {
-            en: 'curated English tagline',
-            ru: 'кураторский русский теглайн',
-          },
-        },
-      ],
-    }),
-  );
-
-  const client = createSparqlClient([
-    {
-      event: { type: 'uri', value: 'http://www.wikidata.org/entity/Q100' },
-      nameEn: { type: 'literal', value: 'Wikidata English Label' },
-      nameRu: { type: 'literal', value: 'Викиданные русское название' },
-      tagline: { type: 'literal', value: 'Wikidata English tagline' },
-      taglineRu: { type: 'literal', value: 'Викиданные русский теглайн' },
-      sitelinks: { type: 'literal', value: '50' },
-      date: { type: 'literal', value: '2022-02-24T00:00:00Z' },
-      datePrecision: { type: 'literal', value: '11' },
-    },
-  ]);
-
-  await fetchConflictsEnrichment(undefined, { rawDir, client });
-
-  const written = validateEnrichedConflictsFile(
-    JSON.parse(
-      await readFile(
-        path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
-        'utf8',
-      ),
-    ),
-  );
-  assert.deepEqual(written.conflicts, [
-    {
-      id: 'Q100',
-      name: 'Example conflict',
-      nameRu: 'Примерный конфликт',
-      category: 'war',
-      sitelinks: 50,
-      articleUrls: {},
-      countries: [],
-      tagline: 'curated English tagline',
-      taglineRu: 'кураторский русский теглайн',
-      year: 2022,
-      month: 2,
     },
   ]);
 });

@@ -1,7 +1,7 @@
 import { area, curveMonotoneX } from 'd3-shape';
 import { useMemo } from 'react';
 import { m } from '../../shared/paraglide/messages.js';
-import type { Conflict, Milestone, Person } from '../../shared/types';
+import type { HistoricalEvent, Person } from '../../shared/types';
 import styles from './Minimap.module.css';
 import { computeDensityProfile, logScaleHeightPx } from './minimap';
 import {
@@ -23,23 +23,21 @@ const RIDGE_BASELINE = RIDGE_VIEWBOX_HEIGHT / 2;
 
 interface MinimapProps extends TimelineRangeSliderProps {
   people: Person[];
-  conflicts: Conflict[];
-  milestones: Milestone[];
+  events: HistoricalEvent[];
   // Resolves an id set to its rows, with the same resolvers PeopleLane and
-  // ConflictsMilestonesLane use (map-to-items.ts's computeRowAssignment), called
-  // with the filtered ids so the depth matches what is stacked on canvas.
+  // EventsLane use (map-to-items.ts's computeRowAssignment), called with the
+  // filtered ids so the depth matches what is stacked on canvas.
   personRowFor: (ids: string[]) => Map<string, number>;
   eventsRowFor: (ids: string[]) => Map<string, number>;
 }
 
 // An SVG area sparkline over the full pannable range, People's Row Depth
-// mirrored above a center baseline against Conflicts+Milestones below
-// (web/docs/adr/0004). Shares year-based track/thumb/keyboard mechanics with
-// Scrubber via useTimelineRangeSlider.
+// mirrored above a center baseline against Events below (web/docs/adr/0004).
+// Shares year-based track/thumb/keyboard mechanics with Scrubber via
+// useTimelineRangeSlider.
 export function Minimap({
   people,
-  conflicts,
-  milestones,
+  events,
   personRowFor,
   eventsRowFor,
   viewportRange,
@@ -64,13 +62,12 @@ export function Minimap({
     () =>
       computeDensityProfile(
         people,
-        conflicts,
-        milestones,
+        events,
         REFERENCE_PIXELS_PER_YEAR,
         personRowFor,
         eventsRowFor,
       ),
-    [people, conflicts, milestones, personRowFor, eventsRowFor],
+    [people, events, personRowFor, eventsRowFor],
   );
   const bucketCount = profile.years.length;
   const maxPeopleDepth = Math.max(1, ...profile.peopleDepth);

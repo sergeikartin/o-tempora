@@ -2,14 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Region } from '@o-tempora/shared-types';
-import type {
-  ConflictCategory,
-  MilestoneCategory,
-} from '../curated-categories.ts';
-import {
-  validateEnrichedConflictsFile,
-  validateEnrichedMilestonesFile,
-} from '../fetch/fetch-curated-enrichment.ts';
+import type { EventCategory } from '../curated-categories.ts';
+import { validateEnrichedEventsFile } from '../fetch/fetch-curated-enrichment.ts';
 import {
   type PantheonPersonRow,
   parsePantheonCsv,
@@ -18,7 +12,7 @@ import { validateSparqlResultShape } from '../fetch/validate-sparql-result.ts';
 import { extractWikidataQid } from '../fetch/wikimedia-client.ts';
 import { correctPersonDates } from './person-date-corrections.ts';
 import { rankByFameScore, scoreAndRankByHpi } from './score.ts';
-import { regionTagsFor } from './tag-milestones.ts';
+import { regionTagsFor } from './tag-events.ts';
 import {
   type PantheonPersonTags,
   tagPantheonPerson,
@@ -41,31 +35,7 @@ export type TaggedPerson = Omit<PantheonPersonRow, 'name'> &
     imageAttribution?: string;
   };
 
-export interface TaggedMilestone {
-  id: string;
-  label: string;
-  labelRu?: string;
-  article?: string;
-  tagline?: string;
-  taglineRu?: string;
-  description?: string;
-  descriptionRu?: string;
-  year?: number;
-  month?: number;
-  endYear?: number;
-  endMonth?: number;
-  approximateDate?: true;
-  endApproximateDate?: true;
-
-  sitelinks: number;
-  fameScore: number;
-  category: MilestoneCategory;
-  regionTags: Region[];
-  image?: string;
-  imageAttribution?: string;
-}
-
-export interface TaggedConflict {
+export interface TaggedEvent {
   id: string;
   label: string;
   labelRu?: string;
@@ -82,7 +52,7 @@ export interface TaggedConflict {
   endApproximateDate?: true;
   sitelinks: number;
   fameScore: number;
-  category: ConflictCategory;
+  category: EventCategory;
   regionTags: Region[];
   image?: string;
   imageAttribution?: string;
@@ -116,7 +86,7 @@ interface PersonEnrichment {
 // source of a person's display name. Every field is single-valued
 // (FILTER(LANG=..) per language) except P18: a person with several image
 // claims yields several binding rows, so the first value per person per field
-// wins (as in fetchMilestonesEnrichment's merge) instead of the last row
+// wins (as in fetchEventsEnrichment's merge) instead of the last row
 // overwriting it.
 function loadPeopleEnrichmentMap(
   rawDir: string,
@@ -141,13 +111,12 @@ function loadPeopleEnrichmentMap(
 }
 
 // fetch-image-attribution.ts, fetch-pageviews.ts and
-// fetch-wikipedia-extracts.ts each write one raw file per lane
-// (docs/adr/0012-lane-scoped-fetch.md), keyed by Wikidata QID for People and
-// by the curated row's id for Conflicts/Milestones. A missing id means that
-// stage resolved nothing for this entity: image attribution and Wikipedia
-// extract become absent fields, never a dropped row (only a missing `tagline`
-// drops). Pageviews coerce to 0 at the call site, so score.ts's blend degrades
-// to a sitelinks-only score (docs/adr/0010).
+// fetch-wikipedia-extracts.ts each write one raw file per lane, keyed by
+// Wikidata QID for People and by the curated row's id for Events. A missing
+// id means that stage resolved nothing for this entity: image attribution and
+// Wikipedia extract become absent fields, never a dropped row (only a missing
+// `tagline` drops). Pageviews coerce to 0 at the call site, so score.ts's
+// blend degrades to a sitelinks-only score (docs/adr/0010).
 function loadRawRecord<T>(rawDir: string, fileName: string): Record<string, T> {
   return (
     (JSON.parse(fs.readFileSync(path.join(rawDir, fileName), 'utf8')) as
@@ -192,120 +161,53 @@ export function transformPeople(rawDir = RAW_DIR): TaggedPerson[] {
   return scoreAndRankByHpi(tagged);
 }
 
-// From the hand-curated, enriched conflicts list (fetch-curated-enrichment.ts
-// output), already one row per conflict, so no groupRows step (as for
-// People/Milestones). A missing enriched `sitelinks` means enrichment couldn't
-// resolve the QID; it is coerced to 0 so the row sorts last and
-// buildConflicts drops it explicitly (as transformMilestones does).
-// name/tagline/year/endYear are enrichment-sourced, left `undefined` (label
-// falls back to `""`, matching validateEventRow's `!row.label` check) so
-// buildConflicts can tell "no date" (drop) from "one date" (ConflictEvent) from
-// "two dates" (Conflict). Milestones' year/endYear work the same way for
-// buildMilestones' point-vs-period split.
-export function transformConflicts(rawDir = RAW_DIR): TaggedConflict[] {
-  const enrichedPath = path.join(rawDir, 'conflicts-curated-enriched.raw.json');
-  const { conflicts } = validateEnrichedConflictsFile(
+// From the hand-curated, enriched events list (fetch-curated-enrichment.ts
+// output), one row per event. A missing enriched `sitelinks` is coerced to 0
+// so the row sorts last and buildEvents drops it explicitly. name/tagline/date
+// are enrichment-sourced: label falls back to `""` (matching validateEventRow's
+// `!row.label`) when no English label resolved.
+export function transformEvents(rawDir = RAW_DIR): TaggedEvent[] {
+  const enrichedPath = path.join(rawDir, 'events-curated-enriched.raw.json');
+  const { events } = validateEnrichedEventsFile(
     JSON.parse(fs.readFileSync(enrichedPath, 'utf8')),
   );
   const imageAttribution = loadRawRecord<string>(
     rawDir,
-    'conflicts-image-attribution.raw.json',
+    'events-image-attribution.raw.json',
   );
-  const pageviews = loadRawRecord<number>(
-    rawDir,
-    'conflicts-pageviews.raw.json',
-  );
+  const pageviews = loadRawRecord<number>(rawDir, 'events-pageviews.raw.json');
   const wikipediaExtracts = loadRawRecord<string>(
     rawDir,
-    'conflicts-wikipedia-extracts.raw.json',
+    'events-wikipedia-extracts.raw.json',
   );
   const wikipediaExtractsRu = loadRawRecord<string>(
     rawDir,
-    'conflicts-wikipedia-extracts.ru.raw.json',
+    'events-wikipedia-extracts.ru.raw.json',
   );
 
-  const tagged = conflicts.map((conflict) => {
-    const regionTags = regionTagsFor(conflict.countries);
+  const tagged = events.map((event) => {
+    const regionTags = regionTagsFor(event.countries);
     return {
-      id: conflict.id,
-      label: conflict.name ?? '',
-      labelRu: conflict.nameRu,
-      article: conflict.wikipediaUrl,
-      tagline: conflict.tagline,
-      taglineRu: conflict.taglineRu,
-      description: wikipediaExtracts[conflict.id],
-      descriptionRu: wikipediaExtractsRu[conflict.id],
-      approximateDate: conflict.approximateDate,
-      endApproximateDate: conflict.endApproximateDate,
-      year: conflict.year,
-      month: conflict.month,
-      endYear: conflict.endYear,
-      endMonth: conflict.endMonth,
-      sitelinks: conflict.sitelinks ?? 0,
-      pageviews: pageviews[conflict.id] ?? 0,
-      category: conflict.category,
+      id: event.id,
+      label: event.name ?? '',
+      labelRu: event.nameRu,
+      article: event.wikipediaUrl,
+      tagline: event.tagline,
+      taglineRu: event.taglineRu,
+      description: wikipediaExtracts[event.id],
+      descriptionRu: wikipediaExtractsRu[event.id],
+      year: event.year,
+      month: event.month,
+      endYear: event.endYear,
+      endMonth: event.endMonth,
+      approximateDate: event.approximateDate,
+      endApproximateDate: event.endApproximateDate,
+      sitelinks: event.fameSitelinks ?? event.sitelinks ?? 0,
+      pageviews: pageviews[event.id] ?? 0,
+      category: event.category,
       regionTags,
-      image: conflict.image,
-      imageAttribution: imageAttribution[conflict.id],
-    };
-  });
-
-  return rankByFameScore(tagged);
-}
-
-// From the hand-curated, enriched milestones list (fetch-curated-enrichment.ts
-// output), one row per milestone, so no groupRows step. A missing enriched
-// `sitelinks` is coerced to 0 so the row sorts last and buildMilestones drops
-// it explicitly. name is enrichment-sourced too: label falls back to `""`
-// (matching validateEventRow's `!row.label`) when no English label resolved.
-export function transformMilestones(rawDir = RAW_DIR): TaggedMilestone[] {
-  const enrichedPath = path.join(
-    rawDir,
-    'milestones-curated-enriched.raw.json',
-  );
-  const { milestones } = validateEnrichedMilestonesFile(
-    JSON.parse(fs.readFileSync(enrichedPath, 'utf8')),
-  );
-  const imageAttribution = loadRawRecord<string>(
-    rawDir,
-    'milestones-image-attribution.raw.json',
-  );
-  const pageviews = loadRawRecord<number>(
-    rawDir,
-    'milestones-pageviews.raw.json',
-  );
-  const wikipediaExtracts = loadRawRecord<string>(
-    rawDir,
-    'milestones-wikipedia-extracts.raw.json',
-  );
-  const wikipediaExtractsRu = loadRawRecord<string>(
-    rawDir,
-    'milestones-wikipedia-extracts.ru.raw.json',
-  );
-
-  const tagged = milestones.map((milestone) => {
-    const regionTags = regionTagsFor(milestone.countries);
-    return {
-      id: milestone.id,
-      label: milestone.name ?? '',
-      labelRu: milestone.nameRu,
-      article: milestone.wikipediaUrl,
-      tagline: milestone.tagline,
-      taglineRu: milestone.taglineRu,
-      description: wikipediaExtracts[milestone.id],
-      descriptionRu: wikipediaExtractsRu[milestone.id],
-      year: milestone.year,
-      month: milestone.month,
-      endYear: milestone.endYear,
-      endMonth: milestone.endMonth,
-      approximateDate: milestone.approximateDate,
-      endApproximateDate: milestone.endApproximateDate,
-      sitelinks: milestone.fameSitelinks ?? milestone.sitelinks ?? 0,
-      pageviews: pageviews[milestone.id] ?? 0,
-      category: milestone.category,
-      regionTags,
-      image: milestone.image,
-      imageAttribution: imageAttribution[milestone.id],
+      image: event.image,
+      imageAttribution: imageAttribution[event.id],
     };
   });
 

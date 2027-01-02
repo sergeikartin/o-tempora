@@ -182,7 +182,7 @@
      ========================================================================= */
 
   /* All mineral hues clear >= 3.67:1 on Margin paper at 0.85 resting opacity */
-  --color-conflict: var(--pigment-madder);
+  --color-event-conflicts: var(--pigment-madder);
   --color-domain-institutions: var(--pigment-tyrian);
   --color-domain-arts: var(--pigment-sienna);
   --color-domain-business-law: var(--pigment-terre-verte);
@@ -192,8 +192,8 @@
   --color-domain-humanities: var(--pigment-lapis);
   --color-domain-sports: var(--pigment-venetian-rose);
 
-  --color-milestone-science-innovation: var(--pigment-malachite);
-  --color-milestone-social-culture: var(--pigment-amber);
+  --color-event-science-innovation: var(--pigment-malachite);
+  --color-event-social-culture: var(--pigment-amber);
 
   --measure-prose: 62ch;
   --measure-landing: 980px;

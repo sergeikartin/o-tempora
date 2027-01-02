@@ -23,11 +23,10 @@ function person(id: string, startYear: number, endYear: number): Person {
 const [domainMinYear = 0, domainMaxYear = 0] = buildXScale().scale.domain();
 const domainYears = domainMaxYear - domainMinYear;
 
-const emptyRowAssignment = computeRowAssignment([], [], []);
+const emptyRowAssignment = computeRowAssignment([], []);
 
 const defaultProps = {
-  conflicts: [],
-  milestones: [],
+  events: [],
   personRowFor: emptyRowAssignment.personRowFor,
   eventsRowFor: emptyRowAssignment.eventsRowFor,
   viewportRange: { startYear: 1740, endYear: 1860 },
@@ -41,7 +40,7 @@ test('renders a non-empty ridge path for a series with active entities, and a fl
     <Minimap
       {...defaultProps}
       people={people}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
   const peopleArea = getByTestId('minimap-people-area');
@@ -183,7 +182,7 @@ test('hovering the track does not render a tooltip', () => {
     <Minimap
       {...defaultProps}
       people={people}
-      personRowFor={computeRowAssignment(people, [], []).personRowFor}
+      personRowFor={computeRowAssignment(people, []).personRowFor}
     />,
   );
   const track = getByTestId('minimap-track');

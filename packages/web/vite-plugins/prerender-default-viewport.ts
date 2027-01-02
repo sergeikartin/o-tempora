@@ -21,7 +21,7 @@ function pinScrollScript(
   return `<script>(function(){
 var pl=document.querySelector('[class*="peopleLane"]');
 var ax=document.querySelector('[class*="axisViewport"]');
-var cm=document.querySelector('[class*="conflictsMilestonesLane"]');
+var cm=document.querySelector('[class*="eventsLane"]');
 var sc=document.querySelector('[class*="scrollContainer"]');
 var vr=document.querySelector('[class*="focusRange"]');
 var plScrollHeight=pl&&pl.scrollHeight;

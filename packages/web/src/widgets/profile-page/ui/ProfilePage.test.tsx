@@ -71,18 +71,18 @@ const DATASET: MarkDataset = {
       hasProfile: true,
     },
   ],
-  conflicts: [
+  events: [
     {
       id: 'c-it-wars',
       slug: 'italian-wars',
       name: 'Italian Wars',
       fameScore: 88,
       tagline: 'Series of conflicts in Italy',
+      categoryGroup: 'conflicts',
       regionTags: ['southern-europe'],
       period: { start: { year: 1494 }, end: { year: 1559 } },
     },
   ],
-  milestones: [],
 };
 
 const PROFILE: Profile = {
@@ -240,12 +240,12 @@ test('Overview mode renders Person, Conflict, and Milestone without Story Band o
   expect(container.querySelector('[data-profile-timeline]')).toBeTruthy();
   expect(screen.queryByRole('heading', { name: 'Key moments' })).toBeNull();
 
-  // Conflict overview
-  const conflict = DATASET.conflicts[0];
+  // Conflict-group Event overview
+  const conflict = DATASET.events[0];
   if (!conflict) throw new Error('missing conflict');
   rerender(
     <ProfilePage
-      subject={{ entityType: 'conflict', entity: conflict }}
+      subject={{ entityType: 'event', entity: conflict }}
       overview={{
         details: {
           description: 'A series of Renaissance conflicts.',
@@ -264,11 +264,11 @@ test('Overview mode renders Person, Conflict, and Milestone without Story Band o
     screen.getByRole('heading', { level: 3, name: 'People Alive Then' }),
   ).toBeTruthy();
 
-  // Milestone overview with failed detail fetch keeps Masthead + Timeline and offers retry
+  // Science-group Event overview with failed detail fetch keeps Masthead + Timeline and offers retry
   rerender(
     <ProfilePage
       subject={{
-        entityType: 'milestone',
+        entityType: 'event',
         entity: {
           id: 'm-print',
           slug: 'printing-press',
@@ -296,20 +296,21 @@ test('Overview mode renders Person, Conflict, and Milestone without Story Band o
   expect(onRetry).toHaveBeenCalledTimes(1);
 });
 
-test('renders Conflict Profile Page with People Alive Then grouped by Occupation Domain', () => {
-  const conflict = DATASET.conflicts[0];
+test('renders Event Profile Page with People Alive Then grouped by Occupation Domain', () => {
+  const conflict = DATASET.events[0];
   expect(conflict).toBeDefined();
   if (!conflict) return;
   const datasetWithChild: MarkDataset = {
     ...DATASET,
-    conflicts: [
-      ...DATASET.conflicts,
+    events: [
+      ...DATASET.events,
       {
         id: 'c-sub',
         slug: 'battle-of-marignano',
         name: 'Battle of Marignano',
         fameScore: 76,
         tagline: 'Battle in 1515',
+        categoryGroup: 'conflicts',
         regionTags: ['southern-europe'],
         at: { year: 1515 },
       },
@@ -317,7 +318,7 @@ test('renders Conflict Profile Page with People Alive Then grouped by Occupation
   };
   render(
     <ProfilePage
-      subject={{ entityType: 'conflict', entity: conflict }}
+      subject={{ entityType: 'event', entity: conflict }}
       profile={{
         overview: 'Wars across Italy.',
         keyMoments: [],
@@ -341,12 +342,13 @@ test('renders Conflict Profile Page with People Alive Then grouped by Occupation
 test('smoothly scrolls the World Events lane when hovering an event hidden below the lane fold', () => {
   const crowdedDataset: MarkDataset = {
     ...DATASET,
-    conflicts: Array.from({ length: 10 }, (_, i) => ({
+    events: Array.from({ length: 10 }, (_, i) => ({
       id: `c-war-${i}`,
       slug: `war-${i}`,
       name: `War ${i}`,
       fameScore: 95 - i,
       tagline: `Conflict ${i}`,
+      categoryGroup: 'conflicts' as const,
       regionTags: ['southern-europe' as const],
       period: { start: { year: 1460 }, end: { year: 1510 } },
     })),
@@ -658,7 +660,8 @@ test('renders approximate-date dots on approximate Key Moment marks (points and 
 test('hovering an off-timeline connected World Event shows an edge indicator pill in ProfileTimeline', () => {
   const datasetWithOffTimelineEvent: MarkDataset = {
     ...DATASET,
-    milestones: [
+    events: [
+      ...DATASET.events,
       {
         id: 'm-modern',
         slug: 'modern-tribute',
@@ -682,7 +685,7 @@ test('hovering an off-timeline connected World Event shows an edge indicator pil
           {
             slug: 'modern-tribute',
             name: 'Modern Tribute',
-            lane: 'milestones',
+            lane: 'events',
             reason: 'Commemorated centuries later.',
           },
         ],

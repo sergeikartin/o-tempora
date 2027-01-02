@@ -11,7 +11,7 @@ Paraglide uses `['url', 'baseLocale']` in `packages/web/vite.config.ts`. Paths u
 - `packages/web/src/app/datasets.ts` loads `marks.core(.ru).json` eagerly at Timeline and Profile/Overview entry startup through an injectable `DatasetLoader` (`createViteDatasetLoader` in production, `createMemoryDatasetLoader` in tests). On the Landing Page, datasets stay unloaded until the visitor focuses or types in Search.
 - `marks.extended(.ru).json` idle-prefetches on normal connections (after `marks.core`), or loads on demand when focusing/typing in Search, mounting a Profile or Overview Page, or arriving at `/timeline/?e=<unprofiled-slug>`.
 - Non-Profile detail fields (`description`, `wikipediaUrl`, `image`, `imageAttribution`) load lazily from 16 FNV-1a slug-hashed buckets (`details/<locale>/<0..f>.json`) and cache per bucket on Overview Pages. Profiled entities (`hasProfile: true`) carry their own media and Wikipedia fields inside `profiles/<locale>/<slug>.json`.
-- The Global Timeline renders L1+L2 curated Profiles (`isGlobalTimelineEligible`) plus at most one pinned entity from `/timeline/?e=<slug>`, filtered by Occupation, Region, and Conflicts & Milestones.
+- The Global Timeline renders L1+L2 curated Profiles (`isGlobalTimelineEligible`) plus at most one pinned entity from `/timeline/?e=<slug>`, filtered by Occupation, Region, and Events.
 - Global Search runs directly over `marks.core` + `marks.extended` for the active Locale, ignoring active Timeline filters.
 
 See [Observability](observability.md) for `VITE_GLITCHTIP_DSN`.

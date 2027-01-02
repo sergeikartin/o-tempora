@@ -1,10 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import {
-  validateEnrichedConflictsFile,
-  validateEnrichedMilestonesFile,
-} from './fetch-curated-enrichment.ts';
+import { validateEnrichedEventsFile } from './fetch-curated-enrichment.ts';
 import { LANES, type Lane } from './lane.ts';
 import { parsePantheonCsv } from './pantheon-row-shape.ts';
 import {
@@ -108,37 +105,18 @@ async function loadPeopleEntries(
   return entries;
 }
 
-async function loadConflictsEntries(
+async function loadEventsEntries(
   rawDir: string,
 ): Promise<WikipediaExtractEntry[]> {
-  const enrichedPath = path.join(rawDir, 'conflicts-curated-enriched.raw.json');
-  const { conflicts } = validateEnrichedConflictsFile(
+  const enrichedPath = path.join(rawDir, 'events-curated-enriched.raw.json');
+  const { events } = validateEnrichedEventsFile(
     JSON.parse(await readFile(enrichedPath, 'utf8')),
   );
   const entries: WikipediaExtractEntry[] = [];
-  for (const conflict of conflicts) {
-    if (!conflict.wikipediaUrl) continue;
-    const title = extractWikipediaArticleTitle(conflict.wikipediaUrl);
-    if (title) entries.push({ id: conflict.id, title });
-  }
-  return entries;
-}
-
-async function loadMilestonesEntries(
-  rawDir: string,
-): Promise<WikipediaExtractEntry[]> {
-  const enrichedPath = path.join(
-    rawDir,
-    'milestones-curated-enriched.raw.json',
-  );
-  const { milestones } = validateEnrichedMilestonesFile(
-    JSON.parse(await readFile(enrichedPath, 'utf8')),
-  );
-  const entries: WikipediaExtractEntry[] = [];
-  for (const milestone of milestones) {
-    if (!milestone.wikipediaUrl) continue;
-    const title = extractWikipediaArticleTitle(milestone.wikipediaUrl);
-    if (title) entries.push({ id: milestone.id, title });
+  for (const event of events) {
+    if (!event.wikipediaUrl) continue;
+    const title = extractWikipediaArticleTitle(event.wikipediaUrl);
+    if (title) entries.push({ id: event.id, title });
   }
   return entries;
 }
@@ -148,8 +126,7 @@ const LOAD_EXTRACT_ENTRIES: Record<
   (rawDir: string) => Promise<WikipediaExtractEntry[]>
 > = {
   people: loadPeopleEntries,
-  conflicts: loadConflictsEntries,
-  milestones: loadMilestonesEntries,
+  events: loadEventsEntries,
 };
 
 // Pantheon supplies only an English article slug, so Russian titles come from
@@ -178,39 +155,19 @@ async function loadPeopleEntriesRu(
   return entries;
 }
 
-async function loadConflictsEntriesRu(
+async function loadEventsEntriesRu(
   rawDir: string,
 ): Promise<WikipediaExtractEntry[]> {
-  const enrichedPath = path.join(rawDir, 'conflicts-curated-enriched.raw.json');
-  const { conflicts } = validateEnrichedConflictsFile(
+  const enrichedPath = path.join(rawDir, 'events-curated-enriched.raw.json');
+  const { events } = validateEnrichedEventsFile(
     JSON.parse(await readFile(enrichedPath, 'utf8')),
   );
   const entries: WikipediaExtractEntry[] = [];
-  for (const conflict of conflicts) {
-    const articleUrlRu = conflict.articleUrls.ru;
+  for (const event of events) {
+    const articleUrlRu = event.articleUrls.ru;
     if (!articleUrlRu) continue;
     const title = extractWikipediaArticleTitle(articleUrlRu);
-    if (title) entries.push({ id: conflict.id, title });
-  }
-  return entries;
-}
-
-async function loadMilestonesEntriesRu(
-  rawDir: string,
-): Promise<WikipediaExtractEntry[]> {
-  const enrichedPath = path.join(
-    rawDir,
-    'milestones-curated-enriched.raw.json',
-  );
-  const { milestones } = validateEnrichedMilestonesFile(
-    JSON.parse(await readFile(enrichedPath, 'utf8')),
-  );
-  const entries: WikipediaExtractEntry[] = [];
-  for (const milestone of milestones) {
-    const articleUrlRu = milestone.articleUrls.ru;
-    if (!articleUrlRu) continue;
-    const title = extractWikipediaArticleTitle(articleUrlRu);
-    if (title) entries.push({ id: milestone.id, title });
+    if (title) entries.push({ id: event.id, title });
   }
   return entries;
 }
@@ -220,8 +177,7 @@ const LOAD_EXTRACT_ENTRIES_RU: Record<
   (rawDir: string) => Promise<WikipediaExtractEntry[]>
 > = {
   people: loadPeopleEntriesRu,
-  conflicts: loadConflictsEntriesRu,
-  milestones: loadMilestonesEntriesRu,
+  events: loadEventsEntriesRu,
 };
 
 // Runs one language's extract pass across the given lanes: prefix each id with

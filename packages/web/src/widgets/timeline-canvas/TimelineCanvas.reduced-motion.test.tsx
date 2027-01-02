@@ -47,8 +47,7 @@ test('with prefers-reduced-motion: reduce, a released mouse drag stops where it 
   const { container } = render(
     <TimelineCanvas
       people={[aristotle]}
-      conflicts={[]}
-      milestones={[]}
+      events={[]}
       filters={buildActiveFilters()}
       onEntityClick={() => {}}
     />,

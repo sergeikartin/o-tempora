@@ -234,7 +234,7 @@
 }
 
 .peopleLane,
-.conflictsMilestonesLane {
+.eventsLane {
   --caption-gutter-solid: linear-gradient(
     to right,
     #000 var(--lane-caption-gutter),
@@ -250,12 +250,12 @@
   --fade-top: linear-gradient(to bottom, transparent 0, #000 40px);
 }
 
-.conflictsMilestonesLane[data-has-more-below="true"] {
+.eventsLane[data-has-more-below="true"] {
   --fade-bottom: linear-gradient(to top, transparent 0, #000 40px);
 }
 
 .peopleLane[data-has-more-left="true"],
-.conflictsMilestonesLane[data-has-more-left="true"] {
+.eventsLane[data-has-more-left="true"] {
   --fade-left: linear-gradient(
     to right,
     transparent var(--lane-caption-gutter),
@@ -264,7 +264,7 @@
 }
 
 .peopleLane[data-has-more-right="true"],
-.conflictsMilestonesLane[data-has-more-right="true"] {
+.eventsLane[data-has-more-right="true"] {
   --fade-right: linear-gradient(to left, transparent 0, #000 40px);
 }
 
@@ -275,7 +275,7 @@
   [data-has-more-left="true"],
   [data-has-more-right="true"]
 ),
-.conflictsMilestonesLane:is(
+.eventsLane:is(
   [data-has-more-below="true"],
   [data-has-more-left="true"],
   [data-has-more-right="true"]
@@ -319,7 +319,7 @@
   position: relative;
 }
 
-.conflictsMilestonesLane {
+.eventsLane {
   flex: 2 1 0;
   min-height: 0;
   overflow-y: auto;
@@ -331,13 +331,13 @@
 }
 
 .peopleLane:focus-visible,
-.conflictsMilestonesLane:focus-visible {
+.eventsLane:focus-visible {
   outline: 2px solid var(--color-focus-ring);
   outline-offset: -2px;
 }
 
 .peopleLane,
-.conflictsMilestonesLane {
+.eventsLane {
   container-type: size;
 }
 

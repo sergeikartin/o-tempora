@@ -3,12 +3,12 @@
 ## Canvas and rows
 
 - Keep layout, fixed scale, item mapping and D3 rendering in `widgets/timeline-canvas/`. The lanes share one native horizontal scroll position at the fixed **Reference Scale** (`1000 / 120 ≈ 8.333 px/year`, roughly one century per desktop viewport; no zoom). Each visual lane owns its vertical overflow.
-- The Global Timeline displays L1+L2 (Legendary + Mainstream) curated **Profiles** (`isGlobalTimelineEligible`), narrowed by active Occupation, Region, and Conflicts & Milestones filters, plus at most one pinned entity from `/timeline/?e=<slug>` (which stays visible even if Specialized/Deep Cut, unprofiled, or excluded by active filters). Marks whose span ends before `PAN_MIN_YEAR` are omitted from the Global Timeline and Minimap so off-canvas labels cannot bleed past the left edge or skew bucket 0.
+- The Global Timeline displays L1+L2 (Legendary + Mainstream) curated **Profiles** (`isGlobalTimelineEligible`), narrowed by active Occupation, Region, and Events filters, plus at most one pinned entity from `/timeline/?e=<slug>` (which stays visible even if Specialized/Deep Cut, unprofiled, or excluded by active filters). Marks whose span ends before `PAN_MIN_YEAR` are omitted from the Global Timeline and Minimap so off-canvas labels cannot bleed past the left edge or skew bucket 0.
 - Use astronomical years for positions (year 0 is 1 BCE) and the shared BCE/CE formatter for display. Approximate mark endpoints extend outward with 3 tapering, fading dots along the time axis (and symmetrically on both sides of approximate point dots).
 - The pipeline greedily packs rows against the full dataset at the Reference Scale. It accounts for label widths in pixels. The web app keeps the assigned row identity and compacts visible rows. [Row assignment](../../../docs/adr/0005-row-assignment-moves-to-the-pipeline.md)
 - Use literal marker classes for D3 joins and scope selectors to the owning lane’s SVG. CSS Module classes are styling hooks. Clicking any mark resolves the entity from the loaded dataset and navigates directly to its **Profile Page** (`/<slug>/`) or **Overview Page** (`/entry/?s=<slug>`).
 - Period labels pin to the viewport’s left edge until their mark ends, stopping before the next mark in the row. Point labels sit by their dots. `usePinnedLabels` updates changed positions using the browser’s applied scroll offset.
-- Lane edge fades use scroll and resize attributes for horizontal overflow and for rows above People or below Conflicts & Milestones. Keep the left caption strip solid.
+- Lane edge fades use scroll and resize attributes for horizontal overflow and for rows above People or below Events. Keep the left caption strip solid.
 
 ## Axis, heading and navigation
 
@@ -25,7 +25,7 @@
 
 - `App`’s era lens resolves `/timeline/?e=<slug>` against `marks.core` + `marks.extended`, requesting `marks.extended` on demand if `<slug>` is not yet in `marks.core` and silently stripping `?e=` via `replaceState` if unknown.
 - Arriving with a valid `?e=<slug>` centers horizontally on the subject’s midpoint at the fixed scale (and centers vertically inside `PeopleLane` when the subject is a Person), highlights the subject’s mark, and renders an era overlay spanning all lanes:
-  - Period entities (People, Conflicts, period Milestones): a shaded vertical time band bounded by two dashed vertical lines (consistent with `ProfileTimeline`).
-  - Single-year Milestones: one crisp vertical marker line at that year.
+  - Period entities (People and period-shaped Events): a shaded vertical time band bounded by two dashed vertical lines (consistent with `ProfileTimeline`).
+  - Point-shaped Events: one crisp vertical marker line at that year.
 - A compact dismissible banner sits alongside the Focus Range showing `"Viewing <Name>’s era"` (or event name & year), a link back to `/<slug>/` or `/entry/?s=<slug>`, and a `Clear` button. The highlight persists across panning and active Filters until dismissed, which removes the band, banner, and any temporary pinned mark and strips `?e=` via `replaceState`.
 - People normally scrolls to its Year Axis edge when the visible rows change; while a Person era highlight is active, it stays centered on that mark as lane height settles.

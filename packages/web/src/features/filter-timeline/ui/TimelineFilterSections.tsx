@@ -1,12 +1,14 @@
 import {
-  CONFLICTS_MILESTONES_FILTER_COLORS,
-  CONFLICTS_MILESTONES_FILTER_LABELS,
-  CONFLICTS_MILESTONES_FILTER_VALUES,
   DOMAIN_COLORS,
   DOMAIN_LABELS,
+  EVENT_CATEGORY_GROUP_COLORS,
+  EVENT_CATEGORY_GROUP_LABELS,
 } from '../../../shared/config';
 import { m } from '../../../shared/paraglide/messages.js';
-import { OCCUPATION_DOMAINS } from '../../../shared/types';
+import {
+  EVENT_CATEGORY_GROUPS,
+  OCCUPATION_DOMAINS,
+} from '../../../shared/types';
 import type { TimelineFilters } from '../model/useTimelineFilters';
 import { FilterPillList } from './FilterPillList';
 import { RegionFilterGroups } from './RegionFilterGroups';
@@ -24,7 +26,7 @@ export function TimelineFilterSections({
     toggleDomain,
     toggleRegion,
     toggleMacroRegion,
-    toggleConflictsMilestonesValue,
+    toggleEventGroup,
   } = filters;
 
   return (
@@ -41,13 +43,13 @@ export function TimelineFilterSections({
         />
       </section>
       <section className={styles.section}>
-        <h3 className={styles.heading}>{m.conflictsMilestonesHeading()}</h3>
+        <h3 className={styles.heading}>{m.eventsHeading()}</h3>
         <FilterPillList
-          values={CONFLICTS_MILESTONES_FILTER_VALUES}
-          selected={selection.selectedConflictsMilestonesValues}
-          onToggle={toggleConflictsMilestonesValue}
-          labelOf={(value) => CONFLICTS_MILESTONES_FILTER_LABELS[value]}
-          colorOf={(value) => CONFLICTS_MILESTONES_FILTER_COLORS[value]}
+          values={EVENT_CATEGORY_GROUPS}
+          selected={selection.selectedEventGroups}
+          onToggle={toggleEventGroup}
+          labelOf={(group) => EVENT_CATEGORY_GROUP_LABELS[group]}
+          colorOf={(group) => EVENT_CATEGORY_GROUP_COLORS[group]}
           layout="wrap"
         />
       </section>

@@ -1,10 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import {
-  validateEnrichedConflictsFile,
-  validateEnrichedMilestonesFile,
-} from './fetch-curated-enrichment.ts';
+import { validateEnrichedEventsFile } from './fetch-curated-enrichment.ts';
 import { LANES, type Lane } from './lane.ts';
 import {
   DEFAULT_RAW_DIR,
@@ -126,40 +123,20 @@ async function loadPeopleImageEntries(rawDir: string): Promise<ImageEntry[]> {
     .filter((entry): entry is ImageEntry => entry !== undefined);
 }
 
-async function loadConflictsImageEntries(
-  rawDir: string,
-): Promise<ImageEntry[]> {
-  const enrichedConflicts = validateEnrichedConflictsFile(
+async function loadEventsImageEntries(rawDir: string): Promise<ImageEntry[]> {
+  const enrichedEvents = validateEnrichedEventsFile(
     JSON.parse(
       await readFile(
-        path.join(rawDir, 'conflicts-curated-enriched.raw.json'),
+        path.join(rawDir, 'events-curated-enriched.raw.json'),
         'utf8',
       ),
     ),
   );
-  return enrichedConflicts.conflicts
-    .filter((conflict): conflict is typeof conflict & { image: string } =>
-      Boolean(conflict.image),
+  return enrichedEvents.events
+    .filter((event): event is typeof event & { image: string } =>
+      Boolean(event.image),
     )
-    .map((conflict) => ({ id: conflict.id, imageUri: conflict.image }));
-}
-
-async function loadMilestonesImageEntries(
-  rawDir: string,
-): Promise<ImageEntry[]> {
-  const enrichedMilestones = validateEnrichedMilestonesFile(
-    JSON.parse(
-      await readFile(
-        path.join(rawDir, 'milestones-curated-enriched.raw.json'),
-        'utf8',
-      ),
-    ),
-  );
-  return enrichedMilestones.milestones
-    .filter((milestone): milestone is typeof milestone & { image: string } =>
-      Boolean(milestone.image),
-    )
-    .map((milestone) => ({ id: milestone.id, imageUri: milestone.image }));
+    .map((event) => ({ id: event.id, imageUri: event.image }));
 }
 
 const LOAD_IMAGE_ENTRIES: Record<
@@ -167,8 +144,7 @@ const LOAD_IMAGE_ENTRIES: Record<
   (rawDir: string) => Promise<ImageEntry[]>
 > = {
   people: loadPeopleImageEntries,
-  conflicts: loadConflictsImageEntries,
-  milestones: loadMilestonesImageEntries,
+  events: loadEventsImageEntries,
 };
 
 export async function fetchImageAttribution(

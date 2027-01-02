@@ -3,7 +3,7 @@ import type { EntityType } from '../../../shared/lib/entity';
 import type { MarkDataset } from '../../../shared/types';
 
 const MAX_RESULTS = 8;
-const EMPTY_INDEX: MarkDataset = { people: [], conflicts: [], milestones: [] };
+const EMPTY_INDEX: MarkDataset = { people: [], events: [] };
 
 export interface SearchResult {
   id: string;
@@ -63,11 +63,11 @@ function matchLane(
   return results;
 }
 
-// Global Search across all shipped entities (core + extended) and all three
-// lanes, independent of active Timeline filters. Curated Profiles rank ahead of
+// Global Search across all shipped entities (core + extended) and both lanes,
+// independent of active Timeline filters. Curated Profiles rank ahead of
 // unprofiled entries of comparable match quality.
 export function useTimelineSearch({ query, index }: UseTimelineSearchArgs) {
-  const { people, conflicts, milestones } = index ?? EMPTY_INDEX;
+  const { people, events } = index ?? EMPTY_INDEX;
 
   return useMemo<SearchResult[]>(() => {
     const trimmed = query.trim().toLowerCase();
@@ -75,8 +75,7 @@ export function useTimelineSearch({ query, index }: UseTimelineSearchArgs) {
 
     const matched: RankedSearchResult[] = [
       ...matchLane(people, trimmed, 'person'),
-      ...matchLane(conflicts, trimmed, 'conflict'),
-      ...matchLane(milestones, trimmed, 'milestone'),
+      ...matchLane(events, trimmed, 'event'),
     ];
 
     return matched
@@ -88,5 +87,5 @@ export function useTimelineSearch({ query, index }: UseTimelineSearchArgs) {
       )
       .slice(0, MAX_RESULTS)
       .map(({ matchTier: _tier, ...result }) => result);
-  }, [query, people, conflicts, milestones]);
+  }, [query, people, events]);
 }

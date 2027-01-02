@@ -29,8 +29,7 @@ function person(overrides: Partial<Person> = {}): Person {
 
 const base: LocaleDatasets = {
   people: [person({ id: 'p1', slug: 'p1', name: 'P1' })],
-  conflicts: [],
-  milestones: [],
+  events: [],
 };
 
 const extendedData: LocaleDatasets = {
@@ -38,8 +37,7 @@ const extendedData: LocaleDatasets = {
     person({ id: 'p3', slug: 'p3', name: 'P3' }),
     person({ id: 'p4', slug: 'p4', name: 'P4' }),
   ],
-  conflicts: [],
-  milestones: [],
+  events: [],
 };
 
 beforeEach(() => {

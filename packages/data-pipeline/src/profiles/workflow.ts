@@ -955,6 +955,9 @@ export function createProfileWorkspace({
           qid: subject.qid,
           type: SUBJECT_TYPE[subject.lane],
           lane: subject.lane,
+          ...(subject.categoryGroup
+            ? { categoryGroup: subject.categoryGroup }
+            : {}),
           slug: subject.slug,
           name: subject.name,
           ...(subject.tagline ? { tagline: subject.tagline } : {}),

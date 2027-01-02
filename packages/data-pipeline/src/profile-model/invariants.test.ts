@@ -106,9 +106,9 @@ test('validateCommittedProfile categorizes membership, path, markup, connection,
         approvedAt: '2026-12-25T00:00:00.000Z',
       },
     }),
-    label: 'milestones/Q935-wrong-slug.en.json',
+    label: 'events/Q935-wrong-slug.en.json',
     subjectByQid: SUBJECT_BY_QID,
-    filePath: '/repo/data/raw/profiles/milestones/Q935-wrong-slug.en.json',
+    filePath: '/repo/data/raw/profiles/events/Q935-wrong-slug.en.json',
   });
   assert.equal(defective.pathIssues.length, 1);
   assert.match(

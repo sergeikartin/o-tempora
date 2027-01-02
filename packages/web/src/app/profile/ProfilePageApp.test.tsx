@@ -58,14 +58,12 @@ const babbage: Person = {
 
 const base: LocaleDatasets = {
   people: [ada],
-  conflicts: [],
-  milestones: [],
+  events: [],
 };
 
 const extended: LocaleDatasets = {
   people: [shelley, babbage],
-  conflicts: [],
-  milestones: [],
+  events: [],
 };
 
 const adaProfile: Profile = {
@@ -292,7 +290,7 @@ test('/entry/ with missing or unknown slug shows fallback links to Landing and T
   const view = within(container);
 
   expect(container.textContent).toContain(
-    'Search for a person, conflict, or milestone to explore.',
+    'Search for a person or event to explore.',
   );
   expect(
     view.getByRole('link', { name: 'Back to home' }).getAttribute('href'),

@@ -279,7 +279,7 @@ export const RANGE_MARK: MarkDescriptor<RangeLayout> = {
     tabindex: 0,
     'aria-label': d.ariaLabel ?? d.name,
     'data-entity-id': d.id,
-    'data-entity-type': d.kind,
+    'data-entity-type': 'event',
   }),
   hitAttrs: (d) => ({
     x: d.hitX1 - HIT_AREA_PADDING_PX,
@@ -291,7 +291,7 @@ export const RANGE_MARK: MarkDescriptor<RangeLayout> = {
       (d.markerY - PERIOD_LINE_HEIGHT / 2) +
       HIT_AREA_PADDING_PX * 2,
     'data-entity-id': d.id,
-    'data-entity-type': d.kind,
+    'data-entity-type': 'event',
   }),
   haloAttrs: (d) => ({
     x1: d.x1,
@@ -307,14 +307,14 @@ export const RANGE_MARK: MarkDescriptor<RangeLayout> = {
     y2: d.markerY,
     stroke: d.fill,
     'data-entity-id': d.id,
-    'data-entity-type': d.kind,
+    'data-entity-type': 'event',
   }),
   approxTails: (d) => buildBarApproxTails(d, d.markerY),
   labelAttrs: (d) => ({
     x: d.x1,
     y: d.labelY,
     'data-entity-id': d.id,
-    'data-entity-type': d.kind,
+    'data-entity-type': 'event',
   }),
   labelContent: (d) => ({ kind: 'tspans', lines: d.lines, x: d.x1 }),
 };
@@ -352,7 +352,7 @@ export const POINT_MARK: MarkDescriptor<PointLayout> = {
     tabindex: 0,
     'aria-label': d.ariaLabel ?? d.lines.join(' '),
     'data-entity-id': d.id,
-    'data-entity-type': d.kind,
+    'data-entity-type': 'event',
   }),
   hitAttrs: (d) => ({
     x: d.hitX1 - HIT_AREA_PADDING_PX,
@@ -360,7 +360,7 @@ export const POINT_MARK: MarkDescriptor<PointLayout> = {
     y: pointHitY(d.markerY, d.lines.length),
     height: pointHitHeight(d.lines.length),
     'data-entity-id': d.id,
-    'data-entity-type': d.kind,
+    'data-entity-type': 'event',
   }),
   haloAttrs: (d) => ({
     cx: d.x,
@@ -372,7 +372,7 @@ export const POINT_MARK: MarkDescriptor<PointLayout> = {
     cy: d.markerY,
     fill: d.fill,
     'data-entity-id': d.id,
-    'data-entity-type': d.kind,
+    'data-entity-type': 'event',
   }),
   approxTails: buildPointApproxTails,
   labelAttrs: (d) => ({
@@ -381,7 +381,7 @@ export const POINT_MARK: MarkDescriptor<PointLayout> = {
       (d.approximate ? APPROX_POINT_LABEL_OFFSET_PX : POINT_LABEL_OFFSET_PX),
     y: pointLabelY(d.markerY, d.lines.length),
     'data-entity-id': d.id,
-    'data-entity-type': d.kind,
+    'data-entity-type': 'event',
   }),
   labelContent: (d) => ({
     kind: 'tspans',

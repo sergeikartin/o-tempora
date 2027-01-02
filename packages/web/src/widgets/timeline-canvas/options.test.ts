@@ -1,16 +1,15 @@
 import { expect, test } from 'vitest';
 import {
   CENTURY_STEP_YEARS,
-  CONFLICT_COLOR,
   DECADE_STEP_YEARS,
   DOMAIN_COLORS,
-  MILESTONE_CATEGORY_GROUP_COLORS,
+  EVENT_CATEGORY_GROUP_COLORS,
   PAN_MIN_YEAR,
   phaseOffsetYears,
 } from '../../shared/config';
 import { today } from '../../shared/lib/date';
 import {
-  MILESTONE_CATEGORY_GROUPS,
+  EVENT_CATEGORY_GROUPS,
   OCCUPATION_DOMAINS,
   REFERENCE_SCALE_PIXELS_PER_YEAR,
 } from '../../shared/types';
@@ -77,14 +76,13 @@ test('DOMAIN_COLORS has one entry per OccupationDomain, no duplicate hex values'
   expect(new Set(values).size).toBe(values.length);
 });
 
-test('CONFLICT_COLOR is a single flat color, distinct from both MILESTONE_CATEGORY_GROUP_COLORS hues', () => {
-  const milestoneValues = MILESTONE_CATEGORY_GROUPS.map(
-    (group) => MILESTONE_CATEGORY_GROUP_COLORS[group],
+test('EVENT_CATEGORY_GROUP_COLORS has one distinct non-empty hue per EventCategoryGroup', () => {
+  const values = EVENT_CATEGORY_GROUPS.map(
+    (group) => EVENT_CATEGORY_GROUP_COLORS[group],
   );
-  expect(CONFLICT_COLOR).toBeTruthy();
-  expect(milestoneValues).toHaveLength(2);
-  expect(new Set(milestoneValues).size).toBe(2);
-  expect(milestoneValues).not.toContain(CONFLICT_COLOR);
+  expect(values).toHaveLength(EVENT_CATEGORY_GROUPS.length);
+  expect(values.every(Boolean)).toBe(true);
+  expect(new Set(values).size).toBe(values.length);
 });
 
 test('wheelDeltaPx normalises line and page deltas to pixels', () => {

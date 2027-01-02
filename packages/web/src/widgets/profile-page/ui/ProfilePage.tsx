@@ -12,6 +12,7 @@ import {
 } from 'react';
 import {
   DOMAIN_LABELS,
+  EVENT_CATEGORY_GROUP_LABELS,
   entityPageHref,
   type ProfileAnchor,
   REGION_LABELS,
@@ -780,9 +781,7 @@ export function ProfilePage({
                 {displayedEvents.map((ev) => {
                   const isEvHighlighted = activeEventForList === ev.id;
                   const kindLabel =
-                    ev.kind === 'conflict'
-                      ? m.profileEventConflict()
-                      : m.profileEventMilestone();
+                    EVENT_CATEGORY_GROUP_LABELS[ev.categoryGroup];
                   const tagline = stripTrailingYears(ev.tagline);
                   const evHandlers = {
                     onMouseEnter: () => setHoveredListEventId(ev.id),
